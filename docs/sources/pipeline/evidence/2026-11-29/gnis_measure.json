@@ -1,0 +1,571 @@
+{
+ "census_place_gazetteer": {
+  "by_functional_status": {
+   "A": 19468,
+   "B": 2,
+   "F": 8,
+   "I": 32,
+   "N": 4,
+   "S": 12849
+  },
+  "by_state": {
+   "AZ": 467,
+   "GA": 676,
+   "OH": 1265,
+   "VT": 180
+  },
+  "rows": 32363,
+  "rows_in_the_four_states": 2588,
+  "with_ansicode": 32363
+ },
+ "fetched": {
+  "gaz_place_2026.zip": {
+   "bytes": 1214650,
+   "sha256": "af678e2d990827c89ee39b98c82de6e90b693c7361ff0e559ae3076670dd2863",
+   "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip"
+  },
+  "gnis_az.zip": {
+   "bytes": 1367581,
+   "sha256": "c68de21bc4b014689bbaa8726215e04c7ab263e44b1d6f1ec8ba8600da6af810",
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_AZ_Text.zip"
+  },
+  "gnis_desc_hist.zip": {
+   "bytes": 5351073,
+   "sha256": "93beabba583e75bef016382dd826c0d5f2c5d0e4004d7230880c8a1eb1743ed5",
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Topical/FeatureDescriptionHistory_National_Text.zip"
+  },
+  "gnis_ga.zip": {
+   "bytes": 1087252,
+   "sha256": "7859a18e3389f9b0e61ecf11b1c507da0f46f1af0a7344b2c6a77ed27c5967fa",
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_GA_Text.zip"
+  },
+  "gnis_oh.zip": {
+   "bytes": 845985,
+   "sha256": "26ccaec19cfa16e082771eee56c89f915e11d78bedfe9c56765574f94d07f369",
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip"
+  },
+  "gnis_vt.zip": {
+   "bytes": 256079,
+   "sha256": "60257db5eba194d324f9c9adc8b8797529f5d533f2e5281d06262e188b97981c",
+   "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VT_Text.zip"
+  },
+  "terms_census.html": {
+   "bytes": 369047,
+   "sha256": "1c9e8a81c788f571eb5a6ac207813931fe8d02cca22be2b50bcb302d718191ca",
+   "url": "https://www.census.gov/about/policies/citation.html"
+  },
+  "terms_gnis.html": {
+   "bytes": 103894,
+   "sha256": "197a8cbcfd5ab8b9f46c3241d0782770b8e8ce630d049cf55dc2f70cc5aa5e1a",
+   "url": "https://www.usgs.gov/us-board-on-geographic-names/download-gnis-data"
+  },
+  "terms_usgs.html": {
+   "bytes": 88994,
+   "sha256": "e677201e16a80190b12d63c5c304eeea607d05e5d1e869c638e32b2e9cabcc15",
+   "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+  }
+ },
+ "gnis_description_history": {
+  "description_characters": 8215191,
+  "history_characters": 5600275,
+  "history_starting_named_for": 5467,
+  "of_those_with_text": 6650,
+  "rows": 241991,
+  "rows_for_features_of_the_four_states": 15769,
+  "with_description": 129501,
+  "with_either": 146473,
+  "with_history": 54901
+ },
+ "gnis_domestic_names": {
+  "bgn_type": {
+   "(none)": 72571,
+   "Official": 4007,
+   "Vacated": 28
+  },
+  "by_feature_class_top": [
+   [
+    "Populated Place",
+    17146
+   ],
+   [
+    "Reservoir",
+    14602
+   ],
+   [
+    "Stream",
+    13604
+   ],
+   [
+    "Summit",
+    5830
+   ],
+   [
+    "Spring",
+    5197
+   ],
+   [
+    "Valley",
+    4484
+   ],
+   [
+    "Civil",
+    4356
+   ],
+   [
+    "Lake",
+    2024
+   ],
+   [
+    "Census",
+    1070
+   ],
+   [
+    "Ridge",
+    948
+   ],
+   [
+    "Canal",
+    937
+   ],
+   [
+    "Gap",
+    822
+   ]
+  ],
+  "distinct_features": 76606,
+  "newest_date_edited": "20260819",
+  "rows_by_state_file": {
+   "AZ": 29776,
+   "GA": 23738,
+   "OH": 17921,
+   "VT": 5171
+  },
+  "with_a_board_decision": 3958,
+  "with_coordinates": 76606
+ },
+ "handcheck_sample": [
+  {
+   "ansicode": "02410242",
+   "census_name": "Cottonwood city",
+   "census_point": [
+    "34.750834",
+    "-111.984004"
+   ],
+   "gnis_county": "Yavapai",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Cottonwood",
+   "gnis_point": [
+    "34.7508635",
+    "-111.9839859"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "02628926",
+   "census_name": "Little Hocking CDP",
+   "census_point": [
+    "39.25775",
+    "-81.702448"
+   ],
+   "gnis_county": "Washington",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Little Hocking Census Designated Place",
+   "gnis_point": [
+    "39.2606852",
+    "-81.7018869"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02394102",
+   "census_name": "Beavercreek city",
+   "census_point": [
+    "39.738361",
+    "-84.065783"
+   ],
+   "gnis_county": "Greene",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Beavercreek",
+   "gnis_point": [
+    "39.7309696",
+    "-84.0623818"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02404203",
+   "census_name": "De Soto city",
+   "census_point": [
+    "31.95479",
+    "-84.063639"
+   ],
+   "gnis_county": "Sumter",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of De Soto",
+   "gnis_point": [
+    "31.95479",
+    "-84.0636392"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02582803",
+   "census_name": "Joseph City CDP",
+   "census_point": [
+    "34.963714",
+    "-110.329008"
+   ],
+   "gnis_county": "Navajo",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Joseph City Census Designated Place",
+   "gnis_point": [
+    "34.9613628",
+    "-110.3274055"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "01085972",
+   "census_name": "Highland Heights city",
+   "census_point": [
+    "41.551783",
+    "-81.469127"
+   ],
+   "gnis_county": "Cuyahoga",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Highland Heights",
+   "gnis_point": [
+    "41.5517841",
+    "-81.469126"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02585500",
+   "census_name": "Blue Jay CDP",
+   "census_point": [
+    "39.238473",
+    "-84.743972"
+   ],
+   "gnis_county": "Hamilton",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Blue Jay Census Designated Place",
+   "gnis_point": [
+    "39.2308243",
+    "-84.7441325"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02404234",
+   "census_name": "Donalsonville city",
+   "census_point": [
+    "31.039691",
+    "-84.878424"
+   ],
+   "gnis_county": "Seminole",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Donalsonville",
+   "gnis_point": [
+    "31.0404328",
+    "-84.8791695"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02404806",
+   "census_name": "Johns Creek city",
+   "census_point": [
+    "34.032739",
+    "-84.203848"
+   ],
+   "gnis_county": "Fulton",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Johns Creek",
+   "gnis_point": [
+    "34.033332",
+    "-84.202669"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02807166",
+   "census_name": "Wardsboro CDP",
+   "census_point": [
+    "43.043815",
+    "-72.788421"
+   ],
+   "gnis_county": "Windham",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Wardsboro Census Designated Place",
+   "gnis_point": [
+    "43.0437062",
+    "-72.7888283"
+   ],
+   "usps": "VT"
+  },
+  {
+   "ansicode": "02582773",
+   "census_name": "Donovan Estates CDP",
+   "census_point": [
+    "32.709358",
+    "-114.678148"
+   ],
+   "gnis_county": "Yuma",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Donovan Estates Census Designated Place",
+   "gnis_point": [
+    "32.7093591",
+    "-114.6781451"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "02412592",
+   "census_name": "Sahuarita town",
+   "census_point": [
+    "31.932238",
+    "-110.965395"
+   ],
+   "gnis_county": "Pima",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "Town of Sahuarita",
+   "gnis_point": [
+    "31.9322526",
+    "-110.9653977"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "02399523",
+   "census_name": "North Star village",
+   "census_point": [
+    "40.324306",
+    "-84.568932"
+   ],
+   "gnis_county": "Darke",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "Village of North Star",
+   "gnis_point": [
+    "40.3243075",
+    "-84.5689327"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02812689",
+   "census_name": "Clyattville CDP",
+   "census_point": [
+    "30.681515",
+    "-83.310948"
+   ],
+   "gnis_county": "Lowndes",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Clyattville Census Designated Place",
+   "gnis_point": [
+    "30.688042",
+    "-83.3154106"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02582818",
+   "census_name": "Lupton CDP",
+   "census_point": [
+    "35.354743",
+    "-109.052817"
+   ],
+   "gnis_county": "Apache",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Lupton Census Designated Place",
+   "gnis_point": [
+    "35.3547434",
+    "-109.0528163"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "02407220",
+   "census_name": "Rincon city",
+   "census_point": [
+    "32.295645",
+    "-81.233312"
+   ],
+   "gnis_county": "Effingham",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Rincon",
+   "gnis_point": [
+    "32.2946903",
+    "-81.2353495"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02398976",
+   "census_name": "Glenmont village",
+   "census_point": [
+    "40.519139",
+    "-82.092613"
+   ],
+   "gnis_county": "Holmes",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "Village of Glenmont",
+   "gnis_point": [
+    "40.5190755",
+    "-82.0924601"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "01085998",
+   "census_name": "Shaker Heights city",
+   "census_point": [
+    "41.47609",
+    "-81.549197"
+   ],
+   "gnis_county": "Cuyahoga",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Shaker Heights",
+   "gnis_point": [
+    "41.4744071",
+    "-81.5495403"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02628961",
+   "census_name": "Robertsville CDP",
+   "census_point": [
+    "40.76198",
+    "-81.193778"
+   ],
+   "gnis_county": "Stark",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Robertsville Census Designated Place",
+   "gnis_point": [
+    "40.7619799",
+    "-81.1937778"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02582869",
+   "census_name": "South Komelik CDP",
+   "census_point": [
+    "31.714472",
+    "-111.774415"
+   ],
+   "gnis_county": "Pima",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "South Komelik Census Designated Place",
+   "gnis_point": [
+    "31.7144722",
+    "-111.7744147"
+   ],
+   "usps": "AZ"
+  }
+ ],
+ "history_text_sample": [
+  {
+   "feature_id": "1421998",
+   "history_first_200_characters": "Named in 1889 by Lieutenant Commander H. B. Mansfield, U.S. Navy (USN); published by U.S. Coast and Geodetic Survey (USC&GS) in 1891 Coast Pilot (p. 146)."
+  },
+  {
+   "feature_id": "7152",
+   "history_first_200_characters": "Named derived from Little Nankoweap Canyon, an Indian name (US-T121)."
+  },
+  {
+   "feature_id": "2830977",
+   "history_first_200_characters": "Named for Andy Holland (1910-2008), community leader and Everett Community College professor of forestry and mathematics."
+  },
+  {
+   "feature_id": "479457",
+   "history_first_200_characters": "Founded in 1871 and incorporated in 1872. Named for the city of Scranton, Pennsylvania."
+  },
+  {
+   "feature_id": "1405525",
+   "history_first_200_characters": "Local name published in 1912 by U.S. Coast and Geodetic Survey (USC&GS)."
+  },
+  {
+   "feature_id": "1423270",
+   "history_first_200_characters": "\"\"\"Lehunua\"\" is a Tlingit Indian name variously spelled  \"\"Lehu-nuwu \"\"and\"\" \"\"Tlekunuwu\"\" and is said to mean \"\"red-ocher ford\"\"; reported in 1923 by International Boundary Commission (IBC) and publi"
+  },
+  {
+   "feature_id": "9393",
+   "history_first_200_characters": "Spanish name meaning 'peak' apparently derived from the Picacho Mountains.  A post office was established in 1881 (AZ-T101)."
+  },
+  {
+   "feature_id": "1405238",
+   "history_first_200_characters": "Local name reported in 1956 by T. E. Taylor, U.S. Geological Survey (USGS)."
+  }
+ ],
+ "join_gnis_feature_id": {
+  "ansicode_found_in_gnis_state_files": 2588,
+  "distance_km_between_census_internal_point_and_gnis_point": {
+   "max": 11.27,
+   "median": 0.09,
+   "p90": 0.67
+  },
+  "gazetteer_places_in_the_four_states": 2588,
+  "gnis_feature_class_of_matches": {
+   "Census": 995,
+   "Civil": 1591,
+   "Populated Place": 2
+  },
+  "matches_with_gnis_description_or_history": 203,
+  "name_equal_after_dropping_the_type_words": 2564,
+  "not_found": []
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 9,
+  "made_this_run": 0,
+  "source_bodies": 9
+ },
+ "run_date": "2026-11-29",
+ "states_read": [
+  "VT",
+  "AZ",
+  "OH",
+  "GA"
+ ],
+ "terms": {
+  "census": {
+   "bytes": 369047,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Citation Information and Examples Use the suggested citation if one is provided with the publication, data, code, or tool.",
+    "Citations formatting and structure vary based on audience and publisher, such as Chicago, MLA, APA.",
+    "The Census Bureau emphasizes that the following citation components are important for Census Bureau Statistical Products: Publications Data Code Tools 1 If no author names are attached, the U.S.",
+    "The citation examples follow this style.",
+    "Others may need to edit suggested citations to meet their style guide needs.",
+    "Guidance on citing restricted-use datasets can be found on our Citations for Restricted-Use Data page."
+   ],
+   "quotes": {},
+   "url": "https://www.census.gov/about/policies/citation.html"
+  },
+  "gnis_download_page": {
+   "bytes": 103894,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Archive TXT Static legacy domestic and Antarctica names data last updated August 2021.",
+    "Other Ways to Explore GNIS Data Data products are refreshed every other month."
+   ],
+   "quotes": {},
+   "url": "https://www.usgs.gov/us-board-on-geographic-names/download-gnis-data"
+  },
+  "usgs": {
+   "bytes": 88994,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Public Domain, not all information, illustrations, or photographs on our site are.",
+    "Some non-USGS photographs, images, and/or graphics that appear on USGS websites are used by the USGS with permission from the copyright holder (as required by USGS policy on the use of copyrighted material ).",
+    "These materials are generally marked as being copyrighted.",
+    "To use these copyrighted materials, you must obtain permission from the copyright holder under copyright law .",
+    "When using information from USGS information products, publications, or websites, we ask that proper credit be given.",
+    "Credit can be provided by including a citation such as the following: Credit: U.S."
+   ],
+   "quotes": {},
+   "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+  }
+ }
+}

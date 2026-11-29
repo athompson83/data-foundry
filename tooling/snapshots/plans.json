@@ -1875,6 +1875,10 @@
           "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
         },
         {
+          "name": "vrdb_60days_daily.csv",
+          "url": "https://opendatatc.tc.canada.ca/vrdb_60days_daily.csv"
+        },
+        {
           "name": "vrdb.package.json",
           "url": "https://open.canada.ca/data/api/action/package_show?id=1ec92326-47ef-4110-b7ca-959fab03f96d"
         },

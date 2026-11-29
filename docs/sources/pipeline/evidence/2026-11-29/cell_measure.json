@@ -1,0 +1,435 @@
+{
+ "cellosaurus": {
+  "by_category": {
+   "Cancer cell line": 43543,
+   "Conditionally immortalized cell line": 409,
+   "Embryonic stem cell": 16763,
+   "Factor-dependent cell line": 438,
+   "Finite cell line": 12512,
+   "Hybrid cell line": 804,
+   "Hybridoma": 13448,
+   "Induced pluripotent stem cell": 18794,
+   "Somatic stem cell": 231,
+   "Spontaneously immortalized cell line": 7494,
+   "Stromal cell line": 66,
+   "Telomerase immortalized cell line": 928,
+   "Transformed cell line": 53343,
+   "Undefined cell line type": 253
+  },
+  "cell_lines": 169026,
+  "citing_an_encode_accession": 5205,
+  "comment_characters": 54427403,
+  "comment_topics_top": [
+   [
+    "Derived from site",
+    143065
+   ],
+   [
+    "Sequence variation",
+    95210
+   ],
+   [
+    "Transformant",
+    61469
+   ],
+   [
+    "Population",
+    59526
+   ],
+   [
+    "Cell type",
+    52685
+   ],
+   [
+    "Genetic integration",
+    51151
+   ],
+   [
+    "Omics",
+    39544
+   ],
+   [
+    "Part of",
+    37366
+   ],
+   [
+    "Knockout cell",
+    32732
+   ],
+   [
+    "Breed/subspecies",
+    21974
+   ],
+   [
+    "From",
+    20430
+   ],
+   [
+    "Characteristics",
+    18394
+   ],
+   [
+    "Group",
+    18167
+   ],
+   [
+    "Selected for resistance to",
+    14147
+   ]
+  ],
+  "cross_references_top": [
+   [
+    "Wikidata",
+    153632
+   ],
+   [
+    "Coriell",
+    44370
+   ],
+   [
+    "GEO",
+    34760
+   ],
+   [
+    "CLO",
+    34125
+   ],
+   [
+    "Cosmic",
+    17992
+   ],
+   [
+    "cancercelllines",
+    16337
+   ],
+   [
+    "MMRRC",
+    11208
+   ],
+   [
+    "BioSamples",
+    11167
+   ],
+   [
+    "hPSCreg",
+    10508
+   ],
+   [
+    "BioSample",
+    9316
+   ],
+   [
+    "ECACC",
+    7997
+   ],
+   [
+    "Horizon_Discovery",
+    7195
+   ]
+  ],
+  "problematic_cell_line_comments": 1391,
+  "secondary_accessions": 563,
+  "species_top": [
+   [
+    "Homo sapiens (Human)",
+    124299
+   ],
+   [
+    "Mus musculus (Mouse)",
+    31364
+   ],
+   [
+    "Rattus norvegicus (Rat)",
+    3265
+   ],
+   [
+    "Cricetulus griseus (Chinese hamster)",
+    2624
+   ],
+   [
+    "Canis lupus familiaris (Dog)",
+    990
+   ],
+   [
+    "Gallus gallus (Chicken)",
+    465
+   ]
+  ],
+  "with_comment_lines": 167533,
+  "with_cross_reference": 163569,
+  "with_disease": 80211,
+  "with_parent_line": 69294,
+  "with_reference": 90329,
+  "with_str_profile": 10080
+ },
+ "cellosaurus_header": {
+  "last_update": "22-October-2026",
+  "licence_sentence_in_file": "Licensing information: we have chosen to apply the Creative Commons Attribution 4.0 International (CC BY 4.0) license to Cellosaurus (https://creativecommons.org/licenses/by/4.0/)",
+  "version": "57.0"
+ },
+ "encode": {
+  "by_status": {
+   "released": 503
+  },
+  "cell_line_biosample_types": 503,
+  "citations": 492,
+  "citing_a_cellosaurus_accession": 492,
+  "term_id_prefixes": {
+   "CLO": 111,
+   "EFO": 385,
+   "NTR": 7
+  }
+ },
+ "fetched": {
+  "cellosaurus.txt": {
+   "bytes": 122355499,
+   "sha256": "3b5a9fc56b49854230ae90fb7cee57a3bf9f961df98be215a634203526f476ef",
+   "url": "https://ftp.expasy.org/databases/cellosaurus/cellosaurus.txt"
+  },
+  "encode_biosampletype_object.json": {
+   "bytes": 273643,
+   "sha256": "8ad0650fb0c44d9253ac1b8dcb6919d7e404e768c2c2996e5571323b0d3dc7cd",
+   "url": "https://www.encodeproject.org/search/?type=BiosampleType&classification=cell+line&format=json&limit=all&frame=object"
+  },
+  "terms_cellosaurus.html": {
+   "bytes": 12904,
+   "sha256": "9f253d9b741ccba040fd4d9c79fbb251b42f5b74f9a30f1d9935225bf4202655",
+   "url": "https://www.cellosaurus.org/"
+  },
+  "terms_encode.html": {
+   "bytes": 34509,
+   "sha256": "f80a6c0ea50c3f06b4424565597b7cbb05d04f2e3a1431c3ef93ea188a0856a9",
+   "url": "https://www.encodeproject.org/about/data-use-policy/"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "cellosaurus_accession": "CVCL_8988",
+   "cellosaurus_name": "11b",
+   "cellosaurus_synonyms": [
+    "iPS-11b",
+    "hiPS-11b",
+    "hiPS 11b",
+    "iPS11b"
+   ],
+   "encode_term_id": "EFO:0007100",
+   "encode_term_name": "iPS-11b"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Z233",
+   "cellosaurus_name": "Schneider 3",
+   "cellosaurus_synonyms": [
+    "S3",
+    "S-3",
+    "SL-3",
+    "SL3",
+    "Schneider's line 3",
+    "Schneider line 3"
+   ],
+   "encode_term_id": "EFO:0005838",
+   "encode_term_name": "S3"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1619",
+   "cellosaurus_name": "OCI-AML-2",
+   "cellosaurus_synonyms": [
+    "OCI/AML-2",
+    "OCIAML-2",
+    "OCI-AML2",
+    "OCI/AML2",
+    "OCI AML2",
+    "OCIAML2"
+   ],
+   "encode_term_id": "EFO:0006706",
+   "encode_term_name": "OCI-AML2"
+  },
+  {
+   "cellosaurus_accession": "CVCL_IY73",
+   "cellosaurus_name": "OSC",
+   "cellosaurus_synonyms": [
+    "Ovarian Somatic Cells"
+   ],
+   "encode_term_id": "EFO:0005834",
+   "encode_term_name": "OSC"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Z744",
+   "cellosaurus_name": "ML-DmD21",
+   "cellosaurus_synonyms": [
+    "D21"
+   ],
+   "encode_term_id": "EFO:0005829",
+   "encode_term_name": "ML-DmD21"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Q877",
+   "cellosaurus_name": "HG02678",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "EFO:0010846",
+   "encode_term_name": "HG02678"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Y482",
+   "cellosaurus_name": "46C",
+   "cellosaurus_synonyms": [
+    "ES-46C",
+    "ES46C",
+    "46C ES"
+   ],
+   "encode_term_id": "EFO:0005484",
+   "encode_term_name": "46C"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Z795",
+   "cellosaurus_name": "GM2",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "EFO:0005747",
+   "encode_term_name": "GM2"
+  },
+  {
+   "cellosaurus_accession": "CVCL_2537",
+   "cellosaurus_name": "K1",
+   "cellosaurus_synonyms": [
+    "K-1"
+   ],
+   "encode_term_id": "CLO:0007052",
+   "encode_term_name": "K1"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1176",
+   "cellosaurus_name": "DMS 273",
+   "cellosaurus_synonyms": [
+    "DMS-273",
+    "DMS273",
+    "Darmouth Medical School 273"
+   ],
+   "encode_term_id": "CLO:0002797",
+   "encode_term_name": "DMS 273"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Q948",
+   "cellosaurus_name": "HG02852",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "EFO:0010851",
+   "encode_term_name": "HG02852"
+  },
+  {
+   "cellosaurus_accession": "CVCL_P335",
+   "cellosaurus_name": "GM19397",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "CLO:0026782",
+   "encode_term_name": "GM19397"
+  },
+  {
+   "cellosaurus_accession": "CVCL_0426",
+   "cellosaurus_name": "MG-63",
+   "cellosaurus_synonyms": [
+    "M-G63",
+    "MG63"
+   ],
+   "encode_term_id": "EFO:0002234",
+   "encode_term_name": "MG63"
+  },
+  {
+   "cellosaurus_accession": "CVCL_4988",
+   "cellosaurus_name": "U-CH1",
+   "cellosaurus_synonyms": [
+    "UCH-1",
+    "UCH1"
+   ],
+   "encode_term_id": "EFO:0004389",
+   "encode_term_name": "UCH-1"
+  },
+  {
+   "cellosaurus_accession": "CVCL_P545",
+   "cellosaurus_name": "GM19204",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "CLO:0027216",
+   "encode_term_name": "GM19204"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1380",
+   "cellosaurus_name": "Loucy",
+   "cellosaurus_synonyms": [
+    "LOUCY"
+   ],
+   "encode_term_id": "EFO:0007112",
+   "encode_term_name": "Loucy"
+  },
+  {
+   "cellosaurus_accession": "CVCL_8998",
+   "cellosaurus_name": "27e",
+   "cellosaurus_synonyms": [
+    "iPS-27e",
+    "hiPS 27e",
+    "hiPS-27e",
+    "27e-ALS",
+    "SOD1-27e",
+    "HVRDi008-A"
+   ],
+   "encode_term_id": "EFO:0007110",
+   "encode_term_name": "iPS-27e"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1067",
+   "cellosaurus_name": "ACHN",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "EFO:0002108",
+   "encode_term_name": "ACHN"
+  },
+  {
+   "cellosaurus_accession": "CVCL_8996",
+   "cellosaurus_name": "20b",
+   "cellosaurus_synonyms": [
+    "iPS-20b",
+    "hiPS-20b",
+    "hiPS 20b"
+   ],
+   "encode_term_id": "EFO:0007108",
+   "encode_term_name": "iPS-20b"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1879",
+   "cellosaurus_name": "OCI-Ly1",
+   "cellosaurus_synonyms": [
+    "OCI-LY1",
+    "OCI-ly1",
+    "OCI-LY-1",
+    "OCI-Ly-1",
+    "Oci-Ly-1",
+    "OCI-Ly 1"
+   ],
+   "encode_term_id": "EFO:0005907",
+   "encode_term_name": "OCI-LY1"
+  }
+ ],
+ "join_cellosaurus_accession": {
+  "citations": 492,
+  "encode_name_equals_cellosaurus_name_or_synonym_after_normalising": 483,
+  "not_found": [],
+  "resolving_through_a_secondary_accession": 1,
+  "resolving_to_a_current_cell_line": 491
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 4,
+  "made_this_run": 0,
+  "source_bodies": 4
+ },
+ "run_date": "2026-11-29",
+ "terms": {
+  "cellosaurus": {
+   "bytes": 12904,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.cellosaurus.org/"
+  },
+  "encode": {
+   "bytes": 34509,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.encodeproject.org/about/data-use-policy/"
+  }
+ }
+}

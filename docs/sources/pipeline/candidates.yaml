@@ -3,7 +3,7 @@
 # applied to the evidence in the linked research record; they are not
 # measurements.
 version: 1
-updated: 2026-11-28
+updated: 2026-11-29
 candidates:
   - key: fda-recalls
     name: FDA Recall Intelligence (food, drug, device enforcement reports)
@@ -221,7 +221,7 @@ candidates:
       replayable round is committed (the registry requires an archived snapshot past EVIDENCED). Then prototype the compliance-date and stay-chain parser over 12 months of rules (2,727) using FR API
       metadata and GovInfo bulk XML for text (FederalRegister.gov and eCFR.gov HTML are CAPTCHA-blocked; use
       the APIs and govinfo.gov/bulkdata/FR only).
-
+      2026-11-29: full snapshot archived by the Archive source snapshot workflow (run 46269808744): research/pipeline/snapshots/federal-register-obligations/2026-11-29/snapshot.tar.gz, 38,840,968 bytes, SHA-256 2bd19b542f404a82cc599da8c348a54f41b4ecab28a044f03dc547cc4dc17ce6, 395 files, read back and matched. Next: the parser package and a prototype runner over the archived months.
   - key: drug-label-facts
     name: Drug label facts (boxed warnings, contraindications, pregnancy/lactation)
     category: health
@@ -5798,7 +5798,7 @@ candidates:
       - url: https://open.fda.gov/terms/
         quote: 'Unless otherwise noted, the content, data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication.'
     evidence: [ docs/sources/pipeline/research-2026-10-03.md, docs/sources/openfda-device-clearances-rights-record-20261004.md ]
-    next_action: 'Rights record written 2026-10-04 (GREEN, openFDA CC0 and § 105) and the source added to tooling/snapshots/plans.json (510(k) 176,223, PMA 57,183 and classification 7,094 bulk partitions). Dispatch Archive source snapshot on main once merged and commit the replayable round, then fetch the 93,850 summary PDFs and extract indications for use, predicate K-numbers and product code deterministically.'
+    next_action: 'Rights record written 2026-10-04 (GREEN, openFDA CC0 and § 105) and the source added to tooling/snapshots/plans.json (510(k) 176,223, PMA 57,183 and classification 7,094 bulk partitions). Dispatch Archive source snapshot on main once merged and commit the replayable round, then fetch the 93,850 summary PDFs and extract indications for use, predicate K-numbers and product code deterministically. 2026-11-29: archived by the Archive source snapshot workflow (run 46269811608): research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-11-29/snapshot.tar.gz, 275,958,353 bytes, SHA-256 9e98ae7e0d8bdc9844956f8dd431c080b233123a06b264ff7b9e53ff80817f37, 5 files (510(k) 250,491,429 bytes, PMA 22,285,431, classification 3,287,285), read back and matched. Next: the replayable assessment over the archived partitions, then EVIDENCED.'
 
   - key: fda-gudid-udi-devices
     name: FDA GUDID device identifiers (openFDA UDI endpoint, with GMDN terms and cited premarket submissions)
@@ -5888,7 +5888,7 @@ candidates:
     structuring: normalization
     format: free-text
     publisher: Transport Canada
-    stage: SCREENED
+    stage: RIGHTS_DETERMINED
     rights: AMBER
     sources:
       [
@@ -5922,10 +5922,12 @@ candidates:
       - 'Full file is 207 MB (146,894 rows, one per model): stream it to R2 and parse in chunks; the "60 days" file in fact spans 2025-06-11 to 2026-09-22.'
     evidence:
       [
-        docs/sources/pipeline/research-2026-10-03.md,
-        docs/sources/pipeline/evidence/2026-10-03/recalls-widening/notes.md,
-        docs/sources/pipeline/research-2026-11-02.md,
+        docs/sources/pipeline/research-2026-11-29.md,
+        docs/sources/pipeline/evidence/2026-11-29/scripts/tc_vrdb_assess.py,
+        docs/sources/pipeline/evidence/2026-11-29/results/tc_vrdb_assess.txt,
+        docs/sources/pipeline/evidence/2026-11-29/inputs.json,
         docs/sources/ca-tc-vehicle-recalls-database-rights-record-20261102.md,
+        docs/sources/pipeline/evidence/2026-10-03/recalls-widening/notes.md,
         docs/sources/pipeline/evidence/2026-11-14/widen_measure.py,
         docs/sources/pipeline/evidence/2026-11-14/widen_measure.json
       ]
@@ -5947,6 +5949,17 @@ candidates:
       Health Canada index, and 4 CPSC recalls-rappels citations land on TC notices there. The index holds 9,984 TC
       notices (child car seat 85, booster 11, tire 105, equipment 160). Still held out of the BUILDING dataset by the
       member-stage gate.
+      2026-11-29: SCREENED → EVIDENCED → RIGHTS_DETERMINED. The Archive source snapshot workflow (run 46269817051) preserved
+      the full file, the package metadata and the licence page in R2
+      (research/pipeline/snapshots/ca-tc-vehicle-recalls-database/2026-11-29/snapshot.tar.gz, 8,771,373 bytes, SHA-256
+      ca4f0034c6478915d6c12d728b738b82e9eda67e30ed6e47927f77f8d72a80be, read back and matched). The replayable round
+      evidence/2026-11-29 runs over all 147,328 rows: 18,044 recalls dated 1975-01-01 to 2026-10-22; a remedy follows a
+      Correction or Corrective Action(s) label in 15,995 (88.6%; none in the 1970s, 470 of 1,497 in the 1980s, 4,247 of
+      4,250 in the 2020s); 4,837 use the labelled Issue / Safety Risk format. The rights record of 2026-11-02 lists all 15
+      columns, so the rights stage is recorded. Earlier screening rounds: research-2026-10-03.md and research-2026-11-02.md
+      (not replayable rounds, so not listed as evidence). Capture gap fixed: the monthly full file stops at 2026-10-22 and
+      the daily file holds 33 recalls it lacks, so vrdb_60days_daily.csv was added to the snapshot plan. Next: the parser
+      package with golden tests and a prototype runner over the archived file.
 
   - key: food-safety-uk-fsa-hygiene-ratings
     name: UK Food Standards Agency Food Hygiene Rating Scheme API (614k establishments, FHRSID)
@@ -9127,7 +9140,7 @@ candidates:
       - url: https://data.medicaid.gov/api/1/metastore/schemas/dataset/items
         quote: "license: https://www.usa.gov/publicdomain/label/1.0/ (metastore license field of the NADAC 2026 dataset, read 2026-11-07)"
     evidence: [ docs/sources/pipeline/research-2026-11-07.md, docs/sources/pipeline/evidence/2026-11-07/probe.out, docs/sources/pipeline/evidence/2026-11-07/nadac.py, docs/sources/pipeline/evidence/2026-11-07/nadac.json ]
-    next_action: 'Rights record written 2026-11-08 (docs/sources/drug-cost-cms-nadac-rights-record-20261108.md, GREEN: public domain label). All fourteen yearly NADAC tables (2013 to 2026) and First Time NADAC Rates are staged in tooling/snapshots/plans.json; once this PR is merged, dispatch Archive source snapshot with source=drug-cost-cms-nadac, record the archive key, bytes and SHA-256, then move to EVIDENCED, re-measure the 30 NDCs unmatched in openFDA, and write the NADAC parser with golden tests.'
+    next_action: 'Rights record written 2026-11-08 (docs/sources/drug-cost-cms-nadac-rights-record-20261108.md, GREEN: public domain label). All fourteen yearly NADAC tables (2013 to 2026) and First Time NADAC Rates are staged in tooling/snapshots/plans.json; once this PR is merged, dispatch Archive source snapshot with source=drug-cost-cms-nadac, record the archive key, bytes and SHA-256, then move to EVIDENCED, re-measure the 30 NDCs unmatched in openFDA, and write the NADAC parser with golden tests. 2026-11-29: archived by the Archive source snapshot workflow (run 46269819560): research/pipeline/snapshots/drug-cost-cms-nadac/2026-11-29/snapshot.tar.gz, 260,804,933 bytes, SHA-256 e17a81781dbae4586a5df2ed5589a7ce152d9317eec964bb00b89782c8821670, 30 files, read back and matched. Next: the replayable assessment over the archived tables, then EVIDENCED.'
 
   - key: drug-cost-openfda-ndc
     name: "FDA National Drug Code directory (openFDA drug/ndc)"
@@ -14456,6 +14469,747 @@ candidates:
       - "The index row is covered; the advisory page text (affected products, DIN and NPN numbers, lots, sellers) is fetched from the notice pages, which the Health Canada rights record does not cover yet."
       - "Advisories about unauthorized products name small sellers and sometimes individuals; drop personal names before serving."
     next_action: "Measured 2026-11-28: 1,876 rows (1,814 under Communications and Public Affairs Branch, 62 under HC), last updated 2003-07-17 to 2026-09-25, 94 since 2024; categories Drugs 741, Natural health products 559, Food 147, Medical devices 104; 1,213 state an Issue (Undeclared substance 253, Product safety 208, Unauthorized product 153). On 20 seeded pages since 2024 (97,303 characters): 19 have an affected-products section, 9 mention a lot, 3 a DIN or NPN, 3 link to another notice of the index. None of 6 sampled notices is served by our pages (HTTP 404). Next: extend the Health Canada rights record to the notice pages and measure extraction of product, DIN or NPN, lot and seller."
+  - key: cell-sib-cellosaurus-entries
+    name: "Cellosaurus cell line entries (accession, name, synonyms, category, species, sex, parent line, cross-references)"
+    category: biomedical-research
+    structuring: normalization
+    format: structured
+    publisher: "SIB Swiss Institute of Bioinformatics (Cellosaurus)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ftp.expasy.org/databases/cellosaurus/cellosaurus.txt
+      - https://www.cellosaurus.org/
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cell_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cell_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cell_handcheck.json
+    terms:
+      - url: https://ftp.expasy.org/databases/cellosaurus/cellosaurus.txt
+        quote: "Licensing information: we have chosen to apply the Creative Commons Attribution 4.0 International (CC BY 4.0) license to Cellosaurus (https://creativecommons.org/licenses/by/4.0/)"
+    conditions:
+      - "Attribute the source and link the CC BY 4.0 licence; say where the data was changed."
+      - "Name the Cellosaurus version served (57.0 was read)."
+    next_action: "Measured 2026-11-29: version 57.0 of 2026-10-22, one file of 122,355,499 bytes; 169,026 cell lines and 563 secondary accessions; 53,343 transformed, 43,543 cancer, 18,794 induced pluripotent, 16,763 embryonic stem, 13,448 hybridoma; 124,299 human and 31,364 mouse; 163,569 with a cross-reference (Wikidata 153,632, Coriell 44,370), 80,211 with a disease, 90,329 with a reference, 10,080 with an STR profile. Next: add the versioned file to tooling/snapshots/plans.json and write the rights record."
+  - key: cell-sib-cellosaurus-comments
+    name: "Cellosaurus comment lines (derivation site, sequence variations, misidentification and contamination notes, registration, knockouts)"
+    category: biomedical-research
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "SIB Swiss Institute of Bioinformatics (Cellosaurus)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ftp.expasy.org/databases/cellosaurus/cellosaurus.txt
+      - https://www.cellosaurus.org/
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cell_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cell_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cell_handcheck.json
+    terms:
+      - url: https://ftp.expasy.org/databases/cellosaurus/cellosaurus.txt
+        quote: "Licensing information: we have chosen to apply the Creative Commons Attribution 4.0 International (CC BY 4.0) license to Cellosaurus (https://creativecommons.org/licenses/by/4.0/)"
+    conditions:
+      - "Attribute the source and link the CC BY 4.0 licence; say where the data was changed."
+      - "Comments on donors (population, age, sex) describe anonymised research material; publish them as given and add nothing that identifies a person."
+    next_action: "Measured 2026-11-29: 167,533 of 169,026 entries carry comment lines (54,427,403 characters). Topics by count: derived-from site 143,065, sequence variation 95,210, transformant 61,469, population 59,526, cell type 52,685, genetic integration 51,151; 1,391 comments flag a problematic cell line. The comments are semi-structured prose with embedded identifiers (UBERON, CL, HGNC, UniProtKB). Next: measure deterministic extraction of the problematic-line statements and the embedded identifiers on a sample."
+  - key: cell-encode-biosample-types
+    name: "ENCODE biosample types classified as cell lines (ontology term, name, organ and cell slims, Cellosaurus cross-reference)"
+    category: biomedical-research
+    structuring: normalization
+    format: structured
+    publisher: "ENCODE Consortium (Stanford University DCC)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.encodeproject.org/search/?type=BiosampleType&classification=cell+line&format=json&limit=all&frame=object
+      - https://www.encodeproject.org/about/data-use-policy/
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cell_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cell_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cell_handcheck.json
+    terms:
+      - url: https://www.encodeproject.org/about/data-use-policy/
+        quote: "External data users may freely download, analyze and publish results based on any ENCODE data without restrictions."
+    next_action: "Measured 2026-11-29: 503 released cell-line biosample types (385 EFO, 111 CLO and 7 NTR term ids); 492 cite one Cellosaurus accession. Next: read the experiments per biosample type so the dataset can say which assays exist for a line."
+  - key: enzyme-sib-enzyme-nomenclature
+    name: "ENZYME nomenclature entries (EC number, accepted name, alternative names, catalytic activity, UniProt cross-references, transferred and deleted entries)"
+    category: biochemistry
+    structuring: normalization
+    format: structured
+    publisher: "SIB Swiss Institute of Bioinformatics (ENZYME)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ftp.expasy.org/databases/enzyme/enzyme.dat
+      - https://enzyme.expasy.org/
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_handcheck.json
+    terms:
+      - url: https://ftp.expasy.org/databases/enzyme/enzyme.dat
+        quote: "distributed under the Creative Commons Attribution (CC BY 4.0) License"
+    conditions:
+      - "Attribute the source and link the CC BY 4.0 licence; say where the data was changed."
+      - "Name the ENZYME release served (04-Nov-2026 was read)."
+    next_action: "Measured 2026-11-29: release of 04-Nov-2026, 9,622,539 bytes; 8,503 entries (7,010 active, 1,314 transferred, 179 deleted); all 7,010 active entries state a catalytic activity, 4,198 alternative names, 5,855 cite UniProt records (258,273 citations). The licence phrase was read from the file header; the full header sentence was not kept. Next: add the release file to tooling/snapshots/plans.json and write the rights record."
+  - key: enzyme-sib-enzyme-comments
+    name: "ENZYME comment lines (specificity, cofactors, organism notes and former EC numbers)"
+    category: biochemistry
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "SIB Swiss Institute of Bioinformatics (ENZYME)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ftp.expasy.org/databases/enzyme/enzyme.dat
+      - https://enzyme.expasy.org/
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_handcheck.json
+    terms:
+      - url: https://ftp.expasy.org/databases/enzyme/enzyme.dat
+        quote: "distributed under the Creative Commons Attribution (CC BY 4.0) License"
+    conditions:
+      - "Attribute the source and link the CC BY 4.0 licence; say where the data was changed."
+    next_action: "Measured 2026-11-29: 6,087 of 7,010 active entries carry comments (1,741,104 characters); 1,182 name a former EC number in the prose. Next: measure extraction of the former-number statements against the 1,314 transferred entries."
+  - key: enzyme-go-ec2go-mapping
+    name: "Gene Ontology EC-to-GO mapping (EC number to molecular function term)"
+    category: biochemistry
+    structuring: normalization
+    format: structured
+    publisher: "Gene Ontology Consortium"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://current.geneontology.org/ontology/external2go/ec2go
+      - https://geneontology.org/docs/go-citation-policy/
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_handcheck.json
+    terms:
+      - url: https://geneontology.org/docs/go-citation-policy/
+        quote: "Gene Ontology Consortium data and data products are licensed under the Creative Commons Attribution 4.0 Unported License"
+    conditions:
+      - "Attribute the source and link the CC BY 4.0 licence; say where the data was changed."
+      - "State the GO release date of the mapping (releases/2026-07-26 was read)."
+    next_action: "Measured 2026-11-29: generated 2026-07-27 from GO release 2026-07-26; 4,831 mappings to 4,658 GO terms, 4,585 of them to a complete four-part EC number and 246 to a class or subclass. Next: join the mapped GO terms to the existing candidate pathway-gene-ontology-terms."
+  - key: enzyme-sib-rhea-reactions
+    name: "Rhea reaction-to-EC table (reaction id, direction, master id, EC number)"
+    category: biochemistry
+    structuring: normalization
+    format: structured
+    publisher: "SIB Swiss Institute of Bioinformatics (Rhea)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ftp.expasy.org/databases/rhea/tsv/rhea2ec.tsv
+      - https://www.rhea-db.org/help/license-disclaimer
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_handcheck.json
+    terms:
+      - url: https://www.rhea-db.org/help/license-disclaimer
+        quote: "Rhea is available under the Creative Commons Attribution 4.0 International (CC BY 4.0) License"
+    conditions:
+      - "Attribute the source and link the CC BY 4.0 licence; say where the data was changed."
+    next_action: "Measured 2026-11-29: 8,010 rows, 7,711 reactions, 6,244 EC numbers, all active ENZYME entries. Same publisher as ENZYME, so not an independent member. Next: read the reaction participants (ChEBI ids) and measure the join to chem-ebi-chebi-ontology."
+  - key: geoname-usgs-gnis-domestic-names
+    name: "USGS GNIS domestic names (feature id, official name, feature class, county, coordinates, Board on Geographic Names decision)"
+    category: geography
+    structuring: normalization
+    format: structured
+    publisher: "US Geological Survey (Board on Geographic Names)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VT_Text.zip
+      - https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_AZ_Text.zip
+      - https://www.usgs.gov/us-board-on-geographic-names/download-gnis-data
+      - https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_handcheck.json
+    terms:
+      - url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+        quote: "USGS-authored or produced data and information are considered to be in the U.S. Public Domain."
+    next_action: "Measured 2026-11-29 on four state files (AZ 29,776, GA 23,738, OH 17,921, VT 5,171 rows): 76,606 distinct features, all with coordinates; 17,146 populated places, 14,602 reservoirs, 13,604 streams, 4,356 civil and 1,070 census features; 3,958 carry a Board decision; newest edit 2026-08-19. The download page says the products are refreshed every other month. The other state files and the national file were not read. Next: read the national file and add it to tooling/snapshots/plans.json."
+  - key: geoname-usgs-gnis-descriptions-history
+    name: "USGS GNIS feature descriptions and name histories (prose on location, extent and name origin)"
+    category: geography
+    structuring: event-extraction
+    format: free-text
+    publisher: "US Geological Survey (Board on Geographic Names)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Topical/FeatureDescriptionHistory_National_Text.zip
+      - https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_handcheck.json
+    terms:
+      - url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+        quote: "USGS-authored or produced data and information are considered to be in the U.S. Public Domain."
+    conditions:
+      - "A name history can name a person (settlers, landowners, people a feature is named for). Publish the text as given and build no index of persons from it."
+    next_action: "Measured 2026-11-29: national file, 241,991 rows; 129,501 with a description (8,215,191 characters) and 54,901 with a name history (5,600,275 characters), 146,473 with either; 5,467 histories begin 'Named for' or 'Named after'. 15,769 rows belong to features of the four state files read, 6,650 of them with text. Next: measure deterministic extraction of the name origin (named for, language of origin) on a sample."
+  - key: geoname-census-place-gazetteer
+    name: "Census Bureau place gazetteer (GEOID, ANSI code, name and legal type, functional status, land and water area, internal point)"
+    category: geography
+    structuring: normalization
+    format: structured
+    publisher: "US Census Bureau"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2026_Gazetteer/2026_Gaz_place_national.zip
+      - https://www.census.gov/about/policies/citation.html
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_handcheck.json
+    conditions:
+      - "The Census citation page was read and no sentence on reuse was found in it: terms unread, AMBER under ADR-0018. Cite the U.S. Census Bureau and the gazetteer year."
+      - "Read the Census data-use statement before EVIDENCED."
+    next_action: "Measured 2026-11-29: 2026 file, 32,363 places, every row with an ANSICODE; 19,468 active and 12,849 statistical; 2,588 in the four states read. Only the place file was read; counties, county subdivisions and ZCTAs were not. Next: read the other gazetteer files and quote the Census terms."
+  - key: patclass-cpc-scheme-titles
+    name: "Cooperative Patent Classification title list (symbol, level, title for every section, class, subclass and group)"
+    category: intellectual-property
+    structuring: normalization
+    format: structured
+    publisher: "EPO and USPTO (Cooperative Patent Classification)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.cooperativepatentclassification.org/sites/default/files/cpc/bulk/CPCTitleList202608.zip
+      - https://www.cooperativepatentclassification.org/cpcSchemeAndDefinitions/bulk
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_handcheck.json
+    conditions:
+      - "The CPC site's terms were not found (its about page is silent and /legal-notice answered HTTP 404): terms unread, AMBER under ADR-0018. Attribute the EPO and the USPTO and name the scheme version."
+      - "Read the CPC copyright statement before EVIDENCED and park the source if it forbids reuse."
+    next_action: "Measured 2026-11-29: version 2026.08, nine section files; 254,314 symbols, 253,487 groups (9,867 main groups), 681 subclasses; 13,727,530 title characters; 32,454 titles carry a reference in brackets. Next: read the validity file for introduction and deletion dates, and quote the terms."
+  - key: patclass-cpc-definitions
+    name: "Cooperative Patent Classification definitions (definition statements, limiting references, special rules, glossary and synonyms per subclass and group)"
+    category: intellectual-property
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "EPO and USPTO (Cooperative Patent Classification)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.cooperativepatentclassification.org/sites/default/files/cpc/bulk/FullCPCDefinitionXML202608.zip
+      - https://www.cooperativepatentclassification.org/cpcSchemeAndDefinitions/bulk
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_handcheck.json
+    conditions:
+      - "The CPC site's terms were not found (its about page is silent and /legal-notice answered HTTP 404): terms unread, AMBER under ADR-0018. Attribute the EPO and the USPTO and name the scheme version."
+      - "Read the CPC copyright statement before EVIDENCED and park the source if it forbids reuse."
+      - "The archive carries 23,894 figures; publish text only until the figures' rights are read (AGENTS.md rule 9)."
+    next_action: "Measured 2026-11-29: one archive of 843,733,227 bytes with 654 definition XML files and 23,894 images. A seeded sample of 60 files holds 4,856 definition items and 2,426,374 visible characters. The other 594 files were listed, not read. Next: read every definition file and count the cited symbols."
+  - key: patclass-cpc-ipc-concordance
+    name: "CPC-to-IPC concordance (the IPC group named for each CPC group, or CPCONLY)"
+    category: intellectual-property
+    structuring: normalization
+    format: structured
+    publisher: "EPO and USPTO (Cooperative Patent Classification)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.cooperativepatentclassification.org/sites/default/files/cpc/concordances/cpc-ipc-concordance.txt
+      - https://www.cooperativepatentclassification.org/cpcConcordances
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_handcheck.json
+    conditions:
+      - "The CPC site's terms were not found (its about page is silent and /legal-notice answered HTTP 404): terms unread, AMBER under ADR-0018. Attribute the EPO and the USPTO and name the scheme version."
+      - "Read the CPC copyright statement before EVIDENCED and park the source if it forbids reuse."
+    next_action: "Measured 2026-11-29: 253,487 rows, one per CPC group of the title list; 180,873 name an IPC group and 72,614 say CPCONLY; 76,627 pairs carry the identical symbol. Next: confirm which IPC edition the concordance targets."
+  - key: patclass-wipo-ipc-scheme
+    name: "International Patent Classification scheme master file (symbol, kind, title, references, edition history)"
+    category: intellectual-property
+    structuring: normalization
+    format: structured
+    publisher: "WIPO"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.wipo.int/ipc/itos4ipc/ITSupport_and_download_area/20260101/MasterFiles/ipc_scheme_20260101.zip
+      - https://www.wipo.int/tools/en/disclaim.html
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_handcheck.json
+    terms:
+      - url: https://www.wipo.int/tools/en/disclaim.html
+        quote: "Except for some content published under more restrictive terms, new WIPO online publications and other online content are issued under an Attribution 4.0 International CC license (CC BY 4.0)"
+    conditions:
+      - "Whether the IPC master files fall under the CC BY 4.0 default or under 'more restrictive terms' was not settled; the IPC download page states no licence. Attribute WIPO and name the IPC edition."
+      - "Read the IPC-specific terms before EVIDENCED and park the source if they forbid reuse."
+    next_action: "Measured 2026-11-29: edition 2026.01, English file of 20,583,071 bytes; 80,145 entries, 79,350 of them groups with a 14-character symbol, 79,185 with a title. The French file and the definitions, catchword index and concordance-list master files were listed, not read. Next: read the IPC definitions file as a free-text member."
+  - key: carc-ntp-roc-profiles
+    name: "NTP Report on Carcinogens substance profiles (listing status, CAS number, first listing, carcinogenicity evidence, properties, use, exposure, regulations)"
+    category: chemical-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "US National Toxicology Program (NIEHS)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ntp.niehs.nih.gov/whatwestudy/assessments/cancer/roc
+      - https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/listed_substances_508.pdf
+    scores:
+      agent_demand: 5
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/carc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/carc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/carc_handcheck.json
+    conditions:
+      - "No terms page was found on ntp.niehs.nih.gov (four guessed addresses answered HTTP 404): terms unread, AMBER under ADR-0018. Cite the National Toxicology Program and the edition of the Report."
+      - "Profiles quote studies and exposure data from third parties; publish the listing facts and our own extraction, not the profile text, until the terms are read."
+    next_action: "Measured 2026-11-29 with pdftotext: the page links 187 profile PDFs of the 15th edition, all read (3,837,878 characters, median 13,574); 166 state a CAS number (154 in the heading), 230 distinct numbers; the heading says 'known' in 40 and 'reasonably anticipated' in 132; 170 give the year of first listing; 183 have every standard section. The listed-substances PDF has 41 lines under known, 144 under reasonably anticipated and 86 cross-reference lines. The script takes every CAS number in a profile, and 1 of 20 checked was a substance the profile only mentions. Next: read the heading and the class tables separately, and quote the terms."
+  - key: carc-epa-iris-assessments
+    name: "EPA IRIS assessment list (chemical, CAS number, last revision, critical effect systems, reference dose and concentration, tumor site)"
+    category: chemical-safety
+    structuring: normalization
+    format: structured
+    publisher: "US Environmental Protection Agency (IRIS)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://iris.epa.gov/AtoZ/?list_type=alpha
+      - https://www.epa.gov/web-policies-and-procedures/epa-disclaimers
+    scores:
+      agent_demand: 5
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/carc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/carc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/carc_handcheck.json
+    terms:
+      - url: https://www.epa.gov/web-policies-and-procedures/epa-disclaimers
+        quote: "Commercial use of the documents available from the EPA websites may be protected under the U.S. and Foreign Copyright Laws."
+    conditions:
+      - "The EPA disclaimer says commercial use of documents may be protected by copyright; it forbids nothing expressly. Publish the listing facts and values, not the assessment documents."
+      - "State the date of the last significant revision of each assessment."
+    next_action: "Measured 2026-11-29: 572 rows in one HTML table of 540,509 bytes; 560 with a CAS number (7 say Various, 5 None); 370 with an oral reference dose, 90 with an inhalation reference concentration, 97 with a tumor site; 80 archived; newest revision 2024-08-19. The weight-of-evidence descriptor is on the chemical page, which was not read. Next: read the chemical pages for the cancer descriptor and slope factors."
+  - key: carc-oehha-prop65-list
+    name: "California Proposition 65 list of chemicals known to cause cancer or reproductive toxicity"
+    category: chemical-safety
+    structuring: normalization
+    format: structured
+    publisher: "California OEHHA"
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://oehha.ca.gov/proposition-65/proposition-65-list
+    scores:
+      agent_demand: 5
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/carc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/carc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/carc_handcheck.json
+    next_action: "PARKED 2026-11-29: from this egress the list page answers HTTP 200 with a 212-byte bot-challenge script and no content, and the spreadsheet address answers the same body. Access behind a challenge is not screened. Reopen when the list can be read without one (a state open-data copy, or a different egress)."
+  - key: fedpsc-gsa-psc-manual
+    name: "GSA Product and Service Codes Manual workbook (code, name, start and end dates, parent code, category levels)"
+    category: procurement
+    structuring: normalization
+    format: structured
+    publisher: "US General Services Administration"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.acquisition.gov/psc-manual
+      - https://www.acquisition.gov/sites/default/files/manual/PSC%20April%202025.xlsx
+      - https://www.gsa.gov/website-information/website-policies
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/psc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/psc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/psc_handcheck.json
+    terms:
+      - url: https://www.gsa.gov/website-information/website-policies
+        quote: "Most material on our site is free of copyright and may be copied and distributed without permission."
+    conditions:
+      - "The quoted statement is on gsa.gov; acquisition.gov, which GSA runs and which hosts the manual, states no terms of its own that were found. Cite the PSC Manual and its edition."
+    next_action: "Measured 2026-11-29: the April 2025 workbook (462,762 bytes) has 6,108 rows and 3,862 distinct codes; 2,540 rows have no end date (2,344 four-character codes, 171 two-character, 25 one-character). End dates are spreadsheet serial numbers. Next: convert the dates, and check for a newer edition each run."
+  - key: fedpsc-gsa-psc-manual-notes
+    name: "GSA Product and Service Codes Manual scope text (full description, includes, excludes and notes per code)"
+    category: procurement
+    structuring: eligibility-criteria
+    format: free-text
+    publisher: "US General Services Administration"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.acquisition.gov/psc-manual
+      - https://www.acquisition.gov/sites/default/files/manual/PSC%20April%202025.xlsx
+      - https://www.gsa.gov/website-information/website-policies
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/psc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/psc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/psc_handcheck.json
+    terms:
+      - url: https://www.gsa.gov/website-information/website-policies
+        quote: "Most material on our site is free of copyright and may be copied and distributed without permission."
+    conditions:
+      - "The quoted statement is on gsa.gov; acquisition.gov, which GSA runs and which hosts the manual, states no terms of its own that were found. Cite the PSC Manual and its edition."
+    next_action: "Measured 2026-11-29: of the 2,540 active rows, 731 carry includes text, 504 excludes text and 188 notes; 294,726 characters with the full descriptions. Excludes text names the codes to use instead, in prose. Next: measure extraction of the codes cited in the excludes and notes."
+  - key: fedpsc-usaspending-psc-tree
+    name: "USAspending.gov Product and Service Code tree (code, description and branch as used on federal award records)"
+    category: procurement
+    structuring: normalization
+    format: structured
+    publisher: "US Department of the Treasury (USAspending.gov)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://api.usaspending.gov/api/v2/references/filter_tree/psc/
+      - https://www.usaspending.gov/about
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/psc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/psc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/psc_handcheck.json
+    conditions:
+      - "The USAspending about page is a script shell from this egress and no terms were read: AMBER under ADR-0018. Cite USAspending.gov."
+      - "The tree takes one request per node (293 for the whole tree); keep the pace of one request at a time."
+    next_action: "Measured 2026-11-29: 293 requests walk the tree to 3,408 four-character codes (Service 2,048, Product 695, Research and Development 665). Next: read award counts per code through the spending endpoints, and quote the terms."
+  - key: cip-nces-cip2020-codes
+    name: "NCES Classification of Instructional Programs 2020 (code, title, action against CIP 2010, cross-references, examples)"
+    category: education
+    structuring: normalization
+    format: structured
+    publisher: "US National Center for Education Statistics"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://nces.ed.gov/ipeds/cipcode/Files/CIPCode2020.csv
+      - https://nces.ed.gov/help/sitepolicies.asp
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 1
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cip_handcheck.json
+    terms:
+      - url: https://nces.ed.gov/help/sitepolicies.asp
+        quote: "Unless stated otherwise, all information on the U.S. Department of Education's IES website at http://ies.ed.gov is in the public domain and may be reproduced, published, linked to, or otherwise used without IES' permission."
+    conditions:
+      - "The statement names ies.ed.gov and was read on nces.ed.gov, the IES statistics centre; whether it covers the CIP files is taken as likely, not settled. Cite NCES and the CIP edition."
+    next_action: "Measured 2026-11-29: 2,848 rows (50 two-digit series, 473 four-digit, 2,325 six-digit); six-digit actions: 1,568 no substantive change, 460 new, 145 moved from, 145 moved to, 7 deleted; 480 rows with examples, 414 with cross-references. The classification is revised about every ten years. Next: read the 2010-to-2020 crosswalk."
+  - key: cip-nces-cip2020-definitions
+    name: "NCES Classification of Instructional Programs 2020 definitions (prose definition and instruction list per program)"
+    category: education
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "US National Center for Education Statistics"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://nces.ed.gov/ipeds/cipcode/Files/CIPCode2020.csv
+      - https://nces.ed.gov/help/sitepolicies.asp
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 1
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cip_handcheck.json
+    terms:
+      - url: https://nces.ed.gov/help/sitepolicies.asp
+        quote: "Unless stated otherwise, all information on the U.S. Department of Education's IES website at http://ies.ed.gov is in the public domain and may be reproduced, published, linked to, or otherwise used without IES' permission."
+    conditions:
+      - "The statement names ies.ed.gov and was read on nces.ed.gov, the IES statistics centre; whether it covers the CIP files is taken as likely, not settled. Cite NCES and the CIP edition."
+    next_action: "Measured 2026-11-29: all 2,848 rows have a definition (786,019 characters); 1,296 six-digit definitions list what the program 'Includes instruction in'. Next: measure extraction of the instruction topics on a sample."
+  - key: cip-onet-cip-crosswalk
+    name: "O*NET Education crosswalk, CIP 2020 to O*NET-SOC 2019 (program code and title to occupation code and title)"
+    category: education
+    structuring: normalization
+    format: structured
+    publisher: "US Department of Labor, O*NET Resource Center"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.onetcenter.org/crosswalks/cip/Education_CIP_to_ONET_SOC.xlsx
+      - https://www.onetcenter.org/crosswalks.html
+      - https://www.onetcenter.org/license_db.html
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cip_handcheck.json
+    terms:
+      - url: https://www.onetcenter.org/license_db.html
+        quote: "Except as noted below, the content of the O*NET 31.0 Database is licensed under a Creative Commons Attribution 4.0 International License"
+    conditions:
+      - "The quoted licence names the O*NET database; the crosswalk file is on a separate page that states no licence of its own that was read. Credit the O*NET Resource Center and link the licence."
+    next_action: "Measured 2026-11-29: 8,501 pairs, 1,948 CIP codes, 825 O*NET-SOC occupations. Next: join the occupation codes to occupation-onet-database."
+  - key: cip-nces-cip-soc-crosswalk
+    name: "NCES CIP 2020 to SOC 2018 crosswalk (program code to occupation code)"
+    category: education
+    structuring: normalization
+    format: structured
+    publisher: "US National Center for Education Statistics"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://nces.ed.gov/ipeds/cipcode/Files/CIP2020_SOC2018_Crosswalk.xlsx
+      - https://nces.ed.gov/ipeds/cipcode/resources.aspx?y=56
+      - https://nces.ed.gov/help/sitepolicies.asp
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 1
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cip_handcheck.json
+    terms:
+      - url: https://nces.ed.gov/help/sitepolicies.asp
+        quote: "Unless stated otherwise, all information on the U.S. Department of Education's IES website at http://ies.ed.gov is in the public domain and may be reproduced, published, linked to, or otherwise used without IES' permission."
+    conditions:
+      - "The statement names ies.ed.gov and was read on nces.ed.gov, the IES statistics centre; whether it covers the CIP files is taken as likely, not settled. Cite NCES and the CIP edition."
+    next_action: "Measured 2026-11-29: the CIP-SOC sheet has 6,097 pairs on 2,143 CIP codes (2,142 in the CIP 2020 file); 194 pairs say no occupation match. Same publisher as the CIP file, so not an independent member. The other seven sheets were not read."
+  - key: widen-nz-medsafe-recall-actions
+    name: "Medsafe Online Recalls Database, New Zealand (medicine and medical device recall actions since July 2012: brand, model, issue, action, level, manufacturer, recalling organisation)"
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Medsafe (New Zealand Ministry of Health)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.medsafe.govt.nz/hot/Recalls/RecallSearch.asp
+      - https://www.medsafe.govt.nz/hot/ProductRecallInformation/ProductRecallHome.asp
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/widen_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/widen_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/widen_handcheck.json
+    conditions:
+      - "No copyright or terms page was found on medsafe.govt.nz (four guessed addresses returned its not-found page): terms unread, AMBER under ADR-0018. Attribute Medsafe."
+      - "The detail page has a Contact Information field with names, telephone numbers and e-mail addresses of the recalling organisation: exclude it."
+      - "The database is a search form (HTTP POST) and one page per action; read one request at a time."
+    next_action: "Measured 2026-11-29: a search of 2026-01-11 to 2026-11-29 lists 401 device rows (dated 2026-01-12 to 2026-11-25) and 16 medicine rows (2026-03-03 to 2026-08-24) on 312 distinct recall actions; device actions are software upgrades 97, advice 90, return to supplier 78, instructions updated 65. On 20 seeded device pages all 20 state the issue, the action, the level, the manufacturer, the recalling organisation and a Medsafe reference; 19 a model. The form reads the first date month-first. History before 2026 was not read (the database starts 2012-07-01). Next: page through every year by date window, and quote the terms."
+
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -15407,7 +16161,15 @@ datasets:
       - fda-openfda-device-recalls
       - widen-hc-cannabis-recalls
       - widen-hc-public-advisories
+      - widen-nz-medsafe-recall-actions
     join_keys:
+      - key: manufacturer name and product name in the same year (Medsafe device recall action to an openFDA device recall record; review only)
+        between:
+          - widen-nz-medsafe-recall-actions
+          - fda-openfda-device-recalls
+        measured: '7/20 seeded Medsafe device recall actions of 2026 have an openFDA device recall of the same product by the same manufacturer in 2026 (4 with initiation dates within three weeks); 1 further candidate was a different product, 8 manufacturers had openFDA recalls but none of the product among the 25 read, and 4 had none (evidence/2026-11-29/widen_handcheck.json)'
+        mode: candidate
+        reviewed: { correct: 7, checked: 20 }
       - key: cited Health Canada notice URL on an advisory page (advisory to a CFIA food recall notice; both are rows of the same Health Canada index, so not an independent link)
         between:
           - widen-hc-public-advisories
@@ -19554,3 +20316,331 @@ datasets:
       - docs/sources/pipeline/evidence/2026-11-28/cwe_measure.json
       - docs/sources/pipeline/evidence/2026-11-28/cwe_handcheck.json
     next_action: "NVD holds 12,410 records for the window and only the first 2,000 were read: page through the rest. Count categories and views so the 4 category ids resolve. Add the CWE and CAPEC files to tooling/snapshots/plans.json once PR #88 is on main. The parked bundle security-control-catalogs-nist-mitre stays parked: its NIST SP 800-53 to ATT&CK join is still unmeasured."
+  - key: cell-lines
+    name: "Cell lines: the Cellosaurus register linked to the experiment catalogues that cite each line"
+    category: biomedical-research
+    entity: "cell line, identified by its Cellosaurus accession: name and synonyms, category, species, disease, parent line, misidentification and contamination notes, and the catalogues and experiments that use it"
+    stage: SCREENED
+    description: "One record per cell line. Cellosaurus publishes the register and its comments; ENCODE classifies its biosamples by cell line and cites the Cellosaurus accession. Measured 2026-11-29: 492 of 492 cited accessions resolve (491 current, 1 through a secondary accession)."
+    sources:
+      - cell-sib-cellosaurus-entries
+      - cell-sib-cellosaurus-comments
+      - cell-encode-biosample-types
+    join_keys:
+      - key: "Cellosaurus accession cited by an ENCODE biosample type"
+        between:
+          - cell-encode-biosample-types
+          - cell-sib-cellosaurus-entries
+        measured: "492/492 cited accessions resolve to a Cellosaurus 57.0 entry (491 current, 1 through a secondary accession); the ENCODE name equals the Cellosaurus name or a synonym after normalising in 483; in 20/20 read pairs it is the same line (evidence/2026-11-29/cell_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+    taxonomy:
+      - "category: cancer cell line | transformed | induced pluripotent stem cell | embryonic stem cell | hybridoma | finite | other"
+      - "species"
+      - "problem status: problematic (misidentified or contaminated) | none stated"
+      - "sex of cell: female | male | mixed | unspecified"
+    agent_questions:
+      - "Is this cell line misidentified or contaminated? (measured: 1,391 problematic-line comments)"
+      - "What is the parent line, species and disease of this cell line? (measured: 169,026 entries; 80,211 with a disease)"
+      - "Which ENCODE biosample is this cell line? (measured: 492 biosample types cite an accession)"
+      - "Which names are synonyms of the same line? (measured: 483 of 492 ENCODE names equal a Cellosaurus name or synonym)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cell_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cell_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cell_handcheck.json
+    next_action: "Only ENCODE was measured as an independent publisher; Cellosaurus itself cites 5,205 ENCODE accessions, which was not checked in the other direction. Add DepMap or another catalogue that cites the accession. Measure extraction of the problematic-line comments. Add the Cellosaurus file to tooling/snapshots/plans.json."
+  - key: enzyme-classes
+    name: "Enzyme classes: the EC nomenclature linked to Gene Ontology functions and Rhea reactions"
+    category: biochemistry
+    entity: "enzyme class, identified by its EC number: accepted and alternative names, catalytic activity, comments, former numbers, the GO molecular function and the Rhea reactions"
+    stage: SCREENED
+    description: "One record per EC number. SIB publishes the ENZYME file and Rhea; the Gene Ontology Consortium maps EC numbers to GO terms. Measured 2026-11-29: 4,585 of 4,585 GO mappings to a complete EC number resolve to an ENZYME entry."
+    sources:
+      - enzyme-sib-enzyme-nomenclature
+      - enzyme-sib-enzyme-comments
+      - enzyme-go-ec2go-mapping
+      - enzyme-sib-rhea-reactions
+    join_keys:
+      - key: "EC number cited by the Gene Ontology EC-to-GO mapping"
+        between:
+          - enzyme-go-ec2go-mapping
+          - enzyme-sib-enzyme-nomenclature
+        measured: "4,585/4,585 mappings to a complete EC number resolve to an ENZYME entry (4,584 active, 1 transferred); 2,426 of 7,010 active entries have no GO mapping; in 20/20 read pairs the GO term names the activity of the enzyme, 7 under another or a more specific name (evidence/2026-11-29/enzyme_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "EC number cited by a Rhea reaction (same publisher, not an independent link)"
+        between:
+          - enzyme-sib-rhea-reactions
+          - enzyme-sib-enzyme-nomenclature
+        measured: "8,010/8,010 rows resolve to an active ENZYME entry (6,244 distinct EC numbers)"
+        mode: declared
+    taxonomy:
+      - "class: 1 oxidoreductases | 2 transferases | 3 hydrolases | 4 lyases | 5 isomerases | 6 ligases | 7 translocases"
+      - "entry state: active | transferred | deleted"
+      - "has GO mapping: yes | no"
+    agent_questions:
+      - "What reaction does this EC number catalyse and what else is it called? (measured: 7,010 active entries with a catalytic activity; 4,198 with alternative names)"
+      - "Is this EC number still current, and where did it move? (measured: 1,314 transferred and 179 deleted entries)"
+      - "Which GO molecular function is this enzyme class? (measured: 4,584 active entries mapped; 2,426 not)"
+      - "Which Rhea reactions belong to this EC number? (measured: 7,711 reactions on 6,244 EC numbers)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/enzyme_handcheck.json
+    next_action: "Every member is CC BY 4.0. The UniProt citations (258,273) were counted, not resolved against gene-uniprot-swissprot. Measure extraction of former EC numbers from the comments. Add the three files to tooling/snapshots/plans.json."
+  - key: us-geographic-names
+    name: "United States geographic names: GNIS features linked to Census places, with descriptions and name histories"
+    category: geography
+    entity: "named geographic feature of the United States, identified by its GNIS feature id: official name, feature class, county, coordinates, Board decision, description, name history and the Census place it is"
+    stage: SCREENED
+    description: "One record per feature. USGS publishes the names and the description and history prose; the Census gazetteer carries the GNIS feature id of each place as ANSICODE. Measured 2026-11-29 on four states: 2,588 of 2,588 gazetteer places resolve."
+    sources:
+      - geoname-usgs-gnis-domestic-names
+      - geoname-usgs-gnis-descriptions-history
+      - geoname-census-place-gazetteer
+    join_keys:
+      - key: "GNIS feature id carried by a Census gazetteer place as ANSICODE"
+        between:
+          - geoname-census-place-gazetteer
+          - geoname-usgs-gnis-domestic-names
+        measured: "2,588/2,588 places of Arizona, Georgia, Ohio and Vermont resolve to a feature of the four state files (1,591 civil, 995 census, 2 populated place); the name is equal after dropping the type words in 2,564; the two points are a median 0.09 km apart (90th percentile 0.67, maximum 11.27); in 20/20 read pairs it is the same place (evidence/2026-11-29/gnis_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "GNIS feature id of a description and history row (same publisher, not an independent link)"
+        between:
+          - geoname-usgs-gnis-descriptions-history
+          - geoname-usgs-gnis-domestic-names
+        measured: "15,769/241,991 rows of the national description file belong to features of the four state files read; 203 of the 2,588 matched Census places have a description or history"
+        mode: declared
+    taxonomy:
+      - "feature class: populated place | civil | census | stream | summit | reservoir | lake | valley | other"
+      - "name status: official by Board decision | official | vacated"
+      - "Census functional status: active | statistical | inactive | fictitious"
+    agent_questions:
+      - "What is the official name and location of this feature? (measured: 76,606 features in four states, all with coordinates)"
+      - "Why is this place called that? (measured: 54,901 name histories nationally; 5,467 begin 'Named for' or 'Named after')"
+      - "Which GNIS feature is this Census place? (measured: 2,588 of 2,588 in four states)"
+      - "Was this name decided by the Board on Geographic Names? (measured: 3,958 Board decisions in four states)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/gnis_handcheck.json
+    next_action: "Measured on four states and the place gazetteer only. Read the national names file and the county-subdivision gazetteer. Quote the Census terms. Measure name-origin extraction. Add the files to tooling/snapshots/plans.json."
+  - key: patent-classification-entries
+    name: "Patent classification entries: CPC groups and definitions linked to the IPC groups they subdivide"
+    category: intellectual-property
+    entity: "patent classification entry, identified by its CPC symbol: title, hierarchy level, definition, references to other symbols and the IPC group it corresponds to"
+    stage: SCREENED
+    description: "One record per CPC symbol. The EPO and the USPTO publish the CPC scheme, definitions and a concordance to the IPC; WIPO publishes the IPC. Measured 2026-11-29: all 180,873 concordance rows that name an IPC group resolve to a group of IPC 2026.01."
+    sources:
+      - patclass-cpc-scheme-titles
+      - patclass-cpc-definitions
+      - patclass-cpc-ipc-concordance
+      - patclass-wipo-ipc-scheme
+    join_keys:
+      - key: "IPC group symbol cited by the CPC-to-IPC concordance"
+        between:
+          - patclass-cpc-ipc-concordance
+          - patclass-wipo-ipc-scheme
+        measured: "180,873/180,873 rows that name an IPC group resolve to a group of IPC 2026.01 (72,614 further rows say CPCONLY); 1,032 IPC groups are never named; in 19/20 read pairs whose symbols differ, the CPC group is a subdivision of the named IPC group, and 1 could not be compared (evidence/2026-11-29/cpc_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: "CPC symbol of a concordance row (same publisher, not an independent link)"
+        between:
+          - patclass-cpc-ipc-concordance
+          - patclass-cpc-scheme-titles
+        measured: "253,487/253,487 concordance rows carry a group of the 2026.08 title list, and every group of the title list has a row"
+        mode: declared
+    taxonomy:
+      - "section: A | B | C | D | E | F | G | H | Y"
+      - "level: section | class | subclass | main group | subgroup"
+      - "IPC correspondence: identical symbol | subdivision of an IPC group | CPC only"
+    agent_questions:
+      - "What does this CPC symbol cover? (measured: 254,314 symbols with a title; definitions for 654 subclass files)"
+      - "Which IPC group corresponds to this CPC group? (measured: 180,873 groups with an IPC group, 72,614 CPC only)"
+      - "Which other symbols does this entry refer to? (measured: 32,454 titles carry a reference in brackets)"
+      - "Is this symbol in the current scheme? (not measured: the validity file was not read)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cpc_handcheck.json
+    next_action: "The CPC terms are unread and the IPC terms are not settled; neither member leaves SCREENED until they are quoted. The concordance links a CPC group to the IPC group that contains it and is not an identity. Read the validity file and all definition files."
+  - key: carcinogen-listings
+    name: "Carcinogen listings: NTP Report on Carcinogens profiles linked to EPA IRIS assessments"
+    category: chemical-safety
+    entity: "substance or exposure listed as a carcinogen, identified by CAS number where it has one: listing status and year, the evidence summary, and the agency assessments of the same substance"
+    stage: SCREENED
+    description: "One record per listed substance. NTP publishes a prose profile per listing; EPA IRIS publishes a table of assessed chemicals with CAS numbers. Measured 2026-11-29: 80 of the 230 distinct CAS numbers printed in the profiles are in the IRIS list."
+    sources:
+      - carc-ntp-roc-profiles
+      - carc-epa-iris-assessments
+    join_keys:
+      - key: "CAS number printed in an NTP profile and listed by EPA IRIS"
+        between:
+          - carc-ntp-roc-profiles
+          - carc-epa-iris-assessments
+        measured: "81/234 CAS citations in 187 profiles are in the IRIS list (80 of 230 distinct numbers, from 69 profiles); 51 matched IRIS rows give a tumor site; in 19/20 read pairs the IRIS chemical is the profile's substance or a member of its class, and 1 is a substance the profile only mentions (evidence/2026-11-29/carc_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 19
+          checked: 20
+    taxonomy:
+      - "NTP listing: known to be a human carcinogen | reasonably anticipated to be a human carcinogen"
+      - "profile kind: single substance | class of substances | exposure circumstance | biological agent"
+      - "IRIS: assessed | archived | not assessed"
+    agent_questions:
+      - "Is this substance listed as a carcinogen by NTP, and since when? (measured: 187 profiles; 170 give the year of first listing)"
+      - "What is the CAS number of the listed substance? (measured: 166 profiles state one; 230 distinct numbers)"
+      - "Does EPA IRIS assess the same substance, and with what tumor site? (measured: 80 distinct CAS numbers in both; 51 matched rows with a tumor site)"
+      - "Is it on the California Proposition 65 list or classified by IARC? (not measured: Proposition 65 is behind a bot challenge and the IARC table was not read)"
+    scores:
+      agent_demand: 5
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/carc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/carc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/carc_handcheck.json
+    next_action: "A profile can print CAS numbers of substances it only mentions: read the heading and class tables before any link is published. IARC (the list page loads its table from a script; its terms page timed out) and Proposition 65 (parked) are not members. Quote the NTP terms. Join the CAS numbers to chemical-niosh-pocket-guide and chemical-pubchem-ghs."
+  - key: federal-product-service-codes
+    name: "Federal Product and Service Codes: the GSA manual and its scope notes linked to the codes on federal award records"
+    category: procurement
+    entity: "federal Product and Service Code, identified by its four-character PSC code: name, validity dates, parent category, what it includes and excludes, and its place in the award-data tree"
+    stage: SCREENED
+    description: "One record per code. GSA publishes the manual with scope prose; Treasury's USAspending publishes the tree of codes used on awards. Measured 2026-11-29: 3,408 of 3,408 codes of the USAspending tree are in the manual, 1,092 of them only as ended codes."
+    sources:
+      - fedpsc-gsa-psc-manual
+      - fedpsc-gsa-psc-manual-notes
+      - fedpsc-usaspending-psc-tree
+    join_keys:
+      - key: "PSC code of the USAspending tree found in the GSA manual"
+        between:
+          - fedpsc-usaspending-psc-tree
+          - fedpsc-gsa-psc-manual
+        measured: "3,408/3,408 four-character codes are in the manual (2,316 active, 1,092 only with an end date); a manual row carries the same name for all 3,408 after normalising; 28 active four-character manual codes are not in the tree; in 20/20 read pairs it is the same product or service (evidence/2026-11-29/psc_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+    taxonomy:
+      - "branch: product | service | research and development"
+      - "status: active | ended"
+      - "level: category | group | code"
+    agent_questions:
+      - "What does this PSC code cover, and what does it exclude? (measured: 731 active codes with includes text, 504 with excludes text)"
+      - "Is this code still valid? (measured: 2,540 active rows; 1,092 codes in the award tree are ended in the manual)"
+      - "Which code replaced an ended one? (not measured: the notes were counted, not parsed)"
+      - "Where does this code sit in the award-data tree? (measured: 3,408 codes in three branches)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/psc_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/psc_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/psc_handcheck.json
+    next_action: "Convert the serial end dates. Parse the excludes and notes for cited codes. Read the USAspending terms. Join the codes to procurement notices (public-procurement-notices) once their PSC field is measured."
+  - key: instructional-program-classifications
+    name: "Instructional program classifications: CIP 2020 programs and definitions linked to the occupations they prepare for"
+    category: education
+    entity: "instructional program, identified by its six-digit CIP code: title, definition, what the program teaches, how the code changed from CIP 2010 and the occupations it maps to"
+    stage: SCREENED
+    description: "One record per CIP code. NCES publishes the classification and its definitions; the O*NET Resource Center publishes a crosswalk from CIP codes to occupations. Measured 2026-11-29: 8,501 of 8,501 crosswalk pairs carry a CIP 2020 code."
+    sources:
+      - cip-nces-cip2020-codes
+      - cip-nces-cip2020-definitions
+      - cip-onet-cip-crosswalk
+      - cip-nces-cip-soc-crosswalk
+    join_keys:
+      - key: "CIP code carried by the O*NET education crosswalk"
+        between:
+          - cip-onet-cip-crosswalk
+          - cip-nces-cip2020-codes
+        measured: "8,501/8,501 pairs carry a six-digit code of the CIP 2020 file (1,948 distinct codes); the title equals the NCES title after normalising in 8,498; 143 of the 1,948 codes are marked moved to another code or deleted in CIP 2020; 368 current six-digit codes have no occupation; in 20/20 read pairs it is the same program (evidence/2026-11-29/cip_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "CIP code of the NCES CIP-SOC crosswalk (same publisher, not an independent link)"
+        between:
+          - cip-nces-cip-soc-crosswalk
+          - cip-nces-cip2020-codes
+        measured: "2,142/2,143 distinct codes of the crosswalk are in the CIP 2020 file"
+        mode: declared
+    taxonomy:
+      - "level: two-digit series | four-digit | six-digit program"
+      - "action against CIP 2010: no substantive change | new | moved | deleted"
+      - "occupation link: mapped | no occupation"
+    agent_questions:
+      - "What is this CIP code and what does the program teach? (measured: 2,848 definitions; 1,296 with an instruction list)"
+      - "Which occupations does this program prepare for? (measured: 8,501 pairs on 1,948 codes and 825 occupations)"
+      - "Did this code change from CIP 2010? (measured: 460 new, 145 moved, 7 deleted six-digit codes)"
+      - "Which programs lead to this occupation? (measured: the same 8,501 pairs read in the other direction)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 1
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-11-29.md
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.py
+      - docs/sources/pipeline/evidence/2026-11-29/cip_measure.json
+      - docs/sources/pipeline/evidence/2026-11-29/cip_handcheck.json
+    next_action: "Join the O*NET-SOC codes to the existing occupation-profiles members and the CIP codes to IPEDS completions (higher-education-institutions). 143 crosswalk codes are moved or deleted in CIP 2020 and need their successor resolved. Settle the NCES statement."
