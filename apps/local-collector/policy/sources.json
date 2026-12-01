@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "535c1a018882f5c0a2825a93636b19f4e93ae38d3a313a3c38ab7bb787e3999c",
+  "registry_sha256": "ef778d01a17183c65f1befe122c33c85a6312255046aa21208554d01b0d254c6",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -65,7 +65,8 @@
         "appliance-energy-star-registry",
         "plumbing-energystar-water-heaters",
         "appliance-brand-ownership",
-        "fr-rappelconso-v2"
+        "fr-rappelconso-v2",
+        "ca-tc-vehicle-recalls-database"
       ]
     },
     "home-equipment-model-registry": {
@@ -127,8 +128,7 @@
       "stage": "BUILDING",
       "sources": [
         "cpsc-recalls",
-        "health-canada-consumer-product-recalls",
-        "ca-tc-vehicle-recalls-database"
+        "health-canada-consumer-product-recalls"
       ]
     },
     "sanctions-designations-global": {
@@ -1253,6 +1253,44 @@
         "cip-onet-cip-crosswalk",
         "cip-nces-cip-soc-crosswalk"
       ]
+    },
+    "mine-sites": {
+      "name": "Mine sites: the MSHA mine register linked to accident narratives and EIA coal production by MSHA mine ID",
+      "stage": "SCREENED",
+      "sources": [
+        "mine-msha-mines-register",
+        "msha-mine-accident-injury-narratives",
+        "eia-coal-mine-production-msha-id"
+      ]
+    },
+    "ev-charging-stations": {
+      "name": "EV charging stations: the US and Canadian AFDC station list, Open Charge Map and the German Bundesnetzagentur register",
+      "stage": "SCREENED",
+      "sources": [
+        "electrical-afdc-ev-stations",
+        "evc-afdc-station-access-pricing-text",
+        "electrical-open-charge-map",
+        "evc-bnetza-ladesaeulenregister"
+      ]
+    },
+    "federal-rulemaking-agenda": {
+      "name": "Federal rulemaking agenda: Unified Agenda RINs linked to OIRA reviews and the Federal Register documents that cite them",
+      "stage": "SCREENED",
+      "sources": [
+        "rin-oira-unified-agenda-entries",
+        "rin-oira-unified-agenda-abstracts",
+        "rin-oira-eo12866-reviews",
+        "federal-register-obligations"
+      ]
+    },
+    "aircraft-type-certificates": {
+      "name": "Aircraft type certificates: EASA TCDS linked to the FAA and TCCA certificates they cite and the Canadian aircraft registered under them",
+      "stage": "SCREENED",
+      "sources": [
+        "tcds-easa-tcds-register",
+        "tcds-easa-tcds-documents",
+        "acreg-ca-ccar-register"
+      ]
     }
   },
   "sources": {
@@ -1320,8 +1358,8 @@
       "name": "Federal Register + eCFR regulatory obligation timelines",
       "rights": "GREEN",
       "stage": "EVIDENCED",
-      "format": null,
-      "publisher": null,
+      "format": "structured",
+      "publisher": "Office of the Federal Register (National Archives) and the US Government Publishing Office",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
@@ -3873,14 +3911,12 @@
     "ca-tc-vehicle-recalls-database": {
       "name": "Transport Canada Vehicle Recalls Database (vehicles, child car seats, boosters, tires, equipment; OGL-Canada CSV)",
       "rights": "AMBER",
-      "stage": "RIGHTS_DETERMINED",
+      "stage": "PROTOTYPED",
       "format": "free-text",
       "publisher": "Transport Canada",
-      "acquisition": "blocked",
+      "acquisition": "permitted-no-adapter",
       "tasks": [],
-      "blocked_because": [
-        "stage RIGHTS_DETERMINED is before PROTOTYPED"
-      ]
+      "blocked_because": []
     },
     "food-safety-uk-fsa-hygiene-ratings": {
       "name": "UK Food Standards Agency Food Hygiene Rating Scheme API (614k establishments, FHRSID)",
@@ -10289,6 +10325,136 @@
       "blocked_because": [
         "no ADR-0013 rights record in the registry evidence",
         "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mine-msha-mines-register": {
+      "name": "MSHA Mines data set (one row per MSHA mine ID: current mine name, coal or metal/nonmetal, type, status and date, operator and controller ids, state and FIPS county, SIC and canvass, coordinates, shifts and employees, directions to the mine)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US DOL MSHA",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "evc-afdc-station-access-pricing-text": {
+      "name": "AFDC electric station free text: EV pricing, access days and times, intersection directions (English and French) per AFDC station id",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US DOE Alternative Fuels Data Center (National Laboratory of the Rockies)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "evc-bnetza-ladesaeulenregister": {
+      "name": "Bundesnetzagentur Ladesaeulenregister (German public charging register: Ladeeinrichtungs-ID, operator, status, normal or fast, charging points, power, commissioning date, address, coordinates, payment systems, opening hours, connectors and EVSE-IDs)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Bundesnetzagentur (German Federal Network Agency)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rin-oira-unified-agenda-entries": {
+      "name": "Unified Agenda of Federal Regulatory and Deregulatory Actions, per-edition XML (RIN, agency, title, stage, priority, timetable, CFR citations, legal authority, legal deadlines, related RINs)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Office of Information and Regulatory Affairs, Office of Management and Budget (RegInfo.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rin-oira-unified-agenda-abstracts": {
+      "name": "Unified Agenda abstracts and Regulatory Plan statements (free-text description, statement of need, costs and benefits, alternatives, risks, legal deadline text per RIN)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of Information and Regulatory Affairs, Office of Management and Budget (RegInfo.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rin-oira-eo12866-reviews": {
+      "name": "OIRA EO 12866 regulatory review records (RIN, stage, date received, date completed, decision, significance flags), year-to-date and under-review XML",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Office of Information and Regulatory Affairs, Office of Management and Budget (RegInfo.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tcds-easa-tcds-register": {
+      "name": "EASA Type Certificate Data Sheets list (certificate code, product, product type, issue, imported or EASA-issued, TCDS and noise TCDS documents)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tcds-easa-tcds-documents": {
+      "name": "EASA Type Certificate Data Sheet PDFs (certification basis, models, limitations, cited FAA and TCCA type certificates, engines, propellers, notes)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tcds-faa-drs-tcds": {
+      "name": "FAA Type Certificate Data Sheets in the Dynamic Regulatory System (DRS)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Federal Aviation Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "tcds-tcca-type-designator-standard": {
+      "name": "Transport Canada Standard 421.40 aircraft type designators table (manufacturer, category, designator, models, crew, TCCA TCDS number)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Transport Canada Civil Aviation",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
       ]
     }
   },
