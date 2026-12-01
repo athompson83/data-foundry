@@ -1,0 +1,42 @@
+{
+ "ca-tc-vehicle-recalls-database": {
+  "population": "All 147,678 rows (18,071 distinct recall numbers, recall dates 1975-01-01 to 2026-11-19) of the Transport Canada Vehicle Recalls Database full file archived on 2026-12-01.",
+  "sample": "25 recalls evenly spaced by recall number, with what the fixed rules read from each English comment: whether a remedy follows a Correction or Corrective Action(s) label, and whether the comment is in the labelled Issue / Safety Risk format. Hit rates are over the full population. The parser prototype (prototypes/ca-tc-vehicle-recalls-database) runs over the same file.",
+  "sample_size": 25,
+  "scripts": [
+   "scripts/tc_vrdb_assess.py"
+  ],
+  "results": [
+   "results/tc_vrdb_assess.txt"
+  ],
+  "identifiers": {
+   "recall_number": [
+    "1975001",
+    "197908T",
+    "1984053",
+    "1988174",
+    "1992155",
+    "1996086",
+    "1999092",
+    "2001251",
+    "2004070",
+    "2005343",
+    "2007284",
+    "2009128",
+    "2011014",
+    "2012294",
+    "2014106",
+    "2015239",
+    "2016348",
+    "2017438",
+    "2018528",
+    "2019588",
+    "2021139",
+    "2022211",
+    "2023307",
+    "2024466",
+    "2025508"
+   ]
+  }
+ }
+}

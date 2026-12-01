@@ -5888,7 +5888,7 @@ candidates:
     structuring: normalization
     format: free-text
     publisher: Transport Canada
-    stage: RIGHTS_DETERMINED
+    stage: PROTOTYPED
     rights: AMBER
     sources:
       [
@@ -5922,6 +5922,9 @@ candidates:
       - 'Full file is 207 MB (146,894 rows, one per model): stream it to R2 and parse in chunks; the "60 days" file in fact spans 2025-06-11 to 2026-09-22.'
     evidence:
       [
+        docs/sources/pipeline/research-2026-12-01.md,
+        docs/sources/pipeline/prototypes/ca-tc-vehicle-recalls-database/README.md,
+        docs/sources/pipeline/prototypes/ca-tc-vehicle-recalls-database/coverage.json,
         docs/sources/pipeline/research-2026-11-29.md,
         docs/sources/pipeline/evidence/2026-11-29/scripts/tc_vrdb_assess.py,
         docs/sources/pipeline/evidence/2026-11-29/results/tc_vrdb_assess.txt,
@@ -5932,6 +5935,13 @@ candidates:
         docs/sources/pipeline/evidence/2026-11-14/widen_measure.json
       ]
     next_action: >-
+      PROTOTYPED 2026-12-01 (prototypes/ca-tc-vehicle-recalls-database): packages/vehicle-recall-structuring parses all
+      147,678 rows of the monthly file archived that day (run 46662561518, 8,784,652-byte archive, SHA-256 540f9d41…)
+      into 18,071 recalls with 0 errors; remedy split in 16,022 recalls, hand-checked 30/30. The daily file (121
+      recalls, all in the monthly file) also parses with 0 errors and adds MANUFACTURER_NAME_NM. Next: archive the
+      daily file once the updated plan is on main, then build the off-highway slice into
+      consumer-product-recalls-north-america (re-measured 2026-12-01: 76/81 CPSC citations resolve, 20/20 hand-checked)
+      and the full file into vehicle-safety-recalls.
       Candidate 2026-10-03 widening member of consumer-product-recalls-north-america. Measured: 17,978 recalls /
       146,894 rows 1975-01-14..2026-09-22 (updated daily), 15 fields, bilingual COMMENT text. 76/81 CPSC recalls that
       cite a wwwapps.tc.gc.ca VRDB URL resolve to a recall number here (declared); Health Canada's index lists 9,904
