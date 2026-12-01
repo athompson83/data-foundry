@@ -3,7 +3,7 @@
 # applied to the evidence in the linked research record; they are not
 # measurements.
 version: 1
-updated: 2026-11-29
+updated: 2026-12-01
 candidates:
   - key: fda-recalls
     name: FDA Recall Intelligence (food, drug, device enforcement reports)
@@ -186,6 +186,8 @@ candidates:
     name: Federal Register + eCFR regulatory obligation timelines
     category: regulatory
     structuring: obligation-timeline
+    format: structured
+    publisher: "Office of the Federal Register (National Archives) and the US Government Publishing Office"
     stage: EVIDENCED
     rights: GREEN
     sources:
@@ -2225,7 +2227,7 @@ candidates:
         docs/sources/pipeline/evidence/2026-11-20/adv_measure.py,
         docs/sources/pipeline/evidence/2026-11-20/adv_measure.json
       ]
-    next_action: 'Screened 2026-11-20 without a key: the API answers HTTP 403 ("You must specify an API key"), but the keyless GitHub snapshot poi.json.gz (30,334,160 bytes) holds 133,026 charging locations in 117 countries (US 35,303, DE 25,348, GB 16,808) from 14 data providers: 65,565 Open Charge Map contributors (CC BY 4.0), 28,688 afdc.energy.gov, 11,007 Bundesnetzagentur, 9,503 Oplaadpalen.nl (CC BY-NC-SA, excluded), 5,999 data.gouv.fr, 5,392 UK NCR; 118,519 locations sit under a licence that permits commercial reuse. Free text: UsageCost is filled in 40,227 (26,226 with a digit, 11,922 with a free-of-charge word, median 17 characters) and GeneralComments in 29,991. The snapshot is stale: newest DateCreated and status update 2021-08-13, and its README says exports moved to openchargemap/ocm-export (one file per POI; its referencedata.json lists 49 providers and 968 operators), whose file listing and tarball returned HTTP 403 to this session (GitHub repository access, not a publisher gate), so the current count and cadence were not measured. Next: clone ocm-export from an egress that can reach github.com, re-count by provider licence and measure commit cadence, then measure overlap with electrical-afdc-ev-stations on the AFDC station id carried in DataProvidersReference.'
+    next_action: 'Re-measured 2026-12-01 (evc_measure.py): keyless per-POI export files readable, listing and API 403; 26/123 sampled AFDC references resolve to a current AFDC station (20/20 hand-checked); member of ev-charging-stations. Screened 2026-11-20 without a key: the API answers HTTP 403 ("You must specify an API key"), but the keyless GitHub snapshot poi.json.gz (30,334,160 bytes) holds 133,026 charging locations in 117 countries (US 35,303, DE 25,348, GB 16,808) from 14 data providers: 65,565 Open Charge Map contributors (CC BY 4.0), 28,688 afdc.energy.gov, 11,007 Bundesnetzagentur, 9,503 Oplaadpalen.nl (CC BY-NC-SA, excluded), 5,999 data.gouv.fr, 5,392 UK NCR; 118,519 locations sit under a licence that permits commercial reuse. Free text: UsageCost is filled in 40,227 (26,226 with a digit, 11,922 with a free-of-charge word, median 17 characters) and GeneralComments in 29,991. The snapshot is stale: newest DateCreated and status update 2021-08-13, and its README says exports moved to openchargemap/ocm-export (one file per POI; its referencedata.json lists 49 providers and 968 operators), whose file listing and tarball returned HTTP 403 to this session (GitHub repository access, not a publisher gate), so the current count and cadence were not measured. Next: clone ocm-export from an egress that can reach github.com, re-count by provider licence and measure commit cadence, then measure overlap with electrical-afdc-ev-stations on the AFDC station id carried in DataProvidersReference.'
 
   - key: electrical-osm-power
     name: OpenStreetMap power infrastructure (substations, plants, lines)
@@ -2299,7 +2301,7 @@ candidates:
     publisher: US DOE Alternative Fuels Data Center (National Laboratory of the Rockies)
     stage: SCREENED
     rights: AMBER
-    sources: [ "https://afdc.energy.gov/data_download", "https://afdc.energy.gov/files/docs/historical-station-counts.xlsx" ]
+    sources: [ "https://afdc.energy.gov/data_download", "https://afdc.energy.gov/files/docs/historical-station-counts.xlsx", "https://developer.nlr.gov/api/alt-fuel-stations/v1.json" ]
     scores:
       {
         agent_demand: 3,
@@ -2324,7 +2326,7 @@ candidates:
     conditions:
       - 'No endorsement: the terms forbid using the DOE/NLR/Alliance names to endorse or promote the user.'
       - 'The bulk download form asks for a name, email, use description and terms acceptance (no login or CAPTCHA seen); the station API needs an api.data.gov key and developer.nrel.gov answers proxy CONNECT 502 from this egress. Acquire through the API from Worker egress with a project key, not a personal registration.'
-    next_action: 'Measured 2026-11-15: download page 200 with the terms above; the field reference documents id, ev_pricing, ev_network, ev_connector_types, ev_level2_evse_num, ev_dc_fast_num, facility_type, access_days_time, open_date, date_last_confirmed and updated_at; the annual counts workbook (2007 to 2025 sheets) gives 85,692 public and private electric station locations and 271,488 EVSE ports at the end of 2025, across 51 state rows. Next: pull the full station list through the API from Worker egress and measure the ev_pricing parse rate.'
+    next_action: 'Re-measured 2026-12-01 (evidence/2026-12-01/evc_measure.py): the API answers on developer.nlr.gov with DEMO_KEY (developer.nrel.gov refused from this egress): 107,427 stations (92,130 US, 15,297 CA), newest update 2026-12-01; member of ev-charging-stations. Measured 2026-11-15: download page 200 with the terms above; the field reference documents id, ev_pricing, ev_network, ev_connector_types, ev_level2_evse_num, ev_dc_fast_num, facility_type, access_days_time, open_date, date_last_confirmed and updated_at; the annual counts workbook (2007 to 2025 sheets) gives 85,692 public and private electric station locations and 271,488 EVSE ports at the end of 2025, across 51 state rows. Next: pull the full station list through the API from Worker egress and measure the ev_pricing parse rate.'
 
   - key: electrical-dlc-qpl
     name: DesignLights Consortium Qualified Products Lists
@@ -4819,7 +4821,9 @@ candidates:
       - Publish the NARRATIVE only after a personal-data scan (names, ages, contact details) and drop any record that fails it.
       - Treat each weekly zip as a complete replacement, so rebuild from the snapshot and keep the raw zip in R2.
     evidence: [ docs/sources/pipeline/research-2026-10-01.md ]
-    next_action: Archive the full Accidents.zip and Mines.zip to R2, then measure personal-data hits in the narratives and extract equipment, task and body-part facts deterministically.
+    next_action: >-
+      Re-measured 2026-12-01 (mine_measure.py): 276,112 reports 2000-01-01..2026-11-24, 276,110 with a narrative; 13,571/13,572 mine IDs resolve to the Mines register; 59 narratives match a personal-data pattern and are withheld; member of mine-sites.
+      Archive the full Accidents.zip and Mines.zip to R2, then measure personal-data hits in the narratives and extract equipment, task and body-part facts deterministically.
   - key: eia-coal-mine-production-msha-id
     name: EIA annual coal mine production, employment and operator by MSHA mine ID
     category: workplace-safety
@@ -4828,7 +4832,7 @@ candidates:
     publisher: US EIA
     stage: SCREENED
     rights: AMBER
-    sources: [ 'https://www.eia.gov/coal/data/public/xls/coalpublic2022.xls' ]
+    sources: [ 'https://www.eia.gov/coal/data/public/xls/coalpublic2025.xlsx', 'https://www.eia.gov/coal/data/public/xls/coalpublic2022.xls' ]
     scores: { agent_demand: 3, rights_clarity: 4, acquisition_ease: 3, structuring_value: 3, freshness: 2, low_onboarding_cost: 3, poor_existing_access: 3 }
     terms:
       - url: https://www.eia.gov/about/copyrights_reuse.php
@@ -4837,7 +4841,9 @@ candidates:
       - Acknowledge the US Energy Information Administration with the publication date.
       - The file is SpreadsheetML XML with a .xls name, parse it as XML and expect transient 503 responses from the host.
     evidence: [ docs/sources/pipeline/research-2026-10-01.md ]
-    next_action: Locate the current-year coalpublic file (2023 and 2024 returned 503 in the head request) and confirm the annual refresh date before relying on it.
+    next_action: >-
+      Re-measured 2026-12-01 (mine_measure.py): current file coalpublic2025.xlsx, 706 rows, 631 MSHA IDs, 706/706 resolve to the MSHA Mines register (20/20 hand-checked); member of mine-sites.
+      Locate the current-year coalpublic file (2023 and 2024 returned 503 in the head request) and confirm the annual refresh date before relying on it.
   - key: osha-severe-injury-reports
     name: OSHA Severe Injury Reports with Final Narrative (employer, NAICS, narrative)
     category: workplace-safety
@@ -11348,7 +11354,7 @@ candidates:
       - "Clause 3.1(c): every distribution or sublicence must be evidenced by a written agreement consistent with the licence, so API/bulk customer terms must flow these conditions down."
       - "carsownr.txt holds owner names and addresses (24,724 of 38,520 owner rows are type Individual): never store or serve owner fields; serve owner type counts only, and never link the register to identify an individual (clause 3.1(d))."
       - "Amateur-built aircraft carry the builder's name in the make field: treat make as personal data unless it matches a known manufacturer."
-    next_action: 'Measured 2026-11-16: zip 4,511,881 bytes (Last-Modified 2026-11-13, newest MODIFIED_DATE 2026-11-13, so updated at least weekly); 34,917 aircraft (Registered 33,577, Cancelled 1,338, Expired 2), Aeroplane 30,595, Helicopter 2,951; every record has a serial number, 22,054 a type certificate, 34,849 a manufacture date, and all 34,917 a valid 24-bit Mode S address inside the Canadian block C00000-C3FFFF, distinct across the 33,577 registered aircraft. Marks are reissued: 24 AAIB-cited C- marks resolve but only 2 are the same airframe. Next: archive weekly snapshots to R2 so mark history (mark, serial, date range) can be reconstructed, then build the time-qualified mark index.'
+    next_action: 'Measured 2026-12-01 (tcds_measure.py): 34,918 aircraft, 22,051 with a type certificate number; 24 of 103 EASA-cited certificate numbers appear (candidate, 20/20 hand-checked); member of aircraft-type-certificates. Measured 2026-11-16: zip 4,511,881 bytes (Last-Modified 2026-11-13, newest MODIFIED_DATE 2026-11-13, so updated at least weekly); 34,917 aircraft (Registered 33,577, Cancelled 1,338, Expired 2), Aeroplane 30,595, Helicopter 2,951; every record has a serial number, 22,054 a type certificate, 34,849 a manufacture date, and all 34,917 a valid 24-bit Mode S address inside the Canadian block C00000-C3FFFF, distinct across the 33,577 registered aircraft. Marks are reissued: 24 AAIB-cited C- marks resolve but only 2 are the same airframe. Next: archive weekly snapshots to R2 so mark history (mark, serial, date range) can be reconstructed, then build the time-qualified mark index.'
   - key: acreg-au-casa-register
     name: "Australian civil aircraft register (CASA acrftreg.csv daily download)"
     category: aviation
@@ -15220,6 +15226,310 @@ candidates:
       - "The database is a search form (HTTP POST) and one page per action; read one request at a time."
     next_action: "Measured 2026-11-29: a search of 2026-01-11 to 2026-11-29 lists 401 device rows (dated 2026-01-12 to 2026-11-25) and 16 medicine rows (2026-03-03 to 2026-08-24) on 312 distinct recall actions; device actions are software upgrades 97, advice 90, return to supplier 78, instructions updated 65. On 20 seeded device pages all 20 state the issue, the action, the level, the manufacturer, the recalling organisation and a Medsafe reference; 19 a model. The form reads the first date month-first. History before 2026 was not read (the database starts 2012-07-01). Next: page through every year by date window, and quote the terms."
 
+  - key: mine-msha-mines-register
+    name: "MSHA Mines data set (one row per MSHA mine ID: current mine name, coal or metal/nonmetal, type, status and date, operator and controller ids, state and FIPS county, SIC and canvass, coordinates, shifts and employees, directions to the mine)"
+    category: mining-safety
+    structuring: normalization
+    format: structured
+    publisher: US DOL MSHA
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://arlweb.msha.gov/OpenGovernmentData/DataSets/Mines.zip
+      - https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    terms:
+      - url: https://www.dol.gov/general/aboutdol/copyright
+        quote: "Materials created by the federal government are generally part of the public domain and may be used, reproduced and distributed without permission."
+      - url: https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp
+        quote: "These files are updated every Friday afternoon unless otherwise noted here."
+    conditions:
+      - Credit US DOL MSHA and imply no DOL affiliation or endorsement; never use DOL seals or logos.
+      - "Personal data: 2,542 mines have COMPANY_TYPE Sole Proprietor, so their CURRENT_OPERATOR_NAME and CURRENT_CONTROLLER_NAME name a private individual. Publish only the operator and controller ids for those rows (counted only in evidence; no names are committed)."
+      - "DIRECTIONS_TO_MINE is free text (37,348 filled, 3,952,174 characters): run the same personal-data scan as the accident narratives before publishing it."
+      - Treat each weekly zip as a complete replacement; keep the raw zip in R2.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/mine_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/mine_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/mine_handcheck.json
+    next_action: "Measured 2026-12-01: Mines.zip 7,323,049 bytes (Mines.txt dated 2026-11-27), 92,142 mine ids, all 7-digit and unique (35,738 coal, 56,404 metal/nonmetal; 6,669 Active, 5,403 Intermittent, 69,664 Abandoned), 55 state codes, 47,864 with coordinates, newest status date 2026-11-25; 1 row with a wrong column count. Next: archive the weekly zip to R2, map SIC and canvass codes to the dataset taxonomy, and resolve CURRENT_OPERATOR_ID against the MSHA operator history file."
+
+  - key: evc-afdc-station-access-pricing-text
+    name: "AFDC electric station free text: EV pricing, access days and times, intersection directions (English and French) per AFDC station id"
+    category: energy
+    structuring: normalization
+    format: free-text
+    publisher: US DOE Alternative Fuels Data Center (National Laboratory of the Rockies)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://developer.nlr.gov/api/alt-fuel-stations/v1.csv?api_key=DEMO_KEY&fuel_type=ELEC&country=all&limit=all
+      - https://afdc.energy.gov/data_download
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://afdc.energy.gov/data_download
+        quote: 'These data and software code ("Data") are provided by the National Laboratory of the Rockies ("NLR"), which is operated by the Alliance for Energy Innovation, LLC ("Alliance"), for the U.S. Department of Energy ("DOE"), and may be used for any purpose whatsoever.'
+    conditions:
+      - "No endorsement: the terms forbid using the DOE/NLR/Alliance names to endorse or promote the user."
+      - "The station API now answers on developer.nlr.gov (developer.nrel.gov is refused by this egress's proxy, CONNECT 502). DEMO_KEY worked for one full download; a scheduled sync uses a project api.data.gov key, not DEMO_KEY."
+      - "Never publish Station Phone (filled in 100,877 rows; counted only). Pricing text is the operator's own statement: publish it with its AFDC date_last_confirmed."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/evc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/evc_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/evc_handcheck.json
+    next_action: "Measured 2026-12-01 on the full electric list (107,427 stations): EV Pricing filled in 15,513 (156,340 characters, median 4; 4,448 with a digit, 11,113 with the word free), Access Days Time in 97,172 (2,046,439 characters), Intersection Directions in 28,872 (951,194 characters), EV Pricing (French) in 1,941. Next: write deterministic parsers for pricing (free | per kWh | per hour | per session | parking fee) and opening hours (24 hours daily | day and time ranges) and measure the hit rate on 20 hand-read rows each."
+
+  - key: evc-bnetza-ladesaeulenregister
+    name: "Bundesnetzagentur Ladesaeulenregister (German public charging register: Ladeeinrichtungs-ID, operator, status, normal or fast, charging points, power, commissioning date, address, coordinates, payment systems, opening hours, connectors and EVSE-IDs)"
+    category: energy
+    structuring: normalization
+    format: structured
+    publisher: Bundesnetzagentur (German Federal Network Agency)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://data.bundesnetzagentur.de/Bundesnetzagentur/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenregister_BNetzA_2026-11-12.csv
+      - https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html
+        quote: "Die Daten sind durch eine Creative Commons Namensnennung 4.0 International Lizenz lizenziert."
+      - url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html
+        quote: "Als Namensnennung für Daten dieser Internetseite ist Bundesnetzagentur.de zu verwenden."
+    conditions:
+      - "CC BY 4.0: attribute Bundesnetzagentur.de on every surface that shows the data, and mark changes."
+      - "The file name carries the release date (Ladesaeulenregister_BNetzA_2026-11-12.csv): discover the current link from the Ladesaeulenkarte page on each sync, and keep each release in R2."
+      - "Betreiber is an operator name; operators that are natural persons are possible in a register of 11,897 operators and were not measured: check before publishing operator names."
+      - "The register lists only operators that completed the notification procedure, so it undercounts public charging in Germany (stated on the file)."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/evc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/evc_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/evc_handcheck.json
+    next_action: "Measured 2026-12-01: release of 12.11.2026 (cp1252 CSV, 47 columns): 119,048 charging facilities with unique 7-digit ids (119,019 in operation, 29 in maintenance; 86,717 normal, 32,331 fast), 214,453 charging points, 11,897 operators, 16 states, newest commissioning date 2026-11-12; 73,946 EVSE-IDs (72,084 distinct). Free text: Standortbezeichnung 36,044 (876,783 characters), Informationen zum Parkraum 63,241, Adresszusatz 22,245, opening-time strings 46,266. Next: measure the EVSE-ID (eMI3) as a declared key against a second publisher that cites it, and parse the opening-time strings."
+
+  - key: rin-oira-unified-agenda-entries
+    name: "Unified Agenda of Federal Regulatory and Deregulatory Actions, per-edition XML (RIN, agency, title, stage, priority, timetable, CFR citations, legal authority, legal deadlines, related RINs)"
+    category: regulatory
+    structuring: obligation-timeline
+    format: structured
+    publisher: "Office of Information and Regulatory Affairs, Office of Management and Budget (RegInfo.gov)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.reginfo.gov/public/do/eAgendaXmlReport
+      - https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_202510.xml
+      - https://www.reginfo.gov/public/jsp/Utilities/disclaimer.myjsp
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/rin_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/rin_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/rin_handcheck.json
+    conditions:
+      - "The agenda is a US Government work compiled by federal agencies; RegInfo.gov states no reuse terms (its disclaimer page covers OIRA disclosure only), so cite RegInfo.gov and the edition as the source."
+      - "Every entry carries agency contact names, phones, emails and addresses (4,401 contacts in edition 202510): exclude them; publish the agency, never the person."
+    next_action: "Measured 2026-12-01: 58 semiannual editions listed (199510 to 202510). Edition 202510 (file run date 2026-07-03): 3,954 RINs, all well formed, 76 departments; stages Proposed 1,437, Final 985, Long-Term 808, Completed 628, Prerule 96; 345 economically significant; every entry has a title, abstract, CFR citation, legal authority and timetable (9,995 timetable rows); 435 with a legal deadline, 379 with related RINs. Next: archive all 58 editions to R2 and build the RIN history (stage and timetable per edition)."
+  - key: rin-oira-unified-agenda-abstracts
+    name: "Unified Agenda abstracts and Regulatory Plan statements (free-text description, statement of need, costs and benefits, alternatives, risks, legal deadline text per RIN)"
+    category: regulatory
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Office of Information and Regulatory Affairs, Office of Management and Budget (RegInfo.gov)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_202510.xml
+      - https://www.reginfo.gov/public/do/eAgendaXmlReport
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/rin_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/rin_measure.json
+    conditions:
+      - "US Government work with no stated reuse terms on RegInfo.gov: cite RegInfo.gov and the edition."
+      - "Abstracts are HTML fragments inside CDATA; strip markup and keep the source text unchanged next to any extracted fact."
+    next_action: "Measured 2026-12-01: all 3,954 entries of edition 202510 carry an abstract (2,531,433 characters of visible text); the Regulatory Plan and deadline fields add 414,388 characters. Next: measure deterministic extraction of cited statutes, executive orders, CFR parts and dates from the abstracts on a seeded sample."
+  - key: rin-oira-eo12866-reviews
+    name: "OIRA EO 12866 regulatory review records (RIN, stage, date received, date completed, decision, significance flags), year-to-date and under-review XML"
+    category: regulatory
+    structuring: event-extraction
+    format: structured
+    publisher: "Office of Information and Regulatory Affairs, Office of Management and Budget (RegInfo.gov)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.reginfo.gov/public/do/XMLReportList
+      - https://www.reginfo.gov/public/do/XMLViewFileAction?f=EO_RULE_COMPLETED_YTD.xml
+      - https://www.reginfo.gov/public/do/XMLViewFileAction?f=EO_RULES_UNDER_REVIEW.xml
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/rin_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/rin_measure.json
+    conditions:
+      - "US Government work with no stated reuse terms on RegInfo.gov: cite RegInfo.gov and the file run date."
+    next_action: "Measured 2026-12-01 (both files run 2026-12-01, so daily): 851 reviews completed in 2026 to date (747 RINs; 751 consistent with change, 57 without change, 28 withdrawn; newest completed 2026-11-30) and 183 under review (newest received 2026-11-30, 2 economically significant). 504 of the 747 completed RINs and 114 of the 183 under review are in agenda edition 202510. Next: archive the yearly completed-review files and the daily under-review file to R2."
+  - key: tcds-easa-tcds-register
+    name: "EASA Type Certificate Data Sheets list (certificate code, product, product type, issue, imported or EASA-issued, TCDS and noise TCDS documents)"
+    category: aviation
+    structuring: normalization
+    format: structured
+    publisher: "European Union Aviation Safety Agency (EASA)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.easa.europa.eu/en/document-library/type-certificates
+      - https://www.easa.europa.eu/en/copyright-disclaimer
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_handcheck.json
+    terms:
+      - url: https://www.easa.europa.eu/en/copyright-disclaimer
+        quote: "Reproduction is authorised, provided the source is acknowledged, save where otherwise stated."
+    conditions:
+      - "Acknowledge EASA as the source on every record and link the TCDS page."
+      - "Honour any document that states its own restriction (the general permission yields where otherwise stated)."
+    next_action: "Measured 2026-12-01: 13 list pages, 623 rows (619 distinct codes, 621 well formed; 4 codes listed twice), 207 imported (IM) and 416 EASA-issued; aeroplane 307, engine 141, propeller 90, rotorcraft 49, balloon 29, airship 7; 593 with a TCDS PDF (260,068,150 bytes in all) and 310 with a noise TCDS, the newest noise TCDS dated 2026-11-19. Next: read the TC holder from each certificate page and archive the list and PDFs to R2."
+  - key: tcds-easa-tcds-documents
+    name: "EASA Type Certificate Data Sheet PDFs (certification basis, models, limitations, cited FAA and TCCA type certificates, engines, propellers, notes)"
+    category: aviation
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "European Union Aviation Safety Agency (EASA)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.easa.europa.eu/en/document-library/type-certificates
+      - https://www.easa.europa.eu/en/downloads/7297/en
+      - https://www.easa.europa.eu/en/copyright-disclaimer
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_handcheck.json
+    terms:
+      - url: https://www.easa.europa.eu/en/copyright-disclaimer
+        quote: "Reproduction is authorised, provided the source is acknowledged, save where otherwise stated."
+    conditions:
+      - "Acknowledge EASA as the source and link the TCDS issue the facts were read from."
+      - "Serve extracted facts with the TCDS issue number; never present a superseded issue as current."
+    next_action: "Measured 2026-12-01: all 110 imported aeroplane and rotorcraft TCDS PDFs read with pdftotext (10,570,405 characters, 0 failures); 47 cite an FAA type certificate (71 distinct numbers, among them engine and propeller certificates), 17 a TCCA type certificate (19 citations), 51 neither. Next: extract the certification basis, models and engine/propeller certificates of every TCDS (EASA-issued too) and measure the hit rate on a seeded sample."
+  - key: tcds-faa-drs-tcds
+    name: "FAA Type Certificate Data Sheets in the Dynamic Regulatory System (DRS)"
+    category: aviation
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Federal Aviation Administration"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://drs.faa.gov/browse/TCDS/doctypeDetails
+      - https://drs.faa.gov/api/drs/data-pull/TCDS
+      - https://www.faa.gov/aircraft/air_cert/design_approvals/tcds
+    scores:
+      agent_demand: 5
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.json
+    next_action: "PARKED 2026-12-01: the DRS API answers HTTP 403 without a key (api/drs and api/drs/data-pull/TCDS), and the key is issued only after an email verification and a request with organisation and justification that an FAA approver approves (strings in the DRS app bundle); the DRS web app is a script shell, and faa.gov/aircraft/air_cert/design_approvals/tcds and registry.faa.gov/database/ReleasableAircraft.zip answer 403 (Akamai). No bypass was attempted. The FAA records are US Government work; reopen when the routine has an approved DRS API key (an owner action, since it needs a named requester) or the egress is served. EASA TCDS already cite 71 distinct FAA numbers, ready to join."
+  - key: tcds-tcca-type-designator-standard
+    name: "Transport Canada Standard 421.40 aircraft type designators table (manufacturer, category, designator, models, crew, TCCA TCDS number)"
+    category: aviation
+    structuring: normalization
+    format: structured
+    publisher: "Transport Canada Civil Aviation"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://tc.canada.ca/en/aviation/licensing-pilots-personnel/flight-crew-licences-permits-ratings/aircraft-type-designation/standard-42140-aircraft-type-designators-individual-type-ratings-transport-canada-tcca
+      - https://www.canada.ca/en/transparency/terms.html
+    scores:
+      agent_demand: 2
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 2
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_handcheck.json
+    terms:
+      - url: https://www.canada.ca/en/transparency/terms.html
+        quote: "To obtain permission to reproduce any content owned by the Government of Canada available on this site for commercial purposes, please contact the institution responsible for that content"
+    next_action: "PARKED 2026-12-01 (RED: the canada.ca terms that govern tc.canada.ca pages require permission for commercial reproduction, as for earlier canada.ca sources). Measured: 399 rows (page modified 2026-03-11), 125 with a TCCA TCDS number (89 distinct), 219 n/a; 13 of 19 TCCA numbers cited in EASA TCDS resolve to it. The open-licensed CCAR register (acreg-ca-ccar-register) carries the same numbers and is the member instead. Reopen only if the table is published on open.canada.ca under the Open Government Licence."
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -20671,3 +20981,225 @@ datasets:
       - docs/sources/pipeline/evidence/2026-11-29/cip_measure.json
       - docs/sources/pipeline/evidence/2026-11-29/cip_handcheck.json
     next_action: "Join the O*NET-SOC codes to the existing occupation-profiles members and the CIP codes to IPEDS completions (higher-education-institutions). 143 crosswalk codes are moved or deleted in CIP 2020 and need their successor resolved. Settle the NCES statement."
+  - key: mine-sites
+    name: "Mine sites: the MSHA mine register linked to accident narratives and EIA coal production by MSHA mine ID"
+    category: mining-safety
+    entity: "US mine, identified by its 7-digit MSHA mine ID: name, coal or metal/nonmetal, type, status and status date, state, county, coordinates, SIC commodity, operator and controller ids, accident and injury history with narratives, and annual coal production, employees and labour hours"
+    stage: SCREENED
+    description: "One record per MSHA mine ID. MSHA publishes the Mines register and the accident, injury and illness reports (with free-text narratives) weekly; EIA publishes annual production, average employees and labour hours per coal mine and cites the MSHA ID. Measured 2026-12-01: 706 of 706 EIA 2025 mine rows resolve to an MSHA mine (all coal); 13,571 of 13,572 accident mine ids resolve to the register."
+    sources:
+      - mine-msha-mines-register
+      - msha-mine-accident-injury-narratives
+      - eia-coal-mine-production-msha-id
+    join_keys:
+      - key: "MSHA mine ID cited by an EIA coal production row (zero-padded to 7 digits)"
+        between:
+          - eia-coal-mine-production-msha-id
+          - mine-msha-mines-register
+        measured: "706/706 EIA 2025 rows (631 distinct ids) resolve to an MSHA mine, all coal; state agrees in 696 (9 carry the EIA region label Refuse Recovery instead of a state; 1, MSHA ID 1518737, is Virginia in EIA and WV in MSHA), county in 702, normalised mine name in 667; 449 of the ids have an accident row since 2020; in 20/20 read pairs it is the same mine (evidence/2026-12-01/mine_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "MSHA mine ID on an accident report (same publisher)"
+        between:
+          - msha-mine-accident-injury-narratives
+          - mine-msha-mines-register
+        measured: "13,571/13,572 distinct accident mine ids resolve to the register; 39,797 of 39,802 accident rows since 2020-01-01"
+        mode: declared
+    taxonomy:
+      - "commodity: coal | metal/nonmetal, then the MSHA primary SIC (e.g. crushed limestone, sand and gravel, bituminous coal)"
+      - "mine type: surface | underground | facility"
+      - "status: active | intermittent | temporarily idled | non-producing | new | abandoned | abandoned and sealed"
+      - "coal supply region (EIA) for coal mines"
+      - "injury degree and accident type (MSHA codes) for incidents"
+    agent_questions:
+      - "Is this mine active, who operates it and where is it? (measured: 92,142 mine ids; 6,669 active)"
+      - "How much coal did this mine produce last year, with how many employees and labour hours? (measured: 706 EIA 2025 rows)"
+      - "What accidents and injuries has this mine reported, and what happened? (measured: 276,112 reports since 2000, 276,110 with a narrative)"
+      - "Which producing coal mines had a days-away injury in the last year, by tonnage? (measured: 449 EIA 2025 mine ids with an accident row since 2020)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/mine_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/mine_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/mine_handcheck.json
+    next_action: "Archive Mines.zip, Accidents.zip and coalpublic2025.xlsx to R2 (tooling/snapshots/plans.json). Withhold the 59 narratives that match a personal-data pattern and the names of the 2,542 sole-proprietor operators. Add a second non-MSHA publisher for metal/nonmetal mines (USGS mineral resources data cites MSHA ids for some sites; not measured). Overlaps the workplace-injury-incident-narratives dataset, which is keyed on the incident; this one is keyed on the mine."
+  - key: ev-charging-stations
+    name: "EV charging stations: the US and Canadian AFDC station list, Open Charge Map and the German Bundesnetzagentur register"
+    category: energy
+    entity: "public EV charging station (site), identified by its publisher id (AFDC station id, Bundesnetzagentur Ladeeinrichtungs-ID, Open Charge Map POI id): operator and network, status, access, ports and power by connector, coordinates and address, opening hours and pricing parsed from text, with each fact's source"
+    stage: SCREENED
+    description: "One record per charging site. AFDC publishes US and Canadian stations with free-text pricing, hours and directions; Open Charge Map republishes AFDC, Bundesnetzagentur and contributor data and keeps the AFDC station id as the POI's data-provider reference; the Bundesnetzagentur publishes the German register under CC BY 4.0. Measured 2026-12-01: 26 of 123 current AFDC-provider OCM references resolve to a current AFDC station (all 26 same name, town and coordinates); the Bundesnetzagentur references in OCM are a pre-2021 numbering and resolve 0 of 57, so German sites link only as reviewed coordinate candidates."
+    sources:
+      - electrical-afdc-ev-stations
+      - evc-afdc-station-access-pricing-text
+      - electrical-open-charge-map
+      - evc-bnetza-ladesaeulenregister
+    join_keys:
+      - key: "AFDC station id carried as the cited reference number of an AFDC-imported Open Charge Map POI"
+        between:
+          - electrical-open-charge-map
+          - electrical-afdc-ev-stations
+        measured: "26/123 current OCM POIs of provider afdc.energy.gov (seeded sample of 200 ids of the 2021 snapshot, 134 still in ocm-export, 123 with a reference) resolve to a current AFDC station; all 26 at the same coordinates with the same town and name; 2021 snapshot 8,289/28,688; of the 97 that do not resolve, 42 are still marked Operational in OCM and 69 were last status-updated in 2019 or 2020 (stale imports of stations AFDC has dropped); in 20/20 read pairs it is the same station (evidence/2026-12-01/evc_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "Bundesnetzagentur register id carried as the cited reference number of a BNetzA-imported Open Charge Map POI"
+        between:
+          - electrical-open-charge-map
+          - evc-bnetza-ladesaeulenregister
+        measured: "0/57 references resolve: OCM last imported the register on 2021-07-12 and keeps the old 3 to 5-digit numbering (49 of 57), while every current Ladeeinrichtungs-ID has 7 digits"
+        mode: declared
+      - key: "coordinates within 50 m (BNetzA-imported Open Charge Map POI to the nearest register row)"
+        between:
+          - electrical-open-charge-map
+          - evc-bnetza-ladesaeulenregister
+        measured: "54/59 OCM POIs of provider Bundesnetzagentur.de have a register row within 50 m, 52 of them with the same postcode; in 18/20 read pairs the street address is the same, 2 are at the same point with a different address text (not confirmed)"
+        mode: candidate
+        reviewed:
+          correct: 18
+          checked: 20
+    taxonomy:
+      - "charging level: AC normal | DC fast (AFDC Level 1/Level 2/DC fast; BNetzA Normal/Schnellladeeinrichtung)"
+      - "connector: J1772 | CCS1 | CCS2 | CHAdeMO | NACS (Tesla) | Type 2 | other"
+      - "access: public | private/fleet; status: open | temporarily unavailable | planned | in maintenance"
+      - "pricing (parsed from text): free | per kWh | per hour | per session | parking fee | unknown"
+      - "country and admin area (US state, Canadian province, German Bundesland)"
+    agent_questions:
+      - "Where are the open public DC fast chargers with a CCS connector near this point, and what do they cost? (measured: 94,039 AFDC DC fast ports; 15,513 pricing texts)"
+      - "Is charging at this station free, and when is it open? (measured: 11,113 AFDC pricing texts say free; 97,172 access-hours texts)"
+      - "Which German operators run the most fast-charging sites in a Bundesland? (measured: 32,331 fast sites, 11,897 operators)"
+      - "Is a station listed by Open Charge Map still in the official AFDC list? (measured: 26 of 123 sampled AFDC references still resolve)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/evc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/evc_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/evc_handcheck.json
+    next_action: "Re-measure the AFDC join on POIs created since 2021 (the sample was drawn from 2021 snapshot ids, which biases toward stations AFDC has since dropped): needs a POI listing of ocm-export (GitHub listing answers 403 here) or an OCM API key from Worker egress. Find a declared key for Germany (EVSE-ID cited by a second publisher). Archive the AFDC CSV and the BNetzA release to R2. Add Canada's NRCan stations as their own member only if published separately from AFDC (AFDC already carries 15,297 CA rows)."
+  - key: federal-rulemaking-agenda
+    name: "Federal rulemaking agenda: Unified Agenda RINs linked to OIRA reviews and the Federal Register documents that cite them"
+    category: regulatory
+    entity: "planned or active US federal rulemaking, identified by its Regulation Identifier Number (RIN): agency, title, abstract, stage, priority, timetable, CFR parts, legal authority and deadlines, OIRA review history, and the Federal Register documents published under it"
+    stage: SCREENED
+    description: "One record per RIN. OIRA publishes the semiannual Unified Agenda XML and the EO 12866 review files on RegInfo.gov; the Office of the Federal Register publishes each rule and proposed rule with the RINs it belongs to. Measured 2026-12-01: 584 of 744 RIN citations in Federal Register documents of 2026-09-01..2026-11-30 resolve to agenda edition 202510."
+    sources:
+      - rin-oira-unified-agenda-entries
+      - rin-oira-unified-agenda-abstracts
+      - rin-oira-eo12866-reviews
+      - federal-register-obligations
+    join_keys:
+      - key: "Regulation Identifier Number (RIN) cited by a Federal Register document"
+        between:
+          - federal-register-obligations
+          - rin-oira-unified-agenda-entries
+        measured: "584/744 RIN citations in 725 FR documents of 2026-09-01..2026-11-30 resolve to agenda edition 202510 (275/417 distinct RINs; 574/725 documents with every RIN resolving); of 142 missing RINs, 5 are in edition 202504 and 49 in an EO 12866 review file. 287 citations go to 5 umbrella RINs (2120-AA64 Airworthiness Directives 173, 2120-AA66 Airspace Actions 51, 1625-AA00 Safety Zones 44), which name a programme, not one rulemaking. In 19/20 read pairs of distinct RINs it is the same rulemaking; 1 not confirmed (evidence/2026-12-01/rin_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: "Regulation Identifier Number (RIN) of an EO 12866 review record"
+        between:
+          - rin-oira-eo12866-reviews
+          - rin-oira-unified-agenda-entries
+        measured: "504/747 distinct RINs of the 2026 completed reviews and 114/183 under review resolve to agenda edition 202510 (same publisher; not the cross-publisher proof)"
+        mode: declared
+      - key: "RIN of the agenda entry that an abstract belongs to"
+        between:
+          - rin-oira-unified-agenda-abstracts
+          - rin-oira-unified-agenda-entries
+        measured: "3,954/3,954 entries of edition 202510 carry an abstract (same file)"
+        mode: declared
+    taxonomy:
+      - "stage: prerule | proposed rule | final rule | long-term action | completed action"
+      - "priority: economically significant | other significant | substantive nonsignificant | routine and frequent | informational/administrative"
+      - "department and agency (76 departments in edition 202510)"
+      - "OIRA review decision: consistent with change | consistent without change | withdrawn | statutory or judicial deadline | emergency"
+      - "RIN scope: single rulemaking | umbrella programme RIN (airworthiness directives, airspace, safety zones, drawbridges, regattas)"
+      - "CFR title and part"
+    agent_questions:
+      - "What stage is rulemaking RIN 2127-AM69 at, and which Federal Register documents were published under it? (measured: 725 FR documents in three months cite a RIN)"
+      - "Which planned rules will change 40 CFR part 70, and when does the agency expect to act? (measured: every one of 3,954 agenda entries cites a CFR part and has a timetable)"
+      - "Has OIRA finished reviewing this rule, and with what decision? (measured: 851 completed reviews in 2026 and 183 under review, files run daily)"
+      - "Which economically significant rules have a statutory or judicial deadline? (measured: 345 economically significant entries, 435 with a legal deadline)"
+      - "Which Federal Register documents belong to a RIN that is not in the latest agenda? (measured: 142 of 417 cited RINs are not in edition 202510)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/rin_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/rin_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/rin_handcheck.json
+    next_action: "Flag umbrella RINs (cited by many unrelated documents) so they link a document to a programme, never to one rulemaking. Archive the 58 agenda editions and the EO 12866 files to R2, build the per-edition RIN history, and measure how many of the 142 unresolved RINs appear in the next agenda edition. Add regulations.gov dockets (which cite RINs) once an API key is available to the routine."
+  - key: aircraft-type-certificates
+    name: "Aircraft type certificates: EASA TCDS linked to the FAA and TCCA certificates they cite and the Canadian aircraft registered under them"
+    category: aviation
+    entity: "aircraft, engine or propeller type certificate, identified by the certifying authority and its certificate number (EASA code such as EASA.IM.A.120, FAA number such as A16WE, TCCA number such as A-142): product, models, certification basis, holder, the counterpart certificates of other authorities, and the registered aircraft that fly under it"
+    stage: SCREENED
+    description: "One record per type certificate. EASA publishes its TCDS list and PDFs; an imported (IM) EASA TCDS states the FAA or TCCA certificate it validates. Transport Canada's open-licensed civil aircraft register names the type certificate of each Canadian aircraft. Measured 2026-12-01: 24 of 103 FAA or TCCA certificate numbers cited in 110 imported EASA aeroplane and rotorcraft TCDS appear in the register (19 of 19 TCCA, 5 of 84 FAA). The FAA's own TCDS (DRS) and registry files are gated from this egress and are parked."
+    sources:
+      - tcds-easa-tcds-register
+      - tcds-easa-tcds-documents
+      - acreg-ca-ccar-register
+    join_keys:
+      - key: "type certificate number cited in an EASA TCDS, matched without its hyphen to the CCAR type certificate column"
+        between:
+          - tcds-easa-tcds-documents
+          - acreg-ca-ccar-register
+        measured: "24/103 cited FAA or TCCA numbers appear in the CCAR column (TCCA 19/19, FAA 5/84; most FAA citations are engine and propeller certificates, which CCAR does not carry); 22 EASA certificates link to 2,250 Canadian aircraft. The column holds TCCA and FAA numbers without the authority, and A-plus-digits numbers occur in both schemes (FAA A759 Aeronca 7AC, TCCA A142 DHC-8), so it is a review candidate. In 20/20 read pairs the CCAR aircraft are the EASA product's type (evidence/2026-12-01/tcds_handcheck.json)"
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "EASA certificate code of a TCDS document"
+        between:
+          - tcds-easa-tcds-documents
+          - tcds-easa-tcds-register
+        measured: "110/110 imported aeroplane and rotorcraft TCDS PDFs downloaded and read from the list row of their code (same publisher; the document link sits in the row)"
+        mode: candidate
+    taxonomy:
+      - "product type: aeroplane (CS-25, CS-23, CS-22, CS-VLA, CS-LSA) | rotorcraft | engine | propeller | balloon | airship"
+      - "issuing route: EASA-issued | imported (validated from FAA, TCCA or another authority)"
+      - "certifying authority of the counterpart certificate: FAA | TCCA | other"
+      - "TCDS issue number and noise TCDS"
+    agent_questions:
+      - "Which FAA or Transport Canada type certificate does EASA's TCDS for this aircraft validate? (measured: 47 of 110 imported aeroplane and rotorcraft TCDS cite an FAA certificate, 17 a TCCA one)"
+      - "Which Canadian-registered aircraft fly under the type certificate of this EASA product? (measured: 22 EASA certificates reach 2,250 CCAR aircraft)"
+      - "What is the current EASA TCDS issue for this product, and is there a noise TCDS? (measured: 623 list rows, 310 with a noise TCDS)"
+      - "Which engines and propellers are approved on this aircraft type? (measured: FAA engine and propeller certificate numbers are cited in the PDFs, for example E4EA and P9NE in the Cessna 208 TCDS)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/tcds_handcheck.json
+    next_action: "Qualify each CCAR number with its authority before linking (the number shape alone is ambiguous). Add the FAA TCDS once an approved DRS API key exists (tcds-faa-drs-tcds, parked) and ACFTREF once the registry answers (faa-aircraft-registry, parked); EASA already cites 71 distinct FAA numbers. Add another open-licensed register that names type certificates (for example UK CAA G-INFO) and the EASA-issued TCDS. Do not duplicate airworthiness-directives: link ADs to certificates through the type certificate number they state."
