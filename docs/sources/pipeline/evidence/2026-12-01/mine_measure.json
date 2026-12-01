@@ -1,0 +1,578 @@
+{
+ "eia_coalpublic_2025": {
+  "by_company_type": {
+   "Contractor": 8,
+   "Independent Producer Operator": 472,
+   "Operating Subsidiary": 226
+  },
+  "by_mine_state_top": [
+   [
+    "West Virginia (Southern)",
+    215
+   ],
+   [
+    "Kentucky (East)",
+    118
+   ],
+   [
+    "Pennsylvania (Anthracite)",
+    78
+   ],
+   [
+    "Pennsylvania (Bituminous)",
+    77
+   ],
+   [
+    "Virginia",
+    54
+   ],
+   [
+    "Alabama",
+    22
+   ],
+   [
+    "Illinois",
+    18
+   ],
+   [
+    "West Virginia (Northern)",
+    16
+   ],
+   [
+    "Wyoming",
+    16
+   ],
+   [
+    "Indiana",
+    14
+   ]
+  ],
+  "by_mine_status": {
+   "Active": 566,
+   "Active, men working, not producing": 88,
+   "Permanently abandoned": 15,
+   "Temporarily closed": 37
+  },
+  "distinct_msha_ids": 631,
+  "mine_rows": 706,
+  "source_row": "Source: The U.S. Energy Information Administration (EIA) and the U.S. Mine Safety and Health Administration",
+  "title_row": "Historical Coal Production Data: 2025",
+  "total_production_short_tons": 527609676,
+  "years": {
+   "2025": 706
+  }
+ },
+ "fetched": {
+  "eia_coalpublic2025.xlsx": {
+   "bytes": 88426,
+   "sha256": "f787b6d9358dcda2c111c92460a152404396f2d2b7729c9e57d0d36114800460",
+   "url": "https://www.eia.gov/coal/data/public/xls/coalpublic2025.xlsx"
+  },
+  "msha_accidents.zip": {
+   "bytes": 52440403,
+   "sha256": "eddc55ae0c9dca3ca8060f375d4b89edf5480892781ab56f2d4c3032682b0e5d",
+   "url": "https://arlweb.msha.gov/OpenGovernmentData/DataSets/Accidents.zip"
+  },
+  "msha_mines.zip": {
+   "bytes": 7323049,
+   "sha256": "5dd42964cebb3b4865aa7a30760e0c09c7b66fdf8400686aa99aea623b2cf35c",
+   "url": "https://arlweb.msha.gov/OpenGovernmentData/DataSets/Mines.zip"
+  },
+  "terms_dol_copyright.html": {
+   "bytes": 68282,
+   "sha256": "c2285bdb3cbec7fcbd150181e4de67573e3aee98f7f0d5b1f4fcd0898082e6d3",
+   "url": "https://www.dol.gov/general/aboutdol/copyright"
+  },
+  "terms_eia_copyright.html": {
+   "bytes": 52536,
+   "sha256": "a6c357e509d9d1ffbc647152b2da69274ee08782484854a2ebe75b9c887bfe44",
+   "url": "https://www.eia.gov/about/copyrights_reuse.php"
+  },
+  "terms_msha_ogi.html": {
+   "bytes": 30491,
+   "sha256": "8e0c198aeba3f688c0928df5fecdf3c890db1ca113ee2427d0a1330a35dc159b",
+   "url": "https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "eia_county": "Pike",
+   "eia_mine_name": "Huff Preparation Plant",
+   "eia_mine_type": "Underground",
+   "eia_state": "Kentucky (East)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Pike",
+   "msha_id": "1507907",
+   "msha_mine_name": "Huff Preparation Plant",
+   "msha_state": "KY",
+   "msha_status": "Active",
+   "msha_type": "Facility"
+  },
+  {
+   "eia_county": "Clearfield",
+   "eia_mine_name": "Res Houtzdale",
+   "eia_mine_type": "Surface",
+   "eia_state": "Pennsylvania (Bituminous)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Clearfield",
+   "msha_id": "3609604",
+   "msha_mine_name": "RES Houtzdale",
+   "msha_state": "PA",
+   "msha_status": "Active",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Pike",
+   "eia_mine_name": "Ce#2",
+   "eia_mine_type": "Underground",
+   "eia_state": "Kentucky (East)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Pike",
+   "msha_id": "1516734",
+   "msha_mine_name": "CE#2",
+   "msha_state": "KY",
+   "msha_status": "NonProducing",
+   "msha_type": "Facility"
+  },
+  {
+   "eia_county": "Cambria",
+   "eia_mine_name": "89 Job",
+   "eia_mine_type": "Surface",
+   "eia_state": "Pennsylvania (Bituminous)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Cambria",
+   "msha_id": "3610415",
+   "msha_mine_name": "89 JOB",
+   "msha_state": "PA",
+   "msha_status": "Active",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Garrett",
+   "eia_mine_name": "Casselman Mine",
+   "eia_mine_type": "Underground",
+   "eia_state": "Maryland",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Garrett",
+   "msha_id": "1800780",
+   "msha_mine_name": "CASSELMAN MINE",
+   "msha_state": "MD",
+   "msha_status": "Active",
+   "msha_type": "Underground"
+  },
+  {
+   "eia_county": "Pike",
+   "eia_mine_name": "Bull Branch Surface Mine",
+   "eia_mine_type": "Surface",
+   "eia_state": "Kentucky (East)",
+   "eia_status": "Active, men working, not producing",
+   "msha_coal_metal": "C",
+   "msha_county": "Pike",
+   "msha_id": "1519905",
+   "msha_mine_name": "Bull Branch Surface Mine",
+   "msha_state": "KY",
+   "msha_status": "NonProducing",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Boyd",
+   "eia_mine_name": "Branham & Baker Coal Terminal",
+   "eia_mine_type": "Underground",
+   "eia_state": "Kentucky (East)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Boyd",
+   "msha_id": "1512199",
+   "msha_mine_name": "Branham & Baker Coal Terminal",
+   "msha_state": "KY",
+   "msha_status": "Active",
+   "msha_type": "Facility"
+  },
+  {
+   "eia_county": "Floyd",
+   "eia_mine_name": "Newman Branch",
+   "eia_mine_type": "Surface",
+   "eia_state": "Kentucky (East)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Floyd",
+   "msha_id": "1519962",
+   "msha_mine_name": "Newman Branch",
+   "msha_state": "KY",
+   "msha_status": "Active",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Cambria",
+   "eia_mine_name": "Portage Plant",
+   "eia_mine_type": "Underground",
+   "eia_state": "Pennsylvania (Bituminous)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Cambria",
+   "msha_id": "3609246",
+   "msha_mine_name": "PORTAGE PLANT",
+   "msha_state": "PA",
+   "msha_status": "Active",
+   "msha_type": "Facility"
+  },
+  {
+   "eia_county": "Perry",
+   "eia_mine_name": "Noble Mine #2",
+   "eia_mine_type": "Surface",
+   "eia_state": "Kentucky (East)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Perry",
+   "msha_id": "1519419",
+   "msha_mine_name": "Noble Mine #2",
+   "msha_state": "KY",
+   "msha_status": "Active",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Schuylkill",
+   "eia_mine_name": "Premium Fine Coal Inc",
+   "eia_mine_type": "Surface",
+   "eia_state": "Pennsylvania (Anthracite)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Schuylkill",
+   "msha_id": "3603287",
+   "msha_mine_name": "Premium Fine Coal Inc",
+   "msha_state": "PA",
+   "msha_status": "Active",
+   "msha_type": "Facility"
+  },
+  {
+   "eia_county": "Randolph",
+   "eia_mine_name": "Gateway North Mine",
+   "eia_mine_type": "Underground",
+   "eia_state": "Illinois",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Randolph",
+   "msha_id": "1103235",
+   "msha_mine_name": "Gateway North Mine",
+   "msha_state": "IL",
+   "msha_status": "Active",
+   "msha_type": "Underground"
+  },
+  {
+   "eia_county": "Boone",
+   "eia_mine_name": "Mine No 6",
+   "eia_mine_type": "Surface",
+   "eia_state": "West Virginia (Southern)",
+   "eia_status": "Active, men working, not producing",
+   "msha_coal_metal": "C",
+   "msha_county": "Boone",
+   "msha_id": "4609286",
+   "msha_mine_name": "Mine No 6",
+   "msha_state": "WV",
+   "msha_status": "NonProducing",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Whitley",
+   "eia_mine_name": "Chm 1",
+   "eia_mine_type": "Surface",
+   "eia_state": "Kentucky (East)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Whitley",
+   "msha_id": "1518765",
+   "msha_mine_name": "CHM 1",
+   "msha_state": "KY",
+   "msha_status": "Active",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Raleigh",
+   "eia_mine_name": "Edwight Surface Mine",
+   "eia_mine_type": "Surface",
+   "eia_state": "West Virginia (Southern)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Raleigh",
+   "msha_id": "4608977",
+   "msha_mine_name": "Edwight Surface Mine",
+   "msha_state": "WV",
+   "msha_status": "Active",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Wyoming",
+   "eia_mine_name": "Sugar Run Surface Mine No. 1",
+   "eia_mine_type": "Surface",
+   "eia_state": "West Virginia (Southern)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Wyoming",
+   "msha_id": "4609641",
+   "msha_mine_name": "Sugar Run Surface Mine No. 1",
+   "msha_state": "WV",
+   "msha_status": "Active",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Harlan",
+   "eia_mine_name": "Kelly Branch",
+   "eia_mine_type": "Surface",
+   "eia_state": "Kentucky (East)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Harlan",
+   "msha_id": "1519897",
+   "msha_mine_name": "Kelly Branch",
+   "msha_state": "KY",
+   "msha_status": "Active",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Northumberland",
+   "eia_mine_name": "Trevorton Strip",
+   "eia_mine_type": "Surface",
+   "eia_state": "Pennsylvania (Anthracite)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Northumberland",
+   "msha_id": "3609548",
+   "msha_mine_name": "Trevorton Strip",
+   "msha_state": "PA",
+   "msha_status": "Active",
+   "msha_type": "Surface"
+  },
+  {
+   "eia_county": "Pike",
+   "eia_mine_name": "Shop Br.",
+   "eia_mine_type": "Underground",
+   "eia_state": "Kentucky (East)",
+   "eia_status": "Active, men working, not producing",
+   "msha_coal_metal": "C",
+   "msha_county": "Pike",
+   "msha_id": "1519866",
+   "msha_mine_name": "Shop Br.",
+   "msha_state": "KY",
+   "msha_status": "NonProducing",
+   "msha_type": "Underground"
+  },
+  {
+   "eia_county": "Logan",
+   "eia_mine_name": "Lynn Branch No. 2 Mine",
+   "eia_mine_type": "Underground",
+   "eia_state": "West Virginia (Southern)",
+   "eia_status": "Active",
+   "msha_coal_metal": "C",
+   "msha_county": "Logan",
+   "msha_id": "4609575",
+   "msha_mine_name": "Lynn Branch No. 2 Mine",
+   "msha_state": "WV",
+   "msha_status": "Active",
+   "msha_type": "Underground"
+  }
+ ],
+ "join_msha_mine_id": {
+  "eia_rows": 706,
+  "not_found": [],
+  "resolved_coal_metal_indicator": {
+   "C": 706
+  },
+  "resolved_county_agrees": 702,
+  "resolved_msha_status": {
+   "Abandoned": 24,
+   "Abandoned and Sealed": 8,
+   "Active": 525,
+   "NonProducing": 110,
+   "Temporarily Idled": 39
+  },
+  "resolved_name_equal_after_normalising": 667,
+  "resolved_state_agrees": 696,
+  "resolved_state_disagrees": [
+   [
+    "1518737",
+    "Virginia",
+    "WV"
+   ]
+  ],
+  "resolved_state_not_mapped_eia_label": {
+   "Refuse Recovery": 9
+  },
+  "resolved_with_an_accident_row_2020_on": 449,
+  "resolving_to_an_msha_mine": 706
+ },
+ "msha_accidents": {
+  "by_degree_of_injury_top": [
+   [
+    "DAYS AWAY FROM WORK ONLY",
+    89340
+   ],
+   [
+    "NO DYS AWY FRM WRK,NO RSTR ACT",
+    71934
+   ],
+   [
+    "DAYS RESTRICTED ACTIVITY ONLY",
+    43753
+   ],
+   [
+    "ACCIDENT ONLY",
+    30668
+   ],
+   [
+    "DYS AWY FRM WRK & RESTRCTD ACT",
+    20913
+   ],
+   [
+    "OCCUPATNAL ILLNESS NOT DEG 1-6",
+    10650
+   ],
+   [
+    "PERM TOT OR PERM PRTL DISABLTY",
+    2490
+   ],
+   [
+    "ALL OTHER CASES (INCL 1ST AID)",
+    2096
+   ]
+  ],
+  "columns": 57,
+  "distinct_mine_ids": 13572,
+  "file_member_date": "2026-11-27",
+  "mine_ids_resolving_to_mines_register": 13571,
+  "narrative_characters": 52144024,
+  "narrative_median_characters": 175,
+  "newest_accident_date": "2026-11-24",
+  "oldest_accident_date": "2000-01-01",
+  "personal_data_scan_of_narratives": {
+   "narratives_matching": {
+    "age_phrase": 31,
+    "email_address": 1,
+    "honorific_then_capitalised_word": 8,
+    "phone_number": 20
+   },
+   "narratives_matching_any": 59,
+   "patterns": {
+    "age_phrase": "\\b\\d{2}[- ]year[- ]old\\b|\\bage[d]?\\s+\\d{2}\\b",
+    "email_address": "[\\w.+-]+@[\\w-]+\\.[\\w.]+",
+    "honorific_then_capitalised_word": "\\b(?:Mr|Mrs|Ms|Miss)\\.?\\s+[A-Z][a-z]+",
+    "phone_number": "\\(?\\b\\d{3}\\)?[-. ]\\d{3}[-. ]\\d{4}\\b"
+   }
+  },
+  "rows": 276112,
+  "rows_2020_on": 39802,
+  "rows_2020_on_resolving": 39797,
+  "rows_by_calendar_year_2022_on": {
+   "2022": 5980,
+   "2023": 6094,
+   "2024": 5992,
+   "2025": 5606,
+   "2026": 5063
+  },
+  "rows_with_wrong_column_count": 0,
+  "with_equipment_manufacturer": 123675,
+  "with_narrative": 276110
+ },
+ "msha_mines": {
+  "by_coal_metal": {
+   "C": 35738,
+   "M": 56404
+  },
+  "by_company_type": {
+   "": 978,
+   "Corporation": 24104,
+   "Limited Liability Corporation": 2,
+   "Other": 63466,
+   "Partnership": 1050,
+   "Sole Proprietor": 2542
+  },
+  "by_status": {
+   "Abandoned": 69664,
+   "Abandoned and Sealed": 8833,
+   "Active": 6669,
+   "Intermittent": 5403,
+   "New Mine": 244,
+   "NonProducing": 367,
+   "Temporarily Idled": 962
+  },
+  "by_type": {
+   "": 168,
+   "Facility": 5560,
+   "Surface": 68998,
+   "Underground": 17416
+  },
+  "columns": 59,
+  "distinct_mine_ids": 92142,
+  "file_member_date": "2026-11-27",
+  "free_text_directions_to_mine": {
+   "characters": 3952174,
+   "filled": 37348
+  },
+  "free_text_nearest_town_filled": 56012,
+  "mine_id_all_7_digits": 92142,
+  "newest_current_status_date": "2026-11-25",
+  "rows": 92142,
+  "rows_with_wrong_column_count": 1,
+  "sole_proprietor_mines_operator_name_is_a_person_counted_only": 2542,
+  "states": 55,
+  "with_coordinates": 47864,
+  "with_primary_sic": 91903
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 6,
+  "made_this_run": 0,
+  "source_bodies": 6
+ },
+ "run_date": "2026-12-01",
+ "terms": {
+  "dol_copyright": {
+   "bytes": 68282,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Public Domain Copyright Trademark & Patent Information Schedule | U.S.",
+    "Therefore, content on this website which is in the public domain may be used without the prior permission of the U.S.",
+    "You may properly credit public domain materials obtained from a DOL website to the U.S.",
+    "Copyright WARNING: Not all materials on this website were created by the federal government .",
+    "Some content - including both images and text - may be the copyrighted property of others and used by the DOL under a license.",
+    "Such content generally is accompanied by a copyright notice."
+   ],
+   "quotes": {
+    "Materials created by the federal government are generally part of the public domain and may be used, reproduced and distributed without permission.": true
+   },
+   "url": "https://www.dol.gov/general/aboutdol/copyright"
+  },
+  "eia_copyright_reuse": {
+   "bytes": 52536,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Energy Information Administration - EIA - Independent Statistics and Analysis Menu Statistics Analysis Tools Education News Enter Search Term(s): Search About EIA Copyrights and Reuse Public domain and use of EIA content U.S.",
+    "government publications are in the public domain and are not subject to copyright protection.",
+    "You may use and/or distribute any of our data, files, databases, reports, graphs, charts, and other information products that are on our website or that you receive through our email distribution service.",
+    "Transmission or reproduction of protected items beyond that allowed by fair use as defined in the copyright laws requires the written permission of the copyright owners.",
+    "For background material on other copyright issues, see Copyright Basics from the U.S.",
+    "Energy Information Administration 1000 Independence Ave., SW Washington, DC 20585 Policies Privacy/Security Copyright & Reuse Accessibility Information Quality Freedom of Information Act (FOIA) Related Sites usa.gov U.S."
+   ],
+   "quotes": {
+    "U.S. government publications are in the public domain and are not subject to copyright protection.": true
+   },
+   "url": "https://www.eia.gov/about/copyrights_reuse.php"
+  },
+  "msha_open_government_data": {
+   "bytes": 30491,
+   "http_status": 200,
+   "keyword_sentences": [
+    "We will work together to ensure the public trust and establish a system of transparency, public participation, and collaboration.",
+    "Currently, Area and Personal Health Samples are available for download.*** --> - These files are updated every Friday afternoon unless otherwise noted here.",
+    "It is updated by MSHA district offices as required."
+   ],
+   "quotes": {
+    "These files are updated every Friday afternoon unless otherwise noted here.": true
+   },
+   "url": "https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp"
+  }
+ }
+}
