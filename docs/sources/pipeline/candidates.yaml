@@ -8707,7 +8707,7 @@ candidates:
     sources: [ 'https://mapservices.nps.gov/arcgis/rest/services/cultural_resources/nrhp_locations/MapServer/0', 'https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/0' ]
     scores: { agent_demand: 2, rights_clarity: 2, acquisition_ease: 5, structuring_value: 1, freshness: 2, low_onboarding_cost: 4, poor_existing_access: 2 }
     evidence: [ docs/sources/pipeline/research-2026-10-31.md, docs/sources/pipeline/evidence/2026-10-31/screen.json ]
-    next_action: 'PARKED 2026-10-31: 74,636 NRHP locations and 379,683 NHLE points are open, but the layers carry names, grades, addresses and a link only (NRHP fields: NRIS_Refnum, RESNAME, ResType, Address, City, County, State; NHLE fields: ListEntry, Name, Grade, ListDate, hyperlink). No free text, no shared identifier. The descriptions live on list-entry pages whose terms were not read.'
+    next_action: 'Superseded 2026-12-01 by the historic-places data type: its US layer by hist-nps-nrhp-listed-properties (the NPS spreadsheet) and its England layer by hist-historicengland-nhle-layers; keep for history, do not build. PARKED 2026-10-31: 74,636 NRHP locations and 379,683 NHLE points are open, but the layers carry names, grades, addresses and a link only (NRHP fields: NRIS_Refnum, RESNAME, ResType, Address, City, County, State; NHLE fields: ListEntry, Name, Grade, ListDate, hyperlink). No free text, no shared identifier. The descriptions live on list-entry pages whose terms were not read.'
   - key: legislation-uk-us-texts
     name: UK legislation (legislation.gov.uk) and US Congress bills (congress.gov API)
     category: legal
@@ -15530,6 +15530,308 @@ candidates:
       - url: https://www.canada.ca/en/transparency/terms.html
         quote: "To obtain permission to reproduce any content owned by the Government of Canada available on this site for commercial purposes, please contact the institution responsible for that content"
     next_action: "PARKED 2026-12-01 (RED: the canada.ca terms that govern tc.canada.ca pages require permission for commercial reproduction, as for earlier canada.ca sources). Measured: 399 rows (page modified 2026-03-11), 125 with a TCCA TCDS number (89 distinct), 219 n/a; 13 of 19 TCCA numbers cited in EASA TCDS resolve to it. The open-licensed CCAR register (acreg-ca-ccar-register) carries the same numbers and is the member instead. Reopen only if the table is published on open.canada.ca under the Open Government Licence."
+  - key: met-nasa-meteorite-landings
+    name: "Meteorite Landings table on data.nasa.gov (Meteoritical Society records: name, Meteoritical Bulletin id, valid or relict, class, mass, fell or found, year, coordinates)"
+    category: earth-science
+    structuring: normalization
+    format: structured
+    publisher: "The Meteoritical Society (Meteoritical Bulletin Database), as republished by NASA on data.nasa.gov"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://data.nasa.gov/docs/legacy/meteorite_landings/Meteorite_Landings.csv
+      - https://data.nasa.gov/api/3/action/package_show?id=meteorite-landings
+    scores:
+      agent_demand: 2
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 1
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/met_handcheck.json
+    conditions:
+      - "The package states license_title 'License not specified' and says the data is 'from The Meteoritical Society': attribute the Meteoritical Society and NASA, and treat the Society's own terms (unread; its site answers a bot challenge) as the open question for the rights record."
+      - "The file is a frozen snapshot (newest plausible year 2013): label it as such and never present it as the current Meteoritical Bulletin."
+    next_action: "Measured 2026-12-01: 45,716 rows, 45,716 distinct ids (max 57,458); 45,641 Valid, 75 Relict; 1,107 fell, 44,609 found; 32,187 with non-zero coordinates, 45,585 with a mass; 466 classes. Newest plausible year 2013 (11 rows); one row says 2101. CKAN metadata_modified 2025-05-29. The id is the Meteoritical Bulletin Database id (1,235 Wikidata P824 citations resolve to it). Next: find a current Meteoritical Society export that is not behind the bot challenge; until then this member supplies only the pre-2014 register."
+  - key: met-wikidata-metbull-items
+    name: "Wikidata items that cite a Meteoritical Bulletin Database id (P824), with label and coordinates"
+    category: earth-science
+    structuring: normalization
+    format: structured
+    publisher: "Wikidata (Wikimedia Foundation)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Property:P824
+      - https://www.wikidata.org/wiki/Wikidata:Licensing
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/met_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Licensing
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-01: 1,561 rows, 1,544 items, 1,538 distinct P824 ids, 523 items with coordinates; 1,235 of 1,545 citations resolve to a NASA landings id (247 of the 310 others are above the file's max id, 13 are craters). One sampled item is a museum specimen, not the meteorite: filter items by instance-of before linking. Next: read P31 and the Wikipedia sitelinks for the matched items."
+  - key: met-nasa-jsc-antarctic-samples
+    name: "NASA JSC Antarctic Meteorite API: US Antarctic meteorite samples (sample number, collection site and year, classification, weathering, fracturing, Fa/Fs, pairing, mass, newsletter)"
+    category: earth-science
+    structuring: normalization
+    format: structured
+    publisher: "NASA Johnson Space Center, ARES Astromaterials Acquisition and Curation Office"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://curator.jsc.nasa.gov/rest/antmetapi/samples/listcollectionsites
+      - https://curator.jsc.nasa.gov/antmet/api/index.cfm
+    scores:
+      agent_demand: 2
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/met_handcheck.json
+    conditions:
+      - "The API page states no licence (termslib found no licence or copyright sentence): attribute NASA JSC Astromaterials Curation, keep to its rate, and record the US Government work determination in the rights record."
+    next_action: "Measured 2026-12-01: 54 collection sites, 23,894 samples (21,478 ordinary chondrites, 986 carbonaceous, 571 achondrites, 330 terrestrial); 2,689 with a pairing, 20,347 at the Smithsonian; 104 newsletters, newest 2026 (257 samples). 17,677 sample numbers, written out with the site name, equal a NASA landings name. Next: write the site-code table into the normaliser and read the classification history (RECLASSIFICATIONNEWSLETTER)."
+  - key: met-nasa-jsc-petrographic-descriptions
+    name: "NASA JSC Antarctic meteorite petrographic descriptions (macroscopic, thin-section, reclassification notes)"
+    category: earth-science
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "NASA Johnson Space Center, ARES Astromaterials Acquisition and Curation Office"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/EET90066
+      - https://curator.jsc.nasa.gov/antmet/api/index.cfm
+    scores:
+      agent_demand: 2
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.json
+    conditions:
+      - "Each description carries the name of its author (a person): drop the author fields and publish only the facts extracted from the text."
+      - "Attribute NASA JSC Astromaterials Curation; quote reclassification notes with their journal citation."
+    next_action: "Measured 2026-12-01 on a seeded sample of 60 samples: 49 returned a description record, 36 carry text (33 macroscopic, 36 thin-section, 9 reclassification notes), 15,978 characters in all; 5 thin-section texts state a classification in a sentence. Next: read all 23,894 descriptions politely and measure extraction of class, petrologic type, Fa/Fs ranges and pairing from the text."
+  - key: met-metsoc-metbull-database
+    name: "Meteoritical Bulletin Database pages (Meteoritical Society, hosted by LPI/USRA): per-meteorite records and write-ups"
+    category: earth-science
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "The Meteoritical Society (hosted by the Lunar and Planetary Institute, USRA)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.lpi.usra.edu/meteor/
+      - https://www.lpi.usra.edu/robots.txt
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.json
+    next_action: "PARKED 2026-12-01: /meteor/, /meteor/metbull.php?code=1 and /meteor/about.php all answered HTTP 403 with a Cloudflare managed challenge, and robots.txt disallows /meteor/metbull.php? and /meteor/metbull.cfm?. A bot challenge is RED. Reopen if the Society publishes an open bulk export or grants access."
+  - key: hist-nps-nrhp-listed-properties
+    name: "National Register of Historic Places listed-properties spreadsheet (reference number, property id, name, other names, state, county, city, category, areas and level of significance, listed and NHL dates, restricted-address flag, NARA catalog link)"
+    category: cultural-heritage
+    structuring: normalization
+    format: structured
+    publisher: "US National Park Service (National Register of Historic Places)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.nps.gov/subjects/nationalregister/data-downloads.htm
+      - https://www.nps.gov/subjects/nationalregister/upload/national-register-listed_20260522.xlsx
+      - https://www.nps.gov/subjects/nationalregister/upload/national-register-removed_20260522.xlsx
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/hist_handcheck.json
+    terms:
+      - url: https://www.nps.gov/aboutus/disclaimer.htm
+        quote: "Thus, material created by the National Park Service and presented on this website, unless otherwise indicated, is generally considered in the public domain."
+    conditions:
+      - "5,704 rows carry the Restricted Address flag: never publish their street address or a point location."
+      - "Credit the National Park Service as the NPS disclaimer asks for commercial republication of US Government works."
+    next_action: "Measured 2026-12-01: spreadsheet listings up to 2026-05-22 (page last updated June 4, 2026): 100,866 rows, 100,793 distinct reference numbers, 100,374 distinct property ids (422 rows are additional documentation or boundary changes whose Ref# differs from the Property ID); 69,314 buildings, 18,565 districts, 7,121 sites, 5,297 structures, 469 objects; 62 states and territories; 2,754 NHLs; 75,846 rows link a NARA catalog record; newest listing 2026-05-21 (883 in 2025, 393 in 2026). Removed list: 2,527 rows. The ArcGIS location layers are the separate, PARKED entry historic-places-nrhp-nhle. Next: add the spreadsheets to tooling/snapshots/plans.json."
+  - key: hist-nps-nrhp-nomination-text
+    name: "NRHP nomination and registration forms on NPGallery (OCR text PDFs: description, significance, bibliography, boundaries)"
+    category: cultural-heritage
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "US National Park Service (NPGallery)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://npgallery.nps.gov/NRHP/GetAsset/NRHP/99000150_text
+      - https://npgallery.nps.gov/AssetDetail/NRIS/99000150
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 5
+      freshness: 2
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.json
+    conditions:
+      - "Forms name owners, preparers and certifying officials: publish extracted facts about the property (dates, styles, architects of record, significance), never the people named as owners or preparers."
+      - "Forms may hold third-party photographs and maps (NARA marks the files 'Restricted - Possibly' for copyright): do not republish images or whole PDFs."
+      - "Withhold the location sections of properties flagged Restricted Address."
+    next_action: "Measured 2026-12-01 on 25 seeded ordinary listings: 25 of 25 returned a PDF (53,320,513 bytes, 246 pages); 19 carry a text layer over 1,000 characters (711,257 characters in all), by listing decade 1970s 5/8, 1980s 4/4, 1990s 3/3, 2000s 7/8, 2010s 0/2. Next: sample 200 including SG-prefixed listings, and measure deterministic extraction of the form's numbered fields (architectural classification, period and areas of significance, significant dates)."
+  - key: hist-nara-nrhp-catalog-records
+    name: "National Archives catalog descriptions of the NRHP nomination files (naId, title, scope note citing the NRHP reference number, digitized PDF, use restriction)"
+    category: cultural-heritage
+    structuring: normalization
+    format: structured
+    publisher: "US National Archives and Records Administration (National Archives Catalog)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://catalog.archives.gov/proxy/records/search?naId=77835700
+      - https://catalog.archives.gov/id/77835700
+    scores:
+      agent_demand: 2
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 2
+      freshness: 2
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.json
+    conditions:
+      - "Every sampled record says use restriction 'Restricted - Possibly' (copyright): serve the catalog metadata and link the NARA object; do not rehost the PDFs."
+      - "Read records through the public catalog endpoint one at a time; drop the reference-unit contact details."
+    next_action: "Measured 2026-12-01 on 30 seeded NPS rows that link NARA: 30 of 30 records answer, 30 scope notes cite the NRHP reference number, 30 carry a digitized PDF (29 named for the reference number), 2,533,781,548 bytes of PDF in all; access Unrestricted, use 'Restricted - Possibly'. Next: check whether the documented catalog API (key required) exposes extracted text for these objects."
+  - key: hist-wikidata-heritage-register-ids
+    name: "Wikidata items citing an NRHP reference number (P649) or a National Heritage List for England entry (P1216)"
+    category: cultural-heritage
+    structuring: normalization
+    format: structured
+    publisher: "Wikidata (Wikimedia Foundation)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Property:P649
+      - https://www.wikidata.org/wiki/Property:P1216
+      - https://www.wikidata.org/wiki/Wikidata:Licensing
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/hist_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Licensing
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-01: P649, 90,484 rows on 89,067 items (90,458 distinct reference numbers; 1,230 items carry more than one); P1216, 401,425 rows on 398,648 items (401,245 distinct list entries). The query service answered HTTP 429 ('1 req / min') during the run, so reads must wait a minute between queries. Next: read coordinates, architect and inception for the matched items."
+  - key: hist-historicengland-nhle-layers
+    name: "National Heritage List for England layers on the Historic England Open Data Hub (list entry number, name, grade, list and amend dates, grid reference) for listed buildings, scheduled monuments, parks and gardens, battlefields, wrecks and World Heritage Sites"
+    category: cultural-heritage
+    structuring: normalization
+    format: structured
+    publisher: "Historic England"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer
+      - https://www.arcgis.com/sharing/rest/content/items/767f279327a24845bf47dfe5eae9862b?f=json
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.json
+    conditions:
+      - "The item's access information says '© Crown Copyright 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. Released under OGL.': carry that attribution and the OGL link."
+      - "The linked 'Historic England Open Data Hub Terms and Conditions' were not read (historicengland.org.uk answers a bot challenge): read them before the rights record."
+    next_action: "Measured 2026-12-01: item modified 2026-11-04; 379,694 listed-building points, 20,006 scheduled monuments, 1,721 parks and gardens, 47 battlefields, 57 protected wrecks, 28 World Heritage Sites. This splits the England half out of historic-places-nrhp-nhle (PARKED 2026-10-31), which combined both countries under one NPS publisher. Next: page the layers by OBJECTID and archive them."
+  - key: hist-historicengland-list-entry-text
+    name: "National Heritage List for England list-entry pages (reasons for designation, history, details)"
+    category: cultural-heritage
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Historic England"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://historicengland.org.uk/listing/the-list/list-entry/1025371
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.json
+    next_action: "PARKED 2026-12-01: the list-entry page answered HTTP 403 with a Cloudflare managed challenge. A bot challenge is RED. Reopen if Historic England publishes the entry text in the Open Data Hub or an API."
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -21203,3 +21505,130 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-01/tcds_measure.json
       - docs/sources/pipeline/evidence/2026-12-01/tcds_handcheck.json
     next_action: "Qualify each CCAR number with its authority before linking (the number shape alone is ambiguous). Add the FAA TCDS once an approved DRS API key exists (tcds-faa-drs-tcds, parked) and ACFTREF once the registry answers (faa-aircraft-registry, parked); EASA already cites 71 distinct FAA numbers. Add another open-licensed register that names type certificates (for example UK CAA G-INFO) and the EASA-issued TCDS. Do not duplicate airworthiness-directives: link ADs to certificates through the type certificate number they state."
+  - key: meteorites
+    name: "Meteorites: the Meteoritical Society register linked to Wikidata and NASA's Antarctic meteorite curation"
+    category: earth-science
+    entity: "meteorite, identified by its official name and Meteoritical Bulletin Database id: class, mass, fell or found, year, coordinates, pairing, petrographic description and the catalogues that cite it"
+    stage: SCREENED
+    description: "One record per meteorite. The Meteoritical Society register reaches us as NASA's frozen Meteorite Landings table (the Society's own database answers a bot challenge); Wikidata cites the Meteoritical Bulletin id; NASA JSC publishes every US Antarctic sample with petrographic descriptions. Measured 2026-12-01: 1,235 of 1,545 Wikidata citations resolve to a landings id; 17,677 of 23,894 JSC samples equal a landings name."
+    sources:
+      - met-nasa-meteorite-landings
+      - met-wikidata-metbull-items
+      - met-nasa-jsc-antarctic-samples
+      - met-nasa-jsc-petrographic-descriptions
+    join_keys:
+      - key: "Meteoritical Bulletin Database id cited by a Wikidata item (P824)"
+        between:
+          - met-wikidata-metbull-items
+          - met-nasa-meteorite-landings
+        measured: "1,235/1,545 citations resolve to a NASA landings id; of the other 310, 247 are above the file's max id 57,458 (registered after the snapshot) and 13 are craters; the label equals the NASA name after normalising in 1,132; in 20/20 read pairs the item names the same meteorite, 19 are the meteorite itself and 1 a museum specimen of it (evidence/2026-12-01/met_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: "JSC sample number written out with its collection-site name, against the landings name (same parent agency NASA; not an independent host)"
+        between:
+          - met-nasa-jsc-antarctic-samples
+          - met-nasa-meteorite-landings
+        measured: "17,677/23,894 JSC samples equal a landings name after normalising (57 of them after Mt. -> Mount); 3,301 JSC samples were collected after 2012, beyond the snapshot; collection year equal in 17,401; in 20/20 read pairs the same meteorite (year and rounded mass equal; class differs in 1)"
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "JSC sample id of a petrographic description (same publisher)"
+        between:
+          - met-nasa-jsc-petrographic-descriptions
+          - met-nasa-jsc-antarctic-samples
+        measured: "49/60 sampled sample ids returned a description record; 36 carry text"
+        mode: candidate
+    taxonomy:
+      - "class group: ordinary chondrite | carbonaceous chondrite | enstatite chondrite | other chondrite | achondrite (incl. Martian, lunar) | iron | stony-iron | relict"
+      - "recovery: fell | found"
+      - "name status: valid | relict"
+      - "collection: US Antarctic (JSC curated) | other"
+    agent_questions:
+      - "What class, mass and recovery year is this meteorite, and did anyone see it fall? (measured: 45,716 landings rows; 1,107 falls)"
+      - "Which Antarctic meteorites are paired with this one, and is a sample available from NASA? (measured: 23,894 JSC samples; 2,689 with a pairing)"
+      - "What does the thin section show and was it reclassified? (measured: 36 of 49 sampled description records carry text; 9 reclassification notes)"
+      - "Which Wikidata item is this meteorite? (measured: 1,235 P824 citations resolve)"
+    scores:
+      agent_demand: 2
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/met_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/met_handcheck.json
+    next_action: "The authoritative, current register (Meteoritical Bulletin Database) is behind a Cloudflare challenge and robots-disallowed (met-metsoc-metbull-database, PARKED), so the canonical list stops at the 2013 NASA snapshot: find an open current export before advancing. The declared join key needs 'Meteoritical Bulletin Database id' added to the identifier list in tooling/test/source-pipeline.test.ts. Read all JSC petrographic descriptions and measure extraction."
+  - key: historic-places
+    name: "Historic places: the National Register of Historic Places and England's National Heritage List linked to their nomination files, the National Archives and Wikidata"
+    category: cultural-heritage
+    entity: "listed historic property, identified by its NRHP reference number (US) or NHLE list entry number (England): name and other names, place, category, areas and level of significance, listing and landmark dates, grade, and the facts in its nomination form"
+    stage: SCREENED
+    description: "One record per listed property. NPS publishes the Register spreadsheet and the nomination-form PDFs; NARA catalogs each nomination file and cites the reference number; Wikidata cites the NRHP reference number (P649) and the NHLE list entry (P1216); Historic England publishes the NHLE layers. Measured 2026-12-01: 87,499 of 90,484 Wikidata P649 citations resolve to a listed property; 199 of 200 sampled P1216 citations resolve to an NHLE entry."
+    sources:
+      - hist-nps-nrhp-listed-properties
+      - hist-nps-nrhp-nomination-text
+      - hist-nara-nrhp-catalog-records
+      - hist-wikidata-heritage-register-ids
+      - hist-historicengland-nhle-layers
+    join_keys:
+      - key: "cited NRHP reference number on a Wikidata item (P649)"
+        between:
+          - hist-wikidata-heritage-register-ids (P649)
+          - hist-nps-nrhp-listed-properties
+        measured: "87,499/90,484 citations resolve to a listed row by Ref# or Property ID (50 after zero-padding a short number); 861 resolve to the removed list and 2,124 to neither; 87,285 of 100,374 listed property ids are cited; the label equals the NPS name after normalising in 57,814; in 20/20 read pairs the same property in the same state (evidence/2026-12-01/hist_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "cited NRHP reference number in the NARA catalog scope note"
+        between:
+          - hist-nara-nrhp-catalog-records
+          - hist-nps-nrhp-listed-properties
+        measured: "30/30 sampled NARA records (reached from the NPS External Link, present on 75,846 listed rows) cite the row's reference number; 29 of the 30 digitized PDFs are named for it"
+        mode: declared
+      - key: "cited NRHP reference number in the NPGallery text asset URL (same publisher)"
+        between:
+          - hist-nps-nrhp-nomination-text
+          - hist-nps-nrhp-listed-properties
+        measured: "25/25 sampled ordinary listings return a nomination PDF; 19 carry a text layer over 1,000 characters"
+        mode: declared
+      - key: "NHLE list entry number cited by a Wikidata item (P1216)"
+        between:
+          - hist-wikidata-heritage-register-ids (P1216)
+          - hist-historicengland-nhle-layers
+        measured: "199/200 seeded P1216 citations resolve to an NHLE entry (188 listed buildings, 11 scheduled monuments); the label equals the NHLE name after normalising in 187; not hand-checked"
+        mode: declared
+    taxonomy:
+      - "register: NRHP (US) | NHLE (England)"
+      - "NRHP category: building | district | site | structure | object"
+      - "NHLE designation: listed building (grade I | II* | II) | scheduled monument | park and garden | battlefield | protected wreck | World Heritage Site"
+      - "level of significance: international | national | state | local"
+      - "landmark: National Historic Landmark | not"
+      - "address: public | restricted"
+    agent_questions:
+      - "Is this building on the National Register, since when, and is it a National Historic Landmark? (measured: 100,374 listed property ids; 2,754 NHLs)"
+      - "Why is this property significant and what period and style is it? (measured: 19 of 25 sampled nomination PDFs carry a text layer)"
+      - "Where is the original nomination file in the National Archives? (measured: 75,846 rows link a NARA record; 30 of 30 sampled cite the reference number)"
+      - "Which Wikidata item and English list entry is this property? (measured: 87,499 P649 and 199 of 200 sampled P1216 citations resolve)"
+      - "Is this property's location restricted? (measured: 5,704 rows flagged)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-01.md
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.py
+      - docs/sources/pipeline/evidence/2026-12-01/hist_measure.json
+      - docs/sources/pipeline/evidence/2026-12-01/hist_handcheck.json
+    next_action: "Measure deterministic extraction of the nomination form's numbered fields on 200 PDFs (including SG-prefixed and 2010s listings, 0 of 2 of which had a text layer). The NHLE join key needs 'NHLE list entry number' added to the identifier list in tooling/test/source-pipeline.test.ts. Retire or re-point historic-places-nrhp-nhle (PARKED), whose England half is now hist-historicengland-nhle-layers. An English free-text source is still missing: the list-entry pages answer a bot challenge (hist-historicengland-list-entry-text, PARKED)."

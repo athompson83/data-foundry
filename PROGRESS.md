@@ -1,5 +1,33 @@
 # Progress
 
+## Current session — 2026-12-01: daily dataset scout (round 37)
+
+- **Step 0.** PR #119 (round 36) was green and Codex-clean but behind `main`. `main` was merged in, `sources.json` regenerated, and today's round was added to the same PR.
+  - The `tropical-cyclones` archive retry of 2026-11-30 (run 46433113699) downloaded everything but failed on Wrangler's 300 MiB upload limit (326,648,747 bytes). `archive-source-snapshot.yml` now uploads archives over 256 MiB as verified parts.
+  - The flaky NCEI metadata URL was replaced in the plan. The dispatch follows the merge.
+  - Transport Canada's monthly file changed, so `ca-tc-vehicle-recalls-database` was re-archived: run 46662561518, 8,784,652 bytes, SHA-256 `540f9d41…`.
+- **Health.** Both LIVE recall datasets synced 2026-12-01 at about 12:18Z.
+  - FDA newest report week is 2026-11-25, equal to openFDA. The back-dated gap of 8/13/3 is unchanged.
+  - CPSC: 10,105 = 10,105, newest 2026-11-25.
+  - Health Canada: newest notice 2026-11-26 on both sides.
+  - No regression.
+- **Stage advance.** `ca-tc-vehicle-recalls-database` RIGHTS_DETERMINED → PROTOTYPED.
+  - New package `packages/vehicle-recall-structuring` with 19 golden tests.
+  - 0 errors over all 147,678 archived rows (18,071 recalls).
+  - Remedy split 88.7%, hand-checked 30/30.
+  - Replayable round in `evidence/2026-12-01/`.
+- **Added 6 data types at SCREENED,** each with a measured cross-publisher join and a 20-pair hand check:
+  - `mine-sites`: EIA to MSHA mine ID 706/706.
+  - `ev-charging-stations`: Open Charge Map to AFDC station id 26/123; the German Bundesnetzagentur register added.
+  - `federal-rulemaking-agenda`: Federal Register RIN to Unified Agenda 584/744; 19/20.
+  - `aircraft-type-certificates`: EASA-cited certificate numbers in the Canadian register 24/103, candidate.
+  - `meteorites`: Wikidata to NASA on the Meteoritical Bulletin id 1,235/1,545; 19/20.
+  - `historic-places`: Wikidata to NPS on the NRHP number 87,499/90,484.
+  - 21 new source candidates; 4 PARKED as RED: FAA DRS key, Meteoritical Bulletin and Historic England bot challenges, TCCA terms.
+- **Widening.** `ca-tc-vehicle-recalls-database` was added to `home-product-recalls-global` with a declared, 20/20 hand-checked join: 76/81 CPSC citations of a VRDB recall number resolve. It is staged for the BUILDING `consumer-product-recalls-north-america`.
+- **Registry:** 717 candidates, 131 datasets.
+- **Verification:** see the PR for the exact commands. See `docs/sources/pipeline/research-2026-12-01.md`.
+
 ## Current session — 2026-11-29: daily dataset scout (round 36)
 
 - Step 0: PR #88 (the rolling scout PR, open since 2026-10-01; green, Codex-clean, mergeable) was squash-merged as `cbc40ed`. PR #118 (which contains #117) was tested on the new `main` (267 recalls-worker tests), squash-merged as `dcd0096`, deployed (`Deploy recalls Worker` run 46272970221) and accepted (`Recalls production acceptance` run 46273330955). Production now reports `no_longer_listed: 1` for Health Canada and marks `hc-82932`. PR #117 closed as superseded.
