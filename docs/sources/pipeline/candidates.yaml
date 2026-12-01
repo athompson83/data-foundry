@@ -15244,7 +15244,17 @@ datasets:
       - plumbing-energystar-water-heaters
       - appliance-brand-ownership
       - fr-rappelconso-v2
+      - ca-tc-vehicle-recalls-database
     join_keys:
+      - key: cited Transport Canada notice URL (CPSC Inconjunctions[].URL on wwwapps.tc.gc.ca; its rn= parameter is the VRDB recall number)
+        between:
+          - cpsc-recalls
+          - ca-tc-vehicle-recalls-database
+        measured: "84 CPSC notices (2017-10-27 to 2026-09-10) cite a Transport Canada VRDB page; 81 carry a recall number and 76 resolve to a recall in the VRDB monthly and daily files of 2026-12-01 (5 numbers are not in either file, 3 citations link the search menu). The resolved recalls are off-highway and recreational products CPSC regulates: restricted-use vehicle 25, ATV 25, snowmobile 21, competition vehicle 4, motorcycle 3, equipment 2. Dates differ by a median of 59 days (TC usually first). In 20/20 read pairs it is the same product and defect (evidence/2026-12-01/widen_measure.json, widen_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
       - key: joint-recall marker ("Joint recall with ... CPSC" in the HC OGL field) + date within 45 days +
           at least 2 shared distinctive title tokens
         between:
@@ -15963,6 +15973,13 @@ datasets:
       (3,767 documents, newest 2026-10-09) measured for declared links; none of 160 sampled pages (40 per
       1,000-document band) cites a CPSC or Health Canada URL, so OPSS stays a candidate member (GTIN, brand and
       model only) and is not added to sources. CPSC API still reachable (10,047 notices to 2026-10-08).
+      2026-12-01 widening round (research-2026-12-01.md, evidence/2026-12-01/widen_measure.py): Transport Canada's
+      Vehicle Recalls Database (ca-tc-vehicle-recalls-database, OGL-Canada) is staged as the third
+      member once it reaches BUILDING (the registry admits only BUILDING-or-later members to a BUILDING dataset, so it
+      is listed with its measured join in home-product-recalls-global today). 76 of 81 CPSC citations of a VRDB recall
+      number resolve (declared), all to off-highway and recreational products CPSC regulates (ROVs, ATVs, snowmobiles,
+      competition motorcycles, a conversion kit); 20/20 hand-checked. Serve only the cited and CPSC-jurisdiction VRDB
+      categories here; on-road vehicles, tires and child restraints belong to vehicle-safety-recalls. Its parser is prototyped the same day (prototypes/ca-tc-vehicle-recalls-database).
   - key: sanctions-designations-global
     name: Global sanctions designations (OFAC, UN Security Council, EU, UK) with cited-reference links
     category: regulatory

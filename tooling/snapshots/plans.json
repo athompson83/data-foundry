@@ -1650,8 +1650,12 @@
           "url": "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.since1980.list.v04r01.csv"
         },
         {
-          "name": "ibtracs.metadata.xml",
-          "url": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01552"
+          "name": "ibtracs.column-documentation.pdf",
+          "url": "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/doc/IBTrACS_v04r01_column_documentation.pdf"
+        },
+        {
+          "name": "ibtracs.product-page.html",
+          "url": "https://www.ncei.noaa.gov/products/international-best-track-archive"
         },
         {
           "name": "nhc-disclaimer.html",

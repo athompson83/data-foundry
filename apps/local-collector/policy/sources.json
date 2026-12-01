@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "d8a2ae217964d15ed118cbfa126e47a499b3ae1735af844dbbffa6e572f096f9",
+  "registry_sha256": "535c1a018882f5c0a2825a93636b19f4e93ae38d3a313a3c38ab7bb787e3999c",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -127,7 +127,8 @@
       "stage": "BUILDING",
       "sources": [
         "cpsc-recalls",
-        "health-canada-consumer-product-recalls"
+        "health-canada-consumer-product-recalls",
+        "ca-tc-vehicle-recalls-database"
       ]
     },
     "sanctions-designations-global": {
