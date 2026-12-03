@@ -1,19 +1,23 @@
 {
  "archive": {
   "bucket": "data-foundry-raw-artifacts",
-  "key": "research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-11-29/snapshot.tar.gz",
-  "bytes": 275958353,
-  "sha256": "9e98ae7e0d8bdc9844956f8dd431c080b233123a06b264ff7b9e53ff80817f37"
+  "key": "research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-12-03/round-inputs.tar.gz",
+  "bytes": 307892569,
+  "sha256": "f5a20d4862d3a3f995dee73a4311e1f7978366f0abe60520e1fa852c0c53d62d"
  },
- "note": "openFDA device 510(k), PMA and classification bulk partitions, download.json and the openFDA terms page, as fetched on 2026-11-29 by the Archive source snapshot workflow (run 46269811608, from main). On 2026-12-03 the scout session read the object back from R2 with wrangler (the session has R2 read access) and its SHA-256 matched before scripts/k510_assess.py ran over the extracted files. scripts/k510_pdf_measure.py is acquisition only: it fetched the 30 sampled summary PDFs live, which the rights record says are not republished, so they are not archived.",
+ "note": "The round's inputs, preserved privately in R2: the openFDA device 510(k), PMA and classification bulk partitions, download.json, the openFDA terms page and its manifest.json exactly as archived on 2026-11-29 by the Archive source snapshot workflow (run 46269811608; object research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-11-29/snapshot.tar.gz, 275,958,353 bytes, SHA-256 9e98ae7e0d8bdc9844956f8dd431c080b233123a06b264ff7b9e53ff80817f37, read back and matched on 2026-12-03), plus the 30 sampled 510(k) summary PDFs under summary-pdfs/ fetched on 2026-12-03 by scripts/k510_pdf_fetch.py. The rights record allows STORE and CACHE and forbids republishing the PDFs, so they are kept only in this private research archive. The scout session uploaded this object with wrangler and read it back (SHA-256 matched). replay.sh re-runs both assessments from it.",
  "replay": [
   [
    "scripts/k510_assess.py",
    "results/k510_assess.txt"
+  ],
+  [
+   "scripts/k510_pdf_measure.py",
+   "results/k510_pdf_measure.json"
   ]
  ],
  "acquisition_only": [
-  "scripts/k510_pdf_measure.py"
+  "scripts/k510_pdf_fetch.py"
  ],
  "files": [
   {
@@ -40,6 +44,156 @@
    "path": "fda-device-510k-pma-clearances/openfda-terms.html",
    "bytes": 130895,
    "sha256": "5ceb7c418afde98298b30b72fbbf90d4ab38c8950df4802bde6f1533ed69b0db"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K141237.pdf",
+   "bytes": 340131,
+   "sha256": "d0015184916e4b01d08a4e05673184c4fd1ef16e941412827e649a38ed04db77"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K151456.pdf",
+   "bytes": 538295,
+   "sha256": "c71cd49cc323aeecde03e7945932ba38a9ec2f53ad64f41b97cd240d960b6101"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K151681.pdf",
+   "bytes": 110473,
+   "sha256": "48d4c844fc72ebfd26add349150badf7f8fe3a2736ba273e6963561d77fb3af0"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K152273.pdf",
+   "bytes": 800850,
+   "sha256": "2171539064f034b694aa6a87eeecf1a77a5b3af99c885d542582d9bbf3eed52f"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K162127.pdf",
+   "bytes": 380486,
+   "sha256": "d267212173bba10c016163c04397c27b5bc3bf8867f4df35af5bc498fc3b853c"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K162800.pdf",
+   "bytes": 215218,
+   "sha256": "661fc20c47c68ab02eeac5f6a808449e012886dfcb687bba1207ed6dbded4ea0"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K171909.pdf",
+   "bytes": 487561,
+   "sha256": "1612fc8d8f7e6ebaf8109cd69db0b8a10aeeef6233e13b5f69a7ab0f10f0fa27"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K172351.pdf",
+   "bytes": 664692,
+   "sha256": "903556abe0a9c0760dba576a744573e2e5b64d2874508152b0c6b26fcfa33ec4"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K172410.pdf",
+   "bytes": 425563,
+   "sha256": "2e69345f4eed892a117217a607cc80f0411f7741f1fd871fe863da41c1f3ff57"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K180056.pdf",
+   "bytes": 115879,
+   "sha256": "612096e955eefa7ff743eeec2ac4e4396a56c35616cf802fa304f0e563b54458"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K181467.pdf",
+   "bytes": 546503,
+   "sha256": "e29acd8da09173aab381bb082313b38ca29cb43aae1a7e2711f60e4ab8176083"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K182184.pdf",
+   "bytes": 1260399,
+   "sha256": "5639cfbe37cecb2b294369a92cff57a45983d66ea5c2d0b72d2a5345cb41b820"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K182190.pdf",
+   "bytes": 147718,
+   "sha256": "0d562c12eb0b942f8bdef22b7ce0d7069d1c00207bec6f769919b533735867e0"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K202966.pdf",
+   "bytes": 957578,
+   "sha256": "7e790835e8bfca6a0d1d1b7ef2c20c158f9a4c1340a545fb2599f67f33194eb9"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K203150.pdf",
+   "bytes": 667214,
+   "sha256": "e7a10fe6277c5da82c5724f0565c83532337d7f57d07a87a792a498255627bc9"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K212496.pdf",
+   "bytes": 487029,
+   "sha256": "dd1e81b22b888366c5296306cc7fb568f163be15c6fd9ea6c02743c3c78245c3"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K212696.pdf",
+   "bytes": 2737751,
+   "sha256": "c6b03c472ef337ff3047455e5bd3481097d0325bbd21175c8e661519f5800313"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K212769.pdf",
+   "bytes": 2927455,
+   "sha256": "e80e800f5fc620f324f611a6af7d84ab6fd4edc127507173d5d3d4d5f37014fe"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K223415.pdf",
+   "bytes": 929689,
+   "sha256": "ea6804e2e93b208f50988229f728364fff4def229b2e9d23a24f8fb330d7f237"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K232162.pdf",
+   "bytes": 346619,
+   "sha256": "d8d7942e3e80c7b4e8868fbbc535a195d0f0c5de0be2285f5fbf58a2b156b8ca"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K232200.pdf",
+   "bytes": 562636,
+   "sha256": "8d66e5ebcc4b63869dab917f03a3952eab26c971d8f91a920b2060906b681dde"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K240743.pdf",
+   "bytes": 937217,
+   "sha256": "69f2e6d9e93d4afa64090bb2cd7313cd44e5fcc4cd8432a64363ab6dd8c0e966"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K240966.pdf",
+   "bytes": 1142338,
+   "sha256": "bc005565458e5ee8034ffdac6573310aacd252b1235bf5d4a08539c47df4170b"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K242324.pdf",
+   "bytes": 2606469,
+   "sha256": "b095dafcee481795b0149247761e697ec4c0b4fa28b8a9dab7890ec104316b23"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K242390.pdf",
+   "bytes": 784688,
+   "sha256": "fc324a854c39c7f683ab5d2b10f9f429ecb6741067752dd4d1b171d60be57acc"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K242394.pdf",
+   "bytes": 2834349,
+   "sha256": "91fef5c0fc2eed02236140a5a1d9219778d6a3d8d9306abbc113c58edb0fe605"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K243239.pdf",
+   "bytes": 2673773,
+   "sha256": "69d89473c0bf4793f84c268f9852189ddc9b23a4cc68e1b163154a4db5dbe9b6"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K250122.pdf",
+   "bytes": 2700464,
+   "sha256": "ecfb8ca8fc63b013f2ffa40c977d71e13d02f8abf0bf2e65a5ac3ce95746945f"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K260852.pdf",
+   "bytes": 2913082,
+   "sha256": "930be4634f0905df3e393c2165ccb8e8dbb80109be6b6830c1a7961901f545a1"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/summary-pdfs/K261869.pdf",
+   "bytes": 1143087,
+   "sha256": "a9786f1d4c02113e3faf429ab55f4611e8ed0e2eb4b16a492912977b05b8fd65"
   }
  ]
 }

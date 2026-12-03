@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "cd433150c32e04789baebc00957ceabf299dad0df945c6cf6dad700b2fdef536",
+  "registry_sha256": "78fbbc417083defee70ec09ca932933676ff8e5764fef00336d5082e1e3cf4b5",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",

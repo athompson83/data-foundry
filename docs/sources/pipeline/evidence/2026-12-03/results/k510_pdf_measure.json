@@ -1,160 +1,8 @@
 {
- "fetched": {
-  "k510_K141237.pdf": {
-   "bytes": 340131,
-   "sha256": "d0015184916e4b01d08a4e05673184c4fd1ef16e941412827e649a38ed04db77",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/K141237.pdf"
-  },
-  "k510_K151456.pdf": {
-   "bytes": 538295,
-   "sha256": "c71cd49cc323aeecde03e7945932ba38a9ec2f53ad64f41b97cd240d960b6101",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/K151456.pdf"
-  },
-  "k510_K151681.pdf": {
-   "bytes": 110473,
-   "sha256": "48d4c844fc72ebfd26add349150badf7f8fe3a2736ba273e6963561d77fb3af0",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/K151681.pdf"
-  },
-  "k510_K152273.pdf": {
-   "bytes": 800850,
-   "sha256": "2171539064f034b694aa6a87eeecf1a77a5b3af99c885d542582d9bbf3eed52f",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/K152273.pdf"
-  },
-  "k510_K162127.pdf": {
-   "bytes": 380486,
-   "sha256": "d267212173bba10c016163c04397c27b5bc3bf8867f4df35af5bc498fc3b853c",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/K162127.pdf"
-  },
-  "k510_K162800.pdf": {
-   "bytes": 215218,
-   "sha256": "661fc20c47c68ab02eeac5f6a808449e012886dfcb687bba1207ed6dbded4ea0",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/K162800.pdf"
-  },
-  "k510_K171909.pdf": {
-   "bytes": 487561,
-   "sha256": "1612fc8d8f7e6ebaf8109cd69db0b8a10aeeef6233e13b5f69a7ab0f10f0fa27",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K171909.pdf"
-  },
-  "k510_K172351.pdf": {
-   "bytes": 664692,
-   "sha256": "903556abe0a9c0760dba576a744573e2e5b64d2874508152b0c6b26fcfa33ec4",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K172351.pdf"
-  },
-  "k510_K172410.pdf": {
-   "bytes": 425563,
-   "sha256": "2e69345f4eed892a117217a607cc80f0411f7741f1fd871fe863da41c1f3ff57",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K172410.pdf"
-  },
-  "k510_K180056.pdf": {
-   "bytes": 115879,
-   "sha256": "612096e955eefa7ff743eeec2ac4e4396a56c35616cf802fa304f0e563b54458",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K180056.pdf"
-  },
-  "k510_K181467.pdf": {
-   "bytes": 546503,
-   "sha256": "e29acd8da09173aab381bb082313b38ca29cb43aae1a7e2711f60e4ab8176083",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K181467.pdf"
-  },
-  "k510_K182184.pdf": {
-   "bytes": 1260399,
-   "sha256": "5639cfbe37cecb2b294369a92cff57a45983d66ea5c2d0b72d2a5345cb41b820",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K182184.pdf"
-  },
-  "k510_K182190.pdf": {
-   "bytes": 147718,
-   "sha256": "0d562c12eb0b942f8bdef22b7ce0d7069d1c00207bec6f769919b533735867e0",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K182190.pdf"
-  },
-  "k510_K202966.pdf": {
-   "bytes": 957578,
-   "sha256": "7e790835e8bfca6a0d1d1b7ef2c20c158f9a4c1340a545fb2599f67f33194eb9",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K202966.pdf"
-  },
-  "k510_K203150.pdf": {
-   "bytes": 667214,
-   "sha256": "e7a10fe6277c5da82c5724f0565c83532337d7f57d07a87a792a498255627bc9",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K203150.pdf"
-  },
-  "k510_K212496.pdf": {
-   "bytes": 487029,
-   "sha256": "dd1e81b22b888366c5296306cc7fb568f163be15c6fd9ea6c02743c3c78245c3",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212496.pdf"
-  },
-  "k510_K212696.pdf": {
-   "bytes": 2737751,
-   "sha256": "c6b03c472ef337ff3047455e5bd3481097d0325bbd21175c8e661519f5800313",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212696.pdf"
-  },
-  "k510_K212769.pdf": {
-   "bytes": 2927455,
-   "sha256": "e80e800f5fc620f324f611a6af7d84ab6fd4edc127507173d5d3d4d5f37014fe",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212769.pdf"
-  },
-  "k510_K223415.pdf": {
-   "bytes": 929689,
-   "sha256": "ea6804e2e93b208f50988229f728364fff4def229b2e9d23a24f8fb330d7f237",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223415.pdf"
-  },
-  "k510_K232162.pdf": {
-   "bytes": 346619,
-   "sha256": "d8d7942e3e80c7b4e8868fbbc535a195d0f0c5de0be2285f5fbf58a2b156b8ca",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K232162.pdf"
-  },
-  "k510_K232200.pdf": {
-   "bytes": 562636,
-   "sha256": "8d66e5ebcc4b63869dab917f03a3952eab26c971d8f91a920b2060906b681dde",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K232200.pdf"
-  },
-  "k510_K240743.pdf": {
-   "bytes": 937217,
-   "sha256": "69f2e6d9e93d4afa64090bb2cd7313cd44e5fcc4cd8432a64363ab6dd8c0e966",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240743.pdf"
-  },
-  "k510_K240966.pdf": {
-   "bytes": 1142338,
-   "sha256": "bc005565458e5ee8034ffdac6573310aacd252b1235bf5d4a08539c47df4170b",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240966.pdf"
-  },
-  "k510_K242324.pdf": {
-   "bytes": 2606469,
-   "sha256": "b095dafcee481795b0149247761e697ec4c0b4fa28b8a9dab7890ec104316b23",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242324.pdf"
-  },
-  "k510_K242390.pdf": {
-   "bytes": 784688,
-   "sha256": "fc324a854c39c7f683ab5d2b10f9f429ecb6741067752dd4d1b171d60be57acc",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242390.pdf"
-  },
-  "k510_K242394.pdf": {
-   "bytes": 2834349,
-   "sha256": "91fef5c0fc2eed02236140a5a1d9219778d6a3d8d9306abbc113c58edb0fe605",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242394.pdf"
-  },
-  "k510_K243239.pdf": {
-   "bytes": 2673773,
-   "sha256": "69d89473c0bf4793f84c268f9852189ddc9b23a4cc68e1b163154a4db5dbe9b6",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243239.pdf"
-  },
-  "k510_K250122.pdf": {
-   "bytes": 2700464,
-   "sha256": "ecfb8ca8fc63b013f2ffa40c977d71e13d02f8abf0bf2e65a5ac3ce95746945f",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250122.pdf"
-  },
-  "k510_K260852.pdf": {
-   "bytes": 2913082,
-   "sha256": "930be4634f0905df3e393c2165ccb8e8dbb80109be6b6830c1a7961901f545a1",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260852.pdf"
-  },
-  "k510_K261869.pdf": {
-   "bytes": 1143087,
-   "sha256": "a9786f1d4c02113e3faf429ab55f4611e8ed0e2eb4b16a492912977b05b8fd65",
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261869.pdf"
-  }
- },
  "hits": {
   "indications_for_use": 30,
   "own_k_number": 30,
-  "pdf_fetched": 30,
+  "pdf_present": 30,
   "predicate_number": 28,
   "product_code": 29,
   "regulation_number": 30,
@@ -162,7 +10,6 @@
  },
  "per_pdf": [
   {
-   "bytes": 340131,
    "characters": 26295,
    "decision_date": "2015-03-13",
    "indications_for_use": true,
@@ -176,11 +23,9 @@
    "regulation_numbers": [
     "878.4810",
     "890.5500"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/K141237.pdf"
+   ]
   },
   {
-   "bytes": 538295,
    "characters": 7612,
    "decision_date": "2015-10-29",
    "indications_for_use": true,
@@ -197,11 +42,9 @@
    "product_code": true,
    "regulation_numbers": [
     "888.3020"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/K151456.pdf"
+   ]
   },
   {
-   "bytes": 110473,
    "characters": 26258,
    "decision_date": "2015-07-17",
    "indications_for_use": true,
@@ -269,11 +112,9 @@
     "880.2910",
     "882.1400",
     "882.1420"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/K151681.pdf"
+   ]
   },
   {
-   "bytes": 800850,
    "characters": 22870,
    "decision_date": "2015-10-30",
    "indications_for_use": true,
@@ -283,11 +124,9 @@
    "product_code": true,
    "regulation_numbers": [
     "878.4635"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/K152273.pdf"
+   ]
   },
   {
-   "bytes": 380486,
    "characters": 16866,
    "decision_date": "2016-12-05",
    "indications_for_use": true,
@@ -304,11 +143,9 @@
    "product_code": true,
    "regulation_numbers": [
     "888.3358"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/K162127.pdf"
+   ]
   },
   {
-   "bytes": 215218,
    "characters": 15715,
    "decision_date": "2017-02-22",
    "indications_for_use": true,
@@ -327,11 +164,9 @@
    "product_code": true,
    "regulation_numbers": [
     "888.3660"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/K162800.pdf"
+   ]
   },
   {
-   "bytes": 487561,
    "characters": 37521,
    "decision_date": "2017-12-17",
    "indications_for_use": true,
@@ -345,11 +180,9 @@
    "regulation_numbers": [
     "882.5050",
     "890.3480"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K171909.pdf"
+   ]
   },
   {
-   "bytes": 664692,
    "characters": 9166,
    "decision_date": "2017-10-30",
    "indications_for_use": true,
@@ -367,11 +200,9 @@
    "regulation_numbers": [
     "888.3660",
     "888.3690"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K172351.pdf"
+   ]
   },
   {
-   "bytes": 425563,
    "characters": 32402,
    "decision_date": "2018-06-01",
    "indications_for_use": true,
@@ -384,11 +215,9 @@
    "regulation_numbers": [
     "868.5140",
     "880.5140"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K172410.pdf"
+   ]
   },
   {
-   "bytes": 115879,
    "characters": 11595,
    "decision_date": "2018-03-28",
    "indications_for_use": true,
@@ -405,11 +234,9 @@
    "product_code": true,
    "regulation_numbers": [
     "888.3080"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K180056.pdf"
+   ]
   },
   {
-   "bytes": 546503,
    "characters": 9841,
    "decision_date": "2019-02-08",
    "indications_for_use": true,
@@ -423,11 +250,9 @@
    "regulation_numbers": [
     "801.109",
     "868.1400"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K181467.pdf"
+   ]
   },
   {
-   "bytes": 1260399,
    "characters": 36197,
    "decision_date": "2019-10-10",
    "indications_for_use": true,
@@ -440,11 +265,9 @@
    "regulation_numbers": [
     "880.2800",
     "880.6850"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K182184.pdf"
+   ]
   },
   {
-   "bytes": 147718,
    "characters": 12829,
    "decision_date": "2018-12-19",
    "indications_for_use": true,
@@ -457,11 +280,9 @@
    "regulation_numbers": [
     "844.2660",
     "884.2660"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K182190.pdf"
+   ]
   },
   {
-   "bytes": 957578,
    "characters": 14217,
    "decision_date": "2020-11-13",
    "indications_for_use": true,
@@ -475,11 +296,9 @@
    "product_code": true,
    "regulation_numbers": [
     "892.1000"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K202966.pdf"
+   ]
   },
   {
-   "bytes": 667214,
    "characters": 19638,
    "decision_date": "2022-02-25",
    "indications_for_use": true,
@@ -493,11 +312,9 @@
    "product_code": true,
    "regulation_numbers": [
     "878.4400"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K203150.pdf"
+   ]
   },
   {
-   "bytes": 487029,
    "characters": 14357,
    "decision_date": "2021-11-04",
    "indications_for_use": true,
@@ -509,11 +326,9 @@
    "product_code": true,
    "regulation_numbers": [
     "872.5470"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212496.pdf"
+   ]
   },
   {
-   "bytes": 2737751,
    "characters": 20586,
    "decision_date": "2023-03-03",
    "indications_for_use": true,
@@ -527,11 +342,9 @@
    "product_code": true,
    "regulation_numbers": [
     "870.5050"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212696.pdf"
+   ]
   },
   {
-   "bytes": 2927455,
    "characters": 49679,
    "decision_date": "2023-09-29",
    "indications_for_use": true,
@@ -543,11 +356,9 @@
    "product_code": true,
    "regulation_numbers": [
     "866.3510"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K212769.pdf"
+   ]
   },
   {
-   "bytes": 929689,
    "characters": 23590,
    "decision_date": "2023-01-26",
    "indications_for_use": true,
@@ -559,11 +370,9 @@
    "product_code": true,
    "regulation_numbers": [
     "880.6250"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223415.pdf"
+   ]
   },
   {
-   "bytes": 346619,
    "characters": 11043,
    "decision_date": "2023-08-14",
    "indications_for_use": true,
@@ -576,11 +385,9 @@
    "product_code": true,
    "regulation_numbers": [
     "876.4300"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K232162.pdf"
+   ]
   },
   {
-   "bytes": 562636,
    "characters": 20612,
    "decision_date": "2024-04-12",
    "indications_for_use": true,
@@ -594,11 +401,9 @@
     "820.100",
     "820.181",
     "876.1500"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K232200.pdf"
+   ]
   },
   {
-   "bytes": 937217,
    "characters": 11046,
    "decision_date": "2024-03-20",
    "indications_for_use": true,
@@ -611,11 +416,9 @@
    "product_code": true,
    "regulation_numbers": [
     "872.3200"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240743.pdf"
+   ]
   },
   {
-   "bytes": 1142338,
    "characters": 27001,
    "decision_date": "2024-07-09",
    "indications_for_use": true,
@@ -632,11 +435,9 @@
     "820.100",
     "820.181",
     "872.3640"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240966.pdf"
+   ]
   },
   {
-   "bytes": 2606469,
    "characters": 19886,
    "decision_date": "2025-02-06",
    "indications_for_use": true,
@@ -652,11 +453,9 @@
     "830.300",
     "830.320",
     "874.4680"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242324.pdf"
+   ]
   },
   {
-   "bytes": 784688,
    "characters": 6653,
    "decision_date": "2024-09-05",
    "indications_for_use": true,
@@ -670,11 +469,9 @@
     "830.300",
     "830.320",
     "880.5725"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242390.pdf"
+   ]
   },
   {
-   "bytes": 2834349,
    "characters": 18965,
    "decision_date": "2024-09-09",
    "indications_for_use": true,
@@ -691,11 +488,9 @@
     "830.300",
     "830.320",
     "892.1680"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242394.pdf"
+   ]
   },
   {
-   "bytes": 2673773,
    "characters": 22540,
    "decision_date": "2025-04-24",
    "indications_for_use": true,
@@ -711,11 +506,9 @@
     "830.300",
     "830.320",
     "892.2070"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243239.pdf"
+   ]
   },
   {
-   "bytes": 2700464,
    "characters": 22026,
    "decision_date": "2025-05-19",
    "indications_for_use": true,
@@ -734,11 +527,9 @@
     "830.300",
     "830.320",
     "872.5570"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250122.pdf"
+   ]
   },
   {
-   "bytes": 2913082,
    "characters": 39969,
    "decision_date": "2026-07-31",
    "indications_for_use": true,
@@ -755,11 +546,9 @@
     "830.300",
     "830.320",
     "892.1000"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260852.pdf"
+   ]
   },
   {
-   "bytes": 1143087,
    "characters": 11356,
    "decision_date": "2026-09-17",
    "indications_for_use": true,
@@ -773,14 +562,11 @@
     "830.300",
     "830.320",
     "888.3040"
-   ],
-   "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261869.pdf"
+   ]
   }
  ],
- "requests": {
-  "bodies_reused_from_same_day_cache": 0,
-  "made_this_run": 30
- },
- "run_date": "2026-12-03",
+ "predicate_numbers": 101,
+ "predicates_decided_earlier": 100,
+ "predicates_resolving": 100,
  "sample": 30
 }
