@@ -1,6 +1,38 @@
 # Progress
 
-## Current session — 2026-12-01: daily dataset scout (round 37)
+## Current session — 2026-12-03: daily dataset scout (round 38)
+
+- **Step 0.** PR #119 was Codex-clean but red on `pnpm ingestion:check`: `pnpm-lock.yaml`, an input of the ingestion runtime digest, had gained the `vehicle-recall-structuring` entry. The digest was regenerated (`pnpm ingestion:compile`), checked locally and pushed first.
+  - `tropical-cyclones` is the only plan without an archive. It was not dispatched: its 326 MB tarball needs the multi-part upload in this PR, and the workflow runs from `main`.
+- **Health.** No regression.
+  - FDA synced 2026-12-03 12:17Z. Newest report is 2026-11-25, equal to openFDA, and the back-dated gap fell to 2/2/1.
+  - CPSC: 10,105 = 10,105, newest 2026-11-25. Health Canada: newest 2026-12-02 on both sides.
+  - The CPSC 12:17Z attempt failed on CPSC's own HTTP-200 error body ("The underlying provider failed on Open"). That is 3 such failures in 5 days, each recovered within 6 h, and the last success is under 24 h old.
+- **Capture gap fixed** in `packages/product-recall-structuring/src/links.ts`: CPSC citations are now read by their innermost URL and on Health Canada's hosting host. This adds 5 declared CPSC-to-Health-Canada links (352 to 357) and corrects 2 Transport Canada URLs that were read as Health Canada notices. It takes effect after merge and deploy.
+- **Stage advance.** `fda-device-510k-pma-clearances` SCREENED → RIGHTS_DETERMINED.
+  - The R2 archive (2026-11-29) was read back with wrangler and its SHA-256 matched. `evidence/2026-12-03/replay.sh` replays it.
+  - Archive totals: 176,747 510(k)/De Novo records and 57,548 PMA records.
+  - Summary PDFs, 30 seeded samples: text 30/30, Indications for Use 30/30, predicates 28/30; 100 of 101 predicate numbers resolve to an earlier clearance.
+- **Added 8 data types at SCREENED:**
+  - `industrial-pollutant-releases`: EPA TRI, NPRI and NPI, with free-text comments.
+  - `wind-turbines`: USWTDB with the FAA study number declared 64,865/67,306, 20/20, and EIA plant code 1,278/1,348, 20/20.
+  - `public-transit-agencies`: NTD ID declared 139/139.
+  - `aircraft-wildlife-strikes`: FAA NWSD with 58M characters of remarks.
+  - `aids-to-navigation`: USCG aids and NOAA Coast Pilot, 20/20.
+  - `shipwrecks`: Australian National Shipwreck ID declared, 20/20.
+  - `broadcast-stations`: FCC facility ID 1,044/1,163, 17/20; call sign 19/20.
+  - `conformity-assessment-bodies`: UKMCAB and OSHA NRTL notices, a candidate join confirmed 2 of 6.
+  - 40 new candidates, 13 of them PARKED.
+- **Widening.** The Japan Consumer Affairs Agency recall site was added to `home-product-recalls-global`: 2,413 product notices, a candidate join to CPSC with 8/20 hand-checked, AMBER because its terms page answered 403. PROFECO, datos.gob.mx and dados.gov.br remain blocked.
+- **Registry:** 759 candidates, 139 datasets.
+- **Verification:**
+  - `npx vitest run tooling/test/source-pipeline.test.ts tooling/test/local-collector.test.ts tooling/test/repository-policy.test.ts tooling/test/source-snapshots.test.ts`: 7,446 passed.
+  - `pnpm typecheck`: 0 errors.
+  - `packages/product-recall-structuring`: 67 passed. `apps/recalls-worker`: 267 passed.
+  - `pnpm ingestion:check`: OK.
+  - See `docs/sources/pipeline/research-2026-12-03.md`.
+
+## Previous session — 2026-12-01: daily dataset scout (round 37)
 
 - **Step 0.** PR #119 (round 36) was green and Codex-clean but behind `main`. `main` was merged in, `sources.json` regenerated, and today's round was added to the same PR.
   - The `tropical-cyclones` archive retry of 2026-11-30 (run 46433113699) downloaded everything but failed on Wrangler's 300 MiB upload limit (326,648,747 bytes). `archive-source-snapshot.yml` now uploads archives over 256 MiB as verified parts.

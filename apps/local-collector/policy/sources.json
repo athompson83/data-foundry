@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "7ee8845d2afb85c28e7e8f95fd174785a829e89184bc37e9de211d323a2d2f8b",
+  "registry_sha256": "cd433150c32e04789baebc00957ceabf299dad0df945c6cf6dad700b2fdef536",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -66,7 +66,8 @@
         "plumbing-energystar-water-heaters",
         "appliance-brand-ownership",
         "fr-rappelconso-v2",
-        "ca-tc-vehicle-recalls-database"
+        "ca-tc-vehicle-recalls-database",
+        "jp-caa-recall-information-site"
       ]
     },
     "home-equipment-model-registry": {
@@ -1311,6 +1312,81 @@
         "hist-nara-nrhp-catalog-records",
         "hist-wikidata-heritage-register-ids",
         "hist-historicengland-nhle-layers"
+      ]
+    },
+    "public-transit-agencies": {
+      "name": "Public transit agencies and their published feeds: the National Transit Database linked to the Mobility Database catalog and the agencies' live service alerts",
+      "stage": "SCREENED",
+      "sources": [
+        "transit-ntd-gtfs-weblinks",
+        "transit-ntd-agency-information",
+        "transit-mobilitydatabase-catalog",
+        "transit-gtfs-rt-service-alerts"
+      ]
+    },
+    "aircraft-wildlife-strikes": {
+      "name": "Aircraft wildlife strikes: the FAA National Wildlife Strike Database with its narrative remarks, linked to Transport Canada CADORS wildlife occurrences",
+      "stage": "SCREENED",
+      "sources": [
+        "strike-faa-nwsd-reports",
+        "strike-faa-nwsd-remarks",
+        "strike-tc-cadors-wildlife-occurrences"
+      ]
+    },
+    "industrial-pollutant-releases": {
+      "name": "Industrial pollutant releases: the US Toxics Release Inventory, Canada's National Pollutant Release Inventory and Australia's National Pollutant Inventory, with the facilities' own free-text comments",
+      "stage": "SCREENED",
+      "sources": [
+        "prtr-us-epa-tri-basic",
+        "prtr-ca-npri-facility-geolocations",
+        "prtr-ca-npri-comments",
+        "prtr-au-npi-facilities",
+        "prtr-au-npi-emission-reduction-comments"
+      ]
+    },
+    "wind-turbines": {
+      "name": "Wind turbines: the US Wind Turbine Database linked to the FAA aeronautical studies it cites and to EIA plant codes, with the Canadian Wind Turbine Database",
+      "stage": "SCREENED",
+      "sources": [
+        "wtg-usgs-uswtdb-turbines",
+        "wtg-faa-oeaaa-wind-determinations",
+        "wtg-eia-860m-wind-generators"
+      ]
+    },
+    "aids-to-navigation": {
+      "name": "Aids to navigation: the USCG Light List layer linked to the Coast Pilot's sailing directions and Wikidata",
+      "stage": "SCREENED",
+      "sources": [
+        "aton-uscg-marinecadastre-atons",
+        "aton-noaa-coast-pilot",
+        "aton-wikidata-uscg-light-ids"
+      ]
+    },
+    "shipwrecks": {
+      "name": "Shipwrecks: Australia's national shipwreck register linked to Wikidata, the WA Museum layer and NOAA's charted wrecks",
+      "stage": "SCREENED",
+      "sources": [
+        "wreck-au-auchd-shipwrecks",
+        "wreck-wikidata-shipwreck-items",
+        "wreck-wa-museum-shipwrecks",
+        "wreck-noaa-enc-charted-wrecks"
+      ]
+    },
+    "broadcast-stations": {
+      "name": "Broadcast stations: FCC and ISED station records linked by facility id and call sign to the Federal Register documents that act on them",
+      "stage": "SCREENED",
+      "sources": [
+        "bcst-fcc-broadcast-query-lists",
+        "bcst-ised-tafl-broadcast",
+        "bcst-fr-fcc-broadcast-documents"
+      ]
+    },
+    "conformity-assessment-bodies": {
+      "name": "Conformity assessment bodies: the UK register of approved and notified bodies linked to OSHA's NRTL recognitions in the Federal Register",
+      "stage": "SCREENED",
+      "sources": [
+        "cab-ukmcab-register",
+        "cab-fr-osha-nrtl-notices"
       ]
     }
   },
@@ -3881,13 +3957,13 @@
     "fda-device-510k-pma-clearances": {
       "name": "FDA device 510(k) clearances and PMA approvals (openFDA endpoints, 510(k) summary PDFs, product classification)",
       "rights": "GREEN",
-      "stage": "SCREENED",
+      "stage": "RIGHTS_DETERMINED",
       "format": "free-text",
       "publisher": "US Food and Drug Administration",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "stage SCREENED is before PROTOTYPED"
+        "stage RIGHTS_DETERMINED is before PROTOTYPED"
       ]
     },
     "fda-gudid-udi-devices": {
@@ -4283,6 +4359,19 @@
       "stage": "SCREENED",
       "format": "free-text",
       "publisher": "US Food and Drug Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "jp-caa-recall-information-site": {
+      "name": "Japan Consumer Affairs Agency recall information site (recall.caa.go.jp): product recall and free-repair notices across ten categories",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Consumer Affairs Agency, Government of Japan",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
@@ -10614,6 +10703,539 @@
       "stage": "PARKED",
       "format": "free-text",
       "publisher": "Historic England",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "transit-ntd-gtfs-weblinks": {
+      "name": "FTA National Transit Database GTFS Weblinks (NTD ID, agency, mode, type of service, urbanized area, the agency's published GTFS feed URL)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Federal Transit Administration (National Transit Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "transit-ntd-agency-information": {
+      "name": "FTA National Transit Database 2025 Reporter Agency Information (NTD ID, legacy NTD ID, agency, reporter type, organisation type, service area, UZA, UEID, FTA recipient id, VOMS)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Federal Transit Administration (National Transit Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "transit-mobilitydatabase-catalog": {
+      "name": "MobilityData Mobility Database feed catalog (feeds_v2.csv: GTFS, GTFS-realtime and GBFS feeds with provider, location, download URL, licence URL, static reference)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "MobilityData IO (Mobility Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "transit-gtfs-rt-service-alerts": {
+      "name": "GTFS-realtime Service Alerts published by US transit agencies without a key (alert header and description text, cause, effect, informed agency/route/stop)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US transit agencies, each publishing its own feed (catalogued by MobilityData)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "transit-transitland-api": {
+      "name": "transit.land REST API (Interline): agencies, feeds and operators",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Interline Technologies (transit.land)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "transit-fta-ntd-agency-profiles": {
+      "name": "FTA NTD Transit Agency Profiles (per-agency PDF narratives and summaries on transit.dot.gov)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "US Federal Transit Administration (National Transit Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "strike-faa-nwsd-reports": {
+      "name": "FAA National Wildlife Strike Database, coded fields (index number, date, airport ICAO id, operator, registration, aircraft and engine, phase, height, speed, species id, damage by part, effect, cost)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Federal Aviation Administration (National Wildlife Strike Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "strike-faa-nwsd-remarks": {
+      "name": "FAA National Wildlife Strike Database free-text REMARKS and COMMENTS (narrative of each strike report: what was hit, where, when, effect on flight, species identification)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Federal Aviation Administration (National Wildlife Strike Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "strike-tc-cadors-wildlife-occurrences": {
+      "name": "Transport Canada CADORS open data, wildlife occurrences (Bird strike and Bird presence events with occurrence date, aerodrome ICAO id, aircraft registration, make and model, operator, phase, damage)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Transport Canada (Civil Aviation Daily Occurrence Reporting System)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-us-epa-tri-basic": {
+      "name": "US EPA Toxics Release Inventory basic data files (one row per Form R or Form A: facility TRIFD and FRS ID, parent and foreign parent company, NAICS, chemical and CAS number, on-site releases by medium, off-site transfers, totals), 1987 to the newest reporting year",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Environmental Protection Agency (TRI Program)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-ca-npri-facility-geolocations": {
+      "name": "Canada National Pollutant Release Inventory: facility geolocations file (one row per facility: NPRI ID, company, facility, address, coordinates, NAICS, key industrial sector, census and drainage areas, year of last filed report), 1993 to present",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Environment and Climate Change Canada (NPRI)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-ca-npri-comments": {
+      "name": "Canada National Pollutant Release Inventory: comments file (free text a facility wrote with its report, per facility, year and substance: release, disposal and recycling comments, reasons a substance was added or removed, tailings exclusions), 1997 to present",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Environment and Climate Change Canada (NPRI)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-au-npi-facilities": {
+      "name": "Australia National Pollutant Inventory facilities (one row per facility: NPI facility id, jurisdiction facility id, registered business name, ABN, ACN, address, coordinates, ANZSIC class, main activities, first and latest report year)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Australian Government Department of Climate Change, Energy, the Environment and Water (National Pollutant Inventory)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-au-npi-emission-reduction-comments": {
+      "name": "Australia National Pollutant Inventory emission reduction techniques (per report: reduction type, technique, year installed and the facility's free-text comment)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Australian Government Department of Climate Change, Energy, the Environment and Water (National Pollutant Inventory)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wtg-usgs-uswtdb-turbines": {
+      "name": "US Wind Turbine Database (USGS, LBNL and American Clean Power): one record per land-based or offshore turbine, with FAA study number, EIA plant code, make, model, capacity, hub height, rotor diameter and coordinates",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "U.S. Geological Survey with Lawrence Berkeley National Laboratory and the American Clean Power Association (USWTDB data release)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wtg-faa-oeaaa-wind-determinations": {
+      "name": "FAA Obstruction Evaluation / Airport Airspace Analysis archived determinations for the wind-turbine regions WTE and WTW (one row per aeronautical study: ASN, prior ASN, status, determination, dates, coordinates, heights, marking and lighting, and the free-text proposal and location descriptions)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Federal Aviation Administration (Obstruction Evaluation Group, OE/AAA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wtg-eia-860m-wind-generators": {
+      "name": "EIA-860M Monthly Update to the Annual Electric Generator Inventory: operating wind generators by EIA plant code (plant name, state, nameplate capacity, operating month)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Energy Information Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wtg-nrcan-canadian-wind-turbine-database": {
+      "name": "NRCan Canadian Wind Turbine Database (one row per turbine: province, project, turbine identifier and number, rated capacity, rotor diameter, hub height, manufacturer, model, commissioning year, coordinates and a free-text notes column)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Natural Resources Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "aton-uscg-marinecadastre-atons": {
+      "name": "USCG aids to navigation layer curated by NOAA Marine Cadastre (Light List number, aid name, position, characteristics, height, range, structure, free-text remarks)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "U.S. Coast Guard (Light List data), curated and served by NOAA Office for Coastal Management (Marine Cadastre)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "aton-noaa-coast-pilot": {
+      "name": "NOAA United States Coast Pilot volumes 1-10 (free-text sailing directions that name lights with their coordinates)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "NOAA Office of Coast Survey",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "aton-wikidata-uscg-light-ids": {
+      "name": "Wikidata items citing a USCG Light List number (P3723), with label and coordinates",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikidata (Wikimedia Foundation)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "aton-uscg-navcen-light-list": {
+      "name": "USCG Navigation Center Light List (weekly volumes I-VII) and Local Notices to Mariners",
+      "rights": "AMBER",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "U.S. Coast Guard Navigation Center",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "aton-nga-msi-list-of-lights": {
+      "name": "NGA Maritime Safety Information List of Lights, Radio Aids and Fog Signals (Pubs 110-116) API",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "US National Geospatial-Intelligence Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "aton-ccg-list-of-lights": {
+      "name": "Canadian Coast Guard List of Lights, Buoys and Fog Signals (NOTMAR, five volumes, HTML and PDF)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Canadian Coast Guard (Notices to Mariners)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "wreck-au-auchd-shipwrecks": {
+      "name": "Australasian Underwater Cultural Heritage Database shipwreck pages (Australian National Shipwreck Database: shipwreck id, vessel name, year wrecked, jurisdiction, free-text general history)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Australian Government Department of Climate Change, Energy, the Environment and Water (DCCEEW), with state and territory heritage agencies",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wreck-wikidata-shipwreck-items": {
+      "name": "Wikidata shipwreck items (instance of shipwreck, Q852190) with coordinates, and items citing an Australian National Shipwreck ID (P2457)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikidata (Wikimedia Foundation)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wreck-wa-museum-shipwrecks": {
+      "name": "Western Australian Museum shipwrecks layer (WAM-002 on SLIP: name, type, rig, when lost, where lost, position, construction, tonnage, dimensions, sinking text, protection)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Western Australian Museum (via Landgate SLIP)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wreck-noaa-enc-charted-wrecks": {
+      "name": "NOAA ENC Direct charted wrecks (S-57 WRECKS points in six scale bands: category, water level, sounding, name, INFORM text, source date)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "NOAA Office of Coast Survey",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bcst-fcc-broadcast-query-lists": {
+      "name": "FCC AM, FM and TV query lists (call sign, facility id, service, status, community, country, file number, licensee)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Federal Communications Commission, Media Bureau",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bcst-ised-tafl-broadcast": {
+      "name": "ISED Spectrum Management System authorization extract, broadcasting (TAFL broadcast: call sign, frequency, community, province, authorization number, licensee, coordinates)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Innovation, Science and Economic Development Canada (Spectrum Management System)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bcst-fr-fcc-broadcast-documents": {
+      "name": "FCC broadcast documents in the Federal Register (notices, rules and proposed rules that cite facility ids and call signs), full text from govinfo",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of the Federal Register (NARA) and the Government Publishing Office, publishing FCC documents",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bcst-ised-baserad-station-comments": {
+      "name": "ISED broadcasting database files (baserad.zip: AM, FM and TV station tables with engineering comment memos)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Innovation, Science and Economic Development Canada (Broadcasting Services)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bcst-crtc-decisions": {
+      "name": "CRTC broadcasting decisions and notices (free text citing call signs and licence renewals)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bcst-ofcom-broadcast-licences": {
+      "name": "Ofcom TV and radio licence lists (UK)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Ofcom",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bcst-acma-licence-register": {
+      "name": "ACMA Register of Radiocommunications Licences (Australian broadcast transmitters)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Australian Communications and Media Authority",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "cab-ukmcab-register": {
+      "name": "UK Market Conformity Assessment Bodies register (UKMCAB): approved, NI notified, overseas and MRA-designated bodies with body number, legislative areas and product schedules",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "UK Department for Business and Trade (Office for Product Safety and Standards)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cab-fr-osha-nrtl-notices": {
+      "name": "OSHA Nationally Recognized Testing Laboratory notices in the Federal Register (applications, grants, renewals and revocations of recognition, with test standards and sites), full text from govinfo",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of the Federal Register (NARA) and the Government Publishing Office, publishing OSHA documents",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cab-eu-nando": {
+      "name": "EU NANDO notified bodies (Single Market Compliance Space): notified body number, legislation, notifying authority",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Commission (DG GROW)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "cab-osha-nrtl-list": {
+      "name": "OSHA current list of NRTLs and each laboratory's scope page",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "US Occupational Safety and Health Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "cab-ised-mra-cab-lists": {
+      "name": "ISED lists of recognized certification bodies and testing laboratories under mutual recognition agreements (CAB identifier, scope, recognition date)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Innovation, Science and Economic Development Canada (MRA program)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "cab-ukas-directory": {
+      "name": "UKAS directory of accredited organisations",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "United Kingdom Accreditation Service",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [

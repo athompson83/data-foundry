@@ -3,7 +3,7 @@
 # applied to the evidence in the linked research record; they are not
 # measurements.
 version: 1
-updated: 2026-12-01
+updated: 2026-12-03
 candidates:
   - key: fda-recalls
     name: FDA Recall Intelligence (food, drug, device enforcement reports)
@@ -5783,7 +5783,7 @@ candidates:
     structuring: identifier-extraction
     format: free-text
     publisher: US Food and Drug Administration
-    stage: SCREENED
+    stage: RIGHTS_DETERMINED
     rights: GREEN
     sources:
       - https://api.fda.gov/device/510k.json
@@ -5803,8 +5803,17 @@ candidates:
     terms:
       - url: https://open.fda.gov/terms/
         quote: 'Unless otherwise noted, the content, data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication.'
-    evidence: [ docs/sources/pipeline/research-2026-10-03.md, docs/sources/openfda-device-clearances-rights-record-20261004.md ]
-    next_action: 'Rights record written 2026-10-04 (GREEN, openFDA CC0 and § 105) and the source added to tooling/snapshots/plans.json (510(k) 176,223, PMA 57,183 and classification 7,094 bulk partitions). Dispatch Archive source snapshot on main once merged and commit the replayable round, then fetch the 93,850 summary PDFs and extract indications for use, predicate K-numbers and product code deterministically. 2026-11-29: archived by the Archive source snapshot workflow (run 46269811608): research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-11-29/snapshot.tar.gz, 275,958,353 bytes, SHA-256 9e98ae7e0d8bdc9844956f8dd431c080b233123a06b264ff7b9e53ff80817f37, 5 files (510(k) 250,491,429 bytes, PMA 22,285,431, classification 3,287,285), read back and matched. Next: the replayable assessment over the archived partitions, then EVIDENCED.'
+    evidence:
+      [
+        docs/sources/pipeline/research-2026-12-03.md,
+        docs/sources/pipeline/evidence/2026-12-03/scripts/k510_assess.py,
+        docs/sources/pipeline/evidence/2026-12-03/results/k510_assess.txt,
+        docs/sources/pipeline/evidence/2026-12-03/scripts/k510_pdf_measure.py,
+        docs/sources/pipeline/evidence/2026-12-03/results/k510_pdf_measure.json,
+        docs/sources/pipeline/evidence/2026-12-03/inputs.json,
+        docs/sources/openfda-device-clearances-rights-record-20261004.md
+      ]
+    next_action: 'Rights record written 2026-10-04 (GREEN, openFDA CC0 and § 105) and the source added to tooling/snapshots/plans.json (510(k) 176,223, PMA 57,183 and classification 7,094 bulk partitions). Dispatch Archive source snapshot on main once merged and commit the replayable round, then fetch the 93,850 summary PDFs and extract indications for use, predicate K-numbers and product code deterministically. 2026-11-29: archived by the Archive source snapshot workflow (run 46269811608): research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-11-29/snapshot.tar.gz, 275,958,353 bytes, SHA-256 9e98ae7e0d8bdc9844956f8dd431c080b233123a06b264ff7b9e53ff80817f37, 5 files (510(k) 250,491,429 bytes, PMA 22,285,431, classification 3,287,285), read back and matched. Next: the replayable assessment over the archived partitions, then EVIDENCED. 2026-12-03 (research-2026-12-03.md; screening round research-2026-10-03.md): EVIDENCED then RIGHTS_DETERMINED. The R2 archive was read back with wrangler (SHA-256 matched) and evidence/2026-12-03/replay.sh re-runs scripts/k510_assess.py from it: 176,747 510(k)/De Novo records (export 2026-11-27, newest decision 2026-11-15, 2,952 decided in 2026), 94,352 with a Summary; 175,100 of 175,302 product codes resolve to the 7,105-row classification; PMA 57,548 records (1,754 PMA numbers, 56,064 supplements), 50,862 free-text approval-order statements. Free text measured on 30 seeded Summary clearances (2015 or later): 30/30 PDFs fetched and text-extractable, own K-number 30/30, Indications for Use 30/30, record product code 29/30, predicate K/DEN numbers 28/30; 100 of 101 extracted predicate numbers resolve to an earlier 510(k) in the archive. The terms quote is present in the archived open.fda.gov/terms page, so the 2026-10-04 rights record (GREEN) stands. Next: a deterministic parser package (packages/device-clearance-structuring) for summary PDFs (predicates, indications, product code, regulation number excluding the 21 CFR 801/820/830 boilerplate cites) with golden tests, a tooling/prototypes runner over a full year of summaries, then PROTOTYPED.'
 
   - key: fda-gudid-udi-devices
     name: FDA GUDID device identifiers (openFDA UDI endpoint, with GMDN terms and cited premarket submissions)
@@ -6596,6 +6605,38 @@ candidates:
     evidence: [ docs/sources/pipeline/research-2026-10-04.md ]
     next_action: 'Measured 2026-10-04: 26,136,889 reports, 2,503,728 received in 2026, newest date_received 20260831 (API last_updated 2026-09-22); 124 of 300 recent reports carry mdr_text narratives; archive the openFDA bulk event files to R2 (paged API is capped), extract event, patient-outcome and device-problem facts from mdr_text, link to 510(k) by cited K-number (32/32) and to product code.'
 
+  - key: jp-caa-recall-information-site
+    name: "Japan Consumer Affairs Agency recall information site (recall.caa.go.jp): product recall and free-repair notices across ten categories"
+    category: product-safety
+    structuring: event-extraction
+    format: free-text
+    publisher: "Consumer Affairs Agency, Government of Japan"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.recall.caa.go.jp/
+      - https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=2
+      - https://www.recall.caa.go.jp/result/detail.php?rcl=00000036234&screenkbn=06
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/widen_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/widen_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/jprc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/jprc_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/jprc_handcheck.json
+    conditions:
+      - "The pages carry the footer 'Copyright (c) Consumer Affairs Agency, Government of Japan. All Rights Reserved.' and the CAA site policy (https://www.caa.go.jp/policy/) answered HTTP 403 to our egress, so the terms are unread: read them (Japan's Government Standard Terms of Use, if they apply, permit reuse with attribution) and write the rights record before EVIDENCED."
+      - "Until then, publish only facts extracted from a notice (firm, product, model, remedy, dates, management number) with attribution and a link, never the notice text or product images."
+      - "Notices list a contact desk; keep only organisation contacts, never a person's name."
+    next_action: "Screened 2026-12-03: no login, key or CAPTCHA; listing pages are a POST form (viewCountdden=60, 0-based pagingHidden). Category counts: food 402, appliances 951, home goods 741, stationery/toys/leisure 721, utilities 28, clothing 642, health/hygiene 329, vehicles 4,627, buildings 186, other 1; management numbers up to 00000036236, newest listing 2026-12-03 (six listed since 2026-11-01 in the three product categories read). Detail pages give product name, contact, remedy, start date, identifying details, referenced sources (for food, the MHLW system) and the management number. 104 firm-token proposals to CPSC over 57 notices; 8 of 20 hand-checked are the same recall. Next: read the CAA terms from another egress or the e-Gov terms, parse the detail pages (model numbers, JAN codes when printed) and measure a JAN/GTIN join to CPSC ProductUPCs and Health Canada."
   - key: hc-medical-device-incidents
     name: Health Canada Medical Device Incidents extract (incident, device, company and patient/device problem codes)
     category: health
@@ -15832,6 +15873,1137 @@ candidates:
       - docs/sources/pipeline/evidence/2026-12-01/hist_measure.py
       - docs/sources/pipeline/evidence/2026-12-01/hist_measure.json
     next_action: "PARKED 2026-12-01: the list-entry page answered HTTP 403 with a Cloudflare managed challenge. A bot challenge is RED. Reopen if Historic England publishes the entry text in the Open Data Hub or an API."
+  - key: transit-ntd-gtfs-weblinks
+    name: "FTA National Transit Database GTFS Weblinks (NTD ID, agency, mode, type of service, urbanized area, the agency's published GTFS feed URL)"
+    category: transport
+    structuring: normalization
+    format: structured
+    publisher: "US Federal Transit Administration (National Transit Database)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.transportation.gov/resource/2u7n-ub22.csv
+      - https://data.transportation.gov/api/views/2u7n-ub22.json
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/transit_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+      - url: https://www.usa.gov/government-copyright
+        quote: "You cannot use government materials in a way that implies endorsement by a government agency, official, or employee."
+    next_action: "Measured 2026-12-03: 1,528 rows (agency x mode x type of service), 1,212 distinct NTD IDs, 1,508 with a weblink, 15 with justification text; 704 full, 409 reduced, 415 rural reporter rows; Socrata licence 'Public Domain U.S. Government'; rows updated 2026-12-01, newest Modified Date 2026-12-01. 1,209 of its 1,212 NTD IDs are in the 2025 Reporter Agency Information. 808 rows (608 NTD IDs) give a URL the Mobility Database catalogues (601 feeds). Next: add to tooling/snapshots/plans.json (SODA CSV, $order=:id) and archive."
+  - key: transit-ntd-agency-information
+    name: "FTA National Transit Database 2025 Reporter Agency Information (NTD ID, legacy NTD ID, agency, reporter type, organisation type, service area, UZA, UEID, FTA recipient id, VOMS)"
+    category: transport
+    structuring: normalization
+    format: structured
+    publisher: "US Federal Transit Administration (National Transit Database)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.transportation.gov/resource/jm7a-9hsy.csv
+      - https://data.transportation.gov/api/views/jm7a-9hsy.json
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    next_action: "Measured 2026-12-03: 2,897 rows, 2,849 distinct NTD IDs, 46 columns (including UEID and FTA Recipient ID); Socrata licence 'Public Domain U.S. Government'; rows updated 2026-10-05 (annual; earlier report years are separate views, e.g. ccvf-fykn for 2024). Next: archive the 2022 to 2025 views and key the agency table by NTD ID across years (Legacy NTD ID column for renumbered reporters)."
+  - key: transit-mobilitydatabase-catalog
+    name: "MobilityData Mobility Database feed catalog (feeds_v2.csv: GTFS, GTFS-realtime and GBFS feeds with provider, location, download URL, licence URL, static reference)"
+    category: transport
+    structuring: normalization
+    format: structured
+    publisher: "MobilityData IO (Mobility Database)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://files.mobilitydatabase.org/feeds_v2.csv
+      - https://mobilitydatabase.org/terms-and-conditions
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/transit_handcheck.json
+    terms:
+      - url: https://mobilitydatabase.org/terms-and-conditions
+        quote: "Metadata License: All metadata generated by MobilityData is licensed under CC0 1.0 Universal (CC0 1.0) Public Domain Dedication."
+      - url: https://mobilitydatabase.org/terms-and-conditions
+        quote: "Licenses for the contents of individual feeds: Content within the feeds is licensed by their respective data owners."
+    conditions:
+      - "Catalog metadata only (CC0). Drop the feed_contact_email column (2,149 rows carry an address); the feeds themselves keep their owners' licences."
+    next_action: "Measured 2026-12-03: 8,072 feeds (4,760 GTFS, 2,034 GTFS-realtime, 1,278 GBFS), 1,729 US GTFS; 6,096 active, 1,220 deprecated, 726 inactive; 4,919 rows carry a licence URL; newest bounding-box extraction 2026-12-01. 139 feed ids of the form ntd-NNNNN all resolve to a 2025 NTD ID. Next: archive daily; record redirect ids as feed lineage."
+  - key: transit-gtfs-rt-service-alerts
+    name: "GTFS-realtime Service Alerts published by US transit agencies without a key (alert header and description text, cause, effect, informed agency/route/stop)"
+    category: transport
+    structuring: event-extraction
+    format: free-text
+    publisher: "US transit agencies, each publishing its own feed (catalogued by MobilityData)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://svc.metrotransit.org/mtgtfs/alerts.pb
+      - https://files.mobilitydatabase.org/feeds_v2.csv
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/transit_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "The U.S. government work designation does not apply to works of state and local governments."
+    conditions:
+      - "Each feed is a state or local agency's work under its own licence: read each feed's licence (only 5 of 34 parsed sample feeds declare a licence URL in the catalog) and serve a feed only when it is open or silent (ADR-0018 AMBER), with per-feed attribution."
+      - "Alerts are current-state messages that disappear when they expire: archive every poll's raw protobuf in R2 before parsing."
+    next_action: "Measured 2026-12-03: 192 active US Service Alerts feeds without authentication (184 with a static_reference resolving to a catalogued GTFS feed). Seeded sample of 40: 35 answered, 34 parsed (1 not protobuf, 1 HTTP 401, 1 HTTP 500, 3 unreachable), 20 carried alerts: 739 alerts, all with a header, 698 with a description; 133,087 header and 536,187 description characters (983 translations tagged en-html); 729 name a route_id, 180 name a route in the text. Next: poll the 192 feeds on a schedule into R2 and measure extraction of affected routes, stops, dates and detours from the text against the informed_entity selectors."
+  - key: transit-transitland-api
+    name: "transit.land REST API (Interline): agencies, feeds and operators"
+    category: transport
+    structuring: normalization
+    format: structured
+    publisher: "Interline Technologies (transit.land)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://transit.land/api/v2/rest/agencies
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.json
+    next_action: "Parked 2026-12-03: the API answered HTTP 401 without an API key (gated access). The Mobility Database already carries 801 tld-* feed records with their transit.land ids, so nothing is lost."
+  - key: transit-fta-ntd-agency-profiles
+    name: "FTA NTD Transit Agency Profiles (per-agency PDF narratives and summaries on transit.dot.gov)"
+    category: transport
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "US Federal Transit Administration (National Transit Database)"
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.transit.dot.gov/ntd/transit-agency-profiles
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.json
+    next_action: "Parked 2026-12-03: www.transit.dot.gov answered HTTP 403 to every request from this egress (the profiles page, /ntd and robots.txt). Not a rights finding: retry from another egress; the same figures are in the data.transportation.gov views."
+  - key: strike-faa-nwsd-reports
+    name: "FAA National Wildlife Strike Database, coded fields (index number, date, airport ICAO id, operator, registration, aircraft and engine, phase, height, speed, species id, damage by part, effect, cost)"
+    category: aviation
+    structuring: normalization
+    format: structured
+    publisher: "US Federal Aviation Administration (National Wildlife Strike Database)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://wildlife.faa.gov/assets/database.zip
+      - https://wildlife.faa.gov/assets/appData.json
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/strike_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/strike_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/strike_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    conditions:
+      - "US Government work compiled by the FAA, offered as an open download with no login; the faa.gov web-policies page answered HTTP 403 from this egress, so the determination is ADR-0018 AMBER until it is read: attribute the FAA National Wildlife Strike Database and do not imply endorsement."
+      - "Reports are voluntary and many are carcass finds with no confirmed strike: carry the SOURCE and reporter-role fields and label them."
+      - "REPORTED_NAME and REPORTED_TITLE are redacted in all 361,989 rows; never publish them."
+    next_action: "Measured 2026-12-03: database.zip 75,591,813 bytes (Public.accdb 380,977,152 bytes dated 2026-11-29, one table STRIKE_REPORTS, read with mdbtools); 361,989 rows, 361,981 distinct INDEX_NR, 104 columns; incidents 1990-01-02 to 2026-11-21, newest LUPDATE 2026-11-27 (site version dated 2026-11-25); 24,457 rows in 2025; 360,327 ICAO-form airport ids (49,224 ZZZZ unknown, 484 Canadian), 224,001 with a registration, 971 species codes (143,308 rows unknown species), 22,387 with indicated damage, 25 with fatalities. Next: add to tooling/snapshots/plans.json (the zip is under the 256 MiB part size) and export the table deterministically."
+  - key: strike-faa-nwsd-remarks
+    name: "FAA National Wildlife Strike Database free-text REMARKS and COMMENTS (narrative of each strike report: what was hit, where, when, effect on flight, species identification)"
+    category: aviation
+    structuring: event-extraction
+    format: free-text
+    publisher: "US Federal Aviation Administration (National Wildlife Strike Database)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://wildlife.faa.gov/assets/database.zip
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 5
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/strike_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/strike_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/strike_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    conditions:
+      - "Same determination as strike-faa-nwsd-reports (ADR-0018 AMBER, FAA attribution)."
+      - "Remarks are written by reporters and may name people or crew: publish the facts extracted from the text, not the text itself, until a name scrub is measured."
+    next_action: "Measured 2026-12-03: 337,003 rows carry REMARKS (58,230,639 characters), 233,728 carry COMMENTS. On a seeded sample of 400 remarks: 77 state a clock time, 58 mention the Smithsonian feather lab or feathers, 25 give a Latin binomial in parentheses, 14 engine ingestion, 6 an aborted takeoff or return, 4 an emergency or diversion; of 163 rows with no coded phase of flight, 9 name the phase in the text. 20/20 seeded remarks describe the strike coded in their own row; 1 names the airport the coded field leaves as ZZZZ. Next: measure deterministic extraction of phase, time, location and effect from the text against the coded fields."
+  - key: strike-tc-cadors-wildlife-occurrences
+    name: "Transport Canada CADORS open data, wildlife occurrences (Bird strike and Bird presence events with occurrence date, aerodrome ICAO id, aircraft registration, make and model, operator, phase, damage)"
+    category: aviation
+    structuring: normalization
+    format: structured
+    publisher: "Transport Canada (Civil Aviation Daily Occurrence Reporting System)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://opendatatc.tc.canada.ca/CADORS_Occurrence_Event_Information.csv
+      - https://opendatatc.tc.canada.ca/CADORS_Occurrence_Information.csv
+      - https://opendatatc.tc.canada.ca/CADORS_Aircraft_Information.csv
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/strike_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/strike_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/strike_handcheck.json
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below."
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "This licence does not grant you any right to use: Personal Information;"
+    conditions:
+      - "Attribute 'Contains information licensed under the Open Government Licence – Canada'."
+      - "Do not read or publish the aircraft owner column; present CADORS as initial, unverified reports."
+    next_action: "Measured 2026-12-03 (the wildlife slice of aviation-ca-cadors-occurrences): 409,335 occurrences 1964-06-09 to 2026-11-12, 333,520 aircraft rows, but the event file holds only 197,673 event rows; 1,532 occurrences carry a wildlife event (521 Bird strike, 1,011 Bird presence), newest 2026-08-26, 102 in 2025; 1,509 with an aerodrome id, 525 with a registration (19 foreign). The narratives are not in the open data (the CADORS web query is a session form). Next: confirm with Transport Canada whether the event file is complete for wildlife (Canada reports far more strikes than 102 a year) and add the Transport Canada wildlife strike statistics as a member if published."
+  - key: prtr-us-epa-tri-basic
+    name: "US EPA Toxics Release Inventory basic data files (one row per Form R or Form A: facility TRIFD and FRS ID, parent and foreign parent company, NAICS, chemical and CAS number, on-site releases by medium, off-site transfers, totals), 1987 to the newest reporting year"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "US Environmental Protection Agency (TRI Program)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv
+      - https://www.epa.gov/toxics-release-inventory-tri-program/tri-basic-data-files-calendar-years-1987-present
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_handcheck.json
+    terms:
+      - url: https://edg.epa.gov/EPA_Data_License.html
+        quote: "Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain and is not subject to domestic copyright protection under 17 U.S.C."
+    next_action: "Measured 2026-12-03 on reporting year 2024 (US; the 2025 file answers HTTP 404): 77,295 form rows (77,295 distinct DOC_CTRL_NUM), 122 columns, 21,482 facilities (TRIFD), 20,916 FRS IDs, 577 chemicals, every row with a CAS number, 56 states and territories; 64,634 TRI, 11,940 PBT and 721 dioxin rows; 21,886 carcinogen rows; total releases 3,290,590,847 lb. Parent company on 68,006 rows (4,232 distinct standard parents), foreign parent on 11,250 (739 distinct; TRI writes NA for none). Next: add every year 1987 to 2024 to tooling/snapshots/plans.json, and screen the TRI P2 (Section 8.11 pollution-prevention text) files as the EPA free-text member."
+  - key: prtr-ca-npri-facility-geolocations
+    name: "Canada National Pollutant Release Inventory: facility geolocations file (one row per facility: NPRI ID, company, facility, address, coordinates, NAICS, key industrial sector, census and drainage areas, year of last filed report), 1993 to present"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "Environment and Climate Change Canada (NPRI)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fplansreports%2Freporting-facilities-pollutant-release-and-transfer-data%2Fbulk-data-files-for-all-years-releases-disposals-transfers-and-facility-locations%2FNPRI-INRP_GeolocationsGeolocalisation_1993-present.csv
+      - https://open.canada.ca/data/api/action/package_show?id=40e01423-7728-429c-ac9d-2954385ccdfb
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_handcheck.json
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+    next_action: "Measured 2026-12-03: package licence ca-ogl-lgo, published and modified 2026-11-26; geolocations file 25,182 rows, 25,172 distinct NPRI IDs, 6,101 company names, last filed report 1993 to 2025 (7,819 facilities last reported for 2025), 39 columns. The bulk URL redirects to a short-lived signed Azure blob URL. Next: read the releases, disposals and transfers files (not downloaded this round) and add all five files to tooling/snapshots/plans.json."
+  - key: prtr-ca-npri-comments
+    name: "Canada National Pollutant Release Inventory: comments file (free text a facility wrote with its report, per facility, year and substance: release, disposal and recycling comments, reasons a substance was added or removed, tailings exclusions), 1997 to present"
+    category: environment
+    structuring: event-extraction
+    format: free-text
+    publisher: "Environment and Climate Change Canada (NPRI)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fplansreports%2Freporting-facilities-pollutant-release-and-transfer-data%2Fbulk-data-files-for-all-years-releases-disposals-transfers-and-facility-locations%2FNPRI-INRP_CommentsCommentaires_1997-present.csv
+      - https://open.canada.ca/data/api/action/package_show?id=40e01423-7728-429c-ac9d-2954385ccdfb
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 5
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.json
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+    conditions:
+      - "Attribute with the OGL-Canada statement ('Contains information licensed under the Open Government Licence – Canada')."
+      - "Comments are written by facility staff and can occasionally name a person or a contact: publish only facts extracted from the text (cause, method, quantity change), not the comment verbatim, until a personal-data screen of the full file is measured."
+    next_action: "Measured 2026-12-03: 450,168 rows (174,566,882 bytes, Latin-1), 1997 to 2025 (26,674 rows for 2025), 15,752 NPRI IDs (15,746 found in the geolocations file); 449,429 with text, 39,510,609 characters; 249,297 on-site release comments, 97,631 disposal, 68,615 recycling, 11,785 reasons a substance was added, 4,137 removed. Regex hits: 120,317 state a year-over-year change, 47,345 a production, shutdown or maintenance cause, 29,950 a quantity with a unit, 27,417 an estimation method. Next: measure a deterministic cause/method/direction extractor on 200 hand-read comments; measure personal-name occurrences."
+  - key: prtr-au-npi-facilities
+    name: "Australia National Pollutant Inventory facilities (one row per facility: NPI facility id, jurisdiction facility id, registered business name, ABN, ACN, address, coordinates, ANZSIC class, main activities, first and latest report year)"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "Australian Government Department of Climate Change, Energy, the Environment and Water (National Pollutant Inventory)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.gov.au/data/dataset/043f58e0-a188-4458-b61c-04e5b540aea4/resource/f83cdee9-ebcb-4f24-941b-34bb2f0996cf/download/facilities.csv
+      - https://data.gov.au/data/api/3/action/package_show?id=npi
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.json
+    terms:
+      - url: https://creativecommons.org/licenses/by/4.0/
+        quote: "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
+    next_action: "Measured 2026-12-03: package licence cc-by-4.0 (data.gov.au), modified 2026-10-01; 8,140 facilities, 7,693 with an ABN; newest report year 2024/2025 (4,583 facilities). The package also offers Reports (39 MB), Emissions (276 MB) and Transfers (37 MB) CSVs, not downloaded this round. Next: read Emissions and Transfers; add the package to tooling/snapshots/plans.json."
+  - key: prtr-au-npi-emission-reduction-comments
+    name: "Australia National Pollutant Inventory emission reduction techniques (per report: reduction type, technique, year installed and the facility's free-text comment)"
+    category: environment
+    structuring: event-extraction
+    format: free-text
+    publisher: "Australian Government Department of Climate Change, Energy, the Environment and Water (National Pollutant Inventory)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.gov.au/data/dataset/043f58e0-a188-4458-b61c-04e5b540aea4/resource/44f7ae6f-8ed1-47e4-8a1c-4cb86da7c197/download/emission-reduction-techniques.csv
+      - https://data.gov.au/data/api/3/action/package_show?id=npi
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.json
+    terms:
+      - url: https://creativecommons.org/licenses/by/4.0/
+        quote: "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
+    next_action: "Measured 2026-12-03: 228,701 rows (57,673,807 bytes) across 53,195 reports (12,799 for 2024/2025), 5,189 facility ids, all found in the facilities file; 137,764 rows carry a facility comment (10,763,941 characters), 30,589 of them state a year, an install or an upgrade. Next: measure extraction of the control device and install year from the comment against the coded technique."
+  - key: wtg-usgs-uswtdb-turbines
+    name: "US Wind Turbine Database (USGS, LBNL and American Clean Power): one record per land-based or offshore turbine, with FAA study number, EIA plant code, make, model, capacity, hub height, rotor diameter and coordinates"
+    category: energy
+    structuring: normalization
+    format: structured
+    publisher: "U.S. Geological Survey with Lawrence Berkeley National Laboratory and the American Clean Power Association (USWTDB data release)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://energy.usgs.gov/api/uswtdb/v1/turbines?limit=100000
+      - https://energy.usgs.gov/uswtdb/data/
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_handcheck.json
+    terms:
+      - url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+        quote: "USGS-authored or produced data and information are considered to be in the U.S. Public Domain"
+    conditions:
+      - "The release is a joint USGS, LBNL and American Clean Power product and its data page states no licence of its own: cite it with the suggested citation (USWTDB V9.1, doi:10.5066/F7TX3DN0) and record the joint-producer question in the rights record before EVIDENCED."
+      - "Imagery-derived fields (t_img_date, t_img_src) name commercial imagery providers: serve the date and provider name only, never imagery."
+    next_action: "Measured 2026-12-03: the API answers all 77,839 turbines in one page (count endpoint 77,839; 77,839 distinct case_id), release V9.1 of 2026-09-28; 48 states, 129 offshore, 8,709 retrofitted; 74,283 carry an FAA ASN (38,585 WTW, 28,721 WTE, 6,977 in other FAA regions), 74,490 an FAA ORS number, 72,788 an EIA plant code (1,348 distinct); 72,930 a model, 62 manufacturers; newest project year 2026 (751 turbines), 2025: 3,156. The API returned HTTP 502 intermittently on 2026-12-03 (two of three curl probes). Next: add to tooling/snapshots/plans.json and archive the full API response."
+  - key: wtg-faa-oeaaa-wind-determinations
+    name: "FAA Obstruction Evaluation / Airport Airspace Analysis archived determinations for the wind-turbine regions WTE and WTW (one row per aeronautical study: ASN, prior ASN, status, determination, dates, coordinates, heights, marking and lighting, and the free-text proposal and location descriptions)"
+    category: energy
+    structuring: event-extraction
+    format: free-text
+    publisher: "US Federal Aviation Administration (Obstruction Evaluation Group, OE/AAA)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://oeaaa.faa.gov/oeaaa/oe3a/external/portal-api/getReportYearsPerRegion.do
+      - https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2021List.gzip
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_handcheck.json
+    conditions:
+      - "No licence statement was found on the OE/AAA site (its PRIVACY resource, read 2026-12-03, is a Privacy Act statement only); FAA determinations are US Government work (17 U.S.C. 105): attribute the FAA and record the determination in the rights record under FREE_PUBLIC_ACCESS."
+      - "The SPONSOR NAME and REPRESENTATIVE NAME columns can name private persons: never store or serve them; extract only facts about the structure from the description fields."
+    next_action: "Measured 2026-12-03: 38 archive files (WTE and WTW, 2008 to 2026, Part 77) hold 152,958 aeronautical studies; 95,528 Determined - No Hazard, 24,607 Studying, 15,013 Revision; 145,253 WINDMILL, 4,264 met towers, 3,342 cranes; newest entered 2026-11-24 (17,511 entered in 2026), newest completion 2026-11-17. Free text: 152,848 proposal descriptions (11,243,480 characters) and 152,906 location descriptions (6,863,918); regex hits in the proposal text: 77,423 name a wind farm or project, 17,601 a turbine manufacturer, 2,838 cite another ASN, 2,458 a capacity in MW, 1,040 a rotor, hub height or blade. Next: archive the 38 files, then parse repower and refiling chains (PRIOR ASN plus ASNs cited in the text)."
+  - key: wtg-eia-860m-wind-generators
+    name: "EIA-860M Monthly Update to the Annual Electric Generator Inventory: operating wind generators by EIA plant code (plant name, state, nameplate capacity, operating month)"
+    category: energy
+    structuring: normalization
+    format: structured
+    publisher: "US Energy Information Administration"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+      - https://www.eia.gov/electricity/data/eia860m/
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_handcheck.json
+    terms:
+      - url: https://www.eia.gov/about/copyrights_reuse.php
+        quote: "U.S. government publications are in the public domain and are not subject to copyright protection."
+    next_action: "Measured 2026-12-03 on the October 2026 workbook (the index page also links december_generator2026.xlsx and november_generator2026.xlsx, but both redirected to the Electricity home page): 28,553 operating generator rows; 1,584 wind generators (Onshore and Offshore Wind Turbine) at 1,389 plants, 168,020.5 MW. Next: read the newest workbook each month (resolve its link before fetching) and add the Planned and Retired sheets for wind."
+  - key: wtg-nrcan-canadian-wind-turbine-database
+    name: "NRCan Canadian Wind Turbine Database (one row per turbine: province, project, turbine identifier and number, rated capacity, rotor diameter, hub height, manufacturer, model, commissioning year, coordinates and a free-text notes column)"
+    category: energy
+    structuring: normalization
+    format: structured
+    publisher: "Natural Resources Canada"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://ftp.cartes.canada.ca/pub/nrcan_rncan/Wind-energy_Energie-eolienne/wind_turbines_database/Wind_Turbine_Database_en.xlsx
+      - https://open.canada.ca/data/api/action/package_show?id=79fdad93-9025-49ad-ba16-c26d718cc070
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.json
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+    next_action: "Measured 2026-12-03: licence ca-ogl-lgo, metadata modified 2026-04-24; 7,841 turbines in 327 projects (Ontario 2,712, Quebec 2,005, Alberta 1,778); newest commissioning year 2025; every row names a model; 2,035 rows carry notes (144,944 characters, e.g. uprates, derates, mixed-model phases). Not yet a member of wind-turbines: no measured link to a US member (no cross-border turbines). Next: link it to Canadian provincial grid-operator generator lists (AESO, IESO) by project, then add it as the dataset's Canadian member."
+  - key: aton-uscg-marinecadastre-atons
+    name: "USCG aids to navigation layer curated by NOAA Marine Cadastre (Light List number, aid name, position, characteristics, height, range, structure, free-text remarks)"
+    category: maritime-navigation
+    structuring: normalization
+    format: structured
+    publisher: "U.S. Coast Guard (Light List data), curated and served by NOAA Office for Coastal Management (Marine Cadastre)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0
+      - https://www.arcgis.com/sharing/rest/content/items/3b44085a647241509d2f9a9a370c2722?f=json
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/aton_handcheck.json
+    terms:
+      - url: https://www.arcgis.com/sharing/rest/content/items/3b44085a647241509d2f9a9a370c2722?f=json
+        quote: "The information on government web pages is in the public domain and not subject to copyright protection within the United States unless specifically annotated otherwise"
+    next_action: "Measured 2026-12-03: 51,443 aids read in 26 pages of 2,000 (all with a Light List number, 51,442 with coordinates); 24,660 distinct numbers, 8,736 of them on more than one row because the number is unique only within a Light List volume and the layer carries no volume field; 14,746 named lights, 18,828 buoys, 16,041 daybeacons; 23,587 with a light characteristic; 11,276 with free-text remarks (406,514 characters; 650 mention AIS, 429 a fog signal, 9 a RACON). Layer lastEditDate 2025-12-02 (item modified 2025-12-23) while the USCG Light List itself is weekly: measure the lag against the NAVCEN Light List once it answers. Next: derive the volume from the USCG district geography so that (volume, number) is unique, and parse characteristics (Fl/Iso/Oc, colour, period) and the remark text (fog signals, AIS, seasonal)."
+  - key: aton-noaa-coast-pilot
+    name: "NOAA United States Coast Pilot volumes 1-10 (free-text sailing directions that name lights with their coordinates)"
+    category: maritime-navigation
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "NOAA Office of Coast Survey"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://nauticalcharts.noaa.gov/publications/coast-pilot/index.html
+      - https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp1/CPB1_WEB.pdf
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/aton_handcheck.json
+    terms:
+      - url: https://nauticalcharts.noaa.gov/data/data-licensing.html
+        quote: "All data acquired by Coast Survey is formally dedicated to the public domain via the Creative Commons Zero 1.0 Universal Public Domain Dedication (CC0-1.0), which removes all copyright from the data so that it may be used by anyone, for any purpose."
+    next_action: "Measured 2026-12-03: all ten volumes downloaded (4,961,917 to 10,284,098 bytes each; 23,454,580 text characters after pdftotext); 722 sentences name a light with its coordinates in the pattern 'X Light (lat N., lon W.)', 707 distinct. 516 of the 707 equal a layer light name within 500 m, 182 sit within 500 m of a differently named layer light, 9 have no layer light within 500 m; 20/20 hand-checked pairs are the same aid. Next: extract the other facts the text gives per aid (fog signals, racons, seasonal, hazards nearby) and the light names written without coordinates (4,442 occurrences of the word Light in all)."
+  - key: aton-wikidata-uscg-light-ids
+    name: "Wikidata items citing a USCG Light List number (P3723), with label and coordinates"
+    category: maritime-navigation
+    structuring: normalization
+    format: structured
+    publisher: "Wikidata (Wikimedia Foundation)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Property:P3723
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/aton_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Licensing
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-03: 680 P3723 values on 667 items (664 distinct), all shaped volume-number (volumes 1: 217, 2: 91, 3: 53, 4: 27, 6: 100, 7: 192), 662 items with coordinates. 595 of 680 citations equal a layer Light List number whose nearest row is within 2 km; 77 have the number but the nearest row is over 2 km away (the number is reused in another volume or the light moved), 4 numbers are absent, 4 items lack coordinates. 19/20 hand-checked pairs are the same aid; 1 item is the memorial that carries the light. Also on Wikidata: NGA lighthouse ID (P3563, 5,267 uses) and Admiralty number (P3562, 6,961) for the international lists, to use once an NGA source is reachable."
+  - key: aton-uscg-navcen-light-list
+    name: "USCG Navigation Center Light List (weekly volumes I-VII) and Local Notices to Mariners"
+    category: maritime-navigation
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "U.S. Coast Guard Navigation Center"
+    stage: PARKED
+    rights: AMBER
+    sources:
+      - https://www.navcen.uscg.gov/light-list
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.json
+    conditions:
+      - "US Government work: attribute the USCG Navigation Center; never present the copy as an official Light List or as fit for navigation."
+    next_action: "Parked 2026-12-03: https://www.navcen.uscg.gov/light-list and the site root answer HTTP 403 (118 bytes) to the declared User-Agent from this egress. Reopen when it answers; it is the weekly, volume-qualified source that the Marine Cadastre layer (last edit 2025-12-02) copies."
+  - key: aton-nga-msi-list-of-lights
+    name: "NGA Maritime Safety Information List of Lights, Radio Aids and Fog Signals (Pubs 110-116) API"
+    category: maritime-navigation
+    structuring: normalization
+    format: structured
+    publisher: "US National Geospatial-Intelligence Agency"
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://msi.nga.mil/api/publications/ngalol/lights-buoys?volume=110&output=json
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.json
+    next_action: "Parked 2026-12-03: msi.nga.mil is unreachable from this egress (the proxy's CONNECT tunnel answered 502 Bad Gateway on every attempt). Reopen from an egress that reaches it; it is the worldwide list keyed by international (Admiralty) light number, which Wikidata cites on 5,267 items (P3563)."
+  - key: aton-ccg-list-of-lights
+    name: "Canadian Coast Guard List of Lights, Buoys and Fog Signals (NOTMAR, five volumes, HTML and PDF)"
+    category: maritime-navigation
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Canadian Coast Guard (Notices to Mariners)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.notmar.gc.ca/list-lights
+      - https://www.canada.ca/en/transparency/terms.html
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.json
+    terms:
+      - url: https://www.canada.ca/en/transparency/terms.html
+        quote: "Unless otherwise specified, you may not reproduce materials on this site, in whole or in part, for the purposes of commercial redistribution without prior written permission from the copyright administrator."
+    next_action: "Parked RED 2026-12-03: the list is reachable (HTTP 200; each section page carries the Canadian number and the international number, e.g. 1 / H444 Cape Race) but its pages link only the canada.ca terms, which expressly forbid commercial redistribution without written permission, and open.canada.ca returns 0 packages for 'list of lights'. Reopen only if CCG publishes it under the Open Government Licence."
+  - key: wreck-au-auchd-shipwrecks
+    name: "Australasian Underwater Cultural Heritage Database shipwreck pages (Australian National Shipwreck Database: shipwreck id, vessel name, year wrecked, jurisdiction, free-text general history)"
+    category: maritime-heritage
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Australian Government Department of Climate Change, Energy, the Environment and Water (DCCEEW), with state and territory heritage agencies"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=1
+      - https://data.gov.au/data/dataset/australian-national-shipwrecks
+    scores:
+      agent_demand: 2
+      rights_clarity: 4
+      acquisition_ease: 2
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_handcheck.json
+    terms:
+      - url: https://data.gov.au/data/dataset/australian-national-shipwrecks
+        quote: "This data has been licensed under the Creative Commons Attribution 3.0 Australia Licence."
+    conditions:
+      - "CC BY 3.0 AU: attribute DCCEEW and the Australian National Shipwreck Database on every record and keep the licence notice."
+      - "robots.txt sets Crawl-delay: 10 for www.environment.gov.au: read pages at most one every 10 seconds, or find the bulk export the data.gov.au package points to."
+      - "Pages also list people (crew, owners, finders) under linked sections: publish vessel and wreck facts only."
+    next_action: "Measured 2026-12-03 on 30 pages (20 cited by Wikidata P2457, 10 random ids, read 10 s apart): 29 resolve to a shipwreck id and vessel name, 29 give a year wrecked, 18 carry a General History text (15,616 characters; up to 2,819), jurisdictions NSW 9, NZ 10, Tas 4, Vic 3, Qld 2, WA 1; 1 random id has no record. data.gov.au package metadata_modified 2023-08-09. Next: find a bulk export (the package's landing page is a search form) so the whole register can be counted, then measure extraction of tonnage, rig, built year and wrecking cause from the history text."
+  - key: wreck-wikidata-shipwreck-items
+    name: "Wikidata shipwreck items (instance of shipwreck, Q852190) with coordinates, and items citing an Australian National Shipwreck ID (P2457)"
+    category: maritime-heritage
+    structuring: normalization
+    format: structured
+    publisher: "Wikidata (Wikimedia Foundation)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Property:P2457
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Licensing
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-03: 30,701 shipwreck items with coordinates (30,765 rows; 87 coordinates not plain Earth points); 468 P2457 citations on 467 items (466 distinct ids, all numeric). 20/20 sampled P2457 citations open an AUCHD page with the same shipwreck id, 18 with an equal name after normalising and 20/20 the same vessel by hand. Only 230 items sit in US waters, and none shares a name with a named NOAA chart wreck within 2 km. Next: read P31 subclasses, the sinking date and the WreckSite ID (P9135, 89 uses) for the matched items."
+  - key: wreck-wa-museum-shipwrecks
+    name: "Western Australian Museum shipwrecks layer (WAM-002 on SLIP: name, type, rig, when lost, where lost, position, construction, tonnage, dimensions, sinking text, protection)"
+    category: maritime-heritage
+    structuring: normalization
+    format: structured
+    publisher: "Western Australian Museum (via Landgate SLIP)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/People_and_Society/MapServer/0
+      - https://data.gov.au/data/dataset/shipwrecks
+    scores:
+      agent_demand: 2
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_handcheck.json
+    conditions:
+      - "The data.gov.au package states license_title 'Creative Commons Attribution 3.0 Australia': attribute the Western Australian Museum."
+      - "171 of 305 rows name a master or owner (people): drop those fields."
+    next_action: "Measured 2026-12-03: 305 rows in one request (no transfer limit), 305 distinct unique_num, all with coordinates, 290 with when_lost, 145 with sinking text; 181 rows link a museum.wa.gov.au maritime-archaeology-db wreck page. data.gov.au package metadata_modified 2026-09-30. 78 rows equal a Wikidata shipwreck name within 5 km (94 others have a different wreck within 5 km); 20/20 hand-checked are the same wreck, but 19 sit 0.000 km apart, so Wikidata imported these from the museum. when_lost is malformed in 3 of 20 sampled pairs (3002, 23135, 19097). The layer holds 305 of the museum's stated 1,650+ wrecks: read the museum database for the rest."
+  - key: wreck-noaa-enc-charted-wrecks
+    name: "NOAA ENC Direct charted wrecks (S-57 WRECKS points in six scale bands: category, water level, sounding, name, INFORM text, source date)"
+    category: maritime-heritage
+    structuring: normalization
+    format: structured
+    publisher: "NOAA Office of Coast Survey"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_coastal/MapServer/33
+      - https://nauticalcharts.noaa.gov/data/wrecks-and-obstructions.html
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.json
+    terms:
+      - url: https://nauticalcharts.noaa.gov/data/data-licensing.html
+        quote: "All data acquired by Coast Survey is formally dedicated to the public domain via the Creative Commons Zero 1.0 Universal Public Domain Dedication (CC0-1.0), which removes all copyright from the data so that it may be used by anyone, for any purpose."
+      - url: https://nauticalcharts.noaa.gov/data/wrecks-and-obstructions.html
+        quote: "OCS is no longer updating the data and information contained in the AWOIS application, and has therefore retired the AWOIS service."
+    next_action: "Measured 2026-12-03: 17,871 wreck points across the six bands (overview 421, general 2,205, coastal 3,790, approach 3,259, harbour 8,175, berthing 21), 14,002 distinct positions at 5 decimals (bands overlap); 10,193 dangerous, 4,556 non-dangerous, 2,789 showing a portion of hull, 228 showing masts; 5,171 with a sounding; only 179 named (95 distinct names) and 639 with INFORM text (10,037 characters, mostly 'Wrecks', 'Reported'); newest source date 2026-09-02, 138 from 2025 on. AWOIS (with its history text) is retired. Next: dedupe across bands by position, and find a named US register (e.g. NOAA sanctuary or state shipwreck lists) to link, since 0 of 230 US Wikidata shipwrecks share a name with a named chart wreck within 2 km."
+  - key: bcst-fcc-broadcast-query-lists
+    name: "FCC AM, FM and TV query lists (call sign, facility id, service, status, community, country, file number, licensee)"
+    category: telecommunications
+    structuring: normalization
+    format: structured
+    publisher: "US Federal Communications Commission, Media Bureau"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://transition.fcc.gov/fcc-bin/fmq?list=4&size=9
+      - https://transition.fcc.gov/fcc-bin/amq?list=4&size=9
+      - https://transition.fcc.gov/fcc-bin/tvq?list=4&size=9
+      - https://transition.fcc.gov/Bureaus/MB/Databases/cdbs/facility.zip
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_handcheck.json
+    conditions:
+      - "A US Government work (17 U.S.C. 105), but the FCC website policies page answered HTTP 403 from this egress, so no terms were read: attribute the FCC and record the determination in the rights record."
+      - "Some licensees are individuals: publish a licensee name only when it is an organisation, and never enrich a person."
+      - "The edge answers HTTP 403 unless a request carries Accept and Accept-Language headers; keep one request at a time."
+    next_action: "Measured 2026-12-03: FM 38,320 rows (US 33,981, CA 3,168, MX 1,156; 24,812 US licensed), AM 24,556 (US 8,022, 7,624 licensed; also MX, BR, CA, EC, AR), TV 11,497 (US 11,391, 7,544 licensed); 38,794 distinct US facility ids, 36,020 distinct US call signs. The CDBS facility.dat is frozen (member dated 2024-01-10, 109,812 rows), and the LMS dump (lms-public.fcc.gov, enterpriseefiling.fcc.gov) was unreachable or HTTP 403 from this egress. Next: find the LMS public dump from an egress the FCC edge accepts and read the application and call-sign history tables."
+  - key: bcst-ised-tafl-broadcast
+    name: "ISED Spectrum Management System authorization extract, broadcasting (TAFL broadcast: call sign, frequency, community, province, authorization number, licensee, coordinates)"
+    category: telecommunications
+    structuring: normalization
+    format: structured
+    publisher: "Innovation, Science and Economic Development Canada (Spectrum Management System)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.ic.gc.ca/engineering/SMS_TAFL_Files/TAFL_Broadcast-LTAF_RadioDiff.zip
+      - https://open.canada.ca/data/api/3/action/package_show?id=508040d7-6fa9-46e4-afbc-aa61f3ca317e
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_handcheck.json
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+    conditions:
+      - "Use the OGL - Canada attribution statement: 'Contains information licensed under the Open Government Licence – Canada'."
+      - "Licensee names can be individuals: publish organisation licensees only."
+    next_action: "Measured 2026-12-03: the open.canada.ca package (ca-ogl-lgo) lists the broadcast extract; the file is 382,064 bytes zipped (Last-Modified 2026-12-01), 4,923 rows, 4,525 distinct call signs, 3,408 distinct authorization numbers; 3,201 -FM, 919 AM, 357 -DT, 161 -AX call signs; 326 rows carry a 2026 date up to the run date. 331 call signs appear in the FCC list's Canadian rows, 308 at the same frequency (19/20 read pairs the same station). Next: map the 60 columns from tafl_description_ltaf.pdf and add the extract to tooling/snapshots/plans.json."
+  - key: bcst-fr-fcc-broadcast-documents
+    name: "FCC broadcast documents in the Federal Register (notices, rules and proposed rules that cite facility ids and call signs), full text from govinfo"
+    category: telecommunications
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Office of the Federal Register (NARA) and the Government Publishing Office, publishing FCC documents"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.federalregister.gov/api/v1/documents.json
+      - https://www.govinfo.gov/content/pkg/FR-2026-08-07/html/2026-16133.htm
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_handcheck.json
+    terms:
+      - url: https://www.govinfo.gov/about/policies
+        quote: "Copyright protection under this title is not available for any work of the United States Government"
+    conditions:
+      - "Read full text from govinfo: the federalregister.gov raw-text address answered HTTP 429 from this egress."
+    next_action: "Measured 2026-12-03: the API returns 148 FCC documents for the term \"Facility ID\" (105 notices, 23 rules, 20 proposed rules; 1996-04-24 to 2026-09-14); all 148 full texts read from govinfo (9,921,864 characters); 98 cite a facility id (1,163 citations, 972 distinct ids), 130 name a call sign. 1,044 citations (879 distinct ids) resolve to a current US row of the FCC lists; 17/20 read pairs the same station. Next: widen the query to call signs and to the Media Bureau's community-of-license and allotment rules, and parse the From/To community pairs."
+  - key: bcst-ised-baserad-station-comments
+    name: "ISED broadcasting database files (baserad.zip: AM, FM and TV station tables with engineering comment memos)"
+    category: telecommunications
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Innovation, Science and Economic Development Canada (Broadcasting Services)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.ic.gc.ca/engineering/BC_DBF_FILES/baserad.zip
+      - https://ised-isde.canada.ca/site/spectrum-management-system/en/broadcasting-services/download-broadcasting-data-files
+    scores:
+      agent_demand: 2
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.json
+    terms:
+      - url: https://ised-isde.canada.ca/site/ised/en/terms-and-conditions
+        quote: "Unless otherwise specified, you may not reproduce materials on this site, in whole or in part, for the purposes of commercial redistribution without prior written permission from Innovation, Science and Economic Development Canada."
+    next_action: "Parked 2026-12-03: the file (26,675,146 bytes, Last-Modified 2026-12-02; stations.dbf 21,700 rows, fmstatio 8,959, amstatio 8,835, tvstatio 3,906, comments.dbf 9,616 with memo text) is not among the resources of the OGL package and its page specifies no licence, so ISED's site terms, which expressly forbid commercial redistribution without permission, govern it; the comment memos also name ISED staff. Reopen if ISED adds it to the open.canada.ca package."
+  - key: bcst-crtc-decisions
+    name: "CRTC broadcasting decisions and notices (free text citing call signs and licence renewals)"
+    category: telecommunications
+    structuring: event-extraction
+    format: free-text
+    publisher: "Canadian Radio-television and Telecommunications Commission"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://crtc.gc.ca/eng/archive/2025/2025-1.htm
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.json
+    next_action: "Parked 2026-12-03: decision pages answer HTTP 403 with a Cloudflare managed challenge (21,612 bytes) from this egress; robots.txt answered 200. Reopen if the CRTC publishes its decisions as open data (open.canada.ca) or lifts the challenge."
+  - key: bcst-ofcom-broadcast-licences
+    name: "Ofcom TV and radio licence lists (UK)"
+    category: telecommunications
+    structuring: normalization
+    format: structured
+    publisher: "Ofcom"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.ofcom.org.uk/tv-radio-and-on-demand/broadcast-codes/tv-radio-licences
+    scores:
+      agent_demand: 2
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.json
+    next_action: "Parked 2026-12-03: HTTP 403 with a Cloudflare managed challenge from this egress. Reopen with a documented download that answers without a challenge."
+  - key: bcst-acma-licence-register
+    name: "ACMA Register of Radiocommunications Licences (Australian broadcast transmitters)"
+    category: telecommunications
+    structuring: normalization
+    format: structured
+    publisher: "Australian Communications and Media Authority"
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.acma.gov.au/register-radiocommunications-licences
+    scores:
+      agent_demand: 2
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.json
+    next_action: "Parked 2026-12-03: the register page closed the connection (RemoteDisconnected) from this egress, and web.acma.gov.au did not connect. Retry from another egress and read the RRL bulk file and its terms."
+  - key: cab-ukmcab-register
+    name: "UK Market Conformity Assessment Bodies register (UKMCAB): approved, NI notified, overseas and MRA-designated bodies with body number, legislative areas and product schedules"
+    category: product-compliance
+    structuring: normalization
+    format: structured
+    publisher: "UK Department for Business and Trade (Office for Product Safety and Standards)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://find-a-conformity-assessment-body.service.gov.uk/search/search-feed
+      - https://find-a-conformity-assessment-body.service.gov.uk/
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/cab_handcheck.json
+    terms:
+      - url: https://find-a-conformity-assessment-body.service.gov.uk/
+        quote: "All content is available under the Open Government Licence v3.0"
+      - url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+        quote: "exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application"
+    conditions:
+      - "Profiles carry contact e-mail addresses and telephone numbers: publish the body, its number, address, areas and schedules, not contact details."
+      - "Attribute under OGL v3.0 (Department for Business and Trade)."
+    next_action: "Measured 2026-12-03: the Atom feed lists all 195 published bodies (the homepage says 'of 195 bodies'; feed updated 2026-11-27); all 195 profiles read: 167 carry a body number (167 distinct); types 170 approved body, 98 NI notified body, 22 overseas body, 11 UK body designated under an MRA, 2 user inspectorate (a body can hold several); offices 170 UK, 16 US; 70 updated in 2026; 72 product-schedule PDFs (free text, not read). Next: read the product-schedule PDFs and the History table, and add the feed and profiles to tooling/snapshots/plans.json."
+  - key: cab-fr-osha-nrtl-notices
+    name: "OSHA Nationally Recognized Testing Laboratory notices in the Federal Register (applications, grants, renewals and revocations of recognition, with test standards and sites), full text from govinfo"
+    category: product-compliance
+    structuring: event-extraction
+    format: free-text
+    publisher: "Office of the Federal Register (NARA) and the Government Publishing Office, publishing OSHA documents"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.federalregister.gov/api/v1/documents.json
+      - https://www.govinfo.gov/content/pkg/FR-2026-03-11/html/2026-04722.htm
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/cab_handcheck.json
+    terms:
+      - url: https://www.govinfo.gov/about/policies
+        quote: "Copyright protection under this title is not available for any work of the United States Government"
+    conditions:
+      - "OSHA's own NRTL list pages answered HTTP 403 from this egress: the recognition state must be derived from the notice sequence until the list is readable, and labelled as such."
+    next_action: "Measured 2026-12-03: the API returns 694 OSHA documents for the term \"Nationally Recognized Testing Laboratory\" (662 notices; 1994-01-06 to 2026-12-03; 39 notices in 2026); notice titles: 273 applications, 219 grants, 49 renewals, 5 revocations or withdrawals, 116 other; 62 distinct laboratory names in titles (TUV Rheinland of North America 50, SGS North America 41, Intertek 40, MET Laboratories 37, TUV SUD America 34, UL LLC 32). Seeded sample of 20 notices since 2015: 15 cite a test-standard designation (113 in all), 13 name a site or address, 5 state an effective date. Next: parse every notice into (laboratory, action, standards, sites, date) and fold name variants (UL LLC / Underwriters Laboratories, TUV SUD / TÜV SÜD)."
+  - key: cab-eu-nando
+    name: "EU NANDO notified bodies (Single Market Compliance Space): notified body number, legislation, notifying authority"
+    category: product-compliance
+    structuring: normalization
+    format: structured
+    publisher: "European Commission (DG GROW)"
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://webgate.ec.europa.eu/single-market-compliance-space/notified-bodies
+      - https://single-market-economy.ec.europa.eu/single-market/goods/building-blocks/notified-bodies/nando_en
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.json
+    next_action: "Parked 2026-12-03: the Single Market Compliance Space answers HTTP 200 but is a single-page application whose data comes from an undocumented Commission search service called with a key held in the application; no documented open export was found (data.europa.eu has no NANDO dataset) and the old NANDO page answered HTTP 429. Not used. Reopen when the Commission documents an open export or API of notified bodies."
+  - key: cab-osha-nrtl-list
+    name: "OSHA current list of NRTLs and each laboratory's scope page"
+    category: product-compliance
+    structuring: normalization
+    format: structured
+    publisher: "US Occupational Safety and Health Administration"
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.osha.gov/nationally-recognized-testing-laboratory-program/current-list-of-nrtls
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.json
+    next_action: "Parked 2026-12-03: every www.osha.gov address answered HTTP 403 (919 bytes, no challenge page) from this egress. Retry from another egress; the Federal Register notices (cab-fr-osha-nrtl-notices) carry the same recognitions in the meantime."
+  - key: cab-ised-mra-cab-lists
+    name: "ISED lists of recognized certification bodies and testing laboratories under mutual recognition agreements (CAB identifier, scope, recognition date)"
+    category: product-compliance
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Innovation, Science and Economic Development Canada (MRA program)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://ised-isde.canada.ca/site/mutual-recognition-agreements/en/conformity-assessment-bodies/certification-bodies
+      - https://ised-isde.canada.ca/site/mutual-recognition-agreements/en/mra/wireless-device-testing-laboratories
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.json
+    terms:
+      - url: https://ised-isde.canada.ca/site/ised/en/terms-and-conditions
+        quote: "Unless otherwise specified, you may not reproduce materials on this site, in whole or in part, for the purposes of commercial redistribution without prior written permission from Innovation, Science and Economic Development Canada."
+    next_action: "Parked 2026-12-03: the pages answer HTTP 200 (certification bodies 78,833 bytes, modified 2026-11-26; wireless testing laboratories 513,381 bytes) and give a CAB identifier (for example US0057) per body, but they are not on open.canada.ca and ISED's site terms expressly forbid commercial redistribution without permission; each entry also names a contact person and e-mail. Reopen if ISED publishes the lists under the OGL."
+  - key: cab-ukas-directory
+    name: "UKAS directory of accredited organisations"
+    category: product-compliance
+    structuring: normalization
+    format: structured
+    publisher: "United Kingdom Accreditation Service"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.ukas.com/find-an-organisation/
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.json
+    next_action: "Parked 2026-12-03: HTTP 403 with a Cloudflare managed challenge from this egress."
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -15867,6 +17039,7 @@ datasets:
       - appliance-brand-ownership
       - fr-rappelconso-v2
       - ca-tc-vehicle-recalls-database
+      - jp-caa-recall-information-site
     join_keys:
       - key: cited Transport Canada notice URL (CPSC Inconjunctions[].URL on wwwapps.tc.gc.ca; its rn= parameter is the VRDB recall number)
         between:
@@ -16004,6 +17177,15 @@ datasets:
         measured: "1/11,186 RappelConso notices with a valid GTIN share one with a CPSC recall (402 CPSC recalls carry a valid UPC, 1,260 distinct): Aesop Post-Poo Drops, notice 2022-01-0420 and CPSC recall 9359; same product on hand check"
         mode: declared
         reviewed: { correct: 1, checked: 1 }
+      - key: firm or brand token (Latin script, 4+ letters) shared by a Japan CAA notice title and a CPSC recall title, CPSC date within 60 days
+        between:
+          - jp-caa-recall-information-site
+          - cpsc-recalls
+        measured: "2,413 Japan CAA notices in categories appliances, home goods and toys/leisure (1986-12-06 to 2026-12-03); 720 titles carry a Latin-script token. The loose rule (any shared token, 120 days) proposes 352 pairs over 151 notices; narrowed to a token in the firm part of the Japanese title and 60 days, 104 pairs over 57 notices. Hand check of the first 20 notices: 8 are the same recall (Sony VAIO adapters and TZ notebooks, Angelcare monitors, Mammut Resc You, Hasbro rockets, Black Diamond Whippet, Flow bindings, Beats Pill XL); 12 share only a generic token or another firm's name (evidence/2026-12-03/jprc_measure.json, jprc_handcheck.json). Candidate only: never links without review"
+        mode: candidate
+        reviewed:
+          correct: 8
+          checked: 20
     taxonomy:
       - "jurisdiction: US | CA | EU (+ notifying member state) | GB | AU | NZ"
       - "agency: CPSC | HC | EC-SafetyGate | OPSS | ACCC | MBIE"
@@ -21632,3 +22814,461 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-01/hist_measure.json
       - docs/sources/pipeline/evidence/2026-12-01/hist_handcheck.json
     next_action: "Measure deterministic extraction of the nomination form's numbered fields on 200 PDFs (including SG-prefixed and 2010s listings, 0 of 2 of which had a text layer). The NHLE join key needs 'NHLE list entry number' added to the identifier list in tooling/test/source-pipeline.test.ts. Retire or re-point historic-places-nrhp-nhle (PARKED), whose England half is now hist-historicengland-nhle-layers. An English free-text source is still missing: the list-entry pages answer a bot challenge (hist-historicengland-list-entry-text, PARKED)."
+  - key: public-transit-agencies
+    name: "Public transit agencies and their published feeds: the National Transit Database linked to the Mobility Database catalog and the agencies' live service alerts"
+    category: transport
+    entity: "public transit agency (one NTD reporter, keyed by NTD ID) with the GTFS, GTFS-realtime and service-alert feeds it publishes: modes, type of service, urbanized area, feed URLs and licences, and the structured content of its current alerts"
+    stage: SCREENED
+    description: "One record per transit agency. FTA's National Transit Database names every US reporter by NTD ID and, since 2023, the GTFS feed URL it publishes; MobilityData catalogues 8,072 feeds worldwide with their download URLs and licences and keys some US feeds by NTD ID; each agency's GTFS-realtime Service Alerts feed carries free-text alerts that only structure into affected routes, stops and dates once parsed. Measured 2026-12-03: 808 of 1,508 NTD weblinks equal a catalogued feed URL (19/20 same agency); 139/139 catalog feed ids that cite an NTD ID resolve."
+    sources:
+      - transit-ntd-gtfs-weblinks
+      - transit-ntd-agency-information
+      - transit-mobilitydatabase-catalog
+      - transit-gtfs-rt-service-alerts
+    join_keys:
+      - key: "cited GTFS feed URL (NTD Weblink against the catalogued direct-download or latest URL, scheme, www and trailing slash removed)"
+        between:
+          - transit-ntd-gtfs-weblinks
+          - transit-mobilitydatabase-catalog
+        measured: "808/1,508 NTD rows with a weblink equal a catalogued GTFS URL (608 of 1,212 NTD IDs, 601 catalog feeds; 29 rows match more than one feed); in 19/20 seeded pairs the same agency or its service brand (1 pair: same URL, provider named differently) (evidence/2026-12-03/transit_handcheck.json)"
+        mode: candidate
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: "NTD ID cited in the Mobility Database feed id (feed ids of the form ntd-NNNNN)"
+        between:
+          - transit-mobilitydatabase-catalog
+          - transit-ntd-agency-information
+        measured: "139/139 catalog feed ids of the form ntd-NNNNN resolve to a 2025 NTD reporter (150 ids start ntd-; 11 are not five digits); 72 of them are also matched by the URL join; in 19/20 seeded pairs the same agency (1 pair: the catalog names the service, the NTD the operating agency, relation not shown)"
+        mode: declared
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: "NTD ID (GTFS Weblinks against the 2025 Reporter Agency Information, same publisher)"
+        between:
+          - transit-ntd-gtfs-weblinks
+          - transit-ntd-agency-information
+        measured: "1,209/1,212 weblink NTD IDs are 2025 reporters"
+        mode: declared
+      - key: "static_reference feed id recorded for the alert feed in the catalog"
+        between:
+          - transit-gtfs-rt-service-alerts
+          - transit-mobilitydatabase-catalog
+        measured: "184/192 active US Service Alerts feeds without authentication have a static_reference that resolves to a catalogued GTFS feed; 20/20 seeded pairs name the same provider"
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+    taxonomy:
+      - "reporter type: full | reduced | rural | other (NTD)"
+      - "mode: NTD mode code (MB bus, CB commuter bus, DR demand response, LR light rail, HR heavy rail, CR commuter rail, FB ferry, ...)"
+      - "type of service: DO directly operated | PT purchased transportation"
+      - "feed: GTFS | GTFS-realtime (trip updates, vehicle positions, service alerts) | GBFS; status active | inactive | deprecated"
+      - "alert: GTFS-realtime cause and effect enums; affected route, stop, date range"
+    agent_questions:
+      - "Where is this agency's GTFS feed, under what licence, and is it current? (measured: 1,508 NTD weblinks; 4,919 catalog rows with a licence URL)"
+      - "Which NTD reporter publishes this feed, and what modes and urbanized area does it serve? (measured: 808 weblink rows match a catalogued feed URL)"
+      - "Which routes and stops are disrupted right now, from when to when? (measured: 739 alerts in 20 of 34 sampled feeds; 698 with a description, 536,187 characters)"
+      - "Which US agencies publish no realtime alerts at all?"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/transit_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/transit_handcheck.json
+    next_action: "Add 'NTD ID' to the declared-identifier list in tooling/test/source-pipeline.test.ts. Archive the two NTD views and feeds_v2.csv (plans.json), then poll the 192 open US alert feeds into R2 and measure extraction of routes, stops and dates from alert text. Add Canada (CUTA has no open register; use the catalog's 239 CA GTFS feeds) and EU NAP national access points as further members."
+  - key: aircraft-wildlife-strikes
+    name: "Aircraft wildlife strikes: the FAA National Wildlife Strike Database with its narrative remarks, linked to Transport Canada CADORS wildlife occurrences"
+    category: aviation
+    entity: "one reported strike between an aircraft and wildlife: date, airport (ICAO location identifier), aircraft registration, operator, aircraft and engine type, phase, height and speed, species, parts struck and damaged, effect on flight, cost, and the facts stated in the reporter's narrative"
+    stage: SCREENED
+    description: "One record per reported strike. The FAA publishes every US civil strike report since 1990 (361,989 rows) as an open Access database whose coded fields leave species unknown in 143,308 rows and phase empty in many; the free-text remarks carry the time, location, effect and feather-lab identification. Transport Canada's CADORS open data lists wildlife occurrences at Canadian aerodromes with registration and aircraft. Measured 2026-12-03: 2 strikes recorded by both publishers under the same registration mark and date (2/2 the same strike); airport and date alone pair 19 records, 5 of them the same strike."
+    sources:
+      - strike-faa-nwsd-reports
+      - strike-faa-nwsd-remarks
+      - strike-tc-cadors-wildlife-occurrences
+    join_keys:
+      - key: "aircraft registration mark valid on the occurrence date (CADORS aircraftregistration or foreignaircraftregistration against FAA REG, same date)"
+        between:
+          - strike-tc-cadors-wildlife-occurrences
+          - strike-faa-nwsd-reports
+        measured: "2 pairs (2 CADORS occurrences, 2 FAA reports) of 525 CADORS wildlife occurrences with a registration and 223,998 FAA rows with a registration and date; both at the same Canadian airport (CYYZ, CYVR), same aircraft type and phase; 2/2 the same strike (evidence/2026-12-03/strike_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 2
+          checked: 2
+      - key: "ICAO location identifier of the aerodrome + occurrence date"
+        between:
+          - strike-faa-nwsd-reports
+          - strike-tc-cadors-wildlife-occurrences
+        measured: "15 of 484 FAA reports at Canadian airports have a CADORS wildlife occurrence at the same aerodrome on the same date (19 pairs); 5/19 the same strike by operator and aircraft, 9 different aircraft, 5 CADORS rows list no aircraft"
+        mode: candidate
+        reviewed:
+          correct: 5
+          checked: 19
+      - key: "FAA INDEX_NR of the report row that carries the remark (same publisher, same row)"
+        between:
+          - strike-faa-nwsd-remarks
+          - strike-faa-nwsd-reports
+        measured: "337,003/361,989 rows carry REMARKS; 20/20 seeded remarks describe the strike coded in the same row"
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+    taxonomy:
+      - "phase of flight: parked | taxi | take-off run | climb | en route | descent | approach | landing roll | unknown"
+      - "damage level: none | minor | uncertain | substantial | destroyed (FAA N, M, M?, S, D)"
+      - "effect on flight: none | aborted takeoff | precautionary landing | engine shutdown | other"
+      - "species group: ICAO/Smithsonian species code and its taxonomic group; unknown by size"
+      - "report basis: pilot | tower | airport operations | carcass found | air transport operator"
+    agent_questions:
+      - "How many strikes, and how many damaging strikes, happened at this airport, by species and month? (measured: 360,327 FAA rows with an ICAO airport id; 22,387 with indicated damage)"
+      - "Which species damage engines on approach, and at what heights? (measured: 971 species codes; ingestion named in 14 of 400 sampled remarks)"
+      - "Was this aircraft involved in a reported wildlife strike, and did Transport Canada record it too? (measured: 224,001 FAA rows with a registration; 2 cross-recorded strikes)"
+      - "What does the narrative add that the coded fields miss (phase, time, location, feather-lab identification)? (measured: 9 of 163 sampled rows without a coded phase name it in the text)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/strike_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/strike_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/strike_handcheck.json
+    next_action: "Archive database.zip and the three CADORS CSVs (plans.json). The cross-publisher overlap is thin (CADORS's open event file lists 102 wildlife occurrences for 2025): add a member that publishes strikes at scale, e.g. the ATSB or UK CAA wildlife strike data, or EASA's annual review figures, and the USDA/FAA wildlife hazard reports. Read the faa.gov web policies from another egress to move the FAA members from AMBER to GREEN."
+  - key: industrial-pollutant-releases
+    name: "Industrial pollutant releases: the US Toxics Release Inventory, Canada's National Pollutant Release Inventory and Australia's National Pollutant Inventory, with the facilities' own free-text comments"
+    category: environment
+    entity: "facility pollutant release report: one facility, one substance (CAS number), one reporting year, with releases by medium, transfers, the reporting company and its parent, and the facility's free-text explanation"
+    stage: SCREENED
+    description: "One record per facility, substance and year from three national pollutant release and transfer registers (PRTRs). TRI (EPA, US) is a typed file per year; NPRI (ECCC, Canada) and NPI (DCCEEW, Australia) add free-text comments in which facilities explain changes, causes and estimation methods, which deterministic extraction turns into fields. The registers share no identifier: substances align by CAS number (a shared attribute, never a link), and companies only by name, as a review candidate. Measured 2026-12-03: 266 normalised TRI parent-company names equal an NPRI company name (1,586 Canadian facilities); 20/20 sampled pairs are the same corporate group."
+    sources:
+      - prtr-us-epa-tri-basic
+      - prtr-ca-npri-facility-geolocations
+      - prtr-ca-npri-comments
+      - prtr-au-npi-facilities
+      - prtr-au-npi-emission-reduction-comments
+    join_keys:
+      - key: "parent or operating company name, normalised (TRI standard and foreign parent company names to the NPRI company name); review candidate, company level only"
+        between:
+          - prtr-us-epa-tri-basic
+          - prtr-ca-npri-facility-geolocations
+        measured: "266/4,760 normalised TRI parent names (2024) equal one of 5,280 normalised NPRI company names, covering 1,586 NPRI facilities; 20/20 sampled pairs the same corporate group, 5 of them pointing at Canadian facilities that last reported before 2012 (evidence/2026-12-03/prtr_handcheck.json)"
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "registered business name, normalised (TRI parent names to the NPI registered business name); review candidate, company level only"
+        between:
+          - prtr-us-epa-tri-basic
+          - prtr-au-npi-facilities
+        measured: "55/4,760 normalised TRI parent names equal an NPI registered business name, covering 290 NPI facilities; not hand-checked"
+        mode: candidate
+      - key: "NPRI ID of a comment row (same publisher)"
+        between:
+          - prtr-ca-npri-comments
+          - prtr-ca-npri-facility-geolocations
+        measured: "15,746/15,752 NPRI IDs in the comments file are in the geolocations file"
+        mode: candidate
+      - key: "NPI facility id of an emission-reduction row (same publisher)"
+        between:
+          - prtr-au-npi-emission-reduction-comments
+          - prtr-au-npi-facilities
+        measured: "5,189/5,189 facility ids in the emission reduction techniques file are in the facilities file"
+        mode: candidate
+    taxonomy:
+      - "register: TRI (US) | NPRI (CA) | NPI (AU); reporting year"
+      - "substance: CAS number; TRI classification TRI | PBT | dioxin; carcinogen flag"
+      - "medium: air (stack | fugitive) | water | land (incl. underground injection, tailings) | off-site transfer (disposal | recycling | energy recovery | treatment)"
+      - "industry: NAICS (US, CA) | ANZSIC (AU)"
+      - "comment facts: change direction (increase | decrease) | cause (production | shutdown | maintenance | method change) | estimation method"
+    agent_questions:
+      - "Which facilities within 10 km of this address released this chemical (CAS) to air last year, and how much? (measured: 77,295 TRI 2024 forms, all with a CAS number; NPRI 25,172 geolocated facilities)"
+      - "Why did this Canadian facility's releases of this substance change year over year, by its own account? (measured: 449,429 NPRI comments; 120,317 state a change, 47,345 a production or shutdown cause)"
+      - "Which plants of this corporate group report in the US, Canada and Australia, and what do they release? (measured: 266 TRI/NPRI and 55 TRI/NPI company-name candidates; 20/20 TRI/NPRI correct)"
+      - "Which Australian facilities installed new pollution controls, and when? (measured: 137,764 NPI emission-reduction comments)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/prtr_handcheck.json
+    next_action: "Read NPRI releases/disposals/transfers and NPI Emissions/Transfers; screen the EEA Industrial Reporting database (E-PRTR successor, EU) and the TRI P2 Section 8.11 text files as further members; look for a declared cross-register link (for example a published TRI-NPRI facility crosswalk from the CEC Taking Stock programme); add all files to tooling/snapshots/plans.json."
+  - key: wind-turbines
+    name: "Wind turbines: the US Wind Turbine Database linked to the FAA aeronautical studies it cites and to EIA plant codes, with the Canadian Wind Turbine Database"
+    category: energy
+    entity: "wind turbine, identified by its USWTDB case id (US) or NRCan turbine identifier (Canada): project, make, model, capacity, hub height, rotor diameter, coordinates, commissioning or repower year, its FAA aeronautical study (status, determined height, marking and lighting, free-text proposal) and its EIA plant"
+    stage: SCREENED
+    description: "One record per turbine. USGS, LBNL and American Clean Power publish every US turbine with the FAA study number (ASN) and the EIA plant code; the FAA publishes every wind-turbine aeronautical study as yearly archive files with free-text proposal and location descriptions; EIA-860M lists operating wind generators by plant code; NRCan publishes Canada's turbines. Measured 2026-12-03: 64,865 of 67,306 WTE/WTW ASNs cited by USWTDB resolve to an FAA study (median 1.3 m apart); 1,278 of 1,348 cited EIA plant codes resolve to an operating wind plant."
+    sources:
+      - wtg-usgs-uswtdb-turbines
+      - wtg-faa-oeaaa-wind-determinations
+      - wtg-eia-860m-wind-generators
+    join_keys:
+      - key: "cited FAA OE/AAA aeronautical study number (ASN) (USWTDB faa_asn to the OE/AAA STUDY (ASN), exact)"
+        between:
+          - wtg-usgs-uswtdb-turbines
+          - wtg-faa-oeaaa-wind-determinations
+        measured: "64,865/67,306 USWTDB turbines citing a WTE or WTW ASN resolve to a study in the 38 archive files (2008 to 2026); 64,854 of the matched studies are a wind structure type; distance between the two coordinate pairs p50 1.3 m, p90 6.4 m, p99 31.3 m, 64,756 within 250 m; 29 ASNs are cited by more than one turbine. 6,977 turbines cite an ASN in another FAA region (not downloaded) and 3,556 cite none. Hand check 20/20 same turbine (evidence/2026-12-03/wtg_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "cited EIA plant code (USWTDB eia_id to the EIA-860M Plant ID, exact)"
+        between:
+          - wtg-usgs-uswtdb-turbines
+          - wtg-eia-860m-wind-generators
+        measured: "1,278/1,348 distinct EIA plant codes cited by USWTDB resolve to an operating wind plant in EIA-860M October 2026 (1,293 to any operating plant); 1,278 of EIA's 1,389 operating wind plants are cited. Hand check 20/20 same plant, same state (8 with different wording of the name)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+    taxonomy:
+      - "location: onshore | offshore; country: US | CA; state or province"
+      - "FAA study status: determined no hazard | determined hazard | studying | revision | evaluating | pending | expired"
+      - "structure: turbine | met tower | crane (FAA structure type)"
+      - "lifecycle: proposed | operating | repowered or retrofitted | retired"
+      - "manufacturer and model, verbatim, with a normalised manufacturer"
+    agent_questions:
+      - "Which turbines stand within 5 km of this airport, and what heights did the FAA determine for them? (measured: 64,865 turbines resolve to an FAA study with a determined height and coordinates)"
+      - "Which wind projects filed FAA studies this year that are not yet built, and how tall are the proposed turbines? (measured: 17,511 WTE/WTW studies entered in 2026)"
+      - "Which make and model of turbine does this EIA wind plant use, and how many were repowered? (measured: 1,278 plants resolve; 8,709 retrofitted turbines)"
+      - "Which wind farms in Canada use this turbine model and when were they commissioned? (measured: 7,841 Canadian turbines, every row with a model; not yet linked)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/wtg_handcheck.json
+    next_action: "The declared keys already match the identifier list in tooling/test/source-pipeline.test.ts ('ASN', 'plant code'). Add USWTDB, the 38 OE/AAA wind archives and EIA-860M to tooling/snapshots/plans.json; download the ASNs that sit in the other nine FAA regions (6,977 turbines); add NRCan's Canadian Wind Turbine Database once it links to a member (wtg-nrcan-canadian-wind-turbine-database)."
+  - key: aids-to-navigation
+    name: "Aids to navigation: the USCG Light List layer linked to the Coast Pilot's sailing directions and Wikidata"
+    category: maritime-navigation
+    entity: "aid to navigation (light, buoy, daybeacon, fog signal), identified by its USCG Light List volume and number: name, position, light characteristic, height, range, structure, remarks, and what the sailing directions say about it"
+    stage: SCREENED
+    description: "One record per US aid to navigation. The USCG Light List data reaches us as NOAA Marine Cadastre's ArcGIS layer (51,443 aids, Light List number, characteristic and free-text remarks); NOAA's Coast Pilot names lights with their coordinates in prose; Wikidata cites the Light List number with its volume (P3723). Measured 2026-12-03: 516 of 707 Coast Pilot light mentions equal a layer light within 500 m; 595 of 680 Wikidata citations resolve to a layer aid within 2 km. The weekly NAVCEN Light List (HTTP 403 to our User-Agent), the NGA worldwide list (unreachable) and the Canadian list (RED terms) are parked."
+    sources:
+      - aton-uscg-marinecadastre-atons
+      - aton-noaa-coast-pilot
+      - aton-wikidata-uscg-light-ids
+    join_keys:
+      - key: "USCG Light List number cited by a Wikidata item (P3723, volume-number), resolved to the layer number whose row is within 2 km (the layer carries no volume)"
+        between:
+          - aton-wikidata-uscg-light-ids
+          - aton-uscg-marinecadastre-atons
+        measured: "595/680 citations resolve to a layer aid with that number within 2 km; 77 have the number only more than 2 km away, 4 numbers absent, 4 items without coordinates; 19/20 hand-checked pairs are the same aid, 1 item is the memorial that carries the light (evidence/2026-12-03/aton_handcheck.json)"
+        mode: candidate
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: "Coast Pilot light named with its coordinates, against the layer light of the same name within 500 m"
+        between:
+          - aton-noaa-coast-pilot
+          - aton-uscg-marinecadastre-atons
+        measured: "516/707 distinct Coast Pilot mentions equal a layer light name within 500 m; 182 sit within 500 m of a differently named light, 9 have none; 20/20 hand-checked pairs are the same aid"
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+    taxonomy:
+      - "aid type: major light | minor light | lighted buoy | unlighted buoy | daybeacon | range | fog signal | RACON | AIS"
+      - "light characteristic: Fl | LFl | Q | Iso | Oc | F | Mo; colour W | R | G | Y"
+      - "Light List volume: I (Atlantic, St Croix River to Shrewsbury River) to VII (Great Lakes)"
+      - "season: year round | seasonal"
+    agent_questions:
+      - "What is the characteristic, height and nominal range of this light, and does it have a fog signal or AIS? (measured: 23,587 aids with a characteristic; 429 remarks name a fog signal, 650 AIS)"
+      - "What does the Coast Pilot say about the approach near this light? (measured: 707 distinct light mentions with coordinates across 10 volumes)"
+      - "Which lights stand within N km of this position? (measured: 51,442 aids with coordinates)"
+      - "Which Wikidata item is this lighthouse? (measured: 595 of 680 P3723 citations resolve)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/aton_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/aton_handcheck.json
+    next_action: "Derive the Light List volume for each layer row (from USCG district geography) so that (volume, number) is a declared key; add 'USCG Light List number' to the declared identifier list in tooling/test/source-pipeline.test.ts when it is. Reopen the NAVCEN weekly Light List (403) to measure the layer's lag (last edit 2025-12-02) and the NGA list (unreachable) for international numbers. Extract fog signal, AIS and seasonal facts from the 11,276 remarks and from the Coast Pilot text."
+  - key: shipwrecks
+    name: "Shipwrecks: Australia's national shipwreck register linked to Wikidata, the WA Museum layer and NOAA's charted wrecks"
+    category: maritime-heritage
+    entity: "shipwreck, identified by its Australian National Shipwreck ID (Australia) or chart position (US): vessel name, type, year and place wrecked, position, protection status, charted hazard (category, water level, sounding) and the history text"
+    stage: SCREENED
+    description: "One record per wreck. DCCEEW's Australasian Underwater Cultural Heritage Database publishes a page per wreck with a free-text history; Wikidata cites its shipwreck id (P2457) and holds 30,701 shipwreck items with coordinates; the WA Museum publishes 305 Western Australian wrecks as a layer; NOAA charts 17,871 wreck points (the AWOIS history service is retired). Measured 2026-12-03: 20/20 sampled P2457 citations resolve to the same AUCHD wreck; 78 of 305 WA Museum wrecks equal a Wikidata wreck name within 5 km. NOAA chart wrecks are rarely named (179 of 17,871), so the US side does not link yet."
+    sources:
+      - wreck-au-auchd-shipwrecks
+      - wreck-wikidata-shipwreck-items
+      - wreck-wa-museum-shipwrecks
+      - wreck-noaa-enc-charted-wrecks
+    join_keys:
+      - key: "Australian National Shipwreck ID cited by a Wikidata item (P2457), against the AUCHD page's Shipwreck Id number"
+        between:
+          - wreck-wikidata-shipwreck-items
+          - wreck-au-auchd-shipwrecks
+        measured: "20/20 sampled citations open an AUCHD page with the same shipwreck id; the label equals the vessel name after normalising in 18, and 20/20 are the same vessel by hand (evidence/2026-12-03/wreck_handcheck.json); 468 citations in all"
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "WA Museum wreck name equal to a Wikidata shipwreck label within 5 km"
+        between:
+          - wreck-wa-museum-shipwrecks
+          - wreck-wikidata-shipwreck-items
+        measured: "78/305 WA Museum rows equal a Wikidata shipwreck name within 5 km (94 others have a differently named wreck within 5 km); 20/20 hand-checked are the same wreck, 19 at 0.000 km (Wikidata imported them from the museum)"
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "NOAA chart wreck name (OBJNAM) equal to a Wikidata shipwreck label within 2 km"
+        between:
+          - wreck-noaa-enc-charted-wrecks
+          - wreck-wikidata-shipwreck-items
+        measured: "0/230 Wikidata shipwreck items in US waters equal a named chart wreck within 2 km (1 has a differently named wreck within 2 km); only 179 of 17,871 chart wrecks carry a name"
+        mode: candidate
+    taxonomy:
+      - "wreck category (S-57 CATWRK): dangerous | non-dangerous | distributed remains | showing hull | showing mast"
+      - "water level: partly submerged | always dry | always under water | covers and uncovers | awash"
+      - "jurisdiction: AU Commonwealth/state | NZ | US charted"
+      - "protection: Historic Shipwrecks Act / Underwater Cultural Heritage Act | none"
+    agent_questions:
+      - "What is known about the wreck of this vessel: year, place, cause and history? (measured: 18 of 30 sampled AUCHD pages carry a history text, up to 2,819 characters)"
+      - "Is there a charted dangerous wreck near this position, and at what depth? (measured: 17,871 chart wreck points, 10,193 dangerous, 5,171 with a sounding)"
+      - "Which Wikidata item is this Australian wreck? (measured: 468 P2457 citations; 20/20 resolve)"
+      - "Which wrecks off Western Australia are protected and when were they lost? (measured: 305 WA Museum rows, 290 with a loss date)"
+    scores:
+      agent_demand: 2
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/wreck_handcheck.json
+    next_action: "Add 'Australian National Shipwreck ID' to the declared identifier list in tooling/test/source-pipeline.test.ts. Find the AUCHD bulk export (the data.gov.au landing page is a search form; pages need a 10 s crawl delay) to count the whole register; add Historic England protected wrecks (already in hist-historicengland-nhle-layers, NHLE list entry number) and a named US register so the NOAA charted wrecks link to something."
+  - key: broadcast-stations
+    name: "Broadcast stations: FCC and ISED station records linked by facility id and call sign to the Federal Register documents that act on them"
+    category: telecommunications
+    entity: "licensed AM, FM or TV broadcast station (or translator), identified by its FCC facility id (US) or ISED authorization number (Canada) and its call sign: service, frequency or channel, community, status, licensee, and the regulatory actions that cite it"
+    stage: SCREENED
+    description: "One record per station. The FCC query lists hold every US facility (and border-coordination copies of Canadian and Mexican ones); ISED's open-licensed TAFL extract holds every Canadian broadcast authorization; FCC documents in the Federal Register cite facility ids and call signs in free text (allotments, community-of-licence moves, auctions). Measured 2026-12-03: 1,044 of 1,163 facility-id citations in 148 Federal Register documents resolve to a current FCC row; 331 of 4,525 ISED call signs appear among the FCC list's Canadian rows, 308 at the same frequency."
+    sources:
+      - bcst-fcc-broadcast-query-lists
+      - bcst-ised-tafl-broadcast
+      - bcst-fr-fcc-broadcast-documents
+    join_keys:
+      - key: "cited FCC facility ID in a Federal Register document's text, against the facility id of the FCC query lists"
+        between:
+          - bcst-fr-fcc-broadcast-documents
+          - bcst-fcc-broadcast-query-lists
+        measured: "1,044/1,163 citations (879/972 distinct ids) in 98 of 148 documents resolve to a current US row; facility ids are permanent while call signs and communities change; in 17/20 read pairs the text around the id names the FCC row's call sign or community (2 name only the same state after a call sign change and a community move; 1 names another community) (evidence/2026-12-03/bcst_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 17
+          checked: 20
+      - key: "call sign of an ISED broadcast authorization, against the FCC query lists' Canadian rows (frequency compared)"
+        between:
+          - bcst-ised-tafl-broadcast
+          - bcst-fcc-broadcast-query-lists
+        measured: "331/4,525 ISED call signs appear among the FCC lists' Canadian rows (the FCC holds 1,231 distinct Canadian call signs, border-coordination copies only); 308 at the same frequency; in 19/20 read pairs the same station (frequency, province and community equal; CKNW differs: ISED 730 kHz Vancouver, FCC 980 kHz New Westminster)"
+        mode: declared
+        reviewed:
+          correct: 19
+          checked: 20
+    taxonomy:
+      - "service: AM | FM | FM translator/booster | low-power FM | full-power TV | Class A TV | low-power TV | TV translator"
+      - "status: licensed | construction permit | application | special temporary authority | vacant allotment"
+      - "jurisdiction: US (FCC) | CA (ISED) | MX (border coordination copy)"
+      - "regulatory action (from the text): community-of-licence change | allotment | auction | licence renewal | facility modification"
+    agent_questions:
+      - "Which station holds facility id 43653 today, on what frequency and community, and has its call sign changed? (measured: 38,794 US facility ids)"
+      - "Which Federal Register documents act on this station, and what did each one change? (measured: 1,163 facility-id citations in 98 documents)"
+      - "Is this Canadian call sign authorized by ISED, and does the FCC's coordination copy agree on frequency? (measured: 4,525 ISED call signs; 308 agree with the FCC copy)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/bcst_handcheck.json
+    next_action: "Add 'FCC facility ID' and 'call sign' to the declared-identifier list in tooling/test/source-pipeline.test.ts. Read the FCC LMS public dump (call-sign history) from an egress the FCC edge accepts; widen the Federal Register query to call signs; add the TAFL extract and the three FCC lists to tooling/snapshots/plans.json. CRTC, Ofcom and ACMA are parked (bot challenge or no connection)."
+  - key: conformity-assessment-bodies
+    name: "Conformity assessment bodies: the UK register of approved and notified bodies linked to OSHA's NRTL recognitions in the Federal Register"
+    category: product-compliance
+    entity: "conformity assessment body (test laboratory or certification body), identified by its UK body number where it has one: name, address, body type, legislative areas or test standards it is recognised for, and the dated recognition actions"
+    stage: SCREENED
+    description: "One record per body. UKMCAB lists every UK approved, NI notified, overseas and MRA-designated body with its four-digit body number and legislative areas; OSHA's NRTL recognitions (applications, grants, renewals, revocations, with test standards and sites) are published as free-text Federal Register notices. Measured 2026-12-03: 195 UKMCAB bodies (167 body numbers); 694 OSHA NRTL documents naming 62 laboratory titles; 6 laboratory names equal a UKMCAB body name after normalising, 2 of them confirmed by address. EU NANDO, OSHA's own list, ISED's MRA lists and UKAS are parked."
+    sources:
+      - cab-ukmcab-register
+      - cab-fr-osha-nrtl-notices
+    join_keys:
+      - key: "laboratory name in an NRTL notice title against the UKMCAB body name (legal suffixes removed)"
+        between:
+          - cab-fr-osha-nrtl-notices
+          - cab-ukmcab-register
+        measured: "6/42 normalised NRTL names equal a UKMCAB body name (192 normalised UKMCAB names); confirmed by address in 2/6 (BACL, Sunnyvale CA; SGS North America, Suwanee GA): two or more terms of the UKMCAB address appear in one of the laboratory's notices; FM Approvals Ltd (UK) and FM Approvals LLC (US) are different legal entities; the other 3 are unconfirmed (their notices do not state that address) (evidence/2026-12-03/cab_handcheck.json)"
+        mode: candidate
+        reviewed:
+          correct: 2
+          checked: 6
+    taxonomy:
+      - "body type: UK approved body | NI notified body | overseas body | UK body designated under an MRA | user inspectorate | US NRTL"
+      - "legislative area: UKMCAB legislative area, verbatim (construction products, pressure equipment, radio equipment, EMC, machinery, PPE, medical devices, ...)"
+      - "recognition action: application | grant | expansion | renewal | revocation or withdrawal"
+    agent_questions:
+      - "Is this body approved in the UK for radio equipment or construction products, and what is its body number? (measured: 195 bodies, 167 body numbers)"
+      - "Which test standards is this NRTL recognised for, and when was each recognition granted? (measured: 694 notices; 113 standard designations in 20 sampled notices)"
+      - "Which US laboratories are recognised both by OSHA and as UK overseas or MRA bodies? (measured: 6 name matches, 2 confirmed by address)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/cab_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/cab_handcheck.json
+    next_action: "Find an open source of EU notified body numbers (NANDO has no documented open export) so the UK body number and EU NB number can be linked declaratively; parse every NRTL notice into (laboratory, action, standard, site, date); retry OSHA's list from another egress; add the UKMCAB feed and profiles to tooling/snapshots/plans.json."

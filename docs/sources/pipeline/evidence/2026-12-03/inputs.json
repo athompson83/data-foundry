@@ -1,0 +1,45 @@
+{
+ "archive": {
+  "bucket": "data-foundry-raw-artifacts",
+  "key": "research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-11-29/snapshot.tar.gz",
+  "bytes": 275958353,
+  "sha256": "9e98ae7e0d8bdc9844956f8dd431c080b233123a06b264ff7b9e53ff80817f37"
+ },
+ "note": "openFDA device 510(k), PMA and classification bulk partitions, download.json and the openFDA terms page, as fetched on 2026-11-29 by the Archive source snapshot workflow (run 46269811608, from main). On 2026-12-03 the scout session read the object back from R2 with wrangler (the session has R2 read access) and its SHA-256 matched before scripts/k510_assess.py ran over the extracted files. scripts/k510_pdf_measure.py is acquisition only: it fetched the 30 sampled summary PDFs live, which the rights record says are not republished, so they are not archived.",
+ "replay": [
+  [
+   "scripts/k510_assess.py",
+   "results/k510_assess.txt"
+  ]
+ ],
+ "acquisition_only": [
+  "scripts/k510_pdf_measure.py"
+ ],
+ "files": [
+  {
+   "path": "fda-device-510k-pma-clearances/download.json",
+   "bytes": 602509,
+   "sha256": "190456cdaec5ce9262e96ac322ed33f17e131c2abaa828d7a1cbd8a6a48c2537"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/device-510k.json.zip",
+   "bytes": 250491429,
+   "sha256": "1fdbea8dd9b1ceb89d04620c70ab2ebb9dc9b0d3f19d7b668b1f804b5b367101"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/device-pma.json.zip",
+   "bytes": 22285431,
+   "sha256": "57f5fd00daad9b94f3e40c501eae94e0b05e78c591e725fa03dc545d6cb77841"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/device-classification.json.zip",
+   "bytes": 3287285,
+   "sha256": "8a7127a77a0af39420ec3166445e253f27bc2cca259fba3296f43476cb30baa6"
+  },
+  {
+   "path": "fda-device-510k-pma-clearances/openfda-terms.html",
+   "bytes": 130895,
+   "sha256": "5ceb7c418afde98298b30b72fbbf90d4ab38c8950df4802bde6f1533ed69b0db"
+  }
+ ]
+}

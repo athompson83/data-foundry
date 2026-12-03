@@ -1,0 +1,189 @@
+{
+ "run_date": "2026-12-03",
+ "population": "proposals from jprc_measure.json narrowed to: token inside the firm part of the JP title (before the first 「) and CPSC date within 60 days; 104 proposals over 57 JP notices",
+ "selection": "the first 20 distinct JP notices by management number, first proposal each",
+ "checked": 20,
+ "correct": 8,
+ "pairs": [
+  {
+   "jp_id": "00000001302",
+   "jp_listed": "2009-11-24",
+   "token": "Craft",
+   "cpsc_recall_number": "10046",
+   "cpsc_date": "2009-11-23",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000002179",
+   "jp_listed": "2008-12-17",
+   "token": "Electronics",
+   "cpsc_recall_number": "09044",
+   "cpsc_date": "2008-11-13",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000002259",
+   "jp_listed": "2009-10-27",
+   "token": "Sony",
+   "cpsc_recall_number": "10027",
+   "cpsc_date": "2009-10-28",
+   "same_recall": true,
+   "reason": "Sony AC adapter VGP-AC19V17 for VAIO; CPSC Sony computer AC adapters, one day apart"
+  },
+  {
+   "jp_id": "00000006871",
+   "jp_listed": "2007-09-10",
+   "token": "TOSHIBA",
+   "cpsc_recall_number": "08015",
+   "cpsc_date": "2007-10-09",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000007433",
+   "jp_listed": "2013-10-10",
+   "token": "COUNTRY",
+   "cpsc_recall_number": "13291",
+   "cpsc_date": "2013-09-25",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000007927",
+   "jp_listed": "2013-12-04",
+   "token": "Angelcare",
+   "cpsc_recall_number": "14028",
+   "cpsc_date": "2013-11-21",
+   "same_recall": true,
+   "reason": "Angelcare Movement and Sound baby monitor, same product and month"
+  },
+  {
+   "jp_id": "00000008161",
+   "jp_listed": "2007-09-11",
+   "token": "TOSHIBA",
+   "cpsc_recall_number": "08015",
+   "cpsc_date": "2007-10-09",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000008219",
+   "jp_listed": "2003-07-29",
+   "token": "SONY",
+   "cpsc_recall_number": "03197",
+   "cpsc_date": "2003-09-25",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000008229",
+   "jp_listed": "2008-09-04",
+   "token": "Sony",
+   "cpsc_recall_number": "08392",
+   "cpsc_date": "2008-09-04",
+   "same_recall": true,
+   "reason": "Sony VAIO type T TZ notebooks; CPSC Sony notebook computers burn hazard, same day"
+  },
+  {
+   "jp_id": "00000008243",
+   "jp_listed": "2003-01-29",
+   "token": "HITACHI",
+   "cpsc_recall_number": "03101",
+   "cpsc_date": "2003-03-27",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000008379",
+   "jp_listed": "2014-01-23",
+   "token": "HITACHI",
+   "cpsc_recall_number": "14122",
+   "cpsc_date": "2014-03-05",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000008792",
+   "jp_listed": "2014-02-28",
+   "token": "Fred",
+   "cpsc_recall_number": "14097",
+   "cpsc_date": "2014-01-30",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000008927",
+   "jp_listed": "2014-03-11",
+   "token": "MAMMUT",
+   "cpsc_recall_number": "14118",
+   "cpsc_date": "2014-02-27",
+   "same_recall": true,
+   "reason": "Mammut Resc You rescue device; CPSC Mammut crevasse rescue devices"
+  },
+  {
+   "jp_id": "00000009403",
+   "jp_listed": "2004-10-08",
+   "token": "HASBRO",
+   "cpsc_recall_number": "04212",
+   "cpsc_date": "2004-09-09",
+   "same_recall": true,
+   "reason": "Hasbro rocket-shaped toy; CPSC Hasbro Monster Rockets"
+  },
+  {
+   "jp_id": "00000010051",
+   "jp_listed": "2007-09-07",
+   "token": "National",
+   "cpsc_recall_number": "07292",
+   "cpsc_date": "2007-08-29",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000010595",
+   "jp_listed": "2014-09-17",
+   "token": "GROUP",
+   "cpsc_recall_number": "14243",
+   "cpsc_date": "2014-07-31",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000011166",
+   "jp_listed": "2014-12-02",
+   "token": "Diamond",
+   "cpsc_recall_number": "15028",
+   "cpsc_date": "2014-11-18",
+   "same_recall": true,
+   "reason": "Black Diamond Whippet ski poles on both"
+  },
+  {
+   "jp_id": "00000011785",
+   "jp_listed": "2015-03-12",
+   "token": "Flow",
+   "cpsc_recall_number": "15087",
+   "cpsc_date": "2015-03-03",
+   "same_recall": true,
+   "reason": "Flow snowboard bindings 2014 model; CPSC Flow Sports snowboard bindings"
+  },
+  {
+   "jp_id": "00000011796",
+   "jp_listed": "2005-09-02",
+   "token": "GENERAL",
+   "cpsc_recall_number": "05278",
+   "cpsc_date": "2005-09-22",
+   "same_recall": false,
+   "reason": "different firm or different product; the shared token is generic or another firm's"
+  },
+  {
+   "jp_id": "00000012630",
+   "jp_listed": "2015-06-09",
+   "token": "Apple",
+   "cpsc_recall_number": "15156",
+   "cpsc_date": "2015-06-03",
+   "same_recall": true,
+   "reason": "Beats by Dr Dre Pill XL speaker on both (Apple)"
+  }
+ ]
+}
