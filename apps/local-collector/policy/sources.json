@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "78fbbc417083defee70ec09ca932933676ff8e5764fef00336d5082e1e3cf4b5",
+  "registry_sha256": "66ef43e3a9f3a1017744fafe12afb22b619ed486689c727b26c422c43f7783f2",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -6176,14 +6176,13 @@
     "drug-cost-cms-nadac": {
       "name": "CMS National Average Drug Acquisition Cost (NADAC) weekly pharmacy acquisition prices",
       "rights": "GREEN",
-      "stage": "SCREENED",
+      "stage": "RIGHTS_DETERMINED",
       "format": "structured",
       "publisher": "Centers for Medicare & Medicaid Services",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "no ADR-0013 rights record in the registry evidence",
-        "stage SCREENED is before PROTOTYPED"
+        "stage RIGHTS_DETERMINED is before PROTOTYPED"
       ]
     },
     "drug-cost-openfda-ndc": {

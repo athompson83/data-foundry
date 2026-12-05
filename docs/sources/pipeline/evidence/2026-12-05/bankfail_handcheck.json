@@ -1,0 +1,420 @@
+{
+ "run_date": "2026-12-05",
+ "fdic_oig_to_fdic_failures": {
+  "join": "bank name in report title (normalised) + city + failure within 4 years before the report date",
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "oig_title": "Material Loss Review of Community Bank & Trust - West Georgia",
+    "oig_date": "November 2, 2026",
+    "oig_report_number": "EVAL-27-01",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-community-bank-trust-west-georgia",
+    "fdic_cert": 25796,
+    "fdic_name": "COMMUNITY BANK AND TRUST - WEST GEORGIA",
+    "fdic_citystate": "LAGRANGE, GA",
+    "fdic_faildate": "2026-05-01",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of Signature Bank of New York",
+    "oig_date": "October 23, 2023",
+    "oig_report_number": "EVAL-24-02",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-signature-bank-new-york",
+    "fdic_cert": 57053,
+    "fdic_name": "SIGNATURE BANK",
+    "fdic_citystate": "NEW YORK, NY",
+    "fdic_faildate": "2023-03-12",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Failed Bank Review, Ericson State Bank, Ericson, Nebraska",
+    "oig_date": "August 17, 2020",
+    "oig_report_number": "FBR-20-002",
+    "oig_href": "/reports-publications/bank-failures/failed-bank-review-ericson-state-bank-ericson-nebraska",
+    "fdic_cert": 18265,
+    "fdic_name": "ERICSON STATE BANK",
+    "fdic_citystate": "ERICSON, NE",
+    "fdic_faildate": "2020-02-14",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of First NBC Bank, New Orleans, Louisiana",
+    "oig_date": "November 3, 2017",
+    "oig_report_number": "AUD-18-002",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-first-nbc-bank-new-orleans-louisiana",
+    "fdic_cert": 58302,
+    "fdic_name": "FIRST NBC BANK",
+    "fdic_citystate": "NEW ORLEANS, LA",
+    "fdic_faildate": "2017-04-28",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of The Bank of Union,  El Reno, Oklahoma",
+    "oig_date": null,
+    "oig_report_number": null,
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-bank-union-el-reno-oklahoma",
+    "fdic_cert": 17967,
+    "fdic_name": "THE  BANK OF UNION",
+    "fdic_citystate": "EL RENO, OK",
+    "fdic_faildate": "2014-01-24",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of Atlantic Southern Bank, Macon, Georgia",
+    "oig_date": "December 16, 2011",
+    "oig_report_number": "AUD-12-003",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-atlantic-southern-bank-macon-georgia",
+    "fdic_cert": 57213,
+    "fdic_name": "ATLANTIC SOUTHERN BANK",
+    "fdic_citystate": "MACON, GA",
+    "fdic_faildate": "2011-05-20",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of Hillcrest Bank, Overland Park, Kansas",
+    "oig_date": "May 12, 2011",
+    "oig_report_number": "AUD-11-008",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-hillcrest-bank-overland-park-kansas",
+    "fdic_cert": 22173,
+    "fdic_name": "HILLCREST BANK",
+    "fdic_citystate": "OVERLAND PARK, KS",
+    "fdic_faildate": "2010-10-22",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "In-Depth Review of the Failure of The Park Avenue Bank, New York, New York",
+    "oig_date": "January 23, 2011",
+    "oig_report_number": "IDR-11-004",
+    "oig_href": "/reports-publications/bank-failures/depth-review-failure-park-avenue-bank-new-york-new-york",
+    "fdic_cert": 27096,
+    "fdic_name": "THE PARK AVENUE BANK",
+    "fdic_citystate": "NEW YORK, NY",
+    "fdic_faildate": "2010-03-12",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of Westernbank Puerto Rico, Mayaguez, Puerto Rico",
+    "oig_date": "December 2, 2010",
+    "oig_report_number": "MLR-11-007",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-westernbank-puerto-rico-mayaguez-puerto",
+    "fdic_cert": 31027,
+    "fdic_name": "WESTERNBANK PUERTO RICO",
+    "fdic_citystate": "MAYAGUEZ, PR",
+    "fdic_faildate": "2010-04-30",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "In-Depth Review of the Failure of the Bank of Hiawassee, Hiawassee, Georgia",
+    "oig_date": "November 2, 2010",
+    "oig_report_number": "IDR-11-002",
+    "oig_href": "/reports-publications/bank-failures/depth-review-failure-bank-hiawassee-hiawassee-georgia",
+    "fdic_cert": 10054,
+    "fdic_name": "BANK OF HIAWASSEE",
+    "fdic_citystate": "HIAWASSEE, GA",
+    "fdic_faildate": "2010-03-19",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of First Regional Bank, Los Angeles, California",
+    "oig_date": "September 1, 2010",
+    "oig_report_number": "MLR-10-047",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-first-regional-bank-los-angeles-california",
+    "fdic_cert": 23011,
+    "fdic_name": "FIRST REGIONAL BANK",
+    "fdic_citystate": "LOS ANGELES, CA",
+    "fdic_faildate": "2010-01-29",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of United Commercial Bank, San Francisco, California",
+    "oig_date": "July 20, 2010",
+    "oig_report_number": "MLR-10-043",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-united-commercial-bank-san-francisco",
+    "fdic_cert": 32469,
+    "fdic_name": "UNITED COMMERCIAL BANK",
+    "fdic_citystate": "SAN FRANCISCO, CA",
+    "fdic_faildate": "2009-11-06",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of Prosperan Bank,  Oakdale, Minnesota",
+    "oig_date": null,
+    "oig_report_number": null,
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-prosperan-bank-oakdale-minnesota",
+    "fdic_cert": 35074,
+    "fdic_name": "PROSPERAN BANK",
+    "fdic_citystate": "OAKDALE, MN",
+    "fdic_faildate": "2009-11-06",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of First DuPage Bank, Westmont, Illinois",
+    "oig_date": "May 3, 2010",
+    "oig_report_number": "MLR-10-032",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-first-dupage-bank-westmont-illinois",
+    "fdic_cert": 35038,
+    "fdic_name": "FIRST DUPAGE BANK",
+    "fdic_citystate": "WESTMONT, IL",
+    "fdic_faildate": "2009-10-23",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of First State Bank, Flagstaff, Arizona",
+    "oig_date": "March 25, 2010",
+    "oig_report_number": "MLR-10-027",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-first-state-bank-flagstaff-arizona",
+    "fdic_cert": 34875,
+    "fdic_name": "FIRST STATE BANK",
+    "fdic_citystate": "FLAGSTAFF, AZ",
+    "fdic_faildate": "2009-09-04",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of Mutual Bank, Harvey, Illinois",
+    "oig_date": "February 26, 2010",
+    "oig_report_number": "MLR-10-021",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-mutual-bank-harvey-illinois",
+    "fdic_cert": 18659,
+    "fdic_name": "MUTUAL BANK",
+    "fdic_citystate": "HARVEY, IL",
+    "fdic_faildate": "2009-07-31",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of the Bank of Wyoming, Thermopolis, Wyoming",
+    "oig_date": "January 21, 2010",
+    "oig_report_number": "MLR-10-014",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-bank-wyoming-thermopolis-wyoming",
+    "fdic_cert": 22754,
+    "fdic_name": "BANK OF WYOMING",
+    "fdic_citystate": "THERMOPOLIS, WY",
+    "fdic_faildate": "2009-07-10",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of Bank of Lincolnwood, Lincolnwood, Illinois",
+    "oig_date": "December 16, 2009",
+    "oig_report_number": "MLR-10-010",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-bank-lincolnwood-lincolnwood-illinois",
+    "fdic_cert": 17309,
+    "fdic_name": "BANK OF LINCOLNWOOD",
+    "fdic_citystate": "LINCOLNWOOD, IL",
+    "fdic_faildate": "2009-06-05",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of Westsound Bank, Bremerton, Washington",
+    "oig_date": "December 2, 2009",
+    "oig_report_number": "MLR-10-005",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-westsound-bank-bremerton-washington",
+    "fdic_cert": 34843,
+    "fdic_name": "WESTSOUND BANK",
+    "fdic_citystate": "BREMERTON, WA",
+    "fdic_faildate": "2009-05-08",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   },
+   {
+    "oig_title": "Material Loss Review of Freedom Bank of Georgia, Commerce, Georgia",
+    "oig_date": "September 18, 2009",
+    "oig_report_number": "09-028",
+    "oig_href": "/reports-publications/bank-failures/material-loss-review-freedom-bank-georgia-commerce-georgia",
+    "fdic_cert": 57558,
+    "fdic_name": "FREEDOM BANK OF GEORGIA",
+    "fdic_citystate": "COMMERCE, GA",
+    "fdic_faildate": "2009-03-06",
+    "verdict": "correct",
+    "note": "same bank name and city/state in the report title and the FDIC failure record; failure precedes the report"
+   }
+  ]
+ },
+ "wikidata_p11175_to_fdic_failures": {
+  "join": "Wikidata P11175 FDIC Certificate ID = BankFind CERT (declared)",
+  "checked": 8,
+  "correct": 5,
+  "pairs": [
+   {
+    "cert": 7213,
+    "fdic_acquirer": "0",
+    "fdic_citystate": "LAS VEGAS, NV",
+    "fdic_faildate": "2008-11-23",
+    "fdic_name": "CITIBANK, NATIONAL ASSOCIATION",
+    "qid": "Q219508",
+    "wikidata_dissolved": "",
+    "wikidata_label": "Citigroup",
+    "verdict": "incorrect",
+    "note": "Wikidata item is Citigroup (holding company); the cert is Citibank, N.A., whose FDIC row is the 2008 open-bank assistance, not a failure of the item"
+   },
+   {
+    "cert": 25178,
+    "fdic_acquirer": "0",
+    "fdic_citystate": "SAN FRANCISCO, CA",
+    "fdic_faildate": "2009-01-16",
+    "fdic_name": "BANK OF AMERICA CALIFORNIA N.A.",
+    "qid": "Q487907",
+    "wikidata_dissolved": "",
+    "wikidata_label": "Bank of America",
+    "verdict": "incorrect",
+    "note": "Wikidata item is Bank of America (corporation); cert 25178 is Bank of America California N.A., an assistance row in 2009; entity level differs"
+   },
+   {
+    "cert": 24735,
+    "fdic_acquirer": "FIRST-CITIZENS BANK & TRUST COMPANY",
+    "fdic_citystate": "SANTA CLARA, CA",
+    "fdic_faildate": "2023-03-10",
+    "fdic_name": "SILICON VALLEY BANK",
+    "qid": "Q17112054",
+    "wikidata_dissolved": "",
+    "wikidata_label": "Silicon Valley Bank",
+    "verdict": "correct",
+    "note": "Silicon Valley Bank, failed 2023-03-10"
+   },
+   {
+    "cert": 57053,
+    "fdic_acquirer": "FLAGSTAR BANK, N.A.",
+    "fdic_citystate": "NEW YORK, NY",
+    "fdic_faildate": "2023-03-12",
+    "fdic_name": "SIGNATURE BANK",
+    "qid": "Q24204571",
+    "wikidata_dissolved": "2023-03-12",
+    "wikidata_label": "Signature Bank",
+    "verdict": "correct",
+    "note": "Signature Bank, failed 2023-03-12; Wikidata dissolved date equal"
+   },
+   {
+    "cert": 59017,
+    "fdic_acquirer": "JPMORGAN CHASE BANK, N.A.",
+    "fdic_citystate": "SAN FRANCISCO, CA",
+    "fdic_faildate": "2023-05-01",
+    "fdic_name": "FIRST REPUBLIC BANK",
+    "qid": "Q5453752",
+    "wikidata_dissolved": "2023-05-01",
+    "wikidata_label": "First Republic Bank",
+    "verdict": "correct",
+    "note": "First Republic Bank, failed 2023-05-01; Wikidata dissolved date equal"
+   },
+   {
+    "cert": 23473,
+    "fdic_acquirer": "COMMERCIAL BANK, N.A.",
+    "fdic_citystate": "OKLAHOMA CITY, OK",
+    "fdic_faildate": "1987-10-16",
+    "fdic_name": "COMMERCIAL BANK, N.A.",
+    "qid": "Q20708488",
+    "wikidata_dissolved": "",
+    "wikidata_label": "First Fidelity Bank",
+    "verdict": "incorrect",
+    "note": "Wikidata item First Fidelity Bank cites cert 23473, which FDIC lists as Commercial Bank, N.A., Oklahoma City (1987); mis-cited or reused cert"
+   },
+   {
+    "cert": 25851,
+    "fdic_acquirer": "DREAM FIRST BANK,NATIONAL ASSOCIATION",
+    "fdic_citystate": "ELKHART, KS",
+    "fdic_faildate": "2023-07-28",
+    "fdic_name": "HEARTLAND TRI-STATE BANK",
+    "qid": "Q129597619",
+    "wikidata_dissolved": "2023-07-28",
+    "wikidata_label": "Heartland Tri-State Bank",
+    "verdict": "correct",
+    "note": "Heartland Tri-State Bank, Elkhart KS, failed 2023-07-28; Wikidata dissolved date equal"
+   },
+   {
+    "cert": 29341,
+    "fdic_acquirer": "GREAT WESTERN BANK",
+    "fdic_citystate": "LINCOLN, NE",
+    "fdic_faildate": "2010-06-04",
+    "fdic_name": "TIERONE BANK",
+    "qid": "Q136656600",
+    "wikidata_dissolved": "",
+    "wikidata_label": "TierOne Bank",
+    "verdict": "correct",
+    "note": "TierOne Bank, Lincoln NE, failed 2010-06-04"
+   }
+  ]
+ },
+ "ncua_release_to_ncua_call_report": {
+  "join": "credit union name (without 'federal credit union') + city = FOICU CU_NAME + CITY",
+  "checked": 6,
+  "correct": 6,
+  "pairs": [
+   {
+    "url": "/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes",
+    "date": "August 6, 2026",
+    "cu_named": "African Diaspora Federal Credit Union",
+    "city": "Saint Ann",
+    "state": "Missouri",
+    "call_report_cu_number": "24975",
+    "verdict": "correct",
+    "note": "same credit union name and city in the June 2026 FOICU file; the release is a conservatorship or a 2026 event, so the credit union still filed"
+   },
+   {
+    "url": "/newsroom/press-release/2026/jackson-area-federal-credit-union-closes-five-star-credit-union-assumes-members-and-shares",
+    "date": "September 30, 2026",
+    "cu_named": "Jackson Area Federal Credit Union",
+    "city": "Jackson",
+    "state": "Mississippi",
+    "call_report_cu_number": "8445",
+    "verdict": "correct",
+    "note": "same credit union name and city in the June 2026 FOICU file; the release is a conservatorship or a 2026 event, so the credit union still filed"
+   },
+   {
+    "url": "/newsroom/press-release/2026/jackson-area-federal-credit-union-conserved",
+    "date": "May 6, 2026",
+    "cu_named": "Jackson Area Federal Credit Union",
+    "city": "Jackson",
+    "state": "Mississippi",
+    "call_report_cu_number": "8445",
+    "verdict": "correct",
+    "note": "same credit union name and city in the June 2026 FOICU file; the release is a conservatorship or a 2026 event, so the credit union still filed"
+   },
+   {
+    "url": "/newsroom/press-release/2026/wedevelopment-federal-credit-union-conserved",
+    "date": "July 10, 2026",
+    "cu_named": "WeDevelopment Federal Credit Union",
+    "city": "Kansas City",
+    "state": "Missouri",
+    "call_report_cu_number": "24937",
+    "verdict": "correct",
+    "note": "same credit union name and city in the June 2026 FOICU file; the release is a conservatorship or a 2026 event, so the credit union still filed"
+   },
+   {
+    "url": "/newsroom/press-release/2023/valwood-park-federal-credit-union-conserved",
+    "date": "Jan. 20, 2023",
+    "cu_named": "Valwood Park Federal Credit Union",
+    "city": "Carrollton",
+    "state": "Texas",
+    "call_report_cu_number": "21788",
+    "verdict": "correct",
+    "note": "same credit union name and city in the June 2026 FOICU file; the release is a conservatorship or a 2026 event, so the credit union still filed"
+   },
+   {
+    "url": "/newsroom/press-release/2021/edinburg-teachers-credit-union-conserved",
+    "date": "March 26, 2021",
+    "cu_named": "Edinburg Teachers Credit Union",
+    "city": "Edinburg",
+    "state": "Texas",
+    "call_report_cu_number": "66366",
+    "verdict": "correct",
+    "note": "same credit union name and city in the June 2026 FOICU file; the release is a conservatorship or a 2026 event, so the credit union still filed"
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "drug-cost-cms-nadac": {
+  "population": "all 17,498,032 weekly NADAC rows in the fourteen yearly tables 2013 to 2026 (63,102 distinct NDCs) as archived on 2026-11-29, of which 30,032 NDCs are priced in the newest weekly file (as of 2026-11-25)",
+  "sample": "30 NDCs priced in the newest weekly file, drawn with random.seed(20261205) from the sorted NDC list by scripts/nadac_assess.py, which reads them from the round's R2 archive",
+  "sample_size": 30,
+  "scripts": [
+   "scripts/nadac_assess.py"
+  ],
+  "results": [
+   "results/nadac_assess.txt"
+  ],
+  "identifiers": {
+   "ndc": [
+    "00054252625",
+    "69097079212",
+    "51079020601",
+    "65862039010",
+    "00078086742",
+    "00074003828",
+    "66758014858",
+    "70954020120",
+    "50268068115",
+    "55111035460",
+    "85742002323",
+    "62332021430",
+    "13668028401",
+    "00536122858",
+    "60687070701",
+    "70954053020",
+    "62135082190",
+    "67877093005",
+    "68180040401",
+    "00378451393",
+    "65862052799",
+    "68180072109",
+    "29300046301",
+    "00832035711",
+    "62135068418",
+    "00093172101",
+    "50742011501",
+    "53746052101",
+    "50268059511",
+    "82009008060"
+   ]
+  }
+ }
+}
