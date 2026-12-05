@@ -45,6 +45,9 @@ zf = zipfile.ZipFile(io.BytesIO(body))
 TXT = re.compile(r'<c r="([A-Z]+)\d+"[^>]*?(?:/>|>(?:<is><t[^>]*>(.*?)</t></is>|<v>(.*?)</v>)?</c>)', re.S)
 
 
+ROW = re.compile(r"<row [^>]*>(.*?)</row>", re.S)
+
+
 def rows_of(member):
     buf = ""
     with zf.open(member) as fh:
@@ -53,16 +56,14 @@ def rows_of(member):
             if not chunk:
                 break
             buf += chunk.decode("utf-8", "replace")
-            while True:
-                a = buf.find("<row ")
-                b = buf.find("</row>", a)
-                if a < 0 or b < 0:
-                    break
+            last = 0
+            for m in ROW.finditer(buf):
                 cells = {}
-                for col, t, v in TXT.findall(buf[a:b]):
+                for col, t, v in TXT.findall(m.group(1)):
                     cells[col] = html.unescape(t or v or "")
                 yield cells
-                buf = buf[b + 6:]
+                last = m.end()
+            buf = buf[last:]
 
 
 it = rows_of("xl/worksheets/sheet1.xml")

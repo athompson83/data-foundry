@@ -15,6 +15,12 @@ def gs1_valid(code):
     return (10 - s % 10) % 10 == d[-1]
 
 
+def iso(d):
+    """Safety Gate list dates are DD/MM/YYYY."""
+    m = re.match(r"(\d{2})/(\d{2})/(\d{4})", d)
+    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else d[:10]
+
+
 def text(h):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h or ""))).strip()
 
@@ -84,7 +90,7 @@ for ref, d, url in use:
         case = v("caseNumber").upper()
         if case:
             codes = {c.zfill(14) for c in re.findall(r"(?<!\d)\d{12,14}(?!\d)", v("barcode").replace(" ", "")) if gs1_valid(c)}
-            alerts[case] = {"report": ref, "date": d[:10], "country": v("notifyingCountry"), "brand": v("brand"), "name": v("name"),
+            alerts[case] = {"report": ref, "date": iso(d), "country": v("notifyingCountry"), "brand": v("brand"), "name": v("name"),
                             "product": v("product"), "model": v("modelTypeNumber") or v("typeNumberOfModel"), "gtins": codes}
 out["safety_gate"] = {"reports_listed": len(reps), "reports_read": len(use), "oldest_report_read": use[-1][0], "newest_report_read": use[0][0],
                       "newest_publication_date": use[0][1], "distinct_case_numbers": len(alerts),
@@ -109,6 +115,9 @@ out["gtin_join"] = {
     "matched_ccpc_by_year": dict(sorted(collections.Counter(r["PublicationDate"][:4] for r in rows if r["Id"] in hit_ids).items())),
     "date_gap_days_median": gaps[len(gaps) // 2] if gaps else None,
     "pairs_within_365_days": sum(1 for x in gaps if x <= 365),
+    # GTIN-13 prefixes 020-029 and 040-049 are restricted-circulation (in-store) numbers, not globally unique.
+    "pairs_on_restricted_circulation_prefix": sum(1 for _, g, _ in pairs if g[1:3] in {"02", "04"} and g[0] == "0" and g[1:4] < "050" and g[1:4] >= "020" and not g[1:4].startswith("03")),
+    "pairs_where_safety_gate_brand_token_appears_in_ccpc_text": sum(1 for r, _, c in pairs if alerts[c]["brand"] and re.sub(r"[^a-z0-9]", "", html.unescape(alerts[c]["brand"]).lower().split()[0]) in re.sub(r"[^a-z0-9]", "", r["_t"].lower())),
 }
 first_pair = {}
 for r, g, c in pairs:

@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "66ef43e3a9f3a1017744fafe12afb22b619ed486689c727b26c422c43f7783f2",
+  "registry_sha256": "d30859504e8cb710c57b65251a82682eb02ea8f70e4335853c92a98d24c85ce8",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -1387,6 +1387,28 @@
       "sources": [
         "cab-ukmcab-register",
         "cab-fr-osha-nrtl-notices"
+      ]
+    },
+    "bank-failures": {
+      "name": "Bank and credit-union failures: FDIC BankFind failure records linked to the FDIC failure notices and press releases, the FDIC OIG failure reviews, Wikidata and NCUA liquidation releases",
+      "stage": "SCREENED",
+      "sources": [
+        "fdic-bank-failures",
+        "bankfail-fdic-failure-notices",
+        "bankfail-fdic-oig-failed-bank-reviews",
+        "bankfail-wikidata-fdic-cert",
+        "bankfail-ncua-liquidation-releases",
+        "ncua-credit-union-call-report"
+      ]
+    },
+    "dams": {
+      "name": "Dams: the USACE National Inventory of Dams linked to the Bureau of Reclamation dam pages, the Colorado dam-safety register and Wikidata by NID ID",
+      "stage": "SCREENED",
+      "sources": [
+        "infrastructure-usace-national-inventory-of-dams",
+        "dams-usbr-facility-pages",
+        "dams-co-dwr-jurisdictional-dams",
+        "dams-wikidata-nid-id"
       ]
     }
   },
@@ -11240,6 +11262,97 @@
       "blocked_because": [
         "rights verdict is RED",
         "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bankfail-fdic-failure-notices": {
+      "name": "FDIC failed bank list with its per-bank failure pages and failure press releases (cert-numbered list; free-text closing narrative: chartering authority, acquirer, deposit transfer, branches, total assets and deposits, estimated cost to the Deposit Insurance Fund)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Federal Deposit Insurance Corporation (failed bank list and press releases, www.fdic.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bankfail-fdic-oig-failed-bank-reviews": {
+      "name": "FDIC Office of Inspector General bank-failure reports (material loss reviews, in-depth reviews and failed bank reviews: report number, date, title naming the failed bank and city, PDF narrative of the causes of failure and supervision)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "FDIC Office of Inspector General",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bankfail-wikidata-fdic-cert": {
+      "name": "Wikidata items carrying an FDIC Certificate ID (P11175), with dissolved date (P576)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bankfail-ncua-liquidation-releases": {
+      "name": "NCUA press releases on credit-union liquidations, conservatorships and assisted mergers (free text: credit union, city and state, members, assets, reason, assuming credit union)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US National Credit Union Administration (press releases)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dams-usbr-facility-pages": {
+      "name": "Bureau of Reclamation Projects & Facilities dam pages (free-text overview of geology, construction and modifications, plus the cited National ID Number, project, state, coordinates, dimensions and hydraulics)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Bureau of Reclamation (Department of the Interior)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dams-co-dwr-jurisdictional-dams": {
+      "name": "Colorado Division of Water Resources Dam Safety jurisdictional dams (state register: dam id, NID ID, physical status including breached, hazard class, height, storage, last inspection, overall condition, safe-storage restriction)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Colorado Department of Natural Resources, Division of Water Resources (Dam Safety)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dams-wikidata-nid-id": {
+      "name": "Wikidata items carrying a National Inventory of Dams ID (P9439)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
       ]
     }
   },

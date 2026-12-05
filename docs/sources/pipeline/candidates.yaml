@@ -3,7 +3,7 @@
 # applied to the evidence in the linked research record; they are not
 # measurements.
 version: 1
-updated: 2026-12-03
+updated: 2026-12-05
 candidates:
   - key: fda-recalls
     name: FDA Recall Intelligence (food, drug, device enforcement reports)
@@ -17005,6 +17005,222 @@ candidates:
       - docs/sources/pipeline/research-2026-12-03.md
       - docs/sources/pipeline/evidence/2026-12-03/cab_measure.json
     next_action: "Parked 2026-12-03: HTTP 403 with a Cloudflare managed challenge from this egress."
+  - key: bankfail-fdic-failure-notices
+    name: "FDIC failed bank list with its per-bank failure pages and failure press releases (cert-numbered list; free-text closing narrative: chartering authority, acquirer, deposit transfer, branches, total assets and deposits, estimated cost to the Deposit Insurance Fund)"
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: "US Federal Deposit Insurance Corporation (failed bank list and press releases, www.fdic.gov)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.fdic.gov/bank-failures/download-data.csv
+      - https://www.fdic.gov/bank-failures/failed-bank-list?page=0
+      - https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb
+      - https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_handcheck.json
+    terms:
+      - url: https://www.fdic.gov/about/website-policies
+        quote: "The FDIC has taken reasonable measures to ensure that the information and data presented on this website is accurate and current."
+    conditions:
+      - "The FDIC website policies page (read 2026-12-05) is a disclaimer with no licence or reuse statement; failure pages and press releases are US Government work (17 U.S.C. 105): record the determination under FREE_PUBLIC_ACCESS, attribute the FDIC, and keep the raw pages in R2."
+      - "Extract facts about the institution only (chartering authority, acquirer, branches, totals, DIF cost); the pages carry FDIC call-centre and media contacts, which are not served."
+    next_action: "Measured 2026-12-05: the CSV lists 579 failures since October 2000 (579 distinct certs, 576 in the BankFind failures API, newest 27-Nov-26); 24 listing pages link a page for all 579 certs (10 new-style, 569 legacy /resources/ pages). Sample of the 60 newest: 60/60 bank pages read (271,322 characters), 24 link an official press release (71,666 characters); in those 24: closing authority named 21, branch count 23, total assets 12, total deposits 12, DIF cost estimate 11, acquirer agreement wording 8. Next: crawl all 579 bank pages, find the press releases that the legacy pages do not link (36 of 60 sampled), and parse the DIF cost estimate against the BankFind COST field."
+  - key: bankfail-fdic-oig-failed-bank-reviews
+    name: "FDIC Office of Inspector General bank-failure reports (material loss reviews, in-depth reviews and failed bank reviews: report number, date, title naming the failed bank and city, PDF narrative of the causes of failure and supervision)"
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: "FDIC Office of Inspector General"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.fdicoig.gov/reports-publications/bank-failures
+      - https://www.fdicoig.gov/information-quality
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_handcheck.json
+    terms:
+      - url: https://www.fdicoig.gov/information-quality
+        quote: "Unless specified, the information presented on this site is considered public information and may be distributed."
+    conditions:
+      - "The listing page notes that organisations named in a report may submit a written response that is appended; archive the appended responses with the report and attribute them to their authors. Reports are redacted by the OIG; do not attempt to recover redacted text."
+    next_action: "Measured 2026-12-05: 13 listing pages, 124 bank-failure reports (98 material loss reviews, 14 in-depth reviews, 12 failed bank reviews), dated 2009-02-18 to 2026-11-02 (106 with a parsed date and report number); 117 titles name the bank's city. Candidate join to BankFind failures by bank name + city + failure within 4 years before the report: 111/124 have exactly one candidate; hand check 20/20. Next: download the report PDFs (text layer) and extract causes of failure, loss amount and supervisory findings; resolve the 13 unmatched titles (multi-bank reports, 'dba' names, missing commas)."
+  - key: bankfail-wikidata-fdic-cert
+    name: "Wikidata items carrying an FDIC Certificate ID (P11175), with dissolved date (P576)"
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: "Wikimedia Foundation (Wikidata community)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Wikidata:Copyright
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-05: 126 items carry P11175 (16 with a dissolved date); 8 certs resolve to a BankFind failure or assistance row; hand check 5/8 the same institution (SVB, Signature, First Republic, Heartland Tri-State, TierOne); 3 are holding-company items or a mis-cited cert (Citigroup, Bank of America, First Fidelity), so a Wikidata cert links only after an entity-level check. Low coverage: use it for cross-references (Wikipedia, LEI, website) on large failures, not as a population source."
+  - key: bankfail-ncua-liquidation-releases
+    name: "NCUA press releases on credit-union liquidations, conservatorships and assisted mergers (free text: credit union, city and state, members, assets, reason, assuming credit union)"
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: "US National Credit Union Administration (press releases)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ncua.gov/news/press-releases
+      - https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes
+    scores:
+      agent_demand: 2
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_handcheck.json
+    terms:
+      - url: https://ncua.gov/privacy
+        quote: "The website privacy policy explains what information is collected about the NCUA's website visitors automatically and why"
+    conditions:
+      - "No reuse or copyright statement was found (ncua.gov/policies answers 404; the privacy page read 2026-12-05 has none); NCUA releases are US Government work: record the determination under FREE_PUBLIC_ACCESS and attribute NCUA."
+      - "Releases on prohibition orders name individuals and are out of scope; keep only releases about an institution."
+    next_action: "Measured 2026-12-05: 14 listing pages, 792 releases (2018 to 2026, 91 in 2026); 48 failure-event releases (20 liquidation or closure, 22 conservatorship, 6 merger), 110,576 characters; 47 give the member count, 34 an asset amount, 30 a reason (insolvency, unsafe and unsound operation, fraud), 42 a city and state, 3 an assuming credit union by wording. Candidate join to the June 2026 FOICU file by name + city: 6/48 (the rest had closed before June 2026), hand check 6/6. Next: link to earlier quarterly call reports to cover pre-2026 liquidations and read the NCUA charter number from the call-report history."
+  - key: dams-usbr-facility-pages
+    name: "Bureau of Reclamation Projects & Facilities dam pages (free-text overview of geology, construction and modifications, plus the cited National ID Number, project, state, coordinates, dimensions and hydraulics)"
+    category: infrastructure
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "US Bureau of Reclamation (Department of the Interior)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.usbr.gov/projects/facilities.php?type=Dam
+      - https://www.usbr.gov/projects/index.php?id=137
+      - https://www.usbr.gov/main/disclaimer.html
+      - https://www.doi.gov/copyright
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/dams_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/dams_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/dams_handcheck.json
+    terms:
+      - url: https://www.doi.gov/copyright
+        quote: "Generally, materials produced by federal agencies are in the public domain and may be reproduced without permission."
+      - url: https://www.usbr.gov/main/disclaimer.html
+        quote: "The Bureau of Reclamation is part of the U. S. Department of the Interior and therefore utilizes the same Disclaimer Policy"
+    conditions:
+      - "Each page embeds a dam photograph as an inline base64 image (about 0.75 MB a page on average): never store, cache or republish the photos (rule 9); keep only the text in R2. DOI notes that not all materials on its sites are public domain."
+      - "The Contact block lists office titles, addresses and phone numbers: do not serve it."
+    next_action: "Measured 2026-12-05: the dam index lists 334 dams; a spread sample of 60 pages (45.5 MB, mostly the embedded photo) gave 57 with an Overview (65,232 characters); in the Overview: geology or foundation 33, dam type wording 33, spillway 23, capacity in acre-feet 21, construction or completion year 13, modification or Safety of Dams work 6. 46/60 cite a National ID Number; 42 resolve to an NID ID (all in the same state; 41 list Reclamation as federal owner; p50 0.108 km, p90 1.147 km apart); 4 cite an ID absent from the NID (WA82901, OK82908, NE82903, NM82924). Next: fetch the remaining 274 pages text-only (strip the image before storing) and extract construction, modification and geology facts."
+  - key: dams-co-dwr-jurisdictional-dams
+    name: "Colorado Division of Water Resources Dam Safety jurisdictional dams (state register: dam id, NID ID, physical status including breached, hazard class, height, storage, last inspection, overall condition, safe-storage restriction)"
+    category: infrastructure
+    structuring: normalization
+    format: structured
+    publisher: "Colorado Department of Natural Resources, Division of Water Resources (Dam Safety)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.colorado.gov/resource/mgjv-xmr5.json
+      - https://data.colorado.gov/Water/DWR-Dam-Safety-Jurisdictional-Dam/mgjv-xmr5/about_data
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/dams_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/dams_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/dams_handcheck.json
+    terms:
+      - url: https://data.colorado.gov/Water/DWR-Dam-Safety-Jurisdictional-Dam/mgjv-xmr5/about_data
+        quote: '"license":{"@type":"CreativeWork","name":"Public Domain"},"dateModified":"2026-12-05T07:04:51+00:00"'
+    conditions:
+      - "The primary_name, primary_contact, inspector and assigned_to columns can name people (owners, contacts, state engineers): never store or serve them; some dams are named after a person, so serve the state dam id and NID ID as the key, not the name alone."
+    next_action: "Measured 2026-12-05: 2,737 dams (2,229 active, 306 breached, 138 never built, 51 abandoned), updated daily (dataset modified 2026-12-05), newest inspection 2026-11-30; 115 under a storage restriction; overall condition on 1,743. 2,165 carry an nid_id; 1,694 resolve to an NID ID (all in Colorado; 1,663 within 1 km, p50 0 km; 1,596 the same completion year). Hand check 23/24. Next: explain the 471 nid_ids that do not resolve (breached or never-built dams the NID dropped?) and serve breached and restricted dams as state-only facts."
+  - key: dams-wikidata-nid-id
+    name: "Wikidata items carrying a National Inventory of Dams ID (P9439)"
+    category: infrastructure
+    structuring: normalization
+    format: structured
+    publisher: "Wikimedia Foundation (Wikidata community)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Wikidata:Copyright
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/dams_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/dams_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/dams_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-05: 46,688 items carry P9439; 44,623 resolve to an NID ID in the 2026-12-03 NID export; hand check 20/20 the same dam (label equals the NID name up to spelling or a 'Dam' suffix). Next: pull the reservoir, river and Wikipedia links and the Quebec Dams Directory ID (P8690) for cross-border coverage."
+
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -23273,3 +23489,137 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-03/cab_measure.json
       - docs/sources/pipeline/evidence/2026-12-03/cab_handcheck.json
     next_action: "Find an open source of EU notified body numbers (NANDO has no documented open export) so the UK body number and EU NB number can be linked declaratively; parse every NRTL notice into (laboratory, action, standard, site, date); retry OSHA's list from another egress; add the UKMCAB feed and profiles to tooling/snapshots/plans.json."
+  - key: bank-failures
+    name: "Bank and credit-union failures: FDIC BankFind failure records linked to the FDIC failure notices and press releases, the FDIC OIG failure reviews, Wikidata and NCUA liquidation releases"
+    category: finance
+    entity: "failure or resolution event of one insured depository institution, identified by its FDIC certificate number (banks) or NCUA charter number (credit unions): institution, city and state, closing date, closing authority, resolution type, acquirer, assets and deposits, estimated cost to the insurance fund, and the inspector-general review of the failure"
+    stage: SCREENED
+    description: "One record per failure or assistance event. FDIC BankFind lists 4,117 events since 1934 by certificate number with resolution type, acquirer and cost; FDIC's failed bank list links a page for each of the 579 failures since 2000, and those pages link the closing press release (closing authority, acquirer, total assets and deposits, estimated DIF cost); the FDIC OIG publishes 124 material loss, in-depth and failed bank reviews; Wikidata cites the FDIC certificate on 126 items; NCUA announces credit-union liquidations and conservatorships in prose. Measured 2026-12-05: 576 of 579 list certs resolve to BankFind; 111 of 124 OIG reviews have exactly one BankFind candidate (hand check 20/20); 8 Wikidata certs resolve (5/8 the same institution)."
+    sources:
+      - fdic-bank-failures
+      - bankfail-fdic-failure-notices
+      - bankfail-fdic-oig-failed-bank-reviews
+      - bankfail-wikidata-fdic-cert
+      - bankfail-ncua-liquidation-releases
+      - ncua-credit-union-call-report
+    join_keys:
+      - key: "cited FDIC certificate number (Wikidata P11175 FDIC Certificate ID = BankFind failures CERT, exact)"
+        between:
+          - bankfail-wikidata-fdic-cert
+          - fdic-bank-failures
+        measured: "8/126 Wikidata items carrying P11175 resolve to a BankFind failure or assistance row (2026-12-05). Hand check 5/8 the same institution; 3 are a holding-company item (Citigroup, Bank of America) or a mis-cited cert (First Fidelity Bank to Commercial Bank, N.A., 1987), so an entity-level check is required before a Wikidata cert links (evidence/2026-12-05/bankfail_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 5
+          checked: 8
+      - key: "FDIC certificate number on the failed bank list (CSV and listing Cert = BankFind failures CERT, exact; the listing links the bank page, which links the press release)"
+        between:
+          - bankfail-fdic-failure-notices
+          - fdic-bank-failures
+        measured: "576/579 failed-bank-list certs (October 2000 to November 2026) resolve to a BankFind failure row; 579/579 certs have a linked bank page; 24 of the 60 newest bank pages link an official press release."
+        mode: declared
+      - key: "OIG report bank and city + failure date window (bank in the report heading, normalised, equal to the BankFind failure; same city; failure within 4 years before the report)"
+        between:
+          - bankfail-fdic-oig-failed-bank-reviews
+          - fdic-bank-failures
+        measured: "111/124 FDIC OIG bank-failure reports have exactly one BankFind candidate; 13 have none (multi-bank reports, 'dba' names, titles without a comma before the city). Hand check 20/20 the same failed bank."
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "credit union name and city (NCUA release, without 'federal credit union', equal to the FOICU CU_NAME and CITY)"
+        between:
+          - bankfail-ncua-liquidation-releases
+          - ncua-credit-union-call-report
+        measured: "6/48 NCUA failure-event releases (2018 to 2026) match one credit union in the June 2026 FOICU file; the others had closed before June 2026. Hand check 6/6."
+        mode: candidate
+        reviewed:
+          correct: 6
+          checked: 6
+    taxonomy:
+      - "event: failure | open-bank assistance | conservatorship | liquidation | assisted merger"
+      - "resolution (FDIC RESTYPE1): purchase and assumption (PA, P&A, PI) | payout (PO) | insured deposit transfer (IDT) | assistance (A/A) | DINB | other"
+      - "closing authority: OCC | state banking department (named) | NCUA"
+      - "insurance fund: DIF | BIF | SAIF | FSLIC | RTC | NCUSIF"
+      - "review: material loss review | in-depth review | failed bank review"
+    agent_questions:
+      - "Which banks failed this year, who acquired their deposits, and what will each failure cost the Deposit Insurance Fund? (measured: 579 failures since 2000 with acquirer; DIF cost estimate in 11 of 24 sampled press releases; COST on 3,480 BankFind rows)"
+      - "What did the inspector general find caused this bank's failure? (measured: 111 of 124 OIG reviews link to one failure)"
+      - "Which credit unions did NCUA liquidate or conserve in 2026, and how many members did they have? (measured: 48 event releases, 47 with a member count)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/bankfail_handcheck.json
+    next_action: "Add '\\bFDIC certificate number\\b' to the declared-identifier list in tooling/test/source-pipeline.test.ts. Crawl all 579 failed-bank pages and their press releases; download the OIG report PDFs; link pre-2026 NCUA liquidations to the quarterly call report of the quarter before closing so the credit-union side joins on CU_NUMBER; the credit-union members do not yet connect to the bank members, which must be resolved before RIGHTS_DETERMINED."
+  - key: dams
+    name: "Dams: the USACE National Inventory of Dams linked to the Bureau of Reclamation dam pages, the Colorado dam-safety register and Wikidata by NID ID"
+    category: infrastructure
+    entity: "dam, identified by its National Inventory of Dams ID: name, owner type, purposes, type, height, storage, hazard potential, condition assessment, inspection and emergency-plan status, state regulatory record (physical status including breached, storage restriction) and the federal operator's narrative of geology, construction and modifications"
+    stage: SCREENED
+    description: "One record per dam. USACE publishes the NID as one CSV (92,670 rows, 91,885 NID IDs, updated 2026-12-03); Reclamation publishes a page per dam (334) with an overview in prose and the NID ID it cites; Colorado DWR publishes its 2,737 jurisdictional dams daily with nid_id, breach status and safe-storage restrictions; Wikidata cites the NID ID (P9439) on 46,688 items. Measured 2026-12-05: 42 of 46 sampled Reclamation NID IDs resolve (p50 0.108 km apart); 1,694 of 2,165 Colorado nid_ids resolve; 44,623 of 46,688 Wikidata NID IDs resolve."
+    sources:
+      - infrastructure-usace-national-inventory-of-dams
+      - dams-usbr-facility-pages
+      - dams-co-dwr-jurisdictional-dams
+      - dams-wikidata-nid-id
+    join_keys:
+      - key: "cited NID ID (Reclamation page 'National ID Number' = NID ID, exact)"
+        between:
+          - dams-usbr-facility-pages
+          - infrastructure-usace-national-inventory-of-dams
+        measured: "42/46 sampled Reclamation dam pages that cite a National ID Number resolve to an NID ID (60 of 334 pages sampled; 46 cite one); all 42 in the same state; coordinates p50 0.108 km, p90 1.147 km apart, 34 within 1 km; 4 cited IDs are absent from the NID. Hand check 20/20 the same dam (evidence/2026-12-05/dams_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "cited NID ID (Colorado DWR nid_id, 'CO' + five digits, = NID ID, exact)"
+        between:
+          - dams-co-dwr-jurisdictional-dams
+          - infrastructure-usace-national-inventory-of-dams
+        measured: "1,694/2,165 Colorado dams with an nid_id resolve to an NID ID; all 1,694 are Colorado rows; 1,663 within 1 km (p50 0 km); 1,596 have the same completion year. Hand check 23/24 the same dam (one state record cites the NID ID of a neighbouring structure)."
+        mode: declared
+        reviewed:
+          correct: 23
+          checked: 24
+      - key: "cited NID ID (Wikidata P9439 National Inventory of Dams ID = NID ID, exact)"
+        between:
+          - dams-wikidata-nid-id
+          - infrastructure-usace-national-inventory-of-dams
+        measured: "44,623/46,688 Wikidata items carrying P9439 resolve to an NID ID in the 2026-12-03 export. Hand check 20/20 the same dam."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+    taxonomy:
+      - "hazard potential: high | significant | low | undetermined (NID); Colorado: high | significant | low | NPH"
+      - "condition assessment: satisfactory | fair | poor | unsatisfactory | not rated"
+      - "physical status: active | breached | never built | abandoned (Colorado)"
+      - "dam type: earth | rockfill | gravity | arch | buttress | other (NID Primary Dam Type)"
+      - "purpose: irrigation | hydroelectric | flood risk reduction | water supply | recreation | fish and wildlife | navigation | other"
+    agent_questions:
+      - "Which high-hazard dams in this county are in poor or unsatisfactory condition, and when were they last inspected? (measured: 17,037 high-hazard NID rows; 9,028 rated poor or unsatisfactory)"
+      - "Which Colorado dams are under a safe-storage restriction or have breached? (measured: 115 restricted, 306 breached)"
+      - "What is the geology and construction history of this Reclamation dam? (measured: 57 of 60 sampled pages have an overview; 33 discuss geology or foundation)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/dams_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/dams_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/dams_handcheck.json
+    next_action: "Add '\\bNID ID\\b' to the declared-identifier list in tooling/test/source-pipeline.test.ts. The NID home page (read 2026-12-05) is a JavaScript application with no terms text: find and quote the NID data-use statement, then write the rights record for infrastructure-usace-national-inventory-of-dams (still UNKNOWN). Fetch the other 274 Reclamation pages text-only; add more state dam-safety registers that carry the NID ID (searched: Ontario's dam inventory and Pennsylvania's historic and breached dams are open-data candidates; California DSOD answered 403); add EIA-860 hydro plants through a source that cites both the NID ID and the EIA plant code."

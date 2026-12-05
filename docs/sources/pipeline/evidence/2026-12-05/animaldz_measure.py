@@ -81,7 +81,8 @@ for i, u in enumerate(en_links):
 dates = sorted(v["confirmed"] for v in boar.values() if v["confirmed"])
 out["giw_wild_boar_2026"] = {"rows_with_adis_number": len(boar), "distinct_national_refs": len({v["national_ref"] for v in boar.values()}),
                              "with_coordinates": sum(1 for v in boar.values() if v["lat"] and v["lon"]),
-                             "confirmation_date_range": [dates[0], dates[-1]] if dates else None,
+                             "confirmation_date_range_2026": [min(d for d in dates if d[:4] == "2026"), max(d for d in dates if d[:4] == "2026")],
+                             "dates_outside_2026": sorted(d for d in dates if d[:4] != "2026"),
                              "voivodeships": len(voiv), "top_voivodeships": voiv.most_common(5),
                              "description_values": desc.most_common(8)}
 
@@ -198,6 +199,7 @@ def adis_blocks(pages):
 def ascii_key(name):
     """ADIS's decoder garbles Polish diacritics, so compare on the ASCII letters only (Morąg -> morg, ADIS 'Moräg' -> morg)."""
     name = re.sub(r"\s*\((rural|urban)\)\s*$", "", name)
+    name = re.sub(r"^(miasto|gmina)\s+", "", name.strip(), flags=re.I)
     return "".join(ch for ch in name.lower() if "a" <= ch <= "z")
 
 
@@ -205,16 +207,19 @@ adis_body = s.get("adis_current_year.pdf", "https://webgate.ec.europa.eu/tracesn
 pages = pdf_items(adis_body)
 blocks = adis_blocks(pages)
 period = re.search(r"Reporting period: (\S+) - (\S+)", " ".join(st for p in pages[:1] for _, _, st in p))
-# A block that continues on the next line group inherits the disease label of the block before it.
-label, ref_block, group_of, group_admins, g = "", {}, [], collections.defaultdict(set), -1
+# A long block continues over several line groups; a continuation group starts with a reference and inherits the
+# disease label of the last labelled group with the same country-disease prefix (e.g. PL-ASF).
+ref_block, group_of, group_admins, last_label = {}, [], collections.defaultdict(set), {}
 for i, bl in enumerate(blocks):
-    if bl["text"][:2].isalpha() and not REF.match(bl["text"].replace(" ", "")):
-        label = bl["text"].split("  ")[0]
-        g += 1
-    group_of.append(g)
-    group_admins[g] |= {ascii_key(a) for a in bl["admins"]}
+    prefix = bl["refs"][0].rsplit("-", 2)[0] if bl["refs"] else None
+    own = re.match(r"([A-Za-z][^,]*?)\s*(?=[A-Z]{2}-[A-Z])", bl["text"])
+    if prefix and own:
+        last_label[prefix] = own.group(1).strip()
+    key = (prefix, last_label.get(prefix, ""))
+    group_of.append(key)
+    group_admins[key] |= {ascii_key(a) for a in bl["admins"]}
     for r in bl["refs"]:
-        ref_block[r] = (i, label)
+        ref_block[r] = (i, key[1])
 pl_asf = [r for r in ref_block if r.startswith("PL-ASF-2026-")]
 out["adis_current_year"] = {"bytes": len(adis_body), "pages": len(pages), "reporting_period": period.groups() if period else None,
                             "references": len(ref_block), "pl_asf_refs": len(pl_asf),

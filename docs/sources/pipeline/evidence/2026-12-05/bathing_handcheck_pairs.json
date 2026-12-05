@@ -1,0 +1,386 @@
+{
+ "sh_bfg": [
+  {
+   "id": "DESH_PR_0008",
+   "sh_name": "WAKENITZ;EICHHOLZ;BADESTELLE KLEINER SEE",
+   "sh_gemeinde": "Lübeck-St.Gertrud",
+   "sh_kreis": "Lübeck, Hansestadt",
+   "bfg_name": "WAKENITZ;EICHHOLZ;BADESTELLE KLEINER SEE",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 199.3,
+   "sh_description": "Die Badestelle befindet sich am Ostufer der an dieser Stelle zum 'Kleinen See' aufgeweiteten Wakenitz ca. 5 km südöstlich der Lübecker Altstadt."
+  },
+  {
+   "id": "DESH_PR_0221",
+   "sh_name": "BORGSTEDTER ENGE;BORGSTEDT",
+   "sh_gemeinde": "Borgstedt",
+   "sh_kreis": "Rendsburg-Eckernförde",
+   "bfg_name": "BORGSTEDTER ENGE;BORGSTEDT",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 197.3,
+   "sh_description": "Die Badestelle befindet sich in Borgstedt nordöstlich der Stadt Rendsburg unweit der Autobahnbrücke über den Nord-Ostsee-Kanal (Rader Hochbrücke). Das als Borgs"
+  },
+  {
+   "id": "DESH_PR_0347",
+   "sh_name": "EINFELDER SEE;DORFBUCHT",
+   "sh_gemeinde": "Neumünster-Einfeld",
+   "sh_kreis": "Neumünster, Stadt",
+   "bfg_name": "EINFELDER SEE;DORFBUCHT",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 193.4,
+   "sh_description": "Die Badestelle wurde zur Badesiason 2016 von der Badestelle \"Minigolfplatz\" abgetrennt und neu angemeldet. Die Badestelle befindet sich am Westufer des Einfelde"
+  },
+  {
+   "id": "DESH_PR_0012",
+   "sh_name": "EINFELDER SEE;EINFELD;MINIGOLFPLATZ",
+   "sh_gemeinde": "Neumünster-Einfeld",
+   "sh_kreis": "Neumünster, Stadt",
+   "bfg_name": "EINFELDER SEE;EINFELD;MINIGOLFPLATZ",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 201.2,
+   "sh_description": "Die Badestelle befindet sich am Ostufer des Einfelder Sees nördlich des Stadtzentrums von Neumünster. Die erforderliche Infrastruktur ist vorhanden."
+  },
+  {
+   "id": "DESH_PR_0010",
+   "sh_name": "WAKENITZ;ST. JUERGEN;BADEANSTALT FALKENWIESE",
+   "sh_gemeinde": "Lübeck-St.Jürgen",
+   "sh_kreis": "Lübeck, Hansestadt",
+   "bfg_name": "WAKENITZ;ST. JUERGEN;BADEANSTALT FALKENWIESE",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 192.5,
+   "sh_description": "Die Badeanstalt im nördlichen Teil der an dieser Stelle aufgeweiteten Wakenitz (Westufer) befindet sich ca. 1 skm östlich der Lübecker Altstadt. Die Anlage biet"
+  },
+  {
+   "id": "DESH_PR_0353",
+   "sh_name": "RATZEBURGER SEE;GROSS SARAU",
+   "sh_gemeinde": "Groß Sarau",
+   "sh_kreis": "Herzogtum Lauenburg",
+   "bfg_name": "RATZEBURGER SEE;GROSS SARAU",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 198.2,
+   "sh_description": "Die Badeanstalt befindet sich in der Ortslage der Gemeinde Groß Sarau am Westufer des Großen Ratzeburger Sees, ca. 10 km nördlich der Stadt Ratzeburg. Eine Beau"
+  },
+  {
+   "id": "DESH_PR_0213",
+   "sh_name": "OWSCHLAGER SEE;OWSCHLAG",
+   "sh_gemeinde": "Owschlag",
+   "sh_kreis": "Rendsburg-Eckernförde",
+   "bfg_name": "OWSCHLAGER SEE;OWSCHLAG",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 200.4,
+   "sh_description": "Die Badestelle befindet sich am Ostufer des 'Owschlager Sees' südlich der Ortschaft Owschlag. Hunde sind unerwünscht."
+  },
+  {
+   "id": "DESH_PR_0239",
+   "sh_name": "BORDESHOLMER SEE;BADESTELLE BORDESHOLM",
+   "sh_gemeinde": "Bordesholm",
+   "sh_kreis": "Rendsburg-Eckernförde",
+   "bfg_name": "BORDESHOLMER SEE;BADEANSTALT BORDESHOLM",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 195.1,
+   "sh_description": "Die Badestelle liegt am Nordostufer des Bordesholmer Sees im westlichen Teil der Ortschaft Bordesholm. Es ist eine gute Infrastruktur vorhanden. Die Badeaufsich"
+  },
+  {
+   "id": "DESH_PR_0307",
+   "sh_name": "NEVERSDORFER SEE;LEEZEN;SEESTRASSE",
+   "sh_gemeinde": "Leezen",
+   "sh_kreis": "Segeberg",
+   "bfg_name": "NEVERSDORFER SEE;LEEZEN;SEESTRASSE",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 193.5,
+   "sh_description": "Die Badestelle befindet sich am Westufer des Neversdorfer Sees in der Ortschaft Leezen unterhalb der Schule. Das Stadtzentrum Bad Segebergs ist ca. 9km nordöstl"
+  },
+  {
+   "id": "DESH_PR_0103",
+   "sh_name": "KELLERSEE;FISSAU;CP KELLERSEE",
+   "sh_gemeinde": "Eutin, Stadt",
+   "sh_kreis": "Ostholstein",
+   "bfg_name": "KELLERSEE;FISSAU;CP KELLERSEE",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 204.5,
+   "sh_description": "Diese ostwärts ausgerichtete Badestelle gehört zum idyllisch gelegenen, kleinen Naturpark-Campingplatz Prinzenholz in Eutin und ist von Landseite aus nur über d"
+  },
+  {
+   "id": "DESH_PR_0057",
+   "sh_name": "NORDS;HAMBURGER HALLIG",
+   "sh_gemeinde": "Reußenköge",
+   "sh_kreis": "Nordfriesland",
+   "bfg_name": "NORDS;HAMBURGER HALLIG",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 199.5,
+   "sh_description": "Die einfach ausgestattete Badestelle befindet sich an der Westküste der Hamburger Hallig, die vom Festland über einen Fuß-/Radweg zu erreichen ist."
+  },
+  {
+   "id": "DESH_PR_0283",
+   "sh_name": "ARENHOLZER SEE;LUERSCHAU",
+   "sh_gemeinde": "Lürschau",
+   "sh_kreis": "Schleswig-Flensburg",
+   "bfg_name": "ARENHOLZER SEE;LUERSCHAU",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 205.1,
+   "sh_description": "Die Badestelle befindet sich am Nordostufer des Arenholzer Sees ca. 3 km nördlich der Stadt Schleswig und ist unweit der B76 nach Flensburg gelegen.<br><br>"
+  },
+  {
+   "id": "DESH_PR_0301",
+   "sh_name": "IHLSEE;BAD SEGEBERG;BADEANSTALT",
+   "sh_gemeinde": "Bad Segeberg, Stadt",
+   "sh_kreis": "Segeberg",
+   "bfg_name": "IHLSEE;BAD SEGEBERG;BADEANSTALT",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 198.6,
+   "sh_description": "Die Badestelle befindet sich am Ostufer des nährstoffarmen Ihlsees. Die notwendige Infrastruktur ist vorhanden, die Parkmöglichkeiten sind begrenzt und entfernt"
+  },
+  {
+   "id": "DESH_PR_0039",
+   "sh_name": "LANZER SEE;BASEDOW;AM CAMPINGPLATZ",
+   "sh_gemeinde": "Basedow",
+   "sh_kreis": "Herzogtum Lauenburg",
+   "bfg_name": "LANZER SEE;BASEDOW;AM CAMPINGPLATZ",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 189.3,
+   "sh_description": "Die Badestelle am Südufer des Lanzer Sees befindet sich ca. 5 km nördlich der Stadt Lauenburg. Der See geht direkt in den Elbe-Lübeck-Kanal über. Der Campingpla"
+  },
+  {
+   "id": "DESH_PR_0348",
+   "sh_name": "FLEMHUDER SEE;KRUMMWISCH;NATURISTCAMPING",
+   "sh_gemeinde": "Krummwisch",
+   "sh_kreis": "Rendsburg-Eckernförde",
+   "bfg_name": "FLEMHUDER SEE;KRUMMWISCH;NATURISTCAMPING",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 198.3,
+   "sh_description": "Die Badestelle liegt am Westufer des Flemhuder Sees und ist ausschließlich den Gästen des Naturist Campings vorbehalten. Der Seegrund ist sandig und rasch abfal"
+  },
+  {
+   "id": "DESH_PR_0144",
+   "sh_name": "OSTS;HOHWACHT;KURSTRAND",
+   "sh_gemeinde": "Hohwacht (Ostsee)",
+   "sh_kreis": "Plön",
+   "bfg_name": "OSTS;HOHWACHT;KURSTRAND",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 206.5,
+   "sh_description": "Der Ostseebadestrand der Gemeinde Hohwacht befindet sich an der Südwestküste der Hohwachter Bucht ca. 7 km nordöstlich der Stadt Lütjenburg. Die erforderliche I"
+  },
+  {
+   "id": "DESH_PR_0080",
+   "sh_name": "OSTS;NIENDORF",
+   "sh_gemeinde": "Timmendorfer Strand",
+   "sh_kreis": "Ostholstein",
+   "bfg_name": "OSTS;NIENDORF",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 194.0,
+   "sh_description": "Der Ostseebadestrand befindet sich in der Ortschaft Niendorf zwischen Travemünde und Timmendorfer Strand in Nachbarschaft des Yacht- und Fischereihafens. Der fe"
+  },
+  {
+   "id": "DESH_PR_0300",
+   "sh_name": "KLUETHSEE;QUAAL",
+   "sh_gemeinde": "Rohlstorf",
+   "sh_kreis": "Segeberg",
+   "bfg_name": "KLUETHSEE;QUAAL",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 199.4,
+   "sh_description": "Die Badestelle befindet sich am Südufer des ca. 4 km nordöstlich der Stadt Bad Segeberg gelegenen Klüthsees, der sich nördlich an den Gr. Segeberger See anschli"
+  },
+  {
+   "id": "DESH_PR_0014",
+   "sh_name": "NORDS;WESSELBURENERKOOG",
+   "sh_gemeinde": "Wesselburenerkoog",
+   "sh_kreis": "Dithmarschen",
+   "bfg_name": "NORDS;WESSELBURENERKOOG",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 194.5,
+   "sh_description": "Die Badestelle befindet sich an der Nordsee direkt südlich des Eidersperrwerkes im Wesselburener Koog."
+  },
+  {
+   "id": "DESH_PR_0217",
+   "sh_name": "WITTENSEE;GROSS WITTENSEE;GEMEINDEBADESTELLE",
+   "sh_gemeinde": "Groß Wittensee",
+   "sh_kreis": "Rendsburg-Eckernförde",
+   "bfg_name": "WITTENSEE;GROSS WITTENSEE;GEMEINDEBADESTELLE",
+   "bfg_authority": "Landesamt für soziale Dienste Schleswig-Holstein",
+   "distance_m": 196.2,
+   "sh_description": "Die Badestelle befindet sich am Nordufer des Wittensees im Ort Groß Wittensee. Die Badestelle ist in unmittelbarer Nähe der B 203 und somit gut erreichbar. Hund"
+  }
+ ],
+ "nrw_bfg": [
+  {
+   "id": "DENW_PR_0059",
+   "nrw_site": "Strandbad Körbecke Nord",
+   "nrw_water": "Möhnesee",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "MÖHNESEE/STRANDBAD KÖRBECKE NORD",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 4.9
+  },
+  {
+   "id": "DENW_PR_0054",
+   "nrw_site": "DLRG",
+   "nrw_water": "Listertalsperre",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "LISTERTALSPERRE/DLRG",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 5.1
+  },
+  {
+   "id": "DENW_PR_0121",
+   "nrw_site": "Strandbad Am Heidweiher",
+   "nrw_water": "Heidweiher",
+   "nrw_class_2025": "noch keine Bewertung",
+   "bfg_name": "HEIDWEIHER/STRANDBAD AM HEIDWEIHER",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 16.0
+  },
+  {
+   "id": "DENW_PR_0057",
+   "nrw_site": "Badestrand",
+   "nrw_water": "Millinger Meer",
+   "nrw_class_2025": "gute Wasserqualität",
+   "bfg_name": "MILLINGER MEER/BADESTRAND",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 8.1
+  },
+  {
+   "id": "DENW_PR_0046",
+   "nrw_site": "Niedersfeld",
+   "nrw_water": "Hillebachsee",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "HILLEBACHSEE/NIEDERSFELD",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 10.0
+  },
+  {
+   "id": "DENW_PR_0107",
+   "nrw_site": "Mauer",
+   "nrw_water": "Bruchertalsperre",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "BRUCHERTALSPERRE/MAUER",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 5.5
+  },
+  {
+   "id": "DENW_PR_0032",
+   "nrw_site": "Badestrand",
+   "nrw_water": "Freilinger See",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "FREILINGER SEE/BADESTRAND",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 3.4
+  },
+  {
+   "id": "DENW_PR_0047",
+   "nrw_site": "Mitte Badezone",
+   "nrw_water": "Horstmarer See",
+   "nrw_class_2025": "ausreichende Wasserqualität",
+   "bfg_name": "HORSTMARER SEE/MITTE BADEZONE",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 11.4
+  },
+  {
+   "id": "DENW_PR_0013",
+   "nrw_site": "Steg",
+   "nrw_water": "Badeweiher",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "BADEWEIHER/STEG",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 11.0
+  },
+  {
+   "id": "DENW_PR_0006",
+   "nrw_site": "Am Sprungbrett",
+   "nrw_water": "Naturfreibad Heil",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "NATURFREIBAD HEIL/AM SPRUNGBRETT",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 6.9
+  },
+  {
+   "id": "DENW_PR_0026",
+   "nrw_site": "Südlicher See",
+   "nrw_water": "Großer Weserbogen",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "GROßER WESERBOGEN/SUEDLICHER SEE",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 9.1
+  },
+  {
+   "id": "DENW_PR_0112",
+   "nrw_site": "Schnütgenhof",
+   "nrw_water": "Biggesee",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "BIGGESEE/SCHNUETGENHOF",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 1.8
+  },
+  {
+   "id": "DENW_PR_0039",
+   "nrw_site": "Mittlere Badezone",
+   "nrw_water": "Glörtalsperre",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "GLÖRTALSPERRE/MITTLERE BADEZONE",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 4.7
+  },
+  {
+   "id": "DENW_PR_0100",
+   "nrw_site": "Käfernberg",
+   "nrw_water": "Bevertalsperre",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "BEVERTALSPERRE/KAEFERNBERG",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 4.9
+  },
+  {
+   "id": "DENW_PR_0045",
+   "nrw_site": "Berghauser Bucht",
+   "nrw_water": "Hennetalsperre",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "HENNETALSPERRE/BERGHAUSER BUCHT",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 7.4
+  },
+  {
+   "id": "DENW_PR_0071",
+   "nrw_site": "Badebereich",
+   "nrw_water": "See am Kleihügel",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "SEE AM KLEIHÜGEL/BADEBEREICH",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 6.6
+  },
+  {
+   "id": "DENW_PR_0114",
+   "nrw_site": "Woffelsbacher Bucht",
+   "nrw_water": "Rurtalsperre Schwammenauel",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "WOFFELSBACHER BUCHT",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 6.2
+  },
+  {
+   "id": "DENW_PR_0118",
+   "nrw_site": "Badestelle",
+   "nrw_water": "Esmecke-Stausee (Einbergsee)",
+   "nrw_class_2025": "noch keine Bewertung",
+   "bfg_name": "ESMECKE-STAUSEE (EINBERGSEE)/BADESTELLE",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 37.6
+  },
+  {
+   "id": "DENW_PR_0077",
+   "nrw_site": "Waldfreibad",
+   "nrw_water": "Ternscher See",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "TERNSCHER SEE/WALDFREIBAD",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 11.4
+  },
+  {
+   "id": "DENW_PR_0088",
+   "nrw_site": "Freibad",
+   "nrw_water": "Wolfssee",
+   "nrw_class_2025": "ausgezeichnete Wasserqualität",
+   "bfg_name": "WOLFSSEE/FREIBAD",
+   "bfg_authority": "Landesamt für Natur, Umwelt und Verbraucherschutz NRW",
+   "distance_m": 5.6
+  }
+ ]
+}
