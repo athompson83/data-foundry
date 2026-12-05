@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "d30859504e8cb710c57b65251a82682eb02ea8f70e4335853c92a98d24c85ce8",
+  "registry_sha256": "75e3c407fcc09bce84135dd855fe23c9279e5ec0c0fa16bac9589a0b219fa38c",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -67,7 +67,8 @@
         "appliance-brand-ownership",
         "fr-rappelconso-v2",
         "ca-tc-vehicle-recalls-database",
-        "jp-caa-recall-information-site"
+        "jp-caa-recall-information-site",
+        "widen-ie-ccpc-product-safety-notices"
       ]
     },
     "home-equipment-model-registry": {
@@ -1409,6 +1410,24 @@
         "dams-usbr-facility-pages",
         "dams-co-dwr-jurisdictional-dams",
         "dams-wikidata-nid-id"
+      ]
+    },
+    "oil-gas-wells": {
+      "name": "Oil and gas wells: Colorado ECMC well records linked to the FracFocus fracturing disclosures and the ECMC spill reports that cite their API well numbers",
+      "stage": "SCREENED",
+      "sources": [
+        "wells-co-ecmc-well-spots",
+        "wells-fracfocus-disclosure-list",
+        "wells-co-ecmc-spill-reports"
+      ]
+    },
+    "hospitals": {
+      "name": "Hospitals: CMS hospital records linked to the CMS-2567 statements of deficiencies and to California's licensed facility listing through the CMS Certification Number",
+      "stage": "SCREENED",
+      "sources": [
+        "hosp-cms-hospital-general-information",
+        "hosp-cms-qcor-hospital-2567-deficiencies",
+        "hosp-cdph-licensed-facility-listing"
       ]
     }
   },
@@ -11348,6 +11367,110 @@
       "stage": "SCREENED",
       "format": "structured",
       "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "widen-ie-ccpc-product-safety-notices": {
+      "name": "Ireland CCPC product recalls and product safety information notices (ccpc.ie Sitefinity REST API, notice text with brand, model, batch and barcode)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Competition and Consumer Protection Commission (Ireland)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wells-co-ecmc-well-spots": {
+      "name": "Colorado Energy and Carbon Management Commission (ECMC) well spots: one record per permitted or drilled oil, gas, injection or other well, keyed by API well number (05-county-sequence), with operator, well name and number, spud date, depths, field, facility status, well class and surface location",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Colorado Energy and Carbon Management Commission (ECMC, formerly COGCC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wells-co-ecmc-spill-reports": {
+      "name": "Colorado ECMC spill and release reports (Form 19 initial and supplemental reports): facility, API well number, volumes by fluid, impacted media, and free-text spill description, root cause, preventative measures and additional details",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Colorado Energy and Carbon Management Commission (ECMC, formerly COGCC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wells-fracfocus-disclosure-list": {
+      "name": "FracFocus Chemical Disclosure Registry, disclosure list: one row per hydraulic-fracturing disclosure with the 14-digit API well number, state, county, operator, well name, job dates, true vertical depth, base water volume and federal or Indian land flags",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "FracFocus (Ground Water Protection Council and Interstate Oil and Gas Compact Commission)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wells-boem-gulf-boreholes": {
+      "name": "BOEM/BSEE Gulf of America OCS borehole file: one row per borehole with the 12-digit API well number, lease, area and block, operator, spud and total-depth dates, depths, water depth, status and surface and bottom-hole coordinates",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Bureau of Ocean Energy Management (BOEM) and Bureau of Safety and Environmental Enforcement (BSEE) data center",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hosp-cms-hospital-general-information": {
+      "name": "CMS Hospital General Information (Provider Data Catalog xubh-q36u): one row per Medicare-registered hospital with its CMS Certification Number (CCN), name, address, hospital type, ownership, emergency services and overall star rating",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Centers for Medicare & Medicaid Services (CMS)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hosp-cms-qcor-hospital-2567-deficiencies": {
+      "name": "CMS QCOR hospital Statements of Deficiencies (CMS-2567), 2010 to 2026: one row per cited deficiency tag with CCN, survey event, survey date and type, tag, tag type and the full free-text deficiency statement",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Centers for Medicare & Medicaid Services (CMS), Quality, Certification and Oversight Reports (QCOR)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hosp-cdph-licensed-facility-listing": {
+      "name": "California Department of Public Health licensed and certified healthcare facility listing (CHHS Open Data, monthly): one row per licensed or certified facility with CDPH facility id, CCN, NPI, HCAI id, licence number and status, facility type, bed capacity, trauma level, critical-access flag and coordinates",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "California Department of Public Health, Center for Health Care Quality (Licensing and Certification)",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [

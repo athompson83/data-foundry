@@ -17258,6 +17258,206 @@ candidates:
       - url: https://www.ccpc.ie/legal
         quote: "Not use the information for the principal purpose of advertising or promoting a particular product or service"
     next_action: "Screened 2026-12-05: the Sitefinity OData API answers with no login, key or CAPTCHA ($count 833; $top is capped at 100 and $skip returned repeated pages, so the script pages by PublicationDate). 833 notices 2023-01-04 to 2026-12-02 (2023 279, 2024 143, 2025 161, 2026 250): 395 product recalls and 438 product safety information notices (many on Amazon, Temu or AliExpress listings). Content is HTML free text (823,482 characters, median 874): model 508, batch or lot 425, barcode/EAN word 338, check-digit-valid GTIN 180 notices (442 distinct). No notice cites a Safety Gate case number (0 A12/ or SR/ numbers). GTIN join: 95/180 notices with a valid GTIN match a Safety Gate alert (112 pairs, 103 alerts, 58 notified by Ireland; median 20 days apart); 20/20 hand-checked pairs are the same product. Next: parse brand, model, batch, units sold in Ireland and remedy from the notice text, and measure GTIN joins to UK OPSS and RappelConso."
+  - key: wells-co-ecmc-well-spots
+    name: "Colorado Energy and Carbon Management Commission (ECMC) well spots: one record per permitted or drilled oil, gas, injection or other well, keyed by API well number (05-county-sequence), with operator, well name and number, spud date, depths, field, facility status, well class and surface location"
+    category: energy
+    structuring: normalization
+    format: structured
+    publisher: "Colorado Energy and Carbon Management Commission (ECMC, formerly COGCC)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ecmc.state.co.us/documents/data/downloads/gis/WELLS_SHP.ZIP
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/wells_handcheck.json
+    conditions:
+      - "The ECMC download page (https://ecmc.colorado.gov/data-maps-reports/downloadable-data-documents) answered HTTP 403 from this egress, so no terms were read. The shapefile is a free public download with no login, so it is presumed usable under ADR-0018; read the state's terms from another route and record them before EVIDENCED."
+      - "State work: the US government-work designation does not apply. Attribute ECMC and keep the API well number as the key."
+    next_action: "Measured 2026-12-05: WELLS_SHP.ZIP (15,771,008 bytes, DBF dated 2026-12-04, updated daily) holds 124,502 wells, 124,486 distinct API numbers (all of the form 05-ccc-sssss), every row with coordinates; 3,625 operators; status PA 55,962, PR 36,012, AL 22,454, SI 6,075; spud dates 1898 to 2026 (707 in 2025, 617 in 2026; the newest, 2026-12-21, is a planned date), newest status date 2026-12-07. Next: add to tooling/snapshots/plans.json and archive the daily ZIP in R2."
+  - key: wells-co-ecmc-spill-reports
+    name: "Colorado ECMC spill and release reports (Form 19 initial and supplemental reports): facility, API well number, volumes by fluid, impacted media, and free-text spill description, root cause, preventative measures and additional details"
+    category: energy
+    structuring: event-extraction
+    format: free-text
+    publisher: "Colorado Energy and Carbon Management Commission (ECMC, formerly COGCC)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ecmc.state.co.us/documents/data/downloads/environmental/SPILLS.zip
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 5
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.json
+    conditions:
+      - "No terms page was readable (the ECMC download page answered HTTP 403 from this egress). Free public download with no login, presumed usable under ADR-0018; record the state's terms before EVIDENCED and attribute ECMC."
+      - "Serve facts about the facility and the release only. The free text may mention landowners or neighbours by name: run a person-name screen before any text is published, and never publish the text verbatim without it."
+    next_action: "Measured 2026-12-05: SPILLS.zip (11,928,745 bytes, workbook dated 2026-12-02) holds 21,542 report rows (21,516 document numbers, 11,257 tracking numbers; 4,248 initial, 7,013 initial with supplemental, 10,281 supplemental), discovery dates 1994-11-14 to 2026-11-26, 4,154 initial reports in 2025 and 2,338 in 2026; top facility types tank battery 6,327, well 4,219, flowline system 2,642. Free text: every row has a spill description (10,472,724 characters); root cause 13,426 rows (2,953,456), preventative measures 13,347 (2,556,318), additional details 9,123 (1,924,562). Regex rows: 7,900 tank or separator, 6,664 flowline or pipeline, 6,636 corrosion, failure or leak, 6,097 groundwater, 5,608 produced water, 5,448 a volume in barrels, 1,609 a creek, river, pond or wildlife, 341 an API number in the text. 7,082 rows carry a structured API well number (3,669 distinct, all resolve to an ECMC well). Next: archive monthly and extract cause, equipment, fluid and volume from the text."
+  - key: wells-fracfocus-disclosure-list
+    name: "FracFocus Chemical Disclosure Registry, disclosure list: one row per hydraulic-fracturing disclosure with the 14-digit API well number, state, county, operator, well name, job dates, true vertical depth, base water volume and federal or Indian land flags"
+    category: energy
+    structuring: normalization
+    format: structured
+    publisher: "FracFocus (Ground Water Protection Council and Interstate Oil and Gas Compact Commission)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.fracfocusdata.org/digitaldownload/FracFocusCSV.zip
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/wells_handcheck.json
+    conditions:
+      - "fracfocus.org (the data-download and terms pages) answered HTTP 403 to the declared User-Agent; the download host fracfocusdata.org answers with no login. A separate fetch of https://fracfocus.org/data-download (not through the scout helper, so not quoted as terms) reports a click-through 'data limitations and terms of use' that lets the data be aggregated or combined with other datasets but not altered. Read and quote those terms from a reachable route before EVIDENCED; until then store and serve FracFocus values verbatim beside any normalised value and attribute FracFocus."
+      - "Data are operator-submitted and FracFocus disclaims warranty: label them as operator-reported disclosures."
+      - "FracFocus is a non-profit registry run by two state-government organisations, not a US government work."
+    next_action: "Measured 2026-12-05: FracFocusCSV.zip is 445,128,506 bytes (last modified 2026-12-05, updated five days a week) with 18 members; only DisclosureList_1.csv (16,454,222 bytes compressed, 61,951,569 bytes) was fetched by HTTP range request. 253,099 disclosures (253,099 distinct ids), 240,810 distinct 14-digit API numbers, 253,095 well formed; Texas 124,360, Colorado 22,361, Oklahoma 20,654, North Dakota 18,885, New Mexico 18,267, Pennsylvania 11,999; 18,631 flagged federal and 1,877 Indian; 11,953 jobs started in 2025 and 8,492 in 2026. Next: read the terms, then range-fetch the 15 FracFocusRegistry chemical files for the ingredient records."
+  - key: wells-boem-gulf-boreholes
+    name: "BOEM/BSEE Gulf of America OCS borehole file: one row per borehole with the 12-digit API well number, lease, area and block, operator, spud and total-depth dates, depths, water depth, status and surface and bottom-hole coordinates"
+    category: energy
+    structuring: normalization
+    format: structured
+    publisher: "Bureau of Ocean Energy Management (BOEM) and Bureau of Safety and Environmental Enforcement (BSEE) data center"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.data.boem.gov/Well/Files/BoreholeRawData.zip
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+      - url: https://www.data.boem.gov/Main/HtmlPage.aspx?page=Disclaimer
+        quote: "This accessible computer data is from a working database which is derived by entering data from documents submitted to the Federal Government from oil companies, other Government Agencies, and/or the public."
+    next_action: "Measured 2026-12-05: BoreholeRawData.zip (3,490,246 bytes, file dated 2026-12-05; data.bsee.gov serves the identical file) holds 57,528 boreholes, 57,528 distinct 12-digit API numbers (state code 17: 41,123, 60: 7,631, 42: 6,836); status PA 31,347, ST 17,804, COM 4,218, TA 3,012; spud dates 1947-05-10 to 2026-11-07 (112 in 2025, 99 in 2026). None of the 57,528 API numbers appears in the FracFocus disclosure list, so it is not yet a member of oil-gas-wells. Next: link it to the BSEE eWell Well Activity Reports (eWellWARRawData.zip, 130,973,316 bytes, free-text daily operations) and the Louisiana and Texas state-water wells."
+  - key: hosp-cms-hospital-general-information
+    name: "CMS Hospital General Information (Provider Data Catalog xubh-q36u): one row per Medicare-registered hospital with its CMS Certification Number (CCN), name, address, hospital type, ownership, emergency services and overall star rating"
+    category: health
+    structuring: normalization
+    format: structured
+    publisher: "Centers for Medicare & Medicaid Services (CMS)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u
+      - https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    conditions:
+      - "The DKAN metastore entry states no licence field; CMS data are US Government work. Attribute CMS and do not imply endorsement. The CSV file name changes with each release, so read the current downloadURL from the metastore."
+    next_action: "Measured 2026-12-05: metastore modified 2026-10-26, released 2026-11-12 (quarterly refresh). 5,435 hospitals, 5,435 distinct CCNs, 56 states and territories; Acute Care 3,094, Critical Access 1,386, Psychiatric 632, VA 132, Childrens 94, Rural Emergency 49, DoD 32; 4,501 with emergency services, 3,166 with a star rating; 378 in California. Next: add to tooling/snapshots/plans.json and archive each quarterly release in R2."
+  - key: hosp-cms-qcor-hospital-2567-deficiencies
+    name: "CMS QCOR hospital Statements of Deficiencies (CMS-2567), 2010 to 2026: one row per cited deficiency tag with CCN, survey event, survey date and type, tag, tag type and the full free-text deficiency statement"
+    category: health
+    structuring: event-extraction
+    format: free-text
+    publisher: "Centers for Medicare & Medicaid Services (CMS), Quality, Certification and Oversight Reports (QCOR)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://qcor.cms.gov/downloadHospital2567
+      - https://qcor.cms.gov/Hospital_2567_Reports?page=1
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 5
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+      - url: https://qcor.cms.gov/main.jsp
+        quote: "Statement of Deficiency Text reports are now available for certain provider types."
+    conditions:
+      - "The statements identify patients and staff by number or role (69,159 rows match 'Patient #n'). Publish only extracted facts (tag, finding category, harm level, dates), never the verbatim text, until a person-name and quasi-identifier screen has run on it."
+      - "The extract is one 249,541,914-byte XLSX (1,210,085,150 bytes of sheet XML): parse it streaming, and archive the raw file in R2 each refresh."
+    next_action: "Measured 2026-12-05: Hospital_2567s_2010_to_2026YTD.xlsx (sheet dated 2026-12-02) holds 284,391 deficiency rows, 6,952 distinct CCNs, 79,467 survey events, surveys 2010-01-04 to 2026-09-14 (15,077 rows in 2025, 8,335 in 2026); Complaint 138,966, Standard 134,228; tags A 175,885, K (Life Safety Code) 61,209, C (CAH) 30,057; Condition-level 20,046. 284,280 rows carry text (875,564,717 characters). Regex rows: 199,841 record review, interview or observation; 69,159 a numbered patient; 40,342 the emergency department; 34,329 medication; 28,853 transfer; 21,066 infection control; 17,824 restraint or seclusion; 11,501 suicide or ligature; 11,173 a fall; 7,883 immediate jeopardy. 5,017 of the CCNs are in CMS Hospital General Information. Next: extract finding category and harm from the text, keyed by CCN and survey event."
+  - key: hosp-cdph-licensed-facility-listing
+    name: "California Department of Public Health licensed and certified healthcare facility listing (CHHS Open Data, monthly): one row per licensed or certified facility with CDPH facility id, CCN, NPI, HCAI id, licence number and status, facility type, bed capacity, trauma level, critical-access flag and coordinates"
+    category: health
+    structuring: normalization
+    format: structured
+    publisher: "California Department of Public Health, Center for Health Care Quality (Licensing and Certification)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://data.chhs.ca.gov/api/3/action/package_show?id=healthcare-facility-locations
+      - https://data.chhs.ca.gov/dataset/3b5b80e8-6b8d-4715-b3c0-2699af6e72e5/resource/f0ae5731-fef8-417f-839d-54a0ed3a126e/download/health_facility_locations.csv
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_handcheck.json
+    conditions:
+      - "The package's data_license is 'Terms of Use' with no licence id, and https://data.chhs.ca.gov/pages/terms answered HTTP 403 from this egress, so the terms were not read. Free public download with no login, presumed usable under ADR-0018; read and quote the CHHS terms before EVIDENCED and attribute CDPH."
+      - "Drop FACADMIN (administrator name), CONTACT_EMAIL, CONTACT_FAX and CONTACT_PHONE_NUMBER at ingest; they are never stored or served."
+    next_action: "Measured 2026-12-05: the CSV (7,424,889 bytes, DATA_DATE 2026-11-30, monthly) lists 14,878 facilities, 11,008 with a CCN (10,230 distinct); HHA 4,064, community clinics 2,641, hospice 1,939, SNF 1,188, ASC 962, GACH 414. Hospitals (GACH, AH, APH, CHSH): 534 rows, 478 with a CCN (393 distinct), 462 with an HCAI id, 469 with an NPI, 37 flagged critical access, 78 trauma centres (16 level I). Next: add to tooling/snapshots/plans.json, archive monthly, and add the CDPH-HCAI licensed facility crosswalk to bring in HCAI financial and utilisation data."
 
 datasets:
   - key: home-product-recalls-global
@@ -23669,3 +23869,116 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-05/dams_measure.json
       - docs/sources/pipeline/evidence/2026-12-05/dams_handcheck.json
     next_action: "Add '\\bNID ID\\b' to the declared-identifier list in tooling/test/source-pipeline.test.ts. The NID home page (read 2026-12-05) is a JavaScript application with no terms text: find and quote the NID data-use statement, then write the rights record for infrastructure-usace-national-inventory-of-dams (still UNKNOWN). Fetch the other 274 Reclamation pages text-only; add more state dam-safety registers that carry the NID ID (searched: Ontario's dam inventory and Pennsylvania's historic and breached dams are open-data candidates; California DSOD answered 403); add EIA-860 hydro plants through a source that cites both the NID ID and the EIA plant code."
+  - key: oil-gas-wells
+    name: "Oil and gas wells: Colorado ECMC well records linked to the FracFocus fracturing disclosures and the ECMC spill reports that cite their API well numbers"
+    category: energy
+    entity: "oil or gas well (or injection, disposal or other permitted well), identified by its API well number (US; UWI in Canada): operator, well name and number, location, spud date, depths, status and class, its hydraulic-fracturing disclosures and the spill and release reports filed against it"
+    stage: SCREENED
+    description: "One record per well. Colorado's ECMC publishes every permitted well daily (124,486 API numbers) and every Form 19 spill or release report with free-text description, root cause and preventative measures (21,542 rows); FracFocus publishes operator-submitted fracturing disclosures for 27 states keyed by the 14-digit API number (253,099 disclosures). Measured 2026-12-05: 21,453 of 21,457 Colorado API numbers in FracFocus resolve to an ECMC well (median 0.1 m apart); 3,669 of 3,669 API numbers on spill reports resolve. BOEM's Gulf borehole file (57,528 API numbers) is registered but does not yet link."
+    sources:
+      - wells-co-ecmc-well-spots
+      - wells-fracfocus-disclosure-list
+      - wells-co-ecmc-spill-reports
+    join_keys:
+      - key: "API well number cited by the FracFocus disclosure (APINumber, first 10 digits: state, county, sequence) to the ECMC well API, exact"
+        between:
+          - wells-fracfocus-disclosure-list
+          - wells-co-ecmc-well-spots
+        measured: "21,453/21,457 distinct Colorado API numbers in the FracFocus disclosure list resolve to an ECMC well (22,361 Colorado disclosures; 4 unresolved); coordinates p50 0.1 m, p90 3.7 m, p99 1,236.9 m apart, 21,091 within 250 m, 226 over 1 km. Hand check 20/20 same well (same county, same well name and number, frac job after spud; 11 show an operator change or subsidiary) (evidence/2026-12-05/wells_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "API well number on the ECMC spill report (API County Code and API Sequence Number, plus API numbers written in the free text) to the ECMC well API, exact"
+        between:
+          - wells-co-ecmc-spill-reports
+          - wells-co-ecmc-well-spots
+        measured: "3,669/3,669 distinct API numbers in the structured columns (7,082 report rows) resolve to an ECMC well; 167/167 distinct API numbers written in the free text (341 rows) resolve, 100 of them absent from the structured columns. Same publisher, so this join adds the free-text member, not independence."
+        mode: declared
+    taxonomy:
+      - "well status (ECMC facility status): active | producing | shut in | temporarily abandoned | plugged and abandoned | abandoned location | drilling | waiting on completion | injecting"
+      - "well class: oil | gas | coal-bed methane | disposal | enhanced recovery injection | storage | dry and abandoned | observation"
+      - "spill facility type: well | well pad | tank battery | flowline | pipeline | oil and gas location | other"
+      - "spill fluid: oil | condensate | produced water | drilling fluid | flowback | E&P waste"
+      - "spill cause (from text): equipment failure | corrosion | human error | historical | other"
+      - "land: fee | state | federal | Indian (FracFocus flags)"
+    agent_questions:
+      - "Which wells did this operator frac in Weld County this year, and how much base water did each job use? (measured: 21,453 Colorado wells resolve to a FracFocus disclosure)"
+      - "Which spills were reported at or near this well, what leaked, and what was the stated root cause? (measured: 3,669 wells cited by spill reports; 13,426 reports with root-cause text)"
+      - "Which plugged-and-abandoned wells in this township had a spill reaching groundwater? (measured: 55,962 PA wells; 6,097 spill rows mention groundwater)"
+      - "Is this API well number on federal or Indian land, and when was it spudded and fractured? (measured: 18,631 federal and 1,877 Indian disclosures)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/wells_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/wells_handcheck.json
+    next_action: "Add `\\bAPI well number\\b` to the declared-identifier list in tooling/test/source-pipeline.test.ts. Read the ECMC and FracFocus terms from a reachable route (both answered HTTP 403 here). Then add more states that FracFocus cites (Texas RRC, New Mexico OCD, North Dakota, Pennsylvania DEP inspections with free-text comments) and link the BOEM Gulf boreholes (wells-boem-gulf-boreholes) through the BSEE eWell Well Activity Reports."
+  - key: hospitals
+    name: "Hospitals: CMS hospital records linked to the CMS-2567 statements of deficiencies and to California's licensed facility listing through the CMS Certification Number"
+    category: health
+    entity: "hospital or acute-care facility (short-term, critical access, psychiatric, children's, long-term, rehabilitation, rural emergency), identified by its CMS Certification Number (CCN): name, address, type, ownership, emergency services, star rating, state licence and facility id, bed capacity, trauma level, and every cited survey deficiency with its text"
+    stage: SCREENED
+    description: "One record per hospital. CMS publishes every Medicare-registered hospital (5,435 CCNs) and, through QCOR, every hospital deficiency cited on a CMS-2567 since 2010 with its full text (284,391 rows, 875 million characters); the California Department of Public Health lists every licensed facility with the CCN it holds. Measured 2026-12-05: 350 of 393 CCNs cited by CDPH hospital rows resolve to CMS Hospital General Information (350 of CMS's 378 California hospitals) and 379 of 393 resolve to a QCOR 2567 record; hand checks 20/20 and 20/20."
+    sources:
+      - hosp-cms-hospital-general-information
+      - hosp-cms-qcor-hospital-2567-deficiencies
+      - hosp-cdph-licensed-facility-listing
+    join_keys:
+      - key: "CMS Certification Number (CCN) cited by the CDPH facility listing to the CMS Hospital General Information Facility ID, exact"
+        between:
+          - hosp-cdph-licensed-facility-listing
+          - hosp-cms-hospital-general-information
+        measured: "350/393 distinct CCNs on CDPH hospital rows (GACH, AH, APH, CHSH; 478 rows) resolve to a CMS hospital; 350 of CMS's 378 California CCNs are cited by CDPH; 71 CCNs sit on more than one CDPH row (licensed campuses under one certification). Hand check 20/20 same hospital (same street address and city; names equal or abbreviated) (evidence/2026-12-05/hosp_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "CMS Certification Number (CCN) cited by the CDPH facility listing to the CCN on the CMS-2567 deficiency rows, exact"
+        between:
+          - hosp-cdph-licensed-facility-listing
+          - hosp-cms-qcor-hospital-2567-deficiencies
+        measured: "379/393 distinct CCNs on CDPH hospital rows resolve to at least one QCOR 2567 deficiency; 396 of QCOR's 458 California CCNs are cited by some CDPH row (379 by a hospital row). Hand check 20/20 same hospital (same address; 4 carry a former or legal name in QCOR, e.g. St Mary's Medical Center, now UCSF Health Stanyan Hospital)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "CMS Certification Number (CCN) on the 2567 rows to the CMS Hospital General Information Facility ID, exact"
+        between:
+          - hosp-cms-qcor-hospital-2567-deficiencies
+          - hosp-cms-hospital-general-information
+        measured: "5,017/6,952 distinct QCOR CCNs resolve to a current CMS hospital; the rest are closed, merged or otherwise not in the current list. Same publisher, so this join adds coverage, not independence."
+        mode: declared
+    taxonomy:
+      - "hospital type: acute care | critical access | psychiatric | children's | long-term | rehabilitation | rural emergency | VA | DoD"
+      - "ownership: non-profit | proprietary | government (local, district, state, federal)"
+      - "survey type: standard | complaint | special"
+      - "deficiency level: condition | standard | element (tag type), with tag family A (hospital CoP), C (CAH), K (Life Safety Code), E (emergency preparedness)"
+      - "finding category (from text): infection control | restraint or seclusion | suicide risk | falls | medication | EMTALA transfer and screening | immediate jeopardy"
+      - "state licence: facility type (GACH, APH, AH, CHSH), licence status, trauma level, critical-access flag"
+    agent_questions:
+      - "Which deficiencies has this hospital been cited for since 2020, and were any immediate jeopardy? (measured: 79,467 survey events; 7,883 rows mention immediate jeopardy)"
+      - "Which California acute-care hospitals were cited for EMTALA screening or transfer failures, and what happened? (measured: 379 CDPH hospital CCNs resolve to 2567 records; 28,853 rows mention a transfer)"
+      - "What is this hospital's CMS star rating, licensed capacity and trauma level? (measured: 350 California CCNs resolve between CDPH and CMS; 78 CDPH trauma centres)"
+      - "Which psychiatric hospitals were cited for ligature or suicide risks? (measured: 11,501 rows mention suicide or ligature; 632 CMS psychiatric hospitals)"
+    scores:
+      agent_demand: 5
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/hosp_handcheck.json
+    next_action: "Add `\\bCMS Certification Number\\b` to the declared-identifier list in tooling/test/source-pipeline.test.ts. Read the CHHS terms from a reachable route. Then add more publishers that cite the CCN (other state licensing lists, the CDPH-HCAI crosswalk, CMS Provider of Services), and NHS England ODS (health-nhs-ods-organisation-directory) with CQC for UK hospitals as a separate ODS-keyed branch."

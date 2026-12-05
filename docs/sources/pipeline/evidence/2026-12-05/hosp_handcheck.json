@@ -1,0 +1,424 @@
+{
+ "dataset": "hospitals",
+ "seed": 20261205,
+ "joins": {
+  "cdph_to_hgi": {
+   "join": "CDPH CCN to CMS Hospital General Information Facility ID",
+   "checked": 20,
+   "correct": 20,
+   "pairs": [
+    {
+     "ccn": "050017",
+     "cdph_name": "MERCY GENERAL HOSPITAL",
+     "other_name": "MERCY GENERAL HOSPITAL",
+     "cdph_address": "4001 J STREET",
+     "other_address": "4001 J ST",
+     "city": "SACRAMENTO",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050608",
+     "cdph_name": "ADVENTIST HEALTH DELANO",
+     "other_name": "ADVENTIST HEALTH DELANO",
+     "cdph_address": "1401 GARCES HWY",
+     "other_address": "1401 GARCES HIGHWAY",
+     "city": "DELANO",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "054028",
+     "cdph_name": "GATEWAYS HOSPITAL AND MENTAL HEALTH CENTER",
+     "other_name": "GATEWAYS HOSP  MENTAL HEALTH CTR",
+     "cdph_address": "1891 EFFIE ST",
+     "other_address": "1891 EFFIE ST",
+     "city": "LOS ANGELES",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050026",
+     "cdph_name": "GROSSMONT HOSPITAL",
+     "other_name": "GROSSMONT HOSPITAL",
+     "cdph_address": "5555 GROSSMONT CENTER DR",
+     "other_address": "5555 GROSSMONT CENTER DRIVE BOX 58",
+     "city": "LA MESA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050024",
+     "cdph_name": "PARADISE VALLEY HOSPITAL",
+     "other_name": "PARADISE VALLEY HOSPITAL",
+     "cdph_address": "2400 E 4TH ST",
+     "other_address": "2400 EAST 4TH ST",
+     "city": "NATIONAL CITY",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "054075",
+     "cdph_name": "ALVARADO PARKWAY INSTITUTE BEHAVIORAL HEALTH SYSTEM",
+     "other_name": "ALVARADO PARKWAY INSTITUTE BEHAVIORAL HEALTH SYSTE",
+     "cdph_address": "7050 PARKWAY DR",
+     "other_address": "7050 PARKWAY DRIVE",
+     "city": "LA MESA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050586",
+     "cdph_name": "CHINO VALLEY MEDICAL CENTER",
+     "other_name": "CHINO VALLEY MEDICAL CENTER",
+     "cdph_address": "5451 WALNUT AVE",
+     "other_address": "5451 WALNUT AVE",
+     "city": "CHINO",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050697",
+     "cdph_name": "PATIENTS' HOSPITAL OF REDDING",
+     "other_name": "PATIENTS' HOSPITAL OF REDDING",
+     "cdph_address": "2900 EUREKA WAY",
+     "other_address": "2900 EUREKA WAY",
+     "city": "REDDING",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "051321",
+     "cdph_name": "HEALDSBURG HOSPITAL",
+     "other_name": "HEALDSBURG HOSPITAL",
+     "cdph_address": "1375 UNIVERSITY AVE",
+     "other_address": "1375 UNIVERSITY AVENUE",
+     "city": "HEALDSBURG",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050211",
+     "cdph_name": "ALAMEDA HOSPITAL",
+     "other_name": "ALAMEDA HOSPITAL",
+     "cdph_address": "2070 CLINTON AVENUE",
+     "other_address": "2070 CLINTON AVENUE",
+     "city": "ALAMEDA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050112",
+     "cdph_name": "SANTA MONICA - UCLA MEDICAL CENTER AND ORTHOPAEDIC HOSPITAL",
+     "other_name": "SANTA MONICA - UCLA MED CTR & ORTHOPAEDIC HOSPITAL",
+     "cdph_address": "1250 16TH ST",
+     "other_address": "1250 16TH STREET",
+     "city": "SANTA MONICA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050854",
+     "cdph_name": "ANAHEIM COMMUNITY HOSPITAL, LLC",
+     "other_name": "ANAHEIM COMMUNITY HOSPITAL, LLC",
+     "cdph_address": "3350 W BALL RD",
+     "other_address": "3350 W BALL RD",
+     "city": "ANAHEIM",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "051315",
+     "cdph_name": "TRINITY HOSPITAL",
+     "other_name": "TRINITY HOSPITAL",
+     "cdph_address": "60 EASTER AVENUE",
+     "other_address": "60 EASTER AVENUE",
+     "city": "WEAVERVILLE",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "054122",
+     "cdph_name": "DEPARTMENT OF STATE HOSPITALS - NAPA",
+     "other_name": "DEPT OF STATE HOSPITALS - NAPA",
+     "cdph_address": "2100 NAPA VALLEJO HWY",
+     "other_address": "2100 NAPA VALLEJO HIGHWAY",
+     "city": "NAPA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "054160",
+     "cdph_name": "RIVER VISTA BEHAVIORAL HEALTH",
+     "other_name": "RIVER VISTA BEHAVIORAL HEALTH",
+     "cdph_address": "40886 GOODWIN WAY",
+     "other_address": "40886 Goodwin Way",
+     "city": "MADERA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050078",
+     "cdph_name": "PROVIDENCE LITTLE COMPANY OF MARY MEDICAL CENTER SAN PEDRO",
+     "other_name": "PROVIDENCE LITTLE CO OF MARY MED CTR SAN PEDRO",
+     "cdph_address": "1300 W 7TH ST",
+     "other_address": "1300 W 7TH ST",
+     "city": "SAN PEDRO",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "054032",
+     "cdph_name": "BHC ALHAMBRA HOSPITAL",
+     "other_name": "BHC ALHAMBRA HOSPITAL",
+     "cdph_address": "4619 ROSEMEAD BLVD",
+     "other_address": "4619 N ROSEMEAD BLVD",
+     "city": "ROSEMEAD",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050313",
+     "cdph_name": "SUTTER TRACY COMMUNITY HOSPITAL",
+     "other_name": "SUTTER TRACY COMMUNITY HOSPITAL",
+     "cdph_address": "1420 N. TRACY BOULEVARD",
+     "other_address": "1420 NORTH TRACY BLVD",
+     "city": "TRACY",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050138",
+     "cdph_name": "KAISER FOUNDATION HOSPITAL - LOS ANGELES",
+     "other_name": "KAISER FOUNDATION HOSPITAL - LOS ANGELES",
+     "cdph_address": "4867 W SUNSET BLVD",
+     "other_address": "4867 SUNSET BLVD",
+     "city": "LOS ANGELES",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "051314",
+     "cdph_name": "KERN VALLEY HEALTHCARE DISTRICT",
+     "other_name": "KERN VALLEY HEALTHCARE DISTRICT",
+     "cdph_address": "6412 LAUREL AVE",
+     "other_address": "6412 LAUREL AVE",
+     "city": "LAKE ISABELLA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    }
+   ]
+  },
+  "cdph_to_qcor": {
+   "join": "CDPH CCN to QCOR 2567 CCN",
+   "checked": 20,
+   "correct": 20,
+   "pairs": [
+    {
+     "ccn": "050030",
+     "cdph_name": "OROVILLE HOSPITAL",
+     "other_name": "Oroville Hospital",
+     "cdph_address": "2767 OLIVE HWY",
+     "other_address": "2767 Olive Highway",
+     "city": "OROVILLE",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050599",
+     "cdph_name": "UNIVERSITY OF CALIFORNIA DAVIS MEDICAL CENTER",
+     "other_name": "University Of California Davis Medical Center",
+     "cdph_address": "2315 STOCKTON BOULEVARD",
+     "other_address": "2315 Stockton Boulevard",
+     "city": "SACRAMENTO",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050686",
+     "cdph_name": "KAISER FOUNDATION HOSPITAL RIVERSIDE",
+     "other_name": "Kaiser Foundation Hospital, Riverside",
+     "cdph_address": "10800 MAGNOLIA AVE",
+     "other_address": "10800 Magnolia Avenue",
+     "city": "RIVERSIDE",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050580",
+     "cdph_name": "LA PALMA INTERCOMMUNITY HOSPITAL",
+     "other_name": "La Palma Intercommunity Hospital",
+     "cdph_address": "7901 WALKER ST",
+     "other_address": "7901 Walker Street",
+     "city": "LA PALMA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050633",
+     "cdph_name": "ADVENTIST HEALTH TWIN CITIES",
+     "other_name": "Adventist Health System/West",
+     "cdph_address": "1100 LAS TABLAS ROAD",
+     "other_address": "1100 Las Tablas Rd",
+     "city": "TEMPLETON",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated",
+     "note": "QCOR keeps the survey-time legal name (Adventist Health System/West) for Adventist Health Twin Cities; same address"
+    },
+    {
+     "ccn": "050457",
+     "cdph_name": "UCSF HEALTH STANYAN HOSPITAL",
+     "other_name": "St Mary'S Medical Center",
+     "cdph_address": "450 STANYAN ST",
+     "other_address": "450 Stanyan St",
+     "city": "SAN FRANCISCO",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated",
+     "note": "renamed: St Mary's Medical Center is now UCSF Health Stanyan Hospital; same address 450 Stanyan St"
+    },
+    {
+     "ccn": "050278",
+     "cdph_name": "PROVIDENCE HOLY CROSS MEDICAL CENTER",
+     "other_name": "Providence Holy Cross Medical Center",
+     "cdph_address": "15031 RINALDI ST",
+     "other_address": "15031 Rinaldi St",
+     "city": "MISSION HILLS",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050481",
+     "cdph_name": "UCLA WEST VALLEY MEDICAL CENTER",
+     "other_name": "Ucla West Valley Medical Center",
+     "cdph_address": "7300 MEDICAL CENTER DR",
+     "other_address": "7300 Medical Center Dr",
+     "city": "WEST HILLS",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050103",
+     "cdph_name": "ADVENTIST HEALTH WHITE MEMORIAL",
+     "other_name": "Adventist Health White Memorial",
+     "cdph_address": "1720 E CESAR E CHAVEZ AVE",
+     "other_address": "1720 Cesar E Chavez Avenue",
+     "city": "LOS ANGELES",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050054",
+     "cdph_name": "SAN GORGONIO MEMORIAL HOSPITAL",
+     "other_name": "San Gorgonio Memorial Hospital",
+     "cdph_address": "600 N HIGHLAND SPRINGS AVE",
+     "other_address": "600 North Highland Springs Avenue",
+     "city": "BANNING",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050224",
+     "cdph_name": "HOAG MEMORIAL HOSPITAL PRESBYTERIAN",
+     "other_name": "Hoag Memorial Hospital Presbyterian",
+     "cdph_address": "ONE HOAG DR",
+     "other_address": "One Hoag Drive",
+     "city": "NEWPORT BEACH",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050342",
+     "cdph_name": "PIONEERS MEMORIAL HOSPITAL",
+     "other_name": "Pioneers Memorial Healthcare District",
+     "cdph_address": "207 W LEGION RD",
+     "other_address": "207 West Legion Road",
+     "city": "BRAWLEY",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated",
+     "note": "Pioneers Memorial Hospital is operated by Pioneers Memorial Healthcare District; same address"
+    },
+    {
+     "ccn": "059815",
+     "cdph_name": "SCRIPPS GREEN HOSPITAL",
+     "other_name": "Green Hospital Of Scripps Clinic",
+     "cdph_address": "10666 N TORREY PINES RD",
+     "other_address": "10666 North Torrey Pines Road",
+     "city": "LA JOLLA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated",
+     "note": "Scripps Green Hospital = Green Hospital of Scripps Clinic; same address"
+    },
+    {
+     "ccn": "050441",
+     "cdph_name": "STANFORD HEALTH CARE",
+     "other_name": "Stanford Health Care",
+     "cdph_address": "300 PASTEUR DR",
+     "other_address": "300 Pasteur Drive",
+     "city": "STANFORD",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "051301",
+     "cdph_name": "ADVENTIST HEALTH TEHACHAPI VALLEY",
+     "other_name": "Adventist Health Tehachapi Valley",
+     "cdph_address": "1100 MAGELLAN DR",
+     "other_address": "1100 Magellan",
+     "city": "TEHACHAPI",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "051328",
+     "cdph_name": "TAHOE FOREST HOSPITAL",
+     "other_name": "Tahoe Forest Hospital",
+     "cdph_address": "10121 PINE AVE",
+     "other_address": "10121 Pine Ave",
+     "city": "TRUCKEE",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050226",
+     "cdph_name": "AHMC ANAHEIM REGIONAL MEDICAL CENTER",
+     "other_name": "Ahmc Anaheim Regional Medical Center",
+     "cdph_address": "1111 W LA PALMA AVE",
+     "other_address": "1111 W La Palma Avenue",
+     "city": "ANAHEIM",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "053300",
+     "cdph_name": "VALLEY CHILDREN'S HOSPITAL",
+     "other_name": "Valley Children'S Hospital",
+     "cdph_address": "9300 VALLEY CHILDRENS PLACE",
+     "other_address": "9300 Valley Childrens Place",
+     "city": "MADERA",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "050779",
+     "cdph_name": "MARTIN LUTHER KING, JR. COMMUNITY HOSPITAL",
+     "other_name": "Martin Luther King, Jr. Community Hospital",
+     "cdph_address": "1680 EAST 120TH STREET",
+     "other_address": "1680 East 120th Street",
+     "city": "LOS ANGELES",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    },
+    {
+     "ccn": "054009",
+     "cdph_name": "RESNICK NEUROPSYCHIATRIC HOSPITAL AT UCLA",
+     "other_name": "Resnick Neuropsychiatric Hospital At Ucla",
+     "cdph_address": "150 MEDICAL PLAZA, SUITE 4230C",
+     "other_address": "150 Medical Plaza-Rm-4230c",
+     "city": "LOS ANGELES",
+     "verdict": "same hospital",
+     "basis": "same street address and city; name equal or abbreviated"
+    }
+   ]
+  }
+ }
+}
