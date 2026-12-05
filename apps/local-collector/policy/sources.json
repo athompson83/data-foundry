@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "75e3c407fcc09bce84135dd855fe23c9279e5ec0c0fa16bac9589a0b219fa38c",
+  "registry_sha256": "35524e5b62e4636b7c581066d8576646d23a963292343bba321119d1cf37380b",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -1428,6 +1428,25 @@
         "hosp-cms-hospital-general-information",
         "hosp-cms-qcor-hospital-2567-deficiencies",
         "hosp-cdph-licensed-facility-listing"
+      ]
+    },
+    "animal-disease-outbreaks": {
+      "name": "Notifiable animal-disease outbreaks: EU ADIS outbreak references linked to national veterinary-service lists (Poland GIW) and national case notices (GOV.UK, Rijksoverheid)",
+      "stage": "SCREENED",
+      "sources": [
+        "ahd-eu-adis-outbreak-reports",
+        "ahd-pl-giw-outbreak-lists",
+        "ahd-gov-uk-animal-disease-cases",
+        "ahd-rijksoverheid-hpai-culls"
+      ]
+    },
+    "space-objects": {
+      "name": "Catalogued artificial space objects: GCAT and CelesTrak catalogues linked to NASA NSSDCA mission descriptions by NORAD catalog number and COSPAR designator",
+      "stage": "SCREENED",
+      "sources": [
+        "space-gcat-launch-log",
+        "space-celestrak-satcat",
+        "space-nssdca-master-catalog"
       ]
     }
   },
@@ -11476,6 +11495,71 @@
       "blocked_because": [
         "no ADR-0013 rights record in the registry evidence",
         "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ahd-pl-giw-outbreak-lists": {
+      "name": "Poland Chief Veterinary Inspectorate (GIW) ASF and HPAI outbreak lists (wild-boar ASF workbooks with ADIS numbers, ASF-in-pigs PDF, HPAI season PDF with ADIS numbers)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Główny Inspektorat Weterynarii (General Veterinary Inspectorate, Poland)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "space-nssdca-master-catalog": {
+      "name": "NASA NSSDCA Master Catalog spacecraft pages (free-text mission descriptions keyed by NSSDCA/COSPAR ID, with the NORAD number among the alternate identifiers)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "NASA Space Science Data Coordinated Archive (Goddard Space Flight Center)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "space-unoosa-online-index": {
+      "name": "UNOOSA Online Index of Objects Launched into Outer Space and UN registration documents (ST/SG/SER.E)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "United Nations Office for Outer Space Affairs",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "space-spacetrack-satcat": {
+      "name": "Space-Track.org SATCAT and GP data (US Space Force, 18th/19th Space Defense Squadron)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "US Space Force (Space-Track.org)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "space-esa-discosweb": {
+      "name": "ESA DISCOSweb space object database (physical properties, launches, fragmentations)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Space Agency (Space Debris Office)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
       ]
     }
   },

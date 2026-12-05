@@ -35,7 +35,6 @@ def getr(name, url, tries=4):
             time.sleep(15 * (i + 1))
 
 
-getr("celestrak_usage.html", "https://celestrak.org/usage-policy.php")  # cached for check() below
 
 out["terms"] = {
     "celestrak_usage_policy": check("celestrak_usage.html", "https://celestrak.org/usage-policy.php",
@@ -49,46 +48,61 @@ out["terms"] = {
 }
 
 # ---------------- CelesTrak SATCAT ----------------
-rows = list(csv.DictReader(io.StringIO(getr("celestrak_satcat.csv", "https://celestrak.org/pub/satcat.csv").decode("utf-8"))))
-by_id = {r["OBJECT_ID"]: r for r in rows}
-by_norad = {r["NORAD_CAT_ID"]: r for r in rows}
-types = collections.Counter(r["OBJECT_TYPE"] for r in rows)
-launches = sorted(r["LAUNCH_DATE"] for r in rows if r["LAUNCH_DATE"])
-out["celestrak_satcat"] = {"rows": len(rows), "distinct_object_ids": len(by_id), "distinct_norad": len(by_norad),
-                           "object_types": types.most_common(), "launch_date_range": [launches[0], launches[-1]],
-                           "with_decay_date": sum(1 for r in rows if r["DECAY_DATE"]),
-                           "max_norad": max(int(r["NORAD_CAT_ID"]) for r in rows),
-                           "norad_6_digit": sum(1 for r in rows if int(r["NORAD_CAT_ID"]) >= 100000),
-                           "owners": len({r["OWNER"] for r in rows}), "columns": list(rows[0].keys())}
+# On 2026-12-05 every request to https://celestrak.org/pub/satcat.csv (two script runs, four attempts each, and one
+# curl) and to /satcat/records.php ended in "Connection reset by peer" during the TLS handshake from this egress, while
+# /usage-policy.php answered 200. The usage policy asks M2M clients to stop on any non-200 answer, so this script does not
+# request the SATCAT again; the GCAT-CelesTrak join measured on 2026-10-19 stands.
+out["celestrak_satcat"] = {"status_2026_12_05": "connection reset by peer on /pub/satcat.csv and /satcat/records.php; /usage-policy.php 200",
+                           "not_requested_this_run": True}
 
-# ---------------- GCAT satcat ----------------
+# ---------------- GCAT satcat (hub of this measurement) ----------------
 gtxt = s.get("gcat_satcat.tsv", "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv").decode("utf-8", "replace").splitlines()
 head = gtxt[0].lstrip("#").split("\t")
-grows = [dict(zip(head, l.split("\t"))) for l in gtxt[1:] if l and not l.startswith("#")]
-gnorad = {r["Satcat"].strip(): r for r in grows if r.get("Satcat", "").strip().isdigit()}
-gpiece = {r["Piece"].strip(): r for r in grows if r.get("Piece", "").strip()}
-cnorad_match = [n for n in gnorad if n in by_norad]
-both = [n for n in cnorad_match if by_norad[n]["OBJECT_ID"] == gnorad[n]["Piece"].strip()]
-upd = re.search(r"Updated\s+([0-9]{4}\s+\w+\s+\d+)", "\n".join(l for l in gtxt[:3]))
-out["gcat_satcat"] = {"rows": len(grows), "with_norad": len(gnorad), "with_piece": len(gpiece), "columns": head[:20],
-                      "header_line": gtxt[0][:120]}
-out["join_gcat_celestrak"] = {"gcat_norad_in_celestrak": len(cnorad_match), "gcat_with_norad": len(gnorad),
-                              "same_cospar_designator_on_norad_match": len(both),
-                              "celestrak_ids_in_gcat_piece": sum(1 for k in by_id if k in gpiece)}
+grows = [dict(zip([h.strip() for h in head], l.split("\t"))) for l in gtxt[1:] if l and not l.startswith("#")]
+for r in grows:
+    for k in r:
+        r[k] = r[k].strip()
+MON = {m: i + 1 for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
+
+
+def gdate(v):
+    m = re.match(r"(\d{4})\s+(\w{3})\s+(\d{1,2})", v or "")
+    return f"{m.group(1)}-{MON.get(m.group(2), 0):02d}-{int(m.group(3)):02d}" if m and m.group(2) in MON else None
+
+
+gnorad = {r["Satcat"]: r for r in grows if r.get("Satcat", "").isdigit()}
+gpiece = {r["Piece"]: r for r in grows if re.fullmatch(r"\d{4}-\d{3}[A-Z]+", r.get("Piece", ""))}
+ldates = sorted(d for d in (gdate(r.get("LDate")) for r in grows) if d)
+out["gcat_satcat"] = {"rows": len(grows), "with_norad": len(gnorad), "with_cospar_piece": len(gpiece), "columns": [h.strip() for h in head],
+                      "type_first_letter": collections.Counter((r.get("Type") or "?")[:1] for r in grows).most_common(),
+                      "launch_date_range": [ldates[0], ldates[-1]] if ldates else None,
+                      "status_codes": collections.Counter(r.get("Status", "") for r in grows).most_common(8)}
 
 # ---------------- NSSDCA Master Catalog (seeded sample of payloads) ----------------
-pay = [r for r in rows if r["OBJECT_TYPE"] == "PAY" and re.fullmatch(r"\d{4}-\d{3}[A-Z]+", r["OBJECT_ID"])]
+pay = [{"OBJECT_ID": r["Piece"], "NORAD_CAT_ID": r["Satcat"], "OBJECT_NAME": r.get("Name", ""), "LAUNCH_DATE": gdate(r.get("LDate")) or ""}
+       for r in gpiece.values() if (r.get("Type") or "").startswith("P") and r.get("Satcat", "").isdigit()]
 random.seed(20261205)
 old = random.sample([r for r in pay if r["LAUNCH_DATE"] < "2000"], 40)
 new = random.sample([r for r in pay if r["LAUNCH_DATE"] >= "2000"], 40)
 FACTS = {"mass_kg": r"\b\d[\d,.]*\s*kg\b", "altitude_km": r"\b\d[\d,.]*\s*km\b", "inclination": r"inclination",
          "perigee_apogee": r"perigee|apogee", "instrument_or_experiment": r"instrument|experiment|spectrometer|camera|transponder"}
+# NSSDCA's own listing: query.action?discipline=Astronomy returned 901 spacecraft on 2026-12-05 (Earth Science returned
+# the same 901, so the filter appears not to apply); every listed NSSDCA id is checked against GCAT's COSPAR pieces, and a
+# seeded 30 of the listed ids that GCAT carries are fetched as a second stratum.
+lst = s.get("nssdca_list.html", "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/query.action?discipline=Astronomy").decode("utf-8", "replace")
+listed = list(dict.fromkeys(re.findall(r"display\.action\?id=([^\"&]+)", lst)))
+cospar_form = [x for x in listed if re.fullmatch(r"\d{4}-\d{3}[A-Z]+", x)]
+in_gcat = [x for x in cospar_form if x in gpiece]
+out["nssdca_listing"] = {"listed": len(listed), "cospar_form_ids": len(cospar_form), "in_gcat_piece": len(in_gcat),
+                         "in_gcat_payload": sum(1 for x in in_gcat if (gpiece[x].get("Type") or "").startswith("P"))}
+listed_sample = [{"OBJECT_ID": x, "NORAD_CAT_ID": gpiece[x]["Satcat"], "OBJECT_NAME": gpiece[x].get("Name", ""), "LAUNCH_DATE": gdate(gpiece[x].get("LDate")) or ""}
+                 for x in random.Random(20261205).sample(in_gcat, 30) if gpiece[x].get("Satcat", "").isdigit()]
 nss = []
-for stratum, sample in (("pre_2000", old), ("2000_on", new)):
+for stratum, sample in (("pre_2000", old), ("2000_on", new), ("nssdca_listed", listed_sample)):
     for r in sample:
         cid = r["OBJECT_ID"]
         body, err = s.try_get(f"nssdca_{cid}.html", "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=" + cid)
-        rec = {"stratum": stratum, "cospar": cid, "norad": r["NORAD_CAT_ID"], "celestrak_name": r["OBJECT_NAME"], "celestrak_launch": r["LAUNCH_DATE"]}
+        rec = {"stratum": stratum, "cospar": cid, "norad": r["NORAD_CAT_ID"], "gcat_name": r["OBJECT_NAME"], "gcat_launch": r["LAUNCH_DATE"]}
         if body is None or b"Spacecraft - Details" not in body:
             rec["found"] = False
             rec["error"] = err
@@ -103,7 +117,7 @@ for stratum, sample in (("pre_2000", old), ("2000_on", new)):
         alts = alt.group(1).split() if alt else []
         rec.update({"found": True, "nssdca_name": name.group(1).strip() if name else None, "nssdca_id": name.group(2) if name else None,
                     "nssdca_launch": ld.group(1) if ld else None, "description_chars": len(desc),
-                    "norad_in_alternate_names": str(int(r["NORAD_CAT_ID"])) in alts or r["NORAD_CAT_ID"] in alts,
+                    "norad_in_alternate_names": str(int(r["NORAD_CAT_ID"])) in alts or r["NORAD_CAT_ID"] in alts or r["NORAD_CAT_ID"].zfill(5) in alts,
                     "facts": [k for k, p in FACTS.items() if re.search(p, desc, re.I)]})
         nss.append(rec)
 found = [x for x in nss if x["found"]]
@@ -116,11 +130,12 @@ out["nssdca_sample"] = {
     "fact_hits": dict(collections.Counter(f for x in found for f in x["facts"])),
     "id_echoes_cospar": sum(1 for x in found if x["nssdca_id"] == x["cospar"]),
     "norad_in_alternate_names": sum(1 for x in found if x["norad_in_alternate_names"]),
-    "launch_date_agrees": sum(1 for x in found if x["nssdca_launch"] == x["celestrak_launch"]),
+    "launch_date_agrees": sum(1 for x in found if x["nssdca_launch"] == x["gcat_launch"]),
+    "requested_by_stratum": dict(collections.Counter(x["stratum"] for x in nss)),
 }
 out["nssdca_records"] = nss
-out["handcheck_pairs"] = [{k: x.get(k) for k in ("cospar", "norad", "celestrak_name", "nssdca_name", "celestrak_launch", "nssdca_launch", "norad_in_alternate_names", "description_chars")}
-                          for x in found[:20]]
+out["handcheck_pairs"] = [{k: x.get(k) for k in ("cospar", "norad", "gcat_name", "nssdca_name", "gcat_launch", "nssdca_launch", "norad_in_alternate_names", "description_chars")}
+                          for x in [y for y in found if y["stratum"] == "nssdca_listed"][:16] + [y for y in found if y["stratum"] != "nssdca_listed"][:4]]
 
 # ---------------- UNOOSA Online Index (RED terms; three pages to record shape and linkage only) ----------------
 uno = []
@@ -134,7 +149,7 @@ out["unoosa_index"].update({
     "sampled": len(uno), "launch_date_range": [min(v.get("object.launch.dateOfLaunch_s1", "") for v in uno), max(v.get("object.launch.dateOfLaunch_s1", "") for v in uno)],
     "designator_assigned": sum(1 for x in desig if re.fullmatch(r"\d{4}-\d{3}[A-Z]+", x)),
     "designator_pending": sum(1 for x in desig if "*" in x),
-    "designator_in_celestrak": sum(1 for x in desig if x in by_id),
+    "designator_in_gcat": sum(1 for x in desig if x in gpiece),
     "with_registration_document": sum(1 for v in uno if v.get("object.unRegistration.registrationDocuments.document..document.symbol_s")),
     "with_remark": sum(1 for v in uno if v.get("object.remark_s1")),
     "remark_chars": sum(len(v.get("object.remark_s1", "")) for v in uno),

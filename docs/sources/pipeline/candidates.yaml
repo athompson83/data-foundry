@@ -17458,6 +17458,148 @@ candidates:
       - "The package's data_license is 'Terms of Use' with no licence id, and https://data.chhs.ca.gov/pages/terms answered HTTP 403 from this egress, so the terms were not read. Free public download with no login, presumed usable under ADR-0018; read and quote the CHHS terms before EVIDENCED and attribute CDPH."
       - "Drop FACADMIN (administrator name), CONTACT_EMAIL, CONTACT_FAX and CONTACT_PHONE_NUMBER at ingest; they are never stored or served."
     next_action: "Measured 2026-12-05: the CSV (7,424,889 bytes, DATA_DATE 2026-11-30, monthly) lists 14,878 facilities, 11,008 with a CCN (10,230 distinct); HHA 4,064, community clinics 2,641, hospice 1,939, SNF 1,188, ASC 962, GACH 414. Hospitals (GACH, AH, APH, CHSH): 534 rows, 478 with a CCN (393 distinct), 462 with an HCAI id, 469 with an NPI, 37 flagged critical access, 78 trauma centres (16 level I). Next: add to tooling/snapshots/plans.json, archive monthly, and add the CDPH-HCAI licensed facility crosswalk to bring in HCAI financial and utilisation data."
+  - key: ahd-pl-giw-outbreak-lists
+    name: "Poland Chief Veterinary Inspectorate (GIW) ASF and HPAI outbreak lists (wild-boar ASF workbooks with ADIS numbers, ASF-in-pigs PDF, HPAI season PDF with ADIS numbers)"
+    category: animal-health
+    structuring: normalization
+    format: structured
+    publisher: "Główny Inspektorat Weterynarii (General Veterinary Inspectorate, Poland)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.wetgiw.gov.pl/nadzor-weterynaryjny/asf-w-polsce
+      - https://www.wetgiw.gov.pl/download/ASF-outbreaks-1896-1946-,5745.xlsx
+      - https://www.wetgiw.gov.pl/download/Ogniska-ASF-u-swin-w-2026,5634.pdf
+      - https://www.wetgiw.gov.pl/nadzor-weterynaryjny/grypa-ptakow
+      - https://iwgiw.sharepoint.com/:b:/s/hpai/IQDWoOaPQ7uGSKSEo2Jsv26eARUN_TteZftQogL-m2eD900?e=Ia7LUH
+      - https://bip.wetgiw.gov.pl/743---ponowne-wykorzystanie-informacji
+      - https://www.wetgiw.gov.pl/main/zastrzezenia
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/animaldz_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/animaldz_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/animaldz_handcheck.json
+    terms:
+      - url: https://bip.wetgiw.gov.pl/743---ponowne-wykorzystanie-informacji
+        quote: "w celach komercyjnych lub niekomercyjnych, innych niż pierwotny publiczny cel dla którego informacja została wytworzona"
+      - url: https://www.wetgiw.gov.pl/main/zastrzezenia
+        quote: "Copyright Główny Inspektorat Weterynarii. Wszelkie prawa zastrzeżone."
+    conditions:
+      - "The site footer reserves all rights while the BIP re-use page applies the 2016 Polish act on re-use of public sector information to commercial and non-commercial re-use; confirm that published outbreak lists may be re-used without a re-use request (or file one) before redistribution, and attribute GIW."
+      - "Keep only references, municipality/locality names, coordinates, dates and counts; the lists carry no keeper names and none may be added."
+    next_action: "Measured 2026-12-05: the ASF page lists 76 wild-boar workbooks for 2026 (38 English); together 1,827 rows, each with the ADIS number (2026-NNNNN), national reference, voivodeship, district (TERYT), municipality, locality, restriction zone, coordinates, confirmation date (2026-01-02 to 2026-11-25; three malformed dates), positive count and how the boar was found (1,590 found dead, 268 shot, 44 traffic). The 2026 ASF-in-pigs PDF has 10 outbreaks (national numbers only, no ADIS column). The HPAI 2026/27 season PDF (SharePoint share, updated 03.12.2026) lists 3 outbreaks with 'Nr ADIS ogniska' and the national number. 1,822/1,822 ADIS numbers confirmed within the ADIS reporting period resolve. Next: confirm re-use terms, then add the earlier-year workbooks (the page links 585 xlsx files back to 2014) and the HPAI year PDF."
+  - key: space-nssdca-master-catalog
+    name: "NASA NSSDCA Master Catalog spacecraft pages (free-text mission descriptions keyed by NSSDCA/COSPAR ID, with the NORAD number among the alternate identifiers)"
+    category: space
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "NASA Space Science Data Coordinated Archive (Goddard Space Flight Center)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://nssdc.gsfc.nasa.gov/nmc/spacecraft/query.action?discipline=Astronomy
+      - https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1977-084A
+      - https://www.usa.gov/government-copyright
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    next_action: "Measured 2026-12-05: the spacecraft query returned 901 spacecraft (641 with a COSPAR-form id, 588 of them GCAT pieces, 570 GCAT payloads). 34 pages fetched (30 seeded from the listing, 4 found among 80 seeded GCAT payloads: coverage of the general payload population is about 5%, 4/40 before 2000 and 0/40 after): all 34 echo the COSPAR id, 33 list the NORAD number as an alternate identifier, 33 give the GCAT launch date; descriptions total 101,417 characters (median 1,777): 23 mention instruments or experiments, 14 an altitude in km, 12 a mass in kg, 7 inclination. The display action answers an error page for ids it does not hold. Next: enumerate the catalogue (the query filter appears not to apply; try name prefixes or launch-year queries), then extract mass, orbit and instrument facts."
+  - key: space-unoosa-online-index
+    name: "UNOOSA Online Index of Objects Launched into Outer Space and UN registration documents (ST/SG/SER.E)"
+    category: space
+    structuring: identifier-extraction
+    format: structured
+    publisher: "United Nations Office for Outer Space Affairs"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.unoosa.org/oosa/osoindex/index.jspx
+      - https://www.unoosa.org/oosa/osoindex/waxs-search.json
+      - https://www.unoosa.org/oosa/osoindex/data/documents/ru/st/stsgser.e1326.html
+      - https://www.unoosa.org/oosa/en/aboutus/terms-of-use.html
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.json
+    terms:
+      - url: https://www.unoosa.org/oosa/en/aboutus/terms-of-use.html
+        quote: "The United Nations grants permission to Users to visit the Site and to download and copy the information, documents and materials (collectively, \"Materials\") from the Site for the User's personal, non-commercial use, without any right to resell or redistribute them or to compile or create derivative works therefrom"
+    next_action: "Measured 2026-12-05: the index page (reachable again; it answered 404 on 2026-10-10) is backed by waxs-search.json, 24,866 objects, 40 per page; 3 pages (120 newest objects, launched 2025-12-17 to 2026-01-16): 67 with an assigned international designator (all 67 are GCAT pieces), 53 pending, 49 cite a registration document, 120 carry a remark (12,198 characters); registration document ST/SG/SER.E/1326 is 7,811 visible characters. PARKED, RED: the UN terms permit personal, non-commercial use only and forbid redistribution and derivative works. Next: none without UNOOSA permission."
+  - key: space-spacetrack-satcat
+    name: "Space-Track.org SATCAT and GP data (US Space Force, 18th/19th Space Defense Squadron)"
+    category: space
+    structuring: normalization
+    format: structured
+    publisher: "US Space Force (Space-Track.org)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.space-track.org/basicspacedata/query/class/satcat/NORAD_CAT_ID/25544/format/json
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 2
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.json
+    next_action: "Measured 2026-12-05: a SATCAT query without a session answered HTTP 401; the data is behind an account and its user agreement (not read). RED (login). Next: none; CelesTrak and GCAT republish the public catalogue."
+  - key: space-esa-discosweb
+    name: "ESA DISCOSweb space object database (physical properties, launches, fragmentations)"
+    category: space
+    structuring: normalization
+    format: structured
+    publisher: "European Space Agency (Space Debris Office)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://discosweb.esoc.esa.int/api/objects
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.json
+    next_action: "Measured 2026-12-05: the objects API answered HTTP 401 without a token; access needs a registered account and its terms (not read). RED (login). Next: none without an ESA agreement."
 
 datasets:
   - key: home-product-recalls-global
@@ -23982,3 +24124,113 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-05/hosp_measure.json
       - docs/sources/pipeline/evidence/2026-12-05/hosp_handcheck.json
     next_action: "Add `\\bCMS Certification Number\\b` to the declared-identifier list in tooling/test/source-pipeline.test.ts. Read the CHHS terms from a reachable route. Then add more publishers that cite the CCN (other state licensing lists, the CDPH-HCAI crosswalk, CMS Provider of Services), and NHS England ODS (health-nhs-ods-organisation-directory) with CQC for UK hospitals as a separate ODS-keyed branch."
+  - key: animal-disease-outbreaks
+    name: "Notifiable animal-disease outbreaks: EU ADIS outbreak references linked to national veterinary-service lists (Poland GIW) and national case notices (GOV.UK, Rijksoverheid)"
+    category: animal-health
+    entity: "one notifiable animal-disease outbreak or confirmed case (ASF, HPAI, bluetongue), identified by its ADIS outbreak reference (CC-DISEASE-YYYY-NNNNN) or national case number (UK AIV number): disease, host species, administrative division, locality, coordinates, confirmation date, animals affected"
+    stage: SCREENED
+    description: "One record per outbreak. EU ADIS publishes every member state's outbreak references by disease, species and administrative division (16,888 references in the 2026 current-year PDF to 02/12/2026); Poland's veterinary inspectorate publishes each wild-boar ASF case with the ADIS number it notified, plus coordinates, municipality, date and count, and its HPAI season list carries the ADIS number next to the national number. GOV.UK and Rijksoverheid supply the free-text case notices for England and the Netherlands. Measured 2026-12-05: 1,822/1,822 GIW ADIS numbers resolve to an ADIS reference under A.S.F. in wild boar; 3/3 HPAI season rows resolve."
+    sources:
+      - ahd-eu-adis-outbreak-reports
+      - ahd-pl-giw-outbreak-lists
+      - ahd-gov-uk-animal-disease-cases
+      - ahd-rijksoverheid-hpai-culls
+    join_keys:
+      - key: "cited ADIS reference number (GIW wild-boar 'No. ADIS' and HPAI 'Nr ADIS ogniska' = ADIS outbreak reference)"
+        between:
+          - ahd-pl-giw-outbreak-lists
+          - ahd-eu-adis-outbreak-reports
+        measured: "1,822/1,822 GIW wild-boar rows confirmed within the ADIS reporting period (01/01/2026-02/12/2026) cite an ADIS number that the ADIS current-year PDF lists, all 1,822 under A.S.F. in wild boar for Poland; ADIS lists 1,971 Polish wild-boar references, so 149 are not in the 38 English workbooks. 1,814 of the 1,822 GIW municipalities appear among ADIS's Polish wild-boar administrative divisions (355 in the same line group: ADIS groups references and municipalities per block, not per outbreak). HPAI season PDF: 3/3 ADIS references (PL-HPAI(P)-2026-00145 to 00147) are listed by ADIS. Hand check 20/20 the same outbreak (evidence/2026-12-05/animaldz_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "municipality and reporting week (ADIS weekly report = Rijksoverheid culling table)"
+        between:
+          - ahd-rijksoverheid-hpai-culls
+          - ahd-eu-adis-outbreak-reports
+        measured: "2/2 rows agree on municipality and week (2026-11-15: Hierden, gemeente Harderwijk, against NL-HPAI(P)-2026-00024/00025). Neither publisher prints a field that names one outbreak, so 0 of the 2 is confirmed as the same outbreak (Codex review, PR #88); kept as a review candidate only (evidence/2026-11-15/ahd_measure.json)."
+        mode: candidate
+        reviewed:
+          correct: 0
+          checked: 2
+    taxonomy:
+      - "disease: African swine fever | highly pathogenic avian influenza (poultry, non-poultry) | bluetongue (serotype) | other ADIS-listed disease"
+      - "host: wild boar | domestic pigs | poultry | captive birds | wild birds | cattle/sheep"
+      - "detection (wild boar): found dead | shot | shot with symptoms | killed in traffic accident | euthanasia"
+      - "restriction zone: I | II | III (EU regionalisation for ASF); protection and surveillance zones (HPAI)"
+    agent_questions:
+      - "Which ADIS outbreak references for ASF in wild boar were confirmed in this Polish municipality this year, with coordinates and how the animals were found? (measured: 1,827 GIW rows, all with coordinates)"
+      - "How many HPAI poultry outbreaks has each EU country reported this year, and which are newest? (measured: ADIS current-year PDF, 16,888 references, 146 PL-HPAI(P))"
+      - "Which premises type and protection-zone radius did Defra announce for this AIV case? (GOV.UK notices, measured 2026-11-15)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/animaldz_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/animaldz_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/animaldz_handcheck.json
+      - docs/sources/pipeline/evidence/2026-11-15/ahd_measure.json
+    next_action: "The free-text members (GOV.UK, Rijksoverheid) do not yet link to a structured member at outbreak level. Next: find a free-text publisher that cites ADIS or national outbreak numbers (Polish GLW communiqués, Northern Ireland DAERA AIV notices against ADIS 'XI' references), confirm GIW re-use terms, and backfill the GIW workbooks from 2014."
+  - key: space-objects
+    name: "Catalogued artificial space objects: GCAT and CelesTrak catalogues linked to NASA NSSDCA mission descriptions by NORAD catalog number and COSPAR designator"
+    category: space
+    entity: "one catalogued artificial space object (payload, rocket stage, component or debris), identified by its NORAD catalog number and COSPAR international designator: name, type, owner and state, launch and decay dates, orbit, mass and dimensions, status, and a mission description for science spacecraft"
+    stage: SCREENED
+    description: "One record per catalogued object. GCAT (CC-BY) publishes 69,999 objects with NORAD numbers, COSPAR pieces, mass, dimensions and orbits; CelesTrak republishes the US Space Force SATCAT under the same NORAD numbers; NASA NSSDCA publishes free-text descriptions for science and crewed spacecraft, keyed by COSPAR id and listing the NORAD number. Distinct from orbital-launches (one record per launch event), which reuses GCAT and CelesTrak. Measured 2026-12-05: 33/34 fetched NSSDCA pages cite the GCAT NORAD number of the same COSPAR id; 588/641 NSSDCA-listed COSPAR ids are GCAT pieces."
+    sources:
+      - space-gcat-launch-log
+      - space-celestrak-satcat
+      - space-nssdca-master-catalog
+    join_keys:
+      - key: "NORAD catalog number cited on the NSSDCA spacecraft page (= GCAT Satcat)"
+        between:
+          - space-nssdca-master-catalog
+          - space-gcat-launch-log
+        measured: "33/34 fetched NSSDCA pages (30 seeded from the NSSDCA listing, 4 found among 80 seeded GCAT payloads) list the NORAD number that GCAT gives the same COSPAR piece (Mariner 4 lists none); 33/34 give the same launch date (Spartan 201: deployment date). Hand check 20/20 the same object (evidence/2026-12-05/satcat_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "COSPAR international designator (NSSDCA/COSPAR ID = GCAT Piece)"
+        between:
+          - space-nssdca-master-catalog
+          - space-gcat-launch-log
+        measured: "588/641 COSPAR-form ids in the NSSDCA spacecraft listing (901 entries) are GCAT pieces (570 of them payloads); 34/34 fetched pages echo the id (evidence/2026-12-05/satcat_measure.json)."
+        mode: declared
+      - key: "NORAD catalog number (GCAT Satcat = CelesTrak NORAD_CAT_ID)"
+        between:
+          - space-gcat-launch-log
+          - space-celestrak-satcat
+        measured: "69432/69999 GCAT objects with a NORAD number are present in the CelesTrak catalogue, measured 2026-10-19 (evidence/2026-10-19/orbital-launches/measure.json); not re-measured 2026-12-05 because celestrak.org reset every SATCAT request from this egress."
+        mode: declared
+    taxonomy:
+      - "object type: payload | rocket stage | component | debris (GCAT Type P/R/C/D)"
+      - "status: in orbit | reentered | landed | deep space | lost (GCAT Status)"
+      - "orbit class: LEO | MEO | GEO | HEO | lunar | heliocentric"
+      - "mission discipline: astronomy | Earth science | planetary | space physics | human crew | communications | navigation | technology"
+    agent_questions:
+      - "What is the object with NORAD catalog number N, who owns it, is it still in orbit and what is its mass? (GCAT: 69,438 objects with a NORAD number)"
+      - "What instruments did this science spacecraft carry and what was its mission? (NSSDCA: 34 sampled descriptions, median 1,777 characters, 23 mention instruments or experiments)"
+      - "Which payloads launched this year are still in orbit, by owner state?"
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/satcat_handcheck.json
+      - docs/sources/pipeline/evidence/2026-10-19/orbital-launches/measure.json
+    next_action: "Enumerate the NSSDCA catalogue beyond the 901-entry listing and extract mass, orbit and instrument facts from its descriptions; re-measure CelesTrak from Worker egress and record its rights (usage policy read 2026-12-05: load rules only, no licence); GCAT's newest launch is 2026-07-11, so CelesTrak is the fresher member."
