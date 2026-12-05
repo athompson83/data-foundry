@@ -24206,8 +24206,8 @@ datasets:
         between:
           - bankfail-wikidata-fdic-cert
           - fdic-bank-failures
-        measured: "8/126 Wikidata items carrying P11175 resolve to a BankFind failure or assistance row (2026-12-05). Hand check 5/8 the same institution; 3 are a holding-company item (Citigroup, Bank of America) or a mis-cited cert (First Fidelity Bank to Commercial Bank, N.A., 1987), so an entity-level check is required before a Wikidata cert links (evidence/2026-12-05/bankfail_handcheck.json)."
-        mode: declared
+        measured: "8/126 Wikidata items carrying P11175 resolve to a BankFind failure or assistance row (2026-12-05). Hand check 5/8 the same institution; 3 are a holding-company item (Citigroup, Bank of America) or a mis-cited cert (First Fidelity Bank to Commercial Bank, N.A., 1987), so every Wikidata cert link goes to review and none links automatically (evidence/2026-12-05/bankfail_handcheck.json)."
+        mode: candidate
         reviewed:
           correct: 5
           checked: 8
@@ -24284,8 +24284,8 @@ datasets:
         between:
           - dams-co-dwr-jurisdictional-dams
           - infrastructure-usace-national-inventory-of-dams
-        measured: "1,694/2,165 Colorado dams with an nid_id resolve to an NID ID; all 1,694 are Colorado rows; 1,663 within 1 km (p50 0 km); 1,596 have the same completion year. Hand check 23/24 the same dam (one state record cites the NID ID of a neighbouring structure)."
-        mode: declared
+        measured: "1,694/2,165 Colorado dams with an nid_id resolve to an NID ID; all 1,694 are Colorado rows; 1,663 within 1 km (p50 0 km); 1,596 have the same completion year. Hand check 23/24 the same dam; one is wrong: Colorado 030317 (Satanka, 33.4 ft) cites CO01659, which is Horsetooth-Dixon Canyon (245 ft) 5.6 km away. So the Colorado nid_id proposes a link for review (distance and height checked) and never links automatically."
+        mode: candidate
         reviewed:
           correct: 23
           checked: 24
