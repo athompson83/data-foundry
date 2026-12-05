@@ -1,0 +1,827 @@
+{
+ "ram_ices_assessment_key": [
+  {
+   "ram_assessid": "AFWG-HADNEAR-1950-2020-ICESIMP2021-2",
+   "ram_stocklong": "Haddock North-East Arctic",
+   "ram_scientificname": "Melanogrammus aeglefinus",
+   "cited": "ICES Stock had.27.1-2 in 2020 (Assessment Key 13429)",
+   "sag_stock_label": "had.27.1-2",
+   "sag_year": 2020,
+   "sag_description": "Haddock (Melanogrammus aeglefinus) in subareas 1 and 2 (Northeast Arctic)",
+   "sag_species": "Melanogrammus aeglefinus"
+  },
+  {
+   "ram_assessid": "WGHANSA-HMACKIXa-1992-2020-ICESIMP2021-2",
+   "ram_stocklong": "Horse mackerel Portugese Waters -East",
+   "ram_scientificname": "Trachurus trachurus",
+   "cited": "ICES Stock hom.27.9a in 2020 (Assessment Key 13738)",
+   "sag_stock_label": "hom.27.9a",
+   "sag_year": 2020,
+   "sag_description": "Horse mackerel (Trachurus trachurus) in Division 9.a (Atlantic Iberian waters)",
+   "sag_species": "Trachurus trachurus"
+  },
+  {
+   "ram_assessid": "HAWG-HERRNIRS-1979-2017-ICESIMP2018",
+   "ram_stocklong": "Herring Irish Sea",
+   "ram_scientificname": "Clupea harengus",
+   "cited": "ICES Stock her.27.nirs in 2017 (Assessment Key 8297)",
+   "sag_stock_label": "her.27.nirs",
+   "sag_year": 2017,
+   "sag_description": "Herring (Clupea harengus) in Division 7.a North of 52°30’N (Irish Sea)",
+   "sag_species": "Clupea harengus"
+  },
+  {
+   "ram_assessid": "HAWG-HERR2224IIIa-1991-2016-ICESIMP2016",
+   "ram_stocklong": "Herring ICES 22-24-3a",
+   "ram_scientificname": "Clupea harengus",
+   "cited": "ICES Stock her-3a22 in 2016 (Assessment Key 7116)",
+   "sag_stock_label": "her-3a22",
+   "sag_year": 2016,
+   "sag_description": "Herring in Division IIIa and Subdivisions 22 - 24 (Western Baltic spring spawners)",
+   "sag_species": "Clupea harengus"
+  },
+  {
+   "ram_assessid": "WGEF-TBSKAIIIa-IV-VIId-1993-2018-ICESIMP2021",
+   "ram_stocklong": "Thornback skate ICES 3a-4-7d",
+   "ram_scientificname": "Raja clavata",
+   "cited": "ICES Stock rjc.27.3a47d in 2019 (Assessment Key 13100)",
+   "sag_stock_label": "rjc.27.3a47d",
+   "sag_year": 2019,
+   "sag_description": "Thornback ray (Raja clavata) in Subarea 4 and in divisions 3.a and 7.d (North Sea, Skagerrak, Kattegat, and eastern English Channel)",
+   "sag_species": "Raja clavata"
+  },
+  {
+   "ram_assessid": "WGNSSK-NEPHFU34-2003-2017-ICESIMP2018",
+   "ram_stocklong": "Norway lobster Devils Hole (FU 34)",
+   "ram_scientificname": "Nephrops norvegicus",
+   "cited": "ICES Stock nep.fu.34 in 2018 (Assessment Key 9560)",
+   "sag_stock_label": "nep.fu.34",
+   "sag_year": 2018,
+   "sag_description": "Norway lobster (Nephrops norvegicus) in Division 4.b, Functional Unit 34 (central North Sea, Devil’s Hole)",
+   "sag_species": "Nephrops norvegicus"
+  },
+  {
+   "ram_assessid": "WGBIE-FMEGVIIb-k_VIIIabd-2017-2018-ICESIMP2021-2",
+   "ram_stocklong": "Fourspotted megrim ICES 7b-k_8abd",
+   "ram_scientificname": "Lepidorhombus boscii",
+   "cited": "ICES Stock ldb.27.7b-k8abd in 2019 (Assessment Key 12853)",
+   "sag_stock_label": "ldb.27.7b-k8abd",
+   "sag_year": 2019,
+   "sag_description": "Four-spot megrim (Lepidorhombus boscii) in divisions 7.b–k, 8.a, 8.b, and 8.d (west and southwest of Ireland, Bay of Biscay)",
+   "sag_species": "Lepidorhombus boscii"
+  },
+  {
+   "ram_assessid": "NWWG-HERRIsum-1984-2023-ICESIMP2024",
+   "ram_stocklong": "Herring Iceland (Summer spawners)",
+   "ram_scientificname": "Clupea harengus",
+   "cited": "ICES Stock her.27.5a in 2023 (Assessment Key 17911)",
+   "sag_stock_label": "her.27.5a",
+   "sag_year": 2023,
+   "sag_description": "Herring (Clupea harengus) in Division 5.a; summer spawners (Iceland grounds)",
+   "sag_species": "Clupea harengus"
+  },
+  {
+   "ram_assessid": "NWWG-CAPEIIa-V-XIV-1979-2019-ICESIMP2021",
+   "ram_stocklong": "Capelin ICES 2a-5-14",
+   "ram_scientificname": "Mallotus villosus",
+   "cited": "ICES Stock cap.27.2a514 in 2019 (Assessment Key 13266)",
+   "sag_stock_label": "cap.27.2a514",
+   "sag_year": 2019,
+   "sag_description": "Capelin (Mallotus villosus) in subareas 5 and 14 and in Division 2.a west of 05°00’W (Iceland and Faroes grounds, East Greenland, Jan Mayen area)",
+   "sag_species": "Mallotus villosus"
+  },
+  {
+   "ram_assessid": "WGCSE-NEPHFU14-2000-2016-ICESIMP2018",
+   "ram_stocklong": "Norway lobster Irish Sea East (FU 14)",
+   "ram_scientificname": "Nephrops norvegicus",
+   "cited": "ICES Stock nep.fu.14 in 2017 (Assessment Key 9146)",
+   "sag_stock_label": "nep.fu.14",
+   "sag_year": 2017,
+   "sag_description": "Norway lobster (Nephrops norvegicus) in Division 7.a, Functional Unit 14 (Irish Sea, East)",
+   "sag_species": "Nephrops norvegicus"
+  },
+  {
+   "ram_assessid": "WGBFAS-HERR2529-32-1973-2017-ICESIMP2018",
+   "ram_stocklong": "Herring Subdivisions 25-29 and 32",
+   "ram_scientificname": "Clupea harengus",
+   "cited": "ICES Stock her.27.25-2932 in 2017 (Assessment Key 8355)",
+   "sag_stock_label": "her.27.25-2932",
+   "sag_year": 2017,
+   "sag_description": "Herring (Clupea harengus) in subdivisions 25–29 and 32, excluding the Gulf of Riga (central Baltic Sea)",
+   "sag_species": "Clupea harengus"
+  },
+  {
+   "ram_assessid": "HAWG-HERRNS-IIIa-VIId-1947-2016-ICESIMP2016",
+   "ram_stocklong": "Herring ICES 3a-4-7d",
+   "ram_scientificname": "Clupea harengus",
+   "cited": "ICES Stock her-47d3 in 2016 (Assessment Key 7689)",
+   "sag_stock_label": "her-47d3",
+   "sag_year": 2016,
+   "sag_description": "Herring in Subarea IV and Divisions IIIa and VIId (North Sea autumn spawners) ",
+   "sag_species": "Clupea harengus"
+  },
+  {
+   "ram_assessid": "WGHANSA-ANCHIXa-1989-2021-ICESIMP2021-2",
+   "ram_stocklong": "Anchovy Portugese Waters -East",
+   "ram_scientificname": "Engraulis encrasicolus",
+   "cited": "ICES Stock ane.27.9a in 2021 (Assessment Key 15608)",
+   "sag_stock_label": "ane.27.9a",
+   "sag_year": 2021,
+   "sag_description": "Anchovy (Engraulis encrasicolus) in Division 9.a (Atlantic Iberian waters)",
+   "sag_species": "Engraulis encrasicolus"
+  },
+  {
+   "ram_assessid": "WGNSSK-NEPHFU32-1987-2019-ICESIMP2021-2",
+   "ram_stocklong": "Norway lobster Norwegian Deeps (FU 32)",
+   "ram_scientificname": "Nephrops norvegicus",
+   "cited": "ICES Stock nep.fu.32 in 2020 (Assessment Key 13974)",
+   "sag_stock_label": "nep.fu.32",
+   "sag_year": 2020,
+   "sag_description": "Norway lobster (Nephrops norvegicus) in Division 4.a, Functional Unit 32 (northern North Sea, Norway Deep)",
+   "sag_species": "Nephrops norvegicus"
+  },
+  {
+   "ram_assessid": "WGEF-SPURDNEATL-1905-2016-ICESIMP2018",
+   "ram_stocklong": "Spurdog Northeast Atlantic",
+   "ram_scientificname": "Squalus acanthias",
+   "cited": "ICES Stock dgs-nea in 2016 (Assessment Key 7763)",
+   "sag_stock_label": "dgs-nea",
+   "sag_year": 2016,
+   "sag_description": "Spurdog (Squalus acanthias) in the Northeast Atlantic",
+   "sag_species": "Squalus acanthias"
+  },
+  {
+   "ram_assessid": "WGNSSK-CODIIIaW-IV-VIId-1962-2015-ICESIMP2016",
+   "ram_stocklong": "Atlantic cod ICES 3a(west)-4-7d",
+   "ram_scientificname": "Gadus morhua",
+   "cited": "ICES Stock cod-347d in 2015 (Assessment Key 6620)",
+   "sag_stock_label": "cod-347d",
+   "sag_year": 2015,
+   "sag_description": "Cod (Gadus morhua) in Subarea IV and Divisions VIId and IIIa West (North Sea, Eastern English Channel, Skagerrak)",
+   "sag_species": "Gadus morhua"
+  },
+  {
+   "ram_assessid": "WGDEEP-GSSMELTI-II-IIIa-IV-1988-2018-ICESIMP2021",
+   "ram_stocklong": "Greater silver smelt ICES 1-2-3a-4",
+   "ram_scientificname": "Argentina silus",
+   "cited": "ICES Stock aru.27.123a4 in 2019 (Assessment Key 12619)",
+   "sag_stock_label": "aru.27.123a4",
+   "sag_year": 2019,
+   "sag_description": "Greater silver smelt (Argentina silus) in subareas 1, 2, and 4 and in Division 3.a (Northeast Arctic, North Sea, Skagerrak, Kattegat)",
+   "sag_species": "Argentina silus"
+  },
+  {
+   "ram_assessid": "WGCSE-CODVIa-1981-2020-ICESIMP2021-2",
+   "ram_stocklong": "Atlantic cod West of Scotland",
+   "ram_scientificname": "Gadus morhua",
+   "cited": "ICES Stock cod.27.6a in 2020 (Assessment Key 13664)",
+   "sag_stock_label": "cod.27.6a",
+   "sag_year": 2020,
+   "sag_description": "Cod (Gadus morhua) in Division 6.a (West of Scotland)",
+   "sag_species": "Gadus morhua"
+  },
+  {
+   "ram_assessid": "WGDEEP-GSSMELTVIb-VII-VIII-IX-X-XII-1973-2018-ICESIMP2021",
+   "ram_stocklong": "Greater silver smelt ICES 6b-7-8-9-10-12",
+   "ram_scientificname": "Argentina silus",
+   "cited": "ICES Stock aru.27.6b7-1012 in 2019 (Assessment Key 12965)",
+   "sag_stock_label": "aru.27.6b7-1012",
+   "sag_year": 2019,
+   "sag_description": "Greater silver smelt (Argentina silus) in subareas 7–10 and 12 and inDivision 6.b (other areas)",
+   "sag_species": "Argentina silus"
+  },
+  {
+   "ram_assessid": "NWWG-GOLDREDV-VI-XII-XIV-1971-2019-ICESIMP2021-2",
+   "ram_stocklong": "Golden redfish ICES 5-6-12-14",
+   "ram_scientificname": "Sebastes norvegicus",
+   "cited": "ICES Stock reg.27.561214 in 2019 (Assessment Key 13333)",
+   "sag_stock_label": "reg.27.561214",
+   "sag_year": 2019,
+   "sag_description": "Golden redfish (Sebastes norvegicus) in subareas 5, 6, 12, and 14 (Iceland and Faroes grounds, West of Scotland, North of Azores, East of Greenland)",
+   "sag_species": "Sebastes norvegicus"
+  }
+ ],
+ "ram_stocksmart_sis_name": [
+  {
+   "ram_assessid": "AFSC-DUSROCKGA-1973-2018-SISIMP2021",
+   "ram_stocklong": "Dusky rockfish Gulf of Alaska",
+   "ram_region": "US Alaska",
+   "ram_assessor": "AFSC",
+   "cited": "SIS Stock Dusky rockfish - Gulf of Alaska from 2018 assessment",
+   "stocksmart_entity_id": "10559",
+   "stocksmart_name": "Dusky rockfish - Gulf of Alaska",
+   "stocksmart_science_center": "AFSC",
+   "stocksmart_jurisdiction": "NPFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ]
+  },
+  {
+   "ram_assessid": "AFSC-TANNERCRABBSAI-1965-2015-SISIMP2016",
+   "ram_stocklong": "Tanner crab Bering Sea and Aleutian Islands",
+   "ram_region": "US Alaska",
+   "ram_assessor": "AFSC",
+   "cited": "SIS Stock Southern Tanner crab - Bering Sea from 2015 assessment",
+   "stocksmart_entity_id": "10821",
+   "stocksmart_name": "Southern Tanner crab - Bering Sea",
+   "stocksmart_science_center": "AFSC",
+   "stocksmart_jurisdiction": "NPFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  {
+   "ram_assessid": "NEFSC-HERRNWATLC-1964-2022-SISIMP2022",
+   "ram_stocklong": "Herring Northwestern Atlantic Coast",
+   "ram_region": "US East Coast",
+   "ram_assessor": "NEFSC",
+   "cited": "SIS Stock Atlantic herring - Northwestern Atlantic Coast from 2020 assessment",
+   "stocksmart_entity_id": "10572",
+   "stocksmart_name": "Atlantic herring - Northwestern Atlantic Coast",
+   "stocksmart_science_center": "NEFSC",
+   "stocksmart_jurisdiction": "NEFMC",
+   "stocksmart_assessment_years": [
+    "2006",
+    "2009",
+    "2012",
+    "2015",
+    "2018",
+    "2020",
+    "2022",
+    "2024"
+   ]
+  },
+  {
+   "ram_assessid": "NEFSC-SURFMATLC-1982-2011-SISIMP2016",
+   "ram_stocklong": "Atlantic surfclam Mid-Atlantic Coast",
+   "ram_region": "US East Coast",
+   "ram_assessor": "NEFSC",
+   "cited": "SIS Stock Atlantic surfclam - Mid-Atlantic Coast from 2013 assessment",
+   "stocksmart_entity_id": "10787",
+   "stocksmart_name": "Atlantic surfclam - Mid-Atlantic Coast",
+   "stocksmart_science_center": "NEFSC",
+   "stocksmart_jurisdiction": "MAFMC",
+   "stocksmart_assessment_years": [
+    "2006",
+    "2009",
+    "2013",
+    "2016",
+    "2020",
+    "2024"
+   ]
+  },
+  {
+   "ram_assessid": "AFSC-WPOLLAI-1978-2018-SISIMP2021",
+   "ram_stocklong": "Walleye pollock Aleutian Islands",
+   "ram_region": "US Alaska",
+   "ram_assessor": "AFSC",
+   "cited": "SIS Stock Walleye pollock - Aleutian Islands from 2018 assessment",
+   "stocksmart_entity_id": "10511",
+   "stocksmart_name": "Walleye pollock - Aleutian Islands",
+   "stocksmart_science_center": "AFSC",
+   "stocksmart_jurisdiction": "NPFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ]
+  },
+  {
+   "ram_assessid": "NWFSC-BLACKROCKWASH-1940-2015-SISIMP2016",
+   "ram_stocklong": "Black rockfish Washington",
+   "ram_region": "US West Coast",
+   "ram_assessor": "NWFSC",
+   "cited": "SIS Stock Black rockfish - Washington from 2015 assessment",
+   "stocksmart_entity_id": "14409",
+   "stocksmart_name": "Black rockfish - Washington",
+   "stocksmart_science_center": "NWFSC / SWFSC",
+   "stocksmart_jurisdiction": "PFMC",
+   "stocksmart_assessment_years": [
+    "2015",
+    "2019",
+    "2023"
+   ]
+  },
+  {
+   "ram_assessid": "AFSC-NROCKGA-1959-2016-SISIMP2021",
+   "ram_stocklong": "Northern rockfish Gulf of Alaska",
+   "ram_region": "US Alaska",
+   "ram_assessor": "AFSC",
+   "cited": "SIS Stock Northern rockfish - Western / Central Gulf of Alaska from 2016 assessment",
+   "stocksmart_entity_id": "10417",
+   "stocksmart_name": "Northern rockfish - Western / Central Gulf of Alaska",
+   "stocksmart_science_center": "AFSC",
+   "stocksmart_jurisdiction": "NPFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ]
+  },
+  {
+   "ram_assessid": "SEFSC-VSNAPGM-1950-2017-SISIMP2021-2",
+   "ram_stocklong": "Vermilion snapper Gulf of Mexico",
+   "ram_region": "US Southeast and Gulf",
+   "ram_assessor": "SEFSC",
+   "cited": "SIS Stock Vermilion snapper - Gulf of Mexico from 2020 assessment",
+   "stocksmart_entity_id": "10256",
+   "stocksmart_name": "Vermilion snapper - Gulf of Mexico",
+   "stocksmart_science_center": "SEFSC",
+   "stocksmart_jurisdiction": "GMFMC",
+   "stocksmart_assessment_years": [
+    "2006",
+    "2011",
+    "2016",
+    "2020",
+    "2023"
+   ]
+  },
+  {
+   "ram_assessid": "PFMC-PHAKEPCOAST-1966-2020-SISIMP2021-2",
+   "ram_stocklong": "Pacific hake Pacific Coast",
+   "ram_region": "US West Coast",
+   "ram_assessor": "PFMC",
+   "cited": "SIS Stock Pacific hake - Pacific Coast from 2020 assessment",
+   "stocksmart_entity_id": "10523",
+   "stocksmart_name": "Pacific hake - Pacific Coast",
+   "stocksmart_science_center": "NWFSC / SWFSC",
+   "stocksmart_jurisdiction": "PFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  {
+   "ram_assessid": "AFSC-NROCKBSAI-1977-2019-SISIMP2021-2",
+   "ram_stocklong": "Northern rockfish Bering Sea and Aleutian Islands",
+   "ram_region": "US Alaska",
+   "ram_assessor": "AFSC",
+   "cited": "SIS Stock Northern rockfish - Bering Sea / Aleutian Islands from 2019 assessment",
+   "stocksmart_entity_id": "10416",
+   "stocksmart_name": "Northern rockfish - Bering Sea / Aleutian Islands",
+   "stocksmart_science_center": "AFSC",
+   "stocksmart_jurisdiction": "NPFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ]
+  },
+  {
+   "ram_assessid": "AFSC-ARFLOUNDBSAI-1975-2017-SISIMP2021",
+   "ram_stocklong": "Arrowtooth flounder Bering Sea and Aleutian Islands",
+   "ram_region": "US Alaska",
+   "ram_assessor": "AFSC",
+   "cited": "SIS Stock Arrowtooth flounder - Bering Sea / Aleutian Islands from 2017 assessment",
+   "stocksmart_entity_id": "10003",
+   "stocksmart_name": "Arrowtooth flounder - Bering Sea / Aleutian Islands",
+   "stocksmart_science_center": "AFSC",
+   "stocksmart_jurisdiction": "NPFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ]
+  },
+  {
+   "ram_assessid": "SWFSC-DSOLEPCOAST-1911-2020-SISIMP2021-2",
+   "ram_stocklong": "Dover sole Pacific Coast",
+   "ram_region": "US West Coast",
+   "ram_assessor": "SWFSC",
+   "cited": "SIS Stock Dover sole - Pacific Coast from 2021 assessment",
+   "stocksmart_entity_id": "10022",
+   "stocksmart_name": "Dover sole - Pacific Coast",
+   "stocksmart_science_center": "NWFSC / SWFSC",
+   "stocksmart_jurisdiction": "PFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2011",
+    "2019",
+    "2021"
+   ]
+  },
+  {
+   "ram_assessid": "TRAC-COD5Zjm-1978-2019-SISIMP2021-2",
+   "ram_stocklong": "Atlantic cod NAFO 5Zjm",
+   "ram_region": "Canada East Coast",
+   "ram_assessor": "TRAC",
+   "cited": "SIS Stock Atlantic cod - Eastern Georges Bank from 2020 assessment",
+   "stocksmart_entity_id": "12805",
+   "stocksmart_name": "Atlantic cod - Eastern Georges Bank",
+   "stocksmart_science_center": "NEFSC",
+   "stocksmart_jurisdiction": "NEFMC",
+   "stocksmart_assessment_years": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ]
+  },
+  {
+   "ram_assessid": "SEFSC-GTRIGGM-1945-2013-SISIMP2016",
+   "ram_stocklong": "Gray triggerfish Gulf of Mexico",
+   "ram_region": "US Southeast and Gulf",
+   "ram_assessor": "SEFSC",
+   "cited": "SIS Stock Gray triggerfish - Gulf of Mexico from 2015 assessment",
+   "stocksmart_entity_id": "10062",
+   "stocksmart_name": "Gray triggerfish - Gulf of Mexico",
+   "stocksmart_science_center": "SEFSC",
+   "stocksmart_jurisdiction": "GMFMC",
+   "stocksmart_assessment_years": [
+    "2006",
+    "2011",
+    "2015",
+    "2020"
+   ]
+  },
+  {
+   "ram_assessid": "NEFSC-AMPL5YZ-1960-2018-SISIMP2021-2",
+   "ram_stocklong": "American plaice Gulf of Maine / Georges Bank",
+   "ram_region": "US East Coast",
+   "ram_assessor": "NEFSC",
+   "cited": "SIS Stock American plaice - Gulf of Maine / Georges Bank from 2019 assessment",
+   "stocksmart_entity_id": "10019",
+   "stocksmart_name": "American plaice - Gulf of Maine / Georges Bank",
+   "stocksmart_science_center": "NEFSC",
+   "stocksmart_jurisdiction": "NEFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2008",
+    "2012",
+    "2015",
+    "2017",
+    "2019",
+    "2022",
+    "2024"
+   ]
+  },
+  {
+   "ram_assessid": "AFSC-GKCRABPI-1982-2016-SISIMP2021",
+   "ram_stocklong": "Golden king crab Pribilof Islands",
+   "ram_region": "US Alaska",
+   "ram_assessor": "AFSC",
+   "cited": "SIS Stock Golden king crab - Pribilof Islands from 2017 assessment",
+   "stocksmart_entity_id": "10817",
+   "stocksmart_name": "Golden king crab - Pribilof Islands",
+   "stocksmart_science_center": "AFSC",
+   "stocksmart_jurisdiction": "NPFMC",
+   "stocksmart_assessment_years": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2023",
+    "2026"
+   ]
+  },
+  {
+   "ram_assessid": "AFSC-FLSOLEBSAI-1964-2020-SISIMP2021-2",
+   "ram_stocklong": "Flathead sole Bering Sea and Aleutian Islands",
+   "ram_region": "US Alaska",
+   "ram_assessor": "AFSC",
+   "cited": "SIS Stock Flathead sole - Bering Sea / Aleutian Islands from 2020 assessment",
+   "stocksmart_entity_id": "10015",
+   "stocksmart_name": "Flathead sole - Bering Sea / Aleutian Islands",
+   "stocksmart_science_center": "AFSC",
+   "stocksmart_jurisdiction": "NPFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ]
+  },
+  {
+   "ram_assessid": "NEFSC-WINFLOUNSNEMATL-1980-2016-SISIMP2021",
+   "ram_stocklong": "Winter flounder Southern New England /Mid Atlantic",
+   "ram_region": "US East Coast",
+   "ram_assessor": "NEFSC",
+   "cited": "SIS Stock Winter flounder - Southern New England / Mid-Atlantic from 2017 assessment",
+   "stocksmart_entity_id": "10030",
+   "stocksmart_name": "Winter flounder - Southern New England / Mid-Atlantic",
+   "stocksmart_science_center": "NEFSC",
+   "stocksmart_jurisdiction": "NEFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2008",
+    "2011",
+    "2015",
+    "2017",
+    "2020",
+    "2022",
+    "2025"
+   ]
+  },
+  {
+   "ram_assessid": "SWFSC-BRNROCKPCOAST-1916-2012-SISIMP2016",
+   "ram_stocklong": "Brown rockfish Pacific Coast",
+   "ram_region": "US West Coast",
+   "ram_assessor": "SWFSC",
+   "cited": "SIS Stock Brown rockfish - Pacific Coast from 2013 assessment",
+   "stocksmart_entity_id": "10546",
+   "stocksmart_name": "Brown rockfish - Pacific Coast",
+   "stocksmart_science_center": "NWFSC / SWFSC",
+   "stocksmart_jurisdiction": "PFMC",
+   "stocksmart_assessment_years": [
+    "2010",
+    "2013"
+   ]
+  },
+  {
+   "ram_assessid": "NWFSC-POPERCHPCOAST-1918-2017-SISIMP2021",
+   "ram_stocklong": "Pacific ocean perch Pacific Coast",
+   "ram_region": "US West Coast",
+   "ram_assessor": "NWFSC",
+   "cited": "SIS Stock Pacific ocean perch - Pacific Coast from 2017 assessment",
+   "stocksmart_entity_id": "10545",
+   "stocksmart_name": "Pacific ocean perch - Pacific Coast",
+   "stocksmart_science_center": "NWFSC / SWFSC",
+   "stocksmart_jurisdiction": "PFMC",
+   "stocksmart_assessment_years": [
+    "2005",
+    "2007",
+    "2009",
+    "2011",
+    "2017"
+   ]
+  }
+ ],
+ "ices_advice_sample_texts": [
+  {
+   "id": "21820512",
+   "label": "her.27.28",
+   "title": "Herring (Clupea harengus) in Subdivision 28.1 (Gulf of Riga)",
+   "text": " ICES advises that when the EU multiannual plan (MAP) for the Baltic Sea is applied, the catches in 2024 that correspond to the F ranges in the plan are between 27 696 tonnes and 41 370 tonnes. According to the MAP, catches higher than those corresponding to FMSY (35 902 tonnes) can be taken only un"
+  },
+  {
+   "id": "27202713",
+   "label": "nep.fu.13",
+   "title": "Norway lobster (Nephrops norvegicus) in Division 6.a, Functional Unit 13 (West of Scotland, Firth of Clyde, and Sound of Jura)",
+   "text": " ICES advises that when the maximum sustainable yield (MSY) approach is applied, and assuming that discard rates and fishery selection patterns do not change from the average of the years 2022–2024, catches in 2026 should be no more than 6 080 tonnes (5 148 tonnes for Firth of Clyde and 932 tonnes f"
+  },
+  {
+   "id": "30932330",
+   "label": "rjc.27.8c",
+   "title": "Thornback ray (Raja clavata) in Division 8.c (Cantabrian Sea)",
+   "text": " ICES advises that when the maximum sustainable yield (MSY) approach is applied, landings in 2027 and 2028 should be no more than 444 and 430 tonnes, respectively.  Management of the catches of skates and rays under a combined total allowable catch (TAC) prevents effective control of single-stock ex"
+  },
+  {
+   "id": "21828252",
+   "label": "aru.27.6b7-1012",
+   "title": "Greater silver smelt (Argentina silus) in subareas 7–10 and 12, and in Division 6.b (other areas)",
+   "text": " ICES advises that when the MSY approach is applied, catches should be no more than 87 tonnes in each of the years 2024 and 2025. If discard rates do not change from the average of the last seven years (2015–2022), this implies landings of no more than 16 tonnes. "
+  },
+  {
+   "id": "21820581",
+   "label": "spr.27.22-32",
+   "title": "Sprat (Sprattus sprattus) in subdivisions 22–32 (Baltic Sea)",
+   "text": " ICES advises that when the EU multiannual plan (MAP) for the Baltic Sea is applied, catches in 2024 that correspond to the F ranges in the plan are between 191 075 tonnes and 247 704 tonnes. According to the MAP, catches higher than those corresponding to FMSY (241 604 tonnes) can only be taken und"
+  },
+  {
+   "id": "30932396",
+   "label": "sbr.27.9",
+   "title": "Blackspot seabream (Pagellus bogaraveo) in Subarea 9 (Atlantic Iberian waters)",
+   "text": "  12/06/2026 - Version 2 - Table 6 updated   ICES advises that when the precautionary approach is applied, catches should be no more than 28 tonnes in each of the years 2027 and 2028. All catches are assumed to be landed. Catches of blackspot sea bream taken in the south of Division 9.a (close to th"
+  },
+  {
+   "id": "27202668",
+   "label": "lem.27.3a47d",
+   "title": "Lemon sole (Microstomus kitt) in Subarea 4 and divisions 3.a and 7.d (North Sea, Skagerrak and Kattegat, eastern English Channel)",
+   "text": " ICES advises that when the maximum sustainable yield (MSY) approach is applied, catches in 2026 should be no more than 1 107 tonnes.  ICES notes the existence of a precautionary management plan, developed and adopted by one of the relevant management authorities for this stock. "
+  },
+  {
+   "id": "27202824",
+   "label": "rhg.27.nea",
+   "title": "Roughhead grenadier (Macrourus berglax) in subareas 5-8, 10, 12, and 14 (Northeast Atlantic and Arctic Ocean)",
+   "text": " ICES advises that when the precautionary approach is applied, there should be no directed fisheries for roughhead grenadier and bycatch should be minimized for each of the years 2026, 2027, 2028, 2029, and 2030. "
+  },
+  {
+   "id": "30932120",
+   "label": "hom.27.9a",
+   "title": "Horse mackerel (Trachurus trachurus) in Division 9.a (Atlantic Iberian waters)",
+   "text": " ICES advises that when the maximum sustainable yield (MSY) approach is applied, catches in 2027 should be no more than 59 950 tonnes.  Management of the catches of southern horse mackerel, blue jack mackerel, and Mediterranean horse mackerel under a combined total allowable catch (TAC) prevents eff"
+  },
+  {
+   "id": "25019204",
+   "label": "cod.21.27.1.14",
+   "title": "Cod (Gadus morhua) in NAFO Subarea 1 and ICES Subarea 14 (East Greenland-Iceland offshore spawning cod)",
+   "text": "   Please note: The present advice extends the advice given in June 2023 (for catches in 2024) to include advice for 2025 and 2026.    ICES advises that when the precautionary approach is applied, catches in 2024, 2025, and 2026 should be no more than 23 518 tonnes.  "
+  },
+  {
+   "id": "21858426",
+   "label": "syc.27.3a47d",
+   "title": "Lesser spotted dogfish (Scyliorhinus canicula) in Subarea 4 and divisions 3.a and 7.d (North Sea, Skagerrak and Kattegat, eastern English Channel)",
+   "text": " ICES advises that when the MSY approach is applied, landings should be no more than 2680 tonnes in each of the years 2024 and 2025. ICES cannot quantify the corresponding catches. "
+  },
+  {
+   "id": "30931961",
+   "label": "bli.27.5a14",
+   "title": "Blue ling (Molva dypterygia) in Subarea 14 and in Division 5.a (East Greenland and Iceland grounds)",
+   "text": "  Version 2 - 26-11-2026 - Please note: This advice was replaced in   November 2026  . (   ICES, 2026  b   )      ICES advises that when the maximum sustainable yield (MSY) approach is applied catches should not exceed 1 898 t in the fishing year 01 September 2026 to 31 August 2027. "
+  },
+  {
+   "id": "30932069",
+   "label": "had.27.7a",
+   "title": "Haddock (Melanogrammus aeglefinus) in Division 7.a (Irish Sea)",
+   "text": " ICES advises that when the precautionary approach (PA) is applied, catches should be no more than 586 tonnes in each of the years 2027 and 2028.  ICES notes the existence of a precautionary management plan, developed and adopted by one of the relevant management authorities for this stock. "
+  },
+  {
+   "id": "30932459",
+   "label": "whg.27.6a",
+   "title": "Whiting (Merlangius merlangus) in Division 6.a (West of Scotland)",
+   "text": " ICES advises that when the maximum sustainable yield (MSY) approach is applied, catches in 2027 should be no more than 1 993 tonnes.  Management should be implemented at the stock level.    "
+  },
+  {
+   "id": "21841008",
+   "label": "pok.27.3a46",
+   "title": "Saithe (Pollachius virens) in subareas 4 and 6, and in Division 3.a (North Sea, Rockall and West of Scotland, Skagerrak and Kattegat)",
+   "text": " ICES advises that when the MSY approach is applied, catches in 2024 should be no more than 73 815 tonnes. \n ICES notes the existence of a precautionary management plan, developed and adopted by one of the relevant management authorities for this stock.  "
+  },
+  {
+   "id": "30932336",
+   "label": "rje.27.7fg",
+   "title": "Small-eyed ray (Raja microocellata) in divisions 7.f and 7.g (Bristol Channel, Celtic Sea North)",
+   "text": " ICES advises that when the maximum sutainable yield (MSY) approach is applied, landings should be no more than 124 tonnes in each of the years 2027 and 2028. ICES cannot quantify the corresponding catches. "
+  },
+  {
+   "id": "25019447",
+   "label": "ple.27.7a",
+   "title": "Plaice (Pleuronectes platessa) in Division 7.a (Irish Sea)",
+   "text": " ICES advises that when the MSY approach is applied catches in 2025 should be no more than 1 504 tonnes. "
+  },
+  {
+   "id": "21908358",
+   "label": "nep.fu.14",
+   "title": "Norway lobster (Nephrops norvegicus) in Division 7.a, Functional Unit 14 (Irish Sea, East)",
+   "text": " ICES advises that when the MSY approach is applied, and assuming that discard rates and fishery selection patterns do not change from the average of the years 2016–2022, catches in 2024 should be no more than 222 tonnes.  To ensure that the stock in Functional Unit (FU) 14 is exploited sustainably,"
+  },
+  {
+   "id": "30932060",
+   "label": "had.27.5a",
+   "title": "Haddock (Melanogrammus aeglefinus) in Division 5.a (Iceland grounds)",
+   "text": " ICES advises that when the Icelandic management plan is applied, catches in the fishing year 01 September 2026 to 31 August 2027 should be no more than 63 206 tonnes. "
+  },
+  {
+   "id": "21828306",
+   "label": "cod.27.1-2.coastN",
+   "title": "Cod (Gadus morhua) in subareas 1 and 2 north of 67°N (Norwegian Sea and Barents Sea), northern Norwegian coastal cod",
+   "text": " Please note: This advice was updated in May 2024 ( ICES, 2024 )  ICES advises that when the Norwegian management plan is applied, catches in 2024 should be no more than 26 612 tonnes (recreational and commercial catches combined). "
+  }
+ ]
+}

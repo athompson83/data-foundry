@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "35524e5b62e4636b7c581066d8576646d23a963292343bba321119d1cf37380b",
+  "registry_sha256": "98fa3e4f8abdb01931615da258dab6cc709a55cb2e15065b61e3bfe808a837a9",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -1447,6 +1447,25 @@
         "space-gcat-launch-log",
         "space-celestrak-satcat",
         "space-nssdca-master-catalog"
+      ]
+    },
+    "bathing-water-sites": {
+      "name": "Bathing water sites: Germany's federal Bathing Water Directive layer linked to the Schleswig-Holstein and North Rhine-Westphalia site records by EU bathing water identifier",
+      "stage": "SCREENED",
+      "sources": [
+        "bathing-bfg-germany-bathing-waters",
+        "bathing-sh-bathing-water-master-data",
+        "bathing-nrw-bathing-sites"
+      ]
+    },
+    "fish-stock-assessments": {
+      "name": "Fish stock assessments: NOAA Stock SMART and the ICES assessment and advice records, linked through the RAM Legacy database's citations of ICES assessment keys and NOAA SIS stocks",
+      "stage": "SCREENED",
+      "sources": [
+        "fishstock-noaa-stocksmart",
+        "fishstock-ices-sag-assessments",
+        "fishstock-ices-advice-library",
+        "fishstock-ram-legacy-database"
       ]
     }
   },
@@ -11560,6 +11579,149 @@
       "blocked_because": [
         "rights verdict is RED",
         "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bathing-bfg-germany-bathing-waters": {
+      "name": "Germany's Bathing Water Directive layer (Badegewaesser-DE) from the Federal Institute of Hydrology: every German EU bathing water with its EU bathing water identifier, name, point, competent authority and designation date (INSPIRE GML)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Bundesanstalt fuer Gewaesserkunde (BfG, German Federal Institute of Hydrology), compiling the 16 Laender reports",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-sh-bathing-water-master-data": {
+      "name": "Schleswig-Holstein bathing water master data (Badegewaesser Stammdaten): one row per EU bathing water with its EU identifier, water body, district and municipality, and free-text site information, known influences on water quality and possible pollution",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Schleswig-Holstein Ministerium fuer Justiz und Gesundheit (Sozialministerium S-H), bathing water information system",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-nrw-bathing-sites": {
+      "name": "North Rhine-Westphalia bathing sites with their EU classification (LANUK Badegewaesser NRW, yearly GeoPackage with a bathing-site sheet carrying the official EU bathing water identifier)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Landesamt fuer Natur, Umwelt und Klima Nordrhein-Westfalen (LANUK NRW)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-epa-ireland-bathing-water-api": {
+      "name": "Ireland EPA Bathing Water Open Data API (locations with EU-style beach ids, free-text beach descriptions and annual water quality assessments, four years of classifications, restrictions and amenities; measurements; alerts)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Environmental Protection Agency (Ireland)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-nrw-wales-bathing-waters": {
+      "name": "Natural Resources Wales designated bathing waters (DataMapWales WFS layer nrw_bathing_waters: bathing water id, English and Welsh names, local authority, designation year, classification)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Natural Resources Wales (served by DataMapWales, Welsh Government)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-ea-england-bathing-water-api": {
+      "name": "Environment Agency bathing water quality API for England (environment.data.gov.uk linked-data API: EU bathing water ids, classifications, pollution-risk forecasts, free-text bathing water profiles)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Environment Agency (England)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bathing-eea-bathing-water-status": {
+      "name": "European Environment Agency Bathing Water Directive status reports (WISE BWD, every EU/EEA bathing water by bathingWaterIdentifier with annual classification)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Environment Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "fishstock-noaa-stocksmart": {
+      "name": "NOAA Fisheries Stock SMART (Stock Assessment and Fishery Evaluation data): every US assessed stock with its assessment history, reference points, B/Bmsy and F/Fmsy ratios, stock status, model and review outcome",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "NOAA Fisheries (National Marine Fisheries Service), Office of Science and Technology",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "fishstock-ices-sag-assessments": {
+      "name": "ICES Stock Assessment Graphs (SAG) API: every published ICES stock assessment by assessment key, with stock label, description, species, purpose, model and the DOI of the advice it supports",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "International Council for the Exploration of the Sea (ICES)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "fishstock-ices-advice-library": {
+      "name": "ICES advice on fishing opportunities in the ICES Library (figshare API): one record per stock and advice year with the free-text advice headline, stock tags, licence and the advice PDF",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "International Council for the Exploration of the Sea (ICES), ICES Library",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "fishstock-ram-legacy-database": {
+      "name": "RAM Legacy Stock Assessment Database v4.66 (Zenodo): 1,514 assessed stocks worldwide with assessment metadata, reference points and time series, citing the ICES assessment key and the NOAA SIS stock it was imported from",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "RAM Legacy Stock Assessment Database project (versions archived on Zenodo)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
       ]
     }
   },

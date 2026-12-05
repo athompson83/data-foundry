@@ -1,6 +1,31 @@
 # Progress
 
-## Current session — 2026-12-03: daily dataset scout (round 38)
+## Current session — 2026-12-05: daily dataset scout (round 39)
+
+- **Step 0.** PR #119 was green and Codex-clean at `5ce6f77`, and `main` had nothing new, so today's round is added to the same PR. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`.
+- **Health.** No regression.
+  - FDA synced 2026-12-05 12:17Z. Newest report is 2026-11-25, equal to openFDA, and the gap is 2/2/1.
+  - CPSC: 10,111 = 10,111, newest 2026-12-03.
+  - Health Canada: newest 2026-12-04 on both sides, 5,246 held = 5,245 listed + 1 no longer listed.
+- **Stage advance.** `drug-cost-cms-nadac` SCREENED → EVIDENCED → RIGHTS_DETERMINED.
+  - The 2026-11-29 R2 archive was read back with wrangler and its SHA-256 matched. `evidence/2026-12-05/replay.sh` prints `ok`.
+  - The assessment covers 17,498,032 weekly rows from 2013 to 2026 and 63,102 NDCs, with 0 rows rejected and a 30/30 typed sample.
+  - The archived licence-label URL turned out to be only a meta-refresh. The metastore licence fields carry the determination, and the rights record stands.
+- **Added 8 data types at SCREENED:**
+  - `bank-failures`: FDIC certificate number declared 576/579; the FDIC OIG reviews link 111/124, 20/20.
+  - `dams`: NID ID declared. Reclamation 42/46, Colorado 1,694/2,165, Wikidata 44,623/46,688.
+  - `oil-gas-wells`: API well number declared, FracFocus to Colorado ECMC 21,453/21,457, 20/20. ECMC spill narratives are the free-text member.
+  - `hospitals`: CMS Certification Number declared, CDPH 350/393 and 379/393. The CMS 2567 deficiency narratives are the free-text member.
+  - `animal-disease-outbreaks`: the EU ADIS outbreak number cited by Poland's GIW, 1,822/1,822, 20/20.
+  - `space-objects`: NASA NSSDCA to GCAT on NORAD catalog number 33/34, 20/20, plus COSPAR designators. The UNOOSA index is RED.
+  - `bathing-water-sites`: the EU bathing water identifier, BfG to Schleswig-Holstein 329/329 and NRW 116/116. The EEA and the England Environment Agency were unreachable today (503 and 429).
+  - `fish-stock-assessments`: the ICES assessment key cited by RAM Legacy 1,045/1,217, and a candidate join to NOAA Stock SMART.
+  - 31 new candidates, 5 of them PARKED. 7 phrases were added to the declared-identifier regex.
+- **Widening.** Ireland's CCPC product safety notices were added to `home-product-recalls-global`: 833 notices, GREEN under CC BY 4.0, a GTIN declared to EU Safety Gate 95/180, 20/20. TGA, BAuA and SFA were unreachable. No new capture gap in the LIVE members.
+- **Registry:** 790 candidates, 147 datasets.
+- **Verification:** see `docs/sources/pipeline/research-2026-12-05.md` and the PR description.
+
+## Previous session — 2026-12-03: daily dataset scout (round 38)
 
 - **Step 0.** PR #119 was Codex-clean but red on `pnpm ingestion:check`: `pnpm-lock.yaml`, an input of the ingestion runtime digest, had gained the `vehicle-recall-structuring` entry. The digest was regenerated (`pnpm ingestion:compile`), checked locally and pushed first.
   - `tropical-cyclones` is the only plan without an archive. It was not dispatched: its 326 MB tarball needs the multi-part upload in this PR, and the workflow runs from `main`.

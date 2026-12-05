@@ -17600,6 +17600,317 @@ candidates:
       - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.py
       - docs/sources/pipeline/evidence/2026-12-05/satcat_measure.json
     next_action: "Measured 2026-12-05: the objects API answered HTTP 401 without a token; access needs a registered account and its terms (not read). RED (login). Next: none without an ESA agreement."
+  - key: bathing-bfg-germany-bathing-waters
+    name: "Germany's Bathing Water Directive layer (Badegewaesser-DE) from the Federal Institute of Hydrology: every German EU bathing water with its EU bathing water identifier, name, point, competent authority and designation date (INSPIRE GML)"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "Bundesanstalt fuer Gewaesserkunde (BfG, German Federal Institute of Hydrology), compiling the 16 Laender reports"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://geoportal.bafg.de/inspire/download/AM/bathingWaters/datasetfeed.xml
+      - https://geoportal.bafg.de/inspire/download/AM/bathingWaters/AM_bathingWaters-DE.gml
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_handcheck.json
+    terms:
+      - url: https://geoportal.bafg.de/inspire/download/AM/bathingWaters/datasetfeed.xml
+        quote: "Dieser Datensatz kann gemäß der Lizenz \"Creative Commons Namensnennung – 4.0 International (CC BY 4.0)\" (https://creativecommons.org/licenses/by/4.0/) genutzt werden."
+      - url: https://creativecommons.org/licenses/by/4.0/
+        quote: "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
+    next_action: "Measured 2026-12-05: one 11,848,641-byte GML (feed updated 2026-10-07) holds 2,291 bathing waters, 2,291 distinct identifiers, every one tagged identifierScheme euProtectedAreaCode and carrying a point; 16 Laender prefixes (DEBY 374, DESH 329, DEBW 312, DEMV 295, DENI 274, DEBB 250, DENW 116 ...), 16 competent authorities, all with lifespan version 2025-05-31 (the 2025 season); 58 designated since 2020. It carries no classification or free text. Next: archive the GML each season and take classifications from the Laender members (and from the EEA once its hosts are back)."
+  - key: bathing-sh-bathing-water-master-data
+    name: "Schleswig-Holstein bathing water master data (Badegewaesser Stammdaten): one row per EU bathing water with its EU identifier, water body, district and municipality, and free-text site information, known influences on water quality and possible pollution"
+    category: environment
+    structuring: event-extraction
+    format: free-text
+    publisher: "Schleswig-Holstein Ministerium fuer Justiz und Gesundheit (Sozialministerium S-H), bathing water information system"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://efi2.schleswig-holstein.de/bg/opendata/v_badegewaesser_odata.csv
+      - https://efi2.schleswig-holstein.de/bg/opendata/v_einstufung_odata.csv
+      - https://opendata.schleswig-holstein.de/dataset/8049b860-6d5c-4ad8-a584-43bec41a6220
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_handcheck.json
+    terms:
+      - url: https://opendata.schleswig-holstein.de/dataset/8049b860-6d5c-4ad8-a584-43bec41a6220
+        quote: "Lizenz: Creative Commons Namensnennung – 4.0 International (CC BY 4.0) (Sozialministerium S-H)"
+      - url: https://creativecommons.org/licenses/by/4.0/
+        quote: "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
+    next_action: "Measured 2026-12-05: the pipe-separated ISO-8859-1 file (no header; 29 field names from the portal's Frictionless resource) holds 329 bathing waters (159 coastal, 157 lakes, 12 rivers, 1 transitional), none withdrawn. Free text: site information on 329 rows (69,831 characters), known influences on 325 (36,346), possible pollution on 290 (9,320). Regex hits per row: 244 name cyanobacteria or blue-green algae, 139 cercariae, 236 state no known impact, 151 give a distance, 31 name birds or other animals, 18 a lifeguard. The profile-review file adds 5,044 rows for 356 sites, newest period ending 2026. The GEOGR coordinates sit a constant ~200 m from the federal points (datum). Next: extract hazard flags from the influence and pollution text and add the measurement file (v_proben_odata.csv)."
+  - key: bathing-nrw-bathing-sites
+    name: "North Rhine-Westphalia bathing sites with their EU classification (LANUK Badegewaesser NRW, yearly GeoPackage with a bathing-site sheet carrying the official EU bathing water identifier)"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "Landesamt fuer Natur, Umwelt und Klima Nordrhein-Westfalen (LANUK NRW)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.opengeodata.nrw.de/produkte/umwelt_klima/wasser/oberflaechengewaesser/badegewaesser/Badegewaesser-NRW-2025_EPSG25832_GeoPackage.zip
+      - https://www.opengeodata.nrw.de/produkte/umwelt_klima/wasser/oberflaechengewaesser/badegewaesser/
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_handcheck.json
+    conditions:
+      - "No licence statement was found in the download directory, its metadata ZIP (a data-notes PDF only) or the directory root (876 bytes); the file is free public data from a state authority, so attribute LANUK NRW and record the determination under FREE_PUBLIC_ACCESS until the open.nrw licence entry is read."
+    next_action: "Measured 2026-12-05: the 2025 ZIP (published 2026-05-11) holds a GeoPackage and badestellen_nrw_2025.xlsx: 116 sites, 116 distinct bathingwaterid, all assessed for 2025 (103 excellent, 7 good, 2 sufficient, 4 not yet assessed). The per-site 'link' column points at db.badegewaesser.nrw.de, which answered HTTP 404. Next: read the open.nrw licence entry, then add the 2024 file for change detection."
+  - key: bathing-epa-ireland-bathing-water-api
+    name: "Ireland EPA Bathing Water Open Data API (locations with EU-style beach ids, free-text beach descriptions and annual water quality assessments, four years of classifications, restrictions and amenities; measurements; alerts)"
+    category: environment
+    structuring: event-extraction
+    format: free-text
+    publisher: "Environmental Protection Agency (Ireland)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.epa.ie/bw/api/v1/locations?page=1&per_page=100
+      - https://data.epa.ie/bw/api/v1/alerts?page=1&per_page=100
+      - https://data.epa.ie/api-list/bathing-water-open-data/
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.json
+    terms:
+      - url: https://data.epa.ie/api-list/bathing-water-open-data/
+        quote: "The data provided in the API is licensed under a Creative Commons Attribution 4.0 International License"
+    next_action: "Measured 2026-12-05: 243 locations (154 identified bathing waters, 159 ids of the IE..BW.. form), every one with a free-text beach description (106,044 characters) and 154 with an annual water quality assessment (70,818); 2025 classifications for 152 (120 excellent, 23 good, 7 sufficient, 1 poor); 143 flagged for short-term pollution risk, 1 with an all-season restriction, 153 with a profile PDF; 0 alerts open (out of season). Not a member yet: no second publisher citing Irish identifiers answered (the EEA's hosts returned HTTP 503 on 2026-12-05). Next: join to the EEA bathing water status table on bathingWaterIdentifier when it is back."
+  - key: bathing-nrw-wales-bathing-waters
+    name: "Natural Resources Wales designated bathing waters (DataMapWales WFS layer nrw_bathing_waters: bathing water id, English and Welsh names, local authority, designation year, classification)"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "Natural Resources Wales (served by DataMapWales, Welsh Government)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://datamap.gov.wales/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:nrw_bathing_waters&outputFormat=application/json
+      - https://datamap.gov.wales/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.json
+    conditions:
+      - "The WFS capabilities document carries Ordnance Survey licence-number notices but no licence for this layer: read the DataMapWales layer page before EVIDENCED; serve only the attributes, not OS-derived geometry, until then."
+    next_action: "Measured 2026-12-05: 112 bathing waters (78 excellent, 26 good, 6 sufficient, 2 poor; 7 designated since 2020); the id is the 5-digit site number (36040) that forms the tail of the EU identifier, so a join needs the EU prefix from the Environment Agency or EEA list, neither of which answered on 2026-12-05. Next: read the layer licence and join once the EA or EEA list is reachable."
+  - key: bathing-ea-england-bathing-water-api
+    name: "Environment Agency bathing water quality API for England (environment.data.gov.uk linked-data API: EU bathing water ids, classifications, pollution-risk forecasts, free-text bathing water profiles)"
+    category: environment
+    structuring: event-extraction
+    format: free-text
+    publisher: "Environment Agency (England)"
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://environment.data.gov.uk/doc/bathing-water.json?_pageSize=2
+      - https://environment.data.gov.uk/bwq/profiles/
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 2
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.json
+    next_action: "PARKED 2026-12-05: every request to environment.data.gov.uk from this egress answered HTTP 429 with 'You are making too many requests. Please try again later.' (first probe 14:00, polled every 90 s to 14:07 and again in the measurement script). That is a rate limit on a shared egress, not a rights finding. Next: retry from a quiet egress, read the OGL statement, and measure the profile text and the EU-id join to Natural Resources Wales and the EEA."
+  - key: bathing-eea-bathing-water-status
+    name: "European Environment Agency Bathing Water Directive status reports (WISE BWD, every EU/EEA bathing water by bathingWaterIdentifier with annual classification)"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "European Environment Agency"
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://discodata.eea.europa.eu/
+      - https://sdi.eea.europa.eu/catalogue/srv/api/search/records/_search
+      - https://water.discomap.eea.europa.eu/arcgis/rest/services?f=json
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.json
+    next_action: "PARKED 2026-12-05: discodata, the SDI catalogue, water.discomap and bwd.eea.europa.eu all answered HTTP 503 with the page 'Temporary disruption to European Environment Agency online services'; the datahub item pages answered 503 too. Next: when the service is restored, query [WISE_BWD].[latest] for the status table and measure the bathingWaterIdentifier join to BfG, Ireland EPA, Wales and the Environment Agency."
+  - key: fishstock-noaa-stocksmart
+    name: "NOAA Fisheries Stock SMART (Stock Assessment and Fishery Evaluation data): every US assessed stock with its assessment history, reference points, B/Bmsy and F/Fmsy ratios, stock status, model and review outcome"
+    category: fisheries
+    structuring: normalization
+    format: structured
+    publisher: "NOAA Fisheries (National Marine Fisheries Service), Office of Science and Technology"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://apps-st.fisheries.noaa.gov/stocksmart
+      - https://apps-st.fisheries.noaa.gov/stocksmart/sis_servlet
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    conditions:
+      - "https://www.noaa.gov/disclaimer answered HTTP 403 from this egress and the app shows no licence: record the data as US Government work under FREE_PUBLIC_ACCESS with NOAA attribution before EVIDENCED."
+      - "Assessment records carry staff e-mail addresses (created_by, modified_by, as_point_of_contact, *_by fields): drop them on read; never store or serve them."
+    next_action: "Measured 2026-12-05 through the app's own JSON servlet (POST jsonParam; searchEntities, getDataForEntity, getAsmtById): 432 stocks, all with assessments; 3,856 assessments from 2005 to 2026 (2022: 168, 2023: 187, 2024: 158, 2025: 130, 2026: 86); newest assessment year per stock 2026 for 86 stocks. Science centres: NWFSC/SWFSC 138, SEFSC 90, AFSC 89, NEFSC 55, PIFSC 45. Seeded detail sample of the newest assessment for 150 stocks: 98 with B/Bmsy, 97 with F/Fmsy; status vs Bmsy 61 above, 7 near, 22 below, 12 unknown, 48 not stated; 137 'Full acceptance'; 142 list a report title; newest record change 2026-10-29. Next: read the newest assessment for all 432 stocks (the servlet answers about one call every 3 s) and archive the responses."
+  - key: fishstock-ices-sag-assessments
+    name: "ICES Stock Assessment Graphs (SAG) API: every published ICES stock assessment by assessment key, with stock label, description, species, purpose, model and the DOI of the advice it supports"
+    category: fisheries
+    structuring: normalization
+    format: structured
+    publisher: "International Council for the Exploration of the Sea (ICES)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://sag.ices.dk/SAG_API/api/StockList?year=2026
+      - https://sag.ices.dk/SAG_API/api/StockList?year=2015
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_handcheck.json
+    terms:
+      - url: https://www.ices.dk/data/guidelines-and-policy/Pages/ICES-data-policy.aspx
+        quote: "All public data are under the Creative Commons ( CC BY 4.0 ) licence"
+      - url: https://creativecommons.org/licenses/by/4.0/
+        quote: "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
+    next_action: "Measured 2026-12-05: twelve StockList calls (2015 to 2026) return 2,233 published assessments with 2,233 distinct assessment keys and 541 distinct stock labels (172 to 202 a year; 2026: 174); 2,158 for advice, 41 replaced; 2,216 link to advice, 1,512 by an ICES advice DOI; newest ModifiedDate 2026-12-05. Next: add the per-assessment summary table (SSB, F, recruitment, reference points) and the stock status endpoint."
+  - key: fishstock-ices-advice-library
+    name: "ICES advice on fishing opportunities in the ICES Library (figshare API): one record per stock and advice year with the free-text advice headline, stock tags, licence and the advice PDF"
+    category: fisheries
+    structuring: event-extraction
+    format: free-text
+    publisher: "International Council for the Exploration of the Sea (ICES), ICES Library"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://api.figshare.com/v2/articles/25019645
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.json
+    terms:
+      - url: https://www.ices.dk/data/guidelines-and-policy/Pages/ICES-data-policy.aspx
+        quote: "All public data are under the Creative Commons ( CC BY 4.0 ) licence"
+      - url: https://creativecommons.org/licenses/by/4.0/
+        quote: "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
+    next_action: "Measured 2026-12-05: SAG cites 693 distinct advice DOIs for 2023 to 2026; a seeded sample of 80 ICES Library records all answered, all licensed 'CC BY 4.0' in the record, all with an advice headline (23,819 characters) and a PDF. Headline hits: 79 'ICES advises that', 63 a catch or landings limit in tonnes, 8 zero catch, 15 the MSY approach, 15 the precautionary approach, 23 a management plan; 79 of 80 records are tagged with the SAG stock label. Next: fetch all 693 records, parse the advised catch, years and basis into fields, and extract the PDF tables."
+  - key: fishstock-ram-legacy-database
+    name: "RAM Legacy Stock Assessment Database v4.66 (Zenodo): 1,514 assessed stocks worldwide with assessment metadata, reference points and time series, citing the ICES assessment key and the NOAA SIS stock it was imported from"
+    category: fisheries
+    structuring: normalization
+    format: structured
+    publisher: "RAM Legacy Stock Assessment Database project (versions archived on Zenodo)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://zenodo.org/api/records/14043031
+      - https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content
+      - https://zenodo.org/records/14043031
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_handcheck.json
+    terms:
+      - url: https://zenodo.org/records/14043031
+        quote: "License Creative Commons Attribution 4.0 International"
+      - url: https://creativecommons.org/licenses/by/4.0/
+        quote: "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
+    next_action: "Measured 2026-12-05: v4.66 (published 2024-11-06, CC BY 4.0, ZIP 111,883,889 bytes; the newest version on Zenodo). The Excel workbook holds 1,514 stocks (1,438 current, 24 regions, 1,466 with an ITIS TSN) and 3,497 assessments, newest assessment period ending 2024. 1,217 assessments cite 'ICES Stock <label> in <year> (Assessment Key <n>)' and 552 cite 'SIS Stock <name> from <year> assessment'. The recorder and contacts columns are not read. Next: watch Zenodo for v4.67; use RAM as the crosswalk and the long time series, not as the source of current status."
 
 datasets:
   - key: home-product-recalls-global
@@ -24234,3 +24545,116 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-05/satcat_handcheck.json
       - docs/sources/pipeline/evidence/2026-10-19/orbital-launches/measure.json
     next_action: "Enumerate the NSSDCA catalogue beyond the 901-entry listing and extract mass, orbit and instrument facts from its descriptions; re-measure CelesTrak from Worker egress and record its rights (usage policy read 2026-12-05: load rules only, no licence); GCAT's newest launch is 2026-07-11, so CelesTrak is the fresher member."
+  - key: bathing-water-sites
+    name: "Bathing water sites: Germany's federal Bathing Water Directive layer linked to the Schleswig-Holstein and North Rhine-Westphalia site records by EU bathing water identifier"
+    category: environment
+    entity: "designated bathing water (beach, lake or river site), identified by its EU bathing water identifier (e.g. DESH_PR_0023): name, water body, category, point, competent authority, designation date, annual EU classification, free-text site description, known influences and possible pollution (cyanobacteria, cercariae, birds), profile review cycle"
+    stage: SCREENED
+    description: "One record per designated bathing water. The BfG compiles every German EU bathing water (2,291) with its EU identifier; Schleswig-Holstein publishes free-text site information, known influences and pollution risks for its 329 sites; North Rhine-Westphalia publishes 2025 EU classifications for its 116 sites. Measured 2026-12-05: 329 of 329 Schleswig-Holstein identifiers and 116 of 116 NRW identifiers resolve to the federal layer; hand checks 20/20 each. Ireland's EPA API and Wales' layer are registered; the Environment Agency (HTTP 429) and the EEA (HTTP 503 outage) did not serve data today."
+    sources:
+      - bathing-bfg-germany-bathing-waters
+      - bathing-sh-bathing-water-master-data
+      - bathing-nrw-bathing-sites
+    join_keys:
+      - key: "EU bathing water identifier (Schleswig-Holstein BADEGEWAESSERID to the BfG euProtectedAreaCode thematic identifier, exact)"
+        between:
+          - bathing-sh-bathing-water-master-data
+          - bathing-bfg-germany-bathing-waters
+        measured: "329/329 Schleswig-Holstein bathing waters resolve to a BfG record, and the BfG layer holds exactly 329 DESH identifiers; coordinates p50 198.6 m, p90 204.0 m apart (a constant datum offset in the state file), 328 within 250 m. Hand check 20/20 same site (evidence/2026-12-05/bathing_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "EU bathing water identifier (NRW bathingwaterid to the BfG euProtectedAreaCode thematic identifier, exact)"
+        between:
+          - bathing-nrw-bathing-sites
+          - bathing-bfg-germany-bathing-waters
+        measured: "116/116 NRW 2025 bathing sites resolve to a BfG record, and the BfG layer holds exactly 116 DENW identifiers; coordinates p50 6.4 m, p90 11.4 m apart after converting UTM 32N, 115 within 250 m. Hand check 20/20 same site."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+    taxonomy:
+      - "water category: coastal | lake | river | transitional"
+      - "EU classification: excellent | good | sufficient | poor | not yet classified"
+      - "known risks: cyanobacteria | cercariae | birds and animals | none known"
+      - "status: designated | newly designated | withdrawn; country and Land or region"
+    agent_questions:
+      - "Which bathing waters near Kiel are rated excellent, and which warn about blue-green algae? (measured: 329 Schleswig-Holstein sites, 244 name cyanobacteria in their text)"
+      - "What is the EU classification of this lake beach in North Rhine-Westphalia, and which authority is responsible? (measured: 116 sites with a 2025 classification, all resolving to the federal record)"
+      - "How many designated bathing waters does each German state have, and which were added since 2020? (measured: 2,291 sites across 16 Laender, 58 designated since 2020)"
+      - "Which Irish beaches carry a short-term pollution risk this season? (measured: 143 of 154 identified Irish bathing waters; not yet linked)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/bathing_handcheck.json
+    next_action: "Add `\\bbathing water identifier\\b` to the declared-identifier list in tooling/test/source-pipeline.test.ts. Then measure the EEA status table and the Environment Agency API when they answer (they extend the same identifier to Ireland, Wales, England and every other EU state), and add the remaining Laender files (Hamburg, Berlin, Mecklenburg-Vorpommern profiles)."
+  - key: fish-stock-assessments
+    name: "Fish stock assessments: NOAA Stock SMART and the ICES assessment and advice records, linked through the RAM Legacy database's citations of ICES assessment keys and NOAA SIS stocks"
+    category: fisheries
+    entity: "assessed fish or shellfish stock, identified by its ICES stock code (e.g. had.27.1-2) or NOAA Stock SMART entity id: species, management area, assessing body, assessment events (year, model, review outcome), reference points, B/Bmsy and F/Fmsy, status, and the advised catch for the coming years"
+    stage: SCREENED
+    description: "One record per assessed stock with its assessment events. NOAA Stock SMART publishes 432 US stocks and 3,856 assessments; ICES SAG publishes 2,233 assessments of 541 stock codes (2015 to 2026) with the DOI of each advice; the ICES Library holds the free-text advice headline per stock and year; the RAM Legacy database (v4.66, 2024) cites the ICES assessment key and the NOAA SIS stock it imported from. Measured 2026-12-05: 1,045 of 1,217 RAM citations of an ICES assessment key resolve in SAG; 523 of 552 RAM citations of a SIS stock name equal a Stock SMART entity name; hand checks 20/20 each."
+    sources:
+      - fishstock-noaa-stocksmart
+      - fishstock-ices-sag-assessments
+      - fishstock-ices-advice-library
+      - fishstock-ram-legacy-database
+    join_keys:
+      - key: "cited ICES assessment key (RAM assessment comment 'Assessment Key n' to the SAG AssessmentKey, exact)"
+        between:
+          - fishstock-ram-legacy-database
+          - fishstock-ices-sag-assessments
+        measured: "1,045/1,217 RAM assessments that cite an ICES assessment key resolve to a SAG assessment from 2015 to 2026 (152 of the 172 unresolved cite 2011 to 2014 assessments, before the years requested; 20 cite later keys SAG did not list); the SAG stock code equals the code RAM cites in 1,040 and the year in 1,045; 246 RAM stocks and 453 SAG stock codes are covered. Hand check 20/20 same stock (evidence/2026-12-05/fishstock_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "cited NOAA SIS stock name (RAM 'SIS Stock <name> from <year> assessment' to the Stock SMART entity name, exact after case folding)"
+        between:
+          - fishstock-ram-legacy-database
+          - fishstock-noaa-stocksmart
+        measured: "523/552 RAM assessments citing a SIS stock resolve to exactly one Stock SMART entity (184 of 205 distinct names; none ambiguous), and the cited assessment year exists in Stock SMART for all 523; 184 RAM stocks and 184 Stock SMART entities covered. Hand check 20/20 same stock (4 with different RAM wording)."
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "cited ICES advice DOI (SAG LinkToAdvice to the ICES Library record, exact)"
+        between:
+          - fishstock-ices-sag-assessments
+          - fishstock-ices-advice-library
+        measured: "80/80 seeded advice DOIs cited by 2023 to 2026 SAG assessments resolve to an ICES Library record, and 79 of the 80 records are tagged with the citing SAG stock code. Same publisher (ICES), so this join is not the independence link."
+        mode: declared
+    taxonomy:
+      - "assessing body: NOAA science centre (AFSC, NEFSC, NWFSC, SWFSC, SEFSC, PIFSC) | ICES expert group | other (via RAM)"
+      - "status: biomass above | near | below Bmsy or unknown; overfishing yes | no | unknown"
+      - "advice basis: MSY approach | precautionary approach | management plan | zero catch"
+      - "taxon group: gadoids | flatfish | pelagics | elasmobranchs | crustaceans | molluscs | other (ITIS TSN and scientific name)"
+    agent_questions:
+      - "What catch does ICES advise for North Sea herring next year, and on what basis? (measured: 63 of 80 sampled advice headlines state a catch limit in tonnes)"
+      - "Which US stocks were below Bmsy in their latest assessment, and when were they last assessed? (measured: 22 of 150 sampled latest assessments below, 86 stocks assessed in 2026)"
+      - "Which ICES stock code corresponds to this RAM Legacy stock, and how has its assessment changed since 2015? (measured: 1,045 RAM assessments resolve to a SAG assessment key)"
+      - "Which assessment model and review outcome did NOAA record for this Alaska stock? (measured: 3,856 assessments for 432 stocks)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/fishstock_handcheck.json
+    next_action: "Add `\\bICES assessment key\\b` to the declared-identifier list in tooling/test/source-pipeline.test.ts (the advice join already matches `\\bDOI\\b`). Then fetch all 693 2023 to 2026 advice records and parse the advised catch, read every Stock SMART stock's newest assessment, and add DFO Canada's stock status as a further member."
