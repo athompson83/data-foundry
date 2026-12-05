@@ -25,7 +25,10 @@ PERSONAL = re.compile(r"(_by$|^created_by$|^modified_by$|point_of_contact|email)
 def sis(name, param):
     """POST one Stock SMART servlet call (form field jsonParam), cached and recorded like scoutlib.post."""
     body = s.post(name, SIS, {"jsonParam": json.dumps(param)})
-    return json.loads(body)
+    try:
+        return json.loads(body.decode("utf-8"))
+    except UnicodeDecodeError:  # some assessment records are served as Windows-1252 (e.g. a '½' in a basis text)
+        return json.loads(body.decode("cp1252"))
 
 
 # 1. NOAA Stock SMART
