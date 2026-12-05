@@ -18058,7 +18058,7 @@ datasets:
           - uk-opss-product-safety-alerts
           - eu-safety-gate-alerts
         measured: 146/615 OPSS notices (3,779 notices to 2026-10-16) with a valid GTIN match one of 10,339 distinct GTIN-14 in 330 Safety Gate weekly reports (2020-05 to 2026-10-16); evidence/2026-10-17/recalls-widening/opss.py, tooling/scripts/scout-gtin-extract.ts
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 19
           checked: 20
@@ -19034,7 +19034,7 @@ datasets:
       - key: Companies House company number (TED winner-identifier = OCDS GB-COH supplier id)
         between: [ procurement-eu-ted-notices, procurement-uk-contracts-finder-ocds ]
         measured: 8/624 distinct TED UK winner ids found in 2,000 Contracts Finder awards (Sep 2026); 12/12 distinct matches checked, 11 same legal name, 1 trading name
-        mode: declared
+        mode: candidate
         reviewed: { correct: 11, checked: 12 }
       - key: Companies House company number (TED winner-identifier = OCDS GB-COH supplier id)
         between: [ procurement-eu-ted-notices, procurement-uk-find-a-tender-ocds ]
@@ -19595,7 +19595,7 @@ datasets:
           - dsp-nih-dsld-labels
           - dsp-health-canada-lnhpd
         measured: 120/120 DSLD labels returned by an NPN keyword search carry an 8-digit NPN present in LNHPD (93/123 distinct label-NPN pairs resolve); only 334 of 214,780 DSLD labels (0.16%) mention NPN at all
-        mode: declared
+        mode: candidate
         reviewed: { correct: 11, checked: 12 }
       - key: UPC/GTIN (check-digit valid, normalised to GTIN-13) shared by a DSLD record and an Open Food Facts product
         between:
@@ -20588,7 +20588,7 @@ datasets:
           - book-works-open-library
           - book-works-project-gutenberg-catalog
         measured: '1,925/2,431 declared ids that exist in the Gutenberg catalog also share the first 12 title characters (2,612 ids on 2,134 works; 2,431 present in the 79,634-row catalog); 11/12 random declared links are the same work (one is a translation), 1 is wrong (evidence/2026-10-24/book-works/handcheck.json)'
-        mode: declared
+        mode: candidate
         reviewed: { correct: 11, checked: 12 }
     taxonomy:
       - 'form: novel, poetry, drama, essay, reference'
@@ -21313,12 +21313,12 @@ datasets:
       - key: cited USDA NDB reference number (CNF 2026 USDA_NDB_Code equals SR Legacy NDB_number)
         between: [ fcomp-health-canada-cnf, fcomp-usda-fdc-sr-legacy ]
         measured: "4615/4798 CNF foods with a USDA_NDB_Code resolve to an SR Legacy NDB_number (188 also resolve to a Foundation Foods ndbNumber); 18/20 sampled pairs are the same food on hand-check, 2 are a base profile for a different cut or product"
-        mode: declared
+        mode: candidate
         reviewed: { correct: 18, checked: 20 }
       - key: cited FDC reference number (AFCD Sampling Details "FDC ID nnnnnn" equals FoodData Central fdc_id)
         between: [ fcomp-fsanz-afcd, fcomp-usda-fdc-sr-legacy ]
         measured: "214/232 FDC ID citations in 221 AFCD foods resolve (211 SR Legacy, 3 Foundation); 12 of the 18 others are SR NDB numbers labelled as FDC ID; 17/20 sampled pairs are the same food, 3 cite a component or a different form"
-        mode: declared
+        mode: candidate
         reviewed: { correct: 17, checked: 20 }
       - key: food name (CoFID Food Name to the closest SR Legacy description, for CoFID foods whose Main data references cite USDA SR)
         between: [ fcomp-uk-cofid, fcomp-usda-fdc-sr-legacy ]
@@ -22204,7 +22204,7 @@ datasets:
       - key: ICD-10-CM code cited as a cross-reference on a Mondo disease term
         between: [ rd-mondo-disease-ontology, icd-cdc-icd10cm-code-set ]
         measured: "2,065/2,148 distinct ICD-10-CM codes cited by live Mondo terms are codes in the CDC FY2027 order file (the 15 unresolved codes sampled are block ranges such as A00-A09); 1,236 of the resolved codes are billable; 19/20 seeded pairs describe the same condition and 1 cites a narrower code"
-        mode: declared
+        mode: candidate
         reviewed: { correct: 19, checked: 20 }
       - key: ICD-10-CM code cited inside an instructional note of the tabular list (same publisher, not an independent link)
         between: [ icd-cdc-icd10cm-tabular-notes, icd-cdc-icd10cm-code-set ]
@@ -22324,7 +22324,7 @@ datasets:
       - key: HPO id cited by each Orphadata phenotype association
         between: [ hpo-orphadata-phenotype-annotations, hpo-jax-human-phenotype-ontology ]
         measured: "8,714/8,758 distinct HPO ids cited by Orphadata are live terms in hp.obo release 2026-09-01 (43 are alternative ids of a live term, 1 is obsolete); 116,507 of 116,664 associations cite a live term and 111,342 carry the identical term text; of 20 seeded associations whose text differs, 19 read as the same phenotype under an older wording"
-        mode: declared
+        mode: candidate
         reviewed: { correct: 19, checked: 20 }
       - key: HPO id of the defined term (same publisher, not an independent link)
         between: [ hpo-jax-term-definitions, hpo-jax-human-phenotype-ontology ]
@@ -22874,7 +22874,7 @@ datasets:
           - protein-rcsb-pdb-entries
           - gene-uniprot-swissprot
         measured: "47/48 accessions cited by the entities of 40 seeded PDB entries resolve to an active UniProtKB record (37 reviewed, 10 unreviewed; 1 inactive); all 47 list the PDB id back; 19/20 read pairs name the same protein or the polyprotein that contains it (evidence/2026-11-28/protein_handcheck.json)"
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 19
           checked: 20
@@ -23019,7 +23019,7 @@ datasets:
           - vuln-nvd-cves
           - weakness-mitre-cwe-entries
         measured: "2,128/2,137 CWE citations on 2,000 NVD records published 2026-11-01 to 2026-11-21 resolve to a weakness of CWE 5.0 (224 of 228 distinct ids; the other 4 are category ids 19, 189, 264 and 310); 10 citations point at a deprecated weakness; in 19/20 read pairs the weakness fits the description (evidence/2026-11-28/cwe_handcheck.json)"
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 19
           checked: 20
@@ -23213,7 +23213,7 @@ datasets:
           - patclass-cpc-ipc-concordance
           - patclass-wipo-ipc-scheme
         measured: "180,873/180,873 rows that name an IPC group resolve to a group of IPC 2026.01 (72,614 further rows say CPCONLY); 1,032 IPC groups are never named; in 19/20 read pairs whose symbols differ, the CPC group is a subdivision of the named IPC group, and 1 could not be compared (evidence/2026-11-29/cpc_handcheck.json)"
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 19
           checked: 20
@@ -23510,7 +23510,7 @@ datasets:
           - federal-register-obligations
           - rin-oira-unified-agenda-entries
         measured: "584/744 RIN citations in 725 FR documents of 2026-09-01..2026-11-30 resolve to agenda edition 202510 (275/417 distinct RINs; 574/725 documents with every RIN resolving); of 142 missing RINs, 5 are in edition 202504 and 49 in an EO 12866 review file. 287 citations go to 5 umbrella RINs (2120-AA64 Airworthiness Directives 173, 2120-AA66 Airspace Actions 51, 1625-AA00 Safety Zones 44), which name a programme, not one rulemaking. In 19/20 read pairs of distinct RINs it is the same rulemaking; 1 not confirmed (evidence/2026-12-01/rin_handcheck.json)"
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 19
           checked: 20
@@ -23620,7 +23620,7 @@ datasets:
           - met-wikidata-metbull-items
           - met-nasa-meteorite-landings
         measured: "1,235/1,545 citations resolve to a NASA landings id; of the other 310, 247 are above the file's max id 57,458 (registered after the snapshot) and 13 are craters; the label equals the NASA name after normalising in 1,132; in 20/20 read pairs the item names the same meteorite, 19 are the meteorite itself and 1 a museum specimen of it (evidence/2026-12-01/met_handcheck.json)"
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 19
           checked: 20
@@ -23756,7 +23756,7 @@ datasets:
           - transit-mobilitydatabase-catalog
           - transit-ntd-agency-information
         measured: "139/139 catalog feed ids of the form ntd-NNNNN resolve to a 2025 NTD reporter (150 ids start ntd-; 11 are not five digits); 72 of them are also matched by the URL join; in 19/20 seeded pairs the same agency (1 pair: the catalog names the service, the NTD the operating agency, relation not shown)"
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 19
           checked: 20
@@ -24111,7 +24111,7 @@ datasets:
           - bcst-fr-fcc-broadcast-documents
           - bcst-fcc-broadcast-query-lists
         measured: "1,044/1,163 citations (879/972 distinct ids) in 98 of 148 documents resolve to a current US row; facility ids are permanent while call signs and communities change; in 17/20 read pairs the text around the id names the FCC row's call sign or community (2 name only the same state after a call sign change and a community move; 1 names another community) (evidence/2026-12-03/bcst_handcheck.json)"
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 17
           checked: 20
@@ -24120,7 +24120,7 @@ datasets:
           - bcst-ised-tafl-broadcast
           - bcst-fcc-broadcast-query-lists
         measured: "331/4,525 ISED call signs appear among the FCC lists' Canadian rows (the FCC holds 1,231 distinct Canadian call signs, border-coordination copies only); 308 at the same frequency; in 19/20 read pairs the same station (frequency, province and community equal; CKNW differs: ISED 730 kHz Vancouver, FCC 980 kHz New Westminster)"
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 19
           checked: 20
