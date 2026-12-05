@@ -1,0 +1,230 @@
+{
+ "method": "For each of 20 CPSC notices (seed 20261201) that cite a VRDB recall number resolved in the Transport Canada files, the CPSC title, product and Hazards text were read against the TC makes, models and English comment. Verdict: same recall action (same product and same defect).",
+ "pairs": [
+  {
+   "cpsc_recall_number": "24229",
+   "tc_recall_number": "2024142",
+   "cpsc_date": "2024-05-09",
+   "tc_date": "2024-02-29",
+   "tc_categories": [
+    "A.T.V.",
+    "Restricted-Use Vehicle"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "23790",
+   "tc_recall_number": "2023403",
+   "cpsc_date": "2023-09-07",
+   "tc_date": "2023-07-19",
+   "tc_categories": [
+    "A.T.V."
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "24218",
+   "tc_recall_number": "2024182",
+   "cpsc_date": "2024-05-02",
+   "tc_date": "2024-03-20",
+   "tc_categories": [
+    "Snowmobile"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "24709",
+   "tc_recall_number": "2023480",
+   "cpsc_date": "2023-11-09",
+   "tc_date": "2023-08-29",
+   "tc_categories": [
+    "Restricted-Use Vehicle"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "24055",
+   "tc_recall_number": "2023541",
+   "cpsc_date": "2023-12-14",
+   "tc_date": "2023-10-05",
+   "tc_categories": [
+    "Restricted-Use Vehicle"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "24154",
+   "tc_recall_number": "2024010",
+   "cpsc_date": "2024-03-07",
+   "tc_date": "2024-01-13",
+   "tc_categories": [
+    "Snowmobile"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "25208",
+   "tc_recall_number": "2025048",
+   "cpsc_date": "2025-04-03",
+   "tc_date": "2025-02-05",
+   "tc_categories": [
+    "Restricted-Use Vehicle"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "25092",
+   "tc_recall_number": "2024695",
+   "cpsc_date": "2025-01-16",
+   "tc_date": "2024-11-15",
+   "tc_categories": [
+    "Restricted-Use Vehicle"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "18735",
+   "tc_recall_number": "2017630",
+   "cpsc_date": "2018-04-10",
+   "tc_date": "2017-12-15",
+   "tc_categories": [
+    "A.T.V."
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "24228",
+   "tc_recall_number": "2024136",
+   "cpsc_date": "2024-05-09",
+   "tc_date": "2024-02-29",
+   "tc_categories": [
+    "Snowmobile"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "23739",
+   "tc_recall_number": "2022664",
+   "cpsc_date": "2023-03-23",
+   "tc_date": "2022-11-23",
+   "tc_categories": [
+    "A.T.V."
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "26021",
+   "tc_recall_number": "2025299",
+   "cpsc_date": "2025-10-16",
+   "tc_date": "2025-05-30",
+   "tc_categories": [
+    "Restricted-Use Vehicle"
+   ],
+   "same_recall": true,
+   "note": "same E-Z-GO PTV fuel leak at the injector connection; TC dated 4.5 months earlier"
+  },
+  {
+   "cpsc_recall_number": "21715",
+   "tc_recall_number": "2020580",
+   "cpsc_date": "2020-12-22",
+   "tc_date": "2020-11-27",
+   "tc_categories": [
+    "A.T.V."
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "21765",
+   "tc_recall_number": "2021322",
+   "cpsc_date": "2021-07-22",
+   "tc_date": "2021-05-25",
+   "tc_categories": [
+    "A.T.V."
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "25702",
+   "tc_recall_number": "2024458",
+   "cpsc_date": "2024-12-05",
+   "tc_date": "2024-08-12",
+   "tc_categories": [
+    "A.T.V.",
+    "Restricted-Use Vehicle"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "23755",
+   "tc_recall_number": "2023135",
+   "cpsc_date": "2023-05-11",
+   "tc_date": "2023-03-16",
+   "tc_categories": [
+    "Snowmobile"
+   ],
+   "same_recall": true,
+   "note": "CPSC notice is an expansion; TC 2023135 names the same fuel injector hose retainer screw"
+  },
+  {
+   "cpsc_recall_number": "23734",
+   "tc_recall_number": "2022646",
+   "cpsc_date": "2023-03-16",
+   "tc_date": "2022-11-10",
+   "tc_categories": [
+    "A.T.V."
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "25283",
+   "tc_recall_number": "2025061",
+   "cpsc_date": "2025-05-15",
+   "tc_date": "2025-02-10",
+   "tc_categories": [
+    "Competition Vehicle",
+    "Motorcycle"
+   ],
+   "same_recall": true,
+   "note": "same make, model family and defect"
+  },
+  {
+   "cpsc_recall_number": "18051",
+   "tc_recall_number": "2017589",
+   "cpsc_date": "2017-12-01",
+   "tc_date": "2017-11-30",
+   "tc_categories": [
+    "Equipment"
+   ],
+   "same_recall": true,
+   "note": "same Camso DTS 129 conversion kit; both name the brake-pad retention pin"
+  },
+  {
+   "cpsc_recall_number": "22729",
+   "tc_recall_number": "2022026",
+   "cpsc_date": "2022-02-17",
+   "tc_date": "2022-01-27",
+   "tc_categories": [
+    "Snowmobile"
+   ],
+   "same_recall": true,
+   "note": "same product line and month; TC names a kinked throttle cable that sticks open, CPSC the throttle release switch failing to stop a stuck throttle: the same stuck-throttle defect described from two sides"
+  }
+ ],
+ "correct": 20,
+ "checked": 20
+}

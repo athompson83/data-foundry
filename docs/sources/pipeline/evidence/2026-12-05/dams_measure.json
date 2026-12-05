@@ -1,0 +1,1678 @@
+{
+ "colorado": {
+  "hazard": [
+   [
+    "Low",
+    1117
+   ],
+   [
+    "N",
+    559
+   ],
+   [
+    "High",
+    482
+   ],
+   [
+    "NPH",
+    306
+   ],
+   [
+    "Significant",
+    260
+   ],
+   [
+    null,
+    13
+   ]
+  ],
+  "km_p50": 0.0,
+  "km_p90": 0.0,
+  "newest_last_inspection": "2026-11-30",
+  "nid_id_resolves": 1694,
+  "nid_state_colorado": 1694,
+  "overall_condition": [
+   [
+    null,
+    994
+   ],
+   [
+    "Satisfactory",
+    883
+   ],
+   [
+    "Conditionally Satisfactory",
+    712
+   ],
+   [
+    "Unsatisfactory",
+    148
+   ]
+  ],
+  "person_name_columns_excluded": [
+   "primary_name",
+   "primary_contact",
+   "inspector",
+   "assigned_to"
+  ],
+  "physical_status": [
+   [
+    "Active",
+    2229
+   ],
+   [
+    "Breached",
+    306
+   ],
+   [
+    "Never Built",
+    138
+   ],
+   [
+    "Abandoned",
+    51
+   ],
+   [
+    "Unknown",
+    12
+   ],
+   [
+    null,
+    1
+   ]
+  ],
+  "rows": 2737,
+  "same_year_completed": 1596,
+  "with_nid_id": 2165,
+  "with_restriction": 115,
+  "within_1km": 1663
+ },
+ "colorado_pairs_sample": [
+  {
+   "co_damid": "190111",
+   "co_hazard": "Low",
+   "co_height_ft": "65.00",
+   "co_name": "LAKE DOROTHY",
+   "co_year": "1937",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "65",
+   "nid_id": "CO00540",
+   "nid_name": "Lake Dorothy",
+   "nid_state": "Colorado",
+   "nid_year": "1937"
+  },
+  {
+   "co_damid": "220102",
+   "co_hazard": "High",
+   "co_height_ft": "145.00",
+   "co_name": "PLATORO",
+   "co_year": "1951",
+   "km_apart": 0.054,
+   "nid_hazard": "High",
+   "nid_height_ft": "145",
+   "nid_id": "CO01671",
+   "nid_name": "Platoro Dam",
+   "nid_state": "Colorado",
+   "nid_year": "1951"
+  },
+  {
+   "co_damid": "320208",
+   "co_hazard": "High",
+   "co_height_ft": "34.00",
+   "co_name": "NARRAGUINNEP - DAM 3",
+   "co_year": "1957",
+   "km_apart": 0.0,
+   "nid_hazard": "High",
+   "nid_height_ft": "34",
+   "nid_id": "CO02876",
+   "nid_name": "Narraguinnep - Dam 3",
+   "nid_state": "Colorado",
+   "nid_year": "1957"
+  },
+  {
+   "co_damid": "320201",
+   "co_hazard": "Significant",
+   "co_height_ft": "24.00",
+   "co_name": "DOVE CREEK #1",
+   "co_year": "1978",
+   "km_apart": 0.0,
+   "nid_hazard": "Significant",
+   "nid_height_ft": "24",
+   "nid_id": "CO02213",
+   "nid_name": "Dove Creek #1",
+   "nid_state": "Colorado",
+   "nid_year": "1978"
+  },
+  {
+   "co_damid": "260104",
+   "co_hazard": "Low",
+   "co_height_ft": "30.64",
+   "co_name": "WASHAKIE RESERVOIR",
+   "co_year": "1968",
+   "km_apart": 0.494,
+   "nid_hazard": "Low",
+   "nid_height_ft": "",
+   "nid_id": "CO03028",
+   "nid_name": "Washakie Reservoir",
+   "nid_state": "Colorado",
+   "nid_year": "1968"
+  },
+  {
+   "co_damid": "280103",
+   "co_hazard": "Low",
+   "co_height_ft": "45.00",
+   "co_name": "HOT SPRINGS CREEK",
+   "co_year": "1956",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "45",
+   "nid_id": "CO00794",
+   "nid_name": "Hot Springs Creek",
+   "nid_state": "Colorado",
+   "nid_year": "1956"
+  },
+  {
+   "co_damid": "100208",
+   "co_hazard": "High",
+   "co_height_ft": "42.00",
+   "co_name": "LAKE MORAINE",
+   "co_year": "1891",
+   "km_apart": 0.0,
+   "nid_hazard": "High",
+   "nid_height_ft": "42",
+   "nid_id": "CO00901",
+   "nid_name": "Lake Moraine",
+   "nid_state": "Colorado",
+   "nid_year": "1891"
+  },
+  {
+   "co_damid": "400111",
+   "co_hazard": "Low",
+   "co_height_ft": "15.00",
+   "co_name": "BASIN #2",
+   "co_year": "1949",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "15",
+   "nid_id": "CO00367",
+   "nid_name": "Basin #2",
+   "nid_state": "Colorado",
+   "nid_year": "1949"
+  },
+  {
+   "co_damid": "400224",
+   "co_hazard": "High",
+   "co_height_ft": "35.00",
+   "co_name": "EGGLESTON",
+   "co_year": "1949",
+   "km_apart": 0.0,
+   "nid_hazard": "High",
+   "nid_height_ft": "35",
+   "nid_id": "CO00601",
+   "nid_name": "Eggleston",
+   "nid_state": "Colorado",
+   "nid_year": "1949"
+  },
+  {
+   "co_damid": "720122",
+   "co_hazard": "High",
+   "co_height_ft": "31.00",
+   "co_name": "COTTONWOOD #1",
+   "co_year": "1894",
+   "km_apart": 0.0,
+   "nid_hazard": "High",
+   "nid_height_ft": "31",
+   "nid_id": "CO01754",
+   "nid_name": "Cottonwood #1",
+   "nid_state": "Colorado",
+   "nid_year": "1894"
+  },
+  {
+   "co_damid": "720404",
+   "co_hazard": "Low",
+   "co_height_ft": "25.50",
+   "co_name": "SCHORN FISH POND",
+   "co_year": "1935",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "26",
+   "nid_id": "CO02651",
+   "nid_name": "Schorn Fish Pond",
+   "nid_state": "Colorado",
+   "nid_year": "1935"
+  },
+  {
+   "co_damid": "110114",
+   "co_hazard": "Significant",
+   "co_height_ft": "31.00",
+   "co_name": "BIG EVANS GULCH NO. 2",
+   "co_year": "1889",
+   "km_apart": 0.0,
+   "nid_hazard": "Significant",
+   "nid_height_ft": "31",
+   "nid_id": "CO02181",
+   "nid_name": "Big Evans Gulch No. 2",
+   "nid_state": "Colorado",
+   "nid_year": "1889"
+  },
+  {
+   "co_damid": "370114",
+   "co_hazard": "Low",
+   "co_height_ft": "34.00",
+   "co_name": "CHALK MOUNTAIN",
+   "co_year": "1951",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "34",
+   "nid_id": "CO00883",
+   "nid_name": "Chalk Mountain",
+   "nid_state": "Colorado",
+   "nid_year": "1951"
+  },
+  {
+   "co_damid": "090239",
+   "co_hazard": "Significant",
+   "co_height_ft": "20.00",
+   "co_name": "MEADOWVIEW",
+   "co_year": "2004",
+   "km_apart": 0.0,
+   "nid_hazard": "Significant",
+   "nid_height_ft": "20",
+   "nid_id": "CO02854",
+   "nid_name": "Meadowview",
+   "nid_state": "Colorado",
+   "nid_year": "2004"
+  },
+  {
+   "co_damid": "020638",
+   "co_hazard": "Low",
+   "co_height_ft": "14.00",
+   "co_name": "JEWELL WETLAND DETENTION",
+   "co_year": "2000",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "14",
+   "nid_id": "CO02832",
+   "nid_name": "Jewell Wetland Detention",
+   "nid_state": "Colorado",
+   "nid_year": "2000"
+  },
+  {
+   "co_damid": "070232",
+   "co_hazard": "High",
+   "co_height_ft": "20.00",
+   "co_name": "TUCKER LAKE - SOUTH DAM",
+   "co_year": "1899",
+   "km_apart": 0.0,
+   "nid_hazard": "High",
+   "nid_height_ft": "20",
+   "nid_id": "CO01181",
+   "nid_name": "Tucker Lake - South Dam",
+   "nid_state": "Colorado",
+   "nid_year": "1899"
+  },
+  {
+   "co_damid": "510112",
+   "co_hazard": "Low",
+   "co_height_ft": "24.00",
+   "co_name": "LANGHOLEN",
+   "co_year": "1915",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "24",
+   "nid_id": "CO02124",
+   "nid_name": "Langholen",
+   "nid_state": "Colorado",
+   "nid_year": "1915"
+  },
+  {
+   "co_damid": "060205",
+   "co_hazard": "High",
+   "co_height_ft": "22.50",
+   "co_name": "WONDERLAND LAKE",
+   "co_year": "1907",
+   "km_apart": 0.0,
+   "nid_hazard": "High",
+   "nid_height_ft": "23",
+   "nid_id": "CO00243",
+   "nid_name": "Mesa Park",
+   "nid_state": "Colorado",
+   "nid_year": "1907"
+  },
+  {
+   "co_damid": "050327",
+   "co_hazard": "Low",
+   "co_height_ft": "10.00",
+   "co_name": "BEAVER PARK EAST",
+   "co_year": "1892",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "10",
+   "nid_id": "CO02839",
+   "nid_name": "Beaver Park East",
+   "nid_state": "Colorado",
+   "nid_year": "1892"
+  },
+  {
+   "co_damid": "440114",
+   "co_hazard": "Low",
+   "co_height_ft": "24.00",
+   "co_name": "COVE",
+   "co_year": "1918",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "24",
+   "nid_id": "CO01713",
+   "nid_name": "Cove",
+   "nid_state": "Colorado",
+   "nid_year": "1918"
+  },
+  {
+   "co_damid": "440210",
+   "co_hazard": "Low",
+   "co_height_ft": "22.00",
+   "co_name": "WADDLE CREEK",
+   "co_year": "1946",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "22",
+   "nid_id": "CO01719",
+   "nid_name": "Waddle Creek",
+   "nid_state": "Colorado",
+   "nid_year": "1946"
+  },
+  {
+   "co_damid": "030318",
+   "co_hazard": "Low",
+   "co_height_ft": "18.00",
+   "co_name": "SEELEY LAKE",
+   "co_year": "1902",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "18",
+   "nid_id": "CO00847",
+   "nid_name": "Seeley Lake",
+   "nid_state": "Colorado",
+   "nid_year": "1902"
+  },
+  {
+   "co_damid": "030317",
+   "co_hazard": "High",
+   "co_height_ft": "33.40",
+   "co_name": "SATANKA",
+   "co_year": "1949",
+   "km_apart": 5.568,
+   "nid_hazard": "High",
+   "nid_height_ft": "245",
+   "nid_id": "CO01659",
+   "nid_name": "Horsetooth-Dixon Canyon",
+   "nid_state": "Colorado",
+   "nid_year": "1949"
+  },
+  {
+   "co_damid": "470226",
+   "co_hazard": "Low",
+   "co_height_ft": "22.00",
+   "co_name": "WALDEN",
+   "co_year": "1955",
+   "km_apart": 0.0,
+   "nid_hazard": "Low",
+   "nid_height_ft": "22",
+   "nid_id": "CO01008",
+   "nid_name": "Walden",
+   "nid_state": "Colorado",
+   "nid_year": "1955"
+  }
+ ],
+ "fetched": {
+  "co_about.html": {
+   "bytes": 640671,
+   "sha256": "ec827fdbe4ff1bde097f14e78b422c74b38fc15f95e7ff8003ab169e1ac93df7",
+   "url": "https://data.colorado.gov/Water/DWR-Dam-Safety-Jurisdictional-Dam/mgjv-xmr5/about_data"
+  },
+  "co_dams.json": {
+   "bytes": 3093713,
+   "sha256": "790a8adcab2dc75350133d09ca48a357ad4df128b47d5e6c48db8fc1b38973f1",
+   "url": "https://data.colorado.gov/resource/mgjv-xmr5.json?$limit=50000"
+  },
+  "doi_copyright.html": {
+   "bytes": 52986,
+   "sha256": "075bc24f7634214db7c5febc5c5424fde875c89b03e2141a5bd7f7cfb72f8552",
+   "url": "https://www.doi.gov/copyright"
+  },
+  "nid_home.html": {
+   "bytes": 6026,
+   "sha256": "05c5374931baf12aaf5dd88b5f125457107f4664c55f4e943a8dc79973eca47c",
+   "url": "https://nid.sec.usace.army.mil/"
+  },
+  "nid_nation.csv": {
+   "bytes": 69874479,
+   "sha256": "39e62c11cd6163092b1a514aa523f2c2ceb10344582272373503972f36611e1b",
+   "url": "https://nid.sec.usace.army.mil/api/nation/csv"
+  },
+  "usbr_dam_1.html": {
+   "bytes": 122046,
+   "sha256": "ce1e2a2bdc4b0ac17a4a7c668e737752f325ee7ab3a2dbd1a393c0fc7f455024",
+   "url": "https://www.usbr.gov/projects/index.php?id=1"
+  },
+  "usbr_dam_102.html": {
+   "bytes": 157923,
+   "sha256": "e0b35b1ad11be4f9e776d12b4d2ecd3ba90b23429d1efba69a8872fac45768bc",
+   "url": "https://www.usbr.gov/projects/index.php?id=102"
+  },
+  "usbr_dam_107.html": {
+   "bytes": 46564,
+   "sha256": "85aaa875ccf5810313c57e695aa1a1a67ff4ba50809bd2476f5ab016a43de1e2",
+   "url": "https://www.usbr.gov/projects/index.php?id=107"
+  },
+  "usbr_dam_11.html": {
+   "bytes": 1572894,
+   "sha256": "781a4d4de5493660eb7d97098c421e6ce39ea1fa6bde1cbafe40dac07c16cc26",
+   "url": "https://www.usbr.gov/projects/index.php?id=11"
+  },
+  "usbr_dam_112.html": {
+   "bytes": 51391,
+   "sha256": "eefebcf0dd704781147a893b941085147d1174be0452e19bdc5b90aad1d07468",
+   "url": "https://www.usbr.gov/projects/index.php?id=112"
+  },
+  "usbr_dam_117.html": {
+   "bytes": 54127,
+   "sha256": "97cfb262d23d2ed85391600505213e80208b6792eea7c03bcee912742bae8b15",
+   "url": "https://www.usbr.gov/projects/index.php?id=117"
+  },
+  "usbr_dam_122.html": {
+   "bytes": 245232,
+   "sha256": "93b04c233364bd8e2ae1a1fafd0357aa5c72da1ef7c72b97900eefb90834dc1a",
+   "url": "https://www.usbr.gov/projects/index.php?id=122"
+  },
+  "usbr_dam_127.html": {
+   "bytes": 2258849,
+   "sha256": "639da502f5110b2eb9ca941b96faf544e6489c81f3f0b64db8600bad3d53928d",
+   "url": "https://www.usbr.gov/projects/index.php?id=127"
+  },
+  "usbr_dam_132.html": {
+   "bytes": 150781,
+   "sha256": "4be9b4f98ab5be710ef3abe6f67fc4a7603be2dd0db1f1c45a0d7fd57cdd7989",
+   "url": "https://www.usbr.gov/projects/index.php?id=132"
+  },
+  "usbr_dam_137.html": {
+   "bytes": 2174073,
+   "sha256": "4b7c9222fc79f821da73b2b1429cbb76d1dadc570430283cfe809d5de76dd22c",
+   "url": "https://www.usbr.gov/projects/index.php?id=137"
+  },
+  "usbr_dam_142.html": {
+   "bytes": 2267167,
+   "sha256": "3d74a4a69d2a6565bfa6193b9948c8690e30c344359a96248e38be4359665550",
+   "url": "https://www.usbr.gov/projects/index.php?id=142"
+  },
+  "usbr_dam_147.html": {
+   "bytes": 112344,
+   "sha256": "69173ae8bfb602d63e5f3c845a621b7ed69320a826bbffb5348a3d1030be4bde",
+   "url": "https://www.usbr.gov/projects/index.php?id=147"
+  },
+  "usbr_dam_152.html": {
+   "bytes": 72870,
+   "sha256": "582c7e694f767d9cc122668817fa287d1e55ef8b8384b7edaf4a7a45d9ede266",
+   "url": "https://www.usbr.gov/projects/index.php?id=152"
+  },
+  "usbr_dam_157.html": {
+   "bytes": 58370,
+   "sha256": "8130318740125bf526d44ad64a52529b44b8197ae542dc9f1845a0e5d45e1f69",
+   "url": "https://www.usbr.gov/projects/index.php?id=157"
+  },
+  "usbr_dam_162.html": {
+   "bytes": 3886700,
+   "sha256": "a1d24b7343b4a90d40397552c4cf582c914d022775a7b7deec75a94a72edf73c",
+   "url": "https://www.usbr.gov/projects/index.php?id=162"
+  },
+  "usbr_dam_167.html": {
+   "bytes": 65229,
+   "sha256": "4e2e149acb49fb3b4e047136e831f34ac1b5779cd2a71012b64089cd1b0b5c34",
+   "url": "https://www.usbr.gov/projects/index.php?id=167"
+  },
+  "usbr_dam_17.html": {
+   "bytes": 57014,
+   "sha256": "360d2a556cc1a739174d320429da862ae1ce8d4649f0196861a654e2b69fd0c6",
+   "url": "https://www.usbr.gov/projects/index.php?id=17"
+  },
+  "usbr_dam_172.html": {
+   "bytes": 90868,
+   "sha256": "eb1d2dac8b4548d339d3203bfe448306ac7667268b23e9087750a785507b908a",
+   "url": "https://www.usbr.gov/projects/index.php?id=172"
+  },
+  "usbr_dam_177.html": {
+   "bytes": 69339,
+   "sha256": "639bcec85a76b9e21f7e01e530bea0309de5296516d401e2a5df23e41b2da9e5",
+   "url": "https://www.usbr.gov/projects/index.php?id=177"
+  },
+  "usbr_dam_183.html": {
+   "bytes": 59915,
+   "sha256": "63e4887d4df83a43883c7f0a8c29f5ef9fc1a707edf930a2dbf16befa29df226",
+   "url": "https://www.usbr.gov/projects/index.php?id=183"
+  },
+  "usbr_dam_188.html": {
+   "bytes": 48538,
+   "sha256": "ab4e50811882e50efaabc58b0d1a65cdb6e03a020d5f8dbf2cab6e61f4a6975f",
+   "url": "https://www.usbr.gov/projects/index.php?id=188"
+  },
+  "usbr_dam_193.html": {
+   "bytes": 51949,
+   "sha256": "a933bcf1cfa2e7d69c62174d0bdb9a586cecbf50e6e57f921aab6ee1fbae3b0b",
+   "url": "https://www.usbr.gov/projects/index.php?id=193"
+  },
+  "usbr_dam_198.html": {
+   "bytes": 205513,
+   "sha256": "37939b987c257b7187582b809d75f8bfa8c1c02b2a06ca10c5f08759861c363f",
+   "url": "https://www.usbr.gov/projects/index.php?id=198"
+  },
+  "usbr_dam_203.html": {
+   "bytes": 210385,
+   "sha256": "a9e44e4a040004a769d3708868bdfbfd34ad590ae3116fd461f7e09656fffac8",
+   "url": "https://www.usbr.gov/projects/index.php?id=203"
+  },
+  "usbr_dam_208.html": {
+   "bytes": 1220782,
+   "sha256": "f7faa4a9700987bb063cd3567332f7d02f88306d254d097829fa9b87fa7e04d5",
+   "url": "https://www.usbr.gov/projects/index.php?id=208"
+  },
+  "usbr_dam_213.html": {
+   "bytes": 115357,
+   "sha256": "2e2b06a9d89cb35687575dbcf739f6769495c2cc2300aac02a2eb21a5f5e9884",
+   "url": "https://www.usbr.gov/projects/index.php?id=213"
+  },
+  "usbr_dam_218.html": {
+   "bytes": 189795,
+   "sha256": "df24456b763f8ce168b78eda2c722528074238b454a7b31c2307a2d161e789d9",
+   "url": "https://www.usbr.gov/projects/index.php?id=218"
+  },
+  "usbr_dam_22.html": {
+   "bytes": 53697,
+   "sha256": "1e8869aaca9b543bb784f062e90067721015b7f73df23e91981685a910007399",
+   "url": "https://www.usbr.gov/projects/index.php?id=22"
+  },
+  "usbr_dam_223.html": {
+   "bytes": 3976106,
+   "sha256": "61e38ed82ef4d55180f08c267be4ca304584e73e01828bbd422c2ce2fad20a0b",
+   "url": "https://www.usbr.gov/projects/index.php?id=223"
+  },
+  "usbr_dam_228.html": {
+   "bytes": 1362229,
+   "sha256": "b7df90b61167e9b3a4501d300ee66d38a8008bdb673c2ebd21f7b98c9160f77b",
+   "url": "https://www.usbr.gov/projects/index.php?id=228"
+  },
+  "usbr_dam_233.html": {
+   "bytes": 54234,
+   "sha256": "59fab35d5270a2c021365e92c42669fbf3cb1a0eab3ba5e3c38ab6fbb5f94fb1",
+   "url": "https://www.usbr.gov/projects/index.php?id=233"
+  },
+  "usbr_dam_238.html": {
+   "bytes": 65716,
+   "sha256": "1bfc570668aeeb7c0291b06d1f818cb0196d6467058092fd1ea4e008c0f2b543",
+   "url": "https://www.usbr.gov/projects/index.php?id=238"
+  },
+  "usbr_dam_243.html": {
+   "bytes": 2571539,
+   "sha256": "57de77ad478867cc27caea57e8fa7a154f72a5d8ff8386b408c30e21aa10db74",
+   "url": "https://www.usbr.gov/projects/index.php?id=243"
+  },
+  "usbr_dam_248.html": {
+   "bytes": 65520,
+   "sha256": "7d832531b6162506b3a15d80946fbd40b78e01cd9cb9d59449576a8ab53304a9",
+   "url": "https://www.usbr.gov/projects/index.php?id=248"
+  },
+  "usbr_dam_253.html": {
+   "bytes": 1713697,
+   "sha256": "765839f6a3c99e8926e9bedaae9cb98d0fc4d75d089722aaa555a41923ae30e3",
+   "url": "https://www.usbr.gov/projects/index.php?id=253"
+  },
+  "usbr_dam_258.html": {
+   "bytes": 567309,
+   "sha256": "ba9ab941dcf0b6155d63c3c919e50cc945566520fb081c46d306f4f415b17115",
+   "url": "https://www.usbr.gov/projects/index.php?id=258"
+  },
+  "usbr_dam_263.html": {
+   "bytes": 20586,
+   "sha256": "4e3ff2a28c10255df05bdd2c8e296c445427937fe63409aedf9f4eea98d8e544",
+   "url": "https://www.usbr.gov/projects/index.php?id=263"
+  },
+  "usbr_dam_268.html": {
+   "bytes": 50867,
+   "sha256": "b9815972411c7aa78a8b61ff154c8de9cb33cddf1a73a4e035d697c9ddd0c799",
+   "url": "https://www.usbr.gov/projects/index.php?id=268"
+  },
+  "usbr_dam_27.html": {
+   "bytes": 55380,
+   "sha256": "572969fd5a2e9981eb535fbaee85e5f4ca869f4c6b3004c4792074dbc1a48e26",
+   "url": "https://www.usbr.gov/projects/index.php?id=27"
+  },
+  "usbr_dam_273.html": {
+   "bytes": 67536,
+   "sha256": "6a43096367a801a6bd501b27a5f0ad82755bf38cbdd8ce0a09c6b26ec39d02f2",
+   "url": "https://www.usbr.gov/projects/index.php?id=273"
+  },
+  "usbr_dam_278.html": {
+   "bytes": 87715,
+   "sha256": "60721adf38fedadaecd93014f01ae777ef2cd1b66d3f80ea583438bddbe7694e",
+   "url": "https://www.usbr.gov/projects/index.php?id=278"
+  },
+  "usbr_dam_283.html": {
+   "bytes": 19986,
+   "sha256": "06b669c18314b02e14fb93d611820ae37a8c24d53e6b608067ed7609c8542db7",
+   "url": "https://www.usbr.gov/projects/index.php?id=283"
+  },
+  "usbr_dam_288.html": {
+   "bytes": 149054,
+   "sha256": "11545e6b17d1b1f6425c547321fdfd120fbdb632d345958e822471dcc519c9b1",
+   "url": "https://www.usbr.gov/projects/index.php?id=288"
+  },
+  "usbr_dam_293.html": {
+   "bytes": 75207,
+   "sha256": "0657fcdb0ac3348c677564f815ac00f1f2d0dac4b7ea8ca9f4e4ba93777ca287",
+   "url": "https://www.usbr.gov/projects/index.php?id=293"
+  },
+  "usbr_dam_298.html": {
+   "bytes": 81408,
+   "sha256": "44dc414ca39b37af2d35b3b244d4103382741c2ec299ec0d5c27b914b63cd5d9",
+   "url": "https://www.usbr.gov/projects/index.php?id=298"
+  },
+  "usbr_dam_32.html": {
+   "bytes": 6803116,
+   "sha256": "042dc356ea38180c7f36448100516ffde0d12e739beeee2fe8ada4df7f1e26fa",
+   "url": "https://www.usbr.gov/projects/index.php?id=32"
+  },
+  "usbr_dam_37.html": {
+   "bytes": 56283,
+   "sha256": "5d876db4ef80f3b8c7659c30333015d6d3bf241368eae4130d7bacf5c6d243d3",
+   "url": "https://www.usbr.gov/projects/index.php?id=37"
+  },
+  "usbr_dam_42.html": {
+   "bytes": 57910,
+   "sha256": "a750679fd60ab29f4d49f8637fa18af063c9ef68bec9729f69fe0f0463a8485a",
+   "url": "https://www.usbr.gov/projects/index.php?id=42"
+  },
+  "usbr_dam_47.html": {
+   "bytes": 325918,
+   "sha256": "56f48623239d082371ae36977c476f74a54c7d8369bbad3418e02ed33bc9084e",
+   "url": "https://www.usbr.gov/projects/index.php?id=47"
+  },
+  "usbr_dam_52.html": {
+   "bytes": 2318666,
+   "sha256": "5d19c8ab63e64c993901d239a251976dc0a027fae3d2816edc540222ee4abb37",
+   "url": "https://www.usbr.gov/projects/index.php?id=52"
+  },
+  "usbr_dam_57.html": {
+   "bytes": 289951,
+   "sha256": "bda135a001db7000d7d1ab4aa7dca91610439cdecadb947c76c4fd66e24ed4d9",
+   "url": "https://www.usbr.gov/projects/index.php?id=57"
+  },
+  "usbr_dam_6.html": {
+   "bytes": 6183050,
+   "sha256": "b9391c16b1eec972b3b989594f1511b4d449707c0fdb44ae01c18b9c16f5a7f5",
+   "url": "https://www.usbr.gov/projects/index.php?id=6"
+  },
+  "usbr_dam_62.html": {
+   "bytes": 187058,
+   "sha256": "fcae76c78c38be9a5bb2bfcd19dfe64ac48330fe99477cd8b50be684405ace17",
+   "url": "https://www.usbr.gov/projects/index.php?id=62"
+  },
+  "usbr_dam_67.html": {
+   "bytes": 111582,
+   "sha256": "b63d28d8c232f7bbb8f2a69945729cd8abdbfafbe62599884d6dd3afdc00a7a0",
+   "url": "https://www.usbr.gov/projects/index.php?id=67"
+  },
+  "usbr_dam_72.html": {
+   "bytes": 74253,
+   "sha256": "4e284f6a7b413224237ad51f588807b0db8cff6102ce5c7d82d9f1ccb64151b3",
+   "url": "https://www.usbr.gov/projects/index.php?id=72"
+  },
+  "usbr_dam_77.html": {
+   "bytes": 57451,
+   "sha256": "76900870c7c971f6e4c0d9ccf80204b8cde14cad035b2be0ed3f7d285ff4fe0f",
+   "url": "https://www.usbr.gov/projects/index.php?id=77"
+  },
+  "usbr_dam_82.html": {
+   "bytes": 45378,
+   "sha256": "8a81ac23f7304cad1386451899743197af52a98bf24d4f42ccd4858f1e542873",
+   "url": "https://www.usbr.gov/projects/index.php?id=82"
+  },
+  "usbr_dam_87.html": {
+   "bytes": 74696,
+   "sha256": "43e4d6d31a9e8d26cac7f52688163260322329b2730653f0af97c4677a15690a",
+   "url": "https://www.usbr.gov/projects/index.php?id=87"
+  },
+  "usbr_dam_92.html": {
+   "bytes": 51922,
+   "sha256": "94876e990290cffe2ebe7cb51c02c306435aaf03c8d68c6e071db1a29d2c6b52",
+   "url": "https://www.usbr.gov/projects/index.php?id=92"
+  },
+  "usbr_dam_97.html": {
+   "bytes": 2250229,
+   "sha256": "9866c92ed2f34ab0f2c799861e7aea63e1d7702d99f3605fcf1e8b528e5b3a83",
+   "url": "https://www.usbr.gov/projects/index.php?id=97"
+  },
+  "usbr_dams_index.html": {
+   "bytes": 136898,
+   "sha256": "47df68a28f71d7a8b55eb57e82eb3e45814168818c8d60000a4882f04ec5e8c5",
+   "url": "https://www.usbr.gov/projects/facilities.php?type=Dam"
+  },
+  "usbr_disclaimer.html": {
+   "bytes": 17937,
+   "sha256": "b59e03a44a0d7f3500b5e1b61534656dbc2692e17cfb8f3989b971d098c55223",
+   "url": "https://www.usbr.gov/main/disclaimer.html"
+  },
+  "wd_p9439.json": {
+   "bytes": 15299572,
+   "sha256": "c1805f95e2b81fbee64af1625955c4f8bfb803096b5ef972a050b0f5756fe850",
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fitem%20%3Fnid%20%3FitemLabel%20WHERE%20%7B%20%3Fitem%20wdt%3AP9439%20%3Fnid%20.%0A%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%7D%20%7D"
+  },
+  "wikidata_copyright.html": {
+   "bytes": 103718,
+   "sha256": "f9ae312fa6df72326d782a9c1d5b5f2d1e57d9d01ce77de45fd04150af938528",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  }
+ },
+ "nid": {
+  "colorado_rows": 1984,
+  "columns": 85,
+  "condition": [
+   [
+    "Not Rated",
+    36625
+   ],
+   [
+    "",
+    17920
+   ],
+   [
+    "Satisfactory",
+    12904
+   ],
+   [
+    "Fair",
+    12678
+   ],
+   [
+    "Poor",
+    7893
+   ],
+   [
+    "Not Available",
+    3515
+   ],
+   [
+    "Unsatisfactory",
+    1135
+   ]
+  ],
+  "distinct_nid_id": 91885,
+  "federal_agency_owners_bureau_of_reclamation": 450,
+  "first_line": "Data Last Updated:,2026-12-3",
+  "hazard": [
+   [
+    "Low",
+    60220
+   ],
+   [
+    "High",
+    17037
+   ],
+   [
+    "Significant",
+    11350
+   ],
+   [
+    "Undetermined",
+    4062
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "last_inspection_after_run_date": 2,
+  "last_inspection_filled": 58117,
+  "last_inspection_in_2026": 2385,
+  "newest_data_last_updated": "2026-12-03",
+  "newest_last_inspection": "2026-11-10",
+  "person_name_columns_excluded": [
+   "Owner Names",
+   "Designer Names"
+  ],
+  "primary_purpose_hydroelectric": 2113,
+  "purposes_include_hydroelectric": 2529,
+  "rows": 92670,
+  "rows_associated_structure": 1008,
+  "rows_updated_2026": 68164,
+  "rows_without_nid_id": 3,
+  "states": 52,
+  "with_federal_id": 92670,
+  "with_state_or_federal_agency_id": 66022
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 69,
+  "made_this_run": 0,
+  "source_bodies": 69
+ },
+ "run_date": "2026-12-05",
+ "terms": {
+  "co_about": {
+   "chars": 640463,
+   "found": {
+    "\"Update Schedule\":\"Every day\"": true,
+    "\"license\":{\"@type\":\"CreativeWork\",\"name\":\"Public Domain\"}": true
+   },
+   "url": "https://data.colorado.gov/Water/DWR-Dam-Safety-Jurisdictional-Dam/mgjv-xmr5/about_data"
+  },
+  "doi_copyright": {
+   "chars": 7374,
+   "found": {
+    "materials produced by federal agencies are in the public domain and may be reproduced without permission": true,
+    "not all materials appearing on this web site are in the public domain": true
+   },
+   "url": "https://www.doi.gov/copyright"
+  },
+  "nid_home": {
+   "chars": 6026,
+   "found": {
+    "Disclaimer": false,
+    "Terms": false,
+    "public domain": false
+   },
+   "url": "https://nid.sec.usace.army.mil/"
+  },
+  "usbr_disclaimer": {
+   "chars": 1706,
+   "found": {
+    "utilizes the same Disclaimer Policy": true
+   },
+   "url": "https://www.usbr.gov/main/disclaimer.html"
+  },
+  "wikidata_copyright": {
+   "chars": 3167,
+   "found": {
+    "Creative Commons CC0 License": true
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  }
+ },
+ "usbr_index": {
+  "dams_listed": 334
+ },
+ "usbr_pages": {
+  "bytes_total": 45541264,
+  "cite_national_id": 46,
+  "km_p50": 0.108,
+  "km_p90": 1.147,
+  "national_id_resolves_in_nid": 42,
+  "nid_lists_reclamation_as_federal_owner": 41,
+  "overview_chars": 65232,
+  "read": 60,
+  "regex_hits": {
+   "capacity_acre_feet": 21,
+   "construction_or_completion_year": 13,
+   "dam_type_words": 33,
+   "geology_or_foundation": 33,
+   "modification_or_safety_of_dams": 6,
+   "spillway": 23
+  },
+  "same_state": 42,
+  "sampled": 60,
+  "unresolved_national_ids": [
+   "WA82901",
+   "OK82908",
+   "NE82903",
+   "NM82924"
+  ],
+  "with_overview": 57,
+  "within_1km": 34
+ },
+ "usbr_rows": [
+  {
+   "km_apart": 0.073,
+   "national_id": "AZ00021",
+   "nid_name": "C.C. Cragin Dam",
+   "nid_state": "Arizona",
+   "overview_chars": 3230,
+   "state": "Arizona",
+   "usbr_id": 1,
+   "usbr_name": "C.C. Cragin"
+  },
+  {
+   "km_apart": 0.046,
+   "national_id": "ID00280",
+   "nid_name": "Arrowrock Dam",
+   "nid_state": "Idaho",
+   "overview_chars": 1375,
+   "state": "Idaho",
+   "usbr_id": 6,
+   "usbr_name": "Arrowrock Dam"
+  },
+  {
+   "km_apart": 0.052,
+   "national_id": "ID00284",
+   "nid_name": "Deadwood Dam",
+   "nid_state": "Idaho",
+   "overview_chars": 1045,
+   "state": "Idaho",
+   "usbr_id": 11,
+   "usbr_name": "Deadwood Dam"
+  },
+  {
+   "km_apart": 0.008,
+   "national_id": "ID00376",
+   "nid_name": "Hubbard Dam",
+   "nid_state": "Idaho",
+   "overview_chars": 1196,
+   "state": "Idaho",
+   "usbr_id": 17,
+   "usbr_name": "Hubbard Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 542,
+   "state": "Kansas",
+   "usbr_id": 22,
+   "usbr_name": "Almena Diversion Dam"
+  },
+  {
+   "km_apart": 0.051,
+   "national_id": "CA10141",
+   "nid_name": "Clear Lake Dam",
+   "nid_state": "California",
+   "overview_chars": 2168,
+   "state": "California",
+   "usbr_id": 27,
+   "usbr_name": "Clear Lake Dam"
+  },
+  {
+   "km_apart": 0.289,
+   "national_id": "WA00259",
+   "nid_name": "Conconully Dam",
+   "nid_state": "Washington",
+   "overview_chars": 1729,
+   "state": "Washington",
+   "usbr_id": 32,
+   "usbr_name": "Conconully Dam"
+  },
+  {
+   "km_apart": 0.215,
+   "national_id": "OR00578",
+   "nid_name": "Bully Creek Dam",
+   "nid_state": "Oregon",
+   "overview_chars": 967,
+   "state": "Oregon",
+   "usbr_id": 37,
+   "usbr_name": "Bully Creek Dam"
+  },
+  {
+   "km_apart": 0.123,
+   "national_id": "NM00131",
+   "nid_name": "Caballo Dam",
+   "nid_state": "New Mexico",
+   "overview_chars": 363,
+   "state": "New Mexico",
+   "usbr_id": 42,
+   "usbr_name": "Caballo Dam"
+  },
+  {
+   "km_apart": 0.178,
+   "national_id": "AZ10309",
+   "nid_name": "Davis Dam",
+   "nid_state": "Arizona",
+   "overview_chars": 1514,
+   "state": "Arizona and Nevada",
+   "usbr_id": 47,
+   "usbr_name": "Davis Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": "NV10120",
+   "nid_name": "Carson River Diversion Dam",
+   "nid_state": "Nevada",
+   "overview_chars": 1108,
+   "state": "Nevada",
+   "usbr_id": 52,
+   "usbr_name": "Carson River Diversion Dam"
+  },
+  {
+   "km_apart": 0.046,
+   "national_id": "CA10183",
+   "nid_name": "B.F. Sisk Dam",
+   "nid_state": "California",
+   "overview_chars": 894,
+   "state": "California",
+   "usbr_id": 57,
+   "usbr_name": "B F Sisk Dam"
+  },
+  {
+   "km_apart": 0.078,
+   "national_id": "CO01675",
+   "nid_name": "Blue Mesa Dam",
+   "nid_state": "Colorado",
+   "overview_chars": 2425,
+   "state": "Colorado",
+   "usbr_id": 62,
+   "usbr_name": "Blue Mesa Dam"
+  },
+  {
+   "km_apart": 0.739,
+   "national_id": "NE01069",
+   "nid_name": "Box Butte Dam",
+   "nid_state": "Nebraska",
+   "overview_chars": 2372,
+   "state": "Nebraska",
+   "usbr_id": 67,
+   "usbr_name": "Box Butte Dam"
+  },
+  {
+   "km_apart": 0.681,
+   "national_id": "CO01654",
+   "nid_name": "Flatiron Dam",
+   "nid_state": "Colorado",
+   "overview_chars": 1071,
+   "state": "Colorado",
+   "usbr_id": 72,
+   "usbr_name": "Flatiron Afterbay Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": "NV10121",
+   "nid_name": "Derby Diversion Dam",
+   "nid_state": "Nevada",
+   "overview_chars": 802,
+   "state": "Nevada",
+   "usbr_id": 77,
+   "usbr_name": "Derby Diversion Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 0,
+   "state": "Colorado",
+   "usbr_id": 82,
+   "usbr_name": "Dry Creek Diversion Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 97,
+   "state": "Wyoming",
+   "usbr_id": 87,
+   "usbr_name": "Whalen Diversion Dam"
+  },
+  {
+   "km_apart": 0.108,
+   "national_id": "UT10120",
+   "nid_name": "Echo Dam",
+   "nid_state": "Utah",
+   "overview_chars": 476,
+   "state": "Utah",
+   "usbr_id": 92,
+   "usbr_name": "Echo Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 977,
+   "state": "Oregon",
+   "usbr_id": 97,
+   "usbr_name": "Emigrant Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 469,
+   "state": "Kansas",
+   "usbr_id": 102,
+   "usbr_name": "Woodston Diversion Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 814,
+   "state": "Wyoming",
+   "usbr_id": 107,
+   "usbr_name": "Keyhole Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 616,
+   "state": "North Dakota",
+   "usbr_id": 112,
+   "usbr_name": "Heart Butte Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 455,
+   "state": "Montana",
+   "usbr_id": 117,
+   "usbr_name": "Fort Shaw Diversion Dam and Canal"
+  },
+  {
+   "km_apart": 0.018,
+   "national_id": "NV10122",
+   "nid_name": "Hoover Dam",
+   "nid_state": "Nevada",
+   "overview_chars": 936,
+   "state": "Nevada and Arizona",
+   "usbr_id": 122,
+   "usbr_name": "Hoover Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": "WA82901",
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 1193,
+   "state": "Washington",
+   "usbr_id": 127,
+   "usbr_name": "French Canyon Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": "NV20006",
+   "nid_name": "Marble Bluff Dam",
+   "nid_state": "Nevada",
+   "overview_chars": 814,
+   "state": "Nevada",
+   "usbr_id": 132,
+   "usbr_name": "Marble Bluff Dam"
+  },
+  {
+   "km_apart": 0.32,
+   "national_id": "CO01660",
+   "nid_name": "Marys Lake Dike 1",
+   "nid_state": "Colorado",
+   "overview_chars": 433,
+   "state": "Colorado",
+   "usbr_id": 137,
+   "usbr_name": "Marys Lake Dike Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": "NV10123",
+   "nid_name": "Lahontan Dam",
+   "nid_state": "Nevada",
+   "overview_chars": 3153,
+   "state": "Nevada",
+   "usbr_id": 142,
+   "usbr_name": "Lahontan Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": "OK82908",
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 638,
+   "state": "Oklahoma",
+   "usbr_id": 147,
+   "usbr_name": "McGee Creek Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": "NE82903",
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 850,
+   "state": "Nebraska",
+   "usbr_id": 152,
+   "usbr_name": "Lake Alice No 2 Dam"
+  },
+  {
+   "km_apart": 0.008,
+   "national_id": "SD01143",
+   "nid_name": "James Diversion Dam",
+   "nid_state": "South Dakota",
+   "overview_chars": 495,
+   "state": "South Dakota",
+   "usbr_id": 157,
+   "usbr_name": "James Diversion Dam"
+  },
+  {
+   "km_apart": 0.02,
+   "national_id": "WY01385",
+   "nid_name": "Jackson Lake Dam",
+   "nid_state": "Wyoming",
+   "overview_chars": 1269,
+   "state": "Wyoming",
+   "usbr_id": 162,
+   "usbr_name": "Jackson Lake Dam"
+  },
+  {
+   "km_apart": 0.274,
+   "national_id": "ND00151",
+   "nid_name": "Jamestown Dam",
+   "nid_state": "North Dakota",
+   "overview_chars": 1059,
+   "state": "North Dakota",
+   "usbr_id": 167,
+   "usbr_name": "Jamestown Dam"
+  },
+  {
+   "km_apart": 1.375,
+   "national_id": "OR00557",
+   "nid_name": "Link River Diversion Dam",
+   "nid_state": "Oregon",
+   "overview_chars": 568,
+   "state": "Oregon",
+   "usbr_id": 172,
+   "usbr_name": "Link River Diversion Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 277,
+   "state": "Oregon",
+   "usbr_id": 177,
+   "usbr_name": "Miller Diversion Dam"
+  },
+  {
+   "km_apart": 0.02,
+   "national_id": "OR00287",
+   "nid_name": "Haystack Dam",
+   "nid_state": "Oregon",
+   "overview_chars": 1850,
+   "state": "Oregon",
+   "usbr_id": 183,
+   "usbr_name": "Haystack Dam"
+  },
+  {
+   "km_apart": 0.992,
+   "national_id": "NE01078",
+   "nid_name": "Trenton Dam",
+   "nid_state": "Nebraska",
+   "overview_chars": 799,
+   "state": "Nebraska",
+   "usbr_id": 188,
+   "usbr_name": "Trenton Dam"
+  },
+  {
+   "km_apart": 1.147,
+   "national_id": "CA10197",
+   "nid_name": "Twitchell Dam",
+   "nid_state": "California",
+   "overview_chars": 1490,
+   "state": "California",
+   "usbr_id": 193,
+   "usbr_name": "Twitchell Dam"
+  },
+  {
+   "km_apart": 0.101,
+   "national_id": "CO01692",
+   "nid_name": "Rifle Gap Dam",
+   "nid_state": "Colorado",
+   "overview_chars": 1511,
+   "state": "Colorado",
+   "usbr_id": 198,
+   "usbr_name": "Rifle Gap Dam"
+  },
+  {
+   "km_apart": 0.084,
+   "national_id": "CO01691",
+   "nid_name": "Paonia Dam",
+   "nid_state": "Colorado",
+   "overview_chars": 2659,
+   "state": "Colorado",
+   "usbr_id": 203,
+   "usbr_name": "Paonia Dam"
+  },
+  {
+   "km_apart": 0.078,
+   "national_id": "CO01664",
+   "nid_name": "Ruedi Dam",
+   "nid_state": "Colorado",
+   "overview_chars": 744,
+   "state": "Colorado",
+   "usbr_id": 208,
+   "usbr_name": "Ruedi Dam"
+  },
+  {
+   "km_apart": 38.107,
+   "national_id": "WY01295",
+   "nid_name": "Pathfinder Dike",
+   "nid_state": "Wyoming",
+   "overview_chars": 169,
+   "state": "Wyoming",
+   "usbr_id": 213,
+   "usbr_name": "Pathfinder Dike Dam"
+  },
+  {
+   "km_apart": 0.077,
+   "national_id": "UT10132",
+   "nid_name": "Pineview Dam",
+   "nid_state": "Utah",
+   "overview_chars": 2234,
+   "state": "Utah",
+   "usbr_id": 218,
+   "usbr_name": "Pineview Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 329,
+   "state": "Colorado",
+   "usbr_id": 223,
+   "usbr_name": "No Name Creek Diversion Dam"
+  },
+  {
+   "km_apart": 0.037,
+   "national_id": "WA00266",
+   "nid_name": "North Dam",
+   "nid_state": "Washington",
+   "overview_chars": 2753,
+   "state": "Washington",
+   "usbr_id": 228,
+   "usbr_name": "North Dam"
+  },
+  {
+   "km_apart": 0.114,
+   "national_id": "WY01297",
+   "nid_name": "Seminoe Dam",
+   "nid_state": "Wyoming",
+   "overview_chars": 977,
+   "state": "Wyoming",
+   "usbr_id": 233,
+   "usbr_name": "Seminoe Dam"
+  },
+  {
+   "km_apart": 0.413,
+   "national_id": "KS00024",
+   "nid_name": "Norton Dam",
+   "nid_state": "Kansas",
+   "overview_chars": 542,
+   "state": "Kansas",
+   "usbr_id": 238,
+   "usbr_name": "Norton Dam"
+  },
+  {
+   "km_apart": 0.364,
+   "national_id": "CO01663",
+   "nid_name": "Rattlesnake Dam",
+   "nid_state": "Colorado",
+   "overview_chars": 1526,
+   "state": "Colorado",
+   "usbr_id": 243,
+   "usbr_name": "Rattlesnake Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 3327,
+   "state": "Oregon",
+   "usbr_id": 248,
+   "usbr_name": "Ochoco Dam"
+  },
+  {
+   "km_apart": 0.095,
+   "national_id": "WA00273",
+   "nid_name": "Tieton Dam",
+   "nid_state": "Washington",
+   "overview_chars": 1140,
+   "state": "Washington",
+   "usbr_id": 253,
+   "usbr_name": "Tieton Dam"
+  },
+  {
+   "km_apart": 0.26,
+   "national_id": "CO01695",
+   "nid_name": "Vallecito Dam",
+   "nid_state": "Colorado",
+   "overview_chars": 689,
+   "state": "Colorado",
+   "usbr_id": 258,
+   "usbr_name": "Vallecito Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": "NM82924",
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 0,
+   "state": "New Mexico",
+   "usbr_id": 263,
+   "usbr_name": "American Diversion Dam"
+  },
+  {
+   "km_apart": 0.867,
+   "national_id": "NV10124",
+   "nid_name": "Rye Patch Dam",
+   "nid_state": "Nevada",
+   "overview_chars": 72,
+   "state": "Nevada",
+   "usbr_id": 268,
+   "usbr_name": "Rye Patch Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 1097,
+   "state": "Oklahoma",
+   "usbr_id": 273,
+   "usbr_name": "Bretch Diversion Dam"
+  },
+  {
+   "km_apart": 0.02,
+   "national_id": "CO82913",
+   "nid_name": "Little Hell Creek Diversion Dam",
+   "nid_state": "Colorado",
+   "overview_chars": 130,
+   "state": "Colorado",
+   "usbr_id": 278,
+   "usbr_name": "Little Hell Creek Diversion Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 0,
+   "state": "Colorado",
+   "usbr_id": 283,
+   "usbr_name": "Garnet Diversion Dam"
+  },
+  {
+   "km_apart": 0.081,
+   "national_id": "WY01389",
+   "nid_name": "Fontenelle Dam",
+   "nid_state": "Wyoming",
+   "overview_chars": 1614,
+   "state": "Wyoming",
+   "usbr_id": 288,
+   "usbr_name": "Fontenelle Dam"
+  },
+  {
+   "km_apart": null,
+   "national_id": null,
+   "nid_name": null,
+   "nid_state": null,
+   "overview_chars": 339,
+   "state": "Colorado",
+   "usbr_id": 293,
+   "usbr_name": "Hunter Creek Diversion Dam"
+  },
+  {
+   "km_apart": 2.742,
+   "national_id": "NE01072",
+   "nid_name": "Lake Alice Dam 1",
+   "nid_state": "Nebraska",
+   "overview_chars": 851,
+   "state": "Nebraska",
+   "usbr_id": 298,
+   "usbr_name": "Lake Alice No 1and 1 Half Dam"
+  }
+ ],
+ "wikidata": {
+  "items": 46688,
+  "nid_id_resolves": 44623,
+  "sample": [
+   {
+    "nid_id": "VT00348",
+    "nid_name": "East Calais Mill",
+    "nid_state": "Vermont",
+    "qid": "Q131900134",
+    "wikidata_label": "East Calais Mill Dam"
+   },
+   {
+    "nid_id": "AL00990",
+    "nid_name": "Whites Dam",
+    "nid_state": "Alabama",
+    "qid": "Q31586435",
+    "wikidata_label": "Whites Dam"
+   },
+   {
+    "nid_id": "IL00198",
+    "nid_name": "Lake Meadow Dam",
+    "nid_state": "Illinois",
+    "qid": "Q32824604",
+    "wikidata_label": "Lake Meadow Dam"
+   },
+   {
+    "nid_id": "MO20113",
+    "nid_name": "Campbell Lake Dam",
+    "nid_state": "Missouri",
+    "qid": "Q32831463",
+    "wikidata_label": "Campbell Lake Dam"
+   },
+   {
+    "nid_id": "TX01869",
+    "nid_name": "Bryan Utilities Lake Dam",
+    "nid_state": "Texas",
+    "qid": "Q32830531",
+    "wikidata_label": "Bryan Utilities Lake Dam"
+   },
+   {
+    "nid_id": "ME00180",
+    "nid_name": "Grand Lake (Matagamon)",
+    "nid_state": "Maine",
+    "qid": "Q33130638",
+    "wikidata_label": "Grand Lake Dam"
+   },
+   {
+    "nid_id": "AR00524",
+    "nid_name": "Guerrero Lake No 1 Dam",
+    "nid_state": "Arkansas",
+    "qid": "Q34821776",
+    "wikidata_label": "Guerrero Lake Number One Dam"
+   },
+   {
+    "nid_id": "AR01270",
+    "nid_name": "Lemmons Lake Dam",
+    "nid_state": "Arkansas",
+    "qid": "Q34857136",
+    "wikidata_label": "Lemmons Lake Dam"
+   },
+   {
+    "nid_id": "KS02458",
+    "nid_name": "Mission Lake",
+    "nid_state": "Kansas",
+    "qid": "Q34875387",
+    "wikidata_label": "Mission Lake Dam"
+   },
+   {
+    "nid_id": "NE02334",
+    "nid_name": "Ogallala 7 (East Dam)",
+    "nid_state": "Nebraska",
+    "qid": "Q34887567",
+    "wikidata_label": "Ogallala Dam East"
+   },
+   {
+    "nid_id": "NE00516",
+    "nid_name": "Upper Salt Creek 13-B",
+    "nid_state": "Nebraska",
+    "qid": "Q34915723",
+    "wikidata_label": "Salt Creek Dam 13-B"
+   },
+   {
+    "nid_id": "TX00853",
+    "nid_name": "Upper Bosque River WS SCS Site 26 Dam",
+    "nid_state": "Texas",
+    "qid": "Q34929066",
+    "wikidata_label": "Soil Conservation Service Site 26 Dam"
+   },
+   {
+    "nid_id": "TX01251",
+    "nid_name": "Chambers Creek WS SCS Site 92 Dam",
+    "nid_state": "Texas",
+    "qid": "Q34946756",
+    "wikidata_label": "Soil Conservation Service Site 92 Dam"
+   },
+   {
+    "nid_id": "OK01275",
+    "nid_name": "SCS-Upper Clear Boggy Creek Site-22",
+    "nid_state": "Oklahoma",
+    "qid": "Q34967165",
+    "wikidata_label": "Upper Clear Boggy Creek Site 22 Dam"
+   },
+   {
+    "nid_id": "WI00867",
+    "nid_name": "Depere Lock and Dam",
+    "nid_state": "Wisconsin",
+    "qid": "Q35700150",
+    "wikidata_label": "De Pere Dam"
+   },
+   {
+    "nid_id": "CO00297",
+    "nid_name": "Kendrick",
+    "nid_state": "Colorado",
+    "qid": "Q48991179",
+    "wikidata_label": "Kendrick Dam"
+   },
+   {
+    "nid_id": "MT02632",
+    "nid_name": "Harvard",
+    "nid_state": "Montana",
+    "qid": "Q48988807",
+    "wikidata_label": "Harvard Dam"
+   },
+   {
+    "nid_id": "SD01482",
+    "nid_name": "England #2",
+    "nid_state": "South Dakota",
+    "qid": "Q48985857",
+    "wikidata_label": "England Number 2 Dam"
+   },
+   {
+    "nid_id": "CO00393",
+    "nid_name": "Sand Creek",
+    "nid_state": "Colorado",
+    "qid": "Q48998417",
+    "wikidata_label": "Sand Creek Dam"
+   },
+   {
+    "nid_id": "PA00109",
+    "nid_name": "Youghiogheny Dam",
+    "nid_state": "Pennsylvania",
+    "qid": "Q49003882",
+    "wikidata_label": "Youghiogheny Dam"
+   }
+  ]
+ }
+}

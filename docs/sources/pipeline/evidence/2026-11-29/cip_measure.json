@@ -1,0 +1,334 @@
+{
+ "cip2020": {
+  "by_code_shape": {
+   "2-digit": 50,
+   "4-digit": 473,
+   "6-digit": 2325
+  },
+  "definition_characters": 786019,
+  "rows": 2848,
+  "six_digit_by_action": {
+   "Deleted": 7,
+   "Moved from": 145,
+   "Moved to": 145,
+   "New": 460,
+   "No substantive changes": 1568
+  },
+  "six_digit_not_deleted_or_moved": 2173,
+  "six_digit_with_instruction_list": 1296,
+  "with_a_definition": 2848,
+  "with_cross_references": 414,
+  "with_examples": 480
+ },
+ "fetched": {
+  "cip2020.csv": {
+   "bytes": 1099448,
+   "sha256": "6cf0882c1f5beb94981d0a1a72285ab5cf633759f45433fb909afbfb6d6b2657",
+   "url": "https://nces.ed.gov/ipeds/cipcode/Files/CIPCode2020.csv"
+  },
+  "nces_cip_soc.xlsx": {
+   "bytes": 428901,
+   "sha256": "ba3d59a191b9d977a5c457a66b9348c4f2f7963aafacf72c0b80113b46bf0ab8",
+   "url": "https://nces.ed.gov/ipeds/cipcode/Files/CIP2020_SOC2018_Crosswalk.xlsx"
+  },
+  "onet_cip.xlsx": {
+   "bytes": 187053,
+   "sha256": "4802101afb1dfa83acde5d125bc55170410686c6d379a8d893c74447361ea6e8",
+   "url": "https://www.onetcenter.org/crosswalks/cip/Education_CIP_to_ONET_SOC.xlsx"
+  },
+  "terms_nces.html": {
+   "bytes": 67495,
+   "sha256": "6cbadc4925cfbfd3c5de30643fc68b07b33c11b3af67157fefbc5ed2287c8d29",
+   "url": "https://nces.ed.gov/help/sitepolicies.asp"
+  },
+  "terms_onet.html": {
+   "bytes": 40673,
+   "sha256": "c5713b54238da9640d7cad86b08ce00aa6e32b78596a40543af35878a10810b3",
+   "url": "https://www.onetcenter.org/license_db.html"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "cip_code": "01.1001",
+   "nces_definition_first_160_characters": "A program that focuses on the application of biological, chemical, and physical principles to the study of converting raw agricultural products into processed f",
+   "nces_title": "Food Science.",
+   "occupations_in_the_crosswalk": [
+    "Food Scientists and Technologists",
+    "Food Science Technicians",
+    "Agricultural Sciences Teachers, Postsecondary"
+   ],
+   "onet_file_title": "Food Science"
+  },
+  {
+   "cip_code": "30.5001",
+   "nces_definition_first_160_characters": "A program that focuses on the application of mathematics to atmospheric and oceanic problems. Includes instruction in chemistry, physics, atmospheric/ocean dyna",
+   "nces_title": "Mathematics and Atmospheric/Oceanic Science.",
+   "occupations_in_the_crosswalk": [
+    "Natural Sciences Managers",
+    "Water Resource Specialists",
+    "Mathematicians"
+   ],
+   "onet_file_title": "Mathematics and Atmospheric/Oceanic Science"
+  },
+  {
+   "cip_code": "51.1203",
+   "nces_definition_first_160_characters": "A program that prepares individuals for the independent professional practice of podiatric medicine, involving the prevention, diagnosis, and treatment of disea",
+   "nces_title": "Podiatric Medicine/Podiatry.",
+   "occupations_in_the_crosswalk": [
+    "Podiatrists"
+   ],
+   "onet_file_title": "Podiatric Medicine/Podiatry"
+  },
+  {
+   "cip_code": "19.0501",
+   "nces_definition_first_160_characters": "A general program that focuses on the role of foods and nutrition in human health and wellness.  Includes instruction in nutritional care and education, the pla",
+   "nces_title": "Foods, Nutrition, and Wellness Studies, General.",
+   "occupations_in_the_crosswalk": [
+    "Family and Consumer Sciences Teachers, Postsecondary",
+    "Dietitians and Nutritionists",
+    "Dietetic Technicians"
+   ],
+   "onet_file_title": "Foods, Nutrition, and Wellness Studies, General"
+  },
+  {
+   "cip_code": "13.1199",
+   "nces_definition_first_160_characters": "Any instructional program in student counseling and personnel services not listed above.",
+   "nces_title": "Student Counseling and Personnel Services, Other.",
+   "occupations_in_the_crosswalk": [
+    "Educational, Guidance, and Career Counselors and Advisors",
+    "Residential Advisors"
+   ],
+   "onet_file_title": "Student Counseling and Personnel Services, Other"
+  },
+  {
+   "cip_code": "60.0916",
+   "nces_definition_first_160_characters": "A residency or fellowship program for licensed physician associates/assistants that provides advanced training in neurosurgery. This CIP Code is not valid for I",
+   "nces_title": "Neurosurgery Physician Assistant Residency/Fellowship Program.",
+   "occupations_in_the_crosswalk": [
+    "Physician Assistants",
+    "Anesthesiologist Assistants"
+   ],
+   "onet_file_title": "Neurosurgery Physician Assistant Residency/Fellowship Program"
+  },
+  {
+   "cip_code": "03.0208",
+   "nces_definition_first_160_characters": "A program that prepares individuals to enforce natural resource and environmental protection regulations and laws; and to perform emergency duties to protect hu",
+   "nces_title": "Environmental/Natural Resources Law Enforcement and Protective Services.",
+   "occupations_in_the_crosswalk": [
+    "Compliance Officers",
+    "Environmental Compliance Inspectors",
+    "Government Property Inspectors and Investigators"
+   ],
+   "onet_file_title": "Environmental/Natural Resources Law Enforcement and Protective Services"
+  },
+  {
+   "cip_code": "29.0299",
+   "nces_definition_first_160_characters": "Any instructional program in intelligence, command control and information operations not listed above.",
+   "nces_title": "Intelligence, Command Control and Information Operations, Other.",
+   "occupations_in_the_crosswalk": [
+    "Command and Control Center Officers",
+    "Command and Control Center Specialists"
+   ],
+   "onet_file_title": "Intelligence, Command Control and Information Operations, Other"
+  },
+  {
+   "cip_code": "19.0906",
+   "nces_definition_first_160_characters": "A program that prepares individuals to assist in apparel and fashion selection, style coordination, customer sales and consulting, fabric selection, clothing sp",
+   "nces_title": "Fashion and Fabric Consultant.",
+   "occupations_in_the_crosswalk": [
+    "Fashion Designers"
+   ],
+   "onet_file_title": "Fashion and Fabric Consultant"
+  },
+  {
+   "cip_code": "51.3502",
+   "nces_definition_first_160_characters": "A program that prepares individuals to provide relief and improved health and well-being based on Chinese medical principles through one or more of the traditio",
+   "nces_title": "Asian Bodywork Therapy.",
+   "occupations_in_the_crosswalk": [
+    "Health Specialties Teachers, Postsecondary",
+    "Massage Therapists"
+   ],
+   "onet_file_title": "Asian Bodywork Therapy"
+  },
+  {
+   "cip_code": "52.1101",
+   "nces_definition_first_160_characters": "A program that prepares individuals to manage international businesses and/or business operations.  Includes instruction in the principles and processes of expo",
+   "nces_title": "International Business/Trade/Commerce.",
+   "occupations_in_the_crosswalk": [
+    "Chief Executives",
+    "Chief Sustainability Officers",
+    "General and Operations Managers"
+   ],
+   "onet_file_title": "International Business/Trade/Commerce"
+  },
+  {
+   "cip_code": "60.0749",
+   "nces_definition_first_160_characters": "A residency or fellowship program for licensed nurse practitioners that provides advanced didactic and clinical training in urology. This CIP Code is not valid ",
+   "nces_title": "Urology Nurse Practitioner Residency/Fellowship Program.",
+   "occupations_in_the_crosswalk": [
+    "Nurse Practitioners"
+   ],
+   "onet_file_title": "Urology Nurse Practitioner Residency/Fellowship Program"
+  },
+  {
+   "cip_code": "13.1205",
+   "nces_definition_first_160_characters": "A program that prepares individuals to teach students in the secondary grades, which may include grades seven through twelve, depending on the school system or ",
+   "nces_title": "Secondary Education and Teaching.",
+   "occupations_in_the_crosswalk": [
+    "Education Teachers, Postsecondary",
+    "Secondary School Teachers, Except Special and Career/Technical Education"
+   ],
+   "onet_file_title": "Secondary Education and Teaching"
+  },
+  {
+   "cip_code": "14.0899",
+   "nces_definition_first_160_characters": "Any instructional program in civil engineering not listed above.",
+   "nces_title": "Civil Engineering, Other.",
+   "occupations_in_the_crosswalk": [
+    "Architectural and Engineering Managers",
+    "Biofuels/Biodiesel Technology and Product Development Managers",
+    "Civil Engineers"
+   ],
+   "onet_file_title": "Civil Engineering, Other"
+  },
+  {
+   "cip_code": "51.0501",
+   "nces_definition_first_160_characters": "An integrated or undifferentiated program that generally prepares dentists in one or more of the oral sciences and advanced/graduate dentistry specialties.",
+   "nces_title": "Dental Clinical Sciences, General.",
+   "occupations_in_the_crosswalk": [
+    "Health Specialties Teachers, Postsecondary",
+    "Dentists, All Other Specialists"
+   ],
+   "onet_file_title": "Dental Clinical Sciences, General"
+  },
+  {
+   "cip_code": "01.1102",
+   "nces_definition_first_160_characters": "A program that focuses on the chemical, physical, and biological relationships of crops and the soils nurturing them.  Includes instruction in the growth and be",
+   "nces_title": "Agronomy and Crop Science.",
+   "occupations_in_the_crosswalk": [
+    "Farmers, Ranchers, and Other Agricultural Managers",
+    "Soil and Plant Scientists",
+    "Agricultural Technicians"
+   ],
+   "onet_file_title": "Agronomy and Crop Science"
+  },
+  {
+   "cip_code": "05.0199",
+   "nces_definition_first_160_characters": "Any instructional program in specifically defined area studies not listed above.",
+   "nces_title": "Area Studies, Other.",
+   "occupations_in_the_crosswalk": [
+    "Area, Ethnic, and Cultural Studies Teachers, Postsecondary"
+   ],
+   "onet_file_title": "Area Studies, Other"
+  },
+  {
+   "cip_code": "42.2703",
+   "nces_definition_first_160_characters": "A program that focuses on the scientific study of the unique stages of psychological growth and development of individuals from infancy through childhood. Inclu",
+   "nces_title": "Developmental and Child Psychology.",
+   "occupations_in_the_crosswalk": [
+    "Managers, All Other",
+    "Loss Prevention Managers",
+    "Clinical and Counseling Psychologists"
+   ],
+   "onet_file_title": "Developmental and Child Psychology"
+  },
+  {
+   "cip_code": "13.0604",
+   "nces_definition_first_160_characters": "A program that focuses on the principles and procedures for designing, developing, implementing and evaluating tests and other mechanisms used to measure learni",
+   "nces_title": "Educational Assessment, Testing, and Measurement.",
+   "occupations_in_the_crosswalk": [
+    "Management Analysts",
+    "Statisticians",
+    "Biostatisticians"
+   ],
+   "onet_file_title": "Educational Assessment, Testing, and Measurement"
+  },
+  {
+   "cip_code": "04.0299",
+   "nces_definition_first_160_characters": "Any instructional program in architecture not listed above.",
+   "nces_title": "Architecture, Other.",
+   "occupations_in_the_crosswalk": [
+    "Architecture Teachers, Postsecondary"
+   ],
+   "onet_file_title": "Architecture, Other"
+  }
+ ],
+ "join_cip_code": {
+  "distinct_codes_found": 1948,
+  "found_but_deleted_or_moved_in_cip_2020": [
+   "01.1004",
+   "01.8001",
+   "01.8101",
+   "01.8102",
+   "01.8103",
+   "01.8104",
+   "01.8105",
+   "01.8106",
+   "01.8107",
+   "01.8108",
+   "01.8109",
+   "01.8110",
+   "01.8111",
+   "01.8199",
+   "01.8301",
+   "15.1701",
+   "15.1703",
+   "19.1001",
+   "38.0207",
+   "43.0402"
+  ],
+  "found_but_deleted_or_moved_in_cip_2020_count": 143,
+  "live_six_digit_codes_without_an_occupation": 368,
+  "not_found": [],
+  "pairs": 8501,
+  "pairs_whose_cip_code_is_in_cip_2020": 8501,
+  "pairs_whose_title_equals_the_nces_title_after_normalising": 8498
+ },
+ "nces_cip_soc_crosswalk_same_publisher": {
+  "cip_codes_in_cip_2020": 2142,
+  "distinct_cip_codes": 2143,
+  "pairs": 6097,
+  "pairs_with_no_occupation_match": 194
+ },
+ "onet_crosswalk": {
+  "distinct_cip_codes": 1948,
+  "distinct_onet_soc_codes": 825,
+  "pairs": 8501,
+  "title_rows": [
+   "O*NET-SOC 2019 Crosswalks",
+   "2020 Classification of Instructional Programs (CIP) to O*NET-SOC 2019"
+  ]
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 5,
+  "made_this_run": 0,
+  "source_bodies": 5
+ },
+ "run_date": "2026-11-29",
+ "terms": {
+  "nces": {
+   "bytes": 67495,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Permission to Replicate Information Unless stated otherwise, all information on the U.S.",
+    "Department of Education's IES website at http://ies.ed.gov is in the public domain and may be reproduced, published, linked to, or otherwise used without IES' permission."
+   ],
+   "quotes": {},
+   "url": "https://nces.ed.gov/help/sitepolicies.asp"
+  },
+  "onet": {
+   "bytes": 40673,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Department of Labor Related Sites O*NET® 31.0 Database Content License Creative Commons Attribution 4.0 International License Except as noted below, the content of the O*NET 31.0 Database is licensed under a Creative Commons Attribution 4.0 International License external site .",
+    "Department of Labor, Employment and Training Administration external site as the original source, link to the license external site , and indicate where any changes were made to the original.",
+    "For more guidance, see Creative Commons' frequently asked questions external site and best practices for attribution external site .",
+    "Register as a Developer Previous Versions Earlier versions of the O*NET Database may be used under this license, or any previous license under which they were released.",
+    "To copy or adapt other information on this website, see the O*NET Resource Center Content License page.",
+    "Yes, it was helpful No, it was not helpful Job Seeker Help • Contact Us Share: Facebook X LinkedIn Reddit Email Link to Us • Cite this Page Creative Commons CC-BY License O*NET® 31.0 Database Content License by U.S."
+   ],
+   "quotes": {},
+   "url": "https://www.onetcenter.org/license_db.html"
+  }
+ }
+}

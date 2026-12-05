@@ -1,0 +1,1333 @@
+{
+ "fetched": {
+  "jsc_petdesc_ALH81220.json": {
+   "bytes": 611,
+   "sha256": "a6c98b7e3ae0a1b0ab209c2fddcdabeeadff95433ab19d86859ef74673e50064",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/ALH81220"
+  },
+  "jsc_petdesc_ALH84003.json": {
+   "bytes": 660,
+   "sha256": "ee4a1e481fa6b071eed871f70ebe82a19e74fc3ecb7435855fe6c415d4d1f7a7",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/ALH84003"
+  },
+  "jsc_petdesc_ALH84125.json": {
+   "bytes": 594,
+   "sha256": "4c6cfb2f114b25eee17b2497f4a3ee731218409cc3ba56dc349b5cd45307675c",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/ALH84125"
+  },
+  "jsc_petdesc_DOM08291.json": {
+   "bytes": 691,
+   "sha256": "bc9160cc0bba8c3c888041d524de6534dda10bfd95bda82a25af43de42d5f0a5",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/DOM08291"
+  },
+  "jsc_petdesc_DOM10349.json": {
+   "bytes": 903,
+   "sha256": "63460db4d5a6de362b089499d954a6c03876e131083cd6566cd3eb738fc03270",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/DOM10349"
+  },
+  "jsc_petdesc_DOM10724.json": {
+   "bytes": 831,
+   "sha256": "a8de4f8f41d7d2c6267aa79170eacc03296629c642e8273e769aa5c6ae645d3e",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/DOM10724"
+  },
+  "jsc_petdesc_DOM14124.json": {
+   "bytes": 1272,
+   "sha256": "0017606af0c222f4b69bf2390d50a6d499ff08d1ed5622533c810c014382004d",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/DOM14124"
+  },
+  "jsc_petdesc_DOM18036.json": {
+   "bytes": 1069,
+   "sha256": "62d9d3bc020e43c2b086b0f0268effa75c6bd19220de929ab459587f327891f5",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/DOM18036"
+  },
+  "jsc_petdesc_DOM18690.json": {
+   "bytes": 986,
+   "sha256": "ea4575d19160386095884bae7d33282ff8d2f97220afc71854a67a2939a9c3a2",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/DOM18690"
+  },
+  "jsc_petdesc_DOM18740.json": {
+   "bytes": 884,
+   "sha256": "eb1e7f373ce8a657a0416cb43c5e57036d3518990cda9f9793e9c202fd22baf7",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/DOM18740"
+  },
+  "jsc_petdesc_DOM19106.json": {
+   "bytes": 999,
+   "sha256": "cef8258b586cc61eb58f14d26654f865292ec2db5ec83fda9b4f5edd1788029c",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/DOM19106"
+  },
+  "jsc_petdesc_DOM19337.json": {
+   "bytes": 885,
+   "sha256": "1215e6fcad5e275f1a1f427cf3e8fb2d1679e6bc24a9825ad54bdeb0bac4fda9",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/DOM19337"
+  },
+  "jsc_petdesc_EET16109.json": {
+   "bytes": 937,
+   "sha256": "94f272ee4f4184f58672098978cc155df4230c6d2c5c223b2714425c88abf751",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/EET16109"
+  },
+  "jsc_petdesc_EET16131.json": {
+   "bytes": 883,
+   "sha256": "5e3fa959de20fa110940af60e835b87ff7c54670c415baf73fa3b744655d5f23",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/EET16131"
+  },
+  "jsc_petdesc_EET84302.json": {
+   "bytes": 2165,
+   "sha256": "0e93729741fc876f20341628601125e7c3267a546a896d71ba69c7a7d63d9851",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/EET84302"
+  },
+  "jsc_petdesc_EET87587.json": {
+   "bytes": 575,
+   "sha256": "81191ac27d83fa39fe1c5cbd0de811ba4694b523c5a6fecf83adc1d7b9975892",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/EET87587"
+  },
+  "jsc_petdesc_EET87714.json": {
+   "bytes": 571,
+   "sha256": "d4271f5388f5b267d3a9a982ba387dfdf24912797e8cbf544245beb700544133",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/EET87714"
+  },
+  "jsc_petdesc_EET90228.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/EET90228"
+  },
+  "jsc_petdesc_EET96235.json": {
+   "bytes": 799,
+   "sha256": "62a9d33838d34747c1fbdfc7848ef4efa8982408157e350464575fa041b894a8",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/EET96235"
+  },
+  "jsc_petdesc_EET99413.json": {
+   "bytes": 576,
+   "sha256": "2311c3d611927a24a3b8285bbcac1aeb1a76aa1f7c3123c575362e7ec936e8d5",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/EET99413"
+  },
+  "jsc_petdesc_GRO03053.json": {
+   "bytes": 876,
+   "sha256": "0c962fd61f3168174b07caa73111bb8f2db0dad9747201776814339603d3eda4",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/GRO03053"
+  },
+  "jsc_petdesc_GRO03145.json": {
+   "bytes": 575,
+   "sha256": "ac68ca2c1b2672a6e4f17f6ba078a5f08f0e6a3853ee7dd7a22740a334c3d57a",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/GRO03145"
+  },
+  "jsc_petdesc_GRO95641.json": {
+   "bytes": 902,
+   "sha256": "ee2f69a379ce4cfca6e4790b49d3eff8e5037896acd5fc88d1e6fd792ba701f9",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/GRO95641"
+  },
+  "jsc_petdesc_LAP04584.json": {
+   "bytes": 577,
+   "sha256": "63a14324803864997acba8ab04d8d5188ed6f8cbf29526c177447d54c2d3de93",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LAP04584"
+  },
+  "jsc_petdesc_LAP04635.json": {
+   "bytes": 571,
+   "sha256": "8b41e253455c3c84405f141c52762a30f4ca84c6f115ebb0b5c4977d22720d71",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LAP04635"
+  },
+  "jsc_petdesc_LAP04810.json": {
+   "bytes": 574,
+   "sha256": "f493d61330f296614b359bb1065894cf25e1c0bb18a085174a785ce136e8f90d",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LAP04810"
+  },
+  "jsc_petdesc_LAR06312.json": {
+   "bytes": 786,
+   "sha256": "06bc46b9fe41b93d5df09ca29d6e319660122d64646f8a47ff3c0d61e38f1077",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LAR06312"
+  },
+  "jsc_petdesc_LAR06343.json": {
+   "bytes": 2170,
+   "sha256": "580682e0bfc750a179f293e6db2fdcac2fb754d19107e3756f3a8392d633808b",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LAR06343"
+  },
+  "jsc_petdesc_LAR06546.json": {
+   "bytes": 787,
+   "sha256": "89f5e90ed9a86034a62f041f1d3fe8f2b8b61749997610a6b6e193b839eb0cb7",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LAR06546"
+  },
+  "jsc_petdesc_LAR12034.json": {
+   "bytes": 2111,
+   "sha256": "eee1b22fb86a01d54ac4c55b99c9e6e102b1bfda424a526485024c611f75785d",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LAR12034"
+  },
+  "jsc_petdesc_LEW86317.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LEW86317"
+  },
+  "jsc_petdesc_LEW87117.json": {
+   "bytes": 610,
+   "sha256": "a95a9688c807ef7c278a01e6fd1df67cf326985b199e2a1c11dfb9b1ab513cf7",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LEW87117"
+  },
+  "jsc_petdesc_LEW88464.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LEW88464"
+  },
+  "jsc_petdesc_LEW88528.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LEW88528"
+  },
+  "jsc_petdesc_LEW88620.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/LEW88620"
+  },
+  "jsc_petdesc_MAC02919.json": {
+   "bytes": 573,
+   "sha256": "be4ad72b70fd330f6a362218cc85d017c03dbc6342c60f5a459c10227d1de965",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MAC02919"
+  },
+  "jsc_petdesc_MAC88134.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MAC88134"
+  },
+  "jsc_petdesc_MET00576.json": {
+   "bytes": 813,
+   "sha256": "16bcba3d4fce4510e9eabe82ad87321b639f0abb7da6b96a3cc19446ef8a656e",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MET00576"
+  },
+  "jsc_petdesc_MET01002.json": {
+   "bytes": 932,
+   "sha256": "0e73b7f64eb991f208001d363a153284401a81b51a79a876b242aad764feb536",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MET01002"
+  },
+  "jsc_petdesc_MIL07036.json": {
+   "bytes": 731,
+   "sha256": "a5a171f35e484b9efa71b6900ab0d3709ac34ff590a6bbad5689323c0e3e4f3f",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MIL07036"
+  },
+  "jsc_petdesc_MIL07555.json": {
+   "bytes": 4967,
+   "sha256": "e81fa98eac538ec938676f3c3e997c013424d6eeb39a2f591a3b148d9d624fba",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MIL07555"
+  },
+  "jsc_petdesc_MIL090059.json": {
+   "bytes": 787,
+   "sha256": "2b381d52f44229ca3e866b59bd3dc06b1aa2be8ec7e9f3b735bf212a5071ffb9",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MIL090059"
+  },
+  "jsc_petdesc_MIL090971.json": {
+   "bytes": 778,
+   "sha256": "b99280b36ff43859c33b9a51648bcda5993662d3f1021f6ad6a968ea5fad4aa7",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MIL090971"
+  },
+  "jsc_petdesc_MIL13037.json": {
+   "bytes": 1166,
+   "sha256": "ce4852aade5b2fd1efd766cfc75cab8ab60f28731b9f008e913a2bea298b2a59",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MIL13037"
+  },
+  "jsc_petdesc_MIL13114.json": {
+   "bytes": 860,
+   "sha256": "8726d0b3f11cedc29af42d56aeab460c8c552b809e338ce22101764520bb00e9",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MIL13114"
+  },
+  "jsc_petdesc_MIL13239.json": {
+   "bytes": 800,
+   "sha256": "b998634ca877b17144480ef7b6327bc2f1c71c661f9ad7c8f6bf4e2caa59b26e",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/MIL13239"
+  },
+  "jsc_petdesc_PAT10224.json": {
+   "bytes": 850,
+   "sha256": "f0aa7f8a6cc399aede7303aa0ae41ad57ac78f3a68d5fb43e2e655d337999182",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/PAT10224"
+  },
+  "jsc_petdesc_PCA02045.json": {
+   "bytes": 576,
+   "sha256": "5d0c2553757ff25c4c0f6d68fa3b46fdb3646313f2881b07f12fceb9f0a8ee1f",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/PCA02045"
+  },
+  "jsc_petdesc_PCA91314.json": {
+   "bytes": 641,
+   "sha256": "12bc1fca0bb4098114bbe84c06a45f4f22517fc24f8c797ae4006a36abdfaf29",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/PCA91314"
+  },
+  "jsc_petdesc_QUE02132.json": {
+   "bytes": 579,
+   "sha256": "c4e57c9ab6176d4c18ca7f889374b9e67ce87aeb73f7776f3a85f2849e3e7195",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/QUE02132"
+  },
+  "jsc_petdesc_QUE93103.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/QUE93103"
+  },
+  "jsc_petdesc_QUE93387.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/QUE93387"
+  },
+  "jsc_petdesc_QUE93482.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/QUE93482"
+  },
+  "jsc_petdesc_QUE93726.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/QUE93726"
+  },
+  "jsc_petdesc_QUE94688.json": {
+   "bytes": 1931,
+   "sha256": "06c2c37cf9aa54e28cb3311375c9494eed7161a166f5a580885e994e6ce9cdcb",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/QUE94688"
+  },
+  "jsc_petdesc_QUE97143.json": {
+   "bytes": 578,
+   "sha256": "ecfa2e43f927207431c89294b154a697ae3854b0d384bba39af49cd533269ed7",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/QUE97143"
+  },
+  "jsc_petdesc_QUE97289.json": {
+   "bytes": 2097,
+   "sha256": "a590d20509c3207f085121fe6cd1d0318779978ea1dd472daaf5f919675fb76d",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/QUE97289"
+  },
+  "jsc_petdesc_QUE97775.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/QUE97775"
+  },
+  "jsc_petdesc_RKP80220.json": {
+   "bytes": 1366,
+   "sha256": "445d4edd78f483dd7531172f7788a938df3c9cc67df7d5c58bd4a870e34f5c2a",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/RKP80220"
+  },
+  "jsc_petdesc_RKP92443.json": {
+   "bytes": 594,
+   "sha256": "af62025446f778e92f24e4469f35a6a38865a927d7d3a357cecadea219dec972",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplepetdesc/RKP92443"
+  },
+  "jsc_site_ALH.json": {
+   "bytes": 621705,
+   "sha256": "973ab503d74b5f9efa15f8fed2da32f419b58f534ecc66466b833c31d204eb4f",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/ALH"
+  },
+  "jsc_site_AMU.json": {
+   "bytes": 398,
+   "sha256": "85a90fa5e68d0105d71d7e6926965a6e9bc3acba28d59f26c83434344d878d36",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/AMU"
+  },
+  "jsc_site_BEC.json": {
+   "bytes": 767,
+   "sha256": "1cec81826a4c7d3c9c8b8b434f8ff14854ef5d7f7087d6d443997517d8fbc162",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/BEC"
+  },
+  "jsc_site_BOW.json": {
+   "bytes": 391,
+   "sha256": "2c167d3f3b4b6829c4f75f55703953df7899d94746423b0a1f57a0d7f6e1847b",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/BOW"
+  },
+  "jsc_site_BTN.json": {
+   "bytes": 6108,
+   "sha256": "5ad7e7ce69cf57772ee02dff7ab31bd02f0a1ad4b54a5124344295f4b1cf1847",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/BTN"
+  },
+  "jsc_site_BUC.json": {
+   "bytes": 11498,
+   "sha256": "c9df70ec35a7da7272435a93baa33401e6c527825caf26b5ad501daf0e36cb93",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/BUC"
+  },
+  "jsc_site_CMS.json": {
+   "bytes": 30036,
+   "sha256": "b6e996a681713db0a556d585f714a7c6c95fd1ed8a0ab74f028d6a7740198d00",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/CMS"
+  },
+  "jsc_site_CRA.json": {
+   "bytes": 391,
+   "sha256": "b9bf0593a1595b2e353e535cc0cded312b1f137d3453272a94a3304ad451ba12",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/CRA"
+  },
+  "jsc_site_CRE.json": {
+   "bytes": 375,
+   "sha256": "88407fa2d75aa0549670a997632dc8c7699334e4bae2ebfb82c5c2ad03154624",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/CRE"
+  },
+  "jsc_site_DAV.json": {
+   "bytes": 3461,
+   "sha256": "94acfe4e81ffe1f8be687d7a3db62b2e6bbeff4fed11782c3bc8c0db332f0cd7",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/DAV"
+  },
+  "jsc_site_DEV.json": {
+   "bytes": 761,
+   "sha256": "eff0746b6212f5510d005be29be8711d6e9f322bbe15e518ea77b6c120c16a8c",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/DEV"
+  },
+  "jsc_site_DEW.json": {
+   "bytes": 782,
+   "sha256": "b06915c3a1ee0142e355ee146db25e461a7a35fe7e026e0c379a144491393630",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/DEW"
+  },
+  "jsc_site_DNG.json": {
+   "bytes": 1530,
+   "sha256": "61a779021ac54e8f1ce02328c90407e020703cebd5b0aabaf304c0c5f2c2b5d2",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/DNG"
+  },
+  "jsc_site_DOM.json": {
+   "bytes": 1320323,
+   "sha256": "83ccbaf9916df40e9a83caee4bea45e41cb080163ef42c16aa46bbf095f99c10",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/DOM"
+  },
+  "jsc_site_DRP.json": {
+   "bytes": 4134,
+   "sha256": "14dafca9f74c9afeebe26ab102fc58dbaeb8a1d925517b805a1aec413e99c63e",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/DRP"
+  },
+  "jsc_site_EET.json": {
+   "bytes": 926890,
+   "sha256": "859e1c4f8ddc9ddc3d35dbe07fea4a8629614328f14e1363a709260ee3c87fc1",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/EET"
+  },
+  "jsc_site_FIN.json": {
+   "bytes": 3424,
+   "sha256": "5010e4dc3d71df1510fda2f170c85290ff736988ab989a53ff35bb4187b3b797",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/FIN"
+  },
+  "jsc_site_GDR.json": {
+   "bytes": 1519,
+   "sha256": "2ddecf3d7616eb8c77b7c69a7d74235e1050aca3dc7cbe6fa599a2112e845208",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/GDR"
+  },
+  "jsc_site_GEO.json": {
+   "bytes": 12115,
+   "sha256": "7b4269830086589e12f9fa7ce6d971480505ad3fb86a3bf3c1f8ad8c47aa2de3",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/GEO"
+  },
+  "jsc_site_GRA.json": {
+   "bytes": 139262,
+   "sha256": "433b43c1597f28f80112b4f949b707fe9d200bce737de4cb398b2849e72fb59c",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/GRA"
+  },
+  "jsc_site_GRO.json": {
+   "bytes": 238452,
+   "sha256": "cab8ba8096e33cf62f37f8cd3ab34582c19510d3b3410c0159e7dd857edf5e4c",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/GRO"
+  },
+  "jsc_site_HOW.json": {
+   "bytes": 1920,
+   "sha256": "33a5f4e678c03915be312228251ecf4a282a0a7a76508dfe9ca92043a033b089",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/HOW"
+  },
+  "jsc_site_ILD.json": {
+   "bytes": 373,
+   "sha256": "2632af3b323efe83405c16c2e1c4daddebea2149aba3ecc160cea39403c7285b",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/ILD"
+  },
+  "jsc_site_KLE.json": {
+   "bytes": 384,
+   "sha256": "df878b782d3764a08b341ca7d3bef37965a8605cc430f9bd5dcb2239bcca04b8",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/KLE"
+  },
+  "jsc_site_LAP.json": {
+   "bytes": 634884,
+   "sha256": "e800bd322bcc493c6fd484a1cf327938c6b5782819996a5910eaae48afb5c9f8",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/LAP"
+  },
+  "jsc_site_LAR.json": {
+   "bytes": 392683,
+   "sha256": "2ab78e6c321d6e7880db104cc782b9844498994da0bf2251ac28518073ccaa7c",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/LAR"
+  },
+  "jsc_site_LEW.json": {
+   "bytes": 742013,
+   "sha256": "67d3a878fc0880cc66cf687896d278692ccd88d769d2aa4802ec1627159c9da7",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/LEW"
+  },
+  "jsc_site_LON.json": {
+   "bytes": 3955,
+   "sha256": "039c7f47c78f78bf4d57aa055d9a9848e5e39ace85631c20d80d7a0f0171a039",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/LON"
+  },
+  "jsc_site_MAC.json": {
+   "bytes": 400930,
+   "sha256": "51fa09bd97155987d1078a0615a01b46becebeb1bf63c13f9191508dbf18eba3",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/MAC"
+  },
+  "jsc_site_MBR.json": {
+   "bytes": 785,
+   "sha256": "933c3231fde5126f84c600fd52093e9f273a592c7a2bf54eeb92f213a866cc88",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/MBR"
+  },
+  "jsc_site_MCY.json": {
+   "bytes": 26344,
+   "sha256": "60d9df03ed961bbd86fa0f14ff832b234476f7cb03bcccb981d90cd7db09dbc1",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/MCY"
+  },
+  "jsc_site_MET.json": {
+   "bytes": 429402,
+   "sha256": "7d3121c5ce617998eb1724c390d4b57182fe93d843310d71e5e5d8828759fd13",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/MET"
+  },
+  "jsc_site_MIB.json": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/MIB"
+  },
+  "jsc_site_MIL.json": {
+   "bytes": 1235414,
+   "sha256": "17853a3f721c2e1ca2e6aa1bec62814b1cff1dbd30c2d087cf200dfaab7fa6b1",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/MIL"
+  },
+  "jsc_site_NOD.json": {
+   "bytes": 15164,
+   "sha256": "092f77f3cb3d6348132db7dc1cc5c6bb0f0c04b5cee3aafa735d6c0b9ed66921",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/NOD"
+  },
+  "jsc_site_ODE.json": {
+   "bytes": 1152,
+   "sha256": "9c78e8aa3771e470c76af82976c02b5371a1de154901783d904207fd5e389e78",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/ODE"
+  },
+  "jsc_site_OTT.json": {
+   "bytes": 390,
+   "sha256": "e0b55cc0bd4ebb99e3050ffee8c5c15ae9472aed52f40a1923c8e60e1d8fe887",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/OTT"
+  },
+  "jsc_site_PAT.json": {
+   "bytes": 69342,
+   "sha256": "244a52094f52a1d342f9fdadd8cab4bac125bb19a4519cd074e3c06b880063cf",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/PAT"
+  },
+  "jsc_site_PCA.json": {
+   "bytes": 228278,
+   "sha256": "14d855a90693101513eb589e8efe81dac46d5a81e8601e687046f3456b1f121a",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/PCA"
+  },
+  "jsc_site_PGP.json": {
+   "bytes": 366,
+   "sha256": "4f4e4796ab8bd34dc232ef00b0f2a35c5adc2a08726d3776541047abd19f8432",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/PGP"
+  },
+  "jsc_site_PRA.json": {
+   "bytes": 8699,
+   "sha256": "e437bc194fb89b1a7e8a7d3b4e85bdbdef3b7cf326f9db28952d50c3ae5b9b05",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/PRA"
+  },
+  "jsc_site_PRE.json": {
+   "bytes": 9324,
+   "sha256": "ee4602091fc2a9f671a0b7d241404db72b20e7bea45c03386e9b6909ee6938e2",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/PRE"
+  },
+  "jsc_site_QUE.json": {
+   "bytes": 1316970,
+   "sha256": "34cafab973e126b20e0eeab8a63778c9d7be57a72f70b77fca8f4ac84ccfbd8a",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/QUE"
+  },
+  "jsc_site_RBT.json": {
+   "bytes": 86654,
+   "sha256": "9f7509655931cfc92bc65b95651eb8046e11f3dedcf72ab704eba4cd48b3bfbe",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/RBT"
+  },
+  "jsc_site_RKP.json": {
+   "bytes": 52851,
+   "sha256": "6def7617b3b85ec49a85d9087a68da8c2aa69d491bebbb236960a4c0b7ecdd48",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/RKP"
+  },
+  "jsc_site_SAN.json": {
+   "bytes": 22759,
+   "sha256": "191e762c84d7ed20159cf6f445562ce1dd51065418fd55d45c2cd0b8b2fe362b",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/SAN"
+  },
+  "jsc_site_SCO.json": {
+   "bytes": 15983,
+   "sha256": "1ec52a5c22081feeb9fda84df1c5897099514e9cf560b394076517bb58de6571",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/SCO"
+  },
+  "jsc_site_STE.json": {
+   "bytes": 380,
+   "sha256": "fe1cc2adbebeef6a91714666c3666f442f946e9c3f3a347c4e0dde714810b6e9",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/STE"
+  },
+  "jsc_site_SZA.json": {
+   "bytes": 16737,
+   "sha256": "a164857c5762e19260ed4148d3104c253349406e709ef0b4f699f98af16174bb",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/SZA"
+  },
+  "jsc_site_TEN.json": {
+   "bytes": 764,
+   "sha256": "a1ed3b1a065ecb39d7fdf1f65a6232b60cab00c769493e728af67c84c0cc3fb8",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/TEN"
+  },
+  "jsc_site_TIL.json": {
+   "bytes": 15884,
+   "sha256": "968378d984cad049639ac356ab453dec2935b2e1405d10047bbaf841707c309b",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/TIL"
+  },
+  "jsc_site_TYR.json": {
+   "bytes": 1136,
+   "sha256": "e861cfadd03fbcb0211b0d3a552d1f4c65640d3af70a16b22e1b47ddd7ebb45d",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/TYR"
+  },
+  "jsc_site_WIS.json": {
+   "bytes": 12756,
+   "sha256": "81a1e5cb0b93238f275f10afaeefbcba576c4106a9e669a052529928918bf49e",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/WIS"
+  },
+  "jsc_site_WSG.json": {
+   "bytes": 4214,
+   "sha256": "e3aad6d9eeb3bc5c50594998e92cb826ec89458e01454e9bb2b0d820d11c6740",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/samplesbycollectionsite/WSG"
+  },
+  "jsc_sites.json": {
+   "bytes": 2529,
+   "sha256": "dcbdc130d0e15fb8627ec16713e69014e3eb28abccd5652900c34c762e93e561",
+   "url": "https://curator.jsc.nasa.gov/rest/antmetapi/samples/listcollectionsites"
+  },
+  "lpi_robots.txt": {
+   "bytes": 335,
+   "sha256": "d98bb91d4a9eba124c31b67487e2b0cc6b9e3abc6b036272f166a2f396a0043c",
+   "url": "https://www.lpi.usra.edu/robots.txt"
+  },
+  "nasa_meteorite_landings.csv": {
+   "bytes": 3952161,
+   "sha256": "5b4c6a3596f177b3fe8b722e8a7e5f98f05628fe2167ec3bd007acdeb77036b5",
+   "url": "https://data.nasa.gov/docs/legacy/meteorite_landings/Meteorite_Landings.csv"
+  },
+  "nasa_meteorite_package.json": {
+   "bytes": 9378,
+   "sha256": "2b6dfe981121dd5f475100ee9d68d39c6145618372f88addc986547b1ae8359b",
+   "url": "https://data.nasa.gov/api/3/action/package_show?id=meteorite-landings"
+  },
+  "terms_jsc_api.html": {
+   "bytes": 12914,
+   "sha256": "5e5550ce6a22fec069e1c22a8d5cb16928f21c4e9b02a4cecf8560e7cdb83e2b",
+   "url": "https://curator.jsc.nasa.gov/antmet/api/index.cfm"
+  },
+  "terms_nasa_guidelines.html": {
+   "bytes": 316619,
+   "sha256": "5c4c67eac4217cbd195b5fc600c1ea4fb3107f9887a263c677a9e165da7955ff",
+   "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  "terms_wikidata_licensing.html": {
+   "bytes": 64924,
+   "sha256": "8a14de0d793c69a31b0ba1f27c329880904c0bc08895279baaec0ca9cf5db956",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+  },
+  "wikidata_p824.csv": {
+   "bytes": 111919,
+   "sha256": "0fa1fffb24aa8709b74957d3632a8b6b452345a5894c8102f62e2da51676a3ab",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Fmb+%3Flabel+%3Fcoord+WHERE+%7B+%3Fitem+wdt%3AP824+%3Fmb+.+OPTIONAL+%7B+%3Fitem+rdfs%3Alabel+%3Flabel+FILTER%28lang%28%3Flabel%29%3D%22en%22%29+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP625+%3Fcoord+%7D+%7D"
+  }
+ },
+ "handcheck_sample_jsc": [
+  {
+   "jsc_classification": "LL5 Chondrite",
+   "jsc_original_mass_g": 106.0,
+   "jsc_sample": "LAP 02241",
+   "jsc_site": "LaPaz Ice Field",
+   "jsc_year": 2002,
+   "nasa_class": "LL5",
+   "nasa_id": "12508",
+   "nasa_mass_g": "106",
+   "nasa_name": "LaPaz Icefield 02241",
+   "nasa_year": "2002"
+  },
+  {
+   "jsc_classification": "L6 Chondrite",
+   "jsc_original_mass_g": 29.462,
+   "jsc_sample": "LEW 88331",
+   "jsc_site": "Lewis Cliff",
+   "jsc_year": 1988,
+   "nasa_class": "L6",
+   "nasa_id": "14082",
+   "nasa_mass_g": "29.5",
+   "nasa_name": "Lewis Cliff 88331",
+   "nasa_year": "1988"
+  },
+  {
+   "jsc_classification": "H6 Chondrite",
+   "jsc_original_mass_g": 1.179,
+   "jsc_sample": "LAP 031035",
+   "jsc_site": "LaPaz Ice Field",
+   "jsc_year": 2003,
+   "nasa_class": "H6",
+   "nasa_id": "34821",
+   "nasa_mass_g": "1.18",
+   "nasa_name": "LaPaz Icefield 031035",
+   "nasa_year": "2003"
+  },
+  {
+   "jsc_classification": "H5 Chondrite",
+   "jsc_original_mass_g": 2.385,
+   "jsc_sample": "LEW 87099",
+   "jsc_site": "Lewis Cliff",
+   "jsc_year": 1987,
+   "nasa_class": "H5",
+   "nasa_id": "13572",
+   "nasa_mass_g": "2.4",
+   "nasa_name": "Lewis Cliff 87099",
+   "nasa_year": "1987"
+  },
+  {
+   "jsc_classification": "H6 Chondrite",
+   "jsc_original_mass_g": 9.597,
+   "jsc_sample": "LAR 06345",
+   "jsc_site": "Larkman Nunatak",
+   "jsc_year": 2006,
+   "nasa_class": "H6",
+   "nasa_id": "47415",
+   "nasa_mass_g": "9.6",
+   "nasa_name": "Larkman Nunatak 06345",
+   "nasa_year": "2006"
+  },
+  {
+   "jsc_classification": "CM2 Chondrite",
+   "jsc_original_mass_g": 95.209,
+   "jsc_sample": "LAP 03718",
+   "jsc_site": "LaPaz Ice Field",
+   "jsc_year": 2003,
+   "nasa_class": "CM2",
+   "nasa_id": "12722",
+   "nasa_mass_g": "95.21",
+   "nasa_name": "LaPaz Icefield 03718",
+   "nasa_year": "2003"
+  },
+  {
+   "jsc_classification": "H5 Chondrite",
+   "jsc_original_mass_g": 33.011,
+   "jsc_sample": "EET 87859",
+   "jsc_site": "Elephant Moraine",
+   "jsc_year": 1987,
+   "nasa_class": "H5",
+   "nasa_id": "8409",
+   "nasa_mass_g": "33",
+   "nasa_name": "Elephant Moraine 87859",
+   "nasa_year": "1987"
+  },
+  {
+   "jsc_classification": "L6 Chondrite",
+   "jsc_original_mass_g": 15.571,
+   "jsc_sample": "EET 90579",
+   "jsc_site": "Elephant Moraine",
+   "jsc_year": 1990,
+   "nasa_class": "L6",
+   "nasa_id": "8988",
+   "nasa_mass_g": "15.6",
+   "nasa_name": "Elephant Moraine 90579",
+   "nasa_year": "1990"
+  },
+  {
+   "jsc_classification": "H5 Chondrite",
+   "jsc_original_mass_g": 32.894,
+   "jsc_sample": "LEW 86509",
+   "jsc_site": "Lewis Cliff",
+   "jsc_year": 1986,
+   "nasa_class": "H5",
+   "nasa_id": "13439",
+   "nasa_mass_g": "32.9",
+   "nasa_name": "Lewis Cliff 86509",
+   "nasa_year": "1986"
+  },
+  {
+   "jsc_classification": "L6 Chondrite",
+   "jsc_original_mass_g": 131.61,
+   "jsc_sample": "GRO 95660",
+   "jsc_site": "Grosvenor Mountains",
+   "jsc_year": 1995,
+   "nasa_class": "L6",
+   "nasa_id": "11386",
+   "nasa_mass_g": "131.6",
+   "nasa_name": "Grosvenor Mountains 95660",
+   "nasa_year": "1995"
+  },
+  {
+   "jsc_classification": "LL6 Chondrite",
+   "jsc_original_mass_g": 42.565,
+   "jsc_sample": "MET 00990",
+   "jsc_site": "Meteorite Hills",
+   "jsc_year": 2000,
+   "nasa_class": "LL6",
+   "nasa_id": "16224",
+   "nasa_mass_g": "42.6",
+   "nasa_name": "Meteorite Hills 00990",
+   "nasa_year": "2000"
+  },
+  {
+   "jsc_classification": "L6 Chondrite",
+   "jsc_original_mass_g": 35.64,
+   "jsc_sample": "DOM 08333",
+   "jsc_site": "Dominion Range",
+   "jsc_year": 2008,
+   "nasa_class": "LL6",
+   "nasa_id": "52123",
+   "nasa_mass_g": "35.6",
+   "nasa_name": "Dominion Range 08333",
+   "nasa_year": "2008"
+  },
+  {
+   "jsc_classification": "H5 Chondrite",
+   "jsc_original_mass_g": 3.283,
+   "jsc_sample": "QUE 94406",
+   "jsc_site": "Queen Alexandra Range",
+   "jsc_year": 1994,
+   "nasa_class": "H5",
+   "nasa_id": "20039",
+   "nasa_mass_g": "3.3",
+   "nasa_name": "Queen Alexandra Range 94406",
+   "nasa_year": "1994"
+  },
+  {
+   "jsc_classification": "L5 Chondrite",
+   "jsc_original_mass_g": 6.09,
+   "jsc_sample": "LAP 04471",
+   "jsc_site": "LaPaz Ice Field",
+   "jsc_year": 2004,
+   "nasa_class": "L5",
+   "nasa_id": "45049",
+   "nasa_mass_g": "6.1",
+   "nasa_name": "LaPaz Icefield 04471",
+   "nasa_year": "2004"
+  },
+  {
+   "jsc_classification": "L6 Chondrite",
+   "jsc_original_mass_g": 14.876,
+   "jsc_sample": "EET 90954",
+   "jsc_site": "Elephant Moraine",
+   "jsc_year": 1990,
+   "nasa_class": "L6",
+   "nasa_id": "9363",
+   "nasa_mass_g": "14.9",
+   "nasa_name": "Elephant Moraine 90954",
+   "nasa_year": "1990"
+  },
+  {
+   "jsc_classification": "Iron-IIIAB",
+   "jsc_original_mass_g": 3.231,
+   "jsc_sample": "MET 00411",
+   "jsc_site": "Meteorite Hills",
+   "jsc_year": 2000,
+   "nasa_class": "Iron, IIIAB",
+   "nasa_id": "15646",
+   "nasa_mass_g": "3.2",
+   "nasa_name": "Meteorite Hills 00411",
+   "nasa_year": "2000"
+  },
+  {
+   "jsc_classification": "LL6 Chondrite",
+   "jsc_original_mass_g": 39.025,
+   "jsc_sample": "LAP 03696",
+   "jsc_site": "LaPaz Ice Field",
+   "jsc_year": 2003,
+   "nasa_class": "LL6",
+   "nasa_id": "36104",
+   "nasa_mass_g": "39",
+   "nasa_name": "LaPaz Icefield 03696",
+   "nasa_year": "2003"
+  },
+  {
+   "jsc_classification": "R3 Chondrite",
+   "jsc_original_mass_g": 41.65,
+   "jsc_sample": "PRE 95410",
+   "jsc_site": "Mt. Prestrud",
+   "jsc_year": 1995,
+   "nasa_class": "R3",
+   "nasa_id": "16796",
+   "nasa_mass_g": "41.7",
+   "nasa_name": "Mount Prestrud 95410",
+   "nasa_year": "1995"
+  },
+  {
+   "jsc_classification": "H6 Chondrite",
+   "jsc_original_mass_g": 14.689,
+   "jsc_sample": "MET 01226",
+   "jsc_site": "Meteorite Hills",
+   "jsc_year": 2001,
+   "nasa_class": "H6",
+   "nasa_id": "16458",
+   "nasa_mass_g": "14.7",
+   "nasa_name": "Meteorite Hills 01226",
+   "nasa_year": "2001"
+  },
+  {
+   "jsc_classification": "H5 Chondrite",
+   "jsc_original_mass_g": 13.863,
+   "jsc_sample": "LEW 88429",
+   "jsc_site": "Lewis Cliff",
+   "jsc_year": 1988,
+   "nasa_class": "H5",
+   "nasa_id": "14174",
+   "nasa_mass_g": "13.9",
+   "nasa_name": "Lewis Cliff 88429",
+   "nasa_year": "1988"
+  }
+ ],
+ "handcheck_sample_wikidata": [
+  {
+   "metbull_id": "49512",
+   "nasa_class": "H5",
+   "nasa_lat": "41.668890",
+   "nasa_long": "93.173060",
+   "nasa_name": "Kumtag",
+   "nasa_year": "2008",
+   "wikidata": "Q11751069",
+   "wikidata_coord": "Point(93.1667 41.6667)",
+   "wikidata_label": "Kumtag"
+  },
+  {
+   "metbull_id": "10054",
+   "nasa_class": "Pallasite, PMG",
+   "nasa_lat": "-42.900000",
+   "nasa_long": "-71.333330",
+   "nasa_name": "Esquel",
+   "nasa_year": "1951",
+   "wikidata": "Q29789996",
+   "wikidata_coord": "",
+   "wikidata_label": "Esquel meteorite-AMGL 53537"
+  },
+  {
+   "metbull_id": "55529",
+   "nasa_class": "C",
+   "nasa_lat": "38.803890",
+   "nasa_long": "-120.908060",
+   "nasa_name": "Sutter's Mill",
+   "nasa_year": "2012",
+   "wikidata": "Q1587292",
+   "wikidata_coord": "Point(-120.5 37.6)",
+   "wikidata_label": "Sutter's Mill meteorite"
+  },
+  {
+   "metbull_id": "951",
+   "nasa_class": "CH3",
+   "nasa_lat": "-76.848380",
+   "nasa_long": "156.420150",
+   "nasa_name": "Allan Hills 85085",
+   "nasa_year": "1985",
+   "wikidata": "Q24113698",
+   "wikidata_coord": "Point(156.420277777 -76.848333333)",
+   "wikidata_label": "Allan Hills 85085"
+  },
+  {
+   "metbull_id": "2326",
+   "nasa_class": "LL6",
+   "nasa_lat": "41.416670",
+   "nasa_long": "-99.100000",
+   "nasa_name": "Arcadia",
+   "nasa_year": "1937",
+   "wikidata": "Q12062494",
+   "wikidata_coord": "Point(-99.1 41.41666667)",
+   "wikidata_label": "Arcadia"
+  },
+  {
+   "metbull_id": "16950",
+   "nasa_class": "EL6",
+   "nasa_lat": "47.525000",
+   "nasa_long": "10.808330",
+   "nasa_name": "Neuschwanstein",
+   "nasa_year": "2002",
+   "wikidata": "Q1981433",
+   "wikidata_coord": "Point(10.75 47.5575)",
+   "wikidata_label": "Neuschwanstein"
+  },
+  {
+   "metbull_id": "4975",
+   "nasa_class": "L6",
+   "nasa_lat": "38.250000",
+   "nasa_long": "-83.750000",
+   "nasa_name": "Bath Furnace",
+   "nasa_year": "1902",
+   "wikidata": "Q4034893",
+   "wikidata_coord": "",
+   "wikidata_label": "Bath Furnace"
+  },
+  {
+   "metbull_id": "7732",
+   "nasa_class": "Iron, ungrouped",
+   "nasa_lat": "54.746670",
+   "nasa_long": "41.421670",
+   "nasa_name": "Dronino",
+   "nasa_year": "2000",
+   "wikidata": "Q897501",
+   "wikidata_coord": "Point(41.42166 54.746667)",
+   "wikidata_label": "Dronino meteorite"
+  },
+  {
+   "metbull_id": "5277",
+   "nasa_class": "Iron, IAB-sLM",
+   "nasa_lat": "31.916670",
+   "nasa_long": "-98.033330",
+   "nasa_name": "Carlton",
+   "nasa_year": "1887",
+   "wikidata": "Q23783059",
+   "wikidata_coord": "Point(-98.033333333 31.916666666)",
+   "wikidata_label": "Carlton meteorite"
+  },
+  {
+   "metbull_id": "12217",
+   "nasa_class": "Iron, IAB-MG",
+   "nasa_lat": "58.400000",
+   "nasa_long": "22.666670",
+   "nasa_name": "Kaalijarv",
+   "nasa_year": "1937",
+   "wikidata": "Q11733035",
+   "wikidata_coord": "",
+   "wikidata_label": "Kaalijärv"
+  },
+  {
+   "metbull_id": "30396",
+   "nasa_class": "L6",
+   "nasa_lat": "44.400000",
+   "nasa_long": "19.116670",
+   "nasa_name": "Zavid",
+   "nasa_year": "1897",
+   "wikidata": "Q86971945",
+   "wikidata_coord": "",
+   "wikidata_label": "Zavid"
+  },
+  {
+   "metbull_id": "23733",
+   "nasa_class": "H5",
+   "nasa_lat": "45.968610",
+   "nasa_long": "-72.978060",
+   "nasa_name": "St-Robert",
+   "nasa_year": "1994",
+   "wikidata": "Q7586657",
+   "wikidata_coord": "Point(-73.0 45.9667)",
+   "wikidata_label": "St-Robert meteorite"
+  },
+  {
+   "metbull_id": "46513",
+   "nasa_class": "H4",
+   "nasa_lat": "-72.994440",
+   "nasa_long": "75.207780",
+   "nasa_name": "Grove Mountains 020043",
+   "nasa_year": "2003",
+   "wikidata": "Q107265130",
+   "wikidata_coord": "",
+   "wikidata_label": "Grove Mountains 020043"
+  },
+  {
+   "metbull_id": "7801",
+   "nasa_class": "L6",
+   "nasa_lat": "23.666670",
+   "nasa_long": "-1.583330",
+   "nasa_name": "El Djouf 006",
+   "nasa_year": "1989",
+   "wikidata": "Q12063070",
+   "wikidata_coord": "",
+   "wikidata_label": "El Djouf 006"
+  },
+  {
+   "metbull_id": "5323",
+   "nasa_class": "H5",
+   "nasa_lat": "31.333330",
+   "nasa_long": "121.666670",
+   "nasa_name": "Changxing",
+   "nasa_year": "1964",
+   "wikidata": "Q9188849",
+   "wikidata_coord": "Point(121.667 31.3333)",
+   "wikidata_label": "Changxing"
+  },
+  {
+   "metbull_id": "23720",
+   "nasa_class": "H3.6",
+   "nasa_lat": "-21.192220",
+   "nasa_long": "55.686390",
+   "nasa_name": "Sainte Rose",
+   "nasa_year": "1983",
+   "wikidata": "Q45058760",
+   "wikidata_coord": "Point(55.686388888 -21.192222222)",
+   "wikidata_label": "Sainte Rose meteorite"
+  },
+  {
+   "metbull_id": "23713",
+   "nasa_class": "Eucrite-mmict",
+   "nasa_lat": "49.283330",
+   "nasa_long": "15.566670",
+   "nasa_name": "Stannern",
+   "nasa_year": "1808",
+   "wikidata": "Q1968101",
+   "wikidata_coord": "Point(15.5667 49.2833)",
+   "wikidata_label": "Stannern"
+  },
+  {
+   "metbull_id": "11676",
+   "nasa_class": "Winonaite",
+   "nasa_lat": "28.654670",
+   "nasa_long": "13.458670",
+   "nasa_name": "Hammadah al Hamra 193",
+   "nasa_year": "1996",
+   "wikidata": "Q115942332",
+   "wikidata_coord": "",
+   "wikidata_label": "Hammadah al Hamra 193"
+  },
+  {
+   "metbull_id": "18894",
+   "nasa_class": "Iron, IIIAB",
+   "nasa_lat": "27.866670",
+   "nasa_long": "-101.500000",
+   "nasa_name": "Puente del Zacate",
+   "nasa_year": "1904",
+   "wikidata": "Q123456510",
+   "wikidata_coord": "",
+   "wikidata_label": "Puente del Zacate"
+  },
+  {
+   "metbull_id": "7758",
+   "nasa_class": "Mesosiderite-A1",
+   "nasa_lat": "-3.000000",
+   "nasa_long": "151.000000",
+   "nasa_name": "Dyarrl Island",
+   "nasa_year": "1933",
+   "wikidata": "Q103857578",
+   "wikidata_coord": "",
+   "wikidata_label": "Dyarrl Island"
+  }
+ ],
+ "join_jsc_sample_to_nasa_name": {
+  "jsc_samples": 23894,
+  "jsc_samples_collected_after_2012": 3301,
+  "matched_after_mt_to_mount": 57,
+  "matched_by_site_name_and_number": 17620,
+  "matched_total": 17677,
+  "same_year": 17401,
+  "unmatched_by_collection_year_top": [
+   [
+    2018,
+    865
+   ],
+   [
+    2010,
+    853
+   ],
+   [
+    2015,
+    570
+   ],
+   [
+    2014,
+    562
+   ],
+   [
+    2012,
+    394
+   ],
+   [
+    2019,
+    346
+   ],
+   [
+    2013,
+    332
+   ],
+   [
+    1981,
+    317
+   ]
+  ]
+ },
+ "join_wikidata_p824_to_nasa_id": {
+  "citations": 1545,
+  "label_equals_nasa_name_after_normalising": 1132,
+  "not_in_nasa_file": 310,
+  "not_in_nasa_file_label_says_crater": 13,
+  "not_in_nasa_file_with_id_above_nasa_max": 247,
+  "resolving_to_a_nasa_row": 1235
+ },
+ "jsc_antarctic": {
+  "at_smithsonian": 20347,
+  "by_class1": {
+   "": 1,
+   "Achondrites": 571,
+   "Carbonaceous Chondrites": 986,
+   "Enstatite Chondrites": 150,
+   "Irons": 129,
+   "NIPR": 130,
+   "Ordinary Chondrites": 21478,
+   "Other Chondrites": 51,
+   "Stony Irons": 68,
+   "Terrestrial": 330
+  },
+  "collection_sites": 54,
+  "distinct_sample_ids": 23894,
+  "newest_newsletter_year": 2026,
+  "newsletters": 104,
+  "samples": 23894,
+  "samples_in_newest_newsletter_year": 257,
+  "with_pairing": 2689
+ },
+ "jsc_petrographic_sample": {
+  "answered": 49,
+  "characters": {
+   "MACDESC": 6630,
+   "NOTES": 2158,
+   "RELCASSIFICATIONNOTES": 2212,
+   "THINSECTIONDESC": 4978
+  },
+  "characters_total": 15978,
+  "sampled": 60,
+  "thin_section_states_a_classification": 5,
+  "with_any_description": 36,
+  "with_field": {
+   "MACDESC": 33,
+   "NOTES": 3,
+   "RELCASSIFICATIONNOTES": 9,
+   "THINSECTIONDESC": 36
+  }
+ },
+ "metbull": {
+  "pages": [
+   {
+    "bytes": 5460,
+    "cloudflare_challenge": true,
+    "http_status": 403,
+    "url": "https://www.lpi.usra.edu/meteor/"
+   },
+   {
+    "bytes": 5550,
+    "cloudflare_challenge": true,
+    "http_status": 403,
+    "url": "https://www.lpi.usra.edu/meteor/metbull.php?code=1"
+   },
+   {
+    "bytes": 5508,
+    "cloudflare_challenge": true,
+    "http_status": 403,
+    "url": "https://www.lpi.usra.edu/meteor/about.php"
+   }
+  ],
+  "robots_disallow_lines_for_meteor": [
+   "Disallow: /meteor/metbull.cfm?",
+   "Disallow: /meteor/metbull.php?"
+  ]
+ },
+ "nasa_landings": {
+  "by_fall": {
+   "Fell": 1107,
+   "Found": 44609
+  },
+  "by_nametype": {
+   "Relict": 75,
+   "Valid": 45641
+  },
+  "classes_top": [
+   [
+    "L6",
+    8285
+   ],
+   [
+    "H5",
+    7142
+   ],
+   [
+    "L5",
+    4796
+   ],
+   [
+    "H6",
+    4528
+   ],
+   [
+    "H4",
+    4211
+   ],
+   [
+    "LL5",
+    2766
+   ],
+   [
+    "LL6",
+    2043
+   ],
+   [
+    "L4",
+    1253
+   ],
+   [
+    "H4/5",
+    428
+   ],
+   [
+    "CM2",
+    416
+   ]
+  ],
+  "columns": [
+   "name",
+   "id",
+   "nametype",
+   "recclass",
+   "mass (g)",
+   "fall",
+   "year",
+   "reclat",
+   "reclong",
+   "GeoLocation"
+  ],
+  "distinct_classes": 466,
+  "distinct_ids": 45716,
+  "max_id": 57458,
+  "newest_plausible_year": 2013,
+  "package": {
+   "license_title": "License not specified",
+   "metadata_modified": "2025-05-29T20:34:38.394499",
+   "notes_names_meteoritical_society": true,
+   "resources": [
+    "https://data.nasa.gov/docs/legacy/meteorite_landings/Meteorite_Landings.csv",
+    "https://data.nasa.gov/docs/legacy/meteorite_landings/Meteorite_Landings.rdf",
+    "https://data.nasa.gov/docs/legacy/meteorite_landings/Meteorite_Landings.json",
+    "https://data.nasa.gov/docs/legacy/meteorite_landings/Meteorite_Landings.xml"
+   ]
+  },
+  "rows": 45716,
+  "rows_in_newest_plausible_year": 11,
+  "with_coordinates": 32187,
+  "with_mass": 45585,
+  "years_after_2026": {
+   "2101": 1
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 0,
+  "made_this_run": 125,
+  "source_bodies": 122
+ },
+ "run_date": "2026-12-01",
+ "terms": {
+  "nasa_jsc_api": {
+   "bytes": 12914,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://curator.jsc.nasa.gov/antmet/api/index.cfm"
+  },
+  "nasa_media": {
+   "bytes": 316619,
+   "http_status": 200,
+   "keyword_sentences": [
+    "NASA Images and Media Usage Guidelines NASA content – images, audio, video, and media files used in the rendition of 3-dimensional models, such as texture maps and polygon data in any format – generally are not subject to copyright in the United States.",
+    "NASA occasionally uses copyright-protected material of third parties with permission on its website.",
+    "Those images will be marked identified as copyright protected with the name of the copyright holder.",
+    "Those wishing to use copyright protected material of third parties must contact the copyright holder directly.",
+    "NON-COMMERCIAL USE For educational or informational purposes NASA content – images, audio, video, related media and files used in the rendition of 3-dimensional models, such as texture maps and polygon data in any format – generally are not subject to copyright in the United States.",
+    "NASA occasionally uses copyright-protected material of third parties with permission on its website."
+   ],
+   "quotes": {},
+   "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  "wikidata": {
+   "bytes": 64924,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Text in other namespaces is copyrighted and available under the Creative Commons Attribution-ShareAlike 4.0 License .",
+    "Other compatible copyright designations [ edit ] Wikidata requires a CC0 license, which is equivalent to public domain; anyone may freely designate any public-domain data to be CC0.",
+    "Other than public-domain data and CC0 data, no other data license or designation is compatible with Wikidata's copyright requirements.",
+    "Determining the copyright of a dataset [ edit ] All data in Wikidata has a CC0 license.",
+    "Wikidata avoids hosting data that lacks a CC0 license.",
+    "When any Wikidata user makes a contribution to Wikidata, that user applies a CC0 license to their contribution as a term of use of the Wikidata website."
+   ],
+   "quotes": {
+    "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+  }
+ },
+ "wikidata_p824": {
+  "distinct_ids": 1538,
+  "items": 1544,
+  "items_with_more_than_one_id": 1,
+  "rows": 1561,
+  "with_coordinates": 523
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "join": "NRTL name in a Federal Register notice title vs UKMCAB body name (normalised); same organisation when at least two terms of its UKMCAB address (street name, town, state) appear in one of up to four of the laboratory's notices",
+ "checked": 6,
+ "correct": 2,
+ "pairs": [
+  {
+   "ukmcab_slug": "bay-area-compliance-laboratories-corp",
+   "ukmcab_name": "Bay Area Compliance Laboratories Corp.",
+   "ukmcab_body_number": "1313",
+   "ukmcab_office_country": "United States",
+   "nrtl_titles": [
+    "Bay Area Compliance Laboratories",
+    "Bay Area Compliance Laboratories Corp.",
+    "Bay Area Compliance Laboratories Corporation"
+   ],
+   "notices_read": [
+    "2026-02158",
+    "2021-23030"
+   ],
+   "ukmcab_address_terms_found_in_notice": [
+    "Anvilwood",
+    "California",
+    "Sunnyvale"
+   ],
+   "same_organisation": true
+  },
+  {
+   "ukmcab_slug": "bureau-veritas-consumer-products-services-inc",
+   "ukmcab_name": "Bureau Veritas Consumer Products Services, Inc.",
+   "ukmcab_body_number": "2200",
+   "ukmcab_office_country": "United States",
+   "nrtl_titles": [
+    "Bureau Veritas Consumer Products Services, Inc."
+   ],
+   "notices_read": [
+    "2021-03650",
+    "2021-08340"
+   ],
+   "ukmcab_address_terms_found_in_notice": [],
+   "same_organisation": false
+  },
+  {
+   "ukmcab_slug": "element-materials-technology-portland-evergreen-inc",
+   "ukmcab_name": "Element Materials Technology Portland - Evergreen Inc.",
+   "ukmcab_body_number": "0981",
+   "ukmcab_office_country": "United States",
+   "nrtl_titles": [
+    "Element Materials Technology Portland-Evergreen Inc."
+   ],
+   "notices_read": [
+    "2025-20026"
+   ],
+   "ukmcab_address_terms_found_in_notice": [
+    "Evergreen"
+   ],
+   "same_organisation": false
+  },
+  {
+   "ukmcab_slug": "fm-approvals-ltd",
+   "ukmcab_name": "FM Approvals Ltd.",
+   "ukmcab_body_number": "1725",
+   "ukmcab_office_country": "United Kingdom",
+   "nrtl_titles": [
+    "FM Approvals",
+    "FM Approvals LLC"
+   ],
+   "notices_read": [
+    "2026-02541",
+    "2023-25683",
+    "2022-13101",
+    "2026-04720"
+   ],
+   "ukmcab_address_terms_found_in_notice": [],
+   "same_organisation": false
+  },
+  {
+   "ukmcab_slug": "nemko-north-america-inc",
+   "ukmcab_name": "Nemko North America Inc.",
+   "ukmcab_body_number": "1622",
+   "ukmcab_office_country": "Canada",
+   "nrtl_titles": [
+    "Nemko North America, Inc."
+   ],
+   "notices_read": [
+    "2026-17134",
+    "2025-24077",
+    "2024-20683",
+    "2026-21172"
+   ],
+   "ukmcab_address_terms_found_in_notice": [],
+   "same_organisation": false
+  },
+  {
+   "ukmcab_slug": "sgs-north-america-inc",
+   "ukmcab_name": "SGS North America Inc.",
+   "ukmcab_body_number": "2906",
+   "ukmcab_office_country": "United States",
+   "nrtl_titles": [
+    "SGS North America, Inc."
+   ],
+   "notices_read": [
+    "2026-17140",
+    "2024-25622"
+   ],
+   "ukmcab_address_terms_found_in_notice": [
+    "Georgia",
+    "Peachtree",
+    "Suwanee"
+   ],
+   "same_organisation": true
+  }
+ ]
+}

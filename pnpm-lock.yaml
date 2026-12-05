@@ -38,6 +38,9 @@ importers:
       '@data-foundry/source-registry':
         specifier: workspace:*
         version: link:packages/source-registry
+      '@data-foundry/vehicle-recall-structuring':
+        specifier: workspace:*
+        version: link:packages/vehicle-recall-structuring
       '@electric-sql/pglite':
         specifier: ^0.5.5
         version: 0.5.5
@@ -417,6 +420,8 @@ importers:
       '@data-foundry/canonical-store':
         specifier: workspace:*
         version: link:../canonical-store
+
+  packages/vehicle-recall-structuring: {}
 
   services/export-builder:
     dependencies:

@@ -1,0 +1,641 @@
+{
+ "cwtd": {
+  "by_province": {
+   "Alberta": 1778,
+   "British Columbia": 300,
+   "Manitoba": 133,
+   "New Brunswick": 146,
+   "Newfoundland and Labrador": 27,
+   "Northwest Territories": 5,
+   "Nova Scotia": 347,
+   "Ontario": 2712,
+   "Prince Edward Island": 104,
+   "Quebec": 2005,
+   "Saskatchewan": 277,
+   "Yukon": 7
+  },
+  "columns": [
+   "Province_Territory",
+   "Project Name",
+   "Total Project Capacity (MW)",
+   "Turbine Identifier",
+   "Turbine Number",
+   "Number of Turbines in Project",
+   "Turbine Rated Capacity (kW)",
+   "Rotor Diameter (m)",
+   "Hub Height (m)",
+   "Manufacturer",
+   "Model",
+   "Commissioning",
+   "Latitude",
+   "Longitude",
+   "Notes"
+  ],
+  "license_id": "ca-ogl-lgo",
+  "metadata_modified": "2026-04-24T13:00:54.516898",
+  "newest_commissioning": "2025",
+  "notes_chars": 144944,
+  "notes_top": [
+   [
+    "75 turbines commissioned in 2014, 100 turbines commissioned in 2015 - 152 x MM92 and 23 x MM82",
+    175
+   ],
+   [
+    "Turbines uprated from 1.6 MW",
+    173
+   ],
+   [
+    "10 E70-2.3 with 64 m hub height, 56 E70-2.3 with 85 m hub height, 43 E82-2.0 with 85 m hub height, 17 E82-2.0 with 98 m hub height between phase 2 and 3",
+    126
+   ],
+   [
+    "Turbine derated from 2.3 MW",
+    113
+   ],
+   [
+    "Some turbines derated such that the farm has an maximum operating capacity of 179 MW",
+    91
+   ]
+  ],
+  "projects": 327,
+  "turbines": 7841,
+  "with_model": 7841,
+  "with_notes": 2035
+ },
+ "eia860m": {
+  "operating_rows": 28553,
+  "sheets": [
+   "Operating",
+   "Planned",
+   "Retired",
+   "Canceled or Postponed",
+   "Operating_PR",
+   "Planned_PR",
+   "Retired_PR"
+  ],
+  "technologies_with_wind": [
+   "Offshore Wind Turbine",
+   "Onshore Wind Turbine"
+  ],
+  "wind_capacity_mw": 168020.5,
+  "wind_generator_rows": 1584,
+  "wind_plants": 1389,
+  "workbook": "october_generator2026.xlsx"
+ },
+ "eia860m_links_that_redirected_to_html": {
+  "https://www.eia.gov/electricity/data/eia860m/archive/xls/november_generator2026.xlsx": {
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.eia.gov/electricity/"
+  },
+  "https://www.eia.gov/electricity/data/eia860m/xls/december_generator2026.xlsx": {
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.eia.gov/electricity/"
+  }
+ },
+ "fetched": {
+  "cwtd_en.xlsx": {
+   "bytes": 705295,
+   "sha256": "e3f7b51dc062b94fd442e41727bc787030534992ce36c70d012fb0662acdd558",
+   "url": "https://ftp.cartes.canada.ca/pub/nrcan_rncan/Wind-energy_Energie-eolienne/wind_turbines_database/Wind_Turbine_Database_en.xlsx"
+  },
+  "cwtd_package.json": {
+   "bytes": 16172,
+   "sha256": "8688d0af13c46cb76808c3b65d3d7257263c704d5cae68e22113b8657347d8f5",
+   "url": "https://open.canada.ca/data/api/action/package_show?id=79fdad93-9025-49ad-ba16-c26d718cc070"
+  },
+  "eia860m_october_generator2026.xlsx": {
+   "bytes": 14033583,
+   "sha256": "18b37ac0aeb9e78da6fb0733dc857df2ed5c8f33dc506872fac7cdd61ab98a2c",
+   "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
+  },
+  "eia_copyrights.html": {
+   "bytes": 52543,
+   "sha256": "ac91d0bd5be61935fddcd83b13c99bed01d8f5360abdb25384dca727fe2d79ad",
+   "url": "https://www.eia.gov/about/copyrights_reuse.php"
+  },
+  "oeaaa_Part77WTE2008List.gzip": {
+   "bytes": 405224,
+   "sha256": "46026b9f0d06b39bce9e47cbc00c2f60043091589f5c1810e329197994e77a5d",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2008List.gzip"
+  },
+  "oeaaa_Part77WTE2009List.gzip": {
+   "bytes": 1076953,
+   "sha256": "b2a2ca2a7d0f015072e5ca3fd2a762b8fa001ae2bd7ef5c53665b982979e6f48",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2009List.gzip"
+  },
+  "oeaaa_Part77WTE2010List.gzip": {
+   "bytes": 916565,
+   "sha256": "71af4dd0faeceacb1988bf32a14116a19999e0eb3b94ff755de199f769c4d3c4",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2010List.gzip"
+  },
+  "oeaaa_Part77WTE2011List.gzip": {
+   "bytes": 1145461,
+   "sha256": "44e8ca48c2101886dd779c90324e1b611791d673986206d05837fc256e569e2a",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2011List.gzip"
+  },
+  "oeaaa_Part77WTE2012List.gzip": {
+   "bytes": 963981,
+   "sha256": "15fd042a35152b49610921ee98623c939e9f7ae4044124255fd5bf92c9a3a6fe",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2012List.gzip"
+  },
+  "oeaaa_Part77WTE2013List.gzip": {
+   "bytes": 552614,
+   "sha256": "d34173973eec6de323d557388053266494efb9883f75d862e6aad786dfab3577",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2013List.gzip"
+  },
+  "oeaaa_Part77WTE2014List.gzip": {
+   "bytes": 677617,
+   "sha256": "71612436097d96ec4dd6c1a6ef2d73f69b3e6e516b9010b629a85af0ddec72c0",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2014List.gzip"
+  },
+  "oeaaa_Part77WTE2015List.gzip": {
+   "bytes": 762100,
+   "sha256": "11cc4b0ce81c7f196b1eb3c27072845f64071b0bb9237ff038c52d78093b3d19",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2015List.gzip"
+  },
+  "oeaaa_Part77WTE2016List.gzip": {
+   "bytes": 1203702,
+   "sha256": "3cbe88eeccee1c0d92f8f3350550fcae688694567890cb546528bd70fbf30425",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2016List.gzip"
+  },
+  "oeaaa_Part77WTE2017List.gzip": {
+   "bytes": 1572883,
+   "sha256": "56dc821ec088b9f8823b60bd36a85777925f28571277751f2e3f648320ad0cb2",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2017List.gzip"
+  },
+  "oeaaa_Part77WTE2018List.gzip": {
+   "bytes": 2191842,
+   "sha256": "0bd8ccb331448344063e5bda738a044ff8b5ad03ce9b432d62ce64afa58e91b5",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2018List.gzip"
+  },
+  "oeaaa_Part77WTE2019List.gzip": {
+   "bytes": 1878356,
+   "sha256": "bb8121e24f8f20c18e60789b5603e35c7c61f6021dfa91eae5bb446b811a6280",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2019List.gzip"
+  },
+  "oeaaa_Part77WTE2020List.gzip": {
+   "bytes": 1616478,
+   "sha256": "d49e50c213c0ed4071a759b62755b4b5ee810158de05d554b8c8cdc5f6d8bd4d",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2020List.gzip"
+  },
+  "oeaaa_Part77WTE2021List.gzip": {
+   "bytes": 995485,
+   "sha256": "aa943de1104f84ca98bbc33e97a05d3a22c621db551c2042cf29657359f81bf4",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2021List.gzip"
+  },
+  "oeaaa_Part77WTE2022List.gzip": {
+   "bytes": 1679689,
+   "sha256": "39e57961e7a6f34f667da09e392c2588d635314ffaab5775e933d5f1220964d7",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2022List.gzip"
+  },
+  "oeaaa_Part77WTE2023List.gzip": {
+   "bytes": 2150222,
+   "sha256": "26b056f115bce18be7a14cf2961816708075eaec356aa5f2037ac70c21a3f80c",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2023List.gzip"
+  },
+  "oeaaa_Part77WTE2024List.gzip": {
+   "bytes": 3196930,
+   "sha256": "b557154ab23dd022de2d5a8dd1db7f34f609b0a244640c9586f5eefd35ca2553",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2024List.gzip"
+  },
+  "oeaaa_Part77WTE2025List.gzip": {
+   "bytes": 2970110,
+   "sha256": "28831190595bc195cbb60a0d7e93a31a73ee4cfb15b8461be13d542c28b6450b",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2025List.gzip"
+  },
+  "oeaaa_Part77WTE2026List.gzip": {
+   "bytes": 2156102,
+   "sha256": "a6b53d915688e0635f6bcedec0b6e5f19b7592e40bb013fb6553329a883464bb",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTE2026List.gzip"
+  },
+  "oeaaa_Part77WTW2008List.gzip": {
+   "bytes": 587900,
+   "sha256": "44fe977fdc843479cbfa8976a07d25f62e85f63c2b5937e6020aafed9fef2a28",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2008List.gzip"
+  },
+  "oeaaa_Part77WTW2009List.gzip": {
+   "bytes": 983337,
+   "sha256": "eb02f7ee29ff2445b921837fd73eb8482e5bcd51e16daa73cac96c7f9aa0a307",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2009List.gzip"
+  },
+  "oeaaa_Part77WTW2010List.gzip": {
+   "bytes": 1018900,
+   "sha256": "8e44bcf9c8fcebccd71738d8dfe61e4b97bcc08933358e2a07caefbf9513663b",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2010List.gzip"
+  },
+  "oeaaa_Part77WTW2011List.gzip": {
+   "bytes": 1383254,
+   "sha256": "80c9b06083af686cfe5581cdbe2e8083cc008dc57c4d032809d2041f93c35acf",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2011List.gzip"
+  },
+  "oeaaa_Part77WTW2012List.gzip": {
+   "bytes": 1267833,
+   "sha256": "d5023b8aae02bbfe1d64c3ee605024b00a054d0d4150fd401e3aaacf23121e35",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2012List.gzip"
+  },
+  "oeaaa_Part77WTW2013List.gzip": {
+   "bytes": 1016759,
+   "sha256": "b635c656965f078d51553cb88731b2fc3c2508429b05b3bc484e6d69b4b241e1",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2013List.gzip"
+  },
+  "oeaaa_Part77WTW2014List.gzip": {
+   "bytes": 1085498,
+   "sha256": "b63fa446bf9240ce41987bae058b202364629b05e5decd681ea82c794f48b1cf",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2014List.gzip"
+  },
+  "oeaaa_Part77WTW2015List.gzip": {
+   "bytes": 1406201,
+   "sha256": "5ebb217e697e4134385c2339ab9e6d9bfe6f942e90d0ea11faecefc7a33c0437",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2015List.gzip"
+  },
+  "oeaaa_Part77WTW2016List.gzip": {
+   "bytes": 1164058,
+   "sha256": "e1d6289c1230cca2a51c1cee79b3dba369687a78b1b056f30a6618d9f3ac876f",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2016List.gzip"
+  },
+  "oeaaa_Part77WTW2017List.gzip": {
+   "bytes": 1714115,
+   "sha256": "c56b7ea6c827dc1d6d7b1a77837bbf60d756212cca7cb964de4edade1a3cc718",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2017List.gzip"
+  },
+  "oeaaa_Part77WTW2018List.gzip": {
+   "bytes": 3200603,
+   "sha256": "bb0c5f1e7fc42a3f10a16a32b18106c850734c7d32ab6fdb27f61909ff4eb690",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2018List.gzip"
+  },
+  "oeaaa_Part77WTW2019List.gzip": {
+   "bytes": 2284629,
+   "sha256": "9827b18120b4eb052d711eee1079754bb527f12f2af436627a011d61e383e6b4",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2019List.gzip"
+  },
+  "oeaaa_Part77WTW2020List.gzip": {
+   "bytes": 1333812,
+   "sha256": "67975b979dbc2878f59f20f8de72f9f466f9dbb77527a6a3b415686c4031ee6b",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2020List.gzip"
+  },
+  "oeaaa_Part77WTW2021List.gzip": {
+   "bytes": 1538191,
+   "sha256": "24b24d1395ee848fad81e3b8e5c40dbc8d4f6ffeadb5d1d44cdc2638c7a66c80",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2021List.gzip"
+  },
+  "oeaaa_Part77WTW2022List.gzip": {
+   "bytes": 2038012,
+   "sha256": "ef46a810e98389775e88dfd93a4ab2025681ac943491a440b7b6d35ac4e66fd9",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2022List.gzip"
+  },
+  "oeaaa_Part77WTW2023List.gzip": {
+   "bytes": 3657325,
+   "sha256": "b306fc8cbb2a8eb5ee7a8782d3afcdaf786924a49140c9425c552c7149d1f6a2",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2023List.gzip"
+  },
+  "oeaaa_Part77WTW2024List.gzip": {
+   "bytes": 4371642,
+   "sha256": "82cfa29c92e2933fc7d5ff4989a11a75cef6c67396b015e5a4bc34ed03ffb070",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2024List.gzip"
+  },
+  "oeaaa_Part77WTW2025List.gzip": {
+   "bytes": 5261724,
+   "sha256": "08e554534b57662ed663e0b62558e3b87a3e139abbdf2f0125b4e3f354653594",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2025List.gzip"
+  },
+  "oeaaa_Part77WTW2026List.gzip": {
+   "bytes": 4527187,
+   "sha256": "3017de3038b11d4306c0a1424cc8ce6446e9ae0d7651508dd739e9719775d12d",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77WTW2026List.gzip"
+  },
+  "oeaaa_privacy.json": {
+   "bytes": 2353,
+   "sha256": "cff4ae615c1c20ff11037d0504251eb1e91bf1e83bef882e8966aff029c7b4a7",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/getResourceContent.do?contentCategory=PRIVACY"
+  },
+  "oeaaa_report_years.json": {
+   "bytes": 4561,
+   "sha256": "e0a91a6bc490131040748d89fb62bf5d1cb3a9bb736c2d3c29c5e7adb6dd0e0b",
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a/external/portal-api/getReportYearsPerRegion.do"
+  },
+  "ogl_canada.html": {
+   "bytes": 23088,
+   "sha256": "e62c3211e4bdc94fa4b6ca6bf541749c18b468c994ccae55e32603fafe7204cd",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "usgs_copyrights.html": {
+   "bytes": 125821,
+   "sha256": "4e125c7105c463da8c9e742dbb0e0df6f92b398584a17882f9bbb7263b64b0bc",
+   "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+  },
+  "uswtdb_count.json": {
+   "bytes": 17,
+   "sha256": "1d5270ee2e936be1e7263ba451c65c58045b9d168680b0eb2c7f9eb9bb7e7296",
+   "url": "https://energy.usgs.gov/api/uswtdb/v1/turbines?select=count"
+  },
+  "uswtdb_data_page.html": {
+   "bytes": 29741,
+   "sha256": "a1a4f048e3bbd09a9708fb5df95f0eaefe1673c7999510fa534afe70045fa9a2",
+   "url": "https://energy.usgs.gov/uswtdb/data/"
+  },
+  "uswtdb_turbines.json": {
+   "bytes": 39258252,
+   "sha256": "c5630103d76f0d860299a3410274381b544e2b6d19c355ff6d47f60ac189b81a",
+   "url": "https://energy.usgs.gov/api/uswtdb/v1/turbines?limit=100000"
+  }
+ },
+ "join_uswtdb_eia_plant_code": {
+  "distinct_uswtdb_eia_ids": 1348,
+  "operating_wind_plants_cited_by_uswtdb": 1278,
+  "resolve_to_an_operating_wind_plant": 1278,
+  "resolve_to_any_operating_plant": 1293
+ },
+ "join_uswtdb_faa_asn": {
+  "asns_cited_by_more_than_one_turbine": 29,
+  "distance_m_quantiles": {
+   "p50": 1.3,
+   "p90": 6.4,
+   "p99": 31.3
+  },
+  "distinct_asns_cited": 67275,
+  "matched_case_structure_type_is_wind": 64854,
+  "resolve_to_an_oeaaa_case": 64865,
+  "sample_pairs_written_to": "wtg_handcheck.json (pairs)",
+  "turbines_with_wte_wtw_asn": 67306,
+  "within_250_m": 64756
+ },
+ "oeaaa": {
+  "by_status_top": [
+   [
+    "Determined - No Hazard",
+    95528
+   ],
+   [
+    "Studying",
+    24607
+   ],
+   [
+    "Revision",
+    15013
+   ],
+   [
+    "Evaluating",
+    8871
+   ],
+   [
+    "Reevaluating",
+    4435
+   ],
+   [
+    "Pending",
+    3444
+   ],
+   [
+    "Reminder",
+    536
+   ],
+   [
+    "Final",
+    442
+   ]
+  ],
+  "by_structure_type_top": [
+   [
+    "WINDMILL",
+    145253
+   ],
+   [
+    "WINDMILL_FARMS$MET",
+    4264
+   ],
+   [
+    "CRANE$WINDMILL",
+    3342
+   ],
+   [
+    "WINDMILL$ADLS",
+    56
+   ],
+   [
+    "",
+    39
+   ],
+   [
+    "WINDMILL$OFF_SHORE_PLATFORM",
+    4
+   ]
+  ],
+  "cases": 152958,
+  "cases_entered_2026": 17511,
+  "columns": [
+   "STUDY (ASN)",
+   "PRIOR ASN",
+   "STATUS",
+   "DETERMINATION",
+   "ENTERED DATE",
+   "RECEIVED DATE",
+   "COMPLETION DATE",
+   "EXPIRATION DATE",
+   "LATITUDE",
+   "LONGITUDE",
+   "SURVEY_ACCURACY",
+   "MARKING LIGHTING TYPE",
+   "MARKING LIGHTING TYPE OTHER",
+   "STRUCTURE NAME",
+   "STRUCTURE CITY",
+   "STRUCTURE COUNTY NAME",
+   "STRUCTURE COUNTY ID",
+   "STRUCTURE STATE",
+   "NEAREST AIRPORT",
+   "DISTANCE FROM AIRPORT",
+   "DIRECTION FROM AIRPORT",
+   "ON AIRPORT",
+   "PROPOSAL DESCRIPTION",
+   "LOCATION DESCRIPTION",
+   "NOTICE OF",
+   "DURATION",
+   "DURATION DAYS",
+   "DURATION MONTHS",
+   "WORK SCHEDULE BEGINNING DATE",
+   "WORK SCHEDULE ENDING DATE",
+   "DATE BUILT",
+   "FCC NUMBER",
+   "STRUCTURE TYPE",
+   "AGL HEIGHT DET",
+   "AGL HEIGHT DNE",
+   "AGL HEIGHT PROPOSED",
+   "ELEVATION",
+   "AMSL HEIGHT DET",
+   "AMSL HEIGHT DNE",
+   "AMSL HEIGHT PROPOSED",
+   "REPRESENTATIVE NAME",
+   "SPONSOR NAME",
+   "SIGNATURE CONTROL NUMBER",
+   "FREQUENCY_JSON"
+  ],
+  "columns_withheld_as_personal": [
+   "REPRESENTATIVE NAME",
+   "SPONSOR NAME"
+  ],
+  "files": 38,
+  "location_description_chars": 6863918,
+  "newest_completion_date": "2026-11-17",
+  "newest_entered_date": "2026-11-24",
+  "proposal_description_chars": 11243480,
+  "proposal_description_extraction_hits": {
+   "cites_another_asn": 2838,
+   "names_a_project_or_wind_farm": 77423,
+   "names_a_turbine_manufacturer": 17601,
+   "states_a_capacity_in_mw": 2458,
+   "states_a_rotor_diameter_or_hub_height": 1040
+  },
+  "rows_per_file": {
+   "Part77WTE2008List.gzip": 861,
+   "Part77WTE2009List.gzip": 2325,
+   "Part77WTE2010List.gzip": 1807,
+   "Part77WTE2011List.gzip": 2298,
+   "Part77WTE2012List.gzip": 1891,
+   "Part77WTE2013List.gzip": 1064,
+   "Part77WTE2014List.gzip": 1416,
+   "Part77WTE2015List.gzip": 1660,
+   "Part77WTE2016List.gzip": 2621,
+   "Part77WTE2017List.gzip": 3205,
+   "Part77WTE2018List.gzip": 4789,
+   "Part77WTE2019List.gzip": 3970,
+   "Part77WTE2020List.gzip": 3467,
+   "Part77WTE2021List.gzip": 2042,
+   "Part77WTE2022List.gzip": 3653,
+   "Part77WTE2023List.gzip": 4670,
+   "Part77WTE2024List.gzip": 7432,
+   "Part77WTE2025List.gzip": 7094,
+   "Part77WTE2026List.gzip": 5505,
+   "Part77WTW2008List.gzip": 1275,
+   "Part77WTW2009List.gzip": 1947,
+   "Part77WTW2010List.gzip": 1919,
+   "Part77WTW2011List.gzip": 2826,
+   "Part77WTW2012List.gzip": 2623,
+   "Part77WTW2013List.gzip": 2197,
+   "Part77WTW2014List.gzip": 2482,
+   "Part77WTW2015List.gzip": 3142,
+   "Part77WTW2016List.gzip": 2512,
+   "Part77WTW2017List.gzip": 3126,
+   "Part77WTW2018List.gzip": 6802,
+   "Part77WTW2019List.gzip": 4467,
+   "Part77WTW2020List.gzip": 2730,
+   "Part77WTW2021List.gzip": 3119,
+   "Part77WTW2022List.gzip": 4237,
+   "Part77WTW2023List.gzip": 8492,
+   "Part77WTW2024List.gzip": 11624,
+   "Part77WTW2025List.gzip": 13707,
+   "Part77WTW2026List.gzip": 12010
+  },
+  "with_location_description": 152906,
+  "with_proposal_description": 152848
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 49,
+  "made_this_run": 2,
+  "source_bodies": 49
+ },
+ "retried_after_5xx": [],
+ "run_date": "2026-12-03",
+ "terms": {
+  "eia": {
+   "bytes": 52543,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "U.S. government publications are in the public domain and are not subject to copyright protection.": true
+   },
+   "url": "https://www.eia.gov/about/copyrights_reuse.php"
+  },
+  "faa_oeaaa_privacy": {
+   "bytes": 2353,
+   "http_status": 200,
+   "keyword_sentences": [
+    "[{\"contentId\":\"3C5E45BEA73C41FEB9DA9E9E20DCE37B\",\"contentCategory\":\"PRIVACY\",\"title\":\"Privacy Act\",\"htmlContent\":\" Privacy Act Statement (5 U.S.C.",
+    "Routine Uses: In accordance with the Privacy Act system of records notice, DOT/ALL 16 Mailing Management System and DOT/FAA 826 Petitions for Exemptions, Other than Medical Exemptions this information may be disclosed to officials within the federal government and the public in general."
+   ],
+   "quotes": {},
+   "url": "https://oeaaa.faa.gov/oeaaa/oe3a-external-api/getResourceContent.do?contentCategory=PRIVACY"
+  },
+  "ogl": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "usgs": {
+   "bytes": 125821,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "USGS-authored or produced data and information are considered to be in the U.S. Public Domain": true
+   },
+   "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+  }
+ },
+ "uswtdb": {
+  "api_count": 77839,
+  "distinct_case_ids": 77839,
+  "distinct_eia_ids": 1348,
+  "distinct_manufacturers": 62,
+  "distinct_projects": 1825,
+  "faa_asn_region": {
+   "AAL": 6,
+   "ACE": 1166,
+   "AEA": 321,
+   "AGL": 1225,
+   "ANE": 83,
+   "ANM": 1847,
+   "ASW": 1898,
+   "AWP": 431,
+   "WTE": 28721,
+   "WTW": 38585,
+   "none": 3556
+  },
+  "fields": [
+   "case_id",
+   "eia_id",
+   "faa_asn",
+   "faa_ors",
+   "p_cap",
+   "p_name",
+   "p_tnum",
+   "p_year",
+   "t_cap",
+   "t_conf_atr",
+   "t_conf_loc",
+   "t_county",
+   "t_fips",
+   "t_hh",
+   "t_img_date",
+   "t_img_src",
+   "t_manu",
+   "t_model",
+   "t_offshore",
+   "t_rd",
+   "t_retro_yr",
+   "t_retrofit",
+   "t_rsa",
+   "t_state",
+   "t_ttlh",
+   "usgs_pr_id",
+   "xlong",
+   "ylat"
+  ],
+  "newest_p_year": 2026,
+  "offshore": 129,
+  "release": {
+   "date": "September 28, 2026",
+   "version": "V9.1"
+  },
+  "retrofit": 8709,
+  "rows": 77839,
+  "states": 48,
+  "turbines_in_newest_p_year": 751,
+  "turbines_p_year_2025": 3156,
+  "with_eia_id": 72788,
+  "with_faa_asn": 74283,
+  "with_faa_ors": 74490,
+  "with_model": 72930
+ }
+}

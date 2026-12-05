@@ -1,0 +1,360 @@
+{
+ "run_date": "2026-12-03",
+ "method": "Each pair read from wreck_measure.json and the fetched AUCHD page: a pair is correct when both records describe the same vessel's wreck.",
+ "wikidata_p2457_to_auchd": {
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "qid": "Q7270620",
+    "p2457": "1513",
+    "wikidata_label": "Queen of Nations",
+    "auchd_vessel_name": "Queen of Nations",
+    "auchd_year_wrecked": "1881",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q120477535",
+    "p2457": "1970",
+    "wikidata_label": "Uralla",
+    "auchd_vessel_name": "Uralla",
+    "auchd_year_wrecked": "1928",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q111307596",
+    "p2457": "9923",
+    "wikidata_label": "Emma Eliza",
+    "auchd_vessel_name": "Emma Eliza",
+    "auchd_year_wrecked": "1867",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q7394919",
+    "p2457": "6241",
+    "wikidata_label": "ST Gunundaal",
+    "auchd_vessel_name": "S.S. GUNUNDAAL",
+    "auchd_year_wrecked": "1929",
+    "same_wreck": true,
+    "note": "names differ only by a prefix or word order (S.S./ST, HMAS, SS); same vessel and year"
+   },
+   {
+    "qid": "Q111307573",
+    "p2457": "991",
+    "wikidata_label": "Kaludah",
+    "auchd_vessel_name": "Kaludah",
+    "auchd_year_wrecked": "1911",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q55781310",
+    "p2457": "4700",
+    "wikidata_label": "Raven",
+    "auchd_vessel_name": "Raven",
+    "auchd_year_wrecked": "1891",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q111307507",
+    "p2457": "10117",
+    "wikidata_label": "Lilly Hawkins",
+    "auchd_vessel_name": "Lilly Hawkins",
+    "auchd_year_wrecked": "1876",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q5263174",
+    "p2457": "8909",
+    "wikidata_label": "Derry Castle",
+    "auchd_vessel_name": "Derry Castle",
+    "auchd_year_wrecked": "1887",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q7393369",
+    "p2457": "2324",
+    "wikidata_label": "SS City of Adelaide",
+    "auchd_vessel_name": "City Of Adelaide",
+    "auchd_year_wrecked": "1915",
+    "same_wreck": true,
+    "note": "names differ only by a prefix or word order (S.S./ST, HMAS, SS); same vessel and year"
+   },
+   {
+    "qid": "Q5630458",
+    "p2457": "1184",
+    "wikidata_label": "HMAS Marlean",
+    "auchd_vessel_name": "Marlean HMAS",
+    "auchd_year_wrecked": "1944",
+    "same_wreck": true,
+    "note": "names differ only by a prefix or word order (S.S./ST, HMAS, SS); same vessel and year"
+   },
+   {
+    "qid": "Q111307653",
+    "p2457": "9800",
+    "wikidata_label": "Daring",
+    "auchd_vessel_name": "Daring",
+    "auchd_year_wrecked": "1865",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q119519961",
+    "p2457": "11",
+    "wikidata_label": "Active",
+    "auchd_vessel_name": "Active",
+    "auchd_year_wrecked": "1898",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q111307648",
+    "p2457": "9794",
+    "wikidata_label": "Adeona",
+    "auchd_vessel_name": "Adeona",
+    "auchd_year_wrecked": "1865",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q111307608",
+    "p2457": "9953",
+    "wikidata_label": "Taraipine",
+    "auchd_vessel_name": "Taraipine",
+    "auchd_year_wrecked": "1867",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q119520042",
+    "p2457": "190",
+    "wikidata_label": "Bell Flower",
+    "auchd_vessel_name": "Bell Flower",
+    "auchd_year_wrecked": "1904",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q5221589",
+    "p2457": "7030",
+    "wikidata_label": "Daphne",
+    "auchd_vessel_name": "Daphne",
+    "auchd_year_wrecked": "1819",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q120472324",
+    "p2457": "634",
+    "wikidata_label": "Estramina",
+    "auchd_vessel_name": "Estramina",
+    "auchd_year_wrecked": "1816",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q111307620",
+    "p2457": "9684",
+    "wikidata_label": "Saint Martin",
+    "auchd_vessel_name": "Saint Martin",
+    "auchd_year_wrecked": "1856",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q111307519",
+    "p2457": "10138",
+    "wikidata_label": "Orakau",
+    "auchd_vessel_name": "Orakau",
+    "auchd_year_wrecked": "1877",
+    "same_wreck": true
+   },
+   {
+    "qid": "Q120469491",
+    "p2457": "248",
+    "wikidata_label": "Bowra",
+    "auchd_vessel_name": "Bowra",
+    "auchd_year_wrecked": "1894",
+    "same_wreck": true
+   }
+  ]
+ },
+ "wam_to_wikidata": {
+  "checked": 20,
+  "correct": 20,
+  "note": "19 of the 20 pairs sit 0.000 km apart and the items are Q55xxxxxx, consistent with Wikidata having imported these items from the WA Museum register; the pair confirms identity but is not independent corroboration of position. WAM when_lost holds malformed values in 3 of 20 (3002, 23135, 19097).",
+  "pairs": [
+   {
+    "km": 0.0,
+    "qid": "Q55808121",
+    "wam_name": "City of Perth",
+    "wam_unique_num": 48.0,
+    "wam_when_lost": "1890",
+    "wikidata_label": "City Of Perth",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55846188",
+    "wam_name": "Highland Forest",
+    "wam_unique_num": 1534.0,
+    "wam_when_lost": "1901/04/29",
+    "wikidata_label": "Highland Forest",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55844458",
+    "wam_name": "Chalmers",
+    "wam_unique_num": 1153.0,
+    "wam_when_lost": "1874/03/19",
+    "wikidata_label": "Chalmers",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55847262",
+    "wam_name": "Crown of England",
+    "wam_unique_num": 308.0,
+    "wam_when_lost": "3002",
+    "wikidata_label": "Crown of England",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55759110",
+    "wam_name": "Wave",
+    "wam_unique_num": 788.0,
+    "wam_when_lost": "1848/07/05",
+    "wikidata_label": "Wave",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q2539657",
+    "wam_name": "Vergulde Draeck (Gilt Dragon)",
+    "wam_unique_num": 786.0,
+    "wam_when_lost": "1656/04/28",
+    "wikidata_label": "Vergulde Draeck",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55844602",
+    "wam_name": "Conference",
+    "wam_unique_num": 677.0,
+    "wam_when_lost": "1904",
+    "wikidata_label": "Conference",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55845139",
+    "wam_name": "Ville de Rouen",
+    "wam_unique_num": 730.0,
+    "wam_when_lost": "1901/10/28",
+    "wikidata_label": "Ville de Rouen",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q2783708",
+    "wam_name": "Zuytdorp",
+    "wam_unique_num": 811.0,
+    "wam_when_lost": "1712/06/09",
+    "wikidata_label": "Zuytdorp",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55842975",
+    "wam_name": "Belle of Bunbury",
+    "wam_unique_num": 717.0,
+    "wam_when_lost": "1886/12/10",
+    "wikidata_label": "Belle of Bunbury",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55843015",
+    "wam_name": "Carlisle Castle",
+    "wam_unique_num": 1144.0,
+    "wam_when_lost": "1899/07/11",
+    "wikidata_label": "Carlisle Castle",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55764124",
+    "wam_name": "Diana",
+    "wam_unique_num": 101.0,
+    "wam_when_lost": "1878/07/16",
+    "wikidata_label": "Diana",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55808116",
+    "wam_name": "Blackwall Reach Barge",
+    "wam_unique_num": 208.0,
+    "wam_when_lost": "23135",
+    "wikidata_label": "Blackwall Reach Barge",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55759080",
+    "wam_name": "Cervantes",
+    "wam_unique_num": 1151.0,
+    "wam_when_lost": "1844/06/20",
+    "wikidata_label": "Cervantes",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55739396",
+    "wam_name": "Rapid",
+    "wam_unique_num": 389.0,
+    "wam_when_lost": "1811/01/07",
+    "wikidata_label": "Rapid",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55769677",
+    "wam_name": "Denton Holme",
+    "wam_unique_num": 90.0,
+    "wam_when_lost": "1890/09/25",
+    "wikidata_label": "Denton Holme",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55845968",
+    "wam_name": "W.H.Gemini",
+    "wam_unique_num": 927.0,
+    "wam_when_lost": "1993/09/09",
+    "wikidata_label": "W.H.Gemini",
+    "same_wreck": true
+   },
+   {
+    "km": 0.023,
+    "qid": "Q55764079",
+    "wam_name": "Gem",
+    "wam_unique_num": 286.0,
+    "wam_when_lost": "1876/05/18",
+    "wikidata_label": "Gem",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q48818055",
+    "wam_name": "Ben Dearg",
+    "wam_unique_num": 961.0,
+    "wam_when_lost": "19097",
+    "wikidata_label": "SS Ben Dearg",
+    "same_wreck": true
+   },
+   {
+    "km": 0.0,
+    "qid": "Q55844971",
+    "wam_name": "Dato",
+    "wam_unique_num": 84.0,
+    "wam_when_lost": "1893/02/27",
+    "wikidata_label": "Dato",
+    "same_wreck": true
+   }
+  ]
+ }
+}

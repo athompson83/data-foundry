@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "108a86e81534c0d0423e96ac353792289dfd9cec0ffd3b0ba299dca7a4fb847a",
+  "registry_sha256": "83abb94c721d4b35b28cecb857c46960240bb8f8c8b98915d4cdb097d9a37578",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -65,7 +65,10 @@
         "appliance-energy-star-registry",
         "plumbing-energystar-water-heaters",
         "appliance-brand-ownership",
-        "fr-rappelconso-v2"
+        "fr-rappelconso-v2",
+        "ca-tc-vehicle-recalls-database",
+        "jp-caa-recall-information-site",
+        "widen-ie-ccpc-product-safety-notices"
       ]
     },
     "home-equipment-model-registry": {
@@ -188,7 +191,8 @@
         "widen-uk-mhra-drug-device-alerts",
         "fda-openfda-device-recalls",
         "widen-hc-cannabis-recalls",
-        "widen-hc-public-advisories"
+        "widen-hc-public-advisories",
+        "widen-nz-medsafe-recall-actions"
       ]
     },
     "public-procurement-notices": {
@@ -1186,6 +1190,283 @@
         "weakness-mitre-capec-attack-patterns",
         "vuln-nvd-cves"
       ]
+    },
+    "cell-lines": {
+      "name": "Cell lines: the Cellosaurus register linked to the experiment catalogues that cite each line",
+      "stage": "SCREENED",
+      "sources": [
+        "cell-sib-cellosaurus-entries",
+        "cell-sib-cellosaurus-comments",
+        "cell-encode-biosample-types"
+      ]
+    },
+    "enzyme-classes": {
+      "name": "Enzyme classes: the EC nomenclature linked to Gene Ontology functions and Rhea reactions",
+      "stage": "SCREENED",
+      "sources": [
+        "enzyme-sib-enzyme-nomenclature",
+        "enzyme-sib-enzyme-comments",
+        "enzyme-go-ec2go-mapping",
+        "enzyme-sib-rhea-reactions"
+      ]
+    },
+    "us-geographic-names": {
+      "name": "United States geographic names: GNIS features linked to Census places, with descriptions and name histories",
+      "stage": "SCREENED",
+      "sources": [
+        "geoname-usgs-gnis-domestic-names",
+        "geoname-usgs-gnis-descriptions-history",
+        "geoname-census-place-gazetteer"
+      ]
+    },
+    "patent-classification-entries": {
+      "name": "Patent classification entries: CPC groups and definitions linked to the IPC groups they subdivide",
+      "stage": "SCREENED",
+      "sources": [
+        "patclass-cpc-scheme-titles",
+        "patclass-cpc-definitions",
+        "patclass-cpc-ipc-concordance",
+        "patclass-wipo-ipc-scheme"
+      ]
+    },
+    "carcinogen-listings": {
+      "name": "Carcinogen listings: NTP Report on Carcinogens profiles linked to EPA IRIS assessments",
+      "stage": "SCREENED",
+      "sources": [
+        "carc-ntp-roc-profiles",
+        "carc-epa-iris-assessments"
+      ]
+    },
+    "federal-product-service-codes": {
+      "name": "Federal Product and Service Codes: the GSA manual and its scope notes linked to the codes on federal award records",
+      "stage": "SCREENED",
+      "sources": [
+        "fedpsc-gsa-psc-manual",
+        "fedpsc-gsa-psc-manual-notes",
+        "fedpsc-usaspending-psc-tree"
+      ]
+    },
+    "instructional-program-classifications": {
+      "name": "Instructional program classifications: CIP 2020 programs and definitions linked to the occupations they prepare for",
+      "stage": "SCREENED",
+      "sources": [
+        "cip-nces-cip2020-codes",
+        "cip-nces-cip2020-definitions",
+        "cip-onet-cip-crosswalk",
+        "cip-nces-cip-soc-crosswalk"
+      ]
+    },
+    "mine-sites": {
+      "name": "Mine sites: the MSHA mine register linked to accident narratives and EIA coal production by MSHA mine ID",
+      "stage": "SCREENED",
+      "sources": [
+        "mine-msha-mines-register",
+        "msha-mine-accident-injury-narratives",
+        "eia-coal-mine-production-msha-id"
+      ]
+    },
+    "ev-charging-stations": {
+      "name": "EV charging stations: the US and Canadian AFDC station list, Open Charge Map and the German Bundesnetzagentur register",
+      "stage": "SCREENED",
+      "sources": [
+        "electrical-afdc-ev-stations",
+        "evc-afdc-station-access-pricing-text",
+        "electrical-open-charge-map",
+        "evc-bnetza-ladesaeulenregister"
+      ]
+    },
+    "federal-rulemaking-agenda": {
+      "name": "Federal rulemaking agenda: Unified Agenda RINs linked to OIRA reviews and the Federal Register documents that cite them",
+      "stage": "SCREENED",
+      "sources": [
+        "rin-oira-unified-agenda-entries",
+        "rin-oira-unified-agenda-abstracts",
+        "rin-oira-eo12866-reviews",
+        "federal-register-obligations"
+      ]
+    },
+    "aircraft-type-certificates": {
+      "name": "Aircraft type certificates: EASA TCDS linked to the FAA and TCCA certificates they cite and the Canadian aircraft registered under them",
+      "stage": "SCREENED",
+      "sources": [
+        "tcds-easa-tcds-register",
+        "tcds-easa-tcds-documents",
+        "acreg-ca-ccar-register"
+      ]
+    },
+    "meteorites": {
+      "name": "Meteorites: the Meteoritical Society register linked to Wikidata and NASA's Antarctic meteorite curation",
+      "stage": "SCREENED",
+      "sources": [
+        "met-nasa-meteorite-landings",
+        "met-wikidata-metbull-items",
+        "met-nasa-jsc-antarctic-samples",
+        "met-nasa-jsc-petrographic-descriptions"
+      ]
+    },
+    "historic-places": {
+      "name": "Historic places: the National Register of Historic Places and England's National Heritage List linked to their nomination files, the National Archives and Wikidata",
+      "stage": "SCREENED",
+      "sources": [
+        "hist-nps-nrhp-listed-properties",
+        "hist-nps-nrhp-nomination-text",
+        "hist-nara-nrhp-catalog-records",
+        "hist-wikidata-heritage-register-ids",
+        "hist-historicengland-nhle-layers"
+      ]
+    },
+    "public-transit-agencies": {
+      "name": "Public transit agencies and their published feeds: the National Transit Database linked to the Mobility Database catalog and the agencies' live service alerts",
+      "stage": "SCREENED",
+      "sources": [
+        "transit-ntd-gtfs-weblinks",
+        "transit-ntd-agency-information",
+        "transit-mobilitydatabase-catalog",
+        "transit-gtfs-rt-service-alerts"
+      ]
+    },
+    "aircraft-wildlife-strikes": {
+      "name": "Aircraft wildlife strikes: the FAA National Wildlife Strike Database with its narrative remarks, linked to Transport Canada CADORS wildlife occurrences",
+      "stage": "SCREENED",
+      "sources": [
+        "strike-faa-nwsd-reports",
+        "strike-faa-nwsd-remarks",
+        "strike-tc-cadors-wildlife-occurrences"
+      ]
+    },
+    "industrial-pollutant-releases": {
+      "name": "Industrial pollutant releases: the US Toxics Release Inventory, Canada's National Pollutant Release Inventory and Australia's National Pollutant Inventory, with the facilities' own free-text comments",
+      "stage": "SCREENED",
+      "sources": [
+        "prtr-us-epa-tri-basic",
+        "prtr-ca-npri-facility-geolocations",
+        "prtr-ca-npri-comments",
+        "prtr-au-npi-facilities",
+        "prtr-au-npi-emission-reduction-comments"
+      ]
+    },
+    "wind-turbines": {
+      "name": "Wind turbines: the US Wind Turbine Database linked to the FAA aeronautical studies it cites and to EIA plant codes, with the Canadian Wind Turbine Database",
+      "stage": "SCREENED",
+      "sources": [
+        "wtg-usgs-uswtdb-turbines",
+        "wtg-faa-oeaaa-wind-determinations",
+        "wtg-eia-860m-wind-generators"
+      ]
+    },
+    "aids-to-navigation": {
+      "name": "Aids to navigation: the USCG Light List layer linked to the Coast Pilot's sailing directions and Wikidata",
+      "stage": "SCREENED",
+      "sources": [
+        "aton-uscg-marinecadastre-atons",
+        "aton-noaa-coast-pilot",
+        "aton-wikidata-uscg-light-ids"
+      ]
+    },
+    "shipwrecks": {
+      "name": "Shipwrecks: Australia's national shipwreck register linked to Wikidata, the WA Museum layer and NOAA's charted wrecks",
+      "stage": "SCREENED",
+      "sources": [
+        "wreck-au-auchd-shipwrecks",
+        "wreck-wikidata-shipwreck-items",
+        "wreck-wa-museum-shipwrecks",
+        "wreck-noaa-enc-charted-wrecks"
+      ]
+    },
+    "broadcast-stations": {
+      "name": "Broadcast stations: FCC and ISED station records linked by facility id and call sign to the Federal Register documents that act on them",
+      "stage": "SCREENED",
+      "sources": [
+        "bcst-fcc-broadcast-query-lists",
+        "bcst-ised-tafl-broadcast",
+        "bcst-fr-fcc-broadcast-documents"
+      ]
+    },
+    "conformity-assessment-bodies": {
+      "name": "Conformity assessment bodies: the UK register of approved and notified bodies linked to OSHA's NRTL recognitions in the Federal Register",
+      "stage": "SCREENED",
+      "sources": [
+        "cab-ukmcab-register",
+        "cab-fr-osha-nrtl-notices"
+      ]
+    },
+    "bank-failures": {
+      "name": "Bank and credit-union failures: FDIC BankFind failure records linked to the FDIC failure notices and press releases, the FDIC OIG failure reviews, Wikidata and NCUA liquidation releases",
+      "stage": "SCREENED",
+      "sources": [
+        "fdic-bank-failures",
+        "bankfail-fdic-failure-notices",
+        "bankfail-fdic-oig-failed-bank-reviews",
+        "bankfail-wikidata-fdic-cert",
+        "bankfail-ncua-liquidation-releases",
+        "ncua-credit-union-call-report"
+      ]
+    },
+    "dams": {
+      "name": "Dams: the USACE National Inventory of Dams linked to the Bureau of Reclamation dam pages, the Colorado dam-safety register and Wikidata by NID ID",
+      "stage": "SCREENED",
+      "sources": [
+        "infrastructure-usace-national-inventory-of-dams",
+        "dams-usbr-facility-pages",
+        "dams-co-dwr-jurisdictional-dams",
+        "dams-wikidata-nid-id"
+      ]
+    },
+    "oil-gas-wells": {
+      "name": "Oil and gas wells: Colorado ECMC well records linked to the FracFocus fracturing disclosures and the ECMC spill reports that cite their API well numbers",
+      "stage": "SCREENED",
+      "sources": [
+        "wells-co-ecmc-well-spots",
+        "wells-fracfocus-disclosure-list",
+        "wells-co-ecmc-spill-reports"
+      ]
+    },
+    "hospitals": {
+      "name": "Hospitals: CMS hospital records linked to the CMS-2567 statements of deficiencies and to California's licensed facility listing through the CMS Certification Number",
+      "stage": "SCREENED",
+      "sources": [
+        "hosp-cms-hospital-general-information",
+        "hosp-cms-qcor-hospital-2567-deficiencies",
+        "hosp-cdph-licensed-facility-listing"
+      ]
+    },
+    "animal-disease-outbreaks": {
+      "name": "Notifiable animal-disease outbreaks: EU ADIS outbreak references linked to national veterinary-service lists (Poland GIW) and national case notices (GOV.UK, Rijksoverheid)",
+      "stage": "SCREENED",
+      "sources": [
+        "ahd-eu-adis-outbreak-reports",
+        "ahd-pl-giw-outbreak-lists",
+        "ahd-gov-uk-animal-disease-cases",
+        "ahd-rijksoverheid-hpai-culls"
+      ]
+    },
+    "space-objects": {
+      "name": "Catalogued artificial space objects: GCAT and CelesTrak catalogues linked to NASA NSSDCA mission descriptions by NORAD catalog number and COSPAR designator",
+      "stage": "SCREENED",
+      "sources": [
+        "space-gcat-launch-log",
+        "space-celestrak-satcat",
+        "space-nssdca-master-catalog"
+      ]
+    },
+    "bathing-water-sites": {
+      "name": "Bathing water sites: Germany's federal Bathing Water Directive layer linked to the Schleswig-Holstein and North Rhine-Westphalia site records by EU bathing water identifier",
+      "stage": "SCREENED",
+      "sources": [
+        "bathing-bfg-germany-bathing-waters",
+        "bathing-sh-bathing-water-master-data",
+        "bathing-nrw-bathing-sites"
+      ]
+    },
+    "fish-stock-assessments": {
+      "name": "Fish stock assessments: NOAA Stock SMART and the ICES assessment and advice records, linked through the RAM Legacy database's citations of ICES assessment keys and NOAA SIS stocks",
+      "stage": "SCREENED",
+      "sources": [
+        "fishstock-noaa-stocksmart",
+        "fishstock-ices-sag-assessments",
+        "fishstock-ices-advice-library",
+        "fishstock-ram-legacy-database"
+      ]
     }
   },
   "sources": {
@@ -1253,8 +1534,8 @@
       "name": "Federal Register + eCFR regulatory obligation timelines",
       "rights": "GREEN",
       "stage": "EVIDENCED",
-      "format": null,
-      "publisher": null,
+      "format": "structured",
+      "publisher": "Office of the Federal Register (National Archives) and the US Government Publishing Office",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
@@ -3755,13 +4036,13 @@
     "fda-device-510k-pma-clearances": {
       "name": "FDA device 510(k) clearances and PMA approvals (openFDA endpoints, 510(k) summary PDFs, product classification)",
       "rights": "GREEN",
-      "stage": "SCREENED",
+      "stage": "RIGHTS_DETERMINED",
       "format": "free-text",
       "publisher": "US Food and Drug Administration",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "stage SCREENED is before PROTOTYPED"
+        "stage RIGHTS_DETERMINED is before PROTOTYPED"
       ]
     },
     "fda-gudid-udi-devices": {
@@ -3806,14 +4087,12 @@
     "ca-tc-vehicle-recalls-database": {
       "name": "Transport Canada Vehicle Recalls Database (vehicles, child car seats, boosters, tires, equipment; OGL-Canada CSV)",
       "rights": "AMBER",
-      "stage": "SCREENED",
+      "stage": "PROTOTYPED",
       "format": "free-text",
       "publisher": "Transport Canada",
-      "acquisition": "blocked",
+      "acquisition": "permitted-no-adapter",
       "tasks": [],
-      "blocked_because": [
-        "stage SCREENED is before PROTOTYPED"
-      ]
+      "blocked_because": []
     },
     "food-safety-uk-fsa-hygiene-ratings": {
       "name": "UK Food Standards Agency Food Hygiene Rating Scheme API (614k establishments, FHRSID)",
@@ -4159,6 +4438,19 @@
       "stage": "SCREENED",
       "format": "free-text",
       "publisher": "US Food and Drug Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "jp-caa-recall-information-site": {
+      "name": "Japan Consumer Affairs Agency recall information site (recall.caa.go.jp): product recall and free-repair notices across ten categories",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Consumer Affairs Agency, Government of Japan",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
@@ -5963,14 +6255,13 @@
     "drug-cost-cms-nadac": {
       "name": "CMS National Average Drug Acquisition Cost (NADAC) weekly pharmacy acquisition prices",
       "rights": "GREEN",
-      "stage": "SCREENED",
+      "stage": "RIGHTS_DETERMINED",
       "format": "structured",
       "publisher": "Centers for Medicare & Medicaid Services",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "no ADR-0013 rights record in the registry evidence",
-        "stage SCREENED is before PROTOTYPED"
+        "stage RIGHTS_DETERMINED is before PROTOTYPED"
       ]
     },
     "drug-cost-openfda-ndc": {
@@ -9892,6 +10183,1540 @@
       "stage": "SCREENED",
       "format": "free-text",
       "publisher": "Health Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cell-sib-cellosaurus-entries": {
+      "name": "Cellosaurus cell line entries (accession, name, synonyms, category, species, sex, parent line, cross-references)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "SIB Swiss Institute of Bioinformatics (Cellosaurus)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cell-sib-cellosaurus-comments": {
+      "name": "Cellosaurus comment lines (derivation site, sequence variations, misidentification and contamination notes, registration, knockouts)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "SIB Swiss Institute of Bioinformatics (Cellosaurus)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cell-encode-biosample-types": {
+      "name": "ENCODE biosample types classified as cell lines (ontology term, name, organ and cell slims, Cellosaurus cross-reference)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "ENCODE Consortium (Stanford University DCC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "enzyme-sib-enzyme-nomenclature": {
+      "name": "ENZYME nomenclature entries (EC number, accepted name, alternative names, catalytic activity, UniProt cross-references, transferred and deleted entries)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "SIB Swiss Institute of Bioinformatics (ENZYME)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "enzyme-sib-enzyme-comments": {
+      "name": "ENZYME comment lines (specificity, cofactors, organism notes and former EC numbers)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "SIB Swiss Institute of Bioinformatics (ENZYME)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "enzyme-go-ec2go-mapping": {
+      "name": "Gene Ontology EC-to-GO mapping (EC number to molecular function term)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Gene Ontology Consortium",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "enzyme-sib-rhea-reactions": {
+      "name": "Rhea reaction-to-EC table (reaction id, direction, master id, EC number)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "SIB Swiss Institute of Bioinformatics (Rhea)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "geoname-usgs-gnis-domestic-names": {
+      "name": "USGS GNIS domestic names (feature id, official name, feature class, county, coordinates, Board on Geographic Names decision)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Geological Survey (Board on Geographic Names)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "geoname-usgs-gnis-descriptions-history": {
+      "name": "USGS GNIS feature descriptions and name histories (prose on location, extent and name origin)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Geological Survey (Board on Geographic Names)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "geoname-census-place-gazetteer": {
+      "name": "Census Bureau place gazetteer (GEOID, ANSI code, name and legal type, functional status, land and water area, internal point)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Census Bureau",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "patclass-cpc-scheme-titles": {
+      "name": "Cooperative Patent Classification title list (symbol, level, title for every section, class, subclass and group)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "EPO and USPTO (Cooperative Patent Classification)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "patclass-cpc-definitions": {
+      "name": "Cooperative Patent Classification definitions (definition statements, limiting references, special rules, glossary and synonyms per subclass and group)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "EPO and USPTO (Cooperative Patent Classification)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "patclass-cpc-ipc-concordance": {
+      "name": "CPC-to-IPC concordance (the IPC group named for each CPC group, or CPCONLY)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "EPO and USPTO (Cooperative Patent Classification)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "patclass-wipo-ipc-scheme": {
+      "name": "International Patent Classification scheme master file (symbol, kind, title, references, edition history)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "WIPO",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "carc-ntp-roc-profiles": {
+      "name": "NTP Report on Carcinogens substance profiles (listing status, CAS number, first listing, carcinogenicity evidence, properties, use, exposure, regulations)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US National Toxicology Program (NIEHS)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "carc-epa-iris-assessments": {
+      "name": "EPA IRIS assessment list (chemical, CAS number, last revision, critical effect systems, reference dose and concentration, tumor site)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Environmental Protection Agency (IRIS)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "carc-oehha-prop65-list": {
+      "name": "California Proposition 65 list of chemicals known to cause cancer or reproductive toxicity",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "California OEHHA",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "fedpsc-gsa-psc-manual": {
+      "name": "GSA Product and Service Codes Manual workbook (code, name, start and end dates, parent code, category levels)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US General Services Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "fedpsc-gsa-psc-manual-notes": {
+      "name": "GSA Product and Service Codes Manual scope text (full description, includes, excludes and notes per code)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US General Services Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "fedpsc-usaspending-psc-tree": {
+      "name": "USAspending.gov Product and Service Code tree (code, description and branch as used on federal award records)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Department of the Treasury (USAspending.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cip-nces-cip2020-codes": {
+      "name": "NCES Classification of Instructional Programs 2020 (code, title, action against CIP 2010, cross-references, examples)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US National Center for Education Statistics",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cip-nces-cip2020-definitions": {
+      "name": "NCES Classification of Instructional Programs 2020 definitions (prose definition and instruction list per program)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US National Center for Education Statistics",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cip-onet-cip-crosswalk": {
+      "name": "O*NET Education crosswalk, CIP 2020 to O*NET-SOC 2019 (program code and title to occupation code and title)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Department of Labor, O*NET Resource Center",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cip-nces-cip-soc-crosswalk": {
+      "name": "NCES CIP 2020 to SOC 2018 crosswalk (program code to occupation code)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US National Center for Education Statistics",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "widen-nz-medsafe-recall-actions": {
+      "name": "Medsafe Online Recalls Database, New Zealand (medicine and medical device recall actions since July 2012: brand, model, issue, action, level, manufacturer, recalling organisation)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Medsafe (New Zealand Ministry of Health)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mine-msha-mines-register": {
+      "name": "MSHA Mines data set (one row per MSHA mine ID: current mine name, coal or metal/nonmetal, type, status and date, operator and controller ids, state and FIPS county, SIC and canvass, coordinates, shifts and employees, directions to the mine)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US DOL MSHA",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "evc-afdc-station-access-pricing-text": {
+      "name": "AFDC electric station free text: EV pricing, access days and times, intersection directions (English and French) per AFDC station id",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US DOE Alternative Fuels Data Center (National Laboratory of the Rockies)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "evc-bnetza-ladesaeulenregister": {
+      "name": "Bundesnetzagentur Ladesaeulenregister (German public charging register: Ladeeinrichtungs-ID, operator, status, normal or fast, charging points, power, commissioning date, address, coordinates, payment systems, opening hours, connectors and EVSE-IDs)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Bundesnetzagentur (German Federal Network Agency)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rin-oira-unified-agenda-entries": {
+      "name": "Unified Agenda of Federal Regulatory and Deregulatory Actions, per-edition XML (RIN, agency, title, stage, priority, timetable, CFR citations, legal authority, legal deadlines, related RINs)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Office of Information and Regulatory Affairs, Office of Management and Budget (RegInfo.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rin-oira-unified-agenda-abstracts": {
+      "name": "Unified Agenda abstracts and Regulatory Plan statements (free-text description, statement of need, costs and benefits, alternatives, risks, legal deadline text per RIN)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of Information and Regulatory Affairs, Office of Management and Budget (RegInfo.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rin-oira-eo12866-reviews": {
+      "name": "OIRA EO 12866 regulatory review records (RIN, stage, date received, date completed, decision, significance flags), year-to-date and under-review XML",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Office of Information and Regulatory Affairs, Office of Management and Budget (RegInfo.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tcds-easa-tcds-register": {
+      "name": "EASA Type Certificate Data Sheets list (certificate code, product, product type, issue, imported or EASA-issued, TCDS and noise TCDS documents)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tcds-easa-tcds-documents": {
+      "name": "EASA Type Certificate Data Sheet PDFs (certification basis, models, limitations, cited FAA and TCCA type certificates, engines, propellers, notes)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tcds-faa-drs-tcds": {
+      "name": "FAA Type Certificate Data Sheets in the Dynamic Regulatory System (DRS)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Federal Aviation Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "tcds-tcca-type-designator-standard": {
+      "name": "Transport Canada Standard 421.40 aircraft type designators table (manufacturer, category, designator, models, crew, TCCA TCDS number)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Transport Canada Civil Aviation",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "met-nasa-meteorite-landings": {
+      "name": "Meteorite Landings table on data.nasa.gov (Meteoritical Society records: name, Meteoritical Bulletin id, valid or relict, class, mass, fell or found, year, coordinates)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "The Meteoritical Society (Meteoritical Bulletin Database), as republished by NASA on data.nasa.gov",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "met-wikidata-metbull-items": {
+      "name": "Wikidata items that cite a Meteoritical Bulletin Database id (P824), with label and coordinates",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikidata (Wikimedia Foundation)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "met-nasa-jsc-antarctic-samples": {
+      "name": "NASA JSC Antarctic Meteorite API: US Antarctic meteorite samples (sample number, collection site and year, classification, weathering, fracturing, Fa/Fs, pairing, mass, newsletter)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "NASA Johnson Space Center, ARES Astromaterials Acquisition and Curation Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "met-nasa-jsc-petrographic-descriptions": {
+      "name": "NASA JSC Antarctic meteorite petrographic descriptions (macroscopic, thin-section, reclassification notes)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "NASA Johnson Space Center, ARES Astromaterials Acquisition and Curation Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "met-metsoc-metbull-database": {
+      "name": "Meteoritical Bulletin Database pages (Meteoritical Society, hosted by LPI/USRA): per-meteorite records and write-ups",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "The Meteoritical Society (hosted by the Lunar and Planetary Institute, USRA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "hist-nps-nrhp-listed-properties": {
+      "name": "National Register of Historic Places listed-properties spreadsheet (reference number, property id, name, other names, state, county, city, category, areas and level of significance, listed and NHL dates, restricted-address flag, NARA catalog link)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US National Park Service (National Register of Historic Places)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hist-nps-nrhp-nomination-text": {
+      "name": "NRHP nomination and registration forms on NPGallery (OCR text PDFs: description, significance, bibliography, boundaries)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US National Park Service (NPGallery)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hist-nara-nrhp-catalog-records": {
+      "name": "National Archives catalog descriptions of the NRHP nomination files (naId, title, scope note citing the NRHP reference number, digitized PDF, use restriction)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US National Archives and Records Administration (National Archives Catalog)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hist-wikidata-heritage-register-ids": {
+      "name": "Wikidata items citing an NRHP reference number (P649) or a National Heritage List for England entry (P1216)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikidata (Wikimedia Foundation)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hist-historicengland-nhle-layers": {
+      "name": "National Heritage List for England layers on the Historic England Open Data Hub (list entry number, name, grade, list and amend dates, grid reference) for listed buildings, scheduled monuments, parks and gardens, battlefields, wrecks and World Heritage Sites",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Historic England",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hist-historicengland-list-entry-text": {
+      "name": "National Heritage List for England list-entry pages (reasons for designation, history, details)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Historic England",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "transit-ntd-gtfs-weblinks": {
+      "name": "FTA National Transit Database GTFS Weblinks (NTD ID, agency, mode, type of service, urbanized area, the agency's published GTFS feed URL)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Federal Transit Administration (National Transit Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "transit-ntd-agency-information": {
+      "name": "FTA National Transit Database 2025 Reporter Agency Information (NTD ID, legacy NTD ID, agency, reporter type, organisation type, service area, UZA, UEID, FTA recipient id, VOMS)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Federal Transit Administration (National Transit Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "transit-mobilitydatabase-catalog": {
+      "name": "MobilityData Mobility Database feed catalog (feeds_v2.csv: GTFS, GTFS-realtime and GBFS feeds with provider, location, download URL, licence URL, static reference)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "MobilityData IO (Mobility Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "transit-gtfs-rt-service-alerts": {
+      "name": "GTFS-realtime Service Alerts published by US transit agencies without a key (alert header and description text, cause, effect, informed agency/route/stop)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US transit agencies, each publishing its own feed (catalogued by MobilityData)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "transit-transitland-api": {
+      "name": "transit.land REST API (Interline): agencies, feeds and operators",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Interline Technologies (transit.land)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "transit-fta-ntd-agency-profiles": {
+      "name": "FTA NTD Transit Agency Profiles (per-agency PDF narratives and summaries on transit.dot.gov)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "US Federal Transit Administration (National Transit Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "strike-faa-nwsd-reports": {
+      "name": "FAA National Wildlife Strike Database, coded fields (index number, date, airport ICAO id, operator, registration, aircraft and engine, phase, height, speed, species id, damage by part, effect, cost)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Federal Aviation Administration (National Wildlife Strike Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "strike-faa-nwsd-remarks": {
+      "name": "FAA National Wildlife Strike Database free-text REMARKS and COMMENTS (narrative of each strike report: what was hit, where, when, effect on flight, species identification)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Federal Aviation Administration (National Wildlife Strike Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "strike-tc-cadors-wildlife-occurrences": {
+      "name": "Transport Canada CADORS open data, wildlife occurrences (Bird strike and Bird presence events with occurrence date, aerodrome ICAO id, aircraft registration, make and model, operator, phase, damage)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Transport Canada (Civil Aviation Daily Occurrence Reporting System)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-us-epa-tri-basic": {
+      "name": "US EPA Toxics Release Inventory basic data files (one row per Form R or Form A: facility TRIFD and FRS ID, parent and foreign parent company, NAICS, chemical and CAS number, on-site releases by medium, off-site transfers, totals), 1987 to the newest reporting year",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Environmental Protection Agency (TRI Program)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-ca-npri-facility-geolocations": {
+      "name": "Canada National Pollutant Release Inventory: facility geolocations file (one row per facility: NPRI ID, company, facility, address, coordinates, NAICS, key industrial sector, census and drainage areas, year of last filed report), 1993 to present",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Environment and Climate Change Canada (NPRI)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-ca-npri-comments": {
+      "name": "Canada National Pollutant Release Inventory: comments file (free text a facility wrote with its report, per facility, year and substance: release, disposal and recycling comments, reasons a substance was added or removed, tailings exclusions), 1997 to present",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Environment and Climate Change Canada (NPRI)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-au-npi-facilities": {
+      "name": "Australia National Pollutant Inventory facilities (one row per facility: NPI facility id, jurisdiction facility id, registered business name, ABN, ACN, address, coordinates, ANZSIC class, main activities, first and latest report year)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Australian Government Department of Climate Change, Energy, the Environment and Water (National Pollutant Inventory)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "prtr-au-npi-emission-reduction-comments": {
+      "name": "Australia National Pollutant Inventory emission reduction techniques (per report: reduction type, technique, year installed and the facility's free-text comment)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Australian Government Department of Climate Change, Energy, the Environment and Water (National Pollutant Inventory)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wtg-usgs-uswtdb-turbines": {
+      "name": "US Wind Turbine Database (USGS, LBNL and American Clean Power): one record per land-based or offshore turbine, with FAA study number, EIA plant code, make, model, capacity, hub height, rotor diameter and coordinates",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "U.S. Geological Survey with Lawrence Berkeley National Laboratory and the American Clean Power Association (USWTDB data release)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wtg-faa-oeaaa-wind-determinations": {
+      "name": "FAA Obstruction Evaluation / Airport Airspace Analysis archived determinations for the wind-turbine regions WTE and WTW (one row per aeronautical study: ASN, prior ASN, status, determination, dates, coordinates, heights, marking and lighting, and the free-text proposal and location descriptions)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Federal Aviation Administration (Obstruction Evaluation Group, OE/AAA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wtg-eia-860m-wind-generators": {
+      "name": "EIA-860M Monthly Update to the Annual Electric Generator Inventory: operating wind generators by EIA plant code (plant name, state, nameplate capacity, operating month)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Energy Information Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wtg-nrcan-canadian-wind-turbine-database": {
+      "name": "NRCan Canadian Wind Turbine Database (one row per turbine: province, project, turbine identifier and number, rated capacity, rotor diameter, hub height, manufacturer, model, commissioning year, coordinates and a free-text notes column)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Natural Resources Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "aton-uscg-marinecadastre-atons": {
+      "name": "USCG aids to navigation layer curated by NOAA Marine Cadastre (Light List number, aid name, position, characteristics, height, range, structure, free-text remarks)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "U.S. Coast Guard (Light List data), curated and served by NOAA Office for Coastal Management (Marine Cadastre)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "aton-noaa-coast-pilot": {
+      "name": "NOAA United States Coast Pilot volumes 1-10 (free-text sailing directions that name lights with their coordinates)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "NOAA Office of Coast Survey",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "aton-wikidata-uscg-light-ids": {
+      "name": "Wikidata items citing a USCG Light List number (P3723), with label and coordinates",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikidata (Wikimedia Foundation)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "aton-uscg-navcen-light-list": {
+      "name": "USCG Navigation Center Light List (weekly volumes I-VII) and Local Notices to Mariners",
+      "rights": "AMBER",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "U.S. Coast Guard Navigation Center",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "aton-nga-msi-list-of-lights": {
+      "name": "NGA Maritime Safety Information List of Lights, Radio Aids and Fog Signals (Pubs 110-116) API",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "US National Geospatial-Intelligence Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "aton-ccg-list-of-lights": {
+      "name": "Canadian Coast Guard List of Lights, Buoys and Fog Signals (NOTMAR, five volumes, HTML and PDF)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Canadian Coast Guard (Notices to Mariners)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "wreck-au-auchd-shipwrecks": {
+      "name": "Australasian Underwater Cultural Heritage Database shipwreck pages (Australian National Shipwreck Database: shipwreck id, vessel name, year wrecked, jurisdiction, free-text general history)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Australian Government Department of Climate Change, Energy, the Environment and Water (DCCEEW), with state and territory heritage agencies",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wreck-wikidata-shipwreck-items": {
+      "name": "Wikidata shipwreck items (instance of shipwreck, Q852190) with coordinates, and items citing an Australian National Shipwreck ID (P2457)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikidata (Wikimedia Foundation)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wreck-wa-museum-shipwrecks": {
+      "name": "Western Australian Museum shipwrecks layer (WAM-002 on SLIP: name, type, rig, when lost, where lost, position, construction, tonnage, dimensions, sinking text, protection)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Western Australian Museum (via Landgate SLIP)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wreck-noaa-enc-charted-wrecks": {
+      "name": "NOAA ENC Direct charted wrecks (S-57 WRECKS points in six scale bands: category, water level, sounding, name, INFORM text, source date)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "NOAA Office of Coast Survey",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bcst-fcc-broadcast-query-lists": {
+      "name": "FCC AM, FM and TV query lists (call sign, facility id, service, status, community, country, file number, licensee)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Federal Communications Commission, Media Bureau",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bcst-ised-tafl-broadcast": {
+      "name": "ISED Spectrum Management System authorization extract, broadcasting (TAFL broadcast: call sign, frequency, community, province, authorization number, licensee, coordinates)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Innovation, Science and Economic Development Canada (Spectrum Management System)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bcst-fr-fcc-broadcast-documents": {
+      "name": "FCC broadcast documents in the Federal Register (notices, rules and proposed rules that cite facility ids and call signs), full text from govinfo",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of the Federal Register (NARA) and the Government Publishing Office, publishing FCC documents",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bcst-ised-baserad-station-comments": {
+      "name": "ISED broadcasting database files (baserad.zip: AM, FM and TV station tables with engineering comment memos)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Innovation, Science and Economic Development Canada (Broadcasting Services)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bcst-crtc-decisions": {
+      "name": "CRTC broadcasting decisions and notices (free text citing call signs and licence renewals)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Canadian Radio-television and Telecommunications Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bcst-ofcom-broadcast-licences": {
+      "name": "Ofcom TV and radio licence lists (UK)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Ofcom",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bcst-acma-licence-register": {
+      "name": "ACMA Register of Radiocommunications Licences (Australian broadcast transmitters)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Australian Communications and Media Authority",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "cab-ukmcab-register": {
+      "name": "UK Market Conformity Assessment Bodies register (UKMCAB): approved, NI notified, overseas and MRA-designated bodies with body number, legislative areas and product schedules",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "UK Department for Business and Trade (Office for Product Safety and Standards)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cab-fr-osha-nrtl-notices": {
+      "name": "OSHA Nationally Recognized Testing Laboratory notices in the Federal Register (applications, grants, renewals and revocations of recognition, with test standards and sites), full text from govinfo",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of the Federal Register (NARA) and the Government Publishing Office, publishing OSHA documents",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "cab-eu-nando": {
+      "name": "EU NANDO notified bodies (Single Market Compliance Space): notified body number, legislation, notifying authority",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Commission (DG GROW)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "cab-osha-nrtl-list": {
+      "name": "OSHA current list of NRTLs and each laboratory's scope page",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "US Occupational Safety and Health Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "cab-ised-mra-cab-lists": {
+      "name": "ISED lists of recognized certification bodies and testing laboratories under mutual recognition agreements (CAB identifier, scope, recognition date)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Innovation, Science and Economic Development Canada (MRA program)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "cab-ukas-directory": {
+      "name": "UKAS directory of accredited organisations",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "United Kingdom Accreditation Service",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bankfail-fdic-failure-notices": {
+      "name": "FDIC failed bank list with its per-bank failure pages and failure press releases (cert-numbered list; free-text closing narrative: chartering authority, acquirer, deposit transfer, branches, total assets and deposits, estimated cost to the Deposit Insurance Fund)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Federal Deposit Insurance Corporation (failed bank list and press releases, www.fdic.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bankfail-fdic-oig-failed-bank-reviews": {
+      "name": "FDIC Office of Inspector General bank-failure reports (material loss reviews, in-depth reviews and failed bank reviews: report number, date, title naming the failed bank and city, PDF narrative of the causes of failure and supervision)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "FDIC Office of Inspector General",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bankfail-wikidata-fdic-cert": {
+      "name": "Wikidata items carrying an FDIC Certificate ID (P11175), with dissolved date (P576)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bankfail-ncua-liquidation-releases": {
+      "name": "NCUA press releases on credit-union liquidations, conservatorships and assisted mergers (free text: credit union, city and state, members, assets, reason, assuming credit union)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US National Credit Union Administration (press releases)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dams-usbr-facility-pages": {
+      "name": "Bureau of Reclamation Projects & Facilities dam pages (free-text overview of geology, construction and modifications, plus the cited National ID Number, project, state, coordinates, dimensions and hydraulics)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Bureau of Reclamation (Department of the Interior)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dams-co-dwr-jurisdictional-dams": {
+      "name": "Colorado Division of Water Resources Dam Safety jurisdictional dams (state register: dam id, NID ID, physical status including breached, hazard class, height, storage, last inspection, overall condition, safe-storage restriction)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Colorado Department of Natural Resources, Division of Water Resources (Dam Safety)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dams-wikidata-nid-id": {
+      "name": "Wikidata items carrying a National Inventory of Dams ID (P9439)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "widen-ie-ccpc-product-safety-notices": {
+      "name": "Ireland CCPC product recalls and product safety information notices (ccpc.ie Sitefinity REST API, notice text with brand, model, batch and barcode)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Competition and Consumer Protection Commission (Ireland)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wells-co-ecmc-well-spots": {
+      "name": "Colorado Energy and Carbon Management Commission (ECMC) well spots: one record per permitted or drilled oil, gas, injection or other well, keyed by API well number (05-county-sequence), with operator, well name and number, spud date, depths, field, facility status, well class and surface location",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Colorado Energy and Carbon Management Commission (ECMC, formerly COGCC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wells-co-ecmc-spill-reports": {
+      "name": "Colorado ECMC spill and release reports (Form 19 initial and supplemental reports): facility, API well number, volumes by fluid, impacted media, and free-text spill description, root cause, preventative measures and additional details",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Colorado Energy and Carbon Management Commission (ECMC, formerly COGCC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wells-fracfocus-disclosure-list": {
+      "name": "FracFocus Chemical Disclosure Registry, disclosure list: one row per hydraulic-fracturing disclosure with the 14-digit API well number, state, county, operator, well name, job dates, true vertical depth, base water volume and federal or Indian land flags",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "FracFocus (Ground Water Protection Council and Interstate Oil and Gas Compact Commission)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "wells-boem-gulf-boreholes": {
+      "name": "BOEM/BSEE Gulf of America OCS borehole file: one row per borehole with the 12-digit API well number, lease, area and block, operator, spud and total-depth dates, depths, water depth, status and surface and bottom-hole coordinates",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Bureau of Ocean Energy Management (BOEM) and Bureau of Safety and Environmental Enforcement (BSEE) data center",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hosp-cms-hospital-general-information": {
+      "name": "CMS Hospital General Information (Provider Data Catalog xubh-q36u): one row per Medicare-registered hospital with its CMS Certification Number (CCN), name, address, hospital type, ownership, emergency services and overall star rating",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Centers for Medicare & Medicaid Services (CMS)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hosp-cms-qcor-hospital-2567-deficiencies": {
+      "name": "CMS QCOR hospital Statements of Deficiencies (CMS-2567), 2010 to 2026: one row per cited deficiency tag with CCN, survey event, survey date and type, tag, tag type and the full free-text deficiency statement",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Centers for Medicare & Medicaid Services (CMS), Quality, Certification and Oversight Reports (QCOR)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hosp-cdph-licensed-facility-listing": {
+      "name": "California Department of Public Health licensed and certified healthcare facility listing (CHHS Open Data, monthly): one row per licensed or certified facility with CDPH facility id, CCN, NPI, HCAI id, licence number and status, facility type, bed capacity, trauma level, critical-access flag and coordinates",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "California Department of Public Health, Center for Health Care Quality (Licensing and Certification)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ahd-pl-giw-outbreak-lists": {
+      "name": "Poland Chief Veterinary Inspectorate (GIW) ASF and HPAI outbreak lists (wild-boar ASF workbooks with ADIS numbers, ASF-in-pigs PDF, HPAI season PDF with ADIS numbers)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Główny Inspektorat Weterynarii (General Veterinary Inspectorate, Poland)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "space-nssdca-master-catalog": {
+      "name": "NASA NSSDCA Master Catalog spacecraft pages (free-text mission descriptions keyed by NSSDCA/COSPAR ID, with the NORAD number among the alternate identifiers)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "NASA Space Science Data Coordinated Archive (Goddard Space Flight Center)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "space-unoosa-online-index": {
+      "name": "UNOOSA Online Index of Objects Launched into Outer Space and UN registration documents (ST/SG/SER.E)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "United Nations Office for Outer Space Affairs",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "space-spacetrack-satcat": {
+      "name": "Space-Track.org SATCAT and GP data (US Space Force, 18th/19th Space Defense Squadron)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "US Space Force (Space-Track.org)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "space-esa-discosweb": {
+      "name": "ESA DISCOSweb space object database (physical properties, launches, fragmentations)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Space Agency (Space Debris Office)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bathing-bfg-germany-bathing-waters": {
+      "name": "Germany's Bathing Water Directive layer (Badegewaesser-DE) from the Federal Institute of Hydrology: every German EU bathing water with its EU bathing water identifier, name, point, competent authority and designation date (INSPIRE GML)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Bundesanstalt fuer Gewaesserkunde (BfG, German Federal Institute of Hydrology), compiling the 16 Laender reports",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-sh-bathing-water-master-data": {
+      "name": "Schleswig-Holstein bathing water master data (Badegewaesser Stammdaten): one row per EU bathing water with its EU identifier, water body, district and municipality, and free-text site information, known influences on water quality and possible pollution",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Schleswig-Holstein Ministerium fuer Justiz und Gesundheit (Sozialministerium S-H), bathing water information system",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-nrw-bathing-sites": {
+      "name": "North Rhine-Westphalia bathing sites with their EU classification (LANUK Badegewaesser NRW, yearly GeoPackage with a bathing-site sheet carrying the official EU bathing water identifier)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Landesamt fuer Natur, Umwelt und Klima Nordrhein-Westfalen (LANUK NRW)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-epa-ireland-bathing-water-api": {
+      "name": "Ireland EPA Bathing Water Open Data API (locations with EU-style beach ids, free-text beach descriptions and annual water quality assessments, four years of classifications, restrictions and amenities; measurements; alerts)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Environmental Protection Agency (Ireland)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-nrw-wales-bathing-waters": {
+      "name": "Natural Resources Wales designated bathing waters (DataMapWales WFS layer nrw_bathing_waters: bathing water id, English and Welsh names, local authority, designation year, classification)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Natural Resources Wales (served by DataMapWales, Welsh Government)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bathing-ea-england-bathing-water-api": {
+      "name": "Environment Agency bathing water quality API for England (environment.data.gov.uk linked-data API: EU bathing water ids, classifications, pollution-risk forecasts, free-text bathing water profiles)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Environment Agency (England)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bathing-eea-bathing-water-status": {
+      "name": "European Environment Agency Bathing Water Directive status reports (WISE BWD, every EU/EEA bathing water by bathingWaterIdentifier with annual classification)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Environment Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "fishstock-noaa-stocksmart": {
+      "name": "NOAA Fisheries Stock SMART (Stock Assessment and Fishery Evaluation data): every US assessed stock with its assessment history, reference points, B/Bmsy and F/Fmsy ratios, stock status, model and review outcome",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "NOAA Fisheries (National Marine Fisheries Service), Office of Science and Technology",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "fishstock-ices-sag-assessments": {
+      "name": "ICES Stock Assessment Graphs (SAG) API: every published ICES stock assessment by assessment key, with stock label, description, species, purpose, model and the DOI of the advice it supports",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "International Council for the Exploration of the Sea (ICES)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "fishstock-ices-advice-library": {
+      "name": "ICES advice on fishing opportunities in the ICES Library (figshare API): one record per stock and advice year with the free-text advice headline, stock tags, licence and the advice PDF",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "International Council for the Exploration of the Sea (ICES), ICES Library",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "fishstock-ram-legacy-database": {
+      "name": "RAM Legacy Stock Assessment Database v4.66 (Zenodo): 1,514 assessed stocks worldwide with assessment metadata, reference points and time series, citing the ICES assessment key and the NOAA SIS stock it was imported from",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "RAM Legacy Stock Assessment Database project (versions archived on Zenodo)",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [

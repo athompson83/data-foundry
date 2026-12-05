@@ -1,0 +1,106 @@
+TRANSPORT CANADA VEHICLE RECALLS DATABASE: archived full file
+rows (one per recall and model): 147328
+columns: RECALL_NUMBER_NUM, YEAR, MANUFACTURER_RECALL_NO_TXT, CATEGORY_ETXT, CATEGORY_FTXT, MAKE_NAME_NM, MODEL_NAME_NM, UNIT_AFFECTED_NBR, SYSTEM_TYPE_ETXT, SYSTEM_TYPE_FTXT, NOTIFICATION_TYPE_ETXT, NOTIFICATION_TYPE_FTXT, COMMENT_ETXT, COMMENT_FTXT, RECALL_DATE_DTE
+distinct recall numbers: 18044
+recall dates: 1975-01-01 to 2026-10-22
+recalls dated 2026: 507
+models per recall: median 3, max 2535
+distinct makes: 1026
+recalls by category:
+  Car: 4074
+  Truck - Med. & H.D.: 2571
+  SUV: 2437
+  Light Truck & Van: 1464
+  Motorhome: 1400
+  RV Trailer: 1178
+  Motorcycle: 1045
+  Bus: 878
+  School Bus: 570
+  Heavy Trailer: 557
+  Minivan: 276
+  Tire: 269
+  A.T.V.: 266
+  Snowmobile: 233
+  Equipment: 223
+  Child Car Seat: 222
+  Light Trailer: 90
+  Restricted-Use Vehicle: 56
+  Minibike/ Moped /Scooter: 44
+  Booster Seat: 36
+  Chassis Cab: 33
+  Motor Tricycle: 30
+  Three Wheeled Vehicle: 28
+  RV Chassis: 24
+  Low Speed Vehicle: 16
+  Competition Vehicle: 12
+  Low Speed Motorcycle: 10
+  Snowmobile Cutter: 2
+recalls by notification type:
+  Safety Mfr: 12341
+  Compliance Mfr: 2141
+  Not Entered: 1168
+  Safety TC: 785
+  Compliance TC: 564
+  Recalls Audit: 554
+  Inconsequential: 237
+  Superseded: 206
+  Service Campaign Mfr: 48
+recalls by system type (top 10):
+  Brakes: 1785
+  Electrical: 1503
+  Other: 1441
+  Structure: 1281
+  Not Entered: 1275
+  Seats And Restraints: 1241
+  Fuel System: 1228
+  Steering: 1095
+  Lights And Instruments: 1072
+  Engine: 941
+field coverage over recalls:
+  manufacturer recall number: 13253/18044 (73.4%)
+  units affected above zero: 17962/18044 (99.5%)
+  English comment: 18044/18044 (100.0%)
+  French comment other than 'Translation not available': 17192/18044 (95.3%)
+  English comment characters: 8550617
+deterministic split of the English comment:
+  remedy after a Correction / Corrective Action(s) label: 15995/18044 (88.6%)
+  labelled format (Issue: ... Safety Risk: ...): 4837/18044 (26.8%)
+  no remedy label: 2049/18044 (11.4%)
+  by decade of recall date (recalls, with remedy, labelled format):
+    1970s: 851, 0, 0
+    1980s: 1497, 470, 0
+    1990s: 2134, 2045, 0
+    2000s: 3701, 3670, 0
+    2010s: 5611, 5563, 597
+    2020s: 4250, 4247, 4240
+licence file:
+  contains 'You are free to:': True
+  contains 'Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.': True
+  contains 'Contains information licensed under the Open Government Licence': True
+package metadata names the licence id: True
+sample: 25 recalls evenly spaced by recall number
+  1975001 | 1975-01-14 | Car | VOLVO | system Steering | models 1 | remedy no | labelled no | 
+  1979089 | 1979-05-23 | Truck - Med. & H.D. | KENWORTH | system Not Entered | models 3 | remedy no | labelled no | 
+  1984051 | 1984-04-04 | Equipment | CHAMPION | system Not Entered | models 1 | remedy no | labelled no | 
+  1988171 | 1988-12-15 | Minivan | SUZUKI | system Lights And Instruments | models 1 | remedy no | labelled no | 
+  1992151 | 1992-11-24 | Heavy Trailer | BEE | system Lights And Instruments | models 3 | remedy no | labelled no | 
+  1996081 | 1996-05-30 | Truck - Med. & H.D. | WHITE GMC | system Brakes | models 21 | remedy yes | labelled no | A NEW TRACTION RELAY VALVE ASSEMBLY WILL BE INSTALLED ON AFFECTED VEHI
+  1999086 | 1999-05-17 | Car | BMW | system Seats And Restraints | models 3 | remedy yes | labelled no | Airbag control module will be reprogrammed.
+  2001244 | 2001-10-10 | Car | AUDI | system Electrical | models 6 | remedy yes | labelled no | Volkswagen has not yet provided the remedy for this recall.
+  2004062 | 2004-02-17 | SUV | PORSCHE | system Fuel System | models 2 | remedy yes | labelled no | Dealer will inspect the ground connection and, if necessary, correct i
+  2005334 | 2005-10-31 | Car | JAGUAR | system Powertrain | models 1 | remedy yes | labelled no | Dealers will replace the parking pawl guide plate.
+  2007274 | 2007-08-28 | Minivan | BUICK | system Seats And Restraints | models 12 | remedy yes | labelled no | Dealers will recalibrate the Sensing Diagnostic Module (SDM) to activa
+  2009117 | 2009-04-22 | Truck - Med. & H.D. | KENWORTH | system Brakes | models 5 | remedy yes | labelled no | Dealers will inspect and, if necessary, install an anchor plate tie ba
+  2011002 | 2011-01-04 | Motorhome | NU WA | system Accessories | models 4 | remedy yes | labelled no | Dealers will install a thermocouple with a faster response time for al
+  2012281 | 2012-08-15 | Truck - Med. & H.D. | STERLING | system Brakes | models 24 | remedy yes | labelled no | Dealers will replace the air tank mounting brackets.
+  2014092 | 2014-03-24 | Motorhome | LEISURE TRAVEL VANS | system Lights And Instruments | models 2 | remedy yes | labelled no | Dealers will replace tail lamp clearance bulbs.
+  2015224 | 2015-05-27 | SUV | LINCOLN | system Steering | models 32 | remedy yes | labelled no | Dealers will affect repairs as necessary and will reprogram the EPS co
+  2016332 | 2016-06-28 | Light Trailer | VERMEER-FREEMAN | system Brakes | models 6 | remedy yes | labelled no | Affected valves will be corrected by way of a repair kit.
+  2017421 | 2017-08-31 | RV Trailer | VANLEIGH RV | system Structure | models 1 | remedy yes | labelled no | Dealers will secure the spare tire winch with the correct fasteners.
+  2018509 | 2018-09-17 | RV Trailer | LAKOTA | system Structure | models 6 | remedy yes | labelled no | Dealers will inspect, and repair as necessary.
+  2019569 | 2019-11-12 | SUV | LINCOLN | system Electrical | models 2 | remedy yes | labelled yes | Ford will notify owners by mail and instruct you to take your vehicle 
+  2021113 | 2021-03-04 | SUV | PORSCHE | system Airbag | models 4 | remedy yes | labelled yes | Porsche will notify owners by mail and instruct you to take your vehic
+  2022185 | 2022-04-14 | Truck - Med. & H.D. | KENWORTH | system Lights And Instruments | models 9 | remedy yes | labelled yes | PACCAR will notify owners by mail and instruct you to take your truck 
+  2023283 | 2023-05-12 | Light Truck & Van | RAM | system Visual System | models 1 | remedy yes | labelled yes | FCA Canada will notify owners by mail and instruct you to take your ve
+  2024438 | 2024-07-31 | Truck - Med. & H.D. | WESTERN STAR | system Steering | models 3 | remedy yes | labelled yes | Daimler Truck North America (DTNA) will notify owners by mail and advi
+  2025479 | 2025-09-11 | School Bus | THOMAS BUILT | system Brakes | models 1 | remedy yes | labelled yes | Daimler Trucks North America (DTNA) will notify owners by mail. The co

@@ -1,0 +1,106 @@
+TRANSPORT CANADA VEHICLE RECALLS DATABASE: archived full file
+rows (one per recall and model): 147678
+columns: RECALL_NUMBER_NUM, YEAR, MANUFACTURER_RECALL_NO_TXT, CATEGORY_ETXT, CATEGORY_FTXT, MAKE_NAME_NM, MODEL_NAME_NM, UNIT_AFFECTED_NBR, SYSTEM_TYPE_ETXT, SYSTEM_TYPE_FTXT, NOTIFICATION_TYPE_ETXT, NOTIFICATION_TYPE_FTXT, COMMENT_ETXT, COMMENT_FTXT, RECALL_DATE_DTE
+distinct recall numbers: 18071
+recall dates: 1975-01-01 to 2026-11-19
+recalls dated 2026: 538
+models per recall: median 3, max 2535
+distinct makes: 1025
+recalls by category:
+  Car: 4074
+  Truck - Med. & H.D.: 2577
+  SUV: 2445
+  Light Truck & Van: 1465
+  Motorhome: 1400
+  RV Trailer: 1180
+  Motorcycle: 1047
+  Bus: 881
+  School Bus: 571
+  Heavy Trailer: 558
+  Minivan: 275
+  Tire: 270
+  A.T.V.: 266
+  Snowmobile: 233
+  Equipment: 225
+  Child Car Seat: 222
+  Light Trailer: 90
+  Restricted-Use Vehicle: 57
+  Minibike/ Moped /Scooter: 44
+  Booster Seat: 36
+  Chassis Cab: 32
+  Motor Tricycle: 31
+  Three Wheeled Vehicle: 28
+  RV Chassis: 24
+  Low Speed Vehicle: 16
+  Competition Vehicle: 12
+  Low Speed Motorcycle: 10
+  Snowmobile Cutter: 2
+recalls by notification type:
+  Safety Mfr: 12361
+  Compliance Mfr: 2146
+  Not Entered: 1168
+  Safety TC: 787
+  Compliance TC: 564
+  Recalls Audit: 554
+  Inconsequential: 237
+  Superseded: 206
+  Service Campaign Mfr: 48
+recalls by system type (top 10):
+  Brakes: 1786
+  Electrical: 1509
+  Other: 1440
+  Structure: 1284
+  Not Entered: 1275
+  Seats And Restraints: 1244
+  Fuel System: 1228
+  Steering: 1098
+  Lights And Instruments: 1075
+  Engine: 942
+field coverage over recalls:
+  manufacturer recall number: 13276/18071 (73.5%)
+  units affected above zero: 17989/18071 (99.5%)
+  English comment: 18071/18071 (100.0%)
+  French comment other than 'Translation not available': 17219/18071 (95.3%)
+  English comment characters: 8568013
+deterministic split of the English comment:
+  remedy after a Correction / Corrective Action(s) label: 16022/18071 (88.7%)
+  labelled format (Issue: ... Safety Risk: ...): 4864/18071 (26.9%)
+  no remedy label: 2049/18071 (11.3%)
+  by decade of recall date (recalls, with remedy, labelled format):
+    1970s: 851, 0, 0
+    1980s: 1497, 470, 0
+    1990s: 2134, 2045, 0
+    2000s: 3701, 3670, 0
+    2010s: 5611, 5563, 597
+    2020s: 4277, 4274, 4267
+licence file:
+  contains 'You are free to:': True
+  contains 'Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.': True
+  contains 'Contains information licensed under the Open Government Licence': True
+package metadata names the licence id: True
+sample: 25 recalls evenly spaced by recall number
+  1975001 | 1975-01-14 | Car | VOLVO | system Steering | models 1 | remedy no | labelled no | 
+  197908T | 1979-06-20 | Tire | BF GOODRICH | system Tires | models 1 | remedy no | labelled no | 
+  1984053 | 1984-04-05 | Truck - Med. & H.D. | MACK | system Not Entered | models 65 | remedy no | labelled no | 
+  1988174 | 1988-12-28 | Car | PONTIAC | system Fuel System | models 2 | remedy yes | labelled no | FUEL RETURN PIPE ASSEMBLY WILL BE REPLACED.
+  1992155 | 1992-12-03 | Motorhome | COACHMEN | system Seats And Restraints | models 6 | remedy yes | labelled no | SEAT AND SEATBELT HARDWARE WILL BE REPLACED IF NECESSARY ,  SEAT BELT 
+  1996086 | 1996-06-10 | Heavy Trailer | ARCTIC | system Suspension | models 1 | remedy yes | labelled no | AXLE BAR WILL BE REPLACED ON AFFECTED VEHICLES.
+  1999092 | 1999-05-18 | Light Truck & Van | DODGE | system Emissions | models 1 | remedy yes | labelled no | The PCM will be reprogrammed (reflashed) with the proper EMR light cal
+  2001251 | 2001-10-22 | Truck - Med. & H.D. | INTERNATIONAL | system Electrical | models 2 | remedy yes | labelled no | dealers will reprogram the esc.
+  2004070 | 2004-02-20 | Motorhome | R-VISION | system Other | models 6 | remedy yes | labelled no | Samsung will notify its customers and repair the membrane panel keypad
+  2005343 | 2005-11-04 | RV Trailer | FLEETWOOD | system Label | models 3 | remedy yes | labelled no | Dealers will install load range "C" tires.
+  2007284 | 2007-09-04 | Motorhome | PREVOST | system Brakes | models 20 | remedy yes | labelled no | Dealers will install a check valve repair kit.
+  2009128 | 2009-04-30 | Light Truck & Van | FORD | system Lights And Instruments | models 1 | remedy yes | labelled no | Dealers will remove the brake lamp switch and re-install it correctly.
+  2011014 | 2011-01-11 | RV Trailer | COACHMEN | system Accessories | models 2 | remedy yes | labelled no | Dealers will install a thermocouple with a faster response time for al
+  2012294 | 2012-08-30 | Truck - Med. & H.D. | AUTOCAR | system Seats And Restraints | models 4 | remedy yes | labelled no | Dealers will replace the seat bracket with an updated version, and ins
+  2014106 | 2014-04-01 | Car | JAGUAR | system Engine | models 2 | remedy yes | labelled no | Dealers will inspect the hose connection clamp and reposition and/or t
+  2015239 | 2015-05-29 | Bus | PREVOST | system Electrical | models 5 | remedy yes | labelled no | Dealers will inspect for corrosion and a protective box will be added.
+  2016348 | 2016-07-06 | SUV | AUDI | system Airbag | models 1 | remedy yes | labelled no | Dealers will update the airbag control module software.
+  2017438 | 2017-09-08 | Truck - Med. & H.D. | AUTOCAR | system Steering | models 1 | remedy yes | labelled no | Dealers will inspect the torque of the castellated nuts on the tie rod
+  2018528 | 2018-09-25 | RV Trailer | GRAND DESIGN | system Suspension | models 3 | remedy yes | labelled no | Dealers will repair or replace the axle hubs and bearings as necessary
+  2019588 | 2019-11-20 | SUV | LAND ROVER | system Other | models 1 | remedy yes | labelled yes | Land Rover has removed the affected vehicle from the market.
+  2021139 | 2021-03-11 | SUV | HONDA | system Tires | models 3 | remedy yes | labelled yes | Honda will notify the owners by mail and instruct them to take the veh
+  2022211 | 2022-04-26 | Car | PORSCHE | system Airbag | models 5 | remedy yes | labelled yes | Porsche will notify owners by mail and instruct you to take your vehic
+  2023307 | 2023-05-26 | SUV | NISSAN | system Seats And Restraints | models 1 | remedy yes | labelled yes | Nissan will notify owners by mail and advise you to take your vehicle 
+  2024466 | 2024-08-13 | School Bus | BLUE BIRD | system Fuel System | models 6 | remedy yes | labelled yes | To reduce the safety risk, Blue Bird advises you to inspect the fuel l
+  2025508 | 2025-09-25 | Bus | IC BUS | system Visual System | models 1 | remedy yes | labelled yes | International Motors will notify owners by mail and advise you to take

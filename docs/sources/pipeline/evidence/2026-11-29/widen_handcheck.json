@@ -1,0 +1,173 @@
+{
+ "checked_on": "2026-11-29",
+ "method": "20 Medsafe device recall actions of 2026 drawn by widen_measure.py (seed 20261129). For each, openFDA device recalls initiated in 2026 by a firm whose name starts with the same word were listed (up to 25) and the product descriptions read against the Medsafe brand name and model.",
+ "checked": 20,
+ "same_product_same_manufacturer": 7,
+ "of_those_with_dates_within_three_weeks": 4,
+ "different_product": 1,
+ "not_found_among_the_candidates_read": 8,
+ "no_openfda_recall_by_that_firm": 4,
+ "note": "This is a review-only link on manufacturer and product name; neither side cites the other's identifier. Only the first 25 openFDA records of a firm were read, so 'not found' for Philips (134 recalls), Stryker (53), Boston Scientific (89) and Arrow (47) does not show absence. The same product on both sides is not always the same recall event (36991, 37442, 38011 are months apart).",
+ "pairs": [
+  {
+   "medsafe_id": "38011",
+   "medsafe_date": "19/11/2026",
+   "medsafe_brand": "ABL90 FLEX and ABL90 FLEX PLUS Analysers",
+   "medsafe_manufacturer": "Radiometer Medical ApS",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 1,
+   "verdict": "same product (ABL90 FLEX analysers; openFDA initiated 2026-08-18)"
+  },
+  {
+   "medsafe_id": "36873",
+   "medsafe_date": "11/6/2026",
+   "medsafe_brand": "Guedel Airway Intersurgical",
+   "medsafe_manufacturer": "Intersurgical Ltd",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 2,
+   "verdict": "same product (Guedel airway; openFDA initiated 2026-06-15, four days after the Medsafe date)"
+  },
+  {
+   "medsafe_id": "36575",
+   "medsafe_date": "23/2/2026",
+   "medsafe_brand": "Trilogy EVO",
+   "medsafe_manufacturer": "Respironics Inc",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 8,
+   "verdict": "same product (Trilogy Evo; openFDA initiated 2026-03-02, seven days after)"
+  },
+  {
+   "medsafe_id": "37257",
+   "medsafe_date": "12/8/2026",
+   "medsafe_brand": "Howmedica Osteonics Corporation - Trident 0 Degree Constrained Acetabular Insert",
+   "medsafe_manufacturer": "Stryker Howmedica Osteonics",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 53,
+   "verdict": "not found: the firm has 53 openFDA recalls in 2026 and none of the 25 read is this product"
+  },
+  {
+   "medsafe_id": "37664",
+   "medsafe_date": "5/10/2026",
+   "medsafe_brand": "[MDR] MR Systems on R11, R12.1.1, and R12.2.0",
+   "medsafe_manufacturer": "Philips Medical Systems Nederland BV",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 134,
+   "verdict": "not found: the firm has 134 openFDA recalls in 2026 and none of the 25 read is this product"
+  },
+  {
+   "medsafe_id": "37934",
+   "medsafe_date": "11/11/2026",
+   "medsafe_brand": "Arrow International - Peripherally-inserted central venous catheter",
+   "medsafe_manufacturer": "Arrow International LLC (Subsidiary of Teleflex Incorporated)",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 47,
+   "verdict": "different product (the openFDA candidates are introducer needles and arterial catheterisation kits, not the peripherally inserted central catheter)"
+  },
+  {
+   "medsafe_id": "36929",
+   "medsafe_date": "25/6/2026",
+   "medsafe_brand": "Portable ventilator, electric",
+   "medsafe_manufacturer": "ResMed Pty Ltd",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 1,
+   "verdict": "same product (ResMed Astral ventilator; both dated 2026-06-25)"
+  },
+  {
+   "medsafe_id": "37228",
+   "medsafe_date": "10/8/2026",
+   "medsafe_brand": "Angiographic X-Ray",
+   "medsafe_manufacturer": "Philips Medical Systems Nederland BV",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 134,
+   "verdict": "not found: the firm has 134 openFDA recalls in 2026 and none of the 25 read is this product"
+  },
+  {
+   "medsafe_id": "36533",
+   "medsafe_date": "10/2/2026",
+   "medsafe_brand": "Medihoney Antibacterial Tulle Dressing",
+   "medsafe_manufacturer": "Derma Sciences Inc.",
+   "openfda_recalls_by_a_like_named_firm_in_2026": "HTTP 404",
+   "verdict": "no openFDA recall by a firm of that first word in 2026 (the query answered HTTP 404, which openFDA returns for no match)"
+  },
+  {
+   "medsafe_id": "36471",
+   "medsafe_date": "14/1/2026",
+   "medsafe_brand": "Side-notch biopsy gun, single-use",
+   "medsafe_manufacturer": "Hologic Inc",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 4,
+   "verdict": "not found: the firm has 4 openFDA recalls in 2026 and none of the 4 read is this product"
+  },
+  {
+   "medsafe_id": "37520",
+   "medsafe_date": "29/9/2026",
+   "medsafe_brand": "Soltive Fibres",
+   "medsafe_manufacturer": "Gyrus ACMI Inc",
+   "openfda_recalls_by_a_like_named_firm_in_2026": "HTTP 404",
+   "verdict": "no openFDA recall by a firm of that first word in 2026 (the query answered HTTP 404, which openFDA returns for no match)"
+  },
+  {
+   "medsafe_id": "37592",
+   "medsafe_date": "18/9/2026",
+   "medsafe_brand": "MRI Systems - MR 7700",
+   "medsafe_manufacturer": "Philips Medical Systems Nederland BV",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 134,
+   "verdict": "not found: the firm has 134 openFDA recalls in 2026 and none of the 25 read is this product"
+  },
+  {
+   "medsafe_id": "36650",
+   "medsafe_date": "12/3/2026",
+   "medsafe_brand": "AngioDynamic Radiology Range",
+   "medsafe_manufacturer": "AngioDynamics Inc (US)",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 20,
+   "verdict": "not found: the firm has 20 openFDA recalls in 2026 and none of the 20 read is this product"
+  },
+  {
+   "medsafe_id": "38024",
+   "medsafe_date": "19/11/2026",
+   "medsafe_brand": "Infinity Ammonia Reagent for Beckman Coulter AU Chemistry Analyzers",
+   "medsafe_manufacturer": "Fisher Diagnostics",
+   "openfda_recalls_by_a_like_named_firm_in_2026": "HTTP 404",
+   "verdict": "no openFDA recall by a firm of that first word in 2026 (the query answered HTTP 404, which openFDA returns for no match)"
+  },
+  {
+   "medsafe_id": "37838",
+   "medsafe_date": "2/11/2026",
+   "medsafe_brand": "Liquid Unassayed Multiqual",
+   "medsafe_manufacturer": "Bio-Rad Laboratories Inc",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 1,
+   "verdict": "not found: the firm has 1 openFDA recalls in 2026 and none of the 1 read is this product"
+  },
+  {
+   "medsafe_id": "36811",
+   "medsafe_date": "15/5/2026",
+   "medsafe_brand": "Giraffe and Panda Stand-alone",
+   "medsafe_manufacturer": "Datex-Ohmeda Inc",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 7,
+   "verdict": "same product (Giraffe and Panda resuscitation systems; openFDA initiated 2026-05-08, seven days before)"
+  },
+  {
+   "medsafe_id": "37694",
+   "medsafe_date": "12/10/2026",
+   "medsafe_brand": "INKA - Uterine curette",
+   "medsafe_manufacturer": "INKA Surgical Instruments",
+   "openfda_recalls_by_a_like_named_firm_in_2026": "HTTP 404",
+   "verdict": "no openFDA recall by a firm of that first word in 2026 (the query answered HTTP 404, which openFDA returns for no match)"
+  },
+  {
+   "medsafe_id": "37900",
+   "medsafe_date": "9/11/2026",
+   "medsafe_brand": "Vercise Neural Navigator Software",
+   "medsafe_manufacturer": "Boston Scientific Neuromodulation Corporation",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 89,
+   "verdict": "not found: the firm has 89 openFDA recalls in 2026 and none of the 25 read is this product"
+  },
+  {
+   "medsafe_id": "37442",
+   "medsafe_date": "1/9/2026",
+   "medsafe_brand": "HM3 LVAS Implant Kit (ABT, MDR)",
+   "medsafe_manufacturer": "Thoratec Corporation",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 3,
+   "verdict": "same product (HeartMate 3 implant kit; openFDA initiated 2026-05-13, three and a half months before)"
+  },
+  {
+   "medsafe_id": "36991",
+   "medsafe_date": "2/7/2026",
+   "medsafe_brand": "Trilogy EVO",
+   "medsafe_manufacturer": "Respironics Inc",
+   "openfda_recalls_by_a_like_named_firm_in_2026": 8,
+   "verdict": "same product (Trilogy Evo), four months after the openFDA initiation date; whether it is the same event was not established"
+  }
+ ]
+}

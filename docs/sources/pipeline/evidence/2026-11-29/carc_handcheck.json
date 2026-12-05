@@ -1,0 +1,152 @@
+{
+ "checked_on": "2026-11-29",
+ "method": "20 (profile, CAS number) pairs where a CAS number printed in an NTP Report on Carcinogens profile is in the EPA IRIS list, drawn by carc_measure.py (seed 20261129); the profile title was read against the IRIS chemical name.",
+ "checked": 20,
+ "cas_number_resolves": 20,
+ "iris_substance_is_the_profile_subject": 13,
+ "iris_substance_is_a_member_of_the_profile_class": 6,
+ "wrong_substance": 1,
+ "note": "13 pairs are the same single substance. 6 are a member of a class profile (N-nitrosodiethylamine under N-Nitrosamines, nickel subsulfide under Nickel Compounds, dichloroacetic acid under Haloacetic Acids, indeno[1,2,3-cd]pyrene under Polycyclic Aromatic Hydrocarbons, vinyl bromide under Vinyl Halides, and asbestos, whose profile covers the fibre types). 1 is wrong: the 1-Bromopropane profile prints the CAS number of bromoform (75-25-2) in its text, and bromoform is not the listed substance. The script takes every CAS number in a profile; the heading and the class table must be read separately before EVIDENCED. 7 of the 20 IRIS rows give no tumor site.",
+ "pairs": [
+  {
+   "cas_number": "107-13-1",
+   "iris_name": "Acrylonitrile",
+   "iris_tumor_site": "Gastrointestinal Nervous Respiratory",
+   "roc_profile": "acrylonitrile",
+   "roc_title": "Acrylonitrile"
+  },
+  {
+   "cas_number": "55-18-5",
+   "iris_name": "N-Nitrosodiethylamine",
+   "iris_tumor_site": "Hepatic",
+   "roc_profile": "nitrosamines",
+   "roc_title": "N-Nitrosamines: 15 Listings"
+  },
+  {
+   "cas_number": "50-00-0",
+   "iris_name": "Formaldehyde",
+   "iris_tumor_site": "Hematologic Respiratory",
+   "roc_profile": "formaldehyde",
+   "roc_title": "Formaldehyde"
+  },
+  {
+   "cas_number": "98-82-8",
+   "iris_name": "Cumene",
+   "iris_tumor_site": "None",
+   "roc_profile": "cumene",
+   "roc_title": "Cumene"
+  },
+  {
+   "cas_number": "1332-21-4",
+   "iris_name": "Asbestos",
+   "iris_tumor_site": "Respiratory",
+   "roc_profile": "asbestos",
+   "roc_title": "Asbestos"
+  },
+  {
+   "cas_number": "12035-72-2",
+   "iris_name": "Nickel subsulfide",
+   "iris_tumor_site": "Respiratory",
+   "roc_profile": "nickel",
+   "roc_title": "Nickel Compounds and Metallic Nickel"
+  },
+  {
+   "cas_number": "79-43-6",
+   "iris_name": "Dichloroacetic acid",
+   "iris_tumor_site": "Hepatic",
+   "roc_profile": "haloacetic_acids",
+   "roc_title": "Haloacetic Acids Found as Water"
+  },
+  {
+   "cas_number": "96-18-4",
+   "iris_name": "1,2,3-Trichloropropane",
+   "iris_tumor_site": "Gastrointestinal Hepatic Ocular Reproductive",
+   "roc_profile": "trichloropropane",
+   "roc_title": "1,2,3-Trichloropropane"
+  },
+  {
+   "cas_number": "106-46-7",
+   "iris_name": "1,4-Dichlorobenzene",
+   "iris_tumor_site": "None",
+   "roc_profile": "dichlorobenzene",
+   "roc_title": "1,4-Dichlorobenzene"
+  },
+  {
+   "cas_number": "1309-64-4",
+   "iris_name": "Antimony trioxide",
+   "iris_tumor_site": "None",
+   "roc_profile": "antimony",
+   "roc_title": "Antimony Trioxide"
+  },
+  {
+   "cas_number": "75-27-4",
+   "iris_name": "Bromodichloromethane",
+   "iris_tumor_site": "Urinary",
+   "roc_profile": "bromodichloromethane",
+   "roc_title": "Bromodichloromethane"
+  },
+  {
+   "cas_number": "193-39-5",
+   "iris_name": "Indeno[1,2,3-cd]pyrene",
+   "iris_tumor_site": "None",
+   "roc_profile": "polycyclicaromatichydrocarbons",
+   "roc_title": "Polycyclic Aromatic Hydrocarbons:"
+  },
+  {
+   "cas_number": "126-99-8",
+   "iris_name": "Chloroprene",
+   "iris_tumor_site": "Dermal Gastrointestinal Hepatic Ocular Reproductive Respiratory",
+   "roc_profile": "chloroprene",
+   "roc_title": "Chloroprene"
+  },
+  {
+   "cas_number": "71-43-2",
+   "iris_name": "Benzene",
+   "iris_tumor_site": "Hematologic",
+   "roc_profile": "benzene",
+   "roc_title": "Benzene"
+  },
+  {
+   "cas_number": "64-67-5",
+   "iris_name": "Diethyl sulfate",
+   "iris_tumor_site": "None",
+   "roc_profile": "diethylsulfate",
+   "roc_title": "Diethyl Sulfate"
+  },
+  {
+   "cas_number": "2385-85-5",
+   "iris_name": "Mirex",
+   "iris_tumor_site": "None",
+   "roc_profile": "mirex",
+   "roc_title": "Mirex"
+  },
+  {
+   "cas_number": "75-25-2",
+   "iris_name": "Bromoform",
+   "iris_tumor_site": "Gastrointestinal",
+   "roc_profile": "bromopropane",
+   "roc_title": "1-Bromopropane"
+  },
+  {
+   "cas_number": "593-60-2",
+   "iris_name": "Vinyl bromide",
+   "iris_tumor_site": "None",
+   "roc_profile": "vinylhalides",
+   "roc_title": "Vinyl Halides (Selected)"
+  },
+  {
+   "cas_number": "8001-35-2",
+   "iris_name": "Toxaphene",
+   "iris_tumor_site": "Hepatic",
+   "roc_profile": "toxaphene",
+   "roc_title": "Toxaphene"
+  },
+  {
+   "cas_number": "75-07-0",
+   "iris_name": "Acetaldehyde",
+   "iris_tumor_site": "Respiratory",
+   "roc_profile": "acetaldehyde",
+   "roc_title": "Acetaldehyde"
+  }
+ ]
+}
