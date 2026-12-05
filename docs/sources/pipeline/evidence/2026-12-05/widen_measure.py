@@ -116,7 +116,7 @@ out["gtin_join"] = {
     "date_gap_days_median": gaps[len(gaps) // 2] if gaps else None,
     "pairs_within_365_days": sum(1 for x in gaps if x <= 365),
     # GTIN-13 prefixes 020-029 and 040-049 are restricted-circulation (in-store) numbers, not globally unique.
-    "pairs_on_restricted_circulation_prefix": sum(1 for _, g, _ in pairs if g[1:3] in {"02", "04"} and g[0] == "0" and g[1:4] < "050" and g[1:4] >= "020" and not g[1:4].startswith("03")),
+    "pairs_on_restricted_circulation_prefix": sum(1 for _, g, _ in pairs if g[0] == "0" and g[1:3] in {"02", "04"}),
     "pairs_where_safety_gate_brand_token_appears_in_ccpc_text": sum(1 for r, _, c in pairs if alerts[c]["brand"] and re.sub(r"[^a-z0-9]", "", html.unescape(alerts[c]["brand"]).lower().split()[0]) in re.sub(r"[^a-z0-9]", "", r["_t"].lower())),
 }
 first_pair = {}

@@ -1641,6 +1641,8 @@
    "2026": 15
   },
   "pairs": 112,
+  "pairs_on_restricted_circulation_prefix": 4,
+  "pairs_where_safety_gate_brand_token_appears_in_ccpc_text": 100,
   "pairs_within_365_days": 112
  },
  "requests": {

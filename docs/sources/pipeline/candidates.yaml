@@ -17220,6 +17220,44 @@ candidates:
       - url: https://www.wikidata.org/wiki/Wikidata:Copyright
         quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
     next_action: "Measured 2026-12-05: 46,688 items carry P9439; 44,623 resolve to an NID ID in the 2026-12-03 NID export; hand check 20/20 the same dam (label equals the NID name up to spelling or a 'Dam' suffix). Next: pull the reservoir, river and Wikipedia links and the Quebec Dams Directory ID (P8690) for cross-border coverage."
+  - key: widen-ie-ccpc-product-safety-notices
+    name: "Ireland CCPC product recalls and product safety information notices (ccpc.ie Sitefinity REST API, notice text with brand, model, batch and barcode)"
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Competition and Consumer Protection Commission (Ireland)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.ccpc.ie/consumer-advice/product-safety/product-safety-notifications
+      - https://www.ccpc.ie/api/default/productsafetynotices
+      - https://www.ccpc.ie/legal
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-05.md
+      - docs/sources/pipeline/evidence/2026-12-05/widen_measure.py
+      - docs/sources/pipeline/evidence/2026-12-05/widen_measure.json
+      - docs/sources/pipeline/evidence/2026-12-05/widen_handcheck.json
+    conditions:
+      - "Attribute the CCPC and its copyright on every record (CC BY 4.0) and state that the notice text was normalised."
+      - "Do not reuse logos, images or photographs: the licence excludes them, so product images on assets.ccpc.ie are never cached or republished."
+      - "Do not use the information for the principal purpose of advertising or promoting a particular product or service."
+      - "Notices give firm helplines and service email addresses; keep organisation contacts only and never a person's name."
+    terms:
+      - url: https://www.ccpc.ie/legal
+        quote: "Users are free to re-use the information on this website without seeking prior permission, subject to the conditions set out in our Licence and to the disclaimer below."
+      - url: https://www.ccpc.ie/legal
+        quote: "With the exception of logos, images, photographs, video, and third-party material, all the information featured on our website is licensed under the CC-BY 4.0 licence."
+      - url: https://www.ccpc.ie/legal
+        quote: "Not use the information for the principal purpose of advertising or promoting a particular product or service"
+    next_action: "Screened 2026-12-05: the Sitefinity OData API answers with no login, key or CAPTCHA ($count 833; $top is capped at 100 and $skip returned repeated pages, so the script pages by PublicationDate). 833 notices 2023-01-04 to 2026-12-02 (2023 279, 2024 143, 2025 161, 2026 250): 395 product recalls and 438 product safety information notices (many on Amazon, Temu or AliExpress listings). Content is HTML free text (823,482 characters, median 874): model 508, batch or lot 425, barcode/EAN word 338, check-digit-valid GTIN 180 notices (442 distinct). No notice cites a Safety Gate case number (0 A12/ or SR/ numbers). GTIN join: 95/180 notices with a valid GTIN match a Safety Gate alert (112 pairs, 103 alerts, 58 notified by Ireland; median 20 days apart); 20/20 hand-checked pairs are the same product. Next: parse brand, model, batch, units sold in Ireland and remedy from the notice text, and measure GTIN joins to UK OPSS and RappelConso."
 
 datasets:
   - key: home-product-recalls-global
@@ -17257,6 +17295,7 @@ datasets:
       - fr-rappelconso-v2
       - ca-tc-vehicle-recalls-database
       - jp-caa-recall-information-site
+      - widen-ie-ccpc-product-safety-notices
     join_keys:
       - key: cited Transport Canada notice URL (CPSC Inconjunctions[].URL on wwwapps.tc.gc.ca; its rn= parameter is the VRDB recall number)
         between:
@@ -17402,6 +17441,13 @@ datasets:
         mode: candidate
         reviewed:
           correct: 8
+          checked: 20
+      - key: exact GTIN-14 with a valid GS1 check digit (CCPC notice text, Safety Gate barcode); links notice to product, never merges recall events; restricted-circulation in-store codes (02x/04x) go to review
+        between: [ widen-ie-ccpc-product-safety-notices, eu-safety-gate-alerts ]
+        measured: "95/180 Ireland CCPC notices with a check-digit-valid GTIN (833 notices 2023-01-04 to 2026-12-02) share one with a Safety Gate alert (17,784 case numbers in 253 weekly reports 2022-1 to 2026-48; 9,273 with a valid GTIN): 112 pairs, 103 alerts, 58 of them notified by Ireland, 18 France, 15 Germany; median 20 days apart, all within 365. 100/112 pairs also share the Safety Gate brand's first token in the CCPC text; 4 pairs use a restricted-circulation 020 in-store code (Flying Tiger). No CCPC notice cites a Safety Gate case number. Hand check of 20 seeded pairs (one per notice): 20 same product (evidence/2026-12-05/widen_measure.json, widen_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 20
           checked: 20
     taxonomy:
       - "jurisdiction: US | CA | EU (+ notifying member state) | GB | AU | NZ"

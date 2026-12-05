@@ -111,8 +111,8 @@ nrw = [dict(zip(rows[0], r)) for r in rows[1:]]
 out["nrw_north_rhine_westphalia"] = {
     "zip_members": z.namelist(), "rows": len(nrw), "columns": rows[0],
     "distinct_bathingwaterid": len({r["bathingwaterid"] for r in nrw if r.get("bathingwaterid")}),
-    "assessment_year": dict(collections.Counter(r["jahr"] for r in nrw)),
-    "classification": dict(collections.Counter(r["eu_guete_bezeichnung"] for r in nrw).most_common()),
+    "assessment_year": dict(collections.Counter(str(r.get("jahr")) for r in nrw)),
+    "classification": dict(collections.Counter(str(r.get("eu_guete_bezeichnung")) for r in nrw).most_common()),
 }
 
 # 4. Ireland EPA bathing water API (locations; alerts)
@@ -131,8 +131,8 @@ out["ireland_epa"] = {
     "count_reported": d["count"], "rows": len(ie), "identified": len(ident),
     "beach_id_shape_IE": sum(1 for r in ie if re.match(r"^IE[A-Z]{2}BW[A-Z]\d", r.get("beach_id") or "")),
     "free_text": {f: {"rows": sum(1 for r in ie if r.get(f)), "chars": sum(len(r.get(f) or "") for r in ie)} for f in ie_text},
-    "current_classification_year": dict(collections.Counter(r.get("current_annual_classification_year") for r in ident)),
-    "current_classification": dict(collections.Counter(r.get("current_annual_water_quality_classification") for r in ident).most_common()),
+    "current_classification_year": dict(collections.Counter(str(r.get("current_annual_classification_year")) for r in ident)),
+    "current_classification": dict(collections.Counter(str(r.get("current_annual_water_quality_classification")) for r in ident).most_common()),
     "short_term_pollution_risk_yes": sum(1 for r in ident if r.get("short_term_pollution_risk") == "Yes"),
     "all_season_restriction_yes": sum(1 for r in ident if r.get("has_all_season_bathing_restriction_in_place") == "Yes"),
     "with_profile_pdf_url": sum(1 for r in ident if r.get("beach_profile_url")),
@@ -143,7 +143,7 @@ out["ireland_epa"] = {
 wl = json.loads(s.get("wales_bathing.json", "https://datamap.gov.wales/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:nrw_bathing_waters&outputFormat=application/json"))
 wf = [f["properties"] for f in wl["features"]]
 out["wales_nrw"] = {"features": len(wf), "fields": sorted(wf[0].keys()) if wf else [],
-                    "classification": dict(collections.Counter(p.get("classification") for p in wf).most_common()),
+                    "classification": dict(collections.Counter(str(p.get("classification")) for p in wf).most_common()),
                     "designated_since_2020": sum(1 for p in wf if (p.get("year_of_designation") or 0) >= 2020)}
 
 # 6. Hosts that did not serve data on 2026-12-05
@@ -214,7 +214,7 @@ out["terms"] = {
     "sh": check("terms_sh.html", "https://opendata.schleswig-holstein.de/dataset/8049b860-6d5c-4ad8-a584-43bec41a6220",
                 ["Lizenz: Creative Commons Namensnennung – 4.0 International (CC BY 4.0) (Sozialministerium S-H)"]),
     "ireland": check("terms_ie.html", "https://data.epa.ie/api-list/bathing-water-open-data/",
-                     ["The data provided in the API is licensed under a Creative Commons Attribution 4.0 International License."]),
+                     ["The data provided in the API is licensed under a Creative Commons Attribution 4.0 International License"]),
     "cc_by": check("terms_ccby.html", "https://creativecommons.org/licenses/by/4.0/",
                    ["Share — copy and redistribute the material in any medium or format for any purpose, even commercially."]),
     "nrw_portal_root": check("terms_nrw.html", "https://www.opengeodata.nrw.de/produkte/", [], keywords=("lizenz", "licen")),
