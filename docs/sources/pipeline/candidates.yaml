@@ -23260,8 +23260,8 @@ datasets:
         between:
           - carc-ntp-roc-profiles
           - carc-epa-iris-assessments
-        measured: "81/234 CAS citations in 187 profiles are in the IRIS list (80 of 230 distinct numbers, from 69 profiles); 51 matched IRIS rows give a tumor site; in 19/20 read pairs the IRIS chemical is the profile's substance or a member of its class, and 1 is a substance the profile only mentions (evidence/2026-11-29/carc_handcheck.json)"
-        mode: declared
+        measured: "81/234 CAS citations in 187 profiles are in the IRIS list (80 of 230 distinct numbers, from 69 profiles); 51 matched IRIS rows give a tumor site; in 19/20 read pairs the IRIS chemical is the profile's substance or a member of its class, and 1 is a substance the profile only mentions (the 1-Bromopropane profile cites bromoform, 75-25-2) (evidence/2026-11-29/carc_handcheck.json). The script reads every CAS number in a profile, not only the subject's, so the join proposes links for review and never links automatically (Codex review of 8e18836, 2026-12-05)."
+        mode: candidate
         reviewed:
           correct: 19
           checked: 20
