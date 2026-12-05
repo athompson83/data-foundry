@@ -36,8 +36,12 @@ for e in ents:
     ss[e["id"]] = {"name": e["name"].split(" | ")[0], "entity": d.get("entity") or {}, "asmts": d.get("asmts") or []}
 latest = {}
 docs = 0
+# The servlet answers about one call every 3 s, so the newest assessment's detail is read for a seeded sample of 150
+# stocks (every entity's assessment list is read in full above).
+random.seed(20261205)
+detail_ids = set(random.sample(sorted(k for k, v in ss.items() if v["asmts"]), 150))
 for eid, v in ss.items():
-    if not v["asmts"]:
+    if eid not in detail_ids:
         continue
     a = max(v["asmts"], key=lambda x: (int(x.get("as_year") or 0), int(x["assessment_id"])))
     d = sis(f"ss_asmt_{a['assessment_id']}.json", {"method": "getAsmtById", "entityId": eid, "asmtId": a["assessment_id"]})
@@ -45,7 +49,7 @@ for eid, v in ss.items():
     rec["_doc_titles"] = [x.get("fl_title") for x in d.get("docList") or []]
     docs += len(rec["_doc_titles"])
     latest[eid] = rec
-years = collections.Counter(int(r.get("as_year") or 0) for r in latest.values())
+years = collections.Counter(max(int(a.get("as_year") or 0) for a in v["asmts"]) for v in ss.values() if v["asmts"])
 all_asmt_years = collections.Counter(int(a.get("as_year") or 0) for v in ss.values() for a in v["asmts"])
 out["noaa_stocksmart"] = {
     "entities": len(ents), "entities_with_assessments": sum(1 for v in ss.values() if v["asmts"]),
@@ -54,6 +58,7 @@ out["noaa_stocksmart"] = {
     "assessments_by_year_recent": {y: all_asmt_years[y] for y in sorted(all_asmt_years) if y >= 2022},
     "by_science_center": dict(collections.Counter(v["entity"].get("sc_name") for v in ss.values()).most_common()),
     "by_jurisdiction_top": collections.Counter(v["entity"].get("jur_name") for v in ss.values()).most_common(12),
+    "detail_sample_size": len(latest),
     "latest_assessment_year_counts_recent": {y: years[y] for y in sorted(years) if y >= 2022},
     "latest_with_b_bmsy_ratio": sum(1 for r in latest.values() if r.get("as_b_bmsy_ratio")),
     "latest_with_f_fmsy_ratio": sum(1 for r in latest.values() if r.get("as_f_fmsy_ratio")),
