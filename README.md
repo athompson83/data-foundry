@@ -70,6 +70,7 @@ packages/recall-structuring/  Deterministic structuring of FDA recall text: geog
 packages/product-recall-structuring/  CPSC and Health Canada recall structuring: models, GTINs, units, hazards, declared links (ADR-0016)
 packages/equipment-model-structuring/  ENERGY STAR model listings: brand/model keys, patterns, GTINs, trades, markets (equipment_model)
 packages/vehicle-recall-structuring/  Transport Canada VRDB recalls: typed rows grouped by recall, issue/risk/remedy split, verbatim columns
+packages/drug-price-structuring/  CMS NADAC weekly drug prices: NDC 5-4-2, exact decimal prices, units, rate-setting classes, explanation codes
 packages/api-keys/           Minting and verifying API credentials. Web Crypto only
 packages/access-auth/        Shared DB bearer-key, tenant and one-vertical authorization
 packages/billing/            Self-service plans, Stripe REST client and webhook signatures (ADR-0014)
