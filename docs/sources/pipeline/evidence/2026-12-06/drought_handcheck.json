@@ -1,0 +1,454 @@
+{
+ "run_date": "2026-12-06",
+ "ncei_drought_to_usdm": {
+  "join": "Storm Events Drought forecast zone -> county FIPS (NWS zone-county correlation file bp16ap26) = USDM county FIPS, weeks from 6 days before the event begin to its end",
+  "sample": "random.seed(40) sample of 20 from the 40 evenly spaced rows in drought_measure.json",
+  "checked": 20,
+  "correct": 20,
+  "usdm_d2_or_worse_in_window": 19,
+  "pairs": [
+   {
+    "begin": "2026-04-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "47147"
+    ],
+    "cz_name": "ROBERTSON",
+    "end": "2026-04-30",
+    "event_id": "1322397",
+    "max_d2": 100.0,
+    "max_d3": 100.0,
+    "state": "TENNESSEE",
+    "usdm_county_names": [
+     "Robertson County, TN"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z007",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-04-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "54079"
+    ],
+    "cz_name": "PUTNAM",
+    "end": "2026-04-30",
+    "event_id": "1330465",
+    "max_d2": 0,
+    "max_d3": 0,
+    "state": "WEST VIRGINIA",
+    "usdm_county_names": [
+     "Putnam County, WV"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z014",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name; USDM shows no D2 or worse for that county in the event window, so the two sources disagree on severity (the link itself is right)",
+    "usdm_d2_or_worse_in_window": false
+   },
+   {
+    "begin": "2026-05-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "45047"
+    ],
+    "cz_name": "GREENWOOD",
+    "end": "2026-05-31",
+    "event_id": "1344190",
+    "max_d2": 100.0,
+    "max_d3": 100.0,
+    "state": "SOUTH CAROLINA",
+    "usdm_county_names": [
+     "Greenwood County, SC"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z019",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2025-01-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "48265"
+    ],
+    "cz_name": "KERR",
+    "end": "2025-01-31",
+    "event_id": "1230390",
+    "max_d2": 96.75,
+    "max_d3": 63.14,
+    "state": "TEXAS",
+    "usdm_county_names": [
+     "Kerr County, TX"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z186",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-04-14",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "01047"
+    ],
+    "cz_name": "DALLAS",
+    "end": "2026-04-30",
+    "event_id": "1325015",
+    "max_d2": 100.0,
+    "max_d3": 63.35,
+    "state": "ALABAMA",
+    "usdm_county_names": [
+     "Dallas County, AL"
+    ],
+    "weeks_in_window": 3,
+    "zone_or_county": "Z040",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-06-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "12099"
+    ],
+    "cz_name": "COASTAL PALM BEACH COUNTY",
+    "end": "2026-06-30",
+    "event_id": "1355012",
+    "max_d2": 87.23,
+    "max_d3": 30.41,
+    "state": "FLORIDA",
+    "usdm_county_names": [
+     "Palm Beach County, FL"
+    ],
+    "weeks_in_window": 6,
+    "zone_or_county": "Z168",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2025-10-01",
+    "counties": 2,
+    "counties_in_usdm": 2,
+    "county_fips": [
+     "49019",
+     "49047"
+    ],
+    "cz_name": "TAVAPUTS PLATEAU",
+    "end": "2025-10-31",
+    "event_id": "1296845",
+    "max_d2": 100.0,
+    "max_d3": 86.32,
+    "state": "UTAH",
+    "usdm_county_names": [
+     "Uintah County, UT",
+     "Grand County, UT"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z025",
+    "verdict": "correct",
+    "note": "the NWS zone lies within the mapped USDM county or counties",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2025-03-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "46035"
+    ],
+    "cz_name": "DAVISON",
+    "end": "2025-03-31",
+    "event_id": "1253881",
+    "max_d2": 100.0,
+    "max_d3": 0,
+    "state": "SOUTH DAKOTA",
+    "usdm_county_names": [
+     "Davison County, SD"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z059",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-04-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "48405"
+    ],
+    "cz_name": "SAN AUGUSTINE",
+    "end": "2026-04-30",
+    "event_id": "1332717",
+    "max_d2": 73.15,
+    "max_d3": 2.91,
+    "state": "TEXAS",
+    "usdm_county_names": [
+     "San Augustine County, TX"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z166",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-04-14",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "21055"
+    ],
+    "cz_name": "CRITTENDEN",
+    "end": "2026-04-30",
+    "event_id": "1331115",
+    "max_d2": 67.45,
+    "max_d3": 9.18,
+    "state": "KENTUCKY",
+    "usdm_county_names": [
+     "Crittenden County, KY"
+    ],
+    "weeks_in_window": 3,
+    "zone_or_county": "Z010",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-05-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "54039"
+    ],
+    "cz_name": "KANAWHA",
+    "end": "2026-05-31",
+    "event_id": "1335627",
+    "max_d2": 100.0,
+    "max_d3": 0,
+    "state": "WEST VIRGINIA",
+    "usdm_county_names": [
+     "Kanawha County, WV"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z015",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-01-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "35035"
+    ],
+    "cz_name": "SOUTHEAST TULAROSA BASIN",
+    "end": "2026-01-31",
+    "event_id": "1306112",
+    "max_d2": 65.54,
+    "max_d3": 0,
+    "state": "NEW MEXICO",
+    "usdm_county_names": [
+     "Otero County, NM"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z429",
+    "verdict": "correct",
+    "note": "the NWS zone lies within the mapped USDM county or counties",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2025-11-18",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "55041"
+    ],
+    "cz_name": "FOREST",
+    "end": "2025-11-30",
+    "event_id": "1301025",
+    "max_d2": 61.04,
+    "max_d3": 0,
+    "state": "WISCONSIN",
+    "usdm_county_names": [
+     "Forest County, WI"
+    ],
+    "weeks_in_window": 2,
+    "zone_or_county": "Z011",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-07-28",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "27083"
+    ],
+    "cz_name": "LYON",
+    "end": "2026-07-31",
+    "event_id": "1352221",
+    "max_d2": 3.07,
+    "max_d3": 0,
+    "state": "MINNESOTA",
+    "usdm_county_names": [
+     "Lyon County, MN"
+    ],
+    "weeks_in_window": 1,
+    "zone_or_county": "Z072",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2025-02-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "46097"
+    ],
+    "cz_name": "MINER",
+    "end": "2025-02-28",
+    "event_id": "1230497",
+    "max_d2": 25.5,
+    "max_d3": 0,
+    "state": "SOUTH DAKOTA",
+    "usdm_county_names": [
+     "Miner County, SD"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z054",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-03-24",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "47053"
+    ],
+    "cz_name": "GIBSON",
+    "end": "2026-03-31",
+    "event_id": "1323753",
+    "max_d2": 63.7,
+    "max_d3": 0,
+    "state": "TENNESSEE",
+    "usdm_county_names": [
+     "Gibson County, TN"
+    ],
+    "weeks_in_window": 2,
+    "zone_or_county": "Z020",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-03-03",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "31047"
+    ],
+    "cz_name": "DAWSON",
+    "end": "2026-03-31",
+    "event_id": "1331291",
+    "max_d2": 100.0,
+    "max_d3": 56.76,
+    "state": "NEBRASKA",
+    "usdm_county_names": [
+     "Dawson County, NE"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z060",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2025-01-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "27005"
+    ],
+    "cz_name": "EAST BECKER",
+    "end": "2025-01-31",
+    "event_id": "1239068",
+    "max_d2": 19.35,
+    "max_d3": 0,
+    "state": "MINNESOTA",
+    "usdm_county_names": [
+     "Becker County, MN"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z028",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2025-05-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "48177"
+    ],
+    "cz_name": "GONZALES",
+    "end": "2025-05-31",
+    "event_id": "1265447",
+    "max_d2": 100.0,
+    "max_d3": 83.39,
+    "state": "TEXAS",
+    "usdm_county_names": [
+     "Gonzales County, TX"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z223",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   },
+   {
+    "begin": "2026-02-01",
+    "counties": 1,
+    "counties_in_usdm": 1,
+    "county_fips": [
+     "12037"
+    ],
+    "cz_name": "COASTAL FRANKLIN",
+    "end": "2026-02-28",
+    "event_id": "1311769",
+    "max_d2": 100.0,
+    "max_d3": 100.0,
+    "state": "FLORIDA",
+    "usdm_county_names": [
+     "Franklin County, FL"
+    ],
+    "weeks_in_window": 5,
+    "zone_or_county": "Z115",
+    "verdict": "correct",
+    "note": "the NWS zone maps to the USDM county of the same name",
+    "usdm_d2_or_worse_in_window": true
+   }
+  ]
+ }
+}
