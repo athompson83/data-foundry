@@ -1,0 +1,604 @@
+{
+ "run_date": "2026-12-06",
+ "method": "Seeded (random.Random(20261206)) samples from secur_measure.json; verdict by comparing names, tickers and, for Wikidata, the ISIN country prefix.",
+ "wikidata_cik_to_sec": {
+  "mode": "declared (SEC CIK)",
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "cik": 14930,
+    "qid": "Q994153",
+    "sec_exchange": "NYSE",
+    "sec_name": "BRUNSWICK CORP",
+    "sec_tickers": [
+     "BC",
+     "BC-PC"
+    ],
+    "wikidata_isin": "US1170431092",
+    "wikidata_label": "Brunswick Corporation",
+    "wikidata_tickers": [
+     "BC"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 935419,
+    "qid": "Q7331170",
+    "sec_exchange": "Nasdaq",
+    "sec_name": "RCI HOSPITALITY HOLDINGS, INC.",
+    "sec_tickers": [
+     "RICK"
+    ],
+    "wikidata_isin": "US74934Q1085",
+    "wikidata_label": "RCI Hospitality Holdings",
+    "wikidata_tickers": [
+     "RICK"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 1412408,
+    "qid": "Q7188106",
+    "sec_exchange": "NYSE",
+    "sec_name": "Phreesia, Inc.",
+    "sec_tickers": [
+     "PHR"
+    ],
+    "wikidata_isin": "US71944F1066",
+    "wikidata_label": "Phreesia Inc.",
+    "wikidata_tickers": [
+     "PHR"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 88205,
+    "qid": "Q2207629",
+    "sec_exchange": "NYSE",
+    "sec_name": "SPX Technologies, Inc.",
+    "sec_tickers": [
+     "SPXC"
+    ],
+    "wikidata_isin": "US7846351044",
+    "wikidata_label": "SPX Technologies",
+    "wikidata_tickers": [
+     "SPXC"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 1114700,
+    "qid": "Q3118234",
+    "sec_exchange": "Nasdaq",
+    "sec_name": "GRUPO FINANCIERO GALICIA SA",
+    "sec_tickers": [
+     "GGAL"
+    ],
+    "wikidata_isin": "US3999091008",
+    "wikidata_label": "Galicia Financial Group",
+    "wikidata_tickers": [
+     "GGAL"
+    ],
+    "verdict": "correct",
+    "reason": "same company; English label translates Grupo Financiero Galicia"
+   },
+   {
+    "cik": 1446847,
+    "qid": "Q16997309",
+    "sec_exchange": "Nasdaq",
+    "sec_name": "IRONWOOD PHARMACEUTICALS INC",
+    "sec_tickers": [
+     "IRWD"
+    ],
+    "wikidata_isin": "US46333X1081",
+    "wikidata_label": "Ironwood Pharmaceuticals",
+    "wikidata_tickers": [
+     "IRWD"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 1538263,
+    "qid": "Q16995776",
+    "sec_exchange": "NYSE",
+    "sec_name": "HomeTrust Bancshares, Inc.",
+    "sec_tickers": [
+     "HTB"
+    ],
+    "wikidata_isin": null,
+    "wikidata_label": "HomeTrust Bancshares",
+    "wikidata_tickers": [
+     "HTBI"
+    ],
+    "verdict": "correct",
+    "reason": "same company; Wikidata ticker HTBI is the earlier Nasdaq symbol, SEC lists HTB (NYSE)"
+   },
+   {
+    "cik": 835403,
+    "qid": "Q161140",
+    "sec_exchange": "NYSE",
+    "sec_name": "DIAGEO PLC",
+    "sec_tickers": [
+     "DEO",
+     "DGEAF"
+    ],
+    "wikidata_isin": "GB0002374006",
+    "wikidata_label": "Diageo",
+    "wikidata_tickers": [
+     "DEO",
+     "DGE"
+    ],
+    "verdict": "correct",
+    "reason": "same company; SEC ticker DEO matches one Wikidata ticker"
+   },
+   {
+    "cik": 917273,
+    "qid": "Q1196745",
+    "sec_exchange": "Nasdaq",
+    "sec_name": "RAMBUS INC",
+    "sec_tickers": [
+     "RMBS"
+    ],
+    "wikidata_isin": "US7509171069",
+    "wikidata_label": "Rambus",
+    "wikidata_tickers": [
+     "RMBS"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 1006837,
+    "qid": "Q7243710",
+    "sec_exchange": "NYSE",
+    "sec_name": "INNOVATE Corp.",
+    "sec_tickers": [
+     "VATE"
+    ],
+    "wikidata_isin": "US45784J3032",
+    "wikidata_label": "Innovate Corp.",
+    "wikidata_tickers": [
+     "HCHC"
+    ],
+    "verdict": "correct",
+    "reason": "same company; Wikidata ticker HCHC is the HC2 Holdings symbol before the rename to INNOVATE (VATE)"
+   },
+   {
+    "cik": 1637459,
+    "qid": "Q19681433",
+    "sec_exchange": "NYSE",
+    "sec_name": "Kraft Heinz Co",
+    "sec_tickers": [
+     "KHC"
+    ],
+    "wikidata_isin": "US5007541064",
+    "wikidata_label": "Kraft Heinz",
+    "wikidata_tickers": [
+     "KHC"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 1038143,
+    "qid": "Q1431486",
+    "sec_exchange": "OTC",
+    "sec_name": "ORANGE",
+    "sec_tickers": [
+     "FNCTF",
+     "ORANY"
+    ],
+    "wikidata_isin": "FR0000133308",
+    "wikidata_label": "Orange",
+    "wikidata_tickers": [
+     "ORAN",
+     "ORA"
+    ],
+    "verdict": "correct",
+    "reason": "same company (Orange SA); Wikidata gives the Euronext/NYSE symbols, SEC the OTC ADR symbols"
+   },
+   {
+    "cik": 1434316,
+    "qid": "Q30287119",
+    "sec_exchange": "Nasdaq",
+    "sec_name": "FATE THERAPEUTICS INC",
+    "sec_tickers": [
+     "FATE"
+    ],
+    "wikidata_isin": "US31189P1021",
+    "wikidata_label": "Fate Therapeutics",
+    "wikidata_tickers": [],
+    "verdict": "correct",
+    "reason": "same company; Wikidata item has no ticker qualifier"
+   },
+   {
+    "cik": 74260,
+    "qid": "Q7084833",
+    "sec_exchange": "NYSE",
+    "sec_name": "OLD REPUBLIC INTERNATIONAL CORP",
+    "sec_tickers": [
+     "ORI"
+    ],
+    "wikidata_isin": "US6802231042",
+    "wikidata_label": "Old Republic International",
+    "wikidata_tickers": [
+     "ORI"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 1049521,
+    "qid": "Q6818651",
+    "sec_exchange": "Nasdaq",
+    "sec_name": "MERCURY SYSTEMS INC",
+    "sec_tickers": [
+     "MRCY"
+    ],
+    "wikidata_isin": "US5893781089",
+    "wikidata_label": "Mercury Systems",
+    "wikidata_tickers": [
+     "MRCY"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 74208,
+    "qid": "Q27988153",
+    "sec_exchange": "NYSE",
+    "sec_name": "UDR, Inc.",
+    "sec_tickers": [
+     "UDR"
+    ],
+    "wikidata_isin": "US9026531049",
+    "wikidata_label": "UDR",
+    "wikidata_tickers": [
+     "UDR"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 25232,
+    "qid": "Q5178840",
+    "sec_exchange": "NYSE",
+    "sec_name": "COUSINS PROPERTIES INC",
+    "sec_tickers": [
+     "CUZ"
+    ],
+    "wikidata_isin": "US2227955026",
+    "wikidata_label": "Cousins Properties",
+    "wikidata_tickers": [
+     "CUZ"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 1786842,
+    "qid": "Q101209850",
+    "sec_exchange": "NYSE",
+    "sec_name": "Vontier Corp",
+    "sec_tickers": [
+     "VNT"
+    ],
+    "wikidata_isin": "US9288811014",
+    "wikidata_label": "Vontier",
+    "wikidata_tickers": [
+     "VNT"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   },
+   {
+    "cik": 1514416,
+    "qid": "Q4854759",
+    "sec_exchange": "Nasdaq",
+    "sec_name": "Bandwidth Inc.",
+    "sec_tickers": [
+     "BAND"
+    ],
+    "wikidata_isin": "US05988J1034",
+    "wikidata_label": "Bandwidth.com",
+    "wikidata_tickers": [
+     "BAND"
+    ],
+    "verdict": "correct",
+    "reason": "same company; Wikidata label is the former name Bandwidth.com"
+   },
+   {
+    "cik": 4457,
+    "qid": "Q106221634",
+    "sec_exchange": "NYSE",
+    "sec_name": "U-Haul Holding Co /NV/",
+    "sec_tickers": [
+     "UHAL",
+     "UHAL-B"
+    ],
+    "wikidata_isin": null,
+    "wikidata_label": "U-Haul Holding Company",
+    "wikidata_tickers": [
+     "UHAL",
+     "UHAL.B"
+    ],
+    "verdict": "correct",
+    "reason": "same company: name and ticker agree"
+   }
+  ]
+ },
+ "openfigi_ticker_to_sec": {
+  "mode": "candidate (ticker on a US exchange)",
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "cik": 2101411,
+    "ticker": "SAIQ",
+    "sec_name": "WISeSat.Space Holdings Corp.",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG025M79MX2",
+    "composite": "BBG025M79MX2",
+    "share_class": "BBG025M79N15",
+    "figi_name": "WISESAT SPACE HOLDINGS CORP",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 1781753,
+    "ticker": "DAO",
+    "sec_name": "Youdao, Inc.",
+    "sec_exchange": "NYSE",
+    "figi": "BBG00L7QDHC3",
+    "composite": "BBG00L7QDHC3",
+    "share_class": "BBG00L7QDHD2",
+    "figi_name": "YOUDAO INC - ADR",
+    "security_type": "ADR",
+    "verdict": "correct",
+    "reason": "same issuer; the FIGI is the ADR the SEC ticker trades as"
+   },
+   {
+    "cik": 1854587,
+    "ticker": "CLBT",
+    "sec_name": "Cellebrite DI Ltd.",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG000BK00N6",
+    "composite": "BBG000BK00N6",
+    "share_class": "BBG001SCL2J2",
+    "figi_name": "CELLEBRITE DI LTD",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 702165,
+    "ticker": "NSC",
+    "sec_name": "NORFOLK SOUTHERN CORP",
+    "sec_exchange": "NYSE",
+    "figi": "BBG000BQ5DS5",
+    "composite": "BBG000BQ5DS5",
+    "share_class": "BBG001S5TQJ6",
+    "figi_name": "NORFOLK SOUTHERN CORP",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 1050441,
+    "ticker": "EGBN",
+    "sec_name": "EAGLE BANCORP INC",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG000C3HB24",
+    "composite": "BBG000C3HB24",
+    "share_class": "BBG001SBX1Z5",
+    "figi_name": "EAGLE BANCORP INC",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 1677250,
+    "ticker": "ZTO",
+    "sec_name": "ZTO Express (Cayman) Inc.",
+    "sec_exchange": "NYSE",
+    "figi": "BBG00DY7QWH1",
+    "composite": "BBG00DY7QWH1",
+    "share_class": "BBG00DY7QWJ9",
+    "figi_name": "ZTO EXPRESS CAYMAN INC-ADR",
+    "security_type": "ADR",
+    "verdict": "correct",
+    "reason": "same issuer; the FIGI is the ADR the SEC ticker trades as"
+   },
+   {
+    "cik": 907242,
+    "ticker": "MCRI",
+    "sec_name": "MONARCH CASINO & RESORT INC",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG000BJ0932",
+    "composite": "BBG000BJ0932",
+    "share_class": "BBG001S7DVP1",
+    "figi_name": "MONARCH CASINO & RESORT INC",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 1638290,
+    "ticker": "MCFT",
+    "sec_name": "MasterCraft Boat Holdings, Inc.",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG002ZYLPN8",
+    "composite": "BBG002ZYLPN8",
+    "share_class": "BBG002ZYLPP6",
+    "figi_name": "MASTERCRAFT BOAT HOLDINGS IN",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 2109876,
+    "ticker": "MCAHR",
+    "sec_name": "Mountain Crest Acquisition 6 Corp.",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG021GMVZP0",
+    "composite": "BBG021GMVZP0",
+    "share_class": "BBG021GMW0M9",
+    "figi_name": "MOUNTAIN CREST ACQUISITION 6",
+    "security_type": "Right",
+    "verdict": "correct",
+    "reason": "same issuer; the ticker names its right, not the common stock"
+   },
+   {
+    "cik": 1306965,
+    "ticker": "SHEL",
+    "sec_name": "Shell plc",
+    "sec_exchange": "NYSE",
+    "figi": "BBG0147BN6G2",
+    "composite": "BBG0147BN6G2",
+    "share_class": "BBG0147BN6H1",
+    "figi_name": "SHELL PLC-ADR",
+    "security_type": "ADR",
+    "verdict": "correct",
+    "reason": "same issuer; the FIGI is the ADR the SEC ticker trades as"
+   },
+   {
+    "cik": 1835632,
+    "ticker": "MRVL",
+    "sec_name": "Marvell Technology, Inc.",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG00ZXBJ153",
+    "composite": "BBG00ZXBJ153",
+    "share_class": "BBG00ZXBJ162",
+    "figi_name": "MARVELL TECHNOLOGY INC",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 1835268,
+    "ticker": "CNTB",
+    "sec_name": "Connect Biopharma Holdings Ltd",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG00ZGYNJ49",
+    "composite": "BBG00ZGYNJ49",
+    "share_class": "BBG00ZGYNJZ5",
+    "figi_name": "CONNECT BIOPHARMA HOLDINGS L",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 100885,
+    "ticker": "UNP",
+    "sec_name": "UNION PACIFIC CORP",
+    "sec_exchange": "NYSE",
+    "figi": "BBG000BW3299",
+    "composite": "BBG000BW3299",
+    "share_class": "BBG001S5X2M0",
+    "figi_name": "UNION PACIFIC CORP",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 2100704,
+    "ticker": "EWAVR",
+    "sec_name": "East West Ave Acquisition Corp.",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG023NZ20Q7",
+    "composite": "BBG023NZ20Q7",
+    "share_class": "BBG023NZ21N8",
+    "figi_name": "EAST WEST AVE ACQUIS- RIGHTS",
+    "security_type": "Right",
+    "verdict": "correct",
+    "reason": "same issuer; the ticker names its right, not the common stock"
+   },
+   {
+    "cik": 1511337,
+    "ticker": "RLJ",
+    "sec_name": "RLJ Lodging Trust",
+    "sec_exchange": "NYSE",
+    "figi": "BBG001HPC9F4",
+    "composite": "BBG001HPC9F4",
+    "share_class": "BBG001V0BJV4",
+    "figi_name": "RLJ LODGING TRUST",
+    "security_type": "REIT",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 1786909,
+    "ticker": "SBSW",
+    "sec_name": "Sibanye Stillwater Ltd",
+    "sec_exchange": "NYSE",
+    "figi": "BBG00RRGP445",
+    "composite": "BBG00RRGP445",
+    "share_class": "BBG00RRGP4W4",
+    "figi_name": "SIBANYE-STILLWATER LTD-ADR",
+    "security_type": "ADR",
+    "verdict": "correct",
+    "reason": "same issuer; the FIGI is the ADR the SEC ticker trades as"
+   },
+   {
+    "cik": 1005101,
+    "ticker": "MGLD",
+    "sec_name": "Marygold Companies, Inc.",
+    "sec_exchange": "NYSE",
+    "figi": "BBG000BJR7D6",
+    "composite": "BBG000BJR7D6",
+    "share_class": "BBG001S8P449",
+    "figi_name": "MARYGOLD COMPANIES INC/THE",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 2108164,
+    "ticker": "PONO",
+    "sec_name": "Pono Capital Four, Inc.",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG01ZZWN6L0",
+    "composite": "BBG01ZZWN6L0",
+    "share_class": "BBG01ZZWN7H3",
+    "figi_name": "PONO CAPITAL FOUR INC-A",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 1083446,
+    "ticker": "ASTH",
+    "sec_name": "Astrana Health, Inc.",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG000H7ZK57",
+    "composite": "BBG000H7ZK57",
+    "share_class": "BBG001S96MS2",
+    "figi_name": "ASTRANA HEALTH INC",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   },
+   {
+    "cik": 1095981,
+    "ticker": "CNSY",
+    "sec_name": "CERENOME, INC.",
+    "sec_exchange": "Nasdaq",
+    "figi": "BBG000C1Z086",
+    "composite": "BBG000C1Z086",
+    "share_class": "BBG001SFQL35",
+    "figi_name": "CERENOME INC",
+    "security_type": "Common Stock",
+    "verdict": "correct",
+    "reason": "same issuer and security: OpenFIGI name matches the SEC name"
+   }
+  ],
+  "outside_the_20": "AENTW returns a warrant named ADARA ACQUISITION CL A -CW26: the SPAC that became Alliance Entertainment, so the FIGI is the right security under its pre-merger name; 5 of 50 tickers returned no FIGI (PCG-PE, PEB-PF preferreds and WENC-UN, SOUL-UN units written with a hyphen suffix, SAY notes)."
+ }
+}

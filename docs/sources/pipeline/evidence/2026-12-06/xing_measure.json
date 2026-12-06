@@ -1,0 +1,1082 @@
+{
+ "caltrans": {
+  "distance_km_p50": 0.002,
+  "distance_km_p90": 0.036,
+  "distinct_valid_dot_numbers": 8378,
+  "dot_number_in_fra_inventory": 8360,
+  "fra_open_california_ids_not_in_state_layer": 2907,
+  "grade_type": [
+   [
+    "At Grade",
+    7852
+   ],
+   [
+    "Roadway Above Track",
+    1336
+   ],
+   [
+    "Roadway Below Track",
+    1237
+   ],
+   [
+    "Track above Track",
+    48
+   ],
+   [
+    "Track at grade with Track",
+    5
+   ]
+  ],
+  "license_id": "cc-by",
+  "license_title": "Creative Commons Attribution",
+  "license_url": "http://www.opendefinition.org/licenses/cc-by",
+  "metadata_modified": "2026-11-25T10:10:36.518787",
+  "organization": "Caltrans",
+  "resolved_fra_closed_yes_but_state_open": 706,
+  "resolved_fra_state_california": 8355,
+  "resolved_with_form57_incident_since_2015": 1079,
+  "rows": 10478,
+  "status": [
+   [
+    "Open",
+    10478
+   ]
+  ],
+  "warning_devices": [
+   [
+    "1. None/Other/Unknown",
+    4026
+   ],
+   [
+    "5. Gates",
+    3711
+   ],
+   [
+    "2. Passive",
+    1856
+   ],
+   [
+    "4. Flashers",
+    621
+   ],
+   [
+    "3. Traffic Signals",
+    254
+   ],
+   [
+    null,
+    10
+   ]
+  ],
+  "with_both_coordinates": 8320,
+  "with_cpuc_number": 10478,
+  "with_dot_number_raw": 10474,
+  "with_valid_dot_number": 8434,
+  "within_0_5_km": 7942
+ },
+ "deldot": {
+  "distance_km_p50": 0.002,
+  "distinct_valid_dot_numbers": 701,
+  "dot_number_in_fra_inventory": 701,
+  "esri_endpoint": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Transportation/DE_Multimodal/MapServer/19",
+  "newest_date": "2026-01-19",
+  "resolved_fra_closed_yes": 210,
+  "resolved_fra_state_delaware": 698,
+  "rows": 744,
+  "rows_updated_at_epoch": 1788584174,
+  "rr_company": [
+   [
+    "DCR",
+    357
+   ],
+   [
+    "NS",
+    117
+   ],
+   [
+    "CSXT",
+    57
+   ],
+   [
+    "Amtrak",
+    52
+   ],
+   [
+    "EastPenn",
+    34
+   ],
+   [
+    "WWRR",
+    31
+   ],
+   [
+    "MDDE",
+    27
+   ],
+   [
+    "MTA",
+    18
+   ]
+  ],
+  "with_both_coordinates": 682,
+  "with_remarks": 0,
+  "with_valid_dot_number": 701,
+  "within_0_5_km": 607
+ },
+ "fetched": {
+  "caltrans_ckan.json": {
+   "bytes": 10987,
+   "sha256": "5176aa217a508644c45bd3a70dc8647b555535a72f73e56fbdf7e587cbc4c2a2",
+   "url": "https://data.ca.gov/api/3/action/package_show?id=highway-rail-crossing"
+  },
+  "caltrans_xing_0.json": {
+   "bytes": 797852,
+   "sha256": "4eda2bf7c4207c3bb585ffdf6db764655b21f031143c30dc2926667d57e1d43b",
+   "url": "https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHrailroad/Highway_Rail_Crossing/FeatureServer/0/query?where=1%3D1&outFields=DOT_Crossing_Number%2CCPUC_Crossing_Number%2CRSSIMS_Crossing_ID%2CRoadway_Name%2CCity_or_Town%2CCounty%2CCrossing_Status%2CGrade_Type%2CPrivate_Crossing%2CPrimary_Operating_Rail_Org%2CLatitude%2CLongitude%2CWarning_Devices_Category&returnGeometry=false&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&f=json"
+  },
+  "caltrans_xing_10000.json": {
+   "bytes": 193912,
+   "sha256": "d7ec077e5637f4268ae9c69b8ba3e63e095118713c29371401f13e924d28b2fa",
+   "url": "https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHrailroad/Highway_Rail_Crossing/FeatureServer/0/query?where=1%3D1&outFields=DOT_Crossing_Number%2CCPUC_Crossing_Number%2CRSSIMS_Crossing_ID%2CRoadway_Name%2CCity_or_Town%2CCounty%2CCrossing_Status%2CGrade_Type%2CPrivate_Crossing%2CPrimary_Operating_Rail_Org%2CLatitude%2CLongitude%2CWarning_Devices_Category&returnGeometry=false&orderByFields=OBJECTID&resultOffset=10000&resultRecordCount=2000&f=json"
+  },
+  "caltrans_xing_2000.json": {
+   "bytes": 822286,
+   "sha256": "bb24036791f7c221f53911f5b19fdbcc221c0586f567b296b0b0a29bc902f1eb",
+   "url": "https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHrailroad/Highway_Rail_Crossing/FeatureServer/0/query?where=1%3D1&outFields=DOT_Crossing_Number%2CCPUC_Crossing_Number%2CRSSIMS_Crossing_ID%2CRoadway_Name%2CCity_or_Town%2CCounty%2CCrossing_Status%2CGrade_Type%2CPrivate_Crossing%2CPrimary_Operating_Rail_Org%2CLatitude%2CLongitude%2CWarning_Devices_Category&returnGeometry=false&orderByFields=OBJECTID&resultOffset=2000&resultRecordCount=2000&f=json"
+  },
+  "caltrans_xing_4000.json": {
+   "bytes": 804857,
+   "sha256": "d602bb96a6723c489e567dce165c220228e0154b3a8fbed17e9a68782baa8dee",
+   "url": "https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHrailroad/Highway_Rail_Crossing/FeatureServer/0/query?where=1%3D1&outFields=DOT_Crossing_Number%2CCPUC_Crossing_Number%2CRSSIMS_Crossing_ID%2CRoadway_Name%2CCity_or_Town%2CCounty%2CCrossing_Status%2CGrade_Type%2CPrivate_Crossing%2CPrimary_Operating_Rail_Org%2CLatitude%2CLongitude%2CWarning_Devices_Category&returnGeometry=false&orderByFields=OBJECTID&resultOffset=4000&resultRecordCount=2000&f=json"
+  },
+  "caltrans_xing_6000.json": {
+   "bytes": 805973,
+   "sha256": "b8b0efc7e9660be694238815afe0e99b40b66187c10b6828fe71baffe61b9a54",
+   "url": "https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHrailroad/Highway_Rail_Crossing/FeatureServer/0/query?where=1%3D1&outFields=DOT_Crossing_Number%2CCPUC_Crossing_Number%2CRSSIMS_Crossing_ID%2CRoadway_Name%2CCity_or_Town%2CCounty%2CCrossing_Status%2CGrade_Type%2CPrivate_Crossing%2CPrimary_Operating_Rail_Org%2CLatitude%2CLongitude%2CWarning_Devices_Category&returnGeometry=false&orderByFields=OBJECTID&resultOffset=6000&resultRecordCount=2000&f=json"
+  },
+  "caltrans_xing_8000.json": {
+   "bytes": 793686,
+   "sha256": "5b16b0ed8b5667f9c04d94e985557981a93e690ee2a8ae657a60aaf4dd2b8c59",
+   "url": "https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHrailroad/Highway_Rail_Crossing/FeatureServer/0/query?where=1%3D1&outFields=DOT_Crossing_Number%2CCPUC_Crossing_Number%2CRSSIMS_Crossing_ID%2CRoadway_Name%2CCity_or_Town%2CCounty%2CCrossing_Status%2CGrade_Type%2CPrivate_Crossing%2CPrimary_Operating_Rail_Org%2CLatitude%2CLongitude%2CWarning_Devices_Category&returnGeometry=false&orderByFields=OBJECTID&resultOffset=8000&resultRecordCount=2000&f=json"
+  },
+  "deldot_meta.json": {
+   "bytes": 20707,
+   "sha256": "cf7d70abb4c6800201e1893726407923482d485db4c9f4e28bee3c98e28bc188",
+   "url": "https://data.delaware.gov/api/views/uryq-y4vw.json"
+  },
+  "deldot_xing.json": {
+   "bytes": 243664,
+   "sha256": "6d9510442112468c63192576c67fa4c49f3014b4c3c636a546fa963a2ba1aca4",
+   "url": "https://data.delaware.gov/resource/uryq-y4vw.json?$limit=50000"
+  },
+  "fra57_count.json": {
+   "bytes": 143,
+   "sha256": "651cab05565d477da2d4d35eabf8a8592190ef7dedd15feb3587a7d32795e7f5",
+   "url": "https://data.transportation.gov/resource/7wn6-i5b9.json?%24select=count%28%2A%29+AS+n%2C+count%28distinct+gradecrossingid%29+AS+crossings%2C+min%28date%29+AS+oldest%2C+max%28date%29+AS+newest%2C+sum%28totalkilledform57%29+AS+killed%2C+sum%28totalinjuredform57%29+AS+injured&%24limit=5000"
+  },
+  "fra57_ids.csv": {
+   "bytes": 1216017,
+   "sha256": "df73d54e5f8b167f97de7acfb0bc085d7c4fc088782f3d2b8e04582f074f1a6c",
+   "url": "https://data.transportation.gov/resource/7wn6-i5b9.csv?%24select=reportkey%2Cgradecrossingid%2Cyear%2Cstatename&%24where=year+%3E%3D+%272015%27&%24limit=200000"
+  },
+  "fra57_meta.json": {
+   "bytes": 199083,
+   "sha256": "6b20ef1c3346a2abccbb0ce5d62f4224b794875e8d77f3b1c665949b212eb98e",
+   "url": "https://data.transportation.gov/api/views/7wn6-i5b9.json"
+  },
+  "fra57_narr.json": {
+   "bytes": 16,
+   "sha256": "91220f205b0aa94f7392a22e46d9c5cbea0d2495c4f565d2b9b2c0d3af299078",
+   "url": "https://data.transportation.gov/resource/7wn6-i5b9.json?%24select=count%28%2A%29+AS+n&%24where=narrative+IS+NOT+NULL&%24limit=5000"
+  },
+  "fra57_narr_sample.json": {
+   "bytes": 85616,
+   "sha256": "ddf61838bddedf421e9a8f64da2b5e1e5c84906a64688f216a20a90bf4205de8",
+   "url": "https://data.transportation.gov/resource/7wn6-i5b9.json?%24select=reportkey%2Cdate%2Cnarrative&%24where=narrative+IS+NOT+NULL&%24order=date+DESC&%24limit=300"
+  },
+  "fra57_user.json": {
+   "bytes": 438,
+   "sha256": "d7e52a7ea60c07e0d994c6989fba4f75192ff7e08ac69b71ba40cba03aa9f0ad",
+   "url": "https://data.transportation.gov/resource/7wn6-i5b9.json?%24select=highwayuser%2C+count%28%2A%29+AS+n&%24group=highwayuser&%24where=year+%3E%3D+%272020%27&%24limit=5000"
+  },
+  "fra57_years.json": {
+   "bytes": 337,
+   "sha256": "81eeaa2a51d2dc8bed085e67cc7129d27512839dcfc308554668d97c266588e0",
+   "url": "https://data.transportation.gov/resource/7wn6-i5b9.json?%24select=year%2C+count%28%2A%29+AS+n&%24group=year&%24where=year+%3E%3D+%272015%27&%24limit=5000"
+  },
+  "fra71_aadt.json": {
+   "bytes": 17,
+   "sha256": "ceb9d80c39a5cf54d6990ebd2bcded575583165e632735772d49c49c73f5a4f6",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.json?%24select=count%28%2A%29+AS+n&%24where=annualaveragedailytrafficcount+IS+NOT+NULL&%24limit=5000"
+  },
+  "fra71_closed.json": {
+   "bytes": 78,
+   "sha256": "f0db3cdf497f96f5938aebfd0ac85a478a62506d9bc322f537a00737258ef926",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.json?%24select=crossingclosed%2C+count%28%2A%29+AS+n&%24group=crossingclosed&%24limit=5000"
+  },
+  "fra71_count.json": {
+   "bytes": 120,
+   "sha256": "625320a46c6210b3658b47f3f1648d0156638e7139671485e0ab508f32dc2e7d",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.json?%24select=count%28%2A%29+AS+n%2C+count%28distinct+crossingid%29+AS+ids%2C+max%28revisiondate%29+AS+newest_revision%2C+min%28revisiondate%29+AS+oldest_revision&%24limit=5000"
+  },
+  "fra71_ids_0.csv": {
+   "bytes": 7085403,
+   "sha256": "2051f5fa67e7be9b23e76448b4f082f93e92e16967d9bd2e90b04f25e49a2386",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.csv?%24select=crossingid%2Cstatename%2Ccountyname%2Ccityname%2Cstreet%2Chighwayname%2Crailroadcode%2Ccrossingclosed%2Ccrossingposition%2Ccrossingtype%2Clatitude%2Clongitude%2Crevisiondate&%24order=crossingid&%24limit=50000&%24offset=0"
+  },
+  "fra71_ids_100000.csv": {
+   "bytes": 6982705,
+   "sha256": "2a49e7f337a73ea8bd407120316d73636a8cdf85e6329f548bf6bb04529cc8f0",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.csv?%24select=crossingid%2Cstatename%2Ccountyname%2Ccityname%2Cstreet%2Chighwayname%2Crailroadcode%2Ccrossingclosed%2Ccrossingposition%2Ccrossingtype%2Clatitude%2Clongitude%2Crevisiondate&%24order=crossingid&%24limit=50000&%24offset=100000"
+  },
+  "fra71_ids_150000.csv": {
+   "bytes": 6958789,
+   "sha256": "5246a2955f6989478cf1113af6fe2fe372abf0cb45b0515393405f564f7df2df",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.csv?%24select=crossingid%2Cstatename%2Ccountyname%2Ccityname%2Cstreet%2Chighwayname%2Crailroadcode%2Ccrossingclosed%2Ccrossingposition%2Ccrossingtype%2Clatitude%2Clongitude%2Crevisiondate&%24order=crossingid&%24limit=50000&%24offset=150000"
+  },
+  "fra71_ids_200000.csv": {
+   "bytes": 7107795,
+   "sha256": "b09a43bfafa775962dee8da98a1f5b0d03bf882537fb8e32f10befbe37c9c698",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.csv?%24select=crossingid%2Cstatename%2Ccountyname%2Ccityname%2Cstreet%2Chighwayname%2Crailroadcode%2Ccrossingclosed%2Ccrossingposition%2Ccrossingtype%2Clatitude%2Clongitude%2Crevisiondate&%24order=crossingid&%24limit=50000&%24offset=200000"
+  },
+  "fra71_ids_250000.csv": {
+   "bytes": 7075397,
+   "sha256": "98580721031ba59ed799f0e3008576489ee28b8b66131cb535f089a0f86c9025",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.csv?%24select=crossingid%2Cstatename%2Ccountyname%2Ccityname%2Cstreet%2Chighwayname%2Crailroadcode%2Ccrossingclosed%2Ccrossingposition%2Ccrossingtype%2Clatitude%2Clongitude%2Crevisiondate&%24order=crossingid&%24limit=50000&%24offset=250000"
+  },
+  "fra71_ids_300000.csv": {
+   "bytes": 7167739,
+   "sha256": "0170920c8076e22dd18ddbc3bc9724deb17f253545ebdefb9fcef4e52a0499fa",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.csv?%24select=crossingid%2Cstatename%2Ccountyname%2Ccityname%2Cstreet%2Chighwayname%2Crailroadcode%2Ccrossingclosed%2Ccrossingposition%2Ccrossingtype%2Clatitude%2Clongitude%2Crevisiondate&%24order=crossingid&%24limit=50000&%24offset=300000"
+  },
+  "fra71_ids_350000.csv": {
+   "bytes": 7117445,
+   "sha256": "fa04768f0c249df55b06c2a3fb27f099c6b0c762a4beb366ced72d9f4ecfef64",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.csv?%24select=crossingid%2Cstatename%2Ccountyname%2Ccityname%2Cstreet%2Chighwayname%2Crailroadcode%2Ccrossingclosed%2Ccrossingposition%2Ccrossingtype%2Clatitude%2Clongitude%2Crevisiondate&%24order=crossingid&%24limit=50000&%24offset=350000"
+  },
+  "fra71_ids_400000.csv": {
+   "bytes": 5838337,
+   "sha256": "9bdd892484042303033e8579ee45022729289182e58ccd338e44cee894e61a6a",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.csv?%24select=crossingid%2Cstatename%2Ccountyname%2Ccityname%2Cstreet%2Chighwayname%2Crailroadcode%2Ccrossingclosed%2Ccrossingposition%2Ccrossingtype%2Clatitude%2Clongitude%2Crevisiondate&%24order=crossingid&%24limit=50000&%24offset=400000"
+  },
+  "fra71_ids_50000.csv": {
+   "bytes": 6981172,
+   "sha256": "0a59e419fb7b62802fbb0b3da08510217ae5e4bd81a3f63e872adee6cd0c17f7",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.csv?%24select=crossingid%2Cstatename%2Ccountyname%2Ccityname%2Cstreet%2Chighwayname%2Crailroadcode%2Ccrossingclosed%2Ccrossingposition%2Ccrossingtype%2Clatitude%2Clongitude%2Crevisiondate&%24order=crossingid&%24limit=50000&%24offset=50000"
+  },
+  "fra71_ll.json": {
+   "bytes": 17,
+   "sha256": "3eeb2d532f73ca5af94822624985b0694e1bed07e9243b4efb5100dbfa9fb96f",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.json?%24select=count%28%2A%29+AS+n&%24where=latitude+IS+NOT+NULL&%24limit=5000"
+  },
+  "fra71_meta.json": {
+   "bytes": 96663,
+   "sha256": "b7375c3cb8c522201231aec63b97d33374a0d3a831456aa6f15f9e2e4568bd46",
+   "url": "https://data.transportation.gov/api/views/m2f8-22s6.json"
+  },
+  "fra71_pos.json": {
+   "bytes": 136,
+   "sha256": "9da8b279bbd6813ca71aaf6e9556601dd7b1465d3e3a0e20087e737bcf27be0e",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.json?%24select=crossingposition%2C+count%28%2A%29+AS+n&%24group=crossingposition&%24limit=5000"
+  },
+  "fra71_rrn.json": {
+   "bytes": 16,
+   "sha256": "861587051cee4670061175df03ce67a80b8ea73c1d2577ad0d86ed8140c5ba76",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.json?%24select=count%28%2A%29+AS+n&%24where=railroadnarrative+IS+NOT+NULL&%24limit=5000"
+  },
+  "fra71_states.json": {
+   "bytes": 1972,
+   "sha256": "61cc4c8c11741909c146c62bd55bced1528d0e24b649bbdef41ed65da6413a0f",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.json?%24select=statename%2C+count%28%2A%29+AS+n&%24group=statename&%24limit=5000"
+  },
+  "fra71_stn.json": {
+   "bytes": 17,
+   "sha256": "90c1336dfc8eb09e45f29d93fda5388933077335ea9d11ae24df03feab826a4d",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.json?%24select=count%28%2A%29+AS+n&%24where=statenarrative+IS+NOT+NULL&%24limit=5000"
+  },
+  "fra71_type.json": {
+   "bytes": 96,
+   "sha256": "7dd7b6b3f071f4227c201f1dd5465fe062a7695799155a91b84f017b25c5fae6",
+   "url": "https://data.transportation.gov/resource/m2f8-22s6.json?%24select=crossingtype%2C+count%28%2A%29+AS+n&%24group=crossingtype&%24limit=5000"
+  },
+  "tc_ckan.json": {
+   "bytes": 9607,
+   "sha256": "d857182b807b6cf529839dc20a2f918d9e43d97627da2e27d681c3ebac2a91d1",
+   "url": "https://open.canada.ca/data/api/action/package_show?id=d0f54727-6c0b-4e5a-aa04-ea1463cf9f4c"
+  },
+  "tc_grade_crossings_2023.csv": {
+   "bytes": 4000479,
+   "sha256": "5ab3f3b75b20b186800cee244a482a65451ea1c7841fb136c827f69058708a41",
+   "url": "https://open.canada.ca/data/dataset/d0f54727-6c0b-4e5a-aa04-ea1463cf9f4c/resource/a53fda5b-134f-449d-a639-9b896065fc21/download/en-grade-crossing-inventory-2023-update.csv"
+  },
+  "terms_data_ca_gov_xing.html": {
+   "bytes": 63195,
+   "sha256": "504466d2810c56df4d4d797d4a1b37c715a8d7886e076d5997439a39be24dd64",
+   "url": "https://data.ca.gov/dataset/highway-rail-crossing"
+  },
+  "terms_delaware_https.html": {
+   "bytes": 58079,
+   "sha256": "15c89d4fdaffc20fc1aac5286e4649a2860c2445708d4b8e088e27174ea3268a",
+   "url": "https://opendatacouncil.delaware.gov/open-data-portal-terms-of-service/"
+  },
+  "terms_ogl_canada.html": {
+   "bytes": 23088,
+   "sha256": "86cd4537f556b52d41f25b60b6f4d685e55ac532786fc99a4ac621494516506b",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "terms_usa_gov_copyright.html": {
+   "bytes": 40560,
+   "sha256": "450ce10fdf3ed29662e509be3bce0bc0c6888a5f03c28f64f73e7b0738c068ac",
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "fra_form57": {
+  "attribution": "FRA Safe Team",
+  "by_highway_user_since_2020": [
+   {
+    "highwayuser": "Auto",
+    "n": "6298"
+   },
+   {
+    "highwayuser": "Pick-up truck",
+    "n": "1678"
+   },
+   {
+    "highwayuser": "Pedestrian",
+    "n": "1213"
+   },
+   {
+    "highwayuser": "School bus",
+    "n": "6"
+   },
+   {
+    "highwayuser": "Other motor vehicle",
+    "n": "1147"
+   },
+   {
+    "highwayuser": "Truck",
+    "n": "901"
+   },
+   {
+    "highwayuser": "Van",
+    "n": "347"
+   },
+   {
+    "highwayuser": "Bus",
+    "n": "24"
+   },
+   {
+    "highwayuser": "Truck-trailer",
+    "n": "2500"
+   },
+   {
+    "highwayuser": "Motorcycle",
+    "n": "52"
+   },
+   {
+    "n": "7"
+   },
+   {
+    "highwayuser": "Other",
+    "n": "470"
+   }
+  ],
+  "by_year_since_2015": [
+   {
+    "n": "2080",
+    "year": "2015"
+   },
+   {
+    "n": "2050",
+    "year": "2016"
+   },
+   {
+    "n": "2124",
+    "year": "2017"
+   },
+   {
+    "n": "2239",
+    "year": "2018"
+   },
+   {
+    "n": "2241",
+    "year": "2019"
+   },
+   {
+    "n": "1905",
+    "year": "2020"
+   },
+   {
+    "n": "2156",
+    "year": "2021"
+   },
+   {
+    "n": "2222",
+    "year": "2022"
+   },
+   {
+    "n": "2204",
+    "year": "2023"
+   },
+   {
+    "n": "2268",
+    "year": "2024"
+   },
+   {
+    "n": "2274",
+    "year": "2025"
+   },
+   {
+    "n": "1614",
+    "year": "2026"
+   }
+  ],
+  "count": [
+   {
+    "crossings": "101065",
+    "injured": "89588",
+    "killed": "25640",
+    "n": "251926",
+    "newest": "2026-09-30T00:00:00.000",
+    "oldest": "1975-01-01T00:00:00.000"
+   }
+  ],
+  "license": {
+   "name": "Public Domain"
+  },
+  "with_narrative": [
+   {
+    "n": "57701"
+   }
+  ]
+ },
+ "fra_form57_join_inventory": {
+  "distinct_crossing_ids": 17622,
+  "ids_in_current_inventory": 17607,
+  "incidents_since_2015": 25377,
+  "incidents_whose_id_resolves": 25359,
+  "with_crossing_id": 25376
+ },
+ "fra_form57_narratives": {
+  "chars": 60686,
+  "median_chars": 179,
+  "newest": "2026-09-30",
+  "oldest": "2026-08-13",
+  "pattern_hits": {
+   "emergency_brake": 15,
+   "gates_down_or_around": 12,
+   "horn_bell": 10,
+   "names_crossing_id": 33,
+   "pedestrian_or_trespasser": 23,
+   "speed_mph": 6,
+   "stopped_or_stalled_on_track": 58,
+   "vehicle_kind": 122
+  },
+  "sampled": 300
+ },
+ "fra_inventory": {
+  "attribution": "FRA Safe Team",
+  "by_closed": [
+   {
+    "crossingclosed": "No",
+    "n": "242715"
+   },
+   {
+    "crossingclosed": "Yes",
+    "n": "196255"
+   }
+  ],
+  "by_position": [
+   {
+    "crossingposition": "At Grade",
+    "n": "386163"
+   },
+   {
+    "crossingposition": "RR Over",
+    "n": "24820"
+   },
+   {
+    "crossingposition": "RR Under",
+    "n": "27987"
+   }
+  ],
+  "by_type": [
+   {
+    "crossingtype": "Private",
+    "n": "166927"
+   },
+   {
+    "crossingtype": "Public",
+    "n": "269021"
+   },
+   {
+    "n": "3022"
+   }
+  ],
+  "columns": 265,
+  "count": [
+   {
+    "ids": "438959",
+    "n": "438970",
+    "newest_revision": "2026-12-04T00:00:00.000",
+    "oldest_revision": "1970-01-01T00:00:00.000"
+   }
+  ],
+  "license": {
+   "name": "Public Domain"
+  },
+  "rows_updated_at_epoch": 1796564742,
+  "states": 52,
+  "with_aadt": [
+   {
+    "n": "264699"
+   }
+  ],
+  "with_latlong": [
+   {
+    "n": "362414"
+   }
+  ],
+  "with_railroad_narrative": [
+   {
+    "n": "66848"
+   }
+  ],
+  "with_state_narrative": [
+   {
+    "n": "110186"
+   }
+  ]
+ },
+ "fra_inventory_ids": {
+  "california_rows": 18529,
+  "delaware_rows": 739,
+  "distinct_ids": 438959,
+  "ids_matching_6digits_letter": 438959,
+  "rows_downloaded": 438970
+ },
+ "handcheck_pairs": [
+  {
+   "cpuc": "002-996.80",
+   "dot": "028517H",
+   "fra_city": "FRESNO",
+   "fra_closed": "No",
+   "fra_county": "FRESNO",
+   "fra_highway": "ls",
+   "fra_position": "At Grade",
+   "fra_railroad": "BNSF",
+   "fra_street": "CALIFORNIA AVE",
+   "km_apart": 0.0,
+   "source": "caltrans",
+   "state_city": "Fresno",
+   "state_county": "Fresno",
+   "state_rail": "BNSF",
+   "state_road": "CALIFORNIA",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "103BD-275.60-X",
+   "dot": "752559N",
+   "fra_city": "HURON",
+   "fra_closed": "No",
+   "fra_county": "FRESNO",
+   "fra_highway": "NA",
+   "fra_position": "At Grade",
+   "fra_railroad": "SJVR",
+   "fra_street": "PRIVATE ROAD",
+   "km_apart": 0.0,
+   "source": "caltrans",
+   "state_city": null,
+   "state_county": "Fresno",
+   "state_rail": "SJVR",
+   "state_road": "PRIVATE",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "103BC-264.60",
+   "dot": "756733J",
+   "fra_city": "LINDSAY",
+   "fra_closed": "No",
+   "fra_county": "TULARE",
+   "fra_highway": "NA",
+   "fra_position": "At Grade",
+   "fra_railroad": "SJVR",
+   "fra_street": "LEWIS ST",
+   "km_apart": 0.296,
+   "source": "caltrans",
+   "state_city": "Lindsay",
+   "state_county": "Tulare",
+   "state_rail": "SJVR",
+   "state_road": "LEWIS ST",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "001B-667.80",
+   "dot": "760743W",
+   "fra_city": "NILAND",
+   "fra_closed": "No",
+   "fra_county": "IMPERIAL",
+   "fra_highway": "LS",
+   "fra_position": "At Grade",
+   "fra_railroad": "UP",
+   "fra_street": "MAIN STREET",
+   "km_apart": 0.0,
+   "source": "caltrans",
+   "state_city": "Niland",
+   "state_county": "Imperial",
+   "state_rail": "UP",
+   "state_road": "MAIN ST/BEAL RD - NILAND",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "003-32.90-C",
+   "dot": "810903X",
+   "fra_city": "POMONA",
+   "fra_closed": "No",
+   "fra_county": "LOS ANGELES",
+   "fra_highway": "TBD",
+   "fra_position": "At Grade",
+   "fra_railroad": "UP",
+   "fra_street": "1ST STREET",
+   "km_apart": 0.004,
+   "source": "caltrans",
+   "state_city": "Pomona",
+   "state_county": "Los Angeles",
+   "state_rail": "UP",
+   "state_road": "FIRST ST",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "108AAB-68.50",
+   "dot": "751481T",
+   "fra_city": "VALLEJO",
+   "fra_closed": "No",
+   "fra_county": "SOLANO",
+   "fra_highway": "NA",
+   "fra_position": "At Grade",
+   "fra_railroad": "CFNR",
+   "fra_street": "CHESTNUT ST",
+   "km_apart": 0.003,
+   "source": "caltrans",
+   "state_city": "Vallejo",
+   "state_county": "Solano",
+   "state_rail": "CFNR",
+   "state_road": "CHESTNUT ST",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "101OR-176.20",
+   "dot": "026741L",
+   "fra_city": "SANTA ANA",
+   "fra_closed": "No",
+   "fra_county": "ORANGE",
+   "fra_highway": "L",
+   "fra_position": "At Grade",
+   "fra_railroad": "SCAX",
+   "fra_street": "GRAND AV",
+   "km_apart": 0.0,
+   "source": "caltrans",
+   "state_city": "Santa Ana",
+   "state_county": "Orange",
+   "state_rail": "SCAX",
+   "state_road": "GRAND AV",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "075-36.50",
+   "dot": "865306U",
+   "fra_city": "MODESTO",
+   "fra_closed": "No",
+   "fra_county": "STANISLAUS",
+   "fra_highway": "CO RD",
+   "fra_position": "At Grade",
+   "fra_railroad": "UP",
+   "fra_street": "TAYLOR ROAD",
+   "km_apart": 0.0,
+   "source": "caltrans",
+   "state_city": null,
+   "state_county": "Stanislaus",
+   "state_rail": "TS",
+   "state_road": "TAYLOR RD",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "105E-20.30-B",
+   "dot": "754913A",
+   "fra_city": "SAN MATEO",
+   "fra_closed": "No",
+   "fra_county": "SAN MATEO",
+   "fra_highway": "L",
+   "fra_position": "RR Over",
+   "fra_railroad": "PCJX",
+   "fra_street": "HILLSDALE BL",
+   "km_apart": 0.0,
+   "source": "caltrans",
+   "state_city": "San Mateo",
+   "state_county": "San Mateo",
+   "state_rail": "PCJX",
+   "state_road": "HILLSDALE BL",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "002-789.30-C",
+   "dot": "028221J",
+   "fra_city": "BORON",
+   "fra_closed": "Yes",
+   "fra_county": "KERN",
+   "fra_highway": "Not Yet Reported by State",
+   "fra_position": "At Grade",
+   "fra_railroad": "BNSF",
+   "fra_street": "US BORAX CO",
+   "km_apart": 11.414,
+   "source": "caltrans",
+   "state_city": null,
+   "state_county": "Kern",
+   "state_rail": "BNSF",
+   "state_road": "SUCKOW ROAD",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "084L-09.46-D , 001BBH-6.75-D",
+   "dot": "912103U",
+   "fra_city": "LOS ANGELES",
+   "fra_closed": "No",
+   "fra_county": "LOS ANGELES",
+   "fra_highway": "l",
+   "fra_position": "At Grade",
+   "fra_railroad": "LACZ",
+   "fra_street": "WILLOWBROOK STATION ped n",
+   "km_apart": 0.0,
+   "source": "caltrans",
+   "state_city": "Los Angeles",
+   "state_county": "Los Angeles",
+   "state_rail": "LACMTA",
+   "state_road": "WILLOWBROOK/ROSA PARKS STATION NORTH PED XING",
+   "state_status": "Open"
+  },
+  {
+   "cpuc": "106E-116.81-B",
+   "dot": "943887J",
+   "fra_city": "SAN MARCOS",
+   "fra_closed": "No",
+   "fra_county": "SAN DIEGO",
+   "fra_highway": "LOCAL STREET",
+   "fra_position": "RR Over",
+   "fra_railroad": "NCTS",
+   "fra_street": "RANCHEROS DRIVE",
+   "km_apart": 0.0,
+   "source": "caltrans",
+   "state_city": "San Marcos",
+   "state_county": "San Diego",
+   "state_rail": "NCTS",
+   "state_road": "Rancheros Dr near Valpreda Rd",
+   "state_status": "Open"
+  },
+  {
+   "dot": "938415C",
+   "fra_city": "ELSMERE",
+   "fra_closed": "No",
+   "fra_county": "NEW CASTLE",
+   "fra_highway": "LR",
+   "fra_position": "At Grade",
+   "fra_railroad": "CSX",
+   "fra_street": "NEW ROAD",
+   "km_apart": 0.001,
+   "source": "deldot",
+   "state_county": "NEW CASTLE",
+   "state_rail": "CSXT",
+   "state_road": "NEW STREET"
+  },
+  {
+   "dot": "531585T",
+   "fra_city": "WILMINGTON",
+   "fra_closed": "No",
+   "fra_county": "NEW CASTLE",
+   "fra_highway": "",
+   "fra_position": "RR Over",
+   "fra_railroad": "ATK",
+   "fra_street": "EAST FRONT STREET",
+   "km_apart": 0.005,
+   "source": "deldot",
+   "state_county": "NEW CASTLE",
+   "state_rail": "Amtrak",
+   "state_road": "EAST FRONT STREET"
+  },
+  {
+   "dot": "927882J",
+   "fra_city": "TOWNSEND",
+   "fra_closed": "No",
+   "fra_county": "NEW CASTLE",
+   "fra_highway": "PRIVATE",
+   "fra_position": "At Grade",
+   "fra_railroad": "MDDE",
+   "fra_street": "FARM / Private",
+   "km_apart": 0.003,
+   "source": "deldot",
+   "state_county": "NEW CASTLE",
+   "state_rail": "MDDE",
+   "state_road": "EAST OF VANDYKE GREENSPRING ROAD"
+  },
+  {
+   "dot": "935139S",
+   "fra_city": "WILMINGTON",
+   "fra_closed": "Yes",
+   "fra_county": "NEW CASTLE",
+   "fra_highway": "",
+   "fra_position": "At Grade",
+   "fra_railroad": "NS",
+   "fra_street": "CHRISTIANA",
+   "km_apart": 0.05,
+   "source": "deldot",
+   "state_county": "NEW CASTLE",
+   "state_rail": "NS",
+   "state_road": "CHRISTIANA"
+  },
+  {
+   "dot": "516260W",
+   "fra_city": "LEWES",
+   "fra_closed": "Yes",
+   "fra_county": "SUSSEX",
+   "fra_highway": "LR",
+   "fra_position": "At Grade",
+   "fra_railroad": "DCR",
+   "fra_street": "Gills Neck Road",
+   "km_apart": 0.001,
+   "source": "deldot",
+   "state_county": "SUSSEX",
+   "state_rail": "DCR",
+   "state_road": "GILLS NECK ROAD"
+  },
+  {
+   "dot": "531959W",
+   "fra_city": "CLAYTON",
+   "fra_closed": "Yes",
+   "fra_county": "KENT",
+   "fra_highway": "RD 94",
+   "fra_position": "At Grade",
+   "fra_railroad": "CHRR",
+   "fra_street": "UNDERWOODS CRN RD",
+   "km_apart": null,
+   "source": "deldot",
+   "state_county": "KENT",
+   "state_rail": "MTA",
+   "state_road": "UNDERWOODS CORNER ROAD"
+  },
+  {
+   "dot": "540887U",
+   "fra_city": "NEW CASTLE",
+   "fra_closed": "No",
+   "fra_county": "NEW CASTLE",
+   "fra_highway": "LS",
+   "fra_position": "At Grade",
+   "fra_railroad": "NS",
+   "fra_street": "BUTTONWOOD AVENUE",
+   "km_apart": 0.002,
+   "source": "deldot",
+   "state_county": "NEW CASTLE",
+   "state_rail": "NS",
+   "state_road": "BUTTONWOOD AVENUE"
+  },
+  {
+   "dot": "530824M",
+   "fra_city": "STANTON",
+   "fra_closed": "No",
+   "fra_county": "NEW CASTLE",
+   "fra_highway": "RD 336D",
+   "fra_position": "RR Over",
+   "fra_railroad": "ATK",
+   "fra_street": "STANTON ROAD",
+   "km_apart": 0.003,
+   "source": "deldot",
+   "state_county": "NEW CASTLE",
+   "state_rail": "Amtrak",
+   "state_road": "STANTON CHRISTIANA ROAD"
+  }
+ ],
+ "requests": {
+  "bodies_reused_from_same_day_cache": 40,
+  "made_this_run": 1,
+  "source_bodies": 41
+ },
+ "run_date": "2026-12-06",
+ "terms": [
+  {
+   "bytes": 40560,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  },
+  {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  {
+   "bytes": 58079,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All data that has been published on the Open Data Portal has been determined to be public data by the agency providing the data.": true
+   },
+   "url": "https://opendatacouncil.delaware.gov/open-data-portal-terms-of-service/"
+  },
+  {
+   "bytes": 63195,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Created March 29, 2025 at 11:16 AM (UTC+00:00) License Creative Commons Attribution": true
+   },
+   "url": "https://data.ca.gov/dataset/highway-rail-crossing"
+  }
+ ],
+ "transport_canada": {
+  "access": [
+   [
+    "Public",
+    16239
+   ],
+   [
+    "Private",
+    8562
+   ],
+   [
+    "-",
+    51
+   ]
+  ],
+  "accidents_total": 600,
+  "columns": [
+   "Rank",
+   "TC Number",
+   "Railway Company",
+   "Region",
+   "Province",
+   "Access",
+   "Jurisdiction",
+   "Mile",
+   "Subdivision",
+   "Spur Mile Point",
+   "Spur Name",
+   "Location",
+   "Latitude",
+   "Longitude",
+   "Road  Authority",
+   "Protection",
+   "Accidents",
+   "Fatality",
+   "Injury",
+   "Trains Daily",
+   "Vehicles Daily",
+   "Train Max Speed (mph)",
+   "Road Speed (km/h)",
+   "Lanes",
+   "Tracks",
+   "IsUrban"
+  ],
+  "distinct_tc_number": 24852,
+  "jurisdiction": [
+   [
+    "F",
+    20021
+   ],
+   [
+    "P",
+    4785
+   ],
+   [
+    "-",
+    46
+   ]
+  ],
+  "license_id": "ca-ogl-lgo",
+  "license_title": "Open Government Licence - Canada",
+  "license_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "metadata_modified": "2024-12-09T17:54:37.282334",
+  "org": "tc",
+  "protection": [
+   [
+    "Passive",
+    16931
+   ],
+   [
+    "Active - FLB",
+    4036
+   ],
+   [
+    "Active - FLBG",
+    3028
+   ],
+   [
+    "Other",
+    842
+   ],
+   [
+    "-",
+    15
+   ]
+  ],
+  "province": [
+   [
+    "QC",
+    6837
+   ],
+   [
+    "SK",
+    4744
+   ],
+   [
+    "ON",
+    4582
+   ],
+   [
+    "AB",
+    2898
+   ],
+   [
+    "BC",
+    2264
+   ],
+   [
+    "MB",
+    2159
+   ],
+   [
+    "NB",
+    926
+   ],
+   [
+    "NS",
+    401
+   ],
+   [
+    "NL",
+    20
+   ],
+   [
+    "NT",
+    18
+   ],
+   [
+    "YT",
+    3
+   ]
+  ],
+  "railway_companies": 96,
+  "resources": [
+   "Grade Crossings Inventory",
+   "Grade Crossings Inventory",
+   "Grade Crossings Inventory - Data Dictionary",
+   "Grade Crossings Inventory - Overview"
+  ],
+  "rows": 24852,
+  "with_accidents": 554
+ }
+}
