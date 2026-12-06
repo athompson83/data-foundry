@@ -1,6 +1,30 @@
 # Progress
 
-## Current session — 2026-12-05: daily dataset scout (round 39)
+## Current session — 2026-12-06: daily dataset scout (round 40)
+
+- **Step 0.** PR #119 was green and Codex-clean at `79eccbe`, and `main` had nothing new, so today's round is added to the same PR. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`.
+- **Health.** No regression.
+  - FDA synced 2026-12-06 12:17Z. Newest report is 2026-11-25, equal to openFDA, and the gap is 2/2/1.
+  - CPSC: 10,111 = 10,111, newest 2026-12-03.
+  - Health Canada: newest 2026-12-04 on both sides, 5,246 held = 5,245 listed + 1 no longer listed.
+- **Capture gap measured, not fixed.** 76 Health Canada index rows carry a consumer-product category under another organisation (69 Communications and Public Affairs Branch, 6 Controlled substances and cannabis, 1 CFIA; 2005 to 2026), so the LIVE sync's organisation filter skips them. Most are advisories. Widening the filter changes the LIVE sync, the intake rule and reconciliation, so it needs its own reviewed PR.
+- **Stage advance.** `drug-cost-cms-nadac` RIGHTS_DETERMINED → PROTOTYPED.
+  - New package `packages/drug-price-structuring` with 14 golden tests, and runner `tooling/prototypes/drug-cost-cms-nadac.ts`.
+  - The runner covers all 17,498,032 weekly rows and 1,432 first-time rows from the R2 archive (SHA-256 re-verified), with 0 errors. The 30-row hand check passed 30/30.
+- **Added 7 data types at SCREENED:**
+  - `tornadoes`: NCEI Storm Events narratives, NWS damage survey tracks, Wikidata and ECCC. Wikidata to Storm Events is a candidate join, 123/187 proposed, 19/20. The SPC database is RED (robots.txt).
+  - `drought-conditions`: US Drought Monitor county statistics (GREEN) and weekly narratives, plus the Storm Events drought rows. County FIPS is declared, 8,725/8,826, 20/20.
+  - `court-opinions-us`: CAP, CourtListener bulk, Supreme Court slip opinions, GovInfo USCOURTS and Wikidata. U.S. Reports citation is declared: Supreme Court to CourtListener 502/585, Wikidata 3,515/3,517. The Supreme Court docket number from Wikidata is declared 287/555, 20/20.
+  - `government-agencies`: the Federal Register agencies API, USAspending codes, the USA.gov index, the Government Manual and Wikidata. All joins are candidates (website or name), checks 20/20, 20/20 and 19/20.
+  - `listed-securities`: SEC tickers, trading suspensions, Form 25 notices, Wikidata CIK and OpenFIGI. SEC CIK is declared, Wikidata 1,713/3,691, 20/20. The Nasdaq symbol directory is RED.
+  - `highway-rail-grade-crossings`: FRA inventory and Form 57 narratives, Caltrans/CPUC, DelDOT and Transport Canada. USDOT crossing number is declared: Caltrans 8,360/8,434, DelDOT 701/701, 19/20.
+  - `protected-areas`: PAD-US, NPS, Natural England layers and SSSI citations, JNCC and Wikidata. SSSI site code is declared 2,234/2,251; Natura 2000 site code is declared 260/260 and 88/88. Protected Planet WDPA is RED.
+  - 34 new candidates, 4 of them PARKED and 1 DISCOVERED. 5 existing candidates were reused. 5 phrases were added to the declared-identifier regex.
+- **Widening.** The Netherlands NVWA safety warnings were added to `home-product-recalls-global`: 563 warnings from 2023-12 to 2026-12, CC0 text. GTIN is declared to RappelConso (32/325, 14/14) and to EU Safety Gate (25/325, 6/6). Germany's lebensmittelwarnung.de API needs an app header and was not measured.
+- **Registry:** 825 candidates, 154 datasets.
+- **Verification:** see `docs/sources/pipeline/research-2026-12-06.md` and the PR description.
+
+## Previous session — 2026-12-05: daily dataset scout (round 39)
 
 - **Step 0.** PR #119 was green and Codex-clean at `5ce6f77`, and `main` had nothing new, so today's round is added to the same PR. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`.
 - **Health.** No regression.

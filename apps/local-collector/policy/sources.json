@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "83abb94c721d4b35b28cecb857c46960240bb8f8c8b98915d4cdb097d9a37578",
+  "registry_sha256": "c67fbce7d0431e7e9937a69cb8d6ad307fa92b48c0b4cd571f9c36a1fd593824",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -68,7 +68,8 @@
         "fr-rappelconso-v2",
         "ca-tc-vehicle-recalls-database",
         "jp-caa-recall-information-site",
-        "widen-ie-ccpc-product-safety-notices"
+        "widen-ie-ccpc-product-safety-notices",
+        "widen-nl-nvwa-safety-warnings"
       ]
     },
     "home-equipment-model-registry": {
@@ -1466,6 +1467,83 @@
         "fishstock-ices-sag-assessments",
         "fishstock-ices-advice-library",
         "fishstock-ram-legacy-database"
+      ]
+    },
+    "tornadoes": {
+      "name": "Tornadoes: NOAA NCEI Storm Events tornado segments and narratives linked to the NWS Damage Assessment Toolkit survey tracks, Wikidata tornado items and the ECCC Canadian National Tornado Database",
+      "stage": "SCREENED",
+      "sources": [
+        "roofing-ncei-storm-events",
+        "tornado-nws-damage-assessment-toolkit",
+        "tornado-wikidata-tornado-items",
+        "tornado-eccc-national-tornado-database"
+      ]
+    },
+    "drought-conditions": {
+      "name": "Drought conditions: U.S. Drought Monitor county statistics and weekly narrative linked to the NOAA NCEI Storm Events drought entries by county FIPS, with the Canadian Drought Monitor",
+      "stage": "SCREENED",
+      "sources": [
+        "drought-usdm-county-statistics",
+        "drought-usdm-weekly-narrative",
+        "roofing-ncei-storm-events",
+        "building-products-nws-zone-county",
+        "drought-aafc-canadian-drought-monitor"
+      ]
+    },
+    "court-opinions-us": {
+      "name": "US court opinions: Caselaw Access Project case metadata linked to CourtListener citations, Supreme Court opinions, GovInfo federal court opinions and Wikidata",
+      "stage": "SCREENED",
+      "sources": [
+        "legal-caselaw-access-project",
+        "caselaw-courtlistener",
+        "courtop-scotus-slip-opinions",
+        "courtop-govinfo-uscourts-opinions",
+        "courtop-wikidata-scotus-case-ids"
+      ]
+    },
+    "government-agencies": {
+      "name": "US federal government organisations: Federal Register agencies linked to USAspending agency codes, the USA.gov agency index, the US Government Manual and Wikidata",
+      "stage": "SCREENED",
+      "sources": [
+        "govagency-federal-register-agencies",
+        "govagency-usaspending-agency-codes",
+        "govagency-usagov-agency-index",
+        "govagency-govinfo-government-manual",
+        "govagency-wikidata-us-agencies"
+      ]
+    },
+    "listed-securities": {
+      "name": "Listed securities: SEC ticker-exchange registry linked to Wikidata (CIK, ISIN), OpenFIGI identifiers, SEC trading suspension orders and Form 25 delisting notices",
+      "stage": "SCREENED",
+      "sources": [
+        "lei-sec-edgar-company-registry",
+        "secur-sec-trading-suspensions",
+        "secur-sec-form25-delisting-notices",
+        "secur-wikidata-cik",
+        "secur-openfigi-mapping"
+      ]
+    },
+    "highway-rail-grade-crossings": {
+      "name": "Highway-rail grade crossings: the FRA crossing inventory linked to FRA Form 57 incident reports, the Caltrans/CPUC and DelDOT state crossing layers by USDOT crossing number, and the Transport Canada grade crossings inventory",
+      "stage": "SCREENED",
+      "sources": [
+        "xing-fra-crossing-inventory",
+        "xing-fra-form57-incidents",
+        "xing-caltrans-cpuc-crossings",
+        "xing-deldot-railroad-crossings",
+        "xing-transport-canada-grade-crossings"
+      ]
+    },
+    "protected-areas": {
+      "name": "Protected areas: USGS PAD-US and NPS unit boundaries in the US, Natural England's SSSI, SAC and SPA registers with their SSSI citations, and JNCC's SAC site accounts in the UK, linked by SSSI site code, Natura 2000 site code and WDPA ID through Wikidata",
+      "stage": "SCREENED",
+      "sources": [
+        "protarea-usgs-padus-fee",
+        "protarea-nps-unit-boundaries",
+        "protarea-ne-designated-site-layers",
+        "protarea-ne-sssi-citations",
+        "protarea-jncc-sac-site-pages",
+        "protarea-wikidata-protected-area-ids"
       ]
     }
   },
@@ -3098,16 +3176,16 @@
       ]
     },
     "caselaw-courtlistener": {
-      "name": "CourtListener opinions API (Free Law Project)",
-      "rights": "UNKNOWN",
-      "stage": "PARKED",
+      "name": "CourtListener bulk data (Free Law Project quarterly CSVs: citations, opinion clusters, dockets, opinions, courts)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
       "format": "free-text",
       "publisher": "Free Law Project",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "rights verdict is UNKNOWN",
-        "stage PARKED is before PROTOTYPED"
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
       ]
     },
     "directives-faa-federal-register": {
@@ -5227,15 +5305,15 @@
     },
     "legal-caselaw-access-project": {
       "name": "Harvard Caselaw Access Project static case law (CC0 volumes by reporter)",
-      "rights": "UNKNOWN",
-      "stage": "PARKED",
+      "rights": "AMBER",
+      "stage": "SCREENED",
       "format": "free-text",
       "publisher": "Harvard Law School Library Innovation Lab",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "rights verdict is UNKNOWN",
-        "stage PARKED is before PROTOTYPED"
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
       ]
     },
     "health-fda-orphan-designations": {
@@ -6255,14 +6333,12 @@
     "drug-cost-cms-nadac": {
       "name": "CMS National Average Drug Acquisition Cost (NADAC) weekly pharmacy acquisition prices",
       "rights": "GREEN",
-      "stage": "RIGHTS_DETERMINED",
+      "stage": "PROTOTYPED",
       "format": "structured",
       "publisher": "Centers for Medicare & Medicaid Services",
-      "acquisition": "blocked",
+      "acquisition": "permitted-no-adapter",
       "tasks": [],
-      "blocked_because": [
-        "stage RIGHTS_DETERMINED is before PROTOTYPED"
-      ]
+      "blocked_because": []
     },
     "drug-cost-openfda-ndc": {
       "name": "FDA National Drug Code directory (openFDA drug/ndc)",
@@ -11717,6 +11793,461 @@
       "stage": "SCREENED",
       "format": "structured",
       "publisher": "RAM Legacy Stock Assessment Database project (versions archived on Zenodo)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tornado-nws-damage-assessment-toolkit": {
+      "name": "NWS Damage Assessment Toolkit tornado tracks (ArcGIS FeatureServer layer 1 'Damage Lines': start and end point, EF rating, length, width, peak wind, survey comments)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "NOAA National Weather Service",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tornado-wikidata-tornado-items": {
+      "name": "Wikidata items that are an instance of tornado (Q8081) or a subclass, with date (P585/P580), coordinates (P625), country and location",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tornado-eccc-national-tornado-database": {
+      "name": "Environment and Climate Change Canada Canadian National Tornado Database: verified events 1980-2009 (date, nearest community, province, Fujita rating, start and end point, length, width, casualties, damage)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Environment and Climate Change Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tornado-spc-wcm-tornado-database": {
+      "name": "NOAA Storm Prediction Center tornado database (1950-present actual tornadoes CSV, om number, at www.spc.noaa.gov/wcm/)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "NOAA Storm Prediction Center",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "tornado-eswd-european-severe-weather-database": {
+      "name": "European Severe Weather Database (ESSL): tornado and severe-weather reports for Europe",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Severe Storms Laboratory (ESSL)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "drought-usdm-county-statistics": {
+      "name": "U.S. Drought Monitor county statistics web service (weekly percent of county area in None and D0-D4, by five-digit county FIPS, 2000 to date)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "National Drought Mitigation Center, University of Nebraska-Lincoln (U.S. Drought Monitor, with USDA, NOAA and NASA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "drought-usdm-weekly-narrative": {
+      "name": "U.S. Drought Monitor weekly national drought summary (XML: intro, eight regional sections, looking-ahead forecast; 2000 to date)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "National Drought Mitigation Center, University of Nebraska-Lincoln (U.S. Drought Monitor, with USDA, NOAA and NASA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "drought-aafc-canadian-drought-monitor": {
+      "name": "Agriculture and Agri-Food Canada Canadian Drought Monitor (monthly D0-D4 drought-area polygons as GeoJSON and GeoTIFF, condition maps and monthly reports)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Agriculture and Agri-Food Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "drought-usda-fsa-disaster-designations": {
+      "name": "USDA Secretarial disaster designations (FSA): counties designated for drought (USDM D2 for eight consecutive weeks, or D3/D4), by crop year, with county FIPS",
+      "rights": "UNKNOWN",
+      "stage": "DISCOVERED",
+      "format": "structured",
+      "publisher": "USDA Farm Service Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage DISCOVERED is before PROTOTYPED"
+      ]
+    },
+    "courtop-scotus-slip-opinions": {
+      "name": "Supreme Court of the United States opinions of the Court by term (slip-opinion tables from October Term 2017: release date, docket number, case, authoring Justice, U.S. Reports citation, one-sentence holding summary, slip or preliminary-print PDF)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Supreme Court of the United States",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "courtop-wikidata-scotus-case-ids": {
+      "name": "Wikidata items carrying a U.S. Supreme Court docket number (P7063), United States Reports ID (P3147) or Caselaw Access Project case ID (P6090)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "courtop-govinfo-uscourts-opinions": {
+      "name": "GovInfo United States Courts Opinions (USCOURTS): opinions of the federal courts of appeals, district and bankruptcy courts, one package per docket with MODS metadata and PDF opinions",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Government Publishing Office with the Administrative Office of the US Courts (GovInfo)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "govagency-federal-register-agencies": {
+      "name": "Federal Register agencies API (every agency that publishes in the Federal Register: id, slug, name, short name, parent and child agencies, website, free-text description)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Office of the Federal Register",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "govagency-usaspending-agency-codes": {
+      "name": "USAspending agency codes reference file and toptier agency list (CGAC toptier code, FREC, subtier agency code, subtier name, mission text, website, budget authority by fiscal year)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Department of the Treasury (USAspending.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "govagency-usagov-agency-index": {
+      "name": "USA.gov A-Z index of U.S. government departments and agencies (agency name and acronym, free-text description, website, contact links, detail page)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US General Services Administration (USAGov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "govagency-govinfo-government-manual": {
+      "name": "The United States Government Manual 2025 on GovInfo (XML: department, agency and sub-agency entities with category, mission statement, history, programs and activities, addresses and web addresses)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Office of the Federal Register, via the US Government Publishing Office (GovInfo)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "govagency-wikidata-us-agencies": {
+      "name": "Wikidata items for US government agencies (instance of a subclass of government agency, country United States, with an official .gov or .mil website)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "secur-sec-trading-suspensions": {
+      "name": "SEC trading suspension orders (Exchange Act Section 12(k); free text: company, CIK No., market and symbol, reason such as delinquent filings, social-media manipulation or questions about the accuracy of information, suspension period)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Securities and Exchange Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "secur-sec-form25-delisting-notices": {
+      "name": "EDGAR Form 25 and 25-NSE notifications of removal from listing (quarterly form index: form type, issuer CIK, filing date, accession path)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Securities and Exchange Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "secur-wikidata-cik": {
+      "name": "Wikidata items carrying a Central Index Key (P5531), with ISIN (P946) and stock-exchange ticker qualifiers (P414 / P249)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "secur-openfigi-mapping": {
+      "name": "OpenFIGI mapping API (ticker and exchange code to FIGI, composite FIGI, share-class FIGI, security type and market sector)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Bloomberg Finance L.P. (OpenFIGI, FIGI registration authority)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "secur-nasdaqtrader-symbol-directory": {
+      "name": "Nasdaq Trader symbol directory (nasdaqlisted.txt and otherlisted.txt: symbol, security name, listing exchange, ETF and test-issue flags)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Nasdaq, Inc.",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "xing-fra-crossing-inventory": {
+      "name": "FRA Highway-Rail Crossing Inventory (Form 71, current; data.transportation.gov m2f8-22s6: USDOT crossing number, position, public or private, closed flag, location, railroad, train counts and speeds, warning devices, road traffic, railroad and state narratives)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Federal Railroad Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "xing-fra-form57-incidents": {
+      "name": "FRA Highway-Rail Grade Crossing Incident Data (Form 57; data.transportation.gov 7wn6-i5b9: USDOT crossing number, date, railroad, highway user, speeds, warning devices, casualties and the railroad's narrative)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Federal Railroad Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "xing-caltrans-cpuc-crossings": {
+      "name": "Caltrans Highway Rail Crossing layer from the CPUC crossing inventory (data.ca.gov; CPUC crossing number, USDOT crossing number, roadway, city, county, operating railroad, grade type, warning devices, status, point)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "California Department of Transportation (data from the California Public Utilities Commission)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "xing-deldot-railroad-crossings": {
+      "name": "DelDOT railroad crossing layer (data.delaware.gov uryq-y4vw: USDOT crossing number, road, county, railroad, gates, flashing lights, stop bar, warning signs, markings, inspection date, point)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Delaware Department of Transportation",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "xing-transport-canada-grade-crossings": {
+      "name": "Transport Canada Grade Crossings Inventory (open.canada.ca; TC number, railway, province, public or private, federal or provincial jurisdiction, location, road authority, protection, accidents, fatalities, injuries, train and vehicle volumes, speeds)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Transport Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "protarea-usgs-padus-fee": {
+      "name": "USGS Protected Areas Database of the United States (PAD-US) 4.1, Fee layer: one row per protected-land parcel with unit name, owner and manager, designation type, GAP status, IUCN category, public access, date established and the WDPA code",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "U.S. Geological Survey, Gap Analysis Project",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "protarea-nps-unit-boundaries": {
+      "name": "National Park Service Land Resources Division unit boundaries: one polygon per park unit with the four-letter unit code, unit name, unit type, region, state and edit date",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "U.S. National Park Service, Land Resources Division",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "protarea-ne-designated-site-layers": {
+      "name": "Natural England designated-site layers: Sites of Special Scientific Interest (England), Special Areas of Conservation (England) and Special Protection Areas (England), with site code, area and status",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Natural England",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "protarea-ne-sssi-citations": {
+      "name": "Natural England SSSI citations (designatedsites.naturalengland.org.uk PDF per SSSI: county, district, notification dates, grid reference, area, description and reasons for notification)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Natural England (Designated Sites View)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "protarea-jncc-sac-site-pages": {
+      "name": "JNCC Special Areas of Conservation: UK list of SACs (EU code, country, local authority, area, status), one page per SAC describing the Annex I habitats and Annex II species that are reasons for selection, and the UK SPA list",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Joint Nature Conservation Committee (JNCC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "protarea-wikidata-protected-area-ids": {
+      "name": "Wikidata items carrying a WDPA ID (P809), a Site of Special Scientific Interest (England) ID (P2621) or a Natura 2000 site ID (P3425)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "protarea-protectedplanet-wdpa": {
+      "name": "Protected Planet / UNEP-WCMC World Database on Protected Areas (WDPA) and OECMs",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "UNEP-WCMC and IUCN (Protected Planet)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen-nl-nvwa-safety-warnings": {
+      "name": "Netherlands NVWA safety warnings (veiligheidswaarschuwingen): company recall and safety warnings for food, feed and consumer products published by the Netherlands Food and Consumer Product Safety Authority, with product, barcode (EAN), best-before date, batch, article number, sale period and points of sale in the page text",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Nederlandse Voedsel- en Warenautoriteit (NVWA, Netherlands Food and Consumer Product Safety Authority)",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [

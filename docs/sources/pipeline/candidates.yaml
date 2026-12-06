@@ -1758,11 +1758,7 @@ candidates:
         docs/sources/pipeline/research-2026-09-27-service-trades.md,
         docs/sources/pipeline/evidence/2026-09-27-service-trades/roofing
       ]
-    next_action: >-
-      Keep as a GREEN join for roofing-claims agents (hail size/wind at a location and date), not the lead
-      roofing dataset; if built, publish at county/lat-lon precision (narratives sometimes name streets) and
-      add 17 U.S.C. 403 notice. 2025: 31,012 hail/wind events, roof mentioned in 950.
-
+    next_action: "Keep as a GREEN join for roofing-claims agents (hail size/wind at a location and date); if built, publish at county/lat-lon precision (narratives sometimes name streets) and add 17 U.S.C. 403 notice. 2025: 31,012 hail/wind events, roof mentioned in 950. Also a member of tornadoes and drought-conditions. Measured 2026-12-06: the Storm Events directory lists details files for 77 years (1950 to 2026, newest compiled 2026-11-19). Tornadoes 2015-2026: 17,958 county segments (6,515 episodes), every one with event and episode narratives (22.4 million characters); 11,019 of 11,863 NWS DAT tracks since 2015 have a Storm Events begin point within 5 km and one day (hand check 20/20). Drought 2025-2026: 8,826 zone rows (1,144 episodes) with narratives; 8,725 map through the NWS zone file to a USDM county FIPS, 8,595 of them with D2 or worse in the window (hand check 20/20). Narratives occasionally name people or streets and are screened before publication."
   - key: roofing-osm-roof-tags
     name: OpenStreetMap building roof:material and roof:shape tags
     category: home-services
@@ -3095,8 +3091,7 @@ candidates:
             do not: 1) claim it is your own'
         }
     evidence: *id003
-    next_action: 'Join helper only: resolves 5,279/5,728 zone-coded 2025 NCEI wind events to >=1 county (4,489 to
-      exactly one); store as one-to-many, never collapse to a single county.'
+    next_action: "Join helper only: resolves 5,279/5,728 zone-coded 2025 NCEI wind events to >=1 county (4,489 to exactly one); store as one-to-many, never collapse to a single county. Measured 2026-12-06: bp16ap26 holds 4,080 zones, 4,848 zone-county pairs and 3,269 county FIPS; 8,731 of 8,826 Storm Events drought rows (2025-2026) resolve through it. Unresolved zones: Guam, Puerto Rico and a few Louisiana, Arkansas, Oklahoma, Montana, Illinois and Florida zones; check for a newer correlation file (zones are renumbered between releases) and keep the version used with each mapping."
   - key: building-products-ibhs-fortified-incentives
     name: IBHS FORTIFIED state incentives and standards pages (insurance discounts, grants, tax credits by state)
     category: home-services
@@ -4061,17 +4056,20 @@ candidates:
     evidence: [ docs/sources/pipeline/research-2026-09-30.md, docs/sources/pipeline/evidence/2026-09-30/screening.json ]
     next_action: Needs a second publisher of judgments that cites neutral citations. CourtListener answers 429 without a token and govinfo's USCOURTS bulk path is 404 from this egress.
   - key: caselaw-courtlistener
-    name: CourtListener opinions API (Free Law Project)
+    name: "CourtListener bulk data (Free Law Project quarterly CSVs: citations, opinion clusters, dockets, opinions, courts)"
     category: legal
     structuring: identifier-extraction
     format: free-text
     publisher: Free Law Project
-    stage: PARKED
-    rights: UNKNOWN
-    sources: [ 'https://www.courtlistener.com/api/rest/v4/search/' ]
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://www.courtlistener.com/api/rest/v4/search/', 'https://com-courtlistener-storage.s3-us-west-2.amazonaws.com/bulk-data/citations-2026-09-30.csv.bz2', 'https://www.courtlistener.com/help/api/bulk-data/' ]
     scores: { agent_demand: 4, rights_clarity: 2, acquisition_ease: 2, structuring_value: 4, freshness: 5, low_onboarding_cost: 3, poor_existing_access: 2 }
-    evidence: [ docs/sources/pipeline/research-2026-09-30.md, docs/sources/pipeline/evidence/2026-09-30/probe-reachability.txt ]
-    next_action: Parked - unauthenticated requests get 429 and the API needs an account token (a credential). Try the Free Law Project bulk-data path next.
+    evidence: [ docs/sources/pipeline/research-2026-09-30.md, docs/sources/pipeline/evidence/2026-09-30/probe-reachability.txt, docs/sources/pipeline/research-2026-12-06.md, docs/sources/pipeline/evidence/2026-12-06/courtop_measure.py, docs/sources/pipeline/evidence/2026-12-06/courtop_measure.json ]
+    terms:
+      - url: https://www.courtlistener.com/help/api/bulk-data/
+        quote: "Our bulk data files are free of known copyright restrictions."
+    next_action: "Measured 2026-12-06: the API still answers 401 without a token, but the public bucket publishes quarterly files; citations-2026-09-30.csv.bz2 (127,468,518 bytes) maps 18,130,235 citations in 989 reporters to clusters (67,617 distinct U.S. Reports citations, 38,012 on more than one cluster); courts file 3,361 courts. 502/585 Supreme Court citations since October Term 2017 and 2,988/2,988 CAP U.S. citations (volumes 556 to 572) resolve. Next: stream opinion-clusters-2026-09-30.csv.bz2 (2,467,613,433 bytes) for docket, court and date per cluster to link CourtListener to GovInfo by docket and to dedupe the double clusters."
   - key: directives-faa-federal-register
     name: FAA airworthiness directives as published in the Federal Register (JSON API)
     category: aviation
@@ -7904,16 +7902,17 @@ candidates:
     structuring: identifier-extraction
     format: free-text
     publisher: Harvard Law School Library Innovation Lab
-    stage: PARKED
-    rights: UNKNOWN
-    sources: [ 'https://static.case.law/', 'https://www.courtlistener.com/api/rest/v4/opinions/' ]
+    stage: SCREENED
+    rights: AMBER
+    sources: [ 'https://static.case.law/', 'https://case.law/templates/cap-about-page.js' ]
     scores: { agent_demand: 5, rights_clarity: 2, acquisition_ease: 3, structuring_value: 4, freshness: 2, low_onboarding_cost: 2, poor_existing_access: 3 }
-    evidence: [ docs/sources/pipeline/research-2026-10-18.md, docs/sources/pipeline/evidence/2026-10-18/parked-screens.json ]
-    next_action: >-
-      Parked 2026-10-18: static.case.law lists reporters and ReportersMetadata.json answers 200 (146,015 bytes), but no licence text was found at /LICENSE.txt (404) or case.law/about, and the
-      CourtListener opinions API answers 401 without a token. The CourtListener bulk bucket lists people, courts and financial-disclosure files dated to 2025-01-31 in the first 1,000 keys; no opinion
-      file was seen, and no citation join was measured. Reopen with a located licence statement and an opinion bulk file.
-
+    evidence: [ docs/sources/pipeline/research-2026-10-18.md, docs/sources/pipeline/evidence/2026-10-18/parked-screens.json, docs/sources/pipeline/research-2026-12-06.md, docs/sources/pipeline/evidence/2026-12-06/courtop_measure.py, docs/sources/pipeline/evidence/2026-12-06/courtop_measure.json, docs/sources/pipeline/evidence/2026-12-06/courtop_handcheck.json ]
+    terms:
+      - url: https://case.law/templates/cap-about-page.js
+        quote: "The CAP data is free for the public to use and access."
+    conditions:
+      - "No licence text was found; the about page says the data is free for the public to use and access. Re-check for a CC0 statement before RIGHTS_DETERMINED. Case text is uncorrected OCR and is not kept up to date (the corpus ends with volumes published through 2020); headnotes were redacted for volumes still under copyright."
+    next_action: "Measured 2026-12-06: 401 reporters, 40,622 volumes, 61 jurisdictions (https://static.case.law/ReportersMetadata.json and siblings). U.S. Reports end at volume 572; volumes 556 to 572 hold 2,988 cases (2009-03-09 to 2014-06-02), all with official citation and docket, 2,988/2,988 citations found in CourtListener. F.3d volumes 906 to 935 hold 3,742 cases; the 169 D.C. Circuit cases are labelled 'Court of Appeals of the District of Columbia' (CAP's court label is wrong for these) and 167 have a GovInfo package by docket (hand check 19/20). Next: read CasesMetadata.json for every volume of the federal reporters and record citations, dockets and cites_to; fix court labels against the reporter and docket."
   - key: health-fda-orphan-designations
     name: FDA Orphan Drug Designations and Approvals database
     category: health
@@ -12645,16 +12644,16 @@ candidates:
     publisher: US Securities and Exchange Commission
     stage: SCREENED
     rights: GREEN
-    sources: [ 'https://www.sec.gov/files/company_tickers.json', 'https://data.sec.gov/submissions/CIK0000320193.json', 'https://www.sec.gov/os/accessing-edgar-data', 'https://www.sec.gov/about/privacy-information' ]
+    sources: [ 'https://www.sec.gov/files/company_tickers.json', 'https://www.sec.gov/files/company_tickers_exchange.json', 'https://data.sec.gov/submissions/CIK0000320193.json', 'https://www.sec.gov/os/accessing-edgar-data', 'https://www.sec.gov/about/privacy-information' ]
     scores: { agent_demand: 4, rights_clarity: 4, acquisition_ease: 4, structuring_value: 3, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 2 }
-    evidence: [ docs/sources/pipeline/research-2026-11-20.md, docs/sources/pipeline/evidence/2026-11-20/lei_measure.py, docs/sources/pipeline/evidence/2026-11-20/lei_measure.json, docs/sources/pipeline/evidence/2026-11-20/lei_handcheck.json ]
+    evidence: [ docs/sources/pipeline/research-2026-11-20.md, docs/sources/pipeline/evidence/2026-11-20/lei_measure.py, docs/sources/pipeline/evidence/2026-11-20/lei_measure.json, docs/sources/pipeline/evidence/2026-11-20/lei_handcheck.json, docs/sources/pipeline/research-2026-12-06.md, docs/sources/pipeline/evidence/2026-12-06/secur_measure.py, docs/sources/pipeline/evidence/2026-12-06/secur_measure.json, docs/sources/pipeline/evidence/2026-12-06/secur_handcheck.json ]
     terms:
       - url: https://www.sec.gov/about/privacy-information
         quote: "Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission."
     conditions:
       - "Declared User-Agent with contact and at most 10 requests a second (SEC fair-access policy); no SEC seal or logo, cite the SEC as the source."
       - "Submissions JSON carries phone numbers and, for individual filers, natural persons: ingest only entities with entityType operating, investment or other that are companies, and drop phone fields."
-    next_action: 'Measured 2026-11-20: company_tickers.json lists 10,398 ticker rows for 7,993 distinct CIKs; in a seeded sample of 60 submissions records 60 carry an EIN flag, 54 a state of incorporation, 50 a SIC code, 43 a 10-K among recent filings, 0 a populated lei field and 0 a populated description field (newest filing date in the sample 2026-11-20). Next: take the nightly submissions.zip bulk file instead of per-CIK requests, and search XBRL dei:LegalEntityIdentifier facts for a declared LEI link.'
+    next_action: "Measured 2026-12-06: company_tickers_exchange.json lists 10,341 tickers for 7,952 CIKs (Nasdaq 4,336, NYSE 3,249, OTC 2,545, no exchange 153, CBOE 44, TXSE 14; 1,424 CIKs with more than one ticker); 1,713 Wikidata items with P5531 resolve to it by CIK (hand check 20/20) and 45 of 50 seeded Nasdaq/NYSE tickers map to one OpenFIGI FIGI (hand check 20/20). Next: take the nightly submissions.zip bulk file for former names and tickers instead of per-CIK requests, and search XBRL dei:LegalEntityIdentifier facts for a declared LEI link. (Earlier, 2026-11-20: company_tickers.json 10,398 ticker rows for 7,993 CIKs; see research-2026-11-20.md.)"
   - key: lei-sec-edgar-10k-business-descriptions
     name: "SEC EDGAR annual reports, Item 1 Business prose (Form 10-K primary documents)"
     category: corporate
@@ -17910,6 +17909,1035 @@ candidates:
       - url: https://creativecommons.org/licenses/by/4.0/
         quote: "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
     next_action: "Measured 2026-12-05: v4.66 (published 2024-11-06, CC BY 4.0, ZIP 111,883,889 bytes; the newest version on Zenodo). The Excel workbook holds 1,514 stocks (1,438 current, 24 regions, 1,466 with an ITIS TSN) and 3,497 assessments, newest assessment period ending 2024. 1,217 assessments cite 'ICES Stock <label> in <year> (Assessment Key <n>)' and 552 cite 'SIS Stock <name> from <year> assessment'. The recorder and contacts columns are not read. Next: watch Zenodo for v4.67; use RAM as the crosswalk and the long time series, not as the source of current status."
+  - key: tornado-nws-damage-assessment-toolkit
+    name: "NWS Damage Assessment Toolkit tornado tracks (ArcGIS FeatureServer layer 1 'Damage Lines': start and end point, EF rating, length, width, peak wind, survey comments)"
+    category: natural-hazards
+    structuring: event-extraction
+    format: structured
+    publisher: "NOAA National Weather Service"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer
+      - https://www.weather.gov/disclaimer
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_handcheck.json
+    terms:
+      - url: https://www.weather.gov/disclaimer
+        quote: "The information on National Weather Service (NWS) Web pages are in the public domain, unless specifically noted otherwise, and may be used without charge for any lawful purpose so long as you do not: 1) claim it is your own"
+    next_action: "Measured 2026-12-06: 13,048 damage lines (all qc Y; start dates 1855-05-23 to 2026-12-04, 1,327 in 2026), 11,543 with survey comments (5,440,698 characters); EF1 5,449, EF0 4,593, EF2 1,293, EF3 342, EF4 71, EF5 6, EFU/unknown 885, 338 lines are thunderstorm wind, not tornadoes. event_id is a free label, not the Storm Events EVENT_ID. 11,019 of 11,863 tracks since 2015 have a Storm Events tornado begin point within 5 km and one day (10,585 within 1 km); hand check 20/20. The service calls the data 'preliminary' until Storm Data is published. Next: pull the polygons (layer 2) and damage points (layer 0, which carry photo attachments that are excluded), and screen comments for street addresses before publishing them."
+  - key: tornado-wikidata-tornado-items
+    name: "Wikidata items that are an instance of tornado (Q8081) or a subclass, with date (P585/P580), coordinates (P625), country and location"
+    category: natural-hazards
+    structuring: normalization
+    format: structured
+    publisher: "Wikimedia Foundation (Wikidata community)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Wikidata:Copyright
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-06: 388 items (380 instance of tornado), 238 in the US and 13 in Canada; 368 dated, 64 with coordinates; 187 US items carry a precise date from 1950 on. No Wikidata property cites a Storm Events or SPC identifier, so links are date + state + place review candidates: 123 of 187 get a proposed Storm Events row (hand check 19/20); 5 Canadian items dated 1980-2009 have same-day ECCC rows (hand check 4/5). Use for cross-references (Wikipedia, outbreak membership) on notable tornadoes, not as a population source."
+  - key: tornado-eccc-national-tornado-database
+    name: "Environment and Climate Change Canada Canadian National Tornado Database: verified events 1980-2009 (date, nearest community, province, Fujita rating, start and end point, length, width, casualties, damage)"
+    category: natural-hazards
+    structuring: normalization
+    format: structured
+    publisher: Environment and Climate Change Canada
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data-donnees.az.ec.gc.ca/api/file?path=/weather/products/canadian-national-tornado-database-verified-events-1980-2009-public/canadian-national-tornado-database-verified-events-1980-2009-public-gis-en/GIS_CAN_VerifiedTornadoes_1980-2009.csv
+      - https://open.canada.ca/en/open-government-licence-canada
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 1
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_handcheck.json
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+    next_action: "Measured 2026-12-06: 1,839 rows (1,681 with a parseable local date); SK 529, AB 456, ON 378, MB 283, QC 142; F0 1,209, F1 473, F2 128, F3 23, F4 5, F5 1. The catalogue path on data-donnees.ec.gc.ca answers with an HTML shell; the file API on data-donnees.az.ec.gc.ca serves the CSV. Frozen at 2009: Canadian tornadoes since 2017 are surveyed by the Northern Tornadoes Project (ntp.uwo.ca answered the proxy with 502 this round). Next: add the verified-tracks file and reach NTP for 2010 onward."
+  - key: tornado-spc-wcm-tornado-database
+    name: "NOAA Storm Prediction Center tornado database (1950-present actual tornadoes CSV, om number, at www.spc.noaa.gov/wcm/)"
+    category: natural-hazards
+    structuring: normalization
+    format: structured
+    publisher: "NOAA Storm Prediction Center"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.spc.noaa.gov/wcm/
+      - https://www.spc.noaa.gov/robots.txt
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.json
+    next_action: "Parked 2026-12-06: https://www.spc.noaa.gov/robots.txt still disallows every user agent ('User-agent: *' then 'Disallow: /'), so the tornado CSV was not fetched and no SPC-to-Storm Events match was measured. The data are a US Government work; reopen only if SPC lifts the robots block or publishes the file on an allowed host (NCEI Storm Events already carries the same tornadoes by county segment)."
+  - key: tornado-eswd-european-severe-weather-database
+    name: "European Severe Weather Database (ESSL): tornado and severe-weather reports for Europe"
+    category: natural-hazards
+    structuring: event-extraction
+    format: structured
+    publisher: "European Severe Storms Laboratory (ESSL)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://eswd.eu/
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.json
+    next_action: "Parked 2026-12-06: the ESWD home page says 'As a guest you can only browse recent events. Request restricted public access'; history and bulk access need registration, which rule 1 treats as gated. Reopen only with a published licence for commercial reuse."
+  - key: drought-usdm-county-statistics
+    name: "U.S. Drought Monitor county statistics web service (weekly percent of county area in None and D0-D4, by five-digit county FIPS, 2000 to date)"
+    category: natural-hazards
+    structuring: normalization
+    format: structured
+    publisher: "National Drought Mitigation Center, University of Nebraska-Lincoln (U.S. Drought Monitor, with USDA, NOAA and NASA)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent
+      - https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx
+      - https://droughtmonitor.unl.edu/About/Permission.aspx
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/drought_handcheck.json
+    terms:
+      - url: https://droughtmonitor.unl.edu/About/Permission.aspx
+        quote: "The U.S. Drought Monitor map and associated data are available and authorized for use by third parties, including by commercial and non-commercial entities."
+    next_action: "Measured 2026-12-06: 50 state requests (aoi = state abbreviation) returned 315,322 county-week rows for 3,122 counties over 101 weeks (2024-12-31 to 2026-12-01); on 2026-12-01, 1,510 counties had some D1 or worse, 840 D2, 435 D3, 196 D4. JSON only with an Accept: application/json header (CSV otherwise). Credit is required: 'The U.S. Drought Monitor is jointly produced by the National Drought Mitigation Center at the University of Nebraska-Lincoln, the U.S. Department of Agriculture, the National Oceanic and Atmospheric Administration and NASA.' Next: backfill 2000-2024 by state and year; the /data/ GIS archive is disallowed by robots.txt, so use the web service only."
+  - key: drought-usdm-weekly-narrative
+    name: "U.S. Drought Monitor weekly national drought summary (XML: intro, eight regional sections, looking-ahead forecast; 2000 to date)"
+    category: natural-hazards
+    structuring: event-extraction
+    format: free-text
+    publisher: "National Drought Mitigation Center, University of Nebraska-Lincoln (U.S. Drought Monitor, with USDA, NOAA and NASA)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://droughtmonitor.unl.edu/Summary.aspx
+      - https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261201.xml
+      - https://droughtmonitor.unl.edu/About/Permission.aspx
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.json
+    terms:
+      - url: https://droughtmonitor.unl.edu/About/Permission.aspx
+        quote: "The U.S. Drought Monitor map and associated data are available and authorized for use by third parties, including by commercial and non-commercial entities."
+    next_action: "Measured 2026-12-06: the Summary page lists 1,405 weekly summaries (2000-01-04 to 2026-12-01); the 26 newest XML files read (463,020 characters) each have eight regional sections (Caribbean, High Plains, Midwest, Northeast, Pacific, South, Southeast, West) and name a median of 41 states; 26/26 describe improvements and degradations, 24/26 use D0-D4 notation, 25/26 name impacts (crops, pasture, livestock, streamflow, reservoirs, wildfire). Author names are not kept. Next: extract per-state change statements (improved/degraded, category, cause) and link them to the county statistics by state and map week (the XML is dated the Thursday release, the map the Tuesday before)."
+  - key: drought-aafc-canadian-drought-monitor
+    name: "Agriculture and Agri-Food Canada Canadian Drought Monitor (monthly D0-D4 drought-area polygons as GeoJSON and GeoTIFF, condition maps and monthly reports)"
+    category: natural-hazards
+    structuring: normalization
+    format: structured
+    publisher: "Agriculture and Agri-Food Canada"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/
+      - https://open.canada.ca/data/api/action/package_show?id=292646cd-619f-4200-afb1-8b2c52f984a2
+      - https://open.canada.ca/en/open-government-licence-canada
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.json
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+    next_action: "Measured 2026-12-06: open.canada.ca lists it under ca-ogl-lgo, frequency P1M, 12 resources; the GeoJSON folder holds 1 zip for 2025 and 10 for 2026 (2019-2024 folders are empty). The October 2026 zip (cdm_2610) has four GeoJSON layers (D0-D3) with 49 polygons (D0 5, D1 15, D2 18, D3 11) carrying only DM and area, no region identifier, so it links to places only by polygon overlay (census divisions or agricultural regions). Next: overlay on Statistics Canada census divisions to get a per-division weekly/monthly category, and read the monthly report PDFs as the free-text counterpart."
+  - key: drought-usda-fsa-disaster-designations
+    name: "USDA Secretarial disaster designations (FSA): counties designated for drought (USDM D2 for eight consecutive weeks, or D3/D4), by crop year, with county FIPS"
+    category: natural-hazards
+    structuring: identifier-extraction
+    format: structured
+    publisher: "USDA Farm Service Agency"
+    stage: DISCOVERED
+    rights: UNKNOWN
+    sources:
+      - https://www.fsa.usda.gov/resources/disaster-assistance-program/disaster-designation-information
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.json
+    next_action: "Not reached 2026-12-06: www.fsa.usda.gov dropped the connection (RemoteDisconnected from urllib, an empty reply and an HTTP/2 stream error from curl) for both the home page and the designation page. Retry from another egress; the designation spreadsheets carry county FIPS, so they would join the USDM county statistics on FIPS and week (the drought trigger is a USDM D2 for eight consecutive weeks)."
+  - key: courtop-scotus-slip-opinions
+    name: "Supreme Court of the United States opinions of the Court by term (slip-opinion tables from October Term 2017: release date, docket number, case, authoring Justice, U.S. Reports citation, one-sentence holding summary, slip or preliminary-print PDF)"
+    category: legal
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Supreme Court of the United States"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.supremecourt.gov/opinions/slipopinion/24
+      - https://www.supremecourt.gov/policies/web_policies_and_notices.aspx
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    next_action: "Measured 2026-12-06: the term pages for October Terms 2017 to 2026 list 587 opinions (585 distinct dockets), all with a PDF link, 585 with a U.S. Reports citation and 586 with a holding summary (143,211 characters; 191 cite the U.S. Code). Terms 2008 to 2016 now redirect to the U.S. Reports page, so older opinions come from the bound volumes. 502 of the 585 citations are in CourtListener's citations file (the 2025 term is missing there). Next: extract the syllabus, holding, vote and authoring Justice from the PDFs, and add the opinions-relating-to-orders and in-chambers lists."
+  - key: courtop-wikidata-scotus-case-ids
+    name: "Wikidata items carrying a U.S. Supreme Court docket number (P7063), United States Reports ID (P3147) or Caselaw Access Project case ID (P6090)"
+    category: legal
+    structuring: normalization
+    format: structured
+    publisher: "Wikimedia Foundation (Wikidata community)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Wikidata:Copyright
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-06: 4,282 items; 4,243 carry P7063 (4,283 values, 1,813 of the yy-nnnn docket form), 3,510 carry P3147 (3,517 values, 3,516 of the form volume/us/page) and 7 carry P6090. 3,515 P3147 values resolve to a CourtListener U.S. Reports citation; 287 P7063 dockets resolve to a 2017-2026 slip opinion (hand check 20/20). Original-jurisdiction numbers (e.g. '142') are reused across eras and must not link on their own. Next: pull Wikipedia sitelinks and topic statements as cross-references for the landmark cases; WDQS answered 429 (1 request a minute) during this run."
+  - key: courtop-govinfo-uscourts-opinions
+    name: "GovInfo United States Courts Opinions (USCOURTS): opinions of the federal courts of appeals, district and bankruptcy courts, one package per docket with MODS metadata and PDF opinions"
+    category: legal
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "US Government Publishing Office with the Administrative Office of the US Courts (GovInfo)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.govinfo.gov/sitemap/USCOURTS_sitemap_index.xml
+      - https://www.govinfo.gov/about/policies
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_handcheck.json
+    terms:
+      - url: https://www.govinfo.gov/about/policies
+        quote: "The intent of the section is to place in the public domain all work of the United States Government, which is defined in 17 U.S.C. § 101 as work prepared by an officer or employee of the United States Government as part of the person's official duties."
+    conditions:
+      - "Opinions name private litigants, including criminal defendants and immigration petitioners; serve citation, docket, court, date and disposition by default and keep party-level detail out of the public index until a personal-data rule for case captions is written."
+    next_action: "Measured 2026-12-06: the sitemap index lists 3,684 court-year sitemaps for 156 courts (1970 to 2026); the D.C. Circuit sitemaps for 2015 to 2020 list 2,929 dockets. 167 of 169 D.C. Circuit cases in CAP F.3d volumes 906 to 935 have a GovInfo package under the same docket (hand check 19/20 the same opinion). api.govinfo.gov with DEMO_KEY answered 429, so the sitemaps and https://www.govinfo.gov/metadata/pkg/<package>/mods.xml were used. Next: read MODS for all packages of one circuit to get every opinion date and the cited reporter citation where present, and request a GovInfo API key."
+  - key: govagency-federal-register-agencies
+    name: "Federal Register agencies API (every agency that publishes in the Federal Register: id, slug, name, short name, parent and child agencies, website, free-text description)"
+    category: civic
+    structuring: normalization
+    format: structured
+    publisher: "US Office of the Federal Register"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.federalregister.gov/api/v1/agencies
+      - https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_handcheck.json
+    terms:
+      - url: https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register
+        quote: "programmatic access to these sites is limited to access to our extensive developer APIs"
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    next_action: "Measured 2026-12-06: one call returns 473 agencies (473 distinct slugs and ids; 226 with a parent, 24 with children, 420 with a short name, 267 with a website); 464 have a description (394,994 characters), 191 of which state the act or order that established the agency. Defunct agencies stay listed (ACTION, Postal Rate Commission beside Postal Regulatory Commission), so add a status field from the description and from the newest document date (recent_articles_url). The HTML site answers bots with a request-access page; use the API only."
+  - key: govagency-usaspending-agency-codes
+    name: "USAspending agency codes reference file and toptier agency list (CGAC toptier code, FREC, subtier agency code, subtier name, mission text, website, budget authority by fiscal year)"
+    category: civic
+    structuring: normalization
+    format: structured
+    publisher: "US Department of the Treasury (USAspending.gov)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://files.usaspending.gov/reference_data/agency_codes.csv
+      - https://api.usaspending.gov/api/v2/references/toptier_agencies/
+      - https://raw.githubusercontent.com/fedspendingtransparency/usaspending-api/master/README.md
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_handcheck.json
+    terms:
+      - url: https://raw.githubusercontent.com/fedspendingtransparency/usaspending-api/master/README.md
+        quote: "all federal spending data which is open source and provided to the public as part of the DATA Act"
+    conditions:
+      - "Free public files and API with no key (ADR-0018); the usaspending.gov about page is a script shell from this egress, so no site terms were read. Cite USAspending.gov and the file date."
+    next_action: "Measured 2026-12-06: agency_codes.csv has 1,535 rows, 192 CGAC toptier codes and 1,493 subtier codes; 199 rows are flagged toptier; 96 carry a mission statement (25,516 characters) and 108 a website. The toptier API lists 111 agencies active in FY2026 (102 with budget authority). 226 Federal Register agencies match a USAspending name after normalisation (222 at subtier level; hand check 20/20). Next: carry the subtier code onto the Federal Register agency as a reviewed cross-reference, since the FPDS subtier code is what contract and grant records cite."
+  - key: govagency-usagov-agency-index
+    name: "USA.gov A-Z index of U.S. government departments and agencies (agency name and acronym, free-text description, website, contact links, detail page)"
+    category: civic
+    structuring: normalization
+    format: free-text
+    publisher: "US General Services Administration (USAGov)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.usa.gov/agency-index
+      - https://www.usa.gov/government-copyright
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    conditions:
+      - "The index carries agency phone numbers and contact links (organisational, not personal); keep the agency logo and images out unless their rights are checked."
+    next_action: "Measured 2026-12-06: 22 letter pages list 596 agencies, every one with a description (110,920 characters), a website and a detail page; 413 names carry an acronym in brackets. 93 agencies share a unique website host/path with a Federal Register agency (hand check 20/20; outside the sample one lands on a predecessor record). Next: read the 596 detail pages for the parent agency and the state and local office links; no JSON API was found (usa.gov's former contacts API is retired)."
+  - key: govagency-govinfo-government-manual
+    name: "The United States Government Manual 2025 on GovInfo (XML: department, agency and sub-agency entities with category, mission statement, history, programs and activities, addresses and web addresses)"
+    category: civic
+    structuring: normalization
+    format: free-text
+    publisher: "US Office of the Federal Register, via the US Government Publishing Office (GovInfo)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.govinfo.gov/content/pkg/GOVMAN-2025-12-31/xml/GOVMAN-2025-12-31.xml
+      - https://www.govinfo.gov/sitemap/GOVMAN_sitemap_index.xml
+      - https://www.govinfo.gov/about/policies
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.json
+    terms:
+      - url: https://www.govinfo.gov/about/policies
+        quote: "The intent of the section is to place in the public domain all work of the United States Government, which is defined in 17 U.S.C. § 101 as work prepared by an officer or employee of the United States Government as part of the person's official duties."
+    conditions:
+      - "Leadership tables name officials; keep them out of the served record (role titles may be kept) and never copy contact details of individuals."
+    next_action: "Measured 2026-12-06: the 2025 edition XML (8,138,096 bytes) holds 231 entities (105 parents, 87 level-one, 35 level-two, 4 level-three sub-entities), 223 with prose paragraphs (1,948,356 characters), 127 with a mission statement and 222 with a web address; the LegalAuthority elements are empty in this edition. 124 entities match one Federal Register agency by normalised name (same compiler, so not an independent link). Next: read the 2019 to 2024 editions to date agency creation, renaming and abolition, and parse the programs and activities text."
+  - key: govagency-wikidata-us-agencies
+    name: "Wikidata items for US government agencies (instance of a subclass of government agency, country United States, with an official .gov or .mil website)"
+    category: civic
+    structuring: normalization
+    format: structured
+    publisher: "Wikimedia Foundation (Wikidata community)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Wikidata:Copyright
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-06: 5,780 items (federal, state and local; 38 with a dissolved date) have a .gov or .mil website; 146 share a unique website host/path with a Federal Register agency (hand check 19/20; one USDA path hosts two offices). Wikidata has no Federal Register agency ID or USAspending agency code property, so every link is a candidate. Next: restrict to federal items (parent organisation chain to a federal department or P31 federal agency classes) and propose a Federal Register agency ID property."
+  - key: secur-sec-trading-suspensions
+    name: "SEC trading suspension orders (Exchange Act Section 12(k); free text: company, CIK No., market and symbol, reason such as delinquent filings, social-media manipulation or questions about the accuracy of information, suspension period)"
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: US Securities and Exchange Commission
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.sec.gov/enforcement-litigation/trading-suspensions
+      - https://www.sec.gov/files/litigation/suspensions/2026/34-106668.pdf
+      - https://www.sec.gov/about/privacy-information
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/secur_handcheck.json
+    terms:
+      - url: https://www.sec.gov/about/privacy-information
+        quote: "Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission."
+    conditions:
+      - "Orders are written by SEC staff (US Government work); cite the SEC release number and order URL, no SEC seal or logo, declared User-Agent and at most 10 requests a second."
+      - "Some older orders describe promoters or officers by name: extract company-level facts only (company, CIK, symbol, market, reason, period) and store no names of people."
+    next_action: "Measured 2026-12-06: 14 listing pages hold 1,350 single-respondent orders from 1995-10-13 to 2026-10-15 (100 to 113 a year in 2013 to 2021, 2 to 12 a year since 2022), each linking an order PDF. In 70 orders read (the 50 newest plus 20 seeded older ones; 251,977 characters, 3 with no extractable text): CIK No. 24, symbol or parenthesised ticker 55, CIK or ticker 62, named market 15 (Nasdaq 13, NYSE 2), delinquent-filing reason 34, manipulation or social-media reason 18, accuracy-of-information reason 6; 11 of the 24 cited CIKs are in the current company_tickers_exchange.json. Next: parse all 1,350 PDFs (the 2021-and-earlier orders give the ticker in parentheses instead of a CIK, so resolve those by EDGAR company name plus ticker as reviewed candidates) and add the related Section 12(j) revocation orders."
+  - key: secur-sec-form25-delisting-notices
+    name: "EDGAR Form 25 and 25-NSE notifications of removal from listing (quarterly form index: form type, issuer CIK, filing date, accession path)"
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: US Securities and Exchange Commission
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.sec.gov/Archives/edgar/full-index/2026/QTR3/form.idx
+      - https://www.sec.gov/Archives/edgar/full-index/2026/QTR4/form.idx
+      - https://www.sec.gov/about/privacy-information
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.json
+    terms:
+      - url: https://www.sec.gov/about/privacy-information
+        quote: "Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission."
+    conditions:
+      - "Declared User-Agent with contact and at most 10 requests a second (SEC fair-access policy); cite the SEC and the accession number."
+    next_action: "Measured 2026-12-06: the 2026 QTR3 form index (302,597 lines) lists 460 Form 25-NSE and 32 Form 25 filings, 25-NSE for 210 distinct issuer CIKs, of which 96 are still in company_tickers_exchange.json; QTR4 to date (210,901 lines) lists 414 25-NSE, 8 25-NSE/A and 40 Form 25 for 174 CIKs (87 still in the ticker file). Next: read the 25-NSE primary documents for the exchange, class of security and effective date, so a delisting closes one listing (CIK, exchange, class) rather than the issuer."
+  - key: secur-wikidata-cik
+    name: "Wikidata items carrying a Central Index Key (P5531), with ISIN (P946) and stock-exchange ticker qualifiers (P414 / P249)"
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: "Wikimedia Foundation (Wikidata community)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Wikidata:Copyright
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/secur_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    next_action: "Measured 2026-12-06: 3,691 items carry P5531 (3,783 values, 3,780 numeric); 1,776 carry an ISIN and 2,643 a ticker qualifier; 1,713 items (1,685 distinct CIKs) resolve to a CIK in company_tickers_exchange.json, 1,456 of the 1,566 resolved items with a ticker share one with the SEC file, and 1,278 have the same normalised name. Hand check 20/20 the same company (old tickers such as HCHC for INNOVATE and HTBI for HomeTrust remain on Wikidata). WDQS answered HTTP 429 twice before the query ran. Next: use it as the ISIN and cross-reference source for linked CIKs; resolve the other 1,978 items against the full EDGAR CIK list (delisted and non-listed filers)."
+  - key: secur-openfigi-mapping
+    name: "OpenFIGI mapping API (ticker and exchange code to FIGI, composite FIGI, share-class FIGI, security type and market sector)"
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: "Bloomberg Finance L.P. (OpenFIGI, FIGI registration authority)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://api.openfigi.com/v3/mapping
+      - https://www.openfigi.com/docs/terms-of-service
+      - https://www.openfigi.com/about/figi
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/secur_handcheck.json
+    terms:
+      - url: https://www.openfigi.com/docs/terms-of-service
+        quote: "Bloomberg recognizes that FIGI Identifiers may be freely reproduced, distributed, transmitted, used, modified, built upon, or otherwise exploited by anyone for any purpose, commercial or non-commercial"
+    conditions:
+      - "The public domain dedication covers FIGI identifiers; the terms do not state the same for the descriptive fields (name, security type, market sector), so redistribute the FIGIs and keep the descriptive fields as matching evidence until a reading of the API terms covers them."
+      - "Unauthenticated access is rate limited (10 jobs per request, 25 requests a minute were used); a free API key raises the limits. No FIGI or OpenFIGI marks beyond fair reference."
+    next_action: "Measured 2026-12-06: 50 tickers seeded from the SEC Nasdaq and NYSE rows were mapped with exchCode US in 5 unauthenticated requests: 45 returned exactly one FIGI, all 45 with a composite FIGI and 43 with a share-class FIGI (Common Stock 32, ADR 6, Right 2, Unit 2, warrant 2, REIT 1); 5 returned none (hyphen-suffixed preferreds and units such as PCG-PE and WENC-UN, and a note). Hand check 20/20 the same issuer. Next: map the full SEC ticker file with a free API key, rewriting the SEC hyphen suffixes to OpenFIGI's slash form, and store composite FIGI per listing."
+  - key: secur-nasdaqtrader-symbol-directory
+    name: "Nasdaq Trader symbol directory (nasdaqlisted.txt and otherlisted.txt: symbol, security name, listing exchange, ETF and test-issue flags)"
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: "Nasdaq, Inc."
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt
+      - https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt
+      - https://www.nasdaqtrader.com/Trader.aspx?id=CopyDisclaimMain
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 1
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.json
+    terms:
+      - url: https://www.nasdaqtrader.com/Trader.aspx?id=CopyDisclaimMain
+        quote: "may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, altered, stored for subsequent use or otherwise used in whole or in part in any manner without the prior written consent of Nasdaq"
+    next_action: "Parked RED 2026-12-06: the site copyright statement forbids copying and distribution without Nasdaq's prior written consent, except one personal, non-commercial copy. Measured for reference only: nasdaqlisted.txt 5,604 symbols (1,302 ETFs, 8 test issues), otherlisted.txt 7,704 (NYSE 2,871, NYSE Arca 2,790, Cboe BZX 1,696, NYSE American 312), file created 2026-12-04; 4,315 Nasdaq symbols are in the SEC ticker file. Reopen only with written permission; the SEC file and OpenFIGI cover the same listings."
+  - key: xing-fra-crossing-inventory
+    name: "FRA Highway-Rail Crossing Inventory (Form 71, current; data.transportation.gov m2f8-22s6: USDOT crossing number, position, public or private, closed flag, location, railroad, train counts and speeds, warning devices, road traffic, railroad and state narratives)"
+    category: transport-safety
+    structuring: normalization
+    format: structured
+    publisher: US Federal Railroad Administration
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.transportation.gov/resource/m2f8-22s6.json
+      - https://data.transportation.gov/api/views/m2f8-22s6.json
+      - https://www.usa.gov/government-copyright
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/xing_handcheck.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    conditions:
+      - "The dataset metadata names the licence Public Domain with attribution 'FRA Safe Team'; attribute FRA and keep the revision date of each record."
+      - "Drop the emergency, railroad and state contact telephone fields; serve the railroad and state narratives only as notes about the crossing."
+    next_action: "Measured 2026-12-06: 438,970 rows for 438,959 USDOT crossing numbers (all six digits and a letter) in 52 states and territories; At Grade 386,163, RR Over 24,820, RR Under 27,987; Public 269,021, Private 166,927; closed 196,255; latitude on 362,414, AADT on 264,699, railroad narrative on 66,848 and state narrative on 110,186; newest revision 2026-12-04; 265 columns. Next: archive the full current and historical (vhwz-raag) files to R2 and diff revisions into open, close and warning-device-change events."
+  - key: xing-fra-form57-incidents
+    name: "FRA Highway-Rail Grade Crossing Incident Data (Form 57; data.transportation.gov 7wn6-i5b9: USDOT crossing number, date, railroad, highway user, speeds, warning devices, casualties and the railroad's narrative)"
+    category: transport-safety
+    structuring: event-extraction
+    format: free-text
+    publisher: US Federal Railroad Administration
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://data.transportation.gov/resource/7wn6-i5b9.json
+      - https://data.transportation.gov/api/views/7wn6-i5b9.json
+      - https://www.usa.gov/government-copyright
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.json
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+    conditions:
+      - "Metadata licence Public Domain, attribution 'FRA Safe Team'; the narrative is written by the reporting railroad, not FRA, so keep it under the free-public-data presumption and serve extracted facts with a short evidence span."
+      - "Do not serve the highway user's age and gender, and drop any narrative span that names a person; the incident is about the crossing, not the road user."
+    next_action: "Measured 2026-12-06: 251,926 reports from 1975-01-01 to 2026-09-30 at 101,065 distinct crossings (25,640 killed, 89,588 injured in total); 1,614 to 2,274 a year since 2015; 57,701 carry a narrative. Since 2015: 25,377 incidents, 25,376 with a crossing number, 17,622 distinct crossings of which 17,607 are in the current inventory (25,359 incidents resolve). In the 300 newest narratives (2026-08-13 to 2026-09-30, median 179 characters): vehicle kind 122, stopped or stalled on the track 58, a crossing number 33, pedestrian or trespasser 23, emergency brake 15, gates down or driven around 12. Next: extract the highway-user action and gate state from the narratives and compare them with the coded fields."
+  - key: xing-caltrans-cpuc-crossings
+    name: "Caltrans Highway Rail Crossing layer from the CPUC crossing inventory (data.ca.gov; CPUC crossing number, USDOT crossing number, roadway, city, county, operating railroad, grade type, warning devices, status, point)"
+    category: transport-safety
+    structuring: normalization
+    format: structured
+    publisher: "California Department of Transportation (data from the California Public Utilities Commission)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHrailroad/Highway_Rail_Crossing/FeatureServer/0
+      - https://data.ca.gov/dataset/highway-rail-crossing
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/xing_handcheck.json
+    terms:
+      - url: https://data.ca.gov/dataset/highway-rail-crossing
+        quote: "Created March 29, 2025 at 11:16 AM (UTC+00:00) License Creative Commons Attribution"
+    conditions:
+      - "CC BY (license_id cc-by on the data.ca.gov package record): attribute Caltrans and the CPUC as the source of the crossing records."
+    next_action: "Measured 2026-12-06: 10,478 open crossings (At Grade 7,852, roadway above track 1,336, below 1,237), all with a CPUC crossing number; 10,474 carry a DOT number field, 8,434 a valid six-digit-and-letter USDOT number (8,378 distinct), of which 8,360 are in the FRA inventory (8,355 in California; point distance p50 0.002 km, p90 0.036 km). 706 linked crossings are open in the state layer but closed in the FRA inventory; 2,907 FRA crossings open in California are not in the state layer. Next: read the CPUC source files and status history, and resolve the 706 status conflicts against the FRA revision date."
+  - key: xing-deldot-railroad-crossings
+    name: "DelDOT railroad crossing layer (data.delaware.gov uryq-y4vw: USDOT crossing number, road, county, railroad, gates, flashing lights, stop bar, warning signs, markings, inspection date, point)"
+    category: transport-safety
+    structuring: normalization
+    format: structured
+    publisher: "Delaware Department of Transportation"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://data.delaware.gov/resource/uryq-y4vw.json
+      - https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Transportation/DE_Multimodal/MapServer/19
+      - https://opendatacouncil.delaware.gov/open-data-portal-terms-of-service/
+    scores:
+      agent_demand: 2
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/xing_handcheck.json
+    terms:
+      - url: https://opendatacouncil.delaware.gov/open-data-portal-terms-of-service/
+        quote: "All data that has been published on the Open Data Portal has been determined to be public data by the agency providing the data."
+    conditions:
+      - "The portal terms are a disclaimer with no licence or reuse restriction: record the determination under FREE_PUBLIC_ACCESS and attribute DelDOT."
+    next_action: "Measured 2026-12-06: 744 rows, 701 with a valid USDOT crossing number (701 distinct), all 701 in the FRA inventory (698 in Delaware; point distance p50 0.002 km, 607 of 682 within 0.5 km); 210 of the linked crossings are closed in the FRA inventory, a status the DelDOT layer does not carry; newest inspection date 2026-01-19; railroads DCR 357, NS 117, CSXT 57, Amtrak 52. Next: use it as a state observation of warning devices and markings against the FRA fields."
+  - key: xing-transport-canada-grade-crossings
+    name: "Transport Canada Grade Crossings Inventory (open.canada.ca; TC number, railway, province, public or private, federal or provincial jurisdiction, location, road authority, protection, accidents, fatalities, injuries, train and vehicle volumes, speeds)"
+    category: transport-safety
+    structuring: normalization
+    format: structured
+    publisher: Transport Canada
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://open.canada.ca/data/dataset/d0f54727-6c0b-4e5a-aa04-ea1463cf9f4c
+      - https://open.canada.ca/data/dataset/d0f54727-6c0b-4e5a-aa04-ea1463cf9f4c/resource/a53fda5b-134f-449d-a639-9b896065fc21/download/en-grade-crossing-inventory-2023-update.csv
+      - https://open.canada.ca/en/open-government-licence-canada
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.json
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+    conditions:
+      - "Open Government Licence - Canada (license_id ca-ogl-lgo on the package): attribute Transport Canada with the licence's attribution statement."
+    next_action: "Measured 2026-12-06: the 2023 update CSV (redirected to an open.canada.ca blob) holds 24,852 crossings with 24,852 distinct TC numbers, 26 columns, 96 railway companies; QC 6,837, SK 4,744, ON 4,582, AB 2,898, BC 2,264; public 16,239, private 8,562; federal 20,021, provincial 4,785; passive protection 16,931; 554 crossings with a recorded accident (600 in total). Package modified 2024-12-09. No identifier links it to the US members; next: link it to TSB rail occurrences by TC number when tsb.gc.ca answers from our egress (HTTP 403 on 2026-10-04)."
+  - key: protarea-usgs-padus-fee
+    name: "USGS Protected Areas Database of the United States (PAD-US) 4.1, Fee layer: one row per protected-land parcel with unit name, owner and manager, designation type, GAP status, IUCN category, public access, date established and the WDPA code"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "U.S. Geological Survey, Gap Analysis Project"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0
+      - https://doi.org/10.5066/P96WBCHS
+      - https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_handcheck.json
+    terms:
+      - url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+        quote: "USGS-authored or produced data and information are considered to be in the U.S. Public Domain"
+    conditions:
+      - "Cite the PAD-US 4.1 data release (https://doi.org/10.5066/P96WBCHS) on every record, as the layer's copyright text asks."
+      - "PAD-US aggregates federal, state, local and NGO inventories; keep Agg_Src and GIS_Src on each record, and check the data release metadata for any partner source with its own constraint before RIGHTS_DETERMINED."
+    next_action: "Measured 2026-12-06: the PAD_US_4_1 MapServer layer 0 (PADUS4_1Fee, 33 fields, maxRecordCount 2000) holds 296,456 rows: managers LOC 143,249, UNK 59,428, STAT 52,356, NGO 15,867, DIST 11,441, PVT 8,834, FED 4,277; GAP status 1 6,880, 2 43,477, 3 72,900, 4 173,199; 509 rows managed by NPS (430 unit names). 12,243 rows carry a WDPA code (7,945 distinct). Next: download the full geodatabase from the data release (Fee, Designation, Easement, Marine and Proclamation layers) to R2, and confirm the release date of the next version; the edits.nationalmap.gov service has no edit-date field."
+  - key: protarea-nps-unit-boundaries
+    name: "National Park Service Land Resources Division unit boundaries: one polygon per park unit with the four-letter unit code, unit name, unit type, region, state and edit date"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "U.S. National Park Service, Land Resources Division"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer/2
+      - https://www.nps.gov/aboutus/disclaimer.htm
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_handcheck.json
+    terms:
+      - url: https://www.nps.gov/aboutus/disclaimer.htm
+        quote: "Thus, material created by the National Park Service and presented on this website, unless otherwise indicated, is generally considered in the public domain."
+    conditions:
+      - "The item licence notes say the boundaries are administrative, not legal or engineering drawings; carry that caveat on every boundary record."
+      - "The NPS Data API needs a key and was not used; the boundary service needs none."
+    next_action: "Measured 2026-12-06: layer 2 (nps_boundary) holds 437 rows, 429 distinct unit codes (Official 421, Legacy 16): national historic sites 76, national monuments 87, national parks 62, national historical parks 64, national memorials 31, national preserves 20, recreation areas 18; edit dates 2003-11-21 to 2026-10-09 (39 edited in 2026); the item was modified 2026-10-21. Candidate join to PAD-US by unit name: 410/437 units match a PAD-US NPS-managed unit name (409 exactly one, 409 in the same state); hand check 10/10. Next: archive the layer with geometry and compare boundary area with the PAD-US NPS fee parcels."
+  - key: protarea-ne-designated-site-layers
+    name: "Natural England designated-site layers: Sites of Special Scientific Interest (England), Special Areas of Conservation (England) and Special Protection Areas (England), with site code, area and status"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "Natural England"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/SSSI_England/FeatureServer/0
+      - https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Areas_of_Conservation_England/FeatureServer/1
+      - https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Protection_Areas_England/FeatureServer/0
+      - https://www.arcgis.com/sharing/rest/content/items/f10cbb4425154bfda349ccf493487a80
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_handcheck.json
+    terms:
+      - url: https://www.arcgis.com/sharing/rest/content/items/f10cbb4425154bfda349ccf493487a80
+        quote: "There are no public access constraints to this data. Use of this data is subject to the Open Government Licence - https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    conditions:
+      - "OGL v3: attribute '(c) Natural England copyright. Contains Ordnance Survey data (c) Crown copyright and database right' as the layer's copyright text states."
+      - "The SSSI layer's REF_CODE is not the SSSI site code: the site code (the ENSIS id used by designatedsites.naturalengland.org.uk and Wikidata P2621) is in the HYPERLINK field. Never join on REF_CODE."
+    next_action: "Measured 2026-12-06: SSSI layer 4,128 sites (4,128 distinct HYPERLINK site codes; REF_CODE equals HYPERLINK on 1 row), 1,102,452 ha; item modified 2026-11-30. SAC layer 1,919 polygons, 260 codes (Designated 1,883 polygons, Candidate 36); SPA layer 1,144 polygons, 88 codes; both OGL v3. Joins: 2,234/2,251 Wikidata SSSI IDs resolve on HYPERLINK (1,501 would also 'resolve' on REF_CODE, with 0 matching names); 260/260 SAC codes and 88/88 SPA codes are in the JNCC lists. Next: add the NNR, Ramsar and SSSI units layers (unit condition) and archive all with geometry."
+  - key: protarea-ne-sssi-citations
+    name: "Natural England SSSI citations (designatedsites.naturalengland.org.uk PDF per SSSI: county, district, notification dates, grid reference, area, description and reasons for notification)"
+    category: environment
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Natural England (Designated Sites View)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://designatedsites.naturalengland.org.uk/SiteDetail.aspx?SiteCode=S1001904
+      - https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001904.pdf
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 3
+      poor_existing_access: 5
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.json
+    conditions:
+      - "Designated Sites View carries no licence statement of its own; Natural England publishes the matching site data under OGL v3. Confirm that the citations fall under the same licence before RIGHTS_DETERMINED."
+      - "Site detail pages also hold landowner and occupier contact counts; never read or publish tenure contacts. Use the citation PDF only."
+    next_action: "Measured 2026-12-06: a seeded sample of 60 SSSI site codes from the Natural England layer gave 60 citation PDFs at /PDFsForWeb/Citation/{site code}.pdf (16 are PDF 1.2 with LZW streams), all with extractable text: 194,881 characters, median 2,596. Hits: notification date 60, grid reference 58, area in hectares 56, reasons for notification 44, description 38, habitat words 47, geology words 18. The PDF's 'Site Name' equals the layer name for the same code in 12/13 parsed. The citation is addressed by the same site code as the layer's HYPERLINK field. Next: read all 4,128 citations, parse notification dates, area and grid reference, and tag habitats and geological features."
+  - key: protarea-jncc-sac-site-pages
+    name: "JNCC Special Areas of Conservation: UK list of SACs (EU code, country, local authority, area, status), one page per SAC describing the Annex I habitats and Annex II species that are reasons for selection, and the UK SPA list"
+    category: environment
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Joint Nature Conservation Committee (JNCC)"
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://sac.jncc.gov.uk/site/
+      - https://sac.jncc.gov.uk/site/UK0012809
+      - https://jncc.gov.uk/our-work/list-of-spas/
+      - https://data.jncc.gov.uk/data/d6381e39-baa4-4f12-93d7-fa16dd3600b8/JNCC-OpenData-Policy-v1.0.htm
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_handcheck.json
+    terms:
+      - url: https://data.jncc.gov.uk/data/d6381e39-baa4-4f12-93d7-fa16dd3600b8/JNCC-OpenData-Policy-v1.0.htm
+        quote: "By default JNCC open data should be provided under the latest version of the Open Government Licence (OGL)."
+    conditions:
+      - "The SAC pages carry no licence statement; the JNCC open data policy defaults to OGL v3. Treat as AMBER and attribute JNCC until a page-level or dataset licence is read."
+      - "Pages state that many sites are on private land and listing implies no public access; carry that statement with every site."
+    next_action: "Measured 2026-12-06: https://sac.jncc.gov.uk/site/ lists 658 SACs (England 242, Scotland 239, Wales 85, Northern Ireland 57, offshore 16, cross-border 19); the SPA list page carries 286 SPA codes. A seeded sample of 40 SAC pages: 88,113 characters of site text (median 1,635), Annex I habitat with code 39, Annex II species section 40, area 40, latitude/longitude 40, Standard Data Form link 40. Declared join: all 260 Natural England SAC codes and 88 SPA codes are in the JNCC lists; names equal for 249/260; hand check 6/6. Wikidata carries P3425 on 1 UK site only. Next: read all 658 pages and the SPA Natura 2000 PDFs, parse habitat codes and species, and look for a JNCC dataset download with a stated licence."
+  - key: protarea-wikidata-protected-area-ids
+    name: "Wikidata items carrying a WDPA ID (P809), a Site of Special Scientific Interest (England) ID (P2621) or a Natura 2000 site ID (P3425)"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "Wikimedia Foundation (Wikidata community)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+      - https://www.wikidata.org/wiki/Wikidata:Copyright
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    conditions:
+      - "The WDPA ID is UNEP-WCMC's identifier; a WDPA ID stored in Wikidata is CC0, but the WDPA attributes behind it are not (see protarea-protectedplanet-wdpa). Use the ID as a key only."
+    next_action: "Measured 2026-12-06 (query.wikidata.org rate-limited this egress to one request a minute): 121,227 items carry P809 WDPA ID, 1,975 of them in the United States; 2,251 carry P2621 SSSI (England) ID (80 also carry P809); 1 UK item carries P3425. Joins: 624/1,975 US WDPA IDs resolve to a PAD-US WDPA code (hand check 6/7; Kingman Reef is the reef item, not the refuge); 2,234/2,251 SSSI IDs resolve to the Natural England site code (hand check 7/7). Next: add P3018 (located in protected area) and the Wikipedia sitelinks as descriptions for agents."
+  - key: protarea-protectedplanet-wdpa
+    name: "Protected Planet / UNEP-WCMC World Database on Protected Areas (WDPA) and OECMs"
+    category: environment
+    structuring: normalization
+    format: structured
+    publisher: "UNEP-WCMC and IUCN (Protected Planet)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.protectedplanet.net/en/legal
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.json
+    terms:
+      - url: https://www.protectedplanet.net/en/legal
+        quote: "No Commercial Use Neither (a) the WDPCA Materials and the GD-PAME Materials nor (b) any work derived from or based upon the WDPCA Materials and the GD-PAME Materials (“Derivative Works\") may be put to Commercial Use without the prior written permission of UNEP-WCMC."
+      - url: https://www.protectedplanet.net/en/legal
+        quote: "You may not redistribute the WDPCA and GD-PAME Data contained in the WDPCA and GD-PAME in whole or in part by any means including (but not limited to) electronic formats such as web downloads, through web services, through interactive web maps (including mobile applications) that grant users download access, KML Files or through file transfer protocols."
+    next_action: "PARKED 2026-12-06 (RED): the Protected Planet terms forbid commercial use and redistribution without UNEP-WCMC's written permission and route commercial users to IBAT. Not downloaded. National sources (PAD-US, Natural England, JNCC) and the WDPA IDs they or Wikidata cite carry the join instead. Reopen only with a written UNEP-WCMC licence."
+  - key: widen-nl-nvwa-safety-warnings
+    name: "Netherlands NVWA safety warnings (veiligheidswaarschuwingen): company recall and safety warnings for food, feed and consumer products published by the Netherlands Food and Consumer Product Safety Authority, with product, barcode (EAN), best-before date, batch, article number, sale period and points of sale in the page text"
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: "Nederlandse Voedsel- en Warenautoriteit (NVWA, Netherlands Food and Consumer Product Safety Authority)"
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.nvwa.nl/actueel/veiligheidswaarschuwingen
+      - https://www.nvwa.nl/sitemap.xml
+      - https://www.nvwa.nl/service/copyright
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/widen_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/widen_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/widen_handcheck.json
+    terms:
+      - url: https://www.nvwa.nl/service/copyright
+        quote: "Tenzij anders vermeld is op de inhoud van deze website de Creative Commons zero verklaring (CC0) van toepassing."
+      - url: https://www.nvwa.nl/service/copyright
+        quote: "Dit houdt in dat hergebruik van de inhoud van deze site is toegestaan, tenzij bij een bepaald onderdeel (bijvoorbeeld een document) staat aangegeven dat op dat onderdeel een auteursrechtelijke uitzondering van toepassing is."
+      - url: https://www.nvwa.nl/service/copyright
+        quote: "Voor foto's en video's is de CC0 niet van toepassing. Het is dus niet toegestaan om een foto of video te hergebruiken, tenzij bij een foto of video is aangegeven dat dit wel is toegestaan."
+    conditions:
+      - "CC0 covers the text only: never cache or republish the product photographs (each page credits them to the brand, e.g. 'Beeld: (c) Milbona'), the Rijksoverheid logo or house style (AGENTS.md rule 9). Link to the page instead."
+      - "The text is Dutch; serve it as published with the language tag and mark any translation as ours. Attribution is not required by CC0, but cite NVWA and the page URL on every record for provenance."
+      - "Many warnings link the firm's own notice (lidl.nl, Decathlon PDFs and others); those are third-party documents outside CC0 and are linked, not copied."
+      - "Pages name firms and retailers only; keep organisation names and never a person's name."
+    next_action: "Screened 2026-12-06: no login, key or CAPTCHA. The overview page is rendered client-side, but https://www.nvwa.nl/sitemap.xml (79 sitemap files, 7,726 URLs) lists 563 warning pages: 470 under /documenten/ (to 30 June 2026) and 93 under /actueel/nieuws/ (from 1 July 2026, when the site moved). All 563 read: 2023-12-04 to 2026-12-04 (2023 7, 2024 159, 2025 204, 2026 193; 22 since 2026-11-01). Food and feed 300, non-food 263 by content (114 pages name their stream; content agrees on 106/114). Text 361,878 characters (median 561): product line 434, barcode/EAN label 359, THT best-before 263, article or model number 188, sale period 159, batch or lot 129, allergen 111, pathogen 47; a check-digit-valid GTIN on 325 pages (593 distinct, 352 with the Dutch 87 prefix). No page cites a Safety Gate case number. GTIN joins: 32/325 pages share a GTIN with a RappelConso notice (83 pairs, 40 notices, median 7 days apart), 25/325 with a Safety Gate alert (28 alerts, median 27 days); 49 pages match either. Hand check 20/20 the same product. Pages before 2023-12 are not in the sitemap (the archive page is client-rendered); next: find the archive's data endpoint for older warnings, parse product, EAN, THT, batch, sale period and points of sale into fields, and measure the food pages against FSAI and UK FSA by GTIN."
 
 datasets:
   - key: home-product-recalls-global
@@ -17948,7 +18976,22 @@ datasets:
       - ca-tc-vehicle-recalls-database
       - jp-caa-recall-information-site
       - widen-ie-ccpc-product-safety-notices
+      - widen-nl-nvwa-safety-warnings
     join_keys:
+      - key: exact GTIN-14 with a valid GS1 check digit (NVWA warning text 'Streepjescode'/'EAN-code', RappelConso identification_produits); links warning to product, never merges recall events; restricted-circulation in-store codes go to review
+        between: [ widen-nl-nvwa-safety-warnings, fr-rappelconso-v2 ]
+        measured: "32/325 Netherlands NVWA warning pages with a check-digit-valid GTIN (563 pages 2023-12-04 to 2026-12-04) share one with a RappelConso V2 notice (19,416 notices, 11,237 with a valid GTIN): 83 pairs over 40 notices (11 food pages, 21 non-food), median 7 days apart, 79 within 90 days; in 79/83 pairs the NVWA text contains the RappelConso brand's first token; 2 pairs use a restricted-circulation prefix. Hand check of 14 seeded pairs (one per NVWA page): 14 same product; one (Patisse pizza stone) is the same product recalled 7 months apart, so the GTIN links product, not event (evidence/2026-12-06/widen_measure.json, widen_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 14
+          checked: 14
+      - key: exact GTIN-14 with a valid GS1 check digit (NVWA warning text, Safety Gate barcode); links warning to product, never merges recall events
+        between: [ widen-nl-nvwa-safety-warnings, eu-safety-gate-alerts ]
+        measured: "25/325 NVWA warning pages with a check-digit-valid GTIN share one with a Safety Gate alert (15,685 case numbers in 202 weekly reports 2023-1 to 2026-48; 8,397 with a valid GTIN; 200 notified by The Netherlands): 28 pairs, 28 alerts, all non-food, median 27 days apart, all within 365 days; no NVWA page cites a Safety Gate case number. Hand check of 6 seeded pairs: 6 same product (evidence/2026-12-06/widen_measure.json, widen_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 6
+          checked: 6
       - key: cited Transport Canada notice URL (CPSC Inconjunctions[].URL on wwwapps.tc.gc.ca; its rn= parameter is the VRDB recall number)
         between:
           - cpsc-recalls
@@ -24657,3 +25700,457 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-05/fishstock_measure.json
       - docs/sources/pipeline/evidence/2026-12-05/fishstock_handcheck.json
     next_action: "Add `\\bICES assessment key\\b` to the declared-identifier list in tooling/test/source-pipeline.test.ts (the advice join already matches `\\bDOI\\b`). Then fetch all 693 2023 to 2026 advice records and parse the advised catch, read every Stock SMART stock's newest assessment, and add DFO Canada's stock status as a further member."
+  - key: tornadoes
+    name: "Tornadoes: NOAA NCEI Storm Events tornado segments and narratives linked to the NWS Damage Assessment Toolkit survey tracks, Wikidata tornado items and the ECCC Canadian National Tornado Database"
+    category: natural-hazards
+    entity: "one tornado, recorded per county segment by its Storm Events EVENT_ID (grouped by EPISODE_ID) and, where surveyed, by its NWS damage survey track: date and time, state and county, begin and end point, EF rating, path length and width, casualties and damage, the office narrative of the event and the survey comments"
+    stage: SCREENED
+    description: "One record per tornado segment. NCEI publishes Storm Events as one details file per year (1950 to 2026; newest compiled 2026-11-19): 17,958 tornado county segments from 2015 to August 2026, every one with an event and an episode narrative (22.4 million characters). The NWS Damage Assessment Toolkit serves 13,048 survey tracks (to 2026-12-04) with EF rating, start and end point and 11,543 survey comments. Wikidata has 388 tornado items (238 in the US); ECCC publishes 1,839 verified Canadian tornadoes for 1980-2009. Measured 2026-12-06: 11,019 of 11,863 DAT tracks since 2015 have a Storm Events begin point within 5 km and one day (hand check 20/20); 123 of 187 dated US Wikidata items get a proposed Storm Events row (hand check 19/20)."
+    sources:
+      - roofing-ncei-storm-events
+      - tornado-nws-damage-assessment-toolkit
+      - tornado-wikidata-tornado-items
+      - tornado-eccc-national-tornado-database
+    join_keys:
+      - key: "date, state and place (Wikidata P585/P580 date +-1 day, US state from P131 or the label, then the nearest Storm Events begin point to P625 or the place in the label named in the Storm Events county, location or narrative)"
+        between:
+          - tornado-wikidata-tornado-items
+          - roofing-ncei-storm-events
+        measured: "123/187 US Wikidata tornado items with a precise date from 1950 on get a proposed Storm Events tornado row (22 by nearest begin point, 100 by place, 1 as the only tornado that day in the state); 185 of 187 have same or adjacent-day tornado rows to choose from. Hand check 19/20 the same tornado; the wrong one is the 2012 East Bernstadt tornado, matched to the Morgan County (West Liberty) track of the same day (evidence/2026-12-06/tornado_handcheck.json)."
+        mode: candidate
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: "survey track start point and date (DAT startlat/startlon and start time within one day of the Storm Events BEGIN_DATE_TIME, begin points <= 5 km apart, nearest)"
+        between:
+          - tornado-nws-damage-assessment-toolkit
+          - roofing-ncei-storm-events
+        measured: "11,019/11,863 DAT tracks dated 2015 on with a CONUS start point have a Storm Events tornado begin point within 5 km and one day; 10,585 within 1 km; 9,118 with one candidate; 9,908 the same EF digit; 10,754 the same WFO. Hand check 20/20 the same tornado (DAT gives the whole track, Storm Events the county segment)."
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "date and province (Wikidata date +-1 day = ECCC local date; highest Fujita among same-day rows)"
+        between:
+          - tornado-wikidata-tornado-items
+          - tornado-eccc-national-tornado-database
+        measured: "5/5 Canadian Wikidata tornado items dated 1980-2009 have same-day ECCC rows (12 dated Canadian items; 7 fall outside 1980-2009). Hand check 4/5: the 1985 Barrie tornado was matched to the Grand Valley to Tottenham F4 of the same outbreak."
+        mode: candidate
+        reviewed:
+          correct: 4
+          checked: 5
+    taxonomy:
+      - "rating: EF0 | EF1 | EF2 | EF3 | EF4 | EF5 | EFU (unknown) | F0-F5 (before 2007; Canada before 2013)"
+      - "record level: tornado segment per county (Storm Events EVENT_ID) | storm episode (EPISODE_ID) | survey track (DAT) | notable tornado (Wikidata)"
+      - "damage indicator (narrative): roof | trees | mobile or manufactured home | barn or outbuilding | power poles | other"
+      - "country: United States | Canada"
+    agent_questions:
+      - "Which tornadoes touched down within 10 km of this address since 2015, with rating, path width and what they damaged? (measured: 17,958 Storm Events segments with begin points and narratives; damage indicators named in 13,388 event narratives, path width in 2,642)"
+      - "What did the NWS damage survey find for this tornado, and how long and wide was the full track? (measured: 11,019 of 11,863 DAT tracks since 2015 link to a Storm Events row; 11,543 tracks carry survey comments)"
+      - "How many EF2 or stronger tornadoes hit this county in a given year? (measured: per-year tornado segment counts 2015-2026, 1,081 to 2,138 a year)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/tornado_handcheck.json
+    next_action: "Read the remaining Storm Events years (1950 to 2014 except those already read) and the locations files (per-tornado lat/lon points); pull DAT polygons and points (exclude photo attachments; screen comments for street addresses); reach the Northern Tornadoes Project (ntp.uwo.ca answered 502) for Canada after 2009 and link it to ECCC and Wikidata; recheck SPC robots.txt each quarter. No member cites another's identifier yet, so every cross-source link is a review candidate."
+  - key: drought-conditions
+    name: "Drought conditions: U.S. Drought Monitor county statistics and weekly narrative linked to the NOAA NCEI Storm Events drought entries by county FIPS, with the Canadian Drought Monitor"
+    category: natural-hazards
+    entity: "weekly drought assessment for one area, identified by five-digit county FIPS (US) or a drought-area polygon (Canada): percent of area in each category D0-D4, the week it is valid for, the weekly narrative of what changed and why, and the NWS office's monthly drought entry with its reported impacts"
+    stage: SCREENED
+    description: "One record per county and USDM map week. The National Drought Mitigation Center serves the weekly percent of each county's area in D0-D4 by FIPS (3,122 counties, 101 weeks measured) and publishes a weekly national narrative in XML with eight regional sections (1,405 weeks since 2000). NCEI Storm Events records drought by NWS forecast zone with episode narratives on impacts (8,826 rows in 2025 and 2026, 41 states); the NWS zone-county correlation file maps each zone to county FIPS. AAFC publishes the Canadian Drought Monitor as monthly polygons under the Open Government Licence. Measured 2026-12-06: 8,725 of 8,826 Storm Events drought rows map to a USDM county FIPS, and 8,595 of those show D2 or worse in a mapped county during the event window (hand check 20/20 the same area)."
+    sources:
+      - drought-usdm-county-statistics
+      - drought-usdm-weekly-narrative
+      - roofing-ncei-storm-events
+      - building-products-nws-zone-county
+      - drought-aafc-canadian-drought-monitor
+    join_keys:
+      - key: "county FIPS (Storm Events Drought CZ_TYPE=Z state + zone mapped through the NWS zone-county correlation file bp16ap26 = USDM county FIPS; USDM weeks from 6 days before the event begin to its end)"
+        between:
+          - roofing-ncei-storm-events
+          - drought-usdm-county-statistics
+        measured: "8,725/8,826 Storm Events Drought rows (January 2025 to August 2026) map to at least one USDM county FIPS (10,190 of 10,196 zone-county pairs are USDM counties); 8,595 of the 8,725 show D2 or worse in a mapped county in the event window, 7,199 at least 50% of the area, 4,887 D3 or worse; 130 show no D2. Unmapped: Guam and Puerto Rico zones and a few Louisiana, Arkansas, Oklahoma, Montana, Illinois and Florida zones absent from bp16ap26. Hand check 20/20 the same area; 19/20 with D2 or worse in the window (evidence/2026-12-06/drought_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "NWS zone (Storm Events STATE_FIPS + CZ_FIPS, CZ_TYPE=Z, = correlation-file STATE + ZONE) to county FIPS"
+        between:
+          - roofing-ncei-storm-events
+          - building-products-nws-zone-county
+        measured: "8,731/8,826 Storm Events Drought rows in 2025-2026 resolve to one or more county FIPS (8,824 are zone rows, 2 county rows); the correlation file holds 4,080 zones, 4,848 zone-county pairs and 3,269 counties."
+        mode: declared
+    taxonomy:
+      - "drought category (USDM): None | D0 abnormally dry | D1 moderate | D2 severe | D3 extreme | D4 exceptional"
+      - "statistic: percent of area, cumulative (D1 = D1 or worse) | categorical"
+      - "change (narrative): improvement | degradation | no change"
+      - "impact (Storm Events and narrative): crops | pasture and livestock | water supply and restrictions | burn ban and wildfire | streamflow and reservoirs"
+      - "area: county (FIPS) | NWS forecast zone | USDM region | Canadian drought-area polygon"
+    agent_questions:
+      - "What share of this county is in severe drought or worse this week, and for how many weeks has it been? (measured: 3,122 counties weekly; 840 with some D2 or worse on 2026-12-01)"
+      - "What did NWS report about drought impacts in this county last month (burn bans, crop and livestock losses, water restrictions)? (measured: 8,826 Storm Events drought rows in 2025-2026; burn ban or wildfire in 1,404, crops or livestock in 1,767, water restrictions or reservoirs in 957)"
+      - "Why did drought improve or worsen in this state this week? (measured: 26 of 26 weekly narratives read describe improvements and degradations, median 41 states named)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/drought_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/drought_handcheck.json
+    next_action: "Reach USDA FSA disaster designations (drought-usda-fsa-disaster-designations, not reached this round) and join them on county FIPS and week; extract per-state change statements from the USDM narrative; overlay the Canadian Drought Monitor polygons on census divisions so the Canadian member links to places; backfill USDM county statistics to 2000. The USDM credit line must accompany every published value."
+  - key: court-opinions-us
+    name: "US court opinions: Caselaw Access Project case metadata linked to CourtListener citations, Supreme Court opinions, GovInfo federal court opinions and Wikidata"
+    category: legal
+    entity: "one US court opinion (decision), identified by its reporter citation (e.g. 598 U.S. 471, 906 F.3d 1049) and the court's docket number: court, decision date, case, parallel citations, authoring judge, holding summary, cited authorities and the opinion text"
+    stage: SCREENED
+    description: "One record per published opinion. The Caselaw Access Project publishes 40,622 volumes from 401 reporters (61 jurisdictions) with human-checked citation, docket and date per case; CourtListener's quarterly citations file maps 18,130,235 citations (989 reporters) to its opinion clusters; the Supreme Court lists 587 opinions from October Term 2017 with docket, U.S. Reports citation and a holding summary; GovInfo holds lower federal court opinions by docket for 156 courts; Wikidata cites a Supreme Court docket number, U.S. Reports page or CAP case ID on 4,282 items. Measured 2026-12-06: 502/585 Supreme Court citations and 2,988/2,988 CAP U.S. Reports citations (volumes 556 to 572) are in CourtListener; 287 Wikidata dockets match a slip opinion (20/20); 167/169 CAP D.C. Circuit dockets have a GovInfo package (19/20)."
+    sources:
+      - legal-caselaw-access-project
+      - caselaw-courtlistener
+      - courtop-scotus-slip-opinions
+      - courtop-govinfo-uscourts-opinions
+      - courtop-wikidata-scotus-case-ids
+    join_keys:
+      - key: "U.S. Reports citation (Supreme Court slip-opinion table citation = CourtListener citations volume, reporter U.S. and page, exact)"
+        between:
+          - courtop-scotus-slip-opinions
+          - caselaw-courtlistener
+        measured: "502/585 Supreme Court opinions of October Terms 2017 to 2026 with a U.S. Reports citation are in the CourtListener citations file of 2026-09-30; the 83 missing are 8 of 2019, 73 of 2025 and 2 of 2026 (newer than the file). 265 of the 502 point at one cluster; the rest at two or three clusters (CourtListener duplicates to merge, not different cases)."
+        mode: declared
+      - key: "U.S. Reports citation (CAP official citation = CourtListener citation, exact)"
+        between:
+          - legal-caselaw-access-project
+          - caselaw-courtlistener
+        measured: "2,988/2,988 CAP cases in U.S. Reports volumes 556 to 572 (decided 2009-03-09 to 2014-06-02) are in the CourtListener citations file. CourtListener imported the CAP corpus, so this proves the key, not independent agreement."
+        mode: declared
+      - key: "U.S. Supreme Court docket number (Wikidata P7063 = slip-opinion docket, yy-nnnn or yyAnnn form only)"
+        between:
+          - courtop-wikidata-scotus-case-ids
+          - courtop-scotus-slip-opinions
+        measured: "287/555 slip opinions with a docket of the yy-nnnn form have a Wikidata item citing that docket; hand check 20/20 the same case. Outside the sample one item cites the consolidated lead case's docket for a companion case; original-jurisdiction numbers are excluded (evidence/2026-12-06/courtop_handcheck.json)."
+        mode: declared
+      - key: "U.S. Reports citation (Wikidata P3147 United States Reports ID volume/us/page = CourtListener citation)"
+        between:
+          - courtop-wikidata-scotus-case-ids
+          - caselaw-courtlistener
+        measured: "3,515/3,517 P3147 values resolve to a CourtListener U.S. Reports citation; 37 also resolve to a CAP case in volumes 556 to 572, all 37 with case-caption word overlap of at least 0.5."
+        mode: declared
+      - key: "court and docket number (CAP F.3d D.C. Circuit docket = docket in the GovInfo USCOURTS-caDC package id)"
+        between:
+          - legal-caselaw-access-project
+          - courtop-govinfo-uscourts-opinions
+        measured: "167/169 D.C. Circuit cases in CAP F.3d volumes 906 to 935 (2018 to 2019) have a GovInfo package under the same docket. In 20 sampled pairs the GovInfo opinion date equals the CAP decision date in 19; hand check 19/20 the same opinion (one package lacks the later opinion). A docket names a case, which can have several opinions, so the link proposes a match at opinion level for review."
+        mode: candidate
+        reviewed:
+          correct: 19
+          checked: 20
+    taxonomy:
+      - "court level: Supreme Court | court of appeals | district court | bankruptcy court | state supreme court | state appellate court | territorial or tribal court"
+      - "citation type (CAP): official | parallel | vendor"
+      - "opinion kind: opinion of the Court | opinion relating to orders | in-chambers opinion | concurrence | dissent"
+      - "disposition: affirmed | reversed | vacated | remanded | dismissed"
+    agent_questions:
+      - "What is the docket number, decision date and CourtListener record for 604 U.S. 458? (measured: 502 of 585 Supreme Court citations since October Term 2017 resolve in CourtListener)"
+      - "What did the Supreme Court hold in each opinion released this term, and which statutes did it construe? (measured: 586 one-sentence holding summaries, 191 citing the U.S. Code)"
+      - "Find the GovInfo opinion PDF for a D.C. Circuit case cited in F.3d. (measured: 167 of 169 CAP D.C. Circuit cases in volumes 906 to 935 have a GovInfo package by docket)"
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/courtop_handcheck.json
+    next_action: "Add `\\bU\\.S\\. Reports citation\\b` and `\\bU\\.S\\. Supreme Court docket number\\b` to the declared-identifier list. Then move the two reused members out of PARKED (CAP AMBER, CourtListener bulk GREEN), read the CourtListener opinion-clusters file (2.47 GB) for docket and court per cluster so CourtListener links to GovInfo directly, and extend the GovInfo docket join to every circuit."
+  - key: government-agencies
+    name: "US federal government organisations: Federal Register agencies linked to USAspending agency codes, the USA.gov agency index, the US Government Manual and Wikidata"
+    category: civic
+    entity: "one US federal government organisation (department, independent agency, sub-agency, board or commission), identified by its Federal Register agency id and slug, with its USAspending toptier (CGAC) or subtier agency code: name, acronym, parent organisation, website, mission and description, establishing authority and status"
+    stage: SCREENED
+    description: "One record per federal organisation. The Federal Register agencies API lists 473 agencies with parent and child links and a description; USAspending's agency codes file gives 192 toptier (CGAC) and 1,493 subtier codes with mission text for toptier agencies; USA.gov describes 596 agencies with their websites; the 2025 Government Manual describes 231 entities in 1.9 million characters of prose; Wikidata has 5,780 US agency items with a .gov or .mil website. No member cites another's identifier, so every link is a reviewed candidate. Measured 2026-12-06: 93 USA.gov agencies share a unique website key with a Federal Register agency (20/20), 226 Federal Register agencies match a USAspending name (20/20), 146 Wikidata items share a website key (19/20)."
+    sources:
+      - govagency-federal-register-agencies
+      - govagency-usaspending-agency-codes
+      - govagency-usagov-agency-index
+      - govagency-govinfo-government-manual
+      - govagency-wikidata-us-agencies
+    join_keys:
+      - key: "website host and first path segment (USA.gov website = Federal Register agency_url, keys unique on both sides)"
+        between:
+          - govagency-usagov-agency-index
+          - govagency-federal-register-agencies
+        measured: "93/271 USA.gov agencies with a unique website key match a Federal Register agency (240 FR agencies have a unique key); 83 of the 93 also have the same normalised name. Hand check 20/20 the same organisation; outside the sample the Postal Regulatory Commission lands on the FR's predecessor record 'Postal Rate Commission' (evidence/2026-12-06/govagency_handcheck.json)."
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "normalised agency name (USAspending subtier or toptier name = Federal Register name, inverted department names restored; one FR agency only)"
+        between:
+          - govagency-usaspending-agency-codes
+          - govagency-federal-register-agencies
+        measured: "226/473 Federal Register agencies match one USAspending name (222 at subtier level); for 83 subtier matches the FR parent is the same department as the USAspending toptier. Hand check 20/20 the same organisation."
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "website host and first path segment (Wikidata official website P856 = Federal Register agency_url, keys unique on both sides)"
+        between:
+          - govagency-wikidata-us-agencies
+          - govagency-federal-register-agencies
+        measured: "146/4,882 Wikidata items with a unique website key match a Federal Register agency (82 with the same normalised name). Hand check 19/20: usda.gov/oce hosts two offices, so the World Agricultural Outlook Board item lands on the Office of Energy Policy and New Uses."
+        mode: candidate
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: "normalised agency name (Government Manual AgencyName = Federal Register name, one FR agency only)"
+        between:
+          - govagency-govinfo-government-manual
+          - govagency-federal-register-agencies
+        measured: "124/231 Government Manual entities match one Federal Register agency by normalised name; not hand checked, and both are compiled by the Office of the Federal Register."
+        mode: candidate
+    taxonomy:
+      - "branch: legislative | executive (Executive Office of the President, departments, independent agencies and government corporations) | judicial | quasi-official | international organisation"
+      - "level: department or toptier agency | subtier agency | sub-entity (bureau, office, service)"
+      - "status: active | renamed | abolished or merged"
+      - "identifier: Federal Register agency id and slug | CGAC toptier code | FPDS subtier code | Wikidata QID"
+    agent_questions:
+      - "Which department is this sub-agency part of, and what is its USAspending subtier code? (measured: 226 FR agencies match a USAspending name, 83 with the same parent department)"
+      - "What does this agency do, under what authority was it established, and what is its official website? (measured: 464 FR descriptions, 191 naming the establishing act or order; 596 USA.gov descriptions with websites; 127 Government Manual mission statements)"
+      - "Which agencies have been renamed or abolished? (measured: the FR keeps predecessor records such as the Postal Rate Commission and ACTION; Wikidata gives 38 dissolved dates)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/govagency_handcheck.json
+    next_action: "Find a declared identifier across publishers: test whether SAM.gov's federal hierarchy (public API, key needed) or the FPDS agency list cite both the FR agency and the subtier code, and whether Regulations.gov agency acronyms (key needed) equal FR short names. Meanwhile resolve name and website candidates into one reviewed crosswalk (FR id, slug, CGAC, subtier code, QID) and add status from the Government Manual editions 2019 to 2025."
+  - key: listed-securities
+    name: "Listed securities: SEC ticker-exchange registry linked to Wikidata (CIK, ISIN), OpenFIGI identifiers, SEC trading suspension orders and Form 25 delisting notices"
+    category: finance
+    entity: "one listed security of one issuer (a listing), identified by SEC CIK plus ticker and exchange, with FIGI (composite and share class) and ISIN where an open source gives it: issuer name, exchange, security type, listing status, trading suspensions and delisting notices"
+    stage: SCREENED
+    description: "One record per listing. SEC company_tickers_exchange.json lists 10,341 tickers for 7,952 CIKs (Nasdaq 4,336, NYSE 3,249, OTC 2,545, Cboe 44, TXSE 14); Wikidata cites the CIK (P5531) on 3,691 items with ISINs on 1,776; OpenFIGI maps a ticker to its public-domain FIGI; the SEC has published 1,350 trading suspension orders since 1995 that name the company's CIK or ticker in prose; the EDGAR form index lists Form 25-NSE delisting notices (460 in 2026 Q3). Measured 2026-12-06: 1,713 Wikidata items resolve to the SEC file by CIK (hand check 20/20); 45 of 50 seeded tickers map to one FIGI (hand check 20/20). The Nasdaq Trader symbol directory is parked RED."
+    sources:
+      - lei-sec-edgar-company-registry
+      - secur-sec-trading-suspensions
+      - secur-sec-form25-delisting-notices
+      - secur-wikidata-cik
+      - secur-openfigi-mapping
+    join_keys:
+      - key: "SEC CIK (Wikidata P5531 Central Index Key = cik in company_tickers_exchange.json, exact integer)"
+        between:
+          - secur-wikidata-cik
+          - lei-sec-edgar-company-registry
+        measured: "1,713/3,691 Wikidata items carrying P5531 resolve to a CIK in company_tickers_exchange.json (1,685 distinct CIKs, 2026-12-06); the rest are delisted or non-listed filers not in the ticker file. 1,456 of the 1,566 resolved items with a ticker qualifier share a ticker with the SEC file. Hand check 20/20 the same company (evidence/2026-12-06/secur_handcheck.json)."
+        mode: declared
+      - key: "ticker on a US exchange (SEC ticker, hyphen suffix rewritten, mapped with OpenFIGI idType TICKER and exchCode US)"
+        between:
+          - secur-openfigi-mapping
+          - lei-sec-edgar-company-registry
+        measured: "45/50 seeded Nasdaq and NYSE tickers return exactly one FIGI (45 with a composite FIGI, 43 with a share-class FIGI); 5 return none (hyphen-suffixed preferreds and units, a note). Hand check 20/20 the same issuer; a ticker can be reassigned, so each FIGI link is checked against the issuer name before it is stored."
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: "SEC CIK No. cited in the trading suspension order = cik in company_tickers_exchange.json (same publisher)"
+        between:
+          - secur-sec-trading-suspensions
+          - lei-sec-edgar-company-registry
+        measured: "11/24 CIKs cited in 70 sampled orders are in the current ticker file (the others are delisted or deregistered); 62 of the 70 orders give a CIK or a ticker. Same publisher, so this join does not count towards independence."
+        mode: declared
+      - key: "SEC CIK of the Form 25-NSE index entry = cik in company_tickers_exchange.json (same publisher)"
+        between:
+          - secur-sec-form25-delisting-notices
+          - lei-sec-edgar-company-registry
+        measured: "96/210 issuer CIKs with a Form 25-NSE in 2026 Q3 are still in the ticker file (another class still listed, a move between exchanges, or file lag); 87/174 in Q4 to date. Same publisher."
+        mode: declared
+    taxonomy:
+      - "exchange: Nasdaq | NYSE | NYSE American | NYSE Arca | Cboe | TXSE | OTC (SEC exchange field; MIC code where a source gives it)"
+      - "security type (OpenFIGI): common stock | ADR | REIT | unit | right | warrant | preferred | ETP"
+      - "identifier scheme: SEC CIK | ticker + exchange | composite FIGI | share-class FIGI | ISIN"
+      - "listing event: listed | trading suspended (Section 12(k)) | delisting notice (Form 25 / 25-NSE) | registration revoked (Section 12(j))"
+      - "suspension reason: delinquent periodic reports | potential manipulation via social media | questions about accuracy of information | other"
+    agent_questions:
+      - "What is the CIK, FIGI and ISIN of the company trading as ticker X, and on which exchange does it list? (measured: 10,341 SEC tickers for 7,952 CIKs; one FIGI for 45 of 50 sampled tickers; ISIN on 1,776 Wikidata items)"
+      - "Has the SEC ever suspended trading in this company, when, for how long and why? (measured: 1,350 orders 1995 to 2026; in 70 read, 62 give a CIK or ticker, 34 cite delinquent filings, 18 manipulation or social media)"
+      - "Which issuers filed to delist a class of securities this quarter? (measured: 460 Form 25-NSE for 210 CIKs in 2026 Q3; 414 in Q4 to date)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/secur_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/secur_handcheck.json
+    next_action: "Map the full SEC ticker file through OpenFIGI with a free API key and store composite FIGI per listing; parse all 1,350 suspension orders and the 25-NSE primary documents (exchange, class, effective date) so events close one listing, not the issuer; take the nightly EDGAR submissions.zip for former names and tickers; screen the FINRA OTC daily list and the Cboe and NYSE listing files for terms before adding them as members."
+  - key: highway-rail-grade-crossings
+    name: "Highway-rail grade crossings: the FRA crossing inventory linked to FRA Form 57 incident reports, the Caltrans/CPUC and DelDOT state crossing layers by USDOT crossing number, and the Transport Canada grade crossings inventory"
+    category: transport-safety
+    entity: "one highway-rail crossing, identified by its USDOT crossing inventory number (six digits and a check letter, e.g. 028517H) or, in Canada, its Transport Canada number: position (at grade, over, under), public or private, open or closed, location, railroad, train and road traffic, warning devices, state regulator numbers and observations, and every reported collision with its narrative"
+    stage: SCREENED
+    description: "One record per crossing. FRA publishes the national inventory (438,959 USDOT crossing numbers, 386,163 at grade, revised daily) and every reported crossing collision since 1975 (251,926 Form 57 reports at 101,065 crossings, 57,701 with a railroad narrative). California's CPUC inventory, published by Caltrans under CC BY, lists 10,478 open crossings with CPUC and USDOT numbers; DelDOT lists 744 crossings with inspection observations; Transport Canada lists 24,852 Canadian crossings with accident counts. Measured 2026-12-06: 8,360 of 8,434 valid Caltrans USDOT numbers and 701 of 701 DelDOT numbers resolve to the FRA inventory (hand check 19/20), and 25,359 of 25,377 incidents since 2015 resolve to it."
+    sources:
+      - xing-fra-crossing-inventory
+      - xing-fra-form57-incidents
+      - xing-caltrans-cpuc-crossings
+      - xing-deldot-railroad-crossings
+      - xing-transport-canada-grade-crossings
+    join_keys:
+      - key: "USDOT crossing inventory number (Caltrans/CPUC DOT_Crossing_Number, hyphens and spaces removed, = FRA Form 71 crossingid, exact)"
+        between:
+          - xing-caltrans-cpuc-crossings
+          - xing-fra-crossing-inventory
+        measured: "8,360/8,434 valid USDOT numbers in the Caltrans layer resolve to the FRA inventory (8,355 of them in California; point distance p50 0.002 km, p90 0.036 km); 2,040 of 10,474 DOT number fields are not a valid six-digit-and-letter number. Hand check 11/12 the same crossing; 028221J is a closed private crossing in FRA and an open public one 11.4 km away in the state layer (evidence/2026-12-06/xing_handcheck.json)."
+        mode: declared
+      - key: "USDOT crossing number (DelDOT crossing field = FRA Form 71 crossingid, exact)"
+        between:
+          - xing-deldot-railroad-crossings
+          - xing-fra-crossing-inventory
+        measured: "701/701 valid USDOT numbers in the DelDOT layer resolve to the FRA inventory (698 in Delaware; 607 of 682 with both points within 0.5 km, p50 0.002 km); 43 of 744 rows have no number. Hand check 8/8 the same crossing."
+        mode: declared
+      - key: "USDOT crossing number on the incident report (Form 57 gradecrossingid = Form 71 crossingid, exact; same publisher)"
+        between:
+          - xing-fra-form57-incidents
+          - xing-fra-crossing-inventory
+        measured: "25,359/25,377 incidents since 2015 carry a crossing number that is in the current inventory (17,607 of 17,622 distinct crossings). Same publisher, so this join does not count towards independence."
+        mode: declared
+    taxonomy:
+      - "position: at grade | railroad over road | railroad under road"
+      - "type: public | private | pedestrian (FRA crossingtype and purpose; CPUC pedestrian-only flag)"
+      - "status: open | closed (FRA crossingclosed; state layer status where given)"
+      - "warning devices: passive (crossbucks, stop or yield signs) | flashing lights | gates | highway traffic signals | none (FRA codes; CPUC warning device category; Transport Canada protection)"
+      - "incident highway user: auto | pick-up truck | truck-trailer | truck | van | bus | school bus | motorcycle | pedestrian | other"
+      - "jurisdiction: US (USDOT number, state regulator number) | Canada (TC number, federal or provincial)"
+    agent_questions:
+      - "What warning devices does USDOT crossing 028517H have, how many trains and vehicles use it daily, and how many collisions has FRA recorded there since 2015? (measured: 438,959 crossings; 25,359 incidents since 2015 resolve to a crossing)"
+      - "Which California crossings does the state list as open while FRA records them as closed? (measured: 706 of 8,360 linked crossings)"
+      - "Which crossings have had repeated collisions with trucks or pedestrians, and what do the railroad narratives say happened? (measured: 251,926 reports at 101,065 crossings; truck-trailer 2,500 and pedestrian 1,213 since 2020; 57,701 narratives)"
+      - "Which Canadian crossings with passive protection have recorded accidents? (measured: 24,852 crossings, 16,931 passive, 554 with an accident)"
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/xing_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/xing_handcheck.json
+    next_action: "Add '\\bUSDOT crossing (?:inventory )?number\\b' to the declared-identifier list in tooling/test/source-pipeline.test.ts. Archive the FRA inventory (current and historical) and Form 57 files to R2; screen more state lists that cite the USDOT number (Baton Rouge data.brla.gov 7jir-8rxf is public domain; other state DOT and PUC portals) and the NTSB highway and railroad reports of grade-crossing collisions as a second free-text member; resolve the 706 California status conflicts by revision date; Transport Canada does not yet link to the US members and needs the TSB occurrence data (tsb.gc.ca HTTP 403) for its own join."
+  - key: protected-areas
+    name: "Protected areas: USGS PAD-US and NPS unit boundaries in the US, Natural England's SSSI, SAC and SPA registers with their SSSI citations, and JNCC's SAC site accounts in the UK, linked by SSSI site code, Natura 2000 site code and WDPA ID through Wikidata"
+    category: environment
+    entity: "one protected area or designated site (national park unit, wildlife refuge, state park, SSSI, SAC, SPA and similar), identified by its national code (PAD-US parcel and WDPA code, NPS unit code, SSSI site code, Natura 2000 site code): name, designation type, manager, area, status, protection level (GAP status, IUCN category), dates, and the designating authority's account of why it is protected"
+    stage: SCREENED
+    description: "One record per designated site. USGS PAD-US 4.1 publishes 296,456 fee parcels with manager, designation, GAP status and IUCN category (12,243 carry a WDPA code); the NPS publishes 437 park-unit boundaries; Natural England publishes 4,128 SSSIs, 260 SACs and 88 SPAs under OGL v3, and a citation PDF per SSSI giving its notification history and reasons for notification; JNCC lists 658 UK SACs with a page per site on its habitats and species, and 286 SPAs; Wikidata cites WDPA IDs (1,975 US items) and SSSI IDs (2,251 items). Measured 2026-12-06: 2,234 of 2,251 Wikidata SSSI IDs resolve to the Natural England site code; all 260 Natural England SAC codes are in the JNCC list; 624 of 1,975 US WDPA IDs resolve to PAD-US; 410 of 437 NPS units match a PAD-US unit by name. The global WDPA itself (Protected Planet) is RED and parked."
+    sources:
+      - protarea-usgs-padus-fee
+      - protarea-nps-unit-boundaries
+      - protarea-ne-designated-site-layers
+      - protarea-ne-sssi-citations
+      - protarea-jncc-sac-site-pages
+      - protarea-wikidata-protected-area-ids
+    join_keys:
+      - key: "cited SSSI site code (Wikidata P2621 Site of Special Scientific Interest (England) ID = Natural England SSSI layer HYPERLINK field, exact; never REF_CODE)"
+        between:
+          - protarea-wikidata-protected-area-ids
+          - protarea-ne-designated-site-layers
+        measured: "2,234/2,251 Wikidata items carrying P2621 resolve to a Natural England SSSI site code (4,128 sites, layer modified 2026-11-30); the normalised names are equal for 2,040 and one contains the other for 2,162. The layer's REF_CODE is a different number: 1,501 of the same IDs also match a REF_CODE, with 0 equal names. Hand check 7/7 the same SSSI (evidence/2026-12-06/protarea_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 7
+          checked: 7
+      - key: "Natura 2000 site code (JNCC SAC list EU code = Natural England SAC layer SAC_CODE; JNCC SPA list code = SPA_CODE, exact)"
+        between:
+          - protarea-jncc-sac-site-pages
+          - protarea-ne-designated-site-layers
+        measured: "260/260 Natural England SAC codes resolve to the JNCC list of 658 UK SACs, and all 242 JNCC SACs flagged England alone are in the Natural England layer; names are equal after normalisation for 249/260 (the rest differ in punctuation such as '&' and apostrophes). 88/88 Natural England SPA codes are in the JNCC SPA list. Hand check 6/6 the same site."
+        mode: declared
+        reviewed:
+          correct: 6
+          checked: 6
+      - key: "cited WDPA ID (Wikidata P809 WDPA ID on US items = PAD-US 4.1 Fee WDPA_Cd, exact; entity-type check before linking)"
+        between:
+          - protarea-wikidata-protected-area-ids
+          - protarea-usgs-padus-fee
+        measured: "624/1,975 US Wikidata items carrying P809 resolve to a PAD-US fee row with the same WDPA code (12,243 PAD-US rows, 7,945 distinct codes); normalised names equal for 565. Hand check 6/7: Wikidata gives WDPA 300045 to Kingman Reef (the reef), which PAD-US assigns to Kingman Reef National Wildlife Refuge, so a Wikidata WDPA ID proposes a link and an entity-type check confirms it."
+        mode: candidate
+        reviewed:
+          correct: 6
+          checked: 7
+      - key: "NPS unit name equal to a PAD-US NPS-managed Unit_Nm (normalised), same state"
+        between:
+          - protarea-nps-unit-boundaries
+          - protarea-usgs-padus-fee
+        measured: "410/437 NPS boundary units match a PAD-US unit managed by NPS by normalised name (409 to exactly one name, 409 in the same state); 178 of the matched units have a PAD-US row with a WDPA code. Hand check 10/10 the same park unit."
+        mode: candidate
+        reviewed:
+          correct: 10
+          checked: 10
+      - key: "cited SSSI site code (citation PDF path /PDFsForWeb/Citation/{site code}.pdf = Natural England SSSI layer HYPERLINK, same publisher)"
+        between:
+          - protarea-ne-sssi-citations
+          - protarea-ne-designated-site-layers
+        measured: "60/60 sampled SSSI site codes from the layer return a citation PDF with extractable text; the citation's site name equals the layer name for the same code in 12/13 that were parsed."
+        mode: declared
+    taxonomy:
+      - "designation: national park | national monument | national wildlife refuge | wilderness | state park | conservation area | SSSI | SAC | SPA | Ramsar | NNR | other (PAD-US Des_Tp mapped)"
+      - "protection level: GAP status 1 | 2 | 3 | 4 (PAD-US); IUCN category Ia | Ib | II | III | IV | V | VI | other | unassigned"
+      - "manager type: federal | state | local | district | tribal | NGO | private | joint | unknown (PAD-US Mang_Type)"
+      - "status: designated | candidate | archived or denotified | legacy boundary"
+      - "jurisdiction: US | England | Scotland | Wales | Northern Ireland | UK offshore"
+    agent_questions:
+      - "Which protected areas does this location fall in, who manages them and how strictly are they protected? (measured: 296,456 PAD-US fee parcels; GAP status 1 or 2 on 50,357)"
+      - "Why was this SSSI notified, when, and how large is it? (measured: 60 of 60 sampled citations give notification dates; 44 state the reasons for notification)"
+      - "Which Annex I habitats and Annex II species is this Special Area of Conservation designated for? (measured: 658 UK SACs; 39 of 40 sampled pages give Annex I habitat codes)"
+      - "What is the WDPA ID or Natura 2000 code of this site, so I can join it to other datasets? (measured: 2,234 SSSI IDs, 624 US WDPA IDs and 260 SAC codes resolved)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-06.md
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.py
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.json
+      - docs/sources/pipeline/evidence/2026-12-06/protarea_handcheck.json
+    next_action: "Add '\\bSSSI site code\\b' and '\\bNatura 2000 site code\\b' to the declared-identifier list in tooling/test/source-pipeline.test.ts. Archive the PAD-US 4.1 geodatabase, the NPS boundary layer and the Natural England layers with geometry; read all 4,128 SSSI citations and 658 SAC pages; confirm the licence of Designated Sites View and of the JNCC SAC pages. The UK members link to each other and to Wikidata, and the US members to each other and to Wikidata, but the two halves join only through Wikidata; add a spatial point-in-polygon check before RIGHTS_DETERMINED, and add further national registers (Scotland's NatureScot SiteLink, Canada CPCAD) as members."

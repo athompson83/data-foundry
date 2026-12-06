@@ -1,0 +1,1293 @@
+{
+ "fetched": {
+  "jncc_open_data_policy.htm": {
+   "bytes": 96277,
+   "sha256": "dcb8e1891006a37e9d3f17de5db76cbb5f97e7a879fe5f94ecd1ca8b35d92d89",
+   "url": "https://data.jncc.gov.uk/data/d6381e39-baa4-4f12-93d7-fa16dd3600b8/JNCC-OpenData-Policy-v1.0.htm"
+  },
+  "jncc_sac_UK0012577.html": {
+   "bytes": 13964,
+   "sha256": "95dd1376e18df7016ba8b6e20309e77007970cd7ec2226504f0dbce4e7c6885a",
+   "url": "https://sac.jncc.gov.uk/site/UK0012577"
+  },
+  "jncc_sac_UK0012740.html": {
+   "bytes": 14033,
+   "sha256": "87d5811494abf652be1b89a3d4829b0be62e62323002d2a83130546742e21081",
+   "url": "https://sac.jncc.gov.uk/site/UK0012740"
+  },
+  "jncc_sac_UK0012750.html": {
+   "bytes": 15183,
+   "sha256": "43d9a9d9d645f0ae2f6b97018782d87d1dc7733bee4bfddf126e7645f8290405",
+   "url": "https://sac.jncc.gov.uk/site/UK0012750"
+  },
+  "jncc_sac_UK0012766.html": {
+   "bytes": 14073,
+   "sha256": "5e4efaf5354ba24672b4202ce7675e32492722d1bd7bb7c08d2d46b15ef47e0a",
+   "url": "https://sac.jncc.gov.uk/site/UK0012766"
+  },
+  "jncc_sac_UK0012900.html": {
+   "bytes": 20329,
+   "sha256": "504be278fce9fad19af373056ff7ef2c3807fd5d6e1007425c7671e6a3c734c2",
+   "url": "https://sac.jncc.gov.uk/site/UK0012900"
+  },
+  "jncc_sac_UK0012915.html": {
+   "bytes": 14509,
+   "sha256": "7951ea8ad2e0a4c8d651383b957c8438060626a81d22ed965565643098acbe3e",
+   "url": "https://sac.jncc.gov.uk/site/UK0012915"
+  },
+  "jncc_sac_UK0012955.html": {
+   "bytes": 18897,
+   "sha256": "5091f6132f32c129b2d02d6bffd143ea31134f54f76bf938fb225fd3227dd022",
+   "url": "https://sac.jncc.gov.uk/site/UK0012955"
+  },
+  "jncc_sac_UK0013025.html": {
+   "bytes": 19190,
+   "sha256": "c3fbc51c0717255eb6ffedd8a7dfcca60487154633287a99ab36671545528d39",
+   "url": "https://sac.jncc.gov.uk/site/UK0013025"
+  },
+  "jncc_sac_UK0013027.html": {
+   "bytes": 22915,
+   "sha256": "97fba97eaed9618c6c8decd21d5ac1e976ea13f297c658fa829d661067515be8",
+   "url": "https://sac.jncc.gov.uk/site/UK0013027"
+  },
+  "jncc_sac_UK0013031.html": {
+   "bytes": 16593,
+   "sha256": "85503378bb15b78870e4b1d6c304acf40e851fe848958f4a4feca5e6947ba915",
+   "url": "https://sac.jncc.gov.uk/site/UK0013031"
+  },
+  "jncc_sac_UK0013697.html": {
+   "bytes": 13516,
+   "sha256": "c2860ba2fd154cb9d396b82e6f19211841da2de360443f9a02bbeea0a24abfdf",
+   "url": "https://sac.jncc.gov.uk/site/UK0013697"
+  },
+  "jncc_sac_UK0014780.html": {
+   "bytes": 16241,
+   "sha256": "a9a893e8410f8e5d9336845da7ca0ef3e281dae25277d74760f710b1b859d72f",
+   "url": "https://sac.jncc.gov.uk/site/UK0014780"
+  },
+  "jncc_sac_UK0016606.html": {
+   "bytes": 16872,
+   "sha256": "a5de658849d837babc062a7204cef750bffeec0af80dd9101b055c14bf607a73",
+   "url": "https://sac.jncc.gov.uk/site/UK0016606"
+  },
+  "jncc_sac_UK0016608.html": {
+   "bytes": 13814,
+   "sha256": "4af34037331de076cd9f6b4fa9d6d87a106f26bafa61bc0e6f34b7d31993b1f0",
+   "url": "https://sac.jncc.gov.uk/site/UK0016608"
+  },
+  "jncc_sac_UK0017068.html": {
+   "bytes": 14690,
+   "sha256": "8af860ccac235bf8e1489ed7634e886d2697c4ed532a7ec1263f624ebbbc6130",
+   "url": "https://sac.jncc.gov.uk/site/UK0017068"
+  },
+  "jncc_sac_UK0019756.html": {
+   "bytes": 13481,
+   "sha256": "61e40dd27a51b431cc76ef96d2b4ebed6c618b73fd1d257988e41b30fecf8dee",
+   "url": "https://sac.jncc.gov.uk/site/UK0019756"
+  },
+  "jncc_sac_UK0019757.html": {
+   "bytes": 13768,
+   "sha256": "0ce238a752e99975373c48355f61f7dbba18ab3aaa53968da24107b0c2d35128",
+   "url": "https://sac.jncc.gov.uk/site/UK0019757"
+  },
+  "jncc_sac_UK0019758.html": {
+   "bytes": 13707,
+   "sha256": "3cb8a3f735e88e4318ce1c3d235dc4bac9a64e739777d1a33ad0c87a244c2f56",
+   "url": "https://sac.jncc.gov.uk/site/UK0019758"
+  },
+  "jncc_sac_UK0030072.html": {
+   "bytes": 13832,
+   "sha256": "2aaa287024fdd0c04bdcd87dc4d3668eb3a22ff13aa15f03a2a3edcc912a14ab",
+   "url": "https://sac.jncc.gov.uk/site/UK0030072"
+  },
+  "jncc_sac_UK0030110.html": {
+   "bytes": 14200,
+   "sha256": "419d015a628894d03025d9a2d8eb7bf09a276bf33ffc9b0d50e3f5f9ae9d085b",
+   "url": "https://sac.jncc.gov.uk/site/UK0030110"
+  },
+  "jncc_sac_UK0030119.html": {
+   "bytes": 14259,
+   "sha256": "c090d2cdad70073542e684d3c5b42f8d3bc5c482a1d3995b5deba7446bd0ed40",
+   "url": "https://sac.jncc.gov.uk/site/UK0030119"
+  },
+  "jncc_sac_UK0030126.html": {
+   "bytes": 13726,
+   "sha256": "7226c99d410a782784d03427eac0a1b6d63a4d35e0f3c8f8bb50a5745cb08b69",
+   "url": "https://sac.jncc.gov.uk/site/UK0030126"
+  },
+  "jncc_sac_UK0030151.html": {
+   "bytes": 14058,
+   "sha256": "ddc97063995faa7ef71987a9339334efa486effce53137340c09b0528d505588",
+   "url": "https://sac.jncc.gov.uk/site/UK0030151"
+  },
+  "jncc_sac_UK0030162.html": {
+   "bytes": 13880,
+   "sha256": "3d6b706f8f0581b907754e7f68614588f14f451043b9085566e31e3151166208",
+   "url": "https://sac.jncc.gov.uk/site/UK0030162"
+  },
+  "jncc_sac_UK0030164.html": {
+   "bytes": 14299,
+   "sha256": "82898d3d0850f452850abdc36ba39c7496adbe8238b7f60052cdb37c2d92c98f",
+   "url": "https://sac.jncc.gov.uk/site/UK0030164"
+  },
+  "jncc_sac_UK0030181.html": {
+   "bytes": 13967,
+   "sha256": "2efd18a7f289918fecc6bc80f97b317ee69efb64b01a297c48193c068af86674",
+   "url": "https://sac.jncc.gov.uk/site/UK0030181"
+  },
+  "jncc_sac_UK0030183.html": {
+   "bytes": 14254,
+   "sha256": "4af23bca7d4f425a4a28769fb5bb925861126d6f8fdec02e88fea240e66720bd",
+   "url": "https://sac.jncc.gov.uk/site/UK0030183"
+  },
+  "jncc_sac_UK0030197.html": {
+   "bytes": 13938,
+   "sha256": "3fd41cc624ce38e042f31cbeebfc03ed147087f28b722b64414b72b1192e8fbc",
+   "url": "https://sac.jncc.gov.uk/site/UK0030197"
+  },
+  "jncc_sac_UK0030230.html": {
+   "bytes": 13427,
+   "sha256": "afe2cda7ceddc07f06579a3210589e1bb366ac1d2615691f21d6444a3fa93b70",
+   "url": "https://sac.jncc.gov.uk/site/UK0030230"
+  },
+  "jncc_sac_UK0030235.html": {
+   "bytes": 13478,
+   "sha256": "78ae52dfeb84b1d25bb77673ff9c0e11eede5f22402a61fd21400692de50b759",
+   "url": "https://sac.jncc.gov.uk/site/UK0030235"
+  },
+  "jncc_sac_UK0030259.html": {
+   "bytes": 14157,
+   "sha256": "c8b99e77980cd5ac4b8f06ba6010d9d94eabc4c27e726e1d23f183baa3df1738",
+   "url": "https://sac.jncc.gov.uk/site/UK0030259"
+  },
+  "jncc_sac_UK0030292.html": {
+   "bytes": 16243,
+   "sha256": "fe77fdea99b247b508c824181f6e978740e7d6f837b1b9eaab24be5dd6c3a40a",
+   "url": "https://sac.jncc.gov.uk/site/UK0030292"
+  },
+  "jncc_sac_UK0030303.html": {
+   "bytes": 13525,
+   "sha256": "37e583587e8b927ddcec2aa4f378fac50e9977a1e60438c37dcc8e941af8553c",
+   "url": "https://sac.jncc.gov.uk/site/UK0030303"
+  },
+  "jncc_sac_UK0030317.html": {
+   "bytes": 14299,
+   "sha256": "8cfa03b90885c16a7650e9c97a32ee5a498c497c7d61bf4ab53ad7d6a63db254",
+   "url": "https://sac.jncc.gov.uk/site/UK0030317"
+  },
+  "jncc_sac_UK0030339.html": {
+   "bytes": 14533,
+   "sha256": "767e7506a875c9033d7a1ae4eb937208763f7be3dca0a47d6f7c15b3a2352088",
+   "url": "https://sac.jncc.gov.uk/site/UK0030339"
+  },
+  "jncc_sac_UK0030347.html": {
+   "bytes": 14821,
+   "sha256": "2d50235618f6f48f2cf08c08d0594d5ff10b7977bc98194574ddc0486901cf5f",
+   "url": "https://sac.jncc.gov.uk/site/UK0030347"
+  },
+  "jncc_sac_UK0030356.html": {
+   "bytes": 13511,
+   "sha256": "065f770c10be34e88002ccd1ee0e78049f6402a1d71824acb979b95394495fc9",
+   "url": "https://sac.jncc.gov.uk/site/UK0030356"
+  },
+  "jncc_sac_UK0030370.html": {
+   "bytes": 15107,
+   "sha256": "966d20f0782f9c08456ac9c479705fad390e1544fa96a25e80732a586eea286a",
+   "url": "https://sac.jncc.gov.uk/site/UK0030370"
+  },
+  "jncc_sac_UK0030371.html": {
+   "bytes": 15104,
+   "sha256": "55891c3a77f5a2c587d68b6863b588fb6d11df970d357c7adc15dbe3ec4ff556",
+   "url": "https://sac.jncc.gov.uk/site/UK0030371"
+  },
+  "jncc_sac_UK0030383.html": {
+   "bytes": 13712,
+   "sha256": "077c63398bcbb3a4036465779bfe2691b638b976804bf3de4ec2763ff3086298",
+   "url": "https://sac.jncc.gov.uk/site/UK0030383"
+  },
+  "jncc_sac_list.html": {
+   "bytes": 223401,
+   "sha256": "5c308bb6a338679c0fadf207210a495275b90ecfdc1dc539dd29be321da8a4f5",
+   "url": "https://sac.jncc.gov.uk/site/"
+  },
+  "jncc_spa_list.html": {
+   "bytes": 165929,
+   "sha256": "b95af9e05d8bf8a996373d53807d0ae25b0accf27df27a81f13c9b421126e300",
+   "url": "https://jncc.gov.uk/our-work/list-of-spas/"
+  },
+  "ne_cit_1000015.pdf": {
+   "bytes": 51129,
+   "sha256": "9f5968617f24c28b7a56548c07b9382f6546cb412a1b536d8705e8e0eb36a6dc",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000015.pdf"
+  },
+  "ne_cit_1000210.pdf": {
+   "bytes": 6344,
+   "sha256": "91f428ce3235c21f99b512b31c0501a04a72843a34aede2836bb1608f158e44e",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000210.pdf"
+  },
+  "ne_cit_1000265.pdf": {
+   "bytes": 45961,
+   "sha256": "8067bbc6abacf059a84d2a392e60ed3c705b7b29544c9bebd12bc1255cfebd63",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000265.pdf"
+  },
+  "ne_cit_1000269.pdf": {
+   "bytes": 4411,
+   "sha256": "ec425c9ffd8dfb7eb6b5ff1bb492e0e8e762162d1a4be58cbe910be86fb05b75",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000269.pdf"
+  },
+  "ne_cit_1000296.pdf": {
+   "bytes": 4291,
+   "sha256": "2715266a71a4169aaa355cb908a6d18e0e1d013fe4ab50a64131553ada5e0073",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000296.pdf"
+  },
+  "ne_cit_1000339.pdf": {
+   "bytes": 5555,
+   "sha256": "66f984e0ebdcc90505b642aa76bbff26887f8441a882faca300594a69307e6ce",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000339.pdf"
+  },
+  "ne_cit_1000607.pdf": {
+   "bytes": 65058,
+   "sha256": "0e04950ea84d389ddc45b8b0afdd0111d2bc2c4385ee96b955cbb13636313a0c",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000607.pdf"
+  },
+  "ne_cit_1000661.pdf": {
+   "bytes": 68142,
+   "sha256": "d46bffe11ed84bf7c565aa5b1da608bacfee8d7cca751a7d9b91b411a0869b01",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000661.pdf"
+  },
+  "ne_cit_1000779.pdf": {
+   "bytes": 31894,
+   "sha256": "0ea97b0c50c4c438926bb5cd2d3db6abe4c5a8efcc8985295dc4b7076ab09931",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000779.pdf"
+  },
+  "ne_cit_1000795.pdf": {
+   "bytes": 5114,
+   "sha256": "09aa92b58de6cd91118e264a44a6c618b70b4fb6adce5b2cc1bf7d4b80217ea9",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000795.pdf"
+  },
+  "ne_cit_1000837.pdf": {
+   "bytes": 6241,
+   "sha256": "5d3572fcc0174cd8751c71697e3a1e751af80f466bcfb8a2addd2042545e94b4",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000837.pdf"
+  },
+  "ne_cit_1000874.pdf": {
+   "bytes": 6895,
+   "sha256": "260d03e47cd99f3bcff7cd14ac7ed4929e87fc902e0f6f800a8c5241807a9ab9",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1000874.pdf"
+  },
+  "ne_cit_1001045.pdf": {
+   "bytes": 6725,
+   "sha256": "c0afb7ffd2ed1803635469281ce05dc22abfd1e2227f8fc9178e69da53e7052c",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001045.pdf"
+  },
+  "ne_cit_1001151.pdf": {
+   "bytes": 5128,
+   "sha256": "526e949b6af8274dc43d3a4b2fc4e74181a3906e79fef31d6f627a3d90a8a6a6",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001151.pdf"
+  },
+  "ne_cit_1001204.pdf": {
+   "bytes": 5353,
+   "sha256": "20f5f67829dd8417369bace71dbecde66b70688bb08f06608dfd32bbaf8177af",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001204.pdf"
+  },
+  "ne_cit_1001324.pdf": {
+   "bytes": 58934,
+   "sha256": "f214b2091e86e473bfb9c0af69080e30821b0e4e36452786aa496599841d8392",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001324.pdf"
+  },
+  "ne_cit_1001367.pdf": {
+   "bytes": 4856,
+   "sha256": "54ac49d9633d8f017bd226a796d0d01dd0b018324c4dc8d77a16f98cd5d3ed13",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001367.pdf"
+  },
+  "ne_cit_1001385.pdf": {
+   "bytes": 5397,
+   "sha256": "490d68006dacb8c683db7af81f3e27ea6226821c32beb6a3771c9d931f98e9d1",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001385.pdf"
+  },
+  "ne_cit_1001567.pdf": {
+   "bytes": 4677,
+   "sha256": "02adce5c4b6290bf323c4ab959a757a4ac20e308532436a1ed116c1887882817",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001567.pdf"
+  },
+  "ne_cit_1001757.pdf": {
+   "bytes": 3947,
+   "sha256": "4d1ee4d1673f863079aa410b9b6d106fc2a9568e9aa267efb6bc56eee4016167",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001757.pdf"
+  },
+  "ne_cit_1001912.pdf": {
+   "bytes": 4997,
+   "sha256": "bd37aba724fb14b6eee909562d7a269fae3b680d9a39517b01834f49bf040f9a",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1001912.pdf"
+  },
+  "ne_cit_1002012.pdf": {
+   "bytes": 52036,
+   "sha256": "70700de8589b3215f8d010c8879ff27b053107a0487b535a78bb57d2550a9188",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1002012.pdf"
+  },
+  "ne_cit_1002153.pdf": {
+   "bytes": 47060,
+   "sha256": "7c42a5aeb3d7c3b79a86e8ea7047df1428c01adc20fccb5613c5b9521fb80be0",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1002153.pdf"
+  },
+  "ne_cit_1002290.pdf": {
+   "bytes": 4170,
+   "sha256": "de9bd3d42d23a9b24aa0537055531ec4f78a12c7583292fc11ccf65776706fc2",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1002290.pdf"
+  },
+  "ne_cit_1002293.pdf": {
+   "bytes": 4312,
+   "sha256": "d4a0a8dab6bc3dff0e2fba6aa31aaa6bdf98caf279ee8a1732f46c90ff358a5e",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1002293.pdf"
+  },
+  "ne_cit_1002331.pdf": {
+   "bytes": 52765,
+   "sha256": "1694a41d1b32ee7cd5ae5888e30a28decf56144786ba9ec3fbe714ad4e149d9c",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1002331.pdf"
+  },
+  "ne_cit_1002365.pdf": {
+   "bytes": 48524,
+   "sha256": "622c171f220f6603f6b0eba3c8275acf4ea96312816b03881f1076ef269eecaf",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1002365.pdf"
+  },
+  "ne_cit_1002381.pdf": {
+   "bytes": 5083,
+   "sha256": "1cd93c174f599fbc4769517b9c0c5038ee774e45c94a7cf1bcbdf0e3299a6f68",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1002381.pdf"
+  },
+  "ne_cit_1002663.pdf": {
+   "bytes": 8109,
+   "sha256": "a77e3278edc23cdde8f7ab26eae75630d81a57146b382da60d7526b55ffaad17",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1002663.pdf"
+  },
+  "ne_cit_1002838.pdf": {
+   "bytes": 50807,
+   "sha256": "0b011407514a32eb0712a2d328501ec8741df46090023f7e0e04eec9e63aa03f",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1002838.pdf"
+  },
+  "ne_cit_1003088.pdf": {
+   "bytes": 5931,
+   "sha256": "72a29b1ff0bbed03e7611c59114bdf0bbd09f21587b0d4b039e6e578af55af87",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003088.pdf"
+  },
+  "ne_cit_1003094.pdf": {
+   "bytes": 50576,
+   "sha256": "4d13577f866c731a895716bc3687ca732087bf5c3997245090a9866a24135923",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003094.pdf"
+  },
+  "ne_cit_1003130.pdf": {
+   "bytes": 4393,
+   "sha256": "95764494caab411ce894ad625a1dddbf16514c679c6c234ebf4303950e0cedc0",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003130.pdf"
+  },
+  "ne_cit_1003186.pdf": {
+   "bytes": 5846,
+   "sha256": "8e17d2e3550c391c063da3a3eee0bfb62607c2e824dcdd24c63112a555fc1f30",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003186.pdf"
+  },
+  "ne_cit_1003416.pdf": {
+   "bytes": 52152,
+   "sha256": "af36e4ae76d8228fd4af7c2235d339fd68ce056770cdb44f563149f6cb345642",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003416.pdf"
+  },
+  "ne_cit_1003463.pdf": {
+   "bytes": 58628,
+   "sha256": "ca3b9e4ff3ceea203836e92933f0cec5c117e3e0f610e2c2d4753be1fa0c0084",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003463.pdf"
+  },
+  "ne_cit_1003579.pdf": {
+   "bytes": 50920,
+   "sha256": "b5ccf24dcddf583fccea5a78950240631cf81db4cf7e5a94753e59e119e901e1",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003579.pdf"
+  },
+  "ne_cit_1003603.pdf": {
+   "bytes": 3695,
+   "sha256": "96223b14f8cddcc633620d330539e2740522401698c5ea18f38edc4dc3849b60",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003603.pdf"
+  },
+  "ne_cit_1003686.pdf": {
+   "bytes": 49222,
+   "sha256": "b5733b58dfd76dab0d3d25532844f81c5542d630f39802b061071f4167cd224a",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003686.pdf"
+  },
+  "ne_cit_1003724.pdf": {
+   "bytes": 4531,
+   "sha256": "80869e3d67ad88f27f048a7aaac868614fe4458b051cdfeffb27dbed3b368e09",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003724.pdf"
+  },
+  "ne_cit_1003778.pdf": {
+   "bytes": 5443,
+   "sha256": "a7e77a6563f225d580c0b083d5e84d9d8ae11bd056e33c1d0be741d82916e7d2",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1003778.pdf"
+  },
+  "ne_cit_1004037.pdf": {
+   "bytes": 4713,
+   "sha256": "f7f9c3edd59848b393d2d7754f8a490001e03ccef151df4c3cf418cb4edd7d40",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1004037.pdf"
+  },
+  "ne_cit_1004100.pdf": {
+   "bytes": 4596,
+   "sha256": "902d37645c80cd7d099ea5ffa0a32dc16449dfe366c1c8419925849cf2bba8c7",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1004100.pdf"
+  },
+  "ne_cit_1004138.pdf": {
+   "bytes": 94762,
+   "sha256": "34acfa752903d0ed360fa6c86b9b1e879172a0cc38f06f583cd27ef45b25dad0",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1004138.pdf"
+  },
+  "ne_cit_1004408.pdf": {
+   "bytes": 4338,
+   "sha256": "bd8c823b526b0928bda07bf0b08cebbaa8fb1f2738e3606e82c52546e1b266eb",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1004408.pdf"
+  },
+  "ne_cit_1004503.pdf": {
+   "bytes": 53692,
+   "sha256": "65a83264cbd725a9e92d818a97aeed62a451de4cd76783abfe22e033dab3220f",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1004503.pdf"
+  },
+  "ne_cit_1004510.pdf": {
+   "bytes": 5793,
+   "sha256": "48b5a68f0d73a4b3a1d99e154d33df9338bc8a392700a0556a0a3706c45e3366",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1004510.pdf"
+  },
+  "ne_cit_1005537.pdf": {
+   "bytes": 9084,
+   "sha256": "bf66aa4f5e868c0b6a496ff2386075df9e5160062d27692dc3dfc31efd35790d",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1005537.pdf"
+  },
+  "ne_cit_1005585.pdf": {
+   "bytes": 5888,
+   "sha256": "60c88a07486b8f8ee7e710e89e30c65283bcf898cc6970ee627936fc2abf1b00",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1005585.pdf"
+  },
+  "ne_cit_1005603.pdf": {
+   "bytes": 52187,
+   "sha256": "d0ed64becd770deaeffe31a1339c771ea64036238058c8ca77250eff780bfea8",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1005603.pdf"
+  },
+  "ne_cit_1006125.pdf": {
+   "bytes": 4580,
+   "sha256": "28fe6af02c95b2df78cc79ea3d6726216d3dc757e809a6bbe7ababf6d078f5df",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1006125.pdf"
+  },
+  "ne_cit_1006658.pdf": {
+   "bytes": 5125,
+   "sha256": "19c4f364aa4ae333becabb657d4237216261154f949478f06e63d599c10fd996",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/1006658.pdf"
+  },
+  "ne_cit_2000059.pdf": {
+   "bytes": 52202,
+   "sha256": "5753eb20b5ec368d9b2a54dd34ab6cc5a91d1e86b7d4d70d907cf747948189f5",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/2000059.pdf"
+  },
+  "ne_cit_2000172.pdf": {
+   "bytes": 3830,
+   "sha256": "e708c1776003443720aaad1fe4376edfc089394346ce889fa742ca735a7deb37",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/2000172.pdf"
+  },
+  "ne_cit_2000190.pdf": {
+   "bytes": 61875,
+   "sha256": "6bdd167e34e0f37efb55bdb79f34b488ea2c029cb2fee8d997714accf74a56c2",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/2000190.pdf"
+  },
+  "ne_cit_2000220.pdf": {
+   "bytes": 69577,
+   "sha256": "891912e8722d9592bcce19ce1aeeb75d17e13bca065cbaaf4d6934269647d480",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/2000220.pdf"
+  },
+  "ne_cit_2000238.pdf": {
+   "bytes": 4856,
+   "sha256": "04f046eb9548f3cec2046e4cd73835690c6dd5033c70c4bf2fd7a7c853817175",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/2000238.pdf"
+  },
+  "ne_cit_2000271.pdf": {
+   "bytes": 8328,
+   "sha256": "8a4730ed9bdba94b78cf29942ed059e4a813c6c68901a206b166d10460283793",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/2000271.pdf"
+  },
+  "ne_cit_2000316.pdf": {
+   "bytes": 6305,
+   "sha256": "83d258e16920fa81ce1d6266b44c36cc72143349a4d7a10ca009698be78c3eeb",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/2000316.pdf"
+  },
+  "ne_cit_2000719.pdf": {
+   "bytes": 117614,
+   "sha256": "d0111a61d9bc80fb374a88ad231e354abf31fa67a41fca36f67b1036c83c5558",
+   "url": "https://designatedsites.naturalengland.org.uk/PDFsForWeb/Citation/2000719.pdf"
+  },
+  "ne_sac_0.json": {
+   "bytes": 28358,
+   "sha256": "ef8a7923546cfcf9ffefd4ca8e9eeeba2da0e5840857483f772fb7ab4900fe3f",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Areas_of_Conservation_England/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CSAC_NAME%2CSAC_CODE%2CSTATUS&returnGeometry=false&resultOffset=0&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sac_1000.json": {
+   "bytes": 28293,
+   "sha256": "73562df969e8ec84aec6f22601997759958c6f98e0c0f29b44c1bde296c5663f",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Areas_of_Conservation_England/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CSAC_NAME%2CSAC_CODE%2CSTATUS&returnGeometry=false&resultOffset=1000&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sac_1250.json": {
+   "bytes": 28182,
+   "sha256": "de7d9767fba6f6fac8ab7ade0e14243ace0df62b3bd0f7107ffdc29139533cd2",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Areas_of_Conservation_England/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CSAC_NAME%2CSAC_CODE%2CSTATUS&returnGeometry=false&resultOffset=1250&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sac_1500.json": {
+   "bytes": 30882,
+   "sha256": "299580ea638f59b77de6e6fcc11e302907113160259201cd60fa1b2d753ea84c",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Areas_of_Conservation_England/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CSAC_NAME%2CSAC_CODE%2CSTATUS&returnGeometry=false&resultOffset=1500&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sac_1750.json": {
+   "bytes": 19075,
+   "sha256": "997b364f566e7fc98e81880aa5f34af4a6d6f587f5430f3eb56915d09a83c477",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Areas_of_Conservation_England/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CSAC_NAME%2CSAC_CODE%2CSTATUS&returnGeometry=false&resultOffset=1750&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sac_250.json": {
+   "bytes": 27693,
+   "sha256": "e7d4bc0c2eead26353cacb25721ddd53539a67505d64976f8e425b9fd5578b0b",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Areas_of_Conservation_England/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CSAC_NAME%2CSAC_CODE%2CSTATUS&returnGeometry=false&resultOffset=250&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sac_500.json": {
+   "bytes": 28500,
+   "sha256": "6d1f0acc1bf02596d6d5b355e8b5ef5674f7766f6f25be403672f266765bf64d",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Areas_of_Conservation_England/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CSAC_NAME%2CSAC_CODE%2CSTATUS&returnGeometry=false&resultOffset=500&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sac_750.json": {
+   "bytes": 29428,
+   "sha256": "10de92bf968a09c7ce4dfd4e06dd80d8a28823ebfea0ff790716529c4dbc0485",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Areas_of_Conservation_England/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CSAC_NAME%2CSAC_CODE%2CSTATUS&returnGeometry=false&resultOffset=750&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sac_item.json": {
+   "bytes": 4327,
+   "sha256": "cdce44e234a1074733f57325816314af8bb581d7c0e987b0bac8687e0fca6575",
+   "url": "https://www.arcgis.com/sharing/rest/content/items/e4142658906c498fa37f0a20d3fdfcff?f=json"
+  },
+  "ne_spa_0.json": {
+   "bytes": 28260,
+   "sha256": "c515726a5d8031de23fea942961176398ab82976ec2ee6a9d53e2e91bfc9b87d",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Protection_Areas_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CSPA_NAME%2CSPA_CODE%2CSTATUS&returnGeometry=false&resultOffset=0&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_spa_1000.json": {
+   "bytes": 17453,
+   "sha256": "3a838c4784ed449b3c6a4128777ba9e7092a93732bb39ee96d09fc74ae8bf2e5",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Protection_Areas_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CSPA_NAME%2CSPA_CODE%2CSTATUS&returnGeometry=false&resultOffset=1000&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_spa_250.json": {
+   "bytes": 30577,
+   "sha256": "0fa8fbd71a1948f4d07340509e7c5f116ccc063d5c268e34c9cd15fcda75155f",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Protection_Areas_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CSPA_NAME%2CSPA_CODE%2CSTATUS&returnGeometry=false&resultOffset=250&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_spa_500.json": {
+   "bytes": 29428,
+   "sha256": "dd3d638f8805b9f4ae9a4c54b02e8196306ee50c8a762b31be3ee92539f6ab0b",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Protection_Areas_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CSPA_NAME%2CSPA_CODE%2CSTATUS&returnGeometry=false&resultOffset=500&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_spa_750.json": {
+   "bytes": 28278,
+   "sha256": "0fb3d701401805dc5cd8b750ae30e5fae3a9b5be5cdcbc6f90bd4488335411c6",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/Special_Protection_Areas_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CSPA_NAME%2CSPA_CODE%2CSTATUS&returnGeometry=false&resultOffset=750&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sssi_0.json": {
+   "bytes": 125427,
+   "sha256": "bcde020a512a064d35ed6804c12685170d2d3bcd8b225e0eb451c265615652a5",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/SSSI_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CREF_CODE%2CNAME%2CMEASURE%2CHYPERLINK&returnGeometry=false&resultOffset=0&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sssi_1000.json": {
+   "bytes": 125952,
+   "sha256": "1e877e11a42ace1cf63cd651fc67329b20a1db97d28a07e0423d8c59ffb75841",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/SSSI_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CREF_CODE%2CNAME%2CMEASURE%2CHYPERLINK&returnGeometry=false&resultOffset=1000&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sssi_2000.json": {
+   "bytes": 125867,
+   "sha256": "eff869584f681cd8f0ddbf465fc327c3c3e2cc0d68797b384cfeacf9964605f5",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/SSSI_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CREF_CODE%2CNAME%2CMEASURE%2CHYPERLINK&returnGeometry=false&resultOffset=2000&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sssi_3000.json": {
+   "bytes": 126708,
+   "sha256": "422fc31efc82cc65088b59546a5662b3284e9a45c77b385158eb5a4577cb524f",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/SSSI_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CREF_CODE%2CNAME%2CMEASURE%2CHYPERLINK&returnGeometry=false&resultOffset=3000&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sssi_4000.json": {
+   "bytes": 17323,
+   "sha256": "3f2482cc284934c6ce0cf356f19398b53b6c730affcc0e276d4fba556f53cb47",
+   "url": "https://services.arcgis.com/JJzESW51TqeY9uat/arcgis/rest/services/SSSI_England/FeatureServer/0/query?where=1%3D1&outFields=OBJECTID%2CREF_CODE%2CNAME%2CMEASURE%2CHYPERLINK&returnGeometry=false&resultOffset=4000&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+  },
+  "ne_sssi_item.json": {
+   "bytes": 6540,
+   "sha256": "f01df778dd7e7cf303ba65351f05a7107ac63b548b388589632d371564f25421",
+   "url": "https://www.arcgis.com/sharing/rest/content/items/f10cbb4425154bfda349ccf493487a80?f=json"
+  },
+  "nps_boundary_0.json": {
+   "bytes": 93429,
+   "sha256": "fb58657e92ab0cf8c33ceee3443fea2b5c9cb7a316b174a20f3b73d9853854a6",
+   "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer/2/query?where=1%3D1&outFields=OBJECTID%2CUNIT_CODE%2CUNIT_NAME%2CSTATE%2CREGION%2CUNIT_TYPE%2CDATE_EDIT%2CStatus&returnGeometry=false&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "nps_disclaimer.html": {
+   "bytes": 38448,
+   "sha256": "22a45f3db2dad4253d4eba7c6535206865df4f8ec47e01e17823baf77765eb7b",
+   "url": "https://www.nps.gov/aboutus/disclaimer.htm"
+  },
+  "nps_item.json": {
+   "bytes": 6857,
+   "sha256": "4587c9dbbde123f5b933cb1de88841685e83c30c4d51505c7b5345db7f505fa5",
+   "url": "https://www.arcgis.com/sharing/rest/content/items/a2848257cf5541338bab9b656440bd0c?f=json"
+  },
+  "pad_count_all.json": {
+   "bytes": 16,
+   "sha256": "6ff60864bcf916ade7d22d27f2a6f4ec805e7bf41c56e55e6e144661f3a534f5",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "pad_layer.json": {
+   "bytes": 40297,
+   "sha256": "c7142dbd36a68cdcdc90e573b7912abf4cebf414772dab78ea0ed6d6831ff8f3",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0?f=json"
+  },
+  "pad_nps_0.json": {
+   "bytes": 72420,
+   "sha256": "26d51621371ddc7b311e08bd8eb6aba3a106a779b7ad86630bf685c55132eed0",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=Mang_Name+%3D+%27NPS%27&outFields=OBJECTID%2CUnit_Nm%2CState_Nm%2CDes_Tp%2CWDPA_Cd%2CGIS_Acres&returnGeometry=false&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "pad_stats_des.json": {
+   "bytes": 2182,
+   "sha256": "e05ce9d056bdd6ab71c966995c4580f80d30e596b4c2417da4a8e1003762d784",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=Des_Tp&f=json"
+  },
+  "pad_stats_gap.json": {
+   "bytes": 405,
+   "sha256": "95162df8da4ecbb51e0544531b23c2f0320aadf9839562c88aa0e043a2525ab6",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=GAP_Sts&f=json"
+  },
+  "pad_stats_iucn.json": {
+   "bytes": 643,
+   "sha256": "fd00bfaff07ca6b458f3fb743ab5ec858a2d19d8a41e2a82682b9018ac9d314e",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=IUCN_Cat&f=json"
+  },
+  "pad_stats_mangtype.json": {
+   "bytes": 683,
+   "sha256": "d8f9cef52a79cb4eed00851d93c5c3170d6e256d52efeebb3d4ab9b395fd6398",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=Mang_Type&f=json"
+  },
+  "pad_wdpa_0.json": {
+   "bytes": 371395,
+   "sha256": "485e262163dacc213742730c21572047d9fca95f0bcce029172821d5afff3f07",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=WDPA_Cd+%3E+0&outFields=OBJECTID%2CUnit_Nm%2CState_Nm%2CMang_Name%2CDes_Tp%2CWDPA_Cd%2CGIS_Acres%2CDate_Est%2CIUCN_Cat&returnGeometry=false&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "pad_wdpa_10000.json": {
+   "bytes": 378674,
+   "sha256": "fcbafa9aab22cebe56150b59386edd31b7b4242b3c98a2832784a9e745275f09",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=WDPA_Cd+%3E+0&outFields=OBJECTID%2CUnit_Nm%2CState_Nm%2CMang_Name%2CDes_Tp%2CWDPA_Cd%2CGIS_Acres%2CDate_Est%2CIUCN_Cat&returnGeometry=false&resultOffset=10000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "pad_wdpa_12000.json": {
+   "bytes": 50484,
+   "sha256": "84bb8b33cdec174e16723be7a60c78db8ba93c4744a6adf906522232478ec0c0",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=WDPA_Cd+%3E+0&outFields=OBJECTID%2CUnit_Nm%2CState_Nm%2CMang_Name%2CDes_Tp%2CWDPA_Cd%2CGIS_Acres%2CDate_Est%2CIUCN_Cat&returnGeometry=false&resultOffset=12000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "pad_wdpa_2000.json": {
+   "bytes": 359487,
+   "sha256": "ffda86506998504fd391e781f507e416bafc1758fc7d3cf76ff0bbbf2881ef59",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=WDPA_Cd+%3E+0&outFields=OBJECTID%2CUnit_Nm%2CState_Nm%2CMang_Name%2CDes_Tp%2CWDPA_Cd%2CGIS_Acres%2CDate_Est%2CIUCN_Cat&returnGeometry=false&resultOffset=2000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "pad_wdpa_4000.json": {
+   "bytes": 381521,
+   "sha256": "6781a7a7610138b2b372c7c03c476a1c96492eb82c4bb27de6ce8f2c74c5a4db",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=WDPA_Cd+%3E+0&outFields=OBJECTID%2CUnit_Nm%2CState_Nm%2CMang_Name%2CDes_Tp%2CWDPA_Cd%2CGIS_Acres%2CDate_Est%2CIUCN_Cat&returnGeometry=false&resultOffset=4000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "pad_wdpa_6000.json": {
+   "bytes": 388934,
+   "sha256": "6407ad1520945175163bc3e631e18305f19fc384e9e17a0bf6675d550c0c8933",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=WDPA_Cd+%3E+0&outFields=OBJECTID%2CUnit_Nm%2CState_Nm%2CMang_Name%2CDes_Tp%2CWDPA_Cd%2CGIS_Acres%2CDate_Est%2CIUCN_Cat&returnGeometry=false&resultOffset=6000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "pad_wdpa_8000.json": {
+   "bytes": 381167,
+   "sha256": "9d3dd74242228a20eac9c2ab709b049a2f9ba1216b72faf5ae31957764c2e54c",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US_4_1/MapServer/0/query?where=WDPA_Cd+%3E+0&outFields=OBJECTID%2CUnit_Nm%2CState_Nm%2CMang_Name%2CDes_Tp%2CWDPA_Cd%2CGIS_Acres%2CDate_Est%2CIUCN_Cat&returnGeometry=false&resultOffset=8000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "pp_terms.html": {
+   "bytes": 31642,
+   "sha256": "d711bcf7322439a239f8fef82a93e1d71ba914029785e48e571302a45410f4f6",
+   "url": "https://www.protectedplanet.net/en/legal"
+  },
+  "usgs_copyright.html": {
+   "bytes": 125821,
+   "sha256": "70b9de75500cca712f9e726b90ac16f65940d969e5573878f22fc838edae16d9",
+   "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+  },
+  "wd_copyright.html": {
+   "bytes": 103718,
+   "sha256": "896814322f61a7b3ac435642c7c6a08077f20c95473f445f70df072b08d16167",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  },
+  "wd_p2621.json": {
+   "bytes": 703173,
+   "sha256": "a70c60cc3af6c1caac3b16608f0f3fe00bb88e5331168a0a2b3fc7300918b045",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fi+%3Fv+%3Fl+WHERE+%7B+%3Fi+wdt%3AP2621+%3Fv.+OPTIONAL+%7B+%3Fi+rdfs%3Alabel+%3Fl+FILTER%28LANG%28%3Fl%29%3D%22en%22%29+%7D+%7D&format=json"
+  },
+  "wd_p2621_p809.json": {
+   "bytes": 229,
+   "sha256": "a232b7bd30bb9343aebfd4e5be1239a07ebd78fe2a3358cfc2bff273c8712a68",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%28COUNT%28DISTINCT+%3Fi%29+AS+%3Fn%29+WHERE+%7B+%3Fi+wdt%3AP2621+%3Fa%3B+wdt%3AP809+%3Fb+%7D&format=json"
+  },
+  "wd_p3425_uk.json": {
+   "bytes": 407,
+   "sha256": "bde4dc529f10705f9dbc356616aed74352f3cd97678c4b476733b0f7a20f3a8a",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fi+%3Fv+%3Fl+WHERE+%7B+%3Fi+wdt%3AP3425+%3Fv.+FILTER%28STRSTARTS%28%3Fv%2C%22UK%22%29%29+OPTIONAL+%7B+%3Fi+rdfs%3Alabel+%3Fl+FILTER%28LANG%28%3Fl%29%3D%22en%22%29+%7D+%7D&format=json"
+  },
+  "wd_p809_count.json": {
+   "bytes": 233,
+   "sha256": "26a0194e4fe30f25e9ea2e4fc6d483995799e9bc4c329ec9259a6b39797ef28a",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%28COUNT%28%2A%29+AS+%3Fn%29+WHERE+%7B+%3Fi+wdt%3AP809+%3Fv+%7D&format=json"
+  },
+  "wd_p809_us.json": {
+   "bytes": 637176,
+   "sha256": "b4d1ad3bbefcac712de2fcf3f3954659d9b73dd023b9c026c862f7e9ebe7d75c",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fi+%3Fv+%3Fl+WHERE+%7B+%3Fi+wdt%3AP809+%3Fv%3B+wdt%3AP17+wd%3AQ30.+OPTIONAL+%7B+%3Fi+rdfs%3Alabel+%3Fl+FILTER%28LANG%28%3Fl%29%3D%22en%22%29+%7D+%7D&format=json"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "join": "wdpa",
+   "padus_designation": "NWR",
+   "padus_manager": "FWS",
+   "padus_state": "NE",
+   "padus_unit": "Karl E. Mundt National Wildlife Refuge",
+   "wd_label": "Karl E. Mundt National Wildlife Refuge",
+   "wdpa_id": "370388",
+   "wikidata": "Q6371731"
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "NWR",
+   "padus_manager": "FWS",
+   "padus_state": "ND",
+   "padus_unit": "Shell Lake National Wildlife Refuge",
+   "wd_label": "Shell Lake National Wildlife Refuge",
+   "wdpa_id": "35911",
+   "wikidata": "Q7493677"
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "SCA",
+   "padus_manager": "PW",
+   "padus_state": "UM",
+   "padus_unit": "Kingman Reef National Wildlife Refuge",
+   "wd_label": "Kingman Reef",
+   "wdpa_id": "300045",
+   "wikidata": "Q130895"
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "SP",
+   "padus_manager": "SDNR",
+   "padus_state": "AK",
+   "padus_unit": "Wood-tikchik State Park",
+   "wd_label": "Wood-Tikchik State Park",
+   "wdpa_id": "68404",
+   "wikidata": "Q2593069"
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "SCA",
+   "padus_manager": "SPR",
+   "padus_state": "FL",
+   "padus_unit": "Topsail Hill Preserve State Park",
+   "wd_label": "Topsail Hill Preserve State Park",
+   "wdpa_id": "555585666",
+   "wikidata": "Q7825148"
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "NM",
+   "padus_manager": "NPS",
+   "padus_state": "MT",
+   "padus_unit": "Little Bighorn Battlefield National Monument",
+   "wd_label": "Little Bighorn Battlefield National Monument",
+   "wdpa_id": "370989",
+   "wikidata": "Q1865583"
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "SCA",
+   "padus_manager": "SDNR",
+   "padus_state": "WA",
+   "padus_unit": "Castle Rock Natural Area Preserve",
+   "wd_label": "Castle Rock Natural Area Preserve",
+   "wdpa_id": "11113431",
+   "wikidata": "Q113553961"
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 20.42,
+   "ne_name": "Nine Acres Pit SSSI",
+   "sssi_code": "1002512",
+   "wd_label": "Nine Acres Pit",
+   "wikidata": "Q20979097"
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 0.08,
+   "ne_name": "Newney Green Pit SSSI",
+   "sssi_code": "1003975",
+   "wd_label": "Newney Green Pit",
+   "wikidata": "Q27990742"
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 7113.77,
+   "ne_name": "South Dartmoor SSSI",
+   "sssi_code": "1002951",
+   "wd_label": "South Dartmoor",
+   "wikidata": "Q137368571"
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 144.37,
+   "ne_name": "Wormley-Hoddesdonpark Woods North SSSI",
+   "sssi_code": "1002304",
+   "wd_label": "Wormley-Hoddesdonpark Woods North",
+   "wikidata": "Q8036874"
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 94.1,
+   "ne_name": "Wey Valley Meadows SSSI",
+   "sssi_code": "1003463",
+   "wd_label": "Wey Valley Meadows",
+   "wikidata": "Q7990269"
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 0.37,
+   "ne_name": "Great Casterton Road Banks SSSI",
+   "sssi_code": "1001890",
+   "wd_label": "Great Casterton Road Banks",
+   "wikidata": "Q42851555"
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 158.6,
+   "ne_name": "Bransbury Common SSSI",
+   "sssi_code": "1003778",
+   "wd_label": "Bransbury Common",
+   "wikidata": "Q93478621"
+  },
+  {
+   "jncc_name": "North York Moors",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030228",
+   "ne_sac_name": "North York Moors",
+   "ne_status": "Designated"
+  },
+  {
+   "jncc_name": "Duncton to Bignor Escarpment",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030138",
+   "ne_sac_name": "Duncton to Bignor Escarpment",
+   "ne_status": "Designated"
+  },
+  {
+   "jncc_name": "Bee's Nest and Green Clay Pits",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030087",
+   "ne_sac_name": "Bees Nest & Green Clay Pits",
+   "ne_status": "Designated"
+  },
+  {
+   "jncc_name": "Studland to Portland",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030382",
+   "ne_sac_name": "Studland to Portland",
+   "ne_status": "Designated"
+  },
+  {
+   "jncc_name": "Kirk Deighton",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030178",
+   "ne_sac_name": "Kirk Deighton",
+   "ne_status": "Designated"
+  },
+  {
+   "jncc_name": "Pevensey Levels",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030367",
+   "ne_sac_name": "Pevensey Levels",
+   "ne_status": "Candidate"
+  }
+ ],
+ "jncc": {
+  "sac_list_codes": 658,
+  "sac_list_country": {
+   "E": 242,
+   "EO": 3,
+   "ES": 3,
+   "EW": 7,
+   "EWO": 1,
+   "NI": 57,
+   "NIO": 1,
+   "OF": 16,
+   "S": 239,
+   "SO": 2,
+   "W": 85,
+   "WO": 2
+  },
+  "sac_list_status": {
+   "SAC": 658
+  },
+  "sac_list_table_rows": 678,
+  "sac_pages_read": 40,
+  "sac_pages_sampled": 40,
+  "sac_regex_hits": {
+   "annex_i_habitat_code": 39,
+   "annex_ii_species_section": 40,
+   "area_ha": 40,
+   "country": 39,
+   "lat_lon": 40,
+   "standard_data_form_link": 40,
+   "status": 40
+  },
+  "sac_sample_country": {
+   "(null)": 1,
+   "England": 16,
+   "Northern Ireland": 5,
+   "Scotland": 15,
+   "Wales": 3
+  },
+  "sac_text_chars_median": 1635,
+  "sac_text_chars_total": 88113,
+  "spa_list_codes": 286
+ },
+ "jncc_terms": {
+  "bytes": 96277,
+  "http_status": 200,
+  "keyword_sentences": [
+   "The text is JNCC © copyright 2018 and may be used under the terms of the Open Government Licence .",
+   "6.5 | By default JNCC open data should be provided under the latest version of the Open Government Licence (OGL).",
+   "Annex F – Supporting notes on attribution statements The Open Government Licence and most other open licences require the licensee to attribute the source of the information covered by the licence if they re-use the information in a product or application."
+  ],
+  "quotes": {
+   "By default JNCC open data should be provided under the latest version of the Open Government Licence (OGL).": true
+  },
+  "url": "https://data.jncc.gov.uk/data/d6381e39-baa4-4f12-93d7-fa16dd3600b8/JNCC-OpenData-Policy-v1.0.htm"
+ },
+ "join_natura2000_jncc_to_natural_england": {
+  "jncc_sac_codes_with_england_country_flag": 242,
+  "ne_sac_codes_resolving_to_jncc_sac_list": "260/260",
+  "ne_spa_codes_in_jncc_spa_list": "88/88",
+  "of_which_in_ne_sac_layer": 242,
+  "resolved_name_normalised_equal": 249
+ },
+ "join_natura2000_wikidata_to_jncc": {
+  "resolve": "1/1",
+  "resolve_sac_only": "1/1",
+  "resolve_spa_only": "0/0",
+  "resolved_name_normalised_equal": 1,
+  "resolved_name_one_contains_other": 1,
+  "wikidata_values": 1
+ },
+ "join_nps_to_padus_name": {
+  "matched_padus_rows_with_wdpa_cd": 178,
+  "nps_units": 437,
+  "same_state_when_matched": 409,
+  "with_a_padus_name": "410/437",
+  "with_exactly_one_padus_name": 409
+ },
+ "join_sssi_wikidata_to_natural_england": {
+  "REF_CODE_resolved_name_normalised_equal": 0,
+  "resolve": "2234/2251",
+  "resolve_on_REF_CODE_instead": "1501/2251",
+  "resolved_name_normalised_equal": 2040,
+  "resolved_name_one_contains_other": 2162,
+  "wikidata_values": 2251
+ },
+ "join_wdpa_wikidata_to_padus": {
+  "resolve": "624/1975",
+  "resolved_name_normalised_equal": 565,
+  "resolved_name_one_contains_other": 587,
+  "wikidata_values": 1975
+ },
+ "ne_citations": {
+  "citation_site_name_equals_layer_name_for_same_code": "12/13",
+  "errors": {},
+  "lzw_pdf_1_2": 16,
+  "pdfs_read": 60,
+  "regex_hits": {
+   "area_ha": 56,
+   "county": 15,
+   "description": 38,
+   "district": 8,
+   "geology_word": 18,
+   "grid_reference": 58,
+   "notification_date": 60,
+   "nvc_or_habitat_word": 47,
+   "other_designation_spa_sac_ramsar_nnr": 0,
+   "reasons_for_notification": 44
+  },
+  "sampled_site_codes": 60,
+  "text_chars_median": 2596,
+  "text_chars_total": 194881,
+  "with_extractable_text_over_200_chars": 60
+ },
+ "ne_sac_spa": {
+  "sac_distinct_codes": 260,
+  "sac_licence_is_ogl3": true,
+  "sac_rows": 1919,
+  "sac_status": {
+   "Candidate": 36,
+   "Designated": 1883
+  },
+  "spa_distinct_codes": 88,
+  "spa_rows": 1144
+ },
+ "ne_sssi": {
+  "area_ha_total": 1102452,
+  "distinct_REF_CODE": 4128,
+  "distinct_site_code_HYPERLINK": 4128,
+  "item_modified": "2026-11-30",
+  "licence_info": "There are no public access constraints to this data. Use of this data is subject to the Open Government Licence - https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "licence_is_ogl3": true,
+  "rows": 4128,
+  "rows_where_REF_CODE_equals_HYPERLINK": 1
+ },
+ "nps_boundaries": {
+  "distinct_unit_codes": 429,
+  "edited_in_2026": 39,
+  "newest_edit": "2026-10-09",
+  "oldest_edit": "2003-11-21",
+  "rows": 437,
+  "status": {
+   "Legacy": 16,
+   "Official": 421
+  },
+  "unit_type_top": {
+   "National Battlefields": 11,
+   "National Historic Sites": 76,
+   "National Historical Parks": 64,
+   "National Memorials": 31,
+   "National Monuments": 87,
+   "National Parks": 62,
+   "National Preserves": 20,
+   "National Recreation Areas": 18,
+   "National Seashores": 10,
+   "Other Designations": 11
+  }
+ },
+ "nps_handcheck_sample": [
+  {
+   "nps_code": "AMIS",
+   "nps_name": "Amistad National Recreation Area",
+   "nps_state": "TX",
+   "padus_designation": "NRA",
+   "padus_state": "TX",
+   "padus_unit": "Amistad National Recreation Area",
+   "padus_wdpa": 0
+  },
+  {
+   "nps_code": "GAAR",
+   "nps_name": "Gates of the Arctic National Preserve",
+   "nps_state": "AK",
+   "padus_designation": "NCA",
+   "padus_state": "AK",
+   "padus_unit": "Gates of the Arctic National Preserve",
+   "padus_wdpa": 0
+  },
+  {
+   "nps_code": "NAVA",
+   "nps_name": "Navajo National Monument",
+   "nps_state": "AZ",
+   "padus_designation": "NM",
+   "padus_state": "AZ",
+   "padus_unit": "Navajo National Monument",
+   "padus_wdpa": 22499
+  },
+  {
+   "nps_code": "WORI",
+   "nps_name": "Women's Rights National Historical Park",
+   "nps_state": "NY",
+   "padus_designation": "HCA",
+   "padus_state": "NY",
+   "padus_unit": "Women's Rights National Historical Park",
+   "padus_wdpa": 0
+  },
+  {
+   "nps_code": "PUHE",
+   "nps_name": "Pu'ukohola Heiau National Historic Site",
+   "nps_state": "HI",
+   "padus_designation": "HCA",
+   "padus_state": "HI",
+   "padus_unit": "Pu'ukohola Heiau National Historic Site",
+   "padus_wdpa": 555655816
+  },
+  {
+   "nps_code": "GWMP",
+   "nps_name": "George Washington Memorial Parkway",
+   "nps_state": "MD-VA",
+   "padus_designation": "SDA",
+   "padus_state": "DC",
+   "padus_unit": "George Washington Memorial Parkway",
+   "padus_wdpa": 0
+  },
+  {
+   "nps_code": "WACO",
+   "nps_name": "Waco Mammoth National Monument",
+   "nps_state": "TX",
+   "padus_designation": "NM",
+   "padus_state": "TX",
+   "padus_unit": "Waco Mammoth National Monument",
+   "padus_wdpa": 0
+  },
+  {
+   "nps_code": "NACA",
+   "nps_name": "National Capital Parks",
+   "nps_state": "DC-MD",
+   "padus_designation": "SDA",
+   "padus_state": "DC",
+   "padus_unit": "National Capital Parks",
+   "padus_wdpa": 0
+  },
+  {
+   "nps_code": "FOVA",
+   "nps_name": "Fort Vancouver National Historic Site",
+   "nps_state": "WA-OR",
+   "padus_designation": "HCA",
+   "padus_state": "WA",
+   "padus_unit": "Fort Vancouver National Historic Site",
+   "padus_wdpa": 0
+  },
+  {
+   "nps_code": "PAAV",
+   "nps_name": "Pennsylvania Avenue National Historic Site",
+   "nps_state": "DC",
+   "padus_designation": "HCA",
+   "padus_state": "DC",
+   "padus_unit": "Pennsylvania Avenue National Historic Site",
+   "padus_wdpa": 0
+  }
+ ],
+ "nps_item": {
+  "license_info_first_sentence": "Property ownership data is compiled from deeds, plats, surveys, and other source data",
+  "modified": "2026-10-21",
+  "title": "NPS Land Resources Division Tract and Boundary Service"
+ },
+ "nps_terms": {
+  "bytes": 38448,
+  "http_status": 200,
+  "keyword_sentences": [],
+  "quotes": {
+   "Thus, material created by the National Park Service and presented on this website, unless otherwise indicated, is generally considered in the public domain.": true
+  },
+  "url": "https://www.nps.gov/aboutus/disclaimer.htm"
+ },
+ "padus_fee": {
+  "copyright_text": "U.S. Geological Survey (USGS) Gap Analysis Project (GAP), 2025, Protected Areas Database of the United States (PAD-US) 4.1: U.S. Geological Survey data release, https://doi.org/10.5066/P96WBCHS",
+  "designation_type_top": {
+   "LCA": 11361,
+   "LOTH": 27887,
+   "LP": 120749,
+   "LREC": 18968,
+   "LRMA": 2026,
+   "PCON": 25524,
+   "POTH": 4508,
+   "PPRK": 2646,
+   "PREC": 3043,
+   "SCA": 19894,
+   "SOTH": 5176,
+   "SP": 6638,
+   "SREC": 4573,
+   "SRMA": 28137,
+   "WPA": 3331
+  },
+  "distinct_nps_unit_names": 430,
+  "distinct_wdpa_cd": 7945,
+  "fields": 33,
+  "gap_status": {
+   "1": 6880,
+   "2": 43477,
+   "3": 72900,
+   "4": 173199
+  },
+  "iucn_category_top": {
+   "II": 76,
+   "III": 1743,
+   "IV": 1243,
+   "Ia": 13,
+   "Ib": 63,
+   "Other Conservation Area": 72902,
+   "Unassigned": 175256,
+   "V": 44256,
+   "VI": 904
+  },
+  "layer": "PADUS4_1Fee",
+  "manager_type": {
+   "DIST": 11441,
+   "FED": 4277,
+   "JNT": 950,
+   "LOC": 143249,
+   "NGO": 15867,
+   "PVT": 8834,
+   "STAT": 52356,
+   "TERR": 7,
+   "TRIB": 47,
+   "UNK": 59428
+  },
+  "max_record_count": 2000,
+  "rows": 296456,
+  "rows_managed_by_nps": 509,
+  "rows_with_wdpa_cd": 12243,
+  "wdpa_rows_designation_top": {
+   "LCA": 1238,
+   "LOTH": 368,
+   "LP": 253,
+   "NWR": 587,
+   "PCON": 3163,
+   "RMA": 144,
+   "SCA": 4184,
+   "SOTH": 278,
+   "SP": 275,
+   "SREC": 935
+  }
+ },
+ "padus_terms": {
+  "bytes": 125821,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Public Domain, not all information, illustrations, or photographs on our site are."
+  ],
+  "quotes": {
+   "USGS-authored or produced data and information are considered to be in the U.S. Public Domain": true
+  },
+  "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+ },
+ "protected_planet_terms": {
+  "bytes": 31642,
+  "http_status": 200,
+  "keyword_sentences": [
+   "No Commercial Use Neither (a) the WDPCA Materials and the GD-PAME Materials nor (b) any work derived from or based upon the WDPCA Materials and the GD-PAME Materials (“Derivative Works\") may be put to Commercial Use without the prior written permission of UNEP-WCMC.",
+   "For the purposes of these Terms and Conditions, “Commercial Use\" means a) any use by, on behalf of, or to inform or assist the activities of, a commercial entity (an entity that operates 'for profit') or b) use by any individual or non-profit entity for the purposes of revenue generation.",
+   "For commercial uses, please go to the IBAT website: https://www.ibat-alliance.org/ .",
+   "For the avoidance of doubt, UNEP-WCMC reserves the right to determine whether a particular use of the WDPCA and GD-PAME Materials constitutes a Commercial Use or otherwise .",
+   "No Sub-licensing or Redistribution of WDPCA and GD-PAME Data The WDPCA and GD-PAME Materials may not be sub-licensed in whole or in part including within Derivative Works without the prior written permission of UNEP-WCMC.",
+   "You may not redistribute the WDPCA and GD-PAME Data contained in the WDPCA and GD-PAME in whole or in part by any means including (but not limited to) electronic formats such as web downloads, through web services, through interactive web maps (including mobile applications) that grant users download access, KML Files or through file transfer protocols."
+  ],
+  "quotes": {},
+  "url": "https://www.protectedplanet.net/en/legal"
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 147,
+  "made_this_run": 1,
+  "source_bodies": 148
+ },
+ "run_date": "2026-12-06",
+ "wikidata": {
+  "items_with_P2621_SSSI_England_ID": 2251,
+  "items_with_P3425_UK_Natura_2000_code": 1,
+  "items_with_P809_WDPA_ID": 121227,
+  "items_with_both_P2621_and_P809": 80,
+  "us_items_with_P809": 1975
+ },
+ "wikidata_terms": {
+  "bytes": 103718,
+  "http_status": 200,
+  "keyword_sentences": [],
+  "quotes": {
+   "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+  },
+  "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+ }
+}
