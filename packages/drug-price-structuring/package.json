@@ -1,0 +1,16 @@
+{
+  "name": "@data-foundry/drug-price-structuring",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic structuring of drug acquisition price tables (first source: the CMS National Average Drug Acquisition Cost weekly files and First Time NADAC Rates) into typed price records: 11-digit and 5-4-2 NDC, description, per-unit price as an exact decimal string, pricing unit, effective and as-of dates, OTC flag, explanation codes 1 to 6, classification for rate setting and the corresponding generic price, with every source column kept verbatim.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "files": ["src"],
+  "scripts": {
+    "test": "vitest run --root .",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

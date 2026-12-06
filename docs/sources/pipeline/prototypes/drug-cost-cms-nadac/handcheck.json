@@ -1,0 +1,1369 @@
+{
+  "key": "drug-cost-cms-nadac",
+  "field": "all structured fields of a weekly row",
+  "parser_version": "drug-price-structuring@1",
+  "snapshot": "research/pipeline/snapshots/drug-cost-cms-nadac/2026-11-29/snapshot.tar.gz (260,804,933 bytes, sha256 e17a81781dbae4586a5df2ed5589a7ce152d9317eec964bb00b89782c8821670)",
+  "population": "all 17,498,032 weekly rows of nadac-2013.csv to nadac-2026.csv, in file order (2013 first)",
+  "sampling": "30 distinct row indices drawn with mulberry32, seed 20261206, over the population",
+  "criterion": "correct when the raw row printed by the runner equals the row at that file and position read independently (Python csv), and every structured field agrees with it: ndc11 and its 5-4-2 split, description trimmed, per-unit price as the printed decimal string, pricing unit, effective and as-of dates (MM/DD/YYYY to ISO), pharmacy type C/I, OTC Y/N, explanation codes split in order, rate class, corresponding generic price and date (null when blank)",
+  "checked": 30,
+  "correct": 30,
+  "precision": 1.0,
+  "items": [
+    {
+      "index": 192517,
+      "file": "nadac-2014.csv",
+      "file_row": 82127,
+      "ndc": "24385047199",
+      "raw": [
+        "LORATADINE 10 MG TABLET",
+        "24385047199",
+        "0.07705",
+        "01/22/2014",
+        "EA",
+        "C/I",
+        "Y",
+        "1",
+        "G",
+        "",
+        "",
+        "01/22/2014"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "24385047199",
+          "package_5_4_2": "24385-0471-99",
+          "labeler": "24385",
+          "product": "0471",
+          "package": "99"
+        },
+        "description": "LORATADINE 10 MG TABLET",
+        "nadac_per_unit": "0.07705",
+        "pricing_unit": "EA",
+        "effective_date": "2014-01-22",
+        "as_of_date": "2014-01-22",
+        "pharmacy_type": "C/I",
+        "otc": true,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row; OTC"
+    },
+    {
+      "index": 318280,
+      "file": "nadac-2014.csv",
+      "file_row": 207890,
+      "ndc": "60505313001",
+      "raw": [
+        "QUETIAPINE FUMARATE 25 MG TAB",
+        "60505313001",
+        "0.11389",
+        "02/19/2014",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "03/05/2014"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "60505313001",
+          "package_5_4_2": "60505-3130-01",
+          "labeler": "60505",
+          "product": "3130",
+          "package": "01"
+        },
+        "description": "QUETIAPINE FUMARATE 25 MG TAB",
+        "nadac_per_unit": "0.11389",
+        "pricing_unit": "EA",
+        "effective_date": "2014-02-19",
+        "as_of_date": "2014-03-05",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 2351716,
+      "file": "nadac-2015.csv",
+      "file_row": 1028019,
+      "ndc": "66758016001",
+      "raw": [
+        "KLOR-CON 10 MEQ TABLET",
+        "66758016001",
+        "0.39909",
+        "10/21/2015",
+        "EA",
+        "C/I",
+        "N",
+        "1, 6",
+        "B",
+        "0.25881",
+        "10/21/2015",
+        "11/04/2015"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "66758016001",
+          "package_5_4_2": "66758-0160-01",
+          "labeler": "66758",
+          "product": "0160",
+          "package": "01"
+        },
+        "description": "KLOR-CON 10 MEQ TABLET",
+        "nadac_per_unit": "0.39909",
+        "pricing_unit": "EA",
+        "effective_date": "2015-10-21",
+        "as_of_date": "2015-11-04",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1,
+          6
+        ],
+        "rate_class": "B",
+        "corresponding_generic_nadac_per_unit": "0.25881",
+        "corresponding_generic_effective_date": "2015-10-21"
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row; corresponding generic price and date read; multiple explanation codes; class B"
+    },
+    {
+      "index": 5021097,
+      "file": "nadac-2017.csv",
+      "file_row": 1223749,
+      "ndc": "68462039790",
+      "raw": [
+        "OMEPRAZOLE DR 40 MG CAPSULE",
+        "68462039790",
+        "0.08700",
+        "11/22/2017",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "12/13/2017"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "68462039790",
+          "package_5_4_2": "68462-0397-90",
+          "labeler": "68462",
+          "product": "0397",
+          "package": "90"
+        },
+        "description": "OMEPRAZOLE DR 40 MG CAPSULE",
+        "nadac_per_unit": "0.08700",
+        "pricing_unit": "EA",
+        "effective_date": "2017-11-22",
+        "as_of_date": "2017-12-13",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 5070594,
+      "file": "nadac-2017.csv",
+      "file_row": 1273246,
+      "ndc": "76439010210",
+      "raw": [
+        "CEPHALEXIN 500 MG CAPSULE",
+        "76439010210",
+        "0.08553",
+        "12/20/2017",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "12/27/2017"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "76439010210",
+          "package_5_4_2": "76439-0102-10",
+          "labeler": "76439",
+          "product": "0102",
+          "package": "10"
+        },
+        "description": "CEPHALEXIN 500 MG CAPSULE",
+        "nadac_per_unit": "0.08553",
+        "pricing_unit": "EA",
+        "effective_date": "2017-12-20",
+        "as_of_date": "2017-12-27",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 5120946,
+      "file": "nadac-2018.csv",
+      "file_row": 42447,
+      "ndc": "00378105405",
+      "raw": [
+        "ENALAPRIL MALEATE 20 MG TAB",
+        "00378105405",
+        "0.26320",
+        "12/20/2017",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "01/10/2018"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "00378105405",
+          "package_5_4_2": "00378-1054-05",
+          "labeler": "00378",
+          "product": "1054",
+          "package": "05"
+        },
+        "description": "ENALAPRIL MALEATE 20 MG TAB",
+        "nadac_per_unit": "0.26320",
+        "pricing_unit": "EA",
+        "effective_date": "2017-12-20",
+        "as_of_date": "2018-01-10",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 5804527,
+      "file": "nadac-2018.csv",
+      "file_row": 726028,
+      "ndc": "68382054410",
+      "raw": [
+        "LANSOPRAZOLE DR 30 MG CAPSULE",
+        "68382054410",
+        "0.21387",
+        "07/18/2018",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "07/25/2018"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "68382054410",
+          "package_5_4_2": "68382-0544-10",
+          "labeler": "68382",
+          "product": "0544",
+          "package": "10"
+        },
+        "description": "LANSOPRAZOLE DR 30 MG CAPSULE",
+        "nadac_per_unit": "0.21387",
+        "pricing_unit": "EA",
+        "effective_date": "2018-07-18",
+        "as_of_date": "2018-07-25",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 6537784,
+      "file": "nadac-2019.csv",
+      "file_row": 162422,
+      "ndc": "68180033801",
+      "raw": [
+        "METFORMIN ER 500 MG GASTRC-TB",
+        "68180033801",
+        "9.09140",
+        "12/19/2018",
+        "EA",
+        "C/I",
+        "N",
+        "4",
+        "G",
+        "",
+        "",
+        "02/13/2019"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "68180033801",
+          "package_5_4_2": "68180-0338-01",
+          "labeler": "68180",
+          "product": "0338",
+          "package": "01"
+        },
+        "description": "METFORMIN ER 500 MG GASTRC-TB",
+        "nadac_per_unit": "9.09140",
+        "pricing_unit": "EA",
+        "effective_date": "2018-12-19",
+        "as_of_date": "2019-02-13",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          4
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 7163236,
+      "file": "nadac-2019.csv",
+      "file_row": 787874,
+      "ndc": "16714076901",
+      "raw": [
+        "NYSTATIN 100,000 UNIT/GM POWD",
+        "16714076901",
+        "0.40512",
+        "07/17/2019",
+        "GM",
+        "C/I",
+        "N",
+        "1, 5",
+        "G",
+        "",
+        "",
+        "08/07/2019"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "16714076901",
+          "package_5_4_2": "16714-0769-01",
+          "labeler": "16714",
+          "product": "0769",
+          "package": "01"
+        },
+        "description": "NYSTATIN 100,000 UNIT/GM POWD",
+        "nadac_per_unit": "0.40512",
+        "pricing_unit": "GM",
+        "effective_date": "2019-07-17",
+        "as_of_date": "2019-08-07",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1,
+          5
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row; multiple explanation codes; unit GM"
+    },
+    {
+      "index": 7197253,
+      "file": "nadac-2019.csv",
+      "file_row": 821891,
+      "ndc": "59746017310",
+      "raw": [
+        "PREDNISONE 10 MG TABLET",
+        "59746017310",
+        "0.10128",
+        "08/21/2019",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "08/21/2019"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "59746017310",
+          "package_5_4_2": "59746-0173-10",
+          "labeler": "59746",
+          "product": "0173",
+          "package": "10"
+        },
+        "description": "PREDNISONE 10 MG TABLET",
+        "nadac_per_unit": "0.10128",
+        "pricing_unit": "EA",
+        "effective_date": "2019-08-21",
+        "as_of_date": "2019-08-21",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 7727612,
+      "file": "nadac-2020.csv",
+      "file_row": 54053,
+      "ndc": "00093220301",
+      "raw": [
+        "METOCLOPRAMIDE 10 MG TABLET",
+        "00093220301",
+        "0.03920",
+        "12/18/2019",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "01/15/2020"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "00093220301",
+          "package_5_4_2": "00093-2203-01",
+          "labeler": "00093",
+          "product": "2203",
+          "package": "01"
+        },
+        "description": "METOCLOPRAMIDE 10 MG TABLET",
+        "nadac_per_unit": "0.03920",
+        "pricing_unit": "EA",
+        "effective_date": "2019-12-18",
+        "as_of_date": "2020-01-15",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 7741529,
+      "file": "nadac-2020.csv",
+      "file_row": 67970,
+      "ndc": "00591079021",
+      "raw": [
+        "METHYLPREDNISOLONE 4 MG DOSEPK",
+        "00591079021",
+        "0.22286",
+        "12/18/2019",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "01/15/2020"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "00591079021",
+          "package_5_4_2": "00591-0790-21",
+          "labeler": "00591",
+          "product": "0790",
+          "package": "21"
+        },
+        "description": "METHYLPREDNISOLONE 4 MG DOSEPK",
+        "nadac_per_unit": "0.22286",
+        "pricing_unit": "EA",
+        "effective_date": "2019-12-18",
+        "as_of_date": "2020-01-15",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 7919916,
+      "file": "nadac-2020.csv",
+      "file_row": 246357,
+      "ndc": "00378108601",
+      "raw": [
+        "COLCHICINE 0.6 MG TABLET",
+        "00378108601",
+        "4.69129",
+        "02/19/2020",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "03/04/2020"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "00378108601",
+          "package_5_4_2": "00378-1086-01",
+          "labeler": "00378",
+          "product": "1086",
+          "package": "01"
+        },
+        "description": "COLCHICINE 0.6 MG TABLET",
+        "nadac_per_unit": "4.69129",
+        "pricing_unit": "EA",
+        "effective_date": "2020-02-19",
+        "as_of_date": "2020-03-04",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 8366890,
+      "file": "nadac-2020.csv",
+      "file_row": 693331,
+      "ndc": "65862056199",
+      "raw": [
+        "OLANZAPINE 2.5 MG TABLET",
+        "65862056199",
+        "0.10213",
+        "06/17/2020",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "07/08/2020"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "65862056199",
+          "package_5_4_2": "65862-0561-99",
+          "labeler": "65862",
+          "product": "0561",
+          "package": "99"
+        },
+        "description": "OLANZAPINE 2.5 MG TABLET",
+        "nadac_per_unit": "0.10213",
+        "pricing_unit": "EA",
+        "effective_date": "2020-06-17",
+        "as_of_date": "2020-07-08",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 9989811,
+      "file": "nadac-2021.csv",
+      "file_row": 1002783,
+      "ndc": "51660020005",
+      "raw": [
+        "EZETIMIBE 10 MG TABLET",
+        "51660020005",
+        "0.14442",
+        "09/22/2021",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "10/13/2021"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "51660020005",
+          "package_5_4_2": "51660-0200-05",
+          "labeler": "51660",
+          "product": "0200",
+          "package": "05"
+        },
+        "description": "EZETIMIBE 10 MG TABLET",
+        "nadac_per_unit": "0.14442",
+        "pricing_unit": "EA",
+        "effective_date": "2021-09-22",
+        "as_of_date": "2021-10-13",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 11374584,
+      "file": "nadac-2022.csv",
+      "file_row": 1093970,
+      "ndc": "42858030250",
+      "raw": [
+        "HYDROMORPHONE 4 MG TABLET",
+        "42858030250",
+        "0.09117",
+        "10/19/2022",
+        "EA",
+        "C/I",
+        "N",
+        "1, 6",
+        "G",
+        "",
+        "",
+        "11/02/2022"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "42858030250",
+          "package_5_4_2": "42858-0302-50",
+          "labeler": "42858",
+          "product": "0302",
+          "package": "50"
+        },
+        "description": "HYDROMORPHONE 4 MG TABLET",
+        "nadac_per_unit": "0.09117",
+        "pricing_unit": "EA",
+        "effective_date": "2022-10-19",
+        "as_of_date": "2022-11-02",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1,
+          6
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row; multiple explanation codes"
+    },
+    {
+      "index": 11517954,
+      "file": "nadac-2022.csv",
+      "file_row": 1237340,
+      "ndc": "49884089911",
+      "raw": [
+        "ZOLPIDEM TART 3.5 MG TABLET SL",
+        "49884089911",
+        "6.36286",
+        "11/23/2022",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "12/07/2022"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "49884089911",
+          "package_5_4_2": "49884-0899-11",
+          "labeler": "49884",
+          "product": "0899",
+          "package": "11"
+        },
+        "description": "ZOLPIDEM TART 3.5 MG TABLET SL",
+        "nadac_per_unit": "6.36286",
+        "pricing_unit": "EA",
+        "effective_date": "2022-11-23",
+        "as_of_date": "2022-12-07",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 12026983,
+      "file": "nadac-2023.csv",
+      "file_row": 430666,
+      "ndc": "62011016801",
+      "raw": [
+        "HM LANSOPRAZOLE DR 15 MG CAP",
+        "62011016801",
+        "0.45243",
+        "04/19/2023",
+        "EA",
+        "C/I",
+        "Y",
+        "1",
+        "G",
+        "",
+        "",
+        "04/26/2023"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "62011016801",
+          "package_5_4_2": "62011-0168-01",
+          "labeler": "62011",
+          "product": "0168",
+          "package": "01"
+        },
+        "description": "HM LANSOPRAZOLE DR 15 MG CAP",
+        "nadac_per_unit": "0.45243",
+        "pricing_unit": "EA",
+        "effective_date": "2023-04-19",
+        "as_of_date": "2023-04-26",
+        "pharmacy_type": "C/I",
+        "otc": true,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row; OTC"
+    },
+    {
+      "index": 12284337,
+      "file": "nadac-2023.csv",
+      "file_row": 688020,
+      "ndc": "76385011150",
+      "raw": [
+        "CARVEDILOL 6.25 MG TABLET",
+        "76385011150",
+        "0.02008",
+        "06/21/2023",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "07/05/2023"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "76385011150",
+          "package_5_4_2": "76385-0111-50",
+          "labeler": "76385",
+          "product": "0111",
+          "package": "50"
+        },
+        "description": "CARVEDILOL 6.25 MG TABLET",
+        "nadac_per_unit": "0.02008",
+        "pricing_unit": "EA",
+        "effective_date": "2023-06-21",
+        "as_of_date": "2023-07-05",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 12788987,
+      "file": "nadac-2023.csv",
+      "file_row": 1192670,
+      "ndc": "16714022901",
+      "raw": [
+        "CARVEDILOL ER 40 MG CAPSULE",
+        "16714022901",
+        "5.39476",
+        "10/18/2023",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "11/15/2023"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "16714022901",
+          "package_5_4_2": "16714-0229-01",
+          "labeler": "16714",
+          "product": "0229",
+          "package": "01"
+        },
+        "description": "CARVEDILOL ER 40 MG CAPSULE",
+        "nadac_per_unit": "5.39476",
+        "pricing_unit": "EA",
+        "effective_date": "2023-10-18",
+        "as_of_date": "2023-11-15",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 12790534,
+      "file": "nadac-2023.csv",
+      "file_row": 1194217,
+      "ndc": "55111019690",
+      "raw": [
+        "CLOPIDOGREL 75 MG TABLET",
+        "55111019690",
+        "0.06356",
+        "10/18/2023",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "11/15/2023"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "55111019690",
+          "package_5_4_2": "55111-0196-90",
+          "labeler": "55111",
+          "product": "0196",
+          "package": "90"
+        },
+        "description": "CLOPIDOGREL 75 MG TABLET",
+        "nadac_per_unit": "0.06356",
+        "pricing_unit": "EA",
+        "effective_date": "2023-10-18",
+        "as_of_date": "2023-11-15",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 13024983,
+      "file": "nadac-2024.csv",
+      "file_row": 52271,
+      "ndc": "72603012201",
+      "raw": [
+        "TOPIRAMATE ER 100 MG CAPSULE",
+        "72603012201",
+        "12.40064",
+        "12/20/2023",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "01/10/2024"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "72603012201",
+          "package_5_4_2": "72603-0122-01",
+          "labeler": "72603",
+          "product": "0122",
+          "package": "01"
+        },
+        "description": "TOPIRAMATE ER 100 MG CAPSULE",
+        "nadac_per_unit": "12.40064",
+        "pricing_unit": "EA",
+        "effective_date": "2023-12-20",
+        "as_of_date": "2024-01-10",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 13322635,
+      "file": "nadac-2024.csv",
+      "file_row": 349923,
+      "ndc": "16714025002",
+      "raw": [
+        "TRETINOIN 0.1% CREAM",
+        "16714025002",
+        "1.98675",
+        "03/20/2024",
+        "GM",
+        "C/I",
+        "N",
+        "1, 5",
+        "G",
+        "",
+        "",
+        "03/27/2024"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "16714025002",
+          "package_5_4_2": "16714-0250-02",
+          "labeler": "16714",
+          "product": "0250",
+          "package": "02"
+        },
+        "description": "TRETINOIN 0.1% CREAM",
+        "nadac_per_unit": "1.98675",
+        "pricing_unit": "GM",
+        "effective_date": "2024-03-20",
+        "as_of_date": "2024-03-27",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1,
+          5
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row; multiple explanation codes; unit GM"
+    },
+    {
+      "index": 13997353,
+      "file": "nadac-2024.csv",
+      "file_row": 1024641,
+      "ndc": "69367033901",
+      "raw": [
+        "CARBIDOPA-LEVODOPA 25-100 TAB",
+        "69367033901",
+        "0.08941",
+        "08/21/2024",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "09/11/2024"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "69367033901",
+          "package_5_4_2": "69367-0339-01",
+          "labeler": "69367",
+          "product": "0339",
+          "package": "01"
+        },
+        "description": "CARBIDOPA-LEVODOPA 25-100 TAB",
+        "nadac_per_unit": "0.08941",
+        "pricing_unit": "EA",
+        "effective_date": "2024-08-21",
+        "as_of_date": "2024-09-11",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 14022132,
+      "file": "nadac-2024.csv",
+      "file_row": 1049420,
+      "ndc": "68012010430",
+      "raw": [
+        "ZEGERID 40 MG CAPSULE",
+        "68012010430",
+        "105.86453",
+        "08/21/2024",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "B",
+        "0.761",
+        "08/21/2024",
+        "09/11/2024"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "68012010430",
+          "package_5_4_2": "68012-0104-30",
+          "labeler": "68012",
+          "product": "0104",
+          "package": "30"
+        },
+        "description": "ZEGERID 40 MG CAPSULE",
+        "nadac_per_unit": "105.86453",
+        "pricing_unit": "EA",
+        "effective_date": "2024-08-21",
+        "as_of_date": "2024-09-11",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "B",
+        "corresponding_generic_nadac_per_unit": "0.761",
+        "corresponding_generic_effective_date": "2024-08-21"
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row; corresponding generic price and date read; class B"
+    },
+    {
+      "index": 14066420,
+      "file": "nadac-2024.csv",
+      "file_row": 1093708,
+      "ndc": "00480012789",
+      "raw": [
+        "ICOSAPENT ETHYL 1 GRAM CAPSULE",
+        "00480012789",
+        "0.82861",
+        "09/18/2024",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "09/25/2024"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "00480012789",
+          "package_5_4_2": "00480-0127-89",
+          "labeler": "00480",
+          "product": "0127",
+          "package": "89"
+        },
+        "description": "ICOSAPENT ETHYL 1 GRAM CAPSULE",
+        "nadac_per_unit": "0.82861",
+        "pricing_unit": "EA",
+        "effective_date": "2024-09-18",
+        "as_of_date": "2024-09-25",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 15116950,
+      "file": "nadac-2025.csv",
+      "file_row": 646313,
+      "ndc": "62559063001",
+      "raw": [
+        "ERYTHROMYCIN 200 MG/5 ML SUSP",
+        "62559063001",
+        "1.06739",
+        "05/21/2025",
+        "ML",
+        "C/I",
+        "N",
+        "1, 5",
+        "G",
+        "",
+        "",
+        "05/28/2025"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "62559063001",
+          "package_5_4_2": "62559-0630-01",
+          "labeler": "62559",
+          "product": "0630",
+          "package": "01"
+        },
+        "description": "ERYTHROMYCIN 200 MG/5 ML SUSP",
+        "nadac_per_unit": "1.06739",
+        "pricing_unit": "ML",
+        "effective_date": "2025-05-21",
+        "as_of_date": "2025-05-28",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1,
+          5
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row; multiple explanation codes; unit ML"
+    },
+    {
+      "index": 15866071,
+      "file": "nadac-2025.csv",
+      "file_row": 1395434,
+      "ndc": "13668000801",
+      "raw": [
+        "ZOLPIDEM TARTRATE 10 MG TABLET",
+        "13668000801",
+        "0.03836",
+        "10/22/2025",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "11/12/2025"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "13668000801",
+          "package_5_4_2": "13668-0008-01",
+          "labeler": "13668",
+          "product": "0008",
+          "package": "01"
+        },
+        "description": "ZOLPIDEM TARTRATE 10 MG TABLET",
+        "nadac_per_unit": "0.03836",
+        "pricing_unit": "EA",
+        "effective_date": "2025-10-22",
+        "as_of_date": "2025-11-12",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 15999995,
+      "file": "nadac-2025.csv",
+      "file_row": 1529358,
+      "ndc": "71093016304",
+      "raw": [
+        "GABAPENTIN 400 MG CAPSULE",
+        "71093016304",
+        "0.04163",
+        "12/17/2025",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "12/17/2025"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "71093016304",
+          "package_5_4_2": "71093-0163-04",
+          "labeler": "71093",
+          "product": "0163",
+          "package": "04"
+        },
+        "description": "GABAPENTIN 400 MG CAPSULE",
+        "nadac_per_unit": "0.04163",
+        "pricing_unit": "EA",
+        "effective_date": "2025-12-17",
+        "as_of_date": "2025-12-17",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    },
+    {
+      "index": 16363341,
+      "file": "nadac-2026.csv",
+      "file_row": 284288,
+      "ndc": "51660020030",
+      "raw": [
+        "EZETIMIBE 10 MG TABLET",
+        "51660020030",
+        "0.07371",
+        "02/18/2026",
+        "EA",
+        "C/I",
+        "N",
+        "1",
+        "G",
+        "",
+        "",
+        "03/11/2026"
+      ],
+      "structured": {
+        "ndc": {
+          "ndc11": "51660020030",
+          "package_5_4_2": "51660-0200-30",
+          "labeler": "51660",
+          "product": "0200",
+          "package": "30"
+        },
+        "description": "EZETIMIBE 10 MG TABLET",
+        "nadac_per_unit": "0.07371",
+        "pricing_unit": "EA",
+        "effective_date": "2026-02-18",
+        "as_of_date": "2026-03-11",
+        "pharmacy_type": "C/I",
+        "otc": false,
+        "explanation_codes": [
+          1
+        ],
+        "rate_class": "G",
+        "corresponding_generic_nadac_per_unit": null,
+        "corresponding_generic_effective_date": null
+      },
+      "fields_checked": 13,
+      "verdict": "correct",
+      "reason": "all fields match the raw row"
+    }
+  ]
+}

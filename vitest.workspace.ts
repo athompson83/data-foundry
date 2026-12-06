@@ -25,6 +25,7 @@ export const projects = [
   'packages/product-recall-structuring',
   'packages/equipment-model-structuring',
   'packages/vehicle-recall-structuring',
+  'packages/drug-price-structuring',
   'services/ingest-worker',
   'services/export-builder',
   'apps/api',
