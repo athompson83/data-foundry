@@ -26033,8 +26033,11 @@ datasets:
         between:
           - xing-caltrans-cpuc-crossings
           - xing-fra-crossing-inventory
-        measured: "8,360/8,434 valid USDOT numbers in the Caltrans layer resolve to the FRA inventory (8,355 of them in California; point distance p50 0.002 km, p90 0.036 km); 2,040 of 10,474 DOT number fields are not a valid six-digit-and-letter number. Hand check 11/12 the same crossing; 028221J is a closed private crossing in FRA and an open public one 11.4 km away in the state layer (evidence/2026-12-06/xing_handcheck.json)."
-        mode: declared
+        measured: "8,360/8,434 valid USDOT numbers in the Caltrans layer resolve to the FRA inventory (8,355 of them in California; point distance p50 0.002 km, p90 0.036 km); 2,040 of 10,474 DOT number fields are not a valid six-digit-and-letter number. Hand check 11/12 the same crossing; 028221J is a closed private crossing in FRA and an open public one 11.4 km away in the state layer (evidence/2026-12-06/xing_handcheck.json). The identifier names a crossing, but the 028221J conflict shows a state record can carry another crossing's number, so every Caltrans-to-FRA link goes to review (status, position within 0.5 km and road name checked) and none links automatically."
+        mode: candidate
+        reviewed:
+          correct: 11
+          checked: 12
       - key: "USDOT crossing number (DelDOT crossing field = FRA Form 71 crossingid, exact)"
         between:
           - xing-deldot-railroad-crossings
