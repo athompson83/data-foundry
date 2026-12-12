@@ -272,6 +272,7 @@
   "bc_name": 5,
   "ga_mrds": 10,
   "mrds_minfile": 5,
+  "mrds_msha_id": 20,
   "msha_mrds": 20,
   "wd_mrds": 10
  },
@@ -296,6 +297,22 @@
    "mrds_rows_citing": 4,
    "name_ok": 5,
    "resolved": 5
+  },
+  "mrds_ref_msha_mine_id_to_msha_register": {
+   "citations": 206,
+   "distinct_ids": 199,
+   "mrds_rows_citing": 203,
+   "msha_status_of_resolved": {
+    "Abandoned": 118,
+    "Active": 15,
+    "Intermittent": 7,
+    "Temporarily Idled": 1
+   },
+   "name_ok": 69,
+   "resolved": 141,
+   "state_agrees": 139,
+   "with_both_coords": 43,
+   "within_5km": 15
   },
   "msha_metal_nonmetal_to_mrds_name_state_5km": {
    "any_mrds_within_5km": 17795,
@@ -426,8 +443,8 @@
   ]
  },
  "requests": {
-  "bodies_reused_from_same_day_cache": 20,
-  "made_this_run": 15,
+  "bodies_reused_from_same_day_cache": 34,
+  "made_this_run": 1,
   "source_bodies": 34
  },
  "run_date": "2026-12-12",

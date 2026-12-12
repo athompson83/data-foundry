@@ -274,6 +274,26 @@ ST = {"Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR", "Calif
       "Pennsylvania": "PA", "Rhode Island": "RI", "South Carolina": "SC", "South Dakota": "SD", "Tennessee": "TN", "Texas": "TX", "Utah": "UT", "Vermont": "VT", "Virginia": "VA",
       "Washington": "WA", "West Virginia": "WV", "Wisconsin": "WI", "Wyoming": "WY", "Puerto Rico": "PR"}
 mrds_us = [dict(x, st=ST.get(x["state"])) for x in mrds if x["country"] == "United States"]
+
+# MSHA (or its predecessor MESA) mine ID written into an MRDS reference -> MSHA Mines register (exact 7-digit id)
+msha_by = {m["MINE_ID"]: m for m in mines}
+mcite = []
+for x in mrds_raw:
+    for mm in re.finditer(r"\b(?:MSHA|MESA)\b[^.;]{0,40}?\b(\d{7})\b", x["ref"]):
+        mcite.append((x, mm.group(1)))
+mhit = [(x, i, msha_by[i]) for x, i in mcite if i in msha_by]
+
+
+def mdist(x, m):
+    a, b, c, d = fnum(x["latitude"]), fnum(x["longitude"]), fnum(m["LATITUDE"]), fnum(m["LONGITUDE"])
+    return None if None in (a, b, c, d) or c == 0 else km(a, b, c, -abs(d))
+
+
+md = [mdist(x, m) for x, i, m in mhit]
+J["mrds_ref_msha_mine_id_to_msha_register"] = {"mrds_rows_citing": len({x["dep_id"] for x, _ in mcite}), "citations": len(mcite), "distinct_ids": len({i for _, i in mcite}),
+    "resolved": len(mhit), "state_agrees": sum(1 for x, i, m in mhit if ST.get(x["state"]) == m["STATE"]), "name_ok": sum(1 for x, i, m in mhit if name_ok(x["site_name"], m["CURRENT_MINE_NAME"])),
+    "with_both_coords": sum(1 for d in md if d is not None), "within_5km": sum(1 for d in md if d is not None and d <= 5),
+    "msha_status_of_resolved": dict(C(m["CURRENT_MINE_STATUS"] for _, _, m in mhit).most_common(6))}
 gu = Grid(mrds_us)
 mnm = [m for m in msha if m["cm"] == "M"]
 ms_pairs, ms_geo = [], 0
@@ -314,6 +334,10 @@ sample = {
     "msha_mrds": [{"msha_mine_id": m["id"], "msha_name": m["name"], "msha_state": m["state"], "msha_status": m["status"], "msha_type": m["type"],
                    "dep_id": s["id"], "mrds_name": s["name"], "mrds_county": s["county"], "mrds_commod": s["commod"], "mrds_dev": s["dev"], "km": k, "candidates": n}
                   for m, s, k, n in random.sample(ms_pairs, min(20, len(ms_pairs)))],
+    "mrds_msha_id": [{"dep_id": x["dep_id"], "mrds_name": x["site_name"], "mrds_state": x["state"], "mrds_county": x["county"], "cited_id": i,
+                      "ref_snippet": re.search(r".{0,60}" + i + r".{0,20}", x["ref"]).group(0), "msha_name": m["CURRENT_MINE_NAME"], "msha_state": m["STATE"],
+                      "msha_county": m["FIPS_CNTY_NM"], "msha_status": m["CURRENT_MINE_STATUS"], "km": (round(mdist(x, m), 2) if mdist(x, m) is not None else None)}
+                     for x, i, m in random.sample(mhit, min(20, len(mhit)))],
     "ga_mrds": [{"ga_id": s["id"], "ga_name": s["name"], "ga_state": s["state"], "ga_commod": s["commod"], "dep_id": x["id"], "mrds_name": x["name"],
                  "mrds_commod": x["commod"], "mrds_dev": x["dev"], "km": k} for s, x, k in random.sample(ga_pairs, min(10, len(ga_pairs)))],
     "bc_name": [{"dep_id": x["id"], "mrds_name": x["name"], "minfile": s["id"], "minfile_name": s["name"], "km": k} for x, s, k in random.sample(bc_pairs, min(5, len(bc_pairs)))],
