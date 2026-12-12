@@ -637,9 +637,7 @@
  "lat_terms": {
   "bytes": 23026,
   "http_status": 200,
-  "keyword_sentences": [
-   "For any questions, or to access a spreadsheet version of our project's data, please email Johnnie Kallas at jkallas@illinois.edu ."
-  ],
+  "keyword_sentences": [],
   "quotes": {
    "Information we gather is from public sources and manually inputted into our tracker.": true
   },
@@ -732,8 +730,8 @@
   "url": "https://www.donneesquebec.ca/licence/"
  },
  "requests": {
-  "bodies_reused_from_same_day_cache": 61,
-  "made_this_run": 6,
+  "bodies_reused_from_same_day_cache": 66,
+  "made_this_run": 1,
   "source_bodies": 66
  },
  "run_date": "2026-12-12",

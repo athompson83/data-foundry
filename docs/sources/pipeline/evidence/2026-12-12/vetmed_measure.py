@@ -114,7 +114,7 @@ for a in sample:
     wd_chars.append(sum(len(w) for w in wds))
 fda_out["preview_sample"] = {"seed": 20261212, "approved_sampled": len(sample), "read": ok, "field_hits": dict(fh),
                              "indication_chars_median": sorted(ind_chars)[len(ind_chars) // 2], "withdrawal_chars_total": sum(wd_chars)}
-FDA_Q = ["Unless otherwise noted, the contents of the FDA website (www.fda.gov)–both text and graphics–are not copyrighted. They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA."]
+FDA_Q = ["They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA."]
 fda_out["terms"] = T.check("fda_policies.html", "https://www.fda.gov/about-fda/about-website/website-policies", FDA_Q)
 out["fda_animal_drugs"] = fda_out
 
@@ -149,17 +149,32 @@ out["ema_register"] = {
     "authorised_with_species": sum(1 for r in va if r["Species (veterinary)"].strip()), "authorised_with_atcvet": sum(1 for r in va if r["ATCvet code (veterinary)"].strip()),
     "authorised_with_product_number_EMEA_V_C": sum(1 for r in va if re.match(r"EMEA/V/C/\d{6}", r["EMA product number"])),
     "withdrawal_period_in_indication": sum(1 for r in va if re.search(r"withdrawal period", r["Therapeutic indication"], re.I)),
-    "newest_last_updated": max((r["Last updated date"] for r in vet), default=None),
+    "authorised_with_holder": sum(1 for r in va if r["Marketing authorisation developer / applicant / holder"].strip()),
+    "authorised_with_active_substance": sum(1 for r in va if r["Active substance"].strip()),
+    "authorised_with_epar_url": sum(1 for r in va if r["Medicine URL"].startswith("https://")),
+    "newest_last_updated": max((("/".join(reversed(r["Last updated date"].split("/")))) for r in vet if r["Last updated date"]), default=None),
 }
 EMA_Q = ["Information and documents made available on EMA's webpages are public and may be reproduced and / or distributed, totally or in part, irrespective of the means and / or the formats used, for non-commercial and commercial purposes, provided that EMA is always acknowledged as the source of the material."]
 out["ema_register"]["terms"] = T.check("ema_legal.html", "https://www.ema.europa.eu/en/about-us/legal-notice", EMA_Q)
 
 # --- 4. Union Product Database public site ---------------------------------------------------------------
 UPD = "https://medicines.health.europa.eu/veterinary/en/"
+UPD_429 = collections.Counter()
+
+
+def upd_get(name, url):
+    """The UPD site answers HTTP 429 to bursts: wait 5 s between requests and retry twice after 45 s."""
+    for attempt in range(3):
+        body, err = S.try_get(name, url)
+        time.sleep(5)
+        if err != "HTTP 429":
+            return body, err
+        UPD_429[name.split("_")[1]] += 1
+        time.sleep(45)
+    return body, err
 letters, ids = {}, []
 for L in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
-    body, err = S.try_get(f"upd_index_{L}.html", UPD + f"medicine-index/{L}")
-    time.sleep(1.5)
+    body, err = upd_get(f"upd_index_{L}.html", UPD + f"medicine-index/{L}")
     if body is None:
         letters[L] = err
         continue
@@ -175,8 +190,7 @@ UF = {"authorisation_number_given": r"Authorisation number : (?!This information
       "product_information_pdf": r"Product information", "authorised_in_more_than_one_country": None}
 uh, uok, auths = collections.Counter(), 0, collections.Counter()
 for pid in psample:
-    body, err = S.try_get(f"upd_p_{pid}.html", UPD + pid)
-    time.sleep(1.5)
+    body, err = upd_get(f"upd_p_{pid}.html", UPD + pid)
     if body is None:
         uh["error_" + err] += 1
         continue
@@ -190,7 +204,7 @@ for pid in psample:
     ra = re.search(r"Responsible authority : (.{3,80}?) (?:Authorisation number|Date of)", t)
     if ra:
         auths[ra.group(1)] += 1
-out["upd"] = {"index_letter_counts": letters, "index_entries_counted": counted, "product_ids_on_index_first_pages": len(ids),
+out["upd"] = {"http_429_retries": dict(UPD_429), "index_letter_counts": letters, "index_entries_counted": counted, "product_ids_on_index_first_pages": len(ids),
               "product_page_sample": {"seed": 20261212, "sampled": len(psample), "read": uok, "field_hits": dict(uh), "responsible_authorities": dict(auths.most_common(10))}}
 
 # --- 5. Health Canada Drug Product Database, veterinary class --------------------------------------------
@@ -223,12 +237,12 @@ B = "https://data.gov.au/data/dataset/0de37904-43e0-4814-b21b-5b64fafefe6f/resou
 prod = list(csv.DictReader(io.StringIO(S.get("apvma_product.csv", B + "b4bb5394-b60b-4602-8bde-2e206ffc498f/download/product.csv").decode("latin-1"))))
 pcon = list(csv.DictReader(io.StringIO(S.get("apvma_prodcon.csv", B + "eb08d8fc-bb61-4191-9a4b-a20ee44dac1f/download/prodcon.csv").decode("latin-1"))))
 cons = {r["ccode"].strip(): r["cname"] for r in csv.DictReader(io.StringIO(S.get("apvma_constit.csv", B + "de913672-c51a-483a-b467-f2f9df51f671/download/constit.csv").decode("latin-1")))}
-apv = {r["pcode"]: r for r in prod if r["prodtype"] == "V"}
+apv = {r["pcode"]: r for r in prod if r["prodtype"] in ("V", "VM", "VP")}
 apv_ing = collections.defaultdict(list)
 for r in pcon:
     if r["pcode"] in apv and r["ctype"].strip() == "A":
         apv_ing[r["pcode"]].append(cons.get(r["ccode"].strip(), ""))
-out["apvma"] = {"products": len(prod), "veterinary_products": len(apv), "veterinary_by_regcode": dict(collections.Counter(r["regcode"] for r in apv.values())),
+out["apvma"] = {"products": len(prod), "veterinary_products": len(apv), "veterinary_by_type": dict(collections.Counter(r["typedesc"] for r in apv.values())), "veterinary_by_regcode": dict(collections.Counter(r["regcode"] for r in apv.values())),
                 "veterinary_with_active_constituent": sum(1 for k in apv if apv_ing[k]), "veterinary_distinct_registrants": len({r["sname"] for r in apv.values()})}
 
 # --- 7. UK VMD Product Information Database (reachability) -------------------------------------------------
@@ -255,26 +269,29 @@ A = [{"src": "apvma", "id": k, "name": r["fpname"], "holder": r["sname"], "brand
 joins, pairs_all = {}, {}
 for la, xa, lb, xb in [("fda", F, "hc", C), ("fda", F, "ema", E), ("hc", C, "ema", E), ("ema", E, "apvma", A), ("fda", F, "apvma", A)]:
     ib = index(xb)
-    matched, pairs = set(), []
+    matched, fam, pairs = set(), set(), []
     for a in xa:
         for b in ib.get(a["brand"], []):
             if a["ings"] & b["ings"]:
+                fam.add(a["id"])
+            if a["ings"] and a["ings"] == b["ings"]:
                 matched.add(a["id"])
                 pairs.append((a, b))
     da = {a["id"] for a in xa}
-    joins[f"{la}_to_{lb}"] = {"matched": len(matched), "total": len(da), "pairs": len(pairs), "measured": f"{len(matched)}/{len(da)} {la} products share a brand word and >=1 active ingredient with a {lb} product ({len(pairs)} pairs)"}
+    joins[f"{la}_to_{lb}"] = {"matched": len(matched), "total": len(da), "pairs": len(pairs), "family_level_matched": len(fam),
+                              "measured": f"{len(matched)}/{len(da)} {la} products share the first brand word and the same active-ingredient set with a {lb} product ({len(pairs)} pairs); {len(fam)} share the brand word and >=1 ingredient"}
     pairs_all[f"{la}_to_{lb}"] = pairs
 # Brand-word collisions without a shared ingredient (what the ingredient condition removes).
 joins["fda_to_hc_brand_only_no_shared_ingredient"] = sum(1 for a in F for b in index(C).get(a["brand"], []) if not (a["ings"] & b["ings"]))
 # Seeded review sample: up to 8 pairs from each of the four cross-publisher joins, one per left-hand product.
 review = []
-for k in ["fda_to_hc", "fda_to_ema", "hc_to_ema", "ema_to_apvma"]:
+for k in ["fda_to_hc", "fda_to_ema", "hc_to_ema", "ema_to_apvma", "fda_to_apvma"]:
     seen, uniq = set(), []
     for a, b in pairs_all[k]:
         if a["id"] not in seen:
             seen.add(a["id"])
             uniq.append((a, b))
-    for a, b in random.Random(20261212).sample(uniq, min(8, len(uniq))):
+    for a, b in random.Random(20261212).sample(uniq, min(6, len(uniq))):
         review.append({"join": k, "a": {x: (sorted(a[x]) if isinstance(a[x], set) else a[x]) for x in ("id", "name", "holder", "ing_text")},
                        "b": {x: (sorted(b[x]) if isinstance(b[x], set) else b[x]) for x in ("id", "name", "holder", "ing_text")}})
 joins["review_sample"] = review

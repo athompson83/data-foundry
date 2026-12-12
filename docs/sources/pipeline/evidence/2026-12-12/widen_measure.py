@@ -47,11 +47,15 @@ for p in range(1, last_page + 1):
         items.append({"date": when, "title": html.unescape(re.sub(r"\s+", " ", title)).strip(), "href": href})
 RECALL = re.compile(r"llamado[s]? a revisi[oó]n|llamado[s]? de revisi[oó]n|retiro (?:voluntario|del mercado)|recall", re.I)
 rec = [i for i in items if RECALL.search(i["title"])]
+VEHT = re.compile(r"veh[ií]cul|autom[oó]vil|motocicl|cami[oó]n|camioneta|\b(?:Ford|Honda|Nissan|Toyota|Hyundai|Kia|Mazda|BMW|Mercedes|Volkswagen|Chevrolet|General Motors|"
+                  r"Harley|Kawasaki|MG|Jeep|Stellantis|FCA|Audi|Seat|Volvo|Tesla|Suzuki|Mitsubishi|Subaru|Porsche|Peugeot|Renault|Hino|BRP|Chirey|Dodge|RAM)\b", re.I)
 dates = sorted(i["date"] for i in items)
 rdates = sorted(i["date"] for i in rec)
 pro["press_archive"] = {"listing_pages": last_page, "items_read": len(items), "oldest": dates[0] if dates else None, "newest": dates[-1] if dates else None,
                         "recall_titles": len(rec), "recall_oldest": rdates[0] if rdates else None, "recall_newest": rdates[-1] if rdates else None,
                         "recall_titles_by_year": dict(sorted(collections.Counter(d[:4] for d in rdates).items())),
+                        "recall_titles_naming_vehicles_or_vehicle_makers": sum(1 for i in rec if VEHT.search(i["title"])),
+                        "recall_titles_other": [i["date"] + " " + i["title"] for i in rec if not VEHT.search(i["title"])],
                         "titles_with_word_alerta": sum(1 for i in items if re.search(r"\balerta", i["title"], re.I)),
                         "recall_title_examples": [i["title"] for i in rec[:8]]}
 # A small seeded sample of recall bulletins: which free-text fields they carry.
@@ -76,6 +80,15 @@ GOBMX_Q = ["Se autoriza al Usuario a visualizar y descargar los materiales conte
            "La información del portal gob.mx es pública a menos que se indique lo contrario, en cuyo caso antes de reproducirla, deberás observar si tiene derechos reservados y respetarlos en términos de las normas relativas a derechos de autor y propiedad industrial."]
 pro["terms"] = T.check("gobmx_terminos.html", "https://www.gob.mx/terminos", GOBMX_Q)
 out["profeco"] = pro
+
+# --- 1b. Other agencies probed as fallbacks (status and terms only) --------------------------------------
+NCC_Q = ["No one may edit, vary, reproduce, or disseminate information accessed, acquired, or obtained through this Website without having obtained the necessary consent of the NCC."]
+out["fallbacks_probed"] = {
+    "za_ncc_product_recalls_status": S.status("https://thencc.org.za/product-recalls/"),
+    "za_ncc_terms": T.check("ncc_terms.html", "https://thencc.org.za/terms-and-conditions-of-use-of-the-ncc-website/", NCC_Q),
+    "es_consumo_red_alertas_page_status": S.status("https://www.dsca.gob.es/es/consumo/vigilamos-mercado/red-alertas/prod-no-alimenticios-notif-red-alerta"),
+    "br_dados_gov_br_api_status": S.status("https://dados.gov.br/api/publico/conjuntos-dados?nomeConjuntoDados=recall"),
+}
 
 # --- 2. Argentina Alertas de Productos ---------------------------------------------------------------------
 page = S.get("ar_alertas.html", "https://www.argentina.gob.ar/produccion/defensadelconsumidor/alertas-de-productos").decode("utf-8", "replace")

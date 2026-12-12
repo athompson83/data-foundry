@@ -128,6 +128,7 @@ for u in csv_zips:
             continue
         rows = list(csv.DictReader(io.TextIOWrapper(z.open(n), encoding="utf-8-sig", errors="replace")))
         pkg = u.rsplit("=", 1)[1].replace("_CSV.zip", "")
+        rows = [{(k or "").replace("*", "").strip(): v for k, v in r.items()} for r in rows]  # header spellings differ by package ('Site_ID *', 'Site_ID')
         for r in rows:
             r["_pkg"] = pkg
         {"Site.csv": sites, "Descr_Sum.csv": descr, "Loc_Pt.csv": locpt}[base].extend(rows)
@@ -135,13 +136,13 @@ site_by = {}
 for r in sites:
     lat, lon = fnum(r.get("Approx_Lat")), fnum(r.get("Approx_Lon"))
     if lat is not None and lon is not None:
-        site_by[r["Site_ID *"]] = {"id": r["Site_ID *"], "name": r["Site_Name"], "other": r.get("Other_Name", ""), "lat": lat, "lon": lon, "commod": r.get("Commodity", ""), "pkg": r["_pkg"]}
+        site_by[r["Site_ID"]] = {"id": r["Site_ID"], "name": r["Site_Name"], "other": r.get("Other_Name", ""), "lat": lat, "lon": lon, "commod": r.get("Commodity", ""), "pkg": r["_pkg"]}
 dtexts = [r["Descr"] for r in descr if r.get("Descr") and r["Descr"] != "<Null>"]
 DRX = {"tonnage": r"\b\d[\d,.]* ?(?:tonnes|metric tons|short tons|tons|Mt)\b", "grade": r"\b\d+(?:\.\d+)? ?(?:%|percent|ppm|g/t|grams per)\b",
        "year": r"\b(?:18|19|20)\d\d\b", "company": r"\b(?:Inc|Ltd|Corp|Corporation|Company|LLC)\b", "ni_43_101_or_jorc": r"\bNI ?43-101\b|\bJORC\b|\bS-K 1300\b"}
 out["usmin"] = {
     "index_url": "https://mrdata.usgs.gov/deposit/", "commodity_packages": len(csv_zips), "packages_failed": usmin_failed, "packages": [u.rsplit("=", 1)[1] for u in csv_zips],
-    "site_rows": len(sites), "distinct_site_id": len({r["Site_ID *"] for r in sites}), "sites_with_coords": len(site_by),
+    "site_rows": len(sites), "distinct_site_id": len({r["Site_ID"] for r in sites}), "sites_with_coords": len(site_by),
     "loc_pt_rows": len(locpt), "loc_pt_feature_types": dict(C(r.get("Ftr_Type") for r in locpt).most_common(8)),
     "descr_rows": len(descr), "descr_types": dict(C(r.get("Descr_Type") for r in descr).most_common(8)),
     "descr_chars": sum(map(len, dtexts)), "descr_median_chars": sorted(map(len, dtexts))[len(dtexts) // 2] if dtexts else 0,
@@ -173,7 +174,7 @@ ga_svc = json.loads(S.get("ga_service.json", GA + "?f=json"))
 ga = []
 ga_layers = {}
 for lyr in ga_svc["layers"]:
-    d = json.loads(S.get(f"ga_layer_{lyr['id']}.json", GA + f"/{lyr['id']}/query?" + urllib.parse.urlencode({"where": "1=1", "outFields": "*", "returnGeometry": "false", "f": "json", "resultRecordCount": 2000})))
+    d = json.loads(S.get(f"ga_layer_{lyr['id']}.json", GA + f"/{lyr['id']}/query?" + urllib.parse.urlencode({"where": "1=1", "outFields": "*", "returnGeometry": "false", "f": "json"})))
     rows = [f["attributes"] for f in d["features"]]
     ga_layers[lyr["name"]] = {"rows": len(rows), "fields": [f["name"] for f in d["fields"]]}
     for a in rows:

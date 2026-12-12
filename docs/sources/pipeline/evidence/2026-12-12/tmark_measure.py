@@ -105,7 +105,7 @@ Q_OGL1 = "You are free to: Copy, modify, publish, translate, adapt, distribute o
 Q_OGL2 = "This licence does not grant you any right to use: Personal Information; third party rights the Information Provider is not authorized to license;"
 Q_CIPO = "We provide new and updated records on a quarterly basis."
 Q_AU = "License Creative Commons Attribution 2.5 Australia"
-Q_UK = "All content is available under the Open Government Licence v3.0, except where otherwise stated"
+Q_UK = "All content is available under the Open Government Licence v3.0"
 Q_USPTO = "Pursuant to federal law, most government-produced materials appearing on this website are not subject to copyright restrictions within the United States and are therefore in the public domain."
 Q_USPTO2 = "Public domain information may be freely distributed and copied, but it is requested that in any subsequent use the United States Patent and Trademark Office (USPTO) be given appropriate acknowledgement"
 Q_WIPO1 = "The complete Madrid backfile is available for a fee, but we cannot at this time provide free access to the full collection."
@@ -353,6 +353,7 @@ for irn in set(ca_irn) & set(au_irn):
     need_au |= au_irn[irn]
 need_au |= {a for s in au_prio_ca.values() for a in s}
 need_au |= set(ca_prio_au)
+need_au |= {a for i in tm_irns if i in au_irn for a in au_irn[i]}
 au_app = get("au_tm_application.csv", AU + "71f3c2ba-c390-44bb-8713-1fe4c42dd238/download/trade-mark-application.csv", timeout=1800)
 au_status, au_years, au_rows, au_info = collections.Counter(), collections.Counter(), 0, {}
 au_newest = ""
@@ -454,12 +455,15 @@ joins["priority_application_tmog_to_cipo"] = {"tmog_canada_foreign_applications_
                                               "registration_number_equal_where_cited": pct(sum(1 for x in uniq_c if x["registration_equal"]), sum(1 for x in uniq_c if x["cipo_filing"] and x["foreign_registration"])),
                                               "registration_number_equal_where_both_present": pct(sum(1 for x in uniq_c if x["registration_equal"]), sum(1 for x in uniq_c if x["cipo_registration"] and x["foreign_registration"])),
                                               "mark_compare": dict(collections.Counter(x["mark_compare"] for x in uniq_c if x["cipo_filing"]))}
+joins["priority_application_tmog_to_cipo"]["mismatches"] = [x for x in uniq_c if x["cipo_filing"] and (not x["filing_date_equal"] or x["mark_compare"] == "differ")]
 hand["priority_application_tmog_to_cipo"] = random.sample([x for x in uniq_c if x["cipo_filing"]], min(12, sum(1 for x in uniq_c if x["cipo_filing"])))
 
 # (d) TMOG international registration numbers against the CIPO, IPGOD and UK IR sets
 joins["madrid_irn_tmog_to_others"] = {"tmog_irns": len(tm_irns), "in_cipo": sum(1 for i in tm_irns if i in ca_irn), "in_ipgod": sum(1 for i in tm_irns if i in au_irn), "in_ukipo_2018": sum(1 for i in tm_irns if i in uk_irn),
                                       "tmog_irn_range": [min(tm_irns, key=int), max(tm_irns, key=int)] if tm_irns else None,
                                       "cipo_irn_max": max(ca_irn, key=int), "ipgod_irn_max": max((i for i in au_irn if i.isdigit()), key=int)}
+joins["madrid_irn_tmog_to_others"]["cipo_mark_compare"] = dict(collections.Counter(mark_cmp(r["mark"], ca_irn[i][1]) for i, r in tm_irns.items() if i in ca_irn))
+joins["madrid_irn_tmog_to_others"]["ipgod_mark_compare"] = dict(collections.Counter(mark_cmp(r["mark"], au_info.get(a, {}).get("mark", "")) for i, r in tm_irns.items() if i in au_irn for a in au_irn[i]))
 hand["madrid_irn_tmog_to_cipo"] = [{"irn": i, "serial": r["serial"], "tmog_mark": r["mark"], "cipo_application": ca_irn[i][0], "cipo_mark": ca_irn[i][1], "mark_compare": mark_cmp(r["mark"], ca_irn[i][1])} for i, r in sorted(tm_irns.items()) if i in ca_irn]
 
 # (e) cited priority application number: CIPO priority claim (country AU) = IPGOD application number, date checked

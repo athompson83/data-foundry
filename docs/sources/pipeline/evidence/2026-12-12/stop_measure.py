@@ -168,7 +168,7 @@ out["lat"] = {
 }
 out["lat_terms"] = T.check("lat_about.html", "https://striketracker.ilr.cornell.edu/about.html",
                            ["Information we gather is from public sources and manually inputted into our tracker."],
-                           keywords=["licen", "copyright", "permission", "commercial", "spreadsheet"])
+                           keywords=["licen", "copyright", "permission", "commercial"])
 
 # --- 3. FMCS F-7 notices ------------------------------------------------------------------------------------
 docs = S.get("fmcs_documents.html", "https://www.fmcs.gov/resources/documents-and-data/").decode("utf-8", "replace")

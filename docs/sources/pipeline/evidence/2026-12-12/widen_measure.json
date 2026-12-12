@@ -72,6 +72,20 @@
   "newest": "2026-12-10",
   "recalls_since_2016_06_01": 3344
  },
+ "fallbacks_probed": {
+  "br_dados_gov_br_api_status": 401,
+  "es_consumo_red_alertas_page_status": 200,
+  "za_ncc_product_recalls_status": 200,
+  "za_ncc_terms": {
+   "bytes": 152066,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "No one may edit, vary, reproduce, or disseminate information accessed, acquired, or obtained through this Website without having obtained the necessary consent of the NCC.": true
+   },
+   "url": "https://thencc.org.za/terms-and-conditions-of-use-of-the-ncc-website/"
+  }
+ },
  "fetched": {
   "ar_alertas.csv": {
    "bytes": 272417,
@@ -102,6 +116,11 @@
    "bytes": 15974574,
    "sha256": "43b9bd95179392228721bda57ff595d5904ab364a55ed91a3d84815e407b4eff",
    "url": "https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json"
+  },
+  "ncc_terms.html": {
+   "bytes": 152066,
+   "sha256": "42c515972f0326de856192ea0900929e87701a69fd6b963f746b0f8242642ef7",
+   "url": "https://thencc.org.za/terms-and-conditions-of-use-of-the-ncc-website/"
   },
   "profeco_b_advierte-profeco-sobre-llamado-a-revision-de-algunos-modelos-de-autos-marca-volvo.html": {
    "bytes": 55410,
@@ -1722,13 +1741,13 @@
     "cpsc_title": "Lenovo Recalls ThinkPad Laptops Due to Fire Hazard",
     "days_apart": 10,
     "model_tokens": [
-     "20k3",
      "20hq",
+     "20k3",
      "20k4"
     ],
     "word_tokens": [
-     "carbon",
-     "thinkpad"
+     "thinkpad",
+     "carbon"
     ]
    },
    {
@@ -1740,8 +1759,8 @@
     "hc_url": "https://recalls-rappels.canada.ca/en/alert-recall/lenovo-recalls-thinkpad-x1-carbon-laptops-5th-generation",
     "model_tokens": [],
     "word_tokens": [
-     "carbon",
-     "thinkpad"
+     "thinkpad",
+     "carbon"
     ]
    },
    {
@@ -1755,8 +1774,8 @@
     "days_apart": 223,
     "model_tokens": [],
     "word_tokens": [
-     "play",
-     "sleeper"
+     "sleeper",
+     "play"
     ]
    },
    {
@@ -1770,8 +1789,8 @@
     "days_apart": 71,
     "model_tokens": [],
     "word_tokens": [
-     "play",
-     "sleeper"
+     "sleeper",
+     "play"
     ]
    },
    {
@@ -1785,8 +1804,8 @@
     "days_apart": 5,
     "model_tokens": [],
     "word_tokens": [
-     "play",
-     "sleeper"
+     "sleeper",
+     "play"
     ]
    },
    {
@@ -1798,8 +1817,8 @@
     "hc_url": "https://recalls-rappels.canada.ca/en/alert-recall/fisher-price-newborn-rock-n-play-sleeper-recalled-due-reports-deaths-united-states",
     "model_tokens": [],
     "word_tokens": [
-     "play",
-     "sleeper"
+     "sleeper",
+     "play"
     ]
    },
    {
@@ -1815,8 +1834,8 @@
      "g10"
     ],
     "word_tokens": [
-     "line",
-     "relay"
+     "relay",
+     "line"
     ]
    },
    {
@@ -1844,9 +1863,9 @@
     "cpsc_title": "DeWALT Recalls Nearly 1.4 Million Miter Saws Due to Injury and Laceration Hazards",
     "days_apart": 278,
     "model_tokens": [
+     "dws779",
      "dhs790",
-     "dws780",
-     "dws779"
+     "dws780"
     ],
     "word_tokens": []
    },
@@ -1919,6 +1938,13 @@
     "2025": 7,
     "2026": 13
    },
+   "recall_titles_naming_vehicles_or_vehicle_makers": 45,
+   "recall_titles_other": [
+    "2026-08-13 Profeco comparte llamado a revisión de HarleyDavidson de México",
+    "2024-12-29 Profeco hace llamado a revisión de estufas Wolf Appliance Inc.",
+    "2020-04-15 Alerta Profeco sobre llamado a revisión de autos Fiat 500 modelos 2012-2019",
+    "2016-10-13 Boletín 111. - Vigila la Profeco que se respeten derechos de usuarios afectados por el retiro del mercado del Samsung Galaxy Note 7"
+   ],
    "titles_with_word_alerta": 84
   },
   "profeco_gob_mx_redirect_status": 200,
@@ -1936,9 +1962,9 @@
   }
  },
  "requests": {
-  "bodies_reused_from_same_day_cache": 321,
-  "made_this_run": 5,
-  "source_bodies": 320
+  "bodies_reused_from_same_day_cache": 322,
+  "made_this_run": 8,
+  "source_bodies": 321
  },
  "run_date": "2026-12-12"
 }

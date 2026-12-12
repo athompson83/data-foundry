@@ -18948,6 +18948,218 @@ candidates:
       - "Pages name firms and retailers only; keep organisation names and never a person's name."
     next_action: "Screened 2026-12-06: no login, key or CAPTCHA. The overview page is rendered client-side, but https://www.nvwa.nl/sitemap.xml (79 sitemap files, 7,726 URLs) lists 563 warning pages: 470 under /documenten/ (to 30 June 2026) and 93 under /actueel/nieuws/ (from 1 July 2026, when the site moved). All 563 read: 2023-12-04 to 2026-12-04 (2023 7, 2024 159, 2025 204, 2026 193; 22 since 2026-11-01). Food and feed 300, non-food 263 by content (114 pages name their stream; content agrees on 106/114). Text 361,878 characters (median 561): product line 434, barcode/EAN label 359, THT best-before 263, article or model number 188, sale period 159, batch or lot 129, allergen 111, pathogen 47; a check-digit-valid GTIN on 325 pages (593 distinct, 352 with the Dutch 87 prefix). No page cites a Safety Gate case number. GTIN joins: 32/325 pages share a GTIN with a RappelConso notice (83 pairs, 40 notices, median 7 days apart), 25/325 with a Safety Gate alert (28 alerts, median 27 days); 49 pages match either. Hand check 20/20 the same product. Pages before 2023-12 are not in the sitemap (the archive page is client-rendered); next: find the archive's data endpoint for older warnings, parse product, EAN, THT, batch, sale period and points of sale into fields, and measure the food pages against FSAI and UK FSA by GTIN."
 
+  - key: nucev-eia-generator-nuclear-outages
+    name: "EIA generator nuclear outages (daily outage MW and capacity for every US nuclear generator, by EIA plant code and generator ID)"
+    category: nuclear-safety
+    structuring: normalization
+    format: structured
+    publisher: US Energy Information Administration
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://api.eia.gov/v2/nuclear-outages/generator-nuclear-outages/data/', 'https://www.eia.gov/nuclear/outages/' ]
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 4, structuring_value: 3, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 3 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.py, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.json, docs/sources/pipeline/evidence/2026-12-12/nucev_handcheck.json ]
+    terms:
+      - url: https://www.eia.gov/about/copyrights_reuse.php
+        quote: "U.S. government publications are in the public domain and are not subject to copyright protection."
+    conditions:
+      - "Credit EIA as the source; the API needs a key (the screening used the public DEMO_KEY, which is rate limited), so production registers its own free EIA key."
+      - "EIA derives the outage figures from the NRC daily status data, so it corroborates NRC event dates rather than being an independent observation of them; record it as corroboration, not as a second witness."
+    next_action: 'Measured 2026-12-12: the v2 API (DEMO_KEY, 5,000 rows a page, 7 pages) returned 34,770 daily rows for 95 generators at 55 plants over 366 days (2025-12-10 to 2026-12-11), 5,393 of them with outage MW above 0. EN power-reactor units match exactly one EIA plant code and generator ID for 156/163 unit mentions (site token plus unit number); all 22 SCRAM unit rows show outage MW above 0 on the event day or the 2 days after (hand check 14/14 same unit, 11 with the outage rising after the event; 3 were start-up SCRAMs below 10% power). Next: register an EIA key, pull the full history back to 2007 and archive it in R2; publish the reviewed NRC docket to EIA plant code and generator crosswalk.'
+  - key: nucev-cnsc-lost-stolen-sealed-sources
+    name: "CNSC lost, stolen and found sealed sources and radiation devices (event ID, device make/model and serial, nuclide, activity, INES level, event and recovery dates)"
+    category: nuclear-safety
+    structuring: event-extraction
+    format: structured
+    publisher: Canadian Nuclear Safety Commission
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://open.canada.ca/data/en/dataset/a4d4b53b-143a-4d10-9ded-45abb164d239', 'https://open.canada.ca/data/api/action/package_show?id=a4d4b53b-143a-4d10-9ded-45abb164d239' ]
+    scores: { agent_demand: 3, rights_clarity: 5, acquisition_ease: 5, structuring_value: 3, freshness: 2, low_onboarding_cost: 5, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.py, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.json ]
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+    conditions:
+      - "Attribute the CNSC under the Open Government Licence - Canada (licence ca-ogl-lgo on the package)."
+      - "Yearly file (P1Y): the current resource runs to 2024-12-12 and was last modified 2025-02-17, so serve it as an annual series, never as current."
+    next_action: 'Measured 2026-12-12: CSV (English and French) with 132 rows for 75 events (IDs CNSC-nnnn-nn, one row per source), 2008-12-03 to 2024-12-12 (18 rows in 2024); stolen portable gauge 57 rows, lost sealed source 34; INES 0 47, 1 37, N/A 48; Cs-137 51, Am-241/Be 29; 115 rows not recovered. Sealed-source serial numbers (57) share none with the 80 serials quoted in 12 months of NRC event narratives. Next: archive both CSVs in R2, re-check yearly for the 2025 file, and normalise device make/model so a recovered US gauge could be matched by serial.'
+  - key: nucev-cnsc-npgs-regulatory-oversight-report
+    name: "CNSC Regulatory Oversight Report for Canadian nuclear power generating sites (annual PDF: events reported per site, Event Initial Reports, inspections)"
+    category: nuclear-safety
+    structuring: event-extraction
+    format: free-text
+    publisher: Canadian Nuclear Safety Commission
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://open.canada.ca/data/en/dataset/6d1e869d-8c98-4c23-a638-f6ad471cb7dc', 'https://open.canada.ca/data/dataset/6d1e869d-8c98-4c23-a638-f6ad471cb7dc/resource/cf9f009a-5c94-4980-8e48-a5e0df0c4ec4/download/2024-npgs-ror-open-gov.pdf' ]
+    scores: { agent_demand: 3, rights_clarity: 5, acquisition_ease: 4, structuring_value: 4, freshness: 2, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.py, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.json, docs/sources/pipeline/evidence/2026-12-12/nucev_handcheck.json ]
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+    conditions:
+      - "Attribute the CNSC under the Open Government Licence - Canada."
+      - "The report gives event counts per site and names only the events brought to the Commission (Event Initial Reports); individual event reports are not published, so serve site-year counts and cited EIRs, never invented event records."
+    next_action: 'Measured 2026-12-12: the package (ca-ogl-lgo, P1Y) has 10 PDFs, 2020 to 2024 reports in English and French. The 2024 report is 189 pages (443,928 characters by pdftotext); Table 4 gives events reported per site for 2024/2023/2022: Bruce 91/87/67, Darlington 61/29/40, Pickering 52/44/38, Point Lepreau 17/22/44, Gentilly-2 5/11/72, waste facilities 10, total 236/201/198; the text says NPP licensees reported 203 events, and one Event Initial Report is cited (CMD 24-M35, potential neutron exposure of workers). Site names link to 5/5 PRIS Canadian sites (hand check 5/5). Next: parse the 2020-2023 reports for the same tables and EIR lists, and fetch the cited CMD documents as event-level free text.'
+  - key: nucev-onr-civil-incident-statements
+    name: "ONR quarterly statements of civil nuclear incidents meeting the Ministerial Reporting Criteria (incident ID, site or consignor, date, ONR category, INES rating, narrative)"
+    category: nuclear-safety
+    structuring: event-extraction
+    format: free-text
+    publisher: UK Office for Nuclear Regulation
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://www.onr.org.uk/publications/regulatory-reports/site-specific-reports/quarterly-statement-of-incidents' ]
+    scores: { agent_demand: 3, rights_clarity: 5, acquisition_ease: 3, structuring_value: 4, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.py, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.json ]
+    terms:
+      - url: https://www.onr.org.uk/access-to-information/copyright
+        quote: "You may use and reuse the material featured on this website free of charge in any format or medium, under the terms of the Open Government Licence."
+    conditions:
+      - "Use the ONR acknowledgement for the Open Government Licence v3.0; ONR logos and third-party images are excluded."
+      - "Narratives can mention individuals (drivers, intruders) without names; keep it that way and never add names from other sources."
+    next_action: 'Measured 2026-12-12: the index lists 6 statements (Q4 2024 to Q2 2026); three page layouts are in use, and the parser read 5 incidents (2025-01-24 to 2026-06-26) with incident ID, site or consignor, date, ONR category (SC10(a), SC18, TS03/AN01, TS05/SC10e, TS07) and INES (1, 1 Anomaly, 2 - Incident, n/a twice) from 18,868 characters of statement text; two statements report no incidents. None of the 5 sites (Isospeed, GE Healthcare Amersham, Springfields, Topspeed Couriers, Sellafield) is a PRIS reactor site (0/5), so the link is to licensed sites, not reactors. Next: find older statements (the page links only the last six) and an ONR licensed-site list to key sites.'
+  - key: nucev-inl-lersearch-licensee-event-reports
+    name: "INL LERSearch (NRC Licensee Event Reports with LER numbers that embed the docket number)"
+    category: nuclear-safety
+    structuring: event-extraction
+    format: free-text
+    publisher: Idaho National Laboratory
+    stage: PARKED
+    rights: RED
+    sources: [ 'https://lersearch.inl.gov/' ]
+    scores: { agent_demand: 4, rights_clarity: 2, acquisition_ease: 1, structuring_value: 5, freshness: 4, low_onboarding_cost: 2, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.py, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.json ]
+    next_action: 'PARKED 2026-12-12 (access): https://lersearch.inl.gov/ answered HTTP 403 with a 5,211-byte Cloudflare challenge page ("Enable JavaScript and cookies to continue") to the declared User-Agent, which is a CAPTCHA-class gate. Nothing could be counted. The same LERs are NRC documents in ADAMS, which this egress could not reach (proxy CONNECT 502). Reopen if LERSearch serves without a challenge or an ADAMS route works; LER numbers (05000xxx-YYYY-NNN) would give a declared docket link to the NRC unit list.'
+  - key: nucev-nrc-adams-licensee-event-reports
+    name: "NRC ADAMS public library: Licensee Event Report documents (document type LER)"
+    category: nuclear-safety
+    structuring: event-extraction
+    format: free-text
+    publisher: US Nuclear Regulatory Commission
+    stage: DISCOVERED
+    rights: GREEN
+    sources: [ 'https://adams.nrc.gov/wba/' ]
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 2, structuring_value: 5, freshness: 4, low_onboarding_cost: 2, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.py, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.json ]
+    terms:
+      - url: https://www.nrc.gov/about-nrc/site-disclaimer
+        quote: "NRC's website constitutes a U.S. Government Work under federal copyright law and as such, it is not subject to copyright."
+    next_action: 'Not reached 2026-12-12: adams.nrc.gov failed at the proxy (CONNECT 502, urllib URLError), so no LER was counted. In 12 months of ENs, 8 narratives cite an LER and 5 are 60-day telephone notifications made in lieu of an LER, so LERs are the written follow-up to a subset of ENs. Retry from a Cloudflare Worker egress; the newer ADAMS API needs a subscription key.'
+  - key: nucev-asnr-avis-incident-installations
+    name: "ASNR (France) avis d'incident des installations nucleaires (incident notices with site, reactor and INES level)"
+    category: nuclear-safety
+    structuring: event-extraction
+    format: free-text
+    publisher: Autorite de surete nucleaire et de radioprotection
+    stage: PARKED
+    rights: RED
+    sources: [ 'https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires', 'https://reglementation-controle.asnr.fr/divers/mentions-legales' ]
+    scores: { agent_demand: 3, rights_clarity: 1, acquisition_ease: 3, structuring_value: 4, freshness: 4, low_onboarding_cost: 2, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.py, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.json ]
+    terms:
+      - url: https://reglementation-controle.asnr.fr/divers/mentions-legales
+        quote: "Les informations utilisées ne doivent l'être qu'à des fins personnelles, associatives ou professionnelles ; toute utilisation à des fins commerciales ou publicitaires est exclue."
+    next_action: 'PARKED 2026-12-12 (rights RED): the legal notice excludes any commercial use. The index is reachable (15 notices on the first page, pages to ?page=212, so about 3,200 notices) and a notice page carries the site, reactor numbers, publication date and INES level. Reopen only if ASNR publishes the notices under Licence Ouverte (for example on data.gouv.fr).'
+  - key: nucev-iaea-news-ines-events
+    name: "IAEA NEWS (Nuclear Events Web-based System) INES event reports"
+    category: nuclear-safety
+    structuring: event-extraction
+    format: free-text
+    publisher: International Atomic Energy Agency
+    stage: DISCOVERED
+    rights: UNKNOWN
+    sources: [ 'https://news.iaea.org/' ]
+    scores: { agent_demand: 3, rights_clarity: 2, acquisition_ease: 1, structuring_value: 4, freshness: 3, low_onboarding_cost: 2, poor_existing_access: 3 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.py, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.json ]
+    next_action: 'Not reached 2026-12-12: news.iaea.org failed at the proxy (urllib URLError), so neither the event list nor its terms were read. Retry from another egress and read its terms; the IAEA nucleus disclaimer that covers PRIS permits commercial use with acknowledgement, but NEWS may carry its own conditions.'
+  - key: stop-bls-major-work-stoppages
+    name: "BLS major work stoppages (strikes and lockouts of 1,000 or more workers: employer, states, area, NAICS, union, local, start and end dates, workers, days idle, note)"
+    category: labor
+    structuring: event-extraction
+    format: structured
+    publisher: US Bureau of Labor Statistics
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://www.bls.gov/wsp/', 'https://www.bls.gov/web/wkstp/monthly-listing.xlsx', 'https://www.bls.gov/wsp/publications/monthly-details/XLSX/work-stoppages-2026.xlsx' ]
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 5, structuring_value: 3, freshness: 4, low_onboarding_cost: 5, poor_existing_access: 3 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/stop_measure.py, docs/sources/pipeline/evidence/2026-12-12/stop_measure.json, docs/sources/pipeline/evidence/2026-12-12/stop_handcheck.json ]
+    terms:
+      - url: https://www.bls.gov/opub/copyright-information.htm
+        quote: "everything that we publish, both in hard copy and electronically, is in the public domain, except for previously copyrighted photographs and illustrations"
+    conditions:
+      - "Cite the Bureau of Labor Statistics as the source (the copyright page asks for it)."
+      - "Coverage is stoppages of 1,000 or more workers only; smaller strikes come from the other members."
+    next_action: 'Measured 2026-12-12: the monthly listing xlsx (100 KB) has 724 stoppages, 1988-02-16 to 2025-12-04 (16 in 2021, 23 in 2022, 33 in 2023, 31 in 2024, 30 in 2025) and the 2026 detail file adds 29 to 2026-11-10 (753 in all). 115 listing rows carry a free-text Note (14,875 characters): a dated step 52, a change in workers 27, a return to work 17, an agreement or ratification 11. Joined to the Labor Action Tracker 149/162 since 2021 (143 on the same start date; hand check 14/14) and to FMCS F-7 notices 28/59 since 2025 (hand check 9/12). Next: archive both files in R2 monthly and parse the Note into dated worker-count steps.'
+  - key: stop-ilr-labor-action-tracker
+    name: "Labor Action Tracker (Cornell ILR and Illinois LER): US strikes and labor protests with employer, labor organization, dates, participants, demands, locations, notes and news sources"
+    category: labor
+    structuring: event-extraction
+    format: structured
+    publisher: Cornell University ILR School and University of Illinois LER School
+    stage: SCREENED
+    rights: AMBER
+    sources: [ 'https://striketracker.ilr.cornell.edu/', 'https://striketracker.ilr.cornell.edu/labor_actions.json', 'https://striketracker.ilr.cornell.edu/about.html' ]
+    scores: { agent_demand: 4, rights_clarity: 2, acquisition_ease: 4, structuring_value: 4, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/stop_measure.py, docs/sources/pipeline/evidence/2026-12-12/stop_measure.json, docs/sources/pipeline/evidence/2026-12-12/stop_handcheck.json ]
+    terms:
+      - url: https://striketracker.ilr.cornell.edu/about.html
+        quote: "Information we gather is from public sources and manually inputted into our tracker."
+    conditions:
+      - "Free public JSON with no stated licence or terms (ADR-0018 FREE_PUBLIC_ACCESS, AMBER): cite the tracker with its suggested citation, fetch politely, and do not republish it wholesale as a competing tracker; serve linked facts with attribution."
+      - "The about page offers a spreadsheet by email from a named researcher; use only the public JSON and never store the contact's name."
+      - "Records cite news, social media and archive URLs (14,004); keep the URLs as provenance and never copy article text."
+    next_action: 'Measured 2026-12-12: labor_actions.json (5.4 MB, the file the public map loads) holds 5,258 actions (2,031 strikes, 3,211 protests, 16 untyped) from 2021 to 2026 (802 in 2026; one planned for 2027-01-05) at 7,209 locations, with fields Employer, Labor_Organization, Start_date, End_date, Authorized, Industry, Worker_demands, Approximate_Number_of_Participants, Bargaining_Unit_Size, Notes and sources. Strikes: participants on 1,714, 1,000 or more on 179, union named on 1,880, end date on 1,883. 854 actions have Notes (127,239 characters); 0 cite an NLRB case number. BLS major stoppages since 2021 match 149/162 (hand check 14/14). Next: ask for terms or a licence, then archive the JSON daily in R2.'
+  - key: stop-fmcs-f7-bargaining-notices
+    name: "FMCS F-7 collective bargaining notices (monthly xlsx: employer, location, union and local, contract expiration date, NAICS, bargaining unit size, notice type)"
+    category: labor
+    structuring: obligation-timeline
+    format: structured
+    publisher: Federal Mediation and Conciliation Service
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://www.fmcs.gov/resources/documents-and-data/', 'https://www.fmcs.gov/wp-content/uploads/2026/12/November-2026-F7-Notices.xlsx' ]
+    scores: { agent_demand: 3, rights_clarity: 4, acquisition_ease: 5, structuring_value: 3, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/stop_measure.py, docs/sources/pipeline/evidence/2026-12-12/stop_measure.json, docs/sources/pipeline/evidence/2026-12-12/stop_handcheck.json ]
+    conditions:
+      - "US federal work (17 U.S.C. 105); no FMCS terms page was quoted, so credit FMCS as the source."
+      - "Every row names an employer representative and a union representative (Employer Rep, Union Rep): never parse, store or serve those columns."
+      - "An F-7 is a notice of bargaining, not a stoppage: serve it as the precursor record (expiry date, unit size) linked to a stoppage only after review."
+    next_action: 'Measured 2026-12-12: the documents page lists 87 monthly files (2019-10 to 2026-11); the 28 read (2024-07 to 2026-11) hold 38,261 notices, median 1,229 a month: renegotiation 31,445, reopener 4,339, initial contract 2,476; filed by unions 34,235, via NLRB 1,663; healthcare 4,955; expiration date on 35,737, unit size on 36,561. BLS stoppages starting 2025-01 to 2026-11 match an F-7 by employer, state, union and a notice 0-548 days earlier for 28/59 (8 with the contract expiring within 45 days of the start); hand check 9/12 same employer and union. Next: read the 2019-2024 files and archive all in R2.'
+  - key: stop-fmcs-press-releases
+    name: "FMCS press releases on mediated strikes and averted stoppages (PDF one-pagers: parties, union local, workers covered, stoppage length, agreement date)"
+    category: labor
+    structuring: event-extraction
+    format: free-text
+    publisher: Federal Mediation and Conciliation Service
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://www.fmcs.gov/wp-json/wp/v2/media?search=strike', 'https://www.fmcs.gov/wp-content/uploads/2024/11/2024-11-FMCS-RESOLVES-CRITICAL-WORK-STOPPAGE-IN-HONOLULU.pdf' ]
+    scores: { agent_demand: 3, rights_clarity: 4, acquisition_ease: 3, structuring_value: 4, freshness: 2, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/stop_measure.py, docs/sources/pipeline/evidence/2026-12-12/stop_measure.json, docs/sources/pipeline/evidence/2026-12-12/stop_handcheck.json ]
+    conditions:
+      - "US federal work (17 U.S.C. 105); photo credits on the PDFs belong to third parties (news outlets): never reproduce images."
+      - "Releases quote named FMCS officials: do not store personal names; keep employer, union, dates and counts."
+    next_action: 'Measured 2026-12-12: the WordPress media API returned 21 release PDFs for "strike" and "work stoppage" (2023 9, 2024 11, 1 undated; 70,417 characters by pdftotext); all 21 mention a strike or stoppage, 12 an ended stoppage, 15 an averted one, 10 a union local number, 10 a worker count, 11 a full date. The full employer name of a BLS or LAT stoppage appears in 7/21 (hand check 4/7: wrong stoppage of the same dispute twice, a photo credit once). Next: find the release index page so releases after 2024 are listed, and parse parties, stoppage length and agreement date.'
+  - key: stop-qc-mtess-work-stoppages
+    name: "Quebec Ministere du Travail list of strikes and lock-outs, ungrouped (accreditation number, employer, association, federation, status, sector, economic activity code, region, workers, start and end dates, contract expiry, person-days lost)"
+    category: labor
+    structuring: event-extraction
+    format: structured
+    publisher: Ministere du Travail du Quebec
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://www.donneesquebec.ca/recherche/dataset/2b9c7a3c-f655-4e3a-9a53-cc28609e4801', 'https://www.donneesquebec.ca/recherche/api/3/action/package_show?id=2b9c7a3c-f655-4e3a-9a53-cc28609e4801' ]
+    scores: { agent_demand: 3, rights_clarity: 5, acquisition_ease: 5, structuring_value: 3, freshness: 4, low_onboarding_cost: 4, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/stop_measure.py, docs/sources/pipeline/evidence/2026-12-12/stop_measure.json ]
+    terms:
+      - url: https://www.donneesquebec.ca/licence/
+        quote: "Cette licence permet à d’autres personnes de distribuer, remixer, arranger et adapter votre œuvre, même à des fins commerciales, tant qu’on vous attribue le crédit de la création originale en citant votre nom."
+    conditions:
+      - "CC BY 4.0 (license_id cc-by on the package): credit the Ministere du Travail and Donnees Quebec on every served record."
+      - "Read the XLSX copies: the older CSV files leave commas inside addresses unquoted, which shifts columns."
+    next_action: 'Measured 2026-12-12: 5 yearly files (2022, 2023, 2024, 2025, and 2026 to 31 October; package modified 2026-11-19) give 2,954 rows, one per union accreditation affected, with 1,774 distinct accreditation numbers (all two letters plus 8 digits) grouped into 1,099 master-accreditation and start-date events; starts 2021-04-14 to 2026-10-15; greve 2,882, greve et lock-out 54, lock-out 18; public sector 1,704; contract expiry on 2,860; the 2026 file has 171 rows, 128 still open. No other member carries the accreditation number, so it does not link yet. Next: archive monthly in R2 and look for the Tribunal administratif du travail accreditation register to key unions.'
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -26166,3 +26378,83 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-06/protarea_measure.json
       - docs/sources/pipeline/evidence/2026-12-06/protarea_handcheck.json
     next_action: "Add '\\bSSSI site code\\b' and '\\bNatura 2000 site code\\b' to the declared-identifier list in tooling/test/source-pipeline.test.ts. Archive the PAD-US 4.1 geodatabase, the NPS boundary layer and the Natural England layers with geometry; read all 4,128 SSSI citations and 658 SAC pages; confirm the licence of Designated Sites View and of the JNCC SAC pages. The UK members link to each other and to Wikidata, and the US members to each other and to Wikidata, but the two halves join only through Wikidata; add a spatial point-in-polygon check before RIGHTS_DETERMINED, and add further national registers (Scotland's NatureScot SiteLink, Canada CPCAD) as members."
+  - key: nuclear-event-reports
+    name: "Nuclear event reports (NRC Event Notification Reports with the NRC unit list and status file, EIA generator outages, CNSC lost and stolen sources and oversight report, ONR incident statements, IAEA PRIS)"
+    category: nuclear-safety
+    entity: "one reported event at a licensed nuclear facility or licensee: event number, reporting regulator, facility or licensee, docket or licence number, unit, event and notification dates, reporting criterion (10 CFR section, ONR category), emergency class, reactor SCRAM code and power, INES level where rated, nuclide and device for source events, and the free-text narrative"
+    stage: SCREENED
+    description: "One record per reported event. The NRC Event Notification Reports for 2025-12-12 to 2026-12-11 (252 daily pages, 0 failures) hold 480 distinct events: 281 Agreement State, 117 power reactor (46 facilities, 22 with a SCRAM), 37 non-Agreement State, 23 Part 21, 13 hospital, 6 fuel cycle and 3 fuel storage, with 736,228 characters of narrative (median 1,356) and a 10 CFR section on 474. Power-reactor blocks carry no docket value (7/117), so units resolve to an NRC docket through the NRC unit list (137/163 unit mentions) and to an EIA plant code and generator through EIA's daily outage series (156/163; every one of 22 SCRAM unit rows shows an outage within 2 days). The CNSC adds 132 lost, stolen or found source rows (75 events, 2008-2024) and per-site event counts from its 2024 oversight report (236 events); ONR adds 5 parsed civil incidents from 6 quarterly statements; IAEA PRIS keys the Canadian sites. NRC LERs (INL LERSearch: Cloudflare challenge; ADAMS: unreachable) and the French ASNR notices (commercial use excluded) are not members."
+    sources: [ nuclear-nrc-event-notification-reports, nuc-nrc-power-reactor-units, nuc-nrc-power-reactor-status, nucev-eia-generator-nuclear-outages, nucev-cnsc-lost-stolen-sealed-sources, nucev-cnsc-npgs-regulatory-oversight-report, nucev-onr-civil-incident-statements, nuc-iaea-pris-reactors ]
+    join_keys:
+      - key: EN facility site token and unit number against the EIA plant code and generator ID in the generator nuclear outages series
+        between: [ nuclear-nrc-event-notification-reports, nucev-eia-generator-nuclear-outages ]
+        measured: "156/163 power-reactor unit mentions in 12 months of ENs match exactly one EIA plant and generator; 22/22 SCRAM unit rows show EIA outage MW above 0 on the event day or the 2 days after; hand check 14/14 the same unit, 11 with the outage rising after the event (3 were start-up SCRAMs below 10% power, already out)"
+        mode: candidate
+        reviewed: { correct: 14, checked: 14 }
+      - key: EN facility, state and unit number against the NRC unit list docket
+        between: [ nuclear-nrc-event-notification-reports, nuc-nrc-power-reactor-units ]
+        measured: "137/163 unit mentions resolve to exactly one NRC unit and its docket number; the 26 unresolved include Vogtle 3/4 (6), blocks with no facility (7) and single units whose list name has no unit number (Summer 3, Callaway 2, Clinton 2, Columbia 2, Cooper 2)"
+        mode: candidate
+      - key: EN SCRAM unit and event date against the NRC Power Reactor Status Report
+        between: [ nuclear-nrc-event-notification-reports, nuc-nrc-power-reactor-status ]
+        measured: "19/19 SCRAM unit rows whose unit resolves in the status file show 0 percent power on the event date or within 2 days (22 SCRAM unit rows in all)"
+        mode: candidate
+      - key: CNSC oversight report site abbreviation expanded from the report text against the PRIS site name
+        between: [ nucev-cnsc-npgs-regulatory-oversight-report, nuc-iaea-pris-reactors ]
+        measured: "5/5 nuclear generating sites in Table 4 (Bruce, Darlington, Pickering, Point Lepreau, Gentilly-2) match PRIS Canadian sites (24 of 26 PRIS reactors; Bruce maps to Bruce A and Bruce B); hand check 5/5"
+        mode: candidate
+        reviewed: { correct: 5, checked: 5 }
+    taxonomy:
+      - "reporting regulator: NRC (US) | CNSC (Canada) | ONR (Great Britain)"
+      - "facility class: power reactor | Agreement State licensee | non-Agreement State licensee | fuel cycle facility | fuel storage installation | hospital | Part 21 vendor (NRC EN category)"
+      - "reporting criterion: 10 CFR 50.72(b)(2)/(b)(3) | 50.73(a)(1) | 26.719 fitness for duty | 21.21 | Agreement State; ONR incident category (SC, TS, AN codes)"
+      - "severity: emergency class (Non Emergency, Unusual Event), SCRAM code (N, M/R, A/R), INES level 0-7 where rated"
+      - "source events: nuclide (Cs-137, Am-241/Be, Ir-192, I-125), device maker and model, lost | stolen | found, recovered or not"
+    agent_questions:
+      - "Which US reactors SCRAMed in the last 12 months, under which 10 CFR section, from what power, and for how long was the unit out (22 SCRAM unit rows, each with an EIA outage series)?"
+      - "Which events has the plant behind EIA plant code X reported to the NRC this year, and which docket numbers do they belong to (156/163 unit mentions keyed)?"
+      - "How many lost or stolen radioactive sources were reported in Canada by year and nuclide, and how many were never recovered (115 of 132 rows)?"
+      - "How many events did each Canadian nuclear generating site report to the CNSC in 2022-2024, and which reached the Commission as Event Initial Reports?"
+      - "Which Agreement State medical or gauge events this year involved Cs-137 or Ir-192, which state agency reported them, and under what state event ID (215 narratives name a nuclide, 37 a state event ID)?"
+    scores: { agent_demand: 4, rights_clarity: 4, acquisition_ease: 3, structuring_value: 5, freshness: 5, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.py, docs/sources/pipeline/evidence/2026-12-12/nucev_measure.json, docs/sources/pipeline/evidence/2026-12-12/nucev_handcheck.json ]
+    next_action: "Archive the 252 EN daily pages, the unit list, the status file and the EIA outage series in R2 and parse every EN block into a typed event (no officer or notifier names); publish a reviewed NRC docket to EIA plant code and generator crosswalk so EN units link by identifier; reach NRC LERs (ADAMS from another egress) so LER numbers give a declared docket link and cite ENs; back-fill the CNSC 2020-2023 oversight reports and the cited Event Initial Report CMDs; look for older ONR statements."
+  - key: work-stoppages
+    name: "Work stoppages (BLS major work stoppages, Labor Action Tracker, FMCS F-7 notices and press releases, Quebec strikes and lock-outs)"
+    category: labor
+    entity: "one strike or lockout: employer, union and local, location (state or region), industry code, start and end dates, workers involved, days idle or person-days lost, authorization, worker demands, the preceding bargaining notice and contract expiry, and the narrative of how it ended"
+    stage: SCREENED
+    description: "One record per strike or lockout. BLS lists 753 stoppages of 1,000 or more workers (1988 to 2026-11-10; 29 in 2026); the Labor Action Tracker holds 2,031 strikes and 3,211 protests since 2021 with participants, demands, notes and news sources; FMCS F-7 notices (38,261 in July 2024 to November 2026) give the contract expiry and unit size that precede a strike; 21 FMCS press-release PDFs narrate mediated or averted stoppages; Quebec's Ministere du Travail lists 2,954 strike and lock-out rows (1,774 accreditation numbers, 2021-04 to 2026-10) under CC BY 4.0. BLS links to the tracker 149/162 since 2021 (hand check 14/14) and to F-7 notices 28/59 since 2025 (hand check 9/12); releases name a BLS or tracker employer in 7/21 (hand check 4/7). All links are reviewed candidates: no member cites another's identifier (0 NLRB case numbers in the tracker)."
+    sources: [ stop-bls-major-work-stoppages, stop-ilr-labor-action-tracker, stop-fmcs-f7-bargaining-notices, stop-fmcs-press-releases, stop-qc-mtess-work-stoppages ]
+    join_keys:
+      - key: BLS employer token, state and start date within 7 days against the Labor Action Tracker strike
+        between: [ stop-bls-major-work-stoppages, stop-ilr-labor-action-tracker ]
+        measured: "149/162 BLS stoppages starting 2021-01 to 2026-11 match a tracker strike (2021 12/16, 2022 21/23, 2023 31/33, 2024 28/31, 2025 31/31, 2026 26/28); 143 on the same start date, 130 with a single candidate; hand check 14/14 the same stoppage (employer, start date, union)"
+        mode: candidate
+        reviewed: { correct: 14, checked: 14 }
+      - key: BLS employer token, state and union token against the FMCS F-7 notice filed 0-548 days before the start
+        between: [ stop-bls-major-work-stoppages, stop-fmcs-f7-bargaining-notices ]
+        measured: "28/59 BLS stoppages starting 2025-01 to 2026-11 have an F-7 notice (from 2024-06-26) for the same employer, state and union; 8 with the contract expiring within 45 days of the start; hand check 9/12 same employer and union (2 Prime Healthcare rows paired with a UNAC/UHCP notice against an NNU strike, 1 Providence ElderPlace unit)"
+        mode: candidate
+        reviewed: { correct: 9, checked: 12 }
+      - key: full employer name of a tracker or BLS stoppage in the FMCS press release text, start 400 days before to 45 days after the release
+        between: [ stop-fmcs-press-releases, stop-ilr-labor-action-tracker ]
+        measured: "7/21 releases name the employer of a tracker strike (1 also a BLS stoppage); hand check 4/7 the stoppage the release describes is proposed (Illinois universities, RISD, Henry Mayo Newhall, NEASO); misses: JTRAN and Kapiolani matched an earlier stoppage of the same dispute, and a New York Times photo credit"
+        mode: candidate
+        reviewed: { correct: 4, checked: 7 }
+    taxonomy:
+      - "action: strike | lockout | strike and lockout (Quebec status); strike vs protest (tracker); authorized by the union or not"
+      - "size class: 1,000 or more workers (BLS) | any size (tracker, Quebec)"
+      - "industry: NAICS code (BLS industry code, F-7 NAICS, Quebec activity code); ownership private | state | local government"
+      - "issue: worker demands (pay, health and safety, staffing, job security, first contract, union recognition) from the tracker"
+      - "bargaining stage: initial contract | renegotiation | reopener (F-7), contract expiry date"
+      - "jurisdiction: US state; Quebec administrative region"
+    agent_questions:
+      - "Which strikes of 1,000 or more workers started this year, who struck, for how many days, and how many workers returned when (29 BLS stoppages in 2026, each linked to a tracker record where it exists)?"
+      - "Which contracts in hospitals in state X expire in the next 90 days, how large are the units, and did the same employer and union strike before (38,261 F-7 notices since July 2024)?"
+      - "What were workers demanding in strikes at employer X since 2021, how many took part, and did the union authorize it (2,031 tracker strikes)?"
+      - "How many strikes and lock-outs are open in Quebec now, in which sectors and regions, and how long has each lasted (128 open rows in the October 2026 file)?"
+      - "Which stoppages did federal mediators help end, and how long did each last (21 FMCS releases)?"
+    scores: { agent_demand: 4, rights_clarity: 4, acquisition_ease: 4, structuring_value: 4, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/stop_measure.py, docs/sources/pipeline/evidence/2026-12-12/stop_measure.json, docs/sources/pipeline/evidence/2026-12-12/stop_handcheck.json ]
+    next_action: "Archive the BLS files, the tracker JSON, all 87 F-7 files, the release PDFs and the Quebec XLSX files in R2; ask the tracker for a licence; publish a reviewed BLS-to-tracker link table (149 pairs) and parse BLS Notes and release text into dated worker-count and settlement steps; find a federal Canadian event list (ESDC publishes aggregates only) and an NLRB route that cites case numbers for a declared link."

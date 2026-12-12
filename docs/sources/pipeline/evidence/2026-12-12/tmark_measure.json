@@ -1540,10 +1540,18 @@
   },
   "madrid_irn_tmog_to_others": {
    "cipo_irn_max": "1834241",
+   "cipo_mark_compare": {
+    "empty": 12,
+    "equal": 37
+   },
    "in_cipo": 49,
    "in_ipgod": 30,
    "in_ukipo_2018": 1,
    "ipgod_irn_max": "1639232",
+   "ipgod_mark_compare": {
+    "empty": 9,
+    "equal": 22
+   },
    "tmog_irn_range": [
     "825017",
     "1949196"
@@ -1576,6 +1584,60 @@
     "empty": 30,
     "equal": 67
    },
+   "mismatches": [
+    {
+     "cipo_filing": "2019-01-03",
+     "cipo_mark": "GOLDEN HAPPINESS",
+     "cipo_registration": "TMA1125625",
+     "filing_date_equal": true,
+     "foreign_application": "1938926",
+     "foreign_filing": "2019-01-03",
+     "foreign_registration": "TMA1125625",
+     "mark_compare": "differ",
+     "registration_equal": true,
+     "serial": "88314927",
+     "tmog_mark": "HAPPY GARDEN"
+    },
+    {
+     "cipo_filing": "2022-06-27",
+     "cipo_mark": "EXIDERM",
+     "cipo_registration": "",
+     "filing_date_equal": false,
+     "foreign_application": "2194550",
+     "foreign_filing": "2022-06-07",
+     "foreign_registration": "TMA1,438,613",
+     "mark_compare": "equal",
+     "registration_equal": false,
+     "serial": "97477999",
+     "tmog_mark": "EXIDERM"
+    },
+    {
+     "cipo_filing": "2019-01-21",
+     "cipo_mark": "SOLVABLE",
+     "cipo_registration": "TMA1147292",
+     "filing_date_equal": false,
+     "foreign_application": "1941789",
+     "foreign_filing": "2023-01-27",
+     "foreign_registration": "TMA1147292",
+     "mark_compare": "equal",
+     "registration_equal": true,
+     "serial": "97792452",
+     "tmog_mark": "SOLVABLE"
+    },
+    {
+     "cipo_filing": "2012-08-07",
+     "cipo_mark": "WE ADOPT VILLAGES",
+     "cipo_registration": "TMA907928",
+     "filing_date_equal": true,
+     "foreign_application": "1589180",
+     "foreign_filing": "2012-08-07",
+     "foreign_registration": "TMA907,928",
+     "mark_compare": "differ",
+     "registration_equal": true,
+     "serial": "85843781",
+     "tmog_mark": "WE SCHOOLS"
+    }
+   ],
    "registration_number_equal_where_both_present": "25/25",
    "registration_number_equal_where_cited": "25/81",
    "tmog_canada_foreign_applications_resolved_in_cipo": "99/131"
@@ -1621,7 +1683,7 @@
    "http_status": 200,
    "keyword_sentences": [],
    "quotes": {
-    "All content is available under the Open Government Licence v3.0, except where otherwise stated": false
+    "All content is available under the Open Government Licence v3.0": true
    },
    "url": "https://www.gov.uk/government/publications/ipo-trade-mark-data-release"
   },

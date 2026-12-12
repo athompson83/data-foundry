@@ -110,7 +110,7 @@ def billstatus(bill):
 FR = "https://www.federalregister.gov/api/v1/documents.json"
 fr_docs, fr_count = [], {}
 for term in ('"Public Law 119"', '"Pub. L. 119"'):
-    q = urllib.parse.urlencode({"conditions[term]": term, "per_page": 100, "order": "newest", "fields[]": ["document_number", "publication_date", "type", "title", "raw_text_url", "excerpts"]}, doseq=True)
+    q = urllib.parse.urlencode({"conditions[term]": term, "per_page": 100, "order": "newest", "fields[]": ["document_number", "publication_date", "type", "title", "raw_text_url", "excerpts", "abstract"]}, doseq=True)
     first = jget(f"fr_{safe(term)}_p1.json", f"{FR}?{q}")
     fr_count[term] = first["count"]
     pages = [first]
@@ -121,14 +121,16 @@ for term in ('"Public Law 119"', '"Pub. L. 119"'):
 uniq = {d["document_number"]: d for d in fr_docs}
 fr_dates = sorted(d["publication_date"] for d in uniq.values())
 CITE = re.compile(r"\b(?:Public Law|Pub\. ?L\.|P\.L\.)\s*(?:No\.\s*)?(119)\s*[-–‑]\s*(\d{1,3})\b")
-sample_docs = random.sample(sorted(uniq), min(40, len(uniq)))
+# The full-text endpoints (raw_text_url, body_html_url) answer this egress with a "Request Access" page; only /api/v1 is
+# served. So the free text read here is each document's abstract plus the search excerpts (the passages of the full
+# text around the matched phrase, returned by the API).
+probe = []
+for dn in random.sample(sorted(uniq), 3):
+    body, err = try_get(f"fr_raw_{dn}.txt", uniq[dn]["raw_text_url"], timeout=120)
+    probe.append({"document_number": dn, "error": err, "request_access_page": bool(body and b"Request Access" in body[:2000])})
 cites, doc_hits, text_chars, contexts = collections.Counter(), 0, [], {}
-for dn in sample_docs:
-    d = uniq[dn]
-    body, err = try_get(f"fr_raw_{dn}.txt", d["raw_text_url"], timeout=120) if d.get("raw_text_url") else (None, "no raw_text_url")
-    if body is None:
-        continue
-    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", body.decode("utf-8", "replace"))))
+for dn, d in sorted(uniq.items()):
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", " ".join([d.get("abstract") or "", d.get("excerpts") or ""]))))
     text_chars.append(len(t))
     found = {f"{m.group(1)}-{m.group(2)}" for m in CITE.finditer(t)}
     if found:
@@ -137,12 +139,13 @@ for dn in sample_docs:
         cites[c] += 1
         if c not in contexts:
             m = next(m for m in CITE.finditer(t) if f"{m.group(1)}-{m.group(2)}" == c)
-            contexts[c] = {"document_number": dn, "fr_type": d["type"], "context": t[max(0, m.start() - 160): m.end() + 80]}
+            contexts[c] = {"document_number": dn, "fr_type": d["type"], "publication_date": d["publication_date"], "context": t[max(0, m.start() - 160): m.end() + 80]}
 out["federal_register_public_law_citations"] = {
     "search_counts": fr_count, "documents_collected_first_pages": len(uniq), "publication_date_range_collected": [fr_dates[0], fr_dates[-1]] if fr_dates else None,
     "type_top": collections.Counter(d["type"] for d in uniq.values()).most_common(5),
-    "raw_text_sample": {"documents": len(sample_docs), "fetched": len(text_chars), "with_a_119th_public_law_citation": doc_hits,
-                        "median_chars": sorted(text_chars)[len(text_chars) // 2] if text_chars else 0, "distinct_laws_cited": len(cites), "citations_top": cites.most_common(10)}}
+    "full_text_endpoint_probe": probe,
+    "abstract_plus_excerpts": {"documents": len(uniq), "with_a_119th_public_law_citation": doc_hits, "median_chars": sorted(text_chars)[len(text_chars) // 2] if text_chars else 0,
+                               "distinct_laws_cited": len(cites), "citations": sum(cites.values()), "citations_top": cites.most_common(10)}}
 
 # join: cited public law number -> PLAW (bill) -> BILLSTATUS <laws> item
 res, bs_cache = [], {}
@@ -157,7 +160,8 @@ for c in sorted(cites, key=lambda k: int(k.split("-")[1])):
 out["joins"] = {"public_law_number_fr_to_billstatus": {
     "distinct_cited_laws_in_plaw": pct(sum(1 for r in res if r["in_plaw"]), len(res)),
     "distinct_cited_laws_whose_billstatus_record_names_the_same_public_law": pct(sum(1 for r in res if r.get("billstatus_cites_same_law")), len(res)),
-    "citations_resolved": pct(sum(cites[r["public_law"]] for r in res if r.get("billstatus_cites_same_law")), sum(cites.values()))}}
+    "citations_resolved": pct(sum(cites[r["public_law"]] for r in res if r.get("billstatus_cites_same_law")), sum(cites.values())),
+    "unresolved": [{k: r.get(k) for k in ("public_law", "in_plaw", "bill", "document_number", "publication_date", "context")} for r in res if not r.get("billstatus_cites_same_law")]}}
 
 # BILLSTATUS field coverage over a seeded sample of enacted bills (plus those already fetched)
 enacted = sorted({v["bill"] for v in laws.values() if v["bill"]})
@@ -226,11 +230,12 @@ for a in linked:
     l = leg.get(a["act"])
     lt_b = norm_title(re.sub(r"^A Bill to\s+", "", a["long_title"]))
     lt_l = norm_title(re.sub(r"^An Act to\s+", "", (l or {}).get("summary", "")))
-    res_uk.append({**a, "found": bool(l), "leg_title": l and l["title"], "title_equal": bool(l and norm_title(l["title"]) == norm_title(a["short_title"])),
+    res_uk.append({**a, "found": bool(l), "leg_title": l and l["title"], "title_equal": bool(l and norm_title(l["title"]) == norm_title(a["short_title"])), "title_equal_ignoring_year": bool(l and re.sub(r" \d{4}$", "", norm_title(l["title"])) == re.sub(r" \d{4}$", "", norm_title(a["short_title"]))),
                    "long_title_equal": bool(l and lt_b and lt_b == lt_l), "royal_assent_leg": l and l["created"]})
 out["joins"]["uk_act_chapter_bills_api_to_legislation_gov_uk"] = {
     "act_links_resolved": pct(sum(1 for r in res_uk if r["found"]), len(res_uk)),
     "short_title_equal": pct(sum(1 for r in res_uk if r["title_equal"]), sum(1 for r in res_uk if r["found"])),
+    "short_title_equal_ignoring_year": pct(sum(1 for r in res_uk if r["title_equal_ignoring_year"]), sum(1 for r in res_uk if r["found"])),
     "long_title_equal": pct(sum(1 for r in res_uk if r["long_title_equal"]), sum(1 for r in res_uk if r["found"])),
     "years_listed": len(leg_years), "acts_listed_for_those_years": len(leg)}
 
@@ -244,14 +249,38 @@ lob_chars = sorted(len(re.sub(r"<[^>]+>", " ", dz.read(n).decode("utf-8", "repla
 out["california_pubinfo"] = {"files_listed": len(files), "session_zips": sorted(f for f in files if re.match(r"pubinfo_\d{4}\.zip", f))[-3:],
                              "daily_zip_members": len(dz.namelist()), "bill_tbl_rows": len(bill_rows), "sessions": collections.Counter(r[1].strip("`") for r in bill_rows if len(r) > 1).most_common(3),
                              "measure_types": collections.Counter(r[3].strip("`") for r in bill_rows if len(r) > 3).most_common(6),
-                             "bill_version_text_files": len(lob), "bill_version_text_median_chars": lob_chars[len(lob_chars) // 2] if lob_chars else 0,
-                             "session_2025_zip_head": None}
-scoutlib.REQUESTS += 0
+                             "bill_version_text_files": len(lob), "bill_version_text_median_chars": lob_chars[len(lob_chars) // 2] if lob_chars else 0}
 
-# --- 7. Gated ------------------------------------------------------------------------------------------------------
-out["gated"] = {"congress_gov_api_demo_key_status": status("https://api.congress.gov/v3/law/119?api_key=DEMO_KEY&format=json")}
+# --- 7. Congress.gov API (Library of Congress), shared DEMO_KEY --------------------------------------------------
+Q_CG = "Congress.gov maintains data exchanges with both chambers of Congress."
+Q_CG2 = "The rate limit is set to 5,000 requests per hour."
+out["terms"]["congress_gov_api_readme"] = termslib.check("terms_congress_readme.md", "https://raw.githubusercontent.com/LibraryOfCongress/api.congress.gov/main/README.md", [Q_CG, Q_CG2], ["key", "rate"])
+cg_items, cg_err = [], None
+for off in (0, 250):
+    body, cg_err = try_get(f"congress_law_119_{off}.json", f"https://api.congress.gov/v3/law/119?api_key=DEMO_KEY&format=json&limit=250&offset={off}")
+    if body is None:
+        break
+    j = json.loads(body)
+    cg_items.extend(j.get("bills", []))
+    cg_total = j.get("pagination", {}).get("count")
+    if len(cg_items) >= (cg_total or 0):
+        break
+CGT = {"HR": "H.R.", "S": "S.", "HJRES": "H.J.Res.", "SJRES": "S.J.Res."}
+cg_law = {}
+for b in cg_items:
+    for l in b.get("laws", []):
+        if l.get("type") == "Public Law":
+            cg_law[l["number"]] = f"{CGT.get(b.get('type', '').upper(), b.get('type'))} {b.get('number')}"
+both_cg = sorted(set(cg_law) & set(laws), key=lambda k: int(k.split("-")[1]))
+out["congress_gov_api"] = {"error": cg_err, "bills_with_law": len(cg_items), "public_laws": len(cg_law),
+                           "newest_update": max((b.get("updateDate") or "") for b in cg_items) if cg_items else None}
+out["joins"]["public_law_number_congress_gov_to_plaw"] = {"congress_gov_laws_in_plaw": pct(len(both_cg), len(cg_law)), "plaw_laws_in_congress_gov": pct(len(both_cg), len(laws)),
+                                                         "same_bill_number": pct(sum(1 for k in both_cg if cg_law[k] == laws[k]["bill"]), len(both_cg)),
+                                                         "differing": [{"law": k, "congress_gov": cg_law[k], "plaw": laws[k]["bill"]} for k in both_cg if cg_law[k] != laws[k]["bill"]][:10]}
+out["gated"] = {"note": "congress.gov needs an api.data.gov key; the shared DEMO_KEY answered this run (it answered HTTP 429 on 2026-10-31)"}
 
 out["handcheck_sample"] = {"public_law_fr_to_billstatus": random.sample(res, min(10, len(res))),
-                           "uk_act_chapter": [{k: r[k] for k in ("bill_id", "short_title", "act", "leg_title", "title_equal", "long_title_equal", "royal_assent_leg")} for r in random.sample(res_uk, min(10, len(res_uk)))],
-                           "uk_unresolved_or_unequal": [{k: r[k] for k in ("bill_id", "short_title", "act", "leg_title", "title_equal", "long_title_equal")} for r in res_uk if not (r["found"] and r["title_equal"])]}
+                           "public_law_congress_gov_to_plaw": [{"law": k, "congress_gov_bill": cg_law[k], "plaw_bill": laws[k]["bill"], "plaw_title": laws[k]["title"][:160]} for k in random.sample(both_cg, min(8, len(both_cg)))],
+                           "uk_act_chapter": [{k: r[k] for k in ("bill_id", "short_title", "act", "leg_title", "title_equal_ignoring_year", "long_title_equal", "royal_assent_leg")} for r in random.sample(res_uk, min(10, len(res_uk)))],
+                           "uk_unresolved_or_unequal": [{k: r[k] for k in ("bill_id", "short_title", "act", "leg_title", "title_equal", "long_title_equal")} for r in res_uk if not (r["found"] and r["title_equal_ignoring_year"])]}
 write(__file__, out)
