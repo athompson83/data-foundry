@@ -1,0 +1,303 @@
+{
+ "run_date": "2026-12-12",
+ "source": "bills_measure.json handcheck_sample (seed 20261212)",
+ "summary": {
+  "public_law_congress_gov_to_plaw": {
+   "checked": 8,
+   "correct": 8
+  },
+  "public_law_fr_to_billstatus": {
+   "checked": 10,
+   "correct": 10
+  },
+  "uk_act_chapter": {
+   "checked": 10,
+   "correct": 10
+  }
+ },
+ "outside_sample": "The one unresolved Federal Register citation (E8-17914, 2008-08-19) reads 'Pub. L. 119-275' in a 2008 rule: a misprint of Pub. L. 110-275 (MIPPA). A citation dated before the cited Congress began is rejected by a date check. The one UK title inequality (ukla/2012/1) is the API short title 'Bank of Ireland (UK) plc' without 'Act 2012'; same Act.",
+ "pairs": [
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-60",
+   "bill": "S. 1071",
+   "document_number": "2026-01899",
+   "context": "e of their status as Indian Tribes. Tribe's eligibility for services and benefits provided by the Federal government to federally recognized Indian Tribes. See Public Law 119 -60, section 8803. Conditions include the Secretary of the Interior's verification ",
+   "plaw_title": "Public Law 119–60: To authorize appropriations for fiscal year 2026 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Ene",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Context cites section 8803 of Public Law 119-60; the PLAW record is the FY2026 national defense authorization (S. 1071), whose section numbers run that high. Same law."
+  },
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-5",
+   "bill": "H.J.Res. 25",
+   "document_number": "2025-12967",
+   "context": " CRA, 5 U.S.C. 801 et seq. The United States Senate passed H.J. Res. 25 on March 26, 2025. The President signed the joint resolution of disapproval into law as Public Law 119 -5 on April 10, 2025. Under Public Law 119 -5 and by operation of the CRA, the Fin",
+   "plaw_title": "Public Law 119–5: Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to “Gross Proceeds Reporting by",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Context says H.J. Res. 25 was signed into law as Public Law 119-5; BILLSTATUS H.J.Res. 25 names Public Law 119-5. Same bill."
+  },
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-44",
+   "bill": "H.R. 2483",
+   "document_number": "2026-04479",
+   "context": "o publish guidance to facilitate the use of in-home safe disposal systems for applicable drugs (SUPPORT for Patients and Communities Reauthorization Act, 2025, Pub. L. 119 -44). 1 Under the SUPPORT Act, nonretrievable was defined with an explicit cross-re",
+   "plaw_title": "Public Law 119–44: To reauthorize certain programs that provide for opioid use disorder prevention, treatment, and recovery, and for other purposes.",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Context names the SUPPORT for Patients and Communities Reauthorization Act, 2025; PLAW 119-44 is the opioid-use-disorder reauthorization (H.R. 2483). Same law."
+  },
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-21",
+   "bill": "H.R. 1",
+   "document_number": "2025-13738",
+   "context": "ation Services I. Background and Authority A. H.R.1—One Big Beautiful Bill Act On July 4, 2025, the President signed into law H.R.1—One Big Beautiful Bill Act, Public Law 119 -21, 139 Stat. 72 (“HR-1”). HR-1 was a comprehensive legislative package that chang",
+   "plaw_title": "Public Law 119–21: To provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Context names H.R.1, One Big Beautiful Bill Act, 139 Stat. 72; PLAW 119-21 is H.R. 1 at 139 Stat. 72. Same law (the first BILLSTATUS <title> read is an earlier short title, so titles are not compared)."
+  },
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-15",
+   "bill": "H.J.Res. 87",
+   "document_number": "2025-22014",
+   "context": " CARB standards cannot be justified as policies properly incorporated in the analytical baseline for EPCA purposes. 399 See 49 U.S.C. 32919. 400 H.J. Res. 87 ( Pub. L. 119 -15); H.J. Res. 88 ( Pub. L. 119 -16); H.J. Res. 89 ( Pub. L. 119 -17); see also Th",
+   "plaw_title": "Public Law 119–15: Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to “California State Motor ",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Context pairs H.J. Res. 87 with Pub. L. 119-15; PLAW and BILLSTATUS agree. Same bill."
+  },
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-68",
+   "bill": "H.R. 1043",
+   "document_number": "2026-01651",
+   "context": "rt and a sequestration order, if necessary. encompasses laws enacted between January 3, 2025 at noon and January 3, 2026 at 11:55 a.m. (Pub. L. 118-225 through Pub. L. 119 -68). 2 References to years on the PAYGO scorecards are to fiscal years. The budget",
+   "plaw_title": "Public Law 119–68: To direct the Secretary of the Interior to convey certain Federal land in Arizona to La Paz County, Arizona, and for other purposes.",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Citation is the end of a PAYGO range (Pub. L. 118-225 through Pub. L. 119-68); it resolves to H.R. 1043. The identifier names that law; the document is not about it."
+  },
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-13",
+   "bill": "H.J.Res. 60",
+   "document_number": "2026-05312",
+   "context": "hapter 8 of title 5, United States Code, of the rule submitted by the National Park Service relating to “Glen Canyon National Recreation Area: Motor Vehicles.” Public Law 119 -13. The NPS published the final rule that was disapproved by H.R. Res. 60 on Janua",
+   "plaw_title": "Public Law 119–13: Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Park Service relating to “Glen Canyon National Recreati",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Context is the Glen Canyon National Recreation Area motor-vehicle rule disapproval; PLAW 119-13 is H.J.Res. 60 on that NPS rule (the notice misprints it as H.R. Res. 60). Same law."
+  },
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-74",
+   "bill": "H.R. 6938",
+   "document_number": "2026-04100",
+   "context": "rior and Environment Appropriations Act, 2026 (the Act), signed by the President on January 23, 2026, provides funding for the Commission for fiscal year 2026. Public Law 119 -74. A report of the House of Representatives Committee on Appropriations (Committe",
+   "plaw_title": "Public Law 119–74: Making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Context names the Interior and Environment Appropriations Act, 2026, signed January 23, 2026; PLAW 119-74 is the consolidated appropriations act (H.R. 6938) that contains it. Same law."
+  },
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-69",
+   "bill": "S. 222",
+   "document_number": "2026-09212",
+   "context": "ericans, 2025-2030. Available at: https://cdn.realfood.gov/Scientific%20Report_508.pdf . Additionally, the Whole Milk for Healthy Kids Act of 2025 3 (WMFHKA) ( Pub. L. 119 -69), enacted on January 14, 2026, amended the National School Lunch Act 4 (NSLA) b",
+   "plaw_title": "Public Law 119–69: To amend the Richard B. Russell National School Lunch Act to allow schools that participate in the school lunch program to serve whole milk, and for other purposes.",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Context names the Whole Milk for Healthy Kids Act of 2025, enacted January 14, 2026; PLAW 119-69 (S. 222) amends the school lunch act to allow whole milk. Same law."
+  },
+  {
+   "join": "public_law_fr_to_billstatus",
+   "public_law": "119-16",
+   "bill": "H.J.Res. 88",
+   "document_number": "2025-22014",
+   "context": "ed as policies properly incorporated in the analytical baseline for EPCA purposes. 399 See 49 U.S.C. 32919. 400 H.J. Res. 87 ( Pub. L. 119 -15); H.J. Res. 88 ( Pub. L. 119 -16); H.J. Res. 89 ( Pub. L. 119 -17); see also The White House, Statement by the P",
+   "plaw_title": "Public Law 119–16: Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to “California State Motor ",
+   "billstatus_cites_same_law": true,
+   "verdict": "correct",
+   "reason": "Context pairs H.J. Res. 88 with Pub. L. 119-16; PLAW and BILLSTATUS agree. Same bill."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 2740,
+   "short_title": "Counter-Terrorism and Sentencing Act 2021",
+   "act": "ukpga/2021/11",
+   "leg_title": "Counter-Terrorism and Sentencing Act 2021",
+   "royal_assent_leg": "2021-04-29",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 1598,
+   "short_title": "Education and Adoption Act",
+   "act": "ukpga/2016/6",
+   "leg_title": "Education and Adoption Act 2016",
+   "royal_assent_leg": "2016-03-16",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title (the API omits the year on older Acts)."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 2524,
+   "short_title": "Divorce, Dissolution and Separation Act 2020",
+   "act": "ukpga/2020/11",
+   "leg_title": "Divorce, Dissolution and Separation Act 2020",
+   "royal_assent_leg": "2020-06-25",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 3732,
+   "short_title": "Passenger Railway Services (Public Ownership) Act 2024",
+   "act": "ukpga/2024/25",
+   "leg_title": "Passenger Railway Services (Public Ownership) Act 2024",
+   "royal_assent_leg": "2024-11-28",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 983,
+   "short_title": "Defamation Act",
+   "act": "ukpga/2013/26",
+   "leg_title": "Defamation Act 2013",
+   "royal_assent_leg": "2013-04-25",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title (the API omits the year on older Acts)."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 2862,
+   "short_title": "Higher Education (Freedom of Speech) Act 2023",
+   "act": "ukpga/2023/16",
+   "leg_title": "Higher Education (Freedom of Speech) Act 2023",
+   "royal_assent_leg": "2023-05-11",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 2860,
+   "short_title": "National Insurance Contributions Act 2022",
+   "act": "ukpga/2022/9",
+   "leg_title": "National Insurance Contributions Act 2022",
+   "royal_assent_leg": "2022-03-15",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 1970,
+   "short_title": "Finance Act 2017",
+   "act": "ukpga/2017/10",
+   "leg_title": "Finance Act 2017",
+   "royal_assent_leg": "2017-04-27",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 2717,
+   "short_title": "Sentencing Act 2020",
+   "act": "ukpga/2020/17",
+   "leg_title": "Sentencing Act 2020",
+   "royal_assent_leg": "2020-10-22",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title."
+  },
+  {
+   "join": "uk_act_chapter",
+   "bill_id": 3192,
+   "short_title": "Equipment Theft (Prevention) Act 2023",
+   "act": "ukpga/2023/34",
+   "leg_title": "Equipment Theft (Prevention) Act 2023",
+   "royal_assent_leg": "2023-07-20",
+   "verdict": "correct",
+   "reason": "The Bills API Act of Parliament publication links this chapter; legislation.gov.uk gives the same short title."
+  },
+  {
+   "join": "public_law_congress_gov_to_plaw",
+   "congress_gov_bill": "S. 616",
+   "law": "119-57",
+   "plaw_bill": "S. 616",
+   "plaw_title": "Public Law 119–57: To amend title 36, United States Code, to revise the Federal charter for the Foundation of the Federal Bar Association.",
+   "verdict": "correct",
+   "reason": "Congress.gov and the GovInfo public law name the same bill for this public law number."
+  },
+  {
+   "join": "public_law_congress_gov_to_plaw",
+   "congress_gov_bill": "H.R. 837",
+   "law": "119-126",
+   "plaw_bill": "H.R. 837",
+   "plaw_title": "Public Law 119–126: To require the Secretary of Agriculture to convey the Pleasant Valley Ranger District Administrative Site to Gila County, Arizona.",
+   "verdict": "correct",
+   "reason": "Congress.gov and the GovInfo public law name the same bill for this public law number."
+  },
+  {
+   "join": "public_law_congress_gov_to_plaw",
+   "congress_gov_bill": "H.R. 224",
+   "law": "119-70",
+   "plaw_bill": "H.R. 224",
+   "plaw_title": "Public Law 119–70: To amend section 102(a)(20) of the Housing and Community Development Act of 1974 to require the exclusion of service-connected disability com",
+   "verdict": "correct",
+   "reason": "Congress.gov and the GovInfo public law name the same bill for this public law number."
+  },
+  {
+   "join": "public_law_congress_gov_to_plaw",
+   "congress_gov_bill": "H.R. 8552",
+   "law": "119-149",
+   "plaw_bill": "H.R. 8552",
+   "plaw_title": "Public Law 119–149: To increase, effective as of December 1, 2026, the rates of compensation for veterans with service-connected disabilities and the rates of d",
+   "verdict": "correct",
+   "reason": "Congress.gov and the GovInfo public law name the same bill for this public law number."
+  },
+  {
+   "join": "public_law_congress_gov_to_plaw",
+   "congress_gov_bill": "H.R. 410",
+   "law": "119-63",
+   "plaw_bill": "H.R. 410",
+   "plaw_title": "Public Law 119–63: To extend the Alaska Native Vietnam era veterans land allotment program, and for other purposes.",
+   "verdict": "correct",
+   "reason": "Congress.gov and the GovInfo public law name the same bill for this public law number."
+  },
+  {
+   "join": "public_law_congress_gov_to_plaw",
+   "congress_gov_bill": "S. 222",
+   "law": "119-69",
+   "plaw_bill": "S. 222",
+   "plaw_title": "Public Law 119–69: To amend the Richard B. Russell National School Lunch Act to allow schools that participate in the school lunch program to serve whole milk, ",
+   "verdict": "correct",
+   "reason": "Congress.gov and the GovInfo public law name the same bill for this public law number."
+  },
+  {
+   "join": "public_law_congress_gov_to_plaw",
+   "congress_gov_bill": "H.J.Res. 142",
+   "law": "119-78",
+   "plaw_bill": "H.J.Res. 142",
+   "plaw_title": "Public Law 119–78: Disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary ",
+   "verdict": "correct",
+   "reason": "Congress.gov and the GovInfo public law name the same bill for this public law number."
+  },
+  {
+   "join": "public_law_congress_gov_to_plaw",
+   "congress_gov_bill": "H.R. 7211",
+   "law": "119-81",
+   "plaw_bill": "H.R. 7211",
+   "plaw_title": "Public Law 119–81: To authorize the President to award the Medal of Honor to John W. Ripley for acts of valor during the Vietnam War, and for other purposes.",
+   "verdict": "correct",
+   "reason": "Congress.gov and the GovInfo public law name the same bill for this public law number."
+  }
+ ]
+}

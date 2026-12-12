@@ -1,0 +1,1997 @@
+{
+ "archive": {
+  "bucket": "data-foundry-raw-artifacts",
+  "key": "research/pipeline/snapshots/federal-register-obligations/2026-11-29/snapshot.tar.gz",
+  "bytes": 38840968,
+  "sha256": "2bd19b542f404a82cc599da8c348a54f41b4ecab28a044f03dc547cc4dc17ce6"
+ },
+ "note": "The round's inputs are the federal-register-obligations snapshot exactly as archived on 2026-11-29 by the Archive source snapshot workflow (run 46269808744): 394 monthly FederalRegister.gov documents-API files of final rules (type RULE, publication 1994-01 to 2026-10, the fields of tooling/snapshots/plans.json), the GovInfo public-domain notice page and manifest.json. The scout session fetched the object with wrangler on 2026-12-12 and its SHA-256 matched; every member file matched its manifest byte count and SHA-256. No new object was uploaded: the archived snapshot is itself the replay input. replay.sh re-runs the assessment from it.",
+ "replay": [
+  [
+   "scripts/fr_assess.py",
+   "results/fr_assess.json"
+  ]
+ ],
+ "files": [
+  {
+   "path": "federal-register-obligations/fr-rules-1994-01.json",
+   "bytes": 124190,
+   "sha256": "f1a3bb91cd34f10cb4820e8a59f934c0d5c8db8c9ed80c3ee744777e1b324eac"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-02.json",
+   "bytes": 94,
+   "sha256": "139a45a25f7278648e812ccbb169e4103465c1df376022818eff5158932dfa89"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-03.json",
+   "bytes": 94,
+   "sha256": "d012edd59243f578a8387294ad0272237af5b5f5c05d3fc9e30fa7e2b2da33fc"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-04.json",
+   "bytes": 1783,
+   "sha256": "7e734c107701f96b27ab378207a85ac14414a16f778b6ff4d985e60c7b5ea0ad"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-05.json",
+   "bytes": 94,
+   "sha256": "d81cc85c7b3804b8d382268b60434d7170fb8851d4d4a1d9f3194d0fcc00beba"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-06.json",
+   "bytes": 94,
+   "sha256": "e20976626f78cc23ff7d9fb3852d028bbd0e8a0aa07c9097efbaaa0ed0170b37"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-07.json",
+   "bytes": 3649,
+   "sha256": "2aea4479ae10067816f6ddd1677bd9010d5f256f8c428aefcdd5b1a3c5c1674a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-08.json",
+   "bytes": 94,
+   "sha256": "d9a110b9cdf5bf1109c3da2d3d9544d40824d44516faa311edb919fab7b8937e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-09.json",
+   "bytes": 12622,
+   "sha256": "30a74bdb613ea28a3b1c6beb23bc2164d26904883ded7c5e8fa453440db4dc09"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-10.json",
+   "bytes": 94,
+   "sha256": "6c3ab7cf377c56c470500fd506af69a2830cb739d7f29073faf351f1d386d262"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-11.json",
+   "bytes": 33639,
+   "sha256": "b28cf990839417b344244e5e8059b4e8b495d0e9919a872048c55ef8e31a932d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1994-12.json",
+   "bytes": 94,
+   "sha256": "84b63cc4a14f25f0a46c64292c78a36c7c17b66d700c2ab1ca193f6e963064e1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-01.json",
+   "bytes": 452019,
+   "sha256": "7814b49c41c8a5f50e15cf2db873d132b3fc900a778c945a9a4d36cce9ed8a7f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-02.json",
+   "bytes": 437699,
+   "sha256": "8d2e56f6941c8007aac695f43e72e4d92a8fe589670a5af407c6142eebd34633"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-03.json",
+   "bytes": 599009,
+   "sha256": "a1982be426b648ddf785168f187ed70c86bece491ea1a5ab2e6d31643d01ffbc"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-04.json",
+   "bytes": 473675,
+   "sha256": "1b845004dbee333db769d76e233804f206dc53b04cb2e6c8083b4ce2bc2200c3"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-05.json",
+   "bytes": 572048,
+   "sha256": "bd1654229dc4708f1bb0c7f6319a811d4a06bf7fa3af2aa2b797c4988eca20fb"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-06.json",
+   "bytes": 632314,
+   "sha256": "4057e3284e05e2e1727b5641be617616aa9dafb806847e32d3b4f20ec927399e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-07.json",
+   "bytes": 557437,
+   "sha256": "0c872627d81430551d77d972d482d09d4bc66b56f6a3a586a2073006863765fb"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-08.json",
+   "bytes": 685632,
+   "sha256": "d362f9173c96e7db875f77e6bee959e286d33992cffa0a1d9363398f7e6ace2d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-09.json",
+   "bytes": 606884,
+   "sha256": "5053690fc70d5e7b225067a92233c4735f1f3fde1eaa00b1068cb6314ff0d292"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-10.json",
+   "bytes": 496645,
+   "sha256": "32e0f11d5ac4b3c35b0f332fc72ba871f03599bc7dca39036ddb30d4778b9088"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-11.json",
+   "bytes": 405654,
+   "sha256": "d43b107a9e5987afe42025a6e078bdf7cabea86851e44fc45cc17a1d431e0eca"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1995-12.json",
+   "bytes": 481735,
+   "sha256": "5c7f287d1ae79e2e9566757b618a89e00ffe7741fc434a6834e92722222faf93"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-01.json",
+   "bytes": 394823,
+   "sha256": "bb0515e375798e339acec946c0400f71c00beec770aee496f558573e76d13bfc"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-02.json",
+   "bytes": 581674,
+   "sha256": "1c0a4b52ebba0f6d6a25fb98480a4b773265c88cde4278d841cfebabc383f092"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-03.json",
+   "bytes": 574941,
+   "sha256": "b2d12fa767e8bf4676c7e92e81c86b228530987f4f95dcaeadcf576dffe6bff6"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-04.json",
+   "bytes": 509783,
+   "sha256": "427f8132bac9bd4af5d1aac723a16e59b4421db73a62a43d14d2fab1ee9fa4c2"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-05.json",
+   "bytes": 702504,
+   "sha256": "e6cc395906c436689f1e05948d15f02ade687b41505eab5c47757e4fc8221d9b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-06.json",
+   "bytes": 703484,
+   "sha256": "a65dce706487a10b763025f54a0ad58bce08d40f5e6c9d0d9ab43cb29cbd2d0e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-07.json",
+   "bytes": 639943,
+   "sha256": "3c4188fccc9d5199d2647bc6973add0eaa63be6d56e61b3c9c8a457f8189b9d1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-08.json",
+   "bytes": 579524,
+   "sha256": "caa649550a0151b42eca8db8ca7c459f4ce235fd2b327670054c85612a6a87c5"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-09.json",
+   "bytes": 522570,
+   "sha256": "1919436cf52e8f319cbf6ad9e93ab03a3e981f1e0b05d899b996fc84e8a068a7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-10.json",
+   "bytes": 565336,
+   "sha256": "681141db824b7ac4b0507fece9466ac7902c8fb3b9bb3e6aeba14328d80bbdab"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-11.json",
+   "bytes": 453802,
+   "sha256": "c0c95c19652ca4cbbaa88f202f587baefb3030c8b2d0bc83131b1e33a8d8a814"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1996-12.json",
+   "bytes": 587722,
+   "sha256": "eb4a8c975e958ed4e2a5fe3172ae92b8655a976d829dace27a94b80103381dc5"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-01.json",
+   "bytes": 494033,
+   "sha256": "f2badf5bbc58423ad53230253e28307846422898919210d42e11d180adde2293"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-02.json",
+   "bytes": 436857,
+   "sha256": "93d04e0418c086e25ab2fa94643533445b3b2901fee2b5be6ca7c3af68954944"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-03.json",
+   "bytes": 549790,
+   "sha256": "cbabe84fd75109f2764b8a22299ca05bc66def7ebadeca1aabf0eab18b8f8a34"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-04.json",
+   "bytes": 567231,
+   "sha256": "9cbb2a5e49be3a184d100e8ebc4d4f05b1d0c15dc1a49523bb6c58f201c13033"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-05.json",
+   "bytes": 605890,
+   "sha256": "4cf438e0e475e29a3d686f40a44bfb511e7a46cf91a9745ea489e09999b94543"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-06.json",
+   "bytes": 507326,
+   "sha256": "ca24691499dbe6ffc4327d54aeb40acfd5e25a3322f12eea113c6046e6b5fa6f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-07.json",
+   "bytes": 615355,
+   "sha256": "82fe3435ddd145292a682ea8c2a6b50e512d4921644ec84211d9d2d5b1710543"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-08.json",
+   "bytes": 577679,
+   "sha256": "cc56f0f38d0a1e5aff28be113db60bb47ef1802d9c444d0cd9bc0a7bf69f5e11"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-09.json",
+   "bytes": 505931,
+   "sha256": "eb27cb34cb74c2f0e45b9f423b29a54bfa710281c697ae590c4f5ced673fe762"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-10.json",
+   "bytes": 545112,
+   "sha256": "acb878066eba50896c94669229e0cd2e1ff76e334134af8fffdac7066da38756"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-11.json",
+   "bytes": 389844,
+   "sha256": "ed255e92b6a2672f1ab40b12d217db4bf2b8197a4a1413406568b85166a644b6"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1997-12.json",
+   "bytes": 600359,
+   "sha256": "c103742fb6c1135738f33184ba7e26107cb2c1f892255ffcb0940463300fc5bd"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-01.json",
+   "bytes": 439565,
+   "sha256": "3144e2099b8f299a5ea1ae43bd22b7cdaa44bd8503776299efad79c627b2fd8b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-02.json",
+   "bytes": 579585,
+   "sha256": "e1d4055cd032bf5ab312fcb6b0fb8c1c546d0f75e32e1dc800616cc300874833"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-03.json",
+   "bytes": 628783,
+   "sha256": "ccab1a922a908660aed507e9b99d3bde09d177fd8672a94a9e26d351d9d83026"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-04.json",
+   "bytes": 558243,
+   "sha256": "33a182fb745361bb07f41bae02789c3647c48f5ae15fb209fc0ceda9d4ee96c2"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-05.json",
+   "bytes": 508613,
+   "sha256": "4ed0daf11aa35694ddfbb7f6ec6f5d561562ecd745eae3ffaf45f9fd81583e6d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-06.json",
+   "bytes": 689671,
+   "sha256": "d992a42108b7b92c1578f05ade9e9cde682cefe0b5ad69a35588f3b3d7681c69"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-07.json",
+   "bytes": 577009,
+   "sha256": "42a2d48dff0d329a67b9ba77b7b5740fe5213d73b5c7eb593e3af15851cfe037"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-08.json",
+   "bytes": 558839,
+   "sha256": "bb8c57e89a5834032db8c49d6772e964574436c5a00314aa943348a3c2301fb9"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-09.json",
+   "bytes": 611983,
+   "sha256": "75bfe15d47fd87bcc676686f15956d10559b600d308fdbfec3d481ddfe98f383"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-10.json",
+   "bytes": 615469,
+   "sha256": "400128c200c5208f5ed435000f902b4b2245cc0a575077bbbcb2307af5ecc623"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-11.json",
+   "bytes": 494596,
+   "sha256": "206c9cd33e127b8801142fd6ad3f3f99f0f096631302b3315dfd59a07cdd7f2f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1998-12.json",
+   "bytes": 588450,
+   "sha256": "e5459afc32a16d8b6db8317b940787b3033b6bf25d0e34b0467a7dae20deaf68"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-01.json",
+   "bytes": 480015,
+   "sha256": "1a4579818e3d94b896af99b3d30cba3fd103554d109a0df5002f38e1262146a3"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-02.json",
+   "bytes": 408244,
+   "sha256": "777c3488173d2b9b2548c4daec1e059f53a544ae6846fd9a2fec653135c6eb96"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-03.json",
+   "bytes": 580550,
+   "sha256": "15074daf54721a0779d4396ec6583c61c460f5d552bba142bd312004efd6efce"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-04.json",
+   "bytes": 579736,
+   "sha256": "f84d3b4ba9a0e37c626d306d8ac23a42a38979fc863f62671e1b8bb5fa960f39"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-05.json",
+   "bytes": 470042,
+   "sha256": "5407adbc9a0819d56a20d378ce08a23dab778f534fe3ea102eadf76d840b26e4"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-06.json",
+   "bytes": 569581,
+   "sha256": "4a75682af40d398e6bffb67282b9f9c4b00a5cce349bc59e54b02af70135d3c3"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-07.json",
+   "bytes": 507436,
+   "sha256": "5961b8864d1485c063c6056847530f5eb05d3354738fdf802a294f6b648fa6bf"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-08.json",
+   "bytes": 595879,
+   "sha256": "3496326c7626088d14a5d483821ab9c99db8943fefb15073576690e4117a2370"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-09.json",
+   "bytes": 643858,
+   "sha256": "b27dd122b2d7509a3da7a9b52ae8e59eafc95c0be3772ae6081b97e21dba46bf"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-10.json",
+   "bytes": 527457,
+   "sha256": "1de21a3dac7cceefbd347809d17e13ecbcdcc66888942c6062f72027086eacdd"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-11.json",
+   "bytes": 535648,
+   "sha256": "573c7bfe4c71d2d1d1619bab0865528cdb0e1160e35d96d5a2945b9fb5489df7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-1999-12.json",
+   "bytes": 612196,
+   "sha256": "658fd46efa7d7ac4dfacbbe4cb7d9bcd9c7c199761c218bb2dc96a8d60716cb6"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-01.json",
+   "bytes": 419590,
+   "sha256": "777b575513d3b41c3c423bea07d5fedd05f92280d313ab480545820db49f3e8e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-02.json",
+   "bytes": 541879,
+   "sha256": "fb412f517cf9c26e2064fc185011e49e3d7b7f661dafc083ca092aac02bca9cd"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-03.json",
+   "bytes": 589672,
+   "sha256": "8301d3e6dc7631bfd668b0fe8fa7befb7e7a95cebfb282552a763afdf6015c86"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-04.json",
+   "bytes": 485138,
+   "sha256": "060770fe5b1d07c04e791bf1da6a69269836db49fc3d3bc06a342d6eafb5aa54"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-05.json",
+   "bytes": 535361,
+   "sha256": "900a0caffce32da5d47bbdd11947b2c0392f1e5ab3222fba5fce155e48d812dd"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-06.json",
+   "bytes": 634663,
+   "sha256": "e39544dbb336325fbaf2b9b9fa63091f537af7125b0cc4e4129b4a313fd7ca79"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-07.json",
+   "bytes": 588634,
+   "sha256": "1d3ccf8e952a045ac619157c279db188c5595ad253baed2aadb42242c1f0dffc"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-08.json",
+   "bytes": 613582,
+   "sha256": "7abaf4366c64a89cd07a5456ef3862b5960195e4c0261e13689355e5d56e5e36"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-09.json",
+   "bytes": 515071,
+   "sha256": "5680b826dca803a2247c718350ea7ee76209cf262b2cb739cbd206355cb73bf0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-10.json",
+   "bytes": 534165,
+   "sha256": "dbdf2a50fcb30779b798b47fbb7c8b575e80b1aed9f4d0c8039aa64c33034cdf"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-11.json",
+   "bytes": 535498,
+   "sha256": "9e2972e30ec41452b65290c839ca7d076e67a12a56e676199ea738fc9431d427"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2000-12.json",
+   "bytes": 619357,
+   "sha256": "144a78a445b65671b0e3c1ee445e1a4b82dc65270c45ea320d87676ababa181e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-01.json",
+   "bytes": 577155,
+   "sha256": "dd82b502a8755716bcaeadc41bb4dcdd9b3b65f10ef4a15b2fe84dc785421ff5"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-02.json",
+   "bytes": 442004,
+   "sha256": "f5f996964b328e6d23669f1023f7bd71db6e11c652ab414308aebaf72c85e204"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-03.json",
+   "bytes": 501739,
+   "sha256": "540a0207edb5646a82353c2603437493aea4bf4c1e4981bdb6da2a8184026677"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-04.json",
+   "bytes": 395047,
+   "sha256": "f001f641d01d765fc66b304a993e2dd0a864602173bfb33322562c6637d3be8c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-05.json",
+   "bytes": 574553,
+   "sha256": "57865e5a0b5eebc3f2302a06b96ba5b1a0771dd2e21874c6cd95bb60283c2b6f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-06.json",
+   "bytes": 527683,
+   "sha256": "5b6c395b93b1258b4cc9ca949cc147828cfc5786c3afd9ab978b31a5f2d756c1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-07.json",
+   "bytes": 548082,
+   "sha256": "14cd2860a36130366d1029bee56584bdf09ebf912b804f65752c3a660f6f0e0a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-08.json",
+   "bytes": 641325,
+   "sha256": "8de8d567e7670e04ae95d521dffc714a19244024537c3d65d7b141dfc58819e9"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-09.json",
+   "bytes": 471180,
+   "sha256": "59c703d68842591b6a7e5b2e2ed3bd1b4cc6003b98aebb2049c7aaa811307295"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-10.json",
+   "bytes": 584798,
+   "sha256": "7b0ca5ec70c5ac3ef7c0a594f4acc42a1c7398fe3ae788811c2b0845e8ec4093"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-11.json",
+   "bytes": 503305,
+   "sha256": "4c72978c9d0030bcd54c7557ddd64b7da6dfc300ff59052e2d4ae70804eff382"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2001-12.json",
+   "bytes": 491459,
+   "sha256": "97f4be2f6f1e428ba84ae69222fb99b4c9498cc2e97fb9166a33f2cce663a045"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-01.json",
+   "bytes": 463727,
+   "sha256": "08070e12ad76f3b6e680b9280015bf37f1d5d0e317977f2a5d22a78416ee89bf"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-02.json",
+   "bytes": 505070,
+   "sha256": "4f29bf2df86a02dad684349fbc4a79abf240b306737ab16ce4ee4409af89fe82"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-03.json",
+   "bytes": 485080,
+   "sha256": "4dab12bf167e5346d9eb798925f5446316cf3213c6b43eca7d1f343fc99caa37"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-04.json",
+   "bytes": 520357,
+   "sha256": "ce9b403959b5faa2f7b5ec6e7d69c168d51a7b6f5a06caff31e6eaff4140b3d5"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-05.json",
+   "bytes": 540107,
+   "sha256": "726bf1d1a41ece83961454514828bf0c7c4dd80f7c9d7d6ab799efc968cce211"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-06.json",
+   "bytes": 526126,
+   "sha256": "7ecf1a74c54d48e0b11d04ca2dad6a407b18045ef0dcaf79b444b55a4f877e25"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-07.json",
+   "bytes": 594536,
+   "sha256": "d645f0787f750b5a3d5a59856f940ae933389a5d2c387295b98a2aa073483b08"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-08.json",
+   "bytes": 560736,
+   "sha256": "1fce2a72aeb23c6887f78f6732783ee763a18ddd230de21a385e796c7816dc69"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-09.json",
+   "bytes": 470777,
+   "sha256": "f78b4354e086c400da4b838c719c2353f0d37d051598e33b1e6f13abbe8b34d0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-10.json",
+   "bytes": 566710,
+   "sha256": "2f18077903e92bebc1c6e004156c0a05e6a49c52279d0d9b70605273638b4760"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-11.json",
+   "bytes": 441540,
+   "sha256": "c44d0cde0d16823e74310159e6f17b04d5c34abbdcdb4b7182ec317675967127"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2002-12.json",
+   "bytes": 533012,
+   "sha256": "4f31b821ce7f58a54ad9690e3adb28a968643c6cd53043d1ddf38459ffbb4fb7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-01.json",
+   "bytes": 547771,
+   "sha256": "ac18837ac31840cf6b0fea64262c3fb536f4fe0b4d93bedb3c6b9c8ac5cd5ed9"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-02.json",
+   "bytes": 421147,
+   "sha256": "3711c0a9a6283043589b48d9ed11bdb9ab89bb01dd0ee1fa2e418d2a36e78f5a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-03.json",
+   "bytes": 515314,
+   "sha256": "b7084b6259bf01b508a0cb122c9388e8d980ca980b42a2bd4a0b89da0f3e9dbe"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-04.json",
+   "bytes": 527922,
+   "sha256": "fb00490d041f17456a3f2a5f10167caa2214dc644408831d31eb45a852eaac15"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-05.json",
+   "bytes": 591227,
+   "sha256": "bafc68cec69e5184dc3b5b973602e7d8c36c4ae7878467aad812076643b1ea1c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-06.json",
+   "bytes": 630598,
+   "sha256": "77947d0c56c9bb5cbee4295a9d986d05e81cf48a602c8900fad24275d691da0a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-07.json",
+   "bytes": 639067,
+   "sha256": "ff91e8d2831fc24f2c500547dc5e6cac53c0f6f9a238dc2abc5e602a4b0d7ed0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-08.json",
+   "bytes": 537262,
+   "sha256": "9a91e1ca0bb19b7a44f5f6761c3e113e35aed63098fb9283f02af575e6b00c92"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-09.json",
+   "bytes": 498133,
+   "sha256": "128d675b2fe4dd8827da6ae4558ca7c04b916b9b82c2aca2a616aba4c0a28d95"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-10.json",
+   "bytes": 551524,
+   "sha256": "afe89b04f55cf20b395e1673c0f3d2511291e4f195d575d0e4a8cde5dc5304f7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-11.json",
+   "bytes": 346316,
+   "sha256": "3a01772038e5331c0c9fea3d401872850ef1e1e1f3eaeb25303b5422dc04ae67"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2003-12.json",
+   "bytes": 561476,
+   "sha256": "f3a3d691a13cdeab6ce263b6d466b952624865160baa1d55a7194406bdaea737"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-01.json",
+   "bytes": 424724,
+   "sha256": "fc7b8192636747993967253e1ce3d72eae1b020ec3e376be37bd8130a54618f9"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-02.json",
+   "bytes": 564128,
+   "sha256": "e987280a1b50a55dc28340042ba7e452a97535dc5eb2fbd16d5236497df79a9c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-03.json",
+   "bytes": 568427,
+   "sha256": "3550fa9e7f31390c222c4d16871a66e4df4799744dd35340d2ffa742d9c6dacc"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-04.json",
+   "bytes": 569771,
+   "sha256": "897ab4b381f644bc94718ab616e346f066346c4f7c7c5170c34076ae01f6ae33"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-05.json",
+   "bytes": 497911,
+   "sha256": "c9140416c285388cf0e92987cba8a9c6cfe8466c53e7c0697edbf40c362f9e40"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-06.json",
+   "bytes": 560849,
+   "sha256": "6adeeb01f1ebede41c04bbe3e5cce79fd03b2ce469f7a030651716dc0804a6df"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-07.json",
+   "bytes": 559400,
+   "sha256": "92ab384609a6a8f9a5b553d24eb7d372aaf49d6fe647c0c17e290ea1a343aaab"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-08.json",
+   "bytes": 493512,
+   "sha256": "933b34c60d161daabc46bc67dc813ffc956b845df125bf6e278354b2d8e0f3c4"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-09.json",
+   "bytes": 518954,
+   "sha256": "7926aad156a5b6f7ae9408469a852daa545f670756a4ea2d2735f429c1b6b55e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-10.json",
+   "bytes": 434028,
+   "sha256": "038dd58c18c5e0bd981189c371498de757884ca34ac77cee0eb21cab9c955b36"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-11.json",
+   "bytes": 455137,
+   "sha256": "71699924f5d3f838a0b23ba505881e2c471fd44af46dd4d3221541b5a8222850"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2004-12.json",
+   "bytes": 527142,
+   "sha256": "3f52b7d7f5d293a0298607e86b7993311dac854caeac975d605a87a77ae1ea87"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-01.json",
+   "bytes": 431808,
+   "sha256": "0cc845417704f249fc82cb7c479c3570b8d513969d0404e70be1062920c77eae"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-02.json",
+   "bytes": 413212,
+   "sha256": "cdc2aef544f98282f46a925e2231e1ce153e1162f62207459270807c1639adf6"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-03.json",
+   "bytes": 549713,
+   "sha256": "60f36cab1d64c153ce00c22c3c2e9174c962f83ba6d5a150e21c5c3fb238af2f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-04.json",
+   "bytes": 455859,
+   "sha256": "b5bfc684d63045eb06db242f83dfe0dc4947f6bafeb93204e4534c180525757e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-05.json",
+   "bytes": 479341,
+   "sha256": "b11a721f13869b6706dec9a0aa5e308cf1e13e94978c1f228e26bc000ab3f902"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-06.json",
+   "bytes": 615150,
+   "sha256": "0fb5f445a1166bba2465d3f182e81d75b0229d0b894d456c9e28261d69fdf44e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-07.json",
+   "bytes": 480324,
+   "sha256": "98b6686aaeaab60c3b46cfba18babd87b59e3d84d6ba22e6f49e63a3b22e450d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-08.json",
+   "bytes": 578591,
+   "sha256": "f4c0cadd14cc5cadd7d87b9766db46d6f14e0f7550a3c4649921b422d1ca9d2c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-09.json",
+   "bytes": 576634,
+   "sha256": "2ba348f4ca182f900a4058f50cf71bbf4450cf5d9702fbcf29e186f8a22fcbb1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-10.json",
+   "bytes": 462782,
+   "sha256": "60ae558c07f4e89b9630d9a802af621a8bfdd895472058597af0ed0390d0d7b8"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-11.json",
+   "bytes": 445265,
+   "sha256": "2d9fbe68f03068092ae976ad9c659135382ee62962b2237d2e91f5cf0e67dc08"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2005-12.json",
+   "bytes": 515239,
+   "sha256": "f313f8153873ee57009099422372283cfdf97bda9180f3942190b68a9d7a57e1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-01.json",
+   "bytes": 398003,
+   "sha256": "10c0cf428afd40b396b4afffc9daf54cf907211c3d626fe3e6c0df7146c3126f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-02.json",
+   "bytes": 406638,
+   "sha256": "40128611f8ce23c03175909b12746477d0295589bd4d57e6e21c6f25ca8d73e0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-03.json",
+   "bytes": 489708,
+   "sha256": "918668542fa6fed3c4dedad3f5b8d2712255843e3cf74857b8bdc615ba4b42ee"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-04.json",
+   "bytes": 440876,
+   "sha256": "836c5fa872c9cdcc0290ad6ff2561a0e33a1ba4aef94b4d4a05aa497d97fe0e2"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-05.json",
+   "bytes": 464145,
+   "sha256": "d5f32e4d5afc6a345618d0a1ffcd0b31e9a975ff84622d06b5b34a417decd583"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-06.json",
+   "bytes": 556307,
+   "sha256": "f7cba5e7c60e24d4bd6e54e77342aebb70b1b7937b446016bd45897e95ebb399"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-07.json",
+   "bytes": 453077,
+   "sha256": "05766345429a3fca7143e947814968cb8922350fc6022edec7e53297b5533724"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-08.json",
+   "bytes": 581469,
+   "sha256": "e683591f4a803d0b4ce02e19a382f477063de456ddd0470f8381201d5c7db966"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-09.json",
+   "bytes": 505287,
+   "sha256": "29a2ab90a183817ec9353598d53ded507e5e193224bbc695e7d14b866856e1ad"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-10.json",
+   "bytes": 422700,
+   "sha256": "f27f0f9729a9e9f3b3d5ffb6953ce8e8ee73ba48b635e83fec585522ad20c317"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-11.json",
+   "bytes": 419768,
+   "sha256": "d5709511f12150cb3b42b20bc701b0ee3f3071a4c3fc2148e021c7099b33882e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2006-12.json",
+   "bytes": 470766,
+   "sha256": "fa62a092bd8ce08fc43ae2fdbc4a79487debab295910a245a8b7576a6895465a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-01.json",
+   "bytes": 428475,
+   "sha256": "498f0196680b5a2bc6f5da2ef4ccb8bd9fef831246cca7528efacce4d8570005"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-02.json",
+   "bytes": 366113,
+   "sha256": "4cf71614e370a875ba8875b01564222355d0cfa825885ec37e4623092201ff5d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-03.json",
+   "bytes": 496694,
+   "sha256": "8dc665a7a6fe0643c11d9dbb1a17fcebd9363b4a3d37a16df4693f94b370b937"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-04.json",
+   "bytes": 444996,
+   "sha256": "6c0312972af776b5afeec1dbb19e81b57d273e9b39b2e58393fa7c512a27900b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-05.json",
+   "bytes": 417010,
+   "sha256": "b66235a21e0dbde6d1f8e9036ce74dbac87ff61eaa679a80195458176d5602f1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-06.json",
+   "bytes": 449892,
+   "sha256": "8603847424bdc9adab8bfc7e1ec16b14329af40724a398888aa026e1180283f8"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-07.json",
+   "bytes": 422291,
+   "sha256": "b2517004ff5156deabee4b302a25d9a3f63069334cab23e6d46983eb74bbddef"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-08.json",
+   "bytes": 587818,
+   "sha256": "a9846d374b77bf7fdcc9c1e97d1ace22d4e5e1e141360bd27eb711048255e48f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-09.json",
+   "bytes": 460969,
+   "sha256": "27d736acc292f6bdf9fb9cc5c5867df21ccd9b0d727df66de41ee8af91dae062"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-10.json",
+   "bytes": 499487,
+   "sha256": "8e00e16f2ebfddc25f57afec0c1c947e23a4ac96719d65f2af20b777084407f2"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-11.json",
+   "bytes": 412610,
+   "sha256": "5a15d070fce8cb9a274ef09ba9c597d2d482ea07b6a14625e2d6048a3968acf4"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2007-12.json",
+   "bytes": 448397,
+   "sha256": "c35890d1cae796be53df10a51b647a1a401778cdabee54d4e95b162d0523df21"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-01.json",
+   "bytes": 421428,
+   "sha256": "ed842ecc2288b7f06decbb2156e5c4272b502b19f35ac625f2a28df2f7ee3b90"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-02.json",
+   "bytes": 440070,
+   "sha256": "55fd47ff571aae41605bf77da0576430d1778503802711fa7d2ae0c3f6aad0e1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-03.json",
+   "bytes": 482137,
+   "sha256": "a1d29fe4981ddaff3df7f0fe9027e543949706286a6bf9dd5434970986b3db17"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-04.json",
+   "bytes": 461781,
+   "sha256": "a704b120c6cfc73eeb628806739d8f3c78b278d4bc1df63f26896e7b49584158"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-05.json",
+   "bytes": 430223,
+   "sha256": "a350bc706c52f3d210c9ae757e3f13387ce26c694385be01c942448bb275c57e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-06.json",
+   "bytes": 440172,
+   "sha256": "b433bc6de050b73683c214c04b9e7485d43f36d85fb0842ca238eccaa837f195"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-07.json",
+   "bytes": 510198,
+   "sha256": "4906fe8ac192864a58a8bd6b8fb5f5f5b8597f72c95935a11883537ee487e34b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-08.json",
+   "bytes": 382827,
+   "sha256": "ef7891e8f948753a91e72980fc1c49b50f784d8c39a46e9bf60dedbc21b68ca6"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-09.json",
+   "bytes": 484972,
+   "sha256": "1935ed4affdb28503ccca2cb9c452613fcd9f58aae46957c6a3f0f95a02647e8"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-10.json",
+   "bytes": 581390,
+   "sha256": "054fda6a16d04d6be9d265433c2ffc8a220f506b9cc7d12fa435050f80f50f6c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-11.json",
+   "bytes": 512573,
+   "sha256": "10049303dd130163f4530d1ea85a1b04797cff5ead4292eebbf7f8c96c4f2b24"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2008-12.json",
+   "bytes": 553842,
+   "sha256": "a8eb66fa90967797289896f92c70e66326e469ef233dbefc2821e90debe05991"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-01.json",
+   "bytes": 375296,
+   "sha256": "338d1276ebdf0964c6d8e52053bb685b65b8f51eaf718fc13a7db25ec9fdbd52"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-02.json",
+   "bytes": 329326,
+   "sha256": "a150a03d32d98edfd07bed73aacb62dd1d9e571b48b62e0d5f5760b1b705a0b1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-03.json",
+   "bytes": 502111,
+   "sha256": "e0a4f51d8e9374b7b21e1ae869f643b12880cb80cb63380010b895dc1e91cdc9"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-04.json",
+   "bytes": 392295,
+   "sha256": "2e60bff30fadea554ed5135a87292f3096f7f3c7107dd67d8eb8ee9d6118d8fa"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-05.json",
+   "bytes": 370696,
+   "sha256": "defe7f0fafacc90b257e1325e4b2e450699dfda7bd508f91855783e42ea95d35"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-06.json",
+   "bytes": 454374,
+   "sha256": "79993501b1702d53d447288f38665ea1a74a612d1ba1fab1f85eddc615559625"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-07.json",
+   "bytes": 448873,
+   "sha256": "ca14af8e5b4edb8065b1c7887a5ced9ed2b038c747c26bcde110711e2ed45896"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-08.json",
+   "bytes": 434615,
+   "sha256": "d31f3b832b326b68ec2db7af755c893606087ce281d6a7161b95d6abd317d53f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-09.json",
+   "bytes": 417048,
+   "sha256": "2efeaa7a25c43597ee474e2e564e9df132dabeb50fca79c44015a3213e70790e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-10.json",
+   "bytes": 467488,
+   "sha256": "0b24f650c2328dad4efac81dccc06102526e66e3b59ed48ec048755b706366c8"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-11.json",
+   "bytes": 397547,
+   "sha256": "a94affe9bc3c7f28baea5c42efefb094879b147ea0cd65739977c7f6a00c5a18"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2009-12.json",
+   "bytes": 558468,
+   "sha256": "8a5be80b343f1dfc0a49b7315efa8e51b51ac347961b966551032c3966d3fa56"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-01.json",
+   "bytes": 367807,
+   "sha256": "c068d6333f8809baf32457125bd6e2db0e2f8dedea89ce1faece1ceec4be262f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-02.json",
+   "bytes": 300833,
+   "sha256": "01ae60f2bdddeb99f2c815c8671bce35d29e18aa1e8319ae87d5e30f395b0fa9"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-03.json",
+   "bytes": 452230,
+   "sha256": "e88387d8bf9d80cd8cf3ce37cc1fcaec3ba95c80c6c560a2d87e80039c608a9c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-04.json",
+   "bytes": 455061,
+   "sha256": "dc4508a6e1af5e74110b5e6cd2a36d8c040cc20db9af8e49a532a683fa07c6d0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-05.json",
+   "bytes": 397413,
+   "sha256": "7da80a453b0fe3d349d23c0be5b1027130e618dd4631dc520d408c2d7a87a444"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-06.json",
+   "bytes": 540608,
+   "sha256": "cba7b9f07ef789c3bb7e866499a5d84a64ea7db6bd5742ddc517546fd9bafb3c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-07.json",
+   "bytes": 456521,
+   "sha256": "1782e64fd80a254a0100f7ef205bd14a2dd9ec33e0ba96d5f97a8c1852113992"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-08.json",
+   "bytes": 506311,
+   "sha256": "94452fbe4198bc6895b0c3261838e26968d7fb97f39bca3d98db6c7f74d7eaf1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-09.json",
+   "bytes": 501329,
+   "sha256": "c5f667d51c4aed7aa0ed643e2a21a411913a40695cafb9a2bf0e6fa4bf88c133"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-10.json",
+   "bytes": 401058,
+   "sha256": "7dc6291366ebf02b6d5607f8e3fda19b53318796d76e989270d2fec114131f49"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-11.json",
+   "bytes": 426099,
+   "sha256": "28983bc20e5502fb138b98bf0c367ba8b9dbf0171558750acad09976a50c6c91"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2010-12.json",
+   "bytes": 532023,
+   "sha256": "c39d39beb4e7c86dd320119e05659350546bae1c85b9290e8aba4bf2fba744aa"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-01.json",
+   "bytes": 364935,
+   "sha256": "6c82c6933f7f843b94be7ac21b344f59c4ada7f0fd639d5a0c9c044d2c788322"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-02.json",
+   "bytes": 350900,
+   "sha256": "681dc138d691b438655da178bf247adead7ce184247118bb05f8b6ef13132b85"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-03.json",
+   "bytes": 486830,
+   "sha256": "de0092e3d4d64fedee2e95240f4cd3751e0c18c14a248db2c032b57c38115b1f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-04.json",
+   "bytes": 464024,
+   "sha256": "31205075167d884ea2ae0c6ad95678c15c0db672b47bbd92b080cc94af3f607f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-05.json",
+   "bytes": 440892,
+   "sha256": "59a630342c0070374085c7410fa4153fb6ffc52de09d1f1fc334443b34b90d5a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-06.json",
+   "bytes": 546914,
+   "sha256": "d55b4256ad900a15cd2be23ce0527a4ea6581e62b6f1d2ee7543d6aa1b8df42c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-07.json",
+   "bytes": 564229,
+   "sha256": "25c8c71d037ac35659ac582a6283a067a47399c324a531a27236e2e88b5ee2e4"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-08.json",
+   "bytes": 496109,
+   "sha256": "dacb05ee606fb92b83560b954f85c97454f99a65e85985a3e06e863d43da8ecc"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-09.json",
+   "bytes": 505107,
+   "sha256": "bc924df70be94c9d3fb0e5aa82a41bab715cd9c2662a0aba975a39b96a42af18"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-10.json",
+   "bytes": 392981,
+   "sha256": "366b16672e609956c5cf68932fc74b9eeb84e10f6b05f47aca858ddded1ed675"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-11.json",
+   "bytes": 498772,
+   "sha256": "f2631bbebea3ead11c1e6ab1828e881dd5b83c6b7c3ab8fbe306fffd27744f1f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2011-12.json",
+   "bytes": 567964,
+   "sha256": "a75815752e9643210340871128caf9546456698f17d93a6e4c4ed7c9dc8f9a82"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-01.json",
+   "bytes": 362905,
+   "sha256": "c5b9534e604d07d56b7c563da99dad9c1cb5b99d4bcf6e07358b0b0c2f365960"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-02.json",
+   "bytes": 447373,
+   "sha256": "de36a7e81bfeb292e23539f33493f0cd219f2151255ec8c5fa6d1c7a0f70badd"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-03.json",
+   "bytes": 497034,
+   "sha256": "b299611f0fca55e8c5675cccc153eb7d017c8ea2efdc8ed063292c56f25a4331"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-04.json",
+   "bytes": 495244,
+   "sha256": "a5b51cd7f77aca68f5f400908a3fb98657bcd48d470f33dbfa71a3e11a8a22bc"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-05.json",
+   "bytes": 532032,
+   "sha256": "ee4b9080dc5defcf49023d5efd0a7dae91f5ee7ab276a3fd0d65ae186510dcd1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-06.json",
+   "bytes": 516368,
+   "sha256": "357834afb06416c7a01bbb5a38f9302627fc1e5e7a069b80b14afce52597a1ae"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-07.json",
+   "bytes": 528694,
+   "sha256": "7e68a6404b19091dc9b698117b1459fd0668efa4d1044988190af1b8c84a95d1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-08.json",
+   "bytes": 496843,
+   "sha256": "16e8b61a819a9ffc69492d061053a903054ee576214d80175f711d1ad97d5e36"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-09.json",
+   "bytes": 417896,
+   "sha256": "cb1f9ea848e57e57a15d71aa5c24b567fafe33691cdbb82bc8135d714439f4e0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-10.json",
+   "bytes": 509443,
+   "sha256": "80ec92bca5f1a8b51d4d26cb5098841b73219f0d9faeb4d1aef6f5a3f8987b9a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-11.json",
+   "bytes": 335170,
+   "sha256": "220672734e83373cab1703288d8fabadf4ebc9d6acda4c7150f06b8f59b01248"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2012-12.json",
+   "bytes": 473579,
+   "sha256": "eab38ef0707a6bafc6ad29e7bba2fbf9ab5c74df7a44e7080e4b385de624c7a5"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-01.json",
+   "bytes": 394832,
+   "sha256": "e7260cf17785c6f7827bebb7b62174653346950d2d8e64ae998331cec1cf5df6"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-02.json",
+   "bytes": 422647,
+   "sha256": "0cf95eff825b30ce82c3e97bdd8ac569ac6397078525b4e7a6fc60981ed9f613"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-03.json",
+   "bytes": 456110,
+   "sha256": "4374d995a76db15025ee5520d3df76b08922c26ad9c0a38372fd5065d97a926c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-04.json",
+   "bytes": 442178,
+   "sha256": "eeedd774b31ae6034a7f477c78f9ea4afef8c543c0df7f5786ae286c0458433d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-05.json",
+   "bytes": 455772,
+   "sha256": "34cea83c19172a42a50074b7931efac50b8b664c2bae5733240e67c068246568"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-06.json",
+   "bytes": 510865,
+   "sha256": "3a344d251d722c66c3d11ad7d95acd9d1fca8cf80eb76f7cc591ada65048ddf9"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-07.json",
+   "bytes": 529590,
+   "sha256": "c96061ac1cb734254beb220bc2f0446f9a2375c61c0d41def4cf96e8941a00f4"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-08.json",
+   "bytes": 522568,
+   "sha256": "4501be39e67d1088e3f04b2215207325170b8462b6bc028db56601dfb555bcba"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-09.json",
+   "bytes": 486885,
+   "sha256": "b25b4b094198ca2e67c79e5217751739c2c21c734d3c8a91b8ef9dda6b650bdb"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-10.json",
+   "bytes": 385004,
+   "sha256": "ccc4d791c0f8605a302661f815b518748f8e598c974f1a66d961d3de07c8dc4f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-11.json",
+   "bytes": 458349,
+   "sha256": "7ca4052b2b2c10c85c8e98f22e4d258b8d731ecd43df50d91e6d8207bc4cac3f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2013-12.json",
+   "bytes": 517021,
+   "sha256": "8a9769200b9bf7a513504c2a582cff9ab807860eb92863d66f0c832326b49890"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-01.json",
+   "bytes": 330824,
+   "sha256": "5b1a6c35da264cd4f157bdaba8520cf5b869e055052fbae4d906cac173bebc00"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-02.json",
+   "bytes": 345140,
+   "sha256": "bc7ad75a1f1424219067edacc45970ecf31c489ffc4e4aeb3f9402ef1559ef65"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-03.json",
+   "bytes": 479017,
+   "sha256": "e20cbf44a892113955aaedf5ed5115ffa7da1abb289a3a7ddf2c49af553fd4e2"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-04.json",
+   "bytes": 451608,
+   "sha256": "59165597f6110239b7694fa7dadbbd712b53af50241509a873558dd1175054e4"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-05.json",
+   "bytes": 450558,
+   "sha256": "961bb1d21f85274448165bb7d2cac8057af3c4e9e8030a5ff94ef7a02b5b4f0c"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-06.json",
+   "bytes": 488040,
+   "sha256": "7fcb775c621690015fb6804f5593181b82489c8551210021e9ea99eca26cd598"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-07.json",
+   "bytes": 559831,
+   "sha256": "0090609d17ffd8746e33abbfeef08c93a0507fa404cc7860bb84f533a99db3af"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-08.json",
+   "bytes": 518318,
+   "sha256": "11fb9ab061293a459e04d741cf7182c9ae34787edb6ac0c51c9dec9d78aef485"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-09.json",
+   "bytes": 486411,
+   "sha256": "824531a46272b7a342fc6f2bb005c905f69bc221939c84a90c304565bd50a113"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-10.json",
+   "bytes": 467633,
+   "sha256": "f2daebc6b046c50652479abca481277a564d9da6dacf851736753755c1198582"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-11.json",
+   "bytes": 374177,
+   "sha256": "0d025539a987876467235d3d688864976228a5b625a636b1466f7de6597ea88e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2014-12.json",
+   "bytes": 480553,
+   "sha256": "22210a4f9206af693d030d91612ae68b17c38ce90b14a1d52918ddeec1dcca97"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-01.json",
+   "bytes": 305167,
+   "sha256": "54e1ffe849be80d63d76b8148b40d4c4b5ad480c17f7a1d5da0d95ac42fd2fb5"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-02.json",
+   "bytes": 346435,
+   "sha256": "c91dd11b4c2f0e8501376ec6fe111f76f78e0f8ba3cc82cef43cdea7b974fc66"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-03.json",
+   "bytes": 441658,
+   "sha256": "48c3d2fc11ac5e8bc18f9eaf980cde3fe1eb2cc7cd4a7e3882f45a888053e257"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-04.json",
+   "bytes": 418510,
+   "sha256": "2d4c8cab78f3aaa7a3a8b16c24636958f4651eaeac42baf1c7da2853085f97fe"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-05.json",
+   "bytes": 387641,
+   "sha256": "c63ceafd70de74be395111ba4dac873e1d52d4349490686adef59336c2183aac"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-06.json",
+   "bytes": 464869,
+   "sha256": "b0fcd6168b7ee8a249bb262b334cabb50c27ddd099d15aa9ee28170196b4215e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-07.json",
+   "bytes": 498196,
+   "sha256": "20b5d93f3d04ea0dd7182f94db686d857a9a28e72dd91fd5b7fb5419835a46f1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-08.json",
+   "bytes": 485651,
+   "sha256": "374aac3505dc42cb6542405c4f8cfa37704020739f9ea2229c143d48b32495d3"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-09.json",
+   "bytes": 467467,
+   "sha256": "94c2c7318e12feae08d4fd4ac774092ac478ee92ea704012b7e34dfd89ddea1b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-10.json",
+   "bytes": 528592,
+   "sha256": "519d7fa402ebd6807c5dd3aa1db9e1a4eebd2248c2fc939d7a8c27cd69a1869b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-11.json",
+   "bytes": 417804,
+   "sha256": "efa7ebc4dffabf79ba108116a87a2185dfd31589ca52558484cdb20352656f67"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2015-12.json",
+   "bytes": 435117,
+   "sha256": "697b4e6398a2edcb8a3cd796947cd7a6272aa2c83fc0df0e06f94d4e8ce08b49"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-01.json",
+   "bytes": 356775,
+   "sha256": "1420955e1514d01f8162560dc22eab7c975499334d83f2350472a8a74e9ef650"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-02.json",
+   "bytes": 373472,
+   "sha256": "32a14714bd256f7e619fe28e8f9f3e31a6bfe62ea5b0a99796cd2173cfdf81e7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-03.json",
+   "bytes": 475737,
+   "sha256": "c360aea375be003df3b10b1dbe4875ca7f2450bf443cbb5d0c1af85e117af5c0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-04.json",
+   "bytes": 450477,
+   "sha256": "63bf9141884c5cd6f477ce2b58d68b569a53de1e1e4584aa4fe670ae061583ce"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-05.json",
+   "bytes": 438881,
+   "sha256": "b2b6cc8f6625451b2ede22af2aa1b7dedfd1625b195c1af7ec42cbc265358415"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-06.json",
+   "bytes": 625807,
+   "sha256": "3555eb80f8a56a760084c82969560d74d60752df160ff3cc8b58d2af92b2ab95"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-07.json",
+   "bytes": 471569,
+   "sha256": "11702520508635638cec26d4d41ddf899c748226dda89cfc5e4d48bb626842fb"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-08.json",
+   "bytes": 633401,
+   "sha256": "3d83d882144d5a3a0bef645daa3223cc7262f2a9120cb3adbf2cfbd1ac5f0498"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-09.json",
+   "bytes": 560474,
+   "sha256": "f054b49bb26d55ebd499a6c6fe9797a6719a89ccf90d9b93a1d080d925ab2c20"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-10.json",
+   "bytes": 456223,
+   "sha256": "f227bf570c238708984e19f201966b79bfb9bda9616b28440282c1288770ce28"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-11.json",
+   "bytes": 456091,
+   "sha256": "65bdc177876076d664bb20b4c5f564e9121cc644794381980ea593f34cb030f2"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2016-12.json",
+   "bytes": 698325,
+   "sha256": "82ee2c91c92c1316d41adcaa2c530449033de14631b92adbc49b6e66ec7b8d90"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-01.json",
+   "bytes": 441956,
+   "sha256": "1fa7edde0d077fcbc886ae3053a0c61abe030e2ba1beed1fbb8f422bb1aab132"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-02.json",
+   "bytes": 290606,
+   "sha256": "39d4dfd8abc5920f9c8e9b3aaa4f1efb20c6c446749a2c593b3737c0ee181ea3"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-03.json",
+   "bytes": 374409,
+   "sha256": "29ddcf8931096530e146b76669c395501aeb299b9d2eb7a77f242b7fc031f0b0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-04.json",
+   "bytes": 319087,
+   "sha256": "eb8e35ebf35b0b7dcb2ee9f4680063f522b59155daf44ca38f5b2e3e9f3265c4"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-05.json",
+   "bytes": 409460,
+   "sha256": "e9a66b5498d479bc0ef83e6b6cdb992cbea4026bd16f61f25aef95fa6b9312d8"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-06.json",
+   "bytes": 465918,
+   "sha256": "5192661eba773198b9b4d044baccb5fd83ad57fcab1d4fda4266359eb05bd477"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-07.json",
+   "bytes": 437608,
+   "sha256": "185fb1f8ee6c3f6a7e515c8894d9e6ae0b8a258feaee57ec58dbe8146911964f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-08.json",
+   "bytes": 427541,
+   "sha256": "b48d7fd12956bbceca7830bb3bedc1309a2569d5fe4a492a30f498f6b261dd1d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-09.json",
+   "bytes": 425053,
+   "sha256": "5551f44872a36d849f85a23ebd201a5b4fc74804749e0b8c2828d38fc60ed9e7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-10.json",
+   "bytes": 492562,
+   "sha256": "9b7df40c9d80a8e74ad6bbff3ae3b76358a92a9f4120eea8eac30533ef012b47"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-11.json",
+   "bytes": 409216,
+   "sha256": "cb6df948ca3e1eda5ac59694378b465cc5d34fb1133bbe6978e85dc234ea6b5b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2017-12.json",
+   "bytes": 445884,
+   "sha256": "2f7e28e3a49c823b492c9cf3b83f3ecc9fb934a4eaa9a24efd093727662fc71d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-01.json",
+   "bytes": 374599,
+   "sha256": "ed4123f7c0554c325ef43a38c5facfe7325040744f613489b868d94c99f26d12"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-02.json",
+   "bytes": 313338,
+   "sha256": "6807a184f9582e6d9704795925871a5ee86e4de5cf77acdd3b6a05532a1d9328"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-03.json",
+   "bytes": 419386,
+   "sha256": "d37919be78fabbd1e3bb9116658999477a3c8850a89e3635663346ede10b5aa7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-04.json",
+   "bytes": 403384,
+   "sha256": "654ad18583722634a1d077eb153b49b4d454389d0244d1c0a6bb35d8ff1cd04e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-05.json",
+   "bytes": 443614,
+   "sha256": "b1a0af66551aaefbb2968a4d77f1dcb2ded044c5795995f4cf5312799def81c3"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-06.json",
+   "bytes": 478210,
+   "sha256": "6aac3e78e21d98950e0cfaa72ba0aba9f45653d1b77ba65c3f2f56e0b40f8c1b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-07.json",
+   "bytes": 384890,
+   "sha256": "7b7324af9da4f826169c20310b5a2b2478f8c9f9c23e3b34fa49ec3e3283553f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-08.json",
+   "bytes": 451099,
+   "sha256": "afef0db916a1c91f5f47926b306910f3a11a0afbab7cea6e9e5f3d6d754d586a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-09.json",
+   "bytes": 410020,
+   "sha256": "19c89937127f7e9add7e7b199be5dafc56d664148fcb57154685ddb1ef60b720"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-10.json",
+   "bytes": 438534,
+   "sha256": "f83ffe1b4d7f801a27e93d046518288975aba1bcd02b001e9118c9532828dc93"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-11.json",
+   "bytes": 345489,
+   "sha256": "37327252e96538c6e05a0db9746f18935d7587c8223294af82aced1d3b3a6277"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2018-12.json",
+   "bytes": 501373,
+   "sha256": "5c85b33d5172de3221d4babcd4c21f20431f3a0e1ffdfc7ec499ff95f0895080"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-01.json",
+   "bytes": 60646,
+   "sha256": "3616a0bbdbbc0cdbed5e16fca288018adce1603eef6707b2b33caddf4ee44521"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-02.json",
+   "bytes": 375972,
+   "sha256": "6f499946417d85475cbcd18aeba99cefe6048463cfe80be05a0edba7da95210d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-03.json",
+   "bytes": 383504,
+   "sha256": "d3454148ca5eb304ce012e15b8007d780e1f683c47bee20bcfcfbaf214e23e4f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-04.json",
+   "bytes": 405780,
+   "sha256": "f0a3827c409d918d9f28b367feebb409184cbb4297a624ca18296587eb98f44e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-05.json",
+   "bytes": 382634,
+   "sha256": "9661925f62cc9a3f3412762fee43216c8494da6f7a74b4bcfdea14e4a33ba43f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-06.json",
+   "bytes": 378948,
+   "sha256": "b9028ef2f99464c08020a9e8d2d25455f75f2c4e1d4f85c25f913f3091c9ba9d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-07.json",
+   "bytes": 438983,
+   "sha256": "09027a85e3da56f183de8eb637636e3931041717980a93412a12ace726a3122e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-08.json",
+   "bytes": 432492,
+   "sha256": "2e194498d6eab32878184363986288d4e57cb7067d5cef505e775edbe815935b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-09.json",
+   "bytes": 418570,
+   "sha256": "00dccf8df0d570ca05aead2cef3258f45735c59ca8f9abae48eaf6d34f380d72"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-10.json",
+   "bytes": 405525,
+   "sha256": "21578870d8d35ef6b2dd3cca1eeaf08239bd3ec5ae679b503cb29ef7c5e406ed"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-11.json",
+   "bytes": 369177,
+   "sha256": "a565c5097a971a043f50bad14836eb73fd9a91113564560589ca99018faf4890"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2019-12.json",
+   "bytes": 345170,
+   "sha256": "c37fc5510972e758a78c453dada2d4ca53381f08899ce2e30709d87ddbdf1add"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-01.json",
+   "bytes": 354511,
+   "sha256": "40d2ab9b4bc7252ac78721bbc20e2231b929c99de3867094f7193a50ee945e9a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-02.json",
+   "bytes": 398064,
+   "sha256": "e325a69d596648725075a75307a191a8ca66768b281f88b69653f2fb78a8c131"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-03.json",
+   "bytes": 423229,
+   "sha256": "6d1bf169b216509cd16c6f06fc258db80a4ee4903cb084b8a1bda83206c91c70"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-04.json",
+   "bytes": 385867,
+   "sha256": "d7b43642c99418ed6661ff0a949cb09fbfe83ee9ae63bb770938ea6efd8308e0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-05.json",
+   "bytes": 364388,
+   "sha256": "6ab979627bdad77275d902f71dee247271b7b1092a43d52c69d748dace6e8faf"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-06.json",
+   "bytes": 428052,
+   "sha256": "df7c845eeea56a6d2dcce78ae5304fb2939897dde601fa3ae0547506c80b24e7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-07.json",
+   "bytes": 516838,
+   "sha256": "f58c8144a3daafd0d02f1df45ca2f1f17e5c2724d325f10af0bf59b503633769"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-08.json",
+   "bytes": 412351,
+   "sha256": "9cdc3c51abbf65ad4bad2977d69027445751069169495fca0aa56d2ccddd0202"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-09.json",
+   "bytes": 464918,
+   "sha256": "3b2aa2e10876c78e0ea9a5ad4c3582ecd866d84dcd6e92ec8c70aedd5a8700fa"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-10.json",
+   "bytes": 453953,
+   "sha256": "21fc6d2c140ac82bc0a0f19d719e6270d9ce307c3af5c9297b174a7b538e6a63"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-11.json",
+   "bytes": 431677,
+   "sha256": "5e61c6cda9918b7645544399d5248f7d8fad1a6cb4776270b181c43e79801e57"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2020-12.json",
+   "bytes": 499403,
+   "sha256": "8a50fd41ad422203e479347bff38a3439150a3fbabb1692efe8c7311cf0ab694"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-01.json",
+   "bytes": 365328,
+   "sha256": "0af0320ebb17ef2242d5f1a8866da5f3459be107a143d7c2bd16afae6e319d7a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-02.json",
+   "bytes": 383750,
+   "sha256": "5f1ef268b6f627698969a4d9fa436f582646e6e87e1c85b76b6f392a05c40dfa"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-03.json",
+   "bytes": 431989,
+   "sha256": "a33539050c6e16e11dbcc65bedf33484c8ed8808a2cdde119cfca3e3528716e1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-04.json",
+   "bytes": 379577,
+   "sha256": "4d27c02d6b368ce1e05e6b7f2f4d9f5e4e74d42c6eeebd2cd2202627bd4fcca1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-05.json",
+   "bytes": 345229,
+   "sha256": "084714da87e269690595e37c1e447868298d143e2f107cd9596985c57fb5b2da"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-06.json",
+   "bytes": 469280,
+   "sha256": "3c0e88bfed4ca9f99ce7f4b3ad0f768c495c3aaadf461b9c3a8ef0a1b11d6cee"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-07.json",
+   "bytes": 411539,
+   "sha256": "bcb69e0d3a5ff57cabb5a6a8a94655f17d409b7d21b7c0934c390932c07da4c1"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-08.json",
+   "bytes": 423820,
+   "sha256": "e65b750a0ff29f0eacc32961caf8c1265d43eb9858844d4da34ede05d8b3ad73"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-09.json",
+   "bytes": 407232,
+   "sha256": "3f2a3e29ae5ca11361ff8bf7927fc2805cfbc156bf6172f5e7a433f40f46dfeb"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-10.json",
+   "bytes": 366404,
+   "sha256": "86cd7f1aded9660b592dea9dfd44acb1e12159d6067ae2699e6b8c86e7e0fa7a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-11.json",
+   "bytes": 406508,
+   "sha256": "a3d820f761fa3e69850529323b5a36705c8faed3ef0c115bea3467e04c174d11"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2021-12.json",
+   "bytes": 476575,
+   "sha256": "49a3ef7aadb27884c29c81e9c0cb5a65b13d630ae0897d9116f30bb49f10b72e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-01.json",
+   "bytes": 373729,
+   "sha256": "8fa2edbe2b36225aa8e91a83f19b133cc2219ce73e8a6e8d55527feb851c5c89"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-02.json",
+   "bytes": 364457,
+   "sha256": "311dc09845aa39cccb21f0bc5b0ef4c58b7646c0fcee7851d8b6698e87f087ec"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-03.json",
+   "bytes": 423855,
+   "sha256": "acd36c43480064cad1e99f8becc57c08f28bd0f1538445bff8adecf7db132ff0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-04.json",
+   "bytes": 361186,
+   "sha256": "c8f4065aac5572e7278b499f466c51c42e6350656c19183d7b90a4e7d2872e8e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-05.json",
+   "bytes": 397517,
+   "sha256": "2db6bb1f1aefc4ad5e7d1e283ae23c2065cf425b3b747d32410e5a2988b6bfed"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-06.json",
+   "bytes": 406109,
+   "sha256": "5dc48f8630093d7e398ac7f6d4bda42d4348531a681e50665e4d557270d616dc"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-07.json",
+   "bytes": 335509,
+   "sha256": "950586480d251dcaf544acd8c0a620c3212b5d12b4a39c328ea03620054f0599"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-08.json",
+   "bytes": 414915,
+   "sha256": "d0b0bbb4cdd4933219e493a304feeffe95fca56c78a35fe0c5d5203e911438cb"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-09.json",
+   "bytes": 442010,
+   "sha256": "1e1e6168eb64bd8e9b4bd18937ee6f34db114d23b1bcb4e9bf5506eda88747c2"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-10.json",
+   "bytes": 333961,
+   "sha256": "f67441fe3679fc00116991af3d4a0cb8a67a3431051fedaae67a6628610a4b06"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-11.json",
+   "bytes": 405824,
+   "sha256": "07342fad8117538058394385f4404123bfb82de142aa75fc89182ca81d8c488f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2022-12.json",
+   "bytes": 495690,
+   "sha256": "60ab4e4e59d6563eba1df8f53e0f76ab9ca8aa52c9ff396e429291d9b3f08d1a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-01.json",
+   "bytes": 352708,
+   "sha256": "a4cb99ba6c7c6909b37e6b7247377754a4fed8bb13298f7f5e6e117af29fbe8a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-02.json",
+   "bytes": 341733,
+   "sha256": "6a34ca57c5dee3f7cd3b787fd1aa3c7e7d32e489364386895656841dbba7c491"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-03.json",
+   "bytes": 436080,
+   "sha256": "bfa6e1e426f8ac3070854db4864a26d6a92e47e081fc4e6643356f9331abafa9"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-04.json",
+   "bytes": 348759,
+   "sha256": "35962e42a784ee0d7cb60627de56c273ffa94c75414e2aa38e583f6088953e92"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-05.json",
+   "bytes": 355135,
+   "sha256": "52aff47cfeb594b84ff6ffc77ef7cdaae7ccb00f87ef0da49f9312ec6b546734"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-06.json",
+   "bytes": 419647,
+   "sha256": "a884d748934b7edd249bde82de3560ba6ee5ba86421dc67dbde522a420275d85"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-07.json",
+   "bytes": 368955,
+   "sha256": "dded5cff4f81ec3916b1ee0072b4dce3a8a3735b4a4863d842d72162fa8f3902"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-08.json",
+   "bytes": 431807,
+   "sha256": "2fdc99a48b3f6c65b7c9ea0235e41bcb495074f1d51d8c3d522b1e9271b59a88"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-09.json",
+   "bytes": 334078,
+   "sha256": "1e62342e8b276b97836aecff05c51d322577661752b9e20db40ed722e4e6c10e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-10.json",
+   "bytes": 333572,
+   "sha256": "591a275e7ea883a7211d8392a9ceb570b27caad7bee3bf4cb98166de48f4bbe2"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-11.json",
+   "bytes": 383824,
+   "sha256": "ef36d1098faa3a1e0840b266739063afc287b9018f27e93f040ffb4327e26a5b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2023-12.json",
+   "bytes": 392717,
+   "sha256": "0bb2f643ef0e1747794d59dfadea2c210d30066d274ff37604877de4781a1c5e"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-01.json",
+   "bytes": 363209,
+   "sha256": "0b8c557ce6ee9b8d355dad1f2a29ccc5e78aed9eb92f6145070c0f72e832fdd4"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-02.json",
+   "bytes": 310709,
+   "sha256": "9d4f6db4c382d57ce03040490d47d955406760071371199601bc6a62e8e23dbf"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-03.json",
+   "bytes": 367219,
+   "sha256": "cacd66ef37194ae264116a4f9499104bf67154bd7ac40693f55de200c5bb315b"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-04.json",
+   "bytes": 471966,
+   "sha256": "3c0f72e94ac1a0b5e63ebb35dc331c192d61c44bfe63e214b3d94495a4637002"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-05.json",
+   "bytes": 470513,
+   "sha256": "cacdd1026b9383d4112b4cbdfe1e31a555e51953db19c85b508ecbf1ea877208"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-06.json",
+   "bytes": 359555,
+   "sha256": "d01a0c54a3c4650eb217d652babec05f25e2d6ea68a382939d81436f797bc774"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-07.json",
+   "bytes": 379774,
+   "sha256": "0b97b7e3cd9ebc4c8708b33aa7534e3e875b0c79732984ae9e0aa6672b831832"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-08.json",
+   "bytes": 425088,
+   "sha256": "e4f20fcf1ecb15f48083e4e7aee481d3cfc4894771721e17973c86258ab7d7ee"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-09.json",
+   "bytes": 391455,
+   "sha256": "a1eae6c061fd33abcaf239286afeea95fa6e11b7abd114804c77972b273e7cb9"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-10.json",
+   "bytes": 422178,
+   "sha256": "17b057c0f1db5f325af13c3f9c24026526624114cbdc4f8952af53988923bab7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-11.json",
+   "bytes": 329129,
+   "sha256": "a466b22d6cfb4940189a08eccf62fe65235da8dd58310cac20856d4d5d45d062"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2024-12.json",
+   "bytes": 588548,
+   "sha256": "d2b6a91da3104858100476601696dd5be43a39bb9162de7a9f011e9c814596fb"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-01.json",
+   "bytes": 419484,
+   "sha256": "11d44eaad91f54d8c262d3b00120dfb48c1f395e40cd004ec06eef0c67cfa372"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-02.json",
+   "bytes": 202310,
+   "sha256": "d0638a75d7dff943bce005277ee688383a53c5aba96bb951de5524eba5fa9654"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-03.json",
+   "bytes": 264859,
+   "sha256": "17a8b4bbfdc0d5157f34ebdbd5e135456721a6e45ca4296b8acc75817587fe04"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-04.json",
+   "bytes": 202378,
+   "sha256": "701b0435cb21435221c325f66ab9321ed55766120d6a939ab1e097b9be72978f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-05.json",
+   "bytes": 323723,
+   "sha256": "911f160ba5b436a949a2ca638608e18fb716c913d4bd11b7c8307a276e286645"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-06.json",
+   "bytes": 308994,
+   "sha256": "54544c7a7aab9b57e8b27b4dd059bf7563a5f9f4fab757dacd409edb05d17223"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-07.json",
+   "bytes": 455072,
+   "sha256": "e250f020db41b3c2b25a14b60aac7fa239707df26e94a2b1910968740711a1f6"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-08.json",
+   "bytes": 326560,
+   "sha256": "b8dfffb1a781bdeb8e95296e3ddb7e01caf428c690ee84583883290ab7d4dfdb"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-09.json",
+   "bytes": 344794,
+   "sha256": "2b1a259a06f3897d6c4e8d45ebc074b415c5575abebcaed48703df0761fdb696"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-10.json",
+   "bytes": 141686,
+   "sha256": "21c20efd3a57e4af78cb82a009e76f69ebd0f5b394f7910b8c72cf33938bdf1d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-11.json",
+   "bytes": 242410,
+   "sha256": "c86a9ca3bed255cc8d4aa732c1188a4116c599543657028e0985a798e8c9f303"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2025-12.json",
+   "bytes": 345054,
+   "sha256": "8517d5d1279b4923698d8cb07b84ce7953e32dd967851e55c2ea61fc84d6651f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-01.json",
+   "bytes": 333866,
+   "sha256": "e642968803639aa5e7d0483fa4a3fb6cc86397ad93916e76eede6e17edb546a7"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-02.json",
+   "bytes": 280850,
+   "sha256": "cc5f4d1fa9ee869fef7589544a6b7b154d97e4fbf835dae5e2985e4d730d907d"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-03.json",
+   "bytes": 292869,
+   "sha256": "69c94f2c6c975563730b9fe032d15d008b4231eebafc10abb88e5d7593fecf1f"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-04.json",
+   "bytes": 371382,
+   "sha256": "dfac43331305c7d4c7d7357e6e224578bf0f47ad3865a1cfebc4e44a7086def2"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-05.json",
+   "bytes": 375433,
+   "sha256": "c329b4ef5afafb09401dec8ae6e289ebb8c01293ee2c2be34f8b187389019770"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-06.json",
+   "bytes": 493683,
+   "sha256": "46ce746a4ca87ab4c238e84dd2bbd66faa5a497cb8c37a567e1975c1ba76d4c8"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-07.json",
+   "bytes": 433836,
+   "sha256": "b3b61cdb9e2080cc1336eacf3fd5713d88d9b3b50bab074c25f18db9d735f29a"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-08.json",
+   "bytes": 404489,
+   "sha256": "dcb2b4d62b8a2b32edee4692bd9518c43c0b9687782a1651ef0b78c6dc66babd"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-09.json",
+   "bytes": 313114,
+   "sha256": "3c1c63280d232f69eafc81d8bacb65403b45f9ffdd7a448a9e679c127f6907c0"
+  },
+  {
+   "path": "federal-register-obligations/fr-rules-2026-10.json",
+   "bytes": 346146,
+   "sha256": "51d75ec2d9e5e9aa9c417ff42f4f07780e13833126935011880c822626048e29"
+  },
+  {
+   "path": "federal-register-obligations/govinfo-public-domain-notice.html",
+   "bytes": 64169,
+   "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c"
+  },
+  {
+   "path": "federal-register-obligations/manifest.json",
+   "bytes": 322287,
+   "sha256": "dc56661d2cb8b287ad5c09d354f1fdfa51e0e89b806f0506c72ed9de03aecf4e"
+  }
+ ]
+}

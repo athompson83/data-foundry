@@ -1,0 +1,211 @@
+{
+ "checked_on": "2026-11-29",
+ "method": "20 ENCODE cell-line biosample types that cite a Cellosaurus accession, drawn by cell_measure.py (seed 20261129); the ENCODE term name was read against the Cellosaurus name and synonyms of the cited accession.",
+ "checked": 20,
+ "accession_resolves": 20,
+ "same_cell_line": 20,
+ "name_identical": 12,
+ "name_is_a_listed_synonym_or_differs_only_in_punctuation": 8,
+ "note": "All 20 name the same line. 12 names are identical; the other 8 are a listed synonym or differ only in punctuation or case (iPS-11b for 11b, S3 for Schneider 3, MG63 for MG-63, UCH-1 for U-CH1, OCI-LY1 for OCI-Ly1).",
+ "pairs": [
+  {
+   "cellosaurus_accession": "CVCL_8988",
+   "cellosaurus_name": "11b",
+   "cellosaurus_synonyms": [
+    "iPS-11b",
+    "hiPS-11b",
+    "hiPS 11b",
+    "iPS11b"
+   ],
+   "encode_term_id": "EFO:0007100",
+   "encode_term_name": "iPS-11b"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Z233",
+   "cellosaurus_name": "Schneider 3",
+   "cellosaurus_synonyms": [
+    "S3",
+    "S-3",
+    "SL-3",
+    "SL3",
+    "Schneider's line 3",
+    "Schneider line 3"
+   ],
+   "encode_term_id": "EFO:0005838",
+   "encode_term_name": "S3"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1619",
+   "cellosaurus_name": "OCI-AML-2",
+   "cellosaurus_synonyms": [
+    "OCI/AML-2",
+    "OCIAML-2",
+    "OCI-AML2",
+    "OCI/AML2",
+    "OCI AML2",
+    "OCIAML2"
+   ],
+   "encode_term_id": "EFO:0006706",
+   "encode_term_name": "OCI-AML2"
+  },
+  {
+   "cellosaurus_accession": "CVCL_IY73",
+   "cellosaurus_name": "OSC",
+   "cellosaurus_synonyms": [
+    "Ovarian Somatic Cells"
+   ],
+   "encode_term_id": "EFO:0005834",
+   "encode_term_name": "OSC"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Z744",
+   "cellosaurus_name": "ML-DmD21",
+   "cellosaurus_synonyms": [
+    "D21"
+   ],
+   "encode_term_id": "EFO:0005829",
+   "encode_term_name": "ML-DmD21"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Q877",
+   "cellosaurus_name": "HG02678",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "EFO:0010846",
+   "encode_term_name": "HG02678"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Y482",
+   "cellosaurus_name": "46C",
+   "cellosaurus_synonyms": [
+    "ES-46C",
+    "ES46C",
+    "46C ES"
+   ],
+   "encode_term_id": "EFO:0005484",
+   "encode_term_name": "46C"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Z795",
+   "cellosaurus_name": "GM2",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "EFO:0005747",
+   "encode_term_name": "GM2"
+  },
+  {
+   "cellosaurus_accession": "CVCL_2537",
+   "cellosaurus_name": "K1",
+   "cellosaurus_synonyms": [
+    "K-1"
+   ],
+   "encode_term_id": "CLO:0007052",
+   "encode_term_name": "K1"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1176",
+   "cellosaurus_name": "DMS 273",
+   "cellosaurus_synonyms": [
+    "DMS-273",
+    "DMS273",
+    "Darmouth Medical School 273"
+   ],
+   "encode_term_id": "CLO:0002797",
+   "encode_term_name": "DMS 273"
+  },
+  {
+   "cellosaurus_accession": "CVCL_Q948",
+   "cellosaurus_name": "HG02852",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "EFO:0010851",
+   "encode_term_name": "HG02852"
+  },
+  {
+   "cellosaurus_accession": "CVCL_P335",
+   "cellosaurus_name": "GM19397",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "CLO:0026782",
+   "encode_term_name": "GM19397"
+  },
+  {
+   "cellosaurus_accession": "CVCL_0426",
+   "cellosaurus_name": "MG-63",
+   "cellosaurus_synonyms": [
+    "M-G63",
+    "MG63"
+   ],
+   "encode_term_id": "EFO:0002234",
+   "encode_term_name": "MG63"
+  },
+  {
+   "cellosaurus_accession": "CVCL_4988",
+   "cellosaurus_name": "U-CH1",
+   "cellosaurus_synonyms": [
+    "UCH-1",
+    "UCH1"
+   ],
+   "encode_term_id": "EFO:0004389",
+   "encode_term_name": "UCH-1"
+  },
+  {
+   "cellosaurus_accession": "CVCL_P545",
+   "cellosaurus_name": "GM19204",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "CLO:0027216",
+   "encode_term_name": "GM19204"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1380",
+   "cellosaurus_name": "Loucy",
+   "cellosaurus_synonyms": [
+    "LOUCY"
+   ],
+   "encode_term_id": "EFO:0007112",
+   "encode_term_name": "Loucy"
+  },
+  {
+   "cellosaurus_accession": "CVCL_8998",
+   "cellosaurus_name": "27e",
+   "cellosaurus_synonyms": [
+    "iPS-27e",
+    "hiPS 27e",
+    "hiPS-27e",
+    "27e-ALS",
+    "SOD1-27e",
+    "HVRDi008-A"
+   ],
+   "encode_term_id": "EFO:0007110",
+   "encode_term_name": "iPS-27e"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1067",
+   "cellosaurus_name": "ACHN",
+   "cellosaurus_synonyms": [],
+   "encode_term_id": "EFO:0002108",
+   "encode_term_name": "ACHN"
+  },
+  {
+   "cellosaurus_accession": "CVCL_8996",
+   "cellosaurus_name": "20b",
+   "cellosaurus_synonyms": [
+    "iPS-20b",
+    "hiPS-20b",
+    "hiPS 20b"
+   ],
+   "encode_term_id": "EFO:0007108",
+   "encode_term_name": "iPS-20b"
+  },
+  {
+   "cellosaurus_accession": "CVCL_1879",
+   "cellosaurus_name": "OCI-Ly1",
+   "cellosaurus_synonyms": [
+    "OCI-LY1",
+    "OCI-ly1",
+    "OCI-LY-1",
+    "OCI-Ly-1",
+    "Oci-Ly-1",
+    "OCI-Ly 1"
+   ],
+   "encode_term_id": "EFO:0005907",
+   "encode_term_name": "OCI-LY1"
+  }
+ ]
+}

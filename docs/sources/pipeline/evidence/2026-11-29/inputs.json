@@ -1,0 +1,33 @@
+{
+ "archive": {
+  "bucket": "data-foundry-raw-artifacts",
+  "key": "research/pipeline/snapshots/ca-tc-vehicle-recalls-database/2026-11-29/snapshot.tar.gz",
+  "bytes": 8771373,
+  "sha256": "ca4f0034c6478915d6c12d728b738b82e9eda67e30ed6e47927f77f8d72a80be"
+ },
+ "note": "Transport Canada Vehicle Recalls Database full file, its Open Government Portal package metadata and the Open Government Licence - Canada page, as fetched on 2026-11-29 by the Archive source snapshot workflow (run 46269817051, job 141367974138, from main at cbc40ed). The workflow read the object back from R2 and matched its SHA-256. The scout session has no R2 credentials: it downloaded the same three URLs between 14:25Z and 14:40Z and each file's SHA-256 equals the one in the workflow log, so the committed result was produced from the same bytes. The other snapshots archived the same day (federal-register-obligations, fda-device-510k-pma-clearances, drug-cost-cms-nadac) are listed in research-2026-11-29.md; this round replays only this source.",
+ "replay": [
+  [
+   "scripts/tc_vrdb_assess.py",
+   "results/tc_vrdb_assess.txt"
+  ]
+ ],
+ "acquisition_only": [],
+ "files": [
+  {
+   "path": "ca-tc-vehicle-recalls-database/vrdb_full_monthly.csv",
+   "bytes": 204132096,
+   "sha256": "9d5fe13c4ca9425671739b966db16e52139ffd3d80f3c27a2f66e94d58e8fa47"
+  },
+  {
+   "path": "ca-tc-vehicle-recalls-database/vrdb.package.json",
+   "bytes": 10837,
+   "sha256": "ff1c013944f32a93ff121ae42fd906e86e069240369a40c657c7341fa9caccb4"
+  },
+  {
+   "path": "ca-tc-vehicle-recalls-database/open-government-licence-canada.html",
+   "bytes": 23088,
+   "sha256": "e62c3211e4bdc94fa4b6ca6bf541749c18b468c994ccae55e32603fafe7204cd"
+  }
+ ]
+}

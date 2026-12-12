@@ -1,0 +1,769 @@
+{
+ "run_date": "2026-12-03",
+ "method": "All matched pairs from strike_measure.json read by hand: is it the same strike event (operator, aircraft type and phase consistent)?",
+ "registration_mark_and_date": {
+  "checked": 2,
+  "correct": 2,
+  "pairs": [
+   {
+    "cadors_aerodrome": "CYYZ",
+    "cadors_location": "Lester B. Pearson International Airport (CYYZ)",
+    "cadors_make_model": "GULFSTREAM - ISRAEL GULFSTREAM 200",
+    "cadors_number": "2011O2100",
+    "cadors_phase": "Landing",
+    "date": "2011-07-27",
+    "faa_aircraft": "GULFSTREAM G200 ",
+    "faa_airport": "CYYZ",
+    "faa_airport_name": "TORONTO/LESTER B. PEARSON INTL",
+    "faa_index_nr": "723286",
+    "faa_phase": "Landing Roll",
+    "faa_species": "Unknown bird",
+    "registration_mark": "N217BA",
+    "same_strike": true,
+    "note": "Same airport, same day, same registration mark; CADORS make/model equals the FAA aircraft type; phases agree (landing / landing roll, takeoff / take-off run)."
+   },
+   {
+    "cadors_aerodrome": "CYVR",
+    "cadors_location": "Vancouver International Airport (CYVR)",
+    "cadors_make_model": "AIRBUS A319 112",
+    "cadors_number": "2012P1237",
+    "cadors_phase": "Takeoff",
+    "date": "2012-08-06",
+    "faa_aircraft": "A-319",
+    "faa_airport": "CYVR",
+    "faa_airport_name": "VANCOUVER INTL",
+    "faa_index_nr": "735593",
+    "faa_phase": "Take-off Run",
+    "faa_species": "Hawks",
+    "registration_mark": "N823AW",
+    "same_strike": true,
+    "note": "Same airport, same day, same registration mark; CADORS make/model equals the FAA aircraft type; phases agree (landing / landing roll, takeoff / take-off run)."
+   }
+  ]
+ },
+ "icao_location_and_date": {
+  "checked": 19,
+  "correct": 5,
+  "pairs": [
+   {
+    "airport": "CYYZ",
+    "cadors_aircraft": [],
+    "cadors_events": [
+     "Aerodrome - operations",
+     "Aerodrome - runway or taxiway surface condition",
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike",
+     "Other operational incident"
+    ],
+    "cadors_number": "2001O1092",
+    "cadors_operator": [],
+    "cadors_phase": [],
+    "date": "2001-09-22",
+    "faa_aircraft": "B-737-200",
+    "faa_index_nr": "646372",
+    "faa_operator": "UNITED AIRLINES",
+    "faa_phase": "Approach",
+    "same_strike": false,
+    "note": "CADORS lists no aircraft for this occurrence: cannot be confirmed."
+   },
+   {
+    "airport": "CYVR",
+    "cadors_aircraft": [],
+    "cadors_events": [
+     "Aerodrome - runway or taxiway surface condition",
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike"
+    ],
+    "cadors_number": "2001P0208",
+    "cadors_operator": [],
+    "cadors_phase": [],
+    "date": "2001-03-30",
+    "faa_aircraft": "MD-83",
+    "faa_index_nr": "648630",
+    "faa_operator": "AMERICAN AIRLINES",
+    "faa_phase": "Approach",
+    "same_strike": false,
+    "note": "CADORS lists no aircraft for this occurrence: cannot be confirmed."
+   },
+   {
+    "airport": "CYVR",
+    "cadors_aircraft": [
+     "BEECH 1900C",
+     "BOEING 747 433"
+    ],
+    "cadors_events": [
+     "Bird strike"
+    ],
+    "cadors_number": "2002P1032",
+    "cadors_operator": [
+     "CENTRAL MOUNTAIN AIR LTD. (3999)",
+     "CATHAY PACIFIC AIRWAYS LIMITED (4352)"
+    ],
+    "cadors_phase": [
+     "Landing",
+     "Takeoff"
+    ],
+    "date": "2002-09-04",
+    "faa_aircraft": "A-319",
+    "faa_index_nr": "658705",
+    "faa_operator": "UNITED AIRLINES",
+    "faa_phase": "Approach",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYVR",
+    "cadors_aircraft": [
+     "AIRBUS A320 214",
+     "BOEING 737 201",
+     ""
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike",
+     "FOD (foreign object debris)",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2004P1543",
+    "cadors_operator": [
+     "UNITED AIR LINES, INC. (422)",
+     "ZIP AIR INC. (11984)",
+     "AIR CANADA JAZZ (5002)"
+    ],
+    "cadors_phase": [
+     "Approach",
+     "Approach",
+     "Landing"
+    ],
+    "date": "2004-08-16",
+    "faa_aircraft": "B-737-800",
+    "faa_index_nr": "663810",
+    "faa_operator": "CONTINENTAL AIRLINES",
+    "faa_phase": "Take-off Run",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYVR",
+    "cadors_aircraft": [
+     "CANADAIR RJ 700 REGIONAL JET",
+     "AIRBUS A321 211"
+    ],
+    "cadors_events": [
+     "Bird strike"
+    ],
+    "cadors_number": "2004P1556",
+    "cadors_operator": [
+     "SKYWEST AIRLINES, INC (8741)",
+     "AIR CANADA (5262)"
+    ],
+    "cadors_phase": [
+     "Landing",
+     "Landing"
+    ],
+    "date": "2004-08-16",
+    "faa_aircraft": "B-737-800",
+    "faa_index_nr": "663810",
+    "faa_operator": "CONTINENTAL AIRLINES",
+    "faa_phase": "Take-off Run",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYVR",
+    "cadors_aircraft": [
+     "AIRBUS A320 214",
+     "BOEING 737 201",
+     ""
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike",
+     "FOD (foreign object debris)",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2004P1543",
+    "cadors_operator": [
+     "UNITED AIR LINES, INC. (422)",
+     "ZIP AIR INC. (11984)",
+     "AIR CANADA JAZZ (5002)"
+    ],
+    "cadors_phase": [
+     "Approach",
+     "Approach",
+     "Landing"
+    ],
+    "date": "2004-08-16",
+    "faa_aircraft": "CRJ100/200",
+    "faa_index_nr": "665836",
+    "faa_operator": "SKYWEST AIRLINES",
+    "faa_phase": "Landing Roll",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYVR",
+    "cadors_aircraft": [
+     "CANADAIR RJ 700 REGIONAL JET",
+     "AIRBUS A321 211"
+    ],
+    "cadors_events": [
+     "Bird strike"
+    ],
+    "cadors_number": "2004P1556",
+    "cadors_operator": [
+     "SKYWEST AIRLINES, INC (8741)",
+     "AIR CANADA (5262)"
+    ],
+    "cadors_phase": [
+     "Landing",
+     "Landing"
+    ],
+    "date": "2004-08-16",
+    "faa_aircraft": "CRJ100/200",
+    "faa_index_nr": "665836",
+    "faa_operator": "SKYWEST AIRLINES",
+    "faa_phase": "Landing Roll",
+    "same_strike": true,
+    "note": "SkyWest on both sides; CADORS says CRJ700, FAA CRJ100/200: same operator and airport and day, type series differs. Counted."
+   },
+   {
+    "airport": "CYYZ",
+    "cadors_aircraft": [],
+    "cadors_events": [
+     "Aerodrome - runway or taxiway surface condition",
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike"
+    ],
+    "cadors_number": "2009O1156",
+    "cadors_operator": [],
+    "cadors_phase": [],
+    "date": "2009-06-16",
+    "faa_aircraft": "DC-10-10",
+    "faa_index_nr": "702257",
+    "faa_operator": "FEDEX EXPRESS",
+    "faa_phase": "Approach",
+    "same_strike": false,
+    "note": "CADORS lists no aircraft for this occurrence: cannot be confirmed."
+   },
+   {
+    "airport": "CYYZ",
+    "cadors_aircraft": [
+     "BOEING 737 700",
+     "CANADAIR RJ 700 REGIONAL JET"
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2011O1883",
+    "cadors_operator": [
+     "WESTJET (8893)",
+     "AMERICAN EAGLE AIRLINES, INC. (4529)"
+    ],
+    "cadors_phase": [
+     "Landing",
+     "Landing"
+    ],
+    "date": "2011-07-13",
+    "faa_aircraft": "GULFSTREAM IV ",
+    "faa_index_nr": "722393",
+    "faa_operator": "BUSINESS",
+    "faa_phase": "Take-off Run",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYYZ",
+    "cadors_aircraft": [
+     "EMBRAER ERJ 190 100 IGW",
+     "EMBRAER ERJ 170 200 SU"
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2011O1879",
+    "cadors_operator": [
+     "AIR CANADA (5262)",
+     "AIR CANADA (5262)"
+    ],
+    "cadors_phase": [
+     "Takeoff",
+     "Approach"
+    ],
+    "date": "2011-07-13",
+    "faa_aircraft": "GULFSTREAM IV ",
+    "faa_index_nr": "722393",
+    "faa_operator": "BUSINESS",
+    "faa_phase": "Take-off Run",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYYZ",
+    "cadors_aircraft": [
+     "AIRBUS A330-200",
+     "EMBRAER E135"
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2011O1984",
+    "cadors_operator": [
+     "KONINKLIJKE LUCHTVAARTMAATSCHAPPIJ N.V.  (K.L.M. ROYAL DUTCH AIRLINES) (358)",
+     "AMERICAN EAGLE AIRLINES, INC. (4529)"
+    ],
+    "cadors_phase": [
+     "Landing",
+     "Approach"
+    ],
+    "date": "2011-07-19",
+    "faa_aircraft": "EMB-170",
+    "faa_index_nr": "723167",
+    "faa_operator": "REPUBLIC AIRLINES",
+    "faa_phase": "Take-off Run",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYYZ",
+    "cadors_aircraft": [
+     "BOEING 737 700",
+     "BOMBARDIER CL600 2C10 (RJ700)"
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2011O2099",
+    "cadors_operator": [
+     "WESTJET (8893)",
+     "AMERICAN EAGLE AIRLINES, INC. (4529)"
+    ],
+    "cadors_phase": [
+     "Landing",
+     "Landing"
+    ],
+    "date": "2011-07-27",
+    "faa_aircraft": "GULFSTREAM G200 ",
+    "faa_index_nr": "723286",
+    "faa_operator": "BUSINESS",
+    "faa_phase": "Landing Roll",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYYZ",
+    "cadors_aircraft": [
+     "GULFSTREAM - ISRAEL GULFSTREAM 200",
+     "BOMBARDIER CL600 2B19 (RJ100)"
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2011O2100",
+    "cadors_operator": [
+     "",
+     "PINNACLE AIRLINES, INC. (10377)"
+    ],
+    "cadors_phase": [
+     "Landing",
+     "Landing"
+    ],
+    "date": "2011-07-27",
+    "faa_aircraft": "GULFSTREAM G200 ",
+    "faa_index_nr": "723286",
+    "faa_operator": "BUSINESS",
+    "faa_phase": "Landing Roll",
+    "same_strike": true,
+    "note": "Gulfstream 200 on both sides (registration-confirmed in the declared join)."
+   },
+   {
+    "airport": "CYVR",
+    "cadors_aircraft": [
+     "CANADAIR RJ 700 REGIONAL JET",
+     "BOEING 737 800"
+    ],
+    "cadors_events": [
+     "ATM - other",
+     "Bird strike",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2011P1249",
+    "cadors_operator": [
+     "SKYWEST AIRLINES, INC (8741)",
+     "AMERICAN AIRLINES, INC. (5412)"
+    ],
+    "cadors_phase": [
+     "Landing",
+     "Approach"
+    ],
+    "date": "2011-08-06",
+    "faa_aircraft": "CRJ700",
+    "faa_index_nr": "723994",
+    "faa_operator": "SKYWEST AIRLINES",
+    "faa_phase": "Landing Roll",
+    "same_strike": true,
+    "note": "SkyWest CRJ700 on both sides."
+   },
+   {
+    "airport": "CYHZ",
+    "cadors_aircraft": [
+     "EMBRAER E135",
+     "EMBRAER EMB-170"
+    ],
+    "cadors_events": [
+     "Bird strike",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2011A0866",
+    "cadors_operator": [
+     "AMERICAN EAGLE AIRLINES, INC. (4529)",
+     "AIR CANADA (5262)"
+    ],
+    "cadors_phase": [
+     "Approach",
+     "Landing"
+    ],
+    "date": "2011-09-18",
+    "faa_aircraft": "UNKNOWN",
+    "faa_index_nr": "725933",
+    "faa_operator": "AMERICAN EAGLE AIRLINES",
+    "faa_phase": "Approach",
+    "same_strike": true,
+    "note": "American Eagle on both sides (FAA type unknown; CADORS E135)."
+   },
+   {
+    "airport": "CYVR",
+    "cadors_aircraft": [
+     "AIRBUS A319 112",
+     "LEARJET 45"
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike",
+     "Missed approach/Go-around"
+    ],
+    "cadors_number": "2012P1237",
+    "cadors_operator": [
+     "US AIRWAYS (1228)",
+     "LONDON AIR SERVICES LIMITED (11665)"
+    ],
+    "cadors_phase": [
+     "Takeoff",
+     "Approach"
+    ],
+    "date": "2012-08-06",
+    "faa_aircraft": "A-319",
+    "faa_index_nr": "735593",
+    "faa_operator": "US AIRWAYS",
+    "faa_phase": "Take-off Run",
+    "same_strike": true,
+    "note": "US Airways A319 on both sides (registration-confirmed)."
+   },
+   {
+    "airport": "CYYZ",
+    "cadors_aircraft": [
+     "BOEING 737-6CT"
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird strike"
+    ],
+    "cadors_number": "2017O1639",
+    "cadors_operator": [
+     "WESTJET (8893)"
+    ],
+    "cadors_phase": [
+     "Approach"
+    ],
+    "date": "2017-06-24",
+    "faa_aircraft": "A-319",
+    "faa_index_nr": "787885",
+    "faa_operator": "AMERICAN AIRLINES",
+    "faa_phase": "Take-off Run",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYYZ",
+    "cadors_aircraft": [
+     "BOEING 737 700",
+     "AIRBUS A320"
+    ],
+    "cadors_events": [
+     "Aerodrome, runway or taxiway shutdown",
+     "Bird presence"
+    ],
+    "cadors_number": "2016O2699",
+    "cadors_operator": [
+     "WESTJET (8893)",
+     "AIR CANADA (5262)"
+    ],
+    "cadors_phase": [
+     "Approach",
+     "Approach"
+    ],
+    "date": "2016-10-04",
+    "faa_aircraft": "EMB-190",
+    "faa_index_nr": "790054",
+    "faa_operator": "AIR CANADA",
+    "faa_phase": "Approach",
+    "same_strike": false,
+    "note": "Operators and aircraft differ: a different strike at the same aerodrome on the same day."
+   },
+   {
+    "airport": "CYMX",
+    "cadors_aircraft": [],
+    "cadors_events": [
+     "Aerodrome - runway or taxiway surface condition",
+     "Bird strike"
+    ],
+    "cadors_number": "2005Q0744",
+    "cadors_operator": [],
+    "cadors_phase": [],
+    "date": "2005-06-01",
+    "faa_aircraft": "B-757-200",
+    "faa_index_nr": "1255061",
+    "faa_operator": "UPS AIRLINES",
+    "faa_phase": "Approach",
+    "same_strike": false,
+    "note": "CADORS lists no aircraft for this occurrence: cannot be confirmed."
+   }
+  ]
+ },
+ "remarks_in_their_report_row": {
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "airport_id": "KMGM",
+    "damage_level": "N",
+    "date": "2017-10-11",
+    "index_nr": "808017",
+    "phase": "Approach",
+    "remarks_240": "MOR Remarks: ASQ5286, CRJ2, WAS 2 MILE FINAL RWY28 AT 550FT AGL DOING 140KTS REPORTED STRIKING 1 MEDIUM SIZE BIRD ON THE NOSE OF THE AIRCRAFT. NO DAMAGE OR INJURIES REPORTED. AIRCRAFT LANDED WITHOUT INCIDENT.  /Remarks from 5200-7 or other ",
+    "species": "Unknown bird - medium",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "MMZC",
+    "damage_level": "N",
+    "date": "2021-08-12",
+    "index_nr": "1126730",
+    "phase": "Climb",
+    "remarks_240": "No damage to aircraft found. ASSUME 1 STRUCK",
+    "species": "Unknown bird - small",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KILN",
+    "damage_level": "N",
+    "date": "2004-04-29",
+    "index_nr": "666044",
+    "phase": "Approach",
+    "remarks_240": "HEARD BIRDSTRIKE. FOUND BLOODY SMEAR ON CENTER OF FUSELAGE L SIDE 1  AFT OF RADOME AFTER LDG. INSPN. NO FAULTS AT THIS TIME.",
+    "species": "Unknown bird - small",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KTEB",
+    "damage_level": "",
+    "date": "2002-10-06",
+    "index_nr": "653631",
+    "phase": "",
+    "remarks_240": "FOUND AT 1342, DAY.",
+    "species": "American kestrel",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KATL",
+    "damage_level": "N",
+    "date": "2022-07-20",
+    "index_nr": "1347441",
+    "phase": "Landing Roll",
+    "remarks_240": "At 19:32L, Spirit Flight 3878 reported striking a bird approximately 2,000 feet down Runway 26R on landing roll. ATL Operations collected snarge from the radome of the aircraft at Gate E-1. Spirit maintenance did not observe damage to the a",
+    "species": "Barn swallow",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KORD",
+    "damage_level": "",
+    "date": "2024-09-14",
+    "index_nr": "1606636",
+    "phase": "",
+    "remarks_240": "CDA Ops found a European starling on runway 9R/27L 250 feet west of taxiway TT during the nightly runway inspection. FOD. 3:20. NIGHT.",
+    "species": "European starling",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KGRI",
+    "damage_level": "",
+    "date": "2018-04-19",
+    "index_nr": "803367",
+    "phase": "",
+    "remarks_240": "NO STRIKE REPORTED, BIRD FOUND ON RUNWAY DEAD WITH BROKEN WINGCENTER LINE APPROXIMATELY 250 FEET SOUTH OF \"C\" INTERSECTION.",
+    "species": "Franklin's gull",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KSBN",
+    "damage_level": "N",
+    "date": "2021-03-29",
+    "index_nr": "1185643",
+    "phase": "Approach",
+    "remarks_240": "After the aircraft landed and rolled out, the pilot informed the controller that they struck a small bird on final approach at about 200 AGL.  The pilot reported no damage.  No assistance was requested or needed.",
+    "species": "Unknown bird - small",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KSTL",
+    "damage_level": "N",
+    "date": "2007-08-13",
+    "index_nr": "1506871",
+    "phase": "Approach",
+    "remarks_240": "BIRD HIT RIGHT BELOW F/O S SLIDING WINDOW. NO DMG. JUST LITTLE SKID MARK. MX INSPN. ATIS WARNIG- STANDARD REMARK FOR BIRDS IN AREA.",
+    "species": "Unknown bird - small",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "ZZZZ",
+    "damage_level": "N",
+    "date": "2024-08-26",
+    "index_nr": "1634385",
+    "phase": "",
+    "remarks_240": "MEDICAL TRANSPORT. Found at evening preflight by night pilot; day pilot is unaware of hitting a bird so time, altitude, location etc are best guess.  AIR MED SERVICES LLC. 18:46. FOUND KLFT",
+    "species": "Unknown bird - small",
+    "remark_describes_this_row": true,
+    "note": "Coded airport ZZZZ (unknown); the remark names where the remains were found (KLFT): the text adds a location the coded fields lack."
+   },
+   {
+    "airport_id": "KBDL",
+    "damage_level": "",
+    "date": "2020-03-09",
+    "index_nr": "1529651",
+    "phase": "",
+    "remarks_240": "Removed dead Rock pigeon from TWY Charlie along VSR in front of Customs Building.  Can not determine if it was a aircraft related bird strike or predation by another animal. .DAY.",
+    "species": "Rock pigeon",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KSGF",
+    "damage_level": "",
+    "date": "2017-01-09",
+    "index_nr": "1520568",
+    "phase": "",
+    "remarks_240": "FOUND DURING RWY INSPECTION Time found 1045 .DAY.",
+    "species": "Herons, egrets, bitterns",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KSGF",
+    "damage_level": "",
+    "date": "2013-10-01",
+    "index_nr": "749147",
+    "phase": "",
+    "remarks_240": "FOUND DURING MORNING RWY INSPN. 759 AM DAY.",
+    "species": "Meadowlarks",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KABI",
+    "damage_level": "N",
+    "date": "2025-10-21",
+    "index_nr": "1825919",
+    "phase": "Landing Roll",
+    "remarks_240": "MOR: ENY3407 reported hitting a bird on landing roll out.  No damage reported to the aircraft.  Bird was recovered by airport ops.  Bird reported as a Meadowlark.",
+    "species": "Western meadowlark",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KDEN",
+    "damage_level": "N",
+    "date": "2004-09-27",
+    "index_nr": "668192",
+    "phase": "",
+    "remarks_240": "NO DMG. NO CARCASS FOUND.",
+    "species": "Unknown bird - medium",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KMCO",
+    "damage_level": "N",
+    "date": "2006-09-15",
+    "index_nr": "680243",
+    "phase": "Take-off Run",
+    "remarks_240": "ATIS WARNING",
+    "species": "Unknown bird - small",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KAPF",
+    "damage_level": "N",
+    "date": "2025-08-08",
+    "index_nr": "1782315",
+    "phase": "Approach",
+    "remarks_240": "Over runway. Winglet",
+    "species": "Mourning dove",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KJFK",
+    "damage_level": "",
+    "date": "2022-07-02",
+    "index_nr": "1526985",
+    "phase": "",
+    "remarks_240": "The carcass was reported to ATC by a departing aircraft. The carcass was found on runway 22R by taxiway F. DAY. .DAY.",
+    "species": "Laughing gull",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KCMH",
+    "damage_level": "",
+    "date": "2022-04-14",
+    "index_nr": "1526761",
+    "phase": "",
+    "remarks_240": "No associated pilot report m, remains found on daily inspection. DAY .DAY.",
+    "species": "Red-tailed hawk",
+    "remark_describes_this_row": true,
+    "note": "The remark describes the strike coded in the same row (phase, species or damage consistent; nothing contradicts)."
+   },
+   {
+    "airport_id": "KXNA",
+    "damage_level": "N",
+    "date": "2025-09-18",
+    "index_nr": "1807207",
+    "phase": "Climb",
+    "remarks_240": "No bird observed, only remains of feathers and blood observed and cleared off aircraft in PHL. ",
+    "species": "Unknown bird",
+    "remark_describes_this_row": true,
+    "note": "Coded airport KXNA; the remark says the remains were cleared at PHL: the text adds a second location."
+   }
+  ]
+ }
+}

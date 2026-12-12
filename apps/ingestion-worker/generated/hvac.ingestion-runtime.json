@@ -1,7 +1,7 @@
 {
   "version": 1,
   "vertical_slug": "hvac",
-  "implementation_digest": "467a8df8cc38dfa352a34f2dee75a445990e7e868e2e479a5029faa269d630e7",
+  "implementation_digest": "3ac3629cf9cdfb73455388e6a253ed940e506ac6dd7d52eabf7f9e5a79ad9691",
   "implementation_inputs": [
     "apps/ingestion-worker/package.json",
     "apps/ingestion-worker/src/runner.ts",
@@ -2907,5 +2907,5 @@
       }
     }
   },
-  "runtime_digest": "bda1ae5941148b895a526b37d6a0ef32205a75fb18c989dd6a8f8e53254a441b"
+  "runtime_digest": "874efc77a471380143d2d1d73ba42c2c91f788710de6947952e1f11b9c8e9314"
 }

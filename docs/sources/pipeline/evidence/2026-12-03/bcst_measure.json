@@ -1,0 +1,1033 @@
+{
+ "fcc_cdbs_facility_dat": {
+  "bytes_zip": 3050325,
+  "member_date": "2024-01-10",
+  "rows": 109812
+ },
+ "fcc_query_lists": {
+  "amq": {
+   "by_country": {
+    "AR": 712,
+    "BR": 3909,
+    "CA": 1607,
+    "EC": 728,
+    "MX": 5330,
+    "US": 8022
+   },
+   "by_status": {
+    "APP": 94,
+    "CP": 16835,
+    "LIC": 7627
+   },
+   "distinct_facility_ids": 12560,
+   "rows": 24556,
+   "us_licensed_rows": 7624
+  },
+  "fmq": {
+   "by_country": {
+    "CA": 3168,
+    "MX": 1156,
+    "US": 33981,
+    "VG": 15
+   },
+   "by_status": {
+    "APP": 1278,
+    "CP": 1454,
+    "LIC": 27287,
+    "MOD": 1102,
+    "RSV": 61,
+    "STA": 349,
+    "USE": 6367,
+    "VAC": 356
+   },
+   "distinct_facility_ids": 28956,
+   "rows": 38320,
+   "us_licensed_rows": 24812
+  },
+  "tvq": {
+   "by_country": {
+    "CA": 1,
+    "MX": 105,
+    "US": 11391
+   },
+   "by_status": {
+    "AMD": 37,
+    "APP": 533,
+    "CP": 2962,
+    "LIC": 7544,
+    "STA": 421
+   },
+   "distinct_facility_ids": 9820,
+   "rows": 11497,
+   "us_licensed_rows": 7544
+  },
+  "us_distinct_call_signs": 36020,
+  "us_distinct_facility_ids": 38794,
+  "us_rows_with_licensee": 49792
+ },
+ "fetched": {
+  "fcc_amq.txt": {
+   "bytes": 10338303,
+   "sha256": "4507f0350455f1954fff86d524b0e68ceeb3543da34601285bde4f66000633a2",
+   "url": "https://transition.fcc.gov/fcc-bin/amq?list=4&size=9"
+  },
+  "fcc_cdbs_facility.zip": {
+   "bytes": 3050325,
+   "sha256": "42a08c870feea389416533375ba8923ba4e449d6912a28aa5ad1c9d51f943d62",
+   "url": "https://transition.fcc.gov/Bureaus/MB/Databases/cdbs/facility.zip"
+  },
+  "fcc_fmq.txt": {
+   "bytes": 18125483,
+   "sha256": "d1aae5a84db5f65b3da875bbe864ede833e73b305926580398464e3e0062869e",
+   "url": "https://transition.fcc.gov/fcc-bin/fmq?list=4&size=9"
+  },
+  "fcc_tvq.txt": {
+   "bytes": 5622354,
+   "sha256": "8f89f820a66322b8cd6aaf3c23e497f32abd05f5eff3539110f836d6e89316dd",
+   "url": "https://transition.fcc.gov/fcc-bin/tvq?list=4&size=9"
+  },
+  "fr_fcc_facilityid_p1.json": {
+   "bytes": 18963,
+   "sha256": "81306eee05ffbb856d0b6f4a6b3f246e5b462bd1f8997115614b1ba467523e10",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&page=1&order=newest&conditions%5Bagencies%5D%5B%5D=federal-communications-commission&conditions%5Bterm%5D=%22Facility+ID%22&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=title"
+  },
+  "fr_fcc_facilityid_p2.json": {
+   "bytes": 9127,
+   "sha256": "a7af0f545c6c9c703a079a7b4c67b843a0af657e333f972dc33e9c3048fa7e01",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&page=2&order=newest&conditions%5Bagencies%5D%5B%5D=federal-communications-commission&conditions%5Bterm%5D=%22Facility+ID%22&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=title"
+  },
+  "govinfo_02-28890.htm": {
+   "bytes": 18906,
+   "sha256": "d6eecc8157a982cc5e9fda68ada63066a1962f73de6a95b6cd5807d953bcfdd4",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2002-11-14/html/02-28890.htm"
+  },
+  "govinfo_03-17831.htm": {
+   "bytes": 92364,
+   "sha256": "5ec6a6ac176701607b363b357ffb2a8eb97eefd07f4f139317c18d227abdc631",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2003-07-15/html/03-17831.htm"
+  },
+  "govinfo_04-14769.htm": {
+   "bytes": 249463,
+   "sha256": "15e3e7543c0dc4b99663fa76e40362429ca8fd77f08461581c04accca3007e51",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2004-07-07/html/04-14769.htm"
+  },
+  "govinfo_05-14267.htm": {
+   "bytes": 241732,
+   "sha256": "933d38b212a75b60908b51c66c190ab4df4ee0275292b61a3a7100b2fdc3d9b7",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2005-07-21/html/05-14267.htm"
+  },
+  "govinfo_05-3822.htm": {
+   "bytes": 207313,
+   "sha256": "a0387d0a537cd42ee0080d500e743e65f6b3e09ec61a05fc0f6ed03edcc4bff5",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2005-02-28/html/05-3822.htm"
+  },
+  "govinfo_05-9537.htm": {
+   "bytes": 106102,
+   "sha256": "56fd50d001ab67f347139114ac8405152affb695123366d5cd45a89b99ed85b8",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2005-05-12/html/05-9537.htm"
+  },
+  "govinfo_06-3201.htm": {
+   "bytes": 208258,
+   "sha256": "d51e0a8fcd957de64c8f54a0cdbe26c3a4fd60a874b6fa6d44dd2c0e76dd6c0f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2006-04-06/html/06-3201.htm"
+  },
+  "govinfo_06-6582.htm": {
+   "bytes": 250563,
+   "sha256": "61f1a0510ae61886a9899f0ca3829c82ec07edfbe79ac0bb967f19fa998496c1",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2006-08-02/html/06-6582.htm"
+  },
+  "govinfo_2010-13383.htm": {
+   "bytes": 3715,
+   "sha256": "063fe207b8e4716263eda4a111ec065daadae5877b4476a799a8e830e52b32b6",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-06-03/html/2010-13383.htm"
+  },
+  "govinfo_2010-15473.htm": {
+   "bytes": 2239,
+   "sha256": "b345619708eb982f7f80a5b6542d1d03986aec932c8d667489924137c6771b63",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-06-25/html/2010-15473.htm"
+  },
+  "govinfo_2010-19457.htm": {
+   "bytes": 2669,
+   "sha256": "c496a0b11e7ed43d99a13cff71c34c43bd8fa855a935bf7fd85dec7ac61af550",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-08-06/html/2010-19457.htm"
+  },
+  "govinfo_2010-20912.htm": {
+   "bytes": 2487,
+   "sha256": "3b81e568991244b8bce28d0a6e5442998a4b492660f8f7b0281cc7005401267e",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-08-23/html/2010-20912.htm"
+  },
+  "govinfo_2010-22532.htm": {
+   "bytes": 17894,
+   "sha256": "373c0c419786a7a8eee08e4d1f858f7f6dbc6f3ace8594d10be7144004df9e02",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-09-09/html/2010-22532.htm"
+  },
+  "govinfo_2010-25928.htm": {
+   "bytes": 2607,
+   "sha256": "f09be03e875a6ad8d40890e5ddf72ec9d41760987fb2af69e80ad0adeba5ad51",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-10-15/html/2010-25928.htm"
+  },
+  "govinfo_2010-27209.htm": {
+   "bytes": 2700,
+   "sha256": "2f96d3cbe53aae65101a8f01f56b44af9fb56142dc3f26511930abeb8617d159",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-10-27/html/2010-27209.htm"
+  },
+  "govinfo_2010-2774.htm": {
+   "bytes": 3445,
+   "sha256": "32f844e88269fd2ff01f253ccf131df0aae266b4b08720577f4617a13a58e64b",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-02-09/html/2010-2774.htm"
+  },
+  "govinfo_2010-30180.htm": {
+   "bytes": 2860,
+   "sha256": "44943cf36565bacf85a8791253dcbf80cc20feec9f7dc79b5400f9c1dc34b409",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-12-01/html/2010-30180.htm"
+  },
+  "govinfo_2010-330.htm": {
+   "bytes": 3576,
+   "sha256": "e3477f75b8acf37f9c86118ccf619bcbcae26543c8298fb592d57d2d848c787d",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-01-12/html/2010-330.htm"
+  },
+  "govinfo_2010-6328.htm": {
+   "bytes": 2748,
+   "sha256": "ec790db106a7071aaa318ee24f02ec9785cd1716df0dd843157bb3cb693b35e2",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-03-23/html/2010-6328.htm"
+  },
+  "govinfo_2010-9094.htm": {
+   "bytes": 3065,
+   "sha256": "e4617e773ead2269a3a16aeb2831e746659a68b8a071d27fafd3b59e21424da3",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2010-04-20/html/2010-9094.htm"
+  },
+  "govinfo_2011-13745.htm": {
+   "bytes": 2329,
+   "sha256": "9fb4dfeb2888392998ddfbb2718ea8460bf7cb5bce8edf3cea4fc78c8c44c4ea",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-06-02/html/2011-13745.htm"
+  },
+  "govinfo_2011-19521.htm": {
+   "bytes": 2600,
+   "sha256": "753bce178c5e0dfeb94e97c9b770dd7889c2514de7eede4ad1cc855dc5861553",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-08-02/html/2011-19521.htm"
+  },
+  "govinfo_2011-20828.htm": {
+   "bytes": 3055,
+   "sha256": "5d982ec3868aebeb9ca6ff87109f05564213fe9269ae72f6b0e93cb9f9a82105",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-08-16/html/2011-20828.htm"
+  },
+  "govinfo_2011-22745.htm": {
+   "bytes": 2364,
+   "sha256": "c9e5991f7cf7417acce016685d3d9d73eb8ad1559200f8d714fa8d9b252d05d4",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-09-07/html/2011-22745.htm"
+  },
+  "govinfo_2011-27107.htm": {
+   "bytes": 2541,
+   "sha256": "bbde470f9281d049b00a4826782e36aca1abe9615965b11fc31dcb49f832d028",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-10-20/html/2011-27107.htm"
+  },
+  "govinfo_2011-2764.htm": {
+   "bytes": 3128,
+   "sha256": "66b71f6c23053f51273adeaa2f376838c101e4375c83880bc4594db99ef967d2",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-02-08/html/2011-2764.htm"
+  },
+  "govinfo_2011-30395.htm": {
+   "bytes": 2360,
+   "sha256": "889399d455146be9cb0a7cde34fd2fe76d17216d18810848f1b4e3992b0515a6",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-11-25/html/2011-30395.htm"
+  },
+  "govinfo_2011-31972.htm": {
+   "bytes": 60456,
+   "sha256": "52f6e07c3ab7acfc38e633ca02a8b87ab5e118f2bed07c227189dac1e5ebe633",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-12-15/html/2011-31972.htm"
+  },
+  "govinfo_2011-563.htm": {
+   "bytes": 2875,
+   "sha256": "f172b8c0ae955510911a1f82e6e62b45e961be53b22a30f468f9e6c44f712419",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-01-13/html/2011-563.htm"
+  },
+  "govinfo_2011-6147.htm": {
+   "bytes": 3063,
+   "sha256": "4049af141bf358e570eaa29b52d1455c3002fcbfe55a91dbe7e9e4c3b4a2efa4",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-03-16/html/2011-6147.htm"
+  },
+  "govinfo_2011-9859.htm": {
+   "bytes": 4423,
+   "sha256": "67f7448b81e35b37c05da523aee58e24327e8b4b974c27288570dd249ef7cce5",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2011-04-22/html/2011-9859.htm"
+  },
+  "govinfo_2012-10131.htm": {
+   "bytes": 2656,
+   "sha256": "1cd8f3fbedc7ba21b68de42ce4bd0d59a96fa69dcca4efdea9723b27136e2c4c",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-04-26/html/2012-10131.htm"
+  },
+  "govinfo_2012-13495.htm": {
+   "bytes": 2185,
+   "sha256": "b560c8a0ec6303217f2b72fa681abce5b10d9f6486144992d9a25f97abc6f037",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-06-05/html/2012-13495.htm"
+  },
+  "govinfo_2012-15757.htm": {
+   "bytes": 3252,
+   "sha256": "56c3ad0cbe1ab6209c1371f2744eed19e9a1ef872219a629fce2ea70a535b67c",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-06-28/html/2012-15757.htm"
+  },
+  "govinfo_2012-18584.htm": {
+   "bytes": 2079,
+   "sha256": "0ca4a7aecd26f4fe7f4479e49304f002adb583997faefc510566e762139341fd",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-07-31/html/2012-18584.htm"
+  },
+  "govinfo_2012-2067.htm": {
+   "bytes": 2957,
+   "sha256": "147bc330ab0568167afeba155e52e6fe21fa68af73d95b2396f7208a9edc6d38",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-01-31/html/2012-2067.htm"
+  },
+  "govinfo_2012-22753.htm": {
+   "bytes": 4197,
+   "sha256": "81211b4ccb3a2a7f770839fcebb2fc36f3c5fa75c1000cda7558124337f84f93",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-09-17/html/2012-22753.htm"
+  },
+  "govinfo_2012-25193.htm": {
+   "bytes": 3464,
+   "sha256": "d6303b677a8eeae33ec2b4d6a3aadb8c93be37c0bda531fd4ea534549f0b2778",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-10-15/html/2012-25193.htm"
+  },
+  "govinfo_2012-27194.htm": {
+   "bytes": 2271,
+   "sha256": "e2a7115fd41820a92eed9090e1eaa785feeef919e83f366d10e0c979386db380",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-11-07/html/2012-27194.htm"
+  },
+  "govinfo_2012-30594.htm": {
+   "bytes": 2923,
+   "sha256": "2820362167d0ecf5815192f64b15974a7864247fa9c2f11f1b30f5fd379e0b72",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-12-20/html/2012-30594.htm"
+  },
+  "govinfo_2012-3561.htm": {
+   "bytes": 2343,
+   "sha256": "7fdfa9824bea0ef00cae8787f3b69d3aa573292949f363ea6f6cb43eeae9f269",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-02-15/html/2012-3561.htm"
+  },
+  "govinfo_2012-7468.htm": {
+   "bytes": 2099,
+   "sha256": "6311911fc9ad7867bc8c44fffb8c3ff3175a4a9bffd844f6d0a673dd39850eab",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2012-03-28/html/2012-7468.htm"
+  },
+  "govinfo_2013-03218.htm": {
+   "bytes": 2463,
+   "sha256": "2740028ab693812ef88cfe68246ef589da73cbea06e3ff757c53f2b6de8393fb",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2013-02-12/html/2013-03218.htm"
+  },
+  "govinfo_2013-04717.htm": {
+   "bytes": 2327,
+   "sha256": "ad997f4c77a472ca116f0f51c1506bd26a1af5c5a53271ea2b0db25c32c04358",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2013-02-28/html/2013-04717.htm"
+  },
+  "govinfo_2013-09276.htm": {
+   "bytes": 3106,
+   "sha256": "8cd34d6aeb5de97e87f0d5f7822da9b58ad4f302992adc5d462b38bea808fba7",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2013-04-19/html/2013-09276.htm"
+  },
+  "govinfo_2013-16360.htm": {
+   "bytes": 2822,
+   "sha256": "f9535f4c8de236b48f95efb7629eee2d264e21012785ee38e0692fdbab6e4175",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2013-07-09/html/2013-16360.htm"
+  },
+  "govinfo_2013-21774.htm": {
+   "bytes": 4703,
+   "sha256": "3af1a62027069733b24183f7eff19f009b76df3afe11dd2c49feae21653ad0d6",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2013-09-09/html/2013-21774.htm"
+  },
+  "govinfo_2013-27576.htm": {
+   "bytes": 3073,
+   "sha256": "df7abe1333111e6d1005622872279ec25d438f67819f31d92898ad8fecfdc5f8",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2013-11-18/html/2013-27576.htm"
+  },
+  "govinfo_2014-02966.htm": {
+   "bytes": 3008,
+   "sha256": "97924cc7bf4a5903014099522c796ad2d523d5a2739c66382dd98722d36b6b3c",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2014-02-11/html/2014-02966.htm"
+  },
+  "govinfo_2014-06583.htm": {
+   "bytes": 2845,
+   "sha256": "2a1ccfc070afcd6a686530b867c0b344067b41e2134336ad0b2b7fbc27c1cb3b",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2014-03-26/html/2014-06583.htm"
+  },
+  "govinfo_2014-12063.htm": {
+   "bytes": 3029,
+   "sha256": "b8d266c02a989e8aa2baff910a9ecb226b53db439aa4ea55a7a87ab912bfd169",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2014-05-27/html/2014-12063.htm"
+  },
+  "govinfo_2014-17372.htm": {
+   "bytes": 2464,
+   "sha256": "95a80785475d45e79db3c21e715dd25d11ea1e52302b753e5127ebaed55e0009",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2014-07-23/html/2014-17372.htm"
+  },
+  "govinfo_2014-23778.htm": {
+   "bytes": 2935,
+   "sha256": "e5c8a749c0c707d3f5b94049712b3b529ad3baf59f62203a6f6a3b0c43ca8c42",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2014-10-06/html/2014-23778.htm"
+  },
+  "govinfo_2014-28509.htm": {
+   "bytes": 2149,
+   "sha256": "d989b0db0b1719b03a62d1a07c5e5ef325d0df4c007af957352c9bee57ae7d1e",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2014-12-05/html/2014-28509.htm"
+  },
+  "govinfo_2015-01596.htm": {
+   "bytes": 2628,
+   "sha256": "d6c95a74700172ca960910d188224a922ee7d26c6116d3a402bbdf72fdd3d635",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-01-28/html/2015-01596.htm"
+  },
+  "govinfo_2015-02531.htm": {
+   "bytes": 163818,
+   "sha256": "efca84c156e625db016935de1f8cdaaf36c0e6484dc70604e7afa47fdbc1ea80",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-02-13/html/2015-02531.htm"
+  },
+  "govinfo_2015-07563.htm": {
+   "bytes": 2504,
+   "sha256": "d34248ef5c278e054f3211d8533e8618a7d853d6d8f3c4be2aed05e4eabd0230",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-04-02/html/2015-07563.htm"
+  },
+  "govinfo_2015-13999.htm": {
+   "bytes": 2221,
+   "sha256": "8b97713cad30fe297583fc79e0b45d2784e1a7aeddbf578980b7272608256903",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-06-09/html/2015-13999.htm"
+  },
+  "govinfo_2015-19575.htm": {
+   "bytes": 3047,
+   "sha256": "c936cebab4ad7a2da85fe419c8788020314ecd503f6da0df4672fa5d442aaba0",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-08-10/html/2015-19575.htm"
+  },
+  "govinfo_2015-25579.htm": {
+   "bytes": 406397,
+   "sha256": "29c98f6895e2c85db0297917f172ed168c73658f0e827a4fa187a7b5c0eb439b",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-10-14/html/2015-25579.htm"
+  },
+  "govinfo_2015-26756.htm": {
+   "bytes": 3374,
+   "sha256": "7747d7fbb513ebd049b2c4b78b333bf32b9e239fe553e3c0641a484be9707e5e",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-10-21/html/2015-26756.htm"
+  },
+  "govinfo_2015-29239.htm": {
+   "bytes": 97030,
+   "sha256": "cdb038f91d9c1ca2cd75bf857fc790233268ec4165ee3eaa6905abf5a190546b",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-11-17/html/2015-29239.htm"
+  },
+  "govinfo_2015-30912.htm": {
+   "bytes": 3115,
+   "sha256": "3aeccf90a2c6f6c5bad87df24422825dc3d98ad5d44f934062df6edbcd16f840",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-12-08/html/2015-30912.htm"
+  },
+  "govinfo_2016-03801.htm": {
+   "bytes": 42906,
+   "sha256": "f00f2d35931ce79fe10fdc448148ba8cc507ee430b0d76bf28a65f6fb4623655",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-02-23/html/2016-03801.htm"
+  },
+  "govinfo_2016-04838.htm": {
+   "bytes": 223245,
+   "sha256": "01fd02eeb0c775020da89f742bf8a594eab6c9e5341191af18d9f78e34b60e12",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-04-04/html/2016-04838.htm"
+  },
+  "govinfo_2016-05275.htm": {
+   "bytes": 303232,
+   "sha256": "28422e7055999e72f2fe759650820cb2b8d0f183a0a151ec6439a1d5f9bbd73b",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-03-24/html/2016-05275.htm"
+  },
+  "govinfo_2016-05882.htm": {
+   "bytes": 3045,
+   "sha256": "9e05cf9fe5fef7e2b8910a1b32362006810e51f3db70e0b101d36e8413aa9fd8",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-03-16/html/2016-05882.htm"
+  },
+  "govinfo_2016-09371.htm": {
+   "bytes": 2436,
+   "sha256": "e4169e9dc97aa3cdc12ad4773161da50e2cf7b79d8e3be9b384dd6164a75cf55",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-04-22/html/2016-09371.htm"
+  },
+  "govinfo_2016-17625.htm": {
+   "bytes": 3081,
+   "sha256": "4cc15012fcafe15f71921cf4daba81bfbdaacf0140b34d7e6a6f9794f1c7cbe0",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-07-26/html/2016-17625.htm"
+  },
+  "govinfo_2016-19825.htm": {
+   "bytes": 2409,
+   "sha256": "21caaff596134ec437de6e5dfb3ccf1ae96559b1f59085b8983a7cf54add43a6",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-08-19/html/2016-19825.htm"
+  },
+  "govinfo_2016-25314.htm": {
+   "bytes": 22218,
+   "sha256": "d5c0a9b3c366fdfcaf1406858e3acdfc499bb67a2e09617d23f8e316dab99f29",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-10-19/html/2016-25314.htm"
+  },
+  "govinfo_2016-26110.htm": {
+   "bytes": 2989,
+   "sha256": "312fbd4f9a3439776de706882bd5136c0ac332d4d610e59dd86050a9158bfea3",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-10-28/html/2016-26110.htm"
+  },
+  "govinfo_2016-30678.htm": {
+   "bytes": 2618,
+   "sha256": "4afe0b9dcadb390f5689ec53ac8b39c4d2e2a0de067d1884490cc685ca3c8fc4",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2016-12-21/html/2016-30678.htm"
+  },
+  "govinfo_2017-03808.htm": {
+   "bytes": 2740,
+   "sha256": "77c445daade23f1b96ea0eec2567d7c5050e57c6b551f94feedd5da8f808764d",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2017-02-27/html/2017-03808.htm"
+  },
+  "govinfo_2017-08585.htm": {
+   "bytes": 3219,
+   "sha256": "eb498ff45d4506b77a8a5f233fc9eb9c41dd39883d13e49234418f8d1cbb1314",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2017-04-28/html/2017-08585.htm"
+  },
+  "govinfo_2017-08816.htm": {
+   "bytes": 19787,
+   "sha256": "34e0aa96619a8740db5dd2f29dcd4eea97dce66f038acbf23406450f0caa6c67",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2017-05-02/html/2017-08816.htm"
+  },
+  "govinfo_2017-13164.htm": {
+   "bytes": 2589,
+   "sha256": "713bb1c85f18b201924f1e126cd83c9f0dfecac411d53feefc2a78860acf448f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2017-06-23/html/2017-13164.htm"
+  },
+  "govinfo_2017-15327.htm": {
+   "bytes": 16565,
+   "sha256": "4a068e4c580d12d0b73230b86ae4d68db7f7715f0b9c168499d95011867cc968",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2017-07-21/html/2017-15327.htm"
+  },
+  "govinfo_2017-15503.htm": {
+   "bytes": 2778,
+   "sha256": "1f7e0c67d1aac9291715210d300faa23308356ee965bc6a240c8d0bf1bee2ccc",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2017-07-25/html/2017-15503.htm"
+  },
+  "govinfo_2017-27739.htm": {
+   "bytes": 3045,
+   "sha256": "ba09adeea57ae15709ff62edcd72775645575462f909ef14cdbf359be0134d74",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2017-12-26/html/2017-27739.htm"
+  },
+  "govinfo_2018-03732.htm": {
+   "bytes": 44208,
+   "sha256": "96fab03d1f095ae2287f064952d8a80eb6ec87d45fb5bae37da5c3a02eb648a8",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2018-02-23/html/2018-03732.htm"
+  },
+  "govinfo_2018-12748.htm": {
+   "bytes": 370228,
+   "sha256": "c3cf6ef08b5e8f073caf11fec38188af194a16966b0a91cd4ce49722acc722b3",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2018-06-14/html/2018-12748.htm"
+  },
+  "govinfo_2018-17844.htm": {
+   "bytes": 150248,
+   "sha256": "75b4523d0a5e6f8d2f108e0a50df3358556279e2bd56e9b7ef4e60256b6a3554",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2018-08-27/html/2018-17844.htm"
+  },
+  "govinfo_2018-20305.htm": {
+   "bytes": 36590,
+   "sha256": "f7027dc4e74a86162087bd96a7075b3fb1051f249b48f999e866fca48ea8b33f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2018-09-19/html/2018-20305.htm"
+  },
+  "govinfo_2018-24832.htm": {
+   "bytes": 6177,
+   "sha256": "ea4d1ad401cc708e647d746ef798e2f32b138509270d833a228146688e2f63b4",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2018-11-14/html/2018-24832.htm"
+  },
+  "govinfo_2019-01499.htm": {
+   "bytes": 23995,
+   "sha256": "1a514f17a11add200549eff6d9d17676bdcf5750ae3383c9380968d8b0a9cd3b",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2019-02-07/html/2019-01499.htm"
+  },
+  "govinfo_2019-12479.htm": {
+   "bytes": 13072,
+   "sha256": "0f16f772ca43f21c0745d14d4deeefc9389cf73d57cf0a5e244a3625dbab83cb",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2019-06-13/html/2019-12479.htm"
+  },
+  "govinfo_2020-05478.htm": {
+   "bytes": 56740,
+   "sha256": "8167a286ddd82c36f28acb56badfca0360bdb2671a18d5d0c117a7908f113878",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2020-03-20/html/2020-05478.htm"
+  },
+  "govinfo_2020-11368.htm": {
+   "bytes": 260665,
+   "sha256": "147fe66ffa8a305d0f68b1cf8d914d8c14b84c198e750925cffcdfa1a15149fe",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-28/html/2020-11368.htm"
+  },
+  "govinfo_2020-19817.htm": {
+   "bytes": 383161,
+   "sha256": "8cb40b860909676b272ef24d522ca9bd8a7d98bf870705b40f6935768dcf7235",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2020-09-23/html/2020-19817.htm"
+  },
+  "govinfo_2021-08000.htm": {
+   "bytes": 128556,
+   "sha256": "94622da3edb50e5ae265c861ab0b51992d106fe74d7cdf5731b65da7a4f30886",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-04-19/html/2021-08000.htm"
+  },
+  "govinfo_2021-10119.htm": {
+   "bytes": 334192,
+   "sha256": "98fef4c92782fb0ce58540ff4437cc9e9cda23937347cf8490ef672d51296c8f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-05-13/html/2021-10119.htm"
+  },
+  "govinfo_2021-20078.htm": {
+   "bytes": 361533,
+   "sha256": "77d39f271a382dae6f4751b7e12af765bb59137ea44ef11037e1c957a0317ccd",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-09-22/html/2021-20078.htm"
+  },
+  "govinfo_2022-06811.htm": {
+   "bytes": 12434,
+   "sha256": "05915d417562bf840c242bdcbe9ab802d812d88668d2116aded21dba94202df3",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2022-03-31/html/2022-06811.htm"
+  },
+  "govinfo_2022-13231.htm": {
+   "bytes": 345128,
+   "sha256": "c71da5dbc76d7005b55102e4a5371178dbd296affe76e6150ad462e4029fe6ab",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2022-06-28/html/2022-13231.htm"
+  },
+  "govinfo_2022-19743.htm": {
+   "bytes": 483252,
+   "sha256": "d3e44e9c2a7ecad28b57b648b99a0182d582214993c50074b35156847b85eef9",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2022-09-14/html/2022-19743.htm"
+  },
+  "govinfo_2023-05226.htm": {
+   "bytes": 46373,
+   "sha256": "2d087e8e1d26d296d69d52712d6e076089ca3e827aac590cfb368de5222aa44d",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2023-03-15/html/2023-05226.htm"
+  },
+  "govinfo_2023-09843.htm": {
+   "bytes": 130983,
+   "sha256": "5635f5c0312413db505e2ad1a134d3e5eb11aebed8b13a6dc6279fff62fac2ec",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2023-05-12/html/2023-09843.htm"
+  },
+  "govinfo_2023-11109.htm": {
+   "bytes": 434762,
+   "sha256": "b4a5220bf1d0ce8c256811240980a178e58da443d1eec8df7f0a228ef5dc47d0",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2023-06-01/html/2023-11109.htm"
+  },
+  "govinfo_2023-19107.htm": {
+   "bytes": 413813,
+   "sha256": "233a7301c3b256790ce3727d766aeceba1b76741ccb305db2b69b58d6245de13",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2023-09-15/html/2023-19107.htm"
+  },
+  "govinfo_2024-13812.htm": {
+   "bytes": 183369,
+   "sha256": "a906ce6b617181a677ebf5f9964dca27463f0c68028e3de23ef18aedc4defdf2",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-06-27/html/2024-13812.htm"
+  },
+  "govinfo_2024-13813.htm": {
+   "bytes": 438004,
+   "sha256": "5d34cfb8091f76ecf6f4d6dfd4b18f6d3df34806bd9738351a6d74def179f228",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-06-25/html/2024-13813.htm"
+  },
+  "govinfo_2024-21159.htm": {
+   "bytes": 446084,
+   "sha256": "bef63efedee49c1987fc3de19230d489350ef9be88b39e6c62da7e4b1a1cc7ae",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-09-25/html/2024-21159.htm"
+  },
+  "govinfo_2025-01528.htm": {
+   "bytes": 10082,
+   "sha256": "77024df5f9e4f435def4b74f18caf887b4d08e294b4fdceaefa0d16bc2663d63",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-23/html/2025-01528.htm"
+  },
+  "govinfo_2025-05014.htm": {
+   "bytes": 11231,
+   "sha256": "97f68d05606adb2191fe36d829f539663272e92e79bfa24fbdb5b52864196a0e",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-03-25/html/2025-05014.htm"
+  },
+  "govinfo_2025-11073.htm": {
+   "bytes": 395814,
+   "sha256": "d23c9d320eef13ce5d281c4dcc738506969892d4a515e9b97871f72a022e11d0",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-06-16/html/2025-11073.htm"
+  },
+  "govinfo_2025-13463.htm": {
+   "bytes": 6076,
+   "sha256": "dda4696b8d49c6eb6e9e6201a63b8a931fa22579613f0c30d8424af15adbccc7",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-07-18/html/2025-13463.htm"
+  },
+  "govinfo_2025-18376.htm": {
+   "bytes": 5162,
+   "sha256": "6d31cca58feafd4db4cb4ad77386a14691a75a63a3b299ee8fcfb628150d7459",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-09-23/html/2025-18376.htm"
+  },
+  "govinfo_2026-09193.htm": {
+   "bytes": 345370,
+   "sha256": "9ea472c6ce6bd8907fbc0598ba5912a7524bf84a17b4ce2e5ee4ae0c9ffaad7b",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-08/html/2026-09193.htm"
+  },
+  "govinfo_2026-16133.htm": {
+   "bytes": 175136,
+   "sha256": "c1c547e338e2a5b768d82a009e51e22b86ca5956b8a1f32b45d5a3ab5a696744",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-07/html/2026-16133.htm"
+  },
+  "govinfo_2026-18778.htm": {
+   "bytes": 381936,
+   "sha256": "d7210dfd8ec5d2ec8eccf16a7de7cb11801ca889c0f5ce20a6aed85e97d816d4",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-14/html/2026-18778.htm"
+  },
+  "govinfo_96-9874.htm": {
+   "bytes": 51931,
+   "sha256": "6359f19d46e0964adc88311dfd860e74f3d7bb653fe68a7b0559f02d4afce55f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-1996-04-24/html/96-9874.htm"
+  },
+  "govinfo_E6-18897.htm": {
+   "bytes": 426942,
+   "sha256": "bdbd011492f008be1b9638764493ae7be4ce28b638284255bc9ea9b878aa4c35",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2006-11-15/html/E6-18897.htm"
+  },
+  "govinfo_E6-9071.htm": {
+   "bytes": 49518,
+   "sha256": "0c027c596e1d389ca5d8b1a9a930caee9bf508804dc4cdb8a7b841e11335cb32",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2006-06-14/html/E6-9071.htm"
+  },
+  "govinfo_E7-13270.htm": {
+   "bytes": 8126,
+   "sha256": "e1b3520ea3dcb901a06d8c9c39673a2c5c88edc8a9679a444ccedbeb5a2e348f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-07-09/html/E7-13270.htm"
+  },
+  "govinfo_E7-15369.htm": {
+   "bytes": 4388,
+   "sha256": "b50f0dcee2b7bdf8a0d44b5d3ed1e501a125c2c8809beb1cc1d94168f7142417",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-08-08/html/E7-15369.htm"
+  },
+  "govinfo_E7-17029.htm": {
+   "bytes": 5390,
+   "sha256": "159944cd67cf7fb06b72af2139cf0a8c6d1f7306c4ecbe095c04d3455ac85f4a",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-08-29/html/E7-17029.htm"
+  },
+  "govinfo_E7-17643.htm": {
+   "bytes": 49835,
+   "sha256": "ee1c1c4776fec2998345fd29bb0b53cc3dd1e9a631a925c20f0068133bb0febd",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-09-10/html/E7-17643.htm"
+  },
+  "govinfo_E7-18248.htm": {
+   "bytes": 538398,
+   "sha256": "c63a4decbed401a3bb62a04a07257a646b20c0f8508e03c8f3707a2fd7f001b5",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-09-26/html/E7-18248.htm"
+  },
+  "govinfo_E7-19341.htm": {
+   "bytes": 5348,
+   "sha256": "e44d7849e80cd2968d6b3776e5a48528519a490fcacff3275712b38b21cf8cbf",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-10-01/html/E7-19341.htm"
+  },
+  "govinfo_E7-22602.htm": {
+   "bytes": 2963,
+   "sha256": "0fa6bed1f225e39e41089930c1d3495ad4b0143f8b9f007f43a99c02d5f8d843",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-11-19/html/E7-22602.htm"
+  },
+  "govinfo_E7-2424.htm": {
+   "bytes": 17901,
+   "sha256": "7f91b2f0f1c42b0e2ef45a08863ed7537340a2598e6e20172ece621912dabb54",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-02-14/html/E7-2424.htm"
+  },
+  "govinfo_E7-24624.htm": {
+   "bytes": 5010,
+   "sha256": "668ea55da9df22691d23196eecbb4740775a9d730a0a2deb9500eee79874b2eb",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-12-19/html/E7-24624.htm"
+  },
+  "govinfo_E7-5441.htm": {
+   "bytes": 4197,
+   "sha256": "d51bb50451ce2462e17fb6acaee014754623e412b133e25054ed7b9d555faf93",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-03-28/html/E7-5441.htm"
+  },
+  "govinfo_E7-722.htm": {
+   "bytes": 10664,
+   "sha256": "b864bbbaf0996a1d97d7a6a25ee8aaad614b709b45180c3c354ee21ca07236a9",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-01-19/html/E7-722.htm"
+  },
+  "govinfo_E7-9864.htm": {
+   "bytes": 6329,
+   "sha256": "25da62b997dd64f400c6f234e2c8b0004b4930865db32f29434bacc5f4e8ee2c",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2007-05-23/html/E7-9864.htm"
+  },
+  "govinfo_E8-10761.htm": {
+   "bytes": 4674,
+   "sha256": "22abbfc35661fdfaa69cc90056b828d9ae921be33b91ee24e9c6cf2afb518366",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-05-14/html/E8-10761.htm"
+  },
+  "govinfo_E8-13009.htm": {
+   "bytes": 3181,
+   "sha256": "3fd8c2be7fd3b9c1825a85c031f040a77d3c8bf3592b3c1426bc091fc12f310c",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-06-10/html/E8-13009.htm"
+  },
+  "govinfo_E8-1332.htm": {
+   "bytes": 3335,
+   "sha256": "e133965f8f03145aae8e78ae8aa0be2e446f960ddf1dfd6201ff4f7e50f0b4e2",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-01-25/html/E8-1332.htm"
+  },
+  "govinfo_E8-1515.htm": {
+   "bytes": 566529,
+   "sha256": "711570cc7543034a0d4aa1b696c5a09c1247bfd412e0d0181d58db05cb01d255",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-01-30/html/E8-1515.htm"
+  },
+  "govinfo_E8-15593.htm": {
+   "bytes": 2415,
+   "sha256": "16c4ed0c57a9e14a7ae074174422f9a9500d323903c65b1245470add3d7a4380",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-07-09/html/E8-15593.htm"
+  },
+  "govinfo_E8-19646.htm": {
+   "bytes": 5616,
+   "sha256": "914e16bffae26d43fd00d3a10524056bebc17c6d3c7dfa0bfb91445aecd5981a",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-08-25/html/E8-19646.htm"
+  },
+  "govinfo_E8-24934.htm": {
+   "bytes": 4117,
+   "sha256": "e03ddca7c16450289dd8fdebd93a865d316ddb746118429ec24e1bd50c276501",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-10-20/html/E8-24934.htm"
+  },
+  "govinfo_E8-29000.htm": {
+   "bytes": 3885,
+   "sha256": "f108441c400024723ebdbc22dd2fb0eaa70be37d8b46234ad473bc9af5c88e7d",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-12-08/html/E8-29000.htm"
+  },
+  "govinfo_E8-31142.htm": {
+   "bytes": 125894,
+   "sha256": "902e3739ee87822dbed9402bb38acd8d595325fd90c46c47d63eddb569d3b368",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-12-31/html/E8-31142.htm"
+  },
+  "govinfo_E8-4284.htm": {
+   "bytes": 3690,
+   "sha256": "318488a1867bf1547e8fcbd66a8b2aaa86365282f9b6381ba3b9d27175467c54",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-03-06/html/E8-4284.htm"
+  },
+  "govinfo_E8-5662.htm": {
+   "bytes": 488908,
+   "sha256": "8360ef97ee508323b8c7f7838574f868849f0fab56c97edeb7d9650e4cc0caa3",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-03-21/html/E8-5662.htm"
+  },
+  "govinfo_E8-5805.htm": {
+   "bytes": 3070,
+   "sha256": "7b190c1323ecd12b74e95a9a40072334fe646735c32bd3637e0294ded9f66250",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2008-03-21/html/E8-5805.htm"
+  },
+  "govinfo_E9-15136.htm": {
+   "bytes": 3537,
+   "sha256": "97916a61c5417520fb244f9bfebd7ec38fa8db3d1e8bd660c1eacd6f21223f72",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-06-26/html/E9-15136.htm"
+  },
+  "govinfo_E9-19527.htm": {
+   "bytes": 4822,
+   "sha256": "4549b4a7785d2ca0b34ca73404f6b22311baca84c370605de96c034e4a78101a",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-08-14/html/E9-19527.htm"
+  },
+  "govinfo_E9-21593.htm": {
+   "bytes": 3770,
+   "sha256": "11c92d62580d9b1e6c3eb55eeec9b9d2cecb84fc87ae7cf2356224ae494e8650",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-09-08/html/E9-21593.htm"
+  },
+  "govinfo_E9-23498.htm": {
+   "bytes": 2492,
+   "sha256": "879d9d4da6cdba9ba4101ce5a0615585e881578087b9647aebe7b69bd815a82f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-09-29/html/E9-23498.htm"
+  },
+  "govinfo_E9-2574.htm": {
+   "bytes": 4784,
+   "sha256": "caedeb8667d903d5756bcb0eb44782d1dbf3f671d33ccf55324212a1bc61317d",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-02-06/html/E9-2574.htm"
+  },
+  "govinfo_E9-27665.htm": {
+   "bytes": 21296,
+   "sha256": "a8b574f59eeeac9f078d36c705b31da7653a48bcc625862929a009d10510097f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-11-19/html/E9-27665.htm"
+  },
+  "govinfo_E9-28695.htm": {
+   "bytes": 5286,
+   "sha256": "116fae53fcbbc4902cbd6cc3f092b4419eb40445227a4ede7716758ae90817f5",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-12-01/html/E9-28695.htm"
+  },
+  "govinfo_E9-4580.htm": {
+   "bytes": 3414,
+   "sha256": "58eae2d4983d6f2607fe5be62939d1a30d94125d4b81113de0fa2baa5cd3f56a",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-03-04/html/E9-4580.htm"
+  },
+  "govinfo_E9-7521.htm": {
+   "bytes": 2798,
+   "sha256": "0bded7b5eb07e0158b4d3df83c0f88c88c0da31be04617da0d104d71e1f05db3",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-04-06/html/E9-7521.htm"
+  },
+  "govinfo_E9-9974.htm": {
+   "bytes": 2836,
+   "sha256": "38a47f141985390e76364cc78709b2148cffe45707bc3e3a2264a28e2c03b5b6",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2009-04-30/html/E9-9974.htm"
+  },
+  "govinfo_policies.html": {
+   "bytes": 64169,
+   "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "ised_sms_package.json": {
+   "bytes": 10914,
+   "sha256": "c6aaebaefa93d302a61ec5b586afe82834917141d564d2a2b07a8027ed6c2aa8",
+   "url": "https://open.canada.ca/data/api/3/action/package_show?id=508040d7-6fa9-46e4-afbc-aa61f3ca317e"
+  },
+  "ised_tafl_broadcast.zip": {
+   "bytes": 382064,
+   "sha256": "b936604ac81840ab12598af67b19f8d7e660ae25b52381f04b9c909b97ff4528",
+   "url": "https://www.ic.gc.ca/engineering/SMS_TAFL_Files/TAFL_Broadcast-LTAF_RadioDiff.zip"
+  },
+  "ised_terms.html": {
+   "bytes": 54269,
+   "sha256": "d82e9b71162f7f2e9e62b4945b1bdf74aba68d2982207e20c16040d754adfcbc",
+   "url": "https://ised-isde.canada.ca/site/ised/en/terms-and-conditions"
+  },
+  "ogl_canada.html": {
+   "bytes": 23088,
+   "sha256": "e62c3211e4bdc94fa4b6ca6bf541749c18b468c994ccae55e32603fafe7204cd",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  }
+ },
+ "fr_fcc_documents": {
+  "api_count": 148,
+  "by_type": {
+   "Notice": 105,
+   "Proposed Rule": 20,
+   "Rule": 23
+  },
+  "by_year": {
+   "1996": 1,
+   "2002": 1,
+   "2003": 1,
+   "2004": 1,
+   "2005": 3,
+   "2006": 4,
+   "2007": 12,
+   "2008": 12,
+   "2009": 10,
+   "2010": 12,
+   "2011": 11,
+   "2012": 11,
+   "2013": 6,
+   "2014": 6,
+   "2015": 9,
+   "2016": 10,
+   "2017": 7,
+   "2018": 5,
+   "2019": 2,
+   "2020": 3,
+   "2021": 3,
+   "2022": 3,
+   "2023": 4,
+   "2024": 3,
+   "2025": 5,
+   "2026": 3
+  },
+  "characters": 9921864,
+  "distinct_facility_ids_cited": 972,
+  "documents_citing_a_call_sign": 130,
+  "documents_citing_a_facility_id": 98,
+  "facility_id_citations": 1163,
+  "full_text_failed": [],
+  "full_text_failed_count": 0,
+  "full_text_read": 148,
+  "newest": "2026-09-14",
+  "oldest": "1996-04-24",
+  "read": 148
+ },
+ "handcheck": {
+  "call_sign_ised_fcc": "19/20",
+  "facility_id_fr_fcc": "17/20"
+ },
+ "ised_tafl_broadcast": {
+  "by_call_suffix": {
+   "1": 50,
+   "2": 26,
+   "AM/none": 919,
+   "AX": 161,
+   "DT": 357,
+   "FM": 3201,
+   "HD": 80,
+   "TV": 42
+  },
+  "by_province": {
+   "AB": 630,
+   "BC": 948,
+   "MB": 254,
+   "NB": 148,
+   "NL": 198,
+   "NS": 182,
+   "NT": 81,
+   "NU": 57,
+   "ON": 1091,
+   "PE": 28,
+   "QC": 937,
+   "SK": 287,
+   "YT": 81
+  },
+  "call_sign_column": 33,
+  "date_column_52_after_run_date": 2,
+  "date_column_52_in_2026_up_to_run_date": 326,
+  "date_column_52_max": "2026-12-26",
+  "distinct_authorization_numbers": 3408,
+  "distinct_call_signs": 4525,
+  "file": "TAFL_Broadcast-LTAF_RadioDiff.csv",
+  "package": {
+   "license_id": "ca-ogl-lgo",
+   "lists_broadcast_extract": true,
+   "metadata_modified": "2022-02-23T19:28:42.978472"
+  },
+  "rows": 4923,
+  "rows_with_licensee": 4923
+ },
+ "join_call_sign_ised_fcc": {
+  "fcc_canadian_distinct_call_signs": 1231,
+  "found_in_fcc_canadian_rows": 331,
+  "ised_distinct_call_signs": 4525,
+  "with_equal_frequency": 308
+ },
+ "join_facility_id_fr_fcc": {
+  "citations": 1163,
+  "distinct_cited": 972,
+  "distinct_resolved": 879,
+  "resolve_to_current_us_fcc_row": 1044
+ },
+ "other_sources": {
+  "acma_register": {
+   "error": "RemoteDisconnected",
+   "url": "https://www.acma.gov.au/register-radiocommunications-licences"
+  },
+  "crtc_decision_page": {
+   "bytes": 21612,
+   "cloudflare_challenge": true,
+   "http_status": 403,
+   "url": "https://crtc.gc.ca/eng/archive/2025/2025-1.htm"
+  },
+  "fcc_website_policies": {
+   "bytes": 415,
+   "cloudflare_challenge": false,
+   "http_status": 403,
+   "url": "https://www.fcc.gov/about-fcc/website-policies-notices"
+  },
+  "ised_baserad_page": {
+   "error": "URLError",
+   "url": "https://ised-isde.canada.ca/site/spectrum-management-system/en/broadcasting-services/download-broadcasting-data-files"
+  },
+  "ofcom_licence_page": {
+   "bytes": 5713,
+   "cloudflare_challenge": true,
+   "http_status": 403,
+   "url": "https://www.ofcom.org.uk/tv-radio-and-on-demand/broadcast-codes/tv-radio-licences"
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 159,
+  "made_this_run": 5,
+  "source_bodies": 159
+ },
+ "run_date": "2026-12-03",
+ "terms": {
+  "govinfo_policies": {
+   "bytes": 64169,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Copyright protection under this title is not available for any work of the United States Government": true
+   },
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "ised_site_terms": {
+   "bytes": 54269,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Unless otherwise specified, you may not reproduce materials on this site, in whole or in part, for the purposes of commercial redistribution without prior written permission from Innovation, Science and Economic Development Canada.": true
+   },
+   "url": "https://ised-isde.canada.ca/site/ised/en/terms-and-conditions"
+  },
+  "ogl_canada": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Contains information licensed under the Open Government Licence – Canada": true,
+    "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  }
+ }
+}

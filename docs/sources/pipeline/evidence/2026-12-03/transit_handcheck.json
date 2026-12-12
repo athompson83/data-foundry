@@ -1,0 +1,602 @@
+{
+ "run_date": "2026-12-03",
+ "method": "Seeded samples (20261203) from transit_measure.json, read by hand: does each pair name the same transit agency (or that agency's service brand)?",
+ "ntd_weblink_url_to_mobilitydb_feed": {
+  "checked": 20,
+  "correct": 19,
+  "pairs": [
+   {
+    "mdb_feed": "mdb-553",
+    "mdb_municipality": "Beacon Falls",
+    "mdb_provider": "Connecticut Transit",
+    "mdb_subdivision": "Connecticut",
+    "mode": "MB",
+    "ntd_agency": "Connecticut Department of Transportation - CTTransit New Britain -Dattco.",
+    "ntd_city_state": "New Britain, CT",
+    "ntd_id": "10045",
+    "same_agency_service": true,
+    "note": "CTtransit statewide feed; the NTD reporter is one of its divisions (New Britain)."
+   },
+   {
+    "mdb_feed": "mdb-121",
+    "mdb_municipality": "Josephine County",
+    "mdb_provider": "Josephine County Transit (JCT)",
+    "mdb_subdivision": "Oregon",
+    "mode": "MB",
+    "ntd_agency": "Josephine County",
+    "ntd_city_state": "Grants Pass, OR",
+    "ntd_id": "00059",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-524",
+    "mdb_municipality": "Ansonia",
+    "mdb_provider": "Metro-North Railroad",
+    "mdb_subdivision": "Connecticut",
+    "mode": "MB",
+    "ntd_agency": "Metro-North Commuter Railroad Company, dba: MTA Metro-North Railroad",
+    "ntd_city_state": "New York, NY",
+    "ntd_id": "20078",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-832",
+    "mdb_municipality": "Clifton Forge",
+    "mdb_provider": "RADAR",
+    "mdb_subdivision": "Virginia",
+    "mode": "MB",
+    "ntd_agency": "Unified Human Services Transportation Systems, Inc",
+    "ntd_city_state": "Roanoke, VA",
+    "ntd_id": "30178",
+    "same_agency_service": true,
+    "note": "RADAR is the service name of Unified Human Services Transportation Systems (Roanoke, VA)."
+   },
+   {
+    "mdb_feed": "mdb-1235",
+    "mdb_municipality": "New Castle County",
+    "mdb_provider": "Delaware Transit Corporation (DART First State)",
+    "mdb_subdivision": "Delaware",
+    "mode": "MB",
+    "ntd_agency": "Delaware Transit Corporation",
+    "ntd_city_state": "Dover, DE",
+    "ntd_id": "30075",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "tld-4661",
+    "mdb_municipality": "Blairsville",
+    "mdb_provider": "Indiana County Transit Authority",
+    "mdb_subdivision": "Pennsylvania",
+    "mode": "MB",
+    "ntd_agency": "Indiana County Transit Authority",
+    "ntd_city_state": "Indiana, PA",
+    "ntd_id": "30177",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-289",
+    "mdb_municipality": "Union County",
+    "mdb_provider": "Wallowa Community Connection (WCC), Northeast Oregon Public Transit",
+    "mdb_subdivision": "Oregon",
+    "mode": "MB",
+    "ntd_agency": "Community Connection of Northeast Oregon",
+    "ntd_city_state": "La Grande, OR",
+    "ntd_id": "00343",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-3419",
+    "mdb_municipality": "El Paso",
+    "mdb_provider": "El Paso Transportation Authority",
+    "mdb_subdivision": "Texas",
+    "mode": "MB",
+    "ntd_agency": "El Paso County",
+    "ntd_city_state": "El Paso, TX",
+    "ntd_id": "60179",
+    "same_agency_service": false,
+    "note": "NTD reporter is El Paso County; the catalogued feed at the same URL is named for El Paso Transportation Authority. Same URL, provider differs: not counted."
+   },
+   {
+    "mdb_feed": "mdb-331",
+    "mdb_municipality": "Miami-Dade County",
+    "mdb_provider": "Miami-Dade Transit",
+    "mdb_subdivision": "Florida",
+    "mode": "MB",
+    "ntd_agency": "County of Miami-Dade",
+    "ntd_city_state": "Miami, FL",
+    "ntd_id": "40034",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-553",
+    "mdb_municipality": "Beacon Falls",
+    "mdb_provider": "Connecticut Transit",
+    "mdb_subdivision": "Connecticut",
+    "mode": "MB",
+    "ntd_agency": "Connecticut Department of Transportation - CTTRANSIT New Haven Division",
+    "ntd_city_state": "Hartford, CT",
+    "ntd_id": "10055",
+    "same_agency_service": true,
+    "note": "CTtransit statewide feed; the NTD reporter is its New Haven division."
+   },
+   {
+    "mdb_feed": "mdb-2740",
+    "mdb_municipality": "Clackamas County",
+    "mdb_provider": "ClackCo Connects (Clackamas County)",
+    "mdb_subdivision": "Oregon",
+    "mode": "MB",
+    "ntd_agency": "Clackamas County",
+    "ntd_city_state": "Oregon City, OR",
+    "ntd_id": "00363",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-2350",
+    "mdb_municipality": "Honolulu County",
+    "mdb_provider": "TheBus",
+    "mdb_subdivision": "Hawaii",
+    "mode": "MB",
+    "ntd_agency": "City and County of Honolulu",
+    "ntd_city_state": "Honolulu, HI",
+    "ntd_id": "90002",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-160",
+    "mdb_municipality": "San Juan County",
+    "mdb_provider": "Red Apple Transit",
+    "mdb_subdivision": "New Mexico",
+    "mode": "MB",
+    "ntd_agency": "City of Farmington",
+    "ntd_city_state": "Farmington, NM",
+    "ntd_id": "60100",
+    "same_agency_service": true,
+    "note": "Red Apple Transit is the City of Farmington's bus service."
+   },
+   {
+    "mdb_feed": "ntd-41136",
+    "mdb_municipality": "Sevier County",
+    "mdb_provider": "City of Pigeon Forge",
+    "mdb_subdivision": "Tennessee",
+    "mode": "MB",
+    "ntd_agency": "City of Pigeon Forge",
+    "ntd_city_state": "Pigeon Forge, TN",
+    "ntd_id": "41136",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-404",
+    "mdb_municipality": "Columbus",
+    "mdb_provider": "Central Ohio Transit Authority (COTA)",
+    "mdb_subdivision": "Ohio",
+    "mode": "MB",
+    "ntd_agency": "Central Ohio Transit Authority",
+    "ntd_city_state": "Columbus, OH",
+    "ntd_id": "50016",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-147",
+    "mdb_municipality": "Avondale",
+    "mdb_provider": "Valley Metro (VM)",
+    "mdb_subdivision": "Arizona",
+    "mode": "MB",
+    "ntd_agency": "Regional Public Transportation Authority",
+    "ntd_city_state": "Phoenix, AZ",
+    "ntd_id": "90136",
+    "same_agency_service": true,
+    "note": "Valley Metro is the Regional Public Transportation Authority's brand."
+   },
+   {
+    "mdb_feed": "mdb-28",
+    "mdb_municipality": "Los Angeles County",
+    "mdb_provider": "Los Angeles County Department of Public Works (the LINK and shuttles)",
+    "mdb_subdivision": "California",
+    "mode": "MB",
+    "ntd_agency": "Los Angeles County",
+    "ntd_city_state": "Alhambra, CA",
+    "ntd_id": "90276",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "mdb-2351",
+    "mdb_municipality": "Clark County",
+    "mdb_provider": "Regional Transportation Commission of Southern Nevada (RTC)",
+    "mdb_subdivision": "Nevada",
+    "mode": "MB",
+    "ntd_agency": "Regional Transportation Commission of Southern Nevada",
+    "ntd_city_state": "Las Vegas, NV",
+    "ntd_id": "90045",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "tld-4473",
+    "mdb_municipality": "Tolland County",
+    "mdb_provider": "University of Connecticut (UCONN / WRTD)",
+    "mdb_subdivision": "Connecticut",
+    "mode": "CB",
+    "ntd_agency": "Windham Region Transit District",
+    "ntd_city_state": "Mansfield Center, CT",
+    "ntd_id": "10149",
+    "same_agency_service": true,
+    "note": "The catalogued feed names WRTD together with UConn; the NTD reporter is WRTD."
+   },
+   {
+    "mdb_feed": "mdb-3690",
+    "mdb_municipality": "Modesto",
+    "mdb_provider": "Blossom Express",
+    "mdb_subdivision": "California",
+    "mode": "MB",
+    "ntd_agency": "City of Ripon",
+    "ntd_city_state": "Ripon, CA",
+    "ntd_id": "90316",
+    "same_agency_service": true,
+    "note": "Blossom Express is the City of Ripon's service."
+   }
+  ]
+ },
+ "mobilitydb_feed_id_cites_ntd_id": {
+  "checked": 20,
+  "correct": 19,
+  "pairs": [
+   {
+    "mdb_feed": "ntd-40056",
+    "mdb_provider": "Pee Dee Regional Transportation Authority",
+    "mdb_subdivision": "South Carolina",
+    "ntd_agency_2025": "Pee Dee Regional Transportation Authority",
+    "ntd_id": "40056",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-20169",
+    "mdb_provider": "Trans-Bridge Lines",
+    "mdb_subdivision": "Pennsylvania",
+    "ntd_agency_2025": "Trans-Bridge Lines, Inc.",
+    "ntd_id": "20169",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-40190",
+    "mdb_provider": "Lakeway Transit",
+    "mdb_subdivision": "Tennessee",
+    "ntd_agency_2025": "East Tennessee Human Resource Agency, Inc.",
+    "ntd_id": "40190",
+    "same_agency_service": false,
+    "note": "Lakeway Transit vs East Tennessee Human Resource Agency: an operator relation is not shown by either record; not counted."
+   },
+   {
+    "mdb_feed": "ntd-50485",
+    "mdb_provider": "City of Marion",
+    "mdb_subdivision": "Indiana",
+    "ntd_agency_2025": "City of Marion",
+    "ntd_id": "50485",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-50205",
+    "mdb_provider": "Mankato Transit System",
+    "mdb_subdivision": "Minnesota",
+    "ntd_agency_2025": "City of Mankato",
+    "ntd_id": "50205",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-30002",
+    "mdb_provider": "Tri-State Transit Authority",
+    "mdb_subdivision": "West Virginia",
+    "ntd_agency_2025": "The Tri-State Transit Authority",
+    "ntd_id": "30002",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-60099",
+    "mdb_provider": "Metro McAllen",
+    "mdb_subdivision": "Texas",
+    "ntd_agency_2025": "City of McAllen",
+    "ntd_id": "60099",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-40060",
+    "mdb_provider": "City of Hattiesburg",
+    "mdb_subdivision": "Mississippi",
+    "ntd_agency_2025": "City of Hattiesburg",
+    "ntd_id": "40060",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-30054",
+    "mdb_provider": "Centre Area Transportation Authority (CATABUS)",
+    "mdb_subdivision": "Pennsylvania",
+    "ntd_agency_2025": "Centre Area Transportation Authority",
+    "ntd_id": "30054",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-99419",
+    "mdb_provider": "Yavapai Regional Transit",
+    "mdb_subdivision": "Arizona",
+    "ntd_agency_2025": "Yavapai Regional Transit",
+    "ntd_id": "99419",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-70016",
+    "mdb_provider": "Get Around Columbia (GoCOMO)",
+    "mdb_subdivision": "Missouri",
+    "ntd_agency_2025": "City of Columbia",
+    "ntd_id": "70016",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-70060",
+    "mdb_provider": "Developmental Services of NW Kansas/ACCESS Transportation",
+    "mdb_subdivision": "Kansas",
+    "ntd_agency_2025": "Developmental Services of Northwest Kansas, Inc.",
+    "ntd_id": "70060",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-40117",
+    "mdb_provider": "Municipality of Vega Baja",
+    "mdb_subdivision": "Puerto Rico",
+    "ntd_agency_2025": "Municipality of Vega Baja",
+    "ntd_id": "40117",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-50386",
+    "mdb_provider": "City of Houghton",
+    "mdb_subdivision": "Michigan",
+    "ntd_agency_2025": "City of Houghton",
+    "ntd_id": "50386",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-50163",
+    "mdb_provider": "Licking County Transit",
+    "mdb_subdivision": "Ohio",
+    "ntd_agency_2025": "Licking County, Ohio",
+    "ntd_id": "50163",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-90247",
+    "mdb_provider": "Alhambra Community Transit",
+    "mdb_subdivision": "California",
+    "ntd_agency_2025": "City of Alhambra",
+    "ntd_id": "90247",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-60161",
+    "mdb_provider": "Eureka Springs Transit",
+    "mdb_subdivision": "Arkansas",
+    "ntd_agency_2025": "City of Eureka Springs",
+    "ntd_id": "60161",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-20005",
+    "mdb_provider": "Chemung County (C-TRAN)",
+    "mdb_subdivision": "New York",
+    "ntd_agency_2025": "Chemung County",
+    "ntd_id": "20005",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-90237",
+    "mdb_provider": "The Kauai Bus",
+    "mdb_subdivision": "Hawaii",
+    "ntd_agency_2025": "County of Kaua'i",
+    "ntd_id": "90237",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   },
+   {
+    "mdb_feed": "ntd-80013",
+    "mdb_provider": "Casper Area Transit",
+    "mdb_subdivision": "Wyoming",
+    "ntd_agency_2025": "City of Casper",
+    "ntd_id": "80013",
+    "same_agency_service": true,
+    "note": "Same agency or its service brand, same state."
+   }
+  ]
+ },
+ "service_alert_feed_static_reference": {
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "sa_feed": "mdb-1682",
+    "sa_provider": "Metro Transit",
+    "sa_url_host": "svc.metrotransit.org",
+    "static_provider": "Metro Transit",
+    "static_reference": "mdb-205",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-1507",
+    "sa_provider": "Merced County Transit (The Bus)",
+    "sa_url_host": "thebuslive.com",
+    "static_provider": "Merced County Transit (The Bus)",
+    "static_reference": "mdb-86",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-1769",
+    "sa_provider": "Des Moines Area Regional Transit Authority (DART)",
+    "sa_url_host": "www.ridedart.com",
+    "static_provider": "Des Moines Area Regional Transit Authority (DART)",
+    "static_reference": "mdb-193",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-3194",
+    "sa_provider": "CobbLinc",
+    "sa_url_host": "cobb.rideralerts.com",
+    "static_provider": "CobbLinc",
+    "static_reference": "mdb-3193",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-2694",
+    "sa_provider": "Kitsap Transit",
+    "sa_url_host": "cdn.simplifytransit.com",
+    "static_provider": "Kitsap Transit",
+    "static_reference": "mdb-1304",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-1625",
+    "sa_provider": "Metropolitan Transit Authority (MTA)",
+    "sa_url_host": "api-endpoint.mta.info",
+    "static_provider": "Metropolitan Transit Authority (MTA)",
+    "static_reference": "mdb-507",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "tld-4832-sa",
+    "sa_provider": "Muskegon Area Transit System",
+    "sa_url_host": "muskegon.connexionz.net",
+    "static_provider": "Muskegon Area Transit System",
+    "static_reference": "tld-4831",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "tld-1125-sa",
+    "sa_provider": "VIA Metropolitan Transit",
+    "sa_url_host": "gtfs.viainfo.net",
+    "static_provider": "VIA Metropolitan Transit",
+    "static_reference": "tld-217",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-1689",
+    "sa_provider": "Thousand Oaks Transit",
+    "sa_url_host": "gtfs-realtime.trilliumtransit.com",
+    "static_provider": "Thousand Oaks Transit",
+    "static_reference": "mdb-33",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-1628",
+    "sa_provider": "Metropolitan Transit Authority (MTA)",
+    "sa_url_host": "api-endpoint.mta.info",
+    "static_provider": "Metropolitan Transit Authority (MTA)",
+    "static_reference": "mdb-510",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "tld-6669-sa",
+    "sa_provider": "Wichita Transit",
+    "sa_url_host": "bus.wichitatransit.org",
+    "static_provider": "Wichita Transit",
+    "static_reference": "tld-395",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "tld-4793-sa",
+    "sa_provider": "Valley Transit",
+    "sa_url_host": "itransitnw.com",
+    "static_provider": "Valley Transit",
+    "static_reference": "tld-820",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "tld-4437-sa",
+    "sa_provider": "Connecticut Department of Transportation (ConnDOT)",
+    "sa_url_host": "cttprdtmgtfs.ctttrpcloud.com",
+    "static_provider": "Connecticut Department of Transportation (ConnDOT)",
+    "static_reference": "tld-4436",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "tld-4549-sa",
+    "sa_provider": "River Valley Transit",
+    "sa_url_host": "my.ridervt.com",
+    "static_provider": "River Valley Transit",
+    "static_reference": "tld-4548",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "tld-6891-sa",
+    "sa_provider": "Jefferson Parish Transit",
+    "sa_url_host": "jetapp.jptransit.org",
+    "static_provider": "Jefferson Parish Transit",
+    "static_reference": "tld-3390",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "tld-6882-sa",
+    "sa_provider": "Bloomington Transit",
+    "sa_url_host": "s3.amazonaws.com",
+    "static_provider": "Bloomington Transit",
+    "static_reference": "mdb-2066",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-1736",
+    "sa_provider": "Charleston Area Regional Transportation Authority",
+    "sa_url_host": "gtfs-realtime.trilliumtransit.com",
+    "static_provider": "Charleston Area Regional Transportation Authority (CARTA)",
+    "static_reference": "mdb-352",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-3078",
+    "sa_provider": "Cecil Transit",
+    "sa_url_host": "passio3.com",
+    "static_provider": "Cecil Transit",
+    "static_reference": "mdb-3034",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "tld-5539-sa",
+    "sa_provider": "rabbittransit",
+    "sa_url_host": "realtime.rabbittransit.org",
+    "static_provider": "rabbittransit",
+    "static_reference": "tld-223",
+    "same_agency": true
+   },
+   {
+    "sa_feed": "mdb-2671",
+    "sa_provider": "Pioneer Valley Transit Authority",
+    "sa_url_host": "api.goswift.ly",
+    "static_provider": "Pioneer Valley Transit Authority (PVTA)",
+    "static_reference": "mdb-2416",
+    "same_agency": true
+   }
+  ]
+ }
+}

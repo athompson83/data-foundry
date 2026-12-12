@@ -1,0 +1,347 @@
+{
+ "company_name_pairs_tri_npri": [
+  {
+   "normalised": "COLUMBUS MCKINNON",
+   "tri_parent_names": [
+    "COLUMBUS MCKINNON CORP"
+   ],
+   "tri_naics3": [
+    "332",
+    "333"
+   ],
+   "npri_company": "Columbus McKinnon Ltd.",
+   "npri_ids": [
+    "5155",
+    "7108"
+   ],
+   "npri_naics": "332999",
+   "npri_latest_year": "2001"
+  },
+  {
+   "normalised": "ASHLAND",
+   "tri_parent_names": [
+    "ASHLAND LLC"
+   ],
+   "tri_naics3": [
+    "311",
+    "325"
+   ],
+   "npri_company": "ASHLAND CANADA",
+   "npri_ids": [
+    "249",
+    "5082",
+    "5113"
+   ],
+   "npri_naics": "325999",
+   "npri_latest_year": "2007"
+  },
+  {
+   "normalised": "FIRAN TECHNOLOGY",
+   "tri_parent_names": [
+    "FIRAN TECHNOLOGY GROUP"
+   ],
+   "tri_naics3": [
+    "334"
+   ],
+   "npri_company": "FIRAN TECHNOLOGY GROUP",
+   "npri_ids": [
+    "5750"
+   ],
+   "npri_naics": "336410",
+   "npri_latest_year": "2003"
+  },
+  {
+   "normalised": "MOSAIC",
+   "tri_parent_names": [
+    "THE MOSAIC CO"
+   ],
+   "tri_naics3": [
+    "325"
+   ],
+   "npri_company": "Mosaic Canada ULC",
+   "npri_ids": [
+    "4099"
+   ],
+   "npri_naics": "212396",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "LATHAM POOL PRODUCTS",
+   "tri_parent_names": [
+    "LATHAM POOL PRODUCTS INC"
+   ],
+   "tri_naics3": [
+    "326"
+   ],
+   "npri_company": "Latham Pool Products Inc.",
+   "npri_ids": [
+    "34367",
+    "7139"
+   ],
+   "npri_naics": "326198",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "BRIDGESTONE",
+   "tri_parent_names": [
+    "BRIDGESTONE CORP",
+    "BRIDGESTONE CORP."
+   ],
+   "tri_naics3": [
+    "313",
+    "314",
+    "325",
+    "326",
+    "331",
+    "339"
+   ],
+   "npri_company": "Bridgestone  Canada inc.",
+   "npri_ids": [
+    "5453"
+   ],
+   "npri_naics": "326210",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "PITTSBURGH PAINTS",
+   "tri_parent_names": [
+    "THE PITTSBURGH PAINTS CO"
+   ],
+   "tri_naics3": [
+    "325"
+   ],
+   "npri_company": "The Pittsburgh Paints (Canada) Company Ltd.",
+   "npri_ids": [
+    "1458"
+   ],
+   "npri_naics": "325510",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "COOLEY",
+   "tri_parent_names": [
+    "COOLEY INC"
+   ],
+   "tri_naics3": [
+    "313"
+   ],
+   "npri_company": "Cooley Incorporated",
+   "npri_ids": [
+    "2355"
+   ],
+   "npri_naics": "313320",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "CARGILL",
+   "tri_parent_names": [
+    "CARGILL INC"
+   ],
+   "tri_naics3": [
+    "311",
+    "325"
+   ],
+   "npri_company": "Cargill Limited",
+   "npri_ids": [
+    "10173",
+    "10174",
+    "10175",
+    "10176",
+    "10249"
+   ],
+   "npri_naics": "418390",
+   "npri_latest_year": "2017"
+  },
+  {
+   "normalised": "SIEMENS",
+   "tri_parent_names": [
+    "SIEMENS AG",
+    "SIEMENS CORP"
+   ],
+   "tri_naics3": [
+    "325",
+    "333",
+    "334",
+    "335"
+   ],
+   "npri_company": "SIEMENS CANADA LTD",
+   "npri_ids": [
+    "11145",
+    "11350",
+    "28659",
+    "4550",
+    "5856"
+   ],
+   "npri_naics": "335990",
+   "npri_latest_year": "2009"
+  },
+  {
+   "normalised": "STANDARD AERO",
+   "tri_parent_names": [
+    "STANDARD AERO INC"
+   ],
+   "tri_naics3": [
+    "336"
+   ],
+   "npri_company": "Standard Aero Ltd.",
+   "npri_ids": [
+    "17945",
+    "29199"
+   ],
+   "npri_naics": "336410",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "ECOLAB",
+   "tri_parent_names": [
+    "ECOLAB INC"
+   ],
+   "tri_naics3": [
+    "325",
+    "333"
+   ],
+   "npri_company": "Ecolab Co.",
+   "npri_ids": [
+    "264"
+   ],
+   "npri_naics": "325610",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "SHERWIN WILLIAMS",
+   "tri_parent_names": [
+    "THE SHERWIN-WILLIAMS CO"
+   ],
+   "tri_naics3": [
+    "325"
+   ],
+   "npri_company": "Sherwin-Williams Canada Inc",
+   "npri_ids": [
+    "10079",
+    "1562",
+    "1931",
+    "20001",
+    "2146"
+   ],
+   "npri_naics": "325510",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "MICHELIN",
+   "tri_parent_names": [
+    "MICHELIN",
+    "MICHELIN GROUP",
+    "MICHELIN NORTH AMERICA INC"
+   ],
+   "tri_naics3": [
+    "325",
+    "326",
+    "336"
+   ],
+   "npri_company": "Michelin North America (Canada)",
+   "npri_ids": [
+    "3466",
+    "3468",
+    "3470",
+    "3472"
+   ],
+   "npri_naics": "326210",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "LAMB WESTON",
+   "tri_parent_names": [
+    "LAMB WESTON INC"
+   ],
+   "tri_naics3": [
+    "311"
+   ],
+   "npri_company": "Lamb Weston Canada ULC",
+   "npri_ids": [
+    "6516"
+   ],
+   "npri_naics": "311410",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "COTY",
+   "tri_parent_names": [
+    "COTY US LLC"
+   ],
+   "tri_naics3": [
+    "325"
+   ],
+   "npri_company": "Coty Canada Inc.",
+   "npri_ids": [
+    "4434"
+   ],
+   "npri_naics": "325999",
+   "npri_latest_year": "2011"
+  },
+  {
+   "normalised": "ROSEBURG FOREST PRODUCTS",
+   "tri_parent_names": [
+    "ROSEBURG FOREST PRODUCTS"
+   ],
+   "tri_naics3": [
+    "321"
+   ],
+   "npri_company": "Roseburg Forest Products Canada Ltd.",
+   "npri_ids": [
+    "5609"
+   ],
+   "npri_naics": "321216",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "ARLANXEO",
+   "tri_parent_names": [
+    "ARLANXEO USA LLC"
+   ],
+   "tri_naics3": [
+    "325"
+   ],
+   "npri_company": "ARLANXEO Canada Inc.",
+   "npri_ids": [
+    "11130",
+    "1944"
+   ],
+   "npri_naics": "325210",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "WOODBRIDGE FOAM",
+   "tri_parent_names": [
+    "WOODBRIDGE FOAM CORP"
+   ],
+   "tri_naics3": [
+    "326"
+   ],
+   "npri_company": "Woodbridge Foam Corp.",
+   "npri_ids": [
+    "11081",
+    "11082",
+    "2386",
+    "2388",
+    "2927"
+   ],
+   "npri_naics": "326150",
+   "npri_latest_year": "2025"
+  },
+  {
+   "normalised": "THOMPSON CREEK METALS",
+   "tri_parent_names": [
+    "THOMPSON CREEK METALS CO"
+   ],
+   "tri_naics3": [
+    "212"
+   ],
+   "npri_company": "Thompson Creek Metals Company Inc.",
+   "npri_ids": [
+    "2794"
+   ],
+   "npri_naics": "212299",
+   "npri_latest_year": "2025"
+  }
+ ]
+}

@@ -1,0 +1,1173 @@
+{
+ "auchd": {
+  "data_gov_au_package": {
+   "license_title": "Creative Commons Attribution 3.0 Australia",
+   "metadata_modified": "2023-08-09T05:46:06.638406",
+   "organization": "Australian Government Department of Climate Change, Energy, the Environment and Water"
+  },
+  "general_history_chars": 15616,
+  "jurisdictions": {
+   "New South Wales": 9,
+   "New Zealand": 10,
+   "Queensland": 2,
+   "Region:": 1,
+   "Tasmania": 4,
+   "Victoria": 3,
+   "Western Australia": 1
+  },
+  "pages_read": 30,
+  "records": [
+   {
+    "bytes": 49390,
+    "general_history_chars": 1543,
+    "id": "1513",
+    "jurisdiction": "New South Wales",
+    "shipwreck_id": "1513",
+    "vessel_name": "Queen of Nations",
+    "year_wrecked": "1881"
+   },
+   {
+    "bytes": 46795,
+    "general_history_chars": 272,
+    "id": "1970",
+    "jurisdiction": "New South Wales",
+    "shipwreck_id": "1970",
+    "vessel_name": "Uralla",
+    "year_wrecked": "1928"
+   },
+   {
+    "bytes": 46228,
+    "general_history_chars": 0,
+    "id": "9923",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "9923",
+    "vessel_name": "Emma Eliza",
+    "year_wrecked": "1867"
+   },
+   {
+    "bytes": 48947,
+    "general_history_chars": 1341,
+    "id": "6241",
+    "jurisdiction": "Victoria",
+    "shipwreck_id": "6241",
+    "vessel_name": "S.S. GUNUNDAAL",
+    "year_wrecked": "1929"
+   },
+   {
+    "bytes": 47056,
+    "general_history_chars": 432,
+    "id": "991",
+    "jurisdiction": "New South Wales",
+    "shipwreck_id": "991",
+    "vessel_name": "Kaludah",
+    "year_wrecked": "1911"
+   },
+   {
+    "bytes": 46253,
+    "general_history_chars": 0,
+    "id": "4700",
+    "jurisdiction": "Western Australia",
+    "shipwreck_id": "4700",
+    "vessel_name": "Raven",
+    "year_wrecked": "1891"
+   },
+   {
+    "bytes": 46258,
+    "general_history_chars": 0,
+    "id": "10117",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "10117",
+    "vessel_name": "Lilly Hawkins",
+    "year_wrecked": "1876"
+   },
+   {
+    "bytes": 46292,
+    "general_history_chars": 0,
+    "id": "8909",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "8909",
+    "vessel_name": "Derry Castle",
+    "year_wrecked": "1887"
+   },
+   {
+    "bytes": 48121,
+    "general_history_chars": 732,
+    "id": "2324",
+    "jurisdiction": "Queensland",
+    "shipwreck_id": "2324",
+    "vessel_name": "City Of Adelaide",
+    "year_wrecked": "1915"
+   },
+   {
+    "bytes": 46370,
+    "general_history_chars": 84,
+    "id": "1184",
+    "jurisdiction": "New South Wales",
+    "shipwreck_id": "1184",
+    "vessel_name": "Marlean HMAS",
+    "year_wrecked": "1944"
+   },
+   {
+    "bytes": 46211,
+    "general_history_chars": 0,
+    "id": "9800",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "9800",
+    "vessel_name": "Daring",
+    "year_wrecked": "1865"
+   },
+   {
+    "bytes": 47644,
+    "general_history_chars": 742,
+    "id": "11",
+    "jurisdiction": "New South Wales",
+    "shipwreck_id": "11",
+    "vessel_name": "Active",
+    "year_wrecked": "1898"
+   },
+   {
+    "bytes": 46219,
+    "general_history_chars": 0,
+    "id": "9794",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "9794",
+    "vessel_name": "Adeona",
+    "year_wrecked": "1865"
+   },
+   {
+    "bytes": 46216,
+    "general_history_chars": 0,
+    "id": "9953",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "9953",
+    "vessel_name": "Taraipine",
+    "year_wrecked": "1867"
+   },
+   {
+    "bytes": 47927,
+    "general_history_chars": 868,
+    "id": "190",
+    "jurisdiction": "New South Wales",
+    "shipwreck_id": "190",
+    "vessel_name": "Bell Flower",
+    "year_wrecked": "1904"
+   },
+   {
+    "bytes": 49096,
+    "general_history_chars": 1427,
+    "id": "7030",
+    "jurisdiction": "Tasmania",
+    "shipwreck_id": "7030",
+    "vessel_name": "Daphne",
+    "year_wrecked": "1819"
+   },
+   {
+    "bytes": 49597,
+    "general_history_chars": 1668,
+    "id": "634",
+    "jurisdiction": "New South Wales",
+    "shipwreck_id": "634",
+    "vessel_name": "Estramina",
+    "year_wrecked": "1816"
+   },
+   {
+    "bytes": 46232,
+    "general_history_chars": 0,
+    "id": "9684",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "9684",
+    "vessel_name": "Saint Martin",
+    "year_wrecked": "1856"
+   },
+   {
+    "bytes": 46216,
+    "general_history_chars": 0,
+    "id": "10138",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "10138",
+    "vessel_name": "Orakau",
+    "year_wrecked": "1877"
+   },
+   {
+    "bytes": 48476,
+    "general_history_chars": 1147,
+    "id": "248",
+    "jurisdiction": "New South Wales",
+    "shipwreck_id": "248",
+    "vessel_name": "Bowra",
+    "year_wrecked": "1894"
+   },
+   {
+    "bytes": 51921,
+    "general_history_chars": 2819,
+    "id": "7226",
+    "jurisdiction": "Tasmania",
+    "shipwreck_id": "7226",
+    "vessel_name": "Guadalete",
+    "year_wrecked": "1865"
+   },
+   {
+    "bytes": 46259,
+    "general_history_chars": 0,
+    "id": "8605",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "8605",
+    "vessel_name": "Yathuna",
+    "year_wrecked": "1864"
+   },
+   {
+    "bytes": 46590,
+    "general_history_chars": 181,
+    "id": "2153",
+    "jurisdiction": "Queensland",
+    "shipwreck_id": "2153",
+    "vessel_name": "Alice",
+    "year_wrecked": "1880"
+   },
+   {
+    "bytes": 48477,
+    "general_history_chars": 43,
+    "id": "6454",
+    "jurisdiction": "Victoria",
+    "shipwreck_id": "6454",
+    "vessel_name": "NESTOR",
+    "year_wrecked": "1854"
+   },
+   {
+    "bytes": 47240,
+    "general_history_chars": 527,
+    "id": "577",
+    "jurisdiction": "New South Wales",
+    "shipwreck_id": "577",
+    "vessel_name": "Ellen Simpson",
+    "year_wrecked": "1866"
+   },
+   {
+    "bytes": 46702,
+    "general_history_chars": 248,
+    "id": "6461",
+    "jurisdiction": "Victoria",
+    "shipwreck_id": "6461",
+    "vessel_name": "NORFOLK",
+    "year_wrecked": "1914"
+   },
+   {
+    "bytes": 46250,
+    "general_history_chars": 0,
+    "id": "8479",
+    "jurisdiction": "New Zealand",
+    "shipwreck_id": "8479",
+    "vessel_name": "Leven",
+    "year_wrecked": "1847"
+   },
+   {
+    "bytes": 47648,
+    "general_history_chars": 530,
+    "id": "7563",
+    "jurisdiction": "Tasmania",
+    "shipwreck_id": "7563",
+    "vessel_name": "Oenone",
+    "year_wrecked": "1926"
+   },
+   {
+    "bytes": 32804,
+    "general_history_chars": 0,
+    "id": "619",
+    "jurisdiction": "Region:",
+    "shipwreck_id": null,
+    "vessel_name": null,
+    "year_wrecked": null
+   },
+   {
+    "bytes": 48296,
+    "general_history_chars": 1012,
+    "id": "7379",
+    "jurisdiction": "Tasmania",
+    "shipwreck_id": "7379",
+    "vessel_name": "Le Hard",
+    "year_wrecked": "1963"
+   }
+  ],
+  "with_general_history": 18,
+  "with_shipwreck_id": 29,
+  "with_year_wrecked": 29
+ },
+ "fetched": {
+  "ocs_licensing.html": {
+   "bytes": 42016,
+   "sha256": "d6ebc09875187c15e3d28144742912df0d271c69a1e5d731d787ec7138fd7140",
+   "url": "https://nauticalcharts.noaa.gov/data/data-licensing.html"
+  },
+  "wikidata_licensing.html": {
+   "bytes": 64930,
+   "sha256": "910cda5ba591ce1b68955e242bd16256d82fa5cdcf75b894c1d4b21c0d185d64",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+  },
+  "wreck_auchd_10117.html": {
+   "bytes": 46258,
+   "sha256": "38f6dafb616fde1e2105a2b6e0bd9c7952ff670f1e8cafdadee6460556691b82",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=10117"
+  },
+  "wreck_auchd_10138.html": {
+   "bytes": 46216,
+   "sha256": "1f13cfea190824c07d71e3edce2b817698c1d8d1b2b856b475a79b2468fed014",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=10138"
+  },
+  "wreck_auchd_11.html": {
+   "bytes": 47644,
+   "sha256": "95d2f32afea77ab92ed1c0372c203e9b8922b7f62fd9bcaa22ca8cd615fbb669",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=11"
+  },
+  "wreck_auchd_1184.html": {
+   "bytes": 46370,
+   "sha256": "2539d42cb36e147f26fee48340213fa8bf9bd38504f6a7bf34f5d9f698e7ce5e",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=1184"
+  },
+  "wreck_auchd_1513.html": {
+   "bytes": 49390,
+   "sha256": "320ef621ca92bdb7ecd3823ce91c27aeb6d589ecff976e8a6e261f27a75c7004",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=1513"
+  },
+  "wreck_auchd_190.html": {
+   "bytes": 47927,
+   "sha256": "f17dd2409295df4ce06e4647be508a3597a48ab002abf5c6f4eec2273d6b8caf",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=190"
+  },
+  "wreck_auchd_1970.html": {
+   "bytes": 46795,
+   "sha256": "145d788ef7d6689f5b8edaa84f1c919bad0b744e519fcd82830c29a012ca76d5",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=1970"
+  },
+  "wreck_auchd_2153.html": {
+   "bytes": 46590,
+   "sha256": "e4b773c4ec7bf6510e882693bd05bb5ffe7f32e5603a8e29eded722823abe10d",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=2153"
+  },
+  "wreck_auchd_2324.html": {
+   "bytes": 48121,
+   "sha256": "fcf4bb497b9f20268c760c731c5c1a2d2b8c6891b8c3dd05573043a1a04d65d0",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=2324"
+  },
+  "wreck_auchd_248.html": {
+   "bytes": 48476,
+   "sha256": "c037146a359a6e4530b1932b10d228b092adbad5d10be1a571b91806a98fca58",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=248"
+  },
+  "wreck_auchd_4700.html": {
+   "bytes": 46253,
+   "sha256": "e723528ce69b23f277a1bc483e9a19d715ceb3e4a81b2e357d2c786145d88d74",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=4700"
+  },
+  "wreck_auchd_577.html": {
+   "bytes": 47240,
+   "sha256": "913356877c2825bcd3fabeb233f28d178e124ad1b96640b077943ca45158370b",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=577"
+  },
+  "wreck_auchd_619.html": {
+   "bytes": 32804,
+   "sha256": "923a19a08b1cbe9e0434fe590c2d815969512dece35bde0671cf41a9bad0ba15",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=619"
+  },
+  "wreck_auchd_6241.html": {
+   "bytes": 48947,
+   "sha256": "5f9efda5ebe7e3516f99af9c53183b35003cf99c732ddbf79bd6b0ec3a783105",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=6241"
+  },
+  "wreck_auchd_634.html": {
+   "bytes": 49597,
+   "sha256": "9f07d72868554504e51755908b1f1f2d47839693a9a5cc46e9e556f4634cbf1e",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=634"
+  },
+  "wreck_auchd_6454.html": {
+   "bytes": 48477,
+   "sha256": "e9107ea9e2bb8e08355cad934c2e00eaf003e5b8a83da39602e96a79fd46ae77",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=6454"
+  },
+  "wreck_auchd_6461.html": {
+   "bytes": 46702,
+   "sha256": "be01d77b88fa79c0d249c7b404a37ec89531cb44fe59f9034dd3e0d3e618d7ba",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=6461"
+  },
+  "wreck_auchd_7030.html": {
+   "bytes": 49096,
+   "sha256": "30c62ee3af24731535f0f1bea7788b8eff9f824752a86f42e4611c81a30be1b9",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=7030"
+  },
+  "wreck_auchd_7226.html": {
+   "bytes": 51921,
+   "sha256": "f88d4edaaf2be24aa73771adfd7ad41948307c2bfed71f01942a093d43a8ee7d",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=7226"
+  },
+  "wreck_auchd_7379.html": {
+   "bytes": 48296,
+   "sha256": "48bbba524ddf11a88958290e9ce32eda686eb5d2eeae1c28f4cd194cac7eaedc",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=7379"
+  },
+  "wreck_auchd_7563.html": {
+   "bytes": 47648,
+   "sha256": "1e301baa31efa5478bbc750182173a2bf9e33c3aa066ce319618d11db34f5442",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=7563"
+  },
+  "wreck_auchd_8479.html": {
+   "bytes": 46250,
+   "sha256": "101185e1f9dfe806f1651d02257a5b7d2c9c0f6b05f3a6fa6699a714d488fd14",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=8479"
+  },
+  "wreck_auchd_8605.html": {
+   "bytes": 46259,
+   "sha256": "e9b2e447eeec2b19498aa78b4584117db2353aab536522286029a354da363a0d",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=8605"
+  },
+  "wreck_auchd_8909.html": {
+   "bytes": 46292,
+   "sha256": "4a9f4cfb24f342d4e68154fd8213a60e96f16d08e46c53da3d7662f43ae757ef",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=8909"
+  },
+  "wreck_auchd_9684.html": {
+   "bytes": 46232,
+   "sha256": "bb70b9657d1e37b5f2a97e94efdd7a6e1d28d3cf453a6633e4a83e9f607b2ac8",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=9684"
+  },
+  "wreck_auchd_9794.html": {
+   "bytes": 46219,
+   "sha256": "d6a384b29918af26b7e0dd3b6a508c6d2bd466be25719d72716e002fd2bfc64f",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=9794"
+  },
+  "wreck_auchd_9800.html": {
+   "bytes": 46211,
+   "sha256": "10abf1de8e7b9c81ff624a95a85565a8472c51ff84782102938677d728a261fe",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=9800"
+  },
+  "wreck_auchd_991.html": {
+   "bytes": 47056,
+   "sha256": "f6aff4f183e4d84cea37785f6de4aa03837891f586baadc154819f3323e0937c",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=991"
+  },
+  "wreck_auchd_9923.html": {
+   "bytes": 46228,
+   "sha256": "fc00df84b336bec066b0f50a8d7cd7e1ab6d9e984962ba2183ca5d78c7c71d8e",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=9923"
+  },
+  "wreck_auchd_9953.html": {
+   "bytes": 46216,
+   "sha256": "34ddd0d8f59d9d626b48a2478b49edacd6a672783dc4cebbfa05a4ad76a85b1f",
+   "url": "https://www.environment.gov.au/shipwreck/public/wreck/wreck.do?key=9953"
+  },
+  "wreck_awois_page.html": {
+   "bytes": 24955,
+   "sha256": "757752a02ba14ee037924a49682dcd3b4ef09a38a2f6b4e61836b45e81bf309b",
+   "url": "https://nauticalcharts.noaa.gov/data/wrecks-and-obstructions.html"
+  },
+  "wreck_datagovau_page.html": {
+   "bytes": 490248,
+   "sha256": "88e0981783c3a7768d8ed872a78a7233543963737504208a19c4dc52f9b0b449",
+   "url": "https://data.gov.au/data/dataset/australian-national-shipwrecks"
+  },
+  "wreck_datagovau_pkg.json": {
+   "bytes": 7365,
+   "sha256": "60911489473e11f11d24a89030ac956ad02bebb3a539deed63edcbfa9b6e62bc",
+   "url": "https://data.gov.au/data/api/3/action/package_show?id=australian-national-shipwrecks"
+  },
+  "wreck_datagovau_wam_pkg.json": {
+   "bytes": 12511,
+   "sha256": "e0001a4e246d0520068533e590dc30c4576841fbb94cc2b02a546ac5869875b0",
+   "url": "https://data.gov.au/data/api/3/action/package_show?id=shipwrecks"
+  },
+  "wreck_enc_approach.json": {
+   "bytes": 48914,
+   "sha256": "da37007907d38a5faa0d55f210ba63f741f0ab553d72f777b2d2ac75346548e0",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_approach/MapServer?f=json"
+  },
+  "wreck_enc_approach_0.json": {
+   "bytes": 443920,
+   "sha256": "80ca4e5ba9d24d6eb36af620920bbd8c05c4eb612093d47252a683d197ba6542",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_approach/MapServer/39/query?where=1%3D1&outFields=%2A&orderByFields=APPROACH.WRECKS_POINT.FID&resultOffset=0&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_approach_1000.json": {
+   "bytes": 439783,
+   "sha256": "1de6c4b98e6fcf37a53c74bc18c6813dbb56f2496d194d9d88c050d389524d4b",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_approach/MapServer/39/query?where=1%3D1&outFields=%2A&orderByFields=APPROACH.WRECKS_POINT.FID&resultOffset=1000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_approach_2000.json": {
+   "bytes": 440122,
+   "sha256": "7d898b1348c4a317edc7904f31941a33ddf49fd9e210a97590c177cdd7051b3a",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_approach/MapServer/39/query?where=1%3D1&outFields=%2A&orderByFields=APPROACH.WRECKS_POINT.FID&resultOffset=2000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_approach_3000.json": {
+   "bytes": 116151,
+   "sha256": "b88472dc850c57a031269af7d3f8f2554f647a49e5d3328ce3828754c5da1504",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_approach/MapServer/39/query?where=1%3D1&outFields=%2A&orderByFields=APPROACH.WRECKS_POINT.FID&resultOffset=3000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_approach_count.json": {
+   "bytes": 14,
+   "sha256": "49fc6d78df5f6a9bc8753dfbcef7decb84f7f065d14152ecc169857eed07a00b",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_approach/MapServer/39/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "wreck_enc_approach_layer.json": {
+   "bytes": 9359,
+   "sha256": "ce4eab3fa414a5918f32e44dc037ae22450e9f8e406b9019374843ee88017834",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_approach/MapServer/39?f=json"
+  },
+  "wreck_enc_berthing.json": {
+   "bytes": 21410,
+   "sha256": "e43fe76a50a6ca152892de89a0579618c73756932c706b90187bdac617d86dec",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_berthing/MapServer?f=json"
+  },
+  "wreck_enc_berthing_0.json": {
+   "bytes": 10727,
+   "sha256": "bafac91fbc735ec46117d8477a1c454e4e608045714c0590a6bcabf3bcc1de54",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_berthing/MapServer/21/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_berthing_count.json": {
+   "bytes": 12,
+   "sha256": "84f619c76731e5454a16ea7190c363b4ef0a7a81e7d0b6c2058611b81d4cf3b3",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_berthing/MapServer/21/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "wreck_enc_berthing_layer.json": {
+   "bytes": 9302,
+   "sha256": "08316d2146d547b53612f25b87e9585981fc0a92a90dfa0326204d2aacf455fb",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_berthing/MapServer/21?f=json"
+  },
+  "wreck_enc_coastal.json": {
+   "bytes": 35920,
+   "sha256": "d6162ddddfff64855707d956e362a68c5f238e39807e4bd992e21b993b41edd6",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_coastal/MapServer?f=json"
+  },
+  "wreck_enc_coastal_0.json": {
+   "bytes": 424418,
+   "sha256": "ece17cf6ade1599c4c15d297876d0bf9cd3e51fab1fc4aafb8bbb166c144887d",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_coastal/MapServer/33/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_coastal_1000.json": {
+   "bytes": 422942,
+   "sha256": "97e6637dbd26b742ca71f90618990e0a9872fec3c4d5a9b0f5e2d0fe3f7638ee",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_coastal/MapServer/33/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=1000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_coastal_2000.json": {
+   "bytes": 424222,
+   "sha256": "d52356b33177d5c634e2dd12bd27b01d5d4846c6d1bd846edf3c7b9d64f9345d",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_coastal/MapServer/33/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=2000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_coastal_3000.json": {
+   "bytes": 335807,
+   "sha256": "5768c6ef874b97b754c028013d7907caff1fd3c1dc703c44c4966f461dc3a826",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_coastal/MapServer/33/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=3000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_coastal_count.json": {
+   "bytes": 14,
+   "sha256": "69d7e8cc8a054691e0b81908b562e9113c1846bcac75d2046182286d92f4e4e0",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_coastal/MapServer/33/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "wreck_enc_coastal_layer.json": {
+   "bytes": 9303,
+   "sha256": "1bbb92e4cb639cf7864112306a09128b23c69f9a0b276f16718d8009f58df787",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_coastal/MapServer/33?f=json"
+  },
+  "wreck_enc_general.json": {
+   "bytes": 25358,
+   "sha256": "7013e40bdd841396aee54bfdf5b0a09b1158a630917338880514b2e6d95051b9",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_general/MapServer?f=json"
+  },
+  "wreck_enc_general_0.json": {
+   "bytes": 427796,
+   "sha256": "de50d625c1222ad08a8d34f1aef1a5caf7a0f00eee26f4ed724853f1f7d4bdc8",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_general/MapServer/29/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_general_1000.json": {
+   "bytes": 425101,
+   "sha256": "9b0149653960cede0a05772c4ac4d7b067b380c448382f99ae7acc4b9c33c6f0",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_general/MapServer/29/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=1000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_general_2000.json": {
+   "bytes": 88796,
+   "sha256": "00fe146d5b58f6796ca01f3d7cb2f929acfbf0c9c2f4ad079df4b0f0cd71443c",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_general/MapServer/29/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=2000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_general_count.json": {
+   "bytes": 14,
+   "sha256": "e728a62d6afdbb08bcd91716aee1d3c673c332bfc2f345fa384bf4595317e0d7",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_general/MapServer/29/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "wreck_enc_general_layer.json": {
+   "bytes": 9318,
+   "sha256": "f3f55cb5d7d01cf9ef0f3640b992c3880b299723e0627fcd4ca4b8567656685c",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_general/MapServer/29?f=json"
+  },
+  "wreck_enc_harbour.json": {
+   "bytes": 47458,
+   "sha256": "e01cb8085087c7e10db89fe8840127f6c3d6bba9402cf8cb3f5056542a359a27",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer?f=json"
+  },
+  "wreck_enc_harbour_0.json": {
+   "bytes": 423182,
+   "sha256": "0bde0439b3fff7cff821adfdc4923fc5eb8678abe9eaa60376703c7056933db6",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_harbour_1000.json": {
+   "bytes": 420143,
+   "sha256": "b726f78f347e53baed004fcf281b1850dee08a66948d7c8e554b0c5522c335a0",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=1000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_harbour_2000.json": {
+   "bytes": 420807,
+   "sha256": "aabbb7f374f86c7cac7fba960473828175a02e9aede9a0f66e013d7bf1d70eba",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=2000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_harbour_3000.json": {
+   "bytes": 420279,
+   "sha256": "9442ad39dcac1445bc1a6dfa1765b3ade169221af314f4f61f018a0eb9a96b5d",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=3000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_harbour_4000.json": {
+   "bytes": 418039,
+   "sha256": "8f80a8d0c7e95d4da2c792fb5065fe940ded7c1758bde9f3796c7e36f5cf15df",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=4000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_harbour_5000.json": {
+   "bytes": 421204,
+   "sha256": "79dfdc115babdd5e494c6f37be6e67be772352f3b396df99de44cb955f1227fa",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=5000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_harbour_6000.json": {
+   "bytes": 423197,
+   "sha256": "5e5ea6f5287e980240b4106231e92592685c6d2504b9947dd58f2d6d8fa6fdce",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=6000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_harbour_7000.json": {
+   "bytes": 419274,
+   "sha256": "0b2197c6d150ffcf6ca4787f3a208f1495ce7752bc552f2cd19569edcef95226",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=7000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_harbour_8000.json": {
+   "bytes": 75361,
+   "sha256": "4299a471935f1ea1f85ef0f42fcf5f7c34afdc2d1aa2fab963c2e04082ccb2ff",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=8000&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_harbour_count.json": {
+   "bytes": 14,
+   "sha256": "3ddb4267afb88aefa9d2ee14832bd49e44b7095e3950e4920fe73d8231c191fa",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "wreck_enc_harbour_layer.json": {
+   "bytes": 9286,
+   "sha256": "431e03adbaf1618cf61ae5cda8b5471de561fd6c45a89e91088c3137a0f76f6a",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_harbour/MapServer/36?f=json"
+  },
+  "wreck_enc_overview.json": {
+   "bytes": 20167,
+   "sha256": "49f150bf6a81e81942dbf44814722e11cf1def782083c366cf38210c9d506b35",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_overview/MapServer?f=json"
+  },
+  "wreck_enc_overview_0.json": {
+   "bytes": 179902,
+   "sha256": "1beb16f491955e742001fee415456c37fcd8d7843507be88eb098af629d506cc",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_overview/MapServer/24/query?where=1%3D1&outFields=%2A&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000&outSR=4326&f=json"
+  },
+  "wreck_enc_overview_count.json": {
+   "bytes": 13,
+   "sha256": "99f6642d0342f233fd62d20485d86181a0c8bc5678e32017029b147cbe2d0b38",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_overview/MapServer/24/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "wreck_enc_overview_layer.json": {
+   "bytes": 9333,
+   "sha256": "b8a85be9051f505b596a1e1f91a204711cf51bfcf95c356bcd4493e2a7fec0af",
+   "url": "https://encdirect.noaa.gov/arcgis/rest/services/encdirect/enc_overview/MapServer/24?f=json"
+  },
+  "wreck_wam_all.json": {
+   "bytes": 345632,
+   "sha256": "f15aa7b15c4a9be43014a4b61502d1cf868b11dfb48af109226e16121b808b82",
+   "url": "https://public-services.slip.wa.gov.au/public/rest/services/SLIP_Public_Services/People_and_Society/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=false&resultRecordCount=10000&f=json"
+  },
+  "wreck_wikidata_p2457.csv": {
+   "bytes": 27292,
+   "sha256": "43695f69fff3e741e247783311bcd45ea0eb52c45f5af9575e377040024395ba",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Fv+%3Flabel+WHERE+%7B+%3Fitem+wdt%3AP2457+%3Fv+.+OPTIONAL+%7B+%3Fitem+rdfs%3Alabel+%3Flabel+FILTER%28lang%28%3Flabel%29%3D%22en%22%29+%7D+%7D"
+  },
+  "wreck_wikidata_q852190.csv": {
+   "bytes": 2865626,
+   "sha256": "689f14c1fab139748d9f3701f5b9ff1d8a91700a4c3df5321aa1a8c39ac37b2d",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Flabel+%3Fcoord+WHERE+%7B+%3Fitem+wdt%3AP31+wd%3AQ852190+.+%3Fitem+wdt%3AP625+%3Fcoord+.+OPTIONAL+%7B+%3Fitem+rdfs%3Alabel+%3Flabel+FILTER%28lang%28%3Flabel%29%3D%22en%22%29+%7D+%7D"
+  }
+ },
+ "join_p2457_to_auchd": {
+  "cited": 20,
+  "label_equals_vessel_name": 18,
+  "page_resolves_to_same_id": 20,
+  "pairs": [
+   {
+    "auchd_vessel_name": "Queen of Nations",
+    "auchd_year_wrecked": "1881",
+    "name_equal": true,
+    "p2457": "1513",
+    "qid": "Q7270620",
+    "wikidata_label": "Queen of Nations"
+   },
+   {
+    "auchd_vessel_name": "Uralla",
+    "auchd_year_wrecked": "1928",
+    "name_equal": true,
+    "p2457": "1970",
+    "qid": "Q120477535",
+    "wikidata_label": "Uralla"
+   },
+   {
+    "auchd_vessel_name": "Emma Eliza",
+    "auchd_year_wrecked": "1867",
+    "name_equal": true,
+    "p2457": "9923",
+    "qid": "Q111307596",
+    "wikidata_label": "Emma Eliza"
+   },
+   {
+    "auchd_vessel_name": "S.S. GUNUNDAAL",
+    "auchd_year_wrecked": "1929",
+    "name_equal": false,
+    "p2457": "6241",
+    "qid": "Q7394919",
+    "wikidata_label": "ST Gunundaal"
+   },
+   {
+    "auchd_vessel_name": "Kaludah",
+    "auchd_year_wrecked": "1911",
+    "name_equal": true,
+    "p2457": "991",
+    "qid": "Q111307573",
+    "wikidata_label": "Kaludah"
+   },
+   {
+    "auchd_vessel_name": "Raven",
+    "auchd_year_wrecked": "1891",
+    "name_equal": true,
+    "p2457": "4700",
+    "qid": "Q55781310",
+    "wikidata_label": "Raven"
+   },
+   {
+    "auchd_vessel_name": "Lilly Hawkins",
+    "auchd_year_wrecked": "1876",
+    "name_equal": true,
+    "p2457": "10117",
+    "qid": "Q111307507",
+    "wikidata_label": "Lilly Hawkins"
+   },
+   {
+    "auchd_vessel_name": "Derry Castle",
+    "auchd_year_wrecked": "1887",
+    "name_equal": true,
+    "p2457": "8909",
+    "qid": "Q5263174",
+    "wikidata_label": "Derry Castle"
+   },
+   {
+    "auchd_vessel_name": "City Of Adelaide",
+    "auchd_year_wrecked": "1915",
+    "name_equal": true,
+    "p2457": "2324",
+    "qid": "Q7393369",
+    "wikidata_label": "SS City of Adelaide"
+   },
+   {
+    "auchd_vessel_name": "Marlean HMAS",
+    "auchd_year_wrecked": "1944",
+    "name_equal": false,
+    "p2457": "1184",
+    "qid": "Q5630458",
+    "wikidata_label": "HMAS Marlean"
+   },
+   {
+    "auchd_vessel_name": "Daring",
+    "auchd_year_wrecked": "1865",
+    "name_equal": true,
+    "p2457": "9800",
+    "qid": "Q111307653",
+    "wikidata_label": "Daring"
+   },
+   {
+    "auchd_vessel_name": "Active",
+    "auchd_year_wrecked": "1898",
+    "name_equal": true,
+    "p2457": "11",
+    "qid": "Q119519961",
+    "wikidata_label": "Active"
+   },
+   {
+    "auchd_vessel_name": "Adeona",
+    "auchd_year_wrecked": "1865",
+    "name_equal": true,
+    "p2457": "9794",
+    "qid": "Q111307648",
+    "wikidata_label": "Adeona"
+   },
+   {
+    "auchd_vessel_name": "Taraipine",
+    "auchd_year_wrecked": "1867",
+    "name_equal": true,
+    "p2457": "9953",
+    "qid": "Q111307608",
+    "wikidata_label": "Taraipine"
+   },
+   {
+    "auchd_vessel_name": "Bell Flower",
+    "auchd_year_wrecked": "1904",
+    "name_equal": true,
+    "p2457": "190",
+    "qid": "Q119520042",
+    "wikidata_label": "Bell Flower"
+   },
+   {
+    "auchd_vessel_name": "Daphne",
+    "auchd_year_wrecked": "1819",
+    "name_equal": true,
+    "p2457": "7030",
+    "qid": "Q5221589",
+    "wikidata_label": "Daphne"
+   },
+   {
+    "auchd_vessel_name": "Estramina",
+    "auchd_year_wrecked": "1816",
+    "name_equal": true,
+    "p2457": "634",
+    "qid": "Q120472324",
+    "wikidata_label": "Estramina"
+   },
+   {
+    "auchd_vessel_name": "Saint Martin",
+    "auchd_year_wrecked": "1856",
+    "name_equal": true,
+    "p2457": "9684",
+    "qid": "Q111307620",
+    "wikidata_label": "Saint Martin"
+   },
+   {
+    "auchd_vessel_name": "Orakau",
+    "auchd_year_wrecked": "1877",
+    "name_equal": true,
+    "p2457": "10138",
+    "qid": "Q111307519",
+    "wikidata_label": "Orakau"
+   },
+   {
+    "auchd_vessel_name": "Bowra",
+    "auchd_year_wrecked": "1894",
+    "name_equal": true,
+    "p2457": "248",
+    "qid": "Q120469491",
+    "wikidata_label": "Bowra"
+   }
+  ]
+ },
+ "join_wam_to_wikidata": {
+  "name_equal_within_5_km": 78,
+  "other_wikidata_wreck_within_5_km": 94,
+  "wa_rows_with_coordinates": 305
+ },
+ "join_wam_to_wikidata_sample_for_handcheck": [
+  {
+   "km": 0.0,
+   "qid": "Q55808121",
+   "wam_name": "City of Perth",
+   "wam_unique_num": 48.0,
+   "wam_when_lost": "1890",
+   "wikidata_label": "City Of Perth"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55846188",
+   "wam_name": "Highland Forest",
+   "wam_unique_num": 1534.0,
+   "wam_when_lost": "1901/04/29",
+   "wikidata_label": "Highland Forest"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55844458",
+   "wam_name": "Chalmers",
+   "wam_unique_num": 1153.0,
+   "wam_when_lost": "1874/03/19",
+   "wikidata_label": "Chalmers"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55847262",
+   "wam_name": "Crown of England",
+   "wam_unique_num": 308.0,
+   "wam_when_lost": "3002",
+   "wikidata_label": "Crown of England"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55759110",
+   "wam_name": "Wave",
+   "wam_unique_num": 788.0,
+   "wam_when_lost": "1848/07/05",
+   "wikidata_label": "Wave"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q2539657",
+   "wam_name": "Vergulde Draeck (Gilt Dragon)",
+   "wam_unique_num": 786.0,
+   "wam_when_lost": "1656/04/28",
+   "wikidata_label": "Vergulde Draeck"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55844602",
+   "wam_name": "Conference",
+   "wam_unique_num": 677.0,
+   "wam_when_lost": "1904",
+   "wikidata_label": "Conference"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55845139",
+   "wam_name": "Ville de Rouen",
+   "wam_unique_num": 730.0,
+   "wam_when_lost": "1901/10/28",
+   "wikidata_label": "Ville de Rouen"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q2783708",
+   "wam_name": "Zuytdorp",
+   "wam_unique_num": 811.0,
+   "wam_when_lost": "1712/06/09",
+   "wikidata_label": "Zuytdorp"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55842975",
+   "wam_name": "Belle of Bunbury",
+   "wam_unique_num": 717.0,
+   "wam_when_lost": "1886/12/10",
+   "wikidata_label": "Belle of Bunbury"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55843015",
+   "wam_name": "Carlisle Castle",
+   "wam_unique_num": 1144.0,
+   "wam_when_lost": "1899/07/11",
+   "wikidata_label": "Carlisle Castle"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55764124",
+   "wam_name": "Diana",
+   "wam_unique_num": 101.0,
+   "wam_when_lost": "1878/07/16",
+   "wikidata_label": "Diana"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55808116",
+   "wam_name": "Blackwall Reach Barge",
+   "wam_unique_num": 208.0,
+   "wam_when_lost": "23135",
+   "wikidata_label": "Blackwall Reach Barge"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55759080",
+   "wam_name": "Cervantes",
+   "wam_unique_num": 1151.0,
+   "wam_when_lost": "1844/06/20",
+   "wikidata_label": "Cervantes"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55739396",
+   "wam_name": "Rapid",
+   "wam_unique_num": 389.0,
+   "wam_when_lost": "1811/01/07",
+   "wikidata_label": "Rapid"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55769677",
+   "wam_name": "Denton Holme",
+   "wam_unique_num": 90.0,
+   "wam_when_lost": "1890/09/25",
+   "wikidata_label": "Denton Holme"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55845968",
+   "wam_name": "W.H.Gemini",
+   "wam_unique_num": 927.0,
+   "wam_when_lost": "1993/09/09",
+   "wikidata_label": "W.H.Gemini"
+  },
+  {
+   "km": 0.023,
+   "qid": "Q55764079",
+   "wam_name": "Gem",
+   "wam_unique_num": 286.0,
+   "wam_when_lost": "1876/05/18",
+   "wikidata_label": "Gem"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q48818055",
+   "wam_name": "Ben Dearg",
+   "wam_unique_num": 961.0,
+   "wam_when_lost": "19097",
+   "wikidata_label": "SS Ben Dearg"
+  },
+  {
+   "km": 0.0,
+   "qid": "Q55844971",
+   "wam_name": "Dato",
+   "wam_unique_num": 84.0,
+   "wam_when_lost": "1893/02/27",
+   "wikidata_label": "Dato"
+  }
+ ],
+ "join_wikidata_to_enc": {
+  "coordinate_not_earth_point": 87,
+  "other_named_wreck_within_2_km": 1,
+  "us_items": 230
+ },
+ "join_wikidata_to_enc_sample_for_handcheck": [],
+ "noaa_enc_wrecks": {
+  "bands": {
+   "approach": {
+    "count": 3259,
+    "layer_id": 39,
+    "read": 3259
+   },
+   "berthing": {
+    "count": 21,
+    "layer_id": 21,
+    "read": 21
+   },
+   "coastal": {
+    "count": 3790,
+    "layer_id": 33,
+    "read": 3790
+   },
+   "general": {
+    "count": 2205,
+    "layer_id": 29,
+    "read": 2205
+   },
+   "harbour": {
+    "count": 8175,
+    "layer_id": 36,
+    "read": 8175
+   },
+   "overview": {
+    "count": 421,
+    "layer_id": 24,
+    "read": 421
+   }
+  },
+  "by_catwrk": {
+   "\" \"": 51,
+   "dangerous wreck": 10193,
+   "distributed remains of wreck": 54,
+   "non-dangerous wreck (test)": 4556,
+   "wreck showing any portion of h": 2789,
+   "wreck showing mast/masts": 228
+  },
+  "by_watlev": {
+   "1": 103,
+   "2": 2510,
+   "3": 14596,
+   "4": 578,
+   "5": 54,
+   "None": 30
+  },
+  "distinct_objnam": 95,
+  "distinct_positions_5dp": 14002,
+  "features": 17871,
+  "inform_characters": 10037,
+  "inform_sample": [
+   "Wreckage",
+   "Reported",
+   "F/V 36 FT / 11 M Length.",
+   "Wrecks",
+   "Ferro cement vessel Length 11.7 meters/38.5 feet",
+   "Wrecks",
+   "PA",
+   "Wrecks"
+  ],
+  "sordat_from_2025": 138,
+  "sordat_newest": "20260902",
+  "with_inform_text": 639,
+  "with_objnam": 179,
+  "with_valsou": 5171
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 78,
+  "made_this_run": 1,
+  "source_bodies": 79
+ },
+ "run_date": "2026-12-03",
+ "terms": {
+  "awois_retired": {
+   "bytes": 24955,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "OCS is no longer updating the data and information contained in the AWOIS application, and has therefore retired the AWOIS service.": true
+   },
+   "url": "https://nauticalcharts.noaa.gov/data/wrecks-and-obstructions.html"
+  },
+  "data_gov_au_ansdb": {
+   "bytes": 490248,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "This data has been licensed under the Creative Commons Attribution 3.0 Australia Licence.": true
+   },
+   "url": "https://data.gov.au/data/dataset/australian-national-shipwrecks"
+  },
+  "noaa_ocs_licensing": {
+   "bytes": 42016,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All data acquired by Coast Survey is formally dedicated to the public domain via the Creative Commons Zero 1.0 Universal Public Domain Dedication (CC0-1.0), which removes all copyright from the data so that it may be used by anyone, for any purpose.": true
+   },
+   "url": "https://nauticalcharts.noaa.gov/data/data-licensing.html"
+  },
+  "wikidata": {
+   "bytes": 64930,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+  }
+ },
+ "wa_museum": {
+  "data_gov_au_package": {
+   "license_title": "Creative Commons Attribution 3.0 Australia",
+   "metadata_modified": "2026-09-30T14:08:02.639370"
+  },
+  "distinct_unique_num": 305,
+  "exceeded_transfer_limit": false,
+  "rows": 305,
+  "url_shapes": {
+   "": 118,
+   "http://museum.wa.gov.au/maritime-archaeology-db/wrecks/id-N": 181,
+   "http://www.museum.wa.gov.au/display.asp?ipTypeID=N&et=N&ei=N": 2,
+   "http://www.museum.wa.gov.au/mm/museum/march/shipwrecks/Wreckfinder/ringbolt.html": 1,
+   "http://www.ozatwar.com/ozcrashes/waN.htm": 1
+  },
+  "with_coordinates": 305,
+  "with_master_or_owner_personal_names": 171,
+  "with_sinking_text": 145,
+  "with_when_lost": 290
+ },
+ "wikidata": {
+  "p2457_distinct_ids": 466,
+  "p2457_items": 467,
+  "p2457_numeric": 468,
+  "p2457_rows": 468,
+  "rows": 30765,
+  "shipwreck_items_with_coordinates": 30701
+ }
+}

@@ -1,0 +1,4508 @@
+{
+ "eccc": {
+  "fujita": [
+   [
+    "0",
+    1209
+   ],
+   [
+    "1",
+    473
+   ],
+   [
+    "2",
+    128
+   ],
+   [
+    "3",
+    23
+   ],
+   [
+    "4",
+    5
+   ],
+   [
+    "5",
+    1
+   ]
+  ],
+  "header": [
+   "YYYY_LOCAL",
+   "MM_LOCAL",
+   "DD_LOCAL",
+   "HHMM_LOCAL",
+   "YYYYMMDDHH",
+   "YYYY_SOLAR",
+   "MM_SOLAR",
+   "DD_SOLAR",
+   "HHMM_SOLAR",
+   "NEAR_CMMTY",
+   "PROVINCE",
+   "FUJITA",
+   "START_LAT_",
+   "START_LON_",
+   "END_LAT_N",
+   "END_LON_W",
+   "LENGTH_M",
+   "MOTION_DEG",
+   "WIDTH_MAX_",
+   "HUMAN_FATA",
+   "HUMAN_INJ",
+   "ANIMAL_FAT",
+   "ANIMAL_INJ",
+   "DMG_THOUS",
+   "FORECAST_R"
+  ],
+  "provinces": [
+   [
+    "SK",
+    529
+   ],
+   [
+    "AB",
+    456
+   ],
+   [
+    "ON",
+    378
+   ],
+   [
+    "MB",
+    283
+   ],
+   [
+    "QC",
+    142
+   ],
+   [
+    "NB",
+    22
+   ],
+   [
+    "BC",
+    15
+   ],
+   [
+    "NL",
+    6
+   ],
+   [
+    "NS",
+    4
+   ],
+   [
+    "PE",
+    4
+   ]
+  ],
+  "rows": 1839,
+  "with_date": 1681
+ },
+ "fetched": {
+  "dat_fs.json": {
+   "bytes": 5711,
+   "sha256": "b774bd900c780caa94cd58bf22c2f4ea1048ab0e046ec5d85475bc726d92e1d3",
+   "url": "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer?f=json"
+  },
+  "dat_layer1.json": {
+   "bytes": 21333,
+   "sha256": "93dc515e8072753595b91e8c4b4d9b510e6bd979ff6eede5d561760bdb196772",
+   "url": "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer/1?f=json"
+  },
+  "dat_lines_0.json": {
+   "bytes": 872075,
+   "sha256": "831836bd7bb20208fcdad1da3fbba1dd67fb3e4b036245d1222838a4ab109aae",
+   "url": "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer/1/query?where=1%3D1&outFields=wfo%2Cobjectid%2Cevent_id%2Cstormdate%2Cstarttime%2Cstartlat%2Cstartlon%2Cendlat%2Cendlon%2Clength%2Cwidth%2Cefscale%2Cefnum%2Cqc%2Cmaxwind%2Ccomments&returnGeometry=false&orderByFields=objectid&resultOffset=0&resultRecordCount=2000&f=json"
+  },
+  "dat_lines_10000.json": {
+   "bytes": 1755607,
+   "sha256": "16645d24f7fc4eada254b3e1f0fdbd70f393973ff72114c69d4da1025e1a2848",
+   "url": "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer/1/query?where=1%3D1&outFields=wfo%2Cobjectid%2Cevent_id%2Cstormdate%2Cstarttime%2Cstartlat%2Cstartlon%2Cendlat%2Cendlon%2Clength%2Cwidth%2Cefscale%2Cefnum%2Cqc%2Cmaxwind%2Ccomments&returnGeometry=false&orderByFields=objectid&resultOffset=10000&resultRecordCount=2000&f=json"
+  },
+  "dat_lines_12000.json": {
+   "bytes": 918393,
+   "sha256": "a54f1a2768995c881d66f01765a8279c8254012c4d6758853ff8459259a1f1e6",
+   "url": "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer/1/query?where=1%3D1&outFields=wfo%2Cobjectid%2Cevent_id%2Cstormdate%2Cstarttime%2Cstartlat%2Cstartlon%2Cendlat%2Cendlon%2Clength%2Cwidth%2Cefscale%2Cefnum%2Cqc%2Cmaxwind%2Ccomments&returnGeometry=false&orderByFields=objectid&resultOffset=12000&resultRecordCount=2000&f=json"
+  },
+  "dat_lines_2000.json": {
+   "bytes": 1067829,
+   "sha256": "7c0ecab233a5b4b0551063ba375b9d0fb99f3016cbe5e1a282140907136a4bdc",
+   "url": "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer/1/query?where=1%3D1&outFields=wfo%2Cobjectid%2Cevent_id%2Cstormdate%2Cstarttime%2Cstartlat%2Cstartlon%2Cendlat%2Cendlon%2Clength%2Cwidth%2Cefscale%2Cefnum%2Cqc%2Cmaxwind%2Ccomments&returnGeometry=false&orderByFields=objectid&resultOffset=2000&resultRecordCount=2000&f=json"
+  },
+  "dat_lines_4000.json": {
+   "bytes": 1359319,
+   "sha256": "c353b93d3f06d5c67cde4b103cab18aafa2028f7b16bb963af21065807421b25",
+   "url": "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer/1/query?where=1%3D1&outFields=wfo%2Cobjectid%2Cevent_id%2Cstormdate%2Cstarttime%2Cstartlat%2Cstartlon%2Cendlat%2Cendlon%2Clength%2Cwidth%2Cefscale%2Cefnum%2Cqc%2Cmaxwind%2Ccomments&returnGeometry=false&orderByFields=objectid&resultOffset=4000&resultRecordCount=2000&f=json"
+  },
+  "dat_lines_6000.json": {
+   "bytes": 1625836,
+   "sha256": "dc11df23ffb472b22f1a5a7497ca7d4cd07e3e999391887151d89ad50f442be6",
+   "url": "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer/1/query?where=1%3D1&outFields=wfo%2Cobjectid%2Cevent_id%2Cstormdate%2Cstarttime%2Cstartlat%2Cstartlon%2Cendlat%2Cendlon%2Clength%2Cwidth%2Cefscale%2Cefnum%2Cqc%2Cmaxwind%2Ccomments&returnGeometry=false&orderByFields=objectid&resultOffset=6000&resultRecordCount=2000&f=json"
+  },
+  "dat_lines_8000.json": {
+   "bytes": 1627715,
+   "sha256": "7ac0e6eb9a7099ff6ad7584e1624240533b5083521c7e53e0837f4cebbb05117",
+   "url": "https://services.dat.noaa.gov/arcgis/rest/services/nws_damageassessmenttoolkit/DamageViewer/FeatureServer/1/query?where=1%3D1&outFields=wfo%2Cobjectid%2Cevent_id%2Cstormdate%2Cstarttime%2Cstartlat%2Cstartlon%2Cendlat%2Cendlon%2Clength%2Cwidth%2Cefscale%2Cefnum%2Cqc%2Cmaxwind%2Ccomments&returnGeometry=false&orderByFields=objectid&resultOffset=8000&resultRecordCount=2000&f=json"
+  },
+  "eccc_tornado_events.csv": {
+   "bytes": 563447,
+   "sha256": "46c1931c8135cda99ba69c420563fa2220c3835e9376cbba5b52ccad4e165bb7",
+   "url": "https://data-donnees.az.ec.gc.ca/api/file?path=/weather/products/canadian-national-tornado-database-verified-events-1980-2009-public/canadian-national-tornado-database-verified-events-1980-2009-public-gis-en/GIS_CAN_VerifiedTornadoes_1980-2009.csv"
+  },
+  "eswd_home.html": {
+   "bytes": 85695,
+   "sha256": "536ec3ebfea9e2dc23fb50e28fc6d7ee5dd3770e74d0b5350a04d6999a7c3c2f",
+   "url": "https://eswd.eu/"
+  },
+  "ncei_stormevents_listing.html": {
+   "bytes": 74619,
+   "sha256": "3e4fcc82d36f624d9e6b0a73fccbaf0e1455421b8d158d3369426cc4e1f0992a",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
+  },
+  "nws_disclaimer.html": {
+   "bytes": 41679,
+   "sha256": "c08c1597ebd52b31e3ba749f76d2217c290dcd16dc894cb4c109655566ecbbd1",
+   "url": "https://www.weather.gov/disclaimer"
+  },
+  "ogl_canada.html": {
+   "bytes": 23088,
+   "sha256": "86cd4537f556b52d41f25b60b6f4d685e55ac532786fc99a4ac621494516506b",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1951_c20260323.csv.gz": {
+   "bytes": 11920,
+   "sha256": "1f9df3d6b869fb74283979da2c2ba5c5493b62efe949613296885a5ddc1169ee",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1951_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1953_c20260323.csv.gz": {
+   "bytes": 21622,
+   "sha256": "5a16c6cffe429c6de758061888aab7a9867971b67134f3cede591888e802ba14",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1953_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1955_c20260323.csv.gz": {
+   "bytes": 53389,
+   "sha256": "c503aadb9ca02fe8f9de0fa67e91218b02b4b8489af4f95c7cdc40d34c72c9cc",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1955_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1956_c20260323.csv.gz": {
+   "bytes": 63155,
+   "sha256": "7e174ff83e01db4e4aa6f3173b868b88e01fe86c661aab8f38f0d9dc7e7edcde",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1956_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1957_c20260323.csv.gz": {
+   "bytes": 81882,
+   "sha256": "f01af90a3036c5679bff848ff053018ba8dbec70b6a56dc3a7931816eedbb621",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1957_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1964_c20260323.csv.gz": {
+   "bytes": 85631,
+   "sha256": "cdf48993d5943d3671b00b60aba888d8cf30cb958420b932c558d98b46e1946f",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1964_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1965_c20260323.csv.gz": {
+   "bytes": 104153,
+   "sha256": "d661fa8ce1c797d8c0889d9ffc8996824b2c63134d6dc72d3f74cb0b33ecf4f7",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1965_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1966_c20260323.csv.gz": {
+   "bytes": 82268,
+   "sha256": "fa0ac0cb7966500f211128a686cbfb467ae38744984a0d71f90c427837e0561e",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1966_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1967_c20260323.csv.gz": {
+   "bytes": 97183,
+   "sha256": "ac380744c276c2ce1faebd5581bdb5259046c6c0285674aa8660f51069d2f098",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1967_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1968_c20260323.csv.gz": {
+   "bytes": 114521,
+   "sha256": "b904803e325886c01b2bd10e691fc195621f80ab1d555511a126f58b2dda727c",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1968_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1970_c20260323.csv.gz": {
+   "bytes": 114008,
+   "sha256": "644e9d4cd5fd76d106563e249665844c5b34be0dcccfec0810163b6c0db4a664",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1970_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1971_c20260323.csv.gz": {
+   "bytes": 125194,
+   "sha256": "2ff40430087c225efb1fbbcb6b33e3a56deb3ed5bd4ec83f9161f68e2befc457",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1971_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1972_c20260323.csv.gz": {
+   "bytes": 81229,
+   "sha256": "701e402581b90cb3e51bce4cd678fbe4615a0f38360205b55a8f660f6a1e5440",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1972_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1973_c20260323.csv.gz": {
+   "bytes": 159988,
+   "sha256": "8ca0e3ff1215904604a94b3b29436815b72d53eb28b1b4482c3a7ea6537864ae",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1973_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1974_c20260323.csv.gz": {
+   "bytes": 186219,
+   "sha256": "1101840c628a3c2d9a9f6e586b9b07456d0b93365fdcbeb84503cf096004fb8d",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1974_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1975_c20260323.csv.gz": {
+   "bytes": 174780,
+   "sha256": "1d7832faa12ca0590f07fdf788059ac6ac907cf21e98fcaed28a420ce8c16d4a",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1975_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1976_c20260323.csv.gz": {
+   "bytes": 135074,
+   "sha256": "cd0d8d4228d81201494e42114c9308baa06fb8137e7c9b6c9073c09b4e30384b",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1976_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1977_c20260323.csv.gz": {
+   "bytes": 139582,
+   "sha256": "cd027905d5b0405374080a247377b11ddd6999859fe840c0b871c26635e38f15",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1977_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1978_c20260323.csv.gz": {
+   "bytes": 135565,
+   "sha256": "1b2694a5c29fbceec8b0554deba5ddd7f229f3c4ff46eb31cfbcb586460c642b",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1978_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1979_c20260323.csv.gz": {
+   "bytes": 153309,
+   "sha256": "e004e7908a30d73dfbfa67dbd0ef5f433dfa9d91bc10db962dd23dbec58d7646",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1979_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1980_c20260323.csv.gz": {
+   "bytes": 215197,
+   "sha256": "8136c0350426e261e967169687567aa029a3061d996e3bdfa28df4ac491b7cd0",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1980_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1981_c20260323.csv.gz": {
+   "bytes": 161577,
+   "sha256": "8321772333a97a516eac12cf7af911e5c566a909f7813318ceaa99fb3a4a3bb0",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1981_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1982_c20260323.csv.gz": {
+   "bytes": 243999,
+   "sha256": "6625a14f26a43d874c6e00331eb05e2d02014eec1f090e791344476a90ffeb3a",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1982_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1983_c20260323.csv.gz": {
+   "bytes": 275265,
+   "sha256": "46e5be14bcf238fc67e33f25033db311a3a66bdfbc2b6117bc30291f0f1bbd59",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1983_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1984_c20260527.csv.gz": {
+   "bytes": 252282,
+   "sha256": "869d89d2d56e01a173ce5d26234f04ec153130169ac7efdc5fe8f3de52453f26",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1984_c20260527.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1985_c20260323.csv.gz": {
+   "bytes": 268275,
+   "sha256": "f8018eb135893a43f1708eea6f8a068e9d98d73bfaded5aaa5aa6f43a9aee058",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1985_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1987_c20260323.csv.gz": {
+   "bytes": 253558,
+   "sha256": "75841d0819d3b9f09e89db079fd5d3cd81e9643c642ea07fed4c3a7466d1b4b8",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1987_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1989_c20260323.csv.gz": {
+   "bytes": 354741,
+   "sha256": "c506ea393bb292824aa8f7925cc07582120f7e5b80313be549c3e5b0d1a29386",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1989_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1990_c20260323.csv.gz": {
+   "bytes": 383561,
+   "sha256": "c43695d31ffa32ba79f52b4d0a6ec53e2d69076058c2d91d91de4775fa449f87",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1990_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1991_c20260323.csv.gz": {
+   "bytes": 433364,
+   "sha256": "cb46d6324a7f3fd3c3d6039a1350a3df0e005d731656c0657e88b715ff5d8f35",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1991_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1992_c20260323.csv.gz": {
+   "bytes": 477016,
+   "sha256": "6cb5752c32c02ef8919476502f96e6014171c81460e34174ad5c91902d4d79b4",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1992_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1995_c20260323.csv.gz": {
+   "bytes": 1351488,
+   "sha256": "acf39bac8c4c0a9631bbdee46b47a95b434d35bb78b779238d3b45f4d40618d5",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1995_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1996_c20260323.csv.gz": {
+   "bytes": 6297309,
+   "sha256": "518c43aadbffbf7509a2ab20cfa6b54f1d63f196b3d8aedb9ffd7d032968eb45",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1996_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1997_c20260323.csv.gz": {
+   "bytes": 6632990,
+   "sha256": "3fdcaa0a839d8b619161188d7d01b8e24e2688fcfc227ea15a73d7da876b36bc",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1997_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1998_c20260323.csv.gz": {
+   "bytes": 10295109,
+   "sha256": "21e4b8d8a88437a25f441ef453ab2ef96ef98f479f2d0f51d0f72b559176699b",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1998_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d1999_c20260323.csv.gz": {
+   "bytes": 10362659,
+   "sha256": "c407d09273bc91d645f0f119bfd7128c153f1acb62c239f34572f483b09aacfb",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1999_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2000_c20260323.csv.gz": {
+   "bytes": 7914864,
+   "sha256": "a4ca5b02ad766bf50db2b192c127b625018f66bb9fb4d9746677d39ba2e392ab",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2000_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2001_c20260323.csv.gz": {
+   "bytes": 6876091,
+   "sha256": "77a84aa66aaa9f7f95a15ecb2d18451bc05be801ea10f606d2e83fb44f737e51",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2001_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2002_c20260323.csv.gz": {
+   "bytes": 7196867,
+   "sha256": "6f941b2ea120245e2e924093032c91c3377e7d1ea2c9163593456facb9ebe185",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2002_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2003_c20260323.csv.gz": {
+   "bytes": 7213001,
+   "sha256": "f6d23ba4043394a517c8c6b0db8346f940a1de3fb8cac76eee773c5797243e3c",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2003_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2004_c20260323.csv.gz": {
+   "bytes": 7335278,
+   "sha256": "b0827cd69b8d0ddc1446d8a322132502a05af19b1193c15eae118f13396844e3",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2004_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2005_c20260323.csv.gz": {
+   "bytes": 7765419,
+   "sha256": "d68e3cbfbe5fb79f720eccea372c53585614bab618f3c2a4433e47767f54e55f",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2005_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2006_c20261119.csv.gz": {
+   "bytes": 8218727,
+   "sha256": "54b52624b79bc29bc39888570f3cfdc7874f2f9d6fbe7740fe6cd34eea940827",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2006_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2007_c20261119.csv.gz": {
+   "bytes": 11312416,
+   "sha256": "a0b3d8e793554ffd93cf75715c9b035dc5a3d7021f436cc3ac272f13a82e4e0d",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2007_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz": {
+   "bytes": 12276398,
+   "sha256": "c97260e82760b17bc571d55e1ca1f5073ccc0558b774313d46dddc3e1ef39b37",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz": {
+   "bytes": 11815699,
+   "sha256": "88b3cfe2abe118b357e1ccb1921ffa131459d9366b476b851212756893e453c2",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz": {
+   "bytes": 13486492,
+   "sha256": "7877ae748a28b977d0a9c823417b617b5e2be4381d40973f7fa83650769c2fcd",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz": {
+   "bytes": 18963058,
+   "sha256": "4d6802bd04e04a8dad0474e601ea4de311c09504ce461bfab41fcbfa50c2c873",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz": {
+   "bytes": 14639048,
+   "sha256": "37758b9110746dac884c5c6a66353039874949ffd01f82de2f5b884b46164f5e",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz": {
+   "bytes": 11725909,
+   "sha256": "4fa4036ed1c7ea9a779d5a5841d18de08596c423920189a9e6173488d1a98260",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz": {
+   "bytes": 11084754,
+   "sha256": "410b457b1b9628cfd63292848a626482a88714c8bd8c45d56a0469f9de05d078",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz": {
+   "bytes": 10041550,
+   "sha256": "c4a5a24b8c69ad2b6b867790ce298f5b642a60516c9fce5550a8d2f67cd7bf2e",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz": {
+   "bytes": 11389112,
+   "sha256": "dfbc09a108a6b25e6bd70439521ad908337c6a93d8f0dd90f19bf9d233e38817",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz": {
+   "bytes": 11838600,
+   "sha256": "d52889d1a7c2d7ed735b8cd9822ea5799b7de1b16e3c32b2afdc32ecc0e8ff74",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2018_c20261119.csv.gz": {
+   "bytes": 12998862,
+   "sha256": "a78e6af4c2d1d611668ba91a184ada57bc0bd3198a85e7401ce483069105fca4",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2018_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz": {
+   "bytes": 14633413,
+   "sha256": "35ae6ee519ff19e057ada1f55e42e3e86a7faaeebee3e48390c82a36f639f939",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz": {
+   "bytes": 13501900,
+   "sha256": "7f154656d057a24e37fb4d67d1825b5ba6357387fa0b8057e0cc9e2335647738",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz": {
+   "bytes": 13590067,
+   "sha256": "152e89ea4fae613ebe7a572451fc147da4f996d4956118f6d5b9f5044d6b06c8",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz": {
+   "bytes": 15228337,
+   "sha256": "9dc456141499b46593c2598c05cf95bf4d4c19d24066368aacff61005bb2bdd1",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz": {
+   "bytes": 16415689,
+   "sha256": "731b7c9e73900a815f0352f65c469903976f1c971614963eb5cd37196d0b47a4",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz": {
+   "bytes": 15978220,
+   "sha256": "c8cd847ae2e0feaf6966b531e2d221cc0649f76393953ca3ba2d1443ff7a1cfb",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz": {
+   "bytes": 15571365,
+   "sha256": "dfa4627401446932774886035c4921f339ca74fe69d505bed319751553d739b9",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2026_c20261119.csv.gz": {
+   "bytes": 11624261,
+   "sha256": "dc9f5ada3c40a567a3035a01617c400135fbc4fa64ed79ab9f00aeff1169a237",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2026_c20261119.csv.gz"
+  },
+  "spc_robots.txt": {
+   "bytes": 439,
+   "sha256": "42d321473ef700ba3856973fff192fd277b7be53d9f8b128cb6d928f5e8b84c2",
+   "url": "https://www.spc.noaa.gov/robots.txt"
+  },
+  "wd_tornado.json": {
+   "bytes": 296431,
+   "sha256": "693c8f9eafdafa282356f64efcc00713def333bc38e2412e0a2cc57ab5b3368c",
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fi%20%3FiLabel%20%3Fcls%20%3Fd%20%3Fs%20%3Fc%20%3Fcty%20%3FstLabel%20%3Floc%20%3FlocLabel%20WHERE%20%7B%20%3Fi%20wdt%3AP31%20%3Fcls%20.%20%3Fcls%20wdt%3AP279%2A%20wd%3AQ8081%20.%0A%20OPTIONAL%7B%3Fi%20wdt%3AP585%20%3Fd%7D%20OPTIONAL%7B%3Fi%20wdt%3AP580%20%3Fs%7D%20OPTIONAL%7B%3Fi%20wdt%3AP625%20%3Fc%7D%20OPTIONAL%7B%3Fi%20wdt%3AP17%20%3Fcty%7D%0A%20OPTIONAL%7B%3Fi%20wdt%3AP131%2A%20%3Fst%20.%20%3Fst%20wdt%3AP31%20wd%3AQ35657%7D%20OPTIONAL%7B%3Fi%20wdt%3AP276%20%3Floc%7D%0A%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%7D%20%7D"
+  },
+  "wikidata_copyright.html": {
+   "bytes": 103717,
+   "sha256": "4377dd833d0ffd2caba44625652252c594c238092b82d774ab227d5c1191676c",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  }
+ },
+ "ncei_2015_2026": {
+  "crosses_into_other_county": 2482,
+  "distinct_episode_id": 6515,
+  "distinct_event_id": 17958,
+  "newest_begin": "2026-08-27",
+  "tornado_segments": 17958
+ },
+ "ncei_listing": {
+  "detail_years": 77,
+  "files_2026": [
+   "StormEvents_details-ftp_v1.0_d2026_c20261119.csv.gz",
+   "20261119"
+  ],
+  "first_year": "1950",
+  "last_year": "2026",
+  "newest_compiled": "20261119"
+ },
+ "ncei_narratives_2015_2026": {
+  "episode_chars": 12656015,
+  "episode_narrative": 17958,
+  "event_chars": 9715277,
+  "event_narrative": 17958,
+  "regex_hits_in_event_narratives": {
+   "damage_indicator_text": 13388,
+   "ef_rating_text": 7670,
+   "path_length_text": 3992,
+   "path_width_text": 2642,
+   "peak_wind_text": 7814
+  },
+  "rows": 17958
+ },
+ "ncei_tornado_per_year": {
+  "2015": {
+   "f_scale": {
+    "EF0": 741,
+    "EF1": 467,
+    "EF2": 80,
+    "EF3": 24,
+    "EF4": 8
+   },
+   "rows": 57907,
+   "tornado_rows": 1320,
+   "with_begin_latlon": 1320,
+   "with_event_narrative": 1320
+  },
+  "2016": {
+   "f_scale": {
+    "EF0": 571,
+    "EF1": 357,
+    "EF2": 92,
+    "EF3": 27,
+    "EF4": 2,
+    "EFU": 32
+   },
+   "rows": 56005,
+   "tornado_rows": 1081,
+   "with_begin_latlon": 1081,
+   "with_event_narrative": 1081
+  },
+  "2017": {
+   "f_scale": {
+    "EF0": 718,
+    "EF1": 690,
+    "EF2": 169,
+    "EF3": 19,
+    "EF4": 2,
+    "EFU": 69
+   },
+   "rows": 57045,
+   "tornado_rows": 1667,
+   "with_begin_latlon": 1667,
+   "with_event_narrative": 1667
+  },
+  "2018": {
+   "f_scale": {
+    "EF0": 692,
+    "EF1": 450,
+    "EF2": 98,
+    "EF3": 12,
+    "EFU": 18
+   },
+   "rows": 62713,
+   "tornado_rows": 1270,
+   "with_begin_latlon": 1270,
+   "with_event_narrative": 1270
+  },
+  "2019": {
+   "f_scale": {
+    "EF0": 736,
+    "EF1": 620,
+    "EF2": 137,
+    "EF3": 45,
+    "EF4": 3,
+    "EFU": 199
+   },
+   "rows": 67867,
+   "tornado_rows": 1740,
+   "with_begin_latlon": 1740,
+   "with_event_narrative": 1740
+  },
+  "2020": {
+   "f_scale": {
+    "EF0": 521,
+    "EF1": 477,
+    "EF2": 106,
+    "EF3": 22,
+    "EF4": 10,
+    "EFU": 117
+   },
+   "rows": 61281,
+   "tornado_rows": 1253,
+   "with_begin_latlon": 1253,
+   "with_event_narrative": 1253
+  },
+  "2021": {
+   "f_scale": {
+    "EF0": 631,
+    "EF1": 518,
+    "EF2": 132,
+    "EF3": 33,
+    "EF4": 9,
+    "EFU": 222
+   },
+   "rows": 61389,
+   "tornado_rows": 1545,
+   "with_begin_latlon": 1536,
+   "with_event_narrative": 1545
+  },
+  "2022": {
+   "f_scale": {
+    "EF0": 486,
+    "EF1": 548,
+    "EF2": 152,
+    "EF3": 22,
+    "EF4": 5,
+    "EFU": 171
+   },
+   "rows": 69887,
+   "tornado_rows": 1384,
+   "with_begin_latlon": 1384,
+   "with_event_narrative": 1384
+  },
+  "2023": {
+   "f_scale": {
+    "EF0": 516,
+    "EF1": 527,
+    "EF2": 166,
+    "EF3": 41,
+    "EF4": 2,
+    "EFU": 270
+   },
+   "rows": 75593,
+   "tornado_rows": 1522,
+   "with_begin_latlon": 1522,
+   "with_event_narrative": 1522
+  },
+  "2024": {
+   "f_scale": {
+    "EF0": 699,
+    "EF1": 923,
+    "EF2": 181,
+    "EF3": 51,
+    "EF4": 5,
+    "EFU": 279
+   },
+   "rows": 69802,
+   "tornado_rows": 2138,
+   "with_begin_latlon": 2138,
+   "with_event_narrative": 2138
+  },
+  "2025": {
+   "f_scale": {
+    "EF0": 500,
+    "EF1": 655,
+    "EF2": 184,
+    "EF3": 43,
+    "EF4": 6,
+    "EF5": 1,
+    "EFU": 255
+   },
+   "rows": 73505,
+   "tornado_rows": 1644,
+   "with_begin_latlon": 1644,
+   "with_event_narrative": 1644
+  },
+  "2026": {
+   "f_scale": {
+    "EF0": 497,
+    "EF1": 595,
+    "EF2": 71,
+    "EF3": 22,
+    "EF4": 1,
+    "EFU": 208
+   },
+   "rows": 63151,
+   "tornado_rows": 1394,
+   "with_begin_latlon": 1394,
+   "with_event_narrative": 1394
+  }
+ },
+ "ncei_tornado_rows_read": 73027,
+ "ncei_years_read": [
+  "1951",
+  "1953",
+  "1955",
+  "1956",
+  "1957",
+  "1964",
+  "1965",
+  "1966",
+  "1967",
+  "1968",
+  "1970",
+  "1971",
+  "1972",
+  "1973",
+  "1974",
+  "1975",
+  "1976",
+  "1977",
+  "1978",
+  "1979",
+  "1980",
+  "1981",
+  "1982",
+  "1983",
+  "1984",
+  "1985",
+  "1987",
+  "1989",
+  "1990",
+  "1991",
+  "1992",
+  "1995",
+  "1996",
+  "1997",
+  "1998",
+  "1999",
+  "2000",
+  "2001",
+  "2002",
+  "2003",
+  "2004",
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "nws_dat": {
+  "comment_chars": 5440698,
+  "comment_hits": {
+   "damage_indicator_text": 7237,
+   "ef_rating_text": 3654,
+   "path_length_text": 1630,
+   "path_width_text": 1192,
+   "peak_wind_text": 2297
+  },
+  "copyright_text": "NOAA National Weather Service",
+  "efscale": [
+   [
+    "EF1",
+    5449
+   ],
+   [
+    "EF0",
+    4593
+   ],
+   [
+    "EF2",
+    1293
+   ],
+   [
+    "UNKNOWN",
+    535
+   ],
+   [
+    "EFU",
+    350
+   ],
+   [
+    "EF3",
+    342
+   ],
+   [
+    "TSTM/Wind",
+    338
+   ],
+   [
+    "EF4",
+    71
+   ],
+   [
+    "N/A",
+    68
+   ],
+   [
+    "EF5",
+    6
+   ],
+   [
+    "EF3+",
+    2
+   ],
+   [
+    "Tropical",
+    1
+   ]
+  ],
+  "event_id_numeric": 144,
+  "lines": 13048,
+  "newest": "2026-12-04",
+  "oldest": "1855-05-23",
+  "per_year_2015_on": {
+   "2015": 540,
+   "2016": 506,
+   "2017": 778,
+   "2018": 626,
+   "2019": 1010,
+   "2020": 797,
+   "2021": 1136,
+   "2022": 992,
+   "2023": 1142,
+   "2024": 1696,
+   "2025": 1313,
+   "2026": 1327
+  },
+  "qc_y": 13048,
+  "service_description_head": "Welcome to the National Weather Service Damage Assessment Toolkit. Data on this interface is collected during NWS Post-Event Damage Assessments. While the data has been quality controlled, it is still considered preliminary. Official statistics for severe weather events can be found in the Storm Dat",
+  "with_comments": 11543,
+  "with_date": 13048,
+  "with_start_point": 13048
+ },
+ "nws_dat_pairs_sample": [
+  {
+   "candidates_within_5km": 2,
+   "dat_ef": "EF1",
+   "dat_event_id": "",
+   "dat_length_mi": 1.73,
+   "dat_objectid": 146797,
+   "dat_start_utc_date": "2015-01-03",
+   "dat_wfo": "JAN",
+   "km": 0.35,
+   "se_begin": "03-JAN-15 14:36:00",
+   "se_county": "COVINGTON",
+   "se_event_id": "549208",
+   "se_f_scale": "EF1",
+   "se_length_mi": "1.88",
+   "se_state": "MISSISSIPPI",
+   "se_wfo": "JAN"
+  },
+  {
+   "candidates_within_5km": 2,
+   "dat_ef": "EF1",
+   "dat_event_id": "07142015-2",
+   "dat_length_mi": 0.6,
+   "dat_objectid": 216845,
+   "dat_start_utc_date": "2015-07-13",
+   "dat_wfo": "IND",
+   "km": 0.0,
+   "se_begin": "13-JUL-15 20:25:00",
+   "se_county": "PUTNAM",
+   "se_event_id": "597339",
+   "se_f_scale": "EF1",
+   "se_length_mi": "0.6",
+   "se_state": "INDIANA",
+   "se_wfo": "IND"
+  },
+  {
+   "candidates_within_5km": 2,
+   "dat_ef": "EF0",
+   "dat_event_id": "031516",
+   "dat_length_mi": 1.17,
+   "dat_objectid": 319324,
+   "dat_start_utc_date": "2016-03-16",
+   "dat_wfo": "DVN",
+   "km": 0.0,
+   "se_begin": "15-MAR-16 18:34:00",
+   "se_county": "CLINTON",
+   "se_event_id": "625075",
+   "se_f_scale": "EF0",
+   "se_length_mi": "1.17",
+   "se_state": "IOWA",
+   "se_wfo": "DVN"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "20160824",
+   "dat_length_mi": 0.37,
+   "dat_objectid": 393772,
+   "dat_start_utc_date": "2016-08-24",
+   "dat_wfo": "IND",
+   "km": 0.59,
+   "se_begin": "24-AUG-16 15:18:00",
+   "se_county": "MARION",
+   "se_event_id": "655494",
+   "se_f_scale": "EF0",
+   "se_length_mi": "0.37",
+   "se_state": "INDIANA",
+   "se_wfo": "IND"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "Centreville",
+   "dat_length_mi": 2.09,
+   "dat_objectid": 458198,
+   "dat_start_utc_date": "2017-03-01",
+   "dat_wfo": "IWX",
+   "km": 0.0,
+   "se_begin": "28-FEB-17 21:38:00",
+   "se_county": "ST. JOSEPH",
+   "se_event_id": "682598",
+   "se_f_scale": "EF1",
+   "se_length_mi": "2.04",
+   "se_state": "MICHIGAN",
+   "se_wfo": "IWX"
+  },
+  {
+   "candidates_within_5km": 2,
+   "dat_ef": "EF2",
+   "dat_event_id": "20170524_courtney",
+   "dat_length_mi": 1.8,
+   "dat_objectid": 523011,
+   "dat_start_utc_date": "2017-05-24",
+   "dat_wfo": "GSP",
+   "km": 0.02,
+   "se_begin": "24-MAY-17 15:14:00",
+   "se_county": "DAVIE",
+   "se_event_id": "703192",
+   "se_f_scale": "EF0",
+   "se_length_mi": "1.84",
+   "se_state": "NORTH CAROLINA",
+   "se_wfo": "GSP"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "",
+   "dat_length_mi": 0.44,
+   "dat_objectid": 600245,
+   "dat_start_utc_date": "2018-01-13",
+   "dat_wfo": "AKQ",
+   "km": 0.04,
+   "se_begin": "12-JAN-18 22:02:00",
+   "se_county": "AMELIA",
+   "se_event_id": "734647",
+   "se_f_scale": "EF1",
+   "se_length_mi": "0.41",
+   "se_state": "VIRGINIA",
+   "se_wfo": "AKQ"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "Joelton",
+   "dat_length_mi": 2.35,
+   "dat_objectid": 686678,
+   "dat_start_utc_date": "2017-11-18",
+   "dat_wfo": "OHX",
+   "km": 0.0,
+   "se_begin": "18-NOV-17 16:30:00",
+   "se_county": "DAVIDSON",
+   "se_event_id": "724569",
+   "se_f_scale": "EF1",
+   "se_length_mi": "2.34",
+   "se_state": "TENNESSEE",
+   "se_wfo": "OHX"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "",
+   "dat_length_mi": 0.11,
+   "dat_objectid": 755481,
+   "dat_start_utc_date": "2018-12-01",
+   "dat_wfo": "LSX",
+   "km": 0.0,
+   "se_begin": "01-DEC-18 14:29:00",
+   "se_county": "PIKE",
+   "se_event_id": "788453",
+   "se_f_scale": "EF0",
+   "se_length_mi": "0.11",
+   "se_state": "ILLINOIS",
+   "se_wfo": "LSX"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "Pleasant Ridge",
+   "dat_length_mi": 5.03,
+   "dat_objectid": 791477,
+   "dat_start_utc_date": "2019-04-30",
+   "dat_wfo": "SGF",
+   "km": 0.02,
+   "se_begin": "30-APR-19 15:25:00",
+   "se_county": "BARRY",
+   "se_event_id": "817226",
+   "se_f_scale": "EF0",
+   "se_length_mi": "5.03",
+   "se_state": "MISSOURI",
+   "se_wfo": "SGF"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "lehigh",
+   "dat_length_mi": 2.45,
+   "dat_objectid": 810290,
+   "dat_start_utc_date": "2019-05-29",
+   "dat_wfo": "PHI",
+   "km": 0.14,
+   "se_begin": "29-MAY-19 14:14:00",
+   "se_county": "LEHIGH",
+   "se_event_id": "822689",
+   "se_f_scale": "EF0",
+   "se_length_mi": "2.3",
+   "se_state": "PENNSYLVANIA",
+   "se_wfo": "PHI"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "Sunny Point Tornado",
+   "dat_length_mi": 3.04,
+   "dat_objectid": 845477,
+   "dat_start_utc_date": "2019-09-05",
+   "dat_wfo": "ILM",
+   "km": 3.84,
+   "se_begin": "05-SEP-19 04:19:00",
+   "se_county": "BRUNSWICK",
+   "se_event_id": "857383",
+   "se_f_scale": "EF0",
+   "se_length_mi": "4.12",
+   "se_state": "NORTH CAROLINA",
+   "se_wfo": "ILM"
+  },
+  {
+   "candidates_within_5km": 2,
+   "dat_ef": "EF1",
+   "dat_event_id": "",
+   "dat_length_mi": 2.91,
+   "dat_objectid": 882684,
+   "dat_start_utc_date": "2020-03-19",
+   "dat_wfo": "PAH",
+   "km": 0.0,
+   "se_begin": "19-MAR-20 15:22:00",
+   "se_county": "JEFFERSON",
+   "se_event_id": "875715",
+   "se_f_scale": "EF0",
+   "se_length_mi": "0.58",
+   "se_state": "ILLINOIS",
+   "se_wfo": "PAH"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "UNKNOWN",
+   "dat_event_id": "28Mar2020_Tor5",
+   "dat_length_mi": 0.32,
+   "dat_objectid": 907477,
+   "dat_start_utc_date": "2020-03-28",
+   "dat_wfo": "DMX",
+   "km": 0.01,
+   "se_begin": "28-MAR-20 16:55:00",
+   "se_county": "BLACK HAWK",
+   "se_event_id": "880687",
+   "se_f_scale": "EFU",
+   "se_length_mi": "0.32",
+   "se_state": "IOWA",
+   "se_wfo": "DMX"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "",
+   "dat_length_mi": 0.781,
+   "dat_objectid": 968679,
+   "dat_start_utc_date": "2020-09-26",
+   "dat_wfo": "DLH",
+   "km": 0.52,
+   "se_begin": "25-SEP-20 18:52:00",
+   "se_county": "IRON",
+   "se_event_id": "917171",
+   "se_f_scale": "EF0",
+   "se_length_mi": "0.8",
+   "se_state": "WISCONSIN",
+   "se_wfo": "DLH"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "Stewart Tornado",
+   "dat_length_mi": 2.0654,
+   "dat_objectid": 1059892,
+   "dat_start_utc_date": "2021-05-03",
+   "dat_wfo": "JAN",
+   "km": 0.0,
+   "se_begin": "02-MAY-21 19:23:00",
+   "se_county": "CHOCTAW",
+   "se_event_id": "963708",
+   "se_f_scale": "EF0",
+   "se_length_mi": "2.07",
+   "se_state": "MISSISSIPPI",
+   "se_wfo": "JAN"
+  },
+  {
+   "candidates_within_5km": 2,
+   "dat_ef": "EF2",
+   "dat_event_id": "NewHope Washington Crossing",
+   "dat_length_mi": 6.345,
+   "dat_objectid": 1143896,
+   "dat_start_utc_date": "2021-07-29",
+   "dat_wfo": "PHI",
+   "km": 0.02,
+   "se_begin": "29-JUL-21 16:59:00",
+   "se_county": "BUCKS",
+   "se_event_id": "965632",
+   "se_f_scale": "EF2",
+   "se_length_mi": "0.28",
+   "se_state": "PENNSYLVANIA",
+   "se_wfo": "PHI"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "20211111--CrossLakeLA",
+   "dat_length_mi": 0.1672,
+   "dat_objectid": 1255883,
+   "dat_start_utc_date": "2021-11-11",
+   "dat_wfo": "SHV",
+   "km": 0.0,
+   "se_begin": "11-NOV-21 01:02:00",
+   "se_county": "CADDO",
+   "se_event_id": "987343",
+   "se_f_scale": "EF1",
+   "se_length_mi": "0.16",
+   "se_state": "LOUISIANA",
+   "se_wfo": "SHV"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "211026_UnionCity",
+   "dat_length_mi": 0.2873,
+   "dat_objectid": 1367088,
+   "dat_start_utc_date": "2021-10-27",
+   "dat_wfo": "OUN",
+   "km": 0.04,
+   "se_begin": "26-OCT-21 22:54:00",
+   "se_county": "CANADIAN",
+   "se_event_id": "993343",
+   "se_f_scale": "EF0",
+   "se_length_mi": "0.3",
+   "se_state": "OKLAHOMA",
+   "se_wfo": "OUN"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "",
+   "dat_length_mi": 5.6003,
+   "dat_objectid": 1443485,
+   "dat_start_utc_date": "2022-04-05",
+   "dat_wfo": "CHS",
+   "km": 0.0,
+   "se_begin": "05-APR-22 18:12:00",
+   "se_county": "DORCHESTER",
+   "se_event_id": "1022779",
+   "se_f_scale": "EF0",
+   "se_length_mi": "5.6",
+   "se_state": "SOUTH CAROLINA",
+   "se_wfo": "CHS"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "Ferry Pass",
+   "dat_length_mi": 0.4433,
+   "dat_objectid": 1513886,
+   "dat_start_utc_date": "2022-05-25",
+   "dat_wfo": "MOB",
+   "km": 0.0,
+   "se_begin": "25-MAY-22 04:11:00",
+   "se_county": "ESCAMBIA",
+   "se_event_id": "1032127",
+   "se_f_scale": "EF1",
+   "se_length_mi": "0.43",
+   "se_state": "FLORIDA",
+   "se_wfo": "MOB"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "HIGHPOINT TORNADO",
+   "dat_length_mi": 5.0588,
+   "dat_objectid": 1625497,
+   "dat_start_utc_date": "2022-11-30",
+   "dat_wfo": "JAN",
+   "km": 0.0,
+   "se_begin": "29-NOV-22 18:47:00",
+   "se_county": "WINSTON",
+   "se_event_id": "1069104",
+   "se_f_scale": "EF1",
+   "se_length_mi": "4.44",
+   "se_state": "MISSISSIPPI",
+   "se_wfo": "JAN"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF2",
+   "dat_event_id": "Kirby Tornado",
+   "dat_length_mi": 1.7658,
+   "dat_objectid": 1712285,
+   "dat_start_utc_date": "2023-03-03",
+   "dat_wfo": "LZK",
+   "km": 0.0,
+   "se_begin": "02-MAR-23 22:50:00",
+   "se_county": "PIKE",
+   "se_event_id": "1088137",
+   "se_f_scale": "EF2",
+   "se_length_mi": "1.8",
+   "se_state": "ARKANSAS",
+   "se_wfo": "LZK"
+  },
+  {
+   "candidates_within_5km": 3,
+   "dat_ef": "EF2",
+   "dat_event_id": "230419_Etowah",
+   "dat_length_mi": 5.3678,
+   "dat_objectid": 1817483,
+   "dat_start_utc_date": "2023-04-20",
+   "dat_wfo": "OUN",
+   "km": 0.04,
+   "se_begin": "19-APR-23 19:36:00",
+   "se_county": "CLEVELAND",
+   "se_event_id": "1094993",
+   "se_f_scale": "EF2",
+   "se_length_mi": "5.4",
+   "se_state": "OKLAHOMA",
+   "se_wfo": "OUN"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "UNKNOWN",
+   "dat_event_id": "1",
+   "dat_length_mi": 0.4617,
+   "dat_objectid": 1879521,
+   "dat_start_utc_date": "2023-06-21",
+   "dat_wfo": "BOU",
+   "km": 0.0,
+   "se_begin": "21-JUN-23 12:44:00",
+   "se_county": "LOGAN",
+   "se_event_id": "1107377",
+   "se_f_scale": "EFU",
+   "se_length_mi": "0.46",
+   "se_state": "COLORADO",
+   "se_wfo": "BOU"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "",
+   "dat_length_mi": 7.6455,
+   "dat_objectid": 1938288,
+   "dat_start_utc_date": "2023-08-10",
+   "dat_wfo": "HUN",
+   "km": 0.0,
+   "se_begin": "10-AUG-23 01:21:00",
+   "se_county": "LIMESTONE",
+   "se_event_id": "1117355",
+   "se_f_scale": "EF0",
+   "se_length_mi": "7.65",
+   "se_state": "ALABAMA",
+   "se_wfo": "HUN"
+  },
+  {
+   "candidates_within_5km": 3,
+   "dat_ef": "EF2",
+   "dat_event_id": "",
+   "dat_length_mi": 14.9028,
+   "dat_objectid": 2022297,
+   "dat_start_utc_date": "2024-04-02",
+   "dat_wfo": "PAH",
+   "km": 0.07,
+   "se_begin": "02-APR-24 04:33:00",
+   "se_county": "POSEY",
+   "se_event_id": "1174140",
+   "se_f_scale": "EF2",
+   "se_length_mi": "9.28",
+   "se_state": "INDIANA",
+   "se_wfo": "PAH"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "Smithville Tornado",
+   "dat_length_mi": 4.1651,
+   "dat_objectid": 2053528,
+   "dat_start_utc_date": "2024-05-06",
+   "dat_wfo": "OHX",
+   "km": 0.83,
+   "se_begin": "06-MAY-24 15:23:00",
+   "se_county": "DEKALB",
+   "se_event_id": "1166058",
+   "se_f_scale": "EF1",
+   "se_length_mi": "3.23",
+   "se_state": "TENNESSEE",
+   "se_wfo": "OHX"
+  },
+  {
+   "candidates_within_5km": 2,
+   "dat_ef": "EF1",
+   "dat_event_id": "Eddy Tornado",
+   "dat_length_mi": 2.9155,
+   "dat_objectid": 2077564,
+   "dat_start_utc_date": "2024-05-23",
+   "dat_wfo": "FWD",
+   "km": 0.0,
+   "se_begin": "23-MAY-24 16:27:00",
+   "se_county": "FALLS",
+   "se_event_id": "1181465",
+   "se_f_scale": "EF1",
+   "se_length_mi": "2.33",
+   "se_state": "TEXAS",
+   "se_wfo": "FWD"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "Loranger, LA Tornado",
+   "dat_length_mi": 6.8385,
+   "dat_objectid": 2121171,
+   "dat_start_utc_date": "2022-12-14",
+   "dat_wfo": "LIX",
+   "km": 0.49,
+   "se_begin": "14-DEC-22 11:58:00",
+   "se_county": "TANGIPAHOA",
+   "se_event_id": "1071345",
+   "se_f_scale": "EF1",
+   "se_length_mi": "6.84",
+   "se_state": "LOUISIANA",
+   "se_wfo": "LIX"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "",
+   "dat_length_mi": 0.2221,
+   "dat_objectid": 2221979,
+   "dat_start_utc_date": "2024-08-08",
+   "dat_wfo": "RAH",
+   "km": 0.45,
+   "se_begin": "08-AUG-24 09:35:00",
+   "se_county": "NASH",
+   "se_event_id": "1208469",
+   "se_f_scale": "EF0",
+   "se_length_mi": "0.22",
+   "se_state": "NORTH CAROLINA",
+   "se_wfo": "RAH"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "Clayton Village Tornado",
+   "dat_length_mi": 2.1211,
+   "dat_objectid": 2314770,
+   "dat_start_utc_date": "2024-12-29",
+   "dat_wfo": "JAN",
+   "km": 0.0,
+   "se_begin": "28-DEC-24 20:49:00",
+   "se_county": "OKTIBBEHA",
+   "se_event_id": "1227909",
+   "se_f_scale": "EF1",
+   "se_length_mi": "2.11",
+   "se_state": "MISSISSIPPI",
+   "se_wfo": "JAN"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF2",
+   "dat_event_id": "Rolla",
+   "dat_length_mi": 10.301,
+   "dat_objectid": 2339177,
+   "dat_start_utc_date": "2025-03-15",
+   "dat_wfo": "SGF",
+   "km": 0.03,
+   "se_begin": "14-MAR-25 18:50:00",
+   "se_county": "PHELPS",
+   "se_event_id": "1237777",
+   "se_f_scale": "EF2",
+   "se_length_mi": "10.3",
+   "se_state": "MISSOURI",
+   "se_wfo": "SGF"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "Belvue Small Tornado",
+   "dat_length_mi": 4.1031,
+   "dat_objectid": 2390095,
+   "dat_start_utc_date": "2025-04-28",
+   "dat_wfo": "TOP",
+   "km": 0.97,
+   "se_begin": "28-APR-25 17:37:00",
+   "se_county": "POTTAWATOMIE",
+   "se_event_id": "1244373",
+   "se_f_scale": "EF0",
+   "se_length_mi": "3.57",
+   "se_state": "KANSAS",
+   "se_wfo": "TOP"
+  },
+  {
+   "candidates_within_5km": 2,
+   "dat_ef": "EF0",
+   "dat_event_id": "",
+   "dat_length_mi": 4.7195,
+   "dat_objectid": 2406809,
+   "dat_start_utc_date": "2025-05-21",
+   "dat_wfo": "FFC",
+   "km": 0.0,
+   "se_begin": "20-MAY-25 22:42:00",
+   "se_county": "GORDON",
+   "se_event_id": "1268488",
+   "se_f_scale": "EF0",
+   "se_length_mi": "4.72",
+   "se_state": "GEORGIA",
+   "se_wfo": "FFC"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EFU",
+   "dat_event_id": "",
+   "dat_length_mi": 0.0,
+   "dat_objectid": 2483571,
+   "dat_start_utc_date": "2025-07-11",
+   "dat_wfo": "",
+   "km": 0.11,
+   "se_begin": "11-JUL-25 14:46:00",
+   "se_county": "PAGE",
+   "se_event_id": "1280940",
+   "se_f_scale": "EFU",
+   "se_length_mi": "0.01",
+   "se_state": "IOWA",
+   "se_wfo": "OAX"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "Walton County Tornado",
+   "dat_length_mi": 1.0917,
+   "dat_objectid": 2565735,
+   "dat_start_utc_date": "2026-01-25",
+   "dat_wfo": "TAE",
+   "km": 0.0,
+   "se_begin": "25-JAN-26 13:23:00",
+   "se_county": "WALTON",
+   "se_event_id": "1311727",
+   "se_f_scale": "EF1",
+   "se_length_mi": "1.09",
+   "se_state": "FLORIDA",
+   "se_wfo": "TAE"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "Sterling",
+   "dat_length_mi": 4.1197,
+   "dat_objectid": 2614372,
+   "dat_start_utc_date": "2026-04-02",
+   "dat_wfo": "DVN",
+   "km": 0.4,
+   "se_begin": "02-APR-26 17:02:00",
+   "se_county": "WHITESIDE",
+   "se_event_id": "1325178",
+   "se_f_scale": "EF1",
+   "se_length_mi": "3.72",
+   "se_state": "ILLINOIS",
+   "se_wfo": "DVN"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF1",
+   "dat_event_id": "Rockwell City",
+   "dat_length_mi": 0.1788,
+   "dat_objectid": 2679193,
+   "dat_start_utc_date": "2026-05-18",
+   "dat_wfo": "DMX",
+   "km": 0.0,
+   "se_begin": "17-MAY-26 20:10:00",
+   "se_county": "CALHOUN",
+   "se_event_id": "1354333",
+   "se_f_scale": "EF1",
+   "se_length_mi": "0.18",
+   "se_state": "IOWA",
+   "se_wfo": "DMX"
+  },
+  {
+   "candidates_within_5km": 1,
+   "dat_ef": "EF0",
+   "dat_event_id": "Eminence",
+   "dat_length_mi": 2.7078,
+   "dat_objectid": 2742847,
+   "dat_start_utc_date": "2026-06-22",
+   "dat_wfo": "SGF",
+   "km": 0.13,
+   "se_begin": "21-JUN-26 19:00:00",
+   "se_county": "SHANNON",
+   "se_event_id": "1334722",
+   "se_f_scale": "EF0",
+   "se_length_mi": "2.7",
+   "se_state": "MISSOURI",
+   "se_wfo": "SGF"
+  }
+ ],
+ "nws_dat_to_storm_events": {
+  "dat_lines_2015_on_with_conus_start_point": 11863,
+  "km_le_1": 10585,
+  "one_candidate": 9118,
+  "same_ef_digit": 9908,
+  "same_wfo": 10754,
+  "with_storm_events_begin_within_5km_and_1_day": 11019
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 75,
+  "made_this_run": 5,
+  "source_bodies": 80
+ },
+ "run_date": "2026-12-06",
+ "spc_robots": {
+  "star_group": [
+   "Crawl-delay: 10",
+   "Disallow: /",
+   "Sitemap: https://www.spc.noaa.gov/sitemap.xml",
+   "Disallow: /staff/mkay/greece/"
+  ],
+  "star_group_disallows_root": true,
+  "url": "https://www.spc.noaa.gov/robots.txt"
+ },
+ "terms": {
+  "eswd_home": {
+   "chars": 518,
+   "found": {
+    "As a guest you can only browse recent events": "e Info Page About ESWD About ESSL Settings European Severe Weather Database ESWD - operated by European Severe Storms Laboratory DEFAULT: QC0 English As a guest you can only browse recent events. Request restricted public access Event Selection Select exact period Show recent events Period: Last weeks Event Type All event types Country Whole domain Search",
+    "Request restricted public access": "opean Severe Weather Database ESWD - operated by European Severe Storms Laboratory DEFAULT: QC0 English As a guest you can only browse recent events. Request restricted public access Event Selection Select exact period Show recent events Period: Last weeks Event Type All event types Country Whole domain Search"
+   },
+   "url": "https://eswd.eu/"
+  },
+  "nws_disclaimer": {
+   "chars": 13973,
+   "found": {
+    "are in the public domain": "® NOAAPORT National Weather Service Offices and Centers Use of NOAA/NWS Data and Products The information on National Weather Service (NWS) Web pages are in the public domain, unless specifically noted otherwise, and may be used without charge for any lawful purpose so long as you do not: 1) claim it is your own (e.g., by claiming copyright for NWS information -- see below), 2) use it in a manner ",
+    "claim it is your own": " pages are in the public domain, unless specifically noted otherwise, and may be used without charge for any lawful purpose so long as you do not: 1) claim it is your own (e.g., by claiming copyright for NWS information -- see below), 2) use it in a manner that implies an endorsement or affiliation with NOAA/NWS, or 3) modify its content and then present it as official government material. You als"
+   },
+   "url": "https://www.weather.gov/disclaimer"
+  },
+  "ogl_canada": {
+   "chars": 4595,
+   "found": {
+    "You are free to": "ou a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose. You must, where you do any of the above: Acknowledge the source of the Information by includin",
+    "copy, modify, publish, translate, adapt, distribute": null
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "wikidata_copyright": {
+   "chars": 3167,
+   "found": {
+    "Creative Commons CC0 License": "Appearance move to sidebar hide From Wikidata All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License ; text in the other namespaces is available under the Creative Commons Attribution-ShareAlike License ; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy . Retrieved from \" h"
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  }
+ },
+ "wikidata": {
+  "classes": [
+   [
+    "Q8081",
+    380
+   ],
+   [
+    "Q1022922",
+    6
+   ],
+   [
+    "Q13418630",
+    1
+   ],
+   [
+    "Q6934978",
+    1
+   ]
+  ],
+  "countries": [
+   [
+    "Q30",
+    238
+   ],
+   [
+    "Q16",
+    13
+   ],
+   [
+    "Q155",
+    13
+   ],
+   [
+    "Q298",
+    8
+   ],
+   [
+    "Q183",
+    7
+   ],
+   [
+    "Q142",
+    7
+   ],
+   [
+    "Q408",
+    6
+   ],
+   [
+    "Q145",
+    5
+   ],
+   [
+    "Q414",
+    4
+   ],
+   [
+    "Q902",
+    4
+   ]
+  ],
+  "items": 388,
+  "us_items": 238,
+  "us_precise_date_1950_on": 187,
+  "us_with_precise_date": 227,
+  "us_with_state_in_label": 33,
+  "us_with_state_via_P131": 53,
+  "with_coordinates": 64,
+  "with_date": 368
+ },
+ "wikidata_eccc_pairs": [
+  {
+   "candidates": 7,
+   "eccc_date": "2007-06-22",
+   "eccc_fujita": "5",
+   "eccc_near": "Elie",
+   "eccc_province": "MB",
+   "in_eccc_period": true,
+   "qid": "Q3277151",
+   "wikidata_date": "2007-06-22",
+   "wikidata_label": "2007 Elie, Manitoba tornado"
+  },
+  {
+   "candidates": 15,
+   "eccc_date": "1987-07-31",
+   "eccc_fujita": "4",
+   "eccc_near": "Edmonton #1",
+   "eccc_province": "AB",
+   "in_eccc_period": true,
+   "qid": "Q3305247",
+   "wikidata_date": "1987-07-31",
+   "wikidata_label": "Edmonton tornado"
+  },
+  {
+   "candidates": 0,
+   "in_eccc_period": false,
+   "qid": "Q3532326",
+   "wikidata_date": "2011-08-22",
+   "wikidata_label": "2011 Goderich, Ontario tornado"
+  },
+  {
+   "candidates": 0,
+   "in_eccc_period": false,
+   "qid": "Q4565827",
+   "wikidata_date": "1946-06-17",
+   "wikidata_label": "1946 Windsor–Tecumseh, Ontario tornado"
+  },
+  {
+   "candidates": 0,
+   "in_eccc_period": false,
+   "qid": "Q4567826",
+   "wikidata_date": "1953-05-21",
+   "wikidata_label": "1953 Sarnia tornado"
+  },
+  {
+   "candidates": 0,
+   "in_eccc_period": false,
+   "qid": "Q4578932",
+   "wikidata_date": "1979-08-07",
+   "wikidata_label": "1979 Woodstock, Ontario tornado"
+  },
+  {
+   "candidates": 0,
+   "in_eccc_period": false,
+   "qid": "Q4949337",
+   "wikidata_date": "1879-08-06",
+   "wikidata_label": "Bouctouche, New Brunswick tornado"
+  },
+  {
+   "candidates": 1,
+   "eccc_date": "2005-11-09",
+   "eccc_fujita": "1",
+   "eccc_near": "Hamilton to Stoney Creek",
+   "eccc_province": "ON",
+   "in_eccc_period": true,
+   "qid": "Q5644788",
+   "wikidata_date": "2005-11-09",
+   "wikidata_label": "Hamilton, Ontario tornado of 2005"
+  },
+  {
+   "candidates": 7,
+   "eccc_date": "2000-07-14",
+   "eccc_fujita": "3",
+   "eccc_near": "Pine Lake",
+   "eccc_province": "AB",
+   "in_eccc_period": true,
+   "qid": "Q7195241",
+   "wikidata_date": "2000-07-14",
+   "wikidata_label": "Pine Lake tornado"
+  },
+  {
+   "candidates": 0,
+   "in_eccc_period": false,
+   "qid": "Q7308456",
+   "wikidata_date": "1912-06-30",
+   "wikidata_label": "Regina Cyclone"
+  },
+  {
+   "candidates": 0,
+   "in_eccc_period": false,
+   "qid": "Q7633486",
+   "wikidata_date": "1970-08-20",
+   "wikidata_label": "Sudbury, Ontario tornado"
+  },
+  {
+   "candidates": 14,
+   "eccc_date": "1985-05-31",
+   "eccc_fujita": "4",
+   "eccc_near": "Grand Valley to Tottenham",
+   "eccc_province": "ON",
+   "in_eccc_period": true,
+   "qid": "Q109381648",
+   "wikidata_date": "1985-05-31",
+   "wikidata_label": "1985 Barrie tornado"
+  }
+ ],
+ "wikidata_pairs": [
+  {
+   "basis": null,
+   "candidates": 68,
+   "qid": "Q4567745",
+   "states": [],
+   "wikidata_date": "1953-06-08",
+   "wikidata_label": "1953 Flint – Beecher tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 28,
+   "named_candidates": 2,
+   "qid": "Q4567879",
+   "se_begin": "09-JUN-53 14:25:00",
+   "se_begin_location": "",
+   "se_county": "WORCESTER",
+   "se_end_location": "",
+   "se_event_id": "10039200",
+   "se_f_scale": "F4",
+   "se_length_mi": "34.9",
+   "se_state": "MASSACHUSETTS",
+   "states": [],
+   "wikidata_date": "1953-06-09",
+   "wikidata_label": "1953 Worcester tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 17,
+   "qid": "Q4573247",
+   "states": [],
+   "wikidata_date": "1968-06-13",
+   "wikidata_label": "1968 Tracy tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 17,
+   "named_candidates": 1,
+   "qid": "Q4574047",
+   "se_begin": "11-MAY-70 20:35:00",
+   "se_begin_location": "",
+   "se_county": "LUBBOCK",
+   "se_end_location": "",
+   "se_event_id": "10135837",
+   "se_f_scale": "F5",
+   "se_length_mi": "8.4",
+   "se_state": "TEXAS",
+   "states": [],
+   "wikidata_date": "1970-05-11",
+   "wikidata_label": "1970 Lubbock tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 13,
+   "qid": "Q4575129",
+   "states": [],
+   "wikidata_date": "1972-04-05",
+   "wikidata_label": "1972 Portland–Vancouver tornadoes"
+  },
+  {
+   "basis": null,
+   "candidates": 17,
+   "qid": "Q4578368",
+   "states": [],
+   "wikidata_date": "1978-06-17",
+   "wikidata_label": "1978 Whippoorwill tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 5,
+   "qid": "Q4583881",
+   "states": [
+    "TEXAS"
+   ],
+   "wikidata_date": "1987-05-22",
+   "wikidata_label": "1987 Saragosa, Texas tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 12,
+   "qid": "Q4586222",
+   "states": [],
+   "wikidata_date": "1990-08-28",
+   "wikidata_label": "1990 Plainfield tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 97,
+   "named_candidates": 1,
+   "qid": "Q4590180",
+   "se_begin": "18-MAY-95 16:33:00",
+   "se_begin_location": "Limestone",
+   "se_county": "LIMESTONE",
+   "se_end_location": "Scottsboro",
+   "se_event_id": "10314318",
+   "se_f_scale": "F4",
+   "se_length_mi": "39",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "1995-05-18",
+   "wikidata_label": "1995 Anderson Hills tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 51,
+   "named_candidates": 2,
+   "qid": "Q4591592",
+   "se_begin": "18-JUL-96 18:05:00",
+   "se_begin_location": "OAKFIELD",
+   "se_county": "FOND DU LAC",
+   "se_end_location": "EDEN",
+   "se_event_id": "5558501",
+   "se_f_scale": "F5",
+   "se_length_mi": "13.3",
+   "se_state": "WISCONSIN",
+   "states": [],
+   "wikidata_date": "1996-07-18",
+   "wikidata_label": "1996 Oakfield tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 5,
+   "named_candidates": 1,
+   "qid": "Q4592617",
+   "se_begin": "12-MAY-97 12:53:00",
+   "se_begin_location": "SW 25TH AVE/24TH ST",
+   "se_county": "MIAMI-DADE",
+   "se_end_location": "SW 25TH AVE/24TH ST",
+   "se_event_id": "5598435",
+   "se_f_scale": "F1",
+   "se_length_mi": "8",
+   "se_state": "FLORIDA",
+   "states": [],
+   "wikidata_date": "1997-05-12",
+   "wikidata_label": "1997 Miami tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 16,
+   "named_candidates": 1,
+   "qid": "Q4595070",
+   "se_begin": "11-AUG-99 11:41:00",
+   "se_begin_location": "SALT LAKE CITY",
+   "se_county": "SALT LAKE",
+   "se_end_location": "SALT LAKE CITY",
+   "se_event_id": "5703912",
+   "se_f_scale": "F2",
+   "se_length_mi": "4.3",
+   "se_state": "UTAH",
+   "states": [],
+   "wikidata_date": "1999-08-11",
+   "wikidata_label": "1999 Salt Lake City tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 14,
+   "named_candidates": 2,
+   "qid": "Q4597455",
+   "se_begin": "28-MAR-00 19:05:00",
+   "se_begin_location": "ARLINGTON",
+   "se_county": "TARRANT",
+   "se_end_location": "ARLINGTON",
+   "se_event_id": "5137409",
+   "se_f_scale": "F3",
+   "se_length_mi": "7",
+   "se_state": "TEXAS",
+   "states": [],
+   "wikidata_date": "2000-03-28",
+   "wikidata_label": "2000 Fort Worth tornado outbreak"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 43,
+   "named_candidates": 9,
+   "qid": "Q4602840",
+   "se_begin": "22-MAY-04 19:30:00",
+   "se_begin_location": "HALLAM",
+   "se_county": "LANCASTER",
+   "se_end_location": "HALLAM",
+   "se_event_id": "5396244",
+   "se_f_scale": "F4",
+   "se_length_mi": "19.5",
+   "se_state": "NEBRASKA",
+   "states": [
+    "NEBRASKA"
+   ],
+   "wikidata_date": "2004-05-22",
+   "wikidata_label": "2004 Hallam, Nebraska tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 45,
+   "km": 2.4,
+   "qid": "Q4622478",
+   "se_begin": "22-APR-11 18:59:00",
+   "se_begin_location": "VIGUS",
+   "se_county": "ST. LOUIS",
+   "se_end_location": "RIVERVIEW",
+   "se_event_id": "317910",
+   "se_f_scale": "EF4",
+   "se_length_mi": "15.39",
+   "se_state": "MISSOURI",
+   "states": [],
+   "wikidata_date": "2011-04-22",
+   "wikidata_label": "2011 St. Louis tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 5,
+   "qid": "Q4781873",
+   "states": [],
+   "wikidata_date": "1956-04-15",
+   "wikidata_label": "April 1956 Birmingham tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 22,
+   "qid": "Q4781889",
+   "states": [],
+   "wikidata_date": "1977-04-04",
+   "wikidata_label": "April 1977 Birmingham tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 41,
+   "qid": "Q4781900",
+   "states": [],
+   "wikidata_date": "1998-04-06",
+   "wikidata_label": "April 1998 Birmingham tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 21,
+   "qid": "Q4781983",
+   "states": [],
+   "wikidata_date": "1981-04-04",
+   "wikidata_label": "April 4, 1981, West Bend tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 28,
+   "qid": "Q5248962",
+   "states": [],
+   "wikidata_date": "2000-12-16",
+   "wikidata_label": "Tornado outbreak of December 16, 2000"
+  },
+  {
+   "basis": null,
+   "candidates": 16,
+   "qid": "Q6310577",
+   "states": [],
+   "wikidata_date": "2010-07-25",
+   "wikidata_label": "July 2010 Bronx tornado"
+  },
+  {
+   "basis": "only tornado that day in the state",
+   "candidates": 1,
+   "qid": "Q8024651",
+   "se_begin": "03-OCT-79 13:00:00",
+   "se_begin_location": "",
+   "se_county": "HARTFORD",
+   "se_end_location": "",
+   "se_event_id": "9988457",
+   "se_f_scale": "F4",
+   "se_length_mi": "11.3",
+   "se_state": "CONNECTICUT",
+   "states": [
+    "CONNECTICUT"
+   ],
+   "wikidata_date": "1979-10-03",
+   "wikidata_label": "Windsor Locks, Connecticut tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 462,
+   "named_candidates": 61,
+   "qid": "Q14776414",
+   "se_begin": "27-APR-11 14:05:00",
+   "se_begin_location": "BARNESVILLE",
+   "se_county": "MARION",
+   "se_end_location": "TESSNER",
+   "se_event_id": "309488",
+   "se_f_scale": "EF5",
+   "se_length_mi": "25.14",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Tuscaloosa–Birmingham tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 19,
+   "qid": "Q17018939",
+   "states": [],
+   "wikidata_date": "1957-06-20",
+   "wikidata_label": "Fargo tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 117,
+   "named_candidates": 61,
+   "qid": "Q24915680",
+   "se_begin": "27-APR-11 14:05:00",
+   "se_begin_location": "BARNESVILLE",
+   "se_county": "MARION",
+   "se_end_location": "TESSNER",
+   "se_event_id": "309488",
+   "se_f_scale": "EF5",
+   "se_length_mi": "25.14",
+   "se_state": "ALABAMA",
+   "states": [
+    "ALABAMA"
+   ],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Cordova, Alabama tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 67,
+   "km": 0.0,
+   "qid": "Q24915703",
+   "se_begin": "27-APR-11 14:42:00",
+   "se_begin_location": "SMITHVILLE",
+   "se_county": "MONROE",
+   "se_end_location": "SMITHVILLE",
+   "se_event_id": "303562",
+   "se_f_scale": "EF5",
+   "se_length_mi": "6.05",
+   "se_state": "MISSISSIPPI",
+   "states": [
+    "MISSISSIPPI"
+   ],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Smithville, Mississippi tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 20,
+   "named_candidates": 4,
+   "qid": "Q28864529",
+   "se_begin": "07-FEB-17 16:07:00",
+   "se_begin_location": "HILLSBORO",
+   "se_county": "SCOTT",
+   "se_end_location": "FOREST",
+   "se_event_id": "675180",
+   "se_f_scale": "EF2",
+   "se_length_mi": "4.83",
+   "se_state": "MISSISSIPPI",
+   "states": [],
+   "wikidata_date": "2017-02-07",
+   "wikidata_label": "Tornado outbreak of February 7, 2017"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 2,
+   "named_candidates": 1,
+   "qid": "Q29075402",
+   "se_begin": "14-OCT-16 07:18:00",
+   "se_begin_location": "MANZANITA",
+   "se_county": "TILLAMOOK",
+   "se_end_location": "MANZANITA",
+   "se_event_id": "662224",
+   "se_f_scale": "EF2",
+   "se_length_mi": "0.7",
+   "se_state": "OREGON",
+   "states": [],
+   "wikidata_date": "2016-10-14",
+   "wikidata_label": "2016 Manzanita tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 17,
+   "named_candidates": 12,
+   "qid": "Q29096763",
+   "se_begin": "09-APR-15 17:43:00",
+   "se_begin_location": "CARTHAGE",
+   "se_county": "OGLE",
+   "se_end_location": "MONROE CENTER",
+   "se_event_id": "574337",
+   "se_f_scale": "EF4",
+   "se_length_mi": "20.94",
+   "se_state": "ILLINOIS",
+   "states": [
+    "ILLINOIS"
+   ],
+   "wikidata_date": "2015-04-09",
+   "wikidata_label": "2015 Rochelle–Fairdale, Illinois tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 96,
+   "qid": "Q30635641",
+   "states": [],
+   "wikidata_date": "1965-04-11",
+   "wikidata_label": "1965 Kokomo tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 11,
+   "named_candidates": 6,
+   "qid": "Q38687340",
+   "se_begin": "06-AUG-17 00:19:00",
+   "se_begin_location": "TULSA",
+   "se_county": "TULSA",
+   "se_end_location": "TULSA YOUNG ARPT",
+   "se_event_id": "721015",
+   "se_f_scale": "EF2",
+   "se_length_mi": "6.9",
+   "se_state": "OKLAHOMA",
+   "states": [],
+   "wikidata_date": "2017-08-06",
+   "wikidata_label": "Tulsa tornadoes of 2017"
+  },
+  {
+   "basis": null,
+   "candidates": 2,
+   "qid": "Q111938508",
+   "states": [],
+   "wikidata_date": "1983-03-01",
+   "wikidata_label": "1983 South Central Los Angeles Tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 59,
+   "qid": "Q111963103",
+   "states": [],
+   "wikidata_date": "2019-03-03",
+   "wikidata_label": "2019 Beauregard tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 83,
+   "qid": "Q113461568",
+   "states": [],
+   "wikidata_date": "1976-03-20",
+   "wikidata_label": "1976 West Bloomfield Tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 266,
+   "qid": "Q116980766",
+   "states": [],
+   "wikidata_date": "1974-04-03",
+   "wikidata_label": "1974 Xenia tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 34,
+   "named_candidates": 4,
+   "qid": "Q120913205",
+   "se_begin": "24-MAR-23 19:03:00",
+   "se_begin_location": "EGREMONT",
+   "se_county": "SHARKEY",
+   "se_end_location": "AUTER",
+   "se_event_id": "1102153",
+   "se_f_scale": "EF4",
+   "se_length_mi": "18.87",
+   "se_state": "MISSISSIPPI",
+   "states": [],
+   "wikidata_date": "2023-03-24",
+   "wikidata_label": "2023 Rolling Fork–Silver City tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 12,
+   "qid": "Q122227119",
+   "states": [
+    "ALABAMA"
+   ],
+   "wikidata_date": "1973-05-27",
+   "wikidata_label": "1973 Central Alabama tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 157,
+   "qid": "Q122276258",
+   "states": [],
+   "wikidata_date": "1992-06-16",
+   "wikidata_label": "1992 Chandler–Lake Wilson tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 33,
+   "named_candidates": 1,
+   "qid": "Q122395122",
+   "se_begin": "23-JAN-12 03:58:00",
+   "se_begin_location": "KETONA",
+   "se_county": "JEFFERSON",
+   "se_end_location": "ARGO",
+   "se_event_id": "364295",
+   "se_f_scale": "EF3",
+   "se_length_mi": "13.89",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "2012-01-23",
+   "wikidata_label": "2012 Center Point–Clay tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 24,
+   "named_candidates": 2,
+   "qid": "Q122417876",
+   "se_begin": "08-JUL-20 16:15:00",
+   "se_begin_location": "DALTON",
+   "se_county": "OTTER TAIL",
+   "se_end_location": "DALTON",
+   "se_event_id": "898307",
+   "se_f_scale": "EF4",
+   "se_length_mi": "6.5",
+   "se_state": "MINNESOTA",
+   "states": [],
+   "wikidata_date": "2020-07-08",
+   "wikidata_label": "2020 Ashby–Dalton tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 40,
+   "qid": "Q122834847",
+   "states": [],
+   "wikidata_date": "1957-12-18",
+   "wikidata_label": "1957 Sunfield tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 21,
+   "named_candidates": 1,
+   "qid": "Q122879116",
+   "se_begin": "24-JAN-23 14:15:00",
+   "se_begin_location": "PEARLAND",
+   "se_county": "HARRIS",
+   "se_end_location": "BAYTOWN HUMPHREY ARP",
+   "se_event_id": "1075141",
+   "se_f_scale": "EF3",
+   "se_length_mi": "23.3",
+   "se_state": "TEXAS",
+   "states": [],
+   "wikidata_date": "2023-01-24",
+   "wikidata_label": "2023 Pasadena–Deer Park tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 28,
+   "qid": "Q122955540",
+   "states": [],
+   "wikidata_date": "1976-04-19",
+   "wikidata_label": "1976 Brownwood tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 112,
+   "named_candidates": 5,
+   "qid": "Q123515838",
+   "se_begin": "10-NOV-02 15:15:00",
+   "se_begin_location": "WILLSHIRE",
+   "se_county": "VAN WERT",
+   "se_end_location": "WILLSHIRE",
+   "se_event_id": "5322801",
+   "se_f_scale": "F4",
+   "se_length_mi": "21.6",
+   "se_state": "OHIO",
+   "states": [],
+   "wikidata_date": "2002-11-10",
+   "wikidata_label": "2002 Van Wert–Roselms tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 132,
+   "qid": "Q123554494",
+   "states": [],
+   "wikidata_date": "2021-12-10",
+   "wikidata_label": "2021 Tri-State tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 45,
+   "named_candidates": 1,
+   "qid": "Q124255180",
+   "se_begin": "09-JAN-24 05:31:00",
+   "se_begin_location": "BILTMORE BEACH",
+   "se_county": "BAY",
+   "se_end_location": "(PFN)PANAMA CITY ARPT",
+   "se_event_id": "1150256",
+   "se_f_scale": "EF3",
+   "se_length_mi": "5.2",
+   "se_state": "FLORIDA",
+   "states": [],
+   "wikidata_date": "2024-01-09",
+   "wikidata_label": "2024 Lower Grand Lagoon–Panama City tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 37,
+   "qid": "Q124304724",
+   "states": [],
+   "wikidata_date": "1971-02-21",
+   "wikidata_label": "1971 Inverness tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 71,
+   "km": 0.0,
+   "qid": "Q124382049",
+   "se_begin": "25-MAY-08 15:48:00",
+   "se_begin_location": "FERN",
+   "se_county": "GRUNDY",
+   "se_end_location": "FERN",
+   "se_event_id": "90816",
+   "se_f_scale": "EF2",
+   "se_length_mi": "1.09",
+   "se_state": "IOWA",
+   "states": [],
+   "wikidata_date": "2008-05-25",
+   "wikidata_label": "2008 Parkersburg–New Hartford tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 113,
+   "named_candidates": 1,
+   "qid": "Q125293466",
+   "se_begin": "05-APR-22 16:18:00",
+   "se_begin_location": "REKA",
+   "se_county": "BRYAN",
+   "se_end_location": "BLITCHTON",
+   "se_event_id": "1014520",
+   "se_f_scale": "EF4",
+   "se_length_mi": "14.39",
+   "se_state": "GEORGIA",
+   "states": [],
+   "wikidata_date": "2022-04-05",
+   "wikidata_label": "2022 Pembroke–Black Creek tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 62,
+   "km": 1.0,
+   "qid": "Q127328941",
+   "se_begin": "21-MAY-24 14:39:00",
+   "se_begin_location": "GREENFIELD",
+   "se_county": "ADAIR",
+   "se_end_location": "ARBOR HILL",
+   "se_event_id": "1170154",
+   "se_f_scale": "EF2",
+   "se_length_mi": "14.63",
+   "se_state": "IOWA",
+   "states": [],
+   "wikidata_date": "2024-05-21",
+   "wikidata_label": "2024 Greenfield tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 62,
+   "qid": "Q127513752",
+   "states": [],
+   "wikidata_date": "1968-05-15",
+   "wikidata_label": "1968 Oelwein tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 62,
+   "qid": "Q127699406",
+   "states": [],
+   "wikidata_date": "1968-05-15",
+   "wikidata_label": "1968 Hansell-Charles City tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 177,
+   "named_candidates": 35,
+   "qid": "Q128385859",
+   "se_begin": "26-APR-24 14:30:00",
+   "se_begin_location": "WATERLOO",
+   "se_county": "DOUGLAS",
+   "se_end_location": "BENNINGTON",
+   "se_event_id": "1167568",
+   "se_f_scale": "EF4",
+   "se_length_mi": "15.68",
+   "se_state": "NEBRASKA",
+   "states": [],
+   "wikidata_date": "2024-04-26",
+   "wikidata_label": "2024 Elkhorn–Blair tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 75,
+   "km": 0.0,
+   "qid": "Q128620406",
+   "se_begin": "24-APR-10 10:25:00",
+   "se_begin_location": "BRUNSWICK",
+   "se_county": "WARREN",
+   "se_end_location": "EAGLE BEND",
+   "se_event_id": "224317",
+   "se_f_scale": "EF2",
+   "se_length_mi": "9.93",
+   "se_state": "MISSISSIPPI",
+   "states": [],
+   "wikidata_date": "2010-04-24",
+   "wikidata_label": "2010 Yazoo City tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 33,
+   "named_candidates": 15,
+   "qid": "Q128800321",
+   "se_begin": "26-DEC-15 18:46:00",
+   "se_begin_location": "NEW HOPE",
+   "se_county": "DALLAS",
+   "se_end_location": "ROWLETT",
+   "se_event_id": "606471",
+   "se_f_scale": "EF4",
+   "se_length_mi": "9.21",
+   "se_state": "TEXAS",
+   "states": [],
+   "wikidata_date": "2015-12-26",
+   "wikidata_label": "2015 Garland tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 26,
+   "named_candidates": 20,
+   "qid": "Q128996111",
+   "se_begin": "15-MAY-13 18:58:00",
+   "se_begin_location": "MAMBRINO",
+   "se_county": "HOOD",
+   "se_end_location": "ACTON",
+   "se_event_id": "443090",
+   "se_f_scale": "EF4",
+   "se_length_mi": "2.5",
+   "se_state": "TEXAS",
+   "states": [],
+   "wikidata_date": "2013-05-15",
+   "wikidata_label": "2013 Granbury tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 462,
+   "named_candidates": 60,
+   "qid": "Q128996316",
+   "se_begin": "27-APR-11 14:05:00",
+   "se_begin_location": "BARNESVILLE",
+   "se_county": "MARION",
+   "se_end_location": "TESSNER",
+   "se_event_id": "309488",
+   "se_f_scale": "EF5",
+   "se_length_mi": "25.14",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Lake Martin tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 60,
+   "named_candidates": 3,
+   "qid": "Q128996458",
+   "se_begin": "09-MAY-16 15:06:00",
+   "se_begin_location": "HENNEPIN",
+   "se_county": "GARVIN",
+   "se_end_location": "WYNNEWOOD",
+   "se_event_id": "633058",
+   "se_f_scale": "EF4",
+   "se_length_mi": "8.9",
+   "se_state": "OKLAHOMA",
+   "states": [],
+   "wikidata_date": "2016-05-09",
+   "wikidata_label": "2016 Katie tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 462,
+   "qid": "Q129164172",
+   "states": [],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Shoal Creek Valley-Ohatchee tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 212,
+   "named_candidates": 31,
+   "qid": "Q130051851",
+   "se_begin": "31-MAR-23 15:30:00",
+   "se_begin_location": "MC MANUS",
+   "se_county": "CROSS",
+   "se_end_location": "SMITHDALE",
+   "se_event_id": "1089126",
+   "se_f_scale": "EF3",
+   "se_length_mi": "26.94",
+   "se_state": "ARKANSAS",
+   "states": [],
+   "wikidata_date": "2023-03-31",
+   "wikidata_label": "2023 Wynne–Parkin tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 21,
+   "named_candidates": 2,
+   "qid": "Q130235859",
+   "se_begin": "03-MAR-20 01:48:00",
+   "se_begin_location": "ENSOR",
+   "se_county": "PUTNAM",
+   "se_end_location": "COOKEVILLE",
+   "se_event_id": "883016",
+   "se_f_scale": "EF4",
+   "se_length_mi": "8.39",
+   "se_state": "TENNESSEE",
+   "states": [],
+   "wikidata_date": "2020-03-03",
+   "wikidata_label": "2020 Cookeville tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 29,
+   "named_candidates": 2,
+   "qid": "Q130342321",
+   "se_begin": "20-JUN-21 22:02:00",
+   "se_begin_location": "NAPERVILLE",
+   "se_county": "DU PAGE",
+   "se_end_location": "BURR RIDGE",
+   "se_event_id": "960280",
+   "se_f_scale": "EF3",
+   "se_length_mi": "14.8",
+   "se_state": "ILLINOIS",
+   "states": [],
+   "wikidata_date": "2021-06-20",
+   "wikidata_label": "2021 Naperville–Woodridge tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 20,
+   "qid": "Q130971030",
+   "states": [],
+   "wikidata_date": "1964-04-03",
+   "wikidata_label": "1964 Wichita Falls tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 28,
+   "named_candidates": 4,
+   "qid": "Q131384634",
+   "se_begin": "04-OCT-13 16:12:00",
+   "se_begin_location": "ALTONA",
+   "se_county": "WAYNE",
+   "se_end_location": "WAYNE ARPT",
+   "se_event_id": "472670",
+   "se_f_scale": "EF4",
+   "se_length_mi": "10.77",
+   "se_state": "NEBRASKA",
+   "states": [],
+   "wikidata_date": "2013-10-04",
+   "wikidata_label": "2013 Wayne tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 35,
+   "named_candidates": 10,
+   "qid": "Q131384651",
+   "se_begin": "29-APR-22 19:13:00",
+   "se_begin_location": "ANDOVER",
+   "se_county": "BUTLER",
+   "se_end_location": "BENTON",
+   "se_event_id": "1016769",
+   "se_f_scale": "EF3",
+   "se_length_mi": "9.78",
+   "se_state": "KANSAS",
+   "states": [],
+   "wikidata_date": "2022-04-29",
+   "wikidata_label": "2022 Andover tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 87,
+   "km": 1.7,
+   "qid": "Q131388545",
+   "se_begin": "26-APR-91 17:40:00",
+   "se_begin_location": "",
+   "se_county": "BUTLER",
+   "se_end_location": "",
+   "se_event_id": "10034571",
+   "se_f_scale": "F5",
+   "se_length_mi": "22",
+   "se_state": "KANSAS",
+   "states": [],
+   "wikidata_date": "1991-04-26",
+   "wikidata_label": "1991 Andover tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 101,
+   "named_candidates": 28,
+   "qid": "Q131394578",
+   "se_begin": "17-JUN-10 17:33:00",
+   "se_begin_location": "MANSFIELD",
+   "se_county": "FREEBORN",
+   "se_end_location": "HARTLAND",
+   "se_event_id": "231404",
+   "se_f_scale": "EF4",
+   "se_length_mi": "16.91",
+   "se_state": "MINNESOTA",
+   "states": [],
+   "wikidata_date": "2010-06-17",
+   "wikidata_label": "2010 Conger–Albert Lea tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 266,
+   "qid": "Q131405309",
+   "states": [],
+   "wikidata_date": "1974-04-03",
+   "wikidata_label": "1974 Cincinnati tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 266,
+   "qid": "Q131418230",
+   "states": [],
+   "wikidata_date": "1974-04-03",
+   "wikidata_label": "1974 Tanner tornadoes"
+  },
+  {
+   "basis": null,
+   "candidates": 266,
+   "qid": "Q131425586",
+   "states": [],
+   "wikidata_date": "1974-04-03",
+   "wikidata_label": "1974 Guin tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 189,
+   "named_candidates": 11,
+   "qid": "Q131447902",
+   "se_begin": "12-APR-20 10:36:00",
+   "se_begin_location": "BAWCOMVILLE",
+   "se_county": "OUACHITA",
+   "se_end_location": "EDGEWATER",
+   "se_event_id": "879880",
+   "se_f_scale": "EF3",
+   "se_length_mi": "8.01",
+   "se_state": "LOUISIANA",
+   "states": [],
+   "wikidata_date": "2020-04-12",
+   "wikidata_label": "2020 Monroe tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 46,
+   "qid": "Q131459861",
+   "states": [],
+   "wikidata_date": "1989-11-16",
+   "wikidata_label": "1989 Coldenham tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 212,
+   "named_candidates": 18,
+   "qid": "Q131538468",
+   "se_begin": "31-MAR-23 13:18:00",
+   "se_begin_location": "MARTINDALE",
+   "se_county": "PULASKI",
+   "se_end_location": "GENEVIA",
+   "se_event_id": "1089117",
+   "se_f_scale": "EF3",
+   "se_length_mi": "25.73",
+   "se_state": "ARKANSAS",
+   "states": [],
+   "wikidata_date": "2023-03-31",
+   "wikidata_label": "2023 Robinson–Sullivan tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 101,
+   "named_candidates": 1,
+   "qid": "Q131538496",
+   "se_begin": "27-APR-14 18:25:00",
+   "se_begin_location": "PALARM",
+   "se_county": "FAULKNER",
+   "se_end_location": "NAYLOR",
+   "se_event_id": "504760",
+   "se_f_scale": "EF4",
+   "se_length_mi": "24.24",
+   "se_state": "ARKANSAS",
+   "states": [],
+   "wikidata_date": "2014-04-27",
+   "wikidata_label": "2014 Mayflower–Vilonia tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 109,
+   "named_candidates": 17,
+   "qid": "Q131578579",
+   "se_begin": "10-MAY-08 16:25:00",
+   "se_begin_location": "NORTH MIAMI",
+   "se_county": "OTTAWA",
+   "se_end_location": "PEORIA",
+   "se_event_id": "109027",
+   "se_f_scale": "EF4",
+   "se_length_mi": "24",
+   "se_state": "OKLAHOMA",
+   "states": [],
+   "wikidata_date": "2008-05-10",
+   "wikidata_label": "2008 Picher–Neosho tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 132,
+   "named_candidates": 3,
+   "qid": "Q131605859",
+   "se_begin": "11-DEC-21 01:09:00",
+   "se_begin_location": "PETROS",
+   "se_county": "WARREN",
+   "se_end_location": "SMITHS GROVE",
+   "se_event_id": "997207",
+   "se_f_scale": "EF3",
+   "se_length_mi": "25.7",
+   "se_state": "KENTUCKY",
+   "states": [],
+   "wikidata_date": "2021-12-11",
+   "wikidata_label": "2021 Bowling Green tornadoes"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 54,
+   "named_candidates": 2,
+   "qid": "Q131783111",
+   "se_begin": "23-DEC-15 16:12:00",
+   "se_begin_location": "CHULAHOMA",
+   "se_county": "MARSHALL",
+   "se_end_location": "HIGDON",
+   "se_event_id": "610235",
+   "se_f_scale": "EF4",
+   "se_length_mi": "25.14",
+   "se_state": "MISSISSIPPI",
+   "states": [],
+   "wikidata_date": "2015-12-23",
+   "wikidata_label": "2015 Holly Springs–Ashland tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 462,
+   "named_candidates": 8,
+   "qid": "Q131913872",
+   "se_begin": "27-APR-11 19:34:00",
+   "se_begin_location": "PINE HILL",
+   "se_county": "BRADLEY",
+   "se_end_location": "HAUN MILL",
+   "se_event_id": "300457",
+   "se_f_scale": "EF4",
+   "se_length_mi": "20.4",
+   "se_state": "TENNESSEE",
+   "states": [],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Ringgold–Apison tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 72,
+   "named_candidates": 14,
+   "qid": "Q132156549",
+   "se_begin": "12-JAN-23 16:15:00",
+   "se_begin_location": "BLANTONS MILL",
+   "se_county": "SPALDING",
+   "se_end_location": "STEELES MILL",
+   "se_event_id": "1079334",
+   "se_f_scale": "EF3",
+   "se_length_mi": "16.71",
+   "se_state": "GEORGIA",
+   "states": [],
+   "wikidata_date": "2023-01-12",
+   "wikidata_label": "2023 Selma tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 39,
+   "qid": "Q132175142",
+   "states": [],
+   "wikidata_date": "1953-05-11",
+   "wikidata_label": "1953 Waco tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 189,
+   "named_candidates": 5,
+   "qid": "Q132175171",
+   "se_begin": "12-APR-20 15:59:00",
+   "se_begin_location": "MOSS",
+   "se_county": "JASPER",
+   "se_end_location": "ORANGE",
+   "se_event_id": "902844",
+   "se_f_scale": "EF4",
+   "se_length_mi": "22.16",
+   "se_state": "MISSISSIPPI",
+   "states": [],
+   "wikidata_date": "2020-04-12",
+   "wikidata_label": "2020 Bassfield–Soso tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 113,
+   "named_candidates": 3,
+   "qid": "Q132200850",
+   "se_begin": "06-MAY-24 20:12:00",
+   "se_begin_location": "OSAGE",
+   "se_county": "OSAGE",
+   "se_end_location": "OKESA",
+   "se_event_id": "1184254",
+   "se_f_scale": "EF4",
+   "se_length_mi": "32.4",
+   "se_state": "OKLAHOMA",
+   "states": [],
+   "wikidata_date": "2024-05-06",
+   "wikidata_label": "2024 Barnsdall–Bartlesville tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 21,
+   "named_candidates": 3,
+   "qid": "Q132644900",
+   "se_begin": "03-MAR-20 00:54:00",
+   "se_begin_location": "MT JULIET",
+   "se_county": "WILSON",
+   "se_end_location": "COMMERCE",
+   "se_event_id": "883007",
+   "se_f_scale": "EF3",
+   "se_length_mi": "26.65",
+   "se_state": "TENNESSEE",
+   "states": [],
+   "wikidata_date": "2020-03-03",
+   "wikidata_label": "2020 Nashville tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 12,
+   "qid": "Q132798166",
+   "states": [],
+   "wikidata_date": "1955-06-27",
+   "wikidata_label": "1955 Scottsbluff tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 59,
+   "qid": "Q133278338",
+   "states": [],
+   "wikidata_date": "1967-04-21",
+   "wikidata_label": "1967 Belvidere tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 58,
+   "qid": "Q133456263",
+   "states": [],
+   "wikidata_date": "1955-05-25",
+   "wikidata_label": "1955 Udall tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 24,
+   "named_candidates": 2,
+   "qid": "Q134473821",
+   "se_begin": "28-MAR-20 15:58:00",
+   "se_begin_location": "JONESBORO",
+   "se_county": "CRAIGHEAD",
+   "se_end_location": "AETNA",
+   "se_event_id": "882806",
+   "se_f_scale": "EF3",
+   "se_length_mi": "12.53",
+   "se_state": "ARKANSAS",
+   "states": [],
+   "wikidata_date": "2020-03-28",
+   "wikidata_label": "2020 Jonesboro tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 2,
+   "named_candidates": 1,
+   "qid": "Q134590351",
+   "se_begin": "25-JAN-21 22:40:00",
+   "se_begin_location": "WALKER CHAPEL",
+   "se_county": "JEFFERSON",
+   "se_end_location": "CHALKVILLE",
+   "se_event_id": "938002",
+   "se_f_scale": "EF3",
+   "se_length_mi": "10.4",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "2021-01-25",
+   "wikidata_label": "2021 Fultondale tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 1,
+   "named_candidates": 1,
+   "qid": "Q134614512",
+   "se_begin": "30-APR-23 16:48:00",
+   "se_begin_location": "OCEAN PARK",
+   "se_county": "VIRGINIA BEACH (C)",
+   "se_end_location": "CAPE HENRY",
+   "se_event_id": "1097613",
+   "se_f_scale": "EF3",
+   "se_length_mi": "4.5",
+   "se_state": "VIRGINIA",
+   "states": [
+    "VIRGINIA"
+   ],
+   "wikidata_date": "2023-04-30",
+   "wikidata_label": "2023 Virginia Beach tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 81,
+   "named_candidates": 5,
+   "qid": "Q134622177",
+   "se_begin": "16-MAY-25 13:41:00",
+   "se_begin_location": "TOWER GROVE",
+   "se_county": "ST. LOUIS (C)",
+   "se_end_location": "ST LOUIS",
+   "se_event_id": "1262207",
+   "se_f_scale": "EF3",
+   "se_length_mi": "6.61",
+   "se_state": "MISSOURI",
+   "states": [],
+   "wikidata_date": "2025-05-16",
+   "wikidata_label": "2025 St. Louis tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 462,
+   "named_candidates": 61,
+   "qid": "Q135916117",
+   "se_begin": "27-APR-11 17:19:00",
+   "se_begin_location": "TEN BROECK",
+   "se_county": "DEKALB",
+   "se_end_location": "SULPHUR SPGS",
+   "se_event_id": "301829",
+   "se_f_scale": "EF5",
+   "se_length_mi": "33.66",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Flat Rock–Trenton tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 212,
+   "qid": "Q136696605",
+   "states": [],
+   "wikidata_date": "2023-03-31",
+   "wikidata_label": "2023 Bethel Springs-Adamsville tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 118,
+   "named_candidates": 3,
+   "qid": "Q136785972",
+   "se_begin": "24-JUN-03 18:29:00",
+   "se_begin_location": "ESMOND",
+   "se_county": "KINGSBURY",
+   "se_end_location": "ESMOND",
+   "se_event_id": "5365780",
+   "se_f_scale": "F4",
+   "se_length_mi": "10",
+   "se_state": "SOUTH DAKOTA",
+   "states": [],
+   "wikidata_date": "2003-06-24",
+   "wikidata_label": "2003 Manchester Tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 33,
+   "named_candidates": 28,
+   "qid": "Q137168741",
+   "se_begin": "28-APR-14 15:05:00",
+   "se_begin_location": "ZAMA",
+   "se_county": "WINSTON",
+   "se_end_location": "BETHEDEN",
+   "se_event_id": "508158",
+   "se_f_scale": "EF4",
+   "se_length_mi": "25.01",
+   "se_state": "MISSISSIPPI",
+   "states": [
+    "MISSISSIPPI"
+   ],
+   "wikidata_date": "2014-04-28",
+   "wikidata_label": "2014 Louisville, Mississippi tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 178,
+   "named_candidates": 5,
+   "qid": "Q137176700",
+   "se_begin": "15-MAR-25 11:37:00",
+   "se_begin_location": "KIOTO",
+   "se_county": "WALTHALL",
+   "se_end_location": "DARBUN",
+   "se_event_id": "1248688",
+   "se_f_scale": "EF4",
+   "se_length_mi": "19.33",
+   "se_state": "MISSISSIPPI",
+   "states": [],
+   "wikidata_date": "2025-03-15",
+   "wikidata_label": "2025 Kentwood–Carson tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 120,
+   "named_candidates": 4,
+   "qid": "Q137460456",
+   "se_begin": "05-FEB-08 17:23:00",
+   "se_begin_location": "BEVERAGE TOWN",
+   "se_county": "VAN BUREN",
+   "se_end_location": "SHIRLEY",
+   "se_event_id": "81043",
+   "se_f_scale": "EF4",
+   "se_length_mi": "26.03",
+   "se_state": "ARKANSAS",
+   "states": [],
+   "wikidata_date": "2008-02-05",
+   "wikidata_label": "2008 Atkins–Clinton tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 189,
+   "named_candidates": 14,
+   "qid": "Q137518249",
+   "se_begin": "13-APR-20 05:10:00",
+   "se_begin_location": "ESTILL MUNI ARPT",
+   "se_county": "HAMPTON",
+   "se_end_location": "FECHTIG",
+   "se_event_id": "889068",
+   "se_f_scale": "EF4",
+   "se_length_mi": "23.73",
+   "se_state": "SOUTH CAROLINA",
+   "states": [],
+   "wikidata_date": "2020-04-13",
+   "wikidata_label": "2020 Hampton County tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 81,
+   "named_candidates": 5,
+   "qid": "Q137537956",
+   "se_begin": "08-JUN-95 19:15:00",
+   "se_begin_location": "Allison",
+   "se_county": "HEMPHILL",
+   "se_end_location": "Allison",
+   "se_event_id": "10351253",
+   "se_f_scale": "F4",
+   "se_length_mi": "5",
+   "se_state": "TEXAS",
+   "states": [],
+   "wikidata_date": "1995-06-08",
+   "wikidata_label": "1995 Pampa tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 72,
+   "named_candidates": 2,
+   "qid": "Q137572165",
+   "se_begin": "12-JAN-23 12:40:00",
+   "se_begin_location": "INDEPENDENCE",
+   "se_county": "AUTAUGA",
+   "se_end_location": "PINE FLAT",
+   "se_event_id": "1076639",
+   "se_f_scale": "EF3",
+   "se_length_mi": "22.3",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "2023-01-12",
+   "wikidata_label": "2023 Old Kingston–Lake Martin tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 134,
+   "qid": "Q137661915",
+   "states": [],
+   "wikidata_date": "2019-05-28",
+   "wikidata_label": "2019 Lawrence-Linwood tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 83,
+   "named_candidates": 7,
+   "qid": "Q138001352",
+   "se_begin": "28-FEB-17 19:51:00",
+   "se_begin_location": "SILVER LAKE",
+   "se_county": "PERRY",
+   "se_end_location": "BELGIQUE",
+   "se_event_id": "677516",
+   "se_f_scale": "EF4",
+   "se_length_mi": "17.39",
+   "se_state": "MISSOURI",
+   "states": [],
+   "wikidata_date": "2017-02-28",
+   "wikidata_label": "2017 Perryville tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 26,
+   "named_candidates": 2,
+   "qid": "Q138001673",
+   "se_begin": "03-APR-99 16:01:00",
+   "se_begin_location": "BOSSIER CITY",
+   "se_county": "BOSSIER",
+   "se_end_location": "BENTON",
+   "se_event_id": "5689894",
+   "se_f_scale": "F4",
+   "se_length_mi": "12.6",
+   "se_state": "LOUISIANA",
+   "states": [],
+   "wikidata_date": "1999-04-03",
+   "wikidata_label": "1999 Shreveport–Bossier City tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 83,
+   "qid": "Q138033968",
+   "states": [],
+   "wikidata_date": "1985-05-31",
+   "wikidata_label": "1985 Newton Falls–Wheatland tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 23,
+   "named_candidates": 10,
+   "qid": "Q138274515",
+   "se_begin": "25-APR-19 00:47:00",
+   "se_begin_location": "BARNET SPGS",
+   "se_county": "LINCOLN",
+   "se_end_location": "DOUGLAS",
+   "se_event_id": "815582",
+   "se_f_scale": "EF3",
+   "se_length_mi": "11.15",
+   "se_state": "LOUISIANA",
+   "states": [],
+   "wikidata_date": "2019-04-25",
+   "wikidata_label": "2019 Ruston tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 462,
+   "named_candidates": 3,
+   "qid": "Q138304070",
+   "se_begin": "27-APR-11 17:26:00",
+   "se_begin_location": "WAUTUBBEE",
+   "se_county": "CLARKE",
+   "se_end_location": "HURRICANE CREEK",
+   "se_event_id": "312009",
+   "se_f_scale": "EF4",
+   "se_length_mi": "28.76",
+   "se_state": "MISSISSIPPI",
+   "states": [],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Enterprise tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 60,
+   "named_candidates": 4,
+   "qid": "Q138536217",
+   "se_begin": "15-JUN-23 16:06:00",
+   "se_begin_location": "PERRYTON",
+   "se_county": "OCHILTREE",
+   "se_end_location": "PERRYTON MUNI ARPT",
+   "se_event_id": "1112298",
+   "se_f_scale": "EF3",
+   "se_length_mi": "6.31",
+   "se_state": "TEXAS",
+   "states": [],
+   "wikidata_date": "2023-06-15",
+   "wikidata_label": "2023 Perryton tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 13,
+   "named_candidates": 2,
+   "qid": "Q138543979",
+   "se_begin": "07-AUG-21 15:29:00",
+   "se_begin_location": "BOSCOBEL",
+   "se_county": "GRANT",
+   "se_end_location": "CASTLE ROCK",
+   "se_event_id": "975879",
+   "se_f_scale": "EF3",
+   "se_length_mi": "9.38",
+   "se_state": "WISCONSIN",
+   "states": [],
+   "wikidata_date": "2021-08-07",
+   "wikidata_label": "2021 Boscobel tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 72,
+   "named_candidates": 1,
+   "qid": "Q138545068",
+   "se_begin": "25-MAY-16 18:20:00",
+   "se_begin_location": "SOLOMON",
+   "se_county": "DICKINSON",
+   "se_end_location": "CHAPMAN",
+   "se_event_id": "626912",
+   "se_f_scale": "EF4",
+   "se_length_mi": "21.61",
+   "se_state": "KANSAS",
+   "states": [],
+   "wikidata_date": "2016-05-25",
+   "wikidata_label": "2016 Abilene–Chapman tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 47,
+   "qid": "Q138641435",
+   "states": [],
+   "wikidata_date": "2019-10-20",
+   "wikidata_label": "2019 North Dallas tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 101,
+   "named_candidates": 33,
+   "qid": "Q138641617",
+   "se_begin": "17-JUN-10 17:33:00",
+   "se_begin_location": "MANSFIELD",
+   "se_county": "FREEBORN",
+   "se_end_location": "HARTLAND",
+   "se_event_id": "231404",
+   "se_f_scale": "EF4",
+   "se_length_mi": "16.91",
+   "se_state": "MINNESOTA",
+   "states": [],
+   "wikidata_date": "2010-06-17",
+   "wikidata_label": "2010 Wadena tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 8,
+   "named_candidates": 4,
+   "qid": "Q138716553",
+   "se_begin": "16-MAY-25 17:15:00",
+   "se_begin_location": "WOLF CREEK",
+   "se_county": "WILLIAMSON",
+   "se_end_location": "SARAVILLE",
+   "se_event_id": "1274298",
+   "se_f_scale": "EF4",
+   "se_length_mi": "16.28",
+   "se_state": "ILLINOIS",
+   "states": [
+    "ILLINOIS"
+   ],
+   "wikidata_date": "2025-05-16",
+   "wikidata_label": "2025 Marion, Illinois tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 71,
+   "named_candidates": 1,
+   "qid": "Q139080517",
+   "se_begin": "28-MAY-13 16:45:00",
+   "se_begin_location": "LINDSEY",
+   "se_county": "OTTAWA",
+   "se_end_location": "BENNINGTON",
+   "se_event_id": "443197",
+   "se_f_scale": "EF3",
+   "se_length_mi": "2.33",
+   "se_state": "KANSAS",
+   "states": [],
+   "wikidata_date": "2013-05-28",
+   "wikidata_label": "2013 Bennington tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 17,
+   "named_candidates": 7,
+   "qid": "Q139092264",
+   "se_begin": "15-MAR-08 11:32:00",
+   "se_begin_location": "TAYLORSVILLE",
+   "se_county": "BARTOW",
+   "se_end_location": "CARTERSVILLE ARPT",
+   "se_event_id": "87303",
+   "se_f_scale": "EF3",
+   "se_length_mi": "10.89",
+   "se_state": "GEORGIA",
+   "states": [
+    "GEORGIA"
+   ],
+   "wikidata_date": "2008-03-14",
+   "wikidata_label": "2008 Atlanta, Georgia tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 162,
+   "named_candidates": 1,
+   "qid": "Q139499910",
+   "se_begin": "14-MAR-25 22:38:00",
+   "se_begin_location": "DATTO",
+   "se_county": "CLAY",
+   "se_end_location": "PALATKA",
+   "se_event_id": "1248147",
+   "se_f_scale": "EF2",
+   "se_length_mi": "12.47",
+   "se_state": "ARKANSAS",
+   "states": [],
+   "wikidata_date": "2025-03-14",
+   "wikidata_label": "2025 Cushman–Cave City tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 32,
+   "named_candidates": 3,
+   "qid": "Q139761918",
+   "se_begin": "09-DEC-23 16:50:00",
+   "se_begin_location": "ROCKLAND",
+   "se_county": "SUMNER",
+   "se_end_location": "CHIPMAN",
+   "se_event_id": "1144555",
+   "se_f_scale": "EF2",
+   "se_length_mi": "23.49",
+   "se_state": "TENNESSEE",
+   "states": [],
+   "wikidata_date": "2023-12-09",
+   "wikidata_label": "2023 Hendersonville tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 32,
+   "named_candidates": 17,
+   "qid": "Q139854866",
+   "se_begin": "09-DEC-23 13:41:00",
+   "se_begin_location": "WOODLAWN",
+   "se_county": "MONTGOMERY",
+   "se_end_location": "KENNEDY",
+   "se_event_id": "1144360",
+   "se_f_scale": "EF3",
+   "se_length_mi": "11.3",
+   "se_state": "TENNESSEE",
+   "states": [],
+   "wikidata_date": "2023-12-09",
+   "wikidata_label": "2023 Clarksville tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 168,
+   "named_candidates": 75,
+   "qid": "Q139854996",
+   "se_begin": "03-MAY-99 17:26:00",
+   "se_begin_location": "AMBER",
+   "se_county": "GRADY",
+   "se_end_location": "TUTTLE",
+   "se_event_id": "5705284",
+   "se_f_scale": "F5",
+   "se_length_mi": "15",
+   "se_state": "OKLAHOMA",
+   "states": [],
+   "wikidata_date": "1999-05-03",
+   "wikidata_label": "1999 Mulhall tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 184,
+   "named_candidates": 1,
+   "qid": "Q139856096",
+   "se_begin": "25-MAY-24 21:08:00",
+   "se_begin_location": "PRAIRIE PT",
+   "se_county": "COOKE",
+   "se_end_location": "MOUNTAIN SPGS",
+   "se_event_id": "1182292",
+   "se_f_scale": "EF3",
+   "se_length_mi": "25.41",
+   "se_state": "TEXAS",
+   "states": [],
+   "wikidata_date": "2024-05-25",
+   "wikidata_label": "2024 Valley View tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 52,
+   "qid": "Q138941177",
+   "states": [
+    "ARKANSAS",
+    "MISSOURI"
+   ],
+   "wikidata_date": "2025-03-14",
+   "wikidata_label": "2025 Fifty-Six–Larkin tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 16,
+   "named_candidates": 1,
+   "qid": "Q138942551",
+   "se_begin": "14-MAR-24 18:43:00",
+   "se_begin_location": "LAKEVIEW VAN HORN AR",
+   "se_county": "LOGAN",
+   "se_end_location": "NORTH GREENFIELD",
+   "se_event_id": "1166418",
+   "se_f_scale": "EF3",
+   "se_length_mi": "22.14",
+   "se_state": "OHIO",
+   "states": [
+    "OHIO"
+   ],
+   "wikidata_date": "2024-03-14",
+   "wikidata_label": "2024 Lakeview–Russells Point tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 58,
+   "named_candidates": 12,
+   "qid": "Q140196877",
+   "se_begin": "22-JAN-17 15:15:00",
+   "se_begin_location": "PRETORIA",
+   "se_county": "DOUGHERTY",
+   "se_end_location": "ACREE",
+   "se_event_id": "673010",
+   "se_f_scale": "EF3",
+   "se_length_mi": "23.36",
+   "se_state": "GEORGIA",
+   "states": [
+    "GEORGIA"
+   ],
+   "wikidata_date": "2017-01-22",
+   "wikidata_label": "2017 Albany tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 8,
+   "qid": "Q140570532",
+   "states": [
+    "ARKANSAS"
+   ],
+   "wikidata_date": "1973-05-26",
+   "wikidata_label": "1973 Jonesboro tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 47,
+   "qid": "Q140570610",
+   "states": [
+    "NORTH CAROLINA"
+   ],
+   "wikidata_date": "2011-04-16",
+   "wikidata_label": "2011 Sanford-Raleigh tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 94,
+   "named_candidates": 75,
+   "qid": "Q140620313",
+   "se_begin": "03-MAY-99 17:26:00",
+   "se_begin_location": "AMBER",
+   "se_county": "GRADY",
+   "se_end_location": "TUTTLE",
+   "se_event_id": "5705284",
+   "se_f_scale": "F5",
+   "se_length_mi": "15",
+   "se_state": "OKLAHOMA",
+   "states": [
+    "OKLAHOMA"
+   ],
+   "wikidata_date": "1999-05-03",
+   "wikidata_label": "1999 Dover–Hennessey tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 27,
+   "qid": "Q139898186",
+   "states": [
+    "TEXAS"
+   ],
+   "wikidata_date": "1979-04-10",
+   "wikidata_label": "1979 Wichita Falls tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 12,
+   "named_candidates": 10,
+   "qid": "Q140664043",
+   "se_begin": "21-MAY-11 20:10:00",
+   "se_begin_location": "READING",
+   "se_county": "LYON",
+   "se_end_location": "READING",
+   "se_event_id": "295476",
+   "se_f_scale": "EF3",
+   "se_length_mi": "3.13",
+   "se_state": "KANSAS",
+   "states": [
+    "KANSAS"
+   ],
+   "wikidata_date": "2011-05-21",
+   "wikidata_label": "2011 Reading tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 8,
+   "qid": "Q140690402",
+   "states": [
+    "ILLINOIS"
+   ],
+   "wikidata_date": "1982-05-29",
+   "wikidata_label": "1982 Marion, Illinois tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 31,
+   "qid": "Q140753306",
+   "states": [
+    "KANSAS",
+    "OKLAHOMA"
+   ],
+   "wikidata_date": "1955-05-25",
+   "wikidata_label": "1955 Blackwell, Oklahoma tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 15,
+   "named_candidates": 9,
+   "qid": "Q140779180",
+   "se_begin": "24-MAR-23 21:40:00",
+   "se_begin_location": "GIBSON",
+   "se_county": "MONROE",
+   "se_end_location": "SMITHVILLE",
+   "se_event_id": "1087403",
+   "se_f_scale": "EF3",
+   "se_length_mi": "27.72",
+   "se_state": "MISSISSIPPI",
+   "states": [
+    "MISSISSIPPI"
+   ],
+   "wikidata_date": "2023-03-24",
+   "wikidata_label": "2023 Amory tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 5,
+   "qid": "Q140817932",
+   "states": [
+    "ALABAMA"
+   ],
+   "wikidata_date": "1989-11-15",
+   "wikidata_label": "1989 Huntsville tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 0,
+   "qid": "Q141292607",
+   "states": [
+    "MICHIGAN"
+   ],
+   "wikidata_date": "2026-09-03",
+   "wikidata_label": "2026 Detroit tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 5,
+   "qid": "Q141533023",
+   "states": [
+    "MICHIGAN"
+   ],
+   "wikidata_date": "1964-05-08",
+   "wikidata_label": "1964 Chesterfield Township tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 4,
+   "named_candidates": 3,
+   "qid": "Q141611471",
+   "se_begin": "06-MAR-26 16:33:00",
+   "se_begin_location": "SHERWOOD",
+   "se_county": "BRANCH",
+   "se_end_location": "UNION CITY",
+   "se_event_id": "1317686",
+   "se_f_scale": "EF3",
+   "se_length_mi": "5.23",
+   "se_state": "MICHIGAN",
+   "states": [
+    "MICHIGAN"
+   ],
+   "wikidata_date": "2026-03-06",
+   "wikidata_label": "2026 Union City tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 17,
+   "named_candidates": 3,
+   "qid": "Q141611578",
+   "se_begin": "01-MAR-07 13:08:00",
+   "se_begin_location": "ENTERPRISE MUNI ARPT",
+   "se_county": "COFFEE",
+   "se_end_location": "ENTERPRISE",
+   "se_event_id": "22399",
+   "se_f_scale": "EF4",
+   "se_length_mi": "10.33",
+   "se_state": "ALABAMA",
+   "states": [
+    "ALABAMA"
+   ],
+   "wikidata_date": "2007-03-01",
+   "wikidata_label": "2007 Enterprise tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 20,
+   "qid": "Q141759399",
+   "states": [
+    "TEXAS"
+   ],
+   "wikidata_date": "1990-06-01",
+   "wikidata_label": "1990 Bakersfield Valley tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 12,
+   "named_candidates": 1,
+   "qid": "Q131299035",
+   "se_begin": "21-APR-01 20:15:00",
+   "se_begin_location": "HOISINGTON",
+   "se_county": "BARTON",
+   "se_end_location": "HOISINGTON",
+   "se_event_id": "5236229",
+   "se_f_scale": "F4",
+   "se_length_mi": "5",
+   "se_state": "KANSAS",
+   "states": [
+    "KANSAS"
+   ],
+   "wikidata_date": "2001-04-21",
+   "wikidata_label": "2001 Hoisington tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 24,
+   "named_candidates": 20,
+   "qid": "Q131320615",
+   "se_begin": "05-MAR-22 16:26:00",
+   "se_begin_location": "MACKSBURG",
+   "se_county": "MADISON",
+   "se_end_location": "BEVINGTON",
+   "se_event_id": "1007076",
+   "se_f_scale": "EF4",
+   "se_length_mi": "24.86",
+   "se_state": "IOWA",
+   "states": [
+    "IOWA"
+   ],
+   "wikidata_date": "2022-03-05",
+   "wikidata_label": "2022 Winterset tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 71,
+   "km": 3.7,
+   "qid": "Q131345189",
+   "se_begin": "05-MAY-07 19:37:00",
+   "se_begin_location": "GREENSBURG",
+   "se_county": "KIOWA",
+   "se_end_location": "GREENSBURG",
+   "se_event_id": "36007",
+   "se_f_scale": "EF1",
+   "se_length_mi": "1.65",
+   "se_state": "KANSAS",
+   "states": [
+    "KANSAS"
+   ],
+   "wikidata_date": "2007-05-04",
+   "wikidata_label": "2007 Greensburg tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 1,
+   "named_candidates": 1,
+   "qid": "Q131384573",
+   "se_begin": "05-JUN-09 15:02:00",
+   "se_begin_location": "LA GRANGE",
+   "se_county": "GOSHEN",
+   "se_end_location": "LA GRANGE",
+   "se_event_id": "166961",
+   "se_f_scale": "EF2",
+   "se_length_mi": "8.31",
+   "se_state": "WYOMING",
+   "states": [
+    "WYOMING"
+   ],
+   "wikidata_date": "2009-06-05",
+   "wikidata_label": "2009 Goshen County tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 15,
+   "named_candidates": 9,
+   "qid": "Q132853222",
+   "se_begin": "10-MAY-24 05:50:00",
+   "se_begin_location": "FORT BRADEN",
+   "se_county": "LEON",
+   "se_end_location": "CHAIRES CROSSING",
+   "se_event_id": "1186559",
+   "se_f_scale": "EF2",
+   "se_length_mi": "24.81",
+   "se_state": "FLORIDA",
+   "states": [
+    "FLORIDA"
+   ],
+   "wikidata_date": "2024-05-10",
+   "wikidata_label": "2024 Tallahassee tornadoes"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 4,
+   "named_candidates": 2,
+   "qid": "Q134600517",
+   "se_begin": "23-FEB-19 17:14:00",
+   "se_begin_location": "COLUMBUS",
+   "se_county": "LOWNDES",
+   "se_end_location": "STEENS",
+   "se_event_id": "799239",
+   "se_f_scale": "EF3",
+   "se_length_mi": "9.74",
+   "se_state": "MISSISSIPPI",
+   "states": [
+    "MISSISSIPPI"
+   ],
+   "wikidata_date": "2019-02-23",
+   "wikidata_label": "2019 Columbus, Mississippi, tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 30,
+   "km": 0.1,
+   "qid": "Q136449851",
+   "se_begin": "20-JUN-25 22:04:00",
+   "se_begin_location": "ENDERLIN ARPT",
+   "se_county": "RANSOM",
+   "se_end_location": "ENDERLIN",
+   "se_event_id": "1278899",
+   "se_f_scale": "EF5",
+   "se_length_mi": "5.4",
+   "se_state": "NORTH DAKOTA",
+   "states": [
+    "NORTH DAKOTA"
+   ],
+   "wikidata_date": "2025-06-20",
+   "wikidata_label": "2025 Enderlin tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 9,
+   "named_candidates": 8,
+   "qid": "Q137583948",
+   "se_begin": "10-FEB-09 19:09:00",
+   "se_begin_location": "WILSON",
+   "se_county": "CARTER",
+   "se_end_location": "SPRINGER",
+   "se_event_id": "154267",
+   "se_f_scale": "EF4",
+   "se_length_mi": "20.84",
+   "se_state": "OKLAHOMA",
+   "states": [
+    "OKLAHOMA"
+   ],
+   "wikidata_date": "2009-02-10",
+   "wikidata_label": "2009 Lone Grove–Ardmore tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 13,
+   "named_candidates": 2,
+   "qid": "Q138028331",
+   "se_begin": "03-MAR-20 01:48:00",
+   "se_begin_location": "ENSOR",
+   "se_county": "PUTNAM",
+   "se_end_location": "COOKEVILLE",
+   "se_event_id": "883016",
+   "se_f_scale": "EF4",
+   "se_length_mi": "8.39",
+   "se_state": "TENNESSEE",
+   "states": [
+    "TENNESSEE"
+   ],
+   "wikidata_date": "2020-03-03",
+   "wikidata_label": "2020 Baxter–Cookeville tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 3,
+   "qid": "Q138135713",
+   "states": [
+    "OKLAHOMA"
+   ],
+   "wikidata_date": "1973-05-24",
+   "wikidata_label": "1973 Union City tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 0,
+   "qid": "Q111609756",
+   "states": [
+    "MARYLAND"
+   ],
+   "wikidata_date": "2022-04-28",
+   "wikidata_label": "2002 La Plata Tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 32,
+   "km": 0.0,
+   "qid": "Q116973916",
+   "se_begin": "24-MAY-11 14:50:00",
+   "se_begin_location": "CALUMET",
+   "se_county": "CANADIAN",
+   "se_end_location": "PIEDMONT",
+   "se_event_id": "315837",
+   "se_f_scale": "EF5",
+   "se_length_mi": "39.6",
+   "se_state": "OKLAHOMA",
+   "states": [
+    "OKLAHOMA"
+   ],
+   "wikidata_date": "2011-05-24",
+   "wikidata_label": "2011 El Reno–Piedmont tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 11,
+   "qid": "Q117210002",
+   "states": [
+    "KENTUCKY"
+   ],
+   "wikidata_date": "1971-04-27",
+   "wikidata_label": "1971 Gosser Ridge, Kentucky tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 117,
+   "km": 0.0,
+   "qid": "Q118906167",
+   "se_begin": "27-APR-11 17:19:00",
+   "se_begin_location": "TEN BROECK",
+   "se_county": "DEKALB",
+   "se_end_location": "SULPHUR SPGS",
+   "se_event_id": "301829",
+   "se_f_scale": "EF5",
+   "se_length_mi": "33.66",
+   "se_state": "ALABAMA",
+   "states": [
+    "ALABAMA"
+   ],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Rainsville tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 10,
+   "named_candidates": 3,
+   "qid": "Q122723000",
+   "se_begin": "11-MAY-99 17:05:00",
+   "se_begin_location": "LOYAL VLY",
+   "se_county": "MASON",
+   "se_end_location": "LOYAL VLY",
+   "se_event_id": "5700642",
+   "se_f_scale": "F4",
+   "se_length_mi": "7",
+   "se_state": "TEXAS",
+   "states": [
+    "TEXAS"
+   ],
+   "wikidata_date": "1999-05-11",
+   "wikidata_label": "1999 Loyal Valley tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 11,
+   "qid": "Q122878958",
+   "states": [
+    "NEBRASKA"
+   ],
+   "wikidata_date": "1964-05-05",
+   "wikidata_label": "1964 Central Nebraska tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 15,
+   "km": 3.5,
+   "qid": "Q2215044",
+   "se_begin": "22-MAY-11 16:40:00",
+   "se_begin_location": "CENTRAL CITY",
+   "se_county": "JASPER",
+   "se_end_location": "DUENWEG",
+   "se_event_id": "296617",
+   "se_f_scale": "EF5",
+   "se_length_mi": "8.8",
+   "se_state": "MISSOURI",
+   "states": [
+    "MISSOURI"
+   ],
+   "wikidata_date": "2011-05-22",
+   "wikidata_label": "2011 Joplin tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 2,
+   "km": 8.6,
+   "qid": "Q2564495",
+   "se_begin": "12-JUL-06 14:37:00",
+   "se_begin_location": "TARRYTOWN",
+   "se_county": "WESTCHESTER",
+   "se_end_location": "TARRYTOWN",
+   "se_event_id": "5526084",
+   "se_f_scale": "F2",
+   "se_length_mi": "8",
+   "se_state": "NEW YORK",
+   "states": [
+    "NEW YORK"
+   ],
+   "wikidata_date": "2006-07-12",
+   "wikidata_label": "2006 Westchester County tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 3,
+   "km": 2.8,
+   "qid": "Q4572260",
+   "se_begin": "03-MAR-66 18:30:00",
+   "se_begin_location": "",
+   "se_county": "HINDS",
+   "se_end_location": "",
+   "se_event_id": "10049391",
+   "se_f_scale": "F5",
+   "se_length_mi": "27.8",
+   "se_state": "MISSISSIPPI",
+   "states": [
+    "MISSISSIPPI"
+   ],
+   "wikidata_date": "1966-03-03",
+   "wikidata_label": "1966 Candlestick Park tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 3,
+   "km": 12.9,
+   "qid": "Q4576566",
+   "se_begin": "23-JUL-75 16:45:00",
+   "se_begin_location": "",
+   "se_county": "FULTON",
+   "se_end_location": "",
+   "se_event_id": "10010363",
+   "se_f_scale": "F3",
+   "se_length_mi": "14",
+   "se_state": "ILLINOIS",
+   "states": [
+    "ILLINOIS"
+   ],
+   "wikidata_date": "1975-07-23",
+   "wikidata_label": "1975 Canton, Illinois tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 2,
+   "named_candidates": 1,
+   "qid": "Q4579282",
+   "se_begin": "13-MAY-80 13:58:00",
+   "se_begin_location": "",
+   "se_county": "KALAMAZOO",
+   "se_end_location": "",
+   "se_event_id": "10039306",
+   "se_f_scale": "F3",
+   "se_length_mi": "10.6",
+   "se_state": "MICHIGAN",
+   "states": [
+    "MICHIGAN"
+   ],
+   "wikidata_date": "1980-05-13",
+   "wikidata_label": "1980 Kalamazoo tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 4,
+   "named_candidates": 1,
+   "qid": "Q4603245",
+   "se_begin": "13-JUL-04 13:34:00",
+   "se_begin_location": "METAMORA",
+   "se_county": "WOODFORD",
+   "se_end_location": "METAMORA",
+   "se_event_id": "5412045",
+   "se_f_scale": "F4",
+   "se_length_mi": "9.6",
+   "se_state": "ILLINOIS",
+   "states": [
+    "ILLINOIS"
+   ],
+   "wikidata_date": "2004-07-13",
+   "wikidata_label": "2004 Roanoke tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 1,
+   "km": 0.7,
+   "qid": "Q4612187",
+   "se_begin": "10-JAN-08 12:15:00",
+   "se_begin_location": "HAZEL DELL",
+   "se_county": "CLARK",
+   "se_end_location": "HOCKINSON",
+   "se_event_id": "76971",
+   "se_f_scale": "EF1",
+   "se_length_mi": "10.11",
+   "se_state": "WASHINGTON",
+   "states": [
+    "WASHINGTON"
+   ],
+   "wikidata_date": "2008-01-10",
+   "wikidata_label": "2008 Vancouver, WA, tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 8,
+   "km": 2.8,
+   "qid": "Q4629402",
+   "se_begin": "10-FEB-13 17:15:00",
+   "se_begin_location": "HATTIESBURG",
+   "se_county": "FORREST",
+   "se_end_location": "MACEDONIA",
+   "se_event_id": "433414",
+   "se_f_scale": "EF3",
+   "se_length_mi": "12.3",
+   "se_state": "MISSISSIPPI",
+   "states": [
+    "MISSISSIPPI"
+   ],
+   "wikidata_date": "2013-02-10",
+   "wikidata_label": "2013 Hattiesburg, Mississippi tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 4,
+   "qid": "Q5416044",
+   "states": [
+    "INDIANA"
+   ],
+   "wikidata_date": "2005-11-06",
+   "wikidata_label": "Evansville tornado outbreak of November 2005"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 4,
+   "km": 1.1,
+   "qid": "Q5437724",
+   "se_begin": "20-JUN-10 15:24:00",
+   "se_begin_location": "BILLINGS",
+   "se_county": "YELLOWSTONE",
+   "se_end_location": "BILLINGS",
+   "se_event_id": "234521",
+   "se_f_scale": "EF2",
+   "se_length_mi": "0.69",
+   "se_state": "MONTANA",
+   "states": [
+    "MONTANA"
+   ],
+   "wikidata_date": "2010-06-20",
+   "wikidata_label": "Fathers Day Tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 2,
+   "km": 16.8,
+   "qid": "Q7706176",
+   "se_begin": "21-JUL-87 14:50:00",
+   "se_begin_location": "",
+   "se_county": "TETON",
+   "se_end_location": "",
+   "se_event_id": "10161959",
+   "se_f_scale": "F4",
+   "se_length_mi": "24.3",
+   "se_state": "WYOMING",
+   "states": [
+    "WYOMING"
+   ],
+   "wikidata_date": "1987-07-21",
+   "wikidata_label": "Teton–Yellowstone tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 32,
+   "km": 11.7,
+   "qid": "Q13360358",
+   "se_begin": "20-MAY-13 14:04:00",
+   "se_begin_location": "MOORE",
+   "se_county": "CLEVELAND",
+   "se_end_location": "STANLEY DRAPER LAKE DAM",
+   "se_event_id": "451572",
+   "se_f_scale": "EF5",
+   "se_length_mi": "12",
+   "se_state": "OKLAHOMA",
+   "states": [
+    "OKLAHOMA"
+   ],
+   "wikidata_date": "2013-05-20",
+   "wikidata_label": "Moore tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 35,
+   "km": 4.5,
+   "qid": "Q13417205",
+   "se_begin": "31-MAY-13 17:29:00",
+   "se_begin_location": "YUKON",
+   "se_county": "CANADIAN",
+   "se_end_location": "YUKON",
+   "se_event_id": "453691",
+   "se_f_scale": "EF2",
+   "se_length_mi": "5",
+   "se_state": "OKLAHOMA",
+   "states": [
+    "OKLAHOMA"
+   ],
+   "wikidata_date": "2013-05-31",
+   "wikidata_label": "2013 El Reno tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 67,
+   "km": 0.0,
+   "qid": "Q24915612",
+   "se_begin": "27-APR-11 13:30:00",
+   "se_begin_location": "LONGINO",
+   "se_county": "NESHOBA",
+   "se_end_location": "CENTER",
+   "se_event_id": "309257",
+   "se_f_scale": "EF5",
+   "se_length_mi": "13.33",
+   "se_state": "MISSISSIPPI",
+   "states": [
+    "MISSISSIPPI"
+   ],
+   "wikidata_date": "2011-04-27",
+   "wikidata_label": "2011 Philadelphia, Mississippi tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 26,
+   "named_candidates": 2,
+   "qid": "Q140133617",
+   "se_begin": "20-MAY-22 14:38:00",
+   "se_begin_location": "ELMIRA",
+   "se_county": "OTSEGO",
+   "se_end_location": "SPARR",
+   "se_event_id": "1031457",
+   "se_f_scale": "EF3",
+   "se_length_mi": "15.79",
+   "se_state": "MICHIGAN",
+   "states": [],
+   "wikidata_date": "2022-05-20",
+   "wikidata_label": "2022 Gaylord tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 120,
+   "named_candidates": 1,
+   "qid": "Q140157465",
+   "se_begin": "05-FEB-08 18:59:00",
+   "se_begin_location": "GILMORE",
+   "se_county": "MADISON",
+   "se_end_location": "OAKFIELD",
+   "se_event_id": "83137",
+   "se_f_scale": "EF4",
+   "se_length_mi": "7.61",
+   "se_state": "TENNESSEE",
+   "states": [],
+   "wikidata_date": "2008-02-05",
+   "wikidata_label": "2008 Union University tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 112,
+   "named_candidates": 1,
+   "qid": "Q140277622",
+   "se_begin": "02-MAR-12 16:23:00",
+   "se_begin_location": "CRITTENDEN",
+   "se_county": "GRANT",
+   "se_end_location": "CRITTENDEN",
+   "se_event_id": "369205",
+   "se_f_scale": "EF3",
+   "se_length_mi": "1.33",
+   "se_state": "KENTUCKY",
+   "states": [],
+   "wikidata_date": "2012-03-02",
+   "wikidata_label": "2012 Crittenden tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 65,
+   "qid": "Q140288417",
+   "states": [],
+   "wikidata_date": "2014-06-16",
+   "wikidata_label": "2014 Pilger tornado family"
+  },
+  {
+   "basis": null,
+   "candidates": 12,
+   "qid": "Q141254032",
+   "states": [],
+   "wikidata_date": "1951-06-08",
+   "wikidata_label": "1951 Corn tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 34,
+   "named_candidates": 2,
+   "qid": "Q141254323",
+   "se_begin": "24-MAR-23 20:12:00",
+   "se_begin_location": "BLACK HAWK",
+   "se_county": "CARROLL",
+   "se_end_location": "SOMMERVILLE COMMUNIT",
+   "se_event_id": "1102164",
+   "se_f_scale": "EF3",
+   "se_length_mi": "16.97",
+   "se_state": "MISSISSIPPI",
+   "states": [],
+   "wikidata_date": "2023-03-24",
+   "wikidata_label": "2023 Black Hawk–Winona tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 112,
+   "named_candidates": 9,
+   "qid": "Q141273986",
+   "se_begin": "02-MAR-12 17:46:00",
+   "se_begin_location": "ARTVILLE",
+   "se_county": "MORGAN",
+   "se_end_location": "RELIEF",
+   "se_event_id": "368706",
+   "se_f_scale": "EF3",
+   "se_length_mi": "25.56",
+   "se_state": "KENTUCKY",
+   "states": [],
+   "wikidata_date": "2012-03-02",
+   "wikidata_label": "2012 East Bernstadt tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 4,
+   "qid": "Q141352759",
+   "states": [],
+   "wikidata_date": "1991-11-29",
+   "wikidata_label": "1991 Springfield tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 85,
+   "qid": "Q141353583",
+   "states": [],
+   "wikidata_date": "1956-04-03",
+   "wikidata_label": "1956 Berlin tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 28,
+   "named_candidates": 2,
+   "qid": "Q141361168",
+   "se_begin": "11-APR-13 11:04:00",
+   "se_begin_location": "SHUQUALAK",
+   "se_county": "NOXUBEE",
+   "se_end_location": "PRETORIA",
+   "se_event_id": "439749",
+   "se_f_scale": "EF3",
+   "se_length_mi": "30.17",
+   "se_state": "MISSISSIPPI",
+   "states": [],
+   "wikidata_date": "2013-04-11",
+   "wikidata_label": "2013 Shuqualak Tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 133,
+   "named_candidates": 21,
+   "qid": "Q141621317",
+   "se_begin": "14-APR-12 23:05:00",
+   "se_begin_location": "TANGIER",
+   "se_county": "WOODWARD",
+   "se_end_location": "WOODWARD",
+   "se_event_id": "378771",
+   "se_f_scale": "EF3",
+   "se_length_mi": "19",
+   "se_state": "OKLAHOMA",
+   "states": [],
+   "wikidata_date": "2012-04-14",
+   "wikidata_label": "2012 Woodward tornado"
+  },
+  {
+   "basis": "nearest begin point",
+   "candidates": 71,
+   "km": 0.0,
+   "qid": "Q141697199",
+   "se_begin": "25-MAY-08 15:48:00",
+   "se_begin_location": "FERN",
+   "se_county": "GRUNDY",
+   "se_end_location": "FERN",
+   "se_event_id": "90816",
+   "se_f_scale": "EF2",
+   "se_length_mi": "1.09",
+   "se_state": "IOWA",
+   "states": [],
+   "wikidata_date": "2008-05-25",
+   "wikidata_label": "2008 Parkersburg–New Hartford tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 31,
+   "qid": "Q141758572",
+   "states": [],
+   "wikidata_date": "1996-04-14",
+   "wikidata_label": "1996 Melbourne tornado family"
+  },
+  {
+   "basis": null,
+   "candidates": 65,
+   "qid": "Q131437722",
+   "states": [],
+   "wikidata_date": "1957-05-20",
+   "wikidata_label": "1957 Ruskin Heights tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 7,
+   "named_candidates": 1,
+   "qid": "Q131437751",
+   "se_begin": "20-SEP-00 18:18:00",
+   "se_begin_location": "XENIA",
+   "se_county": "GREENE",
+   "se_end_location": "XENIA",
+   "se_event_id": "5175230",
+   "se_f_scale": "F4",
+   "se_length_mi": "9",
+   "se_state": "OHIO",
+   "states": [],
+   "wikidata_date": "2000-09-20",
+   "wikidata_label": "2000 Xenia tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 266,
+   "qid": "Q131447770",
+   "states": [],
+   "wikidata_date": "1974-04-03",
+   "wikidata_label": "1974 Brandenburg tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 13,
+   "qid": "Q131447882",
+   "states": [],
+   "wikidata_date": "1964-10-03",
+   "wikidata_label": "1964 Larose tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 74,
+   "named_candidates": 2,
+   "qid": "Q139856319",
+   "se_begin": "03-MAY-84 06:00:00",
+   "se_begin_location": "",
+   "se_county": "MONTGOMERY",
+   "se_end_location": "",
+   "se_event_id": "9977898",
+   "se_f_scale": "F3",
+   "se_length_mi": "6",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "1984-05-03",
+   "wikidata_label": "1984 Montgomery tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 42,
+   "named_candidates": 2,
+   "qid": "Q139856333",
+   "se_begin": "17-FEB-08 14:58:00",
+   "se_begin_location": "PRATTVILLE ARPT",
+   "se_county": "AUTAUGA",
+   "se_end_location": "FAYS",
+   "se_event_id": "85070",
+   "se_f_scale": "EF3",
+   "se_length_mi": "6.04",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "2008-02-17",
+   "wikidata_label": "2008 Prattville–Millbrook tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 4,
+   "named_candidates": 1,
+   "qid": "Q139892550",
+   "se_begin": "16-FEB-95 04:59:00",
+   "se_begin_location": "Joppa",
+   "se_county": "CULLMAN AND MARSHALL",
+   "se_end_location": "Guntersville",
+   "se_event_id": "10314175",
+   "se_f_scale": "F3",
+   "se_length_mi": "14",
+   "se_state": "ALABAMA",
+   "states": [],
+   "wikidata_date": "1995-02-16",
+   "wikidata_label": "1995 Joppa–Arab tornado"
+  },
+  {
+   "basis": null,
+   "candidates": 10,
+   "qid": "Q139892782",
+   "states": [],
+   "wikidata_date": "1964-01-24",
+   "wikidata_label": "1964 Harpersville tornado"
+  },
+  {
+   "basis": "place in label named in county, location or narrative",
+   "candidates": 168,
+   "named_candidates": 1,
+   "qid": "Q139940595",
+   "se_begin": "03-MAY-99 19:30:00",
+   "se_begin_location": "PECK",
+   "se_county": "SEDGWICK",
+   "se_end_location": "WICHITA",
+   "se_event_id": "5690169",
+   "se_f_scale": "F4",
+   "se_length_mi": "14",
+   "se_state": "KANSAS",
+   "states": [],
+   "wikidata_date": "1999-05-03",
+   "wikidata_label": "1999 Haysville–Wichita tornado"
+  }
+ ],
+ "wikidata_to_eccc": {
+  "canadian_items": 13,
+  "in_1980_2009": 5,
+  "with_candidate": 5,
+  "with_precise_date": 12
+ },
+ "wikidata_to_storm_events": {
+  "basis": {
+   "nearest begin point": 22,
+   "only tornado that day in the state": 1,
+   "place in label named in county, location or narrative": 100
+  },
+  "nearest_point_km_le_10": 19,
+  "proposed_link": 123,
+  "us_items_1950_on_in_years_read": 187,
+  "with_candidate_same_or_adjacent_day_and_state": 185,
+  "with_one_candidate": 4
+ }
+}

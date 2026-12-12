@@ -1,0 +1,338 @@
+{
+ "run_date": "2026-12-06",
+ "summary": {
+  "declared_joins": {
+   "checked": 20,
+   "correct": 19,
+   "wdpa_wikidata_to_padus": "6/7",
+   "sssi_wikidata_to_natural_england": "7/7",
+   "natura2000_jncc_to_natural_england": "6/6"
+  },
+  "nps_name_to_padus_candidate": {
+   "checked": 10,
+   "correct": 10
+  }
+ },
+ "pairs": [
+  {
+   "join": "wdpa",
+   "padus_designation": "NWR",
+   "padus_manager": "FWS",
+   "padus_state": "NE",
+   "padus_unit": "Karl E. Mundt National Wildlife Refuge",
+   "wd_label": "Karl E. Mundt National Wildlife Refuge",
+   "wdpa_id": "370388",
+   "wikidata": "Q6371731",
+   "verdict": "correct",
+   "reason": "Same national wildlife refuge; the sampled PAD-US fee row is the part of the refuge recorded in Nebraska."
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "NWR",
+   "padus_manager": "FWS",
+   "padus_state": "ND",
+   "padus_unit": "Shell Lake National Wildlife Refuge",
+   "wd_label": "Shell Lake National Wildlife Refuge",
+   "wdpa_id": "35911",
+   "wikidata": "Q7493677",
+   "verdict": "correct",
+   "reason": "Same national wildlife refuge, North Dakota."
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "SCA",
+   "padus_manager": "PW",
+   "padus_state": "UM",
+   "padus_unit": "Kingman Reef National Wildlife Refuge",
+   "wd_label": "Kingman Reef",
+   "wdpa_id": "300045",
+   "wikidata": "Q130895",
+   "verdict": "incorrect",
+   "reason": "Wikidata puts WDPA ID 300045 on the reef itself (a geographic feature); PAD-US gives it to Kingman Reef National Wildlife Refuge. The refuge covers the reef, but the two are different entities, so the link needs an entity-type check."
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "SP",
+   "padus_manager": "SDNR",
+   "padus_state": "AK",
+   "padus_unit": "Wood-tikchik State Park",
+   "wd_label": "Wood-Tikchik State Park",
+   "wdpa_id": "68404",
+   "wikidata": "Q2593069",
+   "verdict": "correct",
+   "reason": "Same state park (PAD-US writes 'Wood-tikchik')."
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "SCA",
+   "padus_manager": "SPR",
+   "padus_state": "FL",
+   "padus_unit": "Topsail Hill Preserve State Park",
+   "wd_label": "Topsail Hill Preserve State Park",
+   "wdpa_id": "555585666",
+   "wikidata": "Q7825148",
+   "verdict": "correct",
+   "reason": "Same state park, Florida."
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "NM",
+   "padus_manager": "NPS",
+   "padus_state": "MT",
+   "padus_unit": "Little Bighorn Battlefield National Monument",
+   "wd_label": "Little Bighorn Battlefield National Monument",
+   "wdpa_id": "370989",
+   "wikidata": "Q1865583",
+   "verdict": "correct",
+   "reason": "Same NPS national monument, Montana."
+  },
+  {
+   "join": "wdpa",
+   "padus_designation": "SCA",
+   "padus_manager": "SDNR",
+   "padus_state": "WA",
+   "padus_unit": "Castle Rock Natural Area Preserve",
+   "wd_label": "Castle Rock Natural Area Preserve",
+   "wdpa_id": "11113431",
+   "wikidata": "Q113553961",
+   "verdict": "correct",
+   "reason": "Same Washington natural area preserve."
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 20.42,
+   "ne_name": "Nine Acres Pit SSSI",
+   "sssi_code": "1002512",
+   "wd_label": "Nine Acres Pit",
+   "wikidata": "Q20979097",
+   "verdict": "correct",
+   "reason": "Same SSSI; Natural England adds the 'SSSI' suffix to the name."
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 0.08,
+   "ne_name": "Newney Green Pit SSSI",
+   "sssi_code": "1003975",
+   "wd_label": "Newney Green Pit",
+   "wikidata": "Q27990742",
+   "verdict": "correct",
+   "reason": "Same SSSI (0.08 ha geological site)."
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 7113.77,
+   "ne_name": "South Dartmoor SSSI",
+   "sssi_code": "1002951",
+   "wd_label": "South Dartmoor",
+   "wikidata": "Q137368571",
+   "verdict": "correct",
+   "reason": "Same SSSI (7,113.77 ha)."
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 144.37,
+   "ne_name": "Wormley-Hoddesdonpark Woods North SSSI",
+   "sssi_code": "1002304",
+   "wd_label": "Wormley-Hoddesdonpark Woods North",
+   "wikidata": "Q8036874",
+   "verdict": "correct",
+   "reason": "Same SSSI."
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 94.1,
+   "ne_name": "Wey Valley Meadows SSSI",
+   "sssi_code": "1003463",
+   "wd_label": "Wey Valley Meadows",
+   "wikidata": "Q7990269",
+   "verdict": "correct",
+   "reason": "Same SSSI."
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 0.37,
+   "ne_name": "Great Casterton Road Banks SSSI",
+   "sssi_code": "1001890",
+   "wd_label": "Great Casterton Road Banks",
+   "wikidata": "Q42851555",
+   "verdict": "correct",
+   "reason": "Same SSSI (road verge site, 0.37 ha)."
+  },
+  {
+   "join": "sssi",
+   "ne_area_ha": 158.6,
+   "ne_name": "Bransbury Common SSSI",
+   "sssi_code": "1003778",
+   "wd_label": "Bransbury Common",
+   "wikidata": "Q93478621",
+   "verdict": "correct",
+   "reason": "Same SSSI."
+  },
+  {
+   "jncc_name": "North York Moors",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030228",
+   "ne_sac_name": "North York Moors",
+   "ne_status": "Designated",
+   "verdict": "correct",
+   "reason": "Same SAC; identical name."
+  },
+  {
+   "jncc_name": "Duncton to Bignor Escarpment",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030138",
+   "ne_sac_name": "Duncton to Bignor Escarpment",
+   "ne_status": "Designated",
+   "verdict": "correct",
+   "reason": "Same SAC; identical name."
+  },
+  {
+   "jncc_name": "Bee's Nest and Green Clay Pits",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030087",
+   "ne_sac_name": "Bees Nest & Green Clay Pits",
+   "ne_status": "Designated",
+   "verdict": "correct",
+   "reason": "Same SAC; only punctuation differs (Bee's / Bees, and / &)."
+  },
+  {
+   "jncc_name": "Studland to Portland",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030382",
+   "ne_sac_name": "Studland to Portland",
+   "ne_status": "Designated",
+   "verdict": "correct",
+   "reason": "Same SAC; identical name."
+  },
+  {
+   "jncc_name": "Kirk Deighton",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030178",
+   "ne_sac_name": "Kirk Deighton",
+   "ne_status": "Designated",
+   "verdict": "correct",
+   "reason": "Same SAC; identical name."
+  },
+  {
+   "jncc_name": "Pevensey Levels",
+   "join": "natura2000_jncc_ne",
+   "n2k_code": "UK0030367",
+   "ne_sac_name": "Pevensey Levels",
+   "ne_status": "Candidate",
+   "verdict": "correct",
+   "reason": "Same site; Natural England lists it as a candidate SAC and the JNCC list includes it."
+  }
+ ],
+ "nps_pairs": [
+  {
+   "nps_code": "AMIS",
+   "nps_name": "Amistad National Recreation Area",
+   "nps_state": "TX",
+   "padus_designation": "NRA",
+   "padus_state": "TX",
+   "padus_unit": "Amistad National Recreation Area",
+   "padus_wdpa": 0,
+   "verdict": "correct",
+   "reason": "Same unit (Texas)."
+  },
+  {
+   "nps_code": "GAAR",
+   "nps_name": "Gates of the Arctic National Preserve",
+   "nps_state": "AK",
+   "padus_designation": "NCA",
+   "padus_state": "AK",
+   "padus_unit": "Gates of the Arctic National Preserve",
+   "padus_wdpa": 0,
+   "verdict": "correct",
+   "reason": "Same unit (Alaska); PAD-US designation NCA."
+  },
+  {
+   "nps_code": "NAVA",
+   "nps_name": "Navajo National Monument",
+   "nps_state": "AZ",
+   "padus_designation": "NM",
+   "padus_state": "AZ",
+   "padus_unit": "Navajo National Monument",
+   "padus_wdpa": 22499,
+   "verdict": "correct",
+   "reason": "Same unit; the PAD-US row carries WDPA 22499."
+  },
+  {
+   "nps_code": "WORI",
+   "nps_name": "Women's Rights National Historical Park",
+   "nps_state": "NY",
+   "padus_designation": "HCA",
+   "padus_state": "NY",
+   "padus_unit": "Women's Rights National Historical Park",
+   "padus_wdpa": 0,
+   "verdict": "correct",
+   "reason": "Same unit (New York)."
+  },
+  {
+   "nps_code": "PUHE",
+   "nps_name": "Pu'ukohola Heiau National Historic Site",
+   "nps_state": "HI",
+   "padus_designation": "HCA",
+   "padus_state": "HI",
+   "padus_unit": "Pu'ukohola Heiau National Historic Site",
+   "padus_wdpa": 555655816,
+   "verdict": "correct",
+   "reason": "Same unit (Hawaii); PAD-US row carries WDPA 555655816."
+  },
+  {
+   "nps_code": "GWMP",
+   "nps_name": "George Washington Memorial Parkway",
+   "nps_state": "MD-VA",
+   "padus_designation": "SDA",
+   "padus_state": "DC",
+   "padus_unit": "George Washington Memorial Parkway",
+   "padus_wdpa": 0,
+   "verdict": "correct",
+   "reason": "Same parkway; NPS states MD-VA, the sampled PAD-US row is the DC part."
+  },
+  {
+   "nps_code": "WACO",
+   "nps_name": "Waco Mammoth National Monument",
+   "nps_state": "TX",
+   "padus_designation": "NM",
+   "padus_state": "TX",
+   "padus_unit": "Waco Mammoth National Monument",
+   "padus_wdpa": 0,
+   "verdict": "correct",
+   "reason": "Same unit (Texas)."
+  },
+  {
+   "nps_code": "NACA",
+   "nps_name": "National Capital Parks",
+   "nps_state": "DC-MD",
+   "padus_designation": "SDA",
+   "padus_state": "DC",
+   "padus_unit": "National Capital Parks",
+   "padus_wdpa": 0,
+   "verdict": "correct",
+   "reason": "Same unit (DC)."
+  },
+  {
+   "nps_code": "FOVA",
+   "nps_name": "Fort Vancouver National Historic Site",
+   "nps_state": "WA-OR",
+   "padus_designation": "HCA",
+   "padus_state": "WA",
+   "padus_unit": "Fort Vancouver National Historic Site",
+   "padus_wdpa": 0,
+   "verdict": "correct",
+   "reason": "Same unit; NPS states WA-OR, the PAD-US row is in Washington."
+  },
+  {
+   "nps_code": "PAAV",
+   "nps_name": "Pennsylvania Avenue National Historic Site",
+   "nps_state": "DC",
+   "padus_designation": "HCA",
+   "padus_state": "DC",
+   "padus_unit": "Pennsylvania Avenue National Historic Site",
+   "padus_wdpa": 0,
+   "verdict": "correct",
+   "reason": "Same unit (DC)."
+  }
+ ]
+}

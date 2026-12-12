@@ -1,0 +1,193 @@
+{
+ "method": "Each of the 30 sampled rules' DATES text (printed in results/fr_assess.json) and abstract (archive) was read by the scout and compared field by field with the sentence-level extraction of scripts/fr_assess.py. The same 30 rules were then run through packages/regulatory-obligation-structuring (regulatory-obligation-structuring@1); its results are in docs/sources/pipeline/prototypes/federal-register-obligations/handcheck.json.",
+ "summary": {
+  "effective_date": {
+   "extracted": 26,
+   "correct": 23,
+   "rules_with_own_effective_date": 27,
+   "missed": 4,
+   "note": "the 3 wrong are delay/extension documents with no own effective date (2025-02582, 01-25960, 2011-28917), where the first date is the delayed rule's publication date"
+  },
+  "compliance_date": {
+   "extracted": 4,
+   "exactly_correct": 2,
+   "note": "96-25650 window; 2019-04652 two extra dates; E9-17078 missed (abstract only)"
+  },
+  "compliance_date_elsewhere": {
+   "flagged": 6,
+   "correct": 6
+  },
+  "comment_deadline": {
+   "extracted": 4,
+   "correct": 4,
+   "missed": 3
+  },
+  "temporary_end_date": {
+   "extracted": 3,
+   "correct": 1
+  },
+  "delay_stay_action": {
+   "flagged": 12,
+   "correct": 11,
+   "false_positive": [
+    "99-27660"
+   ]
+  },
+  "action_fr_citation": {
+   "extracted": 5,
+   "correct": 5
+  }
+ },
+ "rules": [
+  {
+   "document_number": "02-33098",
+   "stratum": "random",
+   "verdict": "effective correct; comment deadline missed (\"unless within February 3, 2003 adverse or critical comments are received\": the date precedes the word comments)"
+  },
+  {
+   "document_number": "04-2185",
+   "stratum": "random",
+   "verdict": "effective date missed: the DATES text is only \"0901 UTC, April 15, 2004.\" (FAA airspace form)"
+  },
+  {
+   "document_number": "03-14995",
+   "stratum": "random",
+   "verdict": "correct"
+  },
+  {
+   "document_number": "97-27593",
+   "stratum": "random",
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2026-15819",
+   "stratum": "random",
+   "verdict": "correct"
+  },
+  {
+   "document_number": "99-17028",
+   "stratum": "random",
+   "verdict": "effective correct; comment deadline missed (\"adverse written comments by August 6, 1999\")"
+  },
+  {
+   "document_number": "2018-02752",
+   "stratum": "random",
+   "verdict": "effective missed (\"applicable from ... September 15, 2017, until December 31, 2017\"); comment deadline missed (\"accepted through February 26, 2018\")"
+  },
+  {
+   "document_number": "2016-16364",
+   "stratum": "random",
+   "verdict": "correct: effective 2016-07-12 until 2018-12-31, comments 2016-08-11"
+  },
+  {
+   "document_number": "2010-19822",
+   "stratum": "random",
+   "verdict": "correct: effective and direct-final comment deadline"
+  },
+  {
+   "document_number": "2016-07782",
+   "stratum": "random",
+   "verdict": "correct"
+  },
+  {
+   "document_number": "96-25650",
+   "stratum": "compliance",
+   "verdict": "effective correct; compliance dates wrong: \"between August 30, 1995, and November 20, 1996 must comply\" is a window, not a deadline"
+  },
+  {
+   "document_number": "04-17016",
+   "stratum": "compliance",
+   "verdict": "correct: compliance date stated in the amendatory provisions (no date)"
+  },
+  {
+   "document_number": "E7-15565",
+   "stratum": "compliance",
+   "verdict": "correct: compliance dates in SUPPLEMENTARY INFORMATION (no date)"
+  },
+  {
+   "document_number": "2019-04652",
+   "stratum": "compliance",
+   "verdict": "effective missed (\"As of March 18, 2019\"); compliance dates include the as-of date and the referenced rule date 2015-11-27 besides the three delayed-to dates; extension action and 80 FR 74354 correct"
+  },
+  {
+   "document_number": "2024-14281",
+   "stratum": "compliance",
+   "verdict": "correct (no date)"
+  },
+  {
+   "document_number": "2012-13214",
+   "stratum": "compliance",
+   "verdict": "correct: compliance extended to 2012-10-01 and 2012-12-31; extension action correct"
+  },
+  {
+   "document_number": "2026-03629",
+   "stratum": "compliance",
+   "verdict": "correct (no date)"
+  },
+  {
+   "document_number": "2019-22799",
+   "stratum": "compliance",
+   "verdict": "correct (no date)"
+  },
+  {
+   "document_number": "2015-25566",
+   "stratum": "compliance",
+   "verdict": "correct (no date)"
+  },
+  {
+   "document_number": "05-19659",
+   "stratum": "compliance",
+   "verdict": "compliance date correct; SFAR expiration date not read as an end date"
+  },
+  {
+   "document_number": "2011-4007",
+   "stratum": "action",
+   "verdict": "correct: stay until further notice"
+  },
+  {
+   "document_number": "E9-17078",
+   "stratum": "action",
+   "verdict": "delay action correct (abstract: compliance date delayed to September 1, 2010); the compliance date itself is only in the abstract and was not read"
+  },
+  {
+   "document_number": "2025-02582",
+   "stratum": "action",
+   "verdict": "delay action and 89 FR 104318 correct; effective wrong (2024-12-20 is the publication date of the delayed rule) and the delayed-to date read as an end date"
+  },
+  {
+   "document_number": "00-2406",
+   "stratum": "action",
+   "verdict": "delay action correct; effective 2000-01-31 is the old date being delayed (the document also amends Section 9 effective the same day, so accepted)"
+  },
+  {
+   "document_number": "99-27660",
+   "stratum": "action",
+   "verdict": "action false positive: the rule removes guidelines because \"it is not in the public interest to continue delaying their effective date\""
+  },
+  {
+   "document_number": "2024-24780",
+   "stratum": "action",
+   "verdict": "correct: delay action from the title (\"Second Delay of Effective Date\"), effective 2024-12-02"
+  },
+  {
+   "document_number": "01-25960",
+   "stratum": "action",
+   "verdict": "delay action and 66 FR 48957 correct; effective wrong (2001-09-25 is the publication date of the delayed rule); comment deadline correct"
+  },
+  {
+   "document_number": "98-10034",
+   "stratum": "action",
+   "verdict": "stay action correct (a lift of a stay, counted as a stay-chain event); effective date \"May 18, 1998.\" missed"
+  },
+  {
+   "document_number": "2011-28917",
+   "stratum": "action",
+   "verdict": "extension action and 76 FR 31874 correct; effective wrong (2011-06-02 is the publication date of the extended temporary rule)"
+  },
+  {
+   "document_number": "2014-19958",
+   "stratum": "action",
+   "verdict": "correct: effective 2014-08-22, delay action, 78 FR 73928"
+  }
+ ]
+}

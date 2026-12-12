@@ -1,0 +1,1672 @@
+{
+ "ccpc": {
+  "api_count": 833,
+  "by_year": {
+   "2023": 279,
+   "2024": 143,
+   "2025": 161,
+   "2026": 250
+  },
+  "content_chars_median": 874,
+  "content_chars_total": 823482,
+  "distinct_valid_gtins": 442,
+  "newest_publication": "2026-12-02",
+  "notice_type": {
+   "Product recall": 395,
+   "Product safety information notice": 438
+  },
+  "notices_read": 833,
+  "oldest_publication": "2023-01-04",
+  "pages": 9,
+  "regex_hits": {
+   "barcode_ean_gtin_word": 338,
+   "batch_or_lot_word": 425,
+   "hazard_word": 684,
+   "model_word": 508,
+   "online_platform_named": 358,
+   "safety_gate_case_number_A12_or_SR": 0,
+   "safety_gate_or_rapex_word": 1,
+   "valid_gtin": 180
+  }
+ },
+ "fetched": {
+  "ccpc_count.txt": {
+   "bytes": 6,
+   "sha256": "10d439b9a680c7e58ab335c56f325968b6dc32997d7740c7e6b3fdf71417bc08",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices/$count"
+  },
+  "ccpc_legal.html": {
+   "bytes": 980732,
+   "sha256": "51b09d5bdc119021fb981da57e97cb31bc9b1dff764028a9dd56ac3ba147e22b",
+   "url": "https://www.ccpc.ie/legal"
+  },
+  "ccpc_page_00.json": {
+   "bytes": 281014,
+   "sha256": "6bc47a890acd5ab9edc206666a1bddd75e974055244520912ee2b5dd4ec0adbb",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices?$top=100&$orderby=PublicationDate%20desc"
+  },
+  "ccpc_page_01.json": {
+   "bytes": 309882,
+   "sha256": "d1a635c482c1ca0308d4a3615f4357d701e2e931f17da18ebcebf710a95a5621",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices?$top=100&$orderby=PublicationDate%20desc&$filter=PublicationDate%20le%202026-07-03T11:26:44Z"
+  },
+  "ccpc_page_02.json": {
+   "bytes": 313347,
+   "sha256": "0209eaee19f81a0465f6a30ff63e116916c3a688fd53950b8fa158096062369c",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices?$top=100&$orderby=PublicationDate%20desc&$filter=PublicationDate%20le%202026-03-19T00:00:00Z"
+  },
+  "ccpc_page_03.json": {
+   "bytes": 261350,
+   "sha256": "1aa2b2aadb44f48577aca27ecfef0d32106f0048b6adcbab2b96616d5aa494c8",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices?$top=100&$orderby=PublicationDate%20desc&$filter=PublicationDate%20le%202025-09-22T23:00:00Z"
+  },
+  "ccpc_page_04.json": {
+   "bytes": 241674,
+   "sha256": "6b487b4279bc5d862485c2deb12ca15d3093fb57d59e59c496f517b5ae713683",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices?$top=100&$orderby=PublicationDate%20desc&$filter=PublicationDate%20le%202025-02-10T00:00:00Z"
+  },
+  "ccpc_page_05.json": {
+   "bytes": 259110,
+   "sha256": "272e3779540cc931a3fd91a5d69b767a100d09cfc8a22743c08219854cab7dab",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices?$top=100&$orderby=PublicationDate%20desc&$filter=PublicationDate%20le%202024-04-02T23:00:00Z"
+  },
+  "ccpc_page_06.json": {
+   "bytes": 253170,
+   "sha256": "f6f196658ad861d51710af61a949c5a2d7d1fe896d83b528da6bcf9d2cbc45ce",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices?$top=100&$orderby=PublicationDate%20desc&$filter=PublicationDate%20le%202023-10-22T23:00:00Z"
+  },
+  "ccpc_page_07.json": {
+   "bytes": 238112,
+   "sha256": "50848c29643e8df925ebeb54e729a17205bd98fb94b46136ae933be9825c66c3",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices?$top=100&$orderby=PublicationDate%20desc&$filter=PublicationDate%20le%202023-07-04T23:00:00Z"
+  },
+  "ccpc_page_08.json": {
+   "bytes": 130567,
+   "sha256": "f0c0bdac0a58362db09d88ed75e9454faa0c2b2c4272974a13f7e4223f69a017",
+   "url": "https://www.ccpc.ie/api/default/productsafetynotices?$top=100&$orderby=PublicationDate%20desc&$filter=PublicationDate%20le%202023-03-23T00:00:00Z"
+  },
+  "sg-Report-2022-1.xml": {
+   "bytes": 102687,
+   "sha256": "92250982512dcb7acec5a23dc92b562bd0f2d70a816c61ba253ab51293c311e3",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000079?language=en&search=WEB_REPORT%7C:%7C10000079,"
+  },
+  "sg-Report-2022-10.xml": {
+   "bytes": 70260,
+   "sha256": "af0a02a1257940ffc3bf4ee82045f523d36602bb6e2036a7d2c34ecf8fcb8469",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000088?language=en&search=WEB_REPORT%7C:%7C10000088,"
+  },
+  "sg-Report-2022-11.xml": {
+   "bytes": 106184,
+   "sha256": "cb6d9c0af33f7d4eb95844218e0b95ff018ae31a542de8ee54a94206e2adfa21",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000089?language=en&search=WEB_REPORT%7C:%7C10000089,"
+  },
+  "sg-Report-2022-12.xml": {
+   "bytes": 69895,
+   "sha256": "1945d9dc49d5d16632d6c015cfc1f711c8474a1149d2f3445fcd4c448c3a5b02",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000090?language=en&search=WEB_REPORT%7C:%7C10000090,"
+  },
+  "sg-Report-2022-13.xml": {
+   "bytes": 209695,
+   "sha256": "26dce4b8133a7baccf546093161f688d0f577f856ab89c285e27c99d52152ea6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000091?language=en&search=WEB_REPORT%7C:%7C10000091,"
+  },
+  "sg-Report-2022-14.xml": {
+   "bytes": 137618,
+   "sha256": "88519281eb007d18956701ea131baeab91c224389368503eb89a571794bce653",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000092?language=en&search=WEB_REPORT%7C:%7C10000092,"
+  },
+  "sg-Report-2022-15.xml": {
+   "bytes": 83436,
+   "sha256": "6ab6688d93498e8889b8e2ce2b673860637d951e6e4b874f0b49f51f289822d9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000093?language=en&search=WEB_REPORT%7C:%7C10000093,"
+  },
+  "sg-Report-2022-16.xml": {
+   "bytes": 68124,
+   "sha256": "16644d85998bb6c53bdbf2268e9c84b42645a7069dd14fd0bbf5c6f7acf2a6fd",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000094?language=en&search=WEB_REPORT%7C:%7C10000094,"
+  },
+  "sg-Report-2022-17.xml": {
+   "bytes": 100266,
+   "sha256": "24fc7a562f2afe4b81ebff773f086d2e0071337172c9c72f9a4a34b53c72a4bc",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000095?language=en&search=WEB_REPORT%7C:%7C10000095,"
+  },
+  "sg-Report-2022-18.xml": {
+   "bytes": 115161,
+   "sha256": "e737ee9723cb572661526455577fe474e2d2557194439f113efc05f91b04e97d",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000096?language=en&search=WEB_REPORT%7C:%7C10000096,"
+  },
+  "sg-Report-2022-19.xml": {
+   "bytes": 83127,
+   "sha256": "b5a32fe94810299e9c3548419271fcd6e87513f8549a7cd0c69d43f54f6728dc",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000097?language=en&search=WEB_REPORT%7C:%7C10000097,"
+  },
+  "sg-Report-2022-2.xml": {
+   "bytes": 143946,
+   "sha256": "8a542ae6326485800a21ee3530592574a79f76fd60f294de1e14710801215618",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000080?language=en&search=WEB_REPORT%7C:%7C10000080,"
+  },
+  "sg-Report-2022-20.xml": {
+   "bytes": 55509,
+   "sha256": "fa4ef5ff0dda14c338f47de479154c3031d2af8c69adc04f892673677000546b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000098?language=en&search=WEB_REPORT%7C:%7C10000098,"
+  },
+  "sg-Report-2022-21.xml": {
+   "bytes": 84015,
+   "sha256": "cb05b224cc4c4454d5541e66d24f653a2691025e95fe8b90b34b38f1fc22b5b2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000099?language=en&search=WEB_REPORT%7C:%7C10000099,"
+  },
+  "sg-Report-2022-22.xml": {
+   "bytes": 82848,
+   "sha256": "505817e7aa96a641c1bcacc1978b8c4e621a42085c10c4b4b357f529ed244d6e",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000100?language=en&search=WEB_REPORT%7C:%7C10000100,"
+  },
+  "sg-Report-2022-23.xml": {
+   "bytes": 76192,
+   "sha256": "012c97e605cbd8cd823c25f464e61961e0e23f885123347c62a1789fa804a587",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000101?language=en&search=WEB_REPORT%7C:%7C10000101,"
+  },
+  "sg-Report-2022-24.xml": {
+   "bytes": 60868,
+   "sha256": "4f64a5ce9569905ba112a19a745e4d8893a58019ca5909090523b13124bdae35",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000102?language=en&search=WEB_REPORT%7C:%7C10000102,"
+  },
+  "sg-Report-2022-25.xml": {
+   "bytes": 49419,
+   "sha256": "c926514ee234572ead9af1d13679ab6af1736eaed43dd02feace74a4b3503b3c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000103?language=en&search=WEB_REPORT%7C:%7C10000103,"
+  },
+  "sg-Report-2022-26.xml": {
+   "bytes": 76445,
+   "sha256": "d78d61b804f1cce47ca598c914cd28d76aa1d612ae2e4d09976005b19bb5940d",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000104?language=en&search=WEB_REPORT%7C:%7C10000104,"
+  },
+  "sg-Report-2022-27.xml": {
+   "bytes": 126379,
+   "sha256": "baccc8eae3977d9fcea1c9234dffc7cd2fed88cf4d72227b7aa8ab12ba38aab8",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000105?language=en&search=WEB_REPORT%7C:%7C10000105,"
+  },
+  "sg-Report-2022-28.xml": {
+   "bytes": 128647,
+   "sha256": "2a31c006b65065dd0ccb8b3e89973cf4ce20315c9c876e25dfe5e9546b4d7cee",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000106?language=en&search=WEB_REPORT%7C:%7C10000106,"
+  },
+  "sg-Report-2022-29.xml": {
+   "bytes": 117110,
+   "sha256": "7399121fa076bbe732c17be5592465c408863ebd24b0ced92a4f046c165e182c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000107?language=en&search=WEB_REPORT%7C:%7C10000107,"
+  },
+  "sg-Report-2022-3.xml": {
+   "bytes": 152835,
+   "sha256": "7ca4a0924f6c30c4e1972cf93e0ffe3754fd878a0f0a6bd53fff4342aea2251a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000081?language=en&search=WEB_REPORT%7C:%7C10000081,"
+  },
+  "sg-Report-2022-30.xml": {
+   "bytes": 59578,
+   "sha256": "23b218fd32f40b8b9f91b4da5c60d2840756cc40d42f16254d78328bb4e187c9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000108?language=en&search=WEB_REPORT%7C:%7C10000108,"
+  },
+  "sg-Report-2022-31.xml": {
+   "bytes": 70940,
+   "sha256": "0e8bf0b741dcc5ce1351872227ae92716c49d9cde6679f5c83b2bb1f8f26ebd9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000109?language=en&search=WEB_REPORT%7C:%7C10000109,"
+  },
+  "sg-Report-2022-32.xml": {
+   "bytes": 71828,
+   "sha256": "6b88ec4ad549a3eaec3d91632003e587fb352c93024957a93e20224f82bc9079",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000110?language=en&search=WEB_REPORT%7C:%7C10000110,"
+  },
+  "sg-Report-2022-33.xml": {
+   "bytes": 61469,
+   "sha256": "7d76865edc6ea03489df239d046c2e09473f0aa4470dac351abfbdaf3b8cd9b9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000111?language=en&search=WEB_REPORT%7C:%7C10000111,"
+  },
+  "sg-Report-2022-34.xml": {
+   "bytes": 98825,
+   "sha256": "60b89c2b343ac1ed5a21c651e3c760a57a19881218e333fa8c2261cbe7ca29b0",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000112?language=en&search=WEB_REPORT%7C:%7C10000112,"
+  },
+  "sg-Report-2022-35.xml": {
+   "bytes": 74135,
+   "sha256": "ed44cdbcb6b1b0075f27b67965b37d15ba56d7e11b21f4c83f7d5f7a81166c17",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000113?language=en&search=WEB_REPORT%7C:%7C10000113,"
+  },
+  "sg-Report-2022-36.xml": {
+   "bytes": 51955,
+   "sha256": "79ac0d11ab4558775e0d3f247e35ed6ceafc5cf918c31bfb9f516ff2e2bd40f9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000114?language=en&search=WEB_REPORT%7C:%7C10000114,"
+  },
+  "sg-Report-2022-37.xml": {
+   "bytes": 77784,
+   "sha256": "2f16308292f96dd6b30c2ce74752e5c54277f4904c3d994f09dbe682d11a4239",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000115?language=en&search=WEB_REPORT%7C:%7C10000115,"
+  },
+  "sg-Report-2022-38.xml": {
+   "bytes": 47029,
+   "sha256": "7d96ff1b9cfcb3562bad1ba2312d4356c8f87d3aec85a69485e8b1d25f1e64d6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000116?language=en&search=WEB_REPORT%7C:%7C10000116,"
+  },
+  "sg-Report-2022-39.xml": {
+   "bytes": 94795,
+   "sha256": "d1c6715c5c5e637073672c82cf4ed82b585933169af001dc3db162612800fb14",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000117?language=en&search=WEB_REPORT%7C:%7C10000117,"
+  },
+  "sg-Report-2022-4.xml": {
+   "bytes": 99296,
+   "sha256": "285aca5d3b67ec9edad611725598c181adc1b7a4e7c4c4c53a2075d6af045fb2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000082?language=en&search=WEB_REPORT%7C:%7C10000082,"
+  },
+  "sg-Report-2022-40.xml": {
+   "bytes": 69240,
+   "sha256": "6041fb661b6ff5fb90bade733ce4dbaab81c78e4bdb5f90b85216127ecba1200",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000118?language=en&search=WEB_REPORT%7C:%7C10000118,"
+  },
+  "sg-Report-2022-41.xml": {
+   "bytes": 87480,
+   "sha256": "ff69373d54d05f6744bb7289f248230700372fbd9720a1071d5e61510da815e2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000119?language=en&search=WEB_REPORT%7C:%7C10000119,"
+  },
+  "sg-Report-2022-42.xml": {
+   "bytes": 105723,
+   "sha256": "2de66b64c50ea170681a8eba187f541818ab148dc1890bf5e78bfe792256f2a8",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000120?language=en&search=WEB_REPORT%7C:%7C10000120,"
+  },
+  "sg-Report-2022-43.xml": {
+   "bytes": 104819,
+   "sha256": "4b12a71150932ea08594b86e97619a1eb416e7e34d7ddb876cb57a8c3cecb149",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000121?language=en&search=WEB_REPORT%7C:%7C10000121,"
+  },
+  "sg-Report-2022-44.xml": {
+   "bytes": 35592,
+   "sha256": "9f9f7f0c1f392a8a77fce1fd543471d3d8f51b600f5727588bea76887fd1d9d6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000122?language=en&search=WEB_REPORT%7C:%7C10000122,"
+  },
+  "sg-Report-2022-45.xml": {
+   "bytes": 166278,
+   "sha256": "8747790bba4cdd67f083692522e6bff9691efc9c6387e31a25ca1f2bb5574d06",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000123?language=en&search=WEB_REPORT%7C:%7C10000123,"
+  },
+  "sg-Report-2022-46.xml": {
+   "bytes": 85806,
+   "sha256": "06e98f4c20d2ac4ea7877d3bebd7eff4de0204cb75ac86cbdf190a239220e095",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000124?language=en&search=WEB_REPORT%7C:%7C10000124,"
+  },
+  "sg-Report-2022-47.xml": {
+   "bytes": 86810,
+   "sha256": "5aa41c403a577a3ca0b8b8890c4004cab5335fa9d74c0f335d4a20273a443413",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000125?language=en&search=WEB_REPORT%7C:%7C10000125,"
+  },
+  "sg-Report-2022-48.xml": {
+   "bytes": 141071,
+   "sha256": "43bca86a43919f1612e86e352fc319c20a2fa8b0ed3a5f75b0dd16cff553fcc6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000126?language=en&search=WEB_REPORT%7C:%7C10000126,"
+  },
+  "sg-Report-2022-49.xml": {
+   "bytes": 63502,
+   "sha256": "9895e6b19d93ddd4fffa55a8f8a7f002139ff215a5945ba912c25a12f3661bc4",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000127?language=en&search=WEB_REPORT%7C:%7C10000127,"
+  },
+  "sg-Report-2022-5.xml": {
+   "bytes": 78100,
+   "sha256": "9e0e014b441b45fda50484ef5bd689a4e22cebcb91ca352e0e6c48181ae85ee2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000083?language=en&search=WEB_REPORT%7C:%7C10000083,"
+  },
+  "sg-Report-2022-50.xml": {
+   "bytes": 89946,
+   "sha256": "8b9585d58589c9fef55a871eb8f1d86cce7c2da77533aa8a69e8e4dd5fca52fe",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000128?language=en&search=WEB_REPORT%7C:%7C10000128,"
+  },
+  "sg-Report-2022-51.xml": {
+   "bytes": 203953,
+   "sha256": "207aae8bc904187b613172e8337ab9ff3a0f16c41a3ad80f8fa29d2c9d43c051",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000129?language=en&search=WEB_REPORT%7C:%7C10000129,"
+  },
+  "sg-Report-2022-6.xml": {
+   "bytes": 93986,
+   "sha256": "65732d946edaa6b5dc2389e0157303c3efada7717262cc2d011c18a1f39d5190",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000084?language=en&search=WEB_REPORT%7C:%7C10000084,"
+  },
+  "sg-Report-2022-7.xml": {
+   "bytes": 139599,
+   "sha256": "9e66d97f7db379928e067b123f436d8a8f3f812bb049fece1c0774e953550b2f",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000085?language=en&search=WEB_REPORT%7C:%7C10000085,"
+  },
+  "sg-Report-2022-8.xml": {
+   "bytes": 95325,
+   "sha256": "13127d310fd3c0ca1bbc92c228d2f4b063497b994d25cce6a3a45b43d8d0f5e3",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000086?language=en&search=WEB_REPORT%7C:%7C10000086,"
+  },
+  "sg-Report-2022-9.xml": {
+   "bytes": 91662,
+   "sha256": "58171096be37b34c76ff936a19f4cffbb17ea765b265748b2c655a35e9dc7082",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000087?language=en&search=WEB_REPORT%7C:%7C10000087,"
+  },
+  "sg-Report-2023-1.xml": {
+   "bytes": 45880,
+   "sha256": "3821f46244dd92b3f8f360696c14a141d81603b62b3952390d22e53a0bcbe0e0",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000130?language=en&search=WEB_REPORT%7C:%7C10000130,"
+  },
+  "sg-Report-2023-10.xml": {
+   "bytes": 108349,
+   "sha256": "0873c32fa12b1c3f3ff5f73ec24bd88063d95e535f425a3fc2c38cb4592c2ee9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000139?language=en&search=WEB_REPORT%7C:%7C10000139,"
+  },
+  "sg-Report-2023-11.xml": {
+   "bytes": 126842,
+   "sha256": "75799d14e6b65c63b2ecc9daf13d8ab5c8c5e4ed6d7b003dfc49764bdc10f698",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000140?language=en&search=WEB_REPORT%7C:%7C10000140,"
+  },
+  "sg-Report-2023-12.xml": {
+   "bytes": 125860,
+   "sha256": "5fcc4c81560568cd9b70e7ca14392959d821fddbfe77b90496200a41e89ff1ea",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000141?language=en&search=WEB_REPORT%7C:%7C10000141,"
+  },
+  "sg-Report-2023-13.xml": {
+   "bytes": 85905,
+   "sha256": "1c30d9e24e8501e668c98eb1bf60cb31384ffde4e54a5808eae1d3443b237764",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000142?language=en&search=WEB_REPORT%7C:%7C10000142,"
+  },
+  "sg-Report-2023-14.xml": {
+   "bytes": 125735,
+   "sha256": "9664709223fa0d53edea97f5728d870b07d6dc98d4b68588b19b05cf1f4b0571",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000143?language=en&search=WEB_REPORT%7C:%7C10000143,"
+  },
+  "sg-Report-2023-15.xml": {
+   "bytes": 230263,
+   "sha256": "e39afe454b03e4d95766d19f51f9d2d1e9e0ad6b387221ad62ee1578efae84e8",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000144?language=en&search=WEB_REPORT%7C:%7C10000144,"
+  },
+  "sg-Report-2023-16.xml": {
+   "bytes": 200068,
+   "sha256": "6eb94a326c973a7d248325d7cbee171a18ece156dcd97b2988e41368ef342fc3",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000145?language=en&search=WEB_REPORT%7C:%7C10000145,"
+  },
+  "sg-Report-2023-17.xml": {
+   "bytes": 203144,
+   "sha256": "5c3da006f2a3c97a3a208c1ba05b7568ee46fe1c493128c54e69ebbbab270f6c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000146?language=en&search=WEB_REPORT%7C:%7C10000146,"
+  },
+  "sg-Report-2023-18.xml": {
+   "bytes": 193222,
+   "sha256": "96bf6a3d390a181620cbfcca2f9e42b2df33d39edf90d974442f00c043ecc76e",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000147?language=en&search=WEB_REPORT%7C:%7C10000147,"
+  },
+  "sg-Report-2023-19.xml": {
+   "bytes": 119490,
+   "sha256": "f842876fef423ae49e294b72d9134bf0faacf94c738616fca10b0e730ace4e2f",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000148?language=en&search=WEB_REPORT%7C:%7C10000148,"
+  },
+  "sg-Report-2023-2.xml": {
+   "bytes": 196106,
+   "sha256": "4eaf62df3ba001d06cf1154cd8bc58e765465846094638c8ce207846853a99dd",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000131?language=en&search=WEB_REPORT%7C:%7C10000131,"
+  },
+  "sg-Report-2023-20.xml": {
+   "bytes": 226002,
+   "sha256": "852b810ac3858263a90216cc0ae62ad17f208cf01f52bd05cdb2e96d474375d0",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000149?language=en&search=WEB_REPORT%7C:%7C10000149,"
+  },
+  "sg-Report-2023-21.xml": {
+   "bytes": 205794,
+   "sha256": "f31e61a5fcc9a6ae3b67b62ac92c27d35ceaffb17db669945543e3091c40e6d3",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000150?language=en&search=WEB_REPORT%7C:%7C10000150,"
+  },
+  "sg-Report-2023-22.xml": {
+   "bytes": 135142,
+   "sha256": "b8606e0f9fd909abdd49944a1999ea54311e55b0f20dc908a1c264a53015ef57",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000151?language=en&search=WEB_REPORT%7C:%7C10000151,"
+  },
+  "sg-Report-2023-23.xml": {
+   "bytes": 93756,
+   "sha256": "30ade49b51226fd24cd2a74181028bb903ae9165163924b196f28f353521b6fd",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000152?language=en&search=WEB_REPORT%7C:%7C10000152,"
+  },
+  "sg-Report-2023-24.xml": {
+   "bytes": 104805,
+   "sha256": "bd18f45aad80f7e71f74aeebbb8967112b1751afd9e7dc4740dd7407f1ddeed5",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000153?language=en&search=WEB_REPORT%7C:%7C10000153,"
+  },
+  "sg-Report-2023-25.xml": {
+   "bytes": 83319,
+   "sha256": "e098023b7614a4a35c692010815b22f96dcce3d7499124aa0443b9fc8391797f",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000155?language=en&search=WEB_REPORT%7C:%7C10000155,"
+  },
+  "sg-Report-2023-26.xml": {
+   "bytes": 185436,
+   "sha256": "32100b300e877c1eb9c02010c648ceb84cc79ccbc75a4d08780a0f85fa5d9244",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000156?language=en&search=WEB_REPORT%7C:%7C10000156,"
+  },
+  "sg-Report-2023-27.xml": {
+   "bytes": 218538,
+   "sha256": "6e18c62b989ca76bad7736bf5c3349f0513fdf062537610a24f2edfc9193b45e",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000157?language=en&search=WEB_REPORT%7C:%7C10000157,"
+  },
+  "sg-Report-2023-28.xml": {
+   "bytes": 124124,
+   "sha256": "0f89b34c6397bf0d51264dfdd788577397f3a82a829af051180f1dc44615b244",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000158?language=en&search=WEB_REPORT%7C:%7C10000158,"
+  },
+  "sg-Report-2023-29.xml": {
+   "bytes": 104896,
+   "sha256": "385c0172a25a3559f4c8e7255b52bc8801d9e0a86431ab40b2d524b755f8e558",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000159?language=en&search=WEB_REPORT%7C:%7C10000159,"
+  },
+  "sg-Report-2023-3.xml": {
+   "bytes": 116938,
+   "sha256": "968f331b27bea635df20c974312c39b7b9a19d940ef683ec4b9a0ea46cacb6b5",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000132?language=en&search=WEB_REPORT%7C:%7C10000132,"
+  },
+  "sg-Report-2023-30.xml": {
+   "bytes": 152897,
+   "sha256": "5852afea9320d380d896d88200658bd3b84f70a60d0cecc8d227e7437ea7c990",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000160?language=en&search=WEB_REPORT%7C:%7C10000160,"
+  },
+  "sg-Report-2023-31.xml": {
+   "bytes": 85070,
+   "sha256": "bf41ddc5b59e63d1d670498a1e365b41cbe63161669638e07f32ddc85e19af5c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000161?language=en&search=WEB_REPORT%7C:%7C10000161,"
+  },
+  "sg-Report-2023-32.xml": {
+   "bytes": 79287,
+   "sha256": "7158955de14297b2260865ac3c74242ddba57ac906e462696d8a1dc87866d3d4",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000162?language=en&search=WEB_REPORT%7C:%7C10000162,"
+  },
+  "sg-Report-2023-33.xml": {
+   "bytes": 77545,
+   "sha256": "8aa019d8b06224bff517eb34744bdee5afa9672c99df8c16db0fb63da4b723ff",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000163?language=en&search=WEB_REPORT%7C:%7C10000163,"
+  },
+  "sg-Report-2023-34.xml": {
+   "bytes": 115235,
+   "sha256": "e40e980ed577c68670034bc648b1d7547183fc50e7f7322c0c10952f6edc7590",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000164?language=en&search=WEB_REPORT%7C:%7C10000164,"
+  },
+  "sg-Report-2023-35.xml": {
+   "bytes": 338201,
+   "sha256": "97543769a1dc799b26daf9bbd34317eb5bdcaf5d8aee48062f5bf1e31d94b6f9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000165?language=en&search=WEB_REPORT%7C:%7C10000165,"
+  },
+  "sg-Report-2023-36.xml": {
+   "bytes": 244675,
+   "sha256": "0b68159ceacb4f3a48ca873d9f84abc0ea0d14590a390af75f5f330303df24a2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000166?language=en&search=WEB_REPORT%7C:%7C10000166,"
+  },
+  "sg-Report-2023-37.xml": {
+   "bytes": 208585,
+   "sha256": "10dcdb54803fe438d5c93439c7e40b20e6a0449f62caf059a63f4205bcdfe26e",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000167?language=en&search=WEB_REPORT%7C:%7C10000167,"
+  },
+  "sg-Report-2023-38.xml": {
+   "bytes": 114206,
+   "sha256": "adb200f48daebb03cd38151f46939a848f3f4b1e1f369afc0d2e3befb87b5526",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000168?language=en&search=WEB_REPORT%7C:%7C10000168,"
+  },
+  "sg-Report-2023-39.xml": {
+   "bytes": 164298,
+   "sha256": "a8949b73a3263738528a263b05a4922e0401bd45c564ecf3e8cf78fcef8a45e0",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000169?language=en&search=WEB_REPORT%7C:%7C10000169,"
+  },
+  "sg-Report-2023-4.xml": {
+   "bytes": 96158,
+   "sha256": "e489096f67187c05562f269feb7398ba32250863833c39f16ccaabaac341ee5c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000133?language=en&search=WEB_REPORT%7C:%7C10000133,"
+  },
+  "sg-Report-2023-40.xml": {
+   "bytes": 186585,
+   "sha256": "a4f934e33984813a4829e94b1187ed7335aaf67b3d3bb468366177dd36236d81",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000170?language=en&search=WEB_REPORT%7C:%7C10000170,"
+  },
+  "sg-Report-2023-41.xml": {
+   "bytes": 194116,
+   "sha256": "3d22b1b2e75afba158806e50ce5576ff00343861d600ac8d83a67042594a7d0b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000171?language=en&search=WEB_REPORT%7C:%7C10000171,"
+  },
+  "sg-Report-2023-42.xml": {
+   "bytes": 129970,
+   "sha256": "ca0ee0d56b3b515c9ef21b1d9bfb89a02d246c5cce866c500b5451ff232ea7a3",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000172?language=en&search=WEB_REPORT%7C:%7C10000172,"
+  },
+  "sg-Report-2023-43.xml": {
+   "bytes": 130880,
+   "sha256": "55cee9a1cfb4bede369f0fc30ec59810966d2a8c122ff83abad45133798c64c6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000173?language=en&search=WEB_REPORT%7C:%7C10000173,"
+  },
+  "sg-Report-2023-44.xml": {
+   "bytes": 163461,
+   "sha256": "6d89e2ed467325a5beb959f9bc01e0c69785a35b3b23b6d18f5cfa127add5d66",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000174?language=en&search=WEB_REPORT%7C:%7C10000174,"
+  },
+  "sg-Report-2023-45.xml": {
+   "bytes": 80037,
+   "sha256": "ea65297d4e7156f11f0c126a25a96a11ff93575772ca931771587534eb694c01",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000175?language=en&search=WEB_REPORT%7C:%7C10000175,"
+  },
+  "sg-Report-2023-46.xml": {
+   "bytes": 186236,
+   "sha256": "cd6baed03818daeadc07ef5b79b411cdc14e3b67378e4f90465c25ebf209b7ce",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000176?language=en&search=WEB_REPORT%7C:%7C10000176,"
+  },
+  "sg-Report-2023-47.xml": {
+   "bytes": 264471,
+   "sha256": "93a69ea219b10b4f5a4b3294b245ba2ce0663566df7cca7305268db0455ab2e5",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000177?language=en&search=WEB_REPORT%7C:%7C10000177,"
+  },
+  "sg-Report-2023-48.xml": {
+   "bytes": 216479,
+   "sha256": "49b84ebd3a453cc6c5152d433fb8779630c6a6c7eed5842dc5c7c658d33dc49e",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000178?language=en&search=WEB_REPORT%7C:%7C10000178,"
+  },
+  "sg-Report-2023-49.xml": {
+   "bytes": 106718,
+   "sha256": "1b56f4de0cceb4e185e484ba5af3ad20597a36e1a4ab728af3d52d5f7ddddcf6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000179?language=en&search=WEB_REPORT%7C:%7C10000179,"
+  },
+  "sg-Report-2023-5.xml": {
+   "bytes": 71670,
+   "sha256": "ade5f330d0bf80d60efd482772601c53cd923d0cc5c37e94a1cc68e801efe185",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000134?language=en&search=WEB_REPORT%7C:%7C10000134,"
+  },
+  "sg-Report-2023-50.xml": {
+   "bytes": 76012,
+   "sha256": "9ccdef2ec78c035304d09f1408a54a08c3012ce75400ab3756e7f3a0a83fbf78",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000180?language=en&search=WEB_REPORT%7C:%7C10000180,"
+  },
+  "sg-Report-2023-51.xml": {
+   "bytes": 234296,
+   "sha256": "b1c702f2efa3aa977439868dfae18c6f8908c250d7fb6d955cc558d3d7a279b4",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000181?language=en&search=WEB_REPORT%7C:%7C10000181,"
+  },
+  "sg-Report-2023-6.xml": {
+   "bytes": 99509,
+   "sha256": "4467b0e4cc20fe8605a7ae0de5c34591d06c679111bedb73eebdc89614902aba",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000135?language=en&search=WEB_REPORT%7C:%7C10000135,"
+  },
+  "sg-Report-2023-7.xml": {
+   "bytes": 121760,
+   "sha256": "1e7b1cb75dcc8662b9a634dd24e78daf294e710e7262f67dd9c05b45ca69dfd1",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000136?language=en&search=WEB_REPORT%7C:%7C10000136,"
+  },
+  "sg-Report-2023-8.xml": {
+   "bytes": 195978,
+   "sha256": "bc9691ab3e299d5887dc9a06f3b5ee4b7176c6e573157554e2374cea9a0706eb",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000137?language=en&search=WEB_REPORT%7C:%7C10000137,"
+  },
+  "sg-Report-2023-9.xml": {
+   "bytes": 145663,
+   "sha256": "14c3d85f30ad53caf25c9e5c15f7e991ef281b3dc63c3b715d23e24f6a6f578d",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000138?language=en&search=WEB_REPORT%7C:%7C10000138,"
+  },
+  "sg-Report-2024-1.xml": {
+   "bytes": 64034,
+   "sha256": "f3b18e744982b8970020c0e5b1b12b6ce6446e8b8b967b17c06266d8f0051e0c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000182?language=en&search=WEB_REPORT%7C:%7C10000182,"
+  },
+  "sg-Report-2024-10.xml": {
+   "bytes": 220659,
+   "sha256": "25dd19df7c0d3ac90e85615679589a128553a8353099fd283a2919131bdb0a40",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000191?language=en&search=WEB_REPORT%7C:%7C10000191,"
+  },
+  "sg-Report-2024-11.xml": {
+   "bytes": 186398,
+   "sha256": "83ce116570ee52c9a246c7be31af2aa1f8f6e19381b4b070941934dfd1303ca7",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000192?language=en&search=WEB_REPORT%7C:%7C10000192,"
+  },
+  "sg-Report-2024-12.xml": {
+   "bytes": 176511,
+   "sha256": "cdc1989746521e1c5df20abd9a5da89284fe9d861ae445ba01ae6af73b0a2872",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000193?language=en&search=WEB_REPORT%7C:%7C10000193,"
+  },
+  "sg-Report-2024-13.xml": {
+   "bytes": 192082,
+   "sha256": "6eb2ac39b86deff9fbc12bed35a18a50caa0ec0374a6c0f8dc811466034f068d",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000194?language=en&search=WEB_REPORT%7C:%7C10000194,"
+  },
+  "sg-Report-2024-14.xml": {
+   "bytes": 59400,
+   "sha256": "edb711f98ff4c8f9fc1c27714167111e06386dad7b77c844ed4e5116d9615516",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000195?language=en&search=WEB_REPORT%7C:%7C10000195,"
+  },
+  "sg-Report-2024-15.xml": {
+   "bytes": 108152,
+   "sha256": "9e3cc125ccb4804c74e3791d8759bc36829c02b7c9019befd410d9a20c735ab6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000196?language=en&search=WEB_REPORT%7C:%7C10000196,"
+  },
+  "sg-Report-2024-16.xml": {
+   "bytes": 134727,
+   "sha256": "273ab1d9048399197b658de6acc0cb03efe2c19324d9cb8f58f95d9448e068ca",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000197?language=en&search=WEB_REPORT%7C:%7C10000197,"
+  },
+  "sg-Report-2024-17.xml": {
+   "bytes": 146737,
+   "sha256": "a3bbbdf4bae82f8285329635400be2d5cfbb40d380cf5226e5844d9c87cd25e9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000198?language=en&search=WEB_REPORT%7C:%7C10000198,"
+  },
+  "sg-Report-2024-18.xml": {
+   "bytes": 247981,
+   "sha256": "f06e0da2834d42c3a616a283902b8952de367a7d7a179ce30454089326ae3f7b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000199?language=en&search=WEB_REPORT%7C:%7C10000199,"
+  },
+  "sg-Report-2024-19.xml": {
+   "bytes": 167441,
+   "sha256": "fc32eafbad2889d684e01e2d0b18a08dd77becd14adaa7e3667e529cb6382b45",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000200?language=en&search=WEB_REPORT%7C:%7C10000200,"
+  },
+  "sg-Report-2024-2.xml": {
+   "bytes": 141284,
+   "sha256": "eda026ade1792d6aff8104a5f3de28fef42294370f0b7c3930e35df68d1e33e4",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000183?language=en&search=WEB_REPORT%7C:%7C10000183,"
+  },
+  "sg-Report-2024-20.xml": {
+   "bytes": 185845,
+   "sha256": "ef16294f20f29d167ab92d936ea1a14395a58d402c893ebc79230b6660ae39be",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000201?language=en&search=WEB_REPORT%7C:%7C10000201,"
+  },
+  "sg-Report-2024-21.xml": {
+   "bytes": 241837,
+   "sha256": "1137597ebf33763d8b553420be2e1966c241a8de8df60d6ab1cb10651d46f4cd",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000202?language=en&search=WEB_REPORT%7C:%7C10000202,"
+  },
+  "sg-Report-2024-22.xml": {
+   "bytes": 191066,
+   "sha256": "38b5869a4e8197eb73073867f64463b7b010b09e7d8ea9631ccfb54c0dc1496d",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000203?language=en&search=WEB_REPORT%7C:%7C10000203,"
+  },
+  "sg-Report-2024-23.xml": {
+   "bytes": 135910,
+   "sha256": "9b784db370e294a4024eb36b33e8364b67eee20b14e71051f375148d6460a3b2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000204?language=en&search=WEB_REPORT%7C:%7C10000204,"
+  },
+  "sg-Report-2024-24.xml": {
+   "bytes": 137519,
+   "sha256": "776d09ce9f15c0b245d3e85082e8bdc38dac7fa3da010d4f75d892e90baf5b5e",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000205?language=en&search=WEB_REPORT%7C:%7C10000205,"
+  },
+  "sg-Report-2024-25.xml": {
+   "bytes": 150564,
+   "sha256": "3855140a39e513f6f2529b4f68973d332d0fd3b8e7f4fb64ad75374fdbd233d1",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000206?language=en&search=WEB_REPORT%7C:%7C10000206,"
+  },
+  "sg-Report-2024-26.xml": {
+   "bytes": 125740,
+   "sha256": "32b46e54bb8ba7f6353390d78206c9fb4dbfe2efa59c5132fd6df272b858788a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000207?language=en&search=WEB_REPORT%7C:%7C10000207,"
+  },
+  "sg-Report-2024-27.xml": {
+   "bytes": 218675,
+   "sha256": "6e79a21a26d7ae95fe42296277b47f6aa0a70074e30aef3b6af7087794803227",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000208?language=en&search=WEB_REPORT%7C:%7C10000208,"
+  },
+  "sg-Report-2024-28.xml": {
+   "bytes": 146670,
+   "sha256": "e56a3fc5866447952e2e8a6fb7c5bb5f4554986c9e9400ab99b5106dccec5601",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000209?language=en&search=WEB_REPORT%7C:%7C10000209,"
+  },
+  "sg-Report-2024-29.xml": {
+   "bytes": 257908,
+   "sha256": "d1b7486831702a5977619b8dd661782e0602ab4b281b8dba6ac9e173bfe37918",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000210?language=en&search=WEB_REPORT%7C:%7C10000210,"
+  },
+  "sg-Report-2024-3.xml": {
+   "bytes": 225131,
+   "sha256": "5a3bc37ab510e70384776fa357e075586c7e49dad32c05e2be89c92d3f21a30d",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000184?language=en&search=WEB_REPORT%7C:%7C10000184,"
+  },
+  "sg-Report-2024-30.xml": {
+   "bytes": 68785,
+   "sha256": "143e5a553e05ffc48a4d421e45f5e118bb9d963e278c0a222cc4c3d2a6d33a4e",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000211?language=en&search=WEB_REPORT%7C:%7C10000211,"
+  },
+  "sg-Report-2024-31.xml": {
+   "bytes": 44122,
+   "sha256": "61c591745c4052131b9b3581d6e79472d0d5887d36bbbf19aa327dc3ce9ac3d8",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000212?language=en&search=WEB_REPORT%7C:%7C10000212,"
+  },
+  "sg-Report-2024-32.xml": {
+   "bytes": 310995,
+   "sha256": "8ccaae12d3ecb27f1cef09ae13157613360ecb703d9b4b52aa69c52d2c6b95be",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000213?language=en&search=WEB_REPORT%7C:%7C10000213,"
+  },
+  "sg-Report-2024-33.xml": {
+   "bytes": 465080,
+   "sha256": "16c2e1f9ea50a50680a781de5d72bdb2828a9f7ad758ac2eea23860046289766",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000214?language=en&search=WEB_REPORT%7C:%7C10000214,"
+  },
+  "sg-Report-2024-34.xml": {
+   "bytes": 149519,
+   "sha256": "6268982da29254417b34bf7d89fa7e3cd6f7db7ea4649a09ddeb37e245e2aa90",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000215?language=en&search=WEB_REPORT%7C:%7C10000215,"
+  },
+  "sg-Report-2024-35.xml": {
+   "bytes": 266012,
+   "sha256": "f50b0ae1dba6fb66c78a30530fd5471e9044bf713d05789fca741ea46806e80e",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000216?language=en&search=WEB_REPORT%7C:%7C10000216,"
+  },
+  "sg-Report-2024-36.xml": {
+   "bytes": 178828,
+   "sha256": "c0596877b24ef16d424b95eff87e6f7364bd1d587f418cbdf4ebf7c20efefd3c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000217?language=en&search=WEB_REPORT%7C:%7C10000217,"
+  },
+  "sg-Report-2024-37.xml": {
+   "bytes": 182507,
+   "sha256": "2c9122de61d225f4b9aeadc4cc481f71785751cd196a16e5c3ecd65d431458db",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000218?language=en&search=WEB_REPORT%7C:%7C10000218,"
+  },
+  "sg-Report-2024-38.xml": {
+   "bytes": 175488,
+   "sha256": "016ccddc045597fe2729fdf2e2b8f5891c3fb7754e1cf483a41d07a82c5454f3",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000219?language=en&search=WEB_REPORT%7C:%7C10000219,"
+  },
+  "sg-Report-2024-39.xml": {
+   "bytes": 118935,
+   "sha256": "8727a4ff9a482db10b594bbf0653138bafe8b28a3a99992b1901156a317f5e25",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000220?language=en&search=WEB_REPORT%7C:%7C10000220,"
+  },
+  "sg-Report-2024-4.xml": {
+   "bytes": 96859,
+   "sha256": "ec32237aef42404531bd1a193a9abe2132670926fb5180deeb26cf0e2326474c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000185?language=en&search=WEB_REPORT%7C:%7C10000185,"
+  },
+  "sg-Report-2024-40.xml": {
+   "bytes": 112385,
+   "sha256": "edf79cfdfca91e471054be92751b6b509a5509b8325fd34dbc4c428f729726ac",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000221?language=en&search=WEB_REPORT%7C:%7C10000221,"
+  },
+  "sg-Report-2024-41.xml": {
+   "bytes": 161084,
+   "sha256": "e714637deb02bb39dfa685e52799b87a7dc71b2412a2dba6921114a07e831120",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000222?language=en&search=WEB_REPORT%7C:%7C10000222,"
+  },
+  "sg-Report-2024-42.xml": {
+   "bytes": 228951,
+   "sha256": "1f1705faa7f0dbba783f8cb804dc3df72fa7bc1435e8c01b6ef176c6f4996273",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000223?language=en&search=WEB_REPORT%7C:%7C10000223,"
+  },
+  "sg-Report-2024-43.xml": {
+   "bytes": 173782,
+   "sha256": "65d3aeac7536798e9af013d6c6bde5b8c798535d6dd781940ff2ea7b86d20f24",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000224?language=en&search=WEB_REPORT%7C:%7C10000224,"
+  },
+  "sg-Report-2024-44.xml": {
+   "bytes": 185094,
+   "sha256": "43d8393bf30d59980468a99dc9374308a287a9d01eb339b55a5b8a866c39d5b7",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000225?language=en&search=WEB_REPORT%7C:%7C10000225,"
+  },
+  "sg-Report-2024-45.xml": {
+   "bytes": 144424,
+   "sha256": "ef60d5ca35a4e698d3c029373d54a0018130fbeb67f1072deed9ca682b917e8c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000226?language=en&search=WEB_REPORT%7C:%7C10000226,"
+  },
+  "sg-Report-2024-46.xml": {
+   "bytes": 118446,
+   "sha256": "6171a0bc00daf4646155088e015fdaa5ac4b1e304d82a9782c985a60377609d3",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000227?language=en&search=WEB_REPORT%7C:%7C10000227,"
+  },
+  "sg-Report-2024-47.xml": {
+   "bytes": 198867,
+   "sha256": "14b6f0961b2a093346b34e6139aa5cbe46449bc46542cd8d5d1992ce2aceb313",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000228?language=en&search=WEB_REPORT%7C:%7C10000228,"
+  },
+  "sg-Report-2024-48.xml": {
+   "bytes": 261381,
+   "sha256": "b27e9c9c3128da12b1638ef5ff1bb123dfe43a0e8f215708b7a87243f686cfec",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000229?language=en&search=WEB_REPORT%7C:%7C10000229,"
+  },
+  "sg-Report-2024-49.xml": {
+   "bytes": 388513,
+   "sha256": "dc3e65993420187d222c12659e7cfa9a7feaf7ba53ee225bb58bb275bf9edeae",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000230?language=en&search=WEB_REPORT%7C:%7C10000230,"
+  },
+  "sg-Report-2024-5.xml": {
+   "bytes": 155092,
+   "sha256": "855b2614cd7fe7921055a42779c7f0e097ecf6e7a84eaaae468cdd59758e04d5",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000186?language=en&search=WEB_REPORT%7C:%7C10000186,"
+  },
+  "sg-Report-2024-50.xml": {
+   "bytes": 382038,
+   "sha256": "354a37ac2955519b187adeb757e865985ebdeeafa608c2091e7f31452ccfcc5c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000231?language=en&search=WEB_REPORT%7C:%7C10000231,"
+  },
+  "sg-Report-2024-51.xml": {
+   "bytes": 285807,
+   "sha256": "300a10b4c9ace70522ab0f41c587095230e4815f055fefd2188e6b7fdfcf62c5",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000232?language=en&search=WEB_REPORT%7C:%7C10000232,"
+  },
+  "sg-Report-2024-6.xml": {
+   "bytes": 148944,
+   "sha256": "1aeb0d0e1a63bd03b8473968a6b5220042cfa8db04e027f46d42434d2352fec3",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000187?language=en&search=WEB_REPORT%7C:%7C10000187,"
+  },
+  "sg-Report-2024-7.xml": {
+   "bytes": 165852,
+   "sha256": "de97468a50b080084b19c48f402155615e63399b9b214b8c3a1b72c1d943a6bf",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000188?language=en&search=WEB_REPORT%7C:%7C10000188,"
+  },
+  "sg-Report-2024-8.xml": {
+   "bytes": 224329,
+   "sha256": "bf6349bb4c8160589429635bd9102fb959fee603664c45b222a0d014bbd91d4b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000189?language=en&search=WEB_REPORT%7C:%7C10000189,"
+  },
+  "sg-Report-2024-9.xml": {
+   "bytes": 211580,
+   "sha256": "77a1cfcc701855686e007ff73b85eeb6f40ba4c9797858e8d33f0291b2d74d81",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000190?language=en&search=WEB_REPORT%7C:%7C10000190,"
+  },
+  "sg-Report-2025-1.xml": {
+   "bytes": 139557,
+   "sha256": "f757a8903ea947159f30775fc4a0851f2a8d20b8413d77f758893c33ea35e404",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000233?language=en&search=WEB_REPORT%7C:%7C10000233,"
+  },
+  "sg-Report-2025-10.xml": {
+   "bytes": 238799,
+   "sha256": "39c842b35abde6d02c2f538f57099d869ba685ffbd021d450973547cb6623ef2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000242?language=en&search=WEB_REPORT%7C:%7C10000242,"
+  },
+  "sg-Report-2025-11.xml": {
+   "bytes": 162144,
+   "sha256": "03c3d37e2221d87b2b14c4628b39f09814a146cb74ae12f95a4857d9f81fff65",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000243?language=en&search=WEB_REPORT%7C:%7C10000243,"
+  },
+  "sg-Report-2025-12.xml": {
+   "bytes": 220128,
+   "sha256": "de8d271d8e51438aaa7b484bab2d80afb16c529dc8fa21afab2154c1f30ab260",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000244?language=en&search=WEB_REPORT%7C:%7C10000244,"
+  },
+  "sg-Report-2025-13.xml": {
+   "bytes": 197877,
+   "sha256": "7138489f92ee329d813044330f475d9b44cde05a9f43951085e8b8fe8d476a1f",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000245?language=en&search=WEB_REPORT%7C:%7C10000245,"
+  },
+  "sg-Report-2025-14.xml": {
+   "bytes": 275110,
+   "sha256": "2eaf7ec2790aa9b31f6e4b09287f262664464d66d1450094baa7e6c19a081692",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000246?language=en&search=WEB_REPORT%7C:%7C10000246,"
+  },
+  "sg-Report-2025-15.xml": {
+   "bytes": 371523,
+   "sha256": "1f8eb554105e628c69668906f7f169cfe9a71eaced8840f0cf3f1c15c4a98bbe",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000247?language=en&search=WEB_REPORT%7C:%7C10000247,"
+  },
+  "sg-Report-2025-16.xml": {
+   "bytes": 190985,
+   "sha256": "7448c92e50eb81a190aaa3d648288e08b60beea34df24408721fa92bd7dd3c92",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000248?language=en&search=WEB_REPORT%7C:%7C10000248,"
+  },
+  "sg-Report-2025-17.xml": {
+   "bytes": 232259,
+   "sha256": "a023b18578aa7f22766f808a79e6a5e7ecb2fb53cf56b47521f506cda37e0b4a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000249?language=en&search=WEB_REPORT%7C:%7C10000249,"
+  },
+  "sg-Report-2025-18.xml": {
+   "bytes": 218945,
+   "sha256": "c79e3143c51c6138c917a4175fdc975f2c95790bda5cbe1832ec01b27897cb1b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000250?language=en&search=WEB_REPORT%7C:%7C10000250,"
+  },
+  "sg-Report-2025-19.xml": {
+   "bytes": 156443,
+   "sha256": "5b9d038d0a83b473428b62f9a42ddfd98833108161aa8bce40a0828c01dbc36d",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000251?language=en&search=WEB_REPORT%7C:%7C10000251,"
+  },
+  "sg-Report-2025-2.xml": {
+   "bytes": 317274,
+   "sha256": "78f70e0e206c5362fce95fed5f3701e60a63b40855bd8a0f989879605415510a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000234?language=en&search=WEB_REPORT%7C:%7C10000234,"
+  },
+  "sg-Report-2025-20.xml": {
+   "bytes": 154804,
+   "sha256": "062c5aa4305a67d1ef968e946d7ca140b9f9b5fc11f281cccc7e0a0d0b902183",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000252?language=en&search=WEB_REPORT%7C:%7C10000252,"
+  },
+  "sg-Report-2025-21.xml": {
+   "bytes": 231540,
+   "sha256": "e234aea63fed43d470be90e12a16194ca13416709d1ebc57a54199d7cece5d1f",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000253?language=en&search=WEB_REPORT%7C:%7C10000253,"
+  },
+  "sg-Report-2025-22.xml": {
+   "bytes": 211548,
+   "sha256": "b31f509bea91656551bf3834d8a5a31c3331ac89f87d97af1a57bf51ee165076",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000254?language=en&search=WEB_REPORT%7C:%7C10000254,"
+  },
+  "sg-Report-2025-23.xml": {
+   "bytes": 163113,
+   "sha256": "94153bb45bc01449c8a05c1082f4c0bb7b1a5c2a9a3af3bc9b03924c976a0b30",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000255?language=en&search=WEB_REPORT%7C:%7C10000255,"
+  },
+  "sg-Report-2025-24.xml": {
+   "bytes": 203534,
+   "sha256": "46385e3073e68644e8749cebcbf064fe9af93eb22865990e4aaeb5916d4fbf5a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000256?language=en&search=WEB_REPORT%7C:%7C10000256,"
+  },
+  "sg-Report-2025-25.xml": {
+   "bytes": 306532,
+   "sha256": "fd6c8c7b5afb08899c8c7768f3f4b95b9947deed1e8c46451144c3e313bf1ee2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000257?language=en&search=WEB_REPORT%7C:%7C10000257,"
+  },
+  "sg-Report-2025-26.xml": {
+   "bytes": 165191,
+   "sha256": "d1293142b9c79b56cd845d65c07b9ce47d86b0e1d2e37e1b12bd5a4c152493b5",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000258?language=en&search=WEB_REPORT%7C:%7C10000258,"
+  },
+  "sg-Report-2025-27.xml": {
+   "bytes": 230708,
+   "sha256": "b23547208762b5342b1a316a6c23f5254512cbef028bf0b89403e021cfbceaae",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000259?language=en&search=WEB_REPORT%7C:%7C10000259,"
+  },
+  "sg-Report-2025-28.xml": {
+   "bytes": 136611,
+   "sha256": "11078fa6b521c79f9b27a92a7f61bd322aaf6deb7abc79ad7ecde0afbf30fcb1",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000260?language=en&search=WEB_REPORT%7C:%7C10000260,"
+  },
+  "sg-Report-2025-29.xml": {
+   "bytes": 265332,
+   "sha256": "2157b28db4a45ced9950a39026f0e451ded4a9ce49d09a98550475f706584358",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000261?language=en&search=WEB_REPORT%7C:%7C10000261,"
+  },
+  "sg-Report-2025-3.xml": {
+   "bytes": 329409,
+   "sha256": "fb7b2c503f9474205b57c989ceef14b0f30efe1d4edd34ec1c3581724b3bfe6e",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000235?language=en&search=WEB_REPORT%7C:%7C10000235,"
+  },
+  "sg-Report-2025-30.xml": {
+   "bytes": 271221,
+   "sha256": "57dd79dc5c71a526f495d723c9070590982188aafb5ae803f3511a172cf55820",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000263?language=en&search=WEB_REPORT%7C:%7C10000263,"
+  },
+  "sg-Report-2025-31.xml": {
+   "bytes": 189562,
+   "sha256": "a6fb70da7fb691982fd80fd542e28cf80051a8a7a54f5da5e1396e8c0530335f",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000264?language=en&search=WEB_REPORT%7C:%7C10000264,"
+  },
+  "sg-Report-2025-32.xml": {
+   "bytes": 183941,
+   "sha256": "245a9ec826e7d1de068f994c501a9f5099ba182a4123c2e2a0a2e8be3817bf27",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000265?language=en&search=WEB_REPORT%7C:%7C10000265,"
+  },
+  "sg-Report-2025-33.xml": {
+   "bytes": 238361,
+   "sha256": "16850da78e954c368720aecdf8ca7c271890afa53f7628ac4b03d300dfccf4f0",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000266?language=en&search=WEB_REPORT%7C:%7C10000266,"
+  },
+  "sg-Report-2025-34.xml": {
+   "bytes": 117017,
+   "sha256": "1c1b90450f316daad4195e31b5ca4c70662da186e45fea2767e1adada8e675b6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000267?language=en&search=WEB_REPORT%7C:%7C10000267,"
+  },
+  "sg-Report-2025-35.xml": {
+   "bytes": 133641,
+   "sha256": "90a5f898a71b26be183a009a99e9601222bf0a70c7ca3a9c7fe83667831cdaf8",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000268?language=en&search=WEB_REPORT%7C:%7C10000268,"
+  },
+  "sg-Report-2025-36.xml": {
+   "bytes": 162317,
+   "sha256": "7a116a9cbfd7eee425c8e597bb64d9d5c12e4d6856a3ab4851308d4d21f7701b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000269?language=en&search=WEB_REPORT%7C:%7C10000269,"
+  },
+  "sg-Report-2025-37.xml": {
+   "bytes": 198894,
+   "sha256": "bf9b528263e2cb5e163fbaba831f160ffa2da2530ba9cad28fc2dcdce7019fb3",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000270?language=en&search=WEB_REPORT%7C:%7C10000270,"
+  },
+  "sg-Report-2025-38.xml": {
+   "bytes": 200154,
+   "sha256": "6b8f5b227709333f814b8180ce3e62c47f88551d3fad413fbfd1122cfb1373fd",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000271?language=en&search=WEB_REPORT%7C:%7C10000271,"
+  },
+  "sg-Report-2025-39.xml": {
+   "bytes": 114159,
+   "sha256": "12d80247d87a9250fa32d586aff00622ab165c2ccd41223c3d7a8435d3e40c11",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000272?language=en&search=WEB_REPORT%7C:%7C10000272,"
+  },
+  "sg-Report-2025-4.xml": {
+   "bytes": 180439,
+   "sha256": "225b179ec0d43a56a4e1d4baa5fc6f1d797ccceb7aa6362dae05de24eb04bf4d",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000236?language=en&search=WEB_REPORT%7C:%7C10000236,"
+  },
+  "sg-Report-2025-40.xml": {
+   "bytes": 108540,
+   "sha256": "0a2665d72bdca84ee22bc1f6fa9d721e700765c3f612a0dea929bd1ee8e5edba",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000273?language=en&search=WEB_REPORT%7C:%7C10000273,"
+  },
+  "sg-Report-2025-41.xml": {
+   "bytes": 250274,
+   "sha256": "7738243aa4e621fe191ee4fcafdec7649a4b847adb0bb08c73d33ac1ca79b219",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000274?language=en&search=WEB_REPORT%7C:%7C10000274,"
+  },
+  "sg-Report-2025-42.xml": {
+   "bytes": 112420,
+   "sha256": "9d31ef1116eca2c367b037825c9742779ea51a141a517d268f26132ff32fa815",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000275?language=en&search=WEB_REPORT%7C:%7C10000275,"
+  },
+  "sg-Report-2025-43.xml": {
+   "bytes": 340154,
+   "sha256": "94492a81029283dc174ec28e51344b7ce07142f110ef7057bdadf39eecca37c6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000276?language=en&search=WEB_REPORT%7C:%7C10000276,"
+  },
+  "sg-Report-2025-44.xml": {
+   "bytes": 264269,
+   "sha256": "4945986d4628ba1d9f017df434520c2acc3cc0b35779bd49cf827289f66f2113",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000277?language=en&search=WEB_REPORT%7C:%7C10000277,"
+  },
+  "sg-Report-2025-45.xml": {
+   "bytes": 210355,
+   "sha256": "e7f51e65a3cd281d3aa7e5c388064975dae78833cf3aae542ba3c815007aa585",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000278?language=en&search=WEB_REPORT%7C:%7C10000278,"
+  },
+  "sg-Report-2025-46.xml": {
+   "bytes": 253189,
+   "sha256": "4f2f4c506430c7509ae67900efeb1fcd2bc71398f8ea1905ce68c110ccf31b41",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000279?language=en&search=WEB_REPORT%7C:%7C10000279,"
+  },
+  "sg-Report-2025-47.xml": {
+   "bytes": 208155,
+   "sha256": "2aac563e73444979b5a712bd08431c3a9c2e823cff29ca32133807b75acce5bb",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000280?language=en&search=WEB_REPORT%7C:%7C10000280,"
+  },
+  "sg-Report-2025-48.xml": {
+   "bytes": 158396,
+   "sha256": "3cb50331260d4754303373c5acfcc3a76e795c7b6f98812970efe96ba006c63f",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000281?language=en&search=WEB_REPORT%7C:%7C10000281,"
+  },
+  "sg-Report-2025-49.xml": {
+   "bytes": 115029,
+   "sha256": "a3fb584b282574788d6ba3aed9a98047628d2602cc735c2bb56167e1bfdd256c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000282?language=en&search=WEB_REPORT%7C:%7C10000282,"
+  },
+  "sg-Report-2025-5.xml": {
+   "bytes": 349263,
+   "sha256": "0404430d89325ba6b8f2a91c589901c48b83b3c0dcda4bbd9debe57d90e211be",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000237?language=en&search=WEB_REPORT%7C:%7C10000237,"
+  },
+  "sg-Report-2025-50.xml": {
+   "bytes": 215778,
+   "sha256": "38dbc80360c224624afe60695e8c78e997ee023376ed091a733357bf4a3d9c2d",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000283?language=en&search=WEB_REPORT%7C:%7C10000283,"
+  },
+  "sg-Report-2025-51.xml": {
+   "bytes": 226557,
+   "sha256": "6c5074ad543dc76d00652f97348126040cdb315646aa5926441fda640944eb51",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000284?language=en&search=WEB_REPORT%7C:%7C10000284,"
+  },
+  "sg-Report-2025-52.xml": {
+   "bytes": 208519,
+   "sha256": "6986fd792556b777273ec1d50fed7aad174ab44ae8b3eff54f4d1203f83863e7",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000285?language=en&search=WEB_REPORT%7C:%7C10000285,"
+  },
+  "sg-Report-2025-6.xml": {
+   "bytes": 220791,
+   "sha256": "e04aad437ecce387068f888df7d851b56528650c1854bce71383cd8d31498c57",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000238?language=en&search=WEB_REPORT%7C:%7C10000238,"
+  },
+  "sg-Report-2025-7.xml": {
+   "bytes": 146398,
+   "sha256": "f9823535a1820d7f33def3891be2ab353ab0a036adff8a5dfbd0913e9ced78d9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000239?language=en&search=WEB_REPORT%7C:%7C10000239,"
+  },
+  "sg-Report-2025-8.xml": {
+   "bytes": 212778,
+   "sha256": "9dc69643f35b57300d994c27f029af6aeab62e508c9fab7ece85d4bc2a64be50",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000240?language=en&search=WEB_REPORT%7C:%7C10000240,"
+  },
+  "sg-Report-2025-9.xml": {
+   "bytes": 170630,
+   "sha256": "5eeb15e7e761cb2c191da11fdf85ea3aab96b923095adc3ec37beb82d63b2236",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000241?language=en&search=WEB_REPORT%7C:%7C10000241,"
+  },
+  "sg-Report-2026-1.xml": {
+   "bytes": 104607,
+   "sha256": "6e01b863d33a29a001935384ee7a7f6a4a206c4f3b5045f1ed5f45599e813f25",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000286?language=en&search=WEB_REPORT%7C:%7C10000286,"
+  },
+  "sg-Report-2026-10.xml": {
+   "bytes": 178843,
+   "sha256": "e8e0776ac5736eb18f482989d144d762cb6cb6fc517cc012805412e931b4bc3a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000296?language=en&search=WEB_REPORT%7C:%7C10000296,"
+  },
+  "sg-Report-2026-11.xml": {
+   "bytes": 164356,
+   "sha256": "7f71aab5854f9281a68de9876e67f006975390f33c43d4c5271a7b46cda1b5b0",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000297?language=en&search=WEB_REPORT%7C:%7C10000297,"
+  },
+  "sg-Report-2026-12.xml": {
+   "bytes": 198505,
+   "sha256": "11ba7f911c10856dc2fbb1b84cca67796700e7da25a1fa25edbceb95ca0e7fa9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000298?language=en&search=WEB_REPORT%7C:%7C10000298,"
+  },
+  "sg-Report-2026-13.xml": {
+   "bytes": 166443,
+   "sha256": "9587617405ecd7a7f18f810483492b493ff3aedca8e41a25bd2df078150f5fd1",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000299?language=en&search=WEB_REPORT%7C:%7C10000299,"
+  },
+  "sg-Report-2026-14.xml": {
+   "bytes": 224665,
+   "sha256": "51c89e56653c1069cd8836e0dad4e218fe9edd06c80106ee531d16160f84735a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000300?language=en&search=WEB_REPORT%7C:%7C10000300,"
+  },
+  "sg-Report-2026-15.xml": {
+   "bytes": 215789,
+   "sha256": "11d43ba766c4c5aae6a30bbaa956cc4d4b9a268418b0bacfb03a3bdf763561b6",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000301?language=en&search=WEB_REPORT%7C:%7C10000301,"
+  },
+  "sg-Report-2026-16.xml": {
+   "bytes": 182239,
+   "sha256": "a8dc7f3d081ef72179afec35d93f9239da8a2dcc00e7bcc224541ca629e6e815",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000302?language=en&search=WEB_REPORT%7C:%7C10000302,"
+  },
+  "sg-Report-2026-17.xml": {
+   "bytes": 205658,
+   "sha256": "6d248eae40aa8205ccbd038ba24b4cd908c8001c8dd34ef59c2992021367bdf9",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000303?language=en&search=WEB_REPORT%7C:%7C10000303,"
+  },
+  "sg-Report-2026-18.xml": {
+   "bytes": 172033,
+   "sha256": "504c1c3224c541f175cb8a4dba6bda96fd06bb7382cef04bf476843b9c554513",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000304?language=en&search=WEB_REPORT%7C:%7C10000304,"
+  },
+  "sg-Report-2026-19.xml": {
+   "bytes": 85097,
+   "sha256": "7c084f273d718306752c86d288c61e076388b246d1218b0fd6c55dda1f47eacf",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000305?language=en&search=WEB_REPORT%7C:%7C10000305,"
+  },
+  "sg-Report-2026-2.xml": {
+   "bytes": 170949,
+   "sha256": "992c9e047fdbd9c4cd0018451bb1514b02b96466f9713ccdac3c10e69dea203c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000287?language=en&search=WEB_REPORT%7C:%7C10000287,"
+  },
+  "sg-Report-2026-20.xml": {
+   "bytes": 114874,
+   "sha256": "84c97baa1a4fed4421d8acd63f36dcf5a37fbac2cc11c25501de3558be550b79",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000306?language=en&search=WEB_REPORT%7C:%7C10000306,"
+  },
+  "sg-Report-2026-21.xml": {
+   "bytes": 168695,
+   "sha256": "f9578a919c73f5bfaea01d39afb5b61f7549f818e24720950e1690c7db4cf9b7",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000307?language=en&search=WEB_REPORT%7C:%7C10000307,"
+  },
+  "sg-Report-2026-22.xml": {
+   "bytes": 229120,
+   "sha256": "458b3732981dfeed3c5e34edf3d1486d2a9b3e8db96eeaf17becb596047f4f79",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000308?language=en&search=WEB_REPORT%7C:%7C10000308,"
+  },
+  "sg-Report-2026-23.xml": {
+   "bytes": 267679,
+   "sha256": "aa966a45a9663f26c0d0b5a203f0b6aa58c86b470b6c5c493f577c911b1ffda2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000309?language=en&search=WEB_REPORT%7C:%7C10000309,"
+  },
+  "sg-Report-2026-24.xml": {
+   "bytes": 189824,
+   "sha256": "f008e73a0d478e0bcfe394b281bdb459927f6f9ddd9ece3ed0ad909790d923c5",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000310?language=en&search=WEB_REPORT%7C:%7C10000310,"
+  },
+  "sg-Report-2026-25.xml": {
+   "bytes": 240516,
+   "sha256": "1e3230a51f621d80b367e41e053d032e01efc8850ed1af141ddcf3828b920251",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000311?language=en&search=WEB_REPORT%7C:%7C10000311,"
+  },
+  "sg-Report-2026-26.xml": {
+   "bytes": 102878,
+   "sha256": "14de4897d8732e1491fa093a744dd38e50f47a171b43c96878778d8a4ed0ff35",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000312?language=en&search=WEB_REPORT%7C:%7C10000312,"
+  },
+  "sg-Report-2026-27.xml": {
+   "bytes": 134535,
+   "sha256": "a03ecf10833756198a264eafd44c7fce5b824524241a3231b6657b5bd5fccb7a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000313?language=en&search=WEB_REPORT%7C:%7C10000313,"
+  },
+  "sg-Report-2026-28.xml": {
+   "bytes": 100025,
+   "sha256": "9b40f5d22a99d1e2f5e7867ae046c16caf5ab44ee90975ec465cd7e3d5b376ee",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000314?language=en&search=WEB_REPORT%7C:%7C10000314,"
+  },
+  "sg-Report-2026-29.xml": {
+   "bytes": 117513,
+   "sha256": "6845c664998cb06679466dc89b1b1217c0338ea48f8de25be99fcdf832e4648b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000315?language=en&search=WEB_REPORT%7C:%7C10000315,"
+  },
+  "sg-Report-2026-3.xml": {
+   "bytes": 198226,
+   "sha256": "edc164b24fc6039dfaf55ab5c84fc49f992871af5cb41eb48f39ccf1d91f218a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000288?language=en&search=WEB_REPORT%7C:%7C10000288,"
+  },
+  "sg-Report-2026-30.xml": {
+   "bytes": 100341,
+   "sha256": "526e76f6acba2dde9b5448804b9a71b44061e288184b104006d0bab2b90abbdc",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000316?language=en&search=WEB_REPORT%7C:%7C10000316,"
+  },
+  "sg-Report-2026-31.xml": {
+   "bytes": 149519,
+   "sha256": "3966fc0f8fd71f2a8845b79070739c88eea350b41b6b82fa561ba9852a1e2927",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000317?language=en&search=WEB_REPORT%7C:%7C10000317,"
+  },
+  "sg-Report-2026-32.xml": {
+   "bytes": 201349,
+   "sha256": "40ef48efab19c1d46cffe24ed2bf4faa393240bffbe116cd63800e7066a2657b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000318?language=en&search=WEB_REPORT%7C:%7C10000318,"
+  },
+  "sg-Report-2026-33.xml": {
+   "bytes": 161419,
+   "sha256": "2cfcc3ddbe8d525957a2b50139a46242b3d0eb6f011fa49c6beadbc115775333",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000319?language=en&search=WEB_REPORT%7C:%7C10000319,"
+  },
+  "sg-Report-2026-34.xml": {
+   "bytes": 79417,
+   "sha256": "4788aa26504f7de846f79ee0e71fa6cd0c16697c480b4f93144ffeb7dbdaf224",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000320?language=en&search=WEB_REPORT%7C:%7C10000320,"
+  },
+  "sg-Report-2026-35.xml": {
+   "bytes": 60682,
+   "sha256": "2042ceb869a4250e9c42f88e8df5159aacd7aa1dd6e3a35243d13833a497ba8f",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000321?language=en&search=WEB_REPORT%7C:%7C10000321,"
+  },
+  "sg-Report-2026-36.xml": {
+   "bytes": 98264,
+   "sha256": "e79fddd6fefb8d5d2f85c99f787e72eace3d2a51d7a82591f917099ec0842934",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000322?language=en&search=WEB_REPORT%7C:%7C10000322,"
+  },
+  "sg-Report-2026-37.xml": {
+   "bytes": 244580,
+   "sha256": "8ab94b88e2513681a8c33c0bc8845153804c54620aeb577f6eddbf78d925fa70",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000323?language=en&search=WEB_REPORT%7C:%7C10000323,"
+  },
+  "sg-Report-2026-38.xml": {
+   "bytes": 203906,
+   "sha256": "37cf9ea94d1a242f7559b3faaf560b4faf1cb60aa42412767062052c42b1dea5",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000324?language=en&search=WEB_REPORT%7C:%7C10000324,"
+  },
+  "sg-Report-2026-39.xml": {
+   "bytes": 330808,
+   "sha256": "e6d5bf305dc11ec603ab109474aa08c8d37c2be1dd15ab2c03a55cc0c4ff95d1",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000325?language=en&search=WEB_REPORT%7C:%7C10000325,"
+  },
+  "sg-Report-2026-4.xml": {
+   "bytes": 157606,
+   "sha256": "81b952baae8f00ae4ec9b9746259c31d57a62b54beef80b7c72f080442000b21",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000290?language=en&search=WEB_REPORT%7C:%7C10000290,"
+  },
+  "sg-Report-2026-40.xml": {
+   "bytes": 221813,
+   "sha256": "8b77ee682b1178be662675d8a7ed6d895687361faffc1920b84e09dda2defe44",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000326?language=en&search=WEB_REPORT%7C:%7C10000326,"
+  },
+  "sg-Report-2026-41.xml": {
+   "bytes": 204651,
+   "sha256": "d83cbc3fdb1746f86477092f2ef54523dcce0b36250caf630811f6093eeef569",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000327?language=en&search=WEB_REPORT%7C:%7C10000327,"
+  },
+  "sg-Report-2026-42.xml": {
+   "bytes": 214577,
+   "sha256": "0ffc52ceb2a59f7c23038381cf400f178ddc7b6376facbb3c02d9697afff828a",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000328?language=en&search=WEB_REPORT%7C:%7C10000328,"
+  },
+  "sg-Report-2026-43.xml": {
+   "bytes": 159015,
+   "sha256": "19ea1e280579f2f02a016931d70cbda25629551ad57cf7d6ff9f2f315dda0fe2",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000329?language=en&search=WEB_REPORT%7C:%7C10000329,"
+  },
+  "sg-Report-2026-44.xml": {
+   "bytes": 146961,
+   "sha256": "250a818419fc5368d2b1923f6c93b3bb848370ae3c9a5330ddfa7ba35c31eb36",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000330?language=en&search=WEB_REPORT%7C:%7C10000330,"
+  },
+  "sg-Report-2026-45.xml": {
+   "bytes": 186842,
+   "sha256": "0fb0a0dc3c95f1250908ac4a8cc8d634e746b312263fd433b3d113993cfcd278",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000331?language=en&search=WEB_REPORT%7C:%7C10000331,"
+  },
+  "sg-Report-2026-46.xml": {
+   "bytes": 250174,
+   "sha256": "b782389a8ac4f82ac894a3053f6ac52b8bf528ed420435d70456febbd0cf8a74",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000332?language=en&search=WEB_REPORT%7C:%7C10000332,"
+  },
+  "sg-Report-2026-47.xml": {
+   "bytes": 263003,
+   "sha256": "4f8eb03710fa7a4b49f9de3b3f08b4ed6d8e04ef4cad8111e080090e6bbad48c",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000333?language=en&search=WEB_REPORT%7C:%7C10000333,"
+  },
+  "sg-Report-2026-48.xml": {
+   "bytes": 233498,
+   "sha256": "bd773fbaaf71835d0cdf7cd2ed1b59fe046f2d18e17f6a07331bed917b883056",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000334?language=en&search=WEB_REPORT%7C:%7C10000334,"
+  },
+  "sg-Report-2026-5.xml": {
+   "bytes": 324930,
+   "sha256": "9e9581082e5b0112b688d5a93f4fa19f7591373a2dc29485d9a8dabafb6de1df",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000291?language=en&search=WEB_REPORT%7C:%7C10000291,"
+  },
+  "sg-Report-2026-6.xml": {
+   "bytes": 270884,
+   "sha256": "c97509b88544c8266349d4e74542525f7ec993043fdd44f7f7597e26d477c079",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000292?language=en&search=WEB_REPORT%7C:%7C10000292,"
+  },
+  "sg-Report-2026-7.xml": {
+   "bytes": 148603,
+   "sha256": "fc8d340ae72a2ebf31847b3dc9f43b05cd25b1249184202ea42ddce9535b5a76",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000293?language=en&search=WEB_REPORT%7C:%7C10000293,"
+  },
+  "sg-Report-2026-8.xml": {
+   "bytes": 123002,
+   "sha256": "efc5e412c2676a4a9f86e03869ce4494f72c1ff452d7b592883883cc123e88d7",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000294?language=en&search=WEB_REPORT%7C:%7C10000294,"
+  },
+  "sg-Report-2026-9.xml": {
+   "bytes": 130900,
+   "sha256": "b30688f40a3995488f820d12cf7012581ace5819f0d7be39cc95139c9810e83b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000295?language=en&search=WEB_REPORT%7C:%7C10000295,"
+  },
+  "sg-list.xml": {
+   "bytes": 474825,
+   "sha256": "4e371d1549f52496a9feb5ce8d7694fe0a8f8962d481d9ff9a1765944861fb8b",
+   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/list/xml/en"
+  }
+ },
+ "gtin_handcheck_sample": [
+  {
+   "ccpc_date": "2025-01-22",
+   "ccpc_id": "117f9396-27ff-4ea4-b2cc-88dcb8bb9b75",
+   "ccpc_title": "Matchstick Monkey Ltd recalls Matchstick Monkey Soother Clips",
+   "gtin": "05060679070693",
+   "sg_brand": "MATCHSTICK MONKEY",
+   "sg_case": "A12/03155/24",
+   "sg_country": "Estonia",
+   "sg_date": "2024-11-15",
+   "sg_model": "",
+   "sg_name": "Soother Clips",
+   "sg_product": "Soother clips"
+  },
+  {
+   "ccpc_date": "2025-06-23",
+   "ccpc_id": "f8a460dd-b12c-4949-bd65-0dbbc06bdd81",
+   "ccpc_title": "Decathlon recalls TRIBORD Lifejacket LJ150N harness +",
+   "gtin": "03608390327027",
+   "sg_brand": "Tribord",
+   "sg_case": "SR/02760/25",
+   "sg_country": "United Kingdom in respect of Northern Ireland",
+   "sg_date": "2025-07-25",
+   "sg_model": "",
+   "sg_name": "Lifejacket Harness",
+   "sg_product": "Lifejacket"
+  },
+  {
+   "ccpc_date": "2024-11-14",
+   "ccpc_id": "867e5f5a-6016-4867-ac86-ff14a41770b2",
+   "ccpc_title": "Flying Tiger Copenhagen recalls Hairband With Light And Veil Dark Unicorn",
+   "gtin": "00200030569151",
+   "sg_brand": "Flying Tiger Copenhagen",
+   "sg_case": "A12/03411/24",
+   "sg_country": "Denmark",
+   "sg_date": "2024-12-06",
+   "sg_model": "",
+   "sg_name": "Hairband with light for kids",
+   "sg_product": "Fancy-dress hairband"
+  },
+  {
+   "ccpc_date": "2023-03-10",
+   "ccpc_id": "d8bbb710-8215-4057-87fd-b39b7299b26f",
+   "ccpc_title": "Flying Tiger Copenhagen recalls Skumvoks light clay mix",
+   "gtin": "00200030148097",
+   "sg_brand": "Flying Tiger Copenhagen",
+   "sg_case": "A12/00123/23",
+   "sg_country": "Italy",
+   "sg_date": "2023-01-20",
+   "sg_model": "",
+   "sg_name": "Vasetti di pasta modellabile leggera “ liskumvoks light clay\"",
+   "sg_product": "Modelling clay"
+  },
+  {
+   "ccpc_date": "2025-09-22",
+   "ccpc_id": "13d3c19f-3683-4a95-a4ee-7ae26cc8b116",
+   "ccpc_title": "ABC Abrasives recalls Safeline CR115 Cable Reel",
+   "gtin": "05391361232106",
+   "sg_brand": "SAFELINE",
+   "sg_case": "SR/03424/25",
+   "sg_country": "Ireland",
+   "sg_date": "2025-10-03",
+   "sg_model": "",
+   "sg_name": "Cable Reel",
+   "sg_product": "Cable reel"
+  },
+  {
+   "ccpc_date": "2024-05-14",
+   "ccpc_id": "d9cde7f1-c431-4bc4-8ac7-280d61859a27",
+   "ccpc_title": "Poundland UK t/a Dealz ROI are recalling 2-Pack Baby Girl Licenced Minnie Mouse Bodysuit",
+   "gtin": "05045735552733",
+   "sg_brand": "Pep &amp; Co",
+   "sg_case": "A12/01308/24",
+   "sg_country": "Ireland",
+   "sg_date": "2024-05-24",
+   "sg_model": "",
+   "sg_name": "Minnie Mouse Bodysuit",
+   "sg_product": "Babies' clothing"
+  },
+  {
+   "ccpc_date": "2023-03-30",
+   "ccpc_id": "8224b859-7f20-42a6-bc7c-f0fcca4b3839",
+   "ccpc_title": "Product Safety Information Notice on WELLY enjoy IT universal travel adapter sold on the Amazon platform",
+   "gtin": "08054392613845",
+   "sg_brand": "WELLY enjoy IT",
+   "sg_case": "A12/00473/23",
+   "sg_country": "Germany",
+   "sg_date": "2023-03-10",
+   "sg_model": "",
+   "sg_name": "universal travel adaptor",
+   "sg_product": "Travel adaptor"
+  },
+  {
+   "ccpc_date": "2024-03-22",
+   "ccpc_id": "938ac7fe-55e1-43b5-adb4-6726f5961889",
+   "ccpc_title": "JoJo Maman Bébé Ltd recalls Silicone Soother Clip in Pink, Grey and Blue",
+   "gtin": "05054298261983",
+   "sg_brand": "Jojo Maman Bébé",
+   "sg_case": "A12/00871/24",
+   "sg_country": "Ireland",
+   "sg_date": "2024-04-12",
+   "sg_model": "",
+   "sg_name": "Silicone Soother Clip",
+   "sg_product": "Soother holder"
+  },
+  {
+   "ccpc_date": "2024-09-04",
+   "ccpc_id": "c43b9c0e-0c4c-45f9-85fc-2335505c2cd9",
+   "ccpc_title": "Appliances Direct recalls ElectriQ CD10L V5 Dehumidifier",
+   "gtin": "05056549327967",
+   "sg_brand": "Electriq",
+   "sg_case": "A11/00106/24",
+   "sg_country": "Ireland",
+   "sg_date": "2024-09-20",
+   "sg_model": "",
+   "sg_name": "CD10L V5",
+   "sg_product": "Dehumidifier"
+  },
+  {
+   "ccpc_date": "2023-10-26",
+   "ccpc_id": "2d5f712f-06db-4fd1-97d4-8e6921f5ae8f",
+   "ccpc_title": "Aldi Stores (Ireland) Limited recalls Kirkton House Pumpkin Tealight holder",
+   "gtin": "04061464788312",
+   "sg_brand": "Kirkton House",
+   "sg_case": "INFO/00154/23",
+   "sg_country": "Ireland",
+   "sg_date": "2023-11-24",
+   "sg_model": "",
+   "sg_name": "Ceramic Pumpkin Tealight Holder",
+   "sg_product": "Tealight holder"
+  },
+  {
+   "ccpc_date": "2025-09-22",
+   "ccpc_id": "1cb9b502-b42f-43c7-85fa-ca5263425430",
+   "ccpc_title": "Primark Limited (t/a Penneys) recalls Primark DTR Glow in the Dark Colouring Set",
+   "gtin": "05397323864378",
+   "sg_brand": "Primark",
+   "sg_case": "SR/03418/25",
+   "sg_country": "Ireland",
+   "sg_date": "2025-10-03",
+   "sg_model": "",
+   "sg_name": "DTR Glow in the Dark Colouring Set",
+   "sg_product": "Crayon set"
+  },
+  {
+   "ccpc_date": "2024-12-20",
+   "ccpc_id": "b9c7cc73-02dd-4bb5-8eac-ff8116446fd8",
+   "ccpc_title": "Homestore + More recalls CASHEL LIVING Ice Crusher",
+   "gtin": "05397125188030",
+   "sg_brand": "Cashel Living",
+   "sg_case": "SR/00461/25",
+   "sg_country": "Ireland",
+   "sg_date": "2025-01-31",
+   "sg_model": "",
+   "sg_name": "",
+   "sg_product": "Ice crusher"
+  },
+  {
+   "ccpc_date": "2025-04-22",
+   "ccpc_id": "c2f7dd54-0792-45ea-84a6-1b9099a2f60e",
+   "ccpc_title": "The White Company recalls The White Company Burnham Heart Mug in Pink",
+   "gtin": "05051811322398",
+   "sg_brand": "The White Company",
+   "sg_case": "OR/00062/25",
+   "sg_country": "Ireland",
+   "sg_date": "2025-05-02",
+   "sg_model": "",
+   "sg_name": "Burnham Heart Mug",
+   "sg_product": "Mug"
+  },
+  {
+   "ccpc_date": "2025-02-27",
+   "ccpc_id": "dcc8e621-11b7-436b-b2e7-602276b952fa",
+   "ccpc_title": "TJX Ireland Unlimited Company t/a TK Maxx and Homesense recalls Elgetec Pro Hair Straighteners Salon Iron Platinum Edition",
+   "gtin": "07426978603181",
+   "sg_brand": "Elgetec",
+   "sg_case": "SR/00955/25",
+   "sg_country": "Germany",
+   "sg_date": "2025-03-14",
+   "sg_model": "",
+   "sg_name": "Pro Hair Straighteners Salon Iron Platinum Edition",
+   "sg_product": "Hair straightener"
+  },
+  {
+   "ccpc_date": "2025-06-04",
+   "ccpc_id": "e9f3c97e-a78e-4c88-8890-998a3b54790f",
+   "ccpc_title": "Hodder & Stoughton Limited T/A Hachette Children’s Group recalls First Baby Days: Bath Time, Bath Book",
+   "gtin": "09781526381354",
+   "sg_brand": "Pat-a-Cake",
+   "sg_case": "OR/00104/25",
+   "sg_country": "Ireland",
+   "sg_date": "2025-06-20",
+   "sg_model": "",
+   "sg_name": "First Baby Days: Bath Time",
+   "sg_product": "Bath toy"
+  },
+  {
+   "ccpc_date": "2025-11-13",
+   "ccpc_id": "16e22c56-1955-4b03-99b7-c9fbdd1c526c",
+   "ccpc_title": "Primark Limited (t/a Penneys) recalls Primark’s 2pk Baby Bear and 2pk Balloon Soother Clips",
+   "gtin": "05397257874849",
+   "sg_brand": "Primark",
+   "sg_case": "SR/04222/25",
+   "sg_country": "Ireland",
+   "sg_date": "2025-12-05",
+   "sg_model": "",
+   "sg_name": "2pk Balloon Soother Clip",
+   "sg_product": "Soother holder"
+  },
+  {
+   "ccpc_date": "2024-05-20",
+   "ccpc_id": "d90632c3-1243-4ef0-895e-9dd8309147b8",
+   "ccpc_title": "B&Q Ireland Limited Recalls Cooke & Lewis Lesina Mirrored Cabinets",
+   "gtin": "05397007165494",
+   "sg_brand": "Cooke &amp; Lewis",
+   "sg_case": "INFO/00079/24",
+   "sg_country": "Ireland",
+   "sg_date": "2024-05-31",
+   "sg_model": "",
+   "sg_name": "White mirrored cabinet",
+   "sg_product": "Mirrored bathroom cabinet"
+  },
+  {
+   "ccpc_date": "2025-02-19",
+   "ccpc_id": "49cf26d8-d98c-4fb3-a012-f9dca4415e21",
+   "ccpc_title": "Moulin Roty Recalls Après La Pluie – Wooden Activity Teapot",
+   "gtin": "03575677153689",
+   "sg_brand": "MOULIN ROTY",
+   "sg_case": "SR/00532/25",
+   "sg_country": "France",
+   "sg_date": "2025-02-07",
+   "sg_model": "",
+   "sg_name": "Après La pluie",
+   "sg_product": "Wooden toy"
+  },
+  {
+   "ccpc_date": "2023-10-19",
+   "ccpc_id": "262e7122-066e-4ecc-9871-3debcbb2dff7",
+   "ccpc_title": "Poundland UK T/A Dealz ROI recalls Hanging Ghost",
+   "gtin": "05045733253472",
+   "sg_brand": "",
+   "sg_case": "INFO/00153/23",
+   "sg_country": "Ireland",
+   "sg_date": "2023-11-17",
+   "sg_model": "",
+   "sg_name": "Hanging Ghost",
+   "sg_product": "Halloween decoration"
+  },
+  {
+   "ccpc_date": "2023-07-14",
+   "ccpc_id": "c0600947-9766-4644-9a4c-e5ada86784ce",
+   "ccpc_title": "Product Safety Information Notice on Cooke & Lewis Gas Hobs, Gas Supply Elbow Joint",
+   "gtin": "05059340157993",
+   "sg_brand": "Cooke &amp; Lewis",
+   "sg_case": "A12/03075/23",
+   "sg_country": "Ireland",
+   "sg_date": "2024-01-26",
+   "sg_model": "",
+   "sg_name": "CLOPGH65 Black glass effect Built-in Fan oven &amp; gas hob pack",
+   "sg_product": "Built in gas hob"
+  }
+ ],
+ "gtin_join": {
+  "ccpc_notices": 833,
+  "ccpc_notices_matching_a_safety_gate_gtin": 95,
+  "ccpc_notices_with_valid_gtin": 180,
+  "date_gap_days_median": 20,
+  "distinct_safety_gate_cases_matched": 103,
+  "matched_alert_notifying_country": {
+   "Belgium": 3,
+   "Estonia": 2,
+   "Finland": 3,
+   "France": 18,
+   "Germany": 15,
+   "Ireland": 58,
+   "Sweden": 3,
+   "United Kingdom in respect of Northern Ireland": 2
+  },
+  "matched_ccpc_by_year": {
+   "2023": 27,
+   "2024": 21,
+   "2025": 32,
+   "2026": 15
+  },
+  "pairs": 112,
+  "pairs_on_restricted_circulation_prefix": 4,
+  "pairs_where_safety_gate_brand_token_appears_in_ccpc_text": 100,
+  "pairs_within_365_days": 112
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 265,
+  "made_this_run": 0,
+  "source_bodies": 265
+ },
+ "safety_gate": {
+  "alerts_notified_by_ireland": 437,
+  "alerts_with_valid_gtin": 9273,
+  "distinct_case_numbers": 17784,
+  "newest_publication_date": "04/12/2026",
+  "newest_report_read": "Report-2026-48",
+  "oldest_report_read": "Report-2022-1",
+  "reports_listed": 1127,
+  "reports_read": 253
+ },
+ "safety_gate_case_numbers_cited_by_ccpc": {
+  "distinct": 0,
+  "resolve_to_a_read_alert": 0
+ },
+ "terms_found": {
+  "Not use the information for the principal purpose of advertising or pr": true,
+  "Users are free to re-use the information on this website without seeki": true,
+  "With the exception of logos, images, photographs, video, and third-par": true
+ }
+}

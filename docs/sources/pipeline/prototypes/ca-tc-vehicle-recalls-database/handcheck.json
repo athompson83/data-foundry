@@ -1,0 +1,174 @@
+{
+  "key": "ca-tc-vehicle-recalls-database",
+  "field": "comment.remedy",
+  "parser_version": "vehicle-recall-structuring@1",
+  "snapshot": "research/pipeline/snapshots/ca-tc-vehicle-recalls-database/2026-12-01/snapshot.tar.gz (vrdb_full_monthly.csv sha256 f213e8bb3cbd3695bcd641ea277d9f568a455595883c773321ee8639c9b64b22)",
+  "population": "16,022 recalls with a non-empty remedy, sorted by recall number",
+  "sampling": "30 distinct indices drawn with mulberry32, seed 20261201, over the sorted population",
+  "criterion": "correct when the extracted remedy is the whole remedy text the comment gives after its Correction / Corrective Action(s) label, and contains no issue, safety-risk or unrelated text",
+  "checked": 30,
+  "correct": 30,
+  "precision": 1.0,
+  "by_format": {
+    "remedy-only": {
+      "checked": 22,
+      "correct": 22
+    },
+    "labelled": {
+      "checked": 8,
+      "correct": 8
+    }
+  },
+  "items": [
+    {
+      "recall_number": "1986083",
+      "verdict": "correct",
+      "reason": "CORRECTION: label (1980s caps); remedy is the full text after it, defect sentence excluded"
+    },
+    {
+      "recall_number": "1987041",
+      "verdict": "correct",
+      "reason": "CORRECTION: after a CRLF; full remedy sentence, no defect text"
+    },
+    {
+      "recall_number": "1992030",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "1994195",
+      "verdict": "correct",
+      "reason": "CORRECTION: after non-compliance lines; full remedy sentence"
+    },
+    {
+      "recall_number": "1995083",
+      "verdict": "correct",
+      "reason": "CORRECTION: label; full remedy sentence"
+    },
+    {
+      "recall_number": "1996039",
+      "verdict": "correct",
+      "reason": "CORRECTION: label; full remedy sentence"
+    },
+    {
+      "recall_number": "1996118",
+      "verdict": "correct",
+      "reason": "CORRECTION: label; full remedy sentence"
+    },
+    {
+      "recall_number": "1996157",
+      "verdict": "correct",
+      "reason": "CORRECTION: label; full remedy sentence"
+    },
+    {
+      "recall_number": "1999086",
+      "verdict": "correct",
+      "reason": "Correction: with double space; full remedy sentence"
+    },
+    {
+      "recall_number": "2003270",
+      "verdict": "correct",
+      "reason": "Correction: label; all four remedy sentences kept"
+    },
+    {
+      "recall_number": "2004030",
+      "verdict": "correct",
+      "reason": "Correction: label; remedy plus interim owner advice, all of which is the remedy paragraph"
+    },
+    {
+      "recall_number": "2005354",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2008025",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2010172",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2012175",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2013358",
+      "verdict": "correct",
+      "reason": "Correction: label; both remedy sentences"
+    },
+    {
+      "recall_number": "2014452",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2014548",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2015185",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2017641",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2018204",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2018371",
+      "verdict": "correct",
+      "reason": "Correction: label; full remedy sentence"
+    },
+    {
+      "recall_number": "2020062",
+      "verdict": "correct",
+      "reason": "Labelled format; Corrective Actions paragraph only; the Note inside Issue stays in the issue"
+    },
+    {
+      "recall_number": "2020420",
+      "verdict": "correct",
+      "reason": "Labelled format; Corrective Actions paragraph only"
+    },
+    {
+      "recall_number": "2021226",
+      "verdict": "correct",
+      "reason": "Labelled format; Corrective Actions paragraph, both sentences"
+    },
+    {
+      "recall_number": "2021624",
+      "verdict": "correct",
+      "reason": "Labelled format; Corrective Actions paragraph only; Note inside Issue not in remedy"
+    },
+    {
+      "recall_number": "2021750",
+      "verdict": "correct",
+      "reason": "Labelled format; Corrective Actions paragraph, both sentences"
+    },
+    {
+      "recall_number": "2023060",
+      "verdict": "correct",
+      "reason": "Labelled format; Corrective Actions paragraph, both sentences"
+    },
+    {
+      "recall_number": "2025121",
+      "verdict": "correct",
+      "reason": "Labelled format; Corrective Actions paragraph incl. the do-not-ride advice"
+    },
+    {
+      "recall_number": "2025341",
+      "verdict": "correct",
+      "reason": "Labelled format; Corrective Actions paragraph only; Note inside Issue not in remedy"
+    }
+  ]
+}

@@ -93,19 +93,44 @@ jobs:
           dir="$RUNNER_TEMP/snapshot"
           key="${prefix}/${SOURCE}/${day}/snapshot.tar.gz"
           sha="$(sha256sum "$dir/snapshot.tar.gz" | cut -d' ' -f1)"; bytes="$(stat -c %s "$dir/snapshot.tar.gz")"
-          pnpm exec wrangler r2 object put "${bucket}/${key}" --file "$dir/snapshot.tar.gz" --content-type application/gzip --remote
+          # Wrangler uploads at most 300 MiB per object (the tropical-cyclones run of 2026-11-30 failed on a
+          # 326,648,747-byte archive). A larger archive is stored as consecutive 256 MiB parts
+          # (<key>.part-000, .part-001, ...); `cat` of the parts in order is the archive, and its SHA-256 is verified.
+          max=$((256 * 1024 * 1024))
+          parts_json='[]'
+          : > "$RUNNER_TEMP/readback.tar.gz"
+          if (( bytes > max )); then
+            split -b "$max" -d -a 3 "$dir/snapshot.tar.gz" "$RUNNER_TEMP/snapshot.tar.gz.part-"
+            for part in "$RUNNER_TEMP"/snapshot.tar.gz.part-*; do
+              pkey="${key}.${part##*/snapshot.tar.gz.}"
+              psha="$(sha256sum "$part" | cut -d' ' -f1)"; pbytes="$(stat -c %s "$part")"
+              pnpm exec wrangler r2 object put "${bucket}/${pkey}" --file "$part" --content-type application/octet-stream --remote
+              pnpm exec wrangler r2 object get "${bucket}/${pkey}" --file "$RUNNER_TEMP/readback.part" --remote
+              pback="$(sha256sum "$RUNNER_TEMP/readback.part" | cut -d' ' -f1)"
+              [[ "$pback" == "$psha" ]] || { echo "::error::R2 read-back SHA-256 of ${pkey} does not match."; exit 1; }
+              cat "$RUNNER_TEMP/readback.part" >> "$RUNNER_TEMP/readback.tar.gz"
+              parts_json="$(jq -c --arg k "$pkey" --arg s "$psha" --argjson n "$pbytes" '. + [{key: $k, bytes: $n, sha256: $s}]' <<< "$parts_json")"
+            done
+          else
+            pnpm exec wrangler r2 object put "${bucket}/${key}" --file "$dir/snapshot.tar.gz" --content-type application/gzip --remote
+            pnpm exec wrangler r2 object get "${bucket}/${key}" --file "$RUNNER_TEMP/readback.tar.gz" --remote
+          fi
           pnpm exec wrangler r2 object put "${bucket}/${prefix}/${SOURCE}/${day}/manifest.json" --file "$dir/${SOURCE}/manifest.json" --content-type application/json --remote
-          pnpm exec wrangler r2 object get "${bucket}/${key}" --file "$RUNNER_TEMP/readback.tar.gz" --remote
           back="$(sha256sum "$RUNNER_TEMP/readback.tar.gz" | cut -d' ' -f1)"
           [[ "$back" == "$sha" ]] || { echo "::error::R2 read-back SHA-256 ${back} does not match ${sha}."; exit 1; }
-          jq --arg b "$bucket" --arg k "$key" --arg s "$sha" --argjson n "$bytes" '. + {archive: {bucket: $b, key: $k, bytes: $n, sha256: $s}}' \
+          jq --arg b "$bucket" --arg k "$key" --arg s "$sha" --argjson n "$bytes" --argjson p "$parts_json" \
+            '. + {archive: ({bucket: $b, key: $k, bytes: $n, sha256: $s} + (if ($p | length) > 0 then {parts: $p} else {} end))}' \
             "$dir/${SOURCE}/manifest.json" > "$RUNNER_TEMP/archived-manifest.json"
           {
             echo "## Archived ${SOURCE}"
             echo
             echo "| Field | Value |"
             echo "| --- | --- |"
-            echo "| R2 object | \`${bucket}/${key}\` |"
+            if [[ "$parts_json" == '[]' ]]; then
+              echo "| R2 object | \`${bucket}/${key}\` |"
+            else
+              echo "| R2 objects | $(jq -r --arg b "$bucket" 'map("`" + $b + "/" + .key + "`") | join(" + ")' <<< "$parts_json") (concatenated in order) |"
+            fi
             echo "| Bytes | ${bytes} |"
             echo "| SHA-256 | \`${sha}\` (read back and matched) |"
             echo

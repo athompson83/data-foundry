@@ -1,0 +1,252 @@
+{
+ "ec2go": {
+  "distinct_complete_ec_numbers": 4585,
+  "distinct_go_terms": 4658,
+  "generated_line": "Generated on 2026-07-27T00:51Z from the ontology 'go' with data version: 'releases/2026-07-26'",
+  "mappings": 4831,
+  "to_a_class_or_subclass": 246,
+  "to_a_complete_ec_number": 4585
+ },
+ "enzyme": {
+  "active_by_class": {
+   "1": 2052,
+   "2": 2109,
+   "3": 1384,
+   "4": 786,
+   "5": 322,
+   "6": 259,
+   "7": 98
+  },
+  "active_citing_uniprot_records": 5855,
+  "active_with_alternative_names": 4198,
+  "active_with_catalytic_activity": 7010,
+  "active_with_comment": 6087,
+  "by_state": {
+   "active": 7010,
+   "deleted": 179,
+   "transferred": 1314
+  },
+  "comment_characters": 1741104,
+  "comments_naming_a_former_ec_number": 1182,
+  "entries": 8503,
+  "uniprot_citations": 258273
+ },
+ "enzyme_header": {
+  "licence_sentences_in_file": [
+   "CC distributed under the Creative Commons Attribution (CC BY 4.0) License"
+  ],
+  "release": "04-Nov-2026"
+ },
+ "fetched": {
+  "ec2go": {
+   "bytes": 355797,
+   "sha256": "1df1674cdc5547d4d25e6a744f628710daa89c52f406374e9174c4f5c4fe6aed",
+   "url": "https://current.geneontology.org/ontology/external2go/ec2go"
+  },
+  "enzyme.dat": {
+   "bytes": 9622539,
+   "sha256": "8864b3b5312248ffbc30dbc8443f925d71a031eec62886648f2415f38ed06942",
+   "url": "https://ftp.expasy.org/databases/enzyme/enzyme.dat"
+  },
+  "rhea2ec.tsv": {
+   "bytes": 195998,
+   "sha256": "738662df828e9a5eb850e1d3b3e9e2b9dabd741e7ac6321765881111c6a8beb7",
+   "url": "https://ftp.expasy.org/databases/rhea/tsv/rhea2ec.tsv"
+  },
+  "terms_enzyme.html": {
+   "bytes": 10761,
+   "sha256": "e3ddb4ee87fc56d13d45032bf4cd1c1dab6c81c42bad46319ebc3da4402058a9",
+   "url": "https://enzyme.expasy.org/"
+  },
+  "terms_go.html": {
+   "bytes": 24216,
+   "sha256": "3544396f3a878bc6eabd6de5f4224c174a4454db4e8248fbd45e89016bd06af1",
+   "url": "https://geneontology.org/docs/go-citation-policy/"
+  },
+  "terms_rhea.html": {
+   "bytes": 9108,
+   "sha256": "98f7fefb854039feb768ea0f7228b88cc9ba3016d0bf28e8de491696a22f0b32",
+   "url": "https://www.rhea-db.org/help/license-disclaimer"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "ec_number": "1.1.1.29",
+   "enzyme_name": "glycerate dehydrogenase.",
+   "go_id": "GO:0008465",
+   "go_term_name": "hydroxypyruvate reductase (NADH) activity"
+  },
+  {
+   "ec_number": "3.5.1.96",
+   "enzyme_name": "succinylglutamate desuccinylase.",
+   "go_id": "GO:0009017",
+   "go_term_name": "succinylglutamate desuccinylase activity"
+  },
+  {
+   "ec_number": "2.7.1.36",
+   "enzyme_name": "mevalonate kinase.",
+   "go_id": "GO:0004496",
+   "go_term_name": "mevalonate kinase activity"
+  },
+  {
+   "ec_number": "1.7.2.6",
+   "enzyme_name": "hydroxylamine dehydrogenase.",
+   "go_id": "GO:0140305",
+   "go_term_name": "hydroxylamine dehydrogenase activity"
+  },
+  {
+   "ec_number": "1.1.99.4",
+   "enzyme_name": "dehydrogluconate dehydrogenase.",
+   "go_id": "GO:0047843",
+   "go_term_name": "dehydrogluconate dehydrogenase activity"
+  },
+  {
+   "ec_number": "3.4.11.18",
+   "enzyme_name": "methionyl aminopeptidase.",
+   "go_id": "GO:0004239",
+   "go_term_name": "initiator methionyl aminopeptidase activity"
+  },
+  {
+   "ec_number": "2.7.12.1",
+   "enzyme_name": "dual-specificity kinase.",
+   "go_id": "GO:0004712",
+   "go_term_name": "protein serine/threonine/tyrosine kinase activity"
+  },
+  {
+   "ec_number": "1.8.1.12",
+   "enzyme_name": "trypanothione-disulfide reductase.",
+   "go_id": "GO:0015042",
+   "go_term_name": "trypanothione-disulfide reductase (NADPH) activity"
+  },
+  {
+   "ec_number": "2.1.3.2",
+   "enzyme_name": "aspartate carbamoyltransferase.",
+   "go_id": "GO:0004070",
+   "go_term_name": "aspartate carbamoyltransferase activity"
+  },
+  {
+   "ec_number": "1.1.1.337",
+   "enzyme_name": "L-2-hydroxycarboxylate dehydrogenase (NAD(+)).",
+   "go_id": "GO:0102443",
+   "go_term_name": "L-2-hydroxycarboxylate dehydrogenase (NAD+) activity"
+  },
+  {
+   "ec_number": "1.14.14.111",
+   "enzyme_name": "9beta-pimara-7,15-diene oxidase.",
+   "go_id": "GO:0036209",
+   "go_term_name": "9beta-pimara-7,15-diene oxidase activity"
+  },
+  {
+   "ec_number": "4.2.2.20",
+   "enzyme_name": "chondroitin-sulfate-ABC endolyase.",
+   "go_id": "GO:0034000",
+   "go_term_name": "chondroitin-sulfate-ABC endolyase activity"
+  },
+  {
+   "ec_number": "1.5.1.21",
+   "enzyme_name": "1-piperideine-2-carboxylate/1-pyrroline-2-carboxylate reductase (NADPH).",
+   "go_id": "GO:0047125",
+   "go_term_name": "delta1-piperideine-2-carboxylate reductase activity"
+  },
+  {
+   "ec_number": "1.13.11.31",
+   "enzyme_name": "arachidonate 12-lipoxygenase.",
+   "go_id": "GO:0004052",
+   "go_term_name": "arachidonate 12(S)-lipoxygenase activity"
+  },
+  {
+   "ec_number": "2.4.1.203",
+   "enzyme_name": "trans-zeatin O-beta-D-glucosyltransferase.",
+   "go_id": "GO:0050403",
+   "go_term_name": "trans-zeatin O-beta-D-glucosyltransferase activity"
+  },
+  {
+   "ec_number": "3.2.1.162",
+   "enzyme_name": "lambda-carrageenase.",
+   "go_id": "GO:0033957",
+   "go_term_name": "lambda-carrageenase activity"
+  },
+  {
+   "ec_number": "5.6.1.8",
+   "enzyme_name": "myosin ATPase.",
+   "go_id": "GO:0000146",
+   "go_term_name": "microfilament motor activity"
+  },
+  {
+   "ec_number": "5.3.1.8",
+   "enzyme_name": "mannose-6-phosphate isomerase.",
+   "go_id": "GO:0004476",
+   "go_term_name": "mannose-6-phosphate isomerase activity"
+  },
+  {
+   "ec_number": "1.14.14.81",
+   "enzyme_name": "flavonoid 3',5'-hydroxylase.",
+   "go_id": "GO:0033772",
+   "go_term_name": "flavonoid 3',5'-hydroxylase activity"
+  },
+  {
+   "ec_number": "3.5.1.99",
+   "enzyme_name": "fatty acid amide hydrolase.",
+   "go_id": "GO:0017064",
+   "go_term_name": "fatty acid amide hydrolase activity"
+  }
+ ],
+ "join_ec_number_go": {
+  "active_enzyme_entries_with_a_go_mapping": 4584,
+  "active_enzyme_entries_without_a_go_mapping": 2426,
+  "by_state_of_the_entry": {
+   "active": 4584,
+   "transferred": 1
+  },
+  "mappings": 4585,
+  "not_found": [],
+  "not_found_count": 0,
+  "resolving_to_an_enzyme_entry": 4585
+ },
+ "join_ec_number_rhea_same_publisher": {
+  "distinct_ec_numbers": 6244,
+  "distinct_reactions": 7711,
+  "rows": 8010,
+  "rows_resolving_to_an_enzyme_entry": 8010,
+  "rows_to_an_active_entry": 8010
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 3,
+  "made_this_run": 3,
+  "source_bodies": 6
+ },
+ "run_date": "2026-11-29",
+ "terms": {
+  "enzyme": {
+   "bytes": 10761,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://enzyme.expasy.org/"
+  },
+  "go": {
+   "bytes": 24216,
+   "http_status": 200,
+   "keyword_sentences": [
+    "License Gene Ontology Consortium data and data products are licensed under the Creative Commons Attribution 4.0 Unported License .",
+    "A human-readable version and explanation is available at the Creative Commons website .",
+    "For information about how to properly credit data use, please review the Creative Commons FAQ or contact the GO Helpdesk.",
+    "For example, if you are offering downloads containing GO data, have a data licensing page in your application, or refer to licensed data in your documentation, an appropriate notice may be: Gene Ontology data from the 2024-01-17 release ( DOI:10.5281/zenodo.10536401 ) is made available under the terms of the CC BY 4.0 license .",
+    "For further reading, suggest: Creative Commons Recommended Practices for Attribution Creative Commons FAQ Software GOC software and tools are under their own licenses; please see their respective homepages for further details.",
+    "The logo is subject to our use and license."
+   ],
+   "quotes": {},
+   "url": "https://geneontology.org/docs/go-citation-policy/"
+  },
+  "rhea": {
+   "bytes": 9108,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Rhea help results Structure search Retrieve/ID mapping SPARQL Download Help Feedback Search License & Disclaimer License Rhea is available under the Creative Commons Attribution 4.0 International (CC BY 4.0) License .",
+    "License & Disclaimer | Privacy Policy ELIXIR Core Data Resource Global Core Biodata Resource"
+   ],
+   "quotes": {},
+   "url": "https://www.rhea-db.org/help/license-disclaimer"
+  }
+ }
+}

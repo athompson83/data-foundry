@@ -1,0 +1,1213 @@
+{
+ "fetched": {
+  "iarc_list.html": {
+   "bytes": 39150,
+   "sha256": "26dde20daa0ced4c0cf021dfc260d828ae484bcb47e397621d1f852026fc2741",
+   "url": "https://monographs.iarc.who.int/list-of-classifications"
+  },
+  "iris_atoz.html": {
+   "bytes": 540509,
+   "sha256": "7be2b72e5f1cf955ea305b8ea5fe43708e2700b91f7041d4d7cda1a1d47cf1f7",
+   "url": "https://iris.epa.gov/AtoZ/?list_type=alpha"
+  },
+  "prop65_list_page.html": {
+   "bytes": 212,
+   "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "url": "https://oehha.ca.gov/proposition-65/proposition-65-list"
+  },
+  "roc_home.html": {
+   "bytes": 67271,
+   "sha256": "38939af8be061282e45ff430a2e9c07490eb37731da787cd2390cb0addee92bf",
+   "url": "https://ntp.niehs.nih.gov/whatwestudy/assessments/cancer/roc"
+  },
+  "roc_listed.pdf": {
+   "bytes": 78366,
+   "sha256": "fa22d4e1c482d73a38613e7f23fa35c425864d8fbf7380611095799222f9c065",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/listed_substances_508.pdf"
+  },
+  "roc_profile_acetaldehyde.pdf": {
+   "bytes": 180231,
+   "sha256": "b4949e54ab97b19813bfc25f3aec76c513e84f34858a66b114d73c254408e53e",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/acetaldehyde.pdf"
+  },
+  "roc_profile_acetylaminofluorene.pdf": {
+   "bytes": 125400,
+   "sha256": "699676a4b3665b4c6354c329bc8d160b25c8059918feb0aea79d11727920a54d",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/acetylaminofluorene.pdf"
+  },
+  "roc_profile_acrylamide.pdf": {
+   "bytes": 157994,
+   "sha256": "51ba55d5ae28f89867dd9564818f5d6ca5476b3335db1b135acd1c777e692824",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/acrylamide.pdf"
+  },
+  "roc_profile_acrylonitrile.pdf": {
+   "bytes": 149313,
+   "sha256": "eca23cf954c1d6de51551c38681083bc550371a2498805791020e0f98869c8a6",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/acrylonitrile.pdf"
+  },
+  "roc_profile_adriamycin.pdf": {
+   "bytes": 123237,
+   "sha256": "82875db77ba1187b44ca3c2271b502715cc175debc4b079201d6d274d2a297ce",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/adriamycin.pdf"
+  },
+  "roc_profile_aflatoxins.pdf": {
+   "bytes": 138873,
+   "sha256": "883e5ea27aa0abe86cc31f606af6ac68ad74712a7ac29b8bbf10d98dc1508ac3",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/aflatoxins.pdf"
+  },
+  "roc_profile_alcoholicbeverageconsumption.pdf": {
+   "bytes": 121690,
+   "sha256": "6bc1500d258d834f5b65db29dab12b9fa34bde823cf83aa290c26eeff95dc1d5",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/alcoholicbeverageconsumption.pdf"
+  },
+  "roc_profile_aminoanthraquinone.pdf": {
+   "bytes": 113558,
+   "sha256": "266cf01da985e03af8972867bc44a440e710ff6600b8279887f254b4288d5726",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/aminoanthraquinone.pdf"
+  },
+  "roc_profile_aminoazotoluene.pdf": {
+   "bytes": 114651,
+   "sha256": "a5a34d4fc48e2554244cd7e8d116222e3cd785c47e845e915905c0fd626aa329",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/aminoazotoluene.pdf"
+  },
+  "roc_profile_aminobiphenyl.pdf": {
+   "bytes": 135464,
+   "sha256": "7c1f40a238b7c634fa1d6264c5750fac9af0639a26a0fa2ce0905c05614f1f08",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/aminobiphenyl.pdf"
+  },
+  "roc_profile_aminodibromoanthraquinone.pdf": {
+   "bytes": 123998,
+   "sha256": "a196aab7f72cfb1c16a83fdc95121178c7d430c01006af53a5358086deac6896",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/aminodibromoanthraquinone.pdf"
+  },
+  "roc_profile_aminomethylanthraquinone.pdf": {
+   "bytes": 109756,
+   "sha256": "d12614e33acd68e18256ac33caf56f18feedf72744d82310690098ea77167547",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/aminomethylanthraquinone.pdf"
+  },
+  "roc_profile_amitrole.pdf": {
+   "bytes": 130139,
+   "sha256": "7b55b54dbde7ab7dab963508eb4086057fbc06045afeea9d84c06758ab6681d4",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/amitrole.pdf"
+  },
+  "roc_profile_anisidine.pdf": {
+   "bytes": 133030,
+   "sha256": "59141f13f8c8e03a27f598a3e25a97c9fa6d010c83802138b83f8b85f1a7a227",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/anisidine.pdf"
+  },
+  "roc_profile_antimony.pdf": {
+   "bytes": 188476,
+   "sha256": "90112cc1894516ab4cfa2303edbccd50cc61b757d576e356645386e2c1763933",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/antimony.pdf"
+  },
+  "roc_profile_aristolochicacids.pdf": {
+   "bytes": 186595,
+   "sha256": "3d137e3ef2bde4341dc1de8b72010798e825a65ffe565b58735f223dbbf3fe3b",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/aristolochicacids.pdf"
+  },
+  "roc_profile_arsenic.pdf": {
+   "bytes": 155697,
+   "sha256": "893b7714e056d66665aa4d02f4e3c167adb7d09d8bd9a94fc4f046e8e242f2b6",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/arsenic.pdf"
+  },
+  "roc_profile_asbestos.pdf": {
+   "bytes": 155583,
+   "sha256": "3c66820702007de83316c59705ac480720dd485f0a6c27df0c333b838a25931f",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/asbestos.pdf"
+  },
+  "roc_profile_azacitidine.pdf": {
+   "bytes": 133051,
+   "sha256": "5ea1cee8f8c2710a4beed755629fcbb889e3226001b7d490027d8aa43ac9ad91",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/azacitidine.pdf"
+  },
+  "roc_profile_azathioprine.pdf": {
+   "bytes": 126808,
+   "sha256": "a06a8557c0573f5fe6bc2f87da625eae902071d9bb25914feec1cc8594ff42ab",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/azathioprine.pdf"
+  },
+  "roc_profile_basicred9.pdf": {
+   "bytes": 123994,
+   "sha256": "35f953239236ac1797dff0ba161f07f1f72cd009a1246de8b9baa2c9ba4ddc9a",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/basicred9.pdf"
+  },
+  "roc_profile_benzene.pdf": {
+   "bytes": 104167,
+   "sha256": "1917fc6be3b425bd6ce130149d8f563cdc4f5ac4f9d13179a048f6d856481c34",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/benzene.pdf"
+  },
+  "roc_profile_benzidineanddyesmetabolized.pdf": {
+   "bytes": 167917,
+   "sha256": "c670b18107216162ad8cd51d4eefc01f2591ce60e9a543462c0711e282509049",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/benzidineanddyesmetabolized.pdf"
+  },
+  "roc_profile_benzotrichloride.pdf": {
+   "bytes": 133451,
+   "sha256": "93d1810504f6e31b8f58c10780a3f64b9ff7d213ccc0df97082258de5194e829",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/benzotrichloride.pdf"
+  },
+  "roc_profile_berylliumandberylliumcompounds.pdf": {
+   "bytes": 153352,
+   "sha256": "206003e665448536dadc1671b4b7e6895d4e398c48879b2bc4962b00cece4254",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/berylliumandberylliumcompounds.pdf"
+  },
+  "roc_profile_bis_bromomethyl_propanediol.pdf": {
+   "bytes": 119672,
+   "sha256": "61f1d1a5b03e2cded91852486eea6b84d1b2a63e596c4e0cab948a6ee797f0ab",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/bis_bromomethyl_propanediol.pdf"
+  },
+  "roc_profile_bis_chloromethyletherandtechnical-gradechloromethylmethylether.pdf": {
+   "bytes": 130726,
+   "sha256": "aa32f11f8cbd6f45146c1880a2f6995537bdea01364510663f5190e22f078038",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/bis_chloromethyletherandtechnical-gradechloromethylmethylether.pdf"
+  },
+  "roc_profile_bromodichloromethane.pdf": {
+   "bytes": 134763,
+   "sha256": "75e601a984d244aef9e5e1e05501750e72d1131fe29812be54f90d280286518d",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/bromodichloromethane.pdf"
+  },
+  "roc_profile_bromopropane.pdf": {
+   "bytes": 199206,
+   "sha256": "68162529829bbf963fdb703d9db29bb959238ed01917d8faacee69258e6032fe",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/bromopropane.pdf"
+  },
+  "roc_profile_butadiene.pdf": {
+   "bytes": 166837,
+   "sha256": "621d429dae7dc30c792b3a5c0b6d8c264f3a13c51c0ab123d5aba0e962d3a810",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/butadiene.pdf"
+  },
+  "roc_profile_butanedioldimethanesulfonate.pdf": {
+   "bytes": 117280,
+   "sha256": "e2ae979a6eeb3006c311776e845bb26bba54f5fe9f20365d0ea7388f3143c36d",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/butanedioldimethanesulfonate.pdf"
+  },
+  "roc_profile_butylatedhydroxyanisole.pdf": {
+   "bytes": 135413,
+   "sha256": "8d06d92c4c02efe0dcbdcd02cecff8754d3f2196c580f94364c525b1287f1356",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/butylatedhydroxyanisole.pdf"
+  },
+  "roc_profile_cadmium.pdf": {
+   "bytes": 166738,
+   "sha256": "1309f828458ac60b7e9e09359b20b393f2f80ecce0457f92e87dfb31a5220c3f",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/cadmium.pdf"
+  },
+  "roc_profile_captafol.pdf": {
+   "bytes": 159297,
+   "sha256": "038f3458daaf7ba8151b36f354c817f09944b2488cea0512aab160eee32ca1ae",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/captafol.pdf"
+  },
+  "roc_profile_carbontetrachloride.pdf": {
+   "bytes": 154528,
+   "sha256": "4506683e8c43d4da53b6761421e465cd5dcc06477a461f78a741a7b4d6cabc4b",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/carbontetrachloride.pdf"
+  },
+  "roc_profile_ceramicfibers.pdf": {
+   "bytes": 130822,
+   "sha256": "643a2ad9bce020ec909db4aee5c73265b16bade8d903483c42ab36867d91d615",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/ceramicfibers.pdf"
+  },
+  "roc_profile_chlorambucil.pdf": {
+   "bytes": 124510,
+   "sha256": "c802f41d8e8d8958afd88a9e652a90cc69b444e6667fa12b2adce208ce4a153f",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chlorambucil.pdf"
+  },
+  "roc_profile_chloramphenicol.pdf": {
+   "bytes": 145887,
+   "sha256": "8349df13cf19bde558bd48c4508a561c2d64c4fe314c1a4d46357c31d836b595",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chloramphenicol.pdf"
+  },
+  "roc_profile_chlorendicacid.pdf": {
+   "bytes": 125485,
+   "sha256": "26b5c03b38a86b35e1412ed5604b0432f57e9130c5a45b6084a958bf63b6b21f",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chlorendicacid.pdf"
+  },
+  "roc_profile_chlorinatedparaffins.pdf": {
+   "bytes": 139119,
+   "sha256": "830e16ce9f27d760441da97320207077b679747d5afd215d823b59f4f95a9423",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chlorinatedparaffins.pdf"
+  },
+  "roc_profile_chloroform.pdf": {
+   "bytes": 163186,
+   "sha256": "42ad4c9490e9db16e037349d5c0b15582c3ff764960e9f716c6fbcaa772495de",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chloroform.pdf"
+  },
+  "roc_profile_chloromethylpropene.pdf": {
+   "bytes": 126529,
+   "sha256": "b38ab493a49c09bc8afacafd84971b6a613352fe2b943c47afb95278e3fc5c8b",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chloromethylpropene.pdf"
+  },
+  "roc_profile_chlorophenylenediamine.pdf": {
+   "bytes": 115312,
+   "sha256": "c1b75171a3288b9f402560c49fda7fac61325ddcaf5f61bd21600fa8e91c7cfb",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chlorophenylenediamine.pdf"
+  },
+  "roc_profile_chloroprene.pdf": {
+   "bytes": 141343,
+   "sha256": "16f697b07422db82e7b207f7205f6f9419b28d4dfef2cba64e8d79e3a5412b06",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chloroprene.pdf"
+  },
+  "roc_profile_chlorotoluidine.pdf": {
+   "bytes": 145514,
+   "sha256": "fde764b80388db844eaf8382a8557f343e2dd858dbaedefa2c799deda1d4d4be",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chlorotoluidine.pdf"
+  },
+  "roc_profile_chromiumhexavalentcompounds.pdf": {
+   "bytes": 178653,
+   "sha256": "bd5fb22c848131aa63b7b58e050cbc1a9a946788dff4a5a5761333046105ae88",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/chromiumhexavalentcompounds.pdf"
+  },
+  "roc_profile_cisplatin.pdf": {
+   "bytes": 134313,
+   "sha256": "a01b6e61e7888feac33fb4eea6e9375be59367f34f38f2a77822884e9eb11307",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/cisplatin.pdf"
+  },
+  "roc_profile_coaltars.pdf": {
+   "bytes": 135642,
+   "sha256": "8ad2b8ec7234a64a4f64b1fb09e0e5ca6a401ab5ebb1f29a1b4757e9c7cf173b",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/coaltars.pdf"
+  },
+  "roc_profile_cobalt.pdf": {
+   "bytes": 417513,
+   "sha256": "6aca17ecbb8b5945d50797394217525e53f980c41bc258153d2dc590d8d5b81a",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/cobalt.pdf"
+  },
+  "roc_profile_cokeovenemissions.pdf": {
+   "bytes": 122180,
+   "sha256": "3183da485818eed505c5cd559e57f10b8f21b1170865793fdd2cba89411b12ce",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/cokeovenemissions.pdf"
+  },
+  "roc_profile_cresidine.pdf": {
+   "bytes": 130451,
+   "sha256": "98fa34442bc5c73a4d38f2a156da96e5ea98108718f8ca73997e8727b7b66d71",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/cresidine.pdf"
+  },
+  "roc_profile_cumene.pdf": {
+   "bytes": 174496,
+   "sha256": "0fb961501739eb916fe05a16ed2e88c3a463008b2a6425f3b248472d8b116af2",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/cumene.pdf"
+  },
+  "roc_profile_cupferron.pdf": {
+   "bytes": 169468,
+   "sha256": "9f9d1fcaafdada79fad79a90752ec22775becf587784c2d8a066aab680a2dd5f",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/cupferron.pdf"
+  },
+  "roc_profile_cyclophosphamide.pdf": {
+   "bytes": 126839,
+   "sha256": "16692d3d80f1822be9717bc12398d740ddea1c75b87953d31d321e596a4c283d",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/cyclophosphamide.pdf"
+  },
+  "roc_profile_cyclosporina.pdf": {
+   "bytes": 131814,
+   "sha256": "33a358bdb83c45c7ed6970637e05f3adf3dd0b6ef0ec3310f2a59d5ed09f47c3",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/cyclosporina.pdf"
+  },
+  "roc_profile_dacarbazine.pdf": {
+   "bytes": 125196,
+   "sha256": "9f293f23149820f98203a72fa7a1a769e2db55e4c7012b70b549b1aa649d0fef",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dacarbazine.pdf"
+  },
+  "roc_profile_danthron.pdf": {
+   "bytes": 124419,
+   "sha256": "1ce670b5a5ddfc209b738a8f97848fbf40b5bfa6f8a2ef3b1ed79ec37541b20e",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/danthron.pdf"
+  },
+  "roc_profile_diaminoanisolesulfate.pdf": {
+   "bytes": 124784,
+   "sha256": "88d29faae09a3e3633b2ef410828055e4e35400fa152452e2f3db00ab00ce8ad",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/diaminoanisolesulfate.pdf"
+  },
+  "roc_profile_diaminotoluene.pdf": {
+   "bytes": 139993,
+   "sha256": "cf2841ca406d9f6474ad4486f4536c828b078f75f3220c509ea4f667fa243c92",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/diaminotoluene.pdf"
+  },
+  "roc_profile_diazoaminobenzene.pdf": {
+   "bytes": 133111,
+   "sha256": "20ceec60fe80ea5358dc5e0cb9f719aa1e9f0cba78603e215ce563f5b1dadffe",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/diazoaminobenzene.pdf"
+  },
+  "roc_profile_dibromochloropropane.pdf": {
+   "bytes": 132170,
+   "sha256": "337730995aa9cddec2871629f647e7c29fe664624a8ce418276b590e7ceb43a7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dibromochloropropane.pdf"
+  },
+  "roc_profile_dibromoethane.pdf": {
+   "bytes": 154578,
+   "sha256": "712cfbb195c1cbbc0ed1ed9ba8496b34482413cb2d7701a4de839acd942f32d7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dibromoethane.pdf"
+  },
+  "roc_profile_dibromopropanol.pdf": {
+   "bytes": 118424,
+   "sha256": "794bdab5b51e5c7f1f3136cc331cc74c299319f5dab2a5ba3151cfe2387cad5e",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dibromopropanol.pdf"
+  },
+  "roc_profile_dichlorobenzene.pdf": {
+   "bytes": 153555,
+   "sha256": "4feb0c8aecdde641dec1a6e9237682b410bea13fd64434c681d8082eef6c1611",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dichlorobenzene.pdf"
+  },
+  "roc_profile_dichlorobenzidine.pdf": {
+   "bytes": 150336,
+   "sha256": "d53d6261442bf092dac5410ea840723c374524c3f313d3555649c4239750d229",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dichlorobenzidine.pdf"
+  },
+  "roc_profile_dichlorodiphenyltrichloroethane.pdf": {
+   "bytes": 158899,
+   "sha256": "bbe1eb3f0f2ab5763fdbcfbc40bdd4c7cc5144bcdb92472a4fdbdf943478144a",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dichlorodiphenyltrichloroethane.pdf"
+  },
+  "roc_profile_dichloroethane.pdf": {
+   "bytes": 149202,
+   "sha256": "3595d56fa8fd8b83ee9de90aca9838e7ff14177fefb2250b9bee28b798416b22",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dichloroethane.pdf"
+  },
+  "roc_profile_dichloromethane.pdf": {
+   "bytes": 151667,
+   "sha256": "dc44cd710a5a21510bd6616f44fe63251cd7a184f896fb3f5d5903110e5ecdb8",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dichloromethane.pdf"
+  },
+  "roc_profile_dichloropropene.pdf": {
+   "bytes": 157167,
+   "sha256": "e9be4b4f7de0cf97fc862f47163de91bd56f5c6589a434452b824af30fc4702a",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dichloropropene.pdf"
+  },
+  "roc_profile_diepoxybutane.pdf": {
+   "bytes": 125405,
+   "sha256": "bd44050cfe11e96fc2ed2989bf9d83f5f55c431e37308c00b26256e41f6b1814",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/diepoxybutane.pdf"
+  },
+  "roc_profile_dieselexhaustparticulates.pdf": {
+   "bytes": 155555,
+   "sha256": "e23b45293e039ef938fbda4ea89db83e3c8ae6fec66cf85f051ab2150712e4fb",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dieselexhaustparticulates.pdf"
+  },
+  "roc_profile_diethylhexylphthalate.pdf": {
+   "bytes": 162856,
+   "sha256": "ab940489d13b75e4d16153cd1076be20b3fec6eeaccc68690e7290a4397242e8",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/diethylhexylphthalate.pdf"
+  },
+  "roc_profile_diethylstilbestrol.pdf": {
+   "bytes": 145361,
+   "sha256": "2849c5f30d15b3c469cd7877ebdd8b77418fefcfc51aa4b27e90ccf1b437f471",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/diethylstilbestrol.pdf"
+  },
+  "roc_profile_diethylsulfate.pdf": {
+   "bytes": 132585,
+   "sha256": "5b4bbb04728fa3b7c744f3c2c35481a1d53f371e59beb3989982c6605c618dd9",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/diethylsulfate.pdf"
+  },
+  "roc_profile_diglycidylresorcinolether.pdf": {
+   "bytes": 118962,
+   "sha256": "c66e6868c7aa18f37f9252f6ae65a6b9d89d1b044aa76359d9db2c4f1c61e8ab",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/diglycidylresorcinolether.pdf"
+  },
+  "roc_profile_dimethoxybenzidineanddyes.pdf": {
+   "bytes": 166609,
+   "sha256": "d2d47140bde7d0ea019994e55f721ec072b003c45369963cce29021ccd4d7abe",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dimethoxybenzidineanddyes.pdf"
+  },
+  "roc_profile_dimethylaminoazobenzene.pdf": {
+   "bytes": 187820,
+   "sha256": "4acc32b1087354a0aa4e857e297f85316e9a6c59e0b09b9b656e622397770c12",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dimethylaminoazobenzene.pdf"
+  },
+  "roc_profile_dimethylbenzidineanddyes.pdf": {
+   "bytes": 162000,
+   "sha256": "0e55cc8daad8a7b8056ca094e86d7773e35c22e5bdebfab002fdc97899f8faf7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dimethylbenzidineanddyes.pdf"
+  },
+  "roc_profile_dimethylcarbamoylchloride.pdf": {
+   "bytes": 123844,
+   "sha256": "c116b6b0aeaefde039300b96eaea6c0159d32350cf5cb7a7c797aae40e7d648b",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dimethylcarbamoylchloride.pdf"
+  },
+  "roc_profile_dimethylhydrazine.pdf": {
+   "bytes": 132346,
+   "sha256": "1074711840955d38eec6422a9c7628ea320f5ecafb74457f67da2de9cea76ca9",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dimethylhydrazine.pdf"
+  },
+  "roc_profile_dimethylsulfate.pdf": {
+   "bytes": 128540,
+   "sha256": "e14e7026bf71f02c493d50d1d31adc36869eee9bb130584a071e5d7047794da5",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dimethylsulfate.pdf"
+  },
+  "roc_profile_dimethylvinylchloride.pdf": {
+   "bytes": 116339,
+   "sha256": "693417c6f736f79ce653ca5e836fa9ac8fca7e9f7be072cf38770e3d58f893b7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dimethylvinylchloride.pdf"
+  },
+  "roc_profile_dioxane.pdf": {
+   "bytes": 157769,
+   "sha256": "622c77fb0222e793d17d97ddb9bafe01b2360b4086e1a49e7b5561190b5627d1",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/dioxane.pdf"
+  },
+  "roc_profile_disperseblue1.pdf": {
+   "bytes": 129730,
+   "sha256": "c0ee8bc1452b43ff58459a4eb65b289f4ac4f739629d854f8a3459931a13483c",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/disperseblue1.pdf"
+  },
+  "roc_profile_epichlorohydrin.pdf": {
+   "bytes": 159802,
+   "sha256": "6f5d16198d95c80f93721c25ba2ecc3c9a4f987b9a5a9a94bd237c31d1986724",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/epichlorohydrin.pdf"
+  },
+  "roc_profile_erionite.pdf": {
+   "bytes": 122512,
+   "sha256": "118bcc8ef309e56450e5c8c437a9c505d96477d3f474fadc129b4a5d54233e84",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/erionite.pdf"
+  },
+  "roc_profile_estrogenssteroidal.pdf": {
+   "bytes": 164948,
+   "sha256": "50a4f919c821a49f82fcdce636b84a8bf47452f08d5265d5b94e4037d123a740",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/estrogenssteroidal.pdf"
+  },
+  "roc_profile_ethyleneoxide.pdf": {
+   "bytes": 129171,
+   "sha256": "b1ed2fe92dd30f4453314194c676c36f04ea47a114f94fc1eba613b961338cd7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/ethyleneoxide.pdf"
+  },
+  "roc_profile_ethylenethiourea.pdf": {
+   "bytes": 153735,
+   "sha256": "bee5ffa36048e03bbcd28c9d3dfca3b2dd2b114e11b7c094e36c16a6cc2bd251",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/ethylenethiourea.pdf"
+  },
+  "roc_profile_ethylmethanesulfonate.pdf": {
+   "bytes": 115022,
+   "sha256": "80b0f78bc815a447344c2f05389c41b20a5b4ea4b6b51640f0089be0f5bf8dc8",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/ethylmethanesulfonate.pdf"
+  },
+  "roc_profile_formaldehyde.pdf": {
+   "bytes": 306026,
+   "sha256": "94d1f111c9ba44d4f76442d35c8998e1f14ba5401b446f2fd4301348c3b6704f",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/formaldehyde.pdf"
+  },
+  "roc_profile_furan.pdf": {
+   "bytes": 155743,
+   "sha256": "b9b7d57fc3ef7bfc5d45f8b4c2d989df6755af7d8adc9b7875daef466d9d729d",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/furan.pdf"
+  },
+  "roc_profile_glasswoolfibers.pdf": {
+   "bytes": 241396,
+   "sha256": "9950f01ecd5d17fe505f6fea86cadd28a859ed6a8205e29fee621014b9fdf896",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/glasswoolfibers.pdf"
+  },
+  "roc_profile_glycidol.pdf": {
+   "bytes": 130125,
+   "sha256": "acdb84099be29f44d4e36064ec5eeb98d0357644a2e50a455f99db918ae4a849",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/glycidol.pdf"
+  },
+  "roc_profile_haloacetic_acids.pdf": {
+   "bytes": 383764,
+   "sha256": "19524b40cb9b880fd828c881fdea993b05f12b82f76d411768e33e4c56f71ae8",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/haloacetic_acids.pdf"
+  },
+  "roc_profile_heterocyclicamines.pdf": {
+   "bytes": 188698,
+   "sha256": "5756d3816201bf2c84879977cd8913c6ea679b0798c4b571c773818a3d7d11cd",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/heterocyclicamines.pdf"
+  },
+  "roc_profile_hexachlorobenzene.pdf": {
+   "bytes": 159275,
+   "sha256": "ef2294ede7bcb3483acd03e7599865a67125cfddf98feabc6f86bb8e663e232a",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/hexachlorobenzene.pdf"
+  },
+  "roc_profile_hexachloroethane.pdf": {
+   "bytes": 148898,
+   "sha256": "350ed429e54ab79c937523e49492dc3748cbf64e3651e5a35401226bef3edb9e",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/hexachloroethane.pdf"
+  },
+  "roc_profile_hexamethylphosphoramide.pdf": {
+   "bytes": 128756,
+   "sha256": "c3bfd9b53360dc7e223bd787815f1243239e5910634bb910e747ad896a6bf3d5",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/hexamethylphosphoramide.pdf"
+  },
+  "roc_profile_hpylori.pdf": {
+   "bytes": 184837,
+   "sha256": "c15975f59fba3e72b1d52d2fb9419a20fbce720c4d2adc885a39f4f83d7c4026",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/hpylori.pdf"
+  },
+  "roc_profile_hydrazine.pdf": {
+   "bytes": 157289,
+   "sha256": "0a5e2ff6d5ec4ee25d2f6350c319d2037fc627729cbde1cd55b653b33859d7c2",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/hydrazine.pdf"
+  },
+  "roc_profile_hydrazobenzene.pdf": {
+   "bytes": 130786,
+   "sha256": "8cfef9e084f063d64c2911c1cbd3d39845c8f815b4d1547ab39471353f799873",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/hydrazobenzene.pdf"
+  },
+  "roc_profile_ionizingradiation.pdf": {
+   "bytes": 252549,
+   "sha256": "3f5bdd8f54a85900d777ba1ff1af344d9814aa4b9c722904d62cd13433147b82",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/ionizingradiation.pdf"
+  },
+  "roc_profile_irondextrancomplex.pdf": {
+   "bytes": 122058,
+   "sha256": "45f6bc09a0841306059b2299e3fc197ebc3d80c6ef381686f924fc1c5055e0da",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/irondextrancomplex.pdf"
+  },
+  "roc_profile_isoprene.pdf": {
+   "bytes": 162293,
+   "sha256": "a831c8f217a609177ac1f479c22c23eda2146cafd776c9639194cd88b0d40045",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/isoprene.pdf"
+  },
+  "roc_profile_kepone.pdf": {
+   "bytes": 132846,
+   "sha256": "91acf02b7bcd057dae73a7dce4f5e3bbf01d8403fdbf116e3ebd86d1ef15a030",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/kepone.pdf"
+  },
+  "roc_profile_lead.pdf": {
+   "bytes": 195401,
+   "sha256": "d8a006c08a67bcae23cbd7fe00dd2afdf837be9930ba432ed22c7148a360615c",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/lead.pdf"
+  },
+  "roc_profile_lindane.pdf": {
+   "bytes": 158961,
+   "sha256": "8c622dd90e20ea35de1d74290734bd4f8b3f7467ba35ef0c87e2ac55488712ae",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/lindane.pdf"
+  },
+  "roc_profile_melphalan.pdf": {
+   "bytes": 127315,
+   "sha256": "c85e5ccd0ff7f3a50093d7e10b3a8ed7266d96026b3b9819778af3338ed4c361",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/melphalan.pdf"
+  },
+  "roc_profile_methoxsalenwithuva.pdf": {
+   "bytes": 134519,
+   "sha256": "da8edf5a5e0b527965d26422a76f7b812a44490303d46866ae845cb5984bd726",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/methoxsalenwithuva.pdf"
+  },
+  "roc_profile_methylaziridine.pdf": {
+   "bytes": 191963,
+   "sha256": "35aa904ddbadfd31678e712877b7d7e9b88084dc41b81b6a1ba515f4731a69e7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/methylaziridine.pdf"
+  },
+  "roc_profile_methylenebis_chloroaniline.pdf": {
+   "bytes": 146655,
+   "sha256": "64a9536c8afa130cebf605adbf96b079d34297a701ebf098f971aa02bec02922",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/methylenebis_chloroaniline.pdf"
+  },
+  "roc_profile_methylenebis_dimethyl_benzenamine.pdf": {
+   "bytes": 129069,
+   "sha256": "8083633d52209f07fd2f8a6cb7f1ce2e4a38bf50b4952e94b6e149a8a214f1a1",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/methylenebis_dimethyl_benzenamine.pdf"
+  },
+  "roc_profile_methylenedianiline.pdf": {
+   "bytes": 144761,
+   "sha256": "2e5bbfa33c275f9188cb75f78393da5a7e37473d7401984444eee7a59ed096c6",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/methylenedianiline.pdf"
+  },
+  "roc_profile_methyleugenol.pdf": {
+   "bytes": 138559,
+   "sha256": "fa44233af6d93f805af03f4d301ce9e4190d1681039b4035614c7dcef75fb21b",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/methyleugenol.pdf"
+  },
+  "roc_profile_methylmethanesulfonate.pdf": {
+   "bytes": 114261,
+   "sha256": "a15f06ff35cfbbe88f4616b3b81fcb04c39c3efedb070b88d4668c09602db2b7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/methylmethanesulfonate.pdf"
+  },
+  "roc_profile_metronidazole.pdf": {
+   "bytes": 131831,
+   "sha256": "92e7c8bd33758061840f4a4683e3200b16c47c271e8b727c96e0e4c1b42e7118",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/metronidazole.pdf"
+  },
+  "roc_profile_michlersketone.pdf": {
+   "bytes": 122677,
+   "sha256": "0813085d0ef353d5b49666bf37246ca188eb9d399d4e1feb76a48f5497ccf4ad",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/michlersketone.pdf"
+  },
+  "roc_profile_mineraloils.pdf": {
+   "bytes": 127448,
+   "sha256": "df3c4c748147ee4973872ca28f5254d914c3f38193c3d391a1583af1b1719eff",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/mineraloils.pdf"
+  },
+  "roc_profile_mirex.pdf": {
+   "bytes": 141638,
+   "sha256": "e1eec1ce5fe6b93ab3d53ceedec7346a153c5fbff41ea8d4737ec9e451d77655",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/mirex.pdf"
+  },
+  "roc_profile_mustardgas.pdf": {
+   "bytes": 124913,
+   "sha256": "27f2b16a8d0b41b3465aceaa7da64d8ac52a19c589528c3a56576c8625d6c312",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/mustardgas.pdf"
+  },
+  "roc_profile_naphthalene.pdf": {
+   "bytes": 151511,
+   "sha256": "c8a294331c7a398b48291ba6cb93e1036fb9b2edca64a968052039c7ab3bb60d",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/naphthalene.pdf"
+  },
+  "roc_profile_naphthylamine.pdf": {
+   "bytes": 133992,
+   "sha256": "94b44040c5703aac64b61ee6a9487120300d6152f2c2866621ad66771537e300",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/naphthylamine.pdf"
+  },
+  "roc_profile_nickel.pdf": {
+   "bytes": 174718,
+   "sha256": "bbd42bb3f734e9ea45726e95ce9ea808c95aa074db5e1a353ed68e891c8bc857",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nickel.pdf"
+  },
+  "roc_profile_nitrilotriaceticacid.pdf": {
+   "bytes": 138835,
+   "sha256": "17b1acd1297eb1d5be4225cce7947e25d0fa8d8584b6171aeac63694153c14d9",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitrilotriaceticacid.pdf"
+  },
+  "roc_profile_nitroanisole.pdf": {
+   "bytes": 127339,
+   "sha256": "bede79fa5b64da5030c515bda66142b0f8afe44343e97128b57f0231d24a6bc4",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitroanisole.pdf"
+  },
+  "roc_profile_nitroarenes.pdf": {
+   "bytes": 237261,
+   "sha256": "de6b0e3878a6934854ff9c1a04ec66c0ef76a40d39d43a298e41149ddbd62ee3",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitroarenes.pdf"
+  },
+  "roc_profile_nitrobenzene.pdf": {
+   "bytes": 136853,
+   "sha256": "2219fba6f34148b8ec038dee83e0924d27c4d513f8b1659285083c2ea77b59c8",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitrobenzene.pdf"
+  },
+  "roc_profile_nitrofen.pdf": {
+   "bytes": 128262,
+   "sha256": "8f1618a6b7d348217d9ddec1e6fea5b7a1bb141ad6cbae81506dc54bd01b494a",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitrofen.pdf"
+  },
+  "roc_profile_nitrogenmustardhydrochloride.pdf": {
+   "bytes": 131838,
+   "sha256": "e0c2245e098456395badacbad7d9a795eaeeafe22a704384f95cfe0016bf4af2",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitrogenmustardhydrochloride.pdf"
+  },
+  "roc_profile_nitromethane.pdf": {
+   "bytes": 140285,
+   "sha256": "fd70b12643db3e71bdb09df4eae116740a0f776ce5a41260b4137e301297bbf7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitromethane.pdf"
+  },
+  "roc_profile_nitropropane.pdf": {
+   "bytes": 136276,
+   "sha256": "7f64455354b084a74cf8d468496501641474658303efdac2a970e72a43727a66",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitropropane.pdf"
+  },
+  "roc_profile_nitrosamines.pdf": {
+   "bytes": 376244,
+   "sha256": "ddb9bdc45e8e1cfb43153165b8945553d3d6c0bb2df128ce92c4e4e322287046",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitrosamines.pdf"
+  },
+  "roc_profile_nitrosoureachemotherapeuticagents.pdf": {
+   "bytes": 220254,
+   "sha256": "cc21848dfa1f9affc71bbce3c861cbd1cf70eceee00aae5d2ada5d81c87bbc3f",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitrosoureachemotherapeuticagents.pdf"
+  },
+  "roc_profile_nitrotoluene.pdf": {
+   "bytes": 166103,
+   "sha256": "54322af68de23839afe66ddbae0fd938becfa320e6d903ec2cddec75ac0e49a6",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/nitrotoluene.pdf"
+  },
+  "roc_profile_norethisterone.pdf": {
+   "bytes": 126663,
+   "sha256": "e5615ee963db959f7c1b92d0f3e05cf6df184c56d3eb19883595f481f2769086",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/norethisterone.pdf"
+  },
+  "roc_profile_ochratoxina.pdf": {
+   "bytes": 147355,
+   "sha256": "f204d4bb12fd073162f7b5b51602fe07e55e7cc309d298727854d3ebf4044b8c",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/ochratoxina.pdf"
+  },
+  "roc_profile_oxydianiline.pdf": {
+   "bytes": 129379,
+   "sha256": "316ee6fcbfb3725ea9e268b58976e3c23b57113be2dff0f07171bd0bb2dca061",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/oxydianiline.pdf"
+  },
+  "roc_profile_oxymetholone.pdf": {
+   "bytes": 139878,
+   "sha256": "4a8eda1f48bc902658d5824428e82a3c3a8cc8d1c24a605df01999912e77e87a",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/oxymetholone.pdf"
+  },
+  "roc_profile_pentachlorophenol.pdf": {
+   "bytes": 225408,
+   "sha256": "6fb2a7149d27938e72812877627cedf0169238fd9474d2b37a0744fc29115101",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/pentachlorophenol.pdf"
+  },
+  "roc_profile_phenacetinandanalgesicmixtures.pdf": {
+   "bytes": 132778,
+   "sha256": "5fa03a80569ed0b8f97813448c231c9f5c1731c917346513349431cf5b14bc06",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/phenacetinandanalgesicmixtures.pdf"
+  },
+  "roc_profile_phenazopyridinehydrochloride.pdf": {
+   "bytes": 120746,
+   "sha256": "02f688c255a45c0141418d2b5a5931cc1d8b26a56613f9d293c12690a7191be9",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/phenazopyridinehydrochloride.pdf"
+  },
+  "roc_profile_phenolphthalein.pdf": {
+   "bytes": 148745,
+   "sha256": "76b546b634278137205d231e55247a82f689f8449b6f29c9844288f152678bf0",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/phenolphthalein.pdf"
+  },
+  "roc_profile_phenoxybenzaminehydrochloride.pdf": {
+   "bytes": 122666,
+   "sha256": "9907728e4b82ed1dabadf8351bf107e33bf85f7bbe31cb7c06bab92ae45c6fbd",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/phenoxybenzaminehydrochloride.pdf"
+  },
+  "roc_profile_phenytoin.pdf": {
+   "bytes": 142387,
+   "sha256": "255c4f8ff980aafeb6dea57663f63fca1b7ae84f5133149ada0d9d899320d814",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/phenytoin.pdf"
+  },
+  "roc_profile_polybrominatedbiphenyls.pdf": {
+   "bytes": 143462,
+   "sha256": "f9af7b2995a68ccc11818ef43a668b90200e2a3cbb425dd187b38fcf1c2d6b67",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/polybrominatedbiphenyls.pdf"
+  },
+  "roc_profile_polychlorinatedbiphenyls.pdf": {
+   "bytes": 180930,
+   "sha256": "83b86620765037bc804861c2460a72b39e8be40862592ba652ccaacb13e889e4",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/polychlorinatedbiphenyls.pdf"
+  },
+  "roc_profile_polycyclicaromatichydrocarbons.pdf": {
+   "bytes": 382372,
+   "sha256": "93ba10800d417f1778a49097ac330c6028741db1c36177de2b02747acbd6e417",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/polycyclicaromatichydrocarbons.pdf"
+  },
+  "roc_profile_procarbazine.pdf": {
+   "bytes": 131463,
+   "sha256": "099ce994a016fcb0b30d56d76a1bbcb3a2562e21a00a2c764854292e882d05f2",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/procarbazine.pdf"
+  },
+  "roc_profile_progesterone.pdf": {
+   "bytes": 141946,
+   "sha256": "d1a7fdde598de90699651d9258f34fbbd18ca9376958be5ba523e4293d4d6dc8",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/progesterone.pdf"
+  },
+  "roc_profile_propanesultone.pdf": {
+   "bytes": 128305,
+   "sha256": "c832ea3667986a3bcdc4bdd6641f27e9f0d357532dbd2ef275c290ac436f4528",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/propanesultone.pdf"
+  },
+  "roc_profile_propiolactone.pdf": {
+   "bytes": 134774,
+   "sha256": "ffa88aac42b6ece7c65bc1466a44af0df54dbdbffff941e2c3b5a0e37b11694f",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/propiolactone.pdf"
+  },
+  "roc_profile_propyleneoxide.pdf": {
+   "bytes": 138041,
+   "sha256": "b26b4fa518e5ae320ac36fd20bdb7783094d2159af34b9a55b895b6190838405",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/propyleneoxide.pdf"
+  },
+  "roc_profile_propylthiouracil.pdf": {
+   "bytes": 129156,
+   "sha256": "936d350551ac3b10b0ef0a1fbf09339ed356f565883536b183bf72781ff36757",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/propylthiouracil.pdf"
+  },
+  "roc_profile_reserpine.pdf": {
+   "bytes": 134768,
+   "sha256": "285a6fda212e1ccf72f68163455c8a8bdefe677ffd9515a325e6cea7aa4bce78",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/reserpine.pdf"
+  },
+  "roc_profile_riddelliine.pdf": {
+   "bytes": 154162,
+   "sha256": "784df5556d2dfc097e056c54a34a57f387d1e8d560cbf331053ac44b19fefb5c",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/riddelliine.pdf"
+  },
+  "roc_profile_safrole.pdf": {
+   "bytes": 133891,
+   "sha256": "c3633e5d5273e422eabd34161520f8b7bf6b9728842081cd0e73475e14286cb5",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/safrole.pdf"
+  },
+  "roc_profile_seleniumsulfide.pdf": {
+   "bytes": 135890,
+   "sha256": "f77eb55425a8aae1a19833909096687f314bfbbf739da4b5e1d97cf56b1baa44",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/seleniumsulfide.pdf"
+  },
+  "roc_profile_silica.pdf": {
+   "bytes": 139654,
+   "sha256": "e6796be3effdb85128c754624b40be07b2fd3047782e23fca88e8adb8d41c428",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/silica.pdf"
+  },
+  "roc_profile_soots.pdf": {
+   "bytes": 115835,
+   "sha256": "5de34c04f2c3fe2017b010d0e50c7b378072caeafd540accb2a231d09dc2d7e1",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/soots.pdf"
+  },
+  "roc_profile_stronginorganicacidmists.pdf": {
+   "bytes": 153911,
+   "sha256": "32daa4431952e20bc15f1d59412da07df55c35683715d90407161dfb8aba33ef",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/stronginorganicacidmists.pdf"
+  },
+  "roc_profile_styrene.pdf": {
+   "bytes": 258342,
+   "sha256": "915e606b9af5c3380b2a6d92bd8d549dc0a4f9f513033313bc61292a1815632a",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/styrene.pdf"
+  },
+  "roc_profile_styreneoxide.pdf": {
+   "bytes": 148095,
+   "sha256": "460d7c65b5ac784b97cb3574e9007c2e51ded9b9c7f6d790c571ab461c0ff5d5",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/styreneoxide.pdf"
+  },
+  "roc_profile_sulfallate.pdf": {
+   "bytes": 117809,
+   "sha256": "b6eb625a9a75cdf38e08b2da1839c8ae3b2dd6623b552a784a49c510aaddb363",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/sulfallate.pdf"
+  },
+  "roc_profile_tamoxifen.pdf": {
+   "bytes": 153147,
+   "sha256": "8bc2d3c3326f257767c6eb5f61b7fc2eeb6e9ca4c97143e4763f27ae1b4fd4ef",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/tamoxifen.pdf"
+  },
+  "roc_profile_tetrachlorodibenzodioxin.pdf": {
+   "bytes": 158495,
+   "sha256": "5713621e5c12263bff1574177a1dc319ea280e3950f1c3c6544ece444e847fc6",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/tetrachlorodibenzodioxin.pdf"
+  },
+  "roc_profile_tetrachloroethylene.pdf": {
+   "bytes": 155076,
+   "sha256": "6961c1f6f7060a2806f4e12d1db686e1ed4ee55b03e0d6c1e8fbb43fa396a0d7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/tetrachloroethylene.pdf"
+  },
+  "roc_profile_tetrafluoroethylene.pdf": {
+   "bytes": 135953,
+   "sha256": "5cfaeaa9566025eb2d230e83cb91628ed9e77ebf43c244859449056ba9a23cfa",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/tetrafluoroethylene.pdf"
+  },
+  "roc_profile_tetranitromethane.pdf": {
+   "bytes": 128826,
+   "sha256": "82d34e317fd0afd6ce9a5132bcca91ae1e0831a40e9321419bf42feada358f5c",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/tetranitromethane.pdf"
+  },
+  "roc_profile_thioacetamide.pdf": {
+   "bytes": 127421,
+   "sha256": "b3f92033c8aad28a83b8b95b804c85a053d9c91c27aefa294707d9c7bdb7ba77",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/thioacetamide.pdf"
+  },
+  "roc_profile_thiodianiline.pdf": {
+   "bytes": 132991,
+   "sha256": "0ce55dda81aaeb55bb13fdd361589b5fac9d0bc9844d6424f27243f676fd2ee1",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/thiodianiline.pdf"
+  },
+  "roc_profile_thiotepa.pdf": {
+   "bytes": 130171,
+   "sha256": "9035dad7bf8a18595c14ac08506c01019e0b7be345cd42b06a774b8758d72e45",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/thiotepa.pdf"
+  },
+  "roc_profile_thiourea.pdf": {
+   "bytes": 129873,
+   "sha256": "0b50ecac4c6352e6120d3433021e38d75c3dccfe0dcf49f7484c10a20be61f81",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/thiourea.pdf"
+  },
+  "roc_profile_tobaccorelatedexposures.pdf": {
+   "bytes": 122564,
+   "sha256": "6008d189b52c5562948ec56294e661878ff39c6992b0761cf8676aa1932d472e",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/tobaccorelatedexposures.pdf"
+  },
+  "roc_profile_toluenediisocyanates.pdf": {
+   "bytes": 160486,
+   "sha256": "095f2332730019f368030b0421e12aac8d97fc12fc65bdb97a2d7ae2cb85f3a6",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/toluenediisocyanates.pdf"
+  },
+  "roc_profile_toluidine.pdf": {
+   "bytes": 197059,
+   "sha256": "bd6763ac6d8785e7d6889afd8c5d54f9d70e1b9b8482469d375f51050172148c",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/toluidine.pdf"
+  },
+  "roc_profile_toxaphene.pdf": {
+   "bytes": 153213,
+   "sha256": "b17a779f8f0b32440fe31df40eb4de824d076fc5fb8a24c7e714b60f66a555b2",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/toxaphene.pdf"
+  },
+  "roc_profile_trichloroethylene.pdf": {
+   "bytes": 243228,
+   "sha256": "b5160ab3dc9afbe84ded9f4a78b454346ec6ed67dea017ca49bcea87c3234961",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/trichloroethylene.pdf"
+  },
+  "roc_profile_trichlorophenol.pdf": {
+   "bytes": 144073,
+   "sha256": "fa7636cc5c61ee85ea1bf896b04184bbb7590e4bd6b30659e727572bfcaf2b3a",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/trichlorophenol.pdf"
+  },
+  "roc_profile_trichloropropane.pdf": {
+   "bytes": 145513,
+   "sha256": "d403e4d523cde336c0727de1612712cb667b56900f475f2926ea240409aeca4d",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/trichloropropane.pdf"
+  },
+  "roc_profile_tris_dibromopropyl_phosphate.pdf": {
+   "bytes": 135643,
+   "sha256": "53a2acd497b0ba33cf8da52ce39cb7ae8f8f401a3afa060d390bcc555b978d39",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/tris_dibromopropyl_phosphate.pdf"
+  },
+  "roc_profile_ultravioletradiationrelatedexposures.pdf": {
+   "bytes": 173297,
+   "sha256": "6b8dfd2e661d20a48030b11ad993a677f95b453eb5a59e02c9a34e31f2575cd2",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/ultravioletradiationrelatedexposures.pdf"
+  },
+  "roc_profile_urethane.pdf": {
+   "bytes": 144668,
+   "sha256": "ef010552f88c834940bb4bcbf79a1d12afb977f415b875a2c2cc44f03d5e5ae7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/urethane.pdf"
+  },
+  "roc_profile_vinylcyclohexenediepoxide.pdf": {
+   "bytes": 130915,
+   "sha256": "f82fd1e48093e693f6d388ce49e343d74293a4d1f24cfef1beeed94559e81faf",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/vinylcyclohexenediepoxide.pdf"
+  },
+  "roc_profile_vinylhalides.pdf": {
+   "bytes": 204738,
+   "sha256": "2b5617c42485dfab38b3918a10f7a6e62e3ff5c79c0a5dd7c0c5c3d2e9cfb6f2",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/vinylhalides.pdf"
+  },
+  "roc_profile_viruses.pdf": {
+   "bytes": 625444,
+   "sha256": "4cc886a9355d82758f2147be4552f94796f2454f688255aeaf3bbe19677fe321",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/viruses.pdf"
+  },
+  "roc_profile_wooddust.pdf": {
+   "bytes": 321477,
+   "sha256": "60dd5606c3c0db338b57145d82ab6f2024230d660042f52b5901e58c60ba33f7",
+   "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/wooddust.pdf"
+  },
+  "terms_epa.html": {
+   "bytes": 62565,
+   "sha256": "b4a5a991d63853beb415ca1987c84cd369fbec588f55a9b196c032d79e021234",
+   "url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers"
+  },
+  "terms_nih.html": {
+   "bytes": 91229,
+   "sha256": "ff7f433be30149a5d2766ee2ed798e2bd4eb9ab7c8b161988e1b2a60d59c8175",
+   "url": "https://www.nih.gov/web-policies-notices"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "cas_number": "107-13-1",
+   "iris_name": "Acrylonitrile",
+   "iris_tumor_site": "Gastrointestinal Nervous Respiratory",
+   "roc_profile": "acrylonitrile",
+   "roc_title": "Acrylonitrile"
+  },
+  {
+   "cas_number": "55-18-5",
+   "iris_name": "N-Nitrosodiethylamine",
+   "iris_tumor_site": "Hepatic",
+   "roc_profile": "nitrosamines",
+   "roc_title": "N-Nitrosamines: 15 Listings"
+  },
+  {
+   "cas_number": "50-00-0",
+   "iris_name": "Formaldehyde",
+   "iris_tumor_site": "Hematologic Respiratory",
+   "roc_profile": "formaldehyde",
+   "roc_title": "Formaldehyde"
+  },
+  {
+   "cas_number": "98-82-8",
+   "iris_name": "Cumene",
+   "iris_tumor_site": "None",
+   "roc_profile": "cumene",
+   "roc_title": "Cumene"
+  },
+  {
+   "cas_number": "1332-21-4",
+   "iris_name": "Asbestos",
+   "iris_tumor_site": "Respiratory",
+   "roc_profile": "asbestos",
+   "roc_title": "Asbestos"
+  },
+  {
+   "cas_number": "12035-72-2",
+   "iris_name": "Nickel subsulfide",
+   "iris_tumor_site": "Respiratory",
+   "roc_profile": "nickel",
+   "roc_title": "Nickel Compounds and Metallic Nickel"
+  },
+  {
+   "cas_number": "79-43-6",
+   "iris_name": "Dichloroacetic acid",
+   "iris_tumor_site": "Hepatic",
+   "roc_profile": "haloacetic_acids",
+   "roc_title": "Haloacetic Acids Found as Water"
+  },
+  {
+   "cas_number": "96-18-4",
+   "iris_name": "1,2,3-Trichloropropane",
+   "iris_tumor_site": "Gastrointestinal Hepatic Ocular Reproductive",
+   "roc_profile": "trichloropropane",
+   "roc_title": "1,2,3-Trichloropropane"
+  },
+  {
+   "cas_number": "106-46-7",
+   "iris_name": "1,4-Dichlorobenzene",
+   "iris_tumor_site": "None",
+   "roc_profile": "dichlorobenzene",
+   "roc_title": "1,4-Dichlorobenzene"
+  },
+  {
+   "cas_number": "1309-64-4",
+   "iris_name": "Antimony trioxide",
+   "iris_tumor_site": "None",
+   "roc_profile": "antimony",
+   "roc_title": "Antimony Trioxide"
+  },
+  {
+   "cas_number": "75-27-4",
+   "iris_name": "Bromodichloromethane",
+   "iris_tumor_site": "Urinary",
+   "roc_profile": "bromodichloromethane",
+   "roc_title": "Bromodichloromethane"
+  },
+  {
+   "cas_number": "193-39-5",
+   "iris_name": "Indeno[1,2,3-cd]pyrene",
+   "iris_tumor_site": "None",
+   "roc_profile": "polycyclicaromatichydrocarbons",
+   "roc_title": "Polycyclic Aromatic Hydrocarbons:"
+  },
+  {
+   "cas_number": "126-99-8",
+   "iris_name": "Chloroprene",
+   "iris_tumor_site": "Dermal Gastrointestinal Hepatic Ocular Reproductive Respiratory",
+   "roc_profile": "chloroprene",
+   "roc_title": "Chloroprene"
+  },
+  {
+   "cas_number": "71-43-2",
+   "iris_name": "Benzene",
+   "iris_tumor_site": "Hematologic",
+   "roc_profile": "benzene",
+   "roc_title": "Benzene"
+  },
+  {
+   "cas_number": "64-67-5",
+   "iris_name": "Diethyl sulfate",
+   "iris_tumor_site": "None",
+   "roc_profile": "diethylsulfate",
+   "roc_title": "Diethyl Sulfate"
+  },
+  {
+   "cas_number": "2385-85-5",
+   "iris_name": "Mirex",
+   "iris_tumor_site": "None",
+   "roc_profile": "mirex",
+   "roc_title": "Mirex"
+  },
+  {
+   "cas_number": "75-25-2",
+   "iris_name": "Bromoform",
+   "iris_tumor_site": "Gastrointestinal",
+   "roc_profile": "bromopropane",
+   "roc_title": "1-Bromopropane"
+  },
+  {
+   "cas_number": "593-60-2",
+   "iris_name": "Vinyl bromide",
+   "iris_tumor_site": "None",
+   "roc_profile": "vinylhalides",
+   "roc_title": "Vinyl Halides (Selected)"
+  },
+  {
+   "cas_number": "8001-35-2",
+   "iris_name": "Toxaphene",
+   "iris_tumor_site": "Hepatic",
+   "roc_profile": "toxaphene",
+   "roc_title": "Toxaphene"
+  },
+  {
+   "cas_number": "75-07-0",
+   "iris_name": "Acetaldehyde",
+   "iris_tumor_site": "Respiratory",
+   "roc_profile": "acetaldehyde",
+   "roc_title": "Acetaldehyde"
+  }
+ ],
+ "iarc": {
+  "list_page_bytes": 39150,
+  "note": "the page loads its table from a script; no data file was read",
+  "table_rows_in_the_page": 0
+ },
+ "iris": {
+  "archived": 80,
+  "cas_values_not_a_cas_number": [
+   [
+    "Various",
+    7
+   ],
+   [
+    "None",
+    5
+   ]
+  ],
+  "distinct_cas_numbers": 560,
+  "newest_revision": "20240819",
+  "rows": 572,
+  "with_a_cas_number": 560,
+  "with_a_tumor_site": 97,
+  "with_an_inhalation_reference_concentration": 90,
+  "with_an_oral_reference_dose": 370
+ },
+ "join_cas_number": {
+  "distinct_found_in_iris": 80,
+  "distinct_roc_cas_numbers": 230,
+  "found_in_iris": 81,
+  "iris_cas_numbers_not_in_any_roc_profile": 480,
+  "matched_iris_rows_with_a_tumor_site": 51,
+  "roc_cas_citations": 234,
+  "roc_profiles_with_at_least_one_iris_match": 69
+ },
+ "prop65": {
+  "body_bytes": 212,
+  "body_is_a_bot_challenge": true,
+  "list_page_http_status": 200
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 193,
+  "made_this_run": 4,
+  "source_bodies": 194
+ },
+ "roc_listed_substances_pdf": {
+  "characters": 10479,
+  "cross_reference_lines": 86,
+  "lines_under_known": 41,
+  "lines_under_reasonably_anticipated": 144
+ },
+ "roc_profiles": {
+  "characters": 3837878,
+  "distinct_cas_numbers": 230,
+  "failed": [],
+  "heading_says_known": 40,
+  "heading_says_reasonably_anticipated": 132,
+  "median_characters": 13574,
+  "profile_links_on_the_page": 187,
+  "profiles_read": 187,
+  "stating_a_cas_number_anywhere": 166,
+  "stating_a_cas_number_in_the_heading": 154,
+  "with_every_standard_section": 183,
+  "with_first_listed_year": 170
+ },
+ "run_date": "2026-11-29",
+ "terms": {
+  "epa": {
+   "bytes": 62565,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Commercial use of the documents available from the EPA websites may be protected under the U.S.",
+    "Individual documents on the EPA website may have different copyright conditions, and that will be noted in those documents.",
+    "Unless otherwise specified, geospatial data produced by the EPA is by default in the public domain and is not subject to domestic copyright protection under 17 U.S.C.",
+    "Permission to reproduce copyrighted items not produced by the EPA must be secured from the copyright owner.",
+    "(Note that non-commercial links that are relevant to the topic or another comment are acceptable.) Copyrighted and other proprietary material should not be posted or shared in any form on EPA social media accounts unless permission to do so is clearly indicated."
+   ],
+   "quotes": {},
+   "url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers"
+  },
+  "iarc": {
+   "error": "TimeoutError",
+   "url": "https://www.iarc.who.int/terms-of-use/"
+  },
+  "nih": {
+   "bytes": 91229,
+   "http_status": 200,
+   "keyword_sentences": [
+    "You do not need to register with Flickr to view the images onNIH Flickr sites, because all NIH images posted on Flickr are visible in the public domain."
+   ],
+   "quotes": {},
+   "url": "https://www.nih.gov/web-policies-notices"
+  },
+  "ntp": {
+   "http_status": 404,
+   "url": "https://ntp.niehs.nih.gov/about/policies"
+  }
+ }
+}

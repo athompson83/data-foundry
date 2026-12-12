@@ -1,0 +1,8 @@
+{
+ "run_date": "2026-12-05",
+ "method": "Seeded (20261205) random samples of 20 matched pairs per join, written by fishstock_measure.py to fishstock_handcheck_pairs.json and read by the scout. A pair is correct when both records describe the same assessed stock (same species and the same management area, allowing different area wording) and the cited assessment year exists on the other side.",
+ "ram_ices_assessment_key": {"checked": 20, "correct": 20,
+  "notes": "All 20 name the same species and area, and the SAG stock label and year equal the ones RAM cites (e.g. 'Haddock North-East Arctic' / had.27.1-2 2020 'Haddock in subareas 1 and 2 (Northeast Arctic)'; 'Horse mackerel Portugese Waters -East' / hom.27.9a 'Division 9.a (Atlantic Iberian waters)'; 'Thornback skate ICES 3a-4-7d' / rjc.27.3a47d 'Thornback ray'). Four of the 20 cite pre-2017 ICES labels (her-3a22, her-47d3, cod-347d, dgs-nea), which SAG still serves under the same assessment key."},
+ "ram_stocksmart_sis_name": {"checked": 20, "correct": 20,
+  "notes": "All 20 are the same stock. RAM's stocklong differs in wording in 4 (RAM 'Tanner crab Bering Sea and Aleutian Islands' / Stock SMART 'Southern Tanner crab - Bering Sea'; 'Northern rockfish Gulf of Alaska' / 'Western / Central Gulf of Alaska'; 'Atlantic cod NAFO 5Zjm' (TRAC) / 'Atlantic cod - Eastern Georges Bank'; 'Herring Northwestern Atlantic Coast' / 'Atlantic herring - Northwestern Atlantic Coast'), but the cited SIS name equals the Stock SMART entity name exactly and the cited assessment year is present in Stock SMART in all 20. The key is a name, so it stays a review candidate."}
+}

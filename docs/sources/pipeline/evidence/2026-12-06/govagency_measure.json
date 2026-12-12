@@ -1,0 +1,2986 @@
+{
+ "federal_register": {
+  "agencies": 473,
+  "description_chars": 394994,
+  "description_names_establishing_act": 191,
+  "distinct_slugs": 473,
+  "top_level": 247,
+  "with_agency_url": 267,
+  "with_children": 24,
+  "with_description": 464,
+  "with_parent": 226,
+  "with_short_name": 420
+ },
+ "fetched": {
+  "fr_agencies.json": {
+   "bytes": 695544,
+   "sha256": "d241f9eac9a5645809809324ade55270c11dc6d79c151609ca355c86e4d8cfda",
+   "url": "https://www.federalregister.gov/api/v1/agencies"
+  },
+  "govman_2025.xml": {
+   "bytes": 8138096,
+   "sha256": "c1e5b58cce0a018b4995f900584605d07e473079a37d5a665a3a8ebb5d643138",
+   "url": "https://www.govinfo.gov/content/pkg/GOVMAN-2025-12-31/xml/GOVMAN-2025-12-31.xml"
+  },
+  "terms_fr_request_access.html": {
+   "bytes": 10596,
+   "sha256": "153934425af48820be8f44e8dd814dd1daef0d63b977478f96af8f86fdde6192",
+   "url": "https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register"
+  },
+  "terms_govinfo_policies.html": {
+   "bytes": 64169,
+   "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "terms_usagov_copyright.html": {
+   "bytes": 40560,
+   "sha256": "450ce10fdf3ed29662e509be3bce0bc0c6888a5f03c28f64f73e7b0738c068ac",
+   "url": "https://www.usa.gov/government-copyright"
+  },
+  "terms_usas_readme.md": {
+   "bytes": 15613,
+   "sha256": "0d70e05f54554902bd9004e90c5f928b1bd08553d4e3cc81f3af1148c2f00345",
+   "url": "https://raw.githubusercontent.com/fedspendingtransparency/usaspending-api/master/README.md"
+  },
+  "terms_wikidata_copyright.html": {
+   "bytes": 103723,
+   "sha256": "bce216e24d5d70ad3b4b405d7a5a1843bb4129d4ec8a1f5a6f7dedb6f4c0e9c1",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  },
+  "usagov_index_a.html": {
+   "bytes": 99068,
+   "sha256": "bbc82d6a2a18734e8ff54793bdaf2083d131c3c899544fc5229d30e4f0b4231e",
+   "url": "https://www.usa.gov/agency-index"
+  },
+  "usagov_index_b.html": {
+   "bytes": 77334,
+   "sha256": "74e6c34b18310d2e44e09b106a10f1c5167f49e5fe0187af6c142c8dc184bd91",
+   "url": "https://www.usa.gov/agency-index/b"
+  },
+  "usagov_index_c.html": {
+   "bytes": 129902,
+   "sha256": "2b5a5f0557676db615c6597b4d8a171bf6596a1449f1f5b863f52f17587ab99c",
+   "url": "https://www.usa.gov/agency-index/c"
+  },
+  "usagov_index_d.html": {
+   "bytes": 103963,
+   "sha256": "6ae6ebdec19614fb1222284dad4c6a91f8e599dc323c53a7ef7dd198031c7c7b",
+   "url": "https://www.usa.gov/agency-index/d"
+  },
+  "usagov_index_e.html": {
+   "bytes": 70238,
+   "sha256": "99ef2407ba60511fd3a9eb8ab2843d219b1ebac4d18f52106847152e43c82f98",
+   "url": "https://www.usa.gov/agency-index/e"
+  },
+  "usagov_index_f.html": {
+   "bytes": 125905,
+   "sha256": "d6f5289c2a9ca3bd37744995517134070d05aa80e55aaa094824b7623451da6e",
+   "url": "https://www.usa.gov/agency-index/f"
+  },
+  "usagov_index_g.html": {
+   "bytes": 50576,
+   "sha256": "49347eeb27ce68425e88b5b5738703abbafd054d7f5c20f6fb2d752e47520c97",
+   "url": "https://www.usa.gov/agency-index/g"
+  },
+  "usagov_index_h.html": {
+   "bytes": 60973,
+   "sha256": "8e39047d057dfc27335e8d8bea0e0e744ef9f0c25328e7290e73df44665f55fc",
+   "url": "https://www.usa.gov/agency-index/h"
+  },
+  "usagov_index_i.html": {
+   "bytes": 73936,
+   "sha256": "4199dd089126b02de8d004225fb602a0788c493d6d221241fe51a469b0959359",
+   "url": "https://www.usa.gov/agency-index/i"
+  },
+  "usagov_index_j.html": {
+   "bytes": 65134,
+   "sha256": "e23eccf9a977eb1d3e4e2f5ae2300da702f7b06e15220f4acaf74c12e7360224",
+   "url": "https://www.usa.gov/agency-index/j"
+  },
+  "usagov_index_k.html": {
+   "bytes": 41615,
+   "sha256": "d1322f2430b404b89480f2d7ba2d12c86dda9e8d2fa6b0f6fd940f972b61fcd2",
+   "url": "https://www.usa.gov/agency-index/k"
+  },
+  "usagov_index_l.html": {
+   "bytes": 48057,
+   "sha256": "15c88492a7427cdaf58e01a2f0b2cf5bd65efba6522478a9cc6f9f5c081c67e7",
+   "url": "https://www.usa.gov/agency-index/l"
+  },
+  "usagov_index_m.html": {
+   "bytes": 73324,
+   "sha256": "7037f656c23c767eedbefcbd5fccea8bccfc7dc59ad7b33b0a09dc34c31678e6",
+   "url": "https://www.usa.gov/agency-index/m"
+  },
+  "usagov_index_n.html": {
+   "bytes": 145871,
+   "sha256": "da8e8955f395dae05b4e27397e3ce6ab7c2f112f684b40e890dcff6c41f6f2a4",
+   "url": "https://www.usa.gov/agency-index/n"
+  },
+  "usagov_index_o.html": {
+   "bytes": 122671,
+   "sha256": "d4a97b405718a606b5c0a73994d3b2136087dc7fb5e23ca4e8138a7181a5b194",
+   "url": "https://www.usa.gov/agency-index/o"
+  },
+  "usagov_index_p.html": {
+   "bytes": 71963,
+   "sha256": "9388b7bb3d34496df78185294a310610b79b9ef152c361535b307fec6bfc1b92",
+   "url": "https://www.usa.gov/agency-index/p"
+  },
+  "usagov_index_r.html": {
+   "bytes": 60583,
+   "sha256": "efa0a15b323d7b454d8b6d00339813880205b613d500a64fdbd450085a4f2f78",
+   "url": "https://www.usa.gov/agency-index/r"
+  },
+  "usagov_index_s.html": {
+   "bytes": 86893,
+   "sha256": "d35c620e9dd6f650f737535989b4bf62a69de16ab93057913ef2e9e6518f55c6",
+   "url": "https://www.usa.gov/agency-index/s"
+  },
+  "usagov_index_t.html": {
+   "bytes": 53491,
+   "sha256": "896c5825a0ba75450944c9e686282df6ebd2238bfc658ca8e3f4652d6409a5b5",
+   "url": "https://www.usa.gov/agency-index/t"
+  },
+  "usagov_index_u.html": {
+   "bytes": 163340,
+   "sha256": "497d78b767659e3a3bef1cd5bb48a30997f23fbd715b20224a0e06350e3883a2",
+   "url": "https://www.usa.gov/agency-index/u"
+  },
+  "usagov_index_v.html": {
+   "bytes": 50631,
+   "sha256": "6cfcaab002e502169322f8f7d4a6a3cb14e7d39073aa18c27eefb6482d457dd7",
+   "url": "https://www.usa.gov/agency-index/v"
+  },
+  "usagov_index_w.html": {
+   "bytes": 53008,
+   "sha256": "579e2a66c2fbbbcaecbc09a58ea85b9d8a72586a27a02ec65453c84acb61a625",
+   "url": "https://www.usa.gov/agency-index/w"
+  },
+  "usas_agency_codes.csv": {
+   "bytes": 296485,
+   "sha256": "5bcac9b93d519b5b12148843e1d2cdbed0f855ccfe603a831bd3b77bea536e10",
+   "url": "https://files.usaspending.gov/reference_data/agency_codes.csv"
+  },
+  "usas_toptier.json": {
+   "bytes": 52983,
+   "sha256": "6879bcc97cc36cd4c2586f53c050b04a2224d4ab6fc9d0812ef756e9367de098",
+   "url": "https://api.usaspending.gov/api/v2/references/toptier_agencies/"
+  },
+  "wd_us_agencies.json": {
+   "bytes": 2092685,
+   "sha256": "2f7d85129851e28afb1688903eb425a9529dd4efc526b263717ad262160b69b9",
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fweb%20%3Fdissolved%20WHERE%20%7B%20%3Fitem%20wdt%3AP31/wdt%3AP279%2A%20wd%3AQ327333%20%3B%20wdt%3AP17%20wd%3AQ30%20%3B%20wdt%3AP856%20%3Fweb%20.%0A%20FILTER%28CONTAINS%28STR%28%3Fweb%29%2C%20%22.gov%22%29%20%7C%7C%20CONTAINS%28STR%28%3Fweb%29%2C%20%22.mil%22%29%29%0A%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP576%20%3Fdissolved%20%7D%20OPTIONAL%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Flabel%20FILTER%28lang%28%3Flabel%29%3D%22en%22%29%20%7D%20%7D"
+  }
+ },
+ "govman_2025": {
+  "by_category": [
+   [
+    "Executive Branch: Departments",
+    117
+   ],
+   [
+    "Executive Branch: Independent Agencies and Government Corporations",
+    62
+   ],
+   [
+    "Judicial Branch",
+    16
+   ],
+   [
+    "International Organizations",
+    16
+   ],
+   [
+    "Legislative Branch",
+    10
+   ],
+   [
+    "Quasi-Official Agencies",
+    8
+   ],
+   [
+    "Executive Branch: The President",
+    2
+   ]
+  ],
+  "by_type": [
+   [
+    "Parent",
+    105
+   ],
+   [
+    "SubEntityLevelOne",
+    87
+   ],
+   [
+    "SubEntityLevelTwo",
+    35
+   ],
+   [
+    "SubEntityLevelThree",
+    4
+   ]
+  ],
+  "bytes": 8131525,
+  "entities": 231,
+  "legal_authority_cites_usc": 0,
+  "mission_chars": 26053,
+  "paragraph_chars": 1948356,
+  "with_legal_authority": 0,
+  "with_mission": 127,
+  "with_paragraphs": 223,
+  "with_web_address": 222
+ },
+ "join_govman_name_to_fr": {
+  "govman_named_entities": 231,
+  "matched_one_fr_agency": 124
+ },
+ "join_usagov_website_to_fr_agency_url": {
+  "fr_with_unique_site_key": 240,
+  "matched": 93,
+  "matched_same_normalised_name": 83,
+  "usagov_with_unique_site_key": 271
+ },
+ "join_usaspending_name_to_fr": {
+  "fr_agencies": 473,
+  "fr_agencies_matched": 226,
+  "matched_one_fr_agency": 226,
+  "matched_subtier": 222,
+  "subtier_with_same_parent_department": 83,
+  "usaspending_distinct_names": 1366
+ },
+ "join_wikidata_website_to_fr_agency_url": {
+  "matched": 146,
+  "matched_same_normalised_name": 82,
+  "wikidata_with_unique_site_key": 4882
+ },
+ "pairs": {
+  "govman_fr": [
+   {
+    "fr_id": 27,
+    "fr_name": "Architect of the Capitol",
+    "govman_entity": "73",
+    "govman_name": "Architect of the Capitol"
+   },
+   {
+    "fr_id": 81,
+    "fr_name": "Congressional Budget Office",
+    "govman_entity": "79",
+    "govman_name": "Congressional Budget Office"
+   },
+   {
+    "fr_id": 213,
+    "fr_name": "Government Accountability Office",
+    "govman_entity": "75",
+    "govman_name": "Government Accountability Office"
+   },
+   {
+    "fr_id": 217,
+    "fr_name": "Government Publishing Office",
+    "govman_entity": "76",
+    "govman_name": "Government Publishing Office"
+   },
+   {
+    "fr_id": 277,
+    "fr_name": "Library of Congress",
+    "govman_entity": "77",
+    "govman_name": "Library of Congress"
+   },
+   {
+    "fr_id": 515,
+    "fr_name": "United States Sentencing Commission",
+    "govman_entity": "95",
+    "govman_name": "United States Sentencing Commission"
+   },
+   {
+    "fr_id": 12,
+    "fr_name": "Agriculture Department",
+    "govman_entity": "322",
+    "govman_name": "Department of Agriculture"
+   },
+   {
+    "fr_id": 54,
+    "fr_name": "Commerce Department",
+    "govman_entity": "113",
+    "govman_name": "Department of Commerce"
+   },
+   {
+    "fr_id": 120,
+    "fr_name": "Economic Development Administration",
+    "govman_entity": "260",
+    "govman_name": "Economic Development Administration"
+   },
+   {
+    "fr_id": 124,
+    "fr_name": "Economics and Statistics Administration",
+    "govman_entity": "261",
+    "govman_name": "Economics and Statistics Administration"
+   },
+   {
+    "fr_id": 261,
+    "fr_name": "International Trade Administration",
+    "govman_entity": "262",
+    "govman_name": "International Trade Administration"
+   },
+   {
+    "fr_id": 291,
+    "fr_name": "Minority Business Development Agency",
+    "govman_entity": "263",
+    "govman_name": "Minority Business Development Agency"
+   },
+   {
+    "fr_id": 361,
+    "fr_name": "National Oceanic and Atmospheric Administration",
+    "govman_entity": "264",
+    "govman_name": "National Oceanic and Atmospheric Administration"
+   },
+   {
+    "fr_id": 373,
+    "fr_name": "National Telecommunications and Information Administration",
+    "govman_entity": "265",
+    "govman_name": "National Telecommunications and Information Administration"
+   },
+   {
+    "fr_id": 352,
+    "fr_name": "National Institute of Standards and Technology",
+    "govman_entity": "266",
+    "govman_name": "National Institute of Standards and Technology"
+   },
+   {
+    "fr_id": 372,
+    "fr_name": "National Technical Information Service",
+    "govman_entity": "267",
+    "govman_name": "National Technical Information Service"
+   },
+   {
+    "fr_id": 103,
+    "fr_name": "Defense Department",
+    "govman_entity": "114",
+    "govman_name": "Department of Defense"
+   },
+   {
+    "fr_id": 101,
+    "fr_name": "Defense Contract Audit Agency",
+    "govman_entity": "217",
+    "govman_name": "Defense Contract Audit Agency"
+   },
+   {
+    "fr_id": 104,
+    "fr_name": "Defense Information Systems Agency",
+    "govman_entity": "220",
+    "govman_name": "Defense Information Systems Agency"
+   },
+   {
+    "fr_id": 105,
+    "fr_name": "Defense Intelligence Agency",
+    "govman_entity": "221",
+    "govman_name": "Defense Intelligence Agency"
+   },
+   {
+    "fr_id": 107,
+    "fr_name": "Defense Logistics Agency",
+    "govman_entity": "223",
+    "govman_name": "Defense Logistics Agency"
+   },
+   {
+    "fr_id": 344,
+    "fr_name": "National Geospatial-Intelligence Agency",
+    "govman_entity": "228",
+    "govman_name": "National Geospatial-Intelligence Agency"
+   },
+   {
+    "fr_id": 367,
+    "fr_name": "National Security Agency/Central Security Service",
+    "govman_entity": "229",
+    "govman_name": "National Security Agency / Central Security Service"
+   },
+   {
+    "fr_id": 506,
+    "fr_name": "Uniformed Services University of the Health Sciences",
+    "govman_entity": "235",
+    "govman_name": "Uniformed Services University of the Health\n                                    Sciences"
+   },
+   {
+    "fr_id": 126,
+    "fr_name": "Education Department",
+    "govman_entity": "115",
+    "govman_name": "Department of Education"
+   },
+   {
+    "fr_id": 136,
+    "fr_name": "Energy Department",
+    "govman_entity": "116",
+    "govman_name": "Department of Energy"
+   },
+   {
+    "fr_id": 167,
+    "fr_name": "Federal Energy Regulatory Commission",
+    "govman_entity": "207",
+    "govman_name": "Federal Energy Regulatory Commission"
+   },
+   {
+    "fr_id": 221,
+    "fr_name": "Health and Human Services Department",
+    "govman_entity": "117",
+    "govman_name": "Department of Health and Human Services"
+   },
+   {
+    "fr_id": 5,
+    "fr_name": "Agency for Healthcare Research and Quality",
+    "govman_entity": "311",
+    "govman_name": "Agency for Healthcare Research and Quality"
+   },
+   {
+    "fr_id": 7,
+    "fr_name": "Agency for Toxic Substances and Disease Registry",
+    "govman_entity": "312",
+    "govman_name": "Agency for Toxic Substances and Disease Registry"
+   },
+   {
+    "fr_id": 44,
+    "fr_name": "Centers for Disease Control and Prevention",
+    "govman_entity": "313",
+    "govman_name": "Centers for Disease Control and Prevention"
+   },
+   {
+    "fr_id": 45,
+    "fr_name": "Centers for Medicare & Medicaid Services",
+    "govman_entity": "314",
+    "govman_name": "Centers for Medicare and Medicaid Services"
+   },
+   {
+    "fr_id": 199,
+    "fr_name": "Food and Drug Administration",
+    "govman_entity": "315",
+    "govman_name": "Food and Drug Administration"
+   },
+   {
+    "fr_id": 222,
+    "fr_name": "Health Resources and Services Administration",
+    "govman_entity": "316",
+    "govman_name": "Health Resources and Services Administration"
+   },
+   {
+    "fr_id": 237,
+    "fr_name": "Indian Health Service",
+    "govman_entity": "317",
+    "govman_name": "Indian Health Service"
+   },
+   {
+    "fr_id": 353,
+    "fr_name": "National Institutes of Health",
+    "govman_entity": "318",
+    "govman_name": "National Institutes of Health"
+   },
+   {
+    "fr_id": 479,
+    "fr_name": "Substance Abuse and Mental Health Services Administration",
+    "govman_entity": "320",
+    "govman_name": "Substance Abuse and Mental Health Services Administration"
+   },
+   {
+    "fr_id": 227,
+    "fr_name": "Homeland Security Department",
+    "govman_entity": "118",
+    "govman_name": "Department of Homeland Security"
+   },
+   {
+    "fr_id": 228,
+    "fr_name": "Housing and Urban Development Department",
+    "govman_entity": "119",
+    "govman_name": "Department of Housing and Urban Development"
+   },
+   {
+    "fr_id": 268,
+    "fr_name": "Justice Department",
+    "govman_entity": "121",
+    "govman_name": "Department of Justice"
+   },
+   {
+    "fr_id": 116,
+    "fr_name": "Drug Enforcement Administration",
+    "govman_entity": "284",
+    "govman_name": "Drug Enforcement Administration"
+   },
+   {
+    "fr_id": 160,
+    "fr_name": "Federal Bureau of Investigation",
+    "govman_entity": "280",
+    "govman_name": "Federal Bureau of Investigation"
+   },
+   {
+    "fr_id": 512,
+    "fr_name": "United States Marshals Service",
+    "govman_entity": "282",
+    "govman_name": "United States Marshals Service"
+   },
+   {
+    "fr_id": 149,
+    "fr_name": "Executive Office for Immigration Review",
+    "govman_entity": "288",
+    "govman_name": "Executive Office for Immigration Review"
+   },
+   {
+    "fr_id": 271,
+    "fr_name": "Labor Department",
+    "govman_entity": "323",
+    "govman_name": "Department of Labor"
+   },
+   {
+    "fr_id": 131,
+    "fr_name": "Employee Benefits Security Administration",
+    "govman_entity": "326",
+    "govman_name": "Employee Benefits Security Administration"
+   },
+   {
+    "fr_id": 133,
+    "fr_name": "Employment and Training Administration",
+    "govman_entity": "327",
+    "govman_name": "Employment and Training Administration"
+   },
+   {
+    "fr_id": 288,
+    "fr_name": "Mine Safety and Health Administration",
+    "govman_entity": "328",
+    "govman_name": "Mine Safety and Health Administration"
+   },
+   {
+    "fr_id": 386,
+    "fr_name": "Occupational Safety and Health Administration",
+    "govman_entity": "329",
+    "govman_name": "Occupational Safety and Health Administration"
+   },
+   {
+    "fr_id": 521,
+    "fr_name": "Veterans Employment and Training Service",
+    "govman_entity": "330",
+    "govman_name": "Veterans' Employment and Training Service"
+   },
+   {
+    "fr_id": 524,
+    "fr_name": "Wage and Hour Division",
+    "govman_entity": "331",
+    "govman_name": "Wage and Hour Division"
+   },
+   {
+    "fr_id": 476,
+    "fr_name": "State Department",
+    "govman_entity": "123",
+    "govman_name": "Department of State"
+   },
+   {
+    "fr_id": 492,
+    "fr_name": "Transportation Department",
+    "govman_entity": "124",
+    "govman_name": "Department of Transportation"
+   },
+   {
+    "fr_id": 159,
+    "fr_name": "Federal Aviation Administration",
+    "govman_entity": "240",
+    "govman_name": "Federal Aviation Administration"
+   },
+   {
+    "fr_id": 170,
+    "fr_name": "Federal Highway Administration",
+    "govman_entity": "241",
+    "govman_name": "Federal Highway Administration"
+   },
+   {
+    "fr_id": 181,
+    "fr_name": "Federal Motor Carrier Safety Administration",
+    "govman_entity": "249",
+    "govman_name": "Federal Motor Carrier Safety Administration"
+   },
+   {
+    "fr_id": 185,
+    "fr_name": "Federal Railroad Administration",
+    "govman_entity": "242",
+    "govman_name": "Federal Railroad Administration"
+   },
+   {
+    "fr_id": 193,
+    "fr_name": "Federal Transit Administration",
+    "govman_entity": "244",
+    "govman_name": "Federal Transit Administration"
+   },
+   {
+    "fr_id": 282,
+    "fr_name": "Maritime Administration",
+    "govman_entity": "245",
+    "govman_name": "Maritime Administration"
+   },
+   {
+    "fr_id": 345,
+    "fr_name": "National Highway Traffic Safety Administration",
+    "govman_entity": "243",
+    "govman_name": "National Highway Traffic Safety Administration"
+   }
+  ],
+  "usagov_fr": [
+   {
+    "fr_id": 49,
+    "fr_name": "Children and Families Administration",
+    "fr_slug": "children-and-families-administration",
+    "key": "acf.hhs.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Administration for Children and Families (ACF)"
+   },
+   {
+    "fr_id": 587,
+    "fr_name": "Community Living Administration",
+    "fr_slug": "community-living-administration",
+    "key": "acl.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Administration for Community Living (ACL)"
+   },
+   {
+    "fr_id": 566,
+    "fr_name": "Administrative Conference of the United States",
+    "fr_slug": "administrative-conference-of-the-united-states",
+    "key": "acus.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Administrative Conference of the United States (ACUS)"
+   },
+   {
+    "fr_id": 225,
+    "fr_name": "Advisory Council on Historic Preservation",
+    "fr_slug": "advisory-council-on-historic-preservation",
+    "key": "achp.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Advisory Council on Historic Preservation (ACHP)"
+   },
+   {
+    "fr_id": 4,
+    "fr_name": "United States African Development Foundation",
+    "fr_slug": "african-development-foundation",
+    "key": "usadf.gov",
+    "same_normalised_name": false,
+    "usagov_name": "African Development Foundation (USADF)"
+   },
+   {
+    "fr_id": 5,
+    "fr_name": "Agency for Healthcare Research and Quality",
+    "fr_slug": "agency-for-healthcare-research-and-quality",
+    "key": "ahrq.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Agency for Healthcare Research and Quality (AHRQ)"
+   },
+   {
+    "fr_id": 7,
+    "fr_name": "Agency for Toxic Substances and Disease Registry",
+    "fr_slug": "agency-for-toxic-substances-and-disease-registry",
+    "key": "atsdr.cdc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Agency for Toxic Substances and Disease Registry (ATSDR)"
+   },
+   {
+    "fr_id": 9,
+    "fr_name": "Agricultural Marketing Service",
+    "fr_slug": "agricultural-marketing-service",
+    "key": "ams.usda.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Agricultural Marketing Service (AMS)"
+   },
+   {
+    "fr_id": 20,
+    "fr_name": "American Battle Monuments Commission",
+    "fr_slug": "american-battle-monuments-commission",
+    "key": "abmc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "American Battle Monuments Commission (ABMC)"
+   },
+   {
+    "fr_id": 23,
+    "fr_name": "Antitrust Division",
+    "fr_slug": "antitrust-division",
+    "key": "justice.gov/atr",
+    "same_normalised_name": true,
+    "usagov_name": "Antitrust Division"
+   },
+   {
+    "fr_id": 25,
+    "fr_name": "Appalachian Regional Commission",
+    "fr_slug": "appalachian-regional-commission",
+    "key": "arc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Appalachian Regional Commission (ARC)"
+   },
+   {
+    "fr_id": 27,
+    "fr_name": "Architect of the Capitol",
+    "fr_slug": "architect-of-the-capitol",
+    "key": "aoc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Architect of the Capitol"
+   },
+   {
+    "fr_id": 44,
+    "fr_name": "Centers for Disease Control and Prevention",
+    "fr_slug": "centers-for-disease-control-and-prevention",
+    "key": "cdc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Centers for Disease Control and Prevention (CDC)"
+   },
+   {
+    "fr_id": 46,
+    "fr_name": "Central Intelligence Agency",
+    "fr_slug": "central-intelligence-agency",
+    "key": "cia.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Central Intelligence Agency (CIA)"
+   },
+   {
+    "fr_id": 52,
+    "fr_name": "Civil Rights Commission",
+    "fr_slug": "civil-rights-commission",
+    "key": "usccr.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Commission on Civil Rights (USCCR)"
+   },
+   {
+    "fr_id": 81,
+    "fr_name": "Congressional Budget Office",
+    "fr_slug": "congressional-budget-office",
+    "key": "cbo.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Congressional Budget Office (CBO)"
+   },
+   {
+    "fr_id": 84,
+    "fr_name": "Consumer Product Safety Commission",
+    "fr_slug": "consumer-product-safety-commission",
+    "key": "cpsc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Consumer Product Safety Commission (CPSC)"
+   },
+   {
+    "fr_id": 87,
+    "fr_name": "Copyright Office, Library of Congress",
+    "fr_slug": "copyright-office-library-of-congress",
+    "key": "copyright.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Copyright Office"
+   },
+   {
+    "fr_id": 92,
+    "fr_name": "Council on Environmental Quality",
+    "fr_slug": "council-on-environmental-quality",
+    "key": "whitehouse.gov/ceq",
+    "same_normalised_name": true,
+    "usagov_name": "Council on Environmental Quality (CEQ)"
+   },
+   {
+    "fr_id": 94,
+    "fr_name": "Court Services and Offender Supervision Agency for the District of Columbia",
+    "fr_slug": "court-services-and-offender-supervision-agency-for-the-district-of-columbia",
+    "key": "csosa.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Court Services and Offender Supervision Agency for the District of Columbia (CSOSA)"
+   },
+   {
+    "fr_id": 101,
+    "fr_name": "Defense Contract Audit Agency",
+    "fr_slug": "defense-contract-audit-agency",
+    "key": "dcaa.mil",
+    "same_normalised_name": true,
+    "usagov_name": "Defense Contract Audit Agency (DCAA)"
+   },
+   {
+    "fr_id": 104,
+    "fr_name": "Defense Information Systems Agency",
+    "fr_slug": "defense-information-systems-agency",
+    "key": "disa.mil",
+    "same_normalised_name": true,
+    "usagov_name": "Defense Information Systems Agency (DISA)"
+   },
+   {
+    "fr_id": 105,
+    "fr_name": "Defense Intelligence Agency",
+    "fr_slug": "defense-intelligence-agency",
+    "key": "dia.mil",
+    "same_normalised_name": true,
+    "usagov_name": "Defense Intelligence Agency (DIA)"
+   },
+   {
+    "fr_id": 109,
+    "fr_name": "Defense Nuclear Facilities Safety Board",
+    "fr_slug": "defense-nuclear-facilities-safety-board",
+    "key": "dnfsb.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Defense Nuclear Facilities Safety Board (DNFSB)"
+   },
+   {
+    "fr_id": 624,
+    "fr_name": "Delta Regional Authority",
+    "fr_slug": "delta-regional-authority",
+    "key": "dra.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Delta Regional Authority (DRA)"
+   },
+   {
+    "fr_id": 120,
+    "fr_name": "Economic Development Administration",
+    "fr_slug": "economic-development-administration",
+    "key": "eda.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Economic Development Administration (EDA)"
+   },
+   {
+    "fr_id": 123,
+    "fr_name": "Economic Research Service",
+    "fr_slug": "economic-research-service",
+    "key": "ers.usda.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Economic Research Service (ERS)"
+   },
+   {
+    "fr_id": 133,
+    "fr_name": "Employment and Training Administration",
+    "fr_slug": "employment-and-training-administration",
+    "key": "doleta.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Employment and Training Administration (ETA)"
+   },
+   {
+    "fr_id": 138,
+    "fr_name": "Energy Information Administration",
+    "fr_slug": "energy-information-administration",
+    "key": "eia.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Energy Information Administration (EIA)"
+   },
+   {
+    "fr_id": 145,
+    "fr_name": "Environmental Protection Agency",
+    "fr_slug": "environmental-protection-agency",
+    "key": "epa.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Environmental Protection Agency (EPA)"
+   },
+   {
+    "fr_id": 147,
+    "fr_name": "Equal Employment Opportunity Commission",
+    "fr_slug": "equal-employment-opportunity-commission",
+    "key": "eeoc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Equal Employment Opportunity Commission (EEOC)"
+   },
+   {
+    "fr_id": 149,
+    "fr_name": "Executive Office for Immigration Review",
+    "fr_slug": "executive-office-for-immigration-review",
+    "key": "justice.gov/eoir",
+    "same_normalised_name": true,
+    "usagov_name": "Executive Office for Immigration Review (EOIR)"
+   },
+   {
+    "fr_id": 151,
+    "fr_name": "Export-Import Bank",
+    "fr_slug": "export-import-bank",
+    "key": "exim.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Export-Import Bank of the United States (EXIM)"
+   },
+   {
+    "fr_id": 154,
+    "fr_name": "Farm Credit Administration",
+    "fr_slug": "farm-credit-administration",
+    "key": "fca.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Farm Credit Administration (FCA)"
+   },
+   {
+    "fr_id": 156,
+    "fr_name": "Farm Credit System Insurance Corporation",
+    "fr_slug": "farm-credit-system-insurance-corporation",
+    "key": "fcsic.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Farm Credit System Insurance Corporation (FCSIC)"
+   },
+   {
+    "fr_id": 158,
+    "fr_name": "Federal Accounting Standards Advisory Board",
+    "fr_slug": "federal-accounting-standards-advisory-board",
+    "key": "fasab.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Accounting Standards Advisory Board (FASAB)"
+   },
+   {
+    "fr_id": 159,
+    "fr_name": "Federal Aviation Administration",
+    "fr_slug": "federal-aviation-administration",
+    "key": "faa.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Aviation Administration (FAA)"
+   },
+   {
+    "fr_id": 160,
+    "fr_name": "Federal Bureau of Investigation",
+    "fr_slug": "federal-bureau-of-investigation",
+    "key": "fbi.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Bureau of Investigation (FBI)"
+   },
+   {
+    "fr_id": 161,
+    "fr_name": "Federal Communications Commission",
+    "fr_slug": "federal-communications-commission",
+    "key": "fcc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Communications Commission (FCC)"
+   },
+   {
+    "fr_id": 164,
+    "fr_name": "Federal Deposit Insurance Corporation",
+    "fr_slug": "federal-deposit-insurance-corporation",
+    "key": "fdic.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Deposit Insurance Corporation (FDIC)"
+   },
+   {
+    "fr_id": 165,
+    "fr_name": "Federal Election Commission",
+    "fr_slug": "federal-election-commission",
+    "key": "fec.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Election Commission (FEC)"
+   },
+   {
+    "fr_id": 166,
+    "fr_name": "Federal Emergency Management Agency",
+    "fr_slug": "federal-emergency-management-agency",
+    "key": "fema.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Emergency Management Agency (FEMA)"
+   },
+   {
+    "fr_id": 167,
+    "fr_name": "Federal Energy Regulatory Commission",
+    "fr_slug": "federal-energy-regulatory-commission",
+    "key": "ferc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Energy Regulatory Commission (FERC)"
+   },
+   {
+    "fr_id": 168,
+    "fr_name": "Federal Financial Institutions Examination Council",
+    "fr_slug": "federal-financial-institutions-examination-council",
+    "key": "ffiec.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Financial Institutions Examination Council (FFIEC)"
+   },
+   {
+    "fr_id": 176,
+    "fr_name": "Federal Labor Relations Authority",
+    "fr_slug": "federal-labor-relations-authority",
+    "key": "flra.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Labor Relations Authority (FLRA)"
+   },
+   {
+    "fr_id": 177,
+    "fr_name": "Federal Law Enforcement Training Center",
+    "fr_slug": "federal-law-enforcement-training-center",
+    "key": "fletc.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Federal Law Enforcement Training Centers (FLETC)"
+   },
+   {
+    "fr_id": 178,
+    "fr_name": "Federal Maritime Commission",
+    "fr_slug": "federal-maritime-commission",
+    "key": "fmc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Maritime Commission (FMC)"
+   },
+   {
+    "fr_id": 180,
+    "fr_name": "Federal Mine Safety and Health Review Commission",
+    "fr_slug": "federal-mine-safety-and-health-review-commission",
+    "key": "fmshrc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Mine Safety and Health Review Commission"
+   },
+   {
+    "fr_id": 181,
+    "fr_name": "Federal Motor Carrier Safety Administration",
+    "fr_slug": "federal-motor-carrier-safety-administration",
+    "key": "fmcsa.dot.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Motor Carrier Safety Administration (FMCSA)"
+   },
+   {
+    "fr_id": 188,
+    "fr_name": "Federal Reserve System",
+    "fr_slug": "federal-reserve-system",
+    "key": "federalreserve.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Reserve System"
+   },
+   {
+    "fr_id": 189,
+    "fr_name": "Federal Retirement Thrift Investment Board",
+    "fr_slug": "federal-retirement-thrift-investment-board",
+    "key": "frtib.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Retirement Thrift Investment Board (FRTIB)"
+   },
+   {
+    "fr_id": 192,
+    "fr_name": "Federal Trade Commission",
+    "fr_slug": "federal-trade-commission",
+    "key": "ftc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Trade Commission (FTC)"
+   },
+   {
+    "fr_id": 197,
+    "fr_name": "Fish and Wildlife Service",
+    "fr_slug": "fish-and-wildlife-service",
+    "key": "fws.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Fish and Wildlife Service (FWS)"
+   },
+   {
+    "fr_id": 199,
+    "fr_name": "Food and Drug Administration",
+    "fr_slug": "food-and-drug-administration",
+    "key": "fda.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Food and Drug Administration (FDA)"
+   },
+   {
+    "fr_id": 201,
+    "fr_name": "Food Safety and Inspection Service",
+    "fr_slug": "food-safety-and-inspection-service",
+    "key": "fsis.usda.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Food Safety and Inspection Service (FSIS)"
+   },
+   {
+    "fr_id": 202,
+    "fr_name": "Foreign Agricultural Service",
+    "fr_slug": "foreign-agricultural-service",
+    "key": "fas.usda.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Foreign Agricultural Service (FAS)"
+   },
+   {
+    "fr_id": 204,
+    "fr_name": "Foreign Claims Settlement Commission",
+    "fr_slug": "foreign-claims-settlement-commission",
+    "key": "justice.gov/fcsc",
+    "same_normalised_name": true,
+    "usagov_name": "Foreign Claims Settlement Commission (FCSC)"
+   },
+   {
+    "fr_id": 209,
+    "fr_name": "Forest Service",
+    "fr_slug": "forest-service",
+    "key": "fs.usda.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Forest Service"
+   },
+   {
+    "fr_id": 210,
+    "fr_name": "General Services Administration",
+    "fr_slug": "general-services-administration",
+    "key": "gsa.gov",
+    "same_normalised_name": true,
+    "usagov_name": "General Services Administration (GSA)"
+   },
+   {
+    "fr_id": 213,
+    "fr_name": "Government Accountability Office",
+    "fr_slug": "government-accountability-office",
+    "key": "gao.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Government Accountability Office (GAO)"
+   },
+   {
+    "fr_id": 217,
+    "fr_name": "Government Publishing Office",
+    "fr_slug": "government-publishing-office",
+    "key": "gpo.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Government Publishing Office (GPO)"
+   },
+   {
+    "fr_id": 220,
+    "fr_name": "Harry S. Truman Scholarship Foundation",
+    "fr_slug": "harry-s-truman-scholarship-foundation",
+    "key": "truman.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Harry S. Truman Scholarship Foundation"
+   },
+   {
+    "fr_id": 222,
+    "fr_name": "Health Resources and Services Administration",
+    "fr_slug": "health-resources-and-services-administration",
+    "key": "hrsa.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Health Resources and Services Administration (HRSA)"
+   },
+   {
+    "fr_id": 235,
+    "fr_name": "Indian Arts and Crafts Board",
+    "fr_slug": "indian-arts-and-crafts-board",
+    "key": "doi.gov/iacb",
+    "same_normalised_name": true,
+    "usagov_name": "Indian Arts and Crafts Board (IACB)"
+   },
+   {
+    "fr_id": 237,
+    "fr_name": "Indian Health Service",
+    "fr_slug": "indian-health-service",
+    "key": "ihs.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Indian Health Service (IHS)"
+   },
+   {
+    "fr_id": 250,
+    "fr_name": "Inter-American Foundation",
+    "fr_slug": "inter-american-foundation",
+    "key": "iaf.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Inter-American Foundation (IAF)"
+   },
+   {
+    "fr_id": 254,
+    "fr_name": "Internal Revenue Service",
+    "fr_slug": "internal-revenue-service",
+    "key": "irs.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Internal Revenue Service (IRS)"
+   },
+   {
+    "fr_id": 261,
+    "fr_name": "International Trade Administration",
+    "fr_slug": "international-trade-administration",
+    "key": "trade.gov",
+    "same_normalised_name": true,
+    "usagov_name": "International Trade Administration (ITA)"
+   },
+   {
+    "fr_id": 276,
+    "fr_name": "Legal Services Corporation",
+    "fr_slug": "legal-services-corporation",
+    "key": "lsc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Legal Services Corporation"
+   },
+   {
+    "fr_id": 277,
+    "fr_name": "Library of Congress",
+    "fr_slug": "library-of-congress",
+    "key": "loc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Library of Congress"
+   },
+   {
+    "fr_id": 281,
+    "fr_name": "Marine Mammal Commission",
+    "fr_slug": "marine-mammal-commission",
+    "key": "mmc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Marine Mammal Commission"
+   },
+   {
+    "fr_id": 284,
+    "fr_name": "Medicare Payment Advisory Commission",
+    "fr_slug": "medicare-payment-advisory-commission",
+    "key": "medpac.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Medicare Payment Advisory Commission (MedPAC)"
+   },
+   {
+    "fr_id": 285,
+    "fr_name": "Merit Systems Protection Board",
+    "fr_slug": "merit-systems-protection-board",
+    "key": "mspb.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Merit Systems Protection Board (MSPB)"
+   },
+   {
+    "fr_id": 287,
+    "fr_name": "Millennium Challenge Corporation",
+    "fr_slug": "millennium-challenge-corporation",
+    "key": "mcc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Millennium Challenge Corporation (MCC)"
+   },
+   {
+    "fr_id": 288,
+    "fr_name": "Mine Safety and Health Administration",
+    "fr_slug": "mine-safety-and-health-administration",
+    "key": "msha.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Mine Safety and Health Administration (MSHA)"
+   },
+   {
+    "fr_id": 291,
+    "fr_name": "Minority Business Development Agency",
+    "fr_slug": "minority-business-development-agency",
+    "key": "mbda.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Minority Business Development Agency (MBDA)"
+   },
+   {
+    "fr_id": 301,
+    "fr_name": "National Aeronautics and Space Administration",
+    "fr_slug": "national-aeronautics-and-space-administration",
+    "key": "nasa.gov",
+    "same_normalised_name": true,
+    "usagov_name": "National Aeronautics and Space Administration (NASA)"
+   },
+   {
+    "fr_id": 303,
+    "fr_name": "National Agricultural Statistics Service",
+    "fr_slug": "national-agricultural-statistics-service",
+    "key": "nass.usda.gov",
+    "same_normalised_name": true,
+    "usagov_name": "National Agricultural Statistics Service (NASS)"
+   },
+   {
+    "fr_id": 331,
+    "fr_name": "National Council on Disability",
+    "fr_slug": "national-council-on-disability",
+    "key": "ncd.gov",
+    "same_normalised_name": true,
+    "usagov_name": "National Council on Disability (NCD)"
+   },
+   {
+    "fr_id": 335,
+    "fr_name": "National Credit Union Administration",
+    "fr_slug": "national-credit-union-administration",
+    "key": "ncua.gov",
+    "same_normalised_name": true,
+    "usagov_name": "National Credit Union Administration (NCUA)"
+   },
+   {
+    "fr_id": 588,
+    "fr_name": "National Endowment for the Arts",
+    "fr_slug": "national-endowment-for-the-arts",
+    "key": "arts.gov",
+    "same_normalised_name": true,
+    "usagov_name": "National Endowment for the Arts (NEA)"
+   },
+   {
+    "fr_id": 589,
+    "fr_name": "National Endowment for the Humanities",
+    "fr_slug": "national-endowment-for-the-humanities",
+    "key": "neh.gov",
+    "same_normalised_name": true,
+    "usagov_name": "National Endowment for the Humanities (NEH)"
+   },
+   {
+    "fr_id": 344,
+    "fr_name": "National Geospatial-Intelligence Agency",
+    "fr_slug": "national-geospatial-intelligence-agency",
+    "key": "nga.mil",
+    "same_normalised_name": true,
+    "usagov_name": "National Geospatial-Intelligence Agency (NGA)"
+   },
+   {
+    "fr_id": 349,
+    "fr_name": "National Institute of Corrections",
+    "fr_slug": "national-institute-of-corrections",
+    "key": "nicic.gov",
+    "same_normalised_name": true,
+    "usagov_name": "National Institute of Corrections (NIC)"
+   },
+   {
+    "fr_id": 356,
+    "fr_name": "National Library of Medicine",
+    "fr_slug": "national-library-of-medicine",
+    "key": "nlm.nih.gov",
+    "same_normalised_name": true,
+    "usagov_name": "National Library of Medicine"
+   },
+   {
+    "fr_id": 367,
+    "fr_name": "National Security Agency/Central Security Service",
+    "fr_slug": "national-security-agency-central-security-service",
+    "key": "nsa.gov",
+    "same_normalised_name": false,
+    "usagov_name": "National Security Agency (NSA)"
+   },
+   {
+    "fr_id": 616,
+    "fr_name": "Northern Border Regional Commission",
+    "fr_slug": "northern-border-regional-commission",
+    "key": "nbrc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Northern Border Regional Commission"
+   },
+   {
+    "fr_id": 390,
+    "fr_name": "Office of National Drug Control Policy",
+    "fr_slug": "office-of-national-drug-control-policy",
+    "key": "whitehouse.gov/ondcp",
+    "same_normalised_name": true,
+    "usagov_name": "Office of National Drug Control Policy (ONDCP)"
+   },
+   {
+    "fr_id": 564,
+    "fr_name": "Postal Rate Commission",
+    "fr_slug": "postal-rate-commission",
+    "key": "prc.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Postal Regulatory Commission"
+   },
+   {
+    "fr_id": 609,
+    "fr_name": "Great Lakes St. Lawrence Seaway Development Corporation",
+    "fr_slug": "great-lakes-st-lawrence-seaway-development-corporation",
+    "key": "seaway.dot.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Saint Lawrence Seaway Development Corporation (GLS)"
+   },
+   {
+    "fr_id": 465,
+    "fr_name": "Secret Service",
+    "fr_slug": "secret-service",
+    "key": "secretservice.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Secret Service"
+   },
+   {
+    "fr_id": 481,
+    "fr_name": "Surface Transportation Board",
+    "fr_slug": "surface-transportation-board",
+    "key": "stb.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Surface Transportation Board (STB)"
+   },
+   {
+    "fr_id": 494,
+    "fr_name": "Transportation Security Administration",
+    "fr_slug": "transportation-security-administration",
+    "key": "tsa.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Transportation Security Administration (TSA)"
+   }
+  ],
+  "usaspending_fr": [
+   {
+    "fr_id": 27,
+    "fr_name": "Architect of the Capitol",
+    "fr_parent": null,
+    "fr_slug": "architect-of-the-capitol",
+    "usaspending_cgac": "001",
+    "usaspending_code": "0100",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Architect of the Capitol",
+    "usaspending_toptier": "Architect of the Capitol"
+   },
+   {
+    "fr_id": 277,
+    "fr_name": "Library of Congress",
+    "fr_parent": null,
+    "fr_slug": "library-of-congress",
+    "usaspending_cgac": "003",
+    "usaspending_code": "0300",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Library of Congress",
+    "usaspending_toptier": "Library of Congress"
+   },
+   {
+    "fr_id": 213,
+    "fr_name": "Government Accountability Office",
+    "fr_parent": null,
+    "fr_slug": "government-accountability-office",
+    "usaspending_cgac": "005",
+    "usaspending_code": "0500",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Government Accountability Office",
+    "usaspending_toptier": "Government Accountability Office"
+   },
+   {
+    "fr_id": 81,
+    "fr_name": "Congressional Budget Office",
+    "fr_parent": null,
+    "fr_slug": "congressional-budget-office",
+    "usaspending_cgac": "008",
+    "usaspending_code": "0800",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Congressional Budget Office",
+    "usaspending_toptier": "Congressional Budget Office"
+   },
+   {
+    "fr_id": 325,
+    "fr_name": "National Commission on Terrorist Attacks Upon the United States",
+    "fr_parent": null,
+    "fr_slug": "national-commission-on-terrorist-attacks-upon-the-united-states",
+    "usaspending_cgac": "009",
+    "usaspending_code": "0973",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Commission on Terrorist Attacks Upon the United States",
+    "usaspending_toptier": "Legislative Branch Boards and Commissions"
+   },
+   {
+    "fr_id": 24,
+    "fr_name": "Antitrust Modernization Commission",
+    "fr_parent": null,
+    "fr_slug": "antitrust-modernization-commission",
+    "usaspending_cgac": "009",
+    "usaspending_code": "0977",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Antitrust Modernization Commission",
+    "usaspending_toptier": "Legislative Branch Boards and Commissions"
+   },
+   {
+    "fr_id": 515,
+    "fr_name": "United States Sentencing Commission",
+    "fr_parent": null,
+    "fr_slug": "united-states-sentencing-commission",
+    "usaspending_cgac": "010",
+    "usaspending_code": "1030",
+    "usaspending_level": "subtier",
+    "usaspending_name": "United States Sentencing Commission",
+    "usaspending_toptier": "The Judicial Branch"
+   },
+   {
+    "fr_id": 266,
+    "fr_name": "Judicial Conference of the United States",
+    "fr_parent": null,
+    "fr_slug": "judicial-conference-of-the-united-states",
+    "usaspending_cgac": "010",
+    "usaspending_code": "1060",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Judicial Conference of the United States",
+    "usaspending_toptier": "The Judicial Branch"
+   },
+   {
+    "fr_id": 538,
+    "fr_name": "Executive Office of the President",
+    "fr_parent": null,
+    "fr_slug": "executive-office-of-the-president",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1100",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Executive Office of the President",
+    "usaspending_toptier": "Executive Office of the President"
+   },
+   {
+    "fr_id": 368,
+    "fr_name": "National Security Council",
+    "fr_parent": null,
+    "fr_slug": "national-security-council",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1102",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Security Council",
+    "usaspending_toptier": "Executive Office of the President"
+   },
+   {
+    "fr_id": 391,
+    "fr_name": "Office of Policy Development",
+    "fr_parent": null,
+    "fr_slug": "office-of-policy-development",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1110",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Office of Policy Development",
+    "usaspending_toptier": "Executive Office of the President"
+   },
+   {
+    "fr_id": 92,
+    "fr_name": "Council on Environmental Quality",
+    "fr_parent": "Executive Office of the President",
+    "fr_slug": "council-on-environmental-quality",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1119",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Council on Environmental Quality",
+    "usaspending_toptier": "Executive Office of the President"
+   },
+   {
+    "fr_id": 612,
+    "fr_name": "National Space Council",
+    "fr_parent": "Executive Office of the President",
+    "fr_slug": "national-space-council",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1130",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Space Council",
+    "usaspending_toptier": "Executive Office of the President"
+   },
+   {
+    "fr_id": 429,
+    "fr_name": "President's Council on Sustainable Development",
+    "fr_parent": null,
+    "fr_slug": "president-s-council-on-sustainable-development",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1140",
+    "usaspending_level": "subtier",
+    "usaspending_name": "President's Council on Sustainable Development",
+    "usaspending_toptier": "Executive Office of the President"
+   },
+   {
+    "fr_id": 403,
+    "fr_name": "Peace Corps",
+    "fr_parent": null,
+    "fr_slug": "peace-corps",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1145",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Peace Corps",
+    "usaspending_toptier": "Executive Office of the President"
+   },
+   {
+    "fr_id": 258,
+    "fr_name": "International Development Cooperation Agency",
+    "fr_parent": "Agency for International Development",
+    "fr_slug": "international-development-cooperation-agency",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1150",
+    "usaspending_level": "subtier",
+    "usaspending_name": "International Development Cooperation Agency (Excludes OPIC)",
+    "usaspending_toptier": "Executive Office of the President"
+   },
+   {
+    "fr_id": 12,
+    "fr_name": "Agriculture Department",
+    "fr_parent": null,
+    "fr_slug": "agriculture-department",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1200",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Department of Agriculture",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 163,
+    "fr_name": "Federal Crop Insurance Corporation",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "federal-crop-insurance-corporation",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1222",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Federal Crop Insurance Corporation",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 202,
+    "fr_name": "Foreign Agricultural Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "foreign-agricultural-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1223",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Foreign Agricultural Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 209,
+    "fr_name": "Forest Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "forest-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1226",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Forest Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 10,
+    "fr_name": "Agricultural Research Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "agricultural-research-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1230",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Agricultural Research Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 9,
+    "fr_name": "Agricultural Marketing Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "agricultural-marketing-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1241",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Agricultural Marketing Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 22,
+    "fr_name": "Animal and Plant Health Inspection Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "animal-and-plant-health-inspection-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1242",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Animal and Plant Health Inspection Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 200,
+    "fr_name": "Food and Nutrition Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "food-and-nutrition-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1251",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Food and Nutrition Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 201,
+    "fr_name": "Food Safety and Inspection Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "food-safety-and-inspection-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1252",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Food Safety and Inspection Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 76,
+    "fr_name": "Commodity Credit Corporation",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "commodity-credit-corporation",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1260",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Commodity Credit Corporation",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 459,
+    "fr_name": "Rural Telephone Bank",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "rural-telephone-bank",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1261",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Rural Telephone Bank",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 376,
+    "fr_name": "Natural Resources Conservation Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "natural-resources-conservation-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12C3",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Natural Resources Conservation Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 157,
+    "fr_name": "Farm Service Agency",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "farm-service-agency",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12D2",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Farm Service Agency",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 454,
+    "fr_name": "Risk Management Agency",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "risk-management-agency",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12D4",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Risk Management Agency",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 460,
+    "fr_name": "Rural Utilities Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "rural-utilities-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12E2",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Rural Utilities Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 458,
+    "fr_name": "Rural Housing Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "rural-housing-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12E3",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Rural Housing Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 456,
+    "fr_name": "Rural Business-Cooperative Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "rural-business-cooperative-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12E4",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Rural Business Cooperative Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 350,
+    "fr_name": "National Institute of Food and Agriculture",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "national-institute-of-food-and-agriculture",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12H3",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Institute of Food and Agriculture",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 123,
+    "fr_name": "Economic Research Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "economic-research-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12H4",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Economic Research Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 303,
+    "fr_name": "National Agricultural Statistics Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "national-agricultural-statistics-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12H5",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Agricultural Statistics Service",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 218,
+    "fr_name": "Grain Inspection, Packers and Stockyards Administration",
+    "fr_parent": "Agricultural Marketing Service",
+    "fr_slug": "grain-inspection-packers-and-stockyards-administration",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12K4",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Grain Inspection, Packers and Stockyards Administration",
+    "usaspending_toptier": "Department of Agriculture"
+   },
+   {
+    "fr_id": 54,
+    "fr_name": "Commerce Department",
+    "fr_parent": null,
+    "fr_slug": "commerce-department",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1300",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Department of Commerce",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 120,
+    "fr_name": "Economic Development Administration",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "economic-development-administration",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1325",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Economic Development Administration",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 361,
+    "fr_name": "National Oceanic and Atmospheric Administration",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "national-oceanic-and-atmospheric-administration",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1330",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Oceanic and Atmospheric Administration",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 373,
+    "fr_name": "National Telecommunications and Information Administration",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "national-telecommunications-and-information-administration",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1335",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Telecommunications and Information Administration",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 352,
+    "fr_name": "National Institute of Standards and Technology",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "national-institute-of-standards-and-technology",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1341",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Institute of Standards and Technology",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 372,
+    "fr_name": "National Technical Information Service",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "national-technical-information-service",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1342",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Technical Information Service",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 261,
+    "fr_name": "International Trade Administration",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "international-trade-administration",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1350",
+    "usaspending_level": "subtier",
+    "usaspending_name": "International Trade Administration",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 291,
+    "fr_name": "Minority Business Development Agency",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "minority-business-development-agency",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1352",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Minority Business Development Agency",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 484,
+    "fr_name": "Technology Administration",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "technology-administration",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1359",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Technology Administration",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 75,
+    "fr_name": "Committee for the Implementation of Textile Agreements",
+    "fr_parent": null,
+    "fr_slug": "committee-for-the-implementation-of-textile-agreements",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1363",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Committee for the Implementation of Textile Agreements",
+    "usaspending_toptier": "Department of Commerce"
+   },
+   {
+    "fr_id": 235,
+    "fr_name": "Indian Arts and Crafts Board",
+    "fr_parent": null,
+    "fr_slug": "indian-arts-and-crafts-board",
+    "usaspending_cgac": "014",
+    "usaspending_code": "1416",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Indian Arts and Crafts Board",
+    "usaspending_toptier": "Department of the Interior"
+   },
+   {
+    "fr_id": 362,
+    "fr_name": "National Park Service",
+    "fr_parent": "Interior Department",
+    "fr_slug": "national-park-service",
+    "usaspending_cgac": "014",
+    "usaspending_code": "1443",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Park Service",
+    "usaspending_toptier": "Department of the Interior"
+   },
+   {
+    "fr_id": 518,
+    "fr_name": "Utah Reclamation Mitigation and Conservation Commission",
+    "fr_parent": null,
+    "fr_slug": "utah-reclamation-mitigation-and-conservation-commission",
+    "usaspending_cgac": "014",
+    "usaspending_code": "1467",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Utah Reclamation Mitigation and Conservation Commission",
+    "usaspending_toptier": "Department of the Interior"
+   },
+   {
+    "fr_id": 347,
+    "fr_name": "National Indian Gaming Commission",
+    "fr_parent": "Interior Department",
+    "fr_slug": "national-indian-gaming-commission",
+    "usaspending_cgac": "014",
+    "usaspending_code": "1469",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Indian Gaming Commission",
+    "usaspending_toptier": "Department of the Interior"
+   },
+   {
+    "fr_id": 268,
+    "fr_name": "Justice Department",
+    "fr_parent": null,
+    "fr_slug": "justice-department",
+    "usaspending_cgac": "015",
+    "usaspending_code": "1500",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Department of Justice",
+    "usaspending_toptier": "Department of Justice"
+   },
+   {
+    "fr_id": 116,
+    "fr_name": "Drug Enforcement Administration",
+    "fr_parent": "Justice Department",
+    "fr_slug": "drug-enforcement-administration",
+    "usaspending_cgac": "015",
+    "usaspending_code": "1524",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Drug Enforcement Administration",
+    "usaspending_toptier": "Department of Justice"
+   },
+   {
+    "fr_id": 232,
+    "fr_name": "Immigration and Naturalization Service",
+    "fr_parent": "Justice Department",
+    "fr_slug": "immigration-and-naturalization-service",
+    "usaspending_cgac": "015",
+    "usaspending_code": "1528",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Immigration and Naturalization Service",
+    "usaspending_toptier": "Department of Justice"
+   },
+   {
+    "fr_id": 149,
+    "fr_name": "Executive Office for Immigration Review",
+    "fr_parent": "Justice Department",
+    "fr_slug": "executive-office-for-immigration-review",
+    "usaspending_cgac": "015",
+    "usaspending_code": "1530",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Executive Office for Immigration Review",
+    "usaspending_toptier": "Department of Justice"
+   },
+   {
+    "fr_id": 160,
+    "fr_name": "Federal Bureau of Investigation",
+    "fr_parent": "Justice Department",
+    "fr_slug": "federal-bureau-of-investigation",
+    "usaspending_cgac": "015",
+    "usaspending_code": "1549",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Federal Bureau of Investigation",
+    "usaspending_toptier": "Department of Justice"
+   },
+   {
+    "fr_id": 271,
+    "fr_name": "Labor Department",
+    "fr_parent": null,
+    "fr_slug": "labor-department",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1600",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Department of Labor",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 596,
+    "fr_name": "Benefits Review Board",
+    "fr_parent": "Labor Department",
+    "fr_slug": "benefits-review-board",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1615",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Benefits Review Board",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 132,
+    "fr_name": "Employees Compensation Appeals Board",
+    "fr_parent": "Labor Department",
+    "fr_slug": "employees-compensation-appeals-board",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1616",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Employees Compensation Appeals Board",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 131,
+    "fr_name": "Employee Benefits Security Administration",
+    "fr_parent": "Labor Department",
+    "fr_slug": "employee-benefits-security-administration",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1621",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Employee Benefits Security Administration",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 133,
+    "fr_name": "Employment and Training Administration",
+    "fr_parent": "Labor Department",
+    "fr_slug": "employment-and-training-administration",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1630",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Employment and Training Administration",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 134,
+    "fr_name": "Employment Standards Administration",
+    "fr_parent": "Labor Department",
+    "fr_slug": "employment-standards-administration",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1635",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Employment Standards Administration",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 524,
+    "fr_name": "Wage and Hour Division",
+    "fr_parent": "Labor Department",
+    "fr_slug": "wage-and-hour-division",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1636",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Wage and Hour Division",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 288,
+    "fr_name": "Mine Safety and Health Administration",
+    "fr_parent": "Labor Department",
+    "fr_slug": "mine-safety-and-health-administration",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1645",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Mine Safety and Health Administration",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 386,
+    "fr_name": "Occupational Safety and Health Administration",
+    "fr_parent": "Labor Department",
+    "fr_slug": "occupational-safety-and-health-administration",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1650",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Occupational Safety and Health Administration",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 405,
+    "fr_name": "Pension Benefit Guaranty Corporation",
+    "fr_parent": null,
+    "fr_slug": "pension-benefit-guaranty-corporation",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1665",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Pension Benefit Guaranty Corporation",
+    "usaspending_toptier": "Department of Labor"
+   },
+   {
+    "fr_id": 564,
+    "fr_name": "Postal Rate Commission",
+    "fr_parent": null,
+    "fr_slug": "postal-rate-commission",
+    "usaspending_cgac": "018",
+    "usaspending_code": "1861",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Postal Rate Commission",
+    "usaspending_toptier": "U.S. Postal Service"
+   },
+   {
+    "fr_id": 476,
+    "fr_name": "State Department",
+    "fr_parent": null,
+    "fr_slug": "state-department",
+    "usaspending_cgac": "019",
+    "usaspending_code": "1900",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Department of State",
+    "usaspending_toptier": "Department of State"
+   },
+   {
+    "fr_id": 41,
+    "fr_name": "Broadcasting Board of Governors",
+    "fr_parent": null,
+    "fr_slug": "broadcasting-board-of-governors",
+    "usaspending_cgac": "019",
+    "usaspending_code": "195C",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Broadcasting Board of Governors",
+    "usaspending_toptier": "Department of State"
+   },
+   {
+    "fr_id": 18,
+    "fr_name": "Alcohol and Tobacco Tax and Trade Bureau",
+    "fr_parent": "Treasury Department",
+    "fr_slug": "alcohol-and-tobacco-tax-and-trade-bureau",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2022",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Alcohol and Tobacco Tax and Trade Bureau",
+    "usaspending_toptier": "Department of the Treasury"
+   },
+   {
+    "fr_id": 177,
+    "fr_name": "Federal Law Enforcement Training Center",
+    "fr_parent": "Homeland Security Department",
+    "fr_slug": "federal-law-enforcement-training-center",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2024",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Federal Law Enforcement Training Center",
+    "usaspending_toptier": "Department of the Treasury"
+   },
+   {
+    "fr_id": 196,
+    "fr_name": "Bureau of the Fiscal Service",
+    "fr_parent": "Treasury Department",
+    "fr_slug": "bureau-of-the-fiscal-service",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2036",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Bureau of the Fiscal Service",
+    "usaspending_toptier": "Department of the Treasury"
+   },
+   {
+    "fr_id": 513,
+    "fr_name": "United States Mint",
+    "fr_parent": "Treasury Department",
+    "fr_slug": "united-states-mint",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2044",
+    "usaspending_level": "subtier",
+    "usaspending_name": "United States Mint",
+    "usaspending_toptier": "Department of the Treasury"
+   },
+   {
+    "fr_id": 254,
+    "fr_name": "Internal Revenue Service",
+    "fr_parent": "Treasury Department",
+    "fr_slug": "internal-revenue-service",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2050",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Internal Revenue Service",
+    "usaspending_toptier": "Department of the Treasury"
+   },
+   {
+    "fr_id": 168,
+    "fr_name": "Federal Financial Institutions Examination Council",
+    "fr_parent": null,
+    "fr_slug": "federal-financial-institutions-examination-council",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2062",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Federal Financial Institutions Examination Council",
+    "usaspending_toptier": "Department of the Treasury"
+   },
+   {
+    "fr_id": 78,
+    "fr_name": "Community Development Financial Institutions Fund",
+    "fr_parent": "Treasury Department",
+    "fr_slug": "community-development-financial-institutions-fund",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2066",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Community Development Financial Institutions Fund",
+    "usaspending_toptier": "Department of the Treasury"
+   },
+   {
+    "fr_id": 276,
+    "fr_name": "Legal Services Corporation",
+    "fr_parent": null,
+    "fr_slug": "legal-services-corporation",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2095",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Legal Services Corporation",
+    "usaspending_toptier": "Department of the Treasury"
+   },
+   {
+    "fr_id": 335,
+    "fr_name": "National Credit Union Administration",
+    "fr_parent": null,
+    "fr_slug": "national-credit-union-administration",
+    "usaspending_cgac": "025",
+    "usaspending_code": "2500",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Credit Union Administration",
+    "usaspending_toptier": "National Credit Union Administration"
+   },
+   {
+    "fr_id": 189,
+    "fr_name": "Federal Retirement Thrift Investment Board",
+    "fr_parent": null,
+    "fr_slug": "federal-retirement-thrift-investment-board",
+    "usaspending_cgac": "026",
+    "usaspending_code": "2600",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Federal Retirement Thrift Investment Board",
+    "usaspending_toptier": "Federal Retirement Thrift Investment Board"
+   },
+   {
+    "fr_id": 161,
+    "fr_name": "Federal Communications Commission",
+    "fr_parent": null,
+    "fr_slug": "federal-communications-commission",
+    "usaspending_cgac": "027",
+    "usaspending_code": "2700",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Federal Communications Commission",
+    "usaspending_toptier": "Federal Communications Commission"
+   }
+  ],
+  "wikidata_fr": [
+   {
+    "fr_id": 501,
+    "fr_name": "U.S. Customs and Border Protection",
+    "key": "cbp.gov",
+    "qid": "Q368804",
+    "same_normalised_name": true,
+    "wikidata_label": "U.S. Customs and Border Protection"
+   },
+   {
+    "fr_id": 166,
+    "fr_name": "Federal Emergency Management Agency",
+    "key": "fema.gov",
+    "qid": "Q503010",
+    "same_normalised_name": true,
+    "wikidata_label": "Federal Emergency Management Agency"
+   },
+   {
+    "fr_id": 465,
+    "fr_name": "Secret Service",
+    "key": "secretservice.gov",
+    "qid": "Q503224",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Secret Service"
+   },
+   {
+    "fr_id": 77,
+    "fr_name": "Commodity Futures Trading Commission",
+    "key": "cftc.gov",
+    "qid": "Q611748",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Commodity Futures Trading Commission"
+   },
+   {
+    "fr_id": 356,
+    "fr_name": "National Library of Medicine",
+    "key": "nlm.nih.gov",
+    "qid": "Q611833",
+    "same_normalised_name": false,
+    "wikidata_label": "United States National Library of Medicine"
+   },
+   {
+    "fr_id": 54,
+    "fr_name": "Commerce Department",
+    "key": "commerce.gov",
+    "qid": "Q503577",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Department of Commerce"
+   },
+   {
+    "fr_id": 253,
+    "fr_name": "Interior Department",
+    "key": "doi.gov",
+    "qid": "Q608427",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Department of the Interior"
+   },
+   {
+    "fr_id": 212,
+    "fr_name": "Geological Survey",
+    "key": "usgs.gov",
+    "qid": "Q193755",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Geological Survey"
+   },
+   {
+    "fr_id": 271,
+    "fr_name": "Labor Department",
+    "key": "dol.gov",
+    "qid": "Q628807",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Department of Labor"
+   },
+   {
+    "fr_id": 199,
+    "fr_name": "Food and Drug Administration",
+    "key": "fda.gov",
+    "qid": "Q204711",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Food and Drug Administration"
+   },
+   {
+    "fr_id": 27,
+    "fr_name": "Architect of the Capitol",
+    "key": "aoc.gov",
+    "qid": "Q635012",
+    "same_normalised_name": true,
+    "wikidata_label": "Architect of the Capitol"
+   },
+   {
+    "fr_id": 42,
+    "fr_name": "Census Bureau",
+    "key": "census.gov",
+    "qid": "Q637413",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Census Bureau"
+   },
+   {
+    "fr_id": 145,
+    "fr_name": "Environmental Protection Agency",
+    "key": "epa.gov",
+    "qid": "Q460173",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Environmental Protection Agency"
+   },
+   {
+    "fr_id": 589,
+    "fr_name": "National Endowment for the Humanities",
+    "key": "neh.gov",
+    "qid": "Q478050",
+    "same_normalised_name": true,
+    "wikidata_label": "National Endowment for the Humanities"
+   },
+   {
+    "fr_id": 304,
+    "fr_name": "National Archives and Records Administration",
+    "key": "archives.gov",
+    "qid": "Q518155",
+    "same_normalised_name": true,
+    "wikidata_label": "National Archives and Records Administration"
+   },
+   {
+    "fr_id": 497,
+    "fr_name": "Treasury Department",
+    "key": "home.treasury.gov",
+    "qid": "Q648666",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Department of the Treasury"
+   },
+   {
+    "fr_id": 6,
+    "fr_name": "Agency for International Development",
+    "key": "usaid.gov",
+    "qid": "Q217072",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Agency for International Development"
+   },
+   {
+    "fr_id": 20,
+    "fr_name": "American Battle Monuments Commission",
+    "key": "abmc.gov",
+    "qid": "Q463527",
+    "same_normalised_name": true,
+    "wikidata_label": "American Battle Monuments Commission"
+   },
+   {
+    "fr_id": 197,
+    "fr_name": "Fish and Wildlife Service",
+    "key": "fws.gov",
+    "qid": "Q674113",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Fish and Wildlife Service"
+   },
+   {
+    "fr_id": 367,
+    "fr_name": "National Security Agency/Central Security Service",
+    "key": "nsa.gov",
+    "qid": "Q121194",
+    "same_normalised_name": false,
+    "wikidata_label": "National Security Agency"
+   },
+   {
+    "fr_id": 44,
+    "fr_name": "Centers for Disease Control and Prevention",
+    "key": "cdc.gov",
+    "qid": "Q583725",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Centers for Disease Control and Prevention"
+   },
+   {
+    "fr_id": 282,
+    "fr_name": "Maritime Administration",
+    "key": "marad.dot.gov",
+    "qid": "Q679743",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Maritime Administration"
+   },
+   {
+    "fr_id": 161,
+    "fr_name": "Federal Communications Commission",
+    "key": "fcc.gov",
+    "qid": "Q128831",
+    "same_normalised_name": true,
+    "wikidata_label": "Federal Communications Commission"
+   },
+   {
+    "fr_id": 250,
+    "fr_name": "Inter-American Foundation",
+    "key": "iaf.gov",
+    "qid": "Q601265",
+    "same_normalised_name": true,
+    "wikidata_label": "Inter-American Foundation"
+   },
+   {
+    "fr_id": 277,
+    "fr_name": "Library of Congress",
+    "key": "loc.gov",
+    "qid": "Q131454",
+    "same_normalised_name": true,
+    "wikidata_label": "Library of Congress"
+   },
+   {
+    "fr_id": 159,
+    "fr_name": "Federal Aviation Administration",
+    "key": "faa.gov",
+    "qid": "Q335357",
+    "same_normalised_name": true,
+    "wikidata_label": "Federal Aviation Administration"
+   },
+   {
+    "fr_id": 494,
+    "fr_name": "Transportation Security Administration",
+    "key": "tsa.gov",
+    "qid": "Q2304163",
+    "same_normalised_name": true,
+    "wikidata_label": "Transportation Security Administration"
+   },
+   {
+    "fr_id": 349,
+    "fr_name": "National Institute of Corrections",
+    "key": "nicic.gov",
+    "qid": "Q6973630",
+    "same_normalised_name": true,
+    "wikidata_label": "National Institute of Corrections"
+   },
+   {
+    "fr_id": 18,
+    "fr_name": "Alcohol and Tobacco Tax and Trade Bureau",
+    "key": "ttb.gov",
+    "qid": "Q2478827",
+    "same_normalised_name": true,
+    "wikidata_label": "Alcohol and Tobacco Tax and Trade Bureau"
+   },
+   {
+    "fr_id": 505,
+    "fr_name": "U.S.-China Economic and Security Review Commission",
+    "key": "uscc.gov",
+    "qid": "Q7889184",
+    "same_normalised_name": false,
+    "wikidata_label": "United States–China Economic and Security Review Commission"
+   },
+   {
+    "fr_id": 28,
+    "fr_name": "Architectural and Transportation Barriers Compliance Board",
+    "key": "access-board.gov",
+    "qid": "Q7889197",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Access Board"
+   },
+   {
+    "fr_id": 29,
+    "fr_name": "Arctic Research Commission",
+    "key": "arctic.gov",
+    "qid": "Q7889426",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Arctic Research Commission"
+   },
+   {
+    "fr_id": 615,
+    "fr_name": "Strategic Preparedness and Response Administration",
+    "key": "aspr.hhs.gov",
+    "qid": "Q7079334",
+    "same_normalised_name": false,
+    "wikidata_label": "Administration for Strategic Preparedness and Response"
+   },
+   {
+    "fr_id": 47,
+    "fr_name": "Chemical Safety and Hazard Investigation Board",
+    "key": "csb.gov",
+    "qid": "Q2466264",
+    "same_normalised_name": false,
+    "wikidata_label": "U.S. Chemical Safety and Hazard Investigation Board"
+   },
+   {
+    "fr_id": 564,
+    "fr_name": "Postal Rate Commission",
+    "key": "prc.gov",
+    "qid": "Q7233991",
+    "same_normalised_name": false,
+    "wikidata_label": "Postal Regulatory Commission"
+   },
+   {
+    "fr_id": 473,
+    "fr_name": "Special Counsel Office",
+    "key": "osc.gov",
+    "qid": "Q7890849",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Office of Special Counsel"
+   },
+   {
+    "fr_id": 586,
+    "fr_name": "Natural Resources Revenue Office",
+    "key": "onrr.gov",
+    "qid": "Q7079274",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Natural Resources Revenue"
+   },
+   {
+    "fr_id": 162,
+    "fr_name": "Federal Contract Compliance Programs Office",
+    "key": "dol.gov/ofccp",
+    "qid": "Q7079220",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Federal Contract Compliance Programs"
+   },
+   {
+    "fr_id": 245,
+    "fr_name": "Inspector General Office, Health and Human Services Department",
+    "key": "oig.hhs.gov",
+    "qid": "Q7079244",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Inspector General, U.S. Department of Health and Human Services"
+   },
+   {
+    "fr_id": 481,
+    "fr_name": "Surface Transportation Board",
+    "key": "stb.gov",
+    "qid": "Q2368496",
+    "same_normalised_name": true,
+    "wikidata_label": "Surface Transportation Board"
+   },
+   {
+    "fr_id": 285,
+    "fr_name": "Merit Systems Protection Board",
+    "key": "mspb.gov",
+    "qid": "Q7890747",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Merit Systems Protection Board"
+   },
+   {
+    "fr_id": 52,
+    "fr_name": "Civil Rights Commission",
+    "key": "usccr.gov",
+    "qid": "Q7889639",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Commission on Civil Rights"
+   },
+   {
+    "fr_id": 23,
+    "fr_name": "Antitrust Division",
+    "key": "justice.gov/atr",
+    "qid": "Q7889730",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Department of Justice Antitrust Division"
+   },
+   {
+    "fr_id": 583,
+    "fr_name": "Gulf Coast Ecosystem Restoration Council",
+    "key": "restorethegulf.gov",
+    "qid": "Q61748193",
+    "same_normalised_name": true,
+    "wikidata_label": "Gulf Coast Ecosystem Restoration Council"
+   },
+   {
+    "fr_id": 622,
+    "fr_name": "Inspector General Office, Treasury Department",
+    "key": "oig.treasury.gov",
+    "qid": "Q60172298",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Inspector General, Department of the Treasury"
+   },
+   {
+    "fr_id": 626,
+    "fr_name": "Inspector General Office, Interior Department",
+    "key": "doioig.gov",
+    "qid": "Q60172308",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Inspector General, Department of the Interior"
+   },
+   {
+    "fr_id": 244,
+    "fr_name": "Inspector General Office, Agriculture Department",
+    "key": "usda.gov/oig",
+    "qid": "Q60172315",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Inspector General, United States Department of Agriculture"
+   },
+   {
+    "fr_id": 606,
+    "fr_name": "U.S. International Development Finance Corporation",
+    "key": "dfc.gov",
+    "qid": "Q60748766",
+    "same_normalised_name": false,
+    "wikidata_label": "United States International Development Finance Corporation"
+   },
+   {
+    "fr_id": 536,
+    "fr_name": "Energy Policy and New Uses Office",
+    "key": "usda.gov/oce",
+    "qid": "Q8035341",
+    "same_normalised_name": false,
+    "wikidata_label": "World Agricultural Outlook Board"
+   },
+   {
+    "fr_id": 215,
+    "fr_name": "Government Ethics Office",
+    "key": "oge.gov",
+    "qid": "Q10752171",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Office of Government Ethics"
+   },
+   {
+    "fr_id": 609,
+    "fr_name": "Great Lakes St. Lawrence Seaway Development Corporation",
+    "key": "seaway.dot.gov",
+    "qid": "Q7401634",
+    "same_normalised_name": false,
+    "wikidata_label": "St. Lawrence Seaway Development Corporation"
+   },
+   {
+    "fr_id": 302,
+    "fr_name": "National Agricultural Library",
+    "key": "nal.usda.gov",
+    "qid": "Q12406834",
+    "same_normalised_name": false,
+    "wikidata_label": "United States National Agricultural Library"
+   },
+   {
+    "fr_id": 192,
+    "fr_name": "Federal Trade Commission",
+    "key": "ftc.gov",
+    "qid": "Q786713",
+    "same_normalised_name": true,
+    "wikidata_label": "Federal Trade Commission"
+   },
+   {
+    "fr_id": 165,
+    "fr_name": "Federal Election Commission",
+    "key": "fec.gov",
+    "qid": "Q2705072",
+    "same_normalised_name": true,
+    "wikidata_label": "Federal Election Commission"
+   },
+   {
+    "fr_id": 616,
+    "fr_name": "Northern Border Regional Commission",
+    "key": "nbrc.gov",
+    "qid": "Q98461250",
+    "same_normalised_name": true,
+    "wikidata_label": "Northern Border Regional Commission"
+   },
+   {
+    "fr_id": 189,
+    "fr_name": "Federal Retirement Thrift Investment Board",
+    "key": "frtib.gov",
+    "qid": "Q16836482",
+    "same_normalised_name": true,
+    "wikidata_label": "Federal Retirement Thrift Investment Board"
+   },
+   {
+    "fr_id": 613,
+    "fr_name": "Office of the National Cyber Director",
+    "key": "whitehouse.gov/oncd",
+    "qid": "Q108470873",
+    "same_normalised_name": true,
+    "wikidata_label": "Office of the National Cyber Director"
+   },
+   {
+    "fr_id": 595,
+    "fr_name": "Federal Permitting Improvement Steering Council",
+    "key": "permits.performance.gov",
+    "qid": "Q110967426",
+    "same_normalised_name": true,
+    "wikidata_label": "Federal Permitting Improvement Steering Council"
+   },
+   {
+    "fr_id": 133,
+    "fr_name": "Employment and Training Administration",
+    "key": "doleta.gov",
+    "qid": "Q28129963",
+    "same_normalised_name": true,
+    "wikidata_label": "Employment and Training Administration"
+   },
+   {
+    "fr_id": 217,
+    "fr_name": "Government Publishing Office",
+    "key": "gpo.gov",
+    "qid": "Q2928358",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Government Publishing Office"
+   },
+   {
+    "fr_id": 272,
+    "fr_name": "Labor Statistics Bureau",
+    "key": "bls.gov",
+    "qid": "Q2928428",
+    "same_normalised_name": false,
+    "wikidata_label": "Bureau of Labor Statistics"
+   },
+   {
+    "fr_id": 167,
+    "fr_name": "Federal Energy Regulatory Commission",
+    "key": "ferc.gov",
+    "qid": "Q3067862",
+    "same_normalised_name": true,
+    "wikidata_label": "Federal Energy Regulatory Commission"
+   },
+   {
+    "fr_id": 587,
+    "fr_name": "Community Living Administration",
+    "key": "acl.gov",
+    "qid": "Q19871619",
+    "same_normalised_name": false,
+    "wikidata_label": "Administration for Community Living"
+   },
+   {
+    "fr_id": 84,
+    "fr_name": "Consumer Product Safety Commission",
+    "key": "cpsc.gov",
+    "qid": "Q2995379",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Consumer Product Safety Commission"
+   },
+   {
+    "fr_id": 102,
+    "fr_name": "Defense Criminal Investigative Service",
+    "key": "dodig.mil/inv",
+    "qid": "Q3021205",
+    "same_normalised_name": true,
+    "wikidata_label": "Defense Criminal Investigative Service"
+   },
+   {
+    "fr_id": 592,
+    "fr_name": "Office of Government Information Services",
+    "key": "archives.gov/ogis",
+    "qid": "Q104907537",
+    "same_normalised_name": true,
+    "wikidata_label": "Office of Government Information Services"
+   },
+   {
+    "fr_id": 57,
+    "fr_name": "Commission of Fine Arts",
+    "key": "cfa.gov",
+    "qid": "Q2986557",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Commission of Fine Arts"
+   },
+   {
+    "fr_id": 127,
+    "fr_name": "Election Assistance Commission",
+    "key": "eac.gov",
+    "qid": "Q860051",
+    "same_normalised_name": true,
+    "wikidata_label": "Election Assistance Commission"
+   },
+   {
+    "fr_id": 303,
+    "fr_name": "National Agricultural Statistics Service",
+    "key": "nass.usda.gov",
+    "qid": "Q861855",
+    "same_normalised_name": true,
+    "wikidata_label": "National Agricultural Statistics Service"
+   },
+   {
+    "fr_id": 292,
+    "fr_name": "Minority Economic Impact Office",
+    "key": "energy.gov/diversity",
+    "qid": "Q30264170",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Economic Impact and Diversity"
+   },
+   {
+    "fr_id": 10,
+    "fr_name": "Agricultural Research Service",
+    "key": "ars.usda.gov/main",
+    "qid": "Q30280185",
+    "same_normalised_name": false,
+    "wikidata_label": "Center for Medical, Agricultural and Veterinary Entomology"
+   },
+   {
+    "fr_id": 377,
+    "fr_name": "Navajo and Hopi Indian Relocation Office",
+    "key": "onhir.gov",
+    "qid": "Q29075515",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Navajo and Hopi Indian Relocation"
+   },
+   {
+    "fr_id": 619,
+    "fr_name": "Farm Production and Conservation Business Center",
+    "key": "fpacbc.usda.gov",
+    "qid": "Q130487703",
+    "same_normalised_name": false,
+    "wikidata_label": "Farm Production and Conservation (USDA)"
+   },
+   {
+    "fr_id": 597,
+    "fr_name": "U.S. Codex Office",
+    "key": "usda.gov/codex",
+    "qid": "Q128675742",
+    "same_normalised_name": true,
+    "wikidata_label": "U.S. Codex Office"
+   },
+   {
+    "fr_id": 220,
+    "fr_name": "Harry S. Truman Scholarship Foundation",
+    "key": "truman.gov",
+    "qid": "Q128681028",
+    "same_normalised_name": true,
+    "wikidata_label": "Harry S. Truman Scholarship Foundation"
+   },
+   {
+    "fr_id": 281,
+    "fr_name": "Marine Mammal Commission",
+    "key": "mmc.gov",
+    "qid": "Q30296816",
+    "same_normalised_name": true,
+    "wikidata_label": "Marine Mammal Commission"
+   },
+   {
+    "fr_id": 608,
+    "fr_name": "United States Agency for Global Media",
+    "key": "usagm.gov",
+    "qid": "Q922454",
+    "same_normalised_name": false,
+    "wikidata_label": "U.S. Agency for Global Media"
+   },
+   {
+    "fr_id": 594,
+    "fr_name": "National Commission on Military, National, and Public Service",
+    "key": "inspire2serve.gov",
+    "qid": "Q55641209",
+    "same_normalised_name": true,
+    "wikidata_label": "National Commission on Military, National, and Public Service"
+   },
+   {
+    "fr_id": 74,
+    "fr_name": "Committee for Purchase From People Who Are Blind or Severely Disabled",
+    "key": "abilityone.gov",
+    "qid": "Q50199727",
+    "same_normalised_name": false,
+    "wikidata_label": "U.S. AbilityOne Commission"
+   },
+   {
+    "fr_id": 335,
+    "fr_name": "National Credit Union Administration",
+    "key": "ncua.gov",
+    "qid": "Q949761",
+    "same_normalised_name": true,
+    "wikidata_label": "National Credit Union Administration"
+   }
+  ]
+ },
+ "regulations_gov_agencies_no_key_status": 403,
+ "requests": {
+  "bodies_reused_from_same_day_cache": 32,
+  "made_this_run": 1,
+  "source_bodies": 32
+ },
+ "run_date": "2026-12-06",
+ "terms": {
+  "federal_register": {
+   "bytes": 10596,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Federal Register :: Request Access Request Access Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs.",
+    "Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API."
+   ],
+   "quotes": {
+    "programmatic access to these sites is limited to access to our extensive developer APIs": true
+   },
+   "url": "https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register"
+  },
+  "govinfo": {
+   "bytes": 64169,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The intent of the section is to place in the public domain all work of the United States Government, which is defined in 17 U.S.C. § 101 as work prepared by an officer or employee of the United States Government as part of the person's official duties.": true
+   },
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "usagov": {
+   "bytes": 40560,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Learn about copyright and federal government materials | USAGov Skip to main content An official website of the United States government Here's how you know Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States.",
+    "Home Close Search 1-844-USAGOV1 Laws and legal issues Federal laws and regulations Research federal laws How laws are made Your government files through the Privacy Act Copyrighted government works Impeachment process Menu Call us at 1-844-USAGOV1 Search All topics and services The U.S.",
+    "government materials you can use The Library of Congress (LOC) has a special collection of federal government materials that are not subject to copyright protection.",
+    "Find copyright-free images from the federal government.",
+    "Search LOC’s digital collections to find copyright-free books, newspapers, maps, music, films, and more .",
+    "In other cases, agencies may release copyright-protected materials under a Creative Commons “CC-BY” or similar license, which requires attribution for use."
+   ],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  },
+  "usaspending": {
+   "bytes": 15613,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "all federal spending data which is open source and provided to the public as part of the DATA Act": true
+   },
+   "url": "https://raw.githubusercontent.com/fedspendingtransparency/usaspending-api/master/README.md"
+  },
+  "wikidata": {
+   "bytes": 103723,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  }
+ },
+ "usagov": {
+  "agencies": 596,
+  "description_chars": 110920,
+  "letter_pages": 22,
+  "name_has_acronym": 413,
+  "with_description": 596,
+  "with_detail_page": 596,
+  "with_website": 596
+ },
+ "usaspending": {
+  "agency_code_rows": 1535,
+  "distinct_cgac": 192,
+  "distinct_subtier_codes": 1493,
+  "mission_chars": 25516,
+  "toptier_api_active_fy": [
+   [
+    "2026",
+    111
+   ]
+  ],
+  "toptier_api_agencies": 111,
+  "toptier_api_with_budget_authority": 102,
+  "toptier_flag_rows": 199,
+  "with_mission": 96,
+  "with_website": 108
+ },
+ "wikidata": {
+  "items_us_agency_with_gov_website": 5780,
+  "with_dissolved_date": 38
+ }
+}

@@ -20,6 +20,9 @@ importers:
       '@data-foundry/canonical-store':
         specifier: workspace:*
         version: link:packages/canonical-store
+      '@data-foundry/drug-price-structuring':
+        specifier: workspace:*
+        version: link:packages/drug-price-structuring
       '@data-foundry/equipment-model-structuring':
         specifier: workspace:*
         version: link:packages/equipment-model-structuring
@@ -32,12 +35,18 @@ importers:
       '@data-foundry/recall-structuring':
         specifier: workspace:*
         version: link:packages/recall-structuring
+      '@data-foundry/regulatory-obligation-structuring':
+        specifier: workspace:*
+        version: link:packages/regulatory-obligation-structuring
       '@data-foundry/rights-engine':
         specifier: workspace:*
         version: link:packages/rights-engine
       '@data-foundry/source-registry':
         specifier: workspace:*
         version: link:packages/source-registry
+      '@data-foundry/vehicle-recall-structuring':
+        specifier: workspace:*
+        version: link:packages/vehicle-recall-structuring
       '@electric-sql/pglite':
         specifier: ^0.5.5
         version: 0.5.5
@@ -320,6 +329,8 @@ importers:
         specifier: ^8.23.0
         version: 8.23.0
 
+  packages/drug-price-structuring: {}
+
   packages/equipment-model-structuring:
     dependencies:
       '@data-foundry/product-recall-structuring':
@@ -391,6 +402,8 @@ importers:
 
   packages/recall-structuring: {}
 
+  packages/regulatory-obligation-structuring: {}
+
   packages/rights-engine:
     dependencies:
       '@data-foundry/canonical-schema':
@@ -417,6 +430,8 @@ importers:
       '@data-foundry/canonical-store':
         specifier: workspace:*
         version: link:../canonical-store
+
+  packages/vehicle-recall-structuring: {}
 
   services/export-builder:
     dependencies:

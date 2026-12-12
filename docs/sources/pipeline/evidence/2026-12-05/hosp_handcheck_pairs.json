@@ -1,0 +1,647 @@
+{
+ "seed": 20261205,
+ "cdph_to_hgi": [
+  {
+   "ccn": "050017",
+   "cdph": {
+    "name": "MERCY GENERAL HOSPITAL",
+    "address": "4001 J STREET",
+    "city": "SACRAMENTO",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "MERCY GENERAL HOSPITAL",
+    "address": "4001 J ST",
+    "city": "SACRAMENTO",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050608",
+   "cdph": {
+    "name": "ADVENTIST HEALTH DELANO",
+    "address": "1401 GARCES HWY",
+    "city": "DELANO",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "ADVENTIST HEALTH DELANO",
+    "address": "1401 GARCES HIGHWAY",
+    "city": "DELANO",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "054028",
+   "cdph": {
+    "name": "GATEWAYS HOSPITAL AND MENTAL HEALTH CENTER",
+    "address": "1891 EFFIE ST",
+    "city": "LOS ANGELES",
+    "type": "APH"
+   },
+   "cms": {
+    "name": "GATEWAYS HOSP  MENTAL HEALTH CTR",
+    "address": "1891 EFFIE ST",
+    "city": "LOS ANGELES",
+    "type": "Psychiatric"
+   },
+   "name_token_jaccard": 0.43
+  },
+  {
+   "ccn": "050026",
+   "cdph": {
+    "name": "GROSSMONT HOSPITAL",
+    "address": "5555 GROSSMONT CENTER DR",
+    "city": "LA MESA",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "GROSSMONT HOSPITAL",
+    "address": "5555 GROSSMONT CENTER DRIVE BOX 58",
+    "city": "LA MESA",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050024",
+   "cdph": {
+    "name": "PARADISE VALLEY HOSPITAL",
+    "address": "2400 E 4TH ST",
+    "city": "NATIONAL CITY",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "PARADISE VALLEY HOSPITAL",
+    "address": "2400 EAST 4TH ST",
+    "city": "NATIONAL CITY",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "054075",
+   "cdph": {
+    "name": "ALVARADO PARKWAY INSTITUTE BEHAVIORAL HEALTH SYSTEM",
+    "address": "7050 PARKWAY DR",
+    "city": "LA MESA",
+    "type": "APH"
+   },
+   "cms": {
+    "name": "ALVARADO PARKWAY INSTITUTE BEHAVIORAL HEALTH SYSTE",
+    "address": "7050 PARKWAY DRIVE",
+    "city": "LA MESA",
+    "type": "Psychiatric"
+   },
+   "name_token_jaccard": 0.71
+  },
+  {
+   "ccn": "050586",
+   "cdph": {
+    "name": "CHINO VALLEY MEDICAL CENTER",
+    "address": "5451 WALNUT AVE",
+    "city": "CHINO",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "CHINO VALLEY MEDICAL CENTER",
+    "address": "5451 WALNUT AVE",
+    "city": "CHINO",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050697",
+   "cdph": {
+    "name": "PATIENTS' HOSPITAL OF REDDING",
+    "address": "2900 EUREKA WAY",
+    "city": "REDDING",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "PATIENTS' HOSPITAL OF REDDING",
+    "address": "2900 EUREKA WAY",
+    "city": "REDDING",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "051321",
+   "cdph": {
+    "name": "HEALDSBURG HOSPITAL",
+    "address": "1375 UNIVERSITY AVE",
+    "city": "HEALDSBURG",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "HEALDSBURG HOSPITAL",
+    "address": "1375 UNIVERSITY AVENUE",
+    "city": "HEALDSBURG",
+    "type": "Critical Access Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050211",
+   "cdph": {
+    "name": "ALAMEDA HOSPITAL",
+    "address": "2070 CLINTON AVENUE",
+    "city": "ALAMEDA",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "ALAMEDA HOSPITAL",
+    "address": "2070 CLINTON AVENUE",
+    "city": "ALAMEDA",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050112",
+   "cdph": {
+    "name": "SANTA MONICA - UCLA MEDICAL CENTER AND ORTHOPAEDIC HOSPITAL",
+    "address": "1250 16TH ST",
+    "city": "SANTA MONICA",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "SANTA MONICA - UCLA MED CTR & ORTHOPAEDIC HOSPITAL",
+    "address": "1250 16TH STREET",
+    "city": "SANTA MONICA",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 0.56
+  },
+  {
+   "ccn": "050854",
+   "cdph": {
+    "name": "ANAHEIM COMMUNITY HOSPITAL, LLC",
+    "address": "3350 W BALL RD",
+    "city": "ANAHEIM",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "ANAHEIM COMMUNITY HOSPITAL, LLC",
+    "address": "3350 W BALL RD",
+    "city": "ANAHEIM",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "051315",
+   "cdph": {
+    "name": "TRINITY HOSPITAL",
+    "address": "60 EASTER AVENUE",
+    "city": "WEAVERVILLE",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "TRINITY HOSPITAL",
+    "address": "60 EASTER AVENUE",
+    "city": "WEAVERVILLE",
+    "type": "Critical Access Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "054122",
+   "cdph": {
+    "name": "DEPARTMENT OF STATE HOSPITALS - NAPA",
+    "address": "2100 NAPA VALLEJO HWY",
+    "city": "NAPA",
+    "type": "APH"
+   },
+   "cms": {
+    "name": "DEPT OF STATE HOSPITALS - NAPA",
+    "address": "2100 NAPA VALLEJO HIGHWAY",
+    "city": "NAPA",
+    "type": "Psychiatric"
+   },
+   "name_token_jaccard": 0.6
+  },
+  {
+   "ccn": "054160",
+   "cdph": {
+    "name": "RIVER VISTA BEHAVIORAL HEALTH",
+    "address": "40886 GOODWIN WAY",
+    "city": "MADERA",
+    "type": "APH"
+   },
+   "cms": {
+    "name": "RIVER VISTA BEHAVIORAL HEALTH",
+    "address": "40886 Goodwin Way",
+    "city": "MADERA",
+    "type": "Psychiatric"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050078",
+   "cdph": {
+    "name": "PROVIDENCE LITTLE COMPANY OF MARY MEDICAL CENTER SAN PEDRO",
+    "address": "1300 W 7TH ST",
+    "city": "SAN PEDRO",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "PROVIDENCE LITTLE CO OF MARY MED CTR SAN PEDRO",
+    "address": "1300 W 7TH ST",
+    "city": "SAN PEDRO",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 0.45
+  },
+  {
+   "ccn": "054032",
+   "cdph": {
+    "name": "BHC ALHAMBRA HOSPITAL",
+    "address": "4619 ROSEMEAD BLVD",
+    "city": "ROSEMEAD",
+    "type": "APH"
+   },
+   "cms": {
+    "name": "BHC ALHAMBRA HOSPITAL",
+    "address": "4619 N ROSEMEAD BLVD",
+    "city": "ROSEMEAD",
+    "type": "Psychiatric"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050313",
+   "cdph": {
+    "name": "SUTTER TRACY COMMUNITY HOSPITAL",
+    "address": "1420 N. TRACY BOULEVARD",
+    "city": "TRACY",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "SUTTER TRACY COMMUNITY HOSPITAL",
+    "address": "1420 NORTH TRACY BLVD",
+    "city": "TRACY",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050138",
+   "cdph": {
+    "name": "KAISER FOUNDATION HOSPITAL - LOS ANGELES",
+    "address": "4867 W SUNSET BLVD",
+    "city": "LOS ANGELES",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "KAISER FOUNDATION HOSPITAL - LOS ANGELES",
+    "address": "4867 SUNSET BLVD",
+    "city": "LOS ANGELES",
+    "type": "Acute Care Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "051314",
+   "cdph": {
+    "name": "KERN VALLEY HEALTHCARE DISTRICT",
+    "address": "6412 LAUREL AVE",
+    "city": "LAKE ISABELLA",
+    "type": "GACH"
+   },
+   "cms": {
+    "name": "KERN VALLEY HEALTHCARE DISTRICT",
+    "address": "6412 LAUREL AVE",
+    "city": "LAKE ISABELLA",
+    "type": "Critical Access Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  }
+ ],
+ "cdph_to_qcor": [
+  {
+   "ccn": "050030",
+   "cdph": {
+    "name": "OROVILLE HOSPITAL",
+    "address": "2767 OLIVE HWY",
+    "city": "OROVILLE",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Oroville Hospital",
+    "address": "2767 Olive Highway",
+    "city": "Oroville",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050599",
+   "cdph": {
+    "name": "UNIVERSITY OF CALIFORNIA DAVIS MEDICAL CENTER",
+    "address": "2315 STOCKTON BOULEVARD",
+    "city": "SACRAMENTO",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "University Of California Davis Medical Center",
+    "address": "2315 Stockton Boulevard",
+    "city": "Sacramento",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050686",
+   "cdph": {
+    "name": "KAISER FOUNDATION HOSPITAL RIVERSIDE",
+    "address": "10800 MAGNOLIA AVE",
+    "city": "RIVERSIDE",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Kaiser Foundation Hospital, Riverside",
+    "address": "10800 Magnolia Avenue",
+    "city": "Riverside",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050580",
+   "cdph": {
+    "name": "LA PALMA INTERCOMMUNITY HOSPITAL",
+    "address": "7901 WALKER ST",
+    "city": "LA PALMA",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "La Palma Intercommunity Hospital",
+    "address": "7901 Walker Street",
+    "city": "La Palma",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050633",
+   "cdph": {
+    "name": "ADVENTIST HEALTH TWIN CITIES",
+    "address": "1100 LAS TABLAS ROAD",
+    "city": "TEMPLETON",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Adventist Health System/West",
+    "address": "1100 Las Tablas Rd",
+    "city": "Templeton",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 0.4
+  },
+  {
+   "ccn": "050457",
+   "cdph": {
+    "name": "UCSF HEALTH STANYAN HOSPITAL",
+    "address": "450 STANYAN ST",
+    "city": "SAN FRANCISCO",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "St Mary'S Medical Center",
+    "address": "450 Stanyan St",
+    "city": "San Francisco",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 0.0
+  },
+  {
+   "ccn": "050278",
+   "cdph": {
+    "name": "PROVIDENCE HOLY CROSS MEDICAL CENTER",
+    "address": "15031 RINALDI ST",
+    "city": "MISSION HILLS",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Providence Holy Cross Medical Center",
+    "address": "15031 Rinaldi St",
+    "city": "Mission Hills",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050481",
+   "cdph": {
+    "name": "UCLA WEST VALLEY MEDICAL CENTER",
+    "address": "7300 MEDICAL CENTER DR",
+    "city": "WEST HILLS",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Ucla West Valley Medical Center",
+    "address": "7300 Medical Center Dr",
+    "city": "West Hills",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050103",
+   "cdph": {
+    "name": "ADVENTIST HEALTH WHITE MEMORIAL",
+    "address": "1720 E CESAR E CHAVEZ AVE",
+    "city": "LOS ANGELES",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Adventist Health White Memorial",
+    "address": "1720 Cesar E Chavez Avenue",
+    "city": "Los Angeles",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050054",
+   "cdph": {
+    "name": "SAN GORGONIO MEMORIAL HOSPITAL",
+    "address": "600 N HIGHLAND SPRINGS AVE",
+    "city": "BANNING",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "San Gorgonio Memorial Hospital",
+    "address": "600 North Highland Springs Avenue",
+    "city": "Banning",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050224",
+   "cdph": {
+    "name": "HOAG MEMORIAL HOSPITAL PRESBYTERIAN",
+    "address": "ONE HOAG DR",
+    "city": "NEWPORT BEACH",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Hoag Memorial Hospital Presbyterian",
+    "address": "One Hoag Drive",
+    "city": "Newport Beach",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050342",
+   "cdph": {
+    "name": "PIONEERS MEMORIAL HOSPITAL",
+    "address": "207 W LEGION RD",
+    "city": "BRAWLEY",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Pioneers Memorial Healthcare District",
+    "address": "207 West Legion Road",
+    "city": "Brawley",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 0.4
+  },
+  {
+   "ccn": "059815",
+   "cdph": {
+    "name": "SCRIPPS GREEN HOSPITAL",
+    "address": "10666 N TORREY PINES RD",
+    "city": "LA JOLLA",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Green Hospital Of Scripps Clinic",
+    "address": "10666 North Torrey Pines Road",
+    "city": "La Jolla",
+    "subtype": "Transplant Hospitals"
+   },
+   "name_token_jaccard": 0.75
+  },
+  {
+   "ccn": "050441",
+   "cdph": {
+    "name": "STANFORD HEALTH CARE",
+    "address": "300 PASTEUR DR",
+    "city": "STANFORD",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Stanford Health Care",
+    "address": "300 Pasteur Drive",
+    "city": "Stanford",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "051301",
+   "cdph": {
+    "name": "ADVENTIST HEALTH TEHACHAPI VALLEY",
+    "address": "1100 MAGELLAN DR",
+    "city": "TEHACHAPI",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Adventist Health Tehachapi Valley",
+    "address": "1100 Magellan",
+    "city": "Tehachapi",
+    "subtype": "Critical Access Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "051328",
+   "cdph": {
+    "name": "TAHOE FOREST HOSPITAL",
+    "address": "10121 PINE AVE",
+    "city": "TRUCKEE",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Tahoe Forest Hospital",
+    "address": "10121 Pine Ave",
+    "city": "Truckee",
+    "subtype": "Critical Access Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050226",
+   "cdph": {
+    "name": "AHMC ANAHEIM REGIONAL MEDICAL CENTER",
+    "address": "1111 W LA PALMA AVE",
+    "city": "ANAHEIM",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Ahmc Anaheim Regional Medical Center",
+    "address": "1111 W La Palma Avenue",
+    "city": "Anaheim",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "053300",
+   "cdph": {
+    "name": "VALLEY CHILDREN'S HOSPITAL",
+    "address": "9300 VALLEY CHILDRENS PLACE",
+    "city": "MADERA",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Valley Children'S Hospital",
+    "address": "9300 Valley Childrens Place",
+    "city": "Madera",
+    "subtype": "Children's Hospitals"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "050779",
+   "cdph": {
+    "name": "MARTIN LUTHER KING, JR. COMMUNITY HOSPITAL",
+    "address": "1680 EAST 120TH STREET",
+    "city": "LOS ANGELES",
+    "type": "GACH"
+   },
+   "qcor": {
+    "name": "Martin Luther King, Jr. Community Hospital",
+    "address": "1680 East 120th Street",
+    "city": "Los Angeles",
+    "subtype": "Short Term"
+   },
+   "name_token_jaccard": 1.0
+  },
+  {
+   "ccn": "054009",
+   "cdph": {
+    "name": "RESNICK NEUROPSYCHIATRIC HOSPITAL AT UCLA",
+    "address": "150 MEDICAL PLAZA, SUITE 4230C",
+    "city": "LOS ANGELES",
+    "type": "APH"
+   },
+   "qcor": {
+    "name": "Resnick Neuropsychiatric Hospital At Ucla",
+    "address": "150 Medical Plaza-Rm-4230c",
+    "city": "Los Angeles",
+    "subtype": "Psychiatric"
+   },
+   "name_token_jaccard": 1.0
+  }
+ ]
+}

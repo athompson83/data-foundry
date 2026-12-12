@@ -1,0 +1,726 @@
+{
+ "bgs_nld_terms": {
+  "bytes": 192682,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Supporting documents: Report A guide to the National Landslide Database on the GeoIndex Access the data Key information Coverage: Great Britain Availability: Open / Premium Price: Full dataset: Commercial/academic licence required, price on application.",
+   "Access the data BGS National Landslide Database Open access Our open data is available under the Open Government Licence .",
+   "GeoIndex Viewer Index data download available on request Premium access Commercial/academic licence required to access the full dataset, price on application.",
+   "Licence this data Site specific GeoReports View BGS Data resellers Apps & web services BGS provides data online through a series of dedicated web services and feeds."
+  ],
+  "quotes": {
+   "Commercial/academic licence required to access the full dataset, price on application.": true
+  },
+  "url": "https://www.bgs.ac.uk/datasets/national-landslide-database/"
+ },
+ "coolr": {
+  "maps_nccs_rest": "URLError",
+  "page_names_glc": true,
+  "page_ok": true
+ },
+ "fetched": {
+  "bgs_nld.html": {
+   "bytes": 192682,
+   "sha256": "69e2e09787dc24e3d91e56e0687736eb28fd612a49b54fe066b6d9bb28d50f21",
+   "url": "https://www.bgs.ac.uk/datasets/national-landslide-database/"
+  },
+  "coolr_page.html": {
+   "bytes": 38626,
+   "sha256": "ef0bfcb5165bceb6a8193b2581b10284b50e57ef928cee0f93d08aef6afdb84b",
+   "url": "https://gpm.nasa.gov/applications/landslides/coolr"
+  },
+  "glc_package.json": {
+   "bytes": 10210,
+   "sha256": "f5b6beb34d44882ba3fc39634330d54532af38cdaa39f3a8490113fb1062adbb",
+   "url": "https://data.nasa.gov/api/3/action/package_show?id=global-landslide-catalog-export"
+  },
+  "glc_rows.csv": {
+   "bytes": 8479717,
+   "sha256": "2c4898899dd4f373c4320e121c5b655ebb5394d431fa42e57ec4828d07d48b04",
+   "url": "https://data.nasa.gov/docs/legacy/Global_Landslide_Catalog_Export/Global_Landslide_Catalog_Export_rows.csv"
+  },
+  "nasa_disclaimer.html": {
+   "bytes": 263073,
+   "sha256": "0b6f786b313952f33f3a882a9acb226d0f11b634f72c3f8ee98ca0c95549ce1f",
+   "url": "https://www.nasa.gov/organizations/disclaimer/"
+  },
+  "ncei_stormevents_listing.html": {
+   "bytes": 74619,
+   "sha256": "3e4fcc82d36f624d9e6b0a73fccbaf0e1455421b8d158d3369426cc4e1f0992a",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
+  },
+  "nws_disclaimer.html": {
+   "bytes": 41679,
+   "sha256": "c08c1597ebd52b31e3ba749f76d2217c290dcd16dc894cb4c109655566ecbbd1",
+   "url": "https://www.weather.gov/disclaimer"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz": {
+   "bytes": 12276398,
+   "sha256": "c97260e82760b17bc571d55e1ca1f5073ccc0558b774313d46dddc3e1ef39b37",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz": {
+   "bytes": 11815699,
+   "sha256": "88b3cfe2abe118b357e1ccb1921ffa131459d9366b476b851212756893e453c2",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz": {
+   "bytes": 13486492,
+   "sha256": "7877ae748a28b977d0a9c823417b617b5e2be4381d40973f7fa83650769c2fcd",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz": {
+   "bytes": 18963058,
+   "sha256": "4d6802bd04e04a8dad0474e601ea4de311c09504ce461bfab41fcbfa50c2c873",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz": {
+   "bytes": 14639048,
+   "sha256": "37758b9110746dac884c5c6a66353039874949ffd01f82de2f5b884b46164f5e",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz": {
+   "bytes": 11725909,
+   "sha256": "4fa4036ed1c7ea9a779d5a5841d18de08596c423920189a9e6173488d1a98260",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz": {
+   "bytes": 11084754,
+   "sha256": "410b457b1b9628cfd63292848a626482a88714c8bd8c45d56a0469f9de05d078",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz": {
+   "bytes": 10041550,
+   "sha256": "c4a5a24b8c69ad2b6b867790ce298f5b642a60516c9fce5550a8d2f67cd7bf2e",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz": {
+   "bytes": 11389112,
+   "sha256": "dfbc09a108a6b25e6bd70439521ad908337c6a93d8f0dd90f19bf9d233e38817",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz": {
+   "bytes": 11838600,
+   "sha256": "d52889d1a7c2d7ed735b8cd9822ea5799b7de1b16e3c32b2afdc32ecc0e8ff74",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz"
+  },
+  "slido_item.json": {
+   "bytes": 5376,
+   "sha256": "7c069575e21f9c12b589262c9d80b649d3b68fc3335475bfb403ef568f52923a",
+   "url": "https://www.arcgis.com/sharing/rest/content/items/2052a56a76c54c1ab261edb04a5d05bb?f=json"
+  },
+  "slido_pts_0.json": {
+   "bytes": 769204,
+   "sha256": "10d2982d6c79d13353c3f1dfbb83577d0d3c443ff92545016e473c8b9ef4ef7d",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CUNIQUE_ID%2CREF_ID_COD%2CSLIDE_NAME%2CTYPE_MOVE%2CMOVE_CLASS%2CYEAR%2CMONTH%2CDAY%2CDATE_RANGE%2CDAMAGES%2CCOMMENTS%2CLENGTH_ft%2CVOLUME_ft3&returnGeometry=false&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "slido_pts_10000.json": {
+   "bytes": 604925,
+   "sha256": "646331e6c7145a44c368ce296ac72db38f0b0d3b1a651664c985a8ab75b5107e",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CUNIQUE_ID%2CREF_ID_COD%2CSLIDE_NAME%2CTYPE_MOVE%2CMOVE_CLASS%2CYEAR%2CMONTH%2CDAY%2CDATE_RANGE%2CDAMAGES%2CCOMMENTS%2CLENGTH_ft%2CVOLUME_ft3&returnGeometry=false&resultOffset=10000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "slido_pts_12000.json": {
+   "bytes": 579248,
+   "sha256": "bb8fb518317258c7e84a7ea83bc6045f1c53138e21ddec997d2c0b7f5f795717",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CUNIQUE_ID%2CREF_ID_COD%2CSLIDE_NAME%2CTYPE_MOVE%2CMOVE_CLASS%2CYEAR%2CMONTH%2CDAY%2CDATE_RANGE%2CDAMAGES%2CCOMMENTS%2CLENGTH_ft%2CVOLUME_ft3&returnGeometry=false&resultOffset=12000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "slido_pts_14000.json": {
+   "bytes": 416525,
+   "sha256": "a11f720d8806cbd6a76102f9a29778be6a41f824b80fdb21aa22c2b8e86defe2",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CUNIQUE_ID%2CREF_ID_COD%2CSLIDE_NAME%2CTYPE_MOVE%2CMOVE_CLASS%2CYEAR%2CMONTH%2CDAY%2CDATE_RANGE%2CDAMAGES%2CCOMMENTS%2CLENGTH_ft%2CVOLUME_ft3&returnGeometry=false&resultOffset=14000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "slido_pts_2000.json": {
+   "bytes": 614317,
+   "sha256": "296d63e9d6017057eb9cf36feb5fb3409d48d6bc88f8914cd3ef58661169f6cf",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CUNIQUE_ID%2CREF_ID_COD%2CSLIDE_NAME%2CTYPE_MOVE%2CMOVE_CLASS%2CYEAR%2CMONTH%2CDAY%2CDATE_RANGE%2CDAMAGES%2CCOMMENTS%2CLENGTH_ft%2CVOLUME_ft3&returnGeometry=false&resultOffset=2000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "slido_pts_4000.json": {
+   "bytes": 522857,
+   "sha256": "4a0bc6214c90a0a31ac90c26b9e16877ec93b45068a4c76f808a3c972a81d02b",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CUNIQUE_ID%2CREF_ID_COD%2CSLIDE_NAME%2CTYPE_MOVE%2CMOVE_CLASS%2CYEAR%2CMONTH%2CDAY%2CDATE_RANGE%2CDAMAGES%2CCOMMENTS%2CLENGTH_ft%2CVOLUME_ft3&returnGeometry=false&resultOffset=4000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "slido_pts_6000.json": {
+   "bytes": 591436,
+   "sha256": "0c503e9965a75e50d115427356c71ae793d32af2ead8d05249a970ed3b35b356",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CUNIQUE_ID%2CREF_ID_COD%2CSLIDE_NAME%2CTYPE_MOVE%2CMOVE_CLASS%2CYEAR%2CMONTH%2CDAY%2CDATE_RANGE%2CDAMAGES%2CCOMMENTS%2CLENGTH_ft%2CVOLUME_ft3&returnGeometry=false&resultOffset=6000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "slido_pts_8000.json": {
+   "bytes": 585466,
+   "sha256": "a30a8f03e58dfeb79961f58673c16691e71898b5251fdb6f581410f6140aa071",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1/query?where=1%3D1&outFields=OBJECTID%2CUNIQUE_ID%2CREF_ID_COD%2CSLIDE_NAME%2CTYPE_MOVE%2CMOVE_CLASS%2CYEAR%2CMONTH%2CDAY%2CDATE_RANGE%2CDAMAGES%2CCOMMENTS%2CLENGTH_ft%2CVOLUME_ft3&returnGeometry=false&resultOffset=8000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "slido_pts_geom.json": {
+   "bytes": 70117,
+   "sha256": "46c27d7ea5e0a76e7768f37ada2abb795d8d377ef9e72f438f3ef93660dd88f1",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1/query?where=YEAR%3E%3D2008+AND+YEAR%3C%3D2017+AND+MONTH+IS+NOT+NULL+AND+DAY+IS+NOT+NULL&outFields=UNIQUE_ID%2CYEAR%2CMONTH%2CDAY%2CMOVE_CLASS%2CCOMMENTS%2CDAMAGES&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=json"
+  },
+  "slido_service.json": {
+   "bytes": 5227,
+   "sha256": "d26f2f621c6b0de84faaddf9b49969aac51a16883801d802bdc00ab060e78c37",
+   "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer?f=json"
+  },
+  "usgs_copyright.html": {
+   "bytes": 88994,
+   "sha256": "8913d58668892ce953813cbd43e27486031080063646e26daf5055aad12533d1",
+   "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+  },
+  "usgs_ls_0717.json": {
+   "bytes": 15,
+   "sha256": "f8f7097327ceb66384dae5cfac86ca77d22d530546cf97cdef03e4220f0eb27a",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%3D%272007%2F01%2F01%27+AND+Date_Min%3C%272018%2F01%2F01%27&returnCountOnly=true&f=json"
+  },
+  "usgs_ls_2018.json": {
+   "bytes": 14,
+   "sha256": "7466600f177a175b9d330bd34359158aa436018e3d2dffa41c94bcc2fadd7b40",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%3D%272018%2F01%2F01%27&returnCountOnly=true&f=json"
+  },
+  "usgs_ls_count.json": {
+   "bytes": 16,
+   "sha256": "1f68dbabdf4c2c2be0c0326787e8342aa0bceb901e25dc7ca04a7c4adcfa1f75",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "usgs_ls_dated_0.json": {
+   "bytes": 853574,
+   "sha256": "d0cf587cc43585b541f9e53237a1b31fe6d7b831ad4703a5b527abcd6fb69790",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%3D%272007%2F01%2F01%27+AND+Date_Min%3C%272018%2F01%2F01%27+AND+Inventory+NOT+LIKE+%27USGS+PR%25%27+AND+Inventory+NOT+LIKE+%27USGS+CA+East%25%27&outFields=OBJECTID%2CUSGS_ID%2CDate_Min%2CFatalities%2CConfidence%2CLS_Type%2CInventory%2CInfo_Sourc%2CNotes%2CLat_N%2CLon_W&returnGeometry=false&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "usgs_ls_dated_10000.json": {
+   "bytes": 890562,
+   "sha256": "b74b2daf1b9cdeb27a89d88a81e9a83aaaf18279332591d84805fe99a3535424",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%3D%272007%2F01%2F01%27+AND+Date_Min%3C%272018%2F01%2F01%27+AND+Inventory+NOT+LIKE+%27USGS+PR%25%27+AND+Inventory+NOT+LIKE+%27USGS+CA+East%25%27&outFields=OBJECTID%2CUSGS_ID%2CDate_Min%2CFatalities%2CConfidence%2CLS_Type%2CInventory%2CInfo_Sourc%2CNotes%2CLat_N%2CLon_W&returnGeometry=false&resultOffset=10000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "usgs_ls_dated_12000.json": {
+   "bytes": 411380,
+   "sha256": "1b344f916ccd74a3153f3d3bf20d3626e393b8d0e569faab254c47170e84f95a",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%3D%272007%2F01%2F01%27+AND+Date_Min%3C%272018%2F01%2F01%27+AND+Inventory+NOT+LIKE+%27USGS+PR%25%27+AND+Inventory+NOT+LIKE+%27USGS+CA+East%25%27&outFields=OBJECTID%2CUSGS_ID%2CDate_Min%2CFatalities%2CConfidence%2CLS_Type%2CInventory%2CInfo_Sourc%2CNotes%2CLat_N%2CLon_W&returnGeometry=false&resultOffset=12000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "usgs_ls_dated_2000.json": {
+   "bytes": 858790,
+   "sha256": "5f14240a081054fef585b5454cd4d636bb23500fdbc8d3cc54c9d43c7f636eec",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%3D%272007%2F01%2F01%27+AND+Date_Min%3C%272018%2F01%2F01%27+AND+Inventory+NOT+LIKE+%27USGS+PR%25%27+AND+Inventory+NOT+LIKE+%27USGS+CA+East%25%27&outFields=OBJECTID%2CUSGS_ID%2CDate_Min%2CFatalities%2CConfidence%2CLS_Type%2CInventory%2CInfo_Sourc%2CNotes%2CLat_N%2CLon_W&returnGeometry=false&resultOffset=2000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "usgs_ls_dated_4000.json": {
+   "bytes": 881830,
+   "sha256": "c4ad9208c2361b2e0c5304c81d7ab1614b7dd268a7fa66e4799fcf1b508c07a8",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%3D%272007%2F01%2F01%27+AND+Date_Min%3C%272018%2F01%2F01%27+AND+Inventory+NOT+LIKE+%27USGS+PR%25%27+AND+Inventory+NOT+LIKE+%27USGS+CA+East%25%27&outFields=OBJECTID%2CUSGS_ID%2CDate_Min%2CFatalities%2CConfidence%2CLS_Type%2CInventory%2CInfo_Sourc%2CNotes%2CLat_N%2CLon_W&returnGeometry=false&resultOffset=4000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "usgs_ls_dated_6000.json": {
+   "bytes": 864034,
+   "sha256": "b8a04bbbaa81ecb73f42d05cdc7b962495ea421f44ca9ebcda4a80610aaff5ce",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%3D%272007%2F01%2F01%27+AND+Date_Min%3C%272018%2F01%2F01%27+AND+Inventory+NOT+LIKE+%27USGS+PR%25%27+AND+Inventory+NOT+LIKE+%27USGS+CA+East%25%27&outFields=OBJECTID%2CUSGS_ID%2CDate_Min%2CFatalities%2CConfidence%2CLS_Type%2CInventory%2CInfo_Sourc%2CNotes%2CLat_N%2CLon_W&returnGeometry=false&resultOffset=6000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "usgs_ls_dated_8000.json": {
+   "bytes": 806172,
+   "sha256": "47689d5506b4a602e3045fd0e9f26605687fb8546f0e8c819ee3b58a5ddae89d",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%3D%272007%2F01%2F01%27+AND+Date_Min%3C%272018%2F01%2F01%27+AND+Inventory+NOT+LIKE+%27USGS+PR%25%27+AND+Inventory+NOT+LIKE+%27USGS+CA+East%25%27&outFields=OBJECTID%2CUSGS_ID%2CDate_Min%2CFatalities%2CConfidence%2CLS_Type%2CInventory%2CInfo_Sourc%2CNotes%2CLat_N%2CLon_W&returnGeometry=false&resultOffset=8000&resultRecordCount=2000&orderByFields=OBJECTID&f=json"
+  },
+  "usgs_ls_dated_count.json": {
+   "bytes": 18,
+   "sha256": "7ed1b2b87407981ee943379e7e6c888e9af569388e2d04d7f6f883ae98ff373c",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Date_Min%3E%271%27&returnCountOnly=true&f=json"
+  },
+  "usgs_ls_fat.json": {
+   "bytes": 12,
+   "sha256": "e0edf90f31cce4a702928cf67c9ece657ea552242cefef17c1efa2f7c540a36b",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=Fatalities%3E0&returnCountOnly=true&f=json"
+  },
+  "usgs_ls_inv.json": {
+   "bytes": 2792,
+   "sha256": "7fb009fe1a18752193311493c7249417b4d85810027e23d946a960b8c5e862ca",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=Inventory&f=json"
+  },
+  "usgs_ls_layer.json": {
+   "bytes": 13816,
+   "sha256": "5272bd4e7fbc79b8dcbb4901371a97df1c75e7b8ba48975caaaab9ecf4bc06ca",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11?f=json"
+  },
+  "usgs_ls_type.json": {
+   "bytes": 14277,
+   "sha256": "3ba5ef47a39bbb9649d8c7216afbf88b57c7f0bc396c247e25cca412ffe53baa",
+   "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11/query?where=1%3D1&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=LS_Type&f=json"
+  },
+  "wd_copyright.html": {
+   "bytes": 105030,
+   "sha256": "5b1e1b3ffc3db3c024fdab5a5b624c63ba02da46c3cc9091f7f99fab45194775",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  },
+  "wd_landslides.json": {
+   "bytes": 179479,
+   "sha256": "2c3b67bfe342edaab62fd4162df4808a8740d4460796df102fe168af3f9cd4fe",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3Fdate+%3Fcoord+%3Fcountry+%3Fdead+WHERE+%7B+%3Fitem+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ167903+.%0A+OPTIONAL%7B%3Fitem+wdt%3AP585+%3Fdate%7D+OPTIONAL%7B%3Fitem+wdt%3AP625+%3Fcoord%7D+OPTIONAL%7B%3Fitem+wdt%3AP17+%3Fcountry%7D+OPTIONAL%7B%3Fitem+wdt%3AP1120+%3Fdead%7D%0A+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D+%7D&format=json"
+  }
+ },
+ "glc": {
+  "category": {
+   "complex": 232,
+   "debris_flow": 194,
+   "landslide": 7648,
+   "mudslide": 2100,
+   "other": 68,
+   "riverbank_collapse": 37,
+   "rock_fall": 671,
+   "snow_avalanche": 15,
+   "translational_slide": 9,
+   "unknown": 38
+  },
+  "columns": 31,
+  "description_chars": 3998587,
+  "description_median_chars": 305,
+  "description_sample_400_hits": {
+   "fatality_words": 99,
+   "house_or_building": 105,
+   "measurement": 30,
+   "rain_words": 128,
+   "road_or_highway": 171
+  },
+  "distinct_event_id": 11033,
+  "fatalities_total": 31061,
+  "import_source": {
+   "": 1563,
+   "Included as a subset of an article, more information may be found somewhere else": 1,
+   "glc": 9379,
+   "test": 90
+  },
+  "last_edited_max": "2018",
+  "location_accuracy": {
+   "100km": 25,
+   "10km": 1435,
+   "1km": 2185,
+   "25km": 1470,
+   "50km": 794,
+   "5km": 3178,
+   "exact": 1386,
+   "unknown": 542
+  },
+  "package_license": "License not specified",
+  "package_metadata_modified": "2025-05-29T21:08:26.599862",
+  "package_note_snapshot": true,
+  "package_note_terms": true,
+  "per_year": {
+   "1988": 1,
+   "1993": 1,
+   "1995": 1,
+   "1996": 2,
+   "1997": 10,
+   "1998": 12,
+   "2003": 2,
+   "2004": 1,
+   "2005": 2,
+   "2006": 13,
+   "2007": 412,
+   "2008": 553,
+   "2009": 423,
+   "2010": 1536,
+   "2011": 1324,
+   "2012": 794,
+   "2013": 1132,
+   "2014": 1035,
+   "2015": 1341,
+   "2016": 1183,
+   "2017": 1255
+  },
+  "rows": 11033,
+  "size": {
+   "": 9,
+   "catastrophic": 3,
+   "large": 750,
+   "medium": 6551,
+   "small": 2767,
+   "unknown": 851,
+   "very_large": 102
+  },
+  "top_countries": {
+   "": 1562,
+   "China": 426,
+   "India": 1265,
+   "Indonesia": 355,
+   "Nepal": 481,
+   "Philippines": 675,
+   "United Kingdom": 229,
+   "United States": 2992
+  },
+  "trigger": {
+   "construction": 82,
+   "continuous_rain": 748,
+   "downpour": 4680,
+   "earthquake": 89,
+   "mining": 93,
+   "monsoon": 129,
+   "rain": 2592,
+   "snowfall_snowmelt": 135,
+   "tropical_cyclone": 561,
+   "unknown": 1691
+  },
+  "url": "https://data.nasa.gov/docs/legacy/Global_Landslide_Catalog_Export/Global_Landslide_Catalog_Export_rows.csv",
+  "us_rows": 2992,
+  "with_date_and_coords": 11033,
+  "with_description": 10171,
+  "with_fatality_count": 9648,
+  "with_source_link": 10187,
+  "year_range": [
+   "1988-11-07",
+   "2017-09-28"
+  ]
+ },
+ "handcheck_sample_written_to_cache": {
+  "ncei_glc": 20,
+  "ncei_usgs": 10,
+  "slido_glc": 10,
+  "usgs_glc": 5,
+  "wd_glc": 10
+ },
+ "joins": {
+  "ncei_debris_flow_to_glc_us": {
+   "distinct_glc_matched": 65,
+   "glc_us_2008_2017": 2905,
+   "matched": 69,
+   "rule": "same date +/-1 day and <= 25 km",
+   "same_day": 62,
+   "total_ncei_with_latlon": 456,
+   "within_10km": 55,
+   "within_10km_distinct_glc": 53,
+   "within_5km": 44
+  },
+  "ncei_debris_flow_to_usgs_non_nasa": {
+   "matched": 13,
+   "per_inventory": {
+    "NC GS": 10,
+    "USDA-FS AK Tongass": 1,
+    "USGS Seismogenic Mass Movements": 2
+   },
+   "rule": "same date +/-1 day and <= 25 km",
+   "total_ncei_with_latlon": 456,
+   "usgs_non_nasa_dated_2008_2017": 8738,
+   "within_10km": 9
+  },
+  "slido_dated_to_glc": {
+   "matched": 107,
+   "rule": "same date +/-1 day and <= 25 km",
+   "total": 308,
+   "within_1km": 29
+  },
+  "slido_dated_to_ncei_oregon": {
+   "matched": 0,
+   "ncei_oregon": 1,
+   "rule": "same date +/-1 day and <= 25 km",
+   "total": 308
+  },
+  "usgs_nasa_inventory_to_glc": {
+   "matched": 2945,
+   "rule": "same date +/-1 day and <= 2 km",
+   "same_day_within_0_1km": 2943,
+   "total": 3634
+  },
+  "wikidata_to_glc": {
+   "in_glc_years": 23,
+   "matched": 15,
+   "rule": "same date +/-1 day and <= 50 km",
+   "total_wikidata_with_date_and_coord": 113,
+   "within_10km": 13
+  }
+ },
+ "nasa_terms": {
+  "bytes": 263073,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Unless indicated otherwise, information presented on this site is public information and may be distributed and copied."
+  ],
+  "quotes": {
+   "Unless indicated otherwise, information presented on this site is public information and may be distributed and copied.": true
+  },
+  "url": "https://www.nasa.gov/organizations/disclaimer/"
+ },
+ "ncei_debris_flow": {
+  "debris_flow_rows": 751,
+  "event_narrative_chars": 121831,
+  "listing_years": 77,
+  "narrative_hits": {
+   "burn_scar": 47,
+   "highway_or_route": 335,
+   "home_damage": 71,
+   "landslide_word": 505,
+   "measurement": 128,
+   "road_closure": 213
+  },
+  "per_year": {
+   "2008": {
+    "debris_flow": 38,
+    "file": "StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz",
+    "rows": 71190,
+    "with_begin_latlon": 0
+   },
+   "2009": {
+    "debris_flow": 52,
+    "file": "StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz",
+    "rows": 57398,
+    "with_begin_latlon": 0
+   },
+   "2010": {
+    "debris_flow": 65,
+    "file": "StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz",
+    "rows": 62809,
+    "with_begin_latlon": 0
+   },
+   "2011": {
+    "debris_flow": 102,
+    "file": "StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz",
+    "rows": 79091,
+    "with_begin_latlon": 0
+   },
+   "2012": {
+    "debris_flow": 64,
+    "file": "StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz",
+    "rows": 64504,
+    "with_begin_latlon": 26
+   },
+   "2013": {
+    "debris_flow": 71,
+    "file": "StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz",
+    "rows": 59986,
+    "with_begin_latlon": 71
+   },
+   "2014": {
+    "debris_flow": 62,
+    "file": "StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz",
+    "rows": 59475,
+    "with_begin_latlon": 62
+   },
+   "2015": {
+    "debris_flow": 54,
+    "file": "StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz",
+    "rows": 57907,
+    "with_begin_latlon": 54
+   },
+   "2016": {
+    "debris_flow": 52,
+    "file": "StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz",
+    "rows": 56005,
+    "with_begin_latlon": 52
+   },
+   "2017": {
+    "debris_flow": 191,
+    "file": "StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz",
+    "rows": 57045,
+    "with_begin_latlon": 191
+   }
+  },
+  "top_states": {
+   "CALIFORNIA": 227,
+   "COLORADO": 45,
+   "HAWAII": 6,
+   "IDAHO": 21,
+   "NEVADA": 7,
+   "NORTH CAROLINA": 18,
+   "PENNSYLVANIA": 4,
+   "UTAH": 27,
+   "WASHINGTON": 81,
+   "WEST VIRGINIA": 5
+  },
+  "with_begin_latlon": 456,
+  "with_deaths": 6,
+  "with_event_narrative": 723,
+  "years_read": [
+   "2008",
+   "2009",
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017"
+  ]
+ },
+ "nws_terms": {
+  "bytes": 41679,
+  "http_status": 200,
+  "keyword_sentences": [
+   "NOAA/National Weather Service data presented using Google Earth, Google Maps, or Esri ArcGIS Online map services are in the public domain and are also made available in open geospatial standard formats such as KML/KMZ (Google) and shapefile (Esri) among other common formats from NOAA/NWS websites.",
+   "Failure to comply with NWS comment policy may result in a possible bar to your participation, or a complaint to the service provider that your account has violated Terms of Service agreements Linking to Our Site The information on National Weather Service Web servers and Web sites is in the public domain, unless specifically annotated otherwise, and may be used freely by the public."
+  ],
+  "quotes": {
+   "The information on National Weather Service (NWS) Web pages are in the public domain, unless specifically noted otherwise": true
+  },
+  "url": "https://www.weather.gov/disclaimer"
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 46,
+  "made_this_run": 1,
+  "source_bodies": 46
+ },
+ "run_date": "2026-12-12",
+ "slido": {
+  "dated_2008_2017_points_read": 308,
+  "distinct_unique_id": 14918,
+  "historic_points": 15386,
+  "item_access_information": "Partially funded by the Federal Emergency Management Agency (FEMA) Hazard Mitigation Grant Program (HMGP)",
+  "item_license_is_disclaimer_only": true,
+  "item_modified": "2024-06-13",
+  "layers": [
+   "Index_LS_Studies",
+   "Historic_Landslide_Points",
+   "Scarp_Flanks",
+   "Scarps",
+   "Deposits",
+   "Inventory_Map_Index",
+   "Inventory_Map_Index_2",
+   "Inventory_Map_Index_3",
+   "Detailed_Deep_Landslide_Susceptibility",
+   "Detailed_Susceptibility_Map_Index"
+  ],
+  "move_class_top": {
+   " ": 568,
+   "Debris Flow": 898,
+   "Earth Flow": 1044,
+   "Fill Failure": 887,
+   "Flow": 865,
+   "None": 7794,
+   "Rockfall": 1075,
+   "Slide-Translational": 560
+  },
+  "url": "https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1",
+  "with_comments": 8592,
+  "with_damages": 3517,
+  "with_full_date": 1596,
+  "with_slide_name": 4419,
+  "with_year": 7232,
+  "year_range": [
+   1928,
+   2023
+  ]
+ },
+ "usgs_inventory": {
+  "data_last_edit": "2025-02-19",
+  "dated_2007_2017": 99159,
+  "dated_2018_on": 3642,
+  "dated_rows_read_for_join": 12897,
+  "dated_rows_read_per_inventory": {
+   "AK DOT": 4120,
+   "AZ GS": 786,
+   "KY GS": 477,
+   "ME GS": 11,
+   "MO DNR": 7,
+   "NASA": 3634,
+   "NC GS": 189,
+   "NJ GS": 129,
+   "OR DOGAMI": 840,
+   "USDA-FS AK Tongass": 130,
+   "USGS AK St Elias": 81,
+   "USGS CO Front Range Sept 2013": 1350,
+   "USGS MN": 466,
+   "USGS Post-Fire Debris Flows": 206,
+   "USGS Seismogenic Mass Movements": 101,
+   "VT GS": 366,
+   "WA WGS": 4
+  },
+  "description": "USGS US Landslide version 3 point Downloadable here:https://www.sciencebase.gov/catalog/item/671eef1fd34ed0f827ea9f12",
+  "fields": [
+   "OBJECTID",
+   "fid_1",
+   "USGS_ID",
+   "Date_Min",
+   "Date_Max",
+   "Fatalities",
+   "Confidence",
+   "LS_Type",
+   "Inventory",
+   "Inv_URL",
+   "Info_Sourc",
+   "Notes",
+   "Lat_N",
+   "Lon_W"
+  ],
+  "inventories": 37,
+  "layer": "US_Landslide_v3point",
+  "ls_type_top": {
+   " ": 111759,
+   "Debris Flow": 19507,
+   "Rockfall": 5230,
+   "combination debris avalanche and debris torrent": 1282,
+   "debris avalanche": 12030,
+   "debris slide": 10132,
+   "debris torrent": 1119,
+   "landslide": 3287,
+   "mudslide": 1281,
+   "rock slide": 18744,
+   "shallow landslide": 8928,
+   "slide": 104978
+  },
+  "max_record_count": 2000,
+  "per_inventory": {
+   "AK DOT": 6408,
+   "AZ GS": 2124,
+   "CA GS": 39351,
+   "ID GS": 2383,
+   "KY GS": 2783,
+   "ME GS": 405,
+   "MO DNR": 206,
+   "NASA": 3963,
+   "NC GS": 8971,
+   "NE Univ of NE Lincoln": 310,
+   "NJ GS": 298,
+   "OR DOGAMI": 15377,
+   "USDA-FS AK Tongass": 14471,
+   "USGS AK 2018 Ground Failure": 886,
+   "USGS AK Glacier Bay Slow Moving": 27,
+   "USGS AK St Elias": 220,
+   "USGS CA Dixie Fire Debris Flows": 2,
+   "USGS CA East SF Bay 2016-2017": 8928,
+   "USGS CA SF Bay Dec 2022 - Jan 2023": 164,
+   "USGS CO Front Range July 1999": 478,
+   "USGS CO Front Range Sept 2013": 1350,
+   "USGS Conterminous": 6297,
+   "USGS Earthquake-Triggered Ground Failure": 2469,
+   "USGS MN": 1018,
+   "USGS PR Hurricane Maria (Baxstrom and others, 2021)": 1185,
+   "USGS PR Hurricane Maria (Baxstrom and others, 2024)": 226,
+   "USGS PR Hurricane Maria (Bessette-Kirton and others, 2019)": 1739,
+   "USGS PR Hurricane Maria (Einbund and others, 2021a)": 1457,
+   "USGS PR Hurricane Maria (Einbund and others, 2021b)": 1296,
+   "USGS PR Hurricane Maria (Hughes and others, 2019)": 71431,
+   "USGS Post-Fire Debris Flows": 334,
+   "USGS Seismogenic Mass Movements": 181,
+   "USGS WA Puget Sound": 132,
+   "VT GS": 3049,
+   "WA SDIC": 2100,
+   "WA WGS": 525,
+   "WV GS": 108230
+  },
+  "rows": 310774,
+  "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11",
+  "with_date": 130720,
+  "with_fatalities": 75
+ },
+ "usgs_terms": {
+  "bytes": 88994,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Public Domain, not all information, illustrations, or photographs on our site are."
+  ],
+  "quotes": {
+   "USGS-authored or produced data and information are considered to be in the U.S. Public Domain": true
+  },
+  "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+ },
+ "wikidata": {
+  "dated_2007_2017_with_coord": 23,
+  "items": 277,
+  "us_items": 14,
+  "with_coord": 179,
+  "with_date": 174,
+  "with_date_and_coord": 113,
+  "with_deaths": 101
+ },
+ "wikidata_terms": {
+  "bytes": 105030,
+  "http_status": 200,
+  "keyword_sentences": [
+   "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License ; text in the other namespaces is available under the Creative Commons Attribution-ShareAlike License ; additional terms may apply."
+  ],
+  "quotes": {
+   "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+  },
+  "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+ }
+}

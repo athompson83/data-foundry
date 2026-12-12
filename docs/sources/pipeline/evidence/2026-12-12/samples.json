@@ -1,0 +1,47 @@
+{
+ "federal-register-obligations": {
+  "population": "all 120,069 Federal Register final rules (type RULE) published 1994-01-03 to 2026-10-30 in the 394 monthly documents-API files archived 2026-11-29, of which 116,843 carry a DATES text",
+  "sample": "30 rules with a DATES text drawn with random.seed(20261212) by scripts/fr_assess.py: 10 from all rules, 10 from rules with a compliance clause, 10 from rules with a delay, stay, postponement or extension action; each printed with its DATES text and extraction and hand-checked (fr_handcheck.json)",
+  "sample_size": 30,
+  "scripts": [
+   "scripts/fr_assess.py"
+  ],
+  "results": [
+   "results/fr_assess.json"
+  ],
+  "identifiers": {
+   "document_numbers": [
+    "02-33098",
+    "04-2185",
+    "03-14995",
+    "97-27593",
+    "2026-15819",
+    "99-17028",
+    "2018-02752",
+    "2016-16364",
+    "2010-19822",
+    "2016-07782",
+    "96-25650",
+    "04-17016",
+    "E7-15565",
+    "2019-04652",
+    "2024-14281",
+    "2012-13214",
+    "2026-03629",
+    "2019-22799",
+    "2015-25566",
+    "05-19659",
+    "2011-4007",
+    "E9-17078",
+    "2025-02582",
+    "00-2406",
+    "99-27660",
+    "2024-24780",
+    "01-25960",
+    "98-10034",
+    "2011-28917",
+    "2014-19958"
+   ]
+  }
+ }
+}

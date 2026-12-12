@@ -1,0 +1,2482 @@
+{
+ "edgar_form25": {
+  "2026/QTR3": {
+   "cik_25nse_still_in_sec_ticker_file": 96,
+   "distinct_cik_25nse": 210,
+   "forms": {
+    "25": 32,
+    "25-NSE": 460
+   },
+   "index_lines": 302597
+  },
+  "2026/QTR4": {
+   "cik_25nse_still_in_sec_ticker_file": 87,
+   "distinct_cik_25nse": 174,
+   "forms": {
+    "25": 40,
+    "25-NSE": 414,
+    "25-NSE/A": 8
+   },
+   "index_lines": 210901
+  }
+ },
+ "fetched": {
+  "edgar_form_idx_2026_QTR3.idx": {
+   "bytes": 47204033,
+   "sha256": "0478a2eb041211e08989fccc79711ed707c96113ca4d6272750706fc12fa29ac",
+   "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR3/form.idx"
+  },
+  "edgar_form_idx_2026_QTR4.idx": {
+   "bytes": 32899455,
+   "sha256": "c29d947cd50da1a62ffd9489362b4f061654ed003d7aae10a707d11e271abb21",
+   "url": "https://www.sec.gov/Archives/edgar/full-index/2026/QTR4/form.idx"
+  },
+  "nasdaqlisted.txt": {
+   "bytes": 347584,
+   "sha256": "78f8fa72a337e91a02c7793ff0cf023a6cb7b7da37659854df4230f3bc197ad0",
+   "url": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt"
+  },
+  "openfigi_map_0.json": {
+   "bytes": 2270,
+   "jobs": [
+    "SAIQ",
+    "PCG/PE",
+    "DAO",
+    "CLBT",
+    "NSC",
+    "EGBN",
+    "ZTO",
+    "MCRI",
+    "MCFT",
+    "WENC/UN"
+   ],
+   "url": "https://api.openfigi.com/v3/mapping"
+  },
+  "openfigi_map_1.json": {
+   "bytes": 2478,
+   "jobs": [
+    "MCAHR",
+    "SHEL",
+    "MRVL",
+    "CNTB",
+    "UNP",
+    "EWAVR",
+    "RLJ",
+    "SBSW",
+    "PEB/PF",
+    "MGLD"
+   ],
+   "url": "https://api.openfigi.com/v3/mapping"
+  },
+  "openfigi_map_2.json": {
+   "bytes": 2470,
+   "jobs": [
+    "PONO",
+    "ASTH",
+    "CNSY",
+    "LAES",
+    "AS",
+    "MSIF",
+    "TME",
+    "SOUL/UN",
+    "BACCU",
+    "WTS"
+   ],
+   "url": "https://api.openfigi.com/v3/mapping"
+  },
+  "openfigi_map_3.json": {
+   "bytes": 2697,
+   "jobs": [
+    "SDRL",
+    "R",
+    "XCBE",
+    "BJRI",
+    "INMB",
+    "BELFB",
+    "FABC",
+    "KRSP",
+    "HQWWW",
+    "ITG"
+   ],
+   "url": "https://api.openfigi.com/v3/mapping"
+  },
+  "openfigi_map_4.json": {
+   "bytes": 2487,
+   "jobs": [
+    "GUACU",
+    "SAY",
+    "CGON",
+    "AENTW",
+    "TSN",
+    "AIBZ",
+    "CACC",
+    "NERV",
+    "AGMH",
+    "ANL"
+   ],
+   "url": "https://api.openfigi.com/v3/mapping"
+  },
+  "otherlisted.txt": {
+   "bytes": 544583,
+   "sha256": "b76ca9316c3fb001b2e3283187184076adde76c2a5243d88896802e0c22f7b2e",
+   "url": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
+  },
+  "sec_company_tickers_exchange.json": {
+   "bytes": 518861,
+   "sha256": "a64333df6113dceaa173695b7efae3bf1c19701838c2eb19f4e941f0789d9b5a",
+   "url": "https://www.sec.gov/files/company_tickers_exchange.json"
+  },
+  "sec_ts_34-100956.pdf": {
+   "bytes": 94874,
+   "sha256": "328e749e43886cbf07ff793c7060fe60e209fb45ba64b77ed02f94239ddfa964",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2024/34-100956.pdf"
+  },
+  "sec_ts_34-101272.pdf": {
+   "bytes": 65357,
+   "sha256": "86cdbd4b4b718d17204ecece2c4acf09b357b0283b949988c0059701c3d42f8b",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2024/34-101272.pdf"
+  },
+  "sec_ts_34-104112.pdf": {
+   "bytes": 70208,
+   "sha256": "daa9b0687926c4d3533f94ecc7ad0e88e93a62bc73648051691920bdce35bbaa",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104112.pdf"
+  },
+  "sec_ts_34-104113.pdf": {
+   "bytes": 107819,
+   "sha256": "f793e8c8176a4a205c931e56ccaf9f8aa8a1106eac0abe1627a9ae004386d63c",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104113.pdf"
+  },
+  "sec_ts_34-104163.pdf": {
+   "bytes": 72289,
+   "sha256": "a68023e52b0d59c632ead74a9abb97f7c741f63098e8a106ad52c697caf5fb73",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104163.pdf"
+  },
+  "sec_ts_34-104164.pdf": {
+   "bytes": 76088,
+   "sha256": "a24ac8888010b67f0a899fde63770c53a93878c8f7ab42c889c9845918bd8a9d",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104164.pdf"
+  },
+  "sec_ts_34-104165.pdf": {
+   "bytes": 75877,
+   "sha256": "b83e515357a4f9726891855c0ec6c1b63073bb56c759781236c6687c234b18a1",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104165.pdf"
+  },
+  "sec_ts_34-104166.pdf": {
+   "bytes": 109349,
+   "sha256": "00b24e1ce94d30324c2ebd21a46fed34eafdae2ba7f3bd6342417d009380614b",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104166.pdf"
+  },
+  "sec_ts_34-104167.pdf": {
+   "bytes": 108457,
+   "sha256": "81b4cf2e2581db087052393d7608619670aac945b6be8818d20143132ddcc575",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104167.pdf"
+  },
+  "sec_ts_34-104168.pdf": {
+   "bytes": 109128,
+   "sha256": "7fad715f9b0dc9f782652daa0572ceff9ab87508582c6ad75a7e76707b1b5d14",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104168.pdf"
+  },
+  "sec_ts_34-104169.pdf": {
+   "bytes": 77042,
+   "sha256": "51873cba9f1e6bc8a861b1370bf489d923ecaa5d5ec492976398070ef8ad9bb7",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104169.pdf"
+  },
+  "sec_ts_34-104176.pdf": {
+   "bytes": 108374,
+   "sha256": "0a8127529a0f9c52de776367c31d434f1f1cb61540d448e9ae56bd825c13dc0b",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104176.pdf"
+  },
+  "sec_ts_34-104180.pdf": {
+   "bytes": 109111,
+   "sha256": "0fc9b7180d40fb8720f3e53c162f1a445a6178643c5b2816daa2e48cf44bd248",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104180.pdf"
+  },
+  "sec_ts_34-104317.pdf": {
+   "bytes": 109666,
+   "sha256": "9a7fec74c264612cc0287df840d9cc42195b4dfdf68f11815ef0ce1ce6809eeb",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2025/34-104317.pdf"
+  },
+  "sec_ts_34-104613.pdf": {
+   "bytes": 67630,
+   "sha256": "dd6a3b769bbb79584bb2185e10b8f4e7add9eb186cd901b50de8c0887b47111a",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2026/34-104613.pdf"
+  },
+  "sec_ts_34-104763.pdf": {
+   "bytes": 109727,
+   "sha256": "fdf4523e7bbdd16ac2571f656e8a5fe099ba6529ebd64d93e19bb84f1c4d2603",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2026/34-104763.pdf"
+  },
+  "sec_ts_34-105675.pdf": {
+   "bytes": 101310,
+   "sha256": "3a82c645fb6481a54ba4b1fcc30d65eb5988e216cdca5e86cf3125ece64cc304",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2026/34-105675.pdf"
+  },
+  "sec_ts_34-106668.pdf": {
+   "bytes": 109402,
+   "sha256": "17a3203d636605bea4151af212878797200bf3705ac11e46e01f79cb5af25579",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2026/34-106668.pdf"
+  },
+  "sec_ts_34-45890": {
+   "bytes": 66004,
+   "sha256": "f65eb133ae9a2bfddfc118e9698ce7baaaa2a33cfc4c4d48541aac2d14df1e2e",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions/34-45890"
+  },
+  "sec_ts_34-56116.pdf": {
+   "bytes": 63588,
+   "sha256": "9d41251fc932f6ad51027365d55b062052d2cef2889103d1ba5b8628e3ac1f4a",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2007/34-56116.pdf"
+  },
+  "sec_ts_34-59688.pdf": {
+   "bytes": 34164,
+   "sha256": "814757b4ebb0c4a6f8bdf6ddc4dfde104d90b5e2e14632dffd3d440477bd4d7f",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2009/34-59688.pdf"
+  },
+  "sec_ts_34-60134.pdf": {
+   "bytes": 84847,
+   "sha256": "24f186fc94b428df955fb7b8d94952fbc82eccc1d982dbc8a3d772a02bb34927",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2009/34-60134.pdf"
+  },
+  "sec_ts_34-63242.pdf": {
+   "bytes": 20086,
+   "sha256": "22051c0083ba4b11ffe4191e6d83d9adbee32869ad33314d49e5ff1aac56251b",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2010/34-63242.pdf"
+  },
+  "sec_ts_34-64291.pdf": {
+   "bytes": 26990,
+   "sha256": "6cb9815ad35d21ca712d2237d636c06e7895c7b432c22a7d4275c4cb3c64e2b4",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2011/34-64291.pdf"
+  },
+  "sec_ts_34-67779.pdf": {
+   "bytes": 81855,
+   "sha256": "fc996910fb8679eca286e1e7b07d602579945bd747a37d75a4d6b5c4bff1fe1c",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2012/34-67779.pdf"
+  },
+  "sec_ts_34-68821.pdf": {
+   "bytes": 69007,
+   "sha256": "50c82b235cec6ad1f41c4d0372ac9840f2d28e2bfd274cb3b44568e5fa904620",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2013/34-68821.pdf"
+  },
+  "sec_ts_34-70950.pdf": {
+   "bytes": 75886,
+   "sha256": "5668bdef469e48e76ed3c82262e737a5db1e07bacb1df1830844cbf5852ea1a5",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2013/34-70950.pdf"
+  },
+  "sec_ts_34-72232.pdf": {
+   "bytes": 74492,
+   "sha256": "f324ca6a52ae40f87570dfeb13b5924fce408906acd3af0c583a352effaa33f4",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2014/34-72232.pdf"
+  },
+  "sec_ts_34-72317.pdf": {
+   "bytes": 10352,
+   "sha256": "601ba9d9f0870183ddfcc1a428ad06c37a5e6e89a2a63a78144c2319368ea14a",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2014/34-72317.pdf"
+  },
+  "sec_ts_34-72771.pdf": {
+   "bytes": 17242,
+   "sha256": "dcb991777c9dbab34ab2e5a71947cc775ca53f3ca39c1d0aab56c5cb747ca846",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2014/34-72771.pdf"
+  },
+  "sec_ts_34-75197.pdf": {
+   "bytes": 5584,
+   "sha256": "c18a7790a253c1f76c4837205c4e0712f902128347dc28d6b7926d8051d8f172",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2015/34-75197.pdf"
+  },
+  "sec_ts_34-77783.pdf": {
+   "bytes": 48401,
+   "sha256": "51fe4454da39e216f354409f0b4c1e481c455fa03ab13ebe89b0531a0cee2ab2",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2016/34-77783.pdf"
+  },
+  "sec_ts_34-84051.pdf": {
+   "bytes": 97072,
+   "sha256": "e48896bfbcba2b65d774e4e78cb3da37221d4c4c1992632c81c48f4008c34d16",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2018/34-84051.pdf"
+  },
+  "sec_ts_34-88801.pdf": {
+   "bytes": 294199,
+   "sha256": "5a1013cf8d0ea3e88c62a0344c7800ecd0e5d554cc3d72c72f94115d381ea253",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2020/34-88801.pdf"
+  },
+  "sec_ts_34-89275.pdf": {
+   "bytes": 28187,
+   "sha256": "eac6c69f01e360fd752d2a418b6583ab07b44729c8b9a4b4e084ffe098595954",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2020/34-89275.pdf"
+  },
+  "sec_ts_34-91844.pdf": {
+   "bytes": 12552,
+   "sha256": "a1a65c60e221fb67556870ad7aba7dea25976265044b89a20fd4a64e10d7f610",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-91844.pdf"
+  },
+  "sec_ts_34-92822.pdf": {
+   "bytes": 13077,
+   "sha256": "97e7283bbc4b1d4dec515ba602f6e5f724791c9f5d287f936fa419e85072c774",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92822.pdf"
+  },
+  "sec_ts_34-92851.pdf": {
+   "bytes": 12822,
+   "sha256": "a74a4810f7b5ab27ff4d6e041e2e654a30be4b16912ca02d58e2436c074ef87d",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92851.pdf"
+  },
+  "sec_ts_34-92863.pdf": {
+   "bytes": 11829,
+   "sha256": "99a464048dbfface70179f02439a9beede55fa48066ff46460d734c4615e2b0e",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92863.pdf"
+  },
+  "sec_ts_34-92948.pdf": {
+   "bytes": 27797,
+   "sha256": "6918e39177a942f2709f13bdefad9d71857f61d2346742b1f1e8a331329d80a2",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92948.pdf"
+  },
+  "sec_ts_34-92950.pdf": {
+   "bytes": 27752,
+   "sha256": "ef394a5945129c8cebbf7bcc083dcbf8740c3046fcd80838bd7a7eae987149d5",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92950.pdf"
+  },
+  "sec_ts_34-92959.pdf": {
+   "bytes": 27793,
+   "sha256": "2aea9fb76d1945d19667f01f6d90dc6bbaa13d6d2e3d2f2df6a3728d247647e1",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92959.pdf"
+  },
+  "sec_ts_34-92962.pdf": {
+   "bytes": 27755,
+   "sha256": "954e768eb0424550d9959adaecd28d8965f5701d7af9f907d69a8c0f16a53161",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92962.pdf"
+  },
+  "sec_ts_34-92976.pdf": {
+   "bytes": 27838,
+   "sha256": "e5ceb4d64b420b4b2cfae7cea27dbe724df11ffcf7dece98df07e77e512e659f",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92976.pdf"
+  },
+  "sec_ts_34-92978.pdf": {
+   "bytes": 27747,
+   "sha256": "17f579c09696349146b4c29b259ec732f2b50a2598fc9fb97f073063cab420c5",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92978.pdf"
+  },
+  "sec_ts_34-92992.pdf": {
+   "bytes": 27821,
+   "sha256": "2241ef89998b89bf82ce3756ca91a58dcb3f3581b9b961ffc0d1d6d7690392e3",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92992.pdf"
+  },
+  "sec_ts_34-92994.pdf": {
+   "bytes": 27713,
+   "sha256": "edd87955e6d4732d0deb7eb1bc26079092c6b99527b727ec9f72fd10297a3390",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92994.pdf"
+  },
+  "sec_ts_34-92996.pdf": {
+   "bytes": 27797,
+   "sha256": "54a46619840f1714ba7fb11b3b1d955f2743487122581cabdba8ad8f704e0d34",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92996.pdf"
+  },
+  "sec_ts_34-92998.pdf": {
+   "bytes": 27733,
+   "sha256": "5e90ad373e84beeece62a19f419993fe33669dac8f5cb38ffc8d9ee42aba6b73",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-92998.pdf"
+  },
+  "sec_ts_34-93007.pdf": {
+   "bytes": 27751,
+   "sha256": "797a3669f9424baafd461fcdf1cb7d5a70d07d97380c9c7fe3e410807061e5a5",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93007.pdf"
+  },
+  "sec_ts_34-93009.pdf": {
+   "bytes": 27726,
+   "sha256": "c52fcab7922469b3a9f453539ae0c37bb77cbb835347d298490e04c0cf615df8",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93009.pdf"
+  },
+  "sec_ts_34-93030.pdf": {
+   "bytes": 27763,
+   "sha256": "56488310b1db7a43a34cbff8e0ca68bf97d93746378e7f551e64c89e0298d747",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93030.pdf"
+  },
+  "sec_ts_34-93032.pdf": {
+   "bytes": 27726,
+   "sha256": "64c030585f7dba36c1ce09a9a6f7d20b91b9b3d958edd55a85daac5d0f11ab4e",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93032.pdf"
+  },
+  "sec_ts_34-93039.pdf": {
+   "bytes": 27804,
+   "sha256": "98931361f893605b34d536a8de791fff5b69eae2123686b28b13f0e6495e9ce7",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93039.pdf"
+  },
+  "sec_ts_34-93041.pdf": {
+   "bytes": 27815,
+   "sha256": "f07347b8ff59d472513e377b21aaeaf9a199f264fb762b3a1e8ecaf661ec016c",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93041.pdf"
+  },
+  "sec_ts_34-93061.pdf": {
+   "bytes": 27773,
+   "sha256": "3338c2fe8cf5ed762eaf8caabc7e4c19b4a8f1c089c194ad69ae8a732d44dd29",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93061.pdf"
+  },
+  "sec_ts_34-93064.pdf": {
+   "bytes": 27787,
+   "sha256": "6b33f37ee30dc516c4fb0c4a7d7e4e19ececa90dd9ca14c132d9cf72bc960a33",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93064.pdf"
+  },
+  "sec_ts_34-93078.pdf": {
+   "bytes": 27742,
+   "sha256": "1e587d20aeb89f0371763cb07266009d7e5c6cc4e9a95cb5c4a1ed6b190d9516",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93078.pdf"
+  },
+  "sec_ts_34-93082.pdf": {
+   "bytes": 27785,
+   "sha256": "d84611fc9e935e1d533296c6a19356cbe71c8bf3b98aab6a6358d2617d027590",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93082.pdf"
+  },
+  "sec_ts_34-93098.pdf": {
+   "bytes": 27839,
+   "sha256": "9be413f171eb1a59b54e77e1335748542911f71a788c86cb87be887267229343",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93098.pdf"
+  },
+  "sec_ts_34-93100.pdf": {
+   "bytes": 27798,
+   "sha256": "85325673a25690a96ba5884623e2ef9d0365d66774450759f136926b9d7ecf74",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93100.pdf"
+  },
+  "sec_ts_34-93665.pdf": {
+   "bytes": 117016,
+   "sha256": "31f0b46176c16449bc428a1ba60623133ab12e7301c9af23db36845d8393346c",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2021/34-93665.pdf"
+  },
+  "sec_ts_34-95156.pdf": {
+   "bytes": 294651,
+   "sha256": "04e5414d5f71cb3df83e54880a427bb07bfa83c6128e69b7560e5bdee8ab4871",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2022/34-95156.pdf"
+  },
+  "sec_ts_34-95397.pdf": {
+   "bytes": 295747,
+   "sha256": "e48edc01cedb157a8fd429f053e407e015c9ad3bee7000ecaedc581296885185",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2022/34-95397.pdf"
+  },
+  "sec_ts_34-97493.pdf": {
+   "bytes": 111259,
+   "sha256": "3d76a00805c4eeda9de37592b3d014f4f8ad96969d9d20a90e2077ff9de8e858",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2023/34-97493.pdf"
+  },
+  "sec_ts_34-98519.pdf": {
+   "bytes": 66275,
+   "sha256": "a6628e87fbff06c3299d1c75e246b55d7f0d0f5b3330f0f34613313c79dd6b48",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2023/34-98519.pdf"
+  },
+  "sec_ts_34-98920.pdf": {
+   "bytes": 67413,
+   "sha256": "2f513c86762c170ab22abeed9459061a2ffcbf61691e6859fb95f3ed153b54b4",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2023/34-98920.pdf"
+  },
+  "sec_ts_34-98921.pdf": {
+   "bytes": 70018,
+   "sha256": "e728040036632af3e02d5140aacd18018e6a8d61c0c796ac6275c211ac82f53f",
+   "url": "https://www.sec.gov/files/litigation/suspensions/2023/34-98921.pdf"
+  },
+  "sec_ts_3437043.txt": {
+   "bytes": 3915,
+   "sha256": "ff3d978f1960b18351632a747c90ee4139186ae1eee0fcd19b9a31c620328c5b",
+   "url": "https://www.sec.gov/files/litigation/admin/3437043.txt"
+  },
+  "sec_ts_3437292.txt": {
+   "bytes": 2457,
+   "sha256": "756ae10edf7347769d9eb51e71518d2eaa4358a014eb45794767890b68c22bff",
+   "url": "https://www.sec.gov/files/litigation/admin/3437292.txt"
+  },
+  "sec_ts_p0.html": {
+   "bytes": 221747,
+   "sha256": "0859a1441984a8e5e1980141978af9e0240546d6c073cf57f94c1bd335889756",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions"
+  },
+  "sec_ts_p1.html": {
+   "bytes": 222650,
+   "sha256": "02fc07dbe1abb324e6ebdf5cea8a23e53280719c1788d5e68a4887bb9a82d609",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=1"
+  },
+  "sec_ts_p10.html": {
+   "bytes": 235008,
+   "sha256": "9db87c0025d3e86e37ab2006f1a9452242c305dab5d489c925333de1be94228c",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=10"
+  },
+  "sec_ts_p11.html": {
+   "bytes": 231617,
+   "sha256": "28a4888af0c8659dcfe288460274e603316930a119bf1070ec3c2224378a7b1f",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=11"
+  },
+  "sec_ts_p12.html": {
+   "bytes": 202103,
+   "sha256": "12c125a41eacc651aa66ce1defe72d01006acc673dd860bb64a7cf934348a263",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=12"
+  },
+  "sec_ts_p13.html": {
+   "bytes": 124601,
+   "sha256": "cc26dbf90fdf254cd51ace65cd6cfbf587c80503d711e920b4f2745f31e9cc7f",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=13"
+  },
+  "sec_ts_p14.html": {
+   "bytes": 74652,
+   "sha256": "d5d5a3252c735d67fdac89e896f9626ca04d7405d9974cb6c845cc6445c78726",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=14"
+  },
+  "sec_ts_p2.html": {
+   "bytes": 225699,
+   "sha256": "d1a0df5679fa234091284b6be24865763d243926d35221e3d6ab2685134300c6",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=2"
+  },
+  "sec_ts_p3.html": {
+   "bytes": 225440,
+   "sha256": "4a5e0d061a801afb7fe30640fef1915f45371334b16e9b175d170060c549bcbb",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=3"
+  },
+  "sec_ts_p4.html": {
+   "bytes": 224394,
+   "sha256": "0d2d17ec118f00e99841e3ce6b7d0e59d835349b4c42e1737be6d69c392c11e9",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=4"
+  },
+  "sec_ts_p5.html": {
+   "bytes": 225764,
+   "sha256": "15b6f485be44685f7a25c1ed4a592acf11ec505d9404d061c4d9efc5cdf567f4",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=5"
+  },
+  "sec_ts_p6.html": {
+   "bytes": 224640,
+   "sha256": "1668f637ae30e1d95e34136110076deb56afd0f757c5a985f88612cfc08ebf36",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=6"
+  },
+  "sec_ts_p7.html": {
+   "bytes": 225264,
+   "sha256": "7e29d8c756117a29b87183a418d038d27e1b192f4e7d244c89aff9dccdfa7350",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=7"
+  },
+  "sec_ts_p8.html": {
+   "bytes": 226894,
+   "sha256": "6cf4e9ce39c5d658e560ad0153070e5c78b4f922c51e2f44913386c2b7d3b220",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=8"
+  },
+  "sec_ts_p9.html": {
+   "bytes": 232646,
+   "sha256": "86475486bf09ef81748d37583d17bb25a59293bd02fa5b0a52ace7ec3cb859fa",
+   "url": "https://www.sec.gov/enforcement-litigation/trading-suspensions?page=9"
+  },
+  "terms_nasdaqtrader.html": {
+   "bytes": 89694,
+   "sha256": "5e0cbfc9c590ec0b0d2d0ddd49608a9405f02b97dac29c00a73158dda8d3412a",
+   "url": "https://www.nasdaqtrader.com/Trader.aspx?id=CopyDisclaimMain"
+  },
+  "terms_openfigi.html": {
+   "bytes": 65334,
+   "sha256": "7c07aa23fe6fa7aba90ab25d0c8e437a03b81e9f3a8ed0966212d6885e8e5066",
+   "url": "https://www.openfigi.com/docs/terms-of-service"
+  },
+  "terms_sec_privacy.html": {
+   "bytes": 90144,
+   "sha256": "7730e9a423e0dfa53e9a7b0c6437edd22cce6b8bf3d47d51194818c3c491e7bc",
+   "url": "https://www.sec.gov/about/privacy-information"
+  },
+  "terms_wikidata.html": {
+   "bytes": 103717,
+   "sha256": "d8658f2c901abbc872c16a3c83c922806833a0afbc3320dd320c2f586ed714a7",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  },
+  "wd_p5531.json": {
+   "bytes": 1684811,
+   "sha256": "870310e4d039c96385b818437dd92e60e8c4078031e1a7181224f9f8a4f4ce87",
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fitem%20%3Fcik%20%3FitemLabel%20%28SAMPLE%28%3Fisin%29%20AS%20%3Fisin1%29%20%28GROUP_CONCAT%28DISTINCT%20%3Ftick%3B%20separator%3D%22%7C%22%29%20AS%20%3Fticks%29%20WHERE%20%7B%0A%20%3Fitem%20wdt%3AP5531%20%3Fcik%20.%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP946%20%3Fisin%20%7D%20OPTIONAL%20%7B%20%3Fitem%20p%3AP414%20%3Fst%20.%20%3Fst%20pq%3AP249%20%3Ftick%20%7D%0A%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%7D%20%7D%20GROUP%20BY%20%3Fitem%20%3Fcik%20%3FitemLabel"
+  }
+ },
+ "nasdaqtrader": {
+  "file_creation": "File Creation Time: 1204202621:32|||||||",
+  "nasdaq_etf": 1302,
+  "nasdaq_symbols_in_sec_ticker_file": 4315,
+  "nasdaq_test_issues": 8,
+  "nasdaqlisted_rows": 5604,
+  "other_exchange": [
+   [
+    "N",
+    2871
+   ],
+   [
+    "P",
+    2790
+   ],
+   [
+    "Z",
+    1696
+   ],
+   [
+    "A",
+    312
+   ],
+   [
+    "F",
+    31
+   ],
+   [
+    "V",
+    3
+   ],
+   [
+    "M",
+    1
+   ]
+  ],
+  "otherlisted_rows": 7704
+ },
+ "openfigi": {
+  "errors": [
+   [
+    "No identifier found.",
+    5
+   ]
+  ],
+  "exactly_one_result": 45,
+  "first_word_of_normalised_name_equal": 42,
+  "sample_rule": "50 tickers seeded (20261206) from the SEC rows on Nasdaq or NYSE",
+  "sampled_tickers": 50,
+  "security_type": [
+   [
+    "Common Stock",
+    32
+   ],
+   [
+    "ADR",
+    6
+   ],
+   [
+    "Right",
+    2
+   ],
+   [
+    "Unit",
+    2
+   ],
+   [
+    "Equity WRT",
+    2
+   ],
+   [
+    "REIT",
+    1
+   ]
+  ],
+  "with_composite_figi": 45,
+  "with_result": 45,
+  "with_share_class_figi": 43
+ },
+ "openfigi_rows": [
+  {
+   "cik": 2101411,
+   "composite": "BBG025M79MX2",
+   "error": null,
+   "figi": "BBG025M79MX2",
+   "figi_name": "WISESAT SPACE HOLDINGS CORP",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "WISeSat.Space Holdings Corp.",
+   "security_type": "Common Stock",
+   "share_class": "BBG025M79N15",
+   "ticker": "SAIQ"
+  },
+  {
+   "cik": 75488,
+   "composite": null,
+   "error": "No identifier found.",
+   "figi": null,
+   "figi_name": null,
+   "market_sector": null,
+   "results": 0,
+   "sec_exchange": "NYSE",
+   "sec_name": "PACIFIC GAS & ELECTRIC Co",
+   "security_type": null,
+   "share_class": null,
+   "ticker": "PCG-PE"
+  },
+  {
+   "cik": 1781753,
+   "composite": "BBG00L7QDHC3",
+   "error": null,
+   "figi": "BBG00L7QDHC3",
+   "figi_name": "YOUDAO INC - ADR",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "Youdao, Inc.",
+   "security_type": "ADR",
+   "share_class": "BBG00L7QDHD2",
+   "ticker": "DAO"
+  },
+  {
+   "cik": 1854587,
+   "composite": "BBG000BK00N6",
+   "error": null,
+   "figi": "BBG000BK00N6",
+   "figi_name": "CELLEBRITE DI LTD",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Cellebrite DI Ltd.",
+   "security_type": "Common Stock",
+   "share_class": "BBG001SCL2J2",
+   "ticker": "CLBT"
+  },
+  {
+   "cik": 702165,
+   "composite": "BBG000BQ5DS5",
+   "error": null,
+   "figi": "BBG000BQ5DS5",
+   "figi_name": "NORFOLK SOUTHERN CORP",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "NORFOLK SOUTHERN CORP",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S5TQJ6",
+   "ticker": "NSC"
+  },
+  {
+   "cik": 1050441,
+   "composite": "BBG000C3HB24",
+   "error": null,
+   "figi": "BBG000C3HB24",
+   "figi_name": "EAGLE BANCORP INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "EAGLE BANCORP INC",
+   "security_type": "Common Stock",
+   "share_class": "BBG001SBX1Z5",
+   "ticker": "EGBN"
+  },
+  {
+   "cik": 1677250,
+   "composite": "BBG00DY7QWH1",
+   "error": null,
+   "figi": "BBG00DY7QWH1",
+   "figi_name": "ZTO EXPRESS CAYMAN INC-ADR",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "ZTO Express (Cayman) Inc.",
+   "security_type": "ADR",
+   "share_class": "BBG00DY7QWJ9",
+   "ticker": "ZTO"
+  },
+  {
+   "cik": 907242,
+   "composite": "BBG000BJ0932",
+   "error": null,
+   "figi": "BBG000BJ0932",
+   "figi_name": "MONARCH CASINO & RESORT INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "MONARCH CASINO & RESORT INC",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S7DVP1",
+   "ticker": "MCRI"
+  },
+  {
+   "cik": 1638290,
+   "composite": "BBG002ZYLPN8",
+   "error": null,
+   "figi": "BBG002ZYLPN8",
+   "figi_name": "MASTERCRAFT BOAT HOLDINGS IN",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "MasterCraft Boat Holdings, Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG002ZYLPP6",
+   "ticker": "MCFT"
+  },
+  {
+   "cik": 2104260,
+   "composite": null,
+   "error": "No identifier found.",
+   "figi": null,
+   "figi_name": null,
+   "market_sector": null,
+   "results": 0,
+   "sec_exchange": "NYSE",
+   "sec_name": "West Enclave Merger Corp.",
+   "security_type": null,
+   "share_class": null,
+   "ticker": "WENC-UN"
+  },
+  {
+   "cik": 2109876,
+   "composite": "BBG021GMVZP0",
+   "error": null,
+   "figi": "BBG021GMVZP0",
+   "figi_name": "MOUNTAIN CREST ACQUISITION 6",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Mountain Crest Acquisition 6 Corp.",
+   "security_type": "Right",
+   "share_class": "BBG021GMW0M9",
+   "ticker": "MCAHR"
+  },
+  {
+   "cik": 1306965,
+   "composite": "BBG0147BN6G2",
+   "error": null,
+   "figi": "BBG0147BN6G2",
+   "figi_name": "SHELL PLC-ADR",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "Shell plc",
+   "security_type": "ADR",
+   "share_class": "BBG0147BN6H1",
+   "ticker": "SHEL"
+  },
+  {
+   "cik": 1835632,
+   "composite": "BBG00ZXBJ153",
+   "error": null,
+   "figi": "BBG00ZXBJ153",
+   "figi_name": "MARVELL TECHNOLOGY INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Marvell Technology, Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG00ZXBJ162",
+   "ticker": "MRVL"
+  },
+  {
+   "cik": 1835268,
+   "composite": "BBG00ZGYNJ49",
+   "error": null,
+   "figi": "BBG00ZGYNJ49",
+   "figi_name": "CONNECT BIOPHARMA HOLDINGS L",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Connect Biopharma Holdings Ltd",
+   "security_type": "Common Stock",
+   "share_class": "BBG00ZGYNJZ5",
+   "ticker": "CNTB"
+  },
+  {
+   "cik": 100885,
+   "composite": "BBG000BW3299",
+   "error": null,
+   "figi": "BBG000BW3299",
+   "figi_name": "UNION PACIFIC CORP",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "UNION PACIFIC CORP",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S5X2M0",
+   "ticker": "UNP"
+  },
+  {
+   "cik": 2100704,
+   "composite": "BBG023NZ20Q7",
+   "error": null,
+   "figi": "BBG023NZ20Q7",
+   "figi_name": "EAST WEST AVE ACQUIS- RIGHTS",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "East West Ave Acquisition Corp.",
+   "security_type": "Right",
+   "share_class": "BBG023NZ21N8",
+   "ticker": "EWAVR"
+  },
+  {
+   "cik": 1511337,
+   "composite": "BBG001HPC9F4",
+   "error": null,
+   "figi": "BBG001HPC9F4",
+   "figi_name": "RLJ LODGING TRUST",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "RLJ Lodging Trust",
+   "security_type": "REIT",
+   "share_class": "BBG001V0BJV4",
+   "ticker": "RLJ"
+  },
+  {
+   "cik": 1786909,
+   "composite": "BBG00RRGP445",
+   "error": null,
+   "figi": "BBG00RRGP445",
+   "figi_name": "SIBANYE-STILLWATER LTD-ADR",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "Sibanye Stillwater Ltd",
+   "security_type": "ADR",
+   "share_class": "BBG00RRGP4W4",
+   "ticker": "SBSW"
+  },
+  {
+   "cik": 1474098,
+   "composite": null,
+   "error": "No identifier found.",
+   "figi": null,
+   "figi_name": null,
+   "market_sector": null,
+   "results": 0,
+   "sec_exchange": "NYSE",
+   "sec_name": "Pebblebrook Hotel Trust",
+   "security_type": null,
+   "share_class": null,
+   "ticker": "PEB-PF"
+  },
+  {
+   "cik": 1005101,
+   "composite": "BBG000BJR7D6",
+   "error": null,
+   "figi": "BBG000BJR7D6",
+   "figi_name": "MARYGOLD COMPANIES INC/THE",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "Marygold Companies, Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S8P449",
+   "ticker": "MGLD"
+  },
+  {
+   "cik": 2108164,
+   "composite": "BBG01ZZWN6L0",
+   "error": null,
+   "figi": "BBG01ZZWN6L0",
+   "figi_name": "PONO CAPITAL FOUR INC-A",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Pono Capital Four, Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG01ZZWN7H3",
+   "ticker": "PONO"
+  },
+  {
+   "cik": 1083446,
+   "composite": "BBG000H7ZK57",
+   "error": null,
+   "figi": "BBG000H7ZK57",
+   "figi_name": "ASTRANA HEALTH INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Astrana Health, Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S96MS2",
+   "ticker": "ASTH"
+  },
+  {
+   "cik": 1095981,
+   "composite": "BBG000C1Z086",
+   "error": null,
+   "figi": "BBG000C1Z086",
+   "figi_name": "CERENOME INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "CERENOME, INC.",
+   "security_type": "Common Stock",
+   "share_class": "BBG001SFQL35",
+   "ticker": "CNSY"
+  },
+  {
+   "cik": 1951222,
+   "composite": "BBG01G7R3YG1",
+   "error": null,
+   "figi": "BBG01G7R3YG1",
+   "figi_name": "SEALSQ CORP",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "SEALSQ Corp",
+   "security_type": "Common Stock",
+   "share_class": "BBG01FKLWM75",
+   "ticker": "LAES"
+  },
+  {
+   "cik": 1988894,
+   "composite": "BBG01KWR26Q5",
+   "error": null,
+   "figi": "BBG01KWR26Q5",
+   "figi_name": "AMER SPORTS INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "Amer Sports, Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG01KWR27K9",
+   "ticker": "AS"
+  },
+  {
+   "cik": 1535778,
+   "composite": "BBG01FNF0VB5",
+   "error": null,
+   "figi": "BBG01FNF0VB5",
+   "figi_name": "MSC INCOME FUND INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "MSC INCOME FUND, INC.",
+   "security_type": "Common Stock",
+   "share_class": "BBG01FNF0VD3",
+   "ticker": "MSIF"
+  },
+  {
+   "cik": 1744676,
+   "composite": "BBG00LDC5RK5",
+   "error": null,
+   "figi": "BBG00LDC5RK5",
+   "figi_name": "TENCENT MUSIC ENTERTAINM-ADR",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "Tencent Music Entertainment Group",
+   "security_type": "ADR",
+   "share_class": "BBG00M5B6BG3",
+   "ticker": "TME"
+  },
+  {
+   "cik": 2025608,
+   "composite": null,
+   "error": "No identifier found.",
+   "figi": null,
+   "figi_name": null,
+   "market_sector": null,
+   "results": 0,
+   "sec_exchange": "NYSE",
+   "sec_name": "Soulpower Acquisition Corp.",
+   "security_type": null,
+   "share_class": null,
+   "ticker": "SOUL-UN"
+  },
+  {
+   "cik": 2059654,
+   "composite": "BBG01TZLJR37",
+   "error": null,
+   "figi": "BBG01TZLJR37",
+   "figi_name": "BLUE ACQUISITION CORP",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Blue Acquisition Corp/Cayman",
+   "security_type": "Unit",
+   "share_class": "BBG01TZLJS35",
+   "ticker": "BACCU"
+  },
+  {
+   "cik": 795403,
+   "composite": "BBG000C4Z6C2",
+   "error": null,
+   "figi": "BBG000C4Z6C2",
+   "figi_name": "WATTS WATER TECHNOLOGIES-A",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "WATTS WATER TECHNOLOGIES INC",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S6N6Y7",
+   "ticker": "WTS"
+  },
+  {
+   "cik": 1737706,
+   "composite": "BBG017YB59Q8",
+   "error": null,
+   "figi": "BBG017YB59Q8",
+   "figi_name": "SEADRILL LIMITED",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "SEADRILL Ltd",
+   "security_type": "Common Stock",
+   "share_class": "BBG015K887C0",
+   "ticker": "SDRL"
+  },
+  {
+   "cik": 85961,
+   "composite": "BBG000BRVP70",
+   "error": null,
+   "figi": "BBG000BRVP70",
+   "figi_name": "RYDER SYSTEM INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "RYDER SYSTEM INC",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S5VK15",
+   "ticker": "R"
+  },
+  {
+   "cik": 2083493,
+   "composite": "BBG020WZW1T5",
+   "error": null,
+   "figi": "BBG020WZW1T5",
+   "figi_name": "X3 ACQUISITION CORP LTD-CL A",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "X3 Acquisition Corp. Ltd.",
+   "security_type": "Common Stock",
+   "share_class": "BBG020WZW2R5",
+   "ticker": "XCBE"
+  },
+  {
+   "cik": 1013488,
+   "composite": "BBG000H9LNX1",
+   "error": null,
+   "figi": "BBG000H9LNX1",
+   "figi_name": "BJ'S RESTAURANTS INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "BJs RESTAURANTS INC",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S970P2",
+   "ticker": "BJRI"
+  },
+  {
+   "cik": 1711754,
+   "composite": "BBG00LW94L98",
+   "error": null,
+   "figi": "BBG00LW94L98",
+   "figi_name": "INMUNE BIO INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Inmune Bio Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG00LW94M14",
+   "ticker": "INMB"
+  },
+  {
+   "cik": 729580,
+   "composite": "BBG000DYGCS6",
+   "error": null,
+   "figi": "BBG000DYGCS6",
+   "figi_name": "BEL FUSE INC-CL B",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "BEL FUSE INC /NJ",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S93K81",
+   "ticker": "BELFB"
+  },
+  {
+   "cik": 1086745,
+   "composite": "BBG000F4HP82",
+   "error": null,
+   "figi": "BBG000F4HP82",
+   "figi_name": "FABRICAI INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Fabric.AI, Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG001SKMRS8",
+   "ticker": "FABC"
+  },
+  {
+   "cik": 2074872,
+   "composite": "BBG01X0FFM89",
+   "error": null,
+   "figi": "BBG01X0FFM89",
+   "figi_name": "RICE ACQUISITION CORP 3-A",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "Rice Acquisition Corp 3",
+   "security_type": "Common Stock",
+   "share_class": "BBG01X0FFN50",
+   "ticker": "KRSP"
+  },
+  {
+   "cik": 2088256,
+   "composite": "BBG0214BF5T7",
+   "error": null,
+   "figi": "BBG0214BF5T7",
+   "figi_name": "HORIZON QUANT -31",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Horizon Quantum Holdings Ltd.",
+   "security_type": "Equity WRT",
+   "share_class": null,
+   "ticker": "HQWWW"
+  },
+  {
+   "cik": 2110117,
+   "composite": "BBG00271QZH1",
+   "error": null,
+   "figi": "BBG00271QZH1",
+   "figi_name": "ITG INC CL A",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "ITG, Inc./DE/",
+   "security_type": "Common Stock",
+   "share_class": "BBG00271QZK7",
+   "ticker": "ITG"
+  },
+  {
+   "cik": 2081515,
+   "composite": "BBG021YXN4F5",
+   "error": null,
+   "figi": "BBG021YXN4F5",
+   "figi_name": "BERTO ACQUISITION CORP II",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Berto Acquisition Corp. II",
+   "security_type": "Unit",
+   "share_class": "BBG021YXN5D4",
+   "ticker": "GUACU"
+  },
+  {
+   "cik": 1377936,
+   "composite": null,
+   "error": "No identifier found.",
+   "figi": null,
+   "figi_name": null,
+   "market_sector": null,
+   "results": 0,
+   "sec_exchange": "NYSE",
+   "sec_name": "SARATOGA INVESTMENT CORP.",
+   "security_type": null,
+   "share_class": null,
+   "ticker": "SAY"
+  },
+  {
+   "cik": 1991792,
+   "composite": "BBG00YHKK4Q3",
+   "error": null,
+   "figi": "BBG00YHKK4Q3",
+   "figi_name": "CG ONCOLOGY INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "CG Oncology, Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG00YHKK4R2",
+   "ticker": "CGON"
+  },
+  {
+   "cik": 1823584,
+   "composite": "BBG00ZS05J95",
+   "error": null,
+   "figi": "BBG00ZS05J95",
+   "figi_name": "ADARA ACQUISITION CL A -CW26",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "ALLIANCE ENTERTAINMENT HOLDING CORP",
+   "security_type": "Equity WRT",
+   "share_class": null,
+   "ticker": "AENTW"
+  },
+  {
+   "cik": 100493,
+   "composite": "BBG000DKCC19",
+   "error": null,
+   "figi": "BBG000DKCC19",
+   "figi_name": "TYSON FOODS INC-CL A",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "NYSE",
+   "sec_name": "TYSON FOODS, INC.",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S871D5",
+   "ticker": "TSN"
+  },
+  {
+   "cik": 2100457,
+   "composite": "BBG01YXYYPL7",
+   "error": null,
+   "figi": "BBG01YXYYPL7",
+   "figi_name": "BITZERO HOLDINGS INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Bitzero Holdings Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG01YQ5SY72",
+   "ticker": "AIBZ"
+  },
+  {
+   "cik": 885550,
+   "composite": "BBG000CS0D96",
+   "error": null,
+   "figi": "BBG000CS0D96",
+   "figi_name": "CREDIT ACCEPTANCE CORP",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "CREDIT ACCEPTANCE CORP",
+   "security_type": "Common Stock",
+   "share_class": "BBG001S71KS5",
+   "ticker": "CACC"
+  },
+  {
+   "cik": 1598646,
+   "composite": "BBG0067S9Z73",
+   "error": null,
+   "figi": "BBG0067S9Z73",
+   "figi_name": "MINERVA NEUROSCIENCES INC",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Minerva Neurosciences, Inc.",
+   "security_type": "Common Stock",
+   "share_class": "BBG0067S9Z82",
+   "ticker": "NERV"
+  },
+  {
+   "cik": 1705402,
+   "composite": "BBG00GQ72GJ2",
+   "error": null,
+   "figi": "BBG00GQ72GJ2",
+   "figi_name": "AGM GROUP HOLDINGS INC-A",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "AGM GROUP HOLDINGS, INC.",
+   "security_type": "Common Stock",
+   "share_class": "BBG00GQ72H73",
+   "ticker": "AGMH"
+  },
+  {
+   "cik": 1944552,
+   "composite": "BBG01HP11SV4",
+   "error": null,
+   "figi": "BBG01HP11SV4",
+   "figi_name": "ADLAI NORTYE GROUP LTD",
+   "market_sector": "Equity",
+   "results": 1,
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Adlai Nortye Group Ltd.",
+   "security_type": "ADR",
+   "share_class": "BBG01HP11TP9",
+   "ticker": "ANL"
+  }
+ ],
+ "requests": {
+  "bodies_reused_from_same_day_cache": 95,
+  "made_this_run": 0,
+  "source_bodies": 100
+ },
+ "run_date": "2026-12-06",
+ "sec_tickers_exchange": {
+  "ciks_with_more_than_one_ticker": 1424,
+  "distinct_cik": 7952,
+  "distinct_ticker": 10341,
+  "exchange": [
+   [
+    "Nasdaq",
+    4336
+   ],
+   [
+    "NYSE",
+    3249
+   ],
+   [
+    "OTC",
+    2545
+   ],
+   [
+    null,
+    153
+   ],
+   [
+    "CBOE",
+    44
+   ],
+   [
+    "TXSE",
+    14
+   ]
+  ],
+  "fields": [
+   "cik",
+   "name",
+   "ticker",
+   "exchange"
+  ],
+  "rows": 10341
+ },
+ "sec_trading_suspension_orders": {
+  "cik_found": 24,
+  "cik_resolves_to_current_sec_ticker_file": 11,
+  "empty_text": 3,
+  "market": [
+   [
+    null,
+    55
+   ],
+   [
+    "Nasdaq",
+    13
+   ],
+   [
+    "NYSE",
+    2
+   ]
+  ],
+  "newest_sampled": "2026-10-15",
+  "oldest_sampled": "1996-03-29",
+  "read": 70,
+  "regex_hits": {
+   "cik_no": 24,
+   "incorporated_in": 2,
+   "market_named": 15,
+   "reason_accuracy": 6,
+   "reason_delinquent": 34,
+   "reason_manipulation": 18,
+   "suspension_period": 16,
+   "symbol": 13,
+   "ticker_in_parentheses": 52
+  },
+  "sample_rule": "the 50 newest single-respondent orders plus 20 seeded (20261206) from the older ones",
+  "sampled": 70,
+  "symbol_equals_sec_ticker_for_that_cik": 7,
+  "text_chars": 251977,
+  "with_cik_or_ticker": 62,
+  "with_symbol_or_parenthesised_ticker": 55
+ },
+ "sec_trading_suspension_orders_rows": [
+  {
+   "cik": 1969928,
+   "company": "TJGC Group Limited",
+   "date": "2026-10-15",
+   "market": "Nasdaq",
+   "release": "34-106668",
+   "symbol": "TJGC"
+  },
+  {
+   "cik": 2046656,
+   "company": "Happy City Holdings Limited",
+   "date": "2026-06-12",
+   "market": "Nasdaq",
+   "release": "34-105675",
+   "symbol": "HCHL"
+  },
+  {
+   "cik": 2047190,
+   "company": "TechCreate Group Ltd.",
+   "date": "2026-02-02",
+   "market": "NYSE",
+   "release": "34-104763",
+   "symbol": "TCGL"
+  },
+  {
+   "cik": 2049717,
+   "company": "JM Group Limited",
+   "date": "2026-01-15",
+   "market": "NYSE",
+   "release": "34-104613",
+   "symbol": null
+  },
+  {
+   "cik": 2046117,
+   "company": "Magnitude International Ltd",
+   "date": "2025-12-05",
+   "market": "Nasdaq",
+   "release": "34-104317",
+   "symbol": "MAGH"
+  },
+  {
+   "cik": 2008007,
+   "company": "MaxsMaking Inc.",
+   "date": "2025-11-15",
+   "market": "Nasdaq",
+   "release": "34-104180",
+   "symbol": "MAMK"
+  },
+  {
+   "cik": 2035992,
+   "company": "Charming Medical Limited",
+   "date": "2025-11-11",
+   "market": "Nasdaq",
+   "release": "34-104176",
+   "symbol": "MCTA"
+  },
+  {
+   "cik": 2007599,
+   "company": "Robot Consulting Co., Ltd.",
+   "date": "2025-10-22",
+   "market": null,
+   "release": "34-104169",
+   "symbol": null
+  },
+  {
+   "cik": 1998056,
+   "company": "Premium Catering (Holdings) Limited",
+   "date": "2025-10-16",
+   "market": "Nasdaq",
+   "release": "34-104168",
+   "symbol": "PC"
+  },
+  {
+   "cik": 2006468,
+   "company": "NusaTrip Incorporated",
+   "date": "2025-10-08",
+   "market": "Nasdaq",
+   "release": "34-104167",
+   "symbol": "NUTR"
+  },
+  {
+   "cik": 2005569,
+   "company": "Empro Group Inc.",
+   "date": "2025-10-08",
+   "market": "Nasdaq",
+   "release": "34-104166",
+   "symbol": "EMPG"
+  },
+  {
+   "cik": 2046573,
+   "company": "Pitanium Limited",
+   "date": "2025-10-03",
+   "market": "Nasdaq",
+   "release": "34-104165",
+   "symbol": "PTNM"
+  },
+  {
+   "cik": 2053033,
+   "company": "Platinum Analytics Cayman Limited",
+   "date": "2025-10-03",
+   "market": "Nasdaq",
+   "release": "34-104164",
+   "symbol": null
+  },
+  {
+   "cik": 2058349,
+   "company": "Etoiles Capital Group Co., Ltd",
+   "date": "2025-10-03",
+   "market": "Nasdaq",
+   "release": "34-104163",
+   "symbol": null
+  },
+  {
+   "cik": 1971542,
+   "company": "QMMM Holdings Limited",
+   "date": "2025-09-27",
+   "market": "Nasdaq",
+   "release": "34-104113",
+   "symbol": "QMMM"
+  },
+  {
+   "cik": 2014955,
+   "company": "Smart Digital Group Limited",
+   "date": "2025-09-27",
+   "market": "Nasdaq",
+   "release": "34-104112",
+   "symbol": "SDMT"
+  },
+  {
+   "cik": 1825349,
+   "company": "Chanson International Holding",
+   "date": "2024-10-07",
+   "market": null,
+   "release": "34-101272",
+   "symbol": null
+  },
+  {
+   "cik": null,
+   "company": "BAIYU Holdings, Inc.",
+   "date": "2024-09-06",
+   "market": null,
+   "release": "34-100956",
+   "symbol": "BYU"
+  },
+  {
+   "cik": 1648365,
+   "company": "Agri-Fintech Holdings, Inc.",
+   "date": "2023-11-13",
+   "market": null,
+   "release": "34-98921",
+   "symbol": "TMNA"
+  },
+  {
+   "cik": 854800,
+   "company": "Tingo Group, Inc.",
+   "date": "2023-11-13",
+   "market": null,
+   "release": "34-98920",
+   "symbol": "TIO"
+  },
+  {
+   "cik": 1497632,
+   "company": "Green Automotive Company",
+   "date": "2023-09-26",
+   "market": null,
+   "release": "34-98519",
+   "symbol": "GACR"
+  },
+  {
+   "cik": 1848275,
+   "company": "TOP Financial Group Limited",
+   "date": "2023-05-11",
+   "market": null,
+   "release": "34-97493",
+   "symbol": "TOP"
+  },
+  {
+   "cik": null,
+   "company": "Viabuilt Ventures, Inc.,",
+   "date": "2022-07-29",
+   "market": null,
+   "release": "34-95397",
+   "symbol": null
+  },
+  {
+   "cik": 1369128,
+   "company": "Digatrade Financial Corporation",
+   "date": "2022-06-24",
+   "market": null,
+   "release": "34-95156",
+   "symbol": null
+  },
+  {
+   "cik": 1697587,
+   "company": "Instadose Pharma Corp.",
+   "date": "2021-11-23",
+   "market": null,
+   "release": "34-93665",
+   "symbol": null
+  },
+  {
+   "cik": null,
+   "company": "Vista International Technologies Inc.",
+   "date": "2021-09-21",
+   "market": null,
+   "release": "34-93098",
+   "symbol": "VVIT"
+  },
+  {
+   "cik": null,
+   "company": "Yus International Group, Ltd.",
+   "date": "2021-09-21",
+   "market": null,
+   "release": "34-93100",
+   "symbol": "YUSG"
+  },
+  {
+   "cik": null,
+   "company": "Sports Field Holdings, Inc.",
+   "date": "2021-09-20",
+   "market": null,
+   "release": "34-93061",
+   "symbol": "SFHI"
+  },
+  {
+   "cik": null,
+   "company": "Stealth Technologies, Inc.",
+   "date": "2021-09-20",
+   "market": null,
+   "release": "34-93064",
+   "symbol": "STTH"
+  },
+  {
+   "cik": null,
+   "company": "Real Goods Solar, Inc.",
+   "date": "2021-09-20",
+   "market": null,
+   "release": "34-93078",
+   "symbol": "RGSEQ"
+  },
+  {
+   "cik": null,
+   "company": "Skye Life Ventures Ltd.",
+   "date": "2021-09-20",
+   "market": null,
+   "release": "34-93082",
+   "symbol": "SKLV"
+  },
+  {
+   "cik": null,
+   "company": "Medifirst Solutions, Inc.",
+   "date": "2021-09-16",
+   "market": null,
+   "release": "34-93030",
+   "symbol": "MFST"
+  },
+  {
+   "cik": null,
+   "company": "MyDx, Inc.",
+   "date": "2021-09-16",
+   "market": null,
+   "release": "34-93032",
+   "symbol": "MYDX"
+  },
+  {
+   "cik": null,
+   "company": "Ngen Technologies Holdings Corp.",
+   "date": "2021-09-16",
+   "market": null,
+   "release": "34-93039",
+   "symbol": "NGRP"
+  },
+  {
+   "cik": null,
+   "company": "Online Disruptive Technologies, Inc.",
+   "date": "2021-09-16",
+   "market": null,
+   "release": "34-93041",
+   "symbol": "ONDR"
+  },
+  {
+   "cik": null,
+   "company": "Intelligent Highway Solutions, Inc.",
+   "date": "2021-09-15",
+   "market": null,
+   "release": "34-92992",
+   "symbol": "IHSI"
+  },
+  {
+   "cik": null,
+   "company": "LevelBlox, Inc.",
+   "date": "2021-09-15",
+   "market": null,
+   "release": "34-92994",
+   "symbol": "LVBX"
+  },
+  {
+   "cik": null,
+   "company": "GelTech Solutions, Inc.",
+   "date": "2021-09-15",
+   "market": null,
+   "release": "34-92996",
+   "symbol": "GLTC"
+  },
+  {
+   "cik": null,
+   "company": "Incoming, Inc.",
+   "date": "2021-09-15",
+   "market": null,
+   "release": "34-92998",
+   "symbol": "ICNN"
+  },
+  {
+   "cik": null,
+   "company": "Consumer Capital Group, Inc.",
+   "date": "2021-09-15",
+   "market": null,
+   "release": "34-93007",
+   "symbol": "CCGN"
+  },
+  {
+   "cik": null,
+   "company": "Citadel Exploration, Inc.",
+   "date": "2021-09-15",
+   "market": null,
+   "release": "34-93009",
+   "symbol": "COIL"
+  },
+  {
+   "cik": null,
+   "company": "Calmare Therapeutics Incorporated",
+   "date": "2021-09-14",
+   "market": null,
+   "release": "34-92976",
+   "symbol": "CTTC"
+  },
+  {
+   "cik": null,
+   "company": "Brightlane Corp.",
+   "date": "2021-09-14",
+   "market": null,
+   "release": "34-92978",
+   "symbol": "BTLN"
+  },
+  {
+   "cik": null,
+   "company": "Aeon Global Health Corp.",
+   "date": "2021-09-13",
+   "market": null,
+   "release": "34-92948",
+   "symbol": "AGHC"
+  },
+  {
+   "cik": null,
+   "company": "ARC Group, Inc.",
+   "date": "2021-09-13",
+   "market": null,
+   "release": "34-92950",
+   "symbol": "RLLY"
+  },
+  {
+   "cik": null,
+   "company": "BlackRidge Technology International, Inc.",
+   "date": "2021-09-13",
+   "market": null,
+   "release": "34-92959",
+   "symbol": "BRTI"
+  },
+  {
+   "cik": null,
+   "company": "Bnet Media Group, Inc.",
+   "date": "2021-09-13",
+   "market": null,
+   "release": "34-92962",
+   "symbol": "BNTT"
+  },
+  {
+   "cik": null,
+   "company": "NVCN Corporation",
+   "date": "2021-09-02",
+   "market": null,
+   "release": "34-92863",
+   "symbol": "NVCP"
+  },
+  {
+   "cik": null,
+   "company": "AMAZING ENERGY OIL AND GAS, CO.",
+   "date": "2021-09-01",
+   "market": null,
+   "release": "34-92851",
+   "symbol": "AMAZ"
+  },
+  {
+   "cik": null,
+   "company": "Theron Resource Group",
+   "date": "2021-08-31",
+   "market": null,
+   "release": "34-92822",
+   "symbol": "THRO"
+  },
+  {
+   "cik": null,
+   "company": "Pinnacle Business Management, Inc.",
+   "date": "2002-05-07",
+   "market": null,
+   "release": "34-45890",
+   "symbol": null
+  },
+  {
+   "cik": 1659617,
+   "company": "Moleculin Biotech, Inc.",
+   "date": "2020-05-01",
+   "market": null,
+   "release": "34-88801",
+   "symbol": "MBRX"
+  },
+  {
+   "cik": null,
+   "company": "GSP-2, Inc.",
+   "date": "2015-06-18",
+   "market": null,
+   "release": "34-75197",
+   "symbol": "GSPO"
+  },
+  {
+   "cik": null,
+   "company": "China Digital Animation Development, Inc.",
+   "date": "2014-06-05",
+   "market": null,
+   "release": "34-72317",
+   "symbol": "CHDA"
+  },
+  {
+   "cik": null,
+   "company": "Vision Airships, Inc. (Corrected)",
+   "date": "2007-07-23",
+   "market": null,
+   "release": "34-56116",
+   "symbol": "VPSN"
+  },
+  {
+   "cik": null,
+   "company": "Nevada Gold Corp.",
+   "date": "2013-11-27",
+   "market": null,
+   "release": "34-70950",
+   "symbol": null
+  },
+  {
+   "cik": null,
+   "company": "Americas Energy Company-AECo",
+   "date": "2013-02-04",
+   "market": null,
+   "release": "34-68821",
+   "symbol": null
+  },
+  {
+   "cik": null,
+   "company": "Midwest Oil and Gas Inc.",
+   "date": "2016-05-09",
+   "market": null,
+   "release": "34-77783",
+   "symbol": "MWOG"
+  },
+  {
+   "cik": null,
+   "company": "FlatWorld Acquisition Corp.",
+   "date": "2021-05-11",
+   "market": null,
+   "release": "34-91844",
+   "symbol": "FWLAF"
+  },
+  {
+   "cik": null,
+   "company": "RINO International Corporation",
+   "date": "2011-04-11",
+   "market": null,
+   "release": "34-64291",
+   "symbol": "RINO"
+  },
+  {
+   "cik": null,
+   "company": "The Enstar Group, Inc.",
+   "date": "1996-03-29",
+   "market": null,
+   "release": "34-37043",
+   "symbol": null
+  },
+  {
+   "cik": null,
+   "company": "Conquest Petroleum Inc. and Nexaira Wireless Inc.",
+   "date": "2014-08-06",
+   "market": null,
+   "release": "34-72771",
+   "symbol": "CQPT"
+  },
+  {
+   "cik": null,
+   "company": "Trans-Pacific Aerospace Company, Inc. and Vertical Computer Systems, Inc.",
+   "date": "2020-07-09",
+   "market": null,
+   "release": "34-89275",
+   "symbol": "TPAC"
+  },
+  {
+   "cik": null,
+   "company": "8000, Inc.",
+   "date": "2010-11-04",
+   "market": null,
+   "release": "34-63242",
+   "symbol": null
+  },
+  {
+   "cik": null,
+   "company": "Petro America Corp.",
+   "date": "2009-06-18",
+   "market": null,
+   "release": "34-60134",
+   "symbol": null
+  },
+  {
+   "cik": null,
+   "company": "Fortitude Group, Inc.",
+   "date": "2014-05-23",
+   "market": null,
+   "release": "34-72232",
+   "symbol": "FRTD"
+  },
+  {
+   "cik": null,
+   "company": "The Home Link Corporation",
+   "date": "1996-06-10",
+   "market": null,
+   "release": "34-37292",
+   "symbol": null
+  },
+  {
+   "cik": null,
+   "company": "Nutrastar International, Inc.",
+   "date": "2018-09-06",
+   "market": null,
+   "release": "34-84051",
+   "symbol": "NUIN"
+  },
+  {
+   "cik": null,
+   "company": "eHydrogen Solutions, Inc., and ChromoCure, Inc.",
+   "date": "2012-09-05",
+   "market": null,
+   "release": "34-67779",
+   "symbol": "EHYD"
+  },
+  {
+   "cik": null,
+   "company": "FCS Laboratories, Inc., Federal Resources Corp., Filene's Basement (n/k/a FBC Distribution Corp.), and Film & Music Entertainment, Inc.",
+   "date": "2009-04-02",
+   "market": null,
+   "release": "34-59688",
+   "symbol": "FCSI"
+  }
+ ],
+ "sec_trading_suspensions_listing": {
+  "by_year": [
+   [
+    "1995",
+    2
+   ],
+   [
+    "1996",
+    11
+   ],
+   [
+    "1997",
+    16
+   ],
+   [
+    "1998",
+    11
+   ],
+   [
+    "1999",
+    21
+   ],
+   [
+    "2000",
+    11
+   ],
+   [
+    "2001",
+    2
+   ],
+   [
+    "2002",
+    15
+   ],
+   [
+    "2003",
+    8
+   ],
+   [
+    "2004",
+    13
+   ],
+   [
+    "2005",
+    31
+   ],
+   [
+    "2006",
+    31
+   ],
+   [
+    "2007",
+    29
+   ],
+   [
+    "2008",
+    46
+   ],
+   [
+    "2009",
+    56
+   ],
+   [
+    "2010",
+    46
+   ],
+   [
+    "2011",
+    66
+   ],
+   [
+    "2012",
+    84
+   ],
+   [
+    "2013",
+    97
+   ],
+   [
+    "2014",
+    100
+   ],
+   [
+    "2015",
+    81
+   ],
+   [
+    "2016",
+    65
+   ],
+   [
+    "2017",
+    96
+   ],
+   [
+    "2018",
+    92
+   ],
+   [
+    "2019",
+    81
+   ],
+   [
+    "2020",
+    113
+   ],
+   [
+    "2021",
+    102
+   ],
+   [
+    "2022",
+    2
+   ],
+   [
+    "2023",
+    4
+   ],
+   [
+    "2024",
+    2
+   ],
+   [
+    "2025",
+    12
+   ],
+   [
+    "2026",
+    4
+   ]
+  ],
+  "listing_pages": 14,
+  "multi_respondent_rows": 0,
+  "newest": "2026-10-15",
+  "oldest": "1995-10-13",
+  "respondent_names": 1350,
+  "rows": 1350,
+  "rows_with_order_pdf": 1350
+ },
+ "terms": [
+  {
+   "bytes": 90144,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.": true
+   },
+   "url": "https://www.sec.gov/about/privacy-information"
+  },
+  {
+   "bytes": 65334,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Bloomberg recognizes that FIGI Identifiers may be freely reproduced, distributed, transmitted, used, modified, built upon, or otherwise exploited by anyone for any purpose, commercial or non-commercial": true
+   },
+   "url": "https://www.openfigi.com/docs/terms-of-service"
+  },
+  {
+   "bytes": 89694,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, altered, stored for subsequent use or otherwise used in whole or in part in any manner without the prior written consent of Nasdaq": true
+   },
+   "url": "https://www.nasdaqtrader.com/Trader.aspx?id=CopyDisclaimMain"
+  },
+  {
+   "bytes": 103717,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  }
+ ],
+ "wikidata": {
+  "distinct_sec_ciks_reached": 1685,
+  "items_whose_cik_resolves_to_sec_ticker_file": 1713,
+  "items_with_isin": 1776,
+  "items_with_p5531": 3691,
+  "items_with_ticker_qualifier": 2643,
+  "numeric_p5531": 3780,
+  "p5531_values": 3783,
+  "resolved_normalised_name_equal": 1278,
+  "resolved_ticker_overlaps_sec_ticker": 1456,
+  "resolved_with_ticker": 1566
+ },
+ "wikidata_handcheck_sample": [
+  {
+   "cik": 14930,
+   "qid": "Q994153",
+   "sec_exchange": "NYSE",
+   "sec_name": "BRUNSWICK CORP",
+   "sec_tickers": [
+    "BC",
+    "BC-PC"
+   ],
+   "wikidata_isin": "US1170431092",
+   "wikidata_label": "Brunswick Corporation",
+   "wikidata_tickers": [
+    "BC"
+   ]
+  },
+  {
+   "cik": 935419,
+   "qid": "Q7331170",
+   "sec_exchange": "Nasdaq",
+   "sec_name": "RCI HOSPITALITY HOLDINGS, INC.",
+   "sec_tickers": [
+    "RICK"
+   ],
+   "wikidata_isin": "US74934Q1085",
+   "wikidata_label": "RCI Hospitality Holdings",
+   "wikidata_tickers": [
+    "RICK"
+   ]
+  },
+  {
+   "cik": 1412408,
+   "qid": "Q7188106",
+   "sec_exchange": "NYSE",
+   "sec_name": "Phreesia, Inc.",
+   "sec_tickers": [
+    "PHR"
+   ],
+   "wikidata_isin": "US71944F1066",
+   "wikidata_label": "Phreesia Inc.",
+   "wikidata_tickers": [
+    "PHR"
+   ]
+  },
+  {
+   "cik": 88205,
+   "qid": "Q2207629",
+   "sec_exchange": "NYSE",
+   "sec_name": "SPX Technologies, Inc.",
+   "sec_tickers": [
+    "SPXC"
+   ],
+   "wikidata_isin": "US7846351044",
+   "wikidata_label": "SPX Technologies",
+   "wikidata_tickers": [
+    "SPXC"
+   ]
+  },
+  {
+   "cik": 1114700,
+   "qid": "Q3118234",
+   "sec_exchange": "Nasdaq",
+   "sec_name": "GRUPO FINANCIERO GALICIA SA",
+   "sec_tickers": [
+    "GGAL"
+   ],
+   "wikidata_isin": "US3999091008",
+   "wikidata_label": "Galicia Financial Group",
+   "wikidata_tickers": [
+    "GGAL"
+   ]
+  },
+  {
+   "cik": 1446847,
+   "qid": "Q16997309",
+   "sec_exchange": "Nasdaq",
+   "sec_name": "IRONWOOD PHARMACEUTICALS INC",
+   "sec_tickers": [
+    "IRWD"
+   ],
+   "wikidata_isin": "US46333X1081",
+   "wikidata_label": "Ironwood Pharmaceuticals",
+   "wikidata_tickers": [
+    "IRWD"
+   ]
+  },
+  {
+   "cik": 1538263,
+   "qid": "Q16995776",
+   "sec_exchange": "NYSE",
+   "sec_name": "HomeTrust Bancshares, Inc.",
+   "sec_tickers": [
+    "HTB"
+   ],
+   "wikidata_isin": null,
+   "wikidata_label": "HomeTrust Bancshares",
+   "wikidata_tickers": [
+    "HTBI"
+   ]
+  },
+  {
+   "cik": 835403,
+   "qid": "Q161140",
+   "sec_exchange": "NYSE",
+   "sec_name": "DIAGEO PLC",
+   "sec_tickers": [
+    "DEO",
+    "DGEAF"
+   ],
+   "wikidata_isin": "GB0002374006",
+   "wikidata_label": "Diageo",
+   "wikidata_tickers": [
+    "DEO",
+    "DGE"
+   ]
+  },
+  {
+   "cik": 917273,
+   "qid": "Q1196745",
+   "sec_exchange": "Nasdaq",
+   "sec_name": "RAMBUS INC",
+   "sec_tickers": [
+    "RMBS"
+   ],
+   "wikidata_isin": "US7509171069",
+   "wikidata_label": "Rambus",
+   "wikidata_tickers": [
+    "RMBS"
+   ]
+  },
+  {
+   "cik": 1006837,
+   "qid": "Q7243710",
+   "sec_exchange": "NYSE",
+   "sec_name": "INNOVATE Corp.",
+   "sec_tickers": [
+    "VATE"
+   ],
+   "wikidata_isin": "US45784J3032",
+   "wikidata_label": "Innovate Corp.",
+   "wikidata_tickers": [
+    "HCHC"
+   ]
+  },
+  {
+   "cik": 1637459,
+   "qid": "Q19681433",
+   "sec_exchange": "NYSE",
+   "sec_name": "Kraft Heinz Co",
+   "sec_tickers": [
+    "KHC"
+   ],
+   "wikidata_isin": "US5007541064",
+   "wikidata_label": "Kraft Heinz",
+   "wikidata_tickers": [
+    "KHC"
+   ]
+  },
+  {
+   "cik": 1038143,
+   "qid": "Q1431486",
+   "sec_exchange": "OTC",
+   "sec_name": "ORANGE",
+   "sec_tickers": [
+    "FNCTF",
+    "ORANY"
+   ],
+   "wikidata_isin": "FR0000133308",
+   "wikidata_label": "Orange",
+   "wikidata_tickers": [
+    "ORAN",
+    "ORA"
+   ]
+  },
+  {
+   "cik": 1434316,
+   "qid": "Q30287119",
+   "sec_exchange": "Nasdaq",
+   "sec_name": "FATE THERAPEUTICS INC",
+   "sec_tickers": [
+    "FATE"
+   ],
+   "wikidata_isin": "US31189P1021",
+   "wikidata_label": "Fate Therapeutics",
+   "wikidata_tickers": []
+  },
+  {
+   "cik": 74260,
+   "qid": "Q7084833",
+   "sec_exchange": "NYSE",
+   "sec_name": "OLD REPUBLIC INTERNATIONAL CORP",
+   "sec_tickers": [
+    "ORI"
+   ],
+   "wikidata_isin": "US6802231042",
+   "wikidata_label": "Old Republic International",
+   "wikidata_tickers": [
+    "ORI"
+   ]
+  },
+  {
+   "cik": 1049521,
+   "qid": "Q6818651",
+   "sec_exchange": "Nasdaq",
+   "sec_name": "MERCURY SYSTEMS INC",
+   "sec_tickers": [
+    "MRCY"
+   ],
+   "wikidata_isin": "US5893781089",
+   "wikidata_label": "Mercury Systems",
+   "wikidata_tickers": [
+    "MRCY"
+   ]
+  },
+  {
+   "cik": 74208,
+   "qid": "Q27988153",
+   "sec_exchange": "NYSE",
+   "sec_name": "UDR, Inc.",
+   "sec_tickers": [
+    "UDR"
+   ],
+   "wikidata_isin": "US9026531049",
+   "wikidata_label": "UDR",
+   "wikidata_tickers": [
+    "UDR"
+   ]
+  },
+  {
+   "cik": 25232,
+   "qid": "Q5178840",
+   "sec_exchange": "NYSE",
+   "sec_name": "COUSINS PROPERTIES INC",
+   "sec_tickers": [
+    "CUZ"
+   ],
+   "wikidata_isin": "US2227955026",
+   "wikidata_label": "Cousins Properties",
+   "wikidata_tickers": [
+    "CUZ"
+   ]
+  },
+  {
+   "cik": 1786842,
+   "qid": "Q101209850",
+   "sec_exchange": "NYSE",
+   "sec_name": "Vontier Corp",
+   "sec_tickers": [
+    "VNT"
+   ],
+   "wikidata_isin": "US9288811014",
+   "wikidata_label": "Vontier",
+   "wikidata_tickers": [
+    "VNT"
+   ]
+  },
+  {
+   "cik": 1514416,
+   "qid": "Q4854759",
+   "sec_exchange": "Nasdaq",
+   "sec_name": "Bandwidth Inc.",
+   "sec_tickers": [
+    "BAND"
+   ],
+   "wikidata_isin": "US05988J1034",
+   "wikidata_label": "Bandwidth.com",
+   "wikidata_tickers": [
+    "BAND"
+   ]
+  },
+  {
+   "cik": 4457,
+   "qid": "Q106221634",
+   "sec_exchange": "NYSE",
+   "sec_name": "U-Haul Holding Co /NV/",
+   "sec_tickers": [
+    "UHAL",
+    "UHAL-B"
+   ],
+   "wikidata_isin": null,
+   "wikidata_label": "U-Haul Holding Company",
+   "wikidata_tickers": [
+    "UHAL",
+    "UHAL.B"
+   ]
+  }
+ ]
+}

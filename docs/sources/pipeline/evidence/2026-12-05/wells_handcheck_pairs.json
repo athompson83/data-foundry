@@ -1,0 +1,365 @@
+{
+ "seed": 20261205,
+ "pairs": [
+  {
+   "api10": "05-001-10625",
+   "fracfocus": {
+    "api14": "05001106250000",
+    "county": "Adams",
+    "operator": "Crestone Peak Resources",
+    "well_name": "QUICKSILVER 03-65 16-17-18-13 03BH",
+    "job_start": "9/23/2025"
+   },
+   "ecmc": {
+    "county_code": "001",
+    "operator": "CRESTONE PEAK RESOURCES OPERATING LLC",
+    "well_title": "16-17-18-13 3BH QUICKSILVER 3-65",
+    "spud": "20250528",
+    "status": "PR"
+   },
+   "distance_m": 0.2
+  },
+  {
+   "api10": "05-123-40285",
+   "fracfocus": {
+    "api14": "05123402850000",
+    "county": "Weld",
+    "operator": "Encana Oil & Gas (USA) Inc.",
+    "well_name": "RUHL 1H-32H-B264",
+    "job_start": "4/26/2015"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "BISON IV OPERATING LLC",
+    "well_title": "1H-32H-B264 Ruhl",
+    "spud": "20150115",
+    "status": "PR"
+   },
+   "distance_m": 0.1
+  },
+  {
+   "api10": "05-123-52066",
+   "fracfocus": {
+    "api14": "05123520660000",
+    "county": "Weld",
+    "operator": "Noble Energy, Inc.",
+    "well_name": "Bishop A06-712",
+    "job_start": "3/6/2025"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "NOBLE ENERGY INC",
+    "well_title": "A06-712 Bishop",
+    "spud": "20240207",
+    "status": "PR"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-005-07598",
+   "fracfocus": {
+    "api14": "05005075980000",
+    "county": "Arapahoe",
+    "operator": "Crestone Peak Resources",
+    "well_name": "STATE HARVARD 05-64 08-07-12 03AH",
+    "job_start": "4/1/2026"
+   },
+   "ecmc": {
+    "county_code": "005",
+    "operator": "CRESTONE PEAK RESOURCES OPERATING LLC",
+    "well_title": "8-7-12 3AH State Harvard 5-64",
+    "spud": "20260128",
+    "status": "PR"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-005-07468",
+   "fracfocus": {
+    "api14": "05005074680000",
+    "county": "Arapahoe",
+    "operator": "Crestone Peak Resources",
+    "well_name": "Rush 4-65 29-30 1CH",
+    "job_start": "11/18/2021"
+   },
+   "ecmc": {
+    "county_code": "005",
+    "operator": "CRESTONE PEAK RESOURCES OPERATING LLC",
+    "well_title": "1CH Rush 4-65 29-30",
+    "spud": "20210615",
+    "status": "PR"
+   },
+   "distance_m": 0.1
+  },
+  {
+   "api10": "05-123-52568",
+   "fracfocus": {
+    "api14": "05123525680000",
+    "county": "Weld",
+    "operator": "Anadarko Petroleum Corporation",
+    "well_name": "RADEMACHER SOUTH 30-15HZ",
+    "job_start": "9/16/2024"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "KERR MCGEE OIL & GAS ONSHORE LP",
+    "well_title": "30-15HZ RADEMACHER SOUTH",
+    "spud": "20240614",
+    "status": "PR"
+   },
+   "distance_m": 0.1
+  },
+  {
+   "api10": "05-123-39549",
+   "fracfocus": {
+    "api14": "05123395490000",
+    "county": "Weld",
+    "operator": "Noble Energy, Inc.",
+    "well_name": "Heartland State G36-75-1HN",
+    "job_start": "12/20/2014"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "NOBLE ENERGY INC",
+    "well_title": "G36-75-1HN Heartland State",
+    "spud": "20140726",
+    "status": "PR"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-123-42124",
+   "fracfocus": {
+    "api14": "05123421240000",
+    "county": "Weld",
+    "operator": "Bill Barrett Corp",
+    "well_name": "Anschutz State 5-62-22-0108B2B",
+    "job_start": "1/21/2016"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "HIGHPOINT OPERATING CORPORATION",
+    "well_title": "5-62-22-0108B2B Anschutz State",
+    "spud": "20150929",
+    "status": "PR"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-123-49061",
+   "fracfocus": {
+    "api14": "05123490610000",
+    "county": "Weld",
+    "operator": "Noble Energy, Inc.",
+    "well_name": "ARISTOCRAT H14-725",
+    "job_start": "8/19/2024"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "NOBLE ENERGY INC",
+    "well_title": "H14-725 Aristocrat",
+    "spud": "20231019",
+    "status": "PR"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-081-07724",
+   "fracfocus": {
+    "api14": "05081077240000",
+    "county": "Moffat",
+    "operator": "Southwestern Energy",
+    "well_name": "Simoes 22-30",
+    "job_start": "6/5/2014"
+   },
+   "ecmc": {
+    "county_code": "081",
+    "operator": "BEEMAN OIL & GAS INC",
+    "well_title": "22-30 SIMOES",
+    "spud": "20120605",
+    "status": "SI"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-045-22308",
+   "fracfocus": {
+    "api14": "05045223080000",
+    "county": "Garfield",
+    "operator": "Caerus Oil and Gas LLC",
+    "well_name": "Nolte  13A-13",
+    "job_start": "6/18/2014"
+   },
+   "ecmc": {
+    "county_code": "045",
+    "operator": "QB ENERGY OPERATING LLC",
+    "well_title": "13A-13 NOLTE",
+    "spud": "20140505",
+    "status": "PR"
+   },
+   "distance_m": 54.4
+  },
+  {
+   "api10": "05-123-46558",
+   "fracfocus": {
+    "api14": "05123465580000",
+    "county": "Weld",
+    "operator": "Crestone Peak Resources",
+    "well_name": "Ruegge 3H-4H-N165",
+    "job_start": "8/27/2018"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "CRESTONE PEAK RESOURCES OPERATING LLC",
+    "well_title": "3H-4H-N165 Ruegge",
+    "spud": "20180504",
+    "status": "PR"
+   },
+   "distance_m": 1.4
+  },
+  {
+   "api10": "05-123-48512",
+   "fracfocus": {
+    "api14": "05123485120000",
+    "county": "Weld",
+    "operator": "HighPoint Operating Corporation",
+    "well_name": "Fox Creek 12-63-33-0758B",
+    "job_start": "3/7/2020"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "BISON IV OPERATING LLC",
+    "well_title": "12-63-33-0758B Fox Creek",
+    "spud": "20190502",
+    "status": "PR"
+   },
+   "distance_m": 8.3
+  },
+  {
+   "api10": "05-045-20703",
+   "fracfocus": {
+    "api14": "05045207030000",
+    "county": "Garfield",
+    "operator": "WPX Energy",
+    "well_name": "KP 544-21",
+    "job_start": "3/5/2012"
+   },
+   "ecmc": {
+    "county_code": "045",
+    "operator": "TEP ROCKY MOUNTAIN LLC",
+    "well_title": "KP 544-21 Jolley",
+    "spud": "20111202",
+    "status": "PR"
+   },
+   "distance_m": 0.1
+  },
+  {
+   "api10": "05-123-52138",
+   "fracfocus": {
+    "api14": "05123521380000",
+    "county": "Weld",
+    "operator": "Anadarko Petroleum Corporation",
+    "well_name": "WARDELL 7-10HZ",
+    "job_start": "3/11/2024"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "KERR MCGEE OIL & GAS ONSHORE LP",
+    "well_title": "7-10HZ WARDELL",
+    "spud": "20230807",
+    "status": "PR"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-123-32845",
+   "fracfocus": {
+    "api14": "05123328450000",
+    "county": "Weld",
+    "operator": "Anadarko Petroleum Corporation",
+    "well_name": "SWEETGRASS 23-14",
+    "job_start": "8/19/2011"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "KERR MCGEE OIL & GAS ONSHORE LP",
+    "well_title": "23-14 SWEETGRASS",
+    "spud": "20110617",
+    "status": "PA"
+   },
+   "distance_m": 1.6
+  },
+  {
+   "api10": "05-045-24452",
+   "fracfocus": {
+    "api14": "05045244520000",
+    "county": "Garfield",
+    "operator": "Caerus Oil and Gas LLC",
+    "well_name": "Fed 22A-26-496",
+    "job_start": "9/28/2022"
+   },
+   "ecmc": {
+    "county_code": "045",
+    "operator": "QB ENERGY OPERATING LLC",
+    "well_title": "22A-26-496 BJU B26 FED",
+    "spud": "20220629",
+    "status": "PR"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-123-48277",
+   "fracfocus": {
+    "api14": "05123482770000",
+    "county": "Weld",
+    "operator": "Dunamis Energy Operating, LLC",
+    "well_name": "VIC EAST 7-67-21-22-6N",
+    "job_start": "4/2/2026"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "DUNAMIS ENERGY OPERATING LLC",
+    "well_title": "7-67-21-22-6N VIC EAST",
+    "spud": "20260103",
+    "status": "PR"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-014-20778",
+   "fracfocus": {
+    "api14": "05014207780000",
+    "county": "Broomfield",
+    "operator": "EXTRACTION OIL & GAS LLC",
+    "well_name": "INTERCHANGE B S22-30-19C",
+    "job_start": "6/16/2022"
+   },
+   "ecmc": {
+    "county_code": "014",
+    "operator": "EXTRACTION OIL & GAS INC",
+    "well_title": "S22-30-19C INTERCHANGE B",
+    "spud": "20190915",
+    "status": "PR"
+   },
+   "distance_m": 0.0
+  },
+  {
+   "api10": "05-123-39986",
+   "fracfocus": {
+    "api14": "05123399860000",
+    "county": "Weld",
+    "operator": "EXTRACTION OIL & GAS LLC",
+    "well_name": "Varra 9",
+    "job_start": "3/15/2017"
+   },
+   "ecmc": {
+    "county_code": "123",
+    "operator": "DUNAMIS ENERGY OPERATING LLC",
+    "well_title": "9 Varra",
+    "spud": "20160903",
+    "status": "PR"
+   },
+   "distance_m": 0.2
+  }
+ ]
+}
