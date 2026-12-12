@@ -188,7 +188,7 @@ candidates:
     structuring: obligation-timeline
     format: structured
     publisher: "Office of the Federal Register (National Archives) and the US Government Publishing Office"
-    stage: EVIDENCED
+    stage: PROTOTYPED
     rights: GREEN
     sources:
       [
@@ -213,17 +213,26 @@ candidates:
       [
         docs/sources/pipeline/research-2026-09-27.md,
         docs/sources/pipeline/evidence/2026-10-03/federal-register-obligations/notes.md,
-        docs/sources/federal-register-obligations-rights-record-20261003.md
+        docs/sources/federal-register-obligations-rights-record-20261003.md,
+        docs/sources/pipeline/research-2026-12-12.md,
+        docs/sources/pipeline/prototypes/federal-register-obligations/README.md
       ]
     next_action: >-
-      Rights record written 2026-10-03 (GREEN, § 105 and ADR-0018) and the source added to tooling/snapshots/plans.json
-      (monthly FR rule metadata, 1994-01 to 2026-10, with abstract, dates, CFR references and full_text_xml_url; the daily
-      GovInfo XML text and eCFR versions are not in that plan and must be archived before PROTOTYPED).
-      The stage moves to RIGHTS_DETERMINED once the Archive source snapshot workflow has run on main and the
-      replayable round is committed (the registry requires an archived snapshot past EVIDENCED). Then prototype the compliance-date and stay-chain parser over 12 months of rules (2,727) using FR API
-      metadata and GovInfo bulk XML for text (FederalRegister.gov and eCFR.gov HTML are CAPTCHA-blocked; use
-      the APIs and govinfo.gov/bulkdata/FR only).
-      2026-11-29: full snapshot archived by the Archive source snapshot workflow (run 46269808744): research/pipeline/snapshots/federal-register-obligations/2026-11-29/snapshot.tar.gz, 38,840,968 bytes, SHA-256 2bd19b542f404a82cc599da8c348a54f41b4ecab28a044f03dc547cc4dc17ce6, 395 files, read back and matched. Next: the parser package and a prototype runner over the archived months.
+      Rights record written 2026-10-03 (GREEN, § 105 and ADR-0018); snapshot archived 2026-11-29 (run 46269808744,
+      research/pipeline/snapshots/federal-register-obligations/2026-11-29/snapshot.tar.gz, 38,840,968 bytes, SHA-256
+      2bd19b542f404a82cc599da8c348a54f41b4ecab28a044f03dc547cc4dc17ce6, 395 files). 2026-12-12 (research-2026-12-12.md,
+      prototypes/federal-register-obligations): RIGHTS_DETERMINED then PROTOTYPED. The archive was fetched again from R2,
+      all 395 files matched manifest.json, and evidence/2026-12-12/replay.sh replays the assessment: 120,069 final rules
+      1994-01-03 to 2026-10-30. packages/regulatory-obligation-structuring (regulatory-obligation-structuring@1, 19 golden
+      tests) structures all of them with 0 errors in about 6 s: own effective date 108,811 (equal to effective_on in
+      99,785/100,434, 99.4%; 8,377 where the API has none), temporary end dates 13,091, compliance dates 1,506, compliance
+      stated elsewhere 1,413, comment or petition deadlines 15,075, and 1,453 delay/stay/extension actions, 965 citing the
+      FR document they amend (1,314/1,459 citations equal an archived rule's citation, 212 ambiguous by page). Hand check:
+      30 random and 30 stratified rules, every top-level field correct. The GovInfo terms page re-fetched 2026-12-12 is
+      byte-identical to the 2026-10-03 copy. Next: archive GovInfo bulk FR XML for a 12-month window (compliance dates
+      printed only in the rule body, 1,413 rules) and eCFR versions for the current-in-eCFR flag; archive the OIRA members
+      of federal-rulemaking-agenda and re-measure the RIN join (62,565/120,069 archived rules print a RIN) from archived
+      inputs before BUILDING.
   - key: drug-label-facts
     name: Drug label facts (boxed warnings, contraindications, pregnancy/lactation)
     category: health

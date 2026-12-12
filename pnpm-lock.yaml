@@ -35,6 +35,9 @@ importers:
       '@data-foundry/recall-structuring':
         specifier: workspace:*
         version: link:packages/recall-structuring
+      '@data-foundry/regulatory-obligation-structuring':
+        specifier: workspace:*
+        version: link:packages/regulatory-obligation-structuring
       '@data-foundry/rights-engine':
         specifier: workspace:*
         version: link:packages/rights-engine
@@ -398,6 +401,8 @@ importers:
         version: 4.4.3
 
   packages/recall-structuring: {}
+
+  packages/regulatory-obligation-structuring: {}
 
   packages/rights-engine:
     dependencies:

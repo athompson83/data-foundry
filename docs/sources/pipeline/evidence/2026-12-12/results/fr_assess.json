@@ -1,0 +1,719 @@
+{
+ "source": "federal-register-obligations",
+ "archive_files": {
+  "listed_in_manifest": 395,
+  "monthly_rule_files": 394,
+  "months_with_no_rules": [
+   "1994-02",
+   "1994-03",
+   "1994-05",
+   "1994-06",
+   "1994-08",
+   "1994-10",
+   "1994-12"
+  ],
+  "months_where_count_exceeds_rows": []
+ },
+ "terms_quote_in_archived_govinfo_notice": true,
+ "rules": 120069,
+ "distinct_document_numbers": 120061,
+ "document_numbers_in_two_months": [
+  "02-19743",
+  "95-2147",
+  "95-24211",
+  "96-5261",
+  "97-55501",
+  "98-8350",
+  "C1-2010-24721",
+  "C1-2014-16556"
+ ],
+ "publication_date_range": [
+  "1994-01-03",
+  "2026-10-30"
+ ],
+ "rules_per_year": {
+  "1994": 128,
+  "1995": 4747,
+  "1996": 4990,
+  "1997": 4649,
+  "1998": 4926,
+  "1999": 4674,
+  "2000": 4491,
+  "2001": 4136,
+  "2002": 4173,
+  "2003": 4285,
+  "2004": 4176,
+  "2005": 3978,
+  "2006": 3730,
+  "2007": 3590,
+  "2008": 3819,
+  "2009": 3468,
+  "2010": 3564,
+  "2011": 3805,
+  "2012": 3708,
+  "2013": 3658,
+  "2014": 3543,
+  "2015": 3408,
+  "2016": 3854,
+  "2017": 3281,
+  "2018": 3368,
+  "2019": 2964,
+  "2020": 3352,
+  "2021": 3257,
+  "2022": 3168,
+  "2023": 3018,
+  "2024": 3248,
+  "2025": 2441,
+  "2026": 2472
+ },
+ "types": {
+  "Rule": 120069
+ },
+ "field_coverage": {
+  "document_number": 120069,
+  "title": 120069,
+  "citation": 120030,
+  "agency_names": 119951,
+  "cfr_references": 119721,
+  "abstract": 118532,
+  "dates": 116843,
+  "effective_on": 102543,
+  "docket_ids": 100418,
+  "regulation_id_numbers": 62565,
+  "full_text_xml_url": 95677,
+  "correction_of": 468,
+  "html_url": 120069
+ },
+ "cfr_references_with_title_and_part": 118158,
+ "last_12_months_2025_10_to_2026_09": {
+  "rules": 2727,
+  "rules_2026_10": 234
+ },
+ "extraction_all_rules": {
+  "rules_with_dates_text": 116843,
+  "effective_date_found_in_dates_text": 95011,
+  "effective_date_found_and_api_effective_on_present": 94836,
+  "effective_date_equals_api_effective_on": 93492,
+  "api_effective_on_absent_but_found_in_text": 175,
+  "temporary_rule_end_date": 4279,
+  "compliance_clause": 2076,
+  "compliance_date_found": 637,
+  "compliance_date_after_effective_date": 423,
+  "compliance_clause_without_date": 1439,
+  "comment_deadline_direct_final": 8007,
+  "delay_stay_action": 1340,
+  "delay_stay_action_by_kind": {
+   "deferral": 30,
+   "delay": 845,
+   "extension": 319,
+   "postponement": 40,
+   "stay": 95,
+   "suspension": 11
+  },
+  "delay_stay_action_by_decade": {
+   "1990s": 211,
+   "2000s": 474,
+   "2010s": 323,
+   "2020s": 332
+  },
+  "delay_stay_action_citing_fr": 923,
+  "delay_stay_cited_fr_citations": 1413,
+  "delay_stay_cited_fr_citation_equals_an_archived_rule_citation": 1268
+ },
+ "sample": [
+  {
+   "stratum": "random",
+   "document_number": "02-33098",
+   "publication_date": "2003-01-02",
+   "citation": "68 FR 52",
+   "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; the District of Columbia; Control of Emissions From Existing Hospital/Medical/ Infectious Waste Incinerator (HMIWI) Units",
+   "effective_on": "2003-03-03",
+   "dates": "This final rule is effective March 3, 2003 unless within February 3, 2003 adverse or critical comments are received. If adverse comments are received, EPA will publish a timely withdrawal of the direct final rule in the Federal Register and inform the public that the rule will not take effect.",
+   "abstract_sha256": "2a92b39c4763d9a9",
+   "extracted": {
+    "effective": "2003-03-03",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "random",
+   "document_number": "04-2185",
+   "publication_date": "2004-02-03",
+   "citation": "69 FR 5012",
+   "title": "Modification of Class E Airspace; Kingman, KS",
+   "effective_on": null,
+   "dates": "0901 UTC, April 15, 2004.",
+   "abstract_sha256": "c3433a1fec3f710d",
+   "extracted": {
+    "effective": null,
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "random",
+   "document_number": "03-14995",
+   "publication_date": "2003-06-13",
+   "citation": "68 FR 35289",
+   "title": "Commercial Space Transportation; Licensing Regulations",
+   "effective_on": "2003-06-13",
+   "dates": "This rule is effective on June 13, 2003.",
+   "abstract_sha256": "ca4d94793f8af48f",
+   "extracted": {
+    "effective": "2003-06-13",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "random",
+   "document_number": "97-27593",
+   "publication_date": "1997-10-17",
+   "citation": "62 FR 53955",
+   "title": "Longshore Act Civil Money Penalties Adjustment",
+   "effective_on": "1997-11-17",
+   "dates": "The rule is effective on November 17, 1997.",
+   "abstract_sha256": "b8d9f9770c840049",
+   "extracted": {
+    "effective": "1997-11-17",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "random",
+   "document_number": "2026-15819",
+   "publication_date": "2026-08-04",
+   "citation": "91 FR 49354",
+   "title": "Hazardous Materials: Adoption of Department of Transportation Special Permit 14175",
+   "effective_on": "2026-09-03",
+   "dates": "This final rule is effective September 3, 2026.",
+   "abstract_sha256": "01d0fc1a9c28ec97",
+   "extracted": {
+    "effective": "2026-09-03",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "random",
+   "document_number": "99-17028",
+   "publication_date": "1999-07-07",
+   "citation": "64 FR 36600",
+   "title": "Approval of Hospital/Medical/Infectious Waste Incinerator State Plan for Designated Facilities and Pollutants: Illinois",
+   "effective_on": "1999-09-07",
+   "dates": "This rule is effective on September 7, 1999, unless EPA receives adverse written comments by August 6, 1999. If adverse written comment is received, EPA will publish a timely withdrawal of the rule in the Federal Register and inform the public that the rule will not take effect.",
+   "abstract_sha256": "206f250879a6fa89",
+   "extracted": {
+    "effective": "1999-09-07",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "random",
+   "document_number": "2018-02752",
+   "publication_date": "2018-02-12",
+   "citation": "83 FR 5952",
+   "title": "2017 Tribal Fishery Allocations for Pacific Whiting; Reapportionment Between Tribal and Non-Tribal Sectors; Widow Rockfish Reapportionment in the Pacific Whiting Fishery",
+   "effective_on": "2017-09-15",
+   "dates": "The reapportionment of Pacific whiting was applicable from 12 p.m. Pacific standard time, September 15, 2017, until December 31, 2017. The reapportionment of widow rockfish was applicable from 8 p.m. Pacific standard time, August 30, 2017, until December 31, 2017. Comments will be accepted through February 26, 2018.",
+   "abstract_sha256": "f30f5ce611b769f9",
+   "extracted": {
+    "effective": null,
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "random",
+   "document_number": "2016-16364",
+   "publication_date": "2016-07-12",
+   "citation": "81 FR 45022",
+   "title": "Safety Zone; Hudson River, South Nyack and Tarrytown, NY",
+   "effective_on": "2016-07-12",
+   "dates": "This rule is effective without actual notice from July 12, 2016 through December 31, 2018. For the purposes of enforcement, actual notice will be used from June 22, 2016 through July 12, 2016. Comments and related material must be received by the Coast Guard on or before August 11, 2016.",
+   "abstract_sha256": "8f2c0477389e99cc",
+   "extracted": {
+    "effective": "2016-07-12",
+    "effective_until": "2018-12-31",
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": "2016-08-11",
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "random",
+   "document_number": "2010-19822",
+   "publication_date": "2010-08-12",
+   "citation": "75 FR 48864",
+   "title": "Approval and Promulgation of Air Quality Implementation Plans; MN",
+   "effective_on": "2010-10-12",
+   "dates": "This direct final rule will be effective October 12, 2010, unless EPA receives adverse comments by September 13, 2010. If adverse comments are received, EPA will publish a timely withdrawal of the direct final rule in the Federal Register informing the public that the rule will not take effect.",
+   "abstract_sha256": "41c203cd56d1ebab",
+   "extracted": {
+    "effective": "2010-10-12",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": "2010-09-13",
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "random",
+   "document_number": "2016-07782",
+   "publication_date": "2016-04-06",
+   "citation": "81 FR 19858",
+   "title": "Establishment of Class D and Class E Airspace, and Amendment of Class E Airspace; Lake City, FL",
+   "effective_on": "2016-05-26",
+   "dates": "Effective 0901 UTC, May 26, 2016. The Director of the Federal Register approves this incorporation by reference action under Title 1, Code of Federal Regulations, part 51, subject to the annual revision of FAA Order 7400.9 and publication of conforming amendments.",
+   "abstract_sha256": "be6d869a8fc87d6e",
+   "extracted": {
+    "effective": "2016-05-26",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "96-25650",
+   "publication_date": "1996-10-07",
+   "citation": "61 FR 52287",
+   "title": "Benzidine-Based Chemical Substances; Significant New Uses of Certain Chemical Substances",
+   "effective_on": "1996-11-20",
+   "dates": "This rule becomes effective on November 20, 1996. Persons who begin commercial manufacture, importation, or processing of listed benzidine-based chemical substances for any significant new use listed in this rule between August 30, 1995, and November 20, 1996 must comply with the requirements of this final SNUR. See Unit VII of this preamble for more information. In accordance with 40 CFR 23.5, this rule shall be promulgated for purposes of judicial review at 1 p.m. eastern time on October 21, 1996.",
+   "abstract_sha256": "204d5f6cdab82a6d",
+   "extracted": {
+    "effective": "1996-11-20",
+    "effective_until": null,
+    "compliance": [
+     "1995-08-30",
+     "1996-11-20"
+    ],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "04-17016",
+   "publication_date": "2004-07-27",
+   "citation": "69 FR 44595",
+   "title": "Standard Instrument Approach Procedures; Miscellaneous Amendments",
+   "effective_on": "2004-07-27",
+   "dates": "This rule is effective July 27, 2004. The compliance date for each SIAP is specified in the amendatory provisions.",
+   "abstract_sha256": "f58a5d06cbc178cd",
+   "extracted": {
+    "effective": "2004-07-27",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": true,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "E7-15565",
+   "publication_date": "2007-08-21",
+   "citation": "72 FR 46716",
+   "title": "Changes To Practice for Continued Examination Filings, Patent Applications Containing Patentably Indistinct Claims, and Examination of Claims in Patent Applications",
+   "effective_on": "2007-11-01",
+   "dates": "Effective Date: November 1, 2007. For applicability and compliance dates see SUPPLEMENTARY INFORMATION.",
+   "abstract_sha256": "8ba0ac5aa76bb164",
+   "extracted": {
+    "effective": "2007-11-01",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": true,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "2019-04652",
+   "publication_date": "2019-03-18",
+   "citation": "84 FR 9706",
+   "title": "Standards for the Growing, Harvesting, Packing, and Holding of Produce for Human Consumption; Extension of Compliance Dates for Subpart E",
+   "effective_on": null,
+   "dates": "As of March 18, 2019 the compliance dates for the agricultural water provisions (subpart E) in the Standards for the \"Growing, Harvesting, Packing, and Holding of Produce for Human Consumption\" rule (November 27, 2015, 80 FR 74354), for covered produce other than sprouts, are delayed to January 26, 2024, for very small businesses, January 26, 2023, for small businesses, and January 26, 2022, for all other businesses.",
+   "abstract_sha256": "0930a45ccb1181c1",
+   "extracted": {
+    "effective": null,
+    "effective_until": null,
+    "compliance": [
+     "2019-03-18",
+     "2015-11-27",
+     "2024-01-26",
+     "2023-01-26",
+     "2022-01-26"
+    ],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "extension",
+    "action_cites": [
+     "80 FR 74354"
+    ]
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "2024-14281",
+   "publication_date": "2024-07-01",
+   "citation": "89 FR 54342",
+   "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+   "effective_on": "2024-07-01",
+   "dates": "This rule is effective July 1, 2024. The compliance date for each SIAP, associated Takeoff Minimums, and ODP is specified in the amendatory provisions.",
+   "abstract_sha256": "655279add74fb25a",
+   "extracted": {
+    "effective": "2024-07-01",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": true,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "2012-13214",
+   "publication_date": "2012-05-31",
+   "citation": "77 FR 31993",
+   "title": "Loan Workouts and Nonaccrual Policy, and Regulatory Reporting of Troubled Debt Restructured Loans",
+   "effective_on": "2012-07-02",
+   "dates": "The effective date for this rule is July 2, 2012. The compliance date is extended to October 1, 2012 for the rule's requirements to adopt written policies addressing loan workouts and nonaccrual practices and to December 31, 2012 to collect nonaccrual status data.",
+   "abstract_sha256": "51af36a00ce73228",
+   "extracted": {
+    "effective": "2012-07-02",
+    "effective_until": null,
+    "compliance": [
+     "2012-10-01",
+     "2012-12-31"
+    ],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "extension",
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "2026-03629",
+   "publication_date": "2026-02-24",
+   "citation": "91 FR 8732",
+   "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+   "effective_on": "2026-02-24",
+   "dates": "This rule is effective February 24, 2026. The compliance date for each SIAP, associated Takeoff Minimums, and ODP is specified in the amendatory provisions. The incorporation by reference of certain publications listed in the regulations is approved by the Director of the Federal Register as of February 24, 2026.",
+   "abstract_sha256": "ec9703b6ff792cb2",
+   "extracted": {
+    "effective": "2026-02-24",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": true,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "2019-22799",
+   "publication_date": "2019-10-21",
+   "citation": "84 FR 56113",
+   "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+   "effective_on": "2019-10-21",
+   "dates": "This rule is effective October 21, 2019. The compliance date for each SIAP, associated Takeoff Minimums, and ODP is specified in the amendatory provisions.",
+   "abstract_sha256": "655279add74fb25a",
+   "extracted": {
+    "effective": "2019-10-21",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": true,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "2015-25566",
+   "publication_date": "2015-10-15",
+   "citation": "80 FR 61978",
+   "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+   "effective_on": "2015-10-15",
+   "dates": "This rule is effective October 15, 2015. The compliance date for each SIAP, associated Takeoff Minimums, and ODP is specified in the amendatory provisions.",
+   "abstract_sha256": "6a5550c6597ddd4e",
+   "extracted": {
+    "effective": "2015-10-15",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": true,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "compliance",
+   "document_number": "05-19659",
+   "publication_date": "2005-10-07",
+   "citation": "70 FR 58796",
+   "title": "Hazardous Materials Training Requirements",
+   "effective_on": "2005-11-07",
+   "dates": "Effective Date: November 7, 2005. SFAR Expiration Date: February 7, 2007. Compliance Date: February 7, 2007.",
+   "abstract_sha256": "86e4cb7258f8043b",
+   "extracted": {
+    "effective": "2005-11-07",
+    "effective_until": null,
+    "compliance": [
+     "2007-02-07"
+    ],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": null,
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "2011-4007",
+   "publication_date": "2011-03-29",
+   "citation": "76 FR 17353",
+   "title": "Aviation Communications",
+   "effective_on": "2011-03-29",
+   "dates": "Effective March 29, 2011, Sec. 87.195 is stayed until further notice.",
+   "abstract_sha256": "4ea864448216db7f",
+   "extracted": {
+    "effective": "2011-03-29",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "stay",
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "E9-17078",
+   "publication_date": "2009-07-20",
+   "citation": "74 FR 35131",
+   "title": "Federal Motor Vehicle Safety Standards; Door Locks and Door Retention Components",
+   "effective_on": "2009-09-01",
+   "dates": "This final rule is effective September 1, 2009. Any petitions for reconsideration of today's final rule must be received by NHTSA not later than September 3, 2009.",
+   "abstract_sha256": "6a99ca93a97905e3",
+   "extracted": {
+    "effective": "2009-09-01",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "delay",
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "2025-02582",
+   "publication_date": "2025-02-14",
+   "citation": "90 FR 9609",
+   "title": "Federal Motor Vehicle Safety Standards; FMVSS No. 305a Electric-Powered Vehicles: Electric Powertrain Integrity Global Technical Regulation No. 20; Incorporation by Reference",
+   "effective_on": "2025-03-20",
+   "dates": "The effective date of the rule published on December 20, 2024, at 89 FR 104318, is delayed until March 20, 2025. The incorporation by reference approval of certain publications listed in the rule by the Director of the Federal Register is delayed until March 20, 2025.",
+   "abstract_sha256": "c2d06c5e8ac45491",
+   "extracted": {
+    "effective": "2024-12-20",
+    "effective_until": "2025-03-20",
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "delay",
+    "action_cites": [
+     "89 FR 104318"
+    ]
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "00-2406",
+   "publication_date": "2000-02-03",
+   "citation": "65 FR 5396",
+   "title": "Special Flight Rules in the Vicinity of Grand Canyon National Park",
+   "effective_on": "2000-01-31",
+   "dates": "The effective date of January 31, 2000, for 14 CFR 93.301, 93.305, and 93.307 is delayed until 0900 UTC January 31, 2001. Section 9 of SFAR No. 50-2 is amended effective January 31, 2000. Comments on this action must be received on or before March 6, 2000.",
+   "abstract_sha256": "f0881fd679ecff67",
+   "extracted": {
+    "effective": "2000-01-31",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": "2000-03-06",
+    "action": "delay",
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "99-27660",
+   "publication_date": "1999-10-22",
+   "citation": "64 FR 56965",
+   "title": "Vessel Identification System",
+   "effective_on": "1999-10-22",
+   "dates": "This rule is effective October 22, 1999.",
+   "abstract_sha256": "182413a8e3d80417",
+   "extracted": {
+    "effective": "1999-10-22",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "delay",
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "2024-24780",
+   "publication_date": "2024-10-31",
+   "citation": "89 FR 86723",
+   "title": "TWIC-Reader Requirements; Second Delay of Effective Date",
+   "effective_on": "2024-12-02",
+   "dates": "This final rule is effective December 2, 2024.",
+   "abstract_sha256": "1895e043aef9b6a5",
+   "extracted": {
+    "effective": "2024-12-02",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "delay",
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "01-25960",
+   "publication_date": "2001-10-16",
+   "citation": "66 FR 52533",
+   "title": "Approval and Promulgation of Implementation Plans; New York Ozone State Implementation Plan Revision; Delay of Effective Date and Extension of Comment Period",
+   "effective_on": "2001-09-25",
+   "dates": "The effective date of the direct final rule published on September 25, 2001 at 66 FR 48957 is delayed until December 17, 2001 unless adverse comments are received by November 15, 2001. If EPA receives such comment, EPA will publish a timely withdrawal in the Federal Register informing the public that this rule will not take effect.",
+   "abstract_sha256": "e85b0174cc6ae9ca",
+   "extracted": {
+    "effective": "2001-09-25",
+    "effective_until": "2001-12-17",
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": "2001-11-15",
+    "action": "delay",
+    "action_cites": [
+     "66 FR 48957"
+    ]
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "98-10034",
+   "publication_date": "1998-04-16",
+   "citation": "63 FR 18836",
+   "title": "Medical Devices; Reports of Corrections and Removals; Lift of Stay of Effective Date",
+   "effective_on": "1998-05-18",
+   "dates": "May 18, 1998.",
+   "abstract_sha256": "cf26ef498b3b5c76",
+   "extracted": {
+    "effective": null,
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "stay",
+    "action_cites": []
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "2011-28917",
+   "publication_date": "2011-11-08",
+   "citation": "76 FR 69136",
+   "title": "Fisheries of the Caribbean, Gulf of Mexico, and South Atlantic; Reef Fish Fishery of the Gulf of Mexico; Gag Grouper Closure Measures",
+   "effective_on": "2011-06-02",
+   "dates": "The effective date for the temporary rule published at 76 FR 31874, June 2, 2011, is extended from November 30, 2011, to June 2, 2012, unless NMFS publishes a superseding document in the Federal Register or until suspended by another final rule.",
+   "abstract_sha256": "fd1fa33ab9db4e67",
+   "extracted": {
+    "effective": "2011-06-02",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "extension",
+    "action_cites": [
+     "76 FR 31874"
+    ]
+   }
+  },
+  {
+   "stratum": "action",
+   "document_number": "2014-19958",
+   "publication_date": "2014-08-22",
+   "citation": "79 FR 49659",
+   "title": "Single Family Housing Guaranteed Loan Program",
+   "effective_on": "2014-08-22",
+   "dates": "Effective on August 22, 2014, the effective date of the interim final rule published December 9, 2013 (78 FR 73928) is delayed from September 1, 2014 to December 1, 2014.",
+   "abstract_sha256": "b9a9d6b9fa585fdf",
+   "extracted": {
+    "effective": "2014-08-22",
+    "effective_until": null,
+    "compliance": [],
+    "compliance_without_date": false,
+    "comment_deadline": null,
+    "action": "delay",
+    "action_cites": [
+     "78 FR 73928"
+    ]
+   }
+  }
+ ]
+}
