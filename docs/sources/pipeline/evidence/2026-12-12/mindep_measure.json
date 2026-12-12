@@ -1,0 +1,518 @@
+{
+ "bc_copyright_terms": {
+  "bytes": 1822964,
+  "http_status": 200,
+  "keyword_sentences": [
+   "For the reproduction of materials found in the BC Data Catalogue , either a license agreement (as specified in the BC Data Catalogue) will apply or the materials are “access only” and reproduction is not permitted without written permission."
+  ],
+  "quotes": {
+   "It may not be reproduced or redistributed without the prior written permission of the Province of British Columbia.": true
+  },
+  "url": "https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA"
+ },
+ "bc_minfile": {
+  "catalogue_license": "Access Only",
+  "distinct_minfile_number": 16261,
+  "status": {
+   "Anomaly": 56,
+   "Developed Prospect": 616,
+   "Past Producer": 2009,
+   "Producer": 98,
+   "Prospect": 2634,
+   "Showing": 10848
+  },
+  "summary_page_chars": 11314,
+  "summary_page_has_capsule_geology": true,
+  "wfs_rows": 16261
+ },
+ "fetched": {
+  "bc_copyright.html": {
+   "bytes": 1822964,
+   "sha256": "c135307ae66215a9dd9d378cb197afb0871346021952836f156f802a7a02b255",
+   "url": "https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA"
+  },
+  "bc_minfile_pkg.json": {
+   "bytes": 95479,
+   "sha256": "db7c29126abe237f14d0d9b92c8571e302c947b59ee0122f7cb46a14d0b3f13f",
+   "url": "https://catalogue.data.gov.bc.ca/api/3/action/package_show?id=minfile-mineral-occurrence-database"
+  },
+  "ga_layer_4_a0.json": {
+   "bytes": 13502,
+   "sha256": "e0b788fe2c9eedc33bb50f354b08ab58c73c633e415643eccbf2c9675c25b02f",
+   "url": "https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer/4/query?where=objectid%3E0&outFields=%2A&returnGeometry=false&f=json"
+  },
+  "ga_layer_5_a0.json": {
+   "bytes": 8708,
+   "sha256": "ec629e968f5f7cb8a77622fcdb4d174943fed204eaf9b050d5e20828cfb403fa",
+   "url": "https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer/5/query?where=objectid%3E0&outFields=%2A&returnGeometry=false&f=json"
+  },
+  "ga_layer_6_a0.json": {
+   "bytes": 12501,
+   "sha256": "3e6272ff467228b1c6777208ba54fbad006b1710b810d5a38d216cfae67a95ad",
+   "url": "https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer/6/query?where=objectid%3E0&outFields=%2A&returnGeometry=false&f=json"
+  },
+  "ga_layer_7_a0.json": {
+   "bytes": 112734,
+   "sha256": "c72776d1bbe7460f25ad83e69b9a7b7c23fef5bfa3e8702538abcd31fa2b6c40",
+   "url": "https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer/7/query?where=objectid%3E0&outFields=%2A&returnGeometry=false&f=json"
+  },
+  "ga_service.json": {
+   "bytes": 5094,
+   "sha256": "9c0d2e234f5045fef4f4dea6aab9520791bfe452cb21fe134cc92a9289c47aa4",
+   "url": "https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer?f=json"
+  },
+  "ga_service_terms.json": {
+   "bytes": 5094,
+   "sha256": "9c0d2e234f5045fef4f4dea6aab9520791bfe452cb21fe134cc92a9289c47aa4",
+   "url": "https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer?f=json"
+  },
+  "minfile_0.json": {
+   "bytes": 2357509,
+   "sha256": "561140d7ff6fdbd9c506c3882916072526a294a02178d6c5ff5c1d2f6968054a",
+   "url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.MINFIL_MINERAL_FILE/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=pub%3AWHSE_MINERAL_TENURE.MINFIL_MINERAL_FILE&outputFormat=json&count=5000&startIndex=0&sortBy=OBJECTID&propertyName=MINFILE_NUMBER%2CMINFILE_NAME1%2CMINFILE_NAME2%2CSTATUS_DESCRIPTION%2CCOMMODITY_DESCRIPTION1%2CDEPOSIT_TYPE_DESCRIPTION1%2CLATITUDE_DECIMAL%2CLONGITUDE_DECIMAL"
+  },
+  "minfile_082ESE034.html": {
+   "bytes": 65728,
+   "sha256": "d779db06d096603b854f836ff31f9bf4f9e385d7236f855d7c4d42b6bcc6ced9",
+   "url": "https://minfile.gov.bc.ca/Summary.aspx?minfilno=082ESE034"
+  },
+  "minfile_10000.json": {
+   "bytes": 2279345,
+   "sha256": "c54a398d1eae7ac56ba56f722ad2ca1160c9d551c963811acb2033bb2182e36d",
+   "url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.MINFIL_MINERAL_FILE/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=pub%3AWHSE_MINERAL_TENURE.MINFIL_MINERAL_FILE&outputFormat=json&count=5000&startIndex=10000&sortBy=OBJECTID&propertyName=MINFILE_NUMBER%2CMINFILE_NAME1%2CMINFILE_NAME2%2CSTATUS_DESCRIPTION%2CCOMMODITY_DESCRIPTION1%2CDEPOSIT_TYPE_DESCRIPTION1%2CLATITUDE_DECIMAL%2CLONGITUDE_DECIMAL"
+  },
+  "minfile_15000.json": {
+   "bytes": 575712,
+   "sha256": "35284f1f26434fceac6d96001bb6f91db1e8d1d39120eb58743961cc083a5c57",
+   "url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.MINFIL_MINERAL_FILE/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=pub%3AWHSE_MINERAL_TENURE.MINFIL_MINERAL_FILE&outputFormat=json&count=5000&startIndex=15000&sortBy=OBJECTID&propertyName=MINFILE_NUMBER%2CMINFILE_NAME1%2CMINFILE_NAME2%2CSTATUS_DESCRIPTION%2CCOMMODITY_DESCRIPTION1%2CDEPOSIT_TYPE_DESCRIPTION1%2CLATITUDE_DECIMAL%2CLONGITUDE_DECIMAL"
+  },
+  "minfile_5000.json": {
+   "bytes": 2248165,
+   "sha256": "4dc56261238d1815f293f95465f5145dcbcacfc50f202d272679c48097ffad3e",
+   "url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.MINFIL_MINERAL_FILE/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=pub%3AWHSE_MINERAL_TENURE.MINFIL_MINERAL_FILE&outputFormat=json&count=5000&startIndex=5000&sortBy=OBJECTID&propertyName=MINFILE_NUMBER%2CMINFILE_NAME1%2CMINFILE_NAME2%2CSTATUS_DESCRIPTION%2CCOMMODITY_DESCRIPTION1%2CDEPOSIT_TYPE_DESCRIPTION1%2CLATITUDE_DECIMAL%2CLONGITUDE_DECIMAL"
+  },
+  "mrds_csv.zip": {
+   "bytes": 25791223,
+   "sha256": "31be4baaa86b082787bc74989146183db21badf7157db39b3f0a6fe0b38a5477",
+   "url": "https://mrdata.usgs.gov/mrds/mrds-csv.zip"
+  },
+  "mrds_index.html": {
+   "bytes": 20610,
+   "sha256": "902b096c4a7dfb1a16b382c3ac0362ad5f642fb0234c4d87b8634cee525d49c5",
+   "url": "https://mrdata.usgs.gov/mrds/"
+  },
+  "msha_mines.zip": {
+   "bytes": 7327420,
+   "sha256": "1d6ca96e7539151d8d154c65f9ed2cb02b701931b375bedcfda7609613108857",
+   "url": "https://arlweb.msha.gov/OpenGovernmentData/DataSets/Mines.zip"
+  },
+  "on_omi_pkg.json": {
+   "bytes": 9555,
+   "sha256": "e84da86fbacb7d7ae977a3e76f2f080168db06cac4df4be48e15ccf14c990900",
+   "url": "https://data.ontario.ca/api/3/action/package_show?id=mineral-deposit-inventory-of-ontario"
+  },
+  "usgs_copyright.html": {
+   "bytes": 88994,
+   "sha256": "8913d58668892ce953813cbd43e27486031080063646e26daf5055aad12533d1",
+   "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+  },
+  "usmin_USGS_Cobalt_US_CSV.zip": {
+   "bytes": 61027,
+   "sha256": "f7da0592dc89a38019fb287602e7eb144c726a5763c3c77d21c3c1e1ba2fcd33",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5ad623f2e4b0e2c2dd23f09e?name=USGS_Cobalt_US_CSV.zip"
+  },
+  "usmin_USGS_Gallium_US_CSV.zip": {
+   "bytes": 15203,
+   "sha256": "ade6741d76199e3d482b97011fcf8d13ccdc24ae8592c93d4e2dd180187b23a9",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5ff38e64d34ea5387df02eca?name=USGS_Gallium_US_CSV.zip"
+  },
+  "usmin_USGS_Germanium_US_CSV.zip": {
+   "bytes": 12554,
+   "sha256": "0b1f14dfd61459675a2445a94eb730f81ade2c5810f05da0fd922d7bd1fc39f9",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5e87562a82cee42d133ff6b4?name=USGS_Germanium_US_CSV.zip"
+  },
+  "usmin_USGS_Graphite_US_CSV.zip": {
+   "bytes": 22678,
+   "sha256": "504d89d8a721d548773522c3dda73705378081d7149626f3dc699348f2202b89",
+   "url": "https://www.sciencebase.gov/catalog/file/get/619e7a34d34eb622f696bdbf?name=USGS_Graphite_US_CSV.zip"
+  },
+  "usmin_USGS_Indium_US_CSV.zip": {
+   "bytes": 31478,
+   "sha256": "1e1a4e616b090e10c216d1ba07bc0c905f30e32b3f7abae7fcfd7fde6c6da17c",
+   "url": "https://www.sciencebase.gov/catalog/file/get/62a0edd1d34ec53d27701b99?name=USGS_Indium_US_CSV.zip"
+  },
+  "usmin_USGS_Lithium_US_CSV.zip": {
+   "bytes": 39137,
+   "sha256": "9593aed15eb5ae308881500c18129a5925ef1ce54106ff416200f6042d4b74c4",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5d0baffce4b0e3d31162044c?name=USGS_Lithium_US_CSV.zip"
+  },
+  "usmin_USGS_Niobium_US_CSV.zip": {
+   "bytes": 31518,
+   "sha256": "3f405b9d827ee0ecbde85864f1367b008d6f666f249b4ef235dbdacf0f5d1246",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5db86c3fe4b0b0c58b5a4d11?name=USGS_Niobium_US_CSV.zip"
+  },
+  "usmin_USGS_REE_US_CSV.zip": {
+   "bytes": 151899,
+   "sha256": "5ea6a730f959d536eaf596cef55942d64b438cd174cfc8de2c1182e0ceffa1a4",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5a133f8ae4b09fc93dce6552?name=USGS_REE_US_CSV.zip"
+  },
+  "usmin_USGS_Rhenium_US_CSV.zip": {
+   "bytes": 76657,
+   "sha256": "59f753b85e20062c71f5a971659824e6240aa0adde6daf09a94c549c7144f056",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5a7c851ce4b00f54eb231a8c?name=USGS_Rhenium_US_CSV.zip"
+  },
+  "usmin_USGS_Sn_US_CSV.zip": {
+   "bytes": 46787,
+   "sha256": "200a849451122ecfb5a786ad9658068fe99275c18c79d5e336baad8fda0edc55",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5ae87432e4b0e2c2dd358003?name=USGS_Sn_US_CSV.zip"
+  },
+  "usmin_USGS_Tantalum_US_CSV.zip": {
+   "bytes": 21610,
+   "sha256": "ab7159ae2e779b633e3455da3d514e670444eab42724e9144b669f404cd10079",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5db86ea0e4b0b0c58b5a4d2c?name=USGS_Tantalum_US_CSV.zip"
+  },
+  "usmin_USGS_Tellurium_US_CSV.zip": {
+   "bytes": 8965,
+   "sha256": "7e97028b3900d2c0a65edc27d27dcccd4c58564b1da07c5f7a182b099750685b",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5ce31c83e4b0f7ebfdfb8ea0?name=USGS_Tellurium_US_CSV.zip"
+  },
+  "usmin_USGS_Tungsten_ver2_CSV.zip": {
+   "bytes": 77083,
+   "sha256": "f7c532c60833bdc3f9e396105aa6e42f326d8691dd8ce93e5896685614060688",
+   "url": "https://www.sciencebase.gov/catalog/file/get/5e3dce84e4b0edb47be3d6a6?name=USGS_Tungsten_ver2_CSV.zip"
+  },
+  "usmin_deposit_index.html": {
+   "bytes": 40121,
+   "sha256": "f70d38db65993d18ea7c9b193de7a763b37ab744c45f2ff98014327329c180ab",
+   "url": "https://mrdata.usgs.gov/deposit/"
+  },
+  "wd_copyright.html": {
+   "bytes": 105031,
+   "sha256": "0ae276b8f02bf57600d045ca4bd576112240408b0fbf03398deef89c048798b4",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  },
+  "wd_mrds.json": {
+   "bytes": 48030,
+   "sha256": "b6484e67362424c7338c4f997f7c51cdef2086936054d9e2bfaa607321818392",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fi+%3FiLabel+%3Fv+%3Fcoord+%3Fmindat+WHERE+%7B+%3Fi+wdt%3AP14486+%3Fv+.+OPTIONAL%7B%3Fi+wdt%3AP625+%3Fcoord%7D%0A+OPTIONAL%7B%3Fi+wdt%3AP6265+%3Fmindat%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D+%7D&format=json"
+  }
+ },
+ "ga_critical_minerals": {
+  "layers": {
+   "CareMaintenanceMines": {
+    "fields": [
+     "objectid",
+     "projectname",
+     "state",
+     "latitude",
+     "longitude",
+     "status",
+     "commodities",
+     "source"
+    ],
+    "rows": 42
+   },
+   "DevelopingMines": {
+    "fields": [
+     "objectid",
+     "projectname",
+     "state",
+     "latitude",
+     "longitude",
+     "status",
+     "commodities",
+     "source"
+    ],
+    "rows": 28
+   },
+   "MineralDeposit": {
+    "fields": [
+     "objectid",
+     "projectname",
+     "state",
+     "latitude",
+     "longitude",
+     "status",
+     "commodities",
+     "source"
+    ],
+    "rows": 421
+   },
+   "OperatingMines": {
+    "fields": [
+     "objectid",
+     "projectname",
+     "state",
+     "latitude",
+     "longitude",
+     "status",
+     "commodities",
+     "source"
+    ],
+    "rows": 47
+   }
+  },
+  "rows_with_coords": 538,
+  "service_says_cc_by_4": true,
+  "status_as_at_december_2025": true,
+  "url": "https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer"
+ },
+ "ga_terms": {
+  "bytes": 5094,
+  "http_status": 200,
+  "keyword_sentences": [
+   "This product is released under the Creative Commons Attribution 4.0 International Licence."
+  ],
+  "quotes": {
+   "This product is released under the Creative Commons Attribution 4.0 International Licence.": true
+  },
+  "url": "https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer?f=json"
+ },
+ "handcheck_sample_written_to_cache": {
+  "bc_name": 5,
+  "ga_mrds": 10,
+  "mrds_minfile": 5,
+  "msha_mrds": 20,
+  "wd_mrds": 10
+ },
+ "joins": {
+  "ga_critical_minerals_to_mrds_australia_name_10km": {
+   "matched": 59,
+   "mrds_australia_with_coords": 1195,
+   "per_layer": {
+    "CareMaintenanceMines": 5,
+    "DevelopingMines": 4,
+    "MineralDeposit": 33,
+    "OperatingMines": 17
+   },
+   "total_ga": 538
+  },
+  "mrds_bc_to_minfile_name_5km": {
+   "matched": 156,
+   "total": 249
+  },
+  "mrds_ref_minfile_number_to_bc_minfile": {
+   "citations": 5,
+   "mrds_rows_citing": 4,
+   "name_ok": 5,
+   "resolved": 5
+  },
+  "msha_metal_nonmetal_to_mrds_name_state_5km": {
+   "any_mrds_within_5km": 17795,
+   "distinct_mrds_matched": 3122,
+   "matched": 3461,
+   "mrds_dev_stat_of_matched": {
+    "Occurrence": 87,
+    "Past Producer": 1033,
+    "Plant": 113,
+    "Producer": 2039,
+    "Prospect": 44,
+    "Unknown": 145
+   },
+   "msha_status_of_matched": {
+    "Abandoned": 1364,
+    "Active": 1579,
+    "Intermittent": 408,
+    "New Mine": 1,
+    "NonProducing": 29,
+    "Temporarily Idled": 80
+   },
+   "total_msha_mnm_with_coords": 23849,
+   "within_1km": 1545
+  },
+  "usmin_site_to_mrds_name_5km_same_publisher": {
+   "matched": 286,
+   "total": 445
+  },
+  "wikidata_p14486_to_mrds_dep_id": {
+   "country": {
+    "Bolivia": 1,
+    "Congo (Kinshasa)": 1,
+    "France": 1,
+    "Romania": 1,
+    "United Kingdom": 7,
+    "United States": 83
+   },
+   "id_values": 95,
+   "items_resolved": 94,
+   "name_ok": 94,
+   "resolved": 95,
+   "with_both_coords": 94,
+   "within_10km": 91,
+   "within_1km": 85
+  }
+ },
+ "mindat_terms_status": 403,
+ "mrds": {
+  "columns": 46,
+  "commod1_top": {
+   "": 21031,
+   "Clay": 5786,
+   "Copper": 14893,
+   "Gold": 56896,
+   "Iron": 13533,
+   "Lead": 6068,
+   "Manganese": 4593,
+   "Sand and Gravel, Construction": 45463,
+   "Silver": 6437,
+   "Stone": 4452,
+   "Stone, Crushed/Broken": 16454,
+   "Uranium": 9046
+  },
+  "countries": 167,
+  "dev_stat": {
+   "Occurrence": 67526,
+   "Past Producer": 128823,
+   "Plant": 3008,
+   "Producer": 42879,
+   "Prospect": 35587,
+   "Unknown": 26809
+  },
+  "distinct_dep_id": 304632,
+  "free_text_chars": 51746591,
+  "free_text_fill": {
+   "alteration": 15927,
+   "conc_proc": 11053,
+   "dep_type": 37483,
+   "hrock_type": 69529,
+   "model": 16556,
+   "ore_ctrl": 23922,
+   "orebody_fm": 30330,
+   "ref": 279874,
+   "structure": 23391,
+   "tectonic": 17336
+  },
+  "page_says_updates_ceased_2011": true,
+  "ref_mentions_msha_text": 9719,
+  "ref_with_msha_style_7_digit_id": 29,
+  "rows": 304632,
+  "score": {
+   "A": 808,
+   "B": 24359,
+   "C": 42503,
+   "D": 212115,
+   "E": 24847
+  },
+  "top_countries": {
+   "Argentina": 2400,
+   "Australia": 1195,
+   "Bolivia": 1661,
+   "Brazil": 2078,
+   "Canada": 1551,
+   "Chile": 4081,
+   "Mexico": 4763,
+   "Peru": 3055,
+   "Russia": 1394,
+   "United States": 266599
+  },
+  "url": "https://mrdata.usgs.gov/mrds/mrds-csv.zip",
+  "with_commodity": 304544,
+  "with_coordinates": 304613,
+  "with_mas_id": 192225,
+  "with_mrds_id": 153828
+ },
+ "msha": {
+  "coal_with_coords": 24050,
+  "metal_nonmetal_with_coords": 23849,
+  "rows": 92152,
+  "with_coords": 47899
+ },
+ "ontario_omi": {
+  "license": "King's Printer for Ontario",
+  "resources": [
+   "KML",
+   "WEB",
+   "WEB"
+  ]
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 20,
+  "made_this_run": 15,
+  "source_bodies": 34
+ },
+ "run_date": "2026-12-12",
+ "usgs_terms": {
+  "bytes": 88994,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Public Domain, not all information, illustrations, or photographs on our site are."
+  ],
+  "quotes": {
+   "USGS-authored or produced data and information are considered to be in the U.S. Public Domain": true
+  },
+  "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+ },
+ "usmin": {
+  "commodity_packages": 13,
+  "descr_chars": 336834,
+  "descr_hits": {
+   "company": 35,
+   "grade": 106,
+   "ni_43_101_or_jorc": 1,
+   "tonnage": 31,
+   "year": 177
+  },
+  "descr_median_chars": 491,
+  "descr_rows": 622,
+  "descr_types": {
+   "GeolMinOcc": 42,
+   "Geology": 411,
+   "History": 48,
+   "Loc_Pt": 5,
+   "Production": 41,
+   "Resource-Production": 3,
+   "Resources": 29,
+   "Site": 36
+  },
+  "distinct_site_id": 445,
+  "index_url": "https://mrdata.usgs.gov/deposit/",
+  "loc_pt_feature_types": {
+   "Deposit": 424,
+   "Mine Shaft": 25,
+   "Mining District": 98,
+   "Open Pit Mine": 83,
+   "Placer Mine": 24,
+   "Prospect": 56,
+   "Showing": 38,
+   "Underground Workings": 43
+  },
+  "loc_pt_rows": 901,
+  "packages": [
+   "USGS_REE_US_CSV.zip",
+   "USGS_Rhenium_US_CSV.zip",
+   "USGS_Cobalt_US_CSV.zip",
+   "USGS_Sn_US_CSV.zip",
+   "USGS_Tellurium_US_CSV.zip",
+   "USGS_Lithium_US_CSV.zip",
+   "USGS_Niobium_US_CSV.zip",
+   "USGS_Tantalum_US_CSV.zip",
+   "USGS_Tungsten_ver2_CSV.zip",
+   "USGS_Germanium_US_CSV.zip",
+   "USGS_Gallium_US_CSV.zip",
+   "USGS_Graphite_US_CSV.zip",
+   "USGS_Indium_US_CSV.zip"
+  ],
+  "packages_failed": {},
+  "rows_mentioning_msha": 0,
+  "site_other_name_mentions_mrds": 0,
+  "site_rows": 484,
+  "sites_with_coords": 445
+ },
+ "wikidata": {
+  "id_values": 95,
+  "items": 94,
+  "with_coord": 93,
+  "with_mindat_locality_id": 2
+ },
+ "wikidata_terms": {
+  "bytes": 105031,
+  "http_status": 200,
+  "keyword_sentences": [
+   "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License ; text in the other namespaces is available under the Creative Commons Attribution-ShareAlike License ; additional terms may apply."
+  ],
+  "quotes": {
+   "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+  },
+  "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+ }
+}

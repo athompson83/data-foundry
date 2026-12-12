@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "ba72a4c729cb07e7adfd768ca2af4208b8d0b627321cdcf9d057384149529235",
+  "registry_sha256": "821fc80369e49f048d8b200a1606344b0032d602864911ef8a2688f66c9a0a95",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -69,7 +69,9 @@
         "ca-tc-vehicle-recalls-database",
         "jp-caa-recall-information-site",
         "widen-ie-ccpc-product-safety-notices",
-        "widen-nl-nvwa-safety-warnings"
+        "widen-nl-nvwa-safety-warnings",
+        "widen-ar-defensa-consumidor-product-alerts",
+        "health-canada-consumer-product-recalls"
       ]
     },
     "home-equipment-model-registry": {
@@ -1545,6 +1547,66 @@
         "protarea-jncc-sac-site-pages",
         "protarea-wikidata-protected-area-ids"
       ]
+    },
+    "nuclear-event-reports": {
+      "name": "Nuclear event reports (NRC Event Notification Reports with the NRC unit list and status file, EIA generator outages, CNSC lost and stolen sources and oversight report, ONR incident statements, IAEA PRIS)",
+      "stage": "SCREENED",
+      "sources": [
+        "nuclear-nrc-event-notification-reports",
+        "nuc-nrc-power-reactor-units",
+        "nuc-nrc-power-reactor-status",
+        "nucev-eia-generator-nuclear-outages",
+        "nucev-cnsc-lost-stolen-sealed-sources",
+        "nucev-cnsc-npgs-regulatory-oversight-report",
+        "nucev-onr-civil-incident-statements",
+        "nuc-iaea-pris-reactors"
+      ]
+    },
+    "work-stoppages": {
+      "name": "Work stoppages (BLS major work stoppages, Labor Action Tracker, FMCS F-7 notices and press releases, Quebec strikes and lock-outs)",
+      "stage": "SCREENED",
+      "sources": [
+        "stop-bls-major-work-stoppages",
+        "stop-ilr-labor-action-tracker",
+        "stop-fmcs-f7-bargaining-notices",
+        "stop-fmcs-press-releases",
+        "stop-qc-mtess-work-stoppages"
+      ]
+    },
+    "trademark-registrations": {
+      "name": "Trademark registrations and applications across national offices (Canada, Australia, UK, US), linked by Madrid international registration and cited priority applications",
+      "stage": "SCREENED",
+      "sources": [
+        "tmark-ca-cipo-researcher-datasets",
+        "tmark-au-ipgod-trade-marks",
+        "tmark-uk-ipo-ir-open-data",
+        "tmark-us-uspto-official-gazette"
+      ]
+    },
+    "legislative-bills": {
+      "name": "Legislative bills: one bill in one legislature and session (US Congress, UK Parliament, California), with status, sponsor, summaries and the enacted-law citation",
+      "stage": "SCREENED",
+      "sources": [
+        "legislation-us-govinfo-billstatus",
+        "bills-us-govinfo-public-laws",
+        "bills-us-congress-gov-api",
+        "bills-us-federal-register-public-law-citations",
+        "bills-uk-parliament-bills-api",
+        "legislation-uk-gov-acts",
+        "bills-ca-california-pubinfo"
+      ]
+    },
+    "veterinary-medicines": {
+      "name": "Authorised veterinary medicines (FDA Green Book, EMA and EU Union Product Database, Health Canada DPD, APVMA, linked by application number, DIN and active ingredient)",
+      "stage": "SCREENED",
+      "sources": [
+        "vetmed-fda-animal-drugs-at-fda",
+        "veterinary-adverse-events-openfda",
+        "medicines-ema-authorised-register",
+        "vetmed-eu-union-product-database",
+        "dpat-ca-hc-drug-product-database",
+        "pesticide-apvma-pubcris"
+      ]
     }
   },
   "sources": {
@@ -1611,14 +1673,12 @@
     "federal-register-obligations": {
       "name": "Federal Register + eCFR regulatory obligation timelines",
       "rights": "GREEN",
-      "stage": "EVIDENCED",
+      "stage": "PROTOTYPED",
       "format": "structured",
       "publisher": "Office of the Federal Register (National Archives) and the US Government Publishing Office",
-      "acquisition": "blocked",
+      "acquisition": "permitted-no-adapter",
       "tasks": [],
-      "blocked_because": [
-        "stage EVIDENCED is before PROTOTYPED"
-      ]
+      "blocked_because": []
     },
     "drug-label-facts": {
       "name": "Drug label facts (boxed warnings, contraindications, pregnancy/lactation)",
@@ -12253,6 +12313,409 @@
       "blocked_because": [
         "no ADR-0013 rights record in the registry evidence",
         "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "nucev-eia-generator-nuclear-outages": {
+      "name": "EIA generator nuclear outages (daily outage MW and capacity for every US nuclear generator, by EIA plant code and generator ID)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Energy Information Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "nucev-cnsc-lost-stolen-sealed-sources": {
+      "name": "CNSC lost, stolen and found sealed sources and radiation devices (event ID, device make/model and serial, nuclide, activity, INES level, event and recovery dates)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Canadian Nuclear Safety Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "nucev-cnsc-npgs-regulatory-oversight-report": {
+      "name": "CNSC Regulatory Oversight Report for Canadian nuclear power generating sites (annual PDF: events reported per site, Event Initial Reports, inspections)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Canadian Nuclear Safety Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "nucev-onr-civil-incident-statements": {
+      "name": "ONR quarterly statements of civil nuclear incidents meeting the Ministerial Reporting Criteria (incident ID, site or consignor, date, ONR category, INES rating, narrative)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "UK Office for Nuclear Regulation",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "nucev-inl-lersearch-licensee-event-reports": {
+      "name": "INL LERSearch (NRC Licensee Event Reports with LER numbers that embed the docket number)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Idaho National Laboratory",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "nucev-nrc-adams-licensee-event-reports": {
+      "name": "NRC ADAMS public library: Licensee Event Report documents (document type LER)",
+      "rights": "GREEN",
+      "stage": "DISCOVERED",
+      "format": "free-text",
+      "publisher": "US Nuclear Regulatory Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage DISCOVERED is before PROTOTYPED"
+      ]
+    },
+    "nucev-asnr-avis-incident-installations": {
+      "name": "ASNR (France) avis d'incident des installations nucleaires (incident notices with site, reactor and INES level)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Autorite de surete nucleaire et de radioprotection",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "nucev-iaea-news-ines-events": {
+      "name": "IAEA NEWS (Nuclear Events Web-based System) INES event reports",
+      "rights": "UNKNOWN",
+      "stage": "DISCOVERED",
+      "format": "free-text",
+      "publisher": "International Atomic Energy Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage DISCOVERED is before PROTOTYPED"
+      ]
+    },
+    "stop-bls-major-work-stoppages": {
+      "name": "BLS major work stoppages (strikes and lockouts of 1,000 or more workers: employer, states, area, NAICS, union, local, start and end dates, workers, days idle, note)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Bureau of Labor Statistics",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "stop-ilr-labor-action-tracker": {
+      "name": "Labor Action Tracker (Cornell ILR and Illinois LER): US strikes and labor protests with employer, labor organization, dates, participants, demands, locations, notes and news sources",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Cornell University ILR School and University of Illinois LER School",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "stop-fmcs-f7-bargaining-notices": {
+      "name": "FMCS F-7 collective bargaining notices (monthly xlsx: employer, location, union and local, contract expiration date, NAICS, bargaining unit size, notice type)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Federal Mediation and Conciliation Service",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "stop-fmcs-press-releases": {
+      "name": "FMCS press releases on mediated strikes and averted stoppages (PDF one-pagers: parties, union local, workers covered, stoppage length, agreement date)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Federal Mediation and Conciliation Service",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "stop-qc-mtess-work-stoppages": {
+      "name": "Quebec Ministere du Travail list of strikes and lock-outs, ungrouped (accreditation number, employer, association, federation, status, sector, economic activity code, region, workers, start and end dates, contract expiry, person-days lost)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Ministere du Travail du Quebec",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tmark-ca-cipo-researcher-datasets": {
+      "name": "CIPO trademarks researcher datasets (CSV/TXT tables: TM_application_main, priority claims with goods and services lines, claims, events; quarterly; OGL-Canada)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Canadian Intellectual Property Office (ISED)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tmark-au-ipgod-trade-marks": {
+      "name": "IP Australia IPGOD 2022 trade mark tables (applications, Nice classification, word marks, events, links to Madrid IRs and convention priorities, party activity; CC BY 2.5 AU)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "IP Australia",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tmark-uk-ipo-ir-open-data": {
+      "name": "UK IPO trade mark open data release (International Registrations designating the UK and domestic applications; tab-separated snapshot, 2018)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "UK Intellectual Property Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tmark-us-uspto-official-gazette": {
+      "name": "USPTO Trademark Official Gazette (weekly PDF: marks published for opposition, registrations issued, cancellations and renewals, with serial and registration numbers, owners, classes, goods and services, foreign priority and international registration numbers)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "United States Patent and Trademark Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tmark-us-uspto-odp-case-files": {
+      "name": "USPTO Open Data Portal trademark bulk data (Trademark Case Files Dataset, daily application XML) and the TSDR status API",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "United States Patent and Trademark Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "tmark-wipo-madrid-monitor": {
+      "name": "WIPO Madrid Monitor (international registrations under the Madrid System)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "World Intellectual Property Organization",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "tmark-eu-euipo-open-data": {
+      "name": "EUIPO EU trade mark open data (eSearch and bulk downloads)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Union Intellectual Property Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "bills-us-govinfo-public-laws": {
+      "name": "GovInfo public laws, 119th Congress (USLM XML per law and congress zip: public law number, Statutes at Large citation, approval date, legislative history naming the enacted bill, enacted text)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Government Publishing Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bills-us-federal-register-public-law-citations": {
+      "name": "Federal Register documents citing 119th-Congress public laws (API abstracts and full-text search excerpts: implementing rules and notices that name the law they carry out)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of the Federal Register (National Archives)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bills-us-congress-gov-api": {
+      "name": "Congress.gov API (Library of Congress): bills, actions, sponsors, CRS summaries and the public law list per Congress",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Library of Congress (Congress.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bills-uk-parliament-bills-api": {
+      "name": "UK Parliament Bills API (public and private bills, stages and sittings, sponsors, long titles, publications including the Act of Parliament link to legislation.gov.uk)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "UK Parliament",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "bills-ca-california-pubinfo": {
+      "name": "California Legislature pubinfo bulk downloads (session zips and daily deltas: bills, versions with full text, histories, votes, authors, committee agendas)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "California Legislative Counsel (leginfo.legislature.ca.gov)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "widen-mx-profeco-recall-alerts": {
+      "name": "Mexico PROFECO recall alerts (llamados a revisión) published as gob.mx press releases",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Procuraduría Federal del Consumidor (PROFECO, Mexico)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen-ar-defensa-consumidor-product-alerts": {
+      "name": "Argentina Defensa del Consumidor product alerts and recalls (Alertas de Productos, argentina.gob.ar, CC BY 4.0)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Dirección Nacional de Defensa del Consumidor (Ministerio de Economía, Argentina)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "widen-za-ncc-product-recalls": {
+      "name": "South Africa National Consumer Commission product recall notices",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "National Consumer Commission (South Africa)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "vetmed-fda-animal-drugs-at-fda": {
+      "name": "FDA Animal Drugs @ FDA (Green Book approved animal drug applications, NADA/ANADA, with label indication, dosage and withdrawal text)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US FDA Center for Veterinary Medicine",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "vetmed-eu-union-product-database": {
+      "name": "EU Union Product Database public site (Veterinary Medicines Information: every EU/EEA authorised veterinary medicine)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Medicines Agency with EU/EEA national competent authorities (Union Product Database)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "vetmed-uk-vmd-product-information-database": {
+      "name": "UK Veterinary Medicines Directorate Product Information Database (SPCs, Vm numbers)",
+      "rights": "UNKNOWN",
+      "stage": "DISCOVERED",
+      "format": "free-text",
+      "publisher": "Veterinary Medicines Directorate (UK)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage DISCOVERED is before PROTOTYPED"
       ]
     }
   },

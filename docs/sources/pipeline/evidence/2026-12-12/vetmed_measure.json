@@ -2,20 +2,28 @@
  "apvma": {
   "products": 19119,
   "veterinary_by_regcode": {
-   "R": 2
+   "R": 3423
   },
-  "veterinary_distinct_registrants": 2,
-  "veterinary_products": 2,
-  "veterinary_with_active_constituent": 2
+  "veterinary_by_type": {
+   "V - Veterinary": 2,
+   "VM - Veterinary Medicine": 3333,
+   "VP - Veterinary Pesticide": 88
+  },
+  "veterinary_distinct_registrants": 196,
+  "veterinary_products": 3423,
+  "veterinary_with_active_constituent": 3419
  },
  "ema_register": {
+  "authorised_with_active_substance": 308,
   "authorised_with_atcvet": 4,
+  "authorised_with_epar_url": 311,
+  "authorised_with_holder": 2,
   "authorised_with_indication": 0,
   "authorised_with_product_number_EMEA_V_C": 311,
   "authorised_with_species": 2,
   "generated": "12/12/2026 - 06:00",
   "indication_chars_median": 0,
-  "newest_last_updated": "31/05/2024",
+  "newest_last_updated": "2026/12/02",
   "rows": 2778,
   "terms": {
    "bytes": 68171,
@@ -80,7 +88,7 @@
    "http_status": 200,
    "keyword_sentences": [],
    "quotes": {
-    "Unless otherwise noted, the contents of the FDA website (www.fda.gov)–both text and graphics–are not copyrighted. They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.": false
+    "They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.": true
    },
    "url": "https://www.fda.gov/about-fda/about-website/website-policies"
   }
@@ -493,6 +501,11 @@
    "sha256": "804911f155a253b41c23d5196d8a532aac3b68ef5b296cebc3b6f6bffe6dd8e2",
    "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/G"
   },
+  "upd_index_H.html": {
+   "bytes": 119163,
+   "sha256": "806ca78ef58773fc13252d0f8f205a140a4a5f1db3680504db7cbeebcf500b95",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/H"
+  },
   "upd_index_I.html": {
    "bytes": 367824,
    "sha256": "3c5d20517f87d146910af63333d240956a6c90847b62865f30c4da33e4f2fd03",
@@ -512,6 +525,16 @@
    "bytes": 75780,
    "sha256": "7ce9211c1d0d5c49375177322c3aa7775df2a25647c012409872d41c3338809b",
    "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/L"
+  },
+  "upd_index_M.html": {
+   "bytes": 75031,
+   "sha256": "2ecaa4955dd4bd8edeceb52add93e19c1b6df2fda89976336f067d0e68d2ae16",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/M"
+  },
+  "upd_index_N.html": {
+   "bytes": 76408,
+   "sha256": "e1361e86c89ea92b21215f0d067fa8feb8d95dbc08d007da572bc0fa61582e94",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/N"
   },
   "upd_index_O.html": {
    "bytes": 76273,
@@ -533,10 +556,25 @@
    "sha256": "12fd1ac1e1f7d615b03829e4271c18e98786f640c1c51ed9764d9167b93d6e5f",
    "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/R"
   },
+  "upd_index_S.html": {
+   "bytes": 76427,
+   "sha256": "7ca233033c12658a46f74dc71e7623b80ad675a82520583eba787fe1e4d0f108",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/S"
+  },
+  "upd_index_T.html": {
+   "bytes": 75712,
+   "sha256": "7d89a88538ed0e6afa844e6398adf13c12be8889bee906037fd158243f92271f",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/T"
+  },
   "upd_index_U.html": {
    "bytes": 98360,
    "sha256": "d53545ae76a5dc313dcd94e77f72a306083a9792ec9905036de590036d939b1e",
    "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/U"
+  },
+  "upd_index_V.html": {
+   "bytes": 76000,
+   "sha256": "4ab7e6180809ceeb4d6cb9609e9367f6c8a59a1b1254e69931f3da105df100cb",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/V"
   },
   "upd_index_W.html": {
    "bytes": 76118,
@@ -558,90 +596,90 @@
    "sha256": "4a8479123c612d3cdf1c38c9e1cb9961cd102bd4690e44ded87cecadc53b9f15",
    "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/Z"
   },
-  "upd_p_600000005347.html": {
-   "bytes": 61155,
-   "sha256": "5a16e58598acf59e5aa9d43a4321c7321e082a7cabf99f4fc4de53983a90ecb6",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000005347"
+  "upd_p_600000031104.html": {
+   "bytes": 73183,
+   "sha256": "a61ad46c4626f82d9bece73738af3d423f43709602fad55b5ee737839eef5a7c",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000031104"
   },
-  "upd_p_600000010420.html": {
-   "bytes": 46100,
-   "sha256": "2db3bbd2b25582d767b26a974df86d72edf9805b56d64d8e6fbf5e688ec20dc9",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000010420"
+  "upd_p_600000032002.html": {
+   "bytes": 53040,
+   "sha256": "ff467d1848c766ecb8e5562dee756b713af29ac05095c6cd5f41713830ce35c6",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000032002"
   },
-  "upd_p_600000032045.html": {
-   "bytes": 49759,
-   "sha256": "febd0bff7b96d1714ad16b28cfd453a0cb30bd8fa9bce541be2a4a1e50d104b9",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000032045"
+  "upd_p_600000038895.html": {
+   "bytes": 81802,
+   "sha256": "4b197476a2d5fc23919edf7ca33f89c4dd9fcef0d0de8e679a4ffe44c80d9269",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000038895"
   },
-  "upd_p_600000033107.html": {
-   "bytes": 69975,
-   "sha256": "331252c045f5b8e6609c6a3bc4b0cdb843c975ed9051e5c379406e52c7cb8243",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000033107"
+  "upd_p_600000041735.html": {
+   "bytes": 48763,
+   "sha256": "612f7510f33826079bb53301025735a6c63db72ec15bd4da6065a2a679586b05",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000041735"
   },
-  "upd_p_600000037123.html": {
-   "bytes": 57663,
-   "sha256": "01fa71ffd6e916ca2d8bde600eca0985aa0d5333521da2b470610d27a0e5e69f",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000037123"
+  "upd_p_600000046287.html": {
+   "bytes": 55067,
+   "sha256": "ae4a6e79dc2b584d578a5304d0367ec05bbb19eef2a36553a2234f3c675f0eae",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000046287"
   },
-  "upd_p_600000038885.html": {
-   "bytes": 85253,
-   "sha256": "aec8be7aa38bd47c273b18510553f0cc4010247bf24871aa8598d66335888509",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000038885"
+  "upd_p_600000047522.html": {
+   "bytes": 60549,
+   "sha256": "e5c3c5567585dc0480e67f2421b300c86c1c17529bb89029b1fe58345e64fba3",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000047522"
   },
-  "upd_p_600000039681.html": {
-   "bytes": 95456,
-   "sha256": "336ac1f527061bb2d94a997058b2a78e33d285fd38bdb35c980263cdcd12143f",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000039681"
+  "upd_p_600000047952.html": {
+   "bytes": 60928,
+   "sha256": "ae0465fed9a8e6c307e87b7bdb07eda58cc24a8d68ffad4830b2bb76b3ed5394",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000047952"
   },
-  "upd_p_600000065357.html": {
-   "bytes": 55555,
-   "sha256": "5f6a820403150247fa7f7233df814c475106968c07646649654b861275c7ec29",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000065357"
+  "upd_p_600000048702.html": {
+   "bytes": 56614,
+   "sha256": "033294c1f6ae1739372d36faba05f24f6c654fa3a6fe1c8499b20e9fc9642465",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000048702"
   },
-  "upd_p_600000072924.html": {
-   "bytes": 49853,
-   "sha256": "604bf9437258371c942912e5a25cd468547c3d6097284e20cd5ec9d234d6c311",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000072924"
+  "upd_p_600000053073.html": {
+   "bytes": 71695,
+   "sha256": "01e189eca2faab586e930b528579630ca33bc61e918ef3751d8d1d45b3f1ac9a",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000053073"
   },
-  "upd_p_600000073034.html": {
-   "bytes": 41501,
-   "sha256": "a018e8bc6c73e43ff0a3b918cd0dbafbd1e61b856bd7e7fed43754c1cb731534",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000073034"
+  "upd_p_600000065157.html": {
+   "bytes": 51106,
+   "sha256": "ec4cf8765ebba53fba46a79079a43e786f61d4836e8ab61755cd1cd04b308eb0",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000065157"
   },
-  "upd_p_600000073065.html": {
-   "bytes": 50310,
-   "sha256": "d33de6c8cbb02859406c2942ce2c9fb602e8d9b76fbb913b453ebc30189a9c89",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000073065"
+  "upd_p_600000075818.html": {
+   "bytes": 48100,
+   "sha256": "cdf73d88379b5d2691bb57355ad2a641927466584a006bb823629e0450dd1c60",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000075818"
   },
-  "upd_p_600000073183.html": {
-   "bytes": 44460,
-   "sha256": "b3acf39d34af71e49df7bf76842914c301702a3bacb8ccb5615bd57feb884706",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000073183"
+  "upd_p_600000077447.html": {
+   "bytes": 69481,
+   "sha256": "de001916290db92a5382e87e2bd7fdc8f33f429f2f8f6707905ffb4dfe071790",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000077447"
   },
-  "upd_p_600000083003.html": {
-   "bytes": 68411,
-   "sha256": "cffa4f8dd53a29e08daeda6d3c241fa1eeffd76c3fcbb7e506c8ce57bcd474b3",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000083003"
+  "upd_p_600000085802.html": {
+   "bytes": 67641,
+   "sha256": "ae433a1ecc59629729aa6621acffc0d94d41f03ce359ab1c202d22d17d268635",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000085802"
   },
-  "upd_p_600000095930.html": {
-   "bytes": 55416,
-   "sha256": "7b67307a94cc5e7b7db16dc01c9f57ffa041716396392d2d3080362c276b5137",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000095930"
+  "upd_p_600000097459.html": {
+   "bytes": 55397,
+   "sha256": "3a02dab0151b40b415f4894f29952ccfd81e643a1ed06ebab172db5497f3388e",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000097459"
   },
-  "upd_p_600000098293.html": {
-   "bytes": 46254,
-   "sha256": "9493493a6464b3a54266eec01a913b1b83428d42fd8806b6ff9b69b37b611532",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000098293"
+  "upd_p_600000097986.html": {
+   "bytes": 48052,
+   "sha256": "223af9701138fb1c06078c55a878003e0af8f9f37cbd45bf3cc8f0e9cc159e87",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000097986"
   },
-  "upd_p_600000100058.html": {
-   "bytes": 55960,
-   "sha256": "b64846d2bc8fdd6d8eb0c5cf3bc6e2fa3d0f6a270c0e801e8db81496e5c5bdae",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000100058"
+  "upd_p_600000100161.html": {
+   "bytes": 79231,
+   "sha256": "a2bc42c03dedfa64f2becec56e7d8a06a84cafdf8e816ae9df19d2a46a79a6ba",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000100161"
   },
-  "upd_p_600000108796.html": {
-   "bytes": 51528,
-   "sha256": "ab7bd0b3f66ab71dc3b1dccafd7598e09ee06b23b72ba194c6491da3140579d1",
-   "url": "https://medicines.health.europa.eu/veterinary/en/600000108796"
+  "upd_p_600000992616.html": {
+   "bytes": 86525,
+   "sha256": "2062114c8d65503e43be306699e89e4727ce65e37df7f02b32e9d34038c2e132",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000992616"
   }
  },
  "hc_dpd": {
@@ -677,170 +715,160 @@
  },
  "joins": {
   "ema_to_apvma": {
-   "matched": 0,
-   "measured": "0/311 ema products share a brand word and >=1 active ingredient with a apvma product (0 pairs)",
-   "pairs": 0,
+   "family_level_matched": 102,
+   "matched": 74,
+   "measured": "74/311 ema products share the first brand word and the same active-ingredient set with a apvma product (210 pairs); 102 share the brand word and >=1 ingredient",
+   "pairs": 210,
    "total": 311
   },
   "fda_to_apvma": {
-   "matched": 0,
-   "measured": "0/1756 fda products share a brand word and >=1 active ingredient with a apvma product (0 pairs)",
-   "pairs": 0,
+   "family_level_matched": 395,
+   "matched": 294,
+   "measured": "294/1756 fda products share the first brand word and the same active-ingredient set with a apvma product (778 pairs); 395 share the brand word and >=1 ingredient",
+   "pairs": 778,
    "total": 1756
   },
   "fda_to_ema": {
-   "matched": 102,
-   "measured": "102/1756 fda products share a brand word and >=1 active ingredient with a ema product (125 pairs)",
-   "pairs": 125,
+   "family_level_matched": 102,
+   "matched": 96,
+   "measured": "96/1756 fda products share the first brand word and the same active-ingredient set with a ema product (96 pairs); 102 share the brand word and >=1 ingredient",
+   "pairs": 96,
    "total": 1756
   },
   "fda_to_hc": {
-   "matched": 482,
-   "measured": "482/1756 fda products share a brand word and >=1 active ingredient with a hc product (1126 pairs)",
-   "pairs": 1126,
+   "family_level_matched": 482,
+   "matched": 321,
+   "measured": "321/1756 fda products share the first brand word and the same active-ingredient set with a hc product (721 pairs); 482 share the brand word and >=1 ingredient",
+   "pairs": 721,
    "total": 1756
   },
   "fda_to_hc_brand_only_no_shared_ingredient": 41,
   "hc_to_ema": {
-   "matched": 183,
-   "measured": "183/929 hc products share a brand word and >=1 active ingredient with a ema product (275 pairs)",
-   "pairs": 275,
+   "family_level_matched": 183,
+   "matched": 172,
+   "measured": "172/929 hc products share the first brand word and the same active-ingredient set with a ema product (172 pairs); 183 share the brand word and >=1 ingredient",
+   "pairs": 172,
    "total": 929
   },
   "nada_anada_openfda_to_ada": "814/855 openFDA registration numbers carrying an N/A + 6-digit application number resolve to an Animal Drugs @ FDA application (1402534/1409452 drug entries)",
   "review_sample": [
    {
     "a": {
-     "holder": "Elanco US Inc.",
-     "id": "N138952",
-     "ing_text": "Narasin\nNicarbazin",
-     "name": "Maxiban™ 72"
+     "holder": "Intervet, Inc.",
+     "id": "N141177",
+     "ing_text": "Clotrimazole\nGentamicin Sulfate\nMometasone Furoate Monohydrate",
+     "name": "Mometamax™ Otic Suspension"
     },
     "b": {
-     "holder": "ELANCO CANADA LIMITED",
-     "id": "01902687",
-     "ing_text": "NARASIN; NICARBAZIN",
-     "name": "MAXIBAN PREMIX"
+     "holder": "INTERVET CANADA CORP",
+     "id": "02344688",
+     "ing_text": "MOMETASONE FUROATE (MOMETASONE FUROATE MONOHYDRATE); CLOTRIMAZOLE; GENTAMICIN (GENTAMICIN SULFATE)",
+     "name": "MOMETAMAX"
     },
     "join": "fda_to_hc"
    },
    {
     "a": {
-     "holder": "Phibro Animal Health Corp.",
-     "id": "N140859",
-     "ing_text": "Chlortetracycline\nSalinomycin Sodium",
-     "name": "Bio-Cox® and Aureomycin®"
+     "holder": "Zoetis Inc.",
+     "id": "N141238",
+     "ing_text": "Ceftiofur Hydrochloride",
+     "name": "Spectramast® LC Sterile Suspension"
     },
     "b": {
-     "holder": "HUVEPHARMA EOOD",
-     "id": "02246692",
-     "ing_text": "SALINOMYCIN SODIUM",
-     "name": "BIO-COX 120G PLUS"
+     "holder": "ZOETIS CANADA INC",
+     "id": "02298325",
+     "ing_text": "CEFTIOFUR (CEFTIOFUR HYDROCHLORIDE)",
+     "name": "SPECTRAMAST LC"
     },
     "join": "fda_to_hc"
    },
    {
     "a": {
-     "holder": "Phibro Animal Health Corp.",
-     "id": "N139876",
-     "ing_text": "Lasalocid\nMelengestrol Acetate",
-     "name": "Bovatec® / MGA® 100\nBovatec® / MGA® 200"
+     "holder": "Zoetis Inc.",
+     "id": "N141209",
+     "ing_text": "Ceftiofur Crystalline Free Acid",
+     "name": "EXCEDE®"
     },
     "b": {
-     "holder": "PHIBRO ANIMAL HEALTH CORPORATION",
-     "id": "02321939",
-     "ing_text": "LASALOCID SODIUM",
-     "name": "BOVATEC 20"
+     "holder": "ZOETIS CANADA INC",
+     "id": "02305453",
+     "ing_text": "CEFTIOFUR (CEFTIOFUR CRYSTALLINE FREE ACID)",
+     "name": "EXCEDE 100"
     },
     "join": "fda_to_hc"
    },
    {
     "a": {
-     "holder": "Boehringer lngelheim Animal Health USA, Inc.",
-     "id": "N055030",
-     "ing_text": "Ampicillin Trihydrate",
-     "name": "Polyflex®"
+     "holder": "Intervet, Inc.",
+     "id": "N101479",
+     "ing_text": "Flunixin Meglumine",
+     "name": "Banamine® \nBanamine®-S"
     },
     "b": {
-     "holder": "BOEHRINGER INGELHEIM ANIMAL HEALTH CANADA INC.",
-     "id": "00849405",
-     "ing_text": "AMPICILLIN (AMPICILLIN TRIHYDRATE)",
-     "name": "POLYFLEX"
+     "holder": "INTERVET CANADA CORP",
+     "id": "00465305",
+     "ing_text": "FLUNIXIN (FLUNIXIN MEGLUMINE)",
+     "name": "BANAMINE"
     },
     "join": "fda_to_hc"
    },
    {
     "a": {
-     "holder": "Virbac AH, Inc.",
-     "id": "A200668",
-     "ing_text": "Tulathromycin",
-     "name": "Tulissin® 25"
+     "holder": "Intervet, Inc.",
+     "id": "N131310",
+     "ing_text": "Altrenogest",
+     "name": "Regu-Mate®"
     },
     "b": {
-     "holder": "VIRBAC AH, INC.",
-     "id": "02502879",
-     "ing_text": "TULATHROMYCIN",
-     "name": "TULISSIN"
-    },
-    "join": "fda_to_hc"
-   },
-   {
-    "a": {
-     "holder": "Huvepharma EOOD",
-     "id": "A200656",
-     "ing_text": "Decoquinate\nMonensin\nTylosin Phosphate",
-     "name": "Deccox® and Rumensin™ and Tylovet®"
-    },
-    "b": {
-     "holder": "PHIBRO ANIMAL HEALTH CORPORATION",
-     "id": "00867349",
-     "ing_text": "DECOQUINATE",
-     "name": "DECCOX 6%"
+     "holder": "INTERVET CANADA CORP",
+     "id": "00641987",
+     "ing_text": "ALTRENOGEST",
+     "name": "REGU-MATE SOLUTION 0.22%"
     },
     "join": "fda_to_hc"
    },
    {
     "a": {
      "holder": "Huvepharma EOOD",
-     "id": "N101629",
-     "ing_text": "Bambermycins\nZoalene",
-     "name": "Flavomycin® / Zoalene"
+     "id": "A200108",
+     "ing_text": "Dexamethasone",
+     "name": "Dexamethasone Solution"
     },
     "b": {
-     "holder": "HUVEPHARMA EOOD",
-     "id": "00577235",
-     "ing_text": "BAMBERMYCIN",
-     "name": "FLAVOMYCIN 4 ANTIBIOTIC PREMIX"
+     "holder": "DOMINION VETERINARY LABORATORIES LTD.",
+     "id": "00416010",
+     "ing_text": "DEXAMETHASONE",
+     "name": "DEXAMETHASONE POWDER"
     },
     "join": "fda_to_hc"
    },
    {
     "a": {
-     "holder": "Elanco US Inc.",
-     "id": "N141589",
-     "ing_text": "Lubabegron\nMelengestrol Acetate",
-     "name": "MGA® and Experior™"
-    },
-    "b": {
-     "holder": "ELANCO CANADA LIMITED",
-     "id": "02482061",
-     "ing_text": "LUBABEGRON (LUBABEGRON FUMARATE)",
-     "name": "EXPERIOR 10"
-    },
-    "join": "fda_to_hc"
-   },
-   {
-    "a": {
-     "holder": "Elanco US Inc.",
-     "id": "N141392",
-     "ing_text": "Pegbovigrastim",
-     "name": "Imrestor™"
+     "holder": "Intervet, Inc.",
+     "id": "N141426",
+     "ing_text": "Fluralaner",
+     "name": "Bravecto®"
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/002763",
-     "ing_text": "pegbovigrastim",
-     "name": "Imrestor"
+     "id": "EMEA/V/C/002526",
+     "ing_text": "fluralaner",
+     "name": "Bravecto"
+    },
+    "join": "fda_to_ema"
+   },
+   {
+    "a": {
+     "holder": "Zoetis Inc.",
+     "id": "N141452",
+     "ing_text": "Sarolaner",
+     "name": "SIMPARICA®"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/003991",
+     "ing_text": "sarolaner",
+     "name": "Simparica"
     },
     "join": "fda_to_ema"
    },
@@ -861,106 +889,76 @@
    },
    {
     "a": {
-     "holder": "Intervet, Inc.",
-     "id": "N141426",
-     "ing_text": "Fluralaner",
-     "name": "Bravecto®"
+     "holder": "Zoetis Inc.",
+     "id": "N141262",
+     "ing_text": "Maropitant",
+     "name": "Cerenia® Tablets"
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/006311",
-     "ing_text": "fluralaner;moxidectin;pyrantel",
-     "name": "Bravecto TriUNO"
+     "id": "EMEA/V/C/000106",
+     "ing_text": "maropitant citrate",
+     "name": "Cerenia"
     },
     "join": "fda_to_ema"
    },
    {
     "a": {
      "holder": "Boehringer lngelheim Animal Health USA, Inc.",
-     "id": "N141253",
-     "ing_text": "Firocoxib",
-     "name": "Equioxx® Oral Paste"
+     "id": "N141297",
+     "ing_text": "Insulin",
+     "name": "ProZinc®"
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/000142",
-     "ing_text": "firocoxib",
-     "name": "Equioxx"
+     "id": "EMEA/V/C/002634",
+     "ing_text": "insulin human",
+     "name": "ProZinc"
     },
     "join": "fda_to_ema"
    },
    {
     "a": {
-     "holder": "Intervet, Inc.",
-     "id": "N141286",
-     "ing_text": "Fenbendazole\nIvermectin\nPraziquantel",
-     "name": "Panacur® Plus"
-    },
-    "b": {
-     "holder": "",
-     "id": "EMEA/V/C/002008",
-     "ing_text": "fenbendazole",
-     "name": "Panacur AquaSol"
-    },
-    "join": "fda_to_ema"
-   },
-   {
-    "a": {
-     "holder": "Virbac AH, Inc.",
-     "id": "A200668",
+     "holder": "Ceva Sante Animale",
+     "id": "A200711",
      "ing_text": "Tulathromycin",
-     "name": "Tulissin® 25"
+     "name": "TULAVEN™ 100"
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/005073",
+     "id": "EMEA/V/C/005153",
      "ing_text": "tulathromycin",
-     "name": "Tulissin"
+     "name": "Tulaven"
     },
     "join": "fda_to_ema"
    },
    {
     "a": {
-     "holder": "Dechra Veterinary Products LLC",
-     "id": "A200522",
-     "ing_text": "Carprofen",
-     "name": "Carprofen Sterile Injectable Solution"
+     "holder": "ZOETIS CANADA INC",
+     "id": "02452022",
+     "ing_text": "SAROLANER",
+     "name": "SIMPARICA"
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/006249",
-     "ing_text": "carprofen",
-     "name": "Carprofen Orion"
+     "id": "EMEA/V/C/003991",
+     "ing_text": "sarolaner",
+     "name": "Simparica"
     },
-    "join": "fda_to_ema"
+    "join": "hc_to_ema"
    },
    {
     "a": {
-     "holder": "Boehringer lngelheim Animal Health USA, Inc.",
-     "id": "N141554",
-     "ing_text": "Afoxolaner\nMoxidectin\nPyrantel Pamoate",
-     "name": "NexGard® PLUS"
+     "holder": "INTERVET CANADA CORP",
+     "id": "02454920",
+     "ing_text": "FLURALANER",
+     "name": "BRAVECTO"
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/002729",
-     "ing_text": "afoxolaner",
-     "name": "NexGard"
-    },
-    "join": "fda_to_ema"
-   },
-   {
-    "a": {
-     "holder": "ELANCO CANADA LIMITED",
-     "id": "02437392",
-     "ing_text": "PRADOFLOXACIN",
-     "name": "VERAFLOX"
-    },
-    "b": {
-     "holder": "",
-     "id": "EMEA/V/C/000159",
-     "ing_text": "pradofloxacin",
-     "name": "Veraflox"
+     "id": "EMEA/V/C/002526",
+     "ing_text": "fluralaner",
+     "name": "Bravecto"
     },
     "join": "hc_to_ema"
    },
@@ -973,101 +971,236 @@
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/004846",
-     "ing_text": "moxidectin;sarolaner;pyrantel embonate",
-     "name": "Simparica Trio"
+     "id": "EMEA/V/C/003991",
+     "ing_text": "sarolaner",
+     "name": "Simparica"
     },
     "join": "hc_to_ema"
    },
    {
     "a": {
-     "holder": "DECHRA LTD",
-     "id": "02438534",
-     "ing_text": "BETAMETHASONE ACETATE; TERBINAFINE; FLORFENICOL",
-     "name": "OSURNIA"
+     "holder": "BOEHRINGER INGELHEIM ANIMAL HEALTH CANADA INC.",
+     "id": "02318997",
+     "ing_text": "MELOXICAM",
+     "name": "METACAM"
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/003753",
-     "ing_text": "betamethasone acetate;terbinafine;florfenicol",
-     "name": "Osurnia"
+     "id": "EMEA/V/C/000033",
+     "ing_text": "meloxicam",
+     "name": "Metacam"
     },
     "join": "hc_to_ema"
    },
    {
     "a": {
-     "holder": "VETOQUINOL N A INC",
-     "id": "02316137",
-     "ing_text": "EMODEPSIDE; PRAZIQUANTEL",
-     "name": "PROFENDER"
+     "holder": "VIRBAC AH, INC.",
+     "id": "02376482",
+     "ing_text": "HYDROCORTISONE ACEPONATE",
+     "name": "CORTAVANCE"
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/000097",
-     "ing_text": "emodepside;praziquantel",
-     "name": "Profender"
-    },
-    "join": "hc_to_ema"
-   },
-   {
-    "a": {
-     "holder": "ELANCO CANADA LIMITED",
-     "id": "02374692",
-     "ing_text": "ROBENACOXIB",
-     "name": "ONSIOR"
-    },
-    "b": {
-     "holder": "",
-     "id": "EMEA/V/C/000127",
-     "ing_text": "robenacoxib",
-     "name": "Onsior"
-    },
-    "join": "hc_to_ema"
-   },
-   {
-    "a": {
-     "holder": "INTERVET CANADA CORP",
-     "id": "02566583",
-     "ing_text": "ATINVICITINIB",
-     "name": "NUMELVI"
-    },
-    "b": {
-     "holder": "",
-     "id": "EMEA/V/C/006480",
-     "ing_text": "atinvicitinib",
-     "name": "Numelvi"
+     "id": "EMEA/V/C/000110",
+     "ing_text": "hydrocortisone aceponate",
+     "name": "Cortavance"
     },
     "join": "hc_to_ema"
    },
    {
     "a": {
      "holder": "ZOETIS CANADA INC",
-     "id": "02561778",
-     "ing_text": "IZENIVETMAB",
-     "name": "LENIVIA"
+     "id": "02563452",
+     "ing_text": "RELFOVETMAB",
+     "name": "PORTELA"
     },
     "b": {
      "holder": "",
-     "id": "EMEA/V/C/006455",
-     "ing_text": "izenivetmab",
-     "name": "Lenivia"
+     "id": "EMEA/V/C/005890",
+     "ing_text": "relfovetmab",
+     "name": "Portela"
     },
     "join": "hc_to_ema"
    },
    {
     "a": {
-     "holder": "CEVA ANIMAL HEALTH INC",
-     "id": "02502151",
-     "ing_text": "TULATHROMYCIN",
-     "name": "TULAVEN"
+     "holder": "",
+     "id": "EMEA/V/C/005094",
+     "ing_text": "eprinomectin;esafoxolaner;praziquantel",
+     "name": "NexGard Combo"
     },
     "b": {
-     "holder": "",
-     "id": "EMEA/V/C/005153",
-     "ing_text": "tulathromycin",
-     "name": "Tulaven"
+     "holder": "Boehringer Ingelheim Animal Health Australia Pty. Ltd.",
+     "id": "90860",
+     "ing_text": "EPRINOMECTIN ; PRAZIQUANTEL; ESAFOXOLANER",
+     "name": "Nexgard Spectra Spot-On for Cats 2.5 - 7.5 kg"
     },
-    "join": "hc_to_ema"
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/003939",
+     "ing_text": "lokivetmab",
+     "name": "Cytopoint"
+    },
+    "b": {
+     "holder": "ZOETIS AUSTRALIA PTY LTD",
+     "id": "83539",
+     "ing_text": "LOKIVETMAB",
+     "name": "CYTOPOINT Solution for Injection for Dogs 40 mg"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/005345",
+     "ing_text": "omeprazole",
+     "name": "Omeprazole TriviumVet"
+    },
+    "b": {
+     "holder": "AVET HEALTH LIMITED",
+     "id": "90371",
+     "ing_text": "OMEPRAZOLE",
+     "name": "Omeprazole Paste for Horses"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/004331",
+     "ing_text": "maropitant",
+     "name": "Prevomax"
+    },
+    "b": {
+     "holder": "DECHRA REGULATORY B.V.",
+     "id": "90801",
+     "ing_text": "MAROPITANT AS MAROPITANT CITRATE",
+     "name": "Prevomax 10 mg/mL Solution for Injection"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/000126",
+     "ing_text": "porcine circovirus type 2 ORF2 protein",
+     "name": "Ingelvac CircoFLEX"
+    },
+    "b": {
+     "holder": "Boehringer Ingelheim Animal Health Australia Pty. Ltd.",
+     "id": "63448",
+     "ing_text": "PORCINE CIRCOVIRUS TYPE 2 ORF2 PROTEIN",
+     "name": "INGELVAC CIRCOFLEX SUSPENSION FOR INJECTION IN PIGS"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/000076",
+     "ing_text": "imidacloprid;moxidectin",
+     "name": "Advocate"
+    },
+    "b": {
+     "holder": "ELANCO AUSTRALASIA PTY LTD",
+     "id": "55320",
+     "ing_text": "MOXIDECTIN; IMIDACLOPRID",
+     "name": "ADVOCATE SPOT-ON FOR PUPPIES AND SMALL DOGS UP TO 4 KG"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Zoetis Inc.",
+     "id": "N141262",
+     "ing_text": "Maropitant",
+     "name": "Cerenia® Tablets"
+    },
+    "b": {
+     "holder": "ZOETIS AUSTRALIA PTY LTD",
+     "id": "61840",
+     "ing_text": "MAROPITANT AS MAROPITANT CITRATE",
+     "name": "CERENIA INJECTABLE SOLUTION"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Intervet, Inc.",
+     "id": "N141305",
+     "ing_text": "Orbifloxacin",
+     "name": "Orbax®"
+    },
+    "b": {
+     "holder": "INTERVET AUSTRALIA PTY LIMITED",
+     "id": "50764",
+     "ing_text": "ORBIFLOXACIN",
+     "name": "ORBAX 6.25 MG TABLETS FOR DOGS AND CATS"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Phibro Animal Health Corp.",
+     "id": "N141281",
+     "ing_text": "Semduramicin Sodium",
+     "name": "Aviax® II"
+    },
+    "b": {
+     "holder": "PHIBRO ANIMAL HEALTH PTY LIMITED",
+     "id": "48882",
+     "ing_text": "SEMDURAMICIN (AS SEMDURAMICIN SODIUM 51.3 G/KG)",
+     "name": "AVIAX"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Elanco US Inc.",
+     "id": "N111607",
+     "ing_text": "Praziquantel",
+     "name": "Droncit™ 5.68% Injectible Solution"
+    },
+    "b": {
+     "holder": "VETOQUINOL AUSTRALIA PTY LTD",
+     "id": "51272",
+     "ing_text": "PRAZIQUANTEL",
+     "name": "DRONCIT TAPEWORMER FOR DOGS AND CATS"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Huvepharma EOOD",
+     "id": "N138955",
+     "ing_text": "Tylosin",
+     "name": "Tylovet® 200 mg/mL Injection"
+    },
+    "b": {
+     "holder": "ABBEY LABORATORIES PTY LTD",
+     "id": "54322",
+     "ing_text": "TYLOSIN AS TARTRATE",
+     "name": "TYLOVET TYLOSIN TARTRATE SOLUBLE"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Norbrook Laboratories, Ltd.",
+     "id": "A200498",
+     "ing_text": "Carprofen",
+     "name": "CARPRIEVE®"
+    },
+    "b": {
+     "holder": "NORBROOK LABORATORIES AUSTRALIA PTY LIMITED",
+     "id": "54884",
+     "ing_text": "CARPROFEN",
+     "name": "CARPRIEVE 50 MG TABLETS FOR DOGS"
+    },
+    "join": "fda_to_apvma"
    }
   ]
  },
@@ -1101,16 +1234,19 @@
   "terms_with_nada_anada": 855
  },
  "requests": {
-  "bodies_reused_from_same_day_cache": 1,
-  "made_this_run": 123,
-  "source_bodies": 110
+  "bodies_reused_from_same_day_cache": 99,
+  "made_this_run": 36,
+  "source_bodies": 116
  },
  "run_date": "2026-12-12",
  "uk_vmd": {
   "product_information_database": "URLError"
  },
  "upd": {
-  "index_entries_counted": 36167,
+  "http_429_retries": {
+   "p": 18
+  },
+  "index_entries_counted": 51089,
   "index_letter_counts": {
    "A": 4146,
    "B": 2950,
@@ -1119,54 +1255,54 @@
    "E": 2984,
    "F": 3664,
    "G": 902,
-   "H": "HTTP 429",
+   "H": 859,
    "I": 1155,
    "J": 17,
    "K": 1118,
    "L": 1077,
-   "M": "HTTP 429",
-   "N": "HTTP 429",
+   "M": 3512,
+   "N": 2185,
    "O": 1032,
    "P": 4791,
    "Q": 165,
    "R": 1744,
-   "S": "HTTP 429",
-   "T": "HTTP 429",
+   "S": 3147,
+   "T": 2997,
    "U": 345,
-   "V": "HTTP 429",
+   "V": 2222,
    "W": 127,
    "X": 215,
    "Y": 13,
    "Z": 724
   },
-  "product_ids_on_index_first_pages": 930,
+  "product_ids_on_index_first_pages": 1230,
   "product_page_sample": {
    "field_hits": {
     "active_substance": 17,
-    "atcvet": 16,
-    "authorisation_number_given": 16,
-    "authorisation_status_valid": 16,
+    "atcvet": 17,
+    "authorisation_number_given": 17,
+    "authorisation_status_valid": 15,
     "authorised_in_more_than_one_country": 0,
-    "error_HTTP 429": 7,
+    "error_HTTP 429": 3,
     "holder": 17,
-    "product_information_pdf": 16,
+    "product_information_pdf": 17,
     "responsible_authority": 17,
     "target_species": 17
    },
    "read": 17,
    "responsible_authorities": {
-    "Austrian Agency For Health And Food Safety": 1,
-    "Bulgarian Food Safety Authority": 1,
-    "Directorate General For Food And Veterinary": 2,
-    "Federal Office Of Consumer Protection And Food Safety": 5,
-    "Finnish Medicines Agency": 1,
-    "Food And Veterinary Service": 1,
-    "French Agency For Food, Environmental And Occupational Health & Safety": 1,
-    "Health Products Regulatory Authority": 1,
-    "Ministry Of Health": 1,
-    "National Organization For Medicines": 1
+    "Agency For Medicinal Products And Medical Devices Of The Republic Of Slovenia": 1,
+    "Austrian Agency For Health And Food Safety": 2,
+    "Croatian Veterinary Institute": 1,
+    "Directorate General For Food And Veterinary": 1,
+    "Federal Office Of Consumer Protection And Food Safety": 1,
+    "Institute For State Control Of Veterinary Biologicals And Medicaments": 2,
+    "State Agency Of Medicines": 1,
+    "Swedish Medical Products Agency": 1,
+    "Veterinary Services Directorate": 1,
+    "Veterinary Services, Ministry Of Agriculture, Natural Resources And Environment": 1
    },
-   "sampled": 24,
+   "sampled": 20,
    "seed": 20261212
   }
  }

@@ -174,7 +174,16 @@ ga_svc = json.loads(S.get("ga_service.json", GA + "?f=json"))
 ga = []
 ga_layers = {}
 for lyr in ga_svc["layers"]:
-    d = json.loads(S.get(f"ga_layer_{lyr['id']}.json", GA + f"/{lyr['id']}/query?" + urllib.parse.urlencode({"where": "1=1", "outFields": "*", "returnGeometry": "false", "f": "json"})))
+    d = {}
+    for attempt in range(4):  # this MapServer answered HTTP 500 JSON errors intermittently on 2026-12-12; a failed answer is retried under a new cache name
+        b, why = S.try_get(f"ga_layer_{lyr['id']}_a{attempt}.json", GA + f"/{lyr['id']}/query?" + urllib.parse.urlencode({"where": "objectid>0", "outFields": "*", "returnGeometry": "false", "f": "json"}), timeout=120)
+        d = json.loads(b) if b else {"error": why}
+        if "features" in d:
+            break
+        time.sleep(5)
+    if "features" not in d:
+        ga_layers[lyr["name"]] = {"error": d.get("error")}
+        continue
     rows = [f["attributes"] for f in d["features"]]
     ga_layers[lyr["name"]] = {"rows": len(rows), "fields": [f["name"] for f in d["fields"]]}
     for a in rows:

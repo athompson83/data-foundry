@@ -1,0 +1,526 @@
+{
+ "run_date": "2026-12-12",
+ "join": "first brand word + identical normalised active-ingredient set (salt words dropped); one pair per left-hand product, 6 per join, seeded with random.Random(20261212) in vetmed_measure.py",
+ "summary": {
+  "checked": 30,
+  "correct": 24,
+  "fda_to_hc": "4/6",
+  "fda_to_ema": "6/6",
+  "hc_to_ema": "6/6",
+  "ema_to_apvma": "5/6",
+  "fda_to_apvma": "3/6",
+  "failure_modes": "3 brand-family matches across strengths or dosage forms (EXCEDE 100 vs 200, Cerenia tablets vs injection, Droncit injection vs tablets), 2 generic names used as the brand word (dexamethasone, omeprazole), 1 shared brand word on a different firm's product (Tylovet). Product-level linking needs strength or dosage form and holder agreement, and must skip brand words that are themselves ingredient names."
+ },
+ "pairs": [
+  {
+   "join": "fda_to_hc",
+   "a": {
+    "holder": "Intervet, Inc.",
+    "id": "N141177",
+    "ing_text": "Clotrimazole\nGentamicin Sulfate\nMometasone Furoate Monohydrate",
+    "name": "Mometamax™ Otic Suspension"
+   },
+   "b": {
+    "holder": "INTERVET CANADA CORP",
+    "id": "02344688",
+    "ing_text": "MOMETASONE FUROATE (MOMETASONE FUROATE MONOHYDRATE); CLOTRIMAZOLE; GENTAMICIN (GENTAMICIN SULFATE)",
+    "name": "MOMETAMAX"
+   },
+   "verdict": "correct",
+   "reason": "Mometamax otic suspension (Intervet / Merck); same three actives (mometasone, clotrimazole, gentamicin)."
+  },
+  {
+   "join": "fda_to_hc",
+   "a": {
+    "holder": "Zoetis Inc.",
+    "id": "N141238",
+    "ing_text": "Ceftiofur Hydrochloride",
+    "name": "Spectramast® LC Sterile Suspension"
+   },
+   "b": {
+    "holder": "ZOETIS CANADA INC",
+    "id": "02298325",
+    "ing_text": "CEFTIOFUR (CEFTIOFUR HYDROCHLORIDE)",
+    "name": "SPECTRAMAST LC"
+   },
+   "verdict": "correct",
+   "reason": "Spectramast LC intramammary ceftiofur (Zoetis) in both countries."
+  },
+  {
+   "join": "fda_to_hc",
+   "a": {
+    "holder": "Zoetis Inc.",
+    "id": "N141209",
+    "ing_text": "Ceftiofur Crystalline Free Acid",
+    "name": "EXCEDE®"
+   },
+   "b": {
+    "holder": "ZOETIS CANADA INC",
+    "id": "02305453",
+    "ing_text": "CEFTIOFUR (CEFTIOFUR CRYSTALLINE FREE ACID)",
+    "name": "EXCEDE 100"
+   },
+   "verdict": "wrong",
+   "reason": "Same brand and active (ceftiofur crystalline free acid, Zoetis), but EXCEDE 100 is the 100 mg/mL swine strength while NADA 141-209 is the 200 mg/mL cattle and horse product: brand family, not the same product."
+  },
+  {
+   "join": "fda_to_hc",
+   "a": {
+    "holder": "Intervet, Inc.",
+    "id": "N101479",
+    "ing_text": "Flunixin Meglumine",
+    "name": "Banamine® \nBanamine®-S"
+   },
+   "b": {
+    "holder": "INTERVET CANADA CORP",
+    "id": "00465305",
+    "ing_text": "FLUNIXIN (FLUNIXIN MEGLUMINE)",
+    "name": "BANAMINE"
+   },
+   "verdict": "correct",
+   "reason": "Banamine flunixin meglumine (Intervet / Merck)."
+  },
+  {
+   "join": "fda_to_hc",
+   "a": {
+    "holder": "Intervet, Inc.",
+    "id": "N131310",
+    "ing_text": "Altrenogest",
+    "name": "Regu-Mate®"
+   },
+   "b": {
+    "holder": "INTERVET CANADA CORP",
+    "id": "00641987",
+    "ing_text": "ALTRENOGEST",
+    "name": "REGU-MATE SOLUTION 0.22%"
+   },
+   "verdict": "correct",
+   "reason": "Regu-Mate altrenogest oral solution (Intervet / Merck)."
+  },
+  {
+   "join": "fda_to_hc",
+   "a": {
+    "holder": "Huvepharma EOOD",
+    "id": "A200108",
+    "ing_text": "Dexamethasone",
+    "name": "Dexamethasone Solution"
+   },
+   "b": {
+    "holder": "DOMINION VETERINARY LABORATORIES LTD.",
+    "id": "00416010",
+    "ing_text": "DEXAMETHASONE",
+    "name": "DEXAMETHASONE POWDER"
+   },
+   "verdict": "wrong",
+   "reason": "Generic name used as brand: Huvepharma dexamethasone solution vs Dominion Veterinary Laboratories dexamethasone powder; different firm and form."
+  },
+  {
+   "join": "fda_to_ema",
+   "a": {
+    "holder": "Intervet, Inc.",
+    "id": "N141426",
+    "ing_text": "Fluralaner",
+    "name": "Bravecto®"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/002526",
+    "ing_text": "fluralaner",
+    "name": "Bravecto"
+   },
+   "verdict": "correct",
+   "reason": "Bravecto fluralaner (MSD / Intervet)."
+  },
+  {
+   "join": "fda_to_ema",
+   "a": {
+    "holder": "Zoetis Inc.",
+    "id": "N141452",
+    "ing_text": "Sarolaner",
+    "name": "SIMPARICA®"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/003991",
+    "ing_text": "sarolaner",
+    "name": "Simparica"
+   },
+   "verdict": "correct",
+   "reason": "Simparica sarolaner (Zoetis)."
+  },
+  {
+   "join": "fda_to_ema",
+   "a": {
+    "holder": "Elanco US Inc.",
+    "id": "N141443",
+    "ing_text": "Robenacoxib",
+    "name": "onsior® injection"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/000127",
+    "ing_text": "robenacoxib",
+    "name": "Onsior"
+   },
+   "verdict": "correct",
+   "reason": "Onsior robenacoxib injection (Elanco); the EU authorisation covers tablets and injection."
+  },
+  {
+   "join": "fda_to_ema",
+   "a": {
+    "holder": "Zoetis Inc.",
+    "id": "N141262",
+    "ing_text": "Maropitant",
+    "name": "Cerenia® Tablets"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/000106",
+    "ing_text": "maropitant citrate",
+    "name": "Cerenia"
+   },
+   "verdict": "correct",
+   "reason": "Cerenia maropitant (Zoetis); the EU authorisation covers tablets and injection."
+  },
+  {
+   "join": "fda_to_ema",
+   "a": {
+    "holder": "Boehringer lngelheim Animal Health USA, Inc.",
+    "id": "N141297",
+    "ing_text": "Insulin",
+    "name": "ProZinc®"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/002634",
+    "ing_text": "insulin human",
+    "name": "ProZinc"
+   },
+   "verdict": "correct",
+   "reason": "ProZinc protamine zinc recombinant human insulin (Boehringer Ingelheim)."
+  },
+  {
+   "join": "fda_to_ema",
+   "a": {
+    "holder": "Ceva Sante Animale",
+    "id": "A200711",
+    "ing_text": "Tulathromycin",
+    "name": "TULAVEN™ 100"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/005153",
+    "ing_text": "tulathromycin",
+    "name": "Tulaven"
+   },
+   "verdict": "correct",
+   "reason": "Tulaven tulathromycin generic (Ceva) in both."
+  },
+  {
+   "join": "hc_to_ema",
+   "a": {
+    "holder": "ZOETIS CANADA INC",
+    "id": "02452022",
+    "ing_text": "SAROLANER",
+    "name": "SIMPARICA"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/003991",
+    "ing_text": "sarolaner",
+    "name": "Simparica"
+   },
+   "verdict": "correct",
+   "reason": "Simparica sarolaner (Zoetis); one DIN per strength, one EU authorisation for all strengths."
+  },
+  {
+   "join": "hc_to_ema",
+   "a": {
+    "holder": "INTERVET CANADA CORP",
+    "id": "02454920",
+    "ing_text": "FLURALANER",
+    "name": "BRAVECTO"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/002526",
+    "ing_text": "fluralaner",
+    "name": "Bravecto"
+   },
+   "verdict": "correct",
+   "reason": "Bravecto fluralaner (Intervet / MSD)."
+  },
+  {
+   "join": "hc_to_ema",
+   "a": {
+    "holder": "ZOETIS CANADA INC",
+    "id": "02452057",
+    "ing_text": "SAROLANER",
+    "name": "SIMPARICA"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/003991",
+    "ing_text": "sarolaner",
+    "name": "Simparica"
+   },
+   "verdict": "correct",
+   "reason": "Simparica sarolaner, another strength (Zoetis)."
+  },
+  {
+   "join": "hc_to_ema",
+   "a": {
+    "holder": "BOEHRINGER INGELHEIM ANIMAL HEALTH CANADA INC.",
+    "id": "02318997",
+    "ing_text": "MELOXICAM",
+    "name": "METACAM"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/000033",
+    "ing_text": "meloxicam",
+    "name": "Metacam"
+   },
+   "verdict": "correct",
+   "reason": "Metacam meloxicam (Boehringer Ingelheim)."
+  },
+  {
+   "join": "hc_to_ema",
+   "a": {
+    "holder": "VIRBAC AH, INC.",
+    "id": "02376482",
+    "ing_text": "HYDROCORTISONE ACEPONATE",
+    "name": "CORTAVANCE"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/000110",
+    "ing_text": "hydrocortisone aceponate",
+    "name": "Cortavance"
+   },
+   "verdict": "correct",
+   "reason": "Cortavance hydrocortisone aceponate spray (Virbac)."
+  },
+  {
+   "join": "hc_to_ema",
+   "a": {
+    "holder": "ZOETIS CANADA INC",
+    "id": "02563452",
+    "ing_text": "RELFOVETMAB",
+    "name": "PORTELA"
+   },
+   "b": {
+    "holder": "",
+    "id": "EMEA/V/C/005890",
+    "ing_text": "relfovetmab",
+    "name": "Portela"
+   },
+   "verdict": "correct",
+   "reason": "Portela relfovetmab (Zoetis)."
+  },
+  {
+   "join": "ema_to_apvma",
+   "a": {
+    "holder": "",
+    "id": "EMEA/V/C/005094",
+    "ing_text": "eprinomectin;esafoxolaner;praziquantel",
+    "name": "NexGard Combo"
+   },
+   "b": {
+    "holder": "Boehringer Ingelheim Animal Health Australia Pty. Ltd.",
+    "id": "90860",
+    "ing_text": "EPRINOMECTIN ; PRAZIQUANTEL; ESAFOXOLANER",
+    "name": "Nexgard Spectra Spot-On for Cats 2.5 - 7.5 kg"
+   },
+   "verdict": "correct",
+   "reason": "Same Boehringer Ingelheim cat spot-on with the same three actives (eprinomectin, esafoxolaner, praziquantel); sold as NexGard Combo in the EU and NexGard Spectra Spot-On for Cats in Australia."
+  },
+  {
+   "join": "ema_to_apvma",
+   "a": {
+    "holder": "",
+    "id": "EMEA/V/C/003939",
+    "ing_text": "lokivetmab",
+    "name": "Cytopoint"
+   },
+   "b": {
+    "holder": "ZOETIS AUSTRALIA PTY LTD",
+    "id": "83539",
+    "ing_text": "LOKIVETMAB",
+    "name": "CYTOPOINT Solution for Injection for Dogs 40 mg"
+   },
+   "verdict": "correct",
+   "reason": "Cytopoint lokivetmab (Zoetis)."
+  },
+  {
+   "join": "ema_to_apvma",
+   "a": {
+    "holder": "",
+    "id": "EMEA/V/C/005345",
+    "ing_text": "omeprazole",
+    "name": "Omeprazole TriviumVet"
+   },
+   "b": {
+    "holder": "AVET HEALTH LIMITED",
+    "id": "90371",
+    "ing_text": "OMEPRAZOLE",
+    "name": "Omeprazole Paste for Horses"
+   },
+   "verdict": "wrong",
+   "reason": "Generic name used as brand: TriviumVet omeprazole vs Avet Health omeprazole paste for horses; different holder."
+  },
+  {
+   "join": "ema_to_apvma",
+   "a": {
+    "holder": "",
+    "id": "EMEA/V/C/004331",
+    "ing_text": "maropitant",
+    "name": "Prevomax"
+   },
+   "b": {
+    "holder": "DECHRA REGULATORY B.V.",
+    "id": "90801",
+    "ing_text": "MAROPITANT AS MAROPITANT CITRATE",
+    "name": "Prevomax 10 mg/mL Solution for Injection"
+   },
+   "verdict": "correct",
+   "reason": "Prevomax maropitant injection (Dechra)."
+  },
+  {
+   "join": "ema_to_apvma",
+   "a": {
+    "holder": "",
+    "id": "EMEA/V/C/000126",
+    "ing_text": "porcine circovirus type 2 ORF2 protein",
+    "name": "Ingelvac CircoFLEX"
+   },
+   "b": {
+    "holder": "Boehringer Ingelheim Animal Health Australia Pty. Ltd.",
+    "id": "63448",
+    "ing_text": "PORCINE CIRCOVIRUS TYPE 2 ORF2 PROTEIN",
+    "name": "INGELVAC CIRCOFLEX SUSPENSION FOR INJECTION IN PIGS"
+   },
+   "verdict": "correct",
+   "reason": "Ingelvac CircoFLEX PCV2 vaccine (Boehringer Ingelheim)."
+  },
+  {
+   "join": "ema_to_apvma",
+   "a": {
+    "holder": "",
+    "id": "EMEA/V/C/000076",
+    "ing_text": "imidacloprid;moxidectin",
+    "name": "Advocate"
+   },
+   "b": {
+    "holder": "ELANCO AUSTRALASIA PTY LTD",
+    "id": "55320",
+    "ing_text": "MOXIDECTIN; IMIDACLOPRID",
+    "name": "ADVOCATE SPOT-ON FOR PUPPIES AND SMALL DOGS UP TO 4 KG"
+   },
+   "verdict": "correct",
+   "reason": "Advocate imidacloprid + moxidectin spot-on (Bayer, now Elanco)."
+  },
+  {
+   "join": "fda_to_apvma",
+   "a": {
+    "holder": "Zoetis Inc.",
+    "id": "N141262",
+    "ing_text": "Maropitant",
+    "name": "Cerenia® Tablets"
+   },
+   "b": {
+    "holder": "ZOETIS AUSTRALIA PTY LTD",
+    "id": "61840",
+    "ing_text": "MAROPITANT AS MAROPITANT CITRATE",
+    "name": "CERENIA INJECTABLE SOLUTION"
+   },
+   "verdict": "wrong",
+   "reason": "Same brand and active (Cerenia, Zoetis) but the FDA record is the tablets and the APVMA record the injectable solution: brand family, not the same product."
+  },
+  {
+   "join": "fda_to_apvma",
+   "a": {
+    "holder": "Intervet, Inc.",
+    "id": "N141305",
+    "ing_text": "Orbifloxacin",
+    "name": "Orbax®"
+   },
+   "b": {
+    "holder": "INTERVET AUSTRALIA PTY LIMITED",
+    "id": "50764",
+    "ing_text": "ORBIFLOXACIN",
+    "name": "ORBAX 6.25 MG TABLETS FOR DOGS AND CATS"
+   },
+   "verdict": "correct",
+   "reason": "Orbax orbifloxacin tablets (Intervet / MSD)."
+  },
+  {
+   "join": "fda_to_apvma",
+   "a": {
+    "holder": "Phibro Animal Health Corp.",
+    "id": "N141281",
+    "ing_text": "Semduramicin Sodium",
+    "name": "Aviax® II"
+   },
+   "b": {
+    "holder": "PHIBRO ANIMAL HEALTH PTY LIMITED",
+    "id": "48882",
+    "ing_text": "SEMDURAMICIN (AS SEMDURAMICIN SODIUM 51.3 G/KG)",
+    "name": "AVIAX"
+   },
+   "verdict": "correct",
+   "reason": "Aviax semduramicin feed additive (Phibro)."
+  },
+  {
+   "join": "fda_to_apvma",
+   "a": {
+    "holder": "Elanco US Inc.",
+    "id": "N111607",
+    "ing_text": "Praziquantel",
+    "name": "Droncit™ 5.68% Injectible Solution"
+   },
+   "b": {
+    "holder": "VETOQUINOL AUSTRALIA PTY LTD",
+    "id": "51272",
+    "ing_text": "PRAZIQUANTEL",
+    "name": "DRONCIT TAPEWORMER FOR DOGS AND CATS"
+   },
+   "verdict": "wrong",
+   "reason": "Droncit injectable (US, Elanco) vs Droncit tapewormer tablets (AU, Vetoquinol): same brand and active, different form and holder."
+  },
+  {
+   "join": "fda_to_apvma",
+   "a": {
+    "holder": "Huvepharma EOOD",
+    "id": "N138955",
+    "ing_text": "Tylosin",
+    "name": "Tylovet® 200 mg/mL Injection"
+   },
+   "b": {
+    "holder": "ABBEY LABORATORIES PTY LTD",
+    "id": "54322",
+    "ing_text": "TYLOSIN AS TARTRATE",
+    "name": "TYLOVET TYLOSIN TARTRATE SOLUBLE"
+   },
+   "verdict": "wrong",
+   "reason": "Tylovet injection (Huvepharma) vs Tylovet soluble powder (Abbey Laboratories): same brand word and active, different product and firm."
+  },
+  {
+   "join": "fda_to_apvma",
+   "a": {
+    "holder": "Norbrook Laboratories, Ltd.",
+    "id": "A200498",
+    "ing_text": "Carprofen",
+    "name": "CARPRIEVE®"
+   },
+   "b": {
+    "holder": "NORBROOK LABORATORIES AUSTRALIA PTY LIMITED",
+    "id": "54884",
+    "ing_text": "CARPROFEN",
+    "name": "CARPRIEVE 50 MG TABLETS FOR DOGS"
+   },
+   "verdict": "correct",
+   "reason": "Carprieve carprofen tablets (Norbrook)."
+  }
+ ]
+}

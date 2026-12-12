@@ -183,17 +183,22 @@ for L in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
     letters[L] = int(m.group(1)) if m else None
     ids += sorted(set(re.findall(r'href="/veterinary/en/(\d{12})"', t)))
 counted = sum(v for v in letters.values() if isinstance(v, int))
-psample = rnd.sample(ids, min(24, len(ids)))
+psample = random.Random(20261212).sample(ids, min(20, len(ids)))
 UF = {"authorisation_number_given": r"Authorisation number : (?!This information is not available)\S", "holder": r"Marketing authorisation holder : \S",
       "target_species": r"Target species : \S", "active_substance": r"Active substance : \S", "atcvet": r"\bQ[A-Z]\d{2}[A-Z]{0,2}\d{0,2}\b",
       "authorisation_status_valid": r"Authorisation status : Valid", "responsible_authority": r"Responsible authority : \S",
       "product_information_pdf": r"Product information", "authorised_in_more_than_one_country": None}
-uh, uok, auths = collections.Counter(), 0, collections.Counter()
+uh, uok, auths, fails = collections.Counter(), 0, collections.Counter(), 0
 for pid in psample:
+    if fails >= 3:  # stop after three products in a row are refused even after the retries
+        uh["not_requested_after_rate_limit"] += 1
+        continue
     body, err = upd_get(f"upd_p_{pid}.html", UPD + pid)
     if body is None:
         uh["error_" + err] += 1
+        fails += 1
         continue
+    fails = 0
     uok += 1
     t = text(body)
     for k, p in UF.items():

@@ -3,7 +3,7 @@
 # applied to the evidence in the linked research record; they are not
 # measurements.
 version: 1
-updated: 2026-12-05
+updated: 2026-12-12
 candidates:
   - key: fda-recalls
     name: FDA Recall Intelligence (food, drug, device enforcement reports)
@@ -19424,6 +19424,101 @@ candidates:
       - docs/sources/pipeline/evidence/2026-12-12/bills_measure.py
       - docs/sources/pipeline/evidence/2026-12-12/bills_measure.json
     next_action: 'Measured 2026-12-12: the directory lists 38 files: session zips from pubinfo_1989 to pubinfo_2027 (2025-26 is 1.2 GB) and daily zips rebuilt every night. The Friday daily zip (167 members) has 140 BILL_TBL rows, all session 2027-28 (AB 82, SB 40), and 147 bill-version text files (median 3,219 characters). California bills carry no federal identifier, so they join only within the state. Next: load the 2025-26 session zip, then add a second state with open bulk data and measure the chaptered-statute citation as a join.'
+  - key: widen-mx-profeco-recall-alerts
+    name: "Mexico PROFECO recall alerts (llamados a revisión) published as gob.mx press releases"
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Procuraduría Federal del Consumidor (PROFECO, Mexico)
+    stage: PARKED
+    rights: RED
+    sources: [ 'https://www.gob.mx/profeco/es/archivo/prensa', 'https://www.gob.mx/terminos' ]
+    scores: { agent_demand: 3, rights_clarity: 1, acquisition_ease: 3, structuring_value: 3, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/widen_measure.py, docs/sources/pipeline/evidence/2026-12-12/widen_measure.json ]
+    terms:
+      - url: https://www.gob.mx/terminos
+        quote: "Se autoriza al Usuario a visualizar y descargar los materiales contenidos en el sitio solamente para su uso personal y no para un uso comercial."
+      - url: https://www.gob.mx/terminos
+        quote: "El Usuario no deberá modificar, reproducir o mostrar pública o comercialmente los materiales, ni podrá distribuir o utilizarlos con algún propósito público o comercial;"
+    next_action: 'Parked 2026-12-12: the gob.mx terms limit downloads to personal, non-commercial use and forbid public or commercial reproduction or distribution (the same page also says gob.mx information is public unless marked otherwise, which does not lift the express restriction). Measured before parking: the PROFECO press archive has 294 listing pages with 2,643 releases (2012-12-01 to 2026-12-11); 49 titles announce a recall (2016-10-13 to 2026-10-16; 18 in 2020, 13 in 2026), 47 of them vehicles or motorcycles and 2 consumer products (Samsung Galaxy Note 7, 2016; Wolf Appliance stoves, 2024). A seeded sample of 20 recall releases: model 19, units 20, defect 14, sale period 10, brand label 5, remedy 5; none cites CPSC or Health Canada. datos.gob.mx (where a Libre Uso MX dataset would sit) answered HTTP 403 (Akamai Access Denied) to this egress. Reopen if a PROFECO recall dataset under Libre Uso MX is found on datos.gob.mx or PROFECO grants written permission.'
+  - key: widen-ar-defensa-consumidor-product-alerts
+    name: "Argentina Defensa del Consumidor product alerts and recalls (Alertas de Productos, argentina.gob.ar, CC BY 4.0)"
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Dirección Nacional de Defensa del Consumidor (Ministerio de Economía, Argentina)
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://www.argentina.gob.ar/produccion/defensadelconsumidor/alertas-de-productos', 'https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv&gid=0', 'https://www.argentina.gob.ar/terminos-y-condiciones' ]
+    scores: { agent_demand: 3, rights_clarity: 4, acquisition_ease: 5, structuring_value: 3, freshness: 4, low_onboarding_cost: 4, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/widen_measure.py, docs/sources/pipeline/evidence/2026-12-12/widen_measure.json, docs/sources/pipeline/evidence/2026-12-12/widen_handcheck.json ]
+    terms:
+      - url: https://www.argentina.gob.ar/terminos-y-condiciones
+        quote: "El Administrador licencia todos sus contenidos bajo la licencia Creative Commons Atribución 4.0 Internacional, cuyo texto legal puede encontrarse en creativecommons.org/licenses/by/4.0/deed.es , excepto cuando se declare lo contrario."
+    conditions:
+      - "CC BY 4.0: attribute the Dirección Nacional de Defensa del Consumidor and argentina.gob.ar and link the licence. The rows are served from a Google Sheet that the argentina.gob.ar page renders; the licence is the site's, so record the sheet id and the page URL together in the rights record."
+      - "Dates are typed by hand: 20 of 549 rows print yyyy/dd/mm and 4 have no date; keep the raw string beside the parsed date."
+    next_action: 'Measured 2026-12-12: the page renders published Google Sheet 1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs; its CSV export holds 549 alerts dated 2017-01-04 to 2026-12-06 (85 in 2026, 23 since 2026-11-01). 505 are vehicles, motorcycles or boats and 44 consumer products (toys 15, electronics 7, tools 5, appliances 2). Columns: category, date, brand/firm, product (type/number/model), defect and warnings (205,153 characters, median 328), risk (533). 101 rows carry a model token with a digit, 41 a VIN, chassis, serial or lot word; none cites CPSC or Health Canada. Candidate links to CPSC 7/44 and Health Canada 3/44 non-vehicle rows (hand check 10/12 pairs). Next: archive the sheet daily, parse model and VIN ranges from the product and defect text, and measure the 505 vehicle rows against Transport Canada recall numbers and NHTSA campaigns.'
+  - key: widen-za-ncc-product-recalls
+    name: "South Africa National Consumer Commission product recall notices"
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: National Consumer Commission (South Africa)
+    stage: PARKED
+    rights: RED
+    sources: [ 'https://thencc.org.za/product-recalls/', 'https://thencc.org.za/terms-and-conditions-of-use-of-the-ncc-website/' ]
+    scores: { agent_demand: 2, rights_clarity: 1, acquisition_ease: 4, structuring_value: 3, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/widen_measure.py, docs/sources/pipeline/evidence/2026-12-12/widen_measure.json ]
+    terms:
+      - url: https://thencc.org.za/terms-and-conditions-of-use-of-the-ncc-website/
+        quote: "No one may edit, vary, reproduce, or disseminate information accessed, acquired, or obtained through this Website without having obtained the necessary consent of the NCC."
+    next_action: 'Parked 2026-12-12: the recall page answers 200, but the NCC website terms forbid reproducing or disseminating site information without NCC consent; no records were collected. Reopen only with NCC written consent.'
+  - key: vetmed-fda-animal-drugs-at-fda
+    name: "FDA Animal Drugs @ FDA (Green Book approved animal drug applications, NADA/ANADA, with label indication, dosage and withdrawal text)"
+    category: animal-health
+    structuring: obligation-timeline
+    format: free-text
+    publisher: US FDA Center for Veterinary Medicine
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://animaldrugsatfda.fda.gov/adafda/app/search/public/advancedSearch', 'https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/958', 'https://animaldrugsatfda.fda.gov/adafda/app/search/public/monthlyUpdates', 'https://www.fda.gov/animal-veterinary/products/approved-animal-drug-products-green-book' ]
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 4, structuring_value: 4, freshness: 4, low_onboarding_cost: 4, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.py, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.json, docs/sources/pipeline/evidence/2026-12-12/vetmed_handcheck.json ]
+    terms:
+      - url: https://www.fda.gov/about-fda/about-website/website-policies
+        quote: "They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA."
+    conditions:
+      - "Keep sponsor company names; do not republish sponsor street addresses from the preview records."
+      - "Not for treatment decisions: withdrawal periods and doses are copied from the approved labelling and must carry the application number and Green Book month."
+    next_action: 'Measured 2026-12-12: the public advancedSearch JSON endpoint returned all 2,430 applications in one page (NADA 1,220 approved, 609 withdrawn; ANADA 529 approved, 64 withdrawn; 7 conditional), 270 sponsors and 847 active-ingredient strings; 132 monthly Green Book files run from 2016-01 to 2026-12. A seeded sample of 60 approved preview records: species 56, indication text 56 (median 320 characters), dosage 56, specifications 54, Rx/OTC/VFD status 56, withdrawal text 30 (14 state days or hours), residue tolerance 36. Next: archive all 1,756 approved preview records monthly in R2 and parse species, withdrawal periods (meat, milk, eggs) and tolerances into typed fields keyed by NADA/ANADA.'
+  - key: vetmed-eu-union-product-database
+    name: "EU Union Product Database public site (Veterinary Medicines Information: every EU/EEA authorised veterinary medicine)"
+    category: animal-health
+    structuring: normalization
+    format: structured
+    publisher: European Medicines Agency with EU/EEA national competent authorities (Union Product Database)
+    stage: SCREENED
+    rights: AMBER
+    sources: [ 'https://medicines.health.europa.eu/veterinary/en/medicine-index/A', 'https://medicines.health.europa.eu/veterinary/en/600001880658', 'https://medicines.health.europa.eu/veterinary/en/about-website' ]
+    scores: { agent_demand: 4, rights_clarity: 3, acquisition_ease: 2, structuring_value: 4, freshness: 5, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.py, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.json ]
+    conditions:
+      - "The public site shows no licence of its own (its About page was read). EMA maintains it, and EMA's legal notice permits commercial reuse of EMA webpages with acknowledgement, but the data is submitted by each national authority; confirm the reuse terms for national records in the ADR-0013 rights record before publishing beyond identifiers and links."
+      - "The site rate-limits bursts (HTTP 429 even at one request every 5 s): crawl slowly from the A-Z index and cache; the product-information PDFs are documents of the authorising authority."
+    next_action: 'Measured 2026-12-12: the A-Z medicine index lists 51,089 entries (one per product and country; C 5,758, P 4,791, A 4,146). 20 seeded product pages were requested and 17 read (3 refused with HTTP 429 after two retries; 18 retries in total). All 17 carry the authorisation number, holder, target species, active substance, ATCvet code, responsible authority (10 different national authorities) and a product-information PDF; 15 show status Valid. Next: ask EMA whether a bulk export or API for the public UPD data exists, settle the national-record reuse terms, then crawl the index slowly and parse the product-information PDFs (SPC indications and withdrawal periods) as the EU free-text layer.'
+  - key: vetmed-uk-vmd-product-information-database
+    name: "UK Veterinary Medicines Directorate Product Information Database (SPCs, Vm numbers)"
+    category: animal-health
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Veterinary Medicines Directorate (UK)
+    stage: DISCOVERED
+    rights: UNKNOWN
+    sources: [ 'https://www.vmd.defra.gov.uk/productinformationdatabase/' ]
+    scores: { agent_demand: 3, rights_clarity: 2, acquisition_ease: 1, structuring_value: 4, freshness: 4, low_onboarding_cost: 2, poor_existing_access: 3 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.py, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.json ]
+    next_action: 'Not reached 2026-12-12: www.vmd.defra.gov.uk failed TLS verification from this egress (curl: "unable to get local issuer certificate"; Python URLError), so neither the database nor its terms were read. Retry from an egress with the full certificate chain; the GOV.UK VMD organisation page answers 200. If reachable, measure Vm numbers, the EU/2/ numbers it lists for centrally authorised products, and SPC text.'
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -19462,6 +19557,8 @@ datasets:
       - jp-caa-recall-information-site
       - widen-ie-ccpc-product-safety-notices
       - widen-nl-nvwa-safety-warnings
+      - widen-ar-defensa-consumidor-product-alerts
+      - health-canada-consumer-product-recalls
     join_keys:
       - key: exact GTIN-14 with a valid GS1 check digit (NVWA warning text 'Streepjescode'/'EAN-code', RappelConso identification_produits); links warning to product, never merges recall events; restricted-circulation in-store codes go to review
         between: [ widen-nl-nvwa-safety-warnings, fr-rappelconso-v2 ]
@@ -19629,6 +19726,16 @@ datasets:
         reviewed:
           correct: 20
           checked: 20
+      - key: brand token + model token (or two product words) within 400 days, Argentina alert row to CPSC recall
+        between: [widen-ar-defensa-consumidor-product-alerts, cpsc-recalls]
+        measured: "7/44 non-vehicle Argentina alert rows (sheet of 2026-12-12, 549 rows) match a CPSC recall issued since 2016-06-01 (3,344 recalls): 9 pairs, 7/9 correct (Lenovo X1 Carbon, Fitbit Ionic, DeWALT DWS780 miter saws, Shimano Dura-Ace/Ultegra cranksets, Line 6 Relay G10, Rock 'n Play, MixBin cases); the nearest-date pair per row is 7/7. No Argentina row cites a CPSC recall number or URL (0/549)."
+        mode: candidate
+        reviewed: { correct: 7, checked: 9 }
+      - key: brand token + model token (or two product words), Argentina alert row to Health Canada consumer-product notice title
+        between: [widen-ar-defensa-consumidor-product-alerts, health-canada-consumer-product-recalls]
+        measured: "3/44 non-vehicle Argentina alert rows match a Health Canada Consumer product safety notice (5,257 in the 2026-12-12 index; it carries no issue date, so no date window): 3/3 correct (MixBin glitter iPhone case, Lenovo X1 Carbon 5th generation, Fisher-Price Rock 'n Play)."
+        mode: candidate
+        reviewed: { correct: 3, checked: 3 }
     taxonomy:
       - "jurisdiction: US | CA | EU (+ notifying member state) | GB | AU | NZ"
       - "agency: CPSC | HC | EC-SafetyGate | OPSS | ACCC | MBIE"
@@ -26820,3 +26927,62 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-12/bills_measure.json
       - docs/sources/pipeline/evidence/2026-12-12/bills_handcheck.json
     next_action: "Screened 2026-12-12: seven members from six publishers (GPO, Library of Congress, Office of the Federal Register, UK Parliament, The National Archives, California Legislative Counsel), one free text (Federal Register). The US, UK and California parts share no identifier, so each jurisdiction is its own linked group; before RIGHTS_DETERMINED either split the dataset by jurisdiction or keep California out until a state join is measured. Next: an api.data.gov key for Congress.gov, the Open Parliament Licence text, full 119th BILLSTATUS and PLAW archives in R2, and the Canadian pair (LEGISinfo, still parked on rights, with Justice Laws bill numbers)."
+  - key: veterinary-medicines
+    name: "Authorised veterinary medicines (FDA Green Book, EMA and EU Union Product Database, Health Canada DPD, APVMA, linked by application number, DIN and active ingredient)"
+    category: animal-health
+    entity: veterinary_medicinal_product (one authorised product per regulator - NADA/ANADA, EMEA/V/C number, UPD product id, DIN, APVMA product code - with active ingredients, target species, holder, status, indication and withdrawal-period text)
+    stage: SCREENED
+    description: "One record per authorised veterinary medicine and regulator. FDA Animal Drugs @ FDA lists 2,430 applications (1,756 approved; NADA 1,220, ANADA 529, conditional 7) with label indication, dosage and withdrawal text in each preview record (seeded 60: indication 56, withdrawal 30). EMA's medicines register has 402 veterinary rows (311 authorised, each with an EMEA/V/C number and EPAR link, but no indication, species or holder in the file). The EU Union Product Database public site indexes 51,089 product-country entries; 17 sampled pages all carry authorisation number, holder, species, active substance and ATCvet. Health Canada's DPD has 929 marketed veterinary products with DIN and species, and APVMA 3,423 registered veterinary products with constituents. openFDA's 1.38 million adverse-event reports cite the NADA/ANADA in the registration number (814/855 resolve). Cross-regulator links are reviewed candidates on brand word plus identical active-ingredient set: FDA-EMA 96/1,756 (6/6), Health Canada-EMA 172/929 (6/6), FDA-Health Canada 321/1,756 (4/6), EMA-APVMA 74/311 (5/6), FDA-APVMA 294/1,756 (3/6)."
+    sources:
+      - vetmed-fda-animal-drugs-at-fda
+      - veterinary-adverse-events-openfda
+      - medicines-ema-authorised-register
+      - vetmed-eu-union-product-database
+      - dpat-ca-hc-drug-product-database
+      - pesticide-apvma-pubcris
+    join_keys:
+      - key: NADA/ANADA application number (openFDA drug.manufacturer.registration_number ending N or A + 6 digits, to the Animal Drugs @ FDA application)
+        between: [ veterinary-adverse-events-openfda, vetmed-fda-animal-drugs-at-fda ]
+        measured: "814/855 openFDA registration numbers that end in an N/A + 6-digit application number resolve to one of 2,430 Animal Drugs @ FDA applications (1,402,534/1,409,452 drug entries in the top 1,000 registration numbers; meta.last_updated 2026-10-05). Same publisher (FDA), so it enriches rather than corroborates."
+        mode: declared
+      - key: first brand word + identical normalised active-ingredient set (FDA proprietary name to EMA medicine name)
+        between: [ vetmed-fda-animal-drugs-at-fda, medicines-ema-authorised-register ]
+        measured: "96/1,756 approved FDA applications match an authorised EMA veterinary medicine (96 pairs; 102 share the brand word and at least one ingredient). Hand check 6/6 the same medicine (Bravecto, Simparica, Onsior, Cerenia, ProZinc, Tulaven)."
+        mode: candidate
+        reviewed: { correct: 6, checked: 6 }
+      - key: first brand word + identical normalised active-ingredient set (Health Canada DPD brand name to EMA medicine name)
+        between: [ dpat-ca-hc-drug-product-database, medicines-ema-authorised-register ]
+        measured: "172/929 marketed Health Canada veterinary DINs match an authorised EMA veterinary medicine (172 pairs; 183 at brand-family level). Hand check 6/6 (Simparica x2, Bravecto, Metacam, Cortavance, Portela); one EU authorisation covers several DINs, one per strength."
+        mode: candidate
+        reviewed: { correct: 6, checked: 6 }
+      - key: first brand word + identical normalised active-ingredient set (FDA proprietary name to Health Canada DPD brand name)
+        between: [ vetmed-fda-animal-drugs-at-fda, dpat-ca-hc-drug-product-database ]
+        measured: "321/1,756 approved FDA applications match a marketed Health Canada veterinary DIN (721 pairs; 482 at brand-family level; 41 more share only the brand word). Hand check 4/6: EXCEDE 200 vs EXCEDE 100 is a different strength, and a generic dexamethasone pairs two firms."
+        mode: candidate
+        reviewed: { correct: 4, checked: 6 }
+      - key: first brand word + identical normalised active-ingredient set (EMA medicine name to APVMA product name)
+        between: [ medicines-ema-authorised-register, pesticide-apvma-pubcris ]
+        measured: "74/311 authorised EMA veterinary medicines match a registered APVMA veterinary product (210 pairs; 102 at brand-family level). Hand check 5/6: an omeprazole generic pairs two firms."
+        mode: candidate
+        reviewed: { correct: 5, checked: 6 }
+      - key: first brand word + identical normalised active-ingredient set (FDA proprietary name to APVMA product name)
+        between: [ vetmed-fda-animal-drugs-at-fda, pesticide-apvma-pubcris ]
+        measured: "294/1,756 approved FDA applications match a registered APVMA veterinary product (778 pairs; 395 at brand-family level). Hand check 3/6: Cerenia tablets vs injection, Droncit injection vs tablets and Tylovet injection vs soluble powder are the same brand in another form."
+        mode: candidate
+        reviewed: { correct: 3, checked: 6 }
+    taxonomy:
+      - "regulator: FDA-CVM | EMA | EU-NCA (via UPD) | HC-VDD | APVMA"
+      - "authorisation_route: NADA | ANADA | conditional | EU centralised | national/DCP/MRP | DIN | APVMA registration"
+      - "status: approved/authorised | withdrawn | suspended | lapsed | expired | refused"
+      - "target_species: dog | cat | cattle | swine | horse | sheep | goat | poultry | fish | other (verbatim species kept)"
+      - "supply: Rx | OTC | VFD | prescription-only veterinary medicine | other"
+      - "active_ingredient: normalised INN (salt dropped), verbatim string kept; ATCvet where published"
+    agent_questions:
+      - "Which FDA-approved products contain this active ingredient for this species, and what are the meat and milk withdrawal periods? (FDA preview text: withdrawal text in 30 of 60 sampled approved applications)"
+      - "Is this US animal drug also authorised in the EU, Canada or Australia, under which number and holder? (candidate links: 96, 321 and 294 of 1,756 approved FDA applications)"
+      - "Which NADA does this adverse-event report's product refer to, and is that application still approved? (814/855 registration numbers resolve)"
+      - "Which Canadian DINs are marketed for cattle, and which of them have an EU centrally authorised counterpart? (391 cattle DINs; 172 of 929 DINs match EMA)"
+      - "Which EU/EEA authorities authorise this veterinary medicine, and is its authorisation valid? (UPD: 51,089 product-country entries)"
+    scores: { agent_demand: 4, rights_clarity: 4, acquisition_ease: 3, structuring_value: 4, freshness: 4, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.py, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.json, docs/sources/pipeline/evidence/2026-12-12/vetmed_handcheck.json ]
+    next_action: "Archive the FDA application list and approved preview records, the EMA register, the DPD veterinary extract and the APVMA CSVs in R2. Tighten the cross-regulator candidate rule (skip brand words that are ingredient names; require dosage form and strength to agree; compare holders by corporate group) and re-run the hand check. Settle the UPD national-record reuse terms and parse UPD/EPAR product-information PDFs for EU indications and withdrawal periods. Retry the UK VMD database from another egress."
