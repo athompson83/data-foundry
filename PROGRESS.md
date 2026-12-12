@@ -1,6 +1,31 @@
 # Progress
 
-## Current session — 2026-12-06: daily dataset scout (round 40)
+## Current session — 2026-12-12: daily dataset scout (round 41)
+
+- **Step 0.** PR #119 was green and Codex-clean, and `main` had nothing new, so today's round is added to the same PR. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`.
+- **Health.** No regression.
+  - FDA synced 2026-12-12 12:18Z. Newest report is 2026-12-02, equal to openFDA, and the gap is 3/2/1.
+  - CPSC: 10,126 = 10,126, newest 2026-12-10.
+  - Health Canada: newest 2026-12-10 on both sides, 5,258 held = 5,257 listed + 1 no longer listed. Declared cross-agency links: 358.
+- **Capture gap still open.** The 76 Health Canada consumer-category notices filed under other organisations (measured 2026-12-06) need their own reviewed PR, because the fix changes the LIVE sync, intake rule and reconciliation.
+- **Stage advance.** `federal-register-obligations` EVIDENCED → RIGHTS_DETERMINED → PROTOTYPED.
+  - A replayable round over the 2026-11-29 R2 snapshot: 120,069 final rules, 1994 to 2026-10. The SHA-256 and all 395 manifest entries matched, and the GovInfo terms page has not changed.
+  - New package `packages/regulatory-obligation-structuring` with 19 golden tests, and runner `tooling/prototypes/federal-register-obligations.ts`. It has 0 errors over all rules.
+  - Its effective date equals the API's in 99.4% of rules. It finds 1,506 compliance dates and 1,453 delay or stay actions. The hand checks of 30 random and 30 stratified rules were all correct.
+- **Added 7 data types at SCREENED:**
+  - `nuclear-event-reports`: NRC event notifications and reactor lists, EIA nuclear outages, IAEA PRIS, CNSC and ONR. Event unit to EIA generator is a candidate join, 156/163 (14/14). INL LERSearch and the French ASNR notices are RED.
+  - `work-stoppages`: BLS major work stoppages, the Labor Action Tracker, FMCS F-7 notices and press releases, and Quebec MTESS. BLS to the tracker is a candidate, 149/162 (14/14).
+  - `trademark-registrations`: CIPO, IP Australia IPGOD, UK IPO international registrations and the USPTO Official Gazette. The Madrid international registration number is declared, CIPO to IPGOD 30,019/119,032 (10/10). The USPTO ODP and WIPO Madrid Monitor are RED.
+  - `legislative-bills`: GovInfo BILLSTATUS and public laws, Federal Register public law citations, Congress.gov, the UK Parliament Bills API with legislation.gov.uk, and California. Public law number is declared, 30/31 and 152/152. UK Act chapter citation is declared, 47/47.
+  - `veterinary-medicines`: Animal Drugs @ FDA, the EU Union Product Database, the EMA register, the Health Canada DPD, APVMA and openFDA veterinary adverse events. Joins across publishers are reviewed candidates, 24/30 correct.
+  - `landslides`: the NASA GLC (re-screened from PARKED), the USGS US Landslide Inventory, NWS debris flows, Oregon SLIDO and Wikidata. NWS to GLC is a candidate within 10 km, 14/14. The BGS database is RED (paid licence).
+  - `mineral-deposits`: USGS MRDS and USMIN, MSHA mines, Geoscience Australia critical minerals and Wikidata. The Wikidata MRDS deposit ID is declared, 95/95 (10/10). BC MINFILE is RED.
+  - 43 new candidates, 10 of them PARKED and 5 DISCOVERED. 13 existing candidates were reused. 6 phrases were added to the declared-identifier regex.
+- **Widening.** Argentina's consumer product alerts (CC BY 4.0, 549 alerts) were added to `home-product-recalls-global`. They are candidate joins to CPSC (7/9 correct) and Health Canada (3/3). Mexico PROFECO and South Africa NCC are PARKED RED on their terms.
+- **Registry:** 868 candidates, 161 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 8,460 passed, and the regulatory-obligation-structuring tests give 19 passed. See `docs/sources/pipeline/research-2026-12-12.md`.
+
+## Previous session — 2026-12-06: daily dataset scout (round 40)
 
 - **Step 0.** PR #119 was green and Codex-clean at `79eccbe`, and `main` had nothing new, so today's round is added to the same PR. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`.
 - **Health.** No regression.

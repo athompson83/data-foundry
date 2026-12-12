@@ -71,6 +71,7 @@ packages/product-recall-structuring/  CPSC and Health Canada recall structuring:
 packages/equipment-model-structuring/  ENERGY STAR model listings: brand/model keys, patterns, GTINs, trades, markets (equipment_model)
 packages/vehicle-recall-structuring/  Transport Canada VRDB recalls: typed rows grouped by recall, issue/risk/remedy split, verbatim columns
 packages/drug-price-structuring/  CMS NADAC weekly drug prices: NDC 5-4-2, exact decimal prices, units, rate-setting classes, explanation codes
+packages/regulatory-obligation-structuring/  Federal Register final rules: effective, compliance, temporary-end and comment dates; delay/stay actions and the FR citations they amend
 packages/api-keys/           Minting and verifying API credentials. Web Crypto only
 packages/access-auth/        Shared DB bearer-key, tenant and one-vertical authorization
 packages/billing/            Self-service plans, Stripe REST client and webhook signatures (ADR-0014)

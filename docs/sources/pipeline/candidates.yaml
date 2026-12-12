@@ -9321,12 +9321,22 @@ candidates:
     structuring: event-extraction
     format: free-text
     publisher: NASA
-    stage: PARKED
+    stage: SCREENED
     rights: AMBER
-    sources: [ 'https://data.nasa.gov/resource/dd9e-wu2v.json' ]
-    scores: { agent_demand: 3, rights_clarity: 3, acquisition_ease: 1, structuring_value: 3, freshness: 2, low_onboarding_cost: 3, poor_existing_access: 3 }
-    evidence: [ docs/sources/pipeline/research-2026-11-07.md, docs/sources/pipeline/evidence/2026-11-07/probe.out ]
-    next_action: 'Parked 2026-11-07: the data.nasa.gov Socrata resource path guessed for the catalogue is HTTP 404, no replacement endpoint was found, and no second publisher with a declared landslide identifier was identified. Reopen with a working catalogue endpoint and a USGS or national inventory.'
+    sources:
+      - https://data.nasa.gov/docs/legacy/Global_Landslide_Catalog_Export/Global_Landslide_Catalog_Export_rows.csv
+      - https://data.nasa.gov/dataset/global-landslide-catalog-export
+    scores: { agent_demand: 3, rights_clarity: 3, acquisition_ease: 4, structuring_value: 3, freshness: 1, low_onboarding_cost: 3, poor_existing_access: 3 }
+    evidence:
+      - docs/sources/pipeline/research-2026-11-07.md
+      - docs/sources/pipeline/evidence/2026-11-07/probe.out
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.json
+    conditions:
+      - "Descriptions are often copied from the cited news article; publish extracted facts (date, place, type, trigger, size, fatalities) with the source link, not the description text."
+      - "The data.nasa.gov package carries 'License not specified' and says export from the original catalogue requires agreeing to its terms and two citations; cite Kirschbaum et al. 2010 and 2015."
+    next_action: "Parked 2026-11-07 on a wrong Socrata endpoint; re-screened 2026-12-12: the data.nasa.gov legacy CSV (package global-landslide-catalog-export) returns 11,033 events, 31 columns, all dated and located, 1988-11-07 to 2017-09-28 (2,992 US); 10,171 descriptions (4.0 million characters), 10,187 source links, 9,648 fatality counts (31,061 deaths). 55 of 456 NWS debris flows 2008-2017 with a begin point match a GLC event within 10 km and one day (hand check 14/14 within 10 km). Next: reach the COOLR feature services on maps.nccs.nasa.gov (HTTP 502 through the proxy this round) for events after 2017."
 
   - key: ai-incident-reports
     name: "AI incident reports (AI Incident Database)"
@@ -19519,6 +19529,226 @@ candidates:
     scores: { agent_demand: 3, rights_clarity: 2, acquisition_ease: 1, structuring_value: 4, freshness: 4, low_onboarding_cost: 2, poor_existing_access: 3 }
     evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.py, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.json ]
     next_action: 'Not reached 2026-12-12: www.vmd.defra.gov.uk failed TLS verification from this egress (curl: "unable to get local issuer certificate"; Python URLError), so neither the database nor its terms were read. Retry from an egress with the full certificate chain; the GOV.UK VMD organisation page answers 200. If reachable, measure Vm numbers, the EU/2/ numbers it lists for centrally authorised products, and SPC text.'
+  - key: slide-usgs-us-landslide-inventory
+    name: "USGS U.S. Landslide Inventory v3 points (one point per mapped or reported landslide from 37 contributing inventories: USGS_ID, date range, fatalities, confidence, landslide type, contributing inventory and its URL, information source, notes)"
+    category: natural-hazards
+    structuring: normalization
+    format: structured
+    publisher: US Geological Survey
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/US_Landslide_point_v2/FeatureServer/11
+      - https://www.sciencebase.gov/catalog/item/671eef1fd34ed0f827ea9f12
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 5, structuring_value: 4, freshness: 2, low_onboarding_cost: 4, poor_existing_access: 4 }
+    terms:
+      - url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+        quote: "USGS-authored or produced data and information are considered to be in the U.S. Public Domain"
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.json
+    next_action: "Measured 2026-12-12: the layer US_Landslide_v3point (14 fields, 2,000 rows a page, data last edited 2025-02-19) holds 310,774 points from 37 inventories (WV GS 108,230, USGS PR Hurricane Maria (Hughes) 71,431, CA GS 39,351, OR DOGAMI 15,377, USDA-FS Tongass 14,471, NASA 3,963 ...). 130,720 carry a Date_Min (99,159 in 2007-2017, 3,642 since 2018) and 75 a fatality count. 3,634 dated NASA-inventory points are copies of Global Landslide Catalog events (2,943 at the same date and within 0.1 km). Next: download the ScienceBase release, keep USGS_ID plus the contributing inventory as provenance, and use the inventory's own record (e.g. SLIDO, GLC) as the source of truth where USGS compiled it."
+  - key: slide-dogami-slido-historic-points
+    name: "Oregon DOGAMI SLIDO 4.5 historic landslide points (UNIQUE_ID, reference code, slide name, movement type and class, dimensions, volume, contributing factor, damages, losses, repair cost, comments, year, month, day)"
+    category: natural-hazards
+    structuring: normalization
+    format: structured
+    publisher: Oregon Department of Geology and Mineral Industries (DOGAMI)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://services8.arcgis.com/8PAo5HGmvRMlF2eU/arcgis/rest/services/SLIDO_Release_4p5_wMetadata_gdb/FeatureServer/1
+      - https://www.oregon.gov/dogami/slido/Pages/data.aspx
+    scores: { agent_demand: 3, rights_clarity: 2, acquisition_ease: 5, structuring_value: 3, freshness: 2, low_onboarding_cost: 4, poor_existing_access: 3 }
+    conditions:
+      - "The ArcGIS item's licence field carries only a 'for informational purposes' disclaimer and no licence; confirm DOGAMI's reuse terms (Oregon public records) before RIGHTS_DETERMINED."
+      - "COMMENTS and DAMAGES are free text (8,592 and 3,517 filled); screen them for street addresses and named people before publishing."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.json
+    next_action: "Measured 2026-12-12: Historic_Landslide_Points holds 15,386 points (14,918 distinct UNIQUE_ID), 7,232 with a year (1928-2023) and 1,596 with a full date; 4,419 carry a slide name, 8,592 comments and 3,517 damages. Item modified 2024-06-13. 107 of 308 points dated 2008-2017 have a GLC event within 25 km and one day, but only 29 within 1 km, and the hand check found 3/10 the same slide (3/4 within 1 km). USGS's OR DOGAMI inventory (15,377 points) is a compiled copy. Next: read the Deposits polygons (the mapped inventory) and the Index_LS_Studies references; link SLIDO to GLC only within 1 km."
+  - key: slide-wikidata-landslide-items
+    name: "Wikidata landslide items (instance of landslide or a subclass: date, coordinates, country, deaths, Wikipedia articles)"
+    category: natural-hazards
+    structuring: normalization
+    format: structured
+    publisher: Wikimedia Foundation (Wikidata)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+    scores: { agent_demand: 3, rights_clarity: 5, acquisition_ease: 4, structuring_value: 2, freshness: 4, low_onboarding_cost: 4, poor_existing_access: 2 }
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.json
+    next_action: "Measured 2026-12-12: 277 items are an instance of landslide (Q167903) or a subclass; 174 have a date, 179 coordinates, 113 both, 101 a death toll, 14 are in the United States. 15 of the 113 have a GLC event within 50 km and one day (13 within 10 km); hand check 9/10 the same landslide (the Hulu Langat orphanage slide met a different slide the same day). Use as the notable-event layer and a cross-check for death tolls; Wikidata has no GLC or USGS landslide ID property."
+  - key: slide-bgs-national-landslide-database
+    name: "BGS National Landslide Database (Great Britain landslide records)"
+    category: natural-hazards
+    structuring: normalization
+    format: structured
+    publisher: British Geological Survey
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.bgs.ac.uk/datasets/national-landslide-database/
+    scores: { agent_demand: 3, rights_clarity: 2, acquisition_ease: 1, structuring_value: 4, freshness: 3, low_onboarding_cost: 2, poor_existing_access: 3 }
+    terms:
+      - url: https://www.bgs.ac.uk/datasets/national-landslide-database/
+        quote: "Commercial/academic licence required to access the full dataset, price on application."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.json
+    next_action: "Parked 2026-12-12: the full dataset needs a paid commercial or academic licence; only index data is open (OGL) as a WMS layer, and its download is on request. Reopen if BGS publishes the records under OGL."
+  - key: slide-nasa-coolr-viewer
+    name: "NASA COOLR Landslide Viewer feature services (Global Landslide Catalog, Landslide Reporter Catalog and event inventories)"
+    category: natural-hazards
+    structuring: event-extraction
+    format: free-text
+    publisher: NASA Goddard Space Flight Center
+    stage: DISCOVERED
+    rights: UNKNOWN
+    sources:
+      - https://gpm.nasa.gov/applications/landslides/coolr
+      - https://maps.nccs.nasa.gov/server/rest/services
+    scores: { agent_demand: 4, rights_clarity: 3, acquisition_ease: 1, structuring_value: 4, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.json
+    next_action: "Discovered 2026-12-12: the COOLR page names the Global Landslide Catalog, the volunteer Landslide Reporter Catalog and event inventories, viewed through the Landslide Viewer; maps.nccs.nasa.gov (the feature-service host) was unreachable from this egress (proxy HTTP 502). Retry from another network; it would carry GLC events after the 2016 data.nasa.gov snapshot and the Reporter catalog."
+  - key: mindep-usgs-mrds
+    name: "USGS Mineral Resources Data System (MRDS) flattened file: one row per deposit report (dep_id, MRDS and MAS/MILS ids, site name, location, commodities, development status, deposit type and model, ore and gangue minerals, host rocks, ore controls, alteration, structure, production years, references, record grade)"
+    category: earth-science
+    structuring: normalization
+    format: structured
+    publisher: US Geological Survey
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://mrdata.usgs.gov/mrds/mrds-csv.zip
+      - https://mrdata.usgs.gov/mrds/
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 5, structuring_value: 4, freshness: 1, low_onboarding_cost: 4, poor_existing_access: 3 }
+    terms:
+      - url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+        quote: "USGS-authored or produced data and information are considered to be in the U.S. Public Domain"
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
+    next_action: "Measured 2026-12-12: mrds-csv.zip holds 304,632 rows (46 columns, dep_id unique, 304,613 with coordinates) in 167 countries (United States 266,599, Mexico 4,763, Chile 4,081). Status: past producer 128,823, occurrence 67,526, producer 42,879, prospect 35,587. Grades A 808, B 24,359, C 42,503, D 212,115, E 24,847. 192,225 rows carry a MAS/MILS id. The geology fields hold 51.7 million characters of free text (host rock 69,529 rows, deposit type 37,483, orebody form 30,330, ore controls 23,922, structure 23,391). 203 rows cite an MSHA or MESA mine ID in the reference text (141 of 206 citations resolve to the MSHA register). The page says USGS ceased systematic updates in 2011, so treat MRDS as a historical backbone. The 'reporter' field names individual compilers and is not published. Next: load the comprehensive rdbms-tab-all tables (names, commodity, materials, dups) for alias names and the duplicate graph."
+  - key: mindep-usgs-usmin-deposits
+    name: "USGS USMIN Mineral Deposit Database critical-mineral packages (13 commodities: sites, point features, deposit models, geology, history, production, resources, and free-text description summaries with references)"
+    category: earth-science
+    structuring: identifier-extraction
+    format: free-text
+    publisher: US Geological Survey
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://mrdata.usgs.gov/deposit/
+      - https://www.sciencebase.gov/catalog/file/get/5d0baffce4b0e3d31162044c?name=USGS_Lithium_US_CSV.zip
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 4, structuring_value: 5, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
+    terms:
+      - url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+        quote: "USGS-authored or produced data and information are considered to be in the U.S. Public Domain"
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
+    next_action: "Measured 2026-12-12: the 13 ScienceBase CSV packages (cobalt, gallium, germanium, graphite, indium, lithium, niobium, REE, rhenium, tin, tantalum, tellurium, tungsten) give 484 site rows (445 distinct Site_ID, all with coordinates), 901 point features and 622 description rows (336,834 characters, median 491; geology 411, history 48, GeolMinOcc 42, production 41). Hits in the descriptions: a year 177, a grade 106, a company 35, a tonnage 31. 286 of 445 sites match an MRDS site by name within 5 km (same publisher). Headers differ by package ('Site_ID *' vs 'Site_ID'); www.sciencebase.gov answered HTTP 502 to one first request. Next: extract tonnage, grade and resource class from the descriptions and link sites to MRDS dep_id after review."
+  - key: mindep-ga-critical-minerals-sites
+    name: "Geoscience Australia Australian critical minerals operating mines, developing mines, care-and-maintenance mines and mineral deposits (project name, state, coordinates, status, commodities, source)"
+    category: earth-science
+    structuring: normalization
+    format: structured
+    publisher: Geoscience Australia
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 3, structuring_value: 3, freshness: 4, low_onboarding_cost: 4, poor_existing_access: 3 }
+    terms:
+      - url: https://services.ga.gov.au/gis/rest/services/AustralianCriticalMineralsOperatingMinesAndDeposits/MapServer?f=json
+        quote: "This product is released under the Creative Commons Attribution 4.0 International Licence."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
+    next_action: "Measured 2026-12-12: four layers, status as at December 2025: operating mines 47, developing mines 28, care and maintenance 42, mineral deposits 421 (538 sites with coordinates); each row cites the Australian Critical Minerals Map 2025 (doi 10.26186/150802). CC BY 4.0, so credit Geoscience Australia. The MapServer answered intermittent HTTP 500 and 504 errors; the script retries. 59 of 538 sites match an MRDS Australia record by name within 10 km (hand check 10/10). Next: add GA's OZMIN mineral occurrence database (all commodities) if a download service is found."
+  - key: mindep-wikidata-mrds-ids
+    name: "Wikidata items carrying P14486 Mineral Resources Data System deposit ID (mine or deposit items with coordinates, Mindat locality ID and Wikipedia articles)"
+    category: earth-science
+    structuring: normalization
+    format: structured
+    publisher: Wikimedia Foundation (Wikidata)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+    scores: { agent_demand: 2, rights_clarity: 5, acquisition_ease: 4, structuring_value: 3, freshness: 4, low_onboarding_cost: 5, poor_existing_access: 2 }
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
+    next_action: "Measured 2026-12-12: 94 items carry 95 P14486 values (93 with coordinates, 2 with a Mindat locality ID). 95/95 resolve to an MRDS dep_id; the names agree for 94 and 85 are within 1 km (hand check 10/10). The property is young and sparse; use it as the declared bridge from MRDS to Wikipedia and other Wikidata identifiers."
+  - key: mindep-bc-minfile
+    name: "BC MINFILE mineral occurrence database (16,261 occurrences by MINFILE number: names, status, commodities, deposit types, tectonic belt, terrane, coordinates, and capsule-geology prose on each summary page)"
+    category: earth-science
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Government of British Columbia (BC Geological Survey)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.MINFIL_MINERAL_FILE/ows
+      - https://minfile.gov.bc.ca/Summary.aspx?minfilno=082ESE034
+    scores: { agent_demand: 3, rights_clarity: 1, acquisition_ease: 5, structuring_value: 5, freshness: 4, low_onboarding_cost: 4, poor_existing_access: 3 }
+    terms:
+      - url: https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA
+        quote: "It may not be reproduced or redistributed without the prior written permission of the Province of British Columbia."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
+    next_action: "Parked 2026-12-12: the BC Data Catalogue licenses MINFILE as 'Access Only', and the linked copyright page forbids reproduction or redistribution without written permission. Measured anyway: the WFS returns 16,261 occurrences (showing 10,848, prospect 2,634, past producer 2,009, producer 98), and summary pages carry capsule geology (11,314 characters for 082ESE034). 4 MRDS records cite a MINFILE number, and all 4 resolve with the same name (4/4). Reopen only with written permission or an open licence."
+  - key: mindep-ontario-mineral-inventory
+    name: "Ontario Mineral Inventory (OMI) mineral occurrences (KML and GeologyOntario hub)"
+    category: earth-science
+    structuring: normalization
+    format: structured
+    publisher: Ontario Ministry of Mines (GeologyOntario)
+    stage: DISCOVERED
+    rights: UNKNOWN
+    sources:
+      - https://www.geologyontario.mndm.gov.on.ca/mines/data/google/mdi/OMI.kml
+    scores: { agent_demand: 3, rights_clarity: 2, acquisition_ease: 4, structuring_value: 3, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 3 }
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
+    next_action: "Discovered 2026-12-12: data.ontario.ca lists 'Ontario Mineral Inventory' under the licence \"King's Printer for Ontario\" (not the Open Government Licence - Ontario), with KML and web resources. Read the King's Printer terms before fetching the KML."
+  - key: mindep-mindat-localities
+    name: "Mindat.org mineral localities"
+    category: earth-science
+    structuring: normalization
+    format: structured
+    publisher: Hudson Institute of Mineralogy (mindat.org)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.mindat.org/a/terms
+    scores: { agent_demand: 4, rights_clarity: 1, acquisition_ease: 1, structuring_value: 4, freshness: 4, low_onboarding_cost: 2, poor_existing_access: 2 }
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
+    next_action: "Parked 2026-12-12: the terms page answered HTTP 403 to the declared User-Agent, so no terms could be read, and the data API needs a key. Wikidata P6265 Mindat locality ID is on only 2 of the 94 P14486 items. Reopen only with readable terms that allow commercial redistribution."
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -26986,3 +27216,152 @@ datasets:
     scores: { agent_demand: 4, rights_clarity: 4, acquisition_ease: 3, structuring_value: 4, freshness: 4, low_onboarding_cost: 3, poor_existing_access: 4 }
     evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.py, docs/sources/pipeline/evidence/2026-12-12/vetmed_measure.json, docs/sources/pipeline/evidence/2026-12-12/vetmed_handcheck.json ]
     next_action: "Archive the FDA application list and approved preview records, the EMA register, the DPD veterinary extract and the APVMA CSVs in R2. Tighten the cross-regulator candidate rule (skip brand words that are ingredient names; require dosage form and strength to agree; compare holders by corporate group) and re-run the hand check. Settle the UPD national-record reuse terms and parse UPD/EPAR product-information PDFs for EU indications and withdrawal periods. Retry the UK VMD database from another egress."
+  - key: landslides
+    name: "Landslides: NASA's Global Landslide Catalog, the USGS U.S. Landslide Inventory, NWS Storm Events debris-flow narratives, Oregon DOGAMI's SLIDO and Wikidata, linked by event date and position"
+    category: natural-hazards
+    entity: "one landslide event or mapped landslide: date (or date range), point location and its accuracy, type (landslide, mudslide, debris flow, rockfall, complex), trigger, size, fatalities and injuries, contributing inventory, and the source's own description of what happened and what it hit"
+    stage: SCREENED
+    description: "One record per landslide. NASA's Global Landslide Catalog export holds 11,033 dated and located events (1988-2017, 2,992 in the US) with a free-text description for 10,171 (4.0 million characters) and a source link for 10,187. The USGS U.S. Landslide Inventory v3 holds 310,774 points from 37 inventories, 130,720 dated. NWS Storm Events carry 751 Debris Flow rows 2008-2017 (723 with a narrative, 456 with a begin point). SLIDO holds 15,386 Oregon historic landslide points (1,596 with a full date). Wikidata has 277 landslide items. Measured 2026-12-12: 55 of 456 NWS debris flows have a GLC event within 10 km and one day (hand check 14/14 within 10 km; 14/20 at 25 km); 2,945 of 3,634 dated USGS NASA-inventory points are GLC events. The BGS National Landslide Database is licensed and parked."
+    sources:
+      - hazard-landslide-events-glc
+      - slide-usgs-us-landslide-inventory
+      - roofing-ncei-storm-events
+      - slide-dogami-slido-historic-points
+      - slide-wikidata-landslide-items
+    join_keys:
+      - key: "event date (+/-1 day) and NWS debris-flow begin point within 10 km of the GLC event point (candidate, reviewed)"
+        between:
+          - roofing-ncei-storm-events
+          - hazard-landslide-events-glc
+        measured: "69/456 NWS Debris Flow rows 2008-2017 with a begin point have a US GLC event within 25 km and one day (62 the same day, 65 distinct GLC events); 55/456 within 10 km (53 distinct GLC events), 44 within 5 km. Hand check of a seeded 20: 14 the same landslide, and all 6 misses were 10-20 km apart (a different slide in the same storm), so 14/14 within 10 km (evidence/2026-12-12/slide_handcheck.json)."
+        mode: candidate
+        reviewed:
+          correct: 14
+          checked: 20
+      - key: "event date (+/-1 day) and NWS debris-flow begin point within 10 km of a USGS inventory point (candidate, reviewed)"
+        between:
+          - roofing-ncei-storm-events
+          - slide-usgs-us-landslide-inventory
+        measured: "13/456 NWS debris flows have a dated non-NASA USGS point (8,738 read, 2008-2017, excluding the Puerto Rico Maria and East SF Bay inventories) within 25 km and one day, 9 within 10 km: NC GS 10, USGS seismogenic mass movements 2 (Oso, West Salt Creek), Tongass 1. Hand check 7/10; the 3 misses were 12-19 km apart."
+        mode: candidate
+        reviewed:
+          correct: 7
+          checked: 10
+      - key: "USGS point of the NASA inventory at the GLC event date and position (compiled copy, within 2 km)"
+        between:
+          - slide-usgs-us-landslide-inventory
+          - hazard-landslide-events-glc
+        measured: "2,945/3,634 dated USGS NASA-inventory points match a US GLC event within 2 km and one day, 2,943 on the same day within 0.1 km; the USGS Notes field carries the GLC description text. Hand check 5/5. This is USGS compiling GLC, not independent corroboration; it maps USGS_ID to GLC event_id."
+        mode: candidate
+        reviewed:
+          correct: 5
+          checked: 5
+      - key: "Wikidata landslide item date (+/-1 day) and coordinates within 50 km of a GLC event (candidate, reviewed)"
+        between:
+          - slide-wikidata-landslide-items
+          - hazard-landslide-events-glc
+        measured: "15/113 Wikidata items with a date and coordinates match a GLC event (13 within 10 km); 23 of the 113 fall in the GLC years. Hand check 9/10: the 2011 Hulu Langat orphanage slide met a different slide at Taman Ukay Perdana the same day."
+        mode: candidate
+        reviewed:
+          correct: 9
+          checked: 10
+      - key: "SLIDO historic point date (+/-1 day) and position within 1 km of a GLC event (candidate, reviewed)"
+        between:
+          - slide-dogami-slido-historic-points
+          - hazard-landslide-events-glc
+        measured: "107/308 SLIDO points dated 2008-2017 have a GLC event within 25 km and one day, but only 29 within 1 km. Hand check 3/10 overall and 3/4 within 1 km (Portland storms produce many slides a day); SLIDO 'unpub' points often carry no comment to confirm."
+        mode: candidate
+        reviewed:
+          correct: 3
+          checked: 10
+    taxonomy:
+      - "movement type: landslide | mudslide | debris flow | rockfall | rock slide | earth flow | complex | translational slide | riverbank collapse | lateral spread | other (GLC landslide_category, USGS LS_Type and SLIDO MOVE_CLASS mapped)"
+      - "trigger: downpour | rain | continuous rain | tropical cyclone | monsoon | snowmelt | earthquake | construction | mining | unknown (GLC landslide_trigger)"
+      - "size: small | medium | large | very large | catastrophic | unknown (GLC landslide_size)"
+      - "location accuracy: exact | 1 km | 5 km | 10 km | 25 km | 50 km | 100 km | unknown"
+      - "record kind: reported event (GLC, NWS, Wikidata) | mapped inventory feature (USGS, SLIDO)"
+    agent_questions:
+      - "Which landslides were reported near this point or road, and when? (measured: 11,033 GLC events, 310,774 USGS points, 15,386 SLIDO points)"
+      - "Did a debris flow close this highway after this storm, and what did the NWS narrative say? (measured: 751 NWS Debris Flow rows 2008-2017, 723 with a narrative; 335 name a highway or route, 213 a closure)"
+      - "How many people did landslides kill in this country or year? (measured: 9,648 GLC events with a fatality count, 31,061 deaths in total)"
+      - "Which landslides followed wildfires (burn scars)? (measured: 47 NWS debris-flow narratives mention a burn scar or burn area; USGS Post-Fire Debris Flows inventory 334 points)"
+    scores: { agent_demand: 4, rights_clarity: 3, acquisition_ease: 4, structuring_value: 4, freshness: 2, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/slide_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/slide_handcheck.json
+    next_action: "Reopen hazard-landslide-events-glc at SCREENED on the data.nasa.gov legacy CSV (the 2026-11-07 endpoint was wrong). Link NWS debris flows to GLC only within 10 km and one day, and SLIDO to GLC only within 1 km. Freshness is the gap: GLC stops in 2017 and the USGS v3 layer was last edited 2025-02-19. Reach the COOLR feature services for newer GLC and Landslide Reporter events, and add NWS Debris Flow rows 2018-2026. GLC descriptions quote news articles, so publish extracted facts and the source link, not the text."
+  - key: mineral-deposits
+    name: "Mineral deposits and mine sites: USGS MRDS and USMIN, the MSHA mine register, Geoscience Australia's critical-minerals sites and Wikidata, linked by MRDS deposit ID and cited MSHA mine IDs"
+    category: earth-science
+    entity: "one mineral deposit, occurrence or mine site, identified by its MRDS dep_id (and, where cited, its MSHA mine ID or USMIN Site_ID): name and aliases, commodities, deposit type and model, development status, location, host rocks and geology description, production and resource figures, and the producing operation's current MSHA status"
+    stage: SCREENED
+    description: "One record per deposit or mine site. USGS MRDS holds 304,632 deposit reports in 167 countries (266,599 in the US), with 51.7 million characters of free-text geology; it has not been systematically updated since 2011. USMIN adds 445 critical-mineral sites with 622 prose descriptions of geology, history, production and resources. MSHA registers 23,849 metal/nonmetal mines with coordinates and their current status. Geoscience Australia lists 538 critical-mineral mines and deposits (status at December 2025, CC BY 4.0). Measured 2026-12-12: all 95 Wikidata P14486 values resolve to an MRDS dep_id (10/10 hand check); 141 of 206 MSHA/MESA mine IDs written in MRDS references resolve to the MSHA register (15/20); 3,461 MSHA metal/nonmetal mines match an MRDS site by name, state and 5 km (13/20). BC MINFILE (Access Only) is parked as RED."
+    sources:
+      - mindep-usgs-mrds
+      - mindep-usgs-usmin-deposits
+      - mine-msha-mines-register
+      - mindep-ga-critical-minerals-sites
+      - mindep-wikidata-mrds-ids
+    join_keys:
+      - key: "Mineral Resources Data System deposit ID (Wikidata P14486 = MRDS dep_id, exact)"
+        between:
+          - mindep-wikidata-mrds-ids
+          - mindep-usgs-mrds
+        measured: "95/95 P14486 values on 94 Wikidata items resolve to an MRDS dep_id (United States 83, United Kingdom 7); the names agree for 94, and of the 94 with coordinates on both sides 85 are within 1 km and 91 within 10 km. Hand check 10/10 the same deposit; Kelsey Lake diamond mine is 30 km off on one side's coordinates (evidence/2026-12-12/mindep_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 10
+          checked: 10
+      - key: "MSHA mine ID (or its MESA predecessor number) written in an MRDS reference = MSHA Mines register MINE_ID (exact 7 digits; reviewed because the reference text is historical)"
+        between:
+          - mindep-usgs-mrds
+          - mine-msha-mines-register
+        measured: "141/206 citations (203 MRDS rows, 199 distinct ids) resolve to the MSHA register; the state agrees for 139 and the normalised site name for 69; 118 of the resolved mines are now abandoned. Hand check 15/20 the same operation; the 5 unconfirmed carry a later MSHA mine name 2-20 km away, so a cited id links after a state and distance check."
+        mode: candidate
+        reviewed:
+          correct: 15
+          checked: 20
+      - key: "MSHA metal/nonmetal mine name equal or contained in an MRDS site name, same state, within 5 km (candidate)"
+        between:
+          - mine-msha-mines-register
+          - mindep-usgs-mrds
+        measured: "3,461/23,849 MSHA metal/nonmetal mines with coordinates match an MRDS US site (3,122 distinct dep_ids; 1,545 within 1 km); 17,795 have some MRDS site within 5 km. Matched MSHA status: active 1,579, abandoned 1,364, intermittent 408. Hand check 13/20: misses are generic names (Town Pit, Sheridan) or a plant matched to its pit or mine."
+        mode: candidate
+        reviewed:
+          correct: 13
+          checked: 20
+      - key: "Geoscience Australia project name equal or contained in an MRDS Australia site name within 10 km (candidate)"
+        between:
+          - mindep-ga-critical-minerals-sites
+          - mindep-usgs-mrds
+        measured: "59/538 GA critical-mineral sites match one of 1,195 MRDS Australia records (operating mines 17, developing 4, care and maintenance 5, deposits 33). Hand check 10/10 the same deposit (Ernest Henry, Wolfram Camp, Koppio, Mount Windarra ...)."
+        mode: candidate
+        reviewed:
+          correct: 10
+          checked: 10
+      - key: "USMIN Site_Name equal or contained in an MRDS site name within 5 km (same publisher, candidate)"
+        between:
+          - mindep-usgs-usmin-deposits
+          - mindep-usgs-mrds
+        measured: "286/445 USMIN sites match an MRDS US site by name within 5 km; not hand-checked. USMIN does not cite MRDS ids (0 Other_Name mentions)."
+        mode: candidate
+    taxonomy:
+      - "development status: producer | past producer | developing | care and maintenance | prospect | occurrence | plant | unknown (MRDS dev_stat, GA layer and MSHA status mapped)"
+      - "commodity: MRDS commodity names and codes (gold, sand and gravel, crushed stone, copper, iron, uranium ...), with a critical-mineral flag from USMIN and GA"
+      - "deposit model: USGS deposit model number and name (e.g. 33 Be-Li pegmatites) where given"
+      - "site kind: deposit | mine | mine feature (shaft, pit, adit, well) | mining district | plant or mill"
+    agent_questions:
+      - "What mineral deposits of this commodity are near this point, and are they producing? (measured: 304,632 MRDS reports, 42,879 producers, 128,823 past producers)"
+      - "What is the geology of this deposit: host rock, ore controls, alteration, deposit model? (measured: host rock in 69,529 MRDS rows, ore controls 23,922, alteration 15,927, model 16,556)"
+      - "Is the mine on this deposit still active under MSHA, and what is its mine ID? (measured: 3,461 name-and-distance candidates and 141 cited ids)"
+      - "Which Australian critical-mineral mines are operating, developing or on care and maintenance? (measured: 47, 28 and 42 sites)"
+      - "What resources and production are reported for this US critical-mineral site? (measured: 445 USMIN sites, 622 description rows; tonnage in 31 and grade in 106)"
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 4, structuring_value: 4, freshness: 2, low_onboarding_cost: 3, poor_existing_access: 3 }
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/mindep_handcheck.json
+    next_action: "Add '\\bMineral Resources Data System deposit ID\\b' to the declared-identifier list. Load MRDS rdbms-tab-all for aliases and the dups graph, and extract tonnage, grade and resource class from the USMIN descriptions. Link MSHA mines to MRDS only after a state and distance check, and keep plants apart from pits. Freshness is the gap: MRDS stopped in 2011, so current status comes from MSHA (weekly) and GA (annual). Next members: GA OZMIN all-commodity occurrences and the Alaska Resource Data File. BC MINFILE stays parked unless permission is granted."

@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "821fc80369e49f048d8b200a1606344b0032d602864911ef8a2688f66c9a0a95",
+  "registry_sha256": "d841c3523663d020c0025b40e8626a087caa86093abc466bed1018d0f85d7f84",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -1606,6 +1606,28 @@
         "vetmed-eu-union-product-database",
         "dpat-ca-hc-drug-product-database",
         "pesticide-apvma-pubcris"
+      ]
+    },
+    "landslides": {
+      "name": "Landslides: NASA's Global Landslide Catalog, the USGS U.S. Landslide Inventory, NWS Storm Events debris-flow narratives, Oregon DOGAMI's SLIDO and Wikidata, linked by event date and position",
+      "stage": "SCREENED",
+      "sources": [
+        "hazard-landslide-events-glc",
+        "slide-usgs-us-landslide-inventory",
+        "roofing-ncei-storm-events",
+        "slide-dogami-slido-historic-points",
+        "slide-wikidata-landslide-items"
+      ]
+    },
+    "mineral-deposits": {
+      "name": "Mineral deposits and mine sites: USGS MRDS and USMIN, the MSHA mine register, Geoscience Australia's critical-minerals sites and Wikidata, linked by MRDS deposit ID and cited MSHA mine IDs",
+      "stage": "SCREENED",
+      "sources": [
+        "mindep-usgs-mrds",
+        "mindep-usgs-usmin-deposits",
+        "mine-msha-mines-register",
+        "mindep-ga-critical-minerals-sites",
+        "mindep-wikidata-mrds-ids"
       ]
     }
   },
@@ -6507,14 +6529,14 @@
     "hazard-landslide-events-glc": {
       "name": "Landslide events (NASA Global Landslide Catalog)",
       "rights": "AMBER",
-      "stage": "PARKED",
+      "stage": "SCREENED",
       "format": "free-text",
       "publisher": "NASA",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
         "no ADR-0013 rights record in the registry evidence",
-        "stage PARKED is before PROTOTYPED"
+        "stage SCREENED is before PROTOTYPED"
       ]
     },
     "ai-incident-reports": {
@@ -12716,6 +12738,162 @@
       "blocked_because": [
         "rights verdict is UNKNOWN",
         "stage DISCOVERED is before PROTOTYPED"
+      ]
+    },
+    "slide-usgs-us-landslide-inventory": {
+      "name": "USGS U.S. Landslide Inventory v3 points (one point per mapped or reported landslide from 37 contributing inventories: USGS_ID, date range, fatalities, confidence, landslide type, contributing inventory and its URL, information source, notes)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Geological Survey",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "slide-dogami-slido-historic-points": {
+      "name": "Oregon DOGAMI SLIDO 4.5 historic landslide points (UNIQUE_ID, reference code, slide name, movement type and class, dimensions, volume, contributing factor, damages, losses, repair cost, comments, year, month, day)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Oregon Department of Geology and Mineral Industries (DOGAMI)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "slide-wikidata-landslide-items": {
+      "name": "Wikidata landslide items (instance of landslide or a subclass: date, coordinates, country, deaths, Wikipedia articles)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "slide-bgs-national-landslide-database": {
+      "name": "BGS National Landslide Database (Great Britain landslide records)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "British Geological Survey",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "slide-nasa-coolr-viewer": {
+      "name": "NASA COOLR Landslide Viewer feature services (Global Landslide Catalog, Landslide Reporter Catalog and event inventories)",
+      "rights": "UNKNOWN",
+      "stage": "DISCOVERED",
+      "format": "free-text",
+      "publisher": "NASA Goddard Space Flight Center",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage DISCOVERED is before PROTOTYPED"
+      ]
+    },
+    "mindep-usgs-mrds": {
+      "name": "USGS Mineral Resources Data System (MRDS) flattened file: one row per deposit report (dep_id, MRDS and MAS/MILS ids, site name, location, commodities, development status, deposit type and model, ore and gangue minerals, host rocks, ore controls, alteration, structure, production years, references, record grade)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Geological Survey",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mindep-usgs-usmin-deposits": {
+      "name": "USGS USMIN Mineral Deposit Database critical-mineral packages (13 commodities: sites, point features, deposit models, geology, history, production, resources, and free-text description summaries with references)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Geological Survey",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mindep-ga-critical-minerals-sites": {
+      "name": "Geoscience Australia Australian critical minerals operating mines, developing mines, care-and-maintenance mines and mineral deposits (project name, state, coordinates, status, commodities, source)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Geoscience Australia",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mindep-wikidata-mrds-ids": {
+      "name": "Wikidata items carrying P14486 Mineral Resources Data System deposit ID (mine or deposit items with coordinates, Mindat locality ID and Wikipedia articles)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikimedia Foundation (Wikidata)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mindep-bc-minfile": {
+      "name": "BC MINFILE mineral occurrence database (16,261 occurrences by MINFILE number: names, status, commodities, deposit types, tectonic belt, terrane, coordinates, and capsule-geology prose on each summary page)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Government of British Columbia (BC Geological Survey)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "mindep-ontario-mineral-inventory": {
+      "name": "Ontario Mineral Inventory (OMI) mineral occurrences (KML and GeologyOntario hub)",
+      "rights": "UNKNOWN",
+      "stage": "DISCOVERED",
+      "format": "structured",
+      "publisher": "Ontario Ministry of Mines (GeologyOntario)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage DISCOVERED is before PROTOTYPED"
+      ]
+    },
+    "mindep-mindat-localities": {
+      "name": "Mindat.org mineral localities",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Hudson Institute of Mineralogy (mindat.org)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
       ]
     }
   },
