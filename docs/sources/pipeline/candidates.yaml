@@ -19160,6 +19160,270 @@ candidates:
       - "CC BY 4.0 (license_id cc-by on the package): credit the Ministere du Travail and Donnees Quebec on every served record."
       - "Read the XLSX copies: the older CSV files leave commas inside addresses unquoted, which shifts columns."
     next_action: 'Measured 2026-12-12: 5 yearly files (2022, 2023, 2024, 2025, and 2026 to 31 October; package modified 2026-11-19) give 2,954 rows, one per union accreditation affected, with 1,774 distinct accreditation numbers (all two letters plus 8 digits) grouped into 1,099 master-accreditation and start-date events; starts 2021-04-14 to 2026-10-15; greve 2,882, greve et lock-out 54, lock-out 18; public sector 1,704; contract expiry on 2,860; the 2026 file has 171 rows, 128 still open. No other member carries the accreditation number, so it does not link yet. Next: archive monthly in R2 and look for the Tribunal administratif du travail accreditation register to key unions.'
+  - key: tmark-ca-cipo-researcher-datasets
+    name: "CIPO trademarks researcher datasets (CSV/TXT tables: TM_application_main, priority claims with goods and services lines, claims, events; quarterly; OGL-Canada)"
+    category: intellectual-property
+    structuring: identifier-extraction
+    format: structured
+    publisher: Canadian Intellectual Property Office (ISED)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/canadian-intellectual-property-statistics/trademarks-researcher-datasets-applications-and-registrations-csv-and-txt
+      - https://opic-cipo.ca/cipo/client_downloads/TM_CSV_2025_01_28/TM_application_main_2025-01-28.zip
+      - https://open.canada.ca/data/en/dataset/4bf74760-7ae7-4c83-ace8-b84a3b9aea8d
+    scores: { agent_demand: 4, rights_clarity: 4, acquisition_ease: 4, structuring_value: 4, freshness: 2, low_onboarding_cost: 3, poor_existing_access: 4 }
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose."
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: "This licence does not grant you any right to use: Personal Information; third party rights the Information Provider is not authorized to license;"
+    conditions:
+      - "Acknowledge CIPO and link the Open Government Licence - Canada (the open.canada.ca record of the trademark tables is licensed ca-ogl-lgo)."
+      - "Owners are often natural persons: do not load the TM_interested_party names of individuals; publish organisation owners only (OGL-Canada excludes Personal Information)."
+      - "Trademark images are not in the CSV/TXT tables and are not republished; the newest tables (folder TM_CSV_2025_01_28, data extracted 2024-11) lag the register, so carry the extract date on every record."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_handcheck.json
+    next_action: 'Measured 2026-12-12: TM_application_main (96,049,188-byte zip, 1.43 GB CSV, 62 columns) has 2,054,876 applications, 1,208,177 with a registration number, 1,444,371 with a verbal element and 119,032 with a Madrid international registration number; newest filing 2025-01-22. TM_priority_claim has 440,914 rows (US 239,535, EM 31,480, AU 8,069), every row with a goods and services line; in the first 400,000 TM_claim rows the date written in the claim sentence equals the structured claim date 216,762/216,762. The open.canada.ca resource URLs (TM_CSV_2024_08_20) now answer 404; the CIPO page lists the 2024-11-20 and 2025-01-28 folders. Next: find whether a newer quarterly folder or the per-mark XML feed is current, archive the main, priority, claim and classification tables to R2, and drop individual owners.'
+  - key: tmark-au-ipgod-trade-marks
+    name: "IP Australia IPGOD 2022 trade mark tables (applications, Nice classification, word marks, events, links to Madrid IRs and convention priorities, party activity; CC BY 2.5 AU)"
+    category: intellectual-property
+    structuring: normalization
+    format: structured
+    publisher: IP Australia
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://data.gov.au/data/dataset/ipgod2022
+      - https://data.gov.au/data/dataset/49017fd0-e7be-4fc0-88c8-046fc366d980/resource/423ab970-a593-472b-b9a3-4a9e204ad20c/download/trade-mark-application-links.csv
+    scores: { agent_demand: 3, rights_clarity: 4, acquisition_ease: 5, structuring_value: 3, freshness: 1, low_onboarding_cost: 4, poor_existing_access: 3 }
+    terms:
+      - url: https://data.gov.au/data/dataset/ipgod2022
+        quote: "License Creative Commons Attribution 2.5 Australia"
+    conditions:
+      - "Attribute IP Australia under CC BY 2.5 AU on every record and page."
+      - "The party activity table names individual applicants (840 of 4,623 applicant rows in a 3 MB sample): publish organisation owners only and never individuals' names or postcodes."
+      - "IPGOD 2022 is an annual snapshot (newest filing 2022-01-14; the weekly IPGOLD feed is marked decommissioned): label the snapshot date and do not present IPGOD status as current."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_handcheck.json
+    next_action: 'Measured 2026-12-12: trade-mark-application.csv (285,766,239 bytes) has 1,910,924 applications (protected 792,702, lapsed 485,465, ceased 481,694), newest filing 2022-01-14; the description table has 1,182,441 word-mark phrases; the links table has 227,949 madrid_import rows (226,446 distinct international registration numbers) and 239,314 convention priorities (84,015 US, 4,484 CA). No IPGOD newer than 2022 is listed on data.gov.au, and IPGOLD says it is not being updated. Next: ask whether IP Australia publishes a current trade mark extract (or its search API terms allow bulk use), then archive the 2022 tables to R2.'
+  - key: tmark-uk-ipo-ir-open-data
+    name: "UK IPO trade mark open data release (International Registrations designating the UK and domestic applications; tab-separated snapshot, 2018)"
+    category: intellectual-property
+    structuring: normalization
+    format: structured
+    publisher: UK Intellectual Property Office
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.gov.uk/government/publications/ipo-trade-mark-data-release
+      - https://assets.publishing.service.gov.uk/media/5a82a5f4e5274a2e8ab589f5/opendataIR.zip
+    scores: { agent_demand: 2, rights_clarity: 4, acquisition_ease: 5, structuring_value: 3, freshness: 1, low_onboarding_cost: 4, poor_existing_access: 3 }
+    terms:
+      - url: https://www.gov.uk/government/publications/ipo-trade-mark-data-release
+        quote: "All content is available under the Open Government Licence v3.0"
+    conditions:
+      - "Open Government Licence v3.0 attribution to the UK IPO on every record; the page says 'except where otherwise stated', so check the attached data explanation for exclusions before RIGHTS_DETERMINED."
+      - "The Name column holds owner names, including individuals: publish organisation owners only."
+      - "The release is a one-off 2018 snapshot (designations up to 2018-01-25): use it for identifiers and history only, never as current status."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_handcheck.json
+    next_action: 'Measured 2026-12-12: opendataIR.zip (6,155,443 bytes, UTF-16 pipe-delimited) lists 107,961 international registrations designating the UK (Protected 73,862, Dead 31,703), designated 1996-11-21 to 2018-01-25, with mark text and 45 class flags; the WO number carries the IR number. The UK IPO case search (trademarks.ipo.gov.uk) answers 403. Next: find a current UK IPO bulk trade mark feed and read its licence; the 2018 file only backs historical IR links.'
+  - key: tmark-us-uspto-official-gazette
+    name: "USPTO Trademark Official Gazette (weekly PDF: marks published for opposition, registrations issued, cancellations and renewals, with serial and registration numbers, owners, classes, goods and services, foreign priority and international registration numbers)"
+    category: intellectual-property
+    structuring: identifier-extraction
+    format: free-text
+    publisher: United States Patent and Trademark Office
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.uspto.gov/learning-and-resources/official-gazette/trademark-official-gazette-tmog
+      - https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 3, structuring_value: 5, freshness: 5, low_onboarding_cost: 3, poor_existing_access: 4 }
+    terms:
+      - url: https://www.uspto.gov/terms-use-uspto-websites
+        quote: "Pursuant to federal law, most government-produced materials appearing on this website are not subject to copyright restrictions within the United States and are therefore in the public domain."
+      - url: https://www.uspto.gov/terms-use-uspto-websites
+        quote: "Public domain information may be freely distributed and copied, but it is requested that in any subsequent use the United States Patent and Trademark Office (USPTO) be given appropriate acknowledgement"
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_handcheck.json
+    next_action: 'Measured 2026-12-12: the TMOG page lists 52 weekly issues (2025-12-16 to 2026-12-08); the 2026-12-08 PDF is 370,675,420 bytes, text pages first and mark images after about 95 MB. Twenty 2.5 MB byte ranges (one every 5 MB) gave 13,163 gazette entries: published for opposition 5,406, registrations issued 4,886 (registration number 4,886/4,886), Section 8 cancellations 2,123, renewals 728; serial number, filing date, classes, owner and legal entity 13,163/13,163, mark literal 12,553 (the rest are design marks), goods and services text 13,099 (median 206 characters). 572 are Madrid section 66(a) serials, 203 carry an international registration number, 515 cite a foreign application or registration (Canada 321). 3,048/13,163 owners are INDIVIDUAL: owner names and addresses of individuals are not published. Next: parse a full issue with a ToUnicode-aware PDF reader instead of byte-range sampling, and backfill all 52 listed issues.'
+  - key: tmark-us-uspto-odp-case-files
+    name: "USPTO Open Data Portal trademark bulk data (Trademark Case Files Dataset, daily application XML) and the TSDR status API"
+    category: intellectual-property
+    structuring: normalization
+    format: structured
+    publisher: United States Patent and Trademark Office
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.uspto.gov/ip-policy/economic-research/research-datasets/trademark-case-files-dataset
+      - https://data.uspto.gov/ui/datasets/products/files/TRCFECO2/2023/case_file.csv.zip
+      - https://tsdrapi.uspto.gov/ts/cd/casestatus/sn97000000/info.xml
+    scores: { agent_demand: 5, rights_clarity: 4, acquisition_ease: 1, structuring_value: 3, freshness: 4, low_onboarding_cost: 2, poor_existing_access: 2 }
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.json
+    next_action: 'Parked 2026-12-12 (access-gated, not a terms problem: the data is a US government work): every data.uspto.gov file link, including the Trademark Case Files Dataset case_file.csv.zip, returns the 12,258-byte Open Data Portal page that loads an AWS WAF challenge script; api.uspto.gov and tsdrapi.uspto.gov answer 401 without a key, tsdr.uspto.gov 503, and bulkdata.uspto.gov no longer connects. Reopen when an ODP API key is provisioned for the scout; the gazette member covers the weekly flow meanwhile.'
+  - key: tmark-wipo-madrid-monitor
+    name: "WIPO Madrid Monitor (international registrations under the Madrid System)"
+    category: intellectual-property
+    structuring: normalization
+    format: structured
+    publisher: World Intellectual Property Organization
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www3.wipo.int/madrid/monitor/en/
+    scores: { agent_demand: 4, rights_clarity: 1, acquisition_ease: 1, structuring_value: 3, freshness: 5, low_onboarding_cost: 1, poor_existing_access: 2 }
+    terms:
+      - url: https://www3.wipo.int/madrid/monitor/en/
+        quote: "The complete Madrid backfile is available for a fee, but we cannot at this time provide free access to the full collection."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.json
+    next_action: 'Parked 2026-12-12 as RED: the Madrid Monitor help says the full backfile is sold for a fee and "our terms of use specifically disallow direct automatic querying", and there is no public API. The international registration number is still used as a declared identifier, read from the national offices that record it (CIPO, IP Australia, UK IPO, USPTO gazette). Reopen only under a WIPO data licence.'
+  - key: tmark-eu-euipo-open-data
+    name: "EUIPO EU trade mark open data (eSearch and bulk downloads)"
+    category: intellectual-property
+    structuring: normalization
+    format: structured
+    publisher: European Union Intellectual Property Office
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.euipo.europa.eu/
+    scores: { agent_demand: 4, rights_clarity: 2, acquisition_ease: 1, structuring_value: 3, freshness: 4, low_onboarding_cost: 2, poor_existing_access: 3 }
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.json
+    next_action: 'Parked 2026-12-12: www.euipo.europa.eu answers 403 to this egress (eSearch and the developer portal did not connect), so neither the data nor its terms could be read. The USPTO gazette cites EU trade marks as foreign registrations (149 + 79 entries in the sample), so the EU trade mark number is a ready join key once EUIPO data is reachable.'
+  - key: bills-us-govinfo-public-laws
+    name: "GovInfo public laws, 119th Congress (USLM XML per law and congress zip: public law number, Statutes at Large citation, approval date, legislative history naming the enacted bill, enacted text)"
+    category: civic
+    structuring: normalization
+    format: structured
+    publisher: US Government Publishing Office
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip
+      - https://www.govinfo.gov/bulkdata/json/PLAW/119/public
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 5, structuring_value: 3, freshness: 4, low_onboarding_cost: 4, poor_existing_access: 2 }
+    terms:
+      - url: https://www.govinfo.gov/about/policies
+        quote: "Copyright protection under this title is not available for any work of the United States Government"
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/bills_handcheck.json
+    next_action: 'Measured 2026-12-12: PLAW-119-public.zip (3,446,282 bytes) holds 152 public laws (119-1 to 119-153, approved 2025-01-29 to 2026-12-02); all 152 carry a Statutes at Large citation and a legislative history naming the enacted bill, and the dc:rights element states the file is not subject to copyright (17 U.S.C. 105). Congress.gov already lists 162 laws, so PLAW lags enactment by about ten laws. Next: archive PLAW for the 113th to 119th Congresses and the private laws, and use it as the law-to-bill crosswalk for BILLSTATUS.'
+  - key: bills-us-federal-register-public-law-citations
+    name: "Federal Register documents citing 119th-Congress public laws (API abstracts and full-text search excerpts: implementing rules and notices that name the law they carry out)"
+    category: civic
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Office of the Federal Register (National Archives)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.federalregister.gov/api/v1/documents.json
+      - https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 4, structuring_value: 4, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 4 }
+    terms:
+      - url: https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register
+        quote: "programmatic access to these sites is limited to access to our extensive developer APIs"
+      - url: https://www.govinfo.gov/about/policies
+        quote: "Copyright protection under this title is not available for any work of the United States Government"
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/bills_handcheck.json
+    next_action: 'Measured 2026-12-12: the API full-text search counts 299 documents for "Public Law 119" and 225 for "Pub. L. 119"; the first three pages of each gave 472 distinct documents (Notice 243, Proposed Rule 124, Rule 102). In their abstracts plus search excerpts (median 1,058 characters) 465 documents cite a 119th-Congress public law: 480 citations of 31 distinct laws (119-21 cited 236 times). The raw-text and HTML full-text URLs answer this egress with a Request Access page, so only /api/v1 is used. Next: page through all results, add the agency and CFR parts each document amends, and reject citations dated before the cited Congress (one 2008 rule misprints Pub. L. 110-275 as 119-275).'
+  - key: bills-us-congress-gov-api
+    name: "Congress.gov API (Library of Congress): bills, actions, sponsors, CRS summaries and the public law list per Congress"
+    category: civic
+    structuring: event-extraction
+    format: structured
+    publisher: Library of Congress (Congress.gov)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://api.congress.gov/v3/law/119
+      - https://raw.githubusercontent.com/LibraryOfCongress/api.congress.gov/main/README.md
+    scores: { agent_demand: 5, rights_clarity: 4, acquisition_ease: 3, structuring_value: 3, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 2 }
+    terms:
+      - url: https://raw.githubusercontent.com/LibraryOfCongress/api.congress.gov/main/README.md
+        quote: "Congress.gov maintains data exchanges with both chambers of Congress."
+      - url: https://raw.githubusercontent.com/LibraryOfCongress/api.congress.gov/main/README.md
+        quote: "The rate limit is set to 5,000 requests per hour."
+    conditions:
+      - "An api.data.gov key is required (free sign-up by email; 5,000 requests per hour). The shared DEMO_KEY answered the recorded run but answered HTTP 429 on 2026-10-31 and in an earlier run of the same script today, so a production sync needs the scout's own key."
+      - "Bills, actions and CRS summaries are US government works; no licence statement was found for the API itself (the congress.gov legal notices page answers 403), so attribute Congress.gov and keep the rights record to 17 U.S.C. 105."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/bills_handcheck.json
+    next_action: 'Measured 2026-12-12 with the shared DEMO_KEY: /v3/law/119 returned 164 bills that became law, 162 public laws, newest update 2026-12-12; all 152 GovInfo PLAW laws are among them with the same bill number (152/152), and 10 newer laws are on Congress.gov only. Next: register an api.data.gov key for the scout and pull bill detail (actions, CRS summaries, cosponsors) for the 119th Congress.'
+  - key: bills-uk-parliament-bills-api
+    name: "UK Parliament Bills API (public and private bills, stages and sittings, sponsors, long titles, publications including the Act of Parliament link to legislation.gov.uk)"
+    category: civic
+    structuring: event-extraction
+    format: structured
+    publisher: UK Parliament
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://bills-api.parliament.uk/api/v1/Bills
+      - https://bills-api.parliament.uk/swagger/v1/swagger.json
+    scores: { agent_demand: 4, rights_clarity: 3, acquisition_ease: 5, structuring_value: 3, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 3 }
+    conditions:
+      - "No licence text could be read: parliament.uk (including the Open Parliament Licence page) answers 403 to this egress and the API's OpenAPI document names no licence. Rights rest on free public access (ADR-0018): attribute UK Parliament, respect rate limits, and quote the Open Parliament Licence before RIGHTS_DETERMINED."
+      - "Sponsors are Members acting in a public role; do not load member photos, and keep petitioner and agent details of private bills out."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/bills_handcheck.json
+    next_action: 'Measured 2026-12-12: the API (no key) lists 4,095 bills, 701 at Royal Assent (697 flagged isAct), sessions 18 to 40, newest update 2026-12-11. A seeded 60 Royal Assent bills: long title 60, sponsor 56, an Act of Parliament publication linking legislation.gov.uk 47 (ukpga 44, ukla 3). The Bills API answered 403 to this egress on 2026-10-03 and answers now. Next: pull every bill with stages and publications, and read the Open Parliament Licence from a reachable copy.'
+  - key: bills-ca-california-pubinfo
+    name: "California Legislature pubinfo bulk downloads (session zips and daily deltas: bills, versions with full text, histories, votes, authors, committee agendas)"
+    category: civic
+    structuring: event-extraction
+    format: structured
+    publisher: California Legislative Counsel (leginfo.legislature.ca.gov)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://downloads.leginfo.legislature.ca.gov/
+      - https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Fri.zip
+    scores: { agent_demand: 3, rights_clarity: 2, acquisition_ease: 5, structuring_value: 3, freshness: 5, low_onboarding_cost: 3, poor_existing_access: 3 }
+    conditions:
+      - "Free public download with no login; no terms could be read (leginfo.legislature.ca.gov answers 403 to this egress), so rights rest on free public access (ADR-0018): attribute the California Legislature and read the pubinfo readme and site terms before RIGHTS_DETERMINED."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.json
+    next_action: 'Measured 2026-12-12: the directory lists 38 files: session zips from pubinfo_1989 to pubinfo_2027 (2025-26 is 1.2 GB) and daily zips rebuilt every night. The Friday daily zip (167 members) has 140 BILL_TBL rows, all session 2027-28 (AB 82, SB 40), and 147 bill-version text files (median 3,219 characters). California bills carry no federal identifier, so they join only within the state. Next: load the 2025-26 session zip, then add a second state with open bulk data and measure the chaptered-statute citation as a join.'
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -26458,3 +26722,101 @@ datasets:
     scores: { agent_demand: 4, rights_clarity: 4, acquisition_ease: 4, structuring_value: 4, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 4 }
     evidence: [ docs/sources/pipeline/research-2026-12-12.md, docs/sources/pipeline/evidence/2026-12-12/stop_measure.py, docs/sources/pipeline/evidence/2026-12-12/stop_measure.json, docs/sources/pipeline/evidence/2026-12-12/stop_handcheck.json ]
     next_action: "Archive the BLS files, the tracker JSON, all 87 F-7 files, the release PDFs and the Quebec XLSX files in R2; ask the tracker for a licence; publish a reviewed BLS-to-tracker link table (149 pairs) and parse BLS Notes and release text into dated worker-count and settlement steps; find a federal Canadian event list (ESDC publishes aggregates only) and an NLRB route that cites case numbers for a declared link."
+  - key: trademark-registrations
+    name: "Trademark registrations and applications across national offices (Canada, Australia, UK, US), linked by Madrid international registration and cited priority applications"
+    category: intellectual-property
+    entity: "trademark: one applied-for or registered mark at one office (application or serial number, registration number, mark text, organisation owner, Nice classes, goods and services text, status, dates, and the Madrid international registration number where it is a designation)"
+    stage: SCREENED
+    description: "One record per national trademark filing. CIPO's researcher tables (2,054,876 applications, 119,032 with a Madrid international registration number, extracted 2024-11), IP Australia's IPGOD 2022 (1,910,924 applications, 226,446 distinct international registration numbers), the UK IPO 2018 release (107,961 UK designations of international registrations) and the weekly USPTO Trademark Official Gazette (13,163 entries parsed from byte-range samples of the 2026-12-08 issue, goods and services as free text) are linked only by identifiers the offices themselves record: the Madrid international registration number links the national designations of one international registration, and a cited priority or foreign-basis application number links a filing to the earlier filing it claims. Mark text similarity never links. Every fact carries its office and extract date; owners who are individuals are excluded."
+    sources: [ tmark-ca-cipo-researcher-datasets, tmark-au-ipgod-trade-marks, tmark-uk-ipo-ir-open-data, tmark-us-uspto-official-gazette ]
+    join_keys:
+      - key: "Madrid international registration number (CIPO TM_application_main IR column = IPGOD madrid_import linked application number)"
+        between: [ tmark-ca-cipo-researcher-datasets, tmark-au-ipgod-trade-marks ]
+        measured: "30019/119032 CIPO international registration numbers are designations recorded in IPGOD (30,019 of IPGOD's 226,446; the IPGOD 2022 snapshot ends at IR 1639232 and CIPO at 1834241); of 30,158 pairs, 18,021 carry word marks on both sides and 17,989 of those are equal after normalisation (26 differ, 6 contain); hand check 10/10 the same international registration"
+        mode: declared
+        reviewed: { correct: 10, checked: 10 }
+      - key: "Madrid international registration number (UK IPO IR file WO number = CIPO TM_application_main IR column)"
+        between: [ tmark-uk-ipo-ir-open-data, tmark-ca-cipo-researcher-datasets ]
+        measured: "766/107961 UK designations (to 2018-01) are also Canadian designations (Canada joined Madrid in 2019, so only later designations of older IRs can match); 418 of the 419 pairs with marks on both sides are equal; 28,968/107,961 UK designations are also in IPGOD; hand check 8/8"
+        mode: declared
+        reviewed: { correct: 8, checked: 8 }
+      - key: "cited priority application number (USPTO gazette Foreign Application Number with country Canada = CIPO application number)"
+        between: [ tmark-us-uspto-official-gazette, tmark-ca-cipo-researcher-datasets ]
+        measured: "99/131 Canadian foreign applications cited in the sampled gazette entries resolve in the 2024-11 CIPO extract (the rest were filed after it); foreign filing date equal 97/99; cited registration number equal 25/25 where CIPO already records one; 2 resolved pairs are a different mark of the same owner (a foreign-basis relationship, never a merge); hand check 12/12"
+        mode: declared
+        reviewed: { correct: 12, checked: 12 }
+      - key: "cited priority application number (CIPO TM_priority_claim country AU = IPGOD application number; IPGOD convention_priority country ca = CIPO application number)"
+        between: [ tmark-ca-cipo-researcher-datasets, tmark-au-ipgod-trade-marks ]
+        measured: "6073/7584 distinct Australian priority numbers cited by CIPO resolve in IPGOD with the Australian filing date equal to the claimed priority date for 6,037; in the other direction 3,815/4,465 IPGOD Canadian priority rows resolve in CIPO, priority date equal to the CIPO filing date for 3,619; hand check 8/8 and 8/8"
+        mode: declared
+        reviewed: { correct: 16, checked: 16 }
+      - key: "Madrid international registration number (USPTO gazette International Registration Number = CIPO and IPGOD designations)"
+        between: [ tmark-us-uspto-official-gazette, tmark-ca-cipo-researcher-datasets ]
+        measured: "49/199 international registration numbers in the sampled gazette entries are Canadian designations in the 2024-11 extract (30 are in IPGOD 2022); marks equal for 37 of 49, the other 12 have no verbal element on one side; hand check 7/7 verifiable, 3 design marks unverified"
+        mode: declared
+        reviewed: { correct: 7, checked: 7 }
+    taxonomy:
+      - "office: CIPO (CA), IP Australia (AU), UK IPO (GB), USPTO (US)"
+      - "filing route: national application, Madrid designation (international registration number), convention priority claim"
+      - "status: pending, published for opposition, registered, renewed, cancelled (section 8), lapsed, expired"
+      - "Nice class 1-45 (CIPO classification, IPGOD nice, UK class flags, gazette international classes)"
+      - "owner type: organisation (published) or individual (excluded)"
+    agent_questions:
+      - "Which other offices protect international registration 1557780, and with what status and filing date in each? (30,019 Canada-Australia links measured)"
+      - "Which Canadian application does this US filing claim priority from, and was it registered? (99/131 cited Canadian applications resolved)"
+      - "Which Australian marks claimed Canadian priority, and do the dates agree? (3,815 resolved, 3,619 date-equal)"
+      - "What goods and services and Nice classes does a mark published for opposition this week cover? (13,099 of 13,163 sampled gazette entries carry goods and services text)"
+      - "Which registrations were cancelled under section 8 or renewed in the latest gazette? (2,123 cancellations and 728 renewals in the sample)"
+    scores: { agent_demand: 4, rights_clarity: 4, acquisition_ease: 3, structuring_value: 4, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/tmark_handcheck.json
+    next_action: "Screened 2026-12-12 with four members from four publishers (CIPO, IP Australia, UK IPO, USPTO), one free text (the gazette). Only the gazette is current (weekly); CIPO lags by about a year and IPGOD and the UK release are 2022 and 2018 snapshots, so the next step is a current bulk source per office: an ODP API key for USPTO (case files, daily XML), CIPO's per-mark XML feed or a newer quarterly folder, and IP Australia's current extract. Then parse a full gazette issue, archive every member to R2, and keep individual owners out."
+  - key: legislative-bills
+    name: "Legislative bills: one bill in one legislature and session (US Congress, UK Parliament, California), with status, sponsor, summaries and the enacted-law citation"
+    category: civic
+    entity: "bill: one bill or joint resolution in one legislature and session (bill number, title and long title, sponsor, stages and actions, summary text, and the enacted law it became: US public law number and Statutes at Large page, UK Act chapter)"
+    stage: SCREENED
+    description: "One record per bill. US: GovInfo BILLSTATUS (20,648 files for the 119th Congress; every one of 56 sampled enacted bills carries a CRS summary, median 1,636 characters), GovInfo public laws (152 laws, each naming its bill), Congress.gov (162 laws, 152/152 same bill as GovInfo) and Federal Register documents whose free text cites the law they implement (480 citations of 31 laws in 472 documents). UK: the Parliament Bills API (4,095 bills, 701 at Royal Assent) links each Act to legislation.gov.uk (47/47 sampled links resolve). California pubinfo adds a state legislature with nightly bulk files. Links are declared identifiers only: the public law number and the UK Act chapter. Bill titles never link. Every fact carries its source."
+    sources: [ legislation-us-govinfo-billstatus, bills-us-govinfo-public-laws, bills-us-congress-gov-api, bills-us-federal-register-public-law-citations, bills-uk-parliament-bills-api, legislation-uk-gov-acts, bills-ca-california-pubinfo ]
+    join_keys:
+      - key: "cited public law number (Federal Register abstract and search excerpts 'Public Law 119-n' or 'Pub. L. 119-n' = BILLSTATUS laws item, through the GovInfo PLAW bill)"
+        between: [ bills-us-federal-register-public-law-citations, legislation-us-govinfo-billstatus ]
+        measured: "30/31 distinct cited 119th-Congress laws resolve to a BILLSTATUS record that names the same public law (479/480 citations); the miss is a 2008 rule that misprints Pub. L. 110-275 as 119-275; hand check 10/10"
+        mode: declared
+        reviewed: { correct: 10, checked: 10 }
+      - key: "public law number (Congress.gov /law/119 list = GovInfo PLAW citableAs, compared on the enacted bill)"
+        between: [ bills-us-congress-gov-api, bills-us-govinfo-public-laws ]
+        measured: "152/152 GovInfo public laws are on Congress.gov with the same bill number (Congress.gov lists 162; the 10 newest are not yet in PLAW); hand check 8/8"
+        mode: declared
+        reviewed: { correct: 8, checked: 8 }
+      - key: "public law number (PLAW legislative history bill = BILLSTATUS laws item; same publisher)"
+        between: [ bills-us-govinfo-public-laws, legislation-us-govinfo-billstatus ]
+        measured: "56/56 sampled enacted bills' BILLSTATUS records name the public law that PLAW assigns to them (same publisher, GPO; not an independent link)"
+        mode: declared
+      - key: "UK Act chapter citation (Bills API Act of Parliament publication link ukpga or ukla year and chapter = legislation.gov.uk Act)"
+        between: [ bills-uk-parliament-bills-api, legislation-uk-gov-acts ]
+        measured: "47/47 Act links of 60 seeded Royal Assent bills resolve in the legislation.gov.uk year listings; short titles agree 46/47 once the year the API omits on older Acts is ignored, long titles agree exactly 30/47 (Acts amended in passage); hand check 10/10"
+        mode: declared
+        reviewed: { correct: 10, checked: 10 }
+    taxonomy:
+      - "legislature: US Congress (House, Senate), UK Parliament (Commons, Lords), California Legislature (Assembly, Senate)"
+      - "measure type: bill, joint resolution, concurrent and simple resolution; public or private (UK hybrid and private bills)"
+      - "stage: introduced, committee, report, passed one chamber, passed both, Royal Assent or enacted, withdrawn or defeated"
+      - "enacted law: US public law number and Statutes at Large page; UK Act chapter (ukpga, ukla)"
+      - "policy area (BILLSTATUS policy area, e.g. Armed Forces and National Security)"
+    agent_questions:
+      - "Which bill became Public Law 119-21, who sponsored it and what does the CRS summary say? (152 laws, each with its bill)"
+      - "Which federal rules and notices implement a given public law? (480 citations of 31 laws in 472 Federal Register documents)"
+      - "Which laws enacted this month are not yet published on GovInfo? (10 of 162 Congress.gov laws)"
+      - "Which UK bill became the Employment Rights Act 2025 (c. 36), and what were its stages and sponsors? (47/47 sampled Act links resolve)"
+      - "Which California bills were introduced for the 2027-28 session this week? (140 bills in one daily delta)"
+    scores: { agent_demand: 5, rights_clarity: 4, acquisition_ease: 4, structuring_value: 4, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 2 }
+    evidence:
+      - docs/sources/pipeline/research-2026-12-12.md
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.py
+      - docs/sources/pipeline/evidence/2026-12-12/bills_measure.json
+      - docs/sources/pipeline/evidence/2026-12-12/bills_handcheck.json
+    next_action: "Screened 2026-12-12: seven members from six publishers (GPO, Library of Congress, Office of the Federal Register, UK Parliament, The National Archives, California Legislative Counsel), one free text (Federal Register). The US, UK and California parts share no identifier, so each jurisdiction is its own linked group; before RIGHTS_DETERMINED either split the dataset by jurisdiction or keep California out until a state join is measured. Next: an api.data.gov key for Congress.gov, the Open Parliament Licence text, full 119th BILLSTATUS and PLAW archives in R2, and the Canadian pair (LEGISinfo, still parked on rights, with Justice Laws bill numbers)."
