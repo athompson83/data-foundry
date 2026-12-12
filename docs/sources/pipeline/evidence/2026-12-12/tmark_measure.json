@@ -1,0 +1,1865 @@
+{
+ "cipo": {
+  "application_main": {
+   "columns": 62,
+   "filing_years_since_2015": {
+    "2015": 53382,
+    "2016": 55656,
+    "2017": 59906,
+    "2018": 64232,
+    "2019": 70943,
+    "2020": 72691,
+    "2021": 84657,
+    "2022": 73077,
+    "2023": 71384,
+    "2024": 64747,
+    "2025": 2288
+   },
+   "newest_filing_date": "2025-01-22",
+   "rows": 2054876,
+   "wipo_status_code_top": [
+    [
+     "7",
+     775629
+    ],
+    [
+     "11",
+     522480
+    ],
+    [
+     "12",
+     450323
+    ],
+    [
+     "2",
+     197749
+    ],
+    [
+     "9",
+     60150
+    ],
+    [
+     "5",
+     23579
+    ],
+    [
+     "14",
+     14080
+    ],
+    [
+     "4",
+     5644
+    ]
+   ],
+   "with_international_registration_number": 119032,
+   "with_registration_number": 1208177,
+   "with_verbal_element": 1444371
+  },
+  "claim_text_first_400k_rows": {
+   "kind_top": [
+    [
+     "Used in CANADA",
+     123144
+    ],
+    [
+     "Declaration of Use filed",
+     73964
+    ],
+    [
+     "other",
+     53971
+    ],
+    [
+     "Registered in",
+     50118
+    ],
+    [
+     "Used in",
+     47870
+    ],
+    [
+     "Proposed Use in CANADA",
+     24343
+    ],
+    [
+     "Date of first use in CANADA J",
+     5808
+    ],
+    [
+     "Date of first use in CANADA ",
+     5353
+    ]
+   ],
+   "rows": 400000,
+   "rows_with_full_date_in_text": 216762,
+   "text_date_equals_structured_claim_date": "216762/216762"
+  },
+  "folders_listed_on_page": [
+   "2024_11_20",
+   "2025_01_28"
+  ],
+  "old_open_canada_2024_08_20_main_zip": {
+   "status": 404
+  },
+  "page_says_data_extracted_on": null,
+  "priority_claim": {
+   "country_top": [
+    [
+     "US",
+     239535
+    ],
+    [
+     "XX",
+     49753
+    ],
+    [
+     "EM",
+     31480
+    ],
+    [
+     "FR",
+     18245
+    ],
+    [
+     "GB",
+     15652
+    ],
+    [
+     "DE",
+     15374
+    ],
+    [
+     "CH",
+     9263
+    ],
+    [
+     "AU",
+     8069
+    ],
+    [
+     "JP",
+     7882
+    ],
+    [
+     "IT",
+     5957
+    ]
+   ],
+   "distinct_au_priority_numbers": 7584,
+   "rows": 440914,
+   "rows_with_goods_services_text": 440914
+  }
+ },
+ "data_type": "trademark-registrations",
+ "fetched": {
+  "au_tm_application.csv": {
+   "bytes": 285766239,
+   "sha256": "ea97b01d334a8d7025395dd522128a6abf4c7325a0b73a684ba1279acb86e891",
+   "url": "https://data.gov.au/data/dataset/49017fd0-e7be-4fc0-88c8-046fc366d980/resource/71f3c2ba-c390-44bb-8713-1fe4c42dd238/download/trade-mark-application.csv"
+  },
+  "au_tm_description.csv": {
+   "bytes": 249236662,
+   "sha256": "fbeec0e44f58e6dea16c43c952d62c62521934041d8a5a15b188af642ef4dcbb",
+   "url": "https://data.gov.au/data/dataset/49017fd0-e7be-4fc0-88c8-046fc366d980/resource/474471f2-8325-491f-af82-feb3ed91acec/download/trade-mark-application-description.csv"
+  },
+  "au_tm_links.csv": {
+   "bytes": 84644274,
+   "sha256": "75ca71a2b8a63f11b7e2f1c764030a20184d92b7c33e74a6ea07fe12cbdc6d4f",
+   "url": "https://data.gov.au/data/dataset/49017fd0-e7be-4fc0-88c8-046fc366d980/resource/423ab970-a593-472b-b9a3-4a9e204ad20c/download/trade-mark-application-links.csv"
+  },
+  "au_tm_party_first3mb.csv": {
+   "bytes": 3000000,
+   "range": [
+    0,
+    2999999
+   ],
+   "sha256": "de9de6058e2feff254feb7c115eb6897482a27b82ec4fab4addb7d13b36af7ad",
+   "url": "https://data.gov.au/data/dataset/49017fd0-e7be-4fc0-88c8-046fc366d980/resource/9197f81e-8c43-4146-a6b4-e0d380f9dc1d/download/trade-mark-party-activity.csv"
+  },
+  "ca_application_main.zip": {
+   "bytes": 96049188,
+   "sha256": "c0d78c84003d280eb3755a68c560df9e38f84fd08470a9cf6e5ad6e267f64e8c",
+   "url": "https://opic-cipo.ca/cipo/client_downloads/TM_CSV_2025_01_28/TM_application_main_2025-01-28.zip"
+  },
+  "ca_claim.zip": {
+   "bytes": 32630568,
+   "sha256": "86d14b506fc84511268207f1bfc2a1341c84711d189b6dd0cf8736045d830eb8",
+   "url": "https://opic-cipo.ca/cipo/client_downloads/TM_CSV_2025_01_28/TM_claim_2025-01-28.zip"
+  },
+  "ca_priority_claim.zip": {
+   "bytes": 49476871,
+   "sha256": "f131b9fa717ad415fe716ad87bcfdfa99e3ff08e3f427cf1e7aa8923fe1b2241",
+   "url": "https://opic-cipo.ca/cipo/client_downloads/TM_CSV_2025_01_28/TM_priority_claim_2025-01-28.zip"
+  },
+  "ipgod2022_package.json": {
+   "bytes": 35348,
+   "sha256": "242c1fc6d745b55e36f76fcef0d9b01b714afb01e8bd0cce96b71271895a2260",
+   "url": "https://data.gov.au/data/api/3/action/package_show?id=ipgod2022"
+  },
+  "ipgod_search.json": {
+   "bytes": 458053,
+   "sha256": "f9b43eb0f0840e42bac786ebaed7466549ad0ee96b80dce8e6ae19265db0aaa8",
+   "url": "https://data.gov.au/data/api/3/action/package_search?q=ipgod&rows=20"
+  },
+  "terms_cipo_page.html": {
+   "bytes": 52267,
+   "sha256": "7c3b72e90ef171ebff2438f9ebc5e1c83eb9a3df7f14327282019ba3ae51cf38",
+   "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/canadian-intellectual-property-statistics/trademarks-researcher-datasets-applications-and-registrations-csv-and-txt"
+  },
+  "terms_ipgod2022.html": {
+   "bytes": 618800,
+   "sha256": "7175e655c7d3f345e007e9677b63666742c0df69504a6e31af0c76b79678b838",
+   "url": "https://data.gov.au/data/dataset/ipgod2022"
+  },
+  "terms_madrid_monitor.html": {
+   "bytes": 89844,
+   "sha256": "f22ee5614d7f8daf8830092e97d4adf2edc9f8fe1c847f24df238624bf499663",
+   "url": "https://www3.wipo.int/madrid/monitor/en/"
+  },
+  "terms_ogl_canada.html": {
+   "bytes": 23088,
+   "sha256": "0d5f257fc1cde895166cfdd07a7c6decbddb7d5bcb3f262b2dedd106888a088d",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "terms_ukipo.html": {
+   "bytes": 74159,
+   "sha256": "f22e1069e1a77c9550f4b4cdf7367c5f4b4d0c4d11d93559a199b5a7454c58e8",
+   "url": "https://www.gov.uk/government/publications/ipo-trade-mark-data-release"
+  },
+  "terms_uspto.html": {
+   "bytes": 144328,
+   "sha256": "d05959cc4f027568ac06df8caa8f8571aa487d7701efa37b99b4ea428b4685ab",
+   "url": "https://www.uspto.gov/terms-use-uspto-websites"
+  },
+  "tmog_20261208_0.bin": {
+   "bytes": 2500000,
+   "range": [
+    0,
+    2499999
+   ],
+   "sha256": "96c429ed24265a88b9a36c25968d9440f6ccc0102c0a2d732a1ab8fa0dd6c0c7",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_10000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    10000000,
+    12499999
+   ],
+   "sha256": "4192669c5c8e87a5811ed8ba3b43753b15c9992b423b28b4c8767d15ae2d5cfb",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_15000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    15000000,
+    17499999
+   ],
+   "sha256": "abe13890b334a292f4a6730a6179bcda1b03fd97b20b3f9e5094262018357c40",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_20000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    20000000,
+    22499999
+   ],
+   "sha256": "cf2ac4ca77d9551413a7d1bdd3822b5cadc0d9041c42e0070a56af608f0729b0",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_25000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    25000000,
+    27499999
+   ],
+   "sha256": "96744bdd62c3011a363890930d7439f835ca8975d4a4865379d93c177e06cf5f",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_30000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    30000000,
+    32499999
+   ],
+   "sha256": "77baef9e600cf1ee869241e77cc85bc91b3dfc307c8f9ddb8abfac5c83d3b6bd",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_35000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    35000000,
+    37499999
+   ],
+   "sha256": "a2840a729ad71a1fa56f9f50de09ded0a5c3342dd5e8467b195f1eedfc604386",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_40000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    40000000,
+    42499999
+   ],
+   "sha256": "94977bc2cab7886ad97d95dc5e818ce7d22480d41de74f0019e387bad2190753",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_45000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    45000000,
+    47499999
+   ],
+   "sha256": "6506cdc3b93999687905642f7f54f9c0f4c1d12469f65d166bdfd20e4f66c0be",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_5000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    5000000,
+    7499999
+   ],
+   "sha256": "4054d33d5f420566f1499b21b9f52c8348440e9d01248a42370803678903c77d",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_50000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    50000000,
+    52499999
+   ],
+   "sha256": "8b0ed726d1737a2602b7a9df0d0a386aa791d6ae050895bd89d94e992633bbc9",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_55000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    55000000,
+    57499999
+   ],
+   "sha256": "bbda1cfbefd85d8152eca26be5e02abdefc11bea1677a8cff6b6fa3e0dc03baf",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_60000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    60000000,
+    62499999
+   ],
+   "sha256": "7972060d5d667b9977f62fbb5e7c14bb43e7b7e0ee6266cb6258267260b22c14",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_65000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    65000000,
+    67499999
+   ],
+   "sha256": "ca8c1c6c783a657cb97d7bbe9bdc54d89906f079fb01934df2047065a45bfdc3",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_70000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    70000000,
+    72499999
+   ],
+   "sha256": "7b562682261aa066e0bcf989e1440a53f443896cf437785b76d5069783f793f6",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_75000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    75000000,
+    77499999
+   ],
+   "sha256": "c3a07da44b777392c4e7fe76fab1d4d1536a21278b1cdea824cd2de4a3affde0",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_80000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    80000000,
+    82499999
+   ],
+   "sha256": "968873969e07213651b1da624b82233f42824c1e870f6d0c407933cfa2ae90f6",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_85000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    85000000,
+    87499999
+   ],
+   "sha256": "b3b693bc842ed04046517d3ee74bff21e41d75b608f5ec11475782fd60fb3229",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_90000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    90000000,
+    92499999
+   ],
+   "sha256": "6e9d679f3044f51428124a01c760a36610991948907b9323a6c6f8d189df8b0e",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_20261208_95000000.bin": {
+   "bytes": 2500000,
+   "range": [
+    95000000,
+    97499999
+   ],
+   "sha256": "1a0c3f95202ab9ff8b17744e43ac5086d907cef341316936ec3a7844f118ae8d",
+   "url": "https://www.uspto.gov/web/trademarks/tmog/20261208_OG.pdf"
+  },
+  "tmog_index.html": {
+   "bytes": 149980,
+   "sha256": "c57393ef0de39f20ba4c44c35e8202cb81902049b75bce710ceaf052b7ace264",
+   "url": "https://www.uspto.gov/learning-and-resources/official-gazette/trademark-official-gazette-tmog"
+  },
+  "uk_ir.zip": {
+   "bytes": 6155443,
+   "sha256": "2a93bb45f0c40c69813628b6f2ab3a6a443f6d0504d8edf009c51027f28f8c85",
+   "url": "https://assets.publishing.service.gov.uk/media/5a82a5f4e5274a2e8ab589f5/opendataIR.zip"
+  },
+  "uspto_odp_casefile.html": {
+   "bytes": 12258,
+   "sha256": "8649fdef989bbc2a8d3fca05c5707a436ab995344622cbf7c9227660c9b41f46",
+   "url": "https://data.uspto.gov/ui/datasets/products/files/TRCFECO2/2023/case_file.csv.zip"
+  }
+ },
+ "gated_endpoints": {
+  "euipo_home_status": 403,
+  "tsdr_statusview_status": 503,
+  "ukipo_tm_case_search_status": 403,
+  "uspto_case_files_dataset_csv_zip": {
+   "aws_waf_challenge_script": true,
+   "bytes": 12258,
+   "error": null,
+   "is_html_app_shell": true
+  },
+  "uspto_odp_api_status": 401,
+  "uspto_tsdr_api_status": 401
+ },
+ "handcheck_sample": {
+  "madrid_irn_cipo_to_ipgod": [
+   {
+    "au_application": "2133560",
+    "au_filed": "2020-09-18",
+    "au_mark": "PROTARA",
+    "au_status": "protected",
+    "cipo_application": "2062058",
+    "cipo_filing": "2020-09-18",
+    "cipo_mark": "PROTARA",
+    "irn": "1558529",
+    "mark_compare": "equal"
+   },
+   {
+    "au_application": "2147274",
+    "au_filed": "2020-11-13",
+    "au_mark": "DUSTMASTER",
+    "au_status": "published",
+    "cipo_application": "2075923",
+    "cipo_filing": "2020-11-13",
+    "cipo_mark": "DUSTMASTER",
+    "irn": "1568764",
+    "mark_compare": "equal"
+   },
+   {
+    "au_application": "2140294",
+    "au_filed": "2020-10-26",
+    "au_mark": "BATEK",
+    "au_status": "protected",
+    "cipo_application": "2068120",
+    "cipo_filing": "2020-10-26",
+    "cipo_mark": "BATEK",
+    "irn": "1562733",
+    "mark_compare": "equal"
+   },
+   {
+    "au_application": "2055237",
+    "au_filed": "2019-06-20",
+    "au_mark": "TABPOS",
+    "au_status": "protected",
+    "cipo_application": "1999279",
+    "cipo_filing": "2019-06-20",
+    "cipo_mark": "TABPOS",
+    "irn": "1501106",
+    "mark_compare": "equal"
+   },
+   {
+    "au_application": "2077780",
+    "au_filed": "2020-01-27",
+    "au_mark": "SeaMe",
+    "au_status": "protected",
+    "cipo_application": "2019531",
+    "cipo_filing": "2020-01-27",
+    "cipo_mark": "SeaMe",
+    "irn": "1521490",
+    "mark_compare": "equal"
+   },
+   {
+    "au_application": "2225422",
+    "au_filed": "2021-06-21",
+    "au_mark": "FSG",
+    "au_status": "accepted",
+    "cipo_application": "2144892",
+    "cipo_filing": "2021-06-21",
+    "cipo_mark": "FSG",
+    "irn": "1623641",
+    "mark_compare": "equal"
+   },
+   {
+    "au_application": "920788",
+    "au_filed": "2002-02-22",
+    "au_mark": "Commander",
+    "au_status": "protected",
+    "cipo_application": "2274279",
+    "cipo_filing": "2023-04-26",
+    "cipo_mark": "Commander",
+    "irn": "778244",
+    "mark_compare": "equal"
+   },
+   {
+    "au_application": "2001154",
+    "au_filed": "2019-02-04",
+    "au_mark": "DELICA BEADS",
+    "au_status": "protected",
+    "cipo_application": "2005232",
+    "cipo_filing": "2019-11-20",
+    "cipo_mark": "DELICA BEADS",
+    "irn": "1187527",
+    "mark_compare": "equal"
+   },
+   {
+    "au_application": "2045958",
+    "au_filed": "2019-08-22",
+    "au_mark": "COVLUMA",
+    "au_status": "cancelled",
+    "cipo_application": "1991981",
+    "cipo_filing": "2019-08-22",
+    "cipo_mark": "COVLUMA",
+    "irn": "1493712",
+    "mark_compare": "equal"
+   },
+   {
+    "au_application": "2066913",
+    "au_filed": "2019-11-05",
+    "au_mark": "CA MARIAN",
+    "au_status": "protected",
+    "cipo_application": "2010088",
+    "cipo_filing": "2019-11-05",
+    "cipo_mark": "CA' MARIAN",
+    "irn": "1512148",
+    "mark_compare": "equal"
+   }
+  ],
+  "madrid_irn_tmog_to_cipo": [
+   {
+    "cipo_application": "1999483",
+    "cipo_mark": "100% THAT BITCH",
+    "irn": "1501758",
+    "mark_compare": "equal",
+    "serial": "88466264",
+    "tmog_mark": "100% THAT BITCH"
+   },
+   {
+    "cipo_application": "1999569",
+    "cipo_mark": "THERAGUN LIV",
+    "irn": "1502086",
+    "mark_compare": "equal",
+    "serial": "88422901",
+    "tmog_mark": "THERAGUN LIV"
+   },
+   {
+    "cipo_application": "2002226",
+    "cipo_mark": "",
+    "irn": "1504752",
+    "mark_compare": "empty",
+    "serial": "88636223",
+    "tmog_mark": "+DESIGN"
+   },
+   {
+    "cipo_application": "2025509",
+    "cipo_mark": "THOROUGHBRED",
+    "irn": "1527413",
+    "mark_compare": "equal",
+    "serial": "88636169",
+    "tmog_mark": "THOROUGHBRED"
+   },
+   {
+    "cipo_application": "2025263",
+    "cipo_mark": "",
+    "irn": "1528299",
+    "mark_compare": "empty",
+    "serial": "88664939",
+    "tmog_mark": ""
+   },
+   {
+    "cipo_application": "2026765",
+    "cipo_mark": "LACUNA",
+    "irn": "1528751",
+    "mark_compare": "equal",
+    "serial": "88627547",
+    "tmog_mark": "LACUNA"
+   },
+   {
+    "cipo_application": "2026551",
+    "cipo_mark": "",
+    "irn": "1529502",
+    "mark_compare": "empty",
+    "serial": "88664941",
+    "tmog_mark": "UNITED"
+   },
+   {
+    "cipo_application": "2077458",
+    "cipo_mark": "COUTURE BOUTIQUE",
+    "irn": "1570614",
+    "mark_compare": "equal",
+    "serial": "88625067",
+    "tmog_mark": "COUTURE BOUTIQUE"
+   },
+   {
+    "cipo_application": "2128281",
+    "cipo_mark": "VEGAN FASHION WEEK",
+    "irn": "1608300",
+    "mark_compare": "equal",
+    "serial": "88975656",
+    "tmog_mark": "VEGAN FASHION WEEK"
+   },
+   {
+    "cipo_application": "2130983",
+    "cipo_mark": "WHY STUFF SUCKS",
+    "irn": "1610675",
+    "mark_compare": "equal",
+    "serial": "88869418",
+    "tmog_mark": "WHY STUFF SUCKS"
+   },
+   {
+    "cipo_application": "2146330",
+    "cipo_mark": "",
+    "irn": "1625296",
+    "mark_compare": "empty",
+    "serial": "90441021",
+    "tmog_mark": ""
+   },
+   {
+    "cipo_application": "2146329",
+    "cipo_mark": "",
+    "irn": "1625298",
+    "mark_compare": "empty",
+    "serial": "90441045",
+    "tmog_mark": ""
+   },
+   {
+    "cipo_application": "2147937",
+    "cipo_mark": "I'LL DRINK TO THAT !!",
+    "irn": "1626982",
+    "mark_compare": "empty",
+    "serial": "86900410",
+    "tmog_mark": ""
+   },
+   {
+    "cipo_application": "2159874",
+    "cipo_mark": "",
+    "irn": "1638848",
+    "mark_compare": "empty",
+    "serial": "97081007",
+    "tmog_mark": "POWER OVER AHP GLOBAL PERSPECTIVES ON LIVING WITH ACUTE HEPATIC PORPHYRIA"
+   },
+   {
+    "cipo_application": "2163828",
+    "cipo_mark": "GOOD SAM RV RENTALS",
+    "irn": "1642206",
+    "mark_compare": "equal",
+    "serial": "90690883",
+    "tmog_mark": "GOOD SAM RV RENTALS"
+   },
+   {
+    "cipo_application": "2217211",
+    "cipo_mark": "ELECTRIC POKER",
+    "irn": "1690695",
+    "mark_compare": "equal",
+    "serial": "97310824",
+    "tmog_mark": "ELECTRIC POKER"
+   },
+   {
+    "cipo_application": "2219893",
+    "cipo_mark": "",
+    "irn": "1693086",
+    "mark_compare": "empty",
+    "serial": "97587753",
+    "tmog_mark": ""
+   },
+   {
+    "cipo_application": "2225485",
+    "cipo_mark": "WIXOM RANCH NATURAL CHEWS",
+    "irn": "1698133",
+    "mark_compare": "equal",
+    "serial": "97981715",
+    "tmog_mark": "WIXOM RANCH NATURAL CHEWS"
+   },
+   {
+    "cipo_application": "2233314",
+    "cipo_mark": "PIGMENT-FLEX TECHNOLOGY",
+    "irn": "1707400",
+    "mark_compare": "equal",
+    "serial": "97706922",
+    "tmog_mark": "PIGMENT-FLEX TECHNOLOGY"
+   },
+   {
+    "cipo_application": "2234436",
+    "cipo_mark": "Mielle",
+    "irn": "1707887",
+    "mark_compare": "equal",
+    "serial": "87276014",
+    "tmog_mark": "MIELLE"
+   },
+   {
+    "cipo_application": "2248904",
+    "cipo_mark": "GENETIX",
+    "irn": "1721522",
+    "mark_compare": "equal",
+    "serial": "97552036",
+    "tmog_mark": "GENETIX"
+   },
+   {
+    "cipo_application": "2250308",
+    "cipo_mark": "",
+    "irn": "1723593",
+    "mark_compare": "empty",
+    "serial": "97572981",
+    "tmog_mark": "EE"
+   },
+   {
+    "cipo_application": "2253063",
+    "cipo_mark": "",
+    "irn": "1725557",
+    "mark_compare": "empty",
+    "serial": "97589625",
+    "tmog_mark": "INDY"
+   },
+   {
+    "cipo_application": "2255639",
+    "cipo_mark": "KHALIFA KUSH",
+    "irn": "1728006",
+    "mark_compare": "equal",
+    "serial": "97446381",
+    "tmog_mark": "KHALIFA KUSH"
+   },
+   {
+    "cipo_application": "2275865",
+    "cipo_mark": "",
+    "irn": "1746009",
+    "mark_compare": "empty",
+    "serial": "88976924",
+    "tmog_mark": ""
+   },
+   {
+    "cipo_application": "2287987",
+    "cipo_mark": "ELEMENT HT5+",
+    "irn": "1756236",
+    "mark_compare": "equal",
+    "serial": "98125284",
+    "tmog_mark": "ELEMENT HT5+"
+   },
+   {
+    "cipo_application": "2296108",
+    "cipo_mark": "GO24/7",
+    "irn": "1763510",
+    "mark_compare": "equal",
+    "serial": "98179891",
+    "tmog_mark": "GOĞ24/7"
+   },
+   {
+    "cipo_application": "2297416",
+    "cipo_mark": "SENSIBLEAI",
+    "irn": "1765079",
+    "mark_compare": "equal",
+    "serial": "97896593",
+    "tmog_mark": "SENSIBLEAI"
+   },
+   {
+    "cipo_application": "2299041",
+    "cipo_mark": "EH2",
+    "irn": "1766875",
+    "mark_compare": "equal",
+    "serial": "97930580",
+    "tmog_mark": "EH2"
+   },
+   {
+    "cipo_application": "2308005",
+    "cipo_mark": "EH2",
+    "irn": "1773512",
+    "mark_compare": "equal",
+    "serial": "97930575",
+    "tmog_mark": "EH2"
+   },
+   {
+    "cipo_application": "2316972",
+    "cipo_mark": "EYE SPEED THINSE",
+    "irn": "1780690",
+    "mark_compare": "equal",
+    "serial": "98117067",
+    "tmog_mark": "EYE SPEED THINSE"
+   },
+   {
+    "cipo_application": "2318345",
+    "cipo_mark": "BURROW BUNNY",
+    "irn": "1782860",
+    "mark_compare": "equal",
+    "serial": "98113626",
+    "tmog_mark": "BURROW BUNNY"
+   },
+   {
+    "cipo_application": "2319393",
+    "cipo_mark": "VUORI",
+    "irn": "1783745",
+    "mark_compare": "equal",
+    "serial": "98107505",
+    "tmog_mark": "VUORI"
+   },
+   {
+    "cipo_application": "2319572",
+    "cipo_mark": "EYE SPEED THINAX",
+    "irn": "1783928",
+    "mark_compare": "equal",
+    "serial": "98117070",
+    "tmog_mark": "EYE SPEED THINAX"
+   },
+   {
+    "cipo_application": "2332510",
+    "cipo_mark": "UNTOLD",
+    "irn": "1794242",
+    "mark_compare": "equal",
+    "serial": "98427704",
+    "tmog_mark": "UNTOLD"
+   },
+   {
+    "cipo_application": "2336233",
+    "cipo_mark": "JASON WU",
+    "irn": "1798120",
+    "mark_compare": "equal",
+    "serial": "98254312",
+    "tmog_mark": "JASON WU"
+   },
+   {
+    "cipo_application": "2351795",
+    "cipo_mark": "UNITED FOOTBALL LEAGUE",
+    "irn": "1811919",
+    "mark_compare": "equal",
+    "serial": "98217137",
+    "tmog_mark": "UNITED FOOTBALL LEAGUE"
+   },
+   {
+    "cipo_application": "2351796",
+    "cipo_mark": "UFL",
+    "irn": "1811920",
+    "mark_compare": "equal",
+    "serial": "98217454",
+    "tmog_mark": "UFL"
+   },
+   {
+    "cipo_application": "2353790",
+    "cipo_mark": "RIGHT MARKET / RIGHT ASSET / RIGHT OPERATOR",
+    "irn": "1812668",
+    "mark_compare": "equal",
+    "serial": "98508944",
+    "tmog_mark": "RIGHT MARKET / RIGHT ASSET / RIGHT OPERATOR"
+   },
+   {
+    "cipo_application": "2353320",
+    "cipo_mark": "REMIX THERAPEUTICS",
+    "irn": "1813258",
+    "mark_compare": "equal",
+    "serial": "98195969",
+    "tmog_mark": "REMIX THERAPEUTICS"
+   },
+   {
+    "cipo_application": "2354640",
+    "cipo_mark": "$UICIDEBOY$",
+    "irn": "1814193",
+    "mark_compare": "equal",
+    "serial": "98365973",
+    "tmog_mark": "$UICIDEBOY$"
+   },
+   {
+    "cipo_application": "2354984",
+    "cipo_mark": "MICRO MERCENARIES",
+    "irn": "1814650",
+    "mark_compare": "equal",
+    "serial": "98660994",
+    "tmog_mark": "MICRO MERCENARIES"
+   },
+   {
+    "cipo_application": "2359078",
+    "cipo_mark": "UFL",
+    "irn": "1819242",
+    "mark_compare": "equal",
+    "serial": "98217438",
+    "tmog_mark": "UFL"
+   },
+   {
+    "cipo_application": "2362277",
+    "cipo_mark": "KALCULATOR",
+    "irn": "1822369",
+    "mark_compare": "equal",
+    "serial": "98614909",
+    "tmog_mark": "KALCULATOR"
+   },
+   {
+    "cipo_application": "2368214",
+    "cipo_mark": "DT-PR",
+    "irn": "1828170",
+    "mark_compare": "equal",
+    "serial": "98556509",
+    "tmog_mark": "DT-PR"
+   },
+   {
+    "cipo_application": "2369458",
+    "cipo_mark": "SNOWFLAKE AI DATA CLOUD",
+    "irn": "1829059",
+    "mark_compare": "equal",
+    "serial": "98577544",
+    "tmog_mark": "SNOWFLAKE AI DATA CLOUD"
+   },
+   {
+    "cipo_application": "2371169",
+    "cipo_mark": "HYPERBOOT",
+    "irn": "1829865",
+    "mark_compare": "equal",
+    "serial": "98576709",
+    "tmog_mark": "HYPERBOOT"
+   },
+   {
+    "cipo_application": "2373477",
+    "cipo_mark": "RAIDE RESEARCH",
+    "irn": "1833509",
+    "mark_compare": "equal",
+    "serial": "98597649",
+    "tmog_mark": "RAIDE RESEARCH"
+   },
+   {
+    "cipo_application": "2374580",
+    "cipo_mark": "",
+    "irn": "1834031",
+    "mark_compare": "empty",
+    "serial": "98586084",
+    "tmog_mark": "G"
+   }
+  ],
+  "madrid_irn_ukipo_to_cipo": [
+   {
+    "cipo_application": "2335409",
+    "cipo_filing": "2024-06-10",
+    "cipo_mark": "AMARASATE",
+    "irn": "1353896",
+    "mark_compare": "equal",
+    "uk_designated": "2017-07-06",
+    "uk_mark": "AMARASATE"
+   },
+   {
+    "cipo_application": "2290627",
+    "cipo_filing": "2023-10-16",
+    "cipo_mark": "JET",
+    "irn": "889040",
+    "mark_compare": "equal",
+    "uk_designated": "2006-08-03",
+    "uk_mark": "JET"
+   },
+   {
+    "cipo_application": "2209946",
+    "cipo_filing": "2022-08-04",
+    "cipo_mark": "OSTENIL",
+    "irn": "670622",
+    "mark_compare": "equal",
+    "uk_designated": "1998-03-31",
+    "uk_mark": "OSTENIL"
+   },
+   {
+    "cipo_application": "2124015",
+    "cipo_filing": "2021-07-14",
+    "cipo_mark": "SPECIAL GROUP",
+    "irn": "1241868",
+    "mark_compare": "equal",
+    "uk_designated": "2016-11-03",
+    "uk_mark": "SPECIAL GROUP"
+   },
+   {
+    "cipo_application": "2040133",
+    "cipo_filing": "2020-06-22",
+    "cipo_mark": "SEACTIV",
+    "irn": "888588",
+    "mark_compare": "equal",
+    "uk_designated": "2006-07-27",
+    "uk_mark": "SEACTIV"
+   },
+   {
+    "cipo_application": "2116632",
+    "cipo_filing": "2021-06-02",
+    "cipo_mark": "PEGASYS",
+    "irn": "691183",
+    "mark_compare": "equal",
+    "uk_designated": "1998-05-26",
+    "uk_mark": "PEGASYS"
+   },
+   {
+    "cipo_application": "2179172",
+    "cipo_filing": "2022-01-19",
+    "cipo_mark": "PERLA ROSSA",
+    "irn": "1358145",
+    "mark_compare": "equal",
+    "uk_designated": "2017-08-03",
+    "uk_mark": "PERLA ROSSA"
+   },
+   {
+    "cipo_application": "2232186",
+    "cipo_filing": "2022-12-16",
+    "cipo_mark": "AMPED",
+    "irn": "1302783",
+    "mark_compare": "equal",
+    "uk_designated": "2016-07-14",
+    "uk_mark": "AMPED"
+   }
+  ],
+  "priority_application_cipo_to_ipgod": [
+   {
+    "au_application": "2160023",
+    "au_filed": "2021-03-03",
+    "au_mark": "STELLAR WAYS",
+    "cipo_application": "2141739",
+    "cipo_mark": "STELLAR WAYS",
+    "cipo_priority_date": "2021-03-03",
+    "date_equal": true,
+    "found": true
+   },
+   {
+    "au_application": "2107451",
+    "au_filed": "2020-07-29",
+    "au_mark": "Flomatika",
+    "cipo_application": "2050735",
+    "cipo_mark": "Flomatika",
+    "cipo_priority_date": "2020-07-29",
+    "date_equal": true,
+    "found": true
+   },
+   {
+    "au_application": "2217268",
+    "au_filed": "2021-10-12",
+    "au_mark": "CROWDTANK",
+    "cipo_application": "2189298",
+    "cipo_mark": "CROWDTANK",
+    "cipo_priority_date": "2021-10-12",
+    "date_equal": true,
+    "found": true
+   },
+   {
+    "au_application": "2222357",
+    "au_filed": "2021-10-22",
+    "au_mark": "CLEANPRINT",
+    "cipo_application": "2214829",
+    "cipo_mark": "CLEANPRINT",
+    "cipo_priority_date": "2021-10-22",
+    "date_equal": true,
+    "found": true
+   },
+   {
+    "au_application": "2154241",
+    "au_filed": "2021-02-08",
+    "au_mark": "LORNA MURRAY",
+    "cipo_application": "2131159",
+    "cipo_mark": "LORNA MURRAY",
+    "cipo_priority_date": "2021-02-08",
+    "date_equal": true,
+    "found": true
+   },
+   {
+    "au_application": "1300328",
+    "au_filed": "2009-05-21",
+    "au_mark": "SMIGGLE",
+    "cipo_application": "1439127",
+    "cipo_mark": "SMIGGLE",
+    "cipo_priority_date": "2009-05-21",
+    "date_equal": true,
+    "found": true
+   },
+   {
+    "au_application": "927441",
+    "au_filed": "2002-09-17",
+    "au_mark": "BOTANICS OF AUSTRALIA",
+    "cipo_application": "1164059",
+    "cipo_mark": "BOTANICS OF AUSTRALIA",
+    "cipo_priority_date": "2002-09-17",
+    "date_equal": true,
+    "found": true
+   },
+   {
+    "au_application": "1715957",
+    "au_filed": "2015-08-20",
+    "au_mark": null,
+    "cipo_application": "1764359",
+    "cipo_mark": "",
+    "cipo_priority_date": "2015-08-20",
+    "date_equal": true,
+    "found": true
+   }
+  ],
+  "priority_application_ipgod_to_cipo": [
+   {
+    "au_application": "769745",
+    "au_mark": null,
+    "au_priority": "1998-02-13",
+    "cipo_application": "869386",
+    "cipo_filing": "1998-02-13",
+    "cipo_mark": ""
+   },
+   {
+    "au_application": "1949113",
+    "au_mark": "GINGERLY",
+    "au_priority": "2018-07-31",
+    "cipo_application": "1912676",
+    "cipo_filing": "2018-07-31",
+    "cipo_mark": "GINGERLY"
+   },
+   {
+    "au_application": "1582509",
+    "au_mark": "ALTANIUM MATRIX2",
+    "au_priority": "2013-01-04",
+    "cipo_application": "1608723",
+    "cipo_filing": "2013-01-04",
+    "cipo_mark": "ALTANIUM MATRIX2"
+   },
+   {
+    "au_application": "979465",
+    "au_mark": "THE DEFINING SYMBOL OF CANADIAN DIAMONDS",
+    "au_priority": "2003-05-26",
+    "cipo_application": "1179486",
+    "cipo_filing": "2003-05-26",
+    "cipo_mark": "THE DEFINING SYMBOL OF CANADIAN DIAMONDS"
+   },
+   {
+    "au_application": "1181107",
+    "au_mark": "HOODIA SURE RAPID GELS",
+    "au_priority": "2006-12-08",
+    "cipo_application": "1327541",
+    "cipo_filing": "2006-12-08",
+    "cipo_mark": "HOODIA SURE RAPID GELS"
+   },
+   {
+    "au_application": "2191209",
+    "au_mark": null,
+    "au_priority": "2021-03-24",
+    "cipo_application": "2094179",
+    "cipo_filing": "2021-03-24",
+    "cipo_mark": ""
+   },
+   {
+    "au_application": "2188873",
+    "au_mark": "RE PUFF",
+    "au_priority": "2020-11-16",
+    "cipo_application": "2064171",
+    "cipo_filing": "2020-11-16",
+    "cipo_mark": "(RE) PUFF"
+   },
+   {
+    "au_application": "787689",
+    "au_mark": "MGI DVD MAX",
+    "au_priority": "1999-02-04",
+    "cipo_application": "1004063",
+    "cipo_filing": "1999-02-04",
+    "cipo_mark": "MGI DVD MAX"
+   }
+  ],
+  "priority_application_tmog_to_cipo": [
+   {
+    "cipo_filing": "2023-06-02",
+    "cipo_mark": "SOFTSTREME",
+    "cipo_registration": "",
+    "filing_date_equal": true,
+    "foreign_application": "2261766",
+    "foreign_filing": "2023-06-02",
+    "foreign_registration": "TMA1431097",
+    "mark_compare": "equal",
+    "registration_equal": false,
+    "serial": "98030298",
+    "tmog_mark": "SOFTSTREME"
+   },
+   {
+    "cipo_filing": "2021-12-21",
+    "cipo_mark": "Trusted relief that gets straight to the pain",
+    "cipo_registration": "",
+    "filing_date_equal": true,
+    "foreign_application": "2155708",
+    "foreign_filing": "2021-12-21",
+    "foreign_registration": "TMA1,396,928",
+    "mark_compare": "equal",
+    "registration_equal": false,
+    "serial": "97468712",
+    "tmog_mark": "TRUSTED RELIEF THAT GETS STRAIGHT TO THE PAIN"
+   },
+   {
+    "cipo_filing": "2022-05-25",
+    "cipo_mark": "",
+    "cipo_registration": "",
+    "filing_date_equal": true,
+    "foreign_application": "2187759",
+    "foreign_filing": "2022-05-25",
+    "foreign_registration": "TMA1,379,709",
+    "mark_compare": "empty",
+    "registration_equal": false,
+    "serial": "97691371",
+    "tmog_mark": ""
+   },
+   {
+    "cipo_filing": "2021-11-22",
+    "cipo_mark": "GEOTAB KEYLESS",
+    "cipo_registration": "",
+    "filing_date_equal": true,
+    "foreign_application": "2148810",
+    "foreign_filing": "2021-11-22",
+    "foreign_registration": "TMA1398901",
+    "mark_compare": "equal",
+    "registration_equal": false,
+    "serial": "97237240",
+    "tmog_mark": "GEOTAB KEYLESS"
+   },
+   {
+    "cipo_filing": "2022-10-25",
+    "cipo_mark": "",
+    "cipo_registration": "",
+    "filing_date_equal": true,
+    "foreign_application": "2217956",
+    "foreign_filing": "2022-10-25",
+    "foreign_registration": "1,353,713",
+    "mark_compare": "empty",
+    "registration_equal": false,
+    "serial": "97873714",
+    "tmog_mark": "RC"
+   },
+   {
+    "cipo_filing": "2022-07-04",
+    "cipo_mark": "THE CHAI POCKET",
+    "cipo_registration": "TMA1235180",
+    "filing_date_equal": true,
+    "foreign_application": "2195723",
+    "foreign_filing": "2022-07-04",
+    "foreign_registration": "TMA1,235,180",
+    "mark_compare": "equal",
+    "registration_equal": true,
+    "serial": "97573404",
+    "tmog_mark": "THE CHAI POCKET"
+   },
+   {
+    "cipo_filing": "2003-12-02",
+    "cipo_mark": "PANELDOME",
+    "cipo_registration": "TMA655746",
+    "filing_date_equal": true,
+    "foreign_application": "1198203",
+    "foreign_filing": "2003-12-02",
+    "foreign_registration": "",
+    "mark_compare": "equal",
+    "registration_equal": false,
+    "serial": "78400746",
+    "tmog_mark": "PANELDOME"
+   },
+   {
+    "cipo_filing": "2024-09-16",
+    "cipo_mark": "PROTORQ",
+    "cipo_registration": "",
+    "filing_date_equal": true,
+    "foreign_application": "2349956",
+    "foreign_filing": "2024-09-16",
+    "foreign_registration": "TMA1,389,961",
+    "mark_compare": "equal",
+    "registration_equal": false,
+    "serial": "98763938",
+    "tmog_mark": "PROTORQ"
+   },
+   {
+    "cipo_filing": "2024-08-09",
+    "cipo_mark": "DELTATRACK",
+    "cipo_registration": "",
+    "filing_date_equal": true,
+    "foreign_application": "2343159",
+    "foreign_filing": "2024-08-09",
+    "foreign_registration": "",
+    "mark_compare": "equal",
+    "registration_equal": false,
+    "serial": "99032890",
+    "tmog_mark": "DELTATRACK"
+   },
+   {
+    "cipo_filing": "2024-09-17",
+    "cipo_mark": "LABFENDER",
+    "cipo_registration": "",
+    "filing_date_equal": true,
+    "foreign_application": "2350071",
+    "foreign_filing": "2024-09-17",
+    "foreign_registration": "",
+    "mark_compare": "equal",
+    "registration_equal": false,
+    "serial": "99003344",
+    "tmog_mark": "LABFENDER"
+   },
+   {
+    "cipo_filing": "2022-06-08",
+    "cipo_mark": "THE BITCOIN BUILDINGS",
+    "cipo_registration": "TMA1233727",
+    "filing_date_equal": true,
+    "foreign_application": "2190396",
+    "foreign_filing": "2022-06-08",
+    "foreign_registration": "",
+    "mark_compare": "equal",
+    "registration_equal": false,
+    "serial": "97981618",
+    "tmog_mark": "THE BITCOIN BUILDINGS"
+   },
+   {
+    "cipo_filing": "2022-06-07",
+    "cipo_mark": "",
+    "cipo_registration": "",
+    "filing_date_equal": true,
+    "foreign_application": "2190232",
+    "foreign_filing": "2022-06-07",
+    "foreign_registration": "TMA1406698",
+    "mark_compare": "empty",
+    "registration_equal": false,
+    "serial": "97447319",
+    "tmog_mark": "PLAYSPONSIBLE"
+   }
+  ]
+ },
+ "ipgod": {
+  "application_rows": 1910924,
+  "convention_priority_ca_distinct": 3799,
+  "convention_priority_us_rows": 84015,
+  "description_types": [
+   [
+    "trade_mark_word_mark_phrase",
+    1182441
+   ],
+   [
+    "trade_mark_word",
+    1149809
+   ],
+   [
+    "trade_mark_image_words",
+    739882
+   ],
+   [
+    "trade_mark_image_description",
+    598980
+   ],
+   [
+    "trade_mark_figurative",
+    593646
+   ],
+   [
+    "trade_mark_fancy",
+    162443
+   ],
+   [
+    "trade_mark_shape",
+    3652
+   ],
+   [
+    "trade_mark_colour",
+    1449
+   ]
+  ],
+  "filed_years_since_2015": {
+   "2015": 71996,
+   "2016": 73185,
+   "2017": 75807,
+   "2018": 77655,
+   "2019": 74885,
+   "2020": 81492,
+   "2021": 84674,
+   "2022": 1559
+  },
+  "ipgod_packages_found": [
+   "govhack-2018-ip-australia",
+   "intellectual-property-government-open-data-2014",
+   "intellectual-property-government-open-data-2016",
+   "intellectual-property-government-open-data-2017",
+   "intellectual-property-government-open-data-2017-govhack",
+   "intellectual-property-government-open-data-2018",
+   "intellectual-property-government-open-data-2019",
+   "intellectual-property-government-open-live-data",
+   "intellectual-property-longitudinal-research-data-2020",
+   "ip-australia-ad-hoc-data-requests",
+   "ipgod2020",
+   "ipgod2021",
+   "ipgod2022",
+   "iprapid",
+   "ntellectual-property-government-open-data-2015",
+   "oce-research-and-publication-data"
+  ],
+  "license_id": "cc-by-2.5",
+  "license_title": "Creative Commons Attribution 2.5 Australia",
+  "link_types": {
+   "association": 734357,
+   "convention_priority": 239314,
+   "defensive": 848,
+   "defensive_unresolved": 6,
+   "divisional_parent": 22803,
+   "divisional_parent_unresolved": 649,
+   "ir_full_transform": 239,
+   "linked": 8299,
+   "madrid_export": 26067,
+   "madrid_import": 227949,
+   "partial_assignment": 539,
+   "partial_transformation": 103,
+   "tm_number_gs_copied_from": 2172,
+   "tm_number_gs_copied_from_unresolved": 1
+  },
+  "madrid_import_distinct_irn": 226446,
+  "metadata_modified": "2022-06-20T23:05:42.349305",
+  "newest_earliest_filed_date": "2022-01-14",
+  "party_sample_first_3mb": {
+   "applicant_or_owner_rows": 4623,
+   "party_type": [
+    [
+     "organisation",
+     3783
+    ],
+    [
+     "individual",
+     840
+    ]
+   ],
+   "role_categories": [
+    [
+     "opposition_agent",
+     5001
+    ],
+    [
+     "applicant",
+     4623
+    ],
+    [
+     "opposition",
+     4332
+    ],
+    [
+     "applicant_agent",
+     2937
+    ],
+    [
+     "non_use_applicant",
+     1083
+    ],
+    [
+     "other",
+     1009
+    ]
+   ],
+   "rows": 20028
+  },
+  "status": [
+   [
+    "protected",
+    792702
+   ],
+   [
+    "lapsed",
+    485465
+   ],
+   [
+    "ceased",
+    481694
+   ],
+   [
+    "published",
+    48410
+   ],
+   [
+    "withdrawn",
+    39937
+   ],
+   [
+    "accepted",
+    28357
+   ],
+   [
+    "cancelled",
+    14343
+   ],
+   [
+    "removed",
+    8311
+   ],
+   [
+    "linked",
+    8286
+   ],
+   [
+    "inter_partes_refused",
+    1943
+   ]
+  ],
+  "tm_resources": {
+   "Trade Mark Application": {
+    "last_modified": "2022-06-17T00:00:00",
+    "size": 285766239
+   },
+   "Trade Mark Application Classification": {
+    "last_modified": "2022-06-17T00:00:00",
+    "size": 213728540
+   },
+   "Trade Mark Application Description": {
+    "last_modified": "2022-06-17T00:00:00",
+    "size": 249236662
+   },
+   "Trade Mark Application Events": {
+    "last_modified": "2022-06-20T00:00:00",
+    "size": 2337427679
+   },
+   "Trade Mark Party Activity": {
+    "last_modified": "2022-06-19T00:00:00",
+    "size": 820290648
+   },
+   "Trade mark Application Links": {
+    "last_modified": "2022-06-17T00:00:00",
+    "size": 84644274
+   }
+  }
+ },
+ "joins": {
+  "madrid_irn_cipo_to_ipgod": {
+   "cipo_irns_found_in_ipgod": "30019/119032",
+   "ipgod_irns_found_in_cipo": "30019/226446",
+   "mark_compare_over_pairs": {
+    "contains": 6,
+    "differ": 26,
+    "empty": 12137,
+    "equal": 17989
+   },
+   "note": "CIPO extract is 2024-11 and IPGOD is 2022-06; only IRs designating both offices before mid-2022 can appear in both.",
+   "pairs": 30158,
+   "pairs_with_both_marks": 18021
+  },
+  "madrid_irn_tmog_to_others": {
+   "cipo_irn_max": "1834241",
+   "in_cipo": 49,
+   "in_ipgod": 30,
+   "in_ukipo_2018": 1,
+   "ipgod_irn_max": "1639232",
+   "tmog_irn_range": [
+    "825017",
+    "1949196"
+   ],
+   "tmog_irns": 199
+  },
+  "madrid_irn_ukipo_to_cipo": {
+   "mark_compare": {
+    "differ": 1,
+    "empty": 347,
+    "equal": 418
+   },
+   "uk_irns_found_in_cipo": "766/107961"
+  },
+  "madrid_irn_ukipo_to_ipgod": {
+   "uk_irns_found_in_ipgod": "28968/107961"
+  },
+  "priority_application_cipo_to_ipgod": {
+   "cipo_au_priority_numbers_found_in_ipgod": "6073/7584",
+   "filing_date_equal": "6037/6073"
+  },
+  "priority_application_ipgod_to_cipo": {
+   "au_priority_date_equals_cipo_filing": "3619/3815",
+   "ipgod_ca_priority_rows_resolved_in_cipo": "3815/4465"
+  },
+  "priority_application_tmog_to_cipo": {
+   "filing_date_equal": "97/99",
+   "mark_compare": {
+    "differ": 2,
+    "empty": 30,
+    "equal": 67
+   },
+   "registration_number_equal_where_both_present": "25/25",
+   "registration_number_equal_where_cited": "25/81",
+   "tmog_canada_foreign_applications_resolved_in_cipo": "99/131"
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 39,
+  "made_this_run": 7,
+  "source_bodies": 38
+ },
+ "run_date": "2026-12-12",
+ "terms": {
+  "cipo_dataset_page": {
+   "bytes": 52267,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "We provide new and updated records on a quarterly basis.": true
+   },
+   "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/canadian-intellectual-property-statistics/trademarks-researcher-datasets-applications-and-registrations-csv-and-txt"
+  },
+  "ipgod2022_page": {
+   "bytes": 618800,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "License Creative Commons Attribution 2.5 Australia": true
+   },
+   "url": "https://data.gov.au/data/dataset/ipgod2022"
+  },
+  "ogl_canada": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "This licence does not grant you any right to use: Personal Information; third party rights the Information Provider is not authorized to license;": true,
+    "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "ukipo_release_page": {
+   "bytes": 74159,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All content is available under the Open Government Licence v3.0, except where otherwise stated": false
+   },
+   "url": "https://www.gov.uk/government/publications/ipo-trade-mark-data-release"
+  },
+  "uspto_terms": {
+   "bytes": 144328,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Public domain information may be freely distributed and copied, but it is requested that in any subsequent use the United States Patent and Trademark Office (USPTO) be given appropriate acknowledgement": true,
+    "Pursuant to federal law, most government-produced materials appearing on this website are not subject to copyright restrictions within the United States and are therefore in the public domain.": true
+   },
+   "url": "https://www.uspto.gov/terms-use-uspto-websites"
+  },
+  "wipo_madrid_monitor": {
+   "bytes": 89844,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The complete Madrid backfile is available for a fee, but we cannot at this time provide free access to the full collection.": true,
+    "our terms of use specifically disallow direct automatic querying": true
+   },
+   "url": "https://www3.wipo.int/madrid/monitor/en/"
+  }
+ },
+ "ukipo_ir": {
+  "columns": [
+   "Trade Mark",
+   "Hyperlink",
+   "Mark Text",
+   "Name",
+   "Country",
+   "Status",
+   "Category of Mark",
+   "Mark Type",
+   "Date of Designation",
+   "Published",
+   "Protected",
+   "Expired",
+   "Class1..Class45"
+  ],
+  "designation_date_range": [
+   "1996-11-21",
+   "2018-01-25"
+  ],
+  "names_are_owner_names_including_individuals": true,
+  "rows": 107961,
+  "status": [
+   [
+    "Protected",
+    73862
+   ],
+   [
+    "Dead",
+    31703
+   ],
+   [
+    "Application Published",
+    1757
+   ],
+   [
+    "Examined",
+    1458
+   ],
+   [
+    "Refused",
+    643
+   ],
+   [
+    "Opposed",
+    147
+   ]
+  ]
+ },
+ "uspto_tmog": {
+  "foreign_country_top": [
+   [
+    "CANADA",
+    321
+   ],
+   [
+    "EUROPEAN UNION",
+    149
+   ],
+   [
+    "EUROPEAN UNION TRADEMARK - EUTM",
+    79
+   ],
+   [
+    "KOREA, REPUBLIC OF",
+    68
+   ],
+   [
+    "CHINA",
+    65
+   ],
+   [
+    "UNITED KINGDOM",
+    57
+   ],
+   [
+    "JAPAN",
+    49
+   ],
+   [
+    "AUSTRALIA",
+    40
+   ],
+   [
+    "FRANCE",
+    27
+   ],
+   [
+    "EUROPEAN (EU) OFFICE FOR HARMONIZATION IN THE",
+    27
+   ],
+   [
+    "SINGAPORE",
+    25
+   ],
+   [
+    "REPUBLIC OF KOREA",
+    16
+   ]
+  ],
+  "goods_services_text": {
+   "median_chars": 206,
+   "records_with_text": "13099/13163"
+  },
+  "hits": {
+   "classes": "13163/13163",
+   "filing_date": "13163/13163",
+   "legal_entity": "13163/13163",
+   "mark": "12553/13163",
+   "owner": "13163/13163"
+  },
+  "issue": "20261208",
+  "issues_listed": 52,
+  "legal_entity_top": [
+   [
+    "LIMITED LIABILITY COMPANY",
+    3557
+   ],
+   [
+    "INDIVIDUAL",
+    3048
+   ],
+   [
+    "CORPORATION",
+    2911
+   ],
+   [
+    "LIMITED COMPANY",
+    1808
+   ],
+   [
+    "LIMITED",
+    426
+   ],
+   [
+    "LIMITED COMPANY (LTD.)",
+    196
+   ],
+   [
+    "NON-PROFIT CORPORATION",
+    137
+   ],
+   [
+    "LIMITED LIABILITY",
+    88
+   ],
+   [
+    "PRIVATE LIMITED COMPANY",
+    81
+   ],
+   [
+    "SOLE PROPRIETORSHIP",
+    36
+   ]
+  ],
+  "newest_issue_listed": "20261208",
+  "oldest_issue_listed": "20251216",
+  "owner_individual_share": "3048/13163",
+  "pdf_head": {
+   "content_length": "370675420",
+   "content_type": "application/pdf",
+   "last_modified": "Tue, 08 Dec 2026 04:59:04 GMT",
+   "status": 200
+  },
+  "reason_top": [
+   [
+    "Published for Opposition",
+    5406
+   ],
+   [
+    "Trademark Registration Issued - Principal Register",
+    2786
+   ],
+   [
+    "Trademark Registration Cancelled - Section 8",
+    2042
+   ],
+   [
+    "Trademark Registration Issued - Principal Register Section 1",
+    1848
+   ],
+   [
+    "Trademark Registration Renewed",
+    728
+   ],
+   [
+    "Trademark Registration Issued - Supplemental Register",
+    252
+   ],
+   [
+    "Trademark Registration Cancelled - Section 8 - Partial",
+    66
+   ],
+   [
+    "Trademark Registration Cancelled - Section 8 - Partial Trade",
+    15
+   ]
+  ],
+  "reasons": {
+   "other": 2871,
+   "published_for_opposition": 5406,
+   "registration": 4886
+  },
+  "records_parsed": 13163,
+  "records_with_foreign_application_or_registration": 515,
+  "records_with_international_registration_number": 203,
+  "registration_numbers_on_registrations": "4886/4886",
+  "sampled": {
+   "chunk_bytes": 2500000,
+   "chunks_with_text": 18,
+   "step_bytes": 5000000,
+   "text_page_streams": 14441,
+   "text_region_end_bytes": 100000000
+  },
+  "serial_79_madrid_section66a": 572
+ }
+}
