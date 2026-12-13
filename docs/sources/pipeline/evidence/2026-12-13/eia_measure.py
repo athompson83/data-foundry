@@ -255,40 +255,66 @@ out["ceaa92_screenings"] = {
     "description_decision_year_top": dict(sorted(years.items())),
     "outside_canada_location": sum(1 for r in crows if r[C["Outside Canada Location"]].strip()),
     "titles_naming_a_dwelling_possible_private_person": house,
+    "decision_date_in_decision_fields": pct(sum(1 for r in crows if re.search(rf"({MONTHS}) \d{{1,2}}, \d{{4}}", r[C["Final_Decision"]] + " " + r[C["Decision"]])), len(crows)),
+    "decision_year": dict(sorted(collections.Counter(m.group(1) for m in (re.search(rf"(?:{MONTHS}) \d{{1,2}}, (\d{{4}})", r[C["Final_Decision"]] + " " + r[C["Decision"]]) for r in crows) if m).items())),
+    "final_decision_may_exercise": sum(1 for r in crows if "may exercise any power" in r[C["Final_Decision"]]),
+    "final_decision_may_not": sum(1 for r in crows if re.search(r"may not exercise|shall not exercise", r[C["Final_Decision"]])),
 }
 cs = rng.sample(crows, 20)
 out["ceaa92_screenings"]["sample20_extraction"] = {
     "decision_date_in_description": pct(sum(1 for r in cs if re.search(rf"({MONTHS}) \d{{1,2}}, \d{{4}}", r[C["Project_Description_as_posted_in_the_Notice_of_Commencement"]])), 20),
+    "decision_date_in_decision_text": pct(sum(1 for r in cs if re.search(rf"({MONTHS}) \d{{1,2}}, \d{{4}}", r[C["Final_Decision"]] + " " + r[C["Decision"]])), 20),
+    "outcome_in_decision_text": pct(sum(1 for r in cs if re.search(r"may (not )?exercise|has used the class screening report", r[C["Final_Decision"]] + " " + r[C["Decision"]])), 20),
+    "description_present": pct(sum(1 for r in cs if r[C["Project_Description_as_posted_in_the_Notice_of_Commencement"]].strip()), 20),
     "authority_named_in_description": pct(sum(1 for r in cs if re.search(r"\b(Agency|Canada|Department|Board|Commission|Authority|Ministry|Service)\b", r[C["Project_Description_as_posted_in_the_Notice_of_Commencement"]])), 20),
     "province": pct(sum(1 for r in cs if r[C["Province_1"]].strip()), 20),
     "sample_project_ids": [r[C["Project_ID"]] for r in cs],
 }
 
 # ---------------------------------------------------------------- Join candidate: EPA EIS (border states) vs CEAA 1992 by title tokens
-BORDER = {"AK", "WA", "ID", "MT", "ND", "MN", "MI", "NY", "VT", "NH", "ME", "OH", "PA", "WI"}
-ctitle = [(r[C["Project_ID"]], r[C["Project_Title"]], r[C["Province_1"]], toks(r[C["Project_Title"]])) for r in crows]
-index = collections.defaultdict(set)
-for i, (_, _, _, t) in enumerate(ctitle):
+# Rule: the EPA title's first clause (EPA separates clauses with two spaces) and the CEAA title, generic words removed,
+# share >= 2 words that occur in fewer than 300 CEAA titles, with token Jaccard >= 0.5; EPA state on the Canadian border
+# or "Other". A pair only proposes a link between two assessments of one project; it is never a merge.
+STOP2 = {"the", "and", "of", "for", "to", "in", "at", "on", "a", "an", "project", "projects", "eis", "environmental", "impact",
+         "statement", "draft", "final", "programmatic", "adoption", "withdrawn", "supplement", "construction", "proposed",
+         "new", "improvements", "plan", "study"}
+
+
+def toks2(s):
+    return {w for w in re.findall(r"[a-z0-9]+", (s or "").lower()) if w not in STOP2 and len(w) > 1}
+
+
+BORDER = {"AK", "WA", "ID", "MT", "ND", "MN", "MI", "NY", "VT", "NH", "ME", "OH", "PA", "WI", "Ot"}
+ctitle = [(r[C["Project_ID"]], r[C["Project_Title"]], r[C["Province_1"]], toks2(r[C["Project_Title"]])) for r in crows]
+dfreq = collections.Counter(w for *_, t in ctitle for w in t)
+index = collections.defaultdict(list)
+for i, (*_, t) in enumerate(ctitle):
     for w in t:
-        index[w].add(i)
+        index[w].append(i)
 cands = []
 epa_border = [r for r in epa.values() if r[H["State"]][:2] in BORDER]
 for r in epa_border:
-    a = toks(r[H["Title"]])
-    if len(a) < 3:
+    head = [x for x in re.split(r"\s{2,}", r[H["Title"]].strip()) if x.strip(" -").upper() not in ("PROGRAMMATIC", "ADOPTION", "WITHDRAWN", "LEGISLATIVE", "")]
+    a = toks2(head[0] if head else r[H["Title"]])
+    if len(a) < 2:
         continue
-    hits = collections.Counter(i for w in a for i in index.get(w, ()) if len(index[w]) < 400)
-    for i, k in hits.most_common(3):
+    hits = collections.Counter(i for w in a if dfreq[w] < 300 for i in index[w])
+    for i, k in hits.items():
         bt = ctitle[i][3]
-        j = k / len(a | bt)
-        if k >= 3 and j >= 0.5:
-            cands.append({"ceq_number": r[H["CEQ Number"]], "epa_title": r[H["Title"]], "epa_state": r[H["State"]],
-                          "epa_fr_date": mdy(r[H["Federal Register Date"]]), "ceaa_project_id": ctitle[i][0],
-                          "ceaa_title": ctitle[i][1], "ceaa_province": ctitle[i][2], "jaccard": round(j, 2)})
-cands.sort(key=lambda x: -x["jaccard"])
-out["join_epa_title_to_ceaa92_title"] = {"mode": "candidate", "epa_border_state_eis": len(epa_border),
-                                         "pairs_jaccard_ge_0_5_min3_tokens": len(cands),
-                                         "distinct_epa": len({c["ceq_number"] for c in cands}), "pairs": cands[:40]}
+        j = len(a & bt) / len(a | bt)
+        if k >= 2 and j >= 0.5:
+            cands.append({"ceq_number": r[H["CEQ Number"]], "epa_title": r[H["Title"]], "epa_lead_agency": r[H["Lead Agency"]],
+                          "epa_document": r[H["Document"]], "epa_state": r[H["State"]], "epa_fr_date": mdy(r[H["Federal Register Date"]]),
+                          "ceaa_project_id": ctitle[i][0], "ceaa_title": ctitle[i][1], "ceaa_province": ctitle[i][2], "jaccard": round(j, 2)})
+cands.sort(key=lambda x: (-x["jaccard"], x["ceq_number"], x["ceaa_project_id"]))
+top = [c for c in cands if c["jaccard"] >= 0.6]
+rest = [c for c in cands if c["jaccard"] < 0.6]
+out["join_epa_title_to_ceaa92_title"] = {
+    "mode": "candidate", "epa_border_state_eis": len(epa_border), "pairs": len(cands),
+    "distinct_epa": len({c["ceq_number"] for c in cands}), "distinct_ceaa": len({c["ceaa_project_id"] for c in cands}),
+    "pairs_jaccard_ge_0_6": len(top),
+    "handcheck_set": top + random.Random(42).sample(rest, min(20 - len(top), len(rest))),
+}
 
 # ---------------------------------------------------------------- Canadian Impact Assessment Registry (RED: canada.ca terms)
 eb, err = try_get("iaac_exploration.html", "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA")

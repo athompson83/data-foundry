@@ -1,6 +1,7 @@
 {
  "ceaa92_screenings": {
   "columns": 241,
+  "decision_date_in_decision_fields": "42356/42356",
   "decision_top": {
    "": 36172,
    "Agriculture and Agri-Food Canada has used the class screening report \"Small Scal": 3462,
@@ -8,6 +9,21 @@
    "Fisheries and Oceans Canada has used the class screening report \"Fixed Aids to N": 216,
    "The Parks Canada Agency has used the class screening report \"Routine In-Water Wo": 445,
    "The Parks Canada Agency has used the class screening report \"Routine Projects in": 745
+  },
+  "decision_year": {
+   "1900": 1,
+   "2000": 1,
+   "2001": 1,
+   "2003": 94,
+   "2004": 4781,
+   "2005": 6051,
+   "2006": 5636,
+   "2007": 7411,
+   "2008": 4527,
+   "2009": 3579,
+   "2010": 3510,
+   "2011": 2630,
+   "2012": 4134
   },
   "description_chars": 18311786,
   "description_chars_median": 331,
@@ -41,6 +57,8 @@
    "Screening": 36172,
    "Screening using a class screening report": 6184
   },
+  "final_decision_may_exercise": 30381,
+  "final_decision_may_not": 5,
   "outside_canada_location": 966,
   "province_1_top": {
    "": 1262,
@@ -58,7 +76,10 @@
   "rows": 42356,
   "sample20_extraction": {
    "authority_named_in_description": "1/20",
+   "decision_date_in_decision_text": "20/20",
    "decision_date_in_description": "0/20",
+   "description_present": "16/20",
+   "outcome_in_decision_text": "18/20",
    "province": "19/20",
    "sample_project_ids": [
     "22677",
@@ -1386,11 +1407,254 @@
   ]
  },
  "join_epa_title_to_ceaa92_title": {
-  "distinct_epa": 0,
-  "epa_border_state_eis": 4473,
+  "distinct_ceaa": 28,
+  "distinct_epa": 53,
+  "epa_border_state_eis": 5802,
+  "handcheck_set": [
+   {
+    "ceaa_project_id": "18170",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Detroit River International Crossing",
+    "ceq_number": "20080067",
+    "epa_document": "Draft",
+    "epa_fr_date": "2008-02-29",
+    "epa_lead_agency": "Federal Highway Administration",
+    "epa_state": "MI",
+    "epa_title": "Detroit River International Crossing Study  Propose Border Crossing System between the International Border Cities of Detroit  Michigan and Windsor  Ontario  Wayne County  MI",
+    "jaccard": 1.0
+   },
+   {
+    "ceaa_project_id": "18170",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Detroit River International Crossing",
+    "ceq_number": "20080488",
+    "epa_document": "Final",
+    "epa_fr_date": "2008-12-05",
+    "epa_lead_agency": "Federal Highway Administration",
+    "epa_state": "MI",
+    "epa_title": "Detroit River International Crossing Study  Propose Border Crossing System between the International Border Cities of Detroit  Michigan and Windsor  Ontario  Wayne County  MI",
+    "jaccard": 1.0
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20100126",
+    "epa_document": "Draft",
+    "epa_fr_date": "2010-04-16",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "Other",
+    "epa_title": "Keystone XL Oil Pipeline Project  Presidential Permit for the Proposed Construction  Connection  Operation  and Maintenance of a Pipeline and Associated Facilities at the United States Border for Importation of Crude Oil from Canada",
+    "jaccard": 0.75
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20110125",
+    "epa_document": "Draft Supplement",
+    "epa_fr_date": "2011-04-22",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "Other",
+    "epa_title": "Keystone XL Oil Pipeline Project   Additional Information  Presidential Permit for the Proposed Construction  Connection  Operation  and Maintenance of a Pipeline and Associated Facilities at the United States Border for Importation of Crude Oil from Canada",
+    "jaccard": 0.75
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20110290",
+    "epa_document": "Final",
+    "epa_fr_date": "2011-09-02",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "Other",
+    "epa_title": "Keystone XL Oil Pipeline Project   Additional Information  Presidential Permit for the Proposed Construction  Connection  Operation  and Maintenance of a Pipeline and Associated Facilities at the United States Border for Importation of Crude Oil from Canada",
+    "jaccard": 0.75
+   },
+   {
+    "ceaa_project_id": "32400",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "Kelowna International Airport Runway Extension",
+    "ceq_number": "19910008",
+    "epa_document": "Draft",
+    "epa_fr_date": "1991-01-18",
+    "epa_lead_agency": "Federal Aviation Administration",
+    "epa_state": "WA",
+    "epa_title": "Bellingham International Airport Runway Extension  Construction and Operation  Airport Layout Plan  Approval and Funding  Whatcom County  WA",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "32400",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "Kelowna International Airport Runway Extension",
+    "ceq_number": "19910129",
+    "epa_document": "Final",
+    "epa_fr_date": "1991-05-03",
+    "epa_lead_agency": "Federal Aviation Administration",
+    "epa_state": "WA",
+    "epa_title": "Bellingham International Airport Runway Extension  Construction and Operation  Airport Layout Plan  Approval and Funding  Whatcom County  WA",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20130056",
+    "epa_document": "Second Draft Supplemental",
+    "epa_fr_date": "2013-03-08",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "Other",
+    "epa_title": "Keystone XL Project",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20190244",
+    "epa_document": "Second Draft Supplemental",
+    "epa_fr_date": "2019-10-04",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "MT - NE - SD",
+    "epa_title": "Keystone XL Project",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20190301",
+    "epa_document": "Second Final Supplemental",
+    "epa_fr_date": "2019-12-20",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "MT - NE - SD",
+    "epa_title": "Keystone XL Project",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "21181",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Upper Kettle Creek Watershed Council",
+    "ceq_number": "19870055",
+    "epa_document": "Final",
+    "epa_fr_date": "1987-02-20",
+    "epa_lead_agency": "Soil Conservation Service",
+    "epa_state": "Other",
+    "epa_title": "Upper Locust Creek Watershed  Protection and Flood Prevention  MO and IA.",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "37709",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Construction of a new outfall for the Morrisburg Wastewater Treatment Plant",
+    "ceq_number": "19910179",
+    "epa_document": "Draft",
+    "epa_fr_date": "1991-06-07",
+    "epa_lead_agency": "Environmental Protection Agency",
+    "epa_state": "Other",
+    "epa_title": "International Wastewater Treatment Plant and Outfall Facilities  Construction  Operation and Maintenance  Construction Grants  CA and Mexico Published FR  01-23-98 - Review Period extended.",
+    "jaccard": 0.57
+   },
+   {
+    "ceaa_project_id": "67133",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "River Realignment - Little Red Deer River - Water Valley",
+    "ceq_number": "20050554",
+    "epa_document": "Draft",
+    "epa_fr_date": "2006-01-06",
+    "epa_lead_agency": "Bureau of Reclamation",
+    "epa_state": "ND",
+    "epa_title": "Red River Valley Water Supply Project  Development and Delivery of a Bulk Water Supply to meet Long-Term Water Needs of the Red River Valley  Implementation   ND and MN",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "32699",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "Kamloops Airport Runway Extension",
+    "ceq_number": "19910129",
+    "epa_document": "Final",
+    "epa_fr_date": "1991-05-03",
+    "epa_lead_agency": "Federal Aviation Administration",
+    "epa_state": "WA",
+    "epa_title": "Bellingham International Airport Runway Extension  Construction and Operation  Airport Layout Plan  Approval and Funding  Whatcom County  WA",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "31918",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Umbata Falls Hydroelectric Project",
+    "ceq_number": "19900017",
+    "epa_document": "Draft",
+    "epa_fr_date": "1990-01-26",
+    "epa_lead_agency": "Federal Energy Regulatory Commission",
+    "epa_state": "NH",
+    "epa_title": "Livermore Falls Hydroelectric Project  Construction  Operation and Maintenance  License Section 404 and Section 10 Permits  Pemigewasset River  Grafton County  NH",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "44380",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "East Courtenay Reservoir Twinning",
+    "ceq_number": "20140216",
+    "epa_document": "Second Final",
+    "epa_fr_date": "2014-08-08",
+    "epa_lead_agency": "Forest Service",
+    "epa_state": "MT",
+    "epa_title": "East Reservoir",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "37709",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Construction of a new outfall for the Morrisburg Wastewater Treatment Plant",
+    "ceq_number": "19980006",
+    "epa_document": "Second Draft Supplemental",
+    "epa_fr_date": "1998-01-23",
+    "epa_lead_agency": "Environmental Protection Agency",
+    "epa_state": "Other",
+    "epa_title": "International Wastewater Treatment Plant and Outfall Facilities  Construction  Operation and Maintenance  Construction Grants  CA and Mexico",
+    "jaccard": 0.57
+   },
+   {
+    "ceaa_project_id": "44380",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "East Courtenay Reservoir Twinning",
+    "ceq_number": "20140081",
+    "epa_document": "Final",
+    "epa_fr_date": "2014-03-21",
+    "epa_lead_agency": "Forest Service",
+    "epa_state": "MT",
+    "epa_title": "East Reservoir Project",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "37709",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Construction of a new outfall for the Morrisburg Wastewater Treatment Plant",
+    "ceq_number": "19940043",
+    "epa_document": "Final",
+    "epa_fr_date": "1994-02-18",
+    "epa_lead_agency": "Environmental Protection Agency",
+    "epa_state": "Other",
+    "epa_title": "International Wastewater Treatment Plant and Outfall Facilities  Construction  Operation and Maintenance  Construction Grants  CA and Mexico Published FR  01-23-98 - Review Period extended.",
+    "jaccard": 0.57
+   },
+   {
+    "ceaa_project_id": "40761",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "Viewscape Maintenance at Fort Langley National Historic Site",
+    "ceq_number": "20040000",
+    "epa_document": "Final",
+    "epa_fr_date": "2004-01-16",
+    "epa_lead_agency": "National Park Service",
+    "epa_state": "WA",
+    "epa_title": "Fort Vancouver National Historic Site  General Management Plan and Development Concept Plans  Implementation  Oregon County  WA",
+    "jaccard": 0.5
+   }
+  ],
   "mode": "candidate",
-  "pairs": [],
-  "pairs_jaccard_ge_0_5_min3_tokens": 0
+  "pairs": 75,
+  "pairs_jaccard_ge_0_6": 10
  },
  "permitting_dashboard": {
   "https://www.permits.performance.gov/": 403,
