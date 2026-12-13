@@ -20,6 +20,9 @@ importers:
       '@data-foundry/canonical-store':
         specifier: workspace:*
         version: link:packages/canonical-store
+      '@data-foundry/device-clearance-structuring':
+        specifier: workspace:*
+        version: link:packages/device-clearance-structuring
       '@data-foundry/drug-price-structuring':
         specifier: workspace:*
         version: link:packages/drug-price-structuring
@@ -328,6 +331,8 @@ importers:
       pg:
         specifier: ^8.23.0
         version: 8.23.0
+
+  packages/device-clearance-structuring: {}
 
   packages/drug-price-structuring: {}
 

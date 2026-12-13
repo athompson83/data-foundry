@@ -1,0 +1,18 @@
+{
+  "name": "@data-foundry/device-clearance-structuring",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic structuring of FDA medical-device premarket decisions (first source: the openFDA device 510(k), PMA and product-classification bulk partitions, plus 510(k) summary PDF text): K/DEN numbers and review pathway, normalized decision, decision and received dates, product code resolved to the classification (device class, regulation number, medical specialty, review panel), third-party and expedited flags, summary or statement; PMA numbers against supplement numbers, supplement type and reason, advisory committee and the approval-order statement's change categories, indication text and cited numbers; and, from summary PDF text, the decision-letter header, Indications for Use and predicate and reference K/DEN numbers. Every source field is kept verbatim and personal-data fields are never carried.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "vitest run --root .",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

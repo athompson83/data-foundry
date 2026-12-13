@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "d841c3523663d020c0025b40e8626a087caa86093abc466bed1018d0f85d7f84",
+  "registry_sha256": "2c7b40d1c7b3181adb0ad5686ac237c3bb7f560a18bd88b661e9aee12507dc96",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -71,7 +71,8 @@
         "widen-ie-ccpc-product-safety-notices",
         "widen-nl-nvwa-safety-warnings",
         "widen-ar-defensa-consumidor-product-alerts",
-        "health-canada-consumer-product-recalls"
+        "health-canada-consumer-product-recalls",
+        "widen-uscg-recreational-boat-recalls"
       ]
     },
     "home-equipment-model-registry": {
@@ -1628,6 +1629,58 @@
         "mine-msha-mines-register",
         "mindep-ga-critical-minerals-sites",
         "mindep-wikidata-mrds-ids"
+      ]
+    },
+    "financial-consumer-complaints": {
+      "name": "Financial consumer complaints and ombudsman decisions: the CFPB Consumer Complaint Database and Ireland's FSPO legally binding decisions, with US firms resolved to FDIC institutions",
+      "stage": "SCREENED",
+      "sources": [
+        "complaints-cfpb-consumer-financial",
+        "fincomp-ie-fspo-decisions",
+        "fdic-bank-failures"
+      ]
+    },
+    "food-import-refusals": {
+      "name": "Food import refusals: FDA import refusals and Import Alerts, Australia IFIS failing foods, Japan MHLW import violations and EU RASFF border rejections, linked by exporter firm and country",
+      "stage": "SCREENED",
+      "sources": [
+        "imprf-fda-import-refusals",
+        "fda-import-refusals-alerts",
+        "imprf-au-ifis-failing-food",
+        "imprf-jp-mhlw-import-violations",
+        "imprf-eu-rasff-border-rejections"
+      ]
+    },
+    "trade-remedy-measures": {
+      "name": "Trade remedy measures: US Commerce and USITC antidumping/countervailing notices, EU trade defence regulations and UK Trade Remedies Authority cases, linked by cited case numbers and by product and subject country",
+      "stage": "SCREENED",
+      "sources": [
+        "trem-fr-ita-adcvd-notices",
+        "trem-fr-usitc-title7-notices",
+        "trem-eu-cellar-trade-defence-regulations",
+        "trem-uk-tra-cases"
+      ]
+    },
+    "environmental-impact-assessments": {
+      "name": "Environmental impact assessments: the US EPA e-NEPA EIS database and Federal Register weekly EIS notices, Canada's CEAA 1992 screenings and Australia's EPBC referrals, linked by the cited EIS number",
+      "stage": "SCREENED",
+      "sources": [
+        "environment-epa-eis-database",
+        "eia-fr-eis-weekly-notices",
+        "eia-ca-ceaa92-screenings",
+        "eia-au-epbc-referrals"
+      ]
+    },
+    "drug-safety-communications": {
+      "name": "Medicine safety communications: FDA Drug Safety Communications, MHRA Drug Safety Update, EMA DHPCs and referrals, Health Canada health-product risk communications and openFDA boxed warnings, linked by cited EMA referral URL and by substance, issue and date",
+      "stage": "SCREENED",
+      "sources": [
+        "dsc-fda-drug-safety-communications",
+        "dsc-uk-mhra-drug-safety-update",
+        "dsc-ema-dhpc",
+        "dsc-ema-referrals",
+        "ca-recalls-food-health-open-data",
+        "drug-labeling-openfda"
       ]
     }
   },
@@ -4196,14 +4249,12 @@
     "fda-device-510k-pma-clearances": {
       "name": "FDA device 510(k) clearances and PMA approvals (openFDA endpoints, 510(k) summary PDFs, product classification)",
       "rights": "GREEN",
-      "stage": "RIGHTS_DETERMINED",
+      "stage": "PROTOTYPED",
       "format": "free-text",
       "publisher": "US Food and Drug Administration",
-      "acquisition": "blocked",
+      "acquisition": "permitted-no-adapter",
       "tasks": [],
-      "blocked_because": [
-        "stage RIGHTS_DETERMINED is before PROTOTYPED"
-      ]
+      "blocked_because": []
     },
     "fda-gudid-udi-devices": {
       "name": "FDA GUDID device identifiers (openFDA UDI endpoint, with GMDN terms and cited premarket submissions)",
@@ -5012,7 +5063,7 @@
       "name": "CFPB consumer complaint database (search API and bulk CSV)",
       "rights": "UNKNOWN",
       "stage": "SCREENED",
-      "format": "free-text",
+      "format": "structured",
       "publisher": "US Consumer Financial Protection Bureau",
       "acquisition": "blocked",
       "tasks": [],
@@ -6140,16 +6191,16 @@
       ]
     },
     "environment-epa-eis-database": {
-      "name": "EPA environmental impact statement database and Canada's Impact Assessment Registry",
-      "rights": "AMBER",
-      "stage": "PARKED",
-      "format": "free-text",
+      "name": "US EPA e-NEPA environmental impact statement database (CSV export: title, CEQ number, document type, EPA comment letter date, FR date, lead and cooperating agencies, state)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
       "publisher": "US EPA",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
         "no ADR-0013 rights record in the registry evidence",
-        "stage PARKED is before PROTOTYPED"
+        "stage SCREENED is before PROTOTYPED"
       ]
     },
     "veterinary-adverse-events-openfda": {
@@ -6476,15 +6527,15 @@
     },
     "fda-import-refusals-alerts": {
       "name": "FDA import refusals and import alerts",
-      "rights": "AMBER",
-      "stage": "PARKED",
+      "rights": "GREEN",
+      "stage": "SCREENED",
       "format": "free-text",
       "publisher": "U.S. Food and Drug Administration",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
         "no ADR-0013 rights record in the registry evidence",
-        "stage PARKED is before PROTOTYPED"
+        "stage SCREENED is before PROTOTYPED"
       ]
     },
     "security-control-catalogs-nist-mitre": {
@@ -12894,6 +12945,331 @@
       "blocked_because": [
         "rights verdict is UNKNOWN",
         "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "fincomp-ie-fspo-decisions": {
+      "name": "Ireland Financial Services and Pensions Ombudsman legally binding decisions (2018-2026; sector, product, conduct complained of, outcome, and the full decision text as PDF)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Financial Services and Pensions Ombudsman (Ireland)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "fincomp-uk-fos-decisions": {
+      "name": "UK Financial Ombudsman Service published ombudsman decisions (DRN reference, business, sector, product, complaint issue, outcome, decision PDF)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Financial Ombudsman Service (UK)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "fincomp-au-afca-determinations": {
+      "name": "Australian Financial Complaints Authority published determinations",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Australian Financial Complaints Authority",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "imprf-fda-import-refusals": {
+      "name": "FDA Import Refusal Report data files (one row per refused entry line: manufacturer FEI, name, address, ISO country, FDA product code and description, refusal date, district, CBP entry number, refusal charge ids resolved to charge codes and charge statements)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "U.S. Food and Drug Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "imprf-au-ifis-failing-food": {
+      "name": "Australia Imported Food Inspection Scheme monthly failing food reports (date of fail, product, country of origin, producer name, test or reason for fail, results, reference standard, risk or surveillance category)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Australian Government Department of Agriculture, Fisheries and Forestry",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "imprf-jp-mhlw-import-violations": {
+      "name": "Japan MHLW imported food violations under the Food Sanitation Act (product, article violated, manufacturer, shipper, producing country, non-conformity detail with measured value, quarantine station, importer, cause, action taken, inspection type, publication date)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Ministry of Health, Labour and Welfare (Japan)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "imprf-eu-rasff-border-rejections": {
+      "name": "EU RASFF Window border rejection notifications (reference, validation date, subject, notifying and origin countries, product category and description, findings with analytical result and legal limit, risk decision; no operator names)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Commission DG SANTE",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "trem-fr-ita-adcvd-notices": {
+      "name": "US Commerce ITA antidumping and countervailing duty notices in the Federal Register (initiations, preliminary and final determinations, orders, administrative reviews, sunset reviews and continuations; Commerce case numbers A-/C-nnn-nnn in docket_ids, full text from GovInfo)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Department of Commerce, International Trade Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "trem-fr-usitc-title7-notices": {
+      "name": "USITC Title VII (antidumping and countervailing duty) notices in the Federal Register: institutions, scheduling, determinations, five-year reviews; 701-TA/731-TA investigation numbers in docket_ids",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US International Trade Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "trem-eu-cellar-trade-defence-regulations": {
+      "name": "EU trade defence regulations (provisional and definitive anti-dumping and countervailing duties, expiry reviews, circumvention extensions, safeguards) from the Publications Office CELLAR SPARQL endpoint: CELEX number, date and English title naming product and origin",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Publications Office of the European Union (acts of the European Commission and Council)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "trem-uk-tra-cases": {
+      "name": "UK Trade Remedies Authority public case list (case number, case, commodity, country, case type, initiated and closed dates)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "UK Trade Remedies Authority",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "trem-ca-cbsa-sima-measures": {
+      "name": "Canada CBSA SIMA measures in force (65 MIF codes: product definition, CITT finding dates, tariff classification numbers, exporter normal values and residual anti-dumping/countervailing rates)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Canada Border Services Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "trem-wto-itip-trade-remedies": {
+      "name": "WTO I-TIP Goods trade remedy measures (anti-dumping, countervailing and safeguard initiations and measures notified by WTO members)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "World Trade Organization",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "trem-au-adc-cases-register": {
+      "name": "Australian Anti-Dumping Commission cases register and dumping commodity register (measures in force, case numbers, notices)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Australian Anti-Dumping Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "eia-fr-eis-weekly-notices": {
+      "name": "Federal Register weekly 'Environmental Impact Statements; Notice of Availability' (EPA-written list of EISs filed each week: EIS number, document type, agency, state, project, comment or review period end, amended notices)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of the Federal Register (National Archives) and US GPO; notice text written by the US EPA Federal Activities Division",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "eia-ca-ceaa92-screenings": {
+      "name": "Canada CEAA 1992 screenings and class screenings (open.canada.ca CSV: 42,356 federal environmental assessments 2003-2012 with title, assessment type, responsible authorities, triggers, locations with coordinates, notice-of-commencement description and decision text)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Impact Assessment Agency of Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "eia-au-epbc-referrals": {
+      "name": "Australia EPBC Act Referrals Spatial Database (DCCEEW ArcGIS layer: referral reference number, project name, jurisdiction, referral decision, status, stage, category, year, boundary polygon)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Australian Government Department of Climate Change, Energy, the Environment and Water",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "eia-ca-iaac-registry": {
+      "name": "Canadian Impact Assessment Registry (iaac-aeic.gc.ca: live federal impact assessments and projects on federal lands, with proponent, authorities, status, start date, description and documents)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Impact Assessment Agency of Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "eia-us-permitting-dashboard": {
+      "name": "US Federal Permitting Dashboard (permits.performance.gov: FAST-41 and covered projects with NEPA and permit milestones)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Federal Permitting Improvement Steering Council",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "dsc-fda-drug-safety-communications": {
+      "name": "FDA Drug Safety Communications (one web page per communication: drug, safety issue, FDA action such as a boxed warning, label change, REMS change or withdrawal, and date)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Food and Drug Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dsc-uk-mhra-drug-safety-update": {
+      "name": "MHRA Drug Safety Update articles on GOV.UK (one article per safety communication: medicine or class, risk, advice and regulatory action, therapeutic area, publication date)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "MHRA (GOV.UK)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dsc-ema-dhpc": {
+      "name": "EMA direct healthcare professional communications (DHPC) JSON: medicine, active substance, DHPC type, regulatory outcome, ATC, procedure number, dissemination and publication dates",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Medicines Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dsc-ema-referrals": {
+      "name": "EMA referral procedures JSON (Article 31, 20, 107i, 29(4), 30 ...): INN, safety flag, PRAC recommendation, CHMP/CMDh opinion and EC decision dates, referral page URL",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Medicines Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dsc-au-tga-safety-alerts": {
+      "name": "Australian TGA safety alerts and safety advisories for medicines",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Therapeutic Goods Administration (Australia)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen-uscg-recreational-boat-recalls": {
+      "name": "US Coast Guard recreational boat and associated equipment recall campaigns (uscgboating.org recall list; 2019 Cases and Campaigns workbook with problem codes and case comments)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Coast Guard Office of Auxiliary and Boating Safety (Boating Safety Division, Product Assurance Branch)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
       ]
     }
   },

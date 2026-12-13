@@ -3,7 +3,7 @@
 # applied to the evidence in the linked research record; they are not
 # measurements.
 version: 1
-updated: 2026-12-12
+updated: 2026-12-13
 candidates:
   - key: fda-recalls
     name: FDA Recall Intelligence (food, drug, device enforcement reports)
@@ -4519,28 +4519,31 @@ candidates:
     publisher: Health Canada
     stage: SCREENED
     rights: AMBER
-    sources: [ 'https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json' ]
+    sources:
+      - https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json
     scores:
-      {
-        agent_demand: 4,
-        rights_clarity: 4,
-        acquisition_ease: 5,
-        structuring_value: 4,
-        freshness: 5,
-        low_onboarding_cost: 5,
-        poor_existing_access: 3
-      }
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 3
     terms:
       - url: https://open.canada.ca/en/open-government-licence-canada
-        quote: 'The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below.'
+        quote: The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below.
       - url: https://open.canada.ca/en/open-government-licence-canada
-        quote: 'This licence does not grant you any right to use: Personal Information; third party rights the Information Provider is not authorized to license; the names, crests, logos, or other official symbols of the Information Provider; and Information subject to other intellectual property rights, including patents, trade-marks and official marks.'
+        quote: "This licence does not grant you any right to use: Personal Information; third party rights the Information Provider is not authorized to license; the names, crests, logos, or other official symbols of the Information Provider; and Information subject to other intellectual property rights, including patents, trade-marks and official marks."
     conditions:
-      - 'Attribute with "Contains information licensed under the Open Government Licence - Canada" and link the licence.'
+      - Attribute with "Contains information licensed under the Open Government Licence - Canada" and link the licence.
       - Never republish the "What you should do" text (contact details); derive remedy classes only.
-      - 'Use the open-data file; notice detail pages (UPC, lot, best-before) are canada.ca page text and need a rights-record extension before use.'
-    evidence: [ docs/sources/pipeline/research-2026-10-01.md ]
-    next_action: 'Measured 2026-10-01: 18,973 non-consumer rows (CFIA 5,318 from 2011, devices 8,647, drugs 1,934, marketed health products 1,161) in the same file as the consumer slice; check-digit-valid UPC on 21 of 29 fetched detail pages and 5 of 29 matched FDA code_info; extend the existing Health Canada rights record to this slice and the detail pages.'
+      - Use the open-data file; notice detail pages (UPC, lot, best-before) are canada.ca page text and need a rights-record extension before use.
+    evidence:
+      - docs/sources/pipeline/research-2026-10-01.md
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
+    next_action: "Measured 2026-10-01: 18,973 non-consumer rows (CFIA 5,318 from 2011, devices 8,647, drugs 1,934, marketed health products 1,161) in the same file as the consumer slice; check-digit-valid UPC on 21 of 29 fetched detail pages and 5 of 29 matched FDA code_info; extend the existing Health Canada rights record to this slice and the detail pages. 2026-12-13 (drug-safety-communications): the 'Marketed health products' slice holds 1,164 rows (drugs 704, biologics or vaccines 218, medical devices 203), Last updated 1991-07-17 to 2026-11-24 (11 in 2026), archived 1,025; 691 titles name a substance in parentheses and 218 say 'risk of'. 20/20 sampled detail pages are healthcare-professional risk communications (page text median 8,653 characters). The file gives Last updated, not the issue date."
 
   - key: au-nz-fsanz-food-recalls
     name: FSANZ food recall alerts (Australia and New Zealand)
@@ -4594,19 +4597,22 @@ candidates:
     publisher: European Commission DG SANTE
     stage: PARKED
     rights: UNKNOWN
-    sources: [ 'https://webgate.ec.europa.eu/rasff-window/screen/search' ]
+    sources:
+      - https://webgate.ec.europa.eu/rasff-window/screen/search
     scores:
-      {
-        agent_demand: 3,
-        rights_clarity: 2,
-        acquisition_ease: 1,
-        structuring_value: 3,
-        freshness: 4,
-        low_onboarding_cost: 2,
-        poor_existing_access: 3
-      }
-    evidence: [ docs/sources/pipeline/research-2026-10-01.md ]
-    next_action: 'PARKED: official API at developer.datalake.sante.service.ec.europa.eu needs a subscription key and the RASFF Window backend answered 405; only a pre-2021 xlsx is reachable and these are border notifications, not lot-level recalls.'
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-10-01.md
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.json
+    next_action: "PARKED: official API at developer.datalake.sante.service.ec.europa.eu needs a subscription key and the RASFF Window backend answered 405; only a pre-2021 xlsx is reachable and these are border notifications, not lot-level recalls. 2026-12-13: the RASFF Window public backend answers a JSON POST to /backend/public/notification/search/consolidated/ (33,924 notifications; GET answers 405). The border-rejection slice is screened as imprf-eu-rasff-border-rejections; the same route can reopen this candidate."
 
   - key: hazard-fema-disaster-declarations
     name: FEMA OpenFEMA DisasterDeclarationsSummaries (federal disaster declarations by county, 1953 to date)
@@ -5351,29 +5357,27 @@ candidates:
     publisher: US Federal Deposit Insurance Corporation
     stage: SCREENED
     rights: GREEN
-    sources: [ https://api.fdic.gov/banks/failures, https://api.fdic.gov/banks/institutions, https://api.fdic.gov/banks/history ]
+    sources:
+      - https://api.fdic.gov/banks/failures
+      - https://api.fdic.gov/banks/institutions
+      - https://api.fdic.gov/banks/history
     scores:
-      {
-        agent_demand: 3,
-        rights_clarity: 4,
-        acquisition_ease: 5,
-        structuring_value: 2,
-        freshness: 3,
-        low_onboarding_cost: 4,
-        poor_existing_access: 2
-      }
-    evidence: [ docs/sources/pipeline/research-2026-09-28.md, docs/sources/pipeline/research-2026-11-14.md, docs/sources/pipeline/evidence/2026-11-14/banks_measure.py, docs/sources/pipeline/evidence/2026-11-14/banks_measure.json ]
-    next_action: >-
-      2026-11-14: member of financial-institution-registry. Measured: institutions 200, 27,835 records (4,208 active;
-      FED_RSSD 4,208/4,208, RSSDHCR 3,529, LEI 2,258); history 200, 585,705 structure events, newest PROCDATE
-      2026-11-12, CHANGECODE_DESC filled 500/500 on a sample. Next: quote the FDIC website reuse statement (the
-      policies page read has none). Earlier (2026-09-28): standalone. banks.data.fdic.gov/api/failures redirects (301) to api.fdic.gov/banks/failures,
-      which returned 200 with 4,117 total failure records back to 1934 (CERT-numbered) and the institutions
-      endpoint returned 200 with 4,231 active institutions; both already structured (low structuring_value).
-      finance already has sec-8k-events (EVIDENCED) and sec-xbrl-financial-facts (PARKED); no independent
-      second publisher covering the same bank-failure population was found reachable this round (FINRA
-      BrokerCheck is a different entity population - individuals/firms, not failed banks - and its own
-      redistribution terms were not readable from this egress, so it is not used here).
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-09-28.md
+      - docs/sources/pipeline/research-2026-11-14.md
+      - docs/sources/pipeline/evidence/2026-11-14/banks_measure.py
+      - docs/sources/pipeline/evidence/2026-11-14/banks_measure.json
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.json
+    next_action: "2026-11-14: member of financial-institution-registry. Measured: institutions 200, 27,835 records (4,208 active; FED_RSSD 4,208/4,208, RSSDHCR 3,529, LEI 2,258); history 200, 585,705 structure events, newest PROCDATE 2026-11-12, CHANGECODE_DESC filled 500/500 on a sample. Next: quote the FDIC website reuse statement (the policies page read has none). Earlier (2026-09-28): standalone. banks.data.fdic.gov/api/failures redirects (301) to api.fdic.gov/banks/failures, which returned 200 with 4,117 total failure records back to 1934 (CERT-numbered) and the institutions endpoint returned 200 with 4,231 active institutions; both already structured (low structuring_value). finance already has sec-8k-events (EVIDENCED) and sec-xbrl-financial-facts (PARKED); no independent second publisher covering the same bank-failure population was found reachable this round (FINRA BrokerCheck is a different entity population - individuals/firms, not failed banks - and its own redistribution terms were not readable from this egress, so it is not used here). 2026-12-13: member of financial-consumer-complaints as the firm-identity register: institutions endpoint 27,839 records (4,193 active); 49 CFPB complaint companies equal an FDIC institution name (hand check 20/20)."
 
   - key: building-permits-seattle-sdci
     name: Seattle SDCI building permits (free-text work description, contractor company name)
@@ -5790,7 +5794,7 @@ candidates:
     structuring: identifier-extraction
     format: free-text
     publisher: US Food and Drug Administration
-    stage: RIGHTS_DETERMINED
+    stage: PROTOTYPED
     rights: GREEN
     sources:
       - https://api.fda.gov/device/510k.json
@@ -5798,30 +5802,32 @@ candidates:
       - https://api.fda.gov/device/classification.json
       - https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250001.pdf
     scores:
-      {
-        agent_demand: 5,
-        rights_clarity: 5,
-        acquisition_ease: 4,
-        structuring_value: 5,
-        freshness: 5,
-        low_onboarding_cost: 4,
-        poor_existing_access: 3
-      }
+      agent_demand: 5
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
     terms:
       - url: https://open.fda.gov/terms/
-        quote: 'Unless otherwise noted, the content, data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication.'
+        quote: Unless otherwise noted, the content, data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication.
     evidence:
-      [
-        docs/sources/pipeline/research-2026-12-03.md,
-        docs/sources/pipeline/evidence/2026-12-03/scripts/k510_assess.py,
-        docs/sources/pipeline/evidence/2026-12-03/results/k510_assess.txt,
-        docs/sources/pipeline/evidence/2026-12-03/scripts/k510_pdf_fetch.py,
-        docs/sources/pipeline/evidence/2026-12-03/scripts/k510_pdf_measure.py,
-        docs/sources/pipeline/evidence/2026-12-03/results/k510_pdf_measure.json,
-        docs/sources/pipeline/evidence/2026-12-03/inputs.json,
-        docs/sources/openfda-device-clearances-rights-record-20261004.md
-      ]
-    next_action: 'Rights record written 2026-10-04 (GREEN, openFDA CC0 and § 105) and the source added to tooling/snapshots/plans.json (510(k) 176,223, PMA 57,183 and classification 7,094 bulk partitions). Dispatch Archive source snapshot on main once merged and commit the replayable round, then fetch the 93,850 summary PDFs and extract indications for use, predicate K-numbers and product code deterministically. 2026-11-29: archived by the Archive source snapshot workflow (run 46269811608): research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-11-29/snapshot.tar.gz, 275,958,353 bytes, SHA-256 9e98ae7e0d8bdc9844956f8dd431c080b233123a06b264ff7b9e53ff80817f37, 5 files (510(k) 250,491,429 bytes, PMA 22,285,431, classification 3,287,285), read back and matched. Next: the replayable assessment over the archived partitions, then EVIDENCED. 2026-12-03 (research-2026-12-03.md; screening round research-2026-10-03.md): EVIDENCED then RIGHTS_DETERMINED. The R2 archive was read back with wrangler (SHA-256 matched); the round inputs (that archive plus the 30 sampled summary PDFs) are preserved privately at research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-12-03/round-inputs.tar.gz (307,892,569 bytes, SHA-256 f5a20d48...) and evidence/2026-12-03/replay.sh re-runs scripts/k510_assess.py and scripts/k510_pdf_measure.py from it: 176,747 510(k)/De Novo records (export 2026-11-27, newest decision 2026-11-15, 2,952 decided in 2026), 94,352 with a Summary; 175,100 of 175,302 product codes resolve to the 7,105-row classification; PMA 57,548 records (1,754 PMA numbers, 56,064 supplements), 50,862 free-text approval-order statements. Free text measured on 30 seeded Summary clearances (2015 or later): 30/30 PDFs fetched and text-extractable, own K-number 30/30, Indications for Use 30/30, record product code 29/30, predicate K/DEN numbers 28/30; 100 of 101 extracted predicate numbers resolve to an earlier 510(k) in the archive. The terms quote is present in the archived open.fda.gov/terms page, so the 2026-10-04 rights record (GREEN) stands. Next: a deterministic parser package (packages/device-clearance-structuring) for summary PDFs (predicates, indications, product code, regulation number excluding the 21 CFR 801/820/830 boilerplate cites) with golden tests, a tooling/prototypes runner over a full year of summaries, then PROTOTYPED.'
+      - docs/sources/pipeline/research-2026-12-03.md
+      - docs/sources/pipeline/evidence/2026-12-03/scripts/k510_assess.py
+      - docs/sources/pipeline/evidence/2026-12-03/results/k510_assess.txt
+      - docs/sources/pipeline/evidence/2026-12-03/scripts/k510_pdf_fetch.py
+      - docs/sources/pipeline/evidence/2026-12-03/scripts/k510_pdf_measure.py
+      - docs/sources/pipeline/evidence/2026-12-03/results/k510_pdf_measure.json
+      - docs/sources/pipeline/evidence/2026-12-03/inputs.json
+      - docs/sources/openfda-device-clearances-rights-record-20261004.md
+      - docs/sources/pipeline/prototypes/fda-device-510k-pma-clearances/README.md
+      - docs/sources/pipeline/prototypes/fda-device-510k-pma-clearances/coverage.json
+      - docs/sources/pipeline/prototypes/fda-device-510k-pma-clearances/handcheck.json
+      - packages/device-clearance-structuring/test/openfda.test.ts
+      - packages/device-clearance-structuring/test/summary-text.test.ts
+      - tooling/prototypes/fda-device-510k-pma-clearances.ts
+    next_action: "Rights record written 2026-10-04 (GREEN, openFDA CC0 and § 105) and the source added to tooling/snapshots/plans.json (510(k) 176,223, PMA 57,183 and classification 7,094 bulk partitions). Dispatch Archive source snapshot on main once merged and commit the replayable round, then fetch the 93,850 summary PDFs and extract indications for use, predicate K-numbers and product code deterministically. 2026-11-29: archived by the Archive source snapshot workflow (run 46269811608): research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-11-29/snapshot.tar.gz, 275,958,353 bytes, SHA-256 9e98ae7e0d8bdc9844956f8dd431c080b233123a06b264ff7b9e53ff80817f37, 5 files (510(k) 250,491,429 bytes, PMA 22,285,431, classification 3,287,285), read back and matched. Next: the replayable assessment over the archived partitions, then EVIDENCED. 2026-12-03 (research-2026-12-03.md; screening round research-2026-10-03.md): EVIDENCED then RIGHTS_DETERMINED. The R2 archive was read back with wrangler (SHA-256 matched); the round inputs (that archive plus the 30 sampled summary PDFs) are preserved privately at research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-12-03/round-inputs.tar.gz (307,892,569 bytes, SHA-256 f5a20d48...) and evidence/2026-12-03/replay.sh re-runs scripts/k510_assess.py and scripts/k510_pdf_measure.py from it: 176,747 510(k)/De Novo records (export 2026-11-27, newest decision 2026-11-15, 2,952 decided in 2026), 94,352 with a Summary; 175,100 of 175,302 product codes resolve to the 7,105-row classification; PMA 57,548 records (1,754 PMA numbers, 56,064 supplements), 50,862 free-text approval-order statements. Free text measured on 30 seeded Summary clearances (2015 or later): 30/30 PDFs fetched and text-extractable, own K-number 30/30, Indications for Use 30/30, record product code 29/30, predicate K/DEN numbers 28/30; 100 of 101 extracted predicate numbers resolve to an earlier 510(k) in the archive. The terms quote is present in the archived open.fda.gov/terms page, so the 2026-10-04 rights record (GREEN) stands. Next: a deterministic parser package (packages/device-clearance-structuring) for summary PDFs (predicates, indications, product code, regulation number excluding the 21 CFR 801/820/830 boilerplate cites) with golden tests, a tooling/prototypes runner over a full year of summaries, then PROTOTYPED. 2026-12-13 (research-2026-12-13.md): PROTOTYPED. Both R2 archives were read back with wrangler and matched (snapshot SHA-256 9e98ae7e..., round inputs f5a20d48...; manifest verified). packages/device-clearance-structuring (device-clearance-structuring@1) structures every record of the archived partitions with 0 errors in about 36 s: 7,105 classification rows, 176,747 510(k)/De Novo records (review pathway and decision family for all, openFDA qualifier for 174,816, product code resolved to class, regulation, specialty and panel for 175,100 of 175,302, agreeing with openFDA's own enrichment in every case) and 57,548 PMA records (1,484 originals and 56,064 supplements, 53,598 with their original present; supplement type 54,179 and reason 53,078 normalized; 41,919 of 50,862 approval-order statements tagged with change categories, 2,520 with an indication clause, 15 cited K-numbers all resolving). On the 30 archived summary PDFs the summary-text parser reads the letter header 30/30, Indications for Use 29/30 (the 2026-12-03 figure of 30/30 counted the decision letter's boilerplate) and predicate numbers 28/30 (77 of 78 resolve to an earlier 510(k)). Hand check (mulberry32 seed 20261213, 20 510(k) plus 10 PMA): every structured field correct; approval-order category tags 34/38, PDF indications 27/29 complete, predicates 77/78, references 18/19, primary predicates 5/5. Golden tests: 39 across openfda.test.ts and summary-text.test.ts. Next (BUILDING): fetch and archive the 94,352 summary PDFs (70,557 with a derived accessdata location) and run the summary-text parser over them, source a decision-code table for the five 'Unknown' 510(k) codes and APWD/APRL/APCB/APCV, then storage and API/MCP under the medical-device-approvals dataset."
 
   - key: fda-gudid-udi-devices
     name: FDA GUDID device identifiers (openFDA UDI endpoint, with GMDN terms and cited premarket submissions)
@@ -7275,15 +7281,27 @@ candidates:
     name: CFPB consumer complaint database (search API and bulk CSV)
     category: finance
     structuring: event-extraction
-    format: free-text
+    format: structured
     publisher: US Consumer Financial Protection Bureau
     stage: SCREENED
     rights: UNKNOWN
-    sources: [ 'https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/', 'https://files.consumerfinance.gov/ccdb/complaints.csv.zip' ]
-    scores: { agent_demand: 5, rights_clarity: 3, acquisition_ease: 5, structuring_value: 3, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 2 }
-    evidence: [ docs/sources/pipeline/research-2026-10-10.md ]
-    next_action: >-
-      Screened 2026-10-10: search API HTTP 200 without a key, 18,329,250 complaints, 137,199 received 2026-10-01 to 2026-10-10, newest 2026-10-10T02:17Z; fields product, issue, company, state, response and (for consented complaints) a narrative; bulk CSV zip reachable. The narrative-bearing count was not isolated (the has_narrative filter was not honoured by the aggregate). Needs a second publisher before it is a data type.
+    sources:
+      - https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/
+      - https://files.consumerfinance.gov/ccdb/complaints.csv.zip
+    scores:
+      agent_demand: 5
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-10-10.md
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.json
+    next_action: "Screened 2026-10-10: search API HTTP 200 without a key, 18,329,250 complaints, 137,199 received 2026-10-01 to 2026-10-10, newest 2026-10-10T02:17Z; fields product, issue, company, state, response and (for consented complaints) a narrative; bulk CSV zip reachable. The narrative-bearing count was not isolated (the has_narrative filter was not honoured by the aggregate). Needs a second publisher before it is a data type. Measured 2026-12-13 (fincomp_measure.json): API 19,846,527 complaints, newest received 2026-12-13T04:58Z, _meta license 'CC0'; bulk CSV zip 378,248,643 bytes (complaints.csv 6,025,611,769 bytes), 19,846,527 rows 2011-12-01 to 2026-12-13, 643,367 received since 2026-11-13; 8,265 distinct companies (TransUnion, Equifax and Experian hold 15.75 million). The CSV has 15 columns and no narrative column; API hits carry no complaint_what_happened field (0/2), has_narrative is ignored (124,817 with and without it for December 2023), and the data-use page no longer mentions narratives (0 hits). The member is therefore structured (record format: structured). Rights: the landing page says 'All complaint data we publish is freely available for anyone to use, analyze, and build on.' and the API declares CC0, so rights can be GREEN. Member of financial-consumer-complaints."
   - key: space-celestrak-satcat
     name: CelesTrak satellite catalog (SATCAT CSV, derived from US Space Force data)
     category: science
@@ -8453,12 +8471,24 @@ candidates:
     publisher: US International Trade Commission
     stage: PARKED
     rights: AMBER
-    sources: [ 'https://www.usitc.gov/trade_remedy/731_ad_701_cvd/investigations.htm' ]
-    scores: { agent_demand: 4, rights_clarity: 3, acquisition_ease: 1, structuring_value: 4, freshness: 3, low_onboarding_cost: 2, poor_existing_access: 3 }
+    sources:
+      - https://www.usitc.gov/trade_remedy/731_ad_701_cvd/investigations.htm
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
     conditions:
-      - 'Access blocked from this egress.'
-    evidence: [ docs/sources/pipeline/research-2026-10-24.md ]
-    next_action: 'Parked 2026-10-24: the USITC investigations page and its API path answered HTTP 403 (Akamai access denied) and the CBSA SIMA menu paths answered 404; the ITA statistics file is a 612 KB PDF. Reopen when a route that returns the case lists (731-TA and 701-TA numbers, A-570 and C-570 case numbers cited in Federal Register notices) is found; the Federal Register API is already open.'
+      - Access blocked from this egress.
+    evidence:
+      - docs/sources/pipeline/research-2026-10-24.md
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.json
+    next_action: "Parked 2026-10-24: the USITC investigations page and its API path answered HTTP 403 (Akamai access denied) and the CBSA SIMA menu paths answered 404; the ITA statistics file is a 612 KB PDF. Reopen when a route that returns the case lists (731-TA and 701-TA numbers, A-570 and C-570 case numbers cited in Federal Register notices) is found; the Federal Register API is already open. Rechecked 2026-12-13: www.usitc.gov investigations page still answers HTTP 403. The USITC Title VII notices are now measured through the Federal Register API as trem-fr-usitc-title7-notices (2,718 notices 2015-2026, 1,131 investigation numbers), and the Commerce case numbers through trem-fr-ita-adcvd-notices; ids.usitc.gov is a client-side app whose undocumented API was not used."
 
   - key: occupation-onet-database
     name: O*NET-SOC occupation database (tasks, skills, knowledge, work activities and descriptions for 1,016 occupations)
@@ -8557,15 +8587,29 @@ candidates:
     publisher: US Food and Drug Administration (openFDA)
     stage: SCREENED
     rights: AMBER
-    sources: [ 'https://api.fda.gov/drug/label.json', 'https://open.fda.gov/terms/' ]
-    scores: { agent_demand: 5, rights_clarity: 4, acquisition_ease: 4, structuring_value: 3, freshness: 3, low_onboarding_cost: 4, poor_existing_access: 2 }
+    sources:
+      - https://api.fda.gov/drug/label.json
+      - https://open.fda.gov/terms/
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 2
     terms:
       - url: https://open.fda.gov/terms/
-        quote: 'data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication.'
+        quote: data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication.
     conditions:
-      - 'Works marked "This data is not in the public domain. Third party copy rights may apply." are excluded.'
-    evidence: [ docs/sources/pipeline/research-2026-10-25.md, docs/sources/pipeline/evidence/2026-10-25/drug-labels/measure.json ]
-    next_action: 'Measured 2026-10-25: 125 of the 127 matched set ids carry indications text. Use the openFDA download files (not the query API) for the full snapshot and archive them in R2.'
+      - Works marked "This data is not in the public domain. Third party copy rights may apply." are excluded.
+    evidence:
+      - docs/sources/pipeline/research-2026-10-25.md
+      - docs/sources/pipeline/evidence/2026-10-25/drug-labels/measure.json
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
+    next_action: "Measured 2026-10-25: 125 of the 127 matched set ids carry indications text. Use the openFDA download files (not the query API) for the full snapshot and archive them in R2. 2026-12-13 (drug-safety-communications): 33,509 of 265,657 labels carry boxed_warning (last_updated 2026-12-11); 4/4 FDA Drug Safety Communications that added a boxed warning (ferric carboxymaltose, glatiramer, denosumab, montelukast) have a current label whose boxed warning names the issue."
 
   - key: gene-clingen-validity
     name: ClinGen gene-disease validity curations (3,714 curations across 3,065 genes, with MONDO disease and classification)
@@ -8875,20 +8919,37 @@ candidates:
       Parked 2026-11-01: one successful request (documents list answered 200 with docket and frDocNum fields visible), then OVER_RATE_LIMIT on DEMO_KEY. The frDocNum field would join each document exactly to the Federal Register record (federal-register-obligations). Reopen when a registered API key is available to the routine, or the bulk-download route is confirmed.
 
   - key: environment-epa-eis-database
-    name: EPA environmental impact statement database and Canada's Impact Assessment Registry
-    category: environmental
-    structuring: event-extraction
-    format: free-text
+    name: "US EPA e-NEPA environmental impact statement database (CSV export: title, CEQ number, document type, EPA comment letter date, FR date, lead and cooperating agencies, state)"
+    category: regulatory
+    structuring: obligation-timeline
+    format: structured
     publisher: US EPA
-    stage: PARKED
-    rights: AMBER
-    sources: [ 'https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search', 'https://iaac-aeic.gc.ca/050/evaluations/' ]
-    scores: { agent_demand: 3, rights_clarity: 3, acquisition_ease: 1, structuring_value: 4, freshness: 3, low_onboarding_cost: 2, poor_existing_access: 3 }
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
     conditions:
-      - Both answered 200 as HTML search forms (31,475 and 30,983 bytes); no JSON or bulk endpoint was found, so acquisition would be form scraping.
-    evidence: [ docs/sources/pipeline/research-2026-11-01.md, docs/sources/pipeline/evidence/2026-11-01/probe.out ]
-    next_action: >-
-      Parked 2026-11-01: HTML search forms only, no shared identifier between the US and Canadian processes. Reopen if either publishes a machine endpoint (EPA publishes EIS filing notices in the Federal Register, which is already a candidate source).
+      - "Metadata only: EIS document downloads sit behind an ALTCHA proof-of-work check; do not fetch or republish the documents."
+      - "The export needs a session: one search POST before the CSV export, otherwise it redirects to the CDX login."
+    evidence:
+      - docs/sources/pipeline/research-2026-11-01.md
+      - docs/sources/pipeline/evidence/2026-11-01/probe.out
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/eia_handcheck.json
+    next_action: "Parked 2026-11-01: HTML search forms only, no shared identifier between the US and Canadian processes. Reopen if either publishes a machine endpoint (EPA publishes EIS filing notices in the Federal Register, which is already a candidate source). Reopened 2026-12-13: the public search has a CSV export (Exporter: CSV | Excel | XML | HTML) that answers after one search POST in a session (without it the export redirects to the CDX login). 80 half-year Federal Register date windows (none reached the 500-row cap) give 16,942 rows, 16,874 distinct CEQ numbers (16,873 of 8 digits), 1987-01-09 to 2026-12-11: draft 7,307, final 7,077, draft supplement 1,054, final supplement 717; 105 lead agencies (Forest Service 3,735, FHWA 2,276, USACE 1,701, BLM 1,520); 15,591 with an EPA comment-letter date, 1,462 with cooperating agencies, 236 with a unique identification number. Filings fell from 616 (2004) to 172 (2025); 17 since 2026-11-01. The 'EIS No.' in the Federal Register weekly notices resolves to the CEQ number for 223/224 entries (hand check 20/20). EIS documents sit behind an ALTCHA check and are not needed. https://edg.epa.gov/EPA_Data_License.html: 'Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain'. Member of environmental-impact-assessments; set stage SCREENED, format structured, rights GREEN, and drop the iaac-aeic.gc.ca source (now eia-ca-iaac-registry, RED)."
+    terms:
+      - url: https://edg.epa.gov/EPA_Data_License.html
+        quote: Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain and is not subject to domestic copyright protection
 
   - key: veterinary-adverse-events-openfda
     name: openFDA animal and veterinary adverse event reports
@@ -9264,17 +9325,31 @@ candidates:
     next_action: 'Measured 2026-11-07: the catalogue is reachable by term lookup only (the skip/take listing paths are 404), each record has EASINID, authorship, first introductions with country, year and reference, countries present, status and EU-concern flag. 29 of 60 sampled USGS NAS exotic species match an EASIN record by exact binomial. Terms unread (JRC reuse policy), AMBER. Next: find a bulk listing, read the reuse terms.'
 
   - key: fda-import-refusals-alerts
-    name: "FDA import refusals and import alerts"
+    name: FDA import refusals and import alerts
     category: trade
     structuring: event-extraction
     format: free-text
     publisher: U.S. Food and Drug Administration
-    stage: PARKED
-    rights: AMBER
-    sources: [ 'https://www.accessdata.fda.gov/scripts/importrefusals/', 'https://www.accessdata.fda.gov/cms_ia/ialist.html' ]
-    scores: { agent_demand: 4, rights_clarity: 3, acquisition_ease: 2, structuring_value: 3, freshness: 4, low_onboarding_cost: 3, poor_existing_access: 3 }
-    evidence: [ docs/sources/pipeline/research-2026-11-07.md, docs/sources/pipeline/evidence/2026-11-07/probe.out ]
-    next_action: 'Parked 2026-11-07: both pages answer (HTTP 200 HTML, 19,824 and 66,105 bytes) but no bulk download or API was found, and both are from one publisher (FDA), so a two-publisher dataset cannot be formed. Reopen with a non-FDA member (for example a CFIA or EU RASFF border-rejection feed) and a downloadable refusals file.'
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.accessdata.fda.gov/scripts/importrefusals/
+      - https://www.accessdata.fda.gov/cms_ia/ialist.html
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 2
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-07.md
+      - docs/sources/pipeline/evidence/2026-11-07/probe.out
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.json
+    next_action: "Parked 2026-11-07: both pages answer (HTTP 200 HTML, 19,824 and 66,105 bytes) but no bulk download or API was found, and both are from one publisher (FDA), so a two-publisher dataset cannot be formed. Reopen with a non-FDA member (for example a CFIA or EU RASFF border-rejection feed) and a downloadable refusals file. Reopened 2026-12-13 as the free-text Import Alert member of food-import-refusals; the refusal rows are now the separate structured candidate imprf-fda-import-refusals (bulk zips found at /scripts/importrefusals/downloads/). Set stage SCREENED. ialist.html lists 154 alerts, 32 with food-hazard titles; 8 seeded alerts give 3,828 red-list firm blocks (firm, date published, address, product codes, problems) in 2.6 million characters of page text; only 52 FEI numbers appear (in notes), 5 of them in the 2019-2026 refusal rows; 1,571/3,828 red-list firm names equal a 2019-2026 refusal manufacturer name (same publisher, not hand-checked)."
 
   - key: security-control-catalogs-nist-mitre
     name: "Security control and technique catalogues (NIST SP 800-53 OSCAL, MITRE ATT&CK, CAPEC, CWE)"
@@ -9388,17 +9463,31 @@ candidates:
     evidence: [ docs/sources/pipeline/research-2026-11-08.md, docs/sources/pipeline/evidence/2026-11-08/probe.out, docs/sources/pipeline/evidence/2026-11-08/probe2.json ]
     next_action: 'Parked 2026-11-08: the FRA casualty table answers on Socrata with 1,152,399 rows but every field is typed (41 columns, no narrative), and the NTSB rail investigations query endpoint answers HTTP 405 to GET with no declared FRA incident number cited. No free-text member. Reopen with a narrative source such as FRA accident narratives.'
   - key: consumer-financial-complaints
-    name: "CFPB consumer complaints linked to FCC consumer complaints"
+    name: CFPB consumer complaints linked to FCC consumer complaints
     category: consumer
     structuring: normalization
     format: free-text
     publisher: Consumer Financial Protection Bureau
     stage: PARKED
     rights: AMBER
-    sources: [ 'https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/' ]
-    scores: { agent_demand: 4, rights_clarity: 3, acquisition_ease: 4, structuring_value: 3, freshness: 5, low_onboarding_cost: 3, poor_existing_access: 3 }
-    evidence: [ docs/sources/pipeline/research-2026-11-08.md, docs/sources/pipeline/evidence/2026-11-08/probe.out, docs/sources/pipeline/evidence/2026-11-08/probe2.json ]
-    next_action: 'Parked 2026-11-08: the CFPB search API answers with 19,020,152 complaints, newest 2026-11-08, but the narrative field is not returned in the default hit fields (0 of 100 sampled hits carry complaint_what_happened) and the FCC complaint table (opendata.fcc.gov 3xyp-aqkj) is a different complaint domain with no shared company identifier. No declared join. Reopen with an exact company identifier shared across two complaint publishers.'
+    sources:
+      - https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-11-08.md
+      - docs/sources/pipeline/evidence/2026-11-08/probe.out
+      - docs/sources/pipeline/evidence/2026-11-08/probe2.json
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.json
+    next_action: "Parked 2026-11-08: the CFPB search API answers with 19,020,152 complaints, newest 2026-11-08, but the narrative field is not returned in the default hit fields (0 of 100 sampled hits carry complaint_what_happened) and the FCC complaint table (opendata.fcc.gov 3xyp-aqkj) is a different complaint domain with no shared company identifier. No declared join. Reopen with an exact company identifier shared across two complaint publishers. 2026-12-13: superseded by dataset financial-consumer-complaints (CFPB + FSPO Ireland + FDIC institutions); CFPB narratives are no longer published in the CSV or API."
   - key: disaster-declarations
     name: "FEMA disaster declarations linked to USGS earthquake events"
     category: environment
@@ -19749,24 +19838,733 @@ candidates:
       - docs/sources/pipeline/research-2026-12-12.md
       - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
     next_action: "Parked 2026-12-12: the terms page answered HTTP 403 to the declared User-Agent, so no terms could be read, and the data API needs a key. Wikidata P6265 Mindat locality ID is on only 2 of the 94 P14486 items. Reopen only with readable terms that allow commercial redistribution."
+  - key: fincomp-ie-fspo-decisions
+    name: Ireland Financial Services and Pensions Ombudsman legally binding decisions (2018-2026; sector, product, conduct complained of, outcome, and the full decision text as PDF)
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: Financial Services and Pensions Ombudsman (Ireland)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.fspo.ie/decisions/
+      - https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2026&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1
+      - https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2026-0004.pdf
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    terms:
+      - url: https://www.fspo.ie/governance/reuse.asp
+        quote: You may re-use the information on this website free of charge in any format.
+      - url: https://www.fspo.ie/governance/reuse.asp
+        quote: acknowledge the source and our copyright where you supply the information to others
+    conditions:
+      - Acknowledge the FSPO as source and its copyright; reproduce accurately; do not use for advertising a product or service (reuse.asp conditions).
+      - Decisions name neither the complainant nor the provider (statutory anonymisation under section 62 of the FSPO Act 2017); do not attempt to re-identify either party.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.json
+    next_action: "Measured 2026-12-13: 2,914 decisions in the listing, 2018 229, 2019 420, 2020 464, 2021 541, 2022 416, 2023 278, 2024 250, 2025 215, 2026 101 (updated 24 September 2026, decisions to end of June 2026, so about quarterly with a 3-month lag). Outcome: rejected 2,029, partially upheld 469, upheld 249, substantially upheld 167. Sector: banking 1,686, insurance 1,030, investment 198; top conduct 'Application of tracker interest rate' 807. Seeded sample of 24 PDFs (stdlib text extraction): 8,600-72,660 characters (median 24,726); a euro amount 23/24, a written date 24/24, a product term 23/24, an outcome header 24/24, an outcome phrase 24/24, a redress phrase 9/24; 'the Provider' in 24/24 and the respondent named in 0/24 (the 6 hits for Irish firm names were the Central Bank of Ireland, case law or third parties). Next: archive every PDF in R2 and extract amount claimed, amount awarded, dates and redress directions; the firm cannot be joined because it is anonymised."
+  - key: fincomp-uk-fos-decisions
+    name: UK Financial Ombudsman Service published ombudsman decisions (DRN reference, business, sector, product, complaint issue, outcome, decision PDF)
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: Financial Ombudsman Service (UK)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/ombudsman-decisions/search?Keyword=&BusinessName=&Sort=date
+      - https://www.financial-ombudsman.org.uk/decision/DRN-6636016.pdf
+    scores:
+      agent_demand: 5
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    terms:
+      - url: https://www.financial-ombudsman.org.uk/legal-policy
+        quote: You must not reproduce our copyright material, or store any part of this site in any other website (or public or private electronic retrieval system), without our prior permission
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.json
+    next_action: "Parked RED 2026-12-13: the decisions search answers with no login and reports 419,479 decisions, newest listed 26 Oct 2026; each PDF carries metadata fields Business, IndustrySector, ProductType, ComplaintIssue, Outcome and DecisionDate, and names the respondent firm (e.g. Barclays Bank UK PLC) while complainants appear as title plus initial (Miss C). The legal page forbids reproduction or storage in any retrieval system without prior permission, so it cannot be ingested. Reopen only with written FOS permission; it would be the strongest named-firm member (FCA-regulated firms, cross-border groups such as Barclays)."
+  - key: fincomp-au-afca-determinations
+    name: Australian Financial Complaints Authority published determinations
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: Australian Financial Complaints Authority
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.afca.org.au/what-to-expect/search-published-decisions
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.json
+    next_action: "Parked 2026-12-13: www.afca.org.au (home, published-decisions search, terms-of-use) and service02.afca.org.au answer HTTP 403 to the scout; only robots.txt answers, with 'Content-Signal: search=yes,ai-train=no,use=reference'. No terms read and no decisions counted. Reopen if the site answers a declared crawler, then read its terms of use."
+  - key: imprf-fda-import-refusals
+    name: "FDA Import Refusal Report data files (one row per refused entry line: manufacturer FEI, name, address, ISO country, FDA product code and description, refusal date, district, CBP entry number, refusal charge ids resolved to charge codes and charge statements)"
+    category: trade
+    structuring: event-extraction
+    format: structured
+    publisher: U.S. Food and Drug Administration
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.accessdata.fda.gov/scripts/importrefusals/
+      - https://www.accessdata.fda.gov/scripts/importrefusals/downloads/Import_Refusal_2024-present.zip
+      - https://www.accessdata.fda.gov/scripts/importrefusals/downloads/Import_Refusal_2019-2023.zip
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://www.fda.gov/about-fda/about-website/website-policies
+        quote: They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.
+    conditions:
+      - Attribute the FDA Import Refusal Report and state that a refusal is FDA's determination for one entry line, not a finding against the firm's other products.
+      - Manufacturer names can be sole proprietors; do not publish a name that is a private individual until it is reviewed.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_handcheck.json
+    next_action: "Measured 2026-12-13: the two newest zips (downloads/Import_Refusal_2019-2023.zip and Import_Refusal_2024-present.zip, linked from the landing page form) hold 186,278 refused lines from 2019-01-02 to 2026-11-22 (2024 23,356; 2025 36,432; 2026 49,671, driven by tobacco charges TP NO PMTA 32,852 and TP NO SE 27,893). Every row carries an FEI (40,647 distinct) and an ISO country (177). ACT_SECTION_CHARGES.csv has 322 charges (statements median 225 characters); 3 charge ids in the rows do not resolve. Files refresh monthly. The FDA Data Dashboard API needs an OII Unified Logon key and was not used. Next: load the 2002-2018 zips, and map FDA product codes to HS chapters."
+  - key: imprf-au-ifis-failing-food
+    name: Australia Imported Food Inspection Scheme monthly failing food reports (date of fail, product, country of origin, producer name, test or reason for fail, results, reference standard, risk or surveillance category)
+    category: trade
+    structuring: event-extraction
+    format: structured
+    publisher: Australian Government Department of Agriculture, Fisheries and Forestry
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.gov.au/data/dataset/imported-food-inspection-scheme-monthly-failing-food-reports
+      - https://data.gov.au/data/api/3/action/package_show?id=imported-food-inspection-scheme-monthly-failing-food-reports
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://data.gov.au/data/dataset/imported-food-inspection-scheme-monthly-failing-food-reports
+        quote: With the exception of the Commonwealth Coat of Arms and where otherwise noted, this work is licensed under the CC BY 4.0 license.
+    conditions:
+      - Attribute the Department of Agriculture, Fisheries and Forestry under CC BY 4.0 and indicate changes.
+      - Producer names that are private individuals are not published until reviewed.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_handcheck.json
+    next_action: "Measured 2026-12-13: 87 monthly CSV resources (the first named June 2019, the newest August 2026; July 2026 was uploaded on 2026-09-10) give 3,014 failing results, 2,839 dated 2019-01-11 to 2026-08-31; 2,874 name a producer (1,400 distinct normalised) and 2,662 countries map to ISO. February 2025 has no header row and Excel serial dates. The reason field (median 37 characters) names a hazard in 2,026 rows (colour or non-permitted additive 537, pesticide residue 373, aflatoxin 304, histamine 232, Salmonella 218, hydrocyanic acid 200). www.agriculture.gov.au answered HTTP 403 to the scout. Next: map the reason text to a hazard taxonomy and parse the results field into value and unit."
+  - key: imprf-jp-mhlw-import-violations
+    name: Japan MHLW imported food violations under the Food Sanitation Act (product, article violated, manufacturer, shipper, producing country, non-conformity detail with measured value, quarantine station, importer, cause, action taken, inspection type, publication date)
+    category: trade
+    structuring: event-extraction
+    format: structured
+    publisher: Ministry of Health, Labour and Welfare (Japan)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yunyu_kanshi/ihan/index.html
+      - https://www.mhlw.go.jp/content/001778806.xlsx
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 5
+    terms:
+      - url: https://www.mhlw.go.jp/chosakuken/index.html
+        quote: 権利表記の記載がない限り「 公共データ利用規約（第1.0版） 」（PDL1.0）に準拠した利用条件の下で、利用することができます。
+    conditions:
+      - Cite the MHLW page as PDL 1.0 requires and state that the data has been edited; do not present derived data as if the government produced it.
+      - Importer names (Japanese companies, some possibly sole traders) are not published until reviewed; manufacturer names that are private individuals likewise.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_handcheck.json
+    next_action: "Measured 2026-12-13: the FY2026 cumulative workbook (April to December 2026) has 444 violations published 2026-04-06 to 2026-12-10 (26 to 83 a month, updated within days); 332 name a manufacturer and all 444 countries map to ISO (China 131, USA 45, Viet Nam 45). The non-conformity text (Japanese, median 26 characters) names a hazard class in 372 (specification failure 206, additive 83, bacteria count 64, E. coli 62, aflatoxin 49) and a measured value in 14 of 25 sampled. The index links 24 .xlsx and 32 legacy .xls files back to FY2000; .xls needs a BIFF reader (not stdlib). Next: load FY2024-FY2025 .xls with a reader, and translate the article and hazard vocabulary."
+  - key: imprf-eu-rasff-border-rejections
+    name: EU RASFF Window border rejection notifications (reference, validation date, subject, notifying and origin countries, product category and description, findings with analytical result and legal limit, risk decision; no operator names)
+    category: trade
+    structuring: event-extraction
+    format: structured
+    publisher: European Commission DG SANTE
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://webgate.ec.europa.eu/rasff-window/screen/search
+      - https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    terms:
+      - url: https://commission.europa.eu/legal-notice_en
+        quote: This means that reuse is allowed, provided appropriate credit is given and changes are indicated.
+      - url: https://food.ec.europa.eu/food-safety/rasff_en
+        quote: Notifications in RASFF Window do however, not reveal commercial details such as brands and business operators.
+    conditions:
+      - The Commission legal notice (CC BY 4.0 reuse) is read for commission.europa.eu; confirm that it covers the RASFF Window application on webgate.ec.europa.eu, or find the Window's own notice, before RIGHTS_DETERMINED.
+      - Never read out or publish the additionalInformations contact persons (named officials).
+      - Acquire with the public consolidated-search POST, one page at a time; the official datalake API needs a subscription key and is not used.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.json
+    next_action: "Measured 2026-12-13: the public backend answers a JSON POST to /backend/public/notification/search/consolidated/ (classification 305 = border rejection); 10,160 border rejections from 2018-03-19 to 2026-12-11 (2020 1,056 to 2024 1,688; 2026 1,401 so far), origin TR 2,194, IN 1,133, CN 837. Subjects (median 53 characters) name a hazard in 6,173 (aflatoxin 2,034, pesticide 1,821, Salmonella 1,029, ochratoxin 431). All 25 sampled detail records have a product description and 21 have structured findings; none names an operator, so no firm-level join is possible. Next: page daily by validation date, and map product categories and findings to the shared hazard taxonomy."
+  - key: trem-fr-ita-adcvd-notices
+    name: US Commerce ITA antidumping and countervailing duty notices in the Federal Register (initiations, preliminary and final determinations, orders, administrative reviews, sunset reviews and continuations; Commerce case numbers A-/C-nnn-nnn in docket_ids, full text from GovInfo)
+    category: trade
+    structuring: obligation-timeline
+    format: free-text
+    publisher: US Department of Commerce, International Trade Administration
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=international-trade-administration&conditions[term]=antidumping%20%7C%20countervailing
+      - https://www.govinfo.gov/app/collection/fr
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    terms:
+      - url: https://www.govinfo.gov/about/policies
+        quote: Copyright protection under this title is not available for any work of the United States Government
+      - url: https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register
+        quote: programmatic access to these sites is limited to access to our extensive developer APIs
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/trem_handcheck.json
+    next_action: "Measured 2026-12-13: 9,737 ITA notices matching 'antidumping | countervailing' from 2015-01-02 to 2026-12-14 (604 in 2015, 1,152 in 2026); 8,897 carry a Commerce case number in docket_ids (1,191 distinct: A 832, C 359; 73 country codes). Titles: administrative review 3,984, sunset or continuation 1,273, preliminary 1,185, final 1,155, initiation 376, circumvention or scope 403, orders imposed 251. Seeded sample of 25 GovInfo texts (median 12,444 characters): case number 25, date 25, duty rate % 12, HTS number 12, sunset wording 7, ITC investigation number 2; 24 carry a contact-person block, which is not copied. www.federalregister.gov full-text URLs answer a 'Request Access' page, so text comes from GovInfo. Next: parse the order, rate and HTS tables per case number and build the case timeline (initiation, preliminary, final, order, reviews, sunset)."
+  - key: trem-fr-usitc-title7-notices
+    name: "USITC Title VII (antidumping and countervailing duty) notices in the Federal Register: institutions, scheduling, determinations, five-year reviews; 701-TA/731-TA investigation numbers in docket_ids"
+    category: trade
+    structuring: obligation-timeline
+    format: structured
+    publisher: US International Trade Commission
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=international-trade-commission&conditions[term]=731-TA%20%7C%20701-TA
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://www.govinfo.gov/about/policies
+        quote: Copyright protection under this title is not available for any work of the United States Government
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.json
+    next_action: "Measured 2026-12-13: 2,718 USITC notices matching '731-TA | 701-TA' from 2015 to 2026 (168 in 2015, 296 in 2026); 2,359 carry investigation numbers in docket_ids, 1,131 distinct after expanding ranges (731-TA 777, 701-TA 354); phase in docket_ids: Final 642, Preliminary 451, Review 440. Petitioner and counsel names in abstracts are not copied. Next: build the investigation-number to Commerce case-number map from Commerce notices that cite both, and add vote outcomes from the determinations."
+  - key: trem-eu-cellar-trade-defence-regulations
+    name: "EU trade defence regulations (provisional and definitive anti-dumping and countervailing duties, expiry reviews, circumvention extensions, safeguards) from the Publications Office CELLAR SPARQL endpoint: CELEX number, date and English title naming product and origin"
+    category: trade
+    structuring: obligation-timeline
+    format: structured
+    publisher: Publications Office of the European Union (acts of the European Commission and Council)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://publications.europa.eu/webapi/rdf/sparql
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    terms:
+      - url: https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright
+        quote: This means that you can reuse it provided you acknowledge the source and indicate any changes you have made.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/trem_handcheck.json
+    next_action: "Measured 2026-12-13: one SPARQL query returns 1,833 regulations (REG and REG_IMPL) with 'anti-dumping', 'countervailing' or 'safeguard measure' in the English title, 1995-01-04 to 2026-12-03 (98 in 2026). Title classes: definitive 1,104, provisional 306, circumvention or extension 114, amending 75, terminating 71, safeguard 50, correcting 26, other 87. Product and origin parse from 1,484 titles; 973 definitive with a country (China 574, India 134, Russia 53). The title class is loose: reopening and initiating acts that cite an earlier definitive duty also land in 'definitive'. eur-lex.europa.eu HTML answered HTTP 202 with an empty body (bot challenge), so the regulation text (duty rates, CN codes, company rates) must come from CELLAR manifestations. Next: fetch CELLAR XHTML for definitive acts and extract CN codes, duty rates and expiry dates."
+  - key: trem-uk-tra-cases
+    name: UK Trade Remedies Authority public case list (case number, case, commodity, country, case type, initiated and closed dates)
+    category: trade
+    structuring: obligation-timeline
+    format: structured
+    publisher: UK Trade Remedies Authority
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.trade-remedies.service.gov.uk/public/cases/
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.trade-remedies.service.gov.uk/public/cases/
+        quote: All content is available under the Open Government Licence v3.0, except where otherwise stated
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/trem_handcheck.json
+    next_action: "Measured 2026-12-13: 96 cases (25 open, 71 closed), initiated 2020-02-10 to 2026-12-02; types: dumping investigation 40, subsidy investigation 19, safeguard 8, tariff rate quota review 7, new exporter review 7, expiry review 6, circumvention exemption review 4; 24 TD and 1 TF transition cases carried over from EU measures. Countries: China 49, no country given 13, United States 6. Next: read each case's public file (public-file.trade-remedies.service.gov.uk) for notices of initiation and final determinations, duty rates and commodity codes; record the EU regulation each transition case continues."
+  - key: trem-ca-cbsa-sima-measures
+    name: "Canada CBSA SIMA measures in force (65 MIF codes: product definition, CITT finding dates, tariff classification numbers, exporter normal values and residual anti-dumping/countervailing rates)"
+    category: trade
+    structuring: obligation-timeline
+    format: free-text
+    publisher: Canada Border Services Agency
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.cbsa-asfc.gc.ca/sima-lmsi/mif-mev/menu-eng.html
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    terms:
+      - url: https://www.canada.ca/en/transparency/terms.html
+        quote: Unless otherwise specified, you may not reproduce materials on this site, in whole or in part, for the purposes of commercial redistribution without prior written permission from the copyright administrator.
+    conditions:
+      - Canada.ca terms forbid commercial redistribution without written permission; no open.canada.ca (Open Government Licence) copy of the SIMA measures was found (a CKAN search for 'dumping' returned 10 unrelated datasets).
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.json
+    next_action: "Parked 2026-12-13 as RED: the measures-in-force table lists 194 rows (dumping 147, subsidy 44, undertaking 3) under 65 MIF codes with tariff classification numbers; the RB1 (rebar) page holds 19 dated proceedings and a residual rate of 41.0%. Reopen if CBSA publishes the measures on open.canada.ca under the Open Government Licence or grants permission."
+  - key: trem-wto-itip-trade-remedies
+    name: WTO I-TIP Goods trade remedy measures (anti-dumping, countervailing and safeguard initiations and measures notified by WTO members)
+    category: trade
+    structuring: obligation-timeline
+    format: structured
+    publisher: World Trade Organization
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://i-tip.wto.org/goods/
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 2
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    terms:
+      - url: https://www.wto.org/english/info_e/copyrights_permissions_e.htm
+        quote: Commercial use of materials from the website requires written permission from the WTO.
+    conditions:
+      - Commercial use requires written WTO permission. 'Unrestricted official WTO documents and legal texts are free for public use', so members' semi-annual notifications (G/ADP/N series) may be usable as documents; not measured.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.json
+    next_action: "Parked 2026-12-13 as RED: I-TIP answers HTTP 200 (an ASP.NET form application with no documented bulk export was seen). Reopen by measuring the unrestricted G/ADP/N and G/SCM/N notification documents in WTO Documents Online, which the same page calls free for public use."
+  - key: trem-au-adc-cases-register
+    name: Australian Anti-Dumping Commission cases register and dumping commodity register (measures in force, case numbers, notices)
+    category: trade
+    structuring: obligation-timeline
+    format: free-text
+    publisher: Australian Anti-Dumping Commission
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.industry.gov.au/anti-dumping-commission
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    conditions:
+      - Access blocked from this egress (HTTP 403).
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.json
+    next_action: "Parked 2026-12-13: www.industry.gov.au/anti-dumping-commission answered HTTP 403 to the scout, so neither the register nor its terms were read. Reopen through data.gov.au or another route that serves the dumping commodity register."
+  - key: eia-fr-eis-weekly-notices
+    name: "Federal Register weekly 'Environmental Impact Statements; Notice of Availability' (EPA-written list of EISs filed each week: EIS number, document type, agency, state, project, comment or review period end, amended notices)"
+    category: regulatory
+    structuring: obligation-timeline
+    format: free-text
+    publisher: Office of the Federal Register (National Archives) and US GPO; notice text written by the US EPA Federal Activities Division
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22Environmental+Impact+Statements%3B+Notice+of+Availability%22&conditions[agencies][]=environmental-protection-agency
+      - https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25223.htm
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.govinfo.gov/about/policies
+        quote: Copyright protection under this title is not available for any work of the United States Government
+      - url: https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register
+        quote: programmatic access to these sites is limited to access to our extensive developer APIs
+    conditions:
+      - "Use the FR API for the document list and govinfo.gov for notice text: federalregister.gov full-text pages answer 302 to a CAPTCHA page (unblock.federalregister.gov) for automated clients."
+      - Each entry names an agency contact person and phone number; publish the EIS facts only, never the contact.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/eia_handcheck.json
+    next_action: "Measured 2026-12-13: the FR API lists 1,303 EPA notices for the term (1,301 titled as the weekly notice), 1994-01-07 to 2026-12-11, about 50 a year except 2005-2013 (6-17 a year under this title). Seeded sample of 25 notices from govinfo (median 3,557 characters): 224 EIS entries (median 274.5 characters). Hits: EIS number 224/224 (8 digits since 2005, 6-digit YYNNNN before; 159 of the 224 are 6-digit), document type 223, agency 222, state 210, project title 205, comment/review/wait period end or 'Due' date 136; 29 entries sit in an amended-notice block and 12 carry an extension or revision note. 223/224 EIS numbers resolve to an EPA e-NEPA CEQ number (hand check 20/20). Next: locate the 2005-2013 notices filed under other titles, parse the full 1994-2026 run and keep amended entries as dated corrections to the original filing."
+  - key: eia-ca-ceaa92-screenings
+    name: "Canada CEAA 1992 screenings and class screenings (open.canada.ca CSV: 42,356 federal environmental assessments 2003-2012 with title, assessment type, responsible authorities, triggers, locations with coordinates, notice-of-commencement description and decision text)"
+    category: regulatory
+    structuring: obligation-timeline
+    format: structured
+    publisher: Impact Assessment Agency of Canada
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://open.canada.ca/data/dataset/5f676365-2a0f-4195-b174-40b0b5156579
+      - https://open.canada.ca/data/dataset/5f676365-2a0f-4195-b174-40b0b5156579/resource/75a175cc-f92e-4f8f-9fbb-daa16e0499cd/download/screenings-and-class-sreenings-dataset2.csv
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 1
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below.
+    conditions:
+      - Attribute under the Open Government Licence - Canada (the dataset metadata names it).
+      - 582 project titles name a house, residence, cottage, dwelling or garage, and some titles and permits name a private person (e.g. agricultural permits on reserves); withhold natural-person names from titles.
+      - Closed archive (CEAA 1992 was repealed in 2012); the live Canadian Impact Assessment Registry is not under the OGL and is parked.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/eia_handcheck.json
+    next_action: "Measured 2026-12-13: 66.6 MB CSV, 42,356 rows, 241 columns, Project_ID unique; Screening 36,172 and class screening 6,184; Ontario 7,359, Saskatchewan 6,828, Alberta 6,733; 41,390 with a first latitude; 966 with an outside-Canada location (Afghanistan 64 ...). Every row carries a decision date in its decision text (42,356/42,356; years 2004-2012, peak 2007 with 7,411); 30,381 say the authority 'may exercise any power' and 5 say it may not. Descriptions: 36,145 rows, 18.3 million characters, median 331. EPA border-state EISs match 75 CEAA titles (hand check 8/20; 8/10 at Jaccard >= 0.6: Detroit River International Crossing, Keystone XL). Next: parse decision outcome and date from the decision text, decode Latitude_1/Longitude_1 (DDMMSS packed) and redact personal names in titles."
+  - key: eia-au-epbc-referrals
+    name: "Australia EPBC Act Referrals Spatial Database (DCCEEW ArcGIS layer: referral reference number, project name, jurisdiction, referral decision, status, stage, category, year, boundary polygon)"
+    category: regulatory
+    structuring: obligation-timeline
+    format: structured
+    publisher: Australian Government Department of Climate Change, Energy, the Environment and Water
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/EPBC_Referrals/MapServer/0
+      - https://data.gov.au/data/api/3/action/package_show?id=referrals-spatial-database
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://data.gov.au/data/api/3/action/package_show?id=referrals-spatial-database
+        quote: Creative Commons Attribution 4.0 International
+    conditions:
+      - Attribute 'EPBC Referrals Spatial Database © Australian Government Department of the Environment' under CC BY 4.0 (the data.gov.au package licence).
+      - Boundaries are referral extents, not development footprints (the package description says so); label them that way.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.json
+    next_action: "Measured 2026-12-13: one query returns all 8,141 referrals (maxRecordCount 10,000; 8,122 distinct reference numbers, all YYYY/NNNN), years 2000-2026 (2025 336, 2026 270). Decision: not controlled 3,150, controlled 1,857, not controlled (particular manner) 1,025, none 1,754, clearly unacceptable 13. Stage: completed 4,763, post-approval 2,483, assessment 508. QLD 2,021, WA 1,586, NSW 1,549. The layer has no dates beyond YEAR and no proponent; REFERRAL_URL is a placeholder for every row. No join to the US or Canadian members was measured. Next: read the EPBC public portal (epbcpublicportal.environment.gov.au) for decision dates, comment periods and documents per reference number, and check its terms."
+  - key: eia-ca-iaac-registry
+    name: "Canadian Impact Assessment Registry (iaac-aeic.gc.ca: live federal impact assessments and projects on federal lands, with proponent, authorities, status, start date, description and documents)"
+    category: regulatory
+    structuring: obligation-timeline
+    format: free-text
+    publisher: Impact Assessment Agency of Canada
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA
+      - https://iaac-aeic.gc.ca/050/evaluations/proj/90889?culture=en-CA
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 2
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 2
+      poor_existing_access: 4
+    terms:
+      - url: https://www.canada.ca/en/transparency/terms.html
+        quote: Unless otherwise specified, you may not reproduce materials on this site, in whole or in part, for the purposes of commercial redistribution without prior written permission from the copyright administrator.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.json
+    next_action: "Parked 2026-12-13 (RED): the registry pages link the canada.ca terms, which forbid commercial redistribution without written permission, and open.canada.ca holds only the closed CEAA 1992 screenings (eia-ca-ceaa92-screenings) for this registry. Measured: the search page answers 200 with 50 projects (44 projects on federal lands, 3 planning phase, 38 in progress) and a pager to page 2,614; the results API (POST exploration/api) answered a redirect to an error page or HTTP 500 to the scout; the registry root answers 403; project page 90889 answers 200 with start date, proponent, authorities, assessment type and reference number. Reopen if IAAC publishes the registry on open.canada.ca under the OGL."
+  - key: eia-us-permitting-dashboard
+    name: "US Federal Permitting Dashboard (permits.performance.gov: FAST-41 and covered projects with NEPA and permit milestones)"
+    category: regulatory
+    structuring: obligation-timeline
+    format: structured
+    publisher: Federal Permitting Improvement Steering Council
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.permits.performance.gov/
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.json
+    next_action: "Parked 2026-12-13: www.permits.performance.gov answered HTTP 403 (Akamai 'Access Denied') to the home page, /projects, /api/projects and a CSV path, so nothing was read. Reopen when it answers from the scout's egress or a bulk file appears on data.gov; its project milestones would join EPA EISs by project title and lead agency (candidate)."
+  - key: dsc-fda-drug-safety-communications
+    name: "FDA Drug Safety Communications (one web page per communication: drug, safety issue, FDA action such as a boxed warning, label change, REMS change or withdrawal, and date)"
+    category: health
+    structuring: event-extraction
+    format: free-text
+    publisher: US Food and Drug Administration
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications
+    scores:
+      agent_demand: 5
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://www.fda.gov/about-fda/about-website/website-policies
+        quote: They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.
+    conditions:
+      - Not for clinical decisions; link the FDA page for each communication.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_handcheck.json
+    next_action: "Measured 2026-12-13: the live index table lists 44 communications dated 2020-01-14 to 2026-11-09 (2020 10, 2021 8, 2022 5, 2023 3, 2024 4, 2025 7, 2026 7); earlier ones are only linked as 'archived versions of Drug Safety Communications published before 2020' on web.archive.org (not fetched). All 44 pages answered (page text median 12,540 characters, 590,367 in all); 22 state case counts. Title rules give an action for 36/44 (label change or new warning 29, boxed warning added 5, warning removed 3, boxed warning removed 2, withdrawal 2, REMS 3, restriction 2); 27 titles name the drug in parentheses. No page cites an EMA or MHRA URL. 4 of the 5 'boxed warning added' titles have a current openFDA label whose boxed warning names the issue (4/4 checked; the benzodiazepine class DSC was not looked up). Next: recover the pre-2020 communications from FDA's own archive pages rather than the Wayback Machine, and extract drug, issue, action and date into the event taxonomy."
+  - key: dsc-uk-mhra-drug-safety-update
+    name: "MHRA Drug Safety Update articles on GOV.UK (one article per safety communication: medicine or class, risk, advice and regulatory action, therapeutic area, publication date)"
+    category: health
+    structuring: event-extraction
+    format: free-text
+    publisher: MHRA (GOV.UK)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.gov.uk/api/search.json?filter_document_type=drug_safety_update&count=1000
+      - https://www.gov.uk/api/content/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products
+      - https://www.gov.uk/drug-safety-update
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://www.gov.uk/help/terms-conditions
+        quote: You can reproduce content published on GOV.UK under the OGL as long as you follow the licence’s conditions.
+      - url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+        quote: exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application.
+    conditions:
+      - "Open Government Licence v3.0: attribute MHRA (GOV.UK) and link the licence; third-party material (linked company letters on medicines.org.uk, journal figures) is excluded."
+      - Monthly 'Letters ... sent to healthcare professionals' round-ups list several products; treat them as lists, not as one communication.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_handcheck.json
+    next_action: "Measured 2026-12-13: the GOV.UK search API returns 872 drug_safety_update items with no key, public timestamps 2009-10-03 to 2026-12-07 (328 stamped 2014 by the GOV.UK migration, then 44-66 a year to 2023, 29 in 2024, 16 in 2025, 19 in 2026). All 872 bodies were read through the content API: 3,368,883 characters, median 3,282; metadata carries first_published_at and therapeutic_area. 639 titles use the 'Medicine: issue' pattern. Title plus lead rules give an action for 744/872 (label change or new warning 518, under review 397, restriction 207, risk minimisation 153, withdrawal or suspension 98). 184 articles link ema.europa.eu; 16 cite an EMA referral page (17 citations, 16 resolve to the EMA referrals file); 8 link fda.gov. Next: split round-ups, extract substance, risk and action per article, and resolve every cited EMA referral URL."
+  - key: dsc-ema-dhpc
+    name: "EMA direct healthcare professional communications (DHPC) JSON: medicine, active substance, DHPC type, regulatory outcome, ATC, procedure number, dissemination and publication dates"
+    category: health
+    structuring: normalization
+    format: structured
+    publisher: European Medicines Agency
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.ema.europa.eu/en/documents/report/dhpc-output-json-report_en.json
+      - https://www.ema.europa.eu/en/about-us/about-website/download-website-data-json-data-format
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    terms:
+      - url: https://www.ema.europa.eu/en/about-us/legal-notice
+        quote: Information and documents made available on EMA's webpages are public and may be reproduced and / or distributed, totally or in part, irrespective of the means and / or the formats used, for non-commercial and commercial purposes, provided that EMA is always acknowledged as the source of the material.
+      - url: https://www.ema.europa.eu/en/about-us/legal-notice
+        quote: The above-mentioned permissions do not apply to content supplied by third parties.
+    conditions:
+      - "Acknowledge EMA as the source. The DHPC letters themselves are written by marketing authorisation holders: serve the EMA fields and the dhpc_url, not copies of the letters, until their rights are read."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
+    next_action: "Measured 2026-12-13: 177 rows (human 173, veterinary 4), file timestamp 2026-12-13T06:02:06Z, first published 2020-02-14 to 2026-11-17 (17-32 a year). DHPC type: quality defect 42, medicine shortage 28, adverse event 21, safety signal 17, post-authorisation measure 11, Article 31/20 referral 17 and others; 102 human rows are safety types (not shortage or quality only). Regulatory outcome: variation 82, maintenance 21, suspension 7, revocation 5, withdrawal 3, blank 59. Every row has an active substance, 103 a procedure number. Next: link name_of_medicine and procedure number to medicines-ema-authorised-register (same publisher) and keep shortage DHPCs for the drug-shortages datasets."
+  - key: dsc-ema-referrals
+    name: "EMA referral procedures JSON (Article 31, 20, 107i, 29(4), 30 ...): INN, safety flag, PRAC recommendation, CHMP/CMDh opinion and EC decision dates, referral page URL"
+    category: health
+    structuring: normalization
+    format: structured
+    publisher: European Medicines Agency
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.ema.europa.eu/en/documents/report/referrals-output-json-report_en.json
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    terms:
+      - url: https://www.ema.europa.eu/en/about-us/legal-notice
+        quote: Information and documents made available on EMA's webpages are public and may be reproduced and / or distributed, totally or in part, irrespective of the means and / or the formats used, for non-commercial and commercial purposes, provided that EMA is always acknowledged as the source of the material.
+    conditions:
+      - Acknowledge EMA as the source; third-party content is excluded.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_handcheck.json
+    next_action: "Measured 2026-12-13: 593 referrals (human 462, veterinary 131), file timestamp 2026-12-13T06:12:53Z, first published from 1996-05-06, last updated up to 2026-12-04; safety_referral Yes 100 (all human), 27 human safety referrals carry a PRAC recommendation date; 571 carry an INN; status EC final decision 566, CMDh position 21, under evaluation 3. 16 of 17 EMA referral URLs cited in MHRA Drug Safety Update articles resolve to a referral_url here. Next: keep the safety referrals as regulatory-action events and use referral_url as the declared link target."
+  - key: dsc-au-tga-safety-alerts
+    name: Australian TGA safety alerts and safety advisories for medicines
+    category: health
+    structuring: event-extraction
+    format: free-text
+    publisher: Therapeutic Goods Administration (Australia)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts
+      - https://www.tga.gov.au/copyright
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
+    next_action: "Parked 2026-12-13: www.tga.gov.au answered HTTP 403 to the scout for the home page, the safety-alerts page and the copyright page, so neither records nor terms were read. Reopen when the site answers the declared User-Agent or an open feed (e.g. on data.gov.au) is found, then read the TGA copyright statement before any use."
+  - key: widen-uscg-recreational-boat-recalls
+    name: US Coast Guard recreational boat and associated equipment recall campaigns (uscgboating.org recall list; 2019 Cases and Campaigns workbook with problem codes and case comments)
+    category: product-safety
+    structuring: identifier-extraction
+    format: structured
+    publisher: US Coast Guard Office of Auxiliary and Boating Safety (Boating Safety Division, Product Assurance Branch)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://uscgboating.org/content/recalls.php
+      - https://uscgboating.org/content/recalls-details.php?id=26MF0631
+      - https://uscgboating.org/downloads/Cases%20and%20Campaigns.xlsx
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://uscgboating.org/content/recalls.php
+        quote: The U.S. Coast Guard's Boating Safety Division (CG-BSX-2) is dedicated to reducing loss of life, injuries, and property damage that occur on U.S. waterways by improving the knowledge, skills, and abilities of recreational boaters.
+    conditions:
+      - "No licence or terms text was readable: the site's 'Disclaimer, Privacy & Internet Link Policies' link (www.overview.uscg.mil/Disclaim/) did not resolve and www.uscg.mil/Disclaim/ answered HTTP 403; uscgboating.org has no robots.txt (404) and its FAQ names no copyright terms. Rights rest on 17 U.S.C. 105 (a US Coast Guard work) and ADR-0018 (free public pages and download, no login, no prohibition found). Re-read the USCG disclaimer from a permitted egress and write the ADR-0013 record before build."
+      - "Personal data: the workbook's Source column names complainants (509 rows start 'CONSUMER COMPLAINT', 134 with a surname after the dash), its Officer column holds staff initials (11,998 rows), Comments carry staff initials in status lines, and HIN fills 6,896 CASE rows (a single boat's hull number). Detail pages print a 'Company Official' field. Serve CAMPAIGN rows only, never Source, Officer or Company Official; serve a HIN only as a campaign's affected range, and strip initials from comments before publication."
+      - The list prints 1970-01-01 as the opened date for 64 rows (no date); keep the raw value and treat it as unknown. The workbook is a frozen snapshot (created 2019-10-18) behind the page's 'Download Entire Recall Database Excel' link; campaigns opened since then (256 list rows) have no problem or comment text.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/widen_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/widen_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/widen_handcheck.json
+    next_action: "Measured 2026-12-13: the recall list holds 1,705 campaigns in 69 pages (number, MIC, company, model, opened date; 905 firms), dated 1975-10-10 to 2026-12-11 (64 print 1970-01-01), 19 opened in 2026; Problem 1 is empty on every list row and on 25/25 sampled detail pages, which add model year 16, units 25, HIN 13, disposition 25 and campaign open/close dates. The linked workbook (created 2019-10-18) holds 13,200 records 1930-07-12..2025-07-24 (CASE 8,704, NONCASE 2,738, CAMPAIGN 1,492, TEST 246); its 1,492 campaigns (1975-10-10..2019-09-05, 2,601,185 units) carry a problem code and comments (median 258 characters; 186 with a HIN range, 408 with a remedy word), and 1,419 list numbers are in it. Candidate link to Health Canada consumer notices: 6/1,803 USCG units pair with 5 notices, 6/6 correct (Torqeedo Travel/Ultralight batteries, Evinrude E-TEC G2 150-300 with the same serial range, E-TEC G2 74 V6 steering, BRP ICON binnacle controls x3); CPSC 0/32 correct (CPSC does not regulate boats). Next: archive the list weekly and the workbook once, parse HIN ranges, model lists and remedies from campaign comments, and look for a Canadian pleasure-craft recall list (Transport Canada) to pair with it."
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
     category: product-safety
-    entity: recall_notice (one agency notice) grouped into recall_event clusters, each linked to affected products
-      (brand, model / model pattern, serial range, GTIN, lot)
+    entity: recall_notice (one agency notice) grouped into recall_event clusters, each linked to affected products (brand, model / model pattern, serial range, GTIN, lot)
     stage: SCREENED
-    description: "One record per regulator notice from CPSC (US), Health Canada (CA), EU Safety Gate, UK OPSS,
-      ACCC (AU) and MBIE (NZ), extending the LIVE fda-recalls StructuredRecall pipeline. Free text is parsed
-      deterministically into model numbers, serial ranges, GTINs, units, sale periods, hazards and remedies.
-      A cited Safety Gate case number is the only automatic event link: it merges notices into one
-      recall_event. A check-digit-valid GTIN links each notice automatically to the affected product, but
-      never merges events, because one product can be recalled twice for different defects; notices that
-      share only a GTIN become a reviewed event candidate. The joint-recall marker, title tokens and
-      brand + model within a date window only enqueue candidate links for review. Enrichment with the ENERGY
-      STAR model a notice names and with SaferProducts.gov incident counts on the same brand + model is
-      likewise a reviewed candidate link, except where a check-digit-valid GTIN matches. Every fact carries
-      its source notice; disagreements are kept per source, never averaged."
+    description: "One record per regulator notice from CPSC (US), Health Canada (CA), EU Safety Gate, UK OPSS, ACCC (AU) and MBIE (NZ), extending the LIVE fda-recalls StructuredRecall pipeline. Free text is parsed deterministically into model numbers, serial ranges, GTINs, units, sale periods, hazards and remedies. A cited Safety Gate case number is the only automatic event link: it merges notices into one recall_event. A check-digit-valid GTIN links each notice automatically to the affected product, but never merges events, because one product can be recalled twice for different defects; notices that share only a GTIN become a reviewed event candidate. The joint-recall marker, title tokens and brand + model within a date window only enqueue candidate links for review. Enrichment with the ENERGY STAR model a notice names and with SaferProducts.gov incident counts on the same brand + model is likewise a reviewed candidate link, except where a check-digit-valid GTIN matches. Every fact carries its source notice; disagreements are kept per source, never averaged."
     sources:
       - cpsc-recalls
       - appliance-recall-model-index
@@ -19789,16 +20587,21 @@ datasets:
       - widen-nl-nvwa-safety-warnings
       - widen-ar-defensa-consumidor-product-alerts
       - health-canada-consumer-product-recalls
+      - widen-uscg-recreational-boat-recalls
     join_keys:
       - key: exact GTIN-14 with a valid GS1 check digit (NVWA warning text 'Streepjescode'/'EAN-code', RappelConso identification_produits); links warning to product, never merges recall events; restricted-circulation in-store codes go to review
-        between: [ widen-nl-nvwa-safety-warnings, fr-rappelconso-v2 ]
+        between:
+          - widen-nl-nvwa-safety-warnings
+          - fr-rappelconso-v2
         measured: "32/325 Netherlands NVWA warning pages with a check-digit-valid GTIN (563 pages 2023-12-04 to 2026-12-04) share one with a RappelConso V2 notice (19,416 notices, 11,237 with a valid GTIN): 83 pairs over 40 notices (11 food pages, 21 non-food), median 7 days apart, 79 within 90 days; in 79/83 pairs the NVWA text contains the RappelConso brand's first token; 2 pairs use a restricted-circulation prefix. Hand check of 14 seeded pairs (one per NVWA page): 14 same product; one (Patisse pizza stone) is the same product recalled 7 months apart, so the GTIN links product, not event (evidence/2026-12-06/widen_measure.json, widen_handcheck.json)"
         mode: declared
         reviewed:
           correct: 14
           checked: 14
       - key: exact GTIN-14 with a valid GS1 check digit (NVWA warning text, Safety Gate barcode); links warning to product, never merges recall events
-        between: [ widen-nl-nvwa-safety-warnings, eu-safety-gate-alerts ]
+        between:
+          - widen-nl-nvwa-safety-warnings
+          - eu-safety-gate-alerts
         measured: "25/325 NVWA warning pages with a check-digit-valid GTIN share one with a Safety Gate alert (15,685 case numbers in 202 weekly reports 2023-1 to 2026-48; 8,397 with a valid GTIN; 200 notified by The Netherlands): 28 pairs, 28 alerts, all non-food, median 27 days apart, all within 365 days; no NVWA page cites a Safety Gate case number. Hand check of 6 seeded pairs: 6 same product (evidence/2026-12-06/widen_measure.json, widen_handcheck.json)"
         mode: declared
         reviewed:
@@ -19813,14 +20616,15 @@ datasets:
         reviewed:
           correct: 20
           checked: 20
-      - key: joint-recall marker ("Joint recall with ... CPSC" in the HC OGL field) + date within 45 days +
-          at least 2 shared distinctive title tokens
+      - key: joint-recall marker ("Joint recall with ... CPSC" in the HC OGL field) + date within 45 days + at least 2 shared distinctive title tokens
         between:
           - appliance-health-canada-recalls
           - cpsc-recalls
         measured: 341/352 HC joint notices matched as candidates (337 unambiguous); 25/25 correct on hand check
         mode: candidate
-        reviewed: { correct: 25, checked: 25 }
+        reviewed:
+          correct: 25
+          checked: 25
       - key: title-token match WITHOUT the joint marker (candidate only, never auto-linked)
         between:
           - appliance-health-canada-recalls
@@ -19834,72 +20638,62 @@ datasets:
         measured: 43/138 CPSC home-equipment recalls since 2022
         mode: candidate
       - key: normalised brand + model within 365 days
-        between: &a5
+        between: &a1
           - uk-opss-product-safety-alerts
           - eu-safety-gate-alerts
-        measured: 79/697 UK home-category notices by brand + model alone, with brand evidence only from a real
-          brand field (uk_eu_separate.py on the archived intl_recs.json; screening reported 118, which also counted
-          GTIN-only matches and title words used as brands); 137/697 with model only, no brand check (was 149);
-          hand check 19/20 on a seeded sample of the 79 (1 uncertain, brand evidence only the word "Li-ion")
+        measured: 79/697 UK home-category notices by brand + model alone, with brand evidence only from a real brand field (uk_eu_separate.py on the archived intl_recs.json; screening reported 118, which also counted GTIN-only matches and title words used as brands); 137/697 with model only, no brand check (was 149); hand check 19/20 on a seeded sample of the 79 (1 uncertain, brand evidence only the word "Li-ion")
         mode: candidate
-        reviewed: { correct: 19, checked: 20 }
-      - key: exact GTIN with a valid GS1 check digit, within 365 days (links the notice to the same product;
-          never merges recall events)
-        between: *a5
-        measured: 24/697 UK home-category notices (29 before check-digit validation; 5 matched codes fail the GS1
-          check); re-measured from the archived intl_recs.json by gtin_validated.py
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: exact GTIN with a valid GS1 check digit, within 365 days (links the notice to the same product; never merges recall events)
+        between: *a1
+        measured: 24/697 UK home-category notices (29 before check-digit validation; 5 matched codes fail the GS1 check); re-measured from the archived intl_recs.json by gtin_validated.py
         mode: declared
       - key: normalised brand + model within 365 days
-        between: &a6
+        between: &a2
           - cpsc-recalls
           - eu-safety-gate-alerts
-        measured: 0/88 CPSC home-equipment recalls with model tokens (2023-01..2026-09); 11/861 across all CPSC
-          products
+        measured: 0/88 CPSC home-equipment recalls with model tokens (2023-01..2026-09); 11/861 across all CPSC products
         mode: candidate
-      - key: exact GTIN with a valid GS1 check digit, within 365 days (links the notice to the same product;
-          never merges recall events)
-        between: *a6
+      - key: exact GTIN with a valid GS1 check digit, within 365 days (links the notice to the same product; never merges recall events)
+        between: *a2
         measured: "0/861 CPSC recalls with model or code tokens (xmatch.py with CPSC UPC fields tokenized and check-digit validated: via GTIN 0; 864 before)"
         mode: declared
       - key: normalised brand + model within 365 days
-        between: &a7
+        between: &a3
           - cpsc-recalls
           - uk-opss-product-safety-alerts
-        measured: 0/119 CPSC home-equipment recalls (2021-01..2026-09); 14/1126 across all CPSC products vs UK home
-          categories; 8/8 correct on hand check
+        measured: 0/119 CPSC home-equipment recalls (2021-01..2026-09); 14/1126 across all CPSC products vs UK home categories; 8/8 correct on hand check
         mode: candidate
-      - key: exact GTIN with a valid GS1 check digit, within 365 days (links the notice to the same product;
-          never merges recall events)
-        between: *a7
+      - key: exact GTIN with a valid GS1 check digit, within 365 days (links the notice to the same product; never merges recall events)
+        between: *a3
         measured: "0/1126 CPSC recalls vs UK home categories (xmatch.py, tokenized CPSC UPCs: via GTIN 0; 1130 before)"
         mode: declared
       - key: normalised brand + model within 365 days
-        between: &a8
+        between: &a4
           - au-accc-product-recalls
           - cpsc-recalls
-        measured: 4/36 ACCC notices with model/GTIN (May-Sep 2026) match a CPSC recall; 3/4 confirmed on hand check;
-          0/9 CPSC home recalls in the window
+        measured: 4/36 ACCC notices with model/GTIN (May-Sep 2026) match a CPSC recall; 3/4 confirmed on hand check; 0/9 CPSC home recalls in the window
         mode: candidate
-        reviewed: { correct: 3, checked: 4 }
-      - key: exact GTIN with a valid GS1 check digit, within 365 days (links the notice to the same product;
-          never merges recall events)
-        between: *a8
+        reviewed:
+          correct: 3
+          checked: 4
+      - key: exact GTIN with a valid GS1 check digit, within 365 days (links the notice to the same product; never merges recall events)
+        between: *a4
         measured: "0/36 ACCC notices (xmatch_out: via GTIN 0)"
         mode: declared
       - key: normalised model token + brand/manufacturer token overlap
         between:
           - cpsc-recalls
           - appliance-saferproducts-incidents
-        measured: 111/307 CPSC home recalls since 2011-03 with model tokens have >=1 matching incident report (screening
-          run before the generic-model denylist; 3 of the 111 match only on generic tokens and 2 more may, so 106-108/307; 1,137
-          reports); 50/111 have a report dated before the recall; 11/12 correct on hand check
+        measured: 111/307 CPSC home recalls since 2011-03 with model tokens have >=1 matching incident report (screening run before the generic-model denylist; 3 of the 111 match only on generic tokens and 2 more may, so 106-108/307; 1,137 reports); 50/111 have a report dated before the recall; 11/12 correct on hand check
         mode: candidate
       - key: normalised model (ENERGY STAR wildcard pattern expansion) + brand token overlap
         between:
           - cpsc-recalls
           - appliance-energy-star-registry
-        measured: 6/230 CPSC home recalls since 2015 with model tokens (7/230 without the brand check); a lower bound,
-          measured with one-character wildcards before the zero-or-one grammar was applied
+        measured: 6/230 CPSC home recalls since 2015 with model tokens (7/230 without the brand check); a lower bound, measured with one-character wildcards before the zero-or-one grammar was applied
         mode: candidate
       - key: exact GTIN-13 / UPC with a valid GS1 check digit
         between:
@@ -19926,20 +20720,32 @@ datasets:
           correct: 2
           checked: 2
       - key: Safety Gate case number used by RappelConso as its notice number (cited reference number; links the French notice to the EU alert it republishes)
-        between: [ fr-rappelconso-v2, eu-safety-gate-alerts ]
-        measured: "2,173/2,173 RappelConso notices numbered with a Safety Gate case number (prefixes A12 1,337, SR 777, A11 30, INFO 29) resolve to an alert in the 507 weekly reports from 2017 to Report-2026-46 (28,110 distinct case numbers); the alert was notified by Germany for 944, France 837, Portugal 135, Poland 56, Belgium 46; 1,828 of the notices are vehicles; 20/20 seeded pairs carry the same make and model list (evidence/2026-11-21/widen_measure.py)"
+        between:
+          - fr-rappelconso-v2
+          - eu-safety-gate-alerts
+        measured: 2,173/2,173 RappelConso notices numbered with a Safety Gate case number (prefixes A12 1,337, SR 777, A11 30, INFO 29) resolve to an alert in the 507 weekly reports from 2017 to Report-2026-46 (28,110 distinct case numbers); the alert was notified by Germany for 944, France 837, Portugal 135, Poland 56, Belgium 46; 1,828 of the notices are vehicles; 20/20 seeded pairs carry the same make and model list (evidence/2026-11-21/widen_measure.py)
         mode: declared
-        reviewed: { correct: 20, checked: 20 }
+        reviewed:
+          correct: 20
+          checked: 20
       - key: shared GTIN-14 with a valid GS1 check digit (RappelConso identification_produits, Safety Gate barcode), proposed for review and accepted only when the brand on both sides agrees; never merges recall events
-        between: [ fr-rappelconso-v2, eu-safety-gate-alerts ]
+        between:
+          - fr-rappelconso-v2
+          - eu-safety-gate-alerts
         measured: "388/1,857 non-food RappelConso notices with a valid GTIN share one with a Safety Gate alert (10,808 alerts with a valid GTIN); none of the 388 is numbered with that alert's case number, so the GTIN is the only link; hand check of 20 seeded pairs: 18 same product, 1 different product (notice 2024-05-0053, Quantum tattoo ink, against alert A12/01516/23, Eternal Ink: one GTIN printed on two brands), 1 undetermined; because a shared GTIN was shown to join different products here, this join is a review candidate, not an automatic link"
         mode: candidate
-        reviewed: { correct: 18, checked: 20 }
+        reviewed:
+          correct: 18
+          checked: 20
       - key: exact GTIN-14 with a valid GS1 check digit (RappelConso identification_produits, CPSC ProductUPCs); links notice to product, never merges recall events
-        between: [ fr-rappelconso-v2, cpsc-recalls ]
+        between:
+          - fr-rappelconso-v2
+          - cpsc-recalls
         measured: "1/11,186 RappelConso notices with a valid GTIN share one with a CPSC recall (402 CPSC recalls carry a valid UPC, 1,260 distinct): Aesop Post-Poo Drops, notice 2022-01-0420 and CPSC recall 9359; same product on hand check"
         mode: declared
-        reviewed: { correct: 1, checked: 1 }
+        reviewed:
+          correct: 1
+          checked: 1
       - key: firm or brand token (Latin script, 4+ letters) shared by a Japan CAA notice title and a CPSC recall title, CPSC date within 60 days
         between:
           - jp-caa-recall-information-site
@@ -19950,54 +20756,59 @@ datasets:
           correct: 8
           checked: 20
       - key: exact GTIN-14 with a valid GS1 check digit (CCPC notice text, Safety Gate barcode); links notice to product, never merges recall events; restricted-circulation in-store codes (02x/04x) go to review
-        between: [ widen-ie-ccpc-product-safety-notices, eu-safety-gate-alerts ]
+        between:
+          - widen-ie-ccpc-product-safety-notices
+          - eu-safety-gate-alerts
         measured: "95/180 Ireland CCPC notices with a check-digit-valid GTIN (833 notices 2023-01-04 to 2026-12-02) share one with a Safety Gate alert (17,784 case numbers in 253 weekly reports 2022-1 to 2026-48; 9,273 with a valid GTIN): 112 pairs, 103 alerts, 58 of them notified by Ireland, 18 France, 15 Germany; median 20 days apart, all within 365. 100/112 pairs also share the Safety Gate brand's first token in the CCPC text; 4 pairs use a restricted-circulation 020 in-store code (Flying Tiger). No CCPC notice cites a Safety Gate case number. Hand check of 20 seeded pairs (one per notice): 20 same product (evidence/2026-12-05/widen_measure.json, widen_handcheck.json)"
         mode: declared
         reviewed:
           correct: 20
           checked: 20
       - key: brand token + model token (or two product words) within 400 days, Argentina alert row to CPSC recall
-        between: [widen-ar-defensa-consumidor-product-alerts, cpsc-recalls]
+        between:
+          - widen-ar-defensa-consumidor-product-alerts
+          - cpsc-recalls
         measured: "7/44 non-vehicle Argentina alert rows (sheet of 2026-12-12, 549 rows) match a CPSC recall issued since 2016-06-01 (3,344 recalls): 9 pairs, 7/9 correct (Lenovo X1 Carbon, Fitbit Ionic, DeWALT DWS780 miter saws, Shimano Dura-Ace/Ultegra cranksets, Line 6 Relay G10, Rock 'n Play, MixBin cases); the nearest-date pair per row is 7/7. No Argentina row cites a CPSC recall number or URL (0/549)."
         mode: candidate
-        reviewed: { correct: 7, checked: 9 }
+        reviewed:
+          correct: 7
+          checked: 9
       - key: brand token + model token (or two product words), Argentina alert row to Health Canada consumer-product notice title
-        between: [widen-ar-defensa-consumidor-product-alerts, health-canada-consumer-product-recalls]
+        between:
+          - widen-ar-defensa-consumidor-product-alerts
+          - health-canada-consumer-product-recalls
         measured: "3/44 non-vehicle Argentina alert rows match a Health Canada Consumer product safety notice (5,257 in the 2026-12-12 index; it carries no issue date, so no date window): 3/3 correct (MixBin glitter iPhone case, Lenovo X1 Carbon 5th generation, Fisher-Price Rock 'n Play)."
         mode: candidate
-        reviewed: { correct: 3, checked: 3 }
+        reviewed:
+          correct: 3
+          checked: 3
+      - key: firm token + model token or model word within 400 days, USCG recall campaign to Health Canada consumer-product notice title
+        between:
+          - widen-uscg-recreational-boat-recalls
+          - health-canada-consumer-product-recalls
+        measured: "6/1,803 USCG recall units (1,705 list rows of 2026-12-13 plus 98 workbook-only campaigns) pair with 5 of the 5,257 Health Canada Consumer product safety notices (index of 2026-12-13; 'Last updated' stands in for the issue date): 6/6 the same recall on reading both records (Torqeedo Travel and Ultralight batteries; Evinrude E-TEC G2 150-300 HP, same serial range 5497168-5503167; E-TEC G2 74 degree V6 steering; BRP ICON binnacle remote controls, three USCG numbers). No HC notice names the Coast Guard. The same rule against CPSC gives 32 pairs, 0/32 correct (snowmobiles, ATVs and unrelated firms), and 1 CPSC recall (99064, Trojan marine batteries, 1999) names the Coast Guard with no USCG number (evidence/2026-12-13/widen_measure.json, widen_handcheck.json). Candidate only: never links without review"
+        mode: candidate
+        reviewed:
+          correct: 6
+          checked: 6
     taxonomy:
       - "jurisdiction: US | CA | EU (+ notifying member state) | GB | AU | NZ"
       - "agency: CPSC | HC | EC-SafetyGate | OPSS | ACCC | MBIE"
-      - "notice_type: recall | recall-alert | safety-report (no recall) | safety-alert | warning | withdrawal
-        | border-rejection"
-      - "trade_facet: appliance | hvac | plumbing-water-heating | electrical | building-products |
-        other-consumer"
-      - "product_category: crosswalk of CPSC Products.Type, HC Category, Safety Gate category, OPSS
-        product_category, ACCC topics"
-      - "hazard: fire | burn | electric-shock | carbon-monoxide | explosion | injury-laceration | fall |
-        entrapment-strangulation | choking-ingestion | drowning | chemical | microbiological |
-        non-compliance-only"
+      - "notice_type: recall | recall-alert | safety-report (no recall) | safety-alert | warning | withdrawal | border-rejection"
+      - "trade_facet: appliance | hvac | plumbing-water-heating | electrical | building-products | other-consumer"
+      - "product_category: crosswalk of CPSC Products.Type, HC Category, Safety Gate category, OPSS product_category, ACCC topics"
+      - "hazard: fire | burn | electric-shock | carbon-monoxide | explosion | injury-laceration | fall | entrapment-strangulation | choking-ingestion | drowning | chemical | microbiological | non-compliance-only"
       - "risk_level: serious | high | medium | low | unspecified (source scale kept alongside)"
-      - "remedy: refund | repair | replace | stop-use | dispose | software-update | recall-from-end-users |
-        withdrawal-from-market | marketplace-listing-removal | import-rejected"
-      - "link_type: joint-marker | declared-case-number | gtin | brand-model | candidate-title (not
-        published as a link)"
-      - "key: declared Safety Gate case number in RappelConso numero_fiche (measurement only; source RED
-        today); between: fr-rappelconso-v2, eu-safety-gate-alerts; measured: 102/109 FR non-food home notices
-        since 2023 carrying an SR/ or A12/ case number are found in the EU XML; brand+model/GTIN: 87/487 (71
-        via GTIN), 11/12 correct on hand check"
+      - "remedy: refund | repair | replace | stop-use | dispose | software-update | recall-from-end-users | withdrawal-from-market | marketplace-listing-removal | import-rejected"
+      - "link_type: joint-marker | declared-case-number | gtin | brand-model | candidate-title (not published as a link)"
+      - "key: declared Safety Gate case number in RappelConso numero_fiche (measurement only; source RED today); between: fr-rappelconso-v2, eu-safety-gate-alerts; measured: 102/109 FR non-food home notices since 2023 carrying an SR/ or A12/ case number are found in the EU XML; brand+model/GTIN: 87/487 (71 via GTIN), 11/12 correct on hand check"
     agent_questions:
-      - Is model KCVS12B30A (or GTIN 5060138820289) under recall anywhere — US, Canada, EU, UK or Australia —
-        and what remedy applies in each jurisdiction?
+      - Is model KCVS12B30A (or GTIN 5060138820289) under recall anywhere — US, Canada, EU, UK or Australia — and what remedy applies in each jurisdiction?
       - "This CPSC recall: was it also issued jointly in Canada, and under which Health Canada notice?"
       - Which currently ENERGY STAR-listed appliance or water-heater models are named in a safety recall?
-      - Did consumers report incidents on this brand and model on SaferProducts.gov before the recall date,
-        and are reports still arriving after the remedy?
-      - Which products flagged by the UK OPSS were also notified to EU Safety Gate, and with what risk level
-        in each?
-      - List every recall affecting Rheem, Rinnai or A. O. Smith water heaters, with the serial ranges and
-        sale periods, across all agencies.
+      - Did consumers report incidents on this brand and model on SaferProducts.gov before the recall date, and are reports still arriving after the remedy?
+      - Which products flagged by the UK OPSS were also notified to EU Safety Gate, and with what risk level in each?
+      - List every recall affecting Rheem, Rinnai or A. O. Smith water heaters, with the serial ranges and sale periods, across all agencies.
     scores:
       agent_demand: 5
       rights_clarity: 4
@@ -20009,13 +20820,11 @@ datasets:
     evidence:
       - docs/sources/pipeline/research-2026-09-27-composites.md
       - docs/sources/pipeline/evidence/2026-09-27-composites/recalls
-    next_action: >-
-      "Build inside the cpsc-recalls build (first in the service-trade build order): generalise the
-      LIVE fda-recalls StructuredRecall schema to recall_notice + affected_product + notice_link, load CPSC
-      and the HC OGL index first (the joint-recall marker narrows 341 candidate links, which go to a review
-      queue before publication; only GTIN and cited case numbers link automatically), then EU Safety Gate XML
-      and UK OPSS via their APIs. Attach ENERGY STAR matches and SaferProducts incident counts as enrichment
-      with their own provenance."
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/widen_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/widen_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/widen_handcheck.json
+    next_action: '"Build inside the cpsc-recalls build (first in the service-trade build order): generalise the LIVE fda-recalls StructuredRecall schema to recall_notice + affected_product + notice_link, load CPSC and the HC OGL index first (the joint-recall marker narrows 341 candidate links, which go to a review queue before publication; only GTIN and cited case numbers link automatically), then EU Safety Gate XML and UK OPSS via their APIs. Attach ENERGY STAR matches and SaferProducts incident counts as enrichment with their own provenance." 2026-12-13 widening (research-2026-12-13.md, evidence/2026-12-13/widen_measure.py): US Coast Guard recreational boat and equipment recalls (widen-uscg-recreational-boat-recalls, AMBER, SCREENED) added: 1,705 campaigns to 2026-12-11 plus a 2019 workbook of 1,492 campaigns with comments; candidate link to Health Canada 6/6 correct, to CPSC 0/32. Staged for consumer-product-recalls-north-america once it reaches BUILDING.'
   - key: home-equipment-model-registry
     name: Home equipment model registry (HVAC, water heating, plumbing fixtures, appliances, EV/solar) with
       recalls, ownership and refrigerant rules
@@ -20478,12 +21287,7 @@ datasets:
     category: product-safety
     entity: recall_notice (one agency notice), linked to the other agency's notice where one cites the other
     stage: BUILDING
-    description: "The deployed North American slice of home-product-recalls-global. Every CPSC recall (US, since 1973) and
-      every Health Canada consumer-product recall or alert, in one schema: CPSC free text is parsed deterministically
-      into model numbers, check-digit-valid GTINs, US/Canada/Mexico units, hazard and remedy classes and trade
-      facets; Health Canada's structured index fields are normalised into the same taxonomy. A CPSC notice that cites
-      a Health Canada notice URL is linked to it (declared). The Health Canada joint-recall marker only proposes a
-      candidate and never links. Each fact carries its agency notice."
+    description: "The deployed North American slice of home-product-recalls-global. Every CPSC recall (US, since 1973) and every Health Canada consumer-product recall or alert, in one schema: CPSC free text is parsed deterministically into model numbers, check-digit-valid GTINs, US/Canada/Mexico units, hazard and remedy classes and trade facets; Health Canada's structured index fields are normalised into the same taxonomy. A CPSC notice that cites a Health Canada notice URL is linked to it (declared). The Health Canada joint-recall marker only proposes a candidate and never links. Each fact carries its agency notice."
     sources:
       - cpsc-recalls
       - health-canada-consumer-product-recalls
@@ -20492,33 +21296,27 @@ datasets:
         between:
           - cpsc-recalls
           - health-canada-consumer-product-recalls
-        measured: 342/371 CPSC recalls citing a recalls-rappels.canada.ca notice resolve to a consumer-product notice
-          in the index (343/372 citations; 25 cite a URL not in the index, 4 a Transport Canada notice), full
-          snapshots of 2026-09-27
+        measured: 342/371 CPSC recalls citing a recalls-rappels.canada.ca notice resolve to a consumer-product notice in the index (343/372 citations; 25 cite a URL not in the index, 4 a Transport Canada notice), full snapshots of 2026-09-27
         mode: declared
       - key: joint-recall marker ("Joint recall with ... CPSC") + date within 45 days + shared title tokens
         between:
           - health-canada-consumer-product-recalls
           - cpsc-recalls
-        measured: 352 Health Canada notices carry the marker, 302 of them already linked by a declared citation; the
-          other 50 stay unlinked candidates (341/352 matched as candidates in round 3, 25/25 correct)
+        measured: 352 Health Canada notices carry the marker, 302 of them already linked by a declared citation; the other 50 stay unlinked candidates (341/352 matched as candidates in round 3, 25/25 correct)
         mode: candidate
-        reviewed: { correct: 25, checked: 25 }
+        reviewed:
+          correct: 25
+          checked: 25
       - key: cited legacy Health Canada notice URL (CPSC Inconjunctions[].URL on healthycanadians.gc.ca, resolved by its redirect to the recalls-rappels.canada.ca notice URL)
         between:
           - cpsc-recalls
           - health-canada-consumer-product-recalls
-        measured: 831/834 CPSC recalls citing a healthycanadians.gc.ca recall URL redirect (one HEAD each, 834/834 answered 200)
-          to a Consumer product safety notice in the Health Canada open-data index of 2026-10-04 (CPSC list 2026-10-04,
-          10,027 recalls); none of the 831 also cites a current URL, so they add to the 342/371 already linked
+        measured: 831/834 CPSC recalls citing a healthycanadians.gc.ca recall URL redirect (one HEAD each, 834/834 answered 200) to a Consumer product safety notice in the Health Canada open-data index of 2026-10-04 (CPSC list 2026-10-04, 10,027 recalls); none of the 831 also cites a current URL, so they add to the 342/371 already linked
         mode: declared
     taxonomy:
       - "agency: CPSC | HC; jurisdiction: US | CA"
-      - "hazard: fire | burn | electric-shock | carbon-monoxide | explosion | laceration | fall | tip-over |
-        entrapment | strangulation | suffocation | choking | ingestion | drowning | chemical | lead | microbial |
-        crash | impact-injury | injury | non-compliance"
-      - "remedy: refund | repair | replace | new-instructions | dispose | label | inspect | firmware-update |
-        stop-use | no-remedy"
+      - "hazard: fire | burn | electric-shock | carbon-monoxide | explosion | laceration | fall | tip-over | entrapment | strangulation | suffocation | choking | ingestion | drowning | chemical | lead | microbial | crash | impact-injury | injury | non-compliance"
+      - "remedy: refund | repair | replace | new-instructions | dispose | label | inspect | firmware-update | stop-use | no-remedy"
       - "trade_facet: appliance | hvac | plumbing-water-heating | electrical | building-products"
       - "product_category: CPSC Products.Type and Health Canada Category, verbatim"
     agent_questions:
@@ -20541,29 +21339,11 @@ datasets:
       - docs/sources/pipeline/prototypes/health-canada-consumer-product-recalls/README.md
       - docs/decisions/ADR-0016-product-recalls-on-the-recalls-worker.md
       - docs/evidence/consumer-lifecycle-reconciliation-20261016.md
-    next_action: >-
-      Complete independent CPSC full-history source-ID reconciliation before advancing this composite to LIVE.
-      Health Canada's 5,216 consumer-product IDs are reconciled and its member is LIVE; CPSC remains BUILDING
-      because historical source queries return error records. Existing deployed API and marketplace access
-      passed hosted acceptance 38843342262 (27 checks); that does not prove upstream completeness.
-      See docs/evidence/consumer-lifecycle-reconciliation-20261016.md. Additional members retain separate rights and quality gates.
-      2026-10-04 widening round 2 (evidence/2026-10-04/recalls-widening): resolve the 834 legacy Health Canada
-      citations at ingest (about +831 declared links, 343 to about 1,174); treat the CPSC API HTTP-200 error body as
-      a failed fetch and split the window; add CPSC recall 15190 (in the SaferProducts export, absent from the API
-      list); persist Transport Canada, PROFECO and ACCC citations; widen the Health Canada organisation filter
-      (about 93 consumer-type notices sit under other organisation values). PROFECO's Red de Alerta Rapida is
-      PARKED on its gob.mx terms.
-      2026-10-10 widening round 3 (evidence/2026-10-10/recalls-widening): UK OPSS alerts, reports and recalls
-      (3,767 documents, newest 2026-10-09) measured for declared links; none of 160 sampled pages (40 per
-      1,000-document band) cites a CPSC or Health Canada URL, so OPSS stays a candidate member (GTIN, brand and
-      model only) and is not added to sources. CPSC API still reachable (10,047 notices to 2026-10-08).
-      2026-12-01 widening round (research-2026-12-01.md, evidence/2026-12-01/widen_measure.py): Transport Canada's
-      Vehicle Recalls Database (ca-tc-vehicle-recalls-database, OGL-Canada) is staged as the third
-      member once it reaches BUILDING (the registry admits only BUILDING-or-later members to a BUILDING dataset, so it
-      is listed with its measured join in home-product-recalls-global today). 76 of 81 CPSC citations of a VRDB recall
-      number resolve (declared), all to off-highway and recreational products CPSC regulates (ROVs, ATVs, snowmobiles,
-      competition motorcycles, a conversion kit); 20/20 hand-checked. Serve only the cited and CPSC-jurisdiction VRDB
-      categories here; on-road vehicles, tires and child restraints belong to vehicle-safety-recalls. Its parser is prototyped the same day (prototypes/ca-tc-vehicle-recalls-database).
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/widen_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/widen_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/widen_handcheck.json
+    next_action: "Complete independent CPSC full-history source-ID reconciliation before advancing this composite to LIVE. Health Canada's 5,216 consumer-product IDs are reconciled and its member is LIVE; CPSC remains BUILDING because historical source queries return error records. Existing deployed API and marketplace access passed hosted acceptance 38843342262 (27 checks); that does not prove upstream completeness. See docs/evidence/consumer-lifecycle-reconciliation-20261016.md. Additional members retain separate rights and quality gates. 2026-10-04 widening round 2 (evidence/2026-10-04/recalls-widening): resolve the 834 legacy Health Canada citations at ingest (about +831 declared links, 343 to about 1,174); treat the CPSC API HTTP-200 error body as a failed fetch and split the window; add CPSC recall 15190 (in the SaferProducts export, absent from the API list); persist Transport Canada, PROFECO and ACCC citations; widen the Health Canada organisation filter (about 93 consumer-type notices sit under other organisation values). PROFECO's Red de Alerta Rapida is PARKED on its gob.mx terms. 2026-10-10 widening round 3 (evidence/2026-10-10/recalls-widening): UK OPSS alerts, reports and recalls (3,767 documents, newest 2026-10-09) measured for declared links; none of 160 sampled pages (40 per 1,000-document band) cites a CPSC or Health Canada URL, so OPSS stays a candidate member (GTIN, brand and model only) and is not added to sources. CPSC API still reachable (10,047 notices to 2026-10-08). 2026-12-01 widening round (research-2026-12-01.md, evidence/2026-12-01/widen_measure.py): Transport Canada's Vehicle Recalls Database (ca-tc-vehicle-recalls-database, OGL-Canada) is staged as the third member once it reaches BUILDING (the registry admits only BUILDING-or-later members to a BUILDING dataset, so it is listed with its measured join in home-product-recalls-global today). 76 of 81 CPSC citations of a VRDB recall number resolve (declared), all to off-highway and recreational products CPSC regulates (ROVs, ATVs, snowmobiles, competition motorcycles, a conversion kit); 20/20 hand-checked. Serve only the cited and CPSC-jurisdiction VRDB categories here; on-road vehicles, tires and child restraints belong to vehicle-safety-recalls. Its parser is prototyped the same day (prototypes/ca-tc-vehicle-recalls-database). 2026-12-13 widening (research-2026-12-13.md, evidence/2026-12-13/widen_measure.py): US Coast Guard recreational boat and equipment recalls (widen-uscg-recreational-boat-recalls) are staged as a member once they reach BUILDING (the registry admits only BUILDING-or-later members here), and are listed in home-product-recalls-global with the candidate Health Canada join (6/1,803 units, 6/6 correct). Capture check the same day: the live stats hold CPSC 10,126 = the full CPSC Recall API (10,126 recalls 1973-06-08..2026-12-10; 15/15 public pages for the five oldest 1973 recalls and ten seeded recalls answer 200) and HC 5,258 (5,257 listed + 1 no longer listed) = the 5,257 Consumer product safety rows in the index (10/10 sampled pages 200). Gaps still open: CPSC recall 15190 is absent from the API and from the live site (404); 89 index rows with consumer-type categories sit under the 'Communications and Public Affairs Branch' or 'HC' organisations and are excluded by the organisation filter (5/5 sampled answer 404), as noted on 2026-10-04 (then about 93)."
   - key: sanctions-designations-global
     name: Global sanctions designations (OFAC, UN Security Council, EU, UK) with cited-reference links
     category: regulatory
@@ -27365,3 +28145,352 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-12/mindep_measure.json
       - docs/sources/pipeline/evidence/2026-12-12/mindep_handcheck.json
     next_action: "Add '\\bMineral Resources Data System deposit ID\\b' to the declared-identifier list. Load MRDS rdbms-tab-all for aliases and the dups graph, and extract tonnage, grade and resource class from the USMIN descriptions. Link MSHA mines to MRDS only after a state and distance check, and keep plants apart from pits. Freshness is the gap: MRDS stopped in 2011, so current status comes from MSHA (weekly) and GA (annual). Next members: GA OZMIN all-commodity occurrences and the Alaska Resource Data File. BC MINFILE stays parked unless permission is granted."
+  - key: financial-consumer-complaints
+    name: "Financial consumer complaints and ombudsman decisions: the CFPB Consumer Complaint Database and Ireland's FSPO legally binding decisions, with US firms resolved to FDIC institutions"
+    category: finance
+    entity: "one consumer complaint or ombudsman decision about a financial firm: date received or decided, firm (where named), product and sub-product, issue or conduct complained of, outcome or company response, timeliness, and for ombudsman decisions the decision text with amounts, dates and redress"
+    stage: SCREENED
+    description: "One record per complaint or decision. The CFPB publishes 19,846,527 complaints (2011-12-01 to 2026-12-13, updated daily, CC0) against 8,265 companies, with product, issue, company response and public response, but no consumer narratives any more. Ireland's FSPO publishes 2,914 legally binding decisions (2018 to June 2026) with sector, product, conduct, outcome and 8,600-72,660 characters of reasoning each; the parties are anonymised. FDIC BankFind gives 27,839 insured institutions. Measured 2026-12-13: 49 CFPB company names equal an FDIC institution name (524,715 complaints), hand check 20/20. UK FOS (419,479 decisions) is parked RED and AFCA answers HTTP 403."
+    sources:
+      - complaints-cfpb-consumer-financial
+      - fincomp-ie-fspo-decisions
+      - fdic-bank-failures
+    join_keys:
+      - key: CFPB company name equal to an FDIC institution NAME after suffix normalisation, one active (or one inactive) institution (candidate)
+        between:
+          - complaints-cfpb-consumer-financial
+          - fdic-bank-failures
+        measured: 49/8,265 CFPB companies match exactly one FDIC institution (37 active), covering 524,715 complaints (Bank of America NA 193,847, Citibank NA 148,203, Discover Bank 44,503, PNC Bank NA 33,520, Barclays Bank Delaware 30,130); 13 names are ambiguous and 8,203 have no equal name (credit bureaus, servicers, fintechs, and holding companies such as JPMORGAN CHASE & CO.). The top complaint state equals the FDIC main-office state for 23/49. Hand check 20/20 the same charter (evidence/2026-12-13/fincomp_handcheck.json).
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+    taxonomy:
+      - "product: CFPB product and sub-product (credit reporting, debt collection, mortgage, checking or savings, credit card, money transfer, student loan, vehicle loan) mapped to FSPO product group (Mortgage, Accounts, Consumer Credit, Life, Motor, Travel, Investment, Pension ...)"
+      - "issue / conduct: CFPB issue and sub-issue; FSPO primary and all conducts complained of (tracker rate, rejection of claim, customer service, maladministration ...)"
+      - "outcome: CFPB company response (closed with explanation | non-monetary relief | monetary relief | untimely | in progress); FSPO outcome (upheld | substantially upheld | partially upheld | rejected)"
+      - "forum: regulator complaint portal | statutory ombudsman decision"
+    agent_questions:
+      - "How many complaints about this bank, by product and issue, and how often did it give monetary relief? (measured: 19,846,527 CFPB complaints; 228,893 closed with monetary relief)"
+      - "Which FDIC-insured charter is this complaint company, and is it still active? (measured: 49 unique name matches, 20/20 checked)"
+      - "How does the Irish ombudsman decide tracker-mortgage complaints, and how often are they upheld? (measured: 807 tracker-rate decisions among 2,914)"
+      - "What amount was claimed and what redress was directed in this decision? (measured: euro amount in 23/24 sampled decisions, redress phrase in 9/24)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/fincomp_handcheck.json
+    next_action: Resolve CFPB holding-company strings to their bank charters through RSSD (FFIEC NIC relationships, ffiec-nic-structure) and add NCUA credit unions once NCUA terms are quoted. The FSPO member links to nothing at firm level because providers are anonymised; before RIGHTS_DETERMINED add a free-text member that names firms and joins to CFPB or FDIC (CFPB or OCC enforcement actions, state regulator complaint decisions) or drop FSPO to a taxonomy reference. Extract amounts, dates and redress from all 2,914 FSPO PDFs. Reopen FOS only with written permission; retry AFCA.
+  - key: food-import-refusals
+    name: "Food import refusals: FDA import refusals and Import Alerts, Australia IFIS failing foods, Japan MHLW import violations and EU RASFF border rejections, linked by exporter firm and country"
+    category: trade
+    entity: "one border refusal or rejection of an imported food or consumer health product consignment: product and product code, manufacturer or exporter firm (FDA FEI where given), origin country, refusal reason as charge code, hazard and measured value, date, port or district, action taken"
+    stage: SCREENED
+    description: "One record per refused consignment line. FDA publishes 186,278 refused lines since 2019 with manufacturer FEI and resolved charge codes, plus Import Alert red lists of firms under detention without examination. Australia publishes 3,014 failing test results since 2019 with producer names (CC BY 4.0), Japan 444 violations so far in FY2026 with manufacturer names and measured values (PDL 1.0), and the EU 10,160 RASFF border rejections (all but 49 since 2020) without operator names. Measured 2026-12-13: 208/1,245 Australian producers and 19/261 Japanese manufacturers have an FDA refusal under the same normalised name and country (hand check 19/20 and 18/19 the same firm)."
+    sources:
+      - imprf-fda-import-refusals
+      - fda-import-refusals-alerts
+      - imprf-au-ifis-failing-food
+      - imprf-jp-mhlw-import-violations
+      - imprf-eu-rasff-border-rejections
+    join_keys:
+      - key: AU IFIS producer name + country of origin = FDA IRR manufacturer name (LGL_NAME) + ISO country, after removing punctuation and legal-form words (candidate)
+        between:
+          - imprf-au-ifis-failing-food
+          - imprf-fda-import-refusals
+        measured: 208/1,245 normalised AU producer-country keys match an FDA manufacturer (599/2,538 AU rows; 307 with an FDA refusal within 365 days). Hand check 19/20 the same firm (Bozhou Haomen, Tropical Heat, BD Seafood, Gallant Ocean Trading ...); the miss is CV Sentosa Enterprise vs CV Sentosa Trading, joined only after the generic words were removed.
+        mode: candidate
+        reviewed:
+          correct: 19
+          checked: 20
+      - key: MHLW manufacturer name + producing country = FDA IRR manufacturer name (LGL_NAME) + ISO country, normalised (candidate)
+        between:
+          - imprf-jp-mhlw-import-violations
+          - imprf-fda-import-refusals
+        measured: 19/261 normalised MHLW manufacturer-country keys match an FDA manufacturer (31/324 rows; 12 within 365 days). Hand check 18/19 the same firm (Industrial Pesquera Santa Priscila, Doganlar Gida, Xinghua Lianfu ...); the unconfirmed one is the generic Global Merchants, India.
+        mode: candidate
+        reviewed:
+          correct: 18
+          checked: 19
+      - key: MHLW manufacturer name + country = AU IFIS producer name + country, normalised (candidate)
+        between:
+          - imprf-jp-mhlw-import-violations
+          - imprf-au-ifis-failing-food
+        measured: 5/261 MHLW keys match an AU producer (Bac Lieu Fisheries VN, Dandong Shenghai Foodstuff CN, Desai Foods IN, Emilio Mauri IT, Win Win Food MY); not hand-checked.
+        mode: candidate
+      - key: FDA Import Alert red-list firm name = FDA IRR manufacturer name, normalised (same publisher, candidate)
+        between:
+          - fda-import-refusals-alerts
+          - imprf-fda-import-refusals
+        measured: 1,571/3,828 red-list firm blocks in 8 seeded food alerts carry a name equal to a 2019-2026 refusal manufacturer; 5/52 FEI numbers written in red-list notes resolve to refusal rows. Not hand-checked.
+        mode: candidate
+    taxonomy:
+      - "hazard: Salmonella | Listeria | STEC/E. coli | other microbial and bacteria count | aflatoxin | ochratoxin | histamine | pesticide residue | veterinary drug residue | heavy metal | hydrocyanic acid | non-permitted colour or additive | sulphite | filth or decomposition | labelling or registration (FDA charge codes, AU reason text, MHLW non-conformity text and RASFF findings mapped)"
+      - "action: refused entry | detained or destroyed | re-exported | released after control (FDA refusal, MHLW 措置状況, RASFF notification basis)"
+      - "product: FDA industry code (first two characters of the product code), RASFF product category, MHLW product class; HS chapter where it can be derived"
+      - "regime: US FD&C Act section 801(a) charge | Australian Food Standards Code standard | Japan Food Sanitation Act article | EU legislation cited in a RASFF finding"
+    agent_questions:
+      - "Has this exporter had food shipments refused at the border, by which country, when and why? (measured: 208 AU and 19 JP firms also refused by FDA, hand checks 19/20 and 18/19)"
+      - "Which origin countries and products are most often refused for aflatoxin or Salmonella this year? (measured: RASFF aflatoxin 2,034 and Salmonella 1,029 subjects; AU aflatoxin 304, Salmonella 218)"
+      - "What were FDA's refusal charges for this FEI, with the charge statement text? (measured: 186,278 rows, all with FEI; 322 charges)"
+      - "Is this firm on an FDA Import Alert red list, and for which products and problems? (measured: 3,828 red-list firm blocks in 8 alerts)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/imprf_handcheck.json
+    next_action: Firm links are name plus country and stay review candidates; FEI is FDA-only and RASFF names no operator, so no cross-publisher declared identifier exists yet. Load the FDA 2002-2018 zips and MHLW FY2000-FY2025 workbooks (legacy .xls), parse all Import Alert red lists, and build a shared hazard taxonomy across charge codes, AU reasons, MHLW text and RASFF findings. Look for Canada CFIA, Korea MFDS and Taiwan FDA border-rejection lists as further members. RASFF stays unlinked at firm level; confirm its reuse notice before RIGHTS_DETERMINED.
+  - key: trade-remedy-measures
+    name: "Trade remedy measures: US Commerce and USITC antidumping/countervailing notices, EU trade defence regulations and UK Trade Remedies Authority cases, linked by cited case numbers and by product and subject country"
+    category: trade
+    entity: "one anti-dumping, countervailing or safeguard case or order, keyed by its jurisdiction's case number (Commerce A-/C-nnn-nnn with the USITC 701-TA/731-TA investigation number, EU CELEX of the imposing regulation, UK TRA case number): product and scope, subject country, case type, initiation, preliminary and final determination, order and review dates, duty rates and tariff codes, and sunset or expiry review"
+    stage: SCREENED
+    description: "One record per trade remedy case or order. The Federal Register API returns 9,737 Commerce ITA antidumping/countervailing notices from 2015 to 2026 (8,897 with a Commerce case number in docket_ids, 1,191 distinct case numbers; 251 order notices) and 2,718 USITC Title VII notices (1,131 distinct investigation numbers). CELLAR SPARQL returns 1,833 EU trade defence regulations from 1995 to 2026 (973 definitive with a parsed origin). The UK TRA lists 96 cases since 2020 (OGL v3). Measured 2026-12-13: 92/93 USITC investigation numbers cited in Commerce order or continuation notices resolve to USITC docket_ids (10/10 hand check); 30 of 251 US orders match an EU definitive regulation on product and country (18/20 hand check); 4 UK cases match US orders (9/9) and 41 match EU regulations (4/10). CBSA SIMA and WTO I-TIP are parked as RED; the Australian ADC answered HTTP 403."
+    sources:
+      - trem-fr-ita-adcvd-notices
+      - trem-fr-usitc-title7-notices
+      - trem-eu-cellar-trade-defence-regulations
+      - trem-uk-tra-cases
+    join_keys:
+      - key: USITC investigation case number (701-TA-n / 731-TA-n) cited in a Commerce ITA order or continuation notice = USITC Federal Register docket_ids (exact, ranges expanded; same Federal Register host)
+        between:
+          - trem-fr-ita-adcvd-notices
+          - trem-fr-usitc-title7-notices
+        measured: 415 Commerce order or continuation notices from 2024 to 2026 (84 imposing orders); 26 cite an ITC investigation number in their text (22 of the 84 orders), giving 93 citations, of which 92/93 resolve to USITC docket_ids; the product words agree for 89. Hand check 10/10 the same product and proceeding (evidence/2026-12-13/trem_handcheck.json).
+        mode: declared
+        reviewed:
+          correct: 10
+          checked: 10
+      - key: "Same product and same subject country: US Commerce order vs EU definitive duty regulation (product words overlap after removing generic steel and form words; candidate)"
+        between:
+          - trem-fr-ita-adcvd-notices
+          - trem-eu-cellar-trade-defence-regulations
+        measured: "30/251 US orders imposed 2015-2026 match one of 973 EU definitive regulations with a parsed origin (97 pairs, 68 EU regulations). Hand check 18/20 the same product from the same country (vanillin, ceramic tile, biodiesel, melamine, kegs, mobile access equipment, hardwood plywood ...); misses: crystalline silicon PV vs silicon metal, PET sheet vs PET film. These are parallel measures in two jurisdictions, linked as related cases, not merged."
+        mode: candidate
+        reviewed:
+          correct: 18
+          checked: 20
+      - key: "Same product and same subject country: UK TRA case vs US Commerce order (candidate)"
+        between:
+          - trem-uk-tra-cases
+          - trem-fr-ita-adcvd-notices
+        measured: "4/96 UK cases match a US order (9 pairs: biodiesel from Argentina and Indonesia, ceramic tiles and corrosion-resistant steels from China). Hand check 9/9."
+        mode: candidate
+        reviewed:
+          correct: 9
+          checked: 9
+      - key: "Same product and same subject country: UK TRA case vs EU definitive duty regulation (candidate; UK TD transition cases continue EU measures)"
+        between:
+          - trem-uk-tra-cases
+          - trem-eu-cellar-trade-defence-regulations
+        measured: 41/96 UK cases match an EU regulation (462 pairs). Hand check 4/10 (aluminium extrusions, steel ropes and cables, ironing boards, bicycles); the 6 misses are the bicycle family, where bicycle parts, framesets and electric bicycles pair with conventional-bicycle acts.
+        mode: candidate
+        reviewed:
+          correct: 4
+          checked: 10
+    taxonomy:
+      - "remedy type: anti-dumping | countervailing (anti-subsidy) | safeguard | circumvention or anti-absorption | tariff rate quota"
+      - "proceeding stage: petition or initiation | preliminary determination | final determination | order or definitive measure | administrative or interim review | new exporter review | expiry or sunset review | continuation | revocation or termination"
+      - "jurisdiction: US (Commerce and USITC) | EU | UK (later Canada, Australia when rights allow)"
+      - "product: HTS (US), CN (EU) or UK commodity codes, mapped to the HS 6-digit subheading"
+    agent_questions:
+      - "Is there an antidumping or countervailing order on this product from this country, and what is the case number? (measured: 1,191 Commerce case numbers in 8,897 notices)"
+      - "What is the timeline of this case: initiation, preliminary, final, order, reviews and sunset? (measured: 376 initiations, 1,185 preliminary, 1,155 final, 251 orders, 1,273 sunset or continuation notices 2015-2026)"
+      - "What duty rates and HTS numbers apply under this order? (measured: duty rate % in 12 and HTS number in 12 of 25 sampled notice texts)"
+      - "Which USITC investigation corresponds to this Commerce case? (measured: 92/93 cited investigation numbers resolve)"
+      - "Does the EU or the UK also have measures on this product from this country? (measured: 30 US orders match EU definitive regulations, 18/20 hand check)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/trem_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/trem_handcheck.json
+    next_action: Parse Commerce order, rate and HTS tables per case number from GovInfo text and build the case timeline; map Commerce case numbers to USITC investigation numbers. Fetch CELLAR XHTML for EU definitive acts (CN codes, rates, expiry dates) and UK TRA public files. Keep the cross-jurisdiction product link a reviewed relation, and treat the bicycle family by hand. Contact persons, counsel and named individuals in notices are not published. CBSA SIMA and WTO I-TIP stay parked unless permission or an open licence appears; retry the Australian ADC.
+  - key: environmental-impact-assessments
+    name: "Environmental impact assessments: the US EPA e-NEPA EIS database and Federal Register weekly EIS notices, Canada's CEAA 1992 screenings and Australia's EPBC referrals, linked by the cited EIS number"
+    category: regulatory
+    entity: "one environmental impact assessment or review of a project, identified by its US CEQ/EIS number (or CEAA project ID or EPBC reference number): project title, lead and cooperating agencies, state or province, document type (draft, final, supplement, revised, adoption), Federal Register date, comment or review period end, amendments and extensions, EPA comment-letter date, and the decision (CEAA screening decision, EPBC referral decision)"
+    stage: SCREENED
+    description: "One record per assessment. The EPA e-NEPA database export holds 16,874 EISs filed 1987-01-09 to 2026-12-11 (draft 7,307, final 7,077, supplements and revisions the rest; 105 lead agencies; 15,591 with an EPA comment-letter date). The Federal Register weekly notices (1,303, 1994-2026) are the free-text member that adds comment and review deadlines and amended notices. Canada's closed CEAA 1992 archive adds 42,356 screenings with decision text (OGL-Canada), and Australia's EPBC layer 8,141 referrals with decisions (CC BY 4.0). Measured 2026-12-13: 223/224 EIS numbers printed in 25 sampled weekly notices resolve to an EPA CEQ number (hand check 20/20); EPA border-state EISs match 75 CEAA titles (hand check 8/20, all cross-border projects). The live Canadian registry is RED (canada.ca terms) and the US Permitting Dashboard answered 403."
+    sources:
+      - environment-epa-eis-database
+      - eia-fr-eis-weekly-notices
+      - eia-ca-ceaa92-screenings
+      - eia-au-epbc-referrals
+    join_keys:
+      - key: cited EPA EIS reference number (the 'EIS No.' printed in a Federal Register weekly notice = EPA e-NEPA CEQ Number; 8 digits, or 6-digit YYNNNN before 2005 expanded to 19YY/20YY+NNNN)
+        between:
+          - eia-fr-eis-weekly-notices
+          - environment-epa-eis-database
+        measured: "223/224 EIS numbers in 25 seeded weekly notices (2000-2024) resolve to an EPA CEQ number; title token Jaccard >= 0.5 for 202/223, state agrees for 197/223 and the FR date is equal for 163/223 (the rest are amended-notice entries listed after the original filing). Unresolved: 20010429 (Bayport Channel Container/Cruise Terminal). Hand check 20/20 the same EIS (evidence/2026-12-13/eia_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: EPA EIS title (first clause) and CEAA 1992 project title token overlap (>= 2 rare shared words, Jaccard >= 0.5), EPA state on the Canadian border (candidate)
+        between:
+          - environment-epa-eis-database
+          - eia-ca-ceaa92-screenings
+        measured: 75 pairs from 5,802 EPA border-state or 'Other' EISs (53 distinct EISs, 28 distinct CEAA projects); 10 at Jaccard >= 0.6. Hand check 8/20 the same project (Detroit River International Crossing 2, Keystone XL 6, all among the 10 at Jaccard >= 0.6); the misses share generic words (airport runway extension, LNG, wastewater outfall, reservoir). The link joins two national assessments of one cross-border project, never two records.
+        mode: candidate
+        reviewed:
+          correct: 8
+          checked: 20
+    taxonomy:
+      - "document type: draft | final | draft supplement | final supplement | revised | second/third supplemental | adoption | legislative (EPA Document, FR entry type)"
+      - "process: US NEPA EIS | Canada CEAA 1992 screening | class screening | Australia EPBC referral"
+      - "decision: EPBC controlled | not controlled | not controlled (particular manner) | clearly unacceptable; CEAA may proceed | may not proceed; US ROD (not yet measured)"
+      - "project category: EPBC CATEGORY (mining, residential, transport, renewable energy ...) and lead agency for US EISs (Forest Service, FHWA, BLM, USACE ...)"
+    agent_questions:
+      - "Which draft EISs have comment periods closing in the next 30 days, by state and agency? (measured: period end extracted for 136/224 sampled notice entries; 17 EISs filed since 2026-11-01)"
+      - "Has this EIS had its comment period extended or a revised notice? (measured: 29 amended entries and 12 extension or revision notes in 224 sampled entries)"
+      - "Which EISs has this agency filed in this state, and did EPA send a comment letter? (measured: 16,874 EISs, 105 lead agencies, 15,591 with a comment-letter date)"
+      - "Was this cross-border project also assessed in Canada, and what was decided? (measured: Detroit River International Crossing and Keystone XL hand-checked)"
+      - "Which Australian referrals were found to be controlled actions this year, in which category? (measured: 1,857 controlled of 8,141; 270 referrals in 2026)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/eia_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/eia_handcheck.json
+    next_action: Parse all 1,303 weekly notices into dated filings, amendments and comment deadlines keyed by CEQ number; add lead-agency Notice of Intent and Record of Decision notices from the FR API (candidate by title and agency); read the EPBC public portal for decision dates; reopen the Permitting Dashboard.
+  - key: drug-safety-communications
+    name: "Medicine safety communications: FDA Drug Safety Communications, MHRA Drug Safety Update, EMA DHPCs and referrals, Health Canada health-product risk communications and openFDA boxed warnings, linked by cited EMA referral URL and by substance, issue and date"
+    category: health
+    entity: "one regulator safety communication about a medicine: publisher, date, active substance(s) (normalised INN) and products, safety issue, regulatory action (boxed warning added or removed, label change or new warning, restriction or contraindication, risk-minimisation or REMS change, suspension, withdrawal or revocation, under review), and links to the same issue at other regulators"
+    stage: SCREENED
+    description: "One record per safety communication. FDA lists 44 Drug Safety Communications since January 2020 (pre-2020 only via the Wayback Machine). MHRA's Drug Safety Update has 872 articles (3.37 million characters, OGL v3). EMA publishes 177 DHPCs (102 human safety types) and 593 referrals (100 safety referrals) as daily JSON. Health Canada's open recalls index holds 1,164 'Marketed health products' risk communications. openFDA has 33,509 labels with a boxed warning. Measured 2026-12-13: 16/17 EMA referral URLs cited in MHRA articles resolve (hand check 11/12 same issue); substance plus 365-day window pairs across publishers hand-check 29/57, best for EMA DHPC to Health Canada (11/12). TGA answered HTTP 403 and is parked."
+    sources:
+      - dsc-fda-drug-safety-communications
+      - dsc-uk-mhra-drug-safety-update
+      - dsc-ema-dhpc
+      - dsc-ema-referrals
+      - ca-recalls-food-health-open-data
+      - drug-labeling-openfda
+    join_keys:
+      - key: cited EMA referral URL in an MHRA Drug Safety Update article = EMA referrals referral_url (exact, normalised)
+        between:
+          - dsc-uk-mhra-drug-safety-update
+          - dsc-ema-referrals
+        measured: 16/17 citations (16 articles, 15 distinct URLs) resolve to a referral_url; the miss is a truncated fluorouracil/capecitabine URL. Hand check 11/12 the article reports the referral's substance and issue; the valproate paternal-exposure article cites the 2018 pregnancy-prevention referral as background (evidence/2026-12-13/dsc_handcheck.json).
+        mode: declared
+        reviewed:
+          correct: 11
+          checked: 12
+      - key: EMA DHPC active substance = Health Canada advisory title substance, publication within 365 days (candidate)
+        between:
+          - dsc-ema-dhpc
+          - ca-recalls-food-health-open-data
+        measured: 18 pairs; hand check 11/12 the same issue (tofacitinib MACE, pirfenidone liver injury, ulipristal liver injury, ingenol mebutate, Zolgensma liver failure, varenicline nitrosamine ...); the miss pairs a fingolimod liver DHPC with a congenital-malformation advisory. Health Canada dates are Last updated, not issue dates.
+        mode: candidate
+        reviewed:
+          correct: 11
+          checked: 12
+      - key: EMA DHPC active substance named in an FDA Drug Safety Communication title, within 365 days (candidate)
+        between:
+          - dsc-fda-drug-safety-communications
+          - dsc-ema-dhpc
+        measured: 9 pairs; hand check 4/9 the same issue (tofacitinib twice, fezolinetant liver injury, glatiramer anaphylaxis); misses are other issues for the same substance (avacopan data integrity vs liver injury, Ocaliva revocation, Suboxone quality defect).
+        mode: candidate
+        reviewed:
+          correct: 4
+          checked: 9
+      - key: substance named in an FDA Drug Safety Communication title and an MHRA Drug Safety Update title or summary, within 365 days (candidate)
+        between:
+          - dsc-fda-drug-safety-communications
+          - dsc-uk-mhra-drug-safety-update
+        measured: 7 pairs on 5 FDA communications; hand check 3/7 (montelukast neuropsychiatric, fezolinetant liver, tofacitinib MACE); misses are a different issue or an MHRA monthly round-up.
+        mode: candidate
+        reviewed:
+          correct: 3
+          checked: 7
+      - key: substance named in an FDA Drug Safety Communication title and a Health Canada advisory title, within 365 days (candidate)
+        between:
+          - dsc-fda-drug-safety-communications
+          - ca-recalls-food-health-open-data
+        measured: 5 pairs; hand check 2/5 (glatiramer anaphylaxis, tofacitinib MACE).
+        mode: candidate
+        reviewed:
+          correct: 2
+          checked: 5
+      - key: substance in an MHRA Drug Safety Update title or summary = EMA DHPC active substance, within 365 days (candidate)
+        between:
+          - dsc-uk-mhra-drug-safety-update
+          - dsc-ema-dhpc
+        measured: 46 pairs; hand check 4/12 (valproate paternal exposure, JAK inhibitors, fluoroquinolones, Alkindi); 5 misses are MHRA monthly round-ups and 3 pair a safety article with a shortage or another issue.
+        mode: candidate
+        reviewed:
+          correct: 4
+          checked: 12
+      - key: substance in an MHRA Drug Safety Update title or summary = Health Canada advisory title substance, within 365 days (candidate)
+        between:
+          - dsc-uk-mhra-drug-safety-update
+          - ca-recalls-food-health-open-data
+        measured: 104 pairs; hand check 5/12 (alemtuzumab, brolucizumab, zolpidem, ulipristal, domperidone); misses pair safety articles with lot recalls or another substance in the same sentence.
+        mode: candidate
+        reviewed:
+          correct: 5
+          checked: 12
+      - key: FDA Drug Safety Communication 'adds Boxed Warning' drug name = openFDA label generic or brand name with a boxed_warning (same publisher, candidate)
+        between:
+          - dsc-fda-drug-safety-communications
+          - drug-labeling-openfda
+        measured: 4/5 boxed-warning communications find a current openFDA label with a boxed warning; 4/4 name the communication's issue. Both are FDA, so this does not count as an independent join.
+        mode: candidate
+        reviewed:
+          correct: 4
+          checked: 4
+    taxonomy:
+      - "regulatory action: boxed warning added | boxed warning removed | label change or new warning | restriction or new contraindication | risk minimisation or REMS change | suspension | withdrawal or revocation | under review or signal | reminder"
+      - "communication type: FDA Drug Safety Communication | MHRA Drug Safety Update article | MHRA monthly letters round-up | EMA DHPC | EMA referral | Health Canada health-product risk communication"
+      - "EMA DHPC type: adverse event | safety signal | post-authorisation measure | new contraindication | restriction of indication | referral (Article 20, 31, 107i) | medication error | quality defect | medicine shortage"
+      - "safety issue: free-text risk named in the title (liver injury, anaphylaxis, neuropsychiatric events, MACE and malignancy, meningioma ...), mapped later to MedDRA-like groups"
+    agent_questions:
+      - "Has any regulator issued a safety communication about this active substance, and what did it require? (measured: 44 FDA, 872 MHRA, 173 EMA DHPC, 1,164 Health Canada communications)"
+      - "Did the FDA, MHRA, EMA and Health Canada act on the same risk, and when? (measured: 29/57 substance-and-date pairs confirmed by hand)"
+      - "Which medicines got a new or removed boxed warning, and is it on the current label? (measured: 5 added and 2 removed in FDA titles; 4/4 found on openFDA labels)"
+      - "Which EU referral led to this UK safety advice? (measured: 16/17 cited referral URLs resolve)"
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/dsc_handcheck.json
+    next_action: "Add '\\bcited EMA referral URL\\b' to the declared-identifier list. Extract substance, issue and action per communication (title rules already give an action for 36/44 FDA and 744/872 MHRA records). Match across publishers on substance plus issue, not substance alone: substance plus date gives 29/57, and MHRA round-ups and lot recalls cause most misses. Recover pre-2020 FDA communications, get Health Canada issue dates from the detail pages after a rights check, and reopen TGA when it answers. Not for clinical decisions."
