@@ -23,7 +23,7 @@ CACHE = os.environ.get("SCOUT_CACHE", tempfile.gettempdir())
 HC_FILE = os.path.join(CACHE, "outbk_handcheck_sample.json")
 
 
-def slow_get(name, url, pause=3.0, **kw):
+def slow_get(name, url, pause=20.0, **kw):
     """www.ecdc.europa.eu answered HTTP 429 to back-to-back requests on 2026-12-13, so ECDC calls wait between requests."""
     cached = os.path.exists(os.path.join(CACHE, name))
     for attempt in range(4):
@@ -32,7 +32,7 @@ def slow_get(name, url, pause=3.0, **kw):
             time.sleep(pause)
         if b is not None or why != "HTTP 429":
             return b, why
-        time.sleep(30 * (attempt + 1))
+        time.sleep(90 * (attempt + 1))
     return None, "HTTP 429"
 
 
@@ -58,7 +58,7 @@ DISEASES = {
     "candida auris": r"\bcandida auris\b|\bC\. auris\b", "parvovirus b19": r"\bparvovirus\b", "rsv": r"\bRSV\b|\brespiratory syncytial\b",
     "malaria": r"\bmalaria\b", "anthrax": r"\banthrax\b", "plague": r"\bplague\b", "zika": r"\bzika\b", "cchf": r"\bcrimean-congo\b|\bCCHF\b",
     "rift valley fever": r"\brift valley\b", "typhoid": r"\btyphoid\b", "hepatitis": r"\bhepatitis [A-E]\b", "vibrio": r"\bvibrio\b",
-    "screwworm": r"\bscrewworm\b|\bcochliomyia\b", "carbapenemase": r"\bcarbapenem\w*\b", "shigella": r"\bshigell\w+\b",
+    "screwworm": r"\bscrewworm\b|\bcochliomyia\b", "carbapenemase": r"\bcarbapenem\w*\b", "shigella": r"\bshigell\w+\b", "fungal meningitis": r"\bfungal meningitis\b",
 }
 COUNTRIES = ["United States", "Uganda", "Rwanda", "Democratic Republic of the Congo", "Congo", "Saudi Arabia", "Brazil", "Cuba", "Peru",
              "Bolivia", "Colombia", "Mexico", "Canada", "China", "India", "Bangladesh", "Cambodia", "Viet Nam", "Vietnam", "Tanzania", "Kenya",
@@ -102,20 +102,29 @@ def strip(h):
 
 # 1. CDC Health Alert Network notices -------------------------------------------------------------------------
 sm = S.get("han_sitemap.xml", "https://www.cdc.gov/han/wcms-auto-sitemap.xml").decode()
-han_urls = sorted(set(u for u in re.findall(r"<loc>(.*?)</loc>", sm) if re.search(r"han\d{5}\.html$", u)), key=lambda u: u[-10:])
+han_urls_all = [u for u in re.findall(r"<loc>(.*?)</loc>", sm) if re.search(r"han\d{5}\.html$", u)]
+by_num = {}
+for u in sorted(han_urls_all):  # han00520-00523 are listed under both /han/2025/ and /han/php/notices/; keep the /php/notices/ copy
+    by_num[re.search(r"han(\d{5})", u).group(1)] = u
+han_urls = [by_num[k] for k in sorted(by_num)]
 han = []
 for u in han_urls:
     num = re.search(r"han(\d{5})", u).group(1)
     page = S.get(f"han_{num}.html", u).decode("utf-8", "replace")
     t = strip(page)
+    # cdc:first_published is the page-migration date for the 2023-2024 notices (2024-12-02 for most), so the issue date
+    # is read from the "Distributed via the CDC Health Alert Network <date>" line, falling back to the meta tag.
+    dist = re.search(rf"Distributed via (?:the )?CDC Health Alert Network\s+((?:{MONTHS})\s+\d{{1,2}},\s+20\d\d)", t)
     first = re.search(r'cdc:first_published" content="([^"]+)"', page)
-    d = datetime.datetime.strptime(first.group(1), "%B %d, %Y").date() if first else None
+    raw = dist.group(1) if dist else (first.group(1) if first else None)
+    d = datetime.datetime.strptime(re.sub(r"\s+", " ", raw), "%B %d, %Y").date() if raw else None
     title = re.sub(r"\s*\|\s*HAN\s*\|\s*CDC\s*$", "", strip(re.search(r"<title>(.*?)</title>", page, re.S).group(1)))
+    title = re.sub(r"^Health Alert Network \(HAN\) - \d{5} \|\s*", "", title)
     body = t[t.find("Distributed via"):] if "Distributed via" in t else t
     body = body[: body.find("Sign up for Email Updates")] if "Sign up for Email Updates" in body else body
     kind = re.search(r"HAN\)?\s+(Health Advisory|Health Update|Health Alert|Info Service)", body)
     han.append({"num": num, "url": u, "date": d.isoformat() if d else None, "title": title, "id_in_text": bool(re.search(rf"CDCHAN-{num}", body)),
-                "kind": kind.group(1) if kind else None, "text": body, "diseases": diseases_in(title + " " + body[:1500]),
+                "kind": kind.group(1) if kind else None, "date_from_distribution_line": bool(dist), "text": body, "diseases": diseases_in(title + " " + body[:1500]),
                 "countries": sorted(set(CRX.findall(title + " " + body[:1500])) - {"United States"})})
 han_texts = [h["text"] for h in han]
 han_sample = random.sample(han, min(20, len(han)))
@@ -124,7 +133,8 @@ out["cdc_han"] = {
     "last": max(h["date"] for h in han if h["date"]), "number_range": [han[0]["num"], han[-1]["num"]],
     "missing_numbers_in_range": sorted(set(f"{i:05d}" for i in range(int(han[0]["num"]), int(han[-1]["num"]) + 1)) - {h["num"] for h in han}),
     "per_year": dict(sorted(C(h["date"][:4] for h in han if h["date"]).items())), "kind": dict(C(h["kind"] for h in han).most_common()),
-    "with_cdchan_id_in_text": sum(h["id_in_text"] for h in han), "with_disease_in_title_or_summary": sum(1 for h in han if h["diseases"]),
+    "with_cdchan_id_in_text": sum(h["id_in_text"] for h in han), "date_from_distribution_line": sum(h["date_from_distribution_line"] for h in han),
+    "sitemap_han_urls": len(han_urls_all), "with_disease_in_title_or_summary": sum(1 for h in han if h["diseases"]),
     "diseases": dict(C(d for h in han for d in h["diseases"]).most_common()), "with_non_us_country": sum(1 for h in han if h["countries"]),
     "text_length": lens(han_texts), "extraction_hits_all": hits(han_texts),
     "sample_seed": 20261213, "sample_nums": [h["num"] for h in han_sample], "extraction_hits_sample20": hits([h["text"] for h in han_sample]),
@@ -190,10 +200,13 @@ def cdtr_landing(c):
 
 
 pairs = []
+# ECDC rate-limits this egress (HTTP 429), so only notices about an event outside the US (a non-US country named in the
+# title or summary) are paired, against at most the two CDTR issues dated 0-13 days after the notice.
 han_disease = [h for h in han if h["diseases"] and h["date"]]
-for h in han_disease:
+han_intl = [h for h in han_disease if h["countries"]]
+for h in han_intl:
     d0 = datetime.date.fromisoformat(h["date"])
-    window = sorted((c for c in dated if 0 <= (c["end"] - d0).days <= 21), key=lambda c: c["end"])
+    window = sorted((c for c in dated if 0 <= (c["end"] - d0).days <= 13), key=lambda c: c["end"])[:2]
     match = None
     for c in window:
         L = cdtr_landing(c)
@@ -226,7 +239,7 @@ for p in matched:
 json.dump([{k: v for k, v in p.items()} for p in pairs], open(HC_FILE, "w"), indent=1, ensure_ascii=False)
 cdtr_all_text = list(t for t in cdtr_texts.values() if t)
 out["join_han_cdtr"] = {
-    "han_with_disease": len(han_disease), "pairs_with_cdtr_same_disease_0_21_days": len(matched),
+    "han_with_disease": len(han_disease), "han_international_paired": len(han_intl), "pairs_with_cdtr_same_disease_0_13_days": len(matched),
     "cdtr_landing_pages_read": len(landing), "cdtr_pdfs_read": len(cdtr_all_text),
     "matched_where_cdtr_names_han_country_or_us": sum(1 for p in matched if p.get("cdtr_names_han_country")),
     "matched_where_cdtr_section_cites_cdc": sum(1 for p in matched if p.get("cdtr_cites_cdc")),

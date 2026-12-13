@@ -1,0 +1,1189 @@
+{
+ "method": "Read both records of each sampled pair (title, description or DHPC type, date, and the page where the title alone was ambiguous) and judged whether they report the same safety issue for the same active substance. Pairs come from dsc_measure.json handcheck_samples (shared normalised substance, publication dates within 365 days).",
+ "candidate_substance_window": {
+  "FDA-MHRA": {
+   "correct": 3,
+   "checked": 7,
+   "pairs": [
+    {
+     "a": [
+      "FDA",
+      "2021-03-31",
+      "Studies show increased risk of heart rhythm problems with seizure and mental health medicine lamotrigine (Lamictal) in patients with heart disease"
+     ],
+     "b": [
+      "MHRA",
+      "2021-01-07",
+      "Antiepileptic drugs in pregnancy: updated advice following comprehensive safety review "
+     ],
+     "shared": [
+      "lamictal",
+      "lamotrigine"
+     ],
+     "gap_days": 83,
+     "same_issue": false,
+     "note": "Lamotrigine heart-rhythm DSC vs MHRA antiepileptics-in-pregnancy review: different issue"
+    },
+    {
+     "a": [
+      "FDA",
+      "2020-03-04",
+      "FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair); advises restricting use for allergic rhinitis"
+     ],
+     "b": [
+      "MHRA",
+      "2019-09-19",
+      "Montelukast (Singulair): reminder of the risk of neuropsychiatric reactions"
+     ],
+     "shared": [
+      "montelukast",
+      "singulair"
+     ],
+     "gap_days": 167,
+     "same_issue": true,
+     "note": "Montelukast neuropsychiatric reactions on both sides"
+    },
+    {
+     "a": [
+      "FDA",
+      "2024-09-12",
+      "FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant) for hot flashes due to menopause"
+     ],
+     "b": [
+      "MHRA",
+      "2025-04-10",
+      "Fezolinetant▼(Veoza): risk of liver injury; new recommendations to minimise risk"
+     ],
+     "shared": [
+      "fezolinetant"
+     ],
+     "gap_days": 210,
+     "same_issue": true,
+     "note": "Fezolinetant liver injury on both sides"
+    },
+    {
+     "a": [
+      "FDA",
+      "2020-01-28",
+      "FDA strengthens warning that untreated constipation caused by schizophrenia medicine clozapine (Clozaril) can lead to serious bowel problems"
+     ],
+     "b": [
+      "MHRA",
+      "2020-08-26",
+      "Clozapine and other antipsychotics: monitoring blood concentrations for toxicity"
+     ],
+     "shared": [
+      "clozapine",
+      "clozaril"
+     ],
+     "gap_days": 211,
+     "same_issue": false,
+     "note": "Clozapine constipation vs clozapine blood-level monitoring: different issue"
+    },
+    {
+     "a": [
+      "FDA",
+      "2021-02-04",
+      "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)"
+     ],
+     "b": [
+      "MHRA",
+      "2021-10-06",
+      "Tofacitinib (Xeljanz▼): new measures to minimise risk of major adverse cardiovascular events and malignancies"
+     ],
+     "shared": [
+      "tofacitinib"
+     ],
+     "gap_days": 244,
+     "same_issue": true,
+     "note": "Tofacitinib MACE and malignancy (ORAL Surveillance) on both sides"
+    },
+    {
+     "a": [
+      "FDA",
+      "2021-02-04",
+      "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)"
+     ],
+     "b": [
+      "MHRA",
+      "2020-03-18",
+      "Tofacitinib (Xeljanz▼): new measures to minimise risk of venous thromboembolism and of serious and fatal infections "
+     ],
+     "shared": [
+      "tofacitinib"
+     ],
+     "gap_days": 323,
+     "same_issue": false,
+     "note": "Tofacitinib MACE/cancer vs earlier MHRA VTE/infection measures: different issue"
+    },
+    {
+     "a": [
+      "FDA",
+      "2021-02-04",
+      "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)"
+     ],
+     "b": [
+      "MHRA",
+      "2020-03-18",
+      "Letters and drug alerts sent to healthcare professionals in February 2020 "
+     ],
+     "shared": [
+      "tofacitinib"
+     ],
+     "gap_days": 323,
+     "same_issue": false,
+     "note": "MHRA monthly letters round-up, not a single communication"
+    }
+   ]
+  },
+  "FDA-HC": {
+   "correct": 2,
+   "checked": 5,
+   "pairs": [
+    {
+     "a": [
+      "FDA",
+      "2026-03-31",
+      "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis"
+     ],
+     "b": [
+      "HC",
+      "2026-07-07",
+      "TAVNEOS (avacopan) and Health Canada’s Review of Data Integrity Concerns"
+     ],
+     "shared": [
+      "avacopan"
+     ],
+     "gap_days": 98,
+     "same_issue": false,
+     "note": "Avacopan liver injury vs Health Canada data-integrity review: different issue"
+    },
+    {
+     "a": [
+      "FDA",
+      "2020-07-23",
+      "FDA recommends health care professionals discuss naloxone with all patients when prescribing opioid pain relievers or medicines to treat opioid use disorder"
+     ],
+     "b": [
+      "HC",
+      "2021-01-07",
+      "  Important Safety Information on SUBOXONE (buprenorphine and naloxone) and the Risk of Overdose or Underdose when Switching Between Dosage Forms or Routes of Administration "
+     ],
+     "shared": [
+      "naloxone"
+     ],
+     "gap_days": 168,
+     "same_issue": false,
+     "note": "Naloxone counselling vs Suboxone overdose/underdose: different product issue"
+    },
+    {
+     "a": [
+      "FDA",
+      "2025-01-22",
+      "FDA adds Boxed Warning about a rare but serious allergic reaction called anaphylaxis with the multiple sclerosis medicine glatiramer acetate (Copaxone, Glatopa)"
+     ],
+     "b": [
+      "HC",
+      "2025-08-21",
+      "Important Safety Information on COPAXONE (glatiramer acetate) and the Risk of Anaphylactic Reactions Which May Occur at Any Time Following Initiation of Treatment "
+     ],
+     "shared": [
+      "copaxone",
+      "glatiramer"
+     ],
+     "gap_days": 211,
+     "same_issue": true,
+     "note": "Glatiramer anaphylaxis on both sides"
+    },
+    {
+     "a": [
+      "FDA",
+      "2026-03-31",
+      "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis"
+     ],
+     "b": [
+      "HC",
+      "2026-11-24",
+      "TAVNEOS (avacopan) - Canadian Patient Transition and Market Withdrawal Plan"
+     ],
+     "shared": [
+      "avacopan"
+     ],
+     "gap_days": 238,
+     "same_issue": false,
+     "note": "Avacopan liver injury vs Canadian withdrawal plan (data integrity): different issue"
+    },
+    {
+     "a": [
+      "FDA",
+      "2021-02-04",
+      "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)"
+     ],
+     "b": [
+      "HC",
+      "2022-01-12",
+      "XELJANZ/XELJANZ XR (tofacitinib) – Risk of Major Adverse Cardiovascular Events, Malignancy, Thrombosis and Infection"
+     ],
+     "shared": [
+      "tofacitinib"
+     ],
+     "gap_days": 342,
+     "same_issue": true,
+     "note": "Tofacitinib MACE and malignancy on both sides"
+    }
+   ]
+  },
+  "EMA-DHPC-FDA": {
+   "correct": 4,
+   "checked": 9,
+   "pairs": [
+    {
+     "a": [
+      "FDA",
+      "2025-08-27",
+      "FDA removes risk evaluation and mitigation strategy (REMS) program for the antipsychotic drug Clozapine"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2025-09-09",
+      "Clozapine (clozapine): Safety signal"
+     ],
+     "shared": [
+      "clozapine"
+     ],
+     "gap_days": 13,
+     "same_issue": false,
+     "note": "Clozapine REMS removal vs EU clozapine safety-signal DHPC: topic not confirmable from the record"
+    },
+    {
+     "a": [
+      "FDA",
+      "2020-07-23",
+      "FDA recommends health care professionals discuss naloxone with all patients when prescribing opioid pain relievers or medicines to treat opioid use disorder"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2020-06-18",
+      "Suboxone (buprenorphine;naloxone): Quality defect"
+     ],
+     "shared": [
+      "naloxone"
+     ],
+     "gap_days": 35,
+     "same_issue": false,
+     "note": "Naloxone counselling vs Suboxone quality defect"
+    },
+    {
+     "a": [
+      "FDA",
+      "2025-08-28",
+      "FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer’s disease taking Leqembi (lecanemab)"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2025-10-14",
+      "Leqembi (Lecanemab): Post-authorisation measure"
+     ],
+     "shared": [
+      "lecanemab"
+     ],
+     "gap_days": 47,
+     "same_issue": false,
+     "note": "Lecanemab MRI monitoring vs Leqembi post-authorisation measure: not confirmable from the record"
+    },
+    {
+     "a": [
+      "FDA",
+      "2021-02-04",
+      "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2021-03-24",
+      "Xeljanz (tofacitinib citrate): Safety signal"
+     ],
+     "shared": [
+      "tofacitinib"
+     ],
+     "gap_days": 48,
+     "same_issue": true,
+     "note": "Tofacitinib ORAL Surveillance MACE/malignancy"
+    },
+    {
+     "a": [
+      "FDA",
+      "2026-03-31",
+      "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2026-07-17",
+      "Tavneos (avacopan): Referral - Article 20 procedure"
+     ],
+     "shared": [
+      "avacopan"
+     ],
+     "gap_days": 108,
+     "same_issue": false,
+     "note": "Avacopan liver injury vs Article 20 referral (data integrity)"
+    },
+    {
+     "a": [
+      "FDA",
+      "2024-09-12",
+      "FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant) for hot flashes due to menopause"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2025-01-23",
+      "Veoza (fezolinetant): Adverse event"
+     ],
+     "shared": [
+      "fezolinetant"
+     ],
+     "gap_days": 133,
+     "same_issue": true,
+     "note": "Fezolinetant liver injury"
+    },
+    {
+     "a": [
+      "FDA",
+      "2024-12-12",
+      "Serious liver injury being observed in patients without cirrhosis taking Ocaliva (obeticholic acid) to treat primary biliary cholangitis"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2024-07-31",
+      "Ocaliva (obeticholic acid): Post-authorisation measure"
+     ],
+     "shared": [
+      "obeticholic acid"
+     ],
+     "gap_days": 134,
+     "same_issue": false,
+     "note": "Ocaliva liver injury in non-cirrhotic patients vs EU post-authorisation measure (conditional authorisation revocation)"
+    },
+    {
+     "a": [
+      "FDA",
+      "2021-02-04",
+      "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2021-07-06",
+      "Xeljanz (tofacitinib citrate): Safety signal"
+     ],
+     "shared": [
+      "tofacitinib"
+     ],
+     "gap_days": 152,
+     "same_issue": true,
+     "note": "Tofacitinib MACE/malignancy follow-up DHPC"
+    },
+    {
+     "a": [
+      "FDA",
+      "2025-01-22",
+      "FDA adds Boxed Warning about a rare but serious allergic reaction called anaphylaxis with the multiple sclerosis medicine glatiramer acetate (Copaxone, Glatopa)"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2024-08-14",
+      "Glatiramer acetate (Glatiramer acetate): Adverse event"
+     ],
+     "shared": [
+      "glatiramer"
+     ],
+     "gap_days": 161,
+     "same_issue": true,
+     "note": "Glatiramer acetate anaphylaxis"
+    }
+   ]
+  },
+  "EMA-DHPC-HC": {
+   "correct": 11,
+   "checked": 12,
+   "pairs": [
+    {
+     "a": [
+      "EMA-DHPC",
+      "2021-07-06",
+      "Xeljanz (tofacitinib citrate): Safety signal"
+     ],
+     "b": [
+      "HC",
+      "2022-01-12",
+      "XELJANZ/XELJANZ XR (tofacitinib) – Risk of Major Adverse Cardiovascular Events, Malignancy, Thrombosis and Infection"
+     ],
+     "shared": [
+      "tofacitinib"
+     ],
+     "gap_days": 190,
+     "same_issue": true,
+     "note": "Tofacitinib MACE/malignancy"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2020-10-29",
+      "Esbriet (Pirfenidone): Type II variation"
+     ],
+     "b": [
+      "HC",
+      "2020-09-14",
+      "  ESBRIET (pirfenidone) and the Risk of Drug-Induced Liver Injury "
+     ],
+     "shared": [
+      "pirfenidone"
+     ],
+     "gap_days": 45,
+     "same_issue": true,
+     "note": "Pirfenidone drug-induced liver injury"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2026-07-17",
+      "Tavneos (avacopan): Referral - Article 20 procedure"
+     ],
+     "b": [
+      "HC",
+      "2026-11-24",
+      "TAVNEOS (avacopan) - Canadian Patient Transition and Market Withdrawal Plan"
+     ],
+     "shared": [
+      "avacopan"
+     ],
+     "gap_days": 130,
+     "same_issue": true,
+     "note": "Avacopan data-integrity referral and Canadian withdrawal"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2020-03-23",
+      "Esmya / Ulipristal Acetate Gedeon Richter (ulipristal acetate): Interim measures"
+     ],
+     "b": [
+      "HC",
+      "2020-09-30",
+      "  FIBRISTAL (ulipristal acetate tablets, 5 mg) - Voluntary Withdrawal in Canada due to Risk of Drug-Induced Liver Injury "
+     ],
+     "shared": [
+      "ulipristal acetate"
+     ],
+     "gap_days": 191,
+     "same_issue": true,
+     "note": "Ulipristal 5 mg liver injury, interim measures and Canadian withdrawal"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2023-02-17",
+      "Zolgensma (onasemnogene abeparvovec): Adverse event"
+     ],
+     "b": [
+      "HC",
+      "2022-09-12",
+      "ZOLGENSMA (onasemnogene abeparvovec) and Fatal Cases of Acute Liver Failure"
+     ],
+     "shared": [
+      "onasemnogene abeparvovec"
+     ],
+     "gap_days": 158,
+     "same_issue": true,
+     "note": "Onasemnogene abeparvovec fatal acute liver failure"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2020-02-14",
+      "Picato (Ingenol mebutate): Interim measures;Referral - Article 20 procedure"
+     ],
+     "b": [
+      "HC",
+      "2020-10-27",
+      "  PICATO (ingenol mebutate gel, 0.015% and 0.05%) - Product Withdrawal in Canada due to Potential Increased Risk of Skin Cancer "
+     ],
+     "shared": [
+      "ingenol mebutate"
+     ],
+     "gap_days": 256,
+     "same_issue": true,
+     "note": "Ingenol mebutate skin malignancy, suspension and Canadian withdrawal"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2020-11-10",
+      "Gilenya (Fingolimod): Periodic safety update report"
+     ],
+     "b": [
+      "HC",
+      "2021-01-18",
+      "  GILENYA (fingolimod) - Risk of Liver Injury "
+     ],
+     "shared": [
+      "fingolimod"
+     ],
+     "gap_days": 69,
+     "same_issue": true,
+     "note": "Fingolimod liver injury"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2020-11-10",
+      "Gilenya (Fingolimod): Periodic safety update report"
+     ],
+     "b": [
+      "HC",
+      "2019-12-19",
+      "  GILENYA (fingolimod) - Risk of Congenital Malformations "
+     ],
+     "shared": [
+      "fingolimod"
+     ],
+     "gap_days": 327,
+     "same_issue": false,
+     "note": "Fingolimod liver injury DHPC vs congenital malformations advisory"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2025-10-20",
+      "Crysvita (burosumab): Adverse event"
+     ],
+     "b": [
+      "HC",
+      "2025-08-25",
+      "Important Safety Information on CRYSVITA (burosumab) and the Risk of Severe Hypercalcemia in Patients with Tertiary Hyperparathyroidism"
+     ],
+     "shared": [
+      "burosumab"
+     ],
+     "gap_days": 56,
+     "same_issue": true,
+     "note": "Burosumab severe hypercalcaemia"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2021-07-15",
+      "Champix (varenicline): Quality defect"
+     ],
+     "b": [
+      "HC",
+      "2021-06-30",
+      "  CHAMPIX (varenicline) — Potential Risk Posed by Long-Term Exposure to Nitrosamine Impurity, N-nitrosovarenicline, Exceeding Acceptable Intake Limit "
+     ],
+     "shared": [
+      "varenicline"
+     ],
+     "gap_days": 15,
+     "same_issue": true,
+     "note": "Varenicline N-nitroso-varenicline impurity"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2026-07-17",
+      "Tavneos (avacopan): Referral - Article 20 procedure"
+     ],
+     "b": [
+      "HC",
+      "2026-07-07",
+      "TAVNEOS (avacopan) and Health Canada’s Review of Data Integrity Concerns"
+     ],
+     "shared": [
+      "avacopan"
+     ],
+     "gap_days": 10,
+     "same_issue": true,
+     "note": "Avacopan data-integrity review"
+    },
+    {
+     "a": [
+      "EMA-DHPC",
+      "2022-06-09",
+      "Ocaliva (obeticholic acid): New contraindication"
+     ],
+     "b": [
+      "HC",
+      "2022-12-05",
+      "OCALIVA (obeticholic acid) – New Contraindication for the Treatment of Primary Biliary Cholangitis (PBC) "
+     ],
+     "shared": [
+      "obeticholic acid"
+     ],
+     "gap_days": 179,
+     "same_issue": true,
+     "note": "Obeticholic acid new contraindication in PBC"
+    }
+   ]
+  },
+  "EMA-DHPC-MHRA": {
+   "correct": 4,
+   "checked": 12,
+   "pairs": [
+    {
+     "a": [
+      "MHRA",
+      "2024-09-05",
+      "Valproate use in men: as a precaution, men and their partners should use effective contraception"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2024-02-19",
+      "Valproate (valproate): Post-authorisation measure"
+     ],
+     "shared": [
+      "valproate"
+     ],
+     "gap_days": 199,
+     "same_issue": true,
+     "note": "Valproate paternal exposure precaution"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2023-12-18",
+      "Letters and medicine recalls sent to healthcare professionals in November 2023 "
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2024-02-19",
+      "Valproate (valproate): Post-authorisation measure"
+     ],
+     "shared": [
+      "valproate"
+     ],
+     "gap_days": 63,
+     "same_issue": false,
+     "note": "MHRA monthly letters round-up"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2023-11-23",
+      "Ozempic▼(semaglutide) and Saxenda (liraglutide): vigilance required due to potentially harmful falsified products  "
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2023-11-21",
+      "Ozempic / Victoza (semaglutide;liraglutide): Medicine shortage"
+     ],
+     "shared": [
+      "liraglutide",
+      "semaglutide"
+     ],
+     "gap_days": 2,
+     "same_issue": false,
+     "note": "Semaglutide falsified pens vs shortage DHPC"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2024-01-22",
+      "Valproate (Belvo, Convulex, Depakote, Dyzantil, Epilim, Epilim Chrono or Chronosphere, Episenta, Epival, and Syonell▼): new safety and educational materials to support regulatory measures in men and women under 55 years of age"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2024-02-19",
+      "Valproate (valproate): Post-authorisation measure"
+     ],
+     "shared": [
+      "valproate"
+     ],
+     "gap_days": 28,
+     "same_issue": false,
+     "note": "Valproate new UK initiation measures vs EU paternal-exposure DHPC: different measure"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2019-10-18",
+      "Letters and drug alerts sent to healthcare professionals in September 2019"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2020-02-14",
+      "Picato (Ingenol mebutate): Interim measures;Referral - Article 20 procedure"
+     ],
+     "shared": [
+      "ingenol mebutate"
+     ],
+     "gap_days": 119,
+     "same_issue": false,
+     "note": "MHRA monthly round-up"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2022-05-17",
+      "Letters and medicine recalls sent to healthcare professionals in April 2022"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2022-02-22",
+      "Xagrid (anagrelide): Safety signal"
+     ],
+     "shared": [
+      "anagrelide"
+     ],
+     "gap_days": 84,
+     "same_issue": false,
+     "note": "MHRA monthly round-up"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2023-12-18",
+      "Vitamin B12 (hydroxocobalamin, cyanocobalamin): advise patients with known cobalt allergy to be vigilant for sensitivity reactions "
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2024-12-09",
+      "Cyanokit (hydroxocobalamin): Medicine shortage;Quality defect"
+     ],
+     "shared": [
+      "hydroxocobalamin"
+     ],
+     "gap_days": 357,
+     "same_issue": false,
+     "note": "Vitamin B12 cobalt allergy vs Cyanokit shortage"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2023-04-26",
+      "Janus kinase (JAK) inhibitors: new measures to reduce risks of major cardiovascular events, malignancy, venous thromboembolism, serious infections and increased mortality"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2023-03-30",
+      "Cibinqo / Jyseleca / Olumiant / Rinvoq / Xeljanz (abrocitinib;filgotinib;baricitinib;upadacitinib;tofacitinib): Referral - Article 20 procedure"
+     ],
+     "shared": [
+      "abrocitinib",
+      "baricitinib",
+      "filgotinib",
+      "tofacitinib",
+      "upadacitinib"
+     ],
+     "gap_days": 27,
+     "same_issue": true,
+     "note": "JAK inhibitors MACE/malignancy/VTE measures"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2020-08-26",
+      "Letters and drug alerts sent to healthcare professionals in July 2020"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2020-10-02",
+      "Leuprorelin (leuprorelin): Referral - Article 31"
+     ],
+     "shared": [
+      "leuprorelin"
+     ],
+     "gap_days": 37,
+     "same_issue": false,
+     "note": "MHRA monthly round-up"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2024-01-22",
+      "Fluoroquinolone antibiotics: must now only be prescribed when other commonly recommended antibiotics are inappropriate"
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2023-06-08",
+      "Fluoroquinolones (Fluoroquinolones): Post-authorisation measure"
+     ],
+     "shared": [
+      "fluoroquinolones"
+     ],
+     "gap_days": 228,
+     "same_issue": true,
+     "note": "Fluoroquinolone prescribing restrictions"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2021-02-18",
+      "Alkindi (hydrocortisone granules): risk of acute adrenal insufficiency in children when switching from hydrocortisone tablet formulations to granules "
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2021-02-04",
+      "Alkindi (hydrocortisone): Safety signal"
+     ],
+     "shared": [
+      "hydrocortisone"
+     ],
+     "gap_days": 14,
+     "same_issue": true,
+     "note": "Alkindi adrenal insufficiency on switching"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2020-06-29",
+      "Direct-acting oral anticoagulants (DOACs): reminder of bleeding risk, including availability of reversal agents "
+     ],
+     "b": [
+      "EMA-DHPC",
+      "2020-06-17",
+      "Ondexxya (andexanet alfa): Safety signal"
+     ],
+     "shared": [
+      "andexanet alfa"
+     ],
+     "gap_days": 12,
+     "same_issue": false,
+     "note": "DOAC bleeding reminder vs Ondexxya safety signal"
+    }
+   ]
+  },
+  "HC-MHRA": {
+   "correct": 5,
+   "checked": 12,
+   "pairs": [
+    {
+     "a": [
+      "MHRA",
+      "2014-12-11",
+      "Methylphenidate: safe and effective use to treat ADHD"
+     ],
+     "b": [
+      "HC",
+      "2015-04-21",
+      "  Methylphenidate Products - Risk of Priapism "
+     ],
+     "shared": [
+      "methylphenidate"
+     ],
+     "gap_days": 131,
+     "same_issue": false,
+     "note": "Methylphenidate safe use vs priapism"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2018-04-24",
+      "Letters sent to healthcare professionals in March 2018"
+     ],
+     "b": [
+      "HC",
+      "2018-03-16",
+      "  ZINBRYTA (daclizumab beta) - Voluntary Withdrawal in Canada due to Risk of Encephalitis "
+     ],
+     "shared": [
+      "daclizumab"
+     ],
+     "gap_days": 39,
+     "same_issue": false,
+     "note": "MHRA monthly round-up vs daclizumab withdrawal"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2020-02-12",
+      "Lemtrada▼ (alemtuzumab): updated restrictions and strengthened monitoring requirements following review of serious cardiovascular and immune-mediated reactions"
+     ],
+     "b": [
+      "HC",
+      "2019-10-15",
+      "  LEMTRADA (alemtuzumab) - Risk of Autoimmune Hepatitis, Haemophagocytic Lymphohistiocytosis, and Associated Serious Cardiovascular Reactions "
+     ],
+     "shared": [
+      "alemtuzumab"
+     ],
+     "gap_days": 120,
+     "same_issue": true,
+     "note": "Alemtuzumab serious immune-mediated reactions and restrictions"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2015-01-22",
+      "Aceclofenac (Preservex): updated cardiovascular advice in line with diclofenac and COX-2 inhibitors"
+     ],
+     "b": [
+      "HC",
+      "2014-10-06",
+      "  Diclofenac - Update to Heart and Stroke Related Safety Information and Decrease in the Maximum Recommended Daily Dose for Tablets and Suppositories - For the Public "
+     ],
+     "shared": [
+      "diclofenac"
+     ],
+     "gap_days": 108,
+     "same_issue": false,
+     "note": "Aceclofenac vs diclofenac: different substance"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2014-12-11",
+      "Clopidogrel and proton pump inhibitors: interaction—updated advice"
+     ],
+     "b": [
+      "HC",
+      "2015-07-31",
+      "  Gluconorm (repaglinide) - New Contraindication for Concomitant Use with Clopidogrel "
+     ],
+     "shared": [
+      "clopidogrel"
+     ],
+     "gap_days": 232,
+     "same_issue": false,
+     "note": "Clopidogrel-PPI vs repaglinide-clopidogrel contraindication"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2014-12-11",
+      "Calcium gluconate injection in small-volume glass containers: new contraindications due to aluminium exposure risk"
+     ],
+     "b": [
+      "HC",
+      "2014-09-21",
+      "  Baxter Calcium-45, 24 EA/CA - Recall of One (1) Lot Due to Missing Bottle Labels - Notice to Hospitals "
+     ],
+     "shared": [
+      "calcium"
+     ],
+     "gap_days": 81,
+     "same_issue": false,
+     "note": "Calcium gluconate aluminium vs Baxter calcium lot recall"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2014-12-11",
+      "Rituximab: progressive multifocal leukoencephalopathy in a patient"
+     ],
+     "b": [
+      "HC",
+      "2013-12-18",
+      "  Methotrexate Sodium Injection 25 mg/mL (2mL) - Recall Due to Possible Presence of Cracked Vials - For the Public "
+     ],
+     "shared": [
+      "methotrexate"
+     ],
+     "gap_days": 358,
+     "same_issue": false,
+     "note": "Rituximab PML vs methotrexate vial recall (substance matched in description only)"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2022-01-18",
+      "Brolucizumab (Beovu▼): risk of intraocular inflammation and retinal vascular occlusion increased with short dosing intervals"
+     ],
+     "b": [
+      "HC",
+      "2022-02-03",
+      "BEOVU (brolucizumab) – Risk of Intraocular Inflammation, Retinal Vasculitis and/or Retinal Vascular Occlusion"
+     ],
+     "shared": [
+      "brolucizumab"
+     ],
+     "gap_days": 16,
+     "same_issue": true,
+     "note": "Brolucizumab intraocular inflammation and retinal vascular occlusion"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2014-12-11",
+      "Zolpidem: risk of drowsiness and reduced driving ability"
+     ],
+     "b": [
+      "HC",
+      "2014-01-03",
+      "  Sublinox (zolpidem tartrate) - New Dosage Recommendations to Minimize Risk of Next-Day Impairment in Both Women and Men - For Health Professionals "
+     ],
+     "shared": [
+      "zolpidem"
+     ],
+     "gap_days": 342,
+     "same_issue": true,
+     "note": "Zolpidem next-day impairment"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2021-02-18",
+      "Ulipristal acetate 5mg (Esmya): further restrictions due to risk of serious liver injury "
+     ],
+     "b": [
+      "HC",
+      "2020-09-30",
+      "  FIBRISTAL (ulipristal acetate tablets, 5 mg) - Voluntary Withdrawal in Canada due to Risk of Drug-Induced Liver Injury "
+     ],
+     "shared": [
+      "ulipristal acetate"
+     ],
+     "gap_days": 141,
+     "same_issue": true,
+     "note": "Ulipristal 5 mg liver injury"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2014-12-11",
+      "Piperacillin/tazobactam: compatibility of generics is different from brand leader (tazocin)"
+     ],
+     "b": [
+      "HC",
+      "2015-06-24",
+      "  AJ-PIP/TAZ (Piperacillin and Tazobactam) for Injection - Recall Due to the Potential Presence of Particulate Matter "
+     ],
+     "shared": [
+      "piperacillin",
+      "tazobactam"
+     ],
+     "gap_days": 195,
+     "same_issue": false,
+     "note": "Piperacillin/tazobactam compatibility vs particulate recall"
+    },
+    {
+     "a": [
+      "MHRA",
+      "2014-12-11",
+      "Domperidone: risks of cardiac side effects"
+     ],
+     "b": [
+      "HC",
+      "2015-01-20",
+      "  Domperidone Maleate - Association with Serious Abnormal Heart Rhythms and Sudden Death (Cardiac Arrest) - For Health Professionals "
+     ],
+     "shared": [
+      "domperidone"
+     ],
+     "gap_days": 40,
+     "same_issue": true,
+     "note": "Domperidone cardiac risk"
+    }
+   ]
+  }
+ },
+ "declared_mhra_cites_ema_referral": {
+  "correct": 11,
+  "checked": 12,
+  "note": "Every cited URL resolves to the named referral; the verdict is whether the DSU article reports the same substance and safety issue as the referral.",
+  "pairs": [
+   {
+    "mhra": "/drug-safety-update/adrenaline-auto-injectors-reminder-for-prescribers-to-support-safe-and-effective-use",
+    "mhra_title": "Adrenaline auto-injectors: reminder for prescribers to support safe and effective use",
+    "ema_referral": "Adrenaline auto-injectors",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/adrenaline-auto-injectors",
+    "same_issue": true,
+    "note": "Adrenaline auto-injector safe use; EMA Article 31 review of auto-injectors cited as background"
+   },
+   {
+    "mhra": "/drug-safety-update/oral-retinoid-medicines-revised-and-simplified-pregnancy-prevention-educational-materials-for-healthcare-professionals-and-women",
+    "mhra_title": "Oral retinoid medicines▼: revised and simplified pregnancy prevention educational materials for healthcare professionals and women",
+    "ema_referral": "Retinoid-containing medicinal products",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products",
+    "same_issue": true,
+    "note": "Oral retinoid pregnancy prevention"
+   },
+   {
+    "mhra": "/drug-safety-update/janus-kinase-jak-inhibitors-new-measures-to-reduce-risks-of-major-cardiovascular-events-malignancy-venous-thromboembolism-serious-infections-and-increased-mortality",
+    "mhra_title": "Janus kinase (JAK) inhibitors: new measures to reduce risks of major cardiovascular events, malignancy, venous thromboembolism, serious infections and increased mortality",
+    "ema_referral": "Janus kinase inhibitors (JAKi)",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/janus-kinase-inhibitors-jaki",
+    "same_issue": true,
+    "note": "JAK inhibitors referral"
+   },
+   {
+    "mhra": "/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
+    "mhra_title": "Progestogen containing medicines: be aware of a small increased risk of meningioma with certain products",
+    "ema_referral": "Nomegestrol and chlormadinone",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/nomegestrol-chlormadinone",
+    "same_issue": true,
+    "note": "Meningioma: earlier nomegestrol/chlormadinone referral cited as previous regulatory action"
+   },
+   {
+    "mhra": "/drug-safety-update/valproate-re-analysis-of-study-on-risks-in-children-of-men-taking-valproate",
+    "mhra_title": "Valproate: re-analysis of study on risks in children of men taking valproate ",
+    "ema_referral": "Valproate and related substances",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/valproate-related-substances-0",
+    "same_issue": false,
+    "note": "Valproate paternal-exposure re-analysis cites the 2018 pregnancy-prevention referral: same substance, different issue"
+   },
+   {
+    "mhra": "/drug-safety-update/valproate-medicines-are-you-in-acting-in-compliance-with-the-pregnancy-prevention-measures",
+    "mhra_title": "Valproate medicines: are you acting in compliance with the pregnancy prevention measures?",
+    "ema_referral": "Valproate and related substances",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/valproate-related-substances-0",
+    "same_issue": true,
+    "note": "Valproate pregnancy prevention compliance"
+   },
+   {
+    "mhra": "/drug-safety-update/terlipressin-new-recommendations-to-reduce-risks-of-respiratory-failure-and-septic-shock-in-patients-with-type-1-hepatorenal-syndrome",
+    "mhra_title": "Terlipressin: new recommendations to reduce risks of respiratory failure and septic shock in patients with type 1 hepatorenal syndrome ",
+    "ema_referral": "Terlipressin-containing medicinal products indicated in the treatment of hepatorenal syndrome",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/terlipressin-containing-medicinal-products-indicated-treatment-hepatorenal-syndrome",
+    "same_issue": true,
+    "note": "Terlipressin respiratory failure and septic shock"
+   },
+   {
+    "mhra": "/drug-safety-update/fluoroquinolone-antibiotics-new-restrictions-and-precautions-for-use-due-to-very-rare-reports-of-disabling-and-potentially-long-lasting-or-irreversible-side-effects",
+    "mhra_title": "Fluoroquinolone antibiotics: new restrictions and precautions for use due to very rare reports of disabling and potentially long-lasting or irreversible side effects ",
+    "ema_referral": "Quinolone- and fluoroquinolone-containing medicinal products",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/quinolone-fluoroquinolone-containing-medicinal-products",
+    "same_issue": true,
+    "note": "Fluoroquinolone disabling side effects"
+   },
+   {
+    "mhra": "/drug-safety-update/metoclopramide-risk-of-neurological-adverse-effects",
+    "mhra_title": "Metoclopramide: risk of neurological adverse effects",
+    "ema_referral": "Metoclopramide-containing medicines",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/metoclopramide-containing-medicines",
+    "same_issue": true,
+    "note": "Metoclopramide neurological effects"
+   },
+   {
+    "mhra": "/drug-safety-update/pholcodine-containing-cough-and-cold-medicines-withdrawal-from-uk-market-as-a-precautionary-measure",
+    "mhra_title": "Pholcodine-containing cough and cold medicines: withdrawal from UK market as a precautionary measure ",
+    "ema_referral": "Pholcodine-containing medicinal products",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/pholcodine-containing-medicinal-products",
+    "same_issue": true,
+    "note": "Pholcodine anaphylaxis and withdrawal"
+   },
+   {
+    "mhra": "/drug-safety-update/finasteride-and-dutasteride-updated-safety-warnings-for-psychiatric-side-effects-and-sexual-dysfunction",
+    "mhra_title": "Finasteride and Dutasteride – updated safety warnings for psychiatric side effects and sexual dysfunction",
+    "ema_referral": "Finasteride- and dutasteride-containing medicinal products",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/finasteride-dutasteride-containing-medicinal-products",
+    "same_issue": true,
+    "note": "Finasteride/dutasteride psychiatric effects"
+   },
+   {
+    "mhra": "/drug-safety-update/esmya-ulipristal-acetate-suspension-of-the-licence-due-to-risk-of-serious-liver-injury",
+    "mhra_title": "Esmya (ulipristal acetate): suspension of the licence due to risk of serious liver injury",
+    "ema_referral": "Ulipristal acetate 5mg medicinal products",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/ulipristal-acetate-5mg-medicinal-products",
+    "same_issue": true,
+    "note": "Ulipristal 5 mg liver injury"
+   }
+  ]
+ },
+ "candidate_total": {
+  "correct": 29,
+  "checked": 57
+ },
+ "same_publisher_fda_dsc_to_openfda_boxed_warning": {
+  "correct": 4,
+  "checked": 4,
+  "note": "Ferric carboxymaltose (hypophosphatemia), Copaxone (anaphylaxis), denosumab (hypocalcaemia), Singulair (neuropsychiatric events): each current label's boxed warning names the DSC's issue. The benzodiazepine class DSC was not looked up."
+ }
+}
