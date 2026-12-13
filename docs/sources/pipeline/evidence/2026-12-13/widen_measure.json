@@ -1,0 +1,1681 @@
+{
+ "cites_coast_guard": {
+  "cpsc": [
+   "99064 1999-02-18 CPSC, Coast Guard and Trojan Battery Co. Announce Recall of Marine-Type Batteries"
+  ],
+  "hc_consumer": []
+ },
+ "completeness": {
+  "cpsc_15190": {
+   "in_api_full": false,
+   "public_page_status": 404
+  },
+  "cpsc_api_full": {
+   "by_decade": {
+    "1970s": 174,
+    "1980s": 404,
+    "1990s": 1134,
+    "2000s": 3054,
+    "2010s": 2985,
+    "2020s": 2375
+   },
+   "distinct_recall_ids": 10126,
+   "distinct_recall_numbers": 10126,
+   "newest": "2026-12-10",
+   "oldest": "1973-06-08",
+   "recalls": 10126
+  },
+  "hc_index": {
+   "consumer_like_categories_outside_cps_org": 89,
+   "consumer_like_outside_by_category": {
+    "Appliances - Outdoor living - Specialized products": 1,
+    "Arts, crafts and needlework - Toys and games": 1,
+    "Beauty and personal care - Chemicals - Natural health products": 1,
+    "Chemicals": 7,
+    "Chemicals - Drugs": 2,
+    "Chemicals - Food": 1,
+    "Chemicals - Hobby and craft items - Household items - Specialized products": 1,
+    "Chemicals - Household items": 2,
+    "Chemicals - Household items - Outdoor living": 2,
+    "Chemicals - Household items - Specialized products - Other": 1,
+    "Chemicals - Outdoor living": 1,
+    "Chemicals - Outdoor living - Specialized products": 3,
+    "Chemicals - Specialized products": 2,
+    "Clothing and accessories - Hobby and craft items - Household items - Other": 2,
+    "Clothing and accessories - Household items - Jewellery - Other": 1,
+    "Consumer products": 2,
+    "Consumer products - Drugs": 7,
+    "Consumer products - Medical devices": 1,
+    "Consumer products - Natural health products": 1,
+    "Electronics": 5,
+    "Electronics - Hobby and craft items - Household items - Jewellery - Tools and accessories - Toys and games": 2,
+    "Electronics - Household items": 1,
+    "Electronics - Household items - Other": 1,
+    "Electronics - Specialized products": 1,
+    "Hobby and craft items - Household items - Other": 1,
+    "Household items": 21,
+    "Household items - Other": 3,
+    "Household items - Outdoor living": 4,
+    "Household items - Specialized products": 1,
+    "Household items - Tools and accessories": 1,
+    "Household items - Toys and games": 1,
+    "Household items - Veterinary drugs": 1,
+    "Jewellery - Toys and games": 1,
+    "Outdoor living": 2,
+    "Outdoor living - Specialized products": 1,
+    "Toys and games": 3
+   },
+   "consumer_like_outside_examples": [
+    "73615 [Communications and Public Affairs Branch / Arts, crafts and needlework - Toys and games] Water beads may pose life-threatening risks to young children",
+    "74780 [Communications and Public Affairs Branch / Appliances - Outdoor living - Specialized products] Health Canada warns against using rubbing alcohol products to fuel firepots – this can res",
+    "73653 [Communications and Public Affairs Branch / Electronics - Specialized products] Misuse or modification of lithium-ion batteries in e-mobility devices can be extremely dan",
+    "64368 [Communications and Public Affairs Branch / Household items] Health Canada warns consumers that Fisher-Price Infant-to-Toddler and Newborn-to-Toddler R",
+    "64163 [Communications and Public Affairs Branch / Hobby and craft items - Household items - Other] Health Canada warns of three DigitDots magnet sets that pose serious risks",
+    "63338 [Communications and Public Affairs Branch / Household items] Archived - Expedited access to household cleaning products, hand soaps and body soaps to h",
+    "63361 [Communications and Public Affairs Branch / Chemicals - Specialized products] Archived - Expedited access to cleaning products used in the workplace to help fight COVID",
+    "64049 [Communications and Public Affairs Branch / Consumer products] Health Canada warns Canadians that a Vertbaudet children’s bathrobe poses a flammability h",
+    "78093 [Communications and Public Affairs Branch / Electronics - Household items - Other] Button batteries pose life-threatening dangers to young children",
+    "62846 [Communications and Public Affairs Branch / Toys and games] Health Canada warns of magnet sets that pose serious health risks",
+    "62360 [Communications and Public Affairs Branch / Beauty and personal care - Chemicals - Natural health products] Talc: Health risks associated with inhalation and exposure to the female genital area",
+    "62070 [Communications and Public Affairs Branch / Chemicals] Reduce your risk from toxic gases: Never mix bleach with other cleaning products"
+   ],
+   "consumer_product_safety_rows": 5257,
+   "distinct_nid": 5257,
+   "organizations": {
+    "CFIA": 5370,
+    "Communications and Public Affairs Branch": 1814,
+    "Consumer product safety": 5257,
+    "Controlled substances and cannabis": 106,
+    "Drugs and health products": 1957,
+    "HC": 62,
+    "Marketed health products": 1164,
+    "Medical devices": 8763,
+    "TC": 10040
+   },
+   "rows": 34533
+  },
+  "live_cpsc_sync_window": {
+   "finished_at": "2026-12-13T12:18:04.073Z",
+   "started_at": "2026-12-13T12:18:02.901Z",
+   "status": "SUCCEEDED",
+   "window_from": "2026-11-13",
+   "window_to": "2026-12-13"
+  },
+  "live_last_successful_sync": {
+   "CPSC": "2026-12-13T12:18:04.073Z",
+   "HC": "2026-12-13T12:18:12.947Z"
+  },
+  "live_stats": {
+   "CPSC": {
+    "latest": "2026-12-10",
+    "no_longer_listed": 0,
+    "notices": 10126
+   },
+   "HC": {
+    "latest": "2026-12-10",
+    "no_longer_listed": 1,
+    "notices": 5258
+   }
+  },
+  "public_page_status": {
+   "cpsc-03082 (2003-02-14)": 200,
+   "cpsc-03189 (2003-09-24)": 200,
+   "cpsc-09015 (2008-10-16)": 200,
+   "cpsc-12075 (2011-12-28)": 200,
+   "cpsc-12105 (2012-02-07)": 200,
+   "cpsc-21193 (2021-09-01)": 200,
+   "cpsc-26470 (2026-05-07)": 200,
+   "cpsc-73003 (1973-06-08)": 200,
+   "cpsc-73014 (1973-08-20)": 200,
+   "cpsc-73015 (1973-08-21)": 200,
+   "cpsc-73017 (1973-08-28)": 200,
+   "cpsc-73021 (1973-09-14)": 200,
+   "cpsc-87049 (1987-09-10)": 200,
+   "cpsc-87079 (1987-12-16)": 200,
+   "cpsc-99010b (1998-10-20)": 200,
+   "hc-21866": 200,
+   "hc-22172": 200,
+   "hc-22270": 200,
+   "hc-22352": 200,
+   "hc-23553": 200,
+   "hc-53104": 200,
+   "hc-56440": 200,
+   "hc-56935": 200,
+   "hc-64163 (outside the Consumer product safety organization)": 404,
+   "hc-64368 (outside the Consumer product safety organization)": 404,
+   "hc-73567": 200,
+   "hc-73615 (outside the Consumer product safety organization)": 404,
+   "hc-73653 (outside the Consumer product safety organization)": 404,
+   "hc-74780 (outside the Consumer product safety organization)": 404,
+   "hc-81999": 200
+  }
+ },
+ "fetched": {
+  "cpsc_all.json": {
+   "bytes": 27976449,
+   "sha256": "939d702fcbef2669c0a7d1431f5658c56d286fd49482eab1a6e5b42f2896914f",
+   "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json"
+  },
+  "hc_index.json": {
+   "bytes": 15976517,
+   "sha256": "d8dadba57836468c0952c233e27d2d83b2b8b17a252eca600c11e9efbba36330",
+   "url": "https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json"
+  },
+  "live_stats.json": {
+   "bytes": 1933,
+   "sha256": "67513cca9ae0b62d00f3099cb501cca88ddabfa8d03e4543030f01088474f9b9",
+   "url": "https://api.data.aroqon.com/v1/product-recalls/stats"
+  },
+  "uscg_cases_campaigns.xlsx": {
+   "bytes": 3684430,
+   "sha256": "805b2dbbe4832d60ed98f02dd9cc2b0347bb96d6bf148c7de1c9c2f36f104967",
+   "url": "https://uscgboating.org/downloads/Cases%20and%20Campaigns.xlsx"
+  },
+  "uscg_det_000238T.html": {
+   "bytes": 3437,
+   "sha256": "630f694bfcaf56ef0ba8ad9618ed55f19aa254c8dd2438eeb0099eee1a789f95",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=000238T"
+  },
+  "uscg_det_010089S.html": {
+   "bytes": 3446,
+   "sha256": "65bc36f65103bbc62d6c9a3c067338b50e3a874271f68afde6b42a9d3da268a1",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=010089S"
+  },
+  "uscg_det_021083S.html": {
+   "bytes": 3442,
+   "sha256": "d3caa8c869f7dcac9f0839831f482ba1cc8f8bedd4e6ae6bf2346f951f9e40e9",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=021083S"
+  },
+  "uscg_det_04V074T.html": {
+   "bytes": 3431,
+   "sha256": "9df243e79f3616d574846a9c836da9f09c2ee8ecb0fd4f16bd8355f8c3b822fd",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=04V074T"
+  },
+  "uscg_det_050055T.html": {
+   "bytes": 3435,
+   "sha256": "551eabb93516cd836afe8cd92d3970f441c8f7785ceee28487f84391e6ab147a",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=050055T"
+  },
+  "uscg_det_06R1552S.html": {
+   "bytes": 3451,
+   "sha256": "44386af7779d022b83888985988c07fe5a56ba87b1e5bb6aea0f4863efebd6bf",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=06R1552S"
+  },
+  "uscg_det_070026T.html": {
+   "bytes": 3407,
+   "sha256": "ff7641d4e38d96c17174150dfa7ad65e27d40541879f0d777e1af6530bd5209c",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=070026T"
+  },
+  "uscg_det_07R2372S.html": {
+   "bytes": 3433,
+   "sha256": "28ee20359ca53c57941b392d675aadfd199d1a153815426fb84e77ff4955048d",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=07R2372S"
+  },
+  "uscg_det_120042S.html": {
+   "bytes": 3440,
+   "sha256": "8ed6d8cb6a7e8944ecd1cf8d8cdb8361f814c90e1ba19ee4d22fe4dbf66bdadc",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=120042S"
+  },
+  "uscg_det_120043T.html": {
+   "bytes": 3432,
+   "sha256": "1ac17f63b39c223ec0beb0fdbb97e960ff45418e7b0d562f6dc1634adf19f9c0",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=120043T"
+  },
+  "uscg_det_20CG0007.html": {
+   "bytes": 3431,
+   "sha256": "e8a520a76cfbcde00fb4679712ba5765a8d0525796066c88923f8c31d5f3d749",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=20CG0007"
+  },
+  "uscg_det_20SD0006.html": {
+   "bytes": 3438,
+   "sha256": "b9e817abd70e1c7a3993be2eeb0bd0341aa1391d75fd50858c051881d7a3b4a3",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=20SD0006"
+  },
+  "uscg_det_21CG0007.html": {
+   "bytes": 3443,
+   "sha256": "136c5d68710deb0e11958493f26fae0609b92ee10a6a2bd6d804e1ca9974d35e",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=21CG0007"
+  },
+  "uscg_det_23MF0134.html": {
+   "bytes": 3414,
+   "sha256": "028189aa3d2e01b620156077a5798f7b022150dbb854da2606c33d9a7ce4fc69",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=23MF0134"
+  },
+  "uscg_det_23MF0301.html": {
+   "bytes": 3425,
+   "sha256": "693caffd931523938bfbcf4f40346c282b32bb184572abdd4901c3c70c76111f",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=23MF0301"
+  },
+  "uscg_det_25CG0001.html": {
+   "bytes": 3433,
+   "sha256": "2ec57892957bfbbb5a6a4a6763fea82a5622102ced37daa49cdd0a99a765ba9d",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=25CG0001"
+  },
+  "uscg_det_26MF0158.html": {
+   "bytes": 3429,
+   "sha256": "3f0a2972709cd3f80c8330bb74c35206581bf9f561144cffbcbeecc17a736d76",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=26MF0158"
+  },
+  "uscg_det_800087S.html": {
+   "bytes": 3427,
+   "sha256": "5252be668768e90f7fa48d35e82c46062a9c590352b11f12bbe9ce9be95bcd88",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=800087S"
+  },
+  "uscg_det_800090S.html": {
+   "bytes": 3430,
+   "sha256": "3ef8a71d54e47ca31dba115f512c7d86e226dab1331298463c498295d78b3a9d",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=800090S"
+  },
+  "uscg_det_800193S.html": {
+   "bytes": 3429,
+   "sha256": "f87cf53be5dc133b087b7084297dcccfc86cda064d4a761a289a7a189f694da0",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=800193S"
+  },
+  "uscg_det_810055S.html": {
+   "bytes": 3442,
+   "sha256": "a719b59fb18f826e0a4011ce9c84ad46188c909355ef8a78f43eb9dd1890ec09",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=810055S"
+  },
+  "uscg_det_910766T.html": {
+   "bytes": 3448,
+   "sha256": "395b80095f35bf3ec6f9297b67d1dafacc3c08429f3e7751541b35954c62f406",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=910766T"
+  },
+  "uscg_det_950109T.html": {
+   "bytes": 3425,
+   "sha256": "2739d0b748ff408a75c0c107e486088a9826f58d8b21e1bd24701475fe1f5907",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=950109T"
+  },
+  "uscg_det_950131T.html": {
+   "bytes": 3434,
+   "sha256": "468d7d869f3c6f010f82331ba2078aa6c163b8a68eea3382f91f9d61a0417fb4",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=950131T"
+  },
+  "uscg_det_970124T.html": {
+   "bytes": 3435,
+   "sha256": "4f0aca1e77af4c131566d2b3a07f9c00a33c7c86217d6e6b791613902e91f9e2",
+   "url": "https://uscgboating.org/content/recalls-details.php?id=970124T"
+  },
+  "uscg_faq.html": {
+   "bytes": 48897,
+   "sha256": "d13fa73c4cca12b46f05441c040372f3d8dca0858a772c4b4bd7a440e6acb474",
+   "url": "https://uscgboating.org/content/frequently-asked-questions.php"
+  },
+  "uscg_list_0.html": {
+   "bytes": 30574,
+   "sha256": "b35b90adc2bc69c045189379ce1fa25fe2d121173826b1b7e6ec3b459da1f192",
+   "url": "https://uscgboating.org/content/recalls.php"
+  },
+  "uscg_list_1.html": {
+   "bytes": 30546,
+   "sha256": "9d9fc35df5ae682d8da94f8acec32047320417407b9e8976a39ea4d85d4c2152",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=1&totalRows_allRecalls=1705"
+  },
+  "uscg_list_10.html": {
+   "bytes": 30365,
+   "sha256": "cb3633d5790c4c3ee9636b751afae25977ff514f78a8b48804c12ea0695fd14f",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=10&totalRows_allRecalls=1705"
+  },
+  "uscg_list_11.html": {
+   "bytes": 30483,
+   "sha256": "95320a9cc4bc2c4e715710fa49ca1ebcbae3563caab3d01816d12c7ecb37df39",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=11&totalRows_allRecalls=1705"
+  },
+  "uscg_list_12.html": {
+   "bytes": 30426,
+   "sha256": "b769878562a5153b7fca49bee5c18e401658cc25846e67dc427d8e18dd77b401",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=12&totalRows_allRecalls=1705"
+  },
+  "uscg_list_13.html": {
+   "bytes": 30466,
+   "sha256": "edd7c35310103ebb5bc1692e48df877076b10eff57437dfdfc5249a72d82fbe9",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=13&totalRows_allRecalls=1705"
+  },
+  "uscg_list_14.html": {
+   "bytes": 30534,
+   "sha256": "4e26e0f36aa60185dd980c27830cdc29ef397163809503bc19ea94c890f0dc9a",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=14&totalRows_allRecalls=1705"
+  },
+  "uscg_list_15.html": {
+   "bytes": 30572,
+   "sha256": "b52214c8c56452d2556ccaee6320f9427731b1b8b4f80db066b2ecf3dfd21b48",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=15&totalRows_allRecalls=1705"
+  },
+  "uscg_list_16.html": {
+   "bytes": 30615,
+   "sha256": "3a25a0fe950109499dfcfe8a6b763bef7c56fc251b7e83de9d7db08ce34be74d",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=16&totalRows_allRecalls=1705"
+  },
+  "uscg_list_17.html": {
+   "bytes": 30548,
+   "sha256": "fc7a4b43fdf76058316f11e75f9321c35e54b3bdac5d936902f03af4a8276ea0",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=17&totalRows_allRecalls=1705"
+  },
+  "uscg_list_18.html": {
+   "bytes": 30654,
+   "sha256": "632665a024490ad850edcbad48a9e302a7a8e750ac28faac3a7aa3ed421b9d99",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=18&totalRows_allRecalls=1705"
+  },
+  "uscg_list_19.html": {
+   "bytes": 30648,
+   "sha256": "0a342741fe93786985341cfb41cc1e3bd5630d7a00b3fadb08a95e87736181f5",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=19&totalRows_allRecalls=1705"
+  },
+  "uscg_list_2.html": {
+   "bytes": 30451,
+   "sha256": "e6d44ccddda68aef198f5e98e60a0263907b207240845c2c476a682a05716fa3",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=2&totalRows_allRecalls=1705"
+  },
+  "uscg_list_20.html": {
+   "bytes": 30621,
+   "sha256": "a4fff9e2b05bfcc621ad69c6905bec28b1fdac22c738b3dc0e977c8002b8d286",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=20&totalRows_allRecalls=1705"
+  },
+  "uscg_list_21.html": {
+   "bytes": 30495,
+   "sha256": "c27a0e1292db611ec0a351a26b63a418126f9b8bfb2a5d5479d621329369d216",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=21&totalRows_allRecalls=1705"
+  },
+  "uscg_list_22.html": {
+   "bytes": 30515,
+   "sha256": "5f7bb23735de14ff735ca10cdf78b44fce0f314d02b2728dd5ec4a8e49acc5b4",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=22&totalRows_allRecalls=1705"
+  },
+  "uscg_list_23.html": {
+   "bytes": 30569,
+   "sha256": "d886fb529e6d7d9469ad5133781d13436dd2f7da85a9164223696c9203a5b802",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=23&totalRows_allRecalls=1705"
+  },
+  "uscg_list_24.html": {
+   "bytes": 30492,
+   "sha256": "260d5c92ef2af1920de89e06cd97e5c6865cbcb5c948fe993e99c84ff48e6251",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=24&totalRows_allRecalls=1705"
+  },
+  "uscg_list_25.html": {
+   "bytes": 30552,
+   "sha256": "6432dde9ab2b61e5bac12af631fa47e60c98d666d64dd28676f9672a4568381e",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=25&totalRows_allRecalls=1705"
+  },
+  "uscg_list_26.html": {
+   "bytes": 30572,
+   "sha256": "1259946e264079d6f5ad0ef3766d37d778dd400d2e348028e953fe9ab3702e1c",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=26&totalRows_allRecalls=1705"
+  },
+  "uscg_list_27.html": {
+   "bytes": 30490,
+   "sha256": "27f6bcd58b8365494ef5d824d91d18df13dafd91ee542ba830c79c871967b1a1",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=27&totalRows_allRecalls=1705"
+  },
+  "uscg_list_28.html": {
+   "bytes": 30544,
+   "sha256": "23d672dc0edb189a6cacc579d9d8c5acf8e6ab7cc1302c1fc3a7f0d42aa10d6e",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=28&totalRows_allRecalls=1705"
+  },
+  "uscg_list_29.html": {
+   "bytes": 30430,
+   "sha256": "1cb620e443e142dbf3a7e1923457df6dff9c0992500d21901a3f9a38288f4c01",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=29&totalRows_allRecalls=1705"
+  },
+  "uscg_list_3.html": {
+   "bytes": 30503,
+   "sha256": "3570bbe4c55a5da0029e46c7a872801084cc25914ca198a2ce58520e28948111",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=3&totalRows_allRecalls=1705"
+  },
+  "uscg_list_30.html": {
+   "bytes": 30509,
+   "sha256": "104079dd618a6680a5cb039f46e0c86afc9611aa938ac5e770567fcb220a1429",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=30&totalRows_allRecalls=1705"
+  },
+  "uscg_list_31.html": {
+   "bytes": 30562,
+   "sha256": "d8a46050ec39fae9974b81cb33c2215804d2e24f28713e67bb679f4711006676",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=31&totalRows_allRecalls=1705"
+  },
+  "uscg_list_32.html": {
+   "bytes": 30513,
+   "sha256": "f0cba3563e5629e30a5328ca59b4d046049f4e1417c6ac412000ad17b3b03698",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=32&totalRows_allRecalls=1705"
+  },
+  "uscg_list_33.html": {
+   "bytes": 30564,
+   "sha256": "72baa7f8e0f396b05869bc7992048be8f8341566612fc461d3990053b629e346",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=33&totalRows_allRecalls=1705"
+  },
+  "uscg_list_34.html": {
+   "bytes": 30479,
+   "sha256": "39fef476c49b93f3c03e0dab99aedcf509d9dd71ebcbc7d4d77c8e38abc02a5b",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=34&totalRows_allRecalls=1705"
+  },
+  "uscg_list_35.html": {
+   "bytes": 30533,
+   "sha256": "67ef13b5c0eba99d74f6322fbb10704199073f1505e9d78dfd3bf014104bce16",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=35&totalRows_allRecalls=1705"
+  },
+  "uscg_list_36.html": {
+   "bytes": 30482,
+   "sha256": "6056fad7e972101b63f8c2122dd108c6a0c09f01e201b0d4f667667f91ed2730",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=36&totalRows_allRecalls=1705"
+  },
+  "uscg_list_37.html": {
+   "bytes": 30458,
+   "sha256": "6b40c519958661e37d057723ba08d6f4ae20ac318e0165d39ceba39e312bc602",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=37&totalRows_allRecalls=1705"
+  },
+  "uscg_list_38.html": {
+   "bytes": 30605,
+   "sha256": "92299ea93b113b0f038c2f1a7f69176b9385a96a3697da3b8aa3fe9b99a65b30",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=38&totalRows_allRecalls=1705"
+  },
+  "uscg_list_39.html": {
+   "bytes": 30456,
+   "sha256": "a39632d2c346c4cb82e763793e99deb705cd5779c468a0ca751c811e67cc9f7c",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=39&totalRows_allRecalls=1705"
+  },
+  "uscg_list_4.html": {
+   "bytes": 30418,
+   "sha256": "12c8ffe18d3c26aab4df58c2b28bb8e858e829921000ee2f14a1fc711e23f5a1",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=4&totalRows_allRecalls=1705"
+  },
+  "uscg_list_40.html": {
+   "bytes": 30448,
+   "sha256": "64f2e8bac8d909b5290fc997c08057cf87e9949137387658fb44ba5b13fed49f",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=40&totalRows_allRecalls=1705"
+  },
+  "uscg_list_41.html": {
+   "bytes": 30504,
+   "sha256": "79685003b5665d94ff58e329eddd57c86869cae8c7bde516aa75124018b13a35",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=41&totalRows_allRecalls=1705"
+  },
+  "uscg_list_42.html": {
+   "bytes": 30520,
+   "sha256": "4cfaeccbd8364664de3da62e345273918a3d5b52a54c8d5adc8aca752c4466cd",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=42&totalRows_allRecalls=1705"
+  },
+  "uscg_list_43.html": {
+   "bytes": 30510,
+   "sha256": "1391e3ef7b1b4b20436890fe95e9f6e269332b2bfe03efb37ba9d9a546b717e8",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=43&totalRows_allRecalls=1705"
+  },
+  "uscg_list_44.html": {
+   "bytes": 30444,
+   "sha256": "0a73f3bc512733324620a5e06397210e9e8771e8a941f33ad1fbe67d4dd6720b",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=44&totalRows_allRecalls=1705"
+  },
+  "uscg_list_45.html": {
+   "bytes": 30457,
+   "sha256": "05383fbad57bb9197b64655885c2986e5069b344efef5c4115473a9af38b556c",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=45&totalRows_allRecalls=1705"
+  },
+  "uscg_list_46.html": {
+   "bytes": 30410,
+   "sha256": "e2df2c7fbcfe0a9bee6b1f3672a9d74357991b870fc6cec325304945a0fd64a6",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=46&totalRows_allRecalls=1705"
+  },
+  "uscg_list_47.html": {
+   "bytes": 30474,
+   "sha256": "7b686c4cc6fcf7d6db3680d05d8b66f410f6f50ff502ea1330680ca4c9a6669b",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=47&totalRows_allRecalls=1705"
+  },
+  "uscg_list_48.html": {
+   "bytes": 30427,
+   "sha256": "12aa258fd9bbf5aea4e08cf634230d79daff2627e93f379a7707975e36df0198",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=48&totalRows_allRecalls=1705"
+  },
+  "uscg_list_49.html": {
+   "bytes": 30450,
+   "sha256": "c86edc8c14577b8e22546ab99ebf9342c1f12275acc762fc15fca981b1513a50",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=49&totalRows_allRecalls=1705"
+  },
+  "uscg_list_5.html": {
+   "bytes": 30441,
+   "sha256": "b2f9880a019af1a2ea341c8c9236509a834e335192dbc4d745593619d4be27ad",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=5&totalRows_allRecalls=1705"
+  },
+  "uscg_list_50.html": {
+   "bytes": 30441,
+   "sha256": "e6b4e0f75f8ca69cb97de9de37e762743332093837c80f00798ce13148461939",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=50&totalRows_allRecalls=1705"
+  },
+  "uscg_list_51.html": {
+   "bytes": 30466,
+   "sha256": "c6ae591fcedc79250f3e86ead07a5aea155df2b121fcfe80cef7b238292b9da1",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=51&totalRows_allRecalls=1705"
+  },
+  "uscg_list_52.html": {
+   "bytes": 30667,
+   "sha256": "85888e069b50dccca6adf1fe0d2e431b092c9044a586279ec315626487fd2f52",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=52&totalRows_allRecalls=1705"
+  },
+  "uscg_list_53.html": {
+   "bytes": 30514,
+   "sha256": "8dc0a84b0daf55767ca58ab99571abb6688873a7f9035f55df2b19336aed3c9c",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=53&totalRows_allRecalls=1705"
+  },
+  "uscg_list_54.html": {
+   "bytes": 30400,
+   "sha256": "acb9747c2b0ab5bd726eabaaf01727388dce64ed2b82cb18e05a4d9d27c24e0a",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=54&totalRows_allRecalls=1705"
+  },
+  "uscg_list_55.html": {
+   "bytes": 30526,
+   "sha256": "aefc64630e99876ab454eae322a981d5fde89670913e325025c59ef36952acb9",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=55&totalRows_allRecalls=1705"
+  },
+  "uscg_list_56.html": {
+   "bytes": 30479,
+   "sha256": "660dd9f5c9a0df3fb3482fc38997a56484efa760cb6341c987f8cacadbe4da82",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=56&totalRows_allRecalls=1705"
+  },
+  "uscg_list_57.html": {
+   "bytes": 30383,
+   "sha256": "59ada7bbbe508d193c6d9c360032f56ab3d2fa3381ea7a7f84e2f5eb6e7612ab",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=57&totalRows_allRecalls=1705"
+  },
+  "uscg_list_58.html": {
+   "bytes": 30335,
+   "sha256": "889d3df0b20824caf8e81f1a351e884f921f3525fa9f240944b9b255d21b0551",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=58&totalRows_allRecalls=1705"
+  },
+  "uscg_list_59.html": {
+   "bytes": 30441,
+   "sha256": "31f7945729086c27b56b6d6e797d95a68fff9c02ad3b2792560df52641d2fb66",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=59&totalRows_allRecalls=1705"
+  },
+  "uscg_list_6.html": {
+   "bytes": 30607,
+   "sha256": "8df787664ccec9bed396854cc32badbd7cd935117e48080801e90caa541888b4",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=6&totalRows_allRecalls=1705"
+  },
+  "uscg_list_60.html": {
+   "bytes": 30451,
+   "sha256": "4e8498e9f201568645ab5ecb0917e52d1589e14a4bfe8b8cf3576dcd07aa9788",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=60&totalRows_allRecalls=1705"
+  },
+  "uscg_list_61.html": {
+   "bytes": 30232,
+   "sha256": "ec6d6e995baea1a8b84b0025886b8ccdc8a763027c6ddfb990db67cd1992823a",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=61&totalRows_allRecalls=1705"
+  },
+  "uscg_list_62.html": {
+   "bytes": 30377,
+   "sha256": "d8d723e683b4c5c61b20f0b336533c56673c69f30b152698730ba6fe1ed4ab6e",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=62&totalRows_allRecalls=1705"
+  },
+  "uscg_list_63.html": {
+   "bytes": 30243,
+   "sha256": "0452bb45d0faa009cae255cf932a679da548e8ad082774d29c1045f36cba1d72",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=63&totalRows_allRecalls=1705"
+  },
+  "uscg_list_64.html": {
+   "bytes": 30321,
+   "sha256": "4268cb6273d021dd4d220fa36e7c8ba75a269bf64a07a74524af7a7129d959b8",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=64&totalRows_allRecalls=1705"
+  },
+  "uscg_list_65.html": {
+   "bytes": 30382,
+   "sha256": "57880236ccdfea75d2f17164efd18bdfcb8f4d437edb8eabe4782a5aab3eae75",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=65&totalRows_allRecalls=1705"
+  },
+  "uscg_list_66.html": {
+   "bytes": 30434,
+   "sha256": "1445e1e4ad644f9ae24f83a612713a444bf0339a707ce26e6bbfd86851916d85",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=66&totalRows_allRecalls=1705"
+  },
+  "uscg_list_67.html": {
+   "bytes": 30505,
+   "sha256": "632d0f0bd6920b8ead01b45d8eaae9ed6799e602f2d25a4629febd0c7eca9754",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=67&totalRows_allRecalls=1705"
+  },
+  "uscg_list_68.html": {
+   "bytes": 24701,
+   "sha256": "96bd077fb83f1f5ca601c3ac6fe04bc09b6232ed9e12813165294c434e6c3937",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=68&totalRows_allRecalls=1705"
+  },
+  "uscg_list_7.html": {
+   "bytes": 30441,
+   "sha256": "36639821146250662d1b02267af3a54946c50fc9cf1138aababd6257aaeef6ec",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=7&totalRows_allRecalls=1705"
+  },
+  "uscg_list_8.html": {
+   "bytes": 30368,
+   "sha256": "684b28b50b1e486e5f0bec67f56c7e146d4d0e50053bd04269840460e1ff4d95",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=8&totalRows_allRecalls=1705"
+  },
+  "uscg_list_9.html": {
+   "bytes": 30412,
+   "sha256": "dfb37293da0976e11da1b889848c158293da2c43b954dd6c2ddd6bd73f3d46bc",
+   "url": "https://uscgboating.org/content/recalls.php?pageNum_allRecalls=9&totalRows_allRecalls=1705"
+  }
+ },
+ "linkage": {
+  "cpsc_notices_matched": 29,
+  "cpsc_pair_list": [
+   {
+    "days": 317,
+    "firm_hit": [
+     "component"
+    ],
+    "model_hit": [],
+    "other": "cpsc-22006",
+    "other_date": "2021-10-13",
+    "other_title": "Specialized Bicycle Components Recalls Tarmac SL7 Bicycles and Framesets Due to Fall and Injury Hazards",
+    "other_url": "https://www.cpsc.gov/Recalls/2022/Specialized-Bicycle-Components-Recalls-Tarmac-SL7-Bicycles-and-Framesets-Due-to-Fall-and-Injury-Hazards",
+    "uscg": "22MF0454",
+    "uscg_company": "DOMETIC (COMPONENT)",
+    "uscg_date": "2022-08-26",
+    "uscg_model": "STEERING CABLE",
+    "uscg_problem": "",
+    "uscg_src": "web",
+    "uscg_text": "",
+    "word_hit": [
+     "cable"
+    ]
+   },
+   {
+    "days": 176,
+    "firm_hit": [
+     "american"
+    ],
+    "model_hit": [
+     "250"
+    ],
+    "other": "cpsc-18154",
+    "other_date": "2018-05-10",
+    "other_title": "illy Recalls 8.8-Ounce Whole Bean Coffee Cans Due to Injury Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2018/illy-Recalls-88Ounce-Whole-Bean-Coffee-Cans-Due-to-Injury-Hazard",
+    "uscg": "170016T",
+    "uscg_company": "AMERICAN HONDA MOTOR CO",
+    "uscg_date": "2017-11-15",
+    "uscg_model": "BF 115 TO BF 250",
+    "uscg_problem": "FUEL SYSTEM",
+    "uscg_src": "web",
+    "uscg_text": "Honda BF 115, 150, 175, 200, 225, 250 outboard motors produced between July 11, 2016 and March 31, 2017 (approximately 8.5 months of production).  Affected engines S/N range listed in DNR.\r\n\r\nThe Vapor Separator float ingests fuel allowing the float to sink in the assembly. This allows the relief va",
+    "word_hit": []
+   },
+   {
+    "days": 377,
+    "firm_hit": [
+     "american"
+    ],
+    "model_hit": [
+     "250"
+    ],
+    "other": "cpsc-17027",
+    "other_date": "2016-11-03",
+    "other_title": "KTM North America Recalls Closed-Course/Competition Off-Road Motorcycles Due to Crash Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2017/KTM-North-America-Recalls-Closed-Course-Competition-Off-Road-Motorcycles",
+    "uscg": "170016T",
+    "uscg_company": "AMERICAN HONDA MOTOR CO",
+    "uscg_date": "2017-11-15",
+    "uscg_model": "BF 115 TO BF 250",
+    "uscg_problem": "FUEL SYSTEM",
+    "uscg_src": "web",
+    "uscg_text": "Honda BF 115, 150, 175, 200, 225, 250 outboard motors produced between July 11, 2016 and March 31, 2017 (approximately 8.5 months of production).  Affected engines S/N range listed in DNR.\r\n\r\nThe Vapor Separator float ingests fuel allowing the float to sink in the assembly. This allows the relief va",
+    "word_hit": []
+   },
+   {
+    "days": 361,
+    "firm_hit": [
+     "rhino"
+    ],
+    "model_hit": [],
+    "other": "cpsc-16191",
+    "other_date": "2016-06-09",
+    "other_title": "Rhino Metals Recalls Handgun Security Safes Due to a Serious Risk of Injury",
+    "other_url": "https://www.cpsc.gov/Recalls/2016/Rhino-Metals-Recalls-Handgun-Security-Safes",
+    "uscg": "17CG098S",
+    "uscg_company": "RHINO MARINE INC",
+    "uscg_date": "2017-06-05",
+    "uscg_model": "16 WIDE JON",
+    "uscg_problem": "",
+    "uscg_src": "web",
+    "uscg_text": "Horsepower - Pass, Max persons lbs - Pass, Max persons - Pass, Max weight - Pass, Flotation Test For Persons Capacity - FAIL, \r\nStability Test (Starboard) - FAIL, Stability Test (Port) - FAIL, Level Flotation Test Without Weights For Persons Capacity - FAIL Mailed 6/5/30-CC rec received 6/30/17-CC 7",
+    "word_hit": [
+     "wide"
+    ]
+   },
+   {
+    "days": 75,
+    "firm_hit": [
+     "american"
+    ],
+    "model_hit": [
+     "250"
+    ],
+    "other": "cpsc-17027",
+    "other_date": "2016-11-03",
+    "other_title": "KTM North America Recalls Closed-Course/Competition Off-Road Motorcycles Due to Crash Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2017/KTM-North-America-Recalls-Closed-Course-Competition-Off-Road-Motorcycles",
+    "uscg": "170001T",
+    "uscg_company": "AMERICAN HONDA MOTOR CO. INC",
+    "uscg_date": "2017-01-17",
+    "uscg_model": "BF-250",
+    "uscg_problem": "ELECTRICAL SYSTEM",
+    "uscg_src": "web",
+    "uscg_text": "HONDA HAS RECEIVED REPORTS FROM CUSTOMERS OF THEIR LARGEST OUTBOARD BF-250 WITH ELECTRONIC SHIFT CONTROL THAT THE UNIT CAN GO FROM NEUTRAL TO FORWARD WITHOUT NOTICE, BUT THAT THE ENGINE CONTROL IMMEDIATELY KEEPS THE ENGINE AT IDLE SPEED, LIMITING THE DAMAGE THAT COULD OCCUR.  THIS IS PARTICULARLY TR",
+    "word_hit": []
+   },
+   {
+    "days": 138,
+    "firm_hit": [
+     "american"
+    ],
+    "model_hit": [
+     "250"
+    ],
+    "other": "cpsc-16255",
+    "other_date": "2016-09-01",
+    "other_title": "KTM North America Recalls Motocross Competition Off-Road Motorcycles Due to Crash Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2016/KTM-North-America-Recalls-Motocross-Competition-Off-Road-Motorcycles",
+    "uscg": "170001T",
+    "uscg_company": "AMERICAN HONDA MOTOR CO. INC",
+    "uscg_date": "2017-01-17",
+    "uscg_model": "BF-250",
+    "uscg_problem": "ELECTRICAL SYSTEM",
+    "uscg_src": "web",
+    "uscg_text": "HONDA HAS RECEIVED REPORTS FROM CUSTOMERS OF THEIR LARGEST OUTBOARD BF-250 WITH ELECTRONIC SHIFT CONTROL THAT THE UNIT CAN GO FROM NEUTRAL TO FORWARD WITHOUT NOTICE, BUT THAT THE ENGINE CONTROL IMMEDIATELY KEEPS THE ENGINE AT IDLE SPEED, LIMITING THE DAMAGE THAT COULD OCCUR.  THIS IS PARTICULARLY TR",
+    "word_hit": []
+   },
+   {
+    "days": 155,
+    "firm_hit": [
+     "brp"
+    ],
+    "model_hit": [],
+    "other": "cpsc-16709",
+    "other_date": "2015-11-24",
+    "other_title": "BRP Recalls Snowmobiles Due to Fire Hazard (Recall Alert)",
+    "other_url": "https://www.cpsc.gov/Recalls/2016/BRP-Recalls-Snowmobiles",
+    "uscg": "150010T",
+    "uscg_company": "BRP US INC",
+    "uscg_date": "2015-06-22",
+    "uscg_model": "EVINRUDE E-TEC G2 74� V6 3.4 L",
+    "uscg_problem": "STEERING",
+    "uscg_src": "web",
+    "uscg_text": "A limited number of Evinrude E-TEC G2 74° V6 (3.4 L) outboards may have a steering component which is incorrectly assembled. In some circumstances, this situation may result in a loss of steering control and possibly cause serious injuries or even death.\r\nBRP has issued bulletin 2015-08(W) which ins",
+    "word_hit": [
+     "e-tec"
+    ]
+   },
+   {
+    "days": 236,
+    "firm_hit": [
+     "dba"
+    ],
+    "model_hit": [],
+    "other": "cpsc-13158",
+    "other_date": "2013-03-28",
+    "other_title": "Definitive Technology Recalls SuperCube 2000 Subwoofers Due to Risk of Shock",
+    "other_url": "https://www.cpsc.gov/Recalls/2013/Definitive-Technology-Recalls-SuperCube-2000-Subwoofers",
+    "uscg": "13R5365S",
+    "uscg_company": "STARDUST CRUISERS (DBA)",
+    "uscg_date": "2013-11-19",
+    "uscg_model": "�1508� GASOLINE POWERED",
+    "uscg_problem": "VENTILATION",
+    "uscg_src": "web",
+    "uscg_text": "(1) 33CFR183.610(a)&(b)\r\nEngine space volume of 400 cf.  requiring powered blower capacity of 300 cfm.  Boat has one 200 cfm blower for exhaust and one 200 cfm blower for supply.  changing the blower aligned for supply to instead provide powered exhaust will resolve this noncompliance.\r\n(2) 33CFR181",
+    "word_hit": [
+     "powered"
+    ]
+   },
+   {
+    "days": 187,
+    "firm_hit": [
+     "works"
+    ],
+    "model_hit": [],
+    "other": "cpsc-13117",
+    "other_date": "2013-02-07",
+    "other_title": "BlueStar Wall Ovens Recalled by Prizer Painter Stove Works Due to Fire Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2013/BlueStar-Wall-Ovens-Recalled-by-Prizer-Painter-Stove-Works",
+    "uscg": "13R5211S",
+    "uscg_company": "\"ALLIED BOAT WORKS, LLC\"",
+    "uscg_date": "2013-08-13",
+    "uscg_model": "'SPORTSMAN' OB POWERED BOAT",
+    "uscg_problem": "LABEL; CAPACITY",
+    "uscg_src": "web",
+    "uscg_text": "(1) 33CFR183.25(b)&(c) & 33CFR183.25(c)(2)&(3)\r\nThe capacity label did not follow the required format:  (a) the maximum weight capacity in pounds was not specified; (b) the powering line did not follow the prescribed format “XX Horsepower, motor”; the remote steering boat included the unnecessary “o",
+    "word_hit": [
+     "powered"
+    ]
+   },
+   {
+    "days": 64,
+    "firm_hit": [
+     "services"
+    ],
+    "model_hit": [],
+    "other": "cpsc-11174",
+    "other_date": "2011-03-17",
+    "other_title": "Kawasaki Motor Recalls Backpack Blowers Due to Fire Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2011/Kawasaki-Motor-Recalls-Backpack-Blowers-Due-to-Fire-Hazard",
+    "uscg": "11R4200S",
+    "uscg_company": "WELDCRAFT MARINE SERVICES",
+    "uscg_date": "2011-01-12",
+    "uscg_model": "'240 CUDDY KING' OB POWERED BOAT",
+    "uscg_problem": "VENTILATION",
+    "uscg_src": "web",
+    "uscg_text": "(1) 33CFR183.620(a)(3) THERE WAS NO NATURAL VENTILATION SYSTEM INSTALLED IN THE COMPARTMENT CONTAINING A GASOLINE FUEL TANK AND ELECTRICAL COMPONENT (BLUE SEAS SYSTEM BRAND FUSE BLOCK) THAT WAS NOT IGNITION PROTECTED.\r\nSENT FP LETTER 1/21/11 JDH. MNF CALL IN 2/16/11 WILL BE EMAILING PKG WITHIN TWO W",
+    "word_hit": [
+     "powered"
+    ]
+   },
+   {
+    "days": 64,
+    "firm_hit": [
+     "services"
+    ],
+    "model_hit": [],
+    "other": "cpsc-11175",
+    "other_date": "2011-03-17",
+    "other_title": "Maruyama U.S. Recalls Backpack Blowers and Mister Dusters Due to Fire Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2011/Maruyama-US-Recalls-Backpack-Blowers-and-Mister-Dusters-Due-to-Fire-Hazard",
+    "uscg": "11R4200S",
+    "uscg_company": "WELDCRAFT MARINE SERVICES",
+    "uscg_date": "2011-01-12",
+    "uscg_model": "'240 CUDDY KING' OB POWERED BOAT",
+    "uscg_problem": "VENTILATION",
+    "uscg_src": "web",
+    "uscg_text": "(1) 33CFR183.620(a)(3) THERE WAS NO NATURAL VENTILATION SYSTEM INSTALLED IN THE COMPARTMENT CONTAINING A GASOLINE FUEL TANK AND ELECTRICAL COMPONENT (BLUE SEAS SYSTEM BRAND FUSE BLOCK) THAT WAS NOT IGNITION PROTECTED.\r\nSENT FP LETTER 1/21/11 JDH. MNF CALL IN 2/16/11 WILL BE EMAILING PKG WITHIN TWO W",
+    "word_hit": [
+     "powered"
+    ]
+   },
+   {
+    "days": 13,
+    "firm_hit": [
+     "services"
+    ],
+    "model_hit": [],
+    "other": "cpsc-11107",
+    "other_date": "2011-01-25",
+    "other_title": "Family Dollar Stores Recalls Remote Controlled Toy Tanks Due to Burn Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2011/Family-Dollar-Stores-Recalls-Remote-Controlled-Toy-Tanks-Due-to-Burn-Hazard",
+    "uscg": "11R4200S",
+    "uscg_company": "WELDCRAFT MARINE SERVICES",
+    "uscg_date": "2011-01-12",
+    "uscg_model": "'240 CUDDY KING' OB POWERED BOAT",
+    "uscg_problem": "VENTILATION",
+    "uscg_src": "web",
+    "uscg_text": "(1) 33CFR183.620(a)(3) THERE WAS NO NATURAL VENTILATION SYSTEM INSTALLED IN THE COMPARTMENT CONTAINING A GASOLINE FUEL TANK AND ELECTRICAL COMPONENT (BLUE SEAS SYSTEM BRAND FUSE BLOCK) THAT WAS NOT IGNITION PROTECTED.\r\nSENT FP LETTER 1/21/11 JDH. MNF CALL IN 2/16/11 WILL BE EMAILING PKG WITHIN TWO W",
+    "word_hit": [
+     "powered"
+    ]
+   },
+   {
+    "days": 348,
+    "firm_hit": [
+     "bombardier"
+    ],
+    "model_hit": [],
+    "other": "cpsc-08610",
+    "other_date": "2008-09-26",
+    "other_title": "Ski-Doo® Snowmobiles Recalled by BRP US Inc. Due to Drive Axle Failure; Riders Can Be Thrown From Snowmobile",
+    "other_url": "https://www.cpsc.gov/Recalls/2008/Ski-Doo-Snowmobiles-Recalled-by-BRP-US-Inc-Due-to-Drive-Axle-Failure-Riders-Can-Be-Thrown-From-Snowmobile",
+    "uscg": "090049S",
+    "uscg_company": "BOMBARDIER RECREATIONAL PROD",
+    "uscg_date": "2009-09-09",
+    "uscg_model": "\"E-TEC DPL, DEL, DRL, AND WDR\"",
+    "uscg_problem": "START IN GEAR",
+    "uscg_src": "web",
+    "uscg_text": "CERTAIN EVINRUDE E-TEC OUTBOARDS SET UP AS REMOTE CONTROL COULD START IN GEAR IF: 1- THE CONTROL BOX IS IN FORWARD OR REVERSE, AND, 2 THE KEY SWITCH IS IN THE \"ON\" POSITION, AND 3) THE RECOIL STARTER CORD IS PULLED.  AFFECTED S/N  MODEL YEAR 2009 E25DPL, E25DEL, E30DPL, AND E30DEL WITH SERIALS BELOW",
+    "word_hit": [
+     "e-tec"
+    ]
+   },
+   {
+    "days": 262,
+    "firm_hit": [
+     "bombardier"
+    ],
+    "model_hit": [],
+    "other": "cpsc-08610",
+    "other_date": "2008-09-26",
+    "other_title": "Ski-Doo® Snowmobiles Recalled by BRP US Inc. Due to Drive Axle Failure; Riders Can Be Thrown From Snowmobile",
+    "other_url": "https://www.cpsc.gov/Recalls/2008/Ski-Doo-Snowmobiles-Recalled-by-BRP-US-Inc-Due-to-Drive-Axle-Failure-Riders-Can-Be-Thrown-From-Snowmobile",
+    "uscg": "090021T",
+    "uscg_company": "BOMBARDIER RECREATIONAL PROD",
+    "uscg_date": "2009-06-15",
+    "uscg_model": "EVINRUDE E-TEC",
+    "uscg_problem": "VAPOR SEPARATOR",
+    "uscg_src": "web",
+    "uscg_text": "EVINRUDE E-TEC OUTBOARDS - 2008 - 20010 40-65 HP S/N 5234631 - 5261350 ; 2008 -2010 75 - 90 HP S/N 5234342 - 5261350; OR WITH SERVICE REPLACEMENT VAPOR SEPARATOR  PART NUMBER 5007661 ARE AFFECTED.  VAPOR SEPARATOR MAY NOT VENT FUEL VAPORS PROPERLY DUE TO CORROSION OF THE NEEDLE VALVE ASSEMBLY.  THIS",
+    "word_hit": [
+     "e-tec"
+    ]
+   },
+   {
+    "days": 344,
+    "firm_hit": [
+     "all"
+    ],
+    "model_hit": [],
+    "other": "cpsc-08578",
+    "other_date": "2008-06-04",
+    "other_title": "QVC Recalls Tomato Planters Due to Collapse Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2008/QVC-Recalls-Tomato-Planters-Due-to-Collapse-Hazard",
+    "uscg": "09R3283S",
+    "uscg_company": "ALL FAMILY CRAFT INC",
+    "uscg_date": "2009-05-14",
+    "uscg_model": "\"\"\"BAY CHARGER\"\" 22 FOOT OUTBOAR",
+    "uscg_problem": "LABEL; CERTIFICATION",
+    "uscg_src": "web",
+    "uscg_text": "BOAT DOES NOT HAVE A CERTIFICATION LABEL\r\n\r\nTHE NATURAL VENTILATION SUPPLY AND EXHAUST OPENINGS ARE NOT SUFFICIENT FOR THE SHARED NET VOLUME OF THE CONSOLE, AND BILGE AREA BELOW THE MOTOR WELL OF APPROXIMATELY 34 AGGREGATE NET CUBIC FEET. THIS AGGREGATE NET VOLUME REQUIRES A MINIMUM OF 9.6 SQUARE IN",
+    "word_hit": [
+     "foot"
+    ]
+   },
+   {
+    "days": 7,
+    "firm_hit": [
+     "americas"
+    ],
+    "model_hit": [],
+    "other": "cpsc-09727",
+    "other_date": "2009-03-17",
+    "other_title": "Kubota Recalls Riding Mowers Due to Fire Hazard",
+    "other_url": "https://www.cpsc.gov/Recalls/2009/Kubota-Recalls-Riding-Mowers-Due-to-Fire-Hazard",
+    "uscg": "090008T",
+    "uscg_company": "VOLVO PENTA OF THE AMERICAS",
+    "uscg_date": "2009-03-10",
+    "uscg_model": "3.0GXI GASOLINE MARINE ENGINES",
+    "uscg_problem": "FUEL SYSTEM",
+    "uscg_src": "web",
+    "uscg_text": "VOLVO PENTA FUEL INJECTED 3.0GXI GASOLINE MARINE ENGINES MANUFACTURED BETWEEN JULY AND DECEMBER 2008 MAY CONTAIN AN INCORRECTLY MACHINED FUEL LINE CONNECTION WHICH COULD ALLOW FUEL LEAKAGE WHEN THE ENGINE IS OPERATED.  ALL VOLVO 3.0GXI FUEL INJECTED ENGINES WITH SERIAL NUMBERS BETWEEN 4012245468 - 4",
+    "word_hit": [
+     "gasoline"
+    ]
+   },
+   {
+    "days": 69,
+    "firm_hit": [
+     "brp"
+    ],
+    "model_hit": [],
+    "other": "cpsc-08610",
+    "other_date": "2008-09-26",
+    "other_title": "Ski-Doo® Snowmobiles Recalled by BRP US Inc. Due to Drive Axle Failure; Riders Can Be Thrown From Snowmobile",
+    "other_url": "https://www.cpsc.gov/Recalls/2008/Ski-Doo-Snowmobiles-Recalled-by-BRP-US-Inc-Due-to-Drive-Axle-Failure-Riders-Can-Be-Thrown-From-Snowmobile",
+    "uscg": "080045S",
+    "uscg_company": "\"BRP US, INC.\"",
+    "uscg_date": "2008-12-04",
+    "uscg_model": "EVINRUDE E-TEC",
+    "uscg_problem": "START IN GEAR",
+    "uscg_src": "web",
+    "uscg_text": "SOME 2004-09 EVINRUDE E-TEC 40 - 115 HP ELECTRIC START TILLER-STEERED OUTBOARDS MAY EXPERIENCE LOOSE INTERNAL CONTACTS IN THE START SWITCH ASSEMBLY.  THIS COULD RESULT IN UNINTENTIONAL STARTING UNDER CERTAIN CIRCUMSTANCES.  POSSIBLY AFFECTED MODELS INCLUDE 2008 -09 EVINRUDE E-TEC 40, 50, AND 60 HP D",
+    "word_hit": [
+     "e-tec"
+    ]
+   },
+   {
+    "days": 280,
+    "firm_hit": [
+     "service"
+    ],
+    "model_hit": [],
+    "other": "cpsc-04056",
+    "other_date": "2003-12-23",
+    "other_title": "CPSC, Family Dollar Services Inc. Announce Recall of Extension Cords",
+    "other_url": "https://www.cpsc.gov/Recalls/2004/CPSC-Family-Dollar-Services-Inc-Announce-Recall-of-Extension-Cords-",
+    "uscg": "04R0145S",
+    "uscg_company": "FISH BROTHERS MARINE SERVICE",
+    "uscg_date": "2004-09-28",
+    "uscg_model": "19 FOOT BARRELBACK",
+    "uscg_problem": "BASIC FLOTATION",
+    "uscg_src": "web",
+    "uscg_text": "ENGINE SPACE NET COMPARTEMENT ESTIMATED AS 74.4 CU FT.  DNR RECEIVED 11/2/04.  CUR REC'D 1/13/05. REVISIT.  REC'D CUR 2/8. CASE CLOSED.",
+    "word_hit": [
+     "foot"
+    ]
+   },
+   {
+    "days": 37,
+    "firm_hit": [
+     "bombardier"
+    ],
+    "model_hit": [
+     "4-tec"
+    ],
+    "other": "cpsc-03543",
+    "other_date": "2003-06-24",
+    "other_title": "CPSC, Bombardier Motor Corporation of America Announce Recall of Snowmobiles",
+    "other_url": "https://www.cpsc.gov/Recalls/2003/CPSC-Bombardier-Motor-Corporation-of-America-Announces-Recall-of-Snowmobiles",
+    "uscg": "030125T",
+    "uscg_company": "BOMBARDIER MOTOR CORP OF AMER",
+    "uscg_date": "2003-07-31",
+    "uscg_model": "SEA-DOO SPORTSTER 4-TEC",
+    "uscg_problem": "IGNTION PROTECTION",
+    "uscg_src": "web",
+    "uscg_text": "PORT AND STARBOARD BILGE BULKHEAD SEALS IMPROPERLY INSTALLED COULD ALLOW FUEL VAPORS TO MIGRATE FORWARD, OUTSIDE ENGINE COMPARTMENT CREATING RISK OF EXPLOSION.  CASE REVIEW DETERMINED THIS IS NOT A DEFECT AND NOT A NON-COMLIANCE.  CASE CLOSED BY RAB.",
+    "word_hit": []
+   },
+   {
+    "days": 48,
+    "firm_hit": [
+     "kawasaki"
+    ],
+    "model_hit": [
+     "2001"
+    ],
+    "other": "cpsc-01065",
+    "other_date": "2001-01-11",
+    "other_title": "CPSC, Kawasaki Motors Corp. Announce Recall of Motocross Motorcycles",
+    "other_url": "https://www.cpsc.gov/Recalls/2001/CPSC-Kawasaki-Motors-Corp-Announce-Recall-of-Motocross-Motorcycles",
+    "uscg": "010023T",
+    "uscg_company": "KAWASAKI MOTORS CORP USA",
+    "uscg_date": "2001-02-28",
+    "uscg_model": "JT-1100 C-1 (2000) & F-1 (2001)",
+    "uscg_problem": "ENGINE; GASOLINE",
+    "uscg_src": "web",
+    "uscg_text": "FUEL PUMPS OF MODEL YEAR 2000 JT-100 C-1 AND 2001 JT-1100 F-1 MAY BE SUBJECT TO CORROSION LEADING TO POSSIBILITY OF FUEL LEAKS INTO ENGINE COMPARTMENT.  LONG TERM EXPOSURE TO SALT WATER CAN REDUCE INSULATING PERFORMANCE OF ELECTRICAL TERMINALS ATOP THE FUEL PUMP CREATING POTENTIAL FOR ELECTRICAL CUR",
+    "word_hit": []
+   },
+   {
+    "days": 99,
+    "firm_hit": [
+     "kawasaki"
+    ],
+    "model_hit": [
+     "2000"
+    ],
+    "other": "cpsc-01037",
+    "other_date": "2000-11-21",
+    "other_title": "CPSC, Kawasaki Motors Corp. Announce Recall of Off-Road Motorcycles",
+    "other_url": "https://www.cpsc.gov/Recalls/2001/CPSC-Kawasaki-Motors-Corp-Announce-Recall-of-Off-Road-Motorcycles",
+    "uscg": "010023T",
+    "uscg_company": "KAWASAKI MOTORS CORP USA",
+    "uscg_date": "2001-02-28",
+    "uscg_model": "JT-1100 C-1 (2000) & F-1 (2001)",
+    "uscg_problem": "ENGINE; GASOLINE",
+    "uscg_src": "web",
+    "uscg_text": "FUEL PUMPS OF MODEL YEAR 2000 JT-100 C-1 AND 2001 JT-1100 F-1 MAY BE SUBJECT TO CORROSION LEADING TO POSSIBILITY OF FUEL LEAKS INTO ENGINE COMPARTMENT.  LONG TERM EXPOSURE TO SALT WATER CAN REDUCE INSULATING PERFORMANCE OF ELECTRICAL TERMINALS ATOP THE FUEL PUMP CREATING POTENTIAL FOR ELECTRICAL CUR",
+    "word_hit": []
+   },
+   {
+    "days": 47,
+    "firm_hit": [
+     "kawasaki"
+    ],
+    "model_hit": [
+     "a1",
+     "a2"
+    ],
+    "other": "cpsc-00180",
+    "other_date": "2000-09-13",
+    "other_title": "CPSC, Kawasaki Announce Recall of All-Terrain Vehicles",
+    "other_url": "https://www.cpsc.gov/Recalls/2000/CPSC-Kawasaki-Announce-Recall-of-All-Terrain-Vehicles",
+    "uscg": "000225T",
+    "uscg_company": "KAWASAKI",
+    "uscg_date": "2000-10-30",
+    "uscg_model": "JH 1200-A1 AND JH 1200-A2",
+    "uscg_problem": "ENGINE; GASOLINE",
+    "uscg_src": "web",
+    "uscg_text": "On the 1999 JH 1200-A1 and 2000 JH 1200-A2, the end of the fuel tank vent hose can drop into the engine compartment, if incorrectly installed during vessel pre-sale setup or during service involving the steering column.  Pressure buildup in the tank can expel gasoline or fumes from the vent hose int",
+    "word_hit": []
+   },
+   {
+    "days": 208,
+    "firm_hit": [
+     "american"
+    ],
+    "model_hit": [],
+    "other": "cpsc-99158",
+    "other_date": "1999-08-18",
+    "other_title": "Home Heating & Air Conditioning Components Recall",
+    "other_url": "https://www.cpsc.gov/Recalls/1999/CPSC-The-Trane-Company-and-American-Standard-Inc-Announce-Recall-of-Home-Heating-and-Air-Conditioning-Components",
+    "uscg": "990011T",
+    "uscg_company": "FRERS N AMERICAN",
+    "uscg_date": "1999-01-22",
+    "uscg_model": "SEA LAND SANI PUMP",
+    "uscg_problem": "ELECTRICAL BOARD MAY OVER",
+    "uscg_src": "web",
+    "uscg_text": "  050607-RAB-CLOSED DUE TO AGE AND LACK OF ACTIVITY.",
+    "word_hit": [
+     "pump"
+    ]
+   },
+   {
+    "days": 200,
+    "firm_hit": [
+     "american"
+    ],
+    "model_hit": [],
+    "other": "cpsc-99155a",
+    "other_date": "1999-08-10",
+    "other_title": "Sprayer Bottles Recalled by Root-Lowell Manufacturing",
+    "other_url": "https://www.cpsc.gov/Recalls/1999/Sprayer-Bottles-Recalled-by-Root-Lowell-Manufacturing",
+    "uscg": "990011T",
+    "uscg_company": "FRERS N AMERICAN",
+    "uscg_date": "1999-01-22",
+    "uscg_model": "SEA LAND SANI PUMP",
+    "uscg_problem": "ELECTRICAL BOARD MAY OVER",
+    "uscg_src": "web",
+    "uscg_text": "  050607-RAB-CLOSED DUE TO AGE AND LACK OF ACTIVITY.",
+    "word_hit": [
+     "pump"
+    ]
+   },
+   {
+    "days": 113,
+    "firm_hit": [
+     "little"
+    ],
+    "model_hit": [],
+    "other": "cpsc-97130",
+    "other_date": "1997-05-28",
+    "other_title": "Infants' Garments Recall by Little Laura of California",
+    "other_url": "https://www.cpsc.gov/Recalls/1997/CPSC-Little-Laura-of-California-Inc-Announce-Recall-of-Infants-Garments",
+    "uscg": "971523S",
+    "uscg_company": "LITTLE RIVER MARINE",
+    "uscg_date": "1997-09-18",
+    "uscg_model": "WHITE DORY SINGLE",
+    "uscg_problem": "SAFE LOAD:",
+    "uscg_src": "web",
+    "uscg_text": "",
+    "word_hit": [
+     "white"
+    ]
+   },
+   {
+    "days": 191,
+    "firm_hit": [
+     "little"
+    ],
+    "model_hit": [],
+    "other": "cpsc-97083",
+    "other_date": "1997-03-11",
+    "other_title": "Little Miracles Rompers Recall by Wear Me Apparel",
+    "other_url": "https://www.cpsc.gov/Recalls/1997/CPSC-and-Wear-Me-Apparel-Corp-Recall-Infant-Boys-Rompers",
+    "uscg": "971523S",
+    "uscg_company": "LITTLE RIVER MARINE",
+    "uscg_date": "1997-09-18",
+    "uscg_model": "WHITE DORY SINGLE",
+    "uscg_problem": "SAFE LOAD:",
+    "uscg_src": "web",
+    "uscg_text": "",
+    "word_hit": [
+     "white"
+    ]
+   },
+   {
+    "days": 275,
+    "firm_hit": [
+     "little"
+    ],
+    "model_hit": [],
+    "other": "cpsc-97041",
+    "other_date": "1996-12-17",
+    "other_title": "Toys and Rattle Recall",
+    "other_url": "https://www.cpsc.gov/Recalls/1997/CPSC-and-Importers-Announce-Recall-of-Toys-and-Rattle",
+    "uscg": "971523S",
+    "uscg_company": "LITTLE RIVER MARINE",
+    "uscg_date": "1997-09-18",
+    "uscg_model": "WHITE DORY SINGLE",
+    "uscg_problem": "SAFE LOAD:",
+    "uscg_src": "web",
+    "uscg_text": "",
+    "word_hit": [
+     "white"
+    ]
+   },
+   {
+    "days": 332,
+    "firm_hit": [
+     "little"
+    ],
+    "model_hit": [],
+    "other": "cpsc-97006",
+    "other_date": "1996-10-21",
+    "other_title": "Little Wood Wagon Recalled by Radio Flyer",
+    "other_url": "https://www.cpsc.gov/Recalls/1997/Parents-Urged-To-Remove-Pom-Pom-From-Santa-Barney-Choking-Risk-Cited",
+    "uscg": "971523S",
+    "uscg_company": "LITTLE RIVER MARINE",
+    "uscg_date": "1997-09-18",
+    "uscg_model": "WHITE DORY SINGLE",
+    "uscg_problem": "SAFE LOAD:",
+    "uscg_src": "web",
+    "uscg_text": "",
+    "word_hit": [
+     "white"
+    ]
+   },
+   {
+    "days": 205,
+    "firm_hit": [
+     "polaris"
+    ],
+    "model_hit": [
+     "1995"
+    ],
+    "other": "cpsc-96116",
+    "other_date": "1996-05-02",
+    "other_title": "Snowmobile Recalled by Polaris",
+    "other_url": "https://www.cpsc.gov/Recalls/1996/CPSC-and-Polaris-Announce-Snowmobile-Recall",
+    "uscg": "950293T",
+    "uscg_company": "POLARIS INDUSTRIES LP",
+    "uscg_date": "1995-10-10",
+    "uscg_model": "ALL 1995 PWC",
+    "uscg_problem": "STEERING",
+    "uscg_src": "web",
+    "uscg_text": "STEERING CABLE RETAINER CLIP MAY BE INSTALLED INCORRECTLY.  CLIP MAY DISLODGE FROM CABLE ALLOWING CABLE TO DISCONNET FROM STEERING ARM CAUSING LOSS OF STEERING CONTROL.    CUR NO 3 RECVD 072596.  CUR 05 RCVD 02/97. RJD",
+    "word_hit": []
+   },
+   {
+    "days": 197,
+    "firm_hit": [
+     "polaris"
+    ],
+    "model_hit": [
+     "1995"
+    ],
+    "other": "cpsc-96109",
+    "other_date": "1996-04-24",
+    "other_title": "Snowmobile Retrofit by Polaris",
+    "other_url": "https://www.cpsc.gov/Recalls/1996/CPSC-and-Polaris-Announce-Snowmobile-Retrofit",
+    "uscg": "950293T",
+    "uscg_company": "POLARIS INDUSTRIES LP",
+    "uscg_date": "1995-10-10",
+    "uscg_model": "ALL 1995 PWC",
+    "uscg_problem": "STEERING",
+    "uscg_src": "web",
+    "uscg_text": "STEERING CABLE RETAINER CLIP MAY BE INSTALLED INCORRECTLY.  CLIP MAY DISLODGE FROM CABLE ALLOWING CABLE TO DISCONNET FROM STEERING ARM CAUSING LOSS OF STEERING CONTROL.    CUR NO 3 RECVD 072596.  CUR 05 RCVD 02/97. RJD",
+    "word_hit": []
+   },
+   {
+    "days": 397,
+    "firm_hit": [
+     "star"
+    ],
+    "model_hit": [
+     "100"
+    ],
+    "other": "cpsc-94117",
+    "other_date": "1994-08-12",
+    "other_title": "CPSC Recalls Dangerously Flammable Imported Chiffon Skirts",
+    "other_url": "https://www.cpsc.gov/Recalls/1994/CPSC-Recalls-Dangerously-Flammable-Imported-Chiffon-Skirts",
+    "uscg": "950238T",
+    "uscg_company": "DELTA STAR INDUSTRIES INC",
+    "uscg_date": "1995-09-13",
+    "uscg_model": "DS-100",
+    "uscg_problem": "FUEL FILL FITTING CRACKS",
+    "uscg_src": "web",
+    "uscg_text": "DNR RECD 961026.  CUR 1 RECD 961126.  CUR 2 RECD 960430.  NOTE - ANOTHER CASE HAS BEEN CLOSED (950281T) - THIS WAS A DUPLICATE - DRG.  960821 COMPANY OOB - CASE CLOSED.",
+    "word_hit": []
+   },
+   {
+    "days": 92,
+    "firm_hit": [
+     "systems"
+    ],
+    "model_hit": [],
+    "other": "cpsc-03174",
+    "other_date": "2003-08-21",
+    "other_title": "CPSC, Hayward Pool Products Inc. Announce Recall Pool Heaters",
+    "other_url": "https://www.cpsc.gov/Recalls/2003/CPSC-Hayward-Pool-Products-Inc-Announce-Recall-Pool-Heaters-",
+    "uscg": "030062T",
+    "uscg_company": "BLUE SEA SYSTEMS",
+    "uscg_date": "2003-05-21",
+    "uscg_model": "T-1 CIRCUIT BREAKER",
+    "uscg_problem": "ELECTRICAL SYSTEM",
+    "uscg_src": "workbook",
+    "uscg_text": "CIRCUIT BREAKER FAILED. USER HELD CIRCUIT BREAKER IN ON POSITION AFTER IT TRIPPED DUE TO EITHER A SHORT CIRCUIT OR OVER CURRENT. UNIT CAN THEN OVERHEAT CAUSING CONTACTS TO WELD TOGETHER NORMALLY THE CONTACTS WILL OPEN BUT OF AN OVERCURRENT OCCURS THERE IS THE POTENTIAL FOR THE CONTACTS TO REMAIN WEL",
+    "word_hit": [
+     "circuit"
+    ]
+   }
+  ],
+  "cpsc_pairs": 32,
+  "cpsc_uscg_units_matched": 22,
+  "hc_notices_matched": 5,
+  "hc_pair_list": [
+   {
+    "days": 10,
+    "firm_hit": [
+     "torqueedo"
+    ],
+    "model_hit": [],
+    "other": "hc-59789",
+    "other_date": "2019-07-22",
+    "other_title": "Lithium Ion Batteries used in Torqeedo Travel and Ultralight Outboard Engines recalled due to fire hazard",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/lithium-ion-batteries-used-torqeedo-travel-and-ultralight-outboard-engines-recalled",
+    "uscg": "190042T",
+    "uscg_company": "TORQUEEDO",
+    "uscg_date": "2019-07-12",
+    "uscg_model": "TRAVEL AND ULTRALIGHT",
+    "uscg_problem": "ELECTRICAL SYSTEM",
+    "uscg_src": "web",
+    "uscg_text": "7/12/2019 TRAVEL AND ULTRALIGHT MOTORS HAVE BATTERY COMPARTMENTS THAT LOSE WATERTIGHT INTEGRITY.  INTRODUCED WATER MAY LEAD TO THERMAL RUNAWAY WITH LITHIUM ION BATTERIES. RCVD DNR AND LETTERS TO FIRST PURCHASERS. LEN 8/19/2019 RCVD CUR 1.  290 REPAIRED OF 14545 TOTAL POSSIBLE.  450 FOUND NOT REQUIRI",
+    "word_hit": [
+     "travel",
+     "ultralight"
+    ]
+   },
+   {
+    "days": 10,
+    "firm_hit": [
+     "brp"
+    ],
+    "model_hit": [
+     "150",
+     "150-300",
+     "300",
+     "g2"
+    ],
+    "other": "hc-57432",
+    "other_date": "2017-08-31",
+    "other_title": "BOMBARDIER RECREATIONAL PRODUCTS (BRP) recalls specific Evinrude® E-TEC® G2 150-300 HP Outboard Models",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/bombardier-recreational-products-brp-recalls-specific-evinruder-e-tecr-g2-150-300-hp",
+    "uscg": "170014T",
+    "uscg_company": "BRP U.S. INC",
+    "uscg_date": "2017-08-21",
+    "uscg_model": "E-TEC G2 150-300",
+    "uscg_problem": "ENGINE; GASOLINE",
+    "uscg_src": "web",
+    "uscg_text": "BRP is conducting a safety recall on certain Evinrude® E-TEC® G2 150-300 HP Outboard Models , built in June or July of 2017. (Certain units between serial number 5497168 and serial number 5503167.)  The nuts on the gearcase, and on the exhaust housing extension (if applicable), may become loose, all",
+    "word_hit": [
+     "e-tec"
+    ]
+   },
+   {
+    "days": 13,
+    "firm_hit": [
+     "brp"
+    ],
+    "model_hit": [],
+    "other": "hc-54932",
+    "other_date": "2016-03-03",
+    "other_title": "BRP recalls specific ICON and ICON II Binnacle Mount Remote Controls",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/brp-recalls-specific-icon-and-icon-ii-binnacle-mount-remote-controls",
+    "uscg": "160002T",
+    "uscg_company": "BRP US",
+    "uscg_date": "2016-02-19",
+    "uscg_model": "E TECH ICON AND ICON II",
+    "uscg_problem": "",
+    "uscg_src": "web",
+    "uscg_text": "A limited number of binnacle mount remote control levers may be incorrectly assembled and bull away from the remote control resulting in loss of throttle and shift control.\r\n\r\n2/19/16 DNR and documents received 1369 boats effected.  ej\r\n4/23/16 CUR 1 0 of 1369 corrected, 118 no problem  ej\r\n7/12/16 ",
+    "word_hit": [
+     "icon"
+    ]
+   },
+   {
+    "days": 168,
+    "firm_hit": [
+     "brp"
+    ],
+    "model_hit": [
+     "g2",
+     "v6"
+    ],
+    "other": "hc-54115",
+    "other_date": "2015-12-07",
+    "other_title": "BOMBARDIER RECREATIONAL PRODUCTS (BRP) recalls specific Evinrude® E-TEC® G2 74° V6 (3.4 L) Outboards",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/bombardier-recreational-products-brp-recalls-specific-evinruder-e-tecr-g2-74deg-v6-34",
+    "uscg": "150010T",
+    "uscg_company": "BRP US INC",
+    "uscg_date": "2015-06-22",
+    "uscg_model": "EVINRUDE E-TEC G2 74� V6 3.4 L",
+    "uscg_problem": "STEERING",
+    "uscg_src": "web",
+    "uscg_text": "A limited number of Evinrude E-TEC G2 74° V6 (3.4 L) outboards may have a steering component which is incorrectly assembled. In some circumstances, this situation may result in a loss of steering control and possibly cause serious injuries or even death.\r\nBRP has issued bulletin 2015-08(W) which ins",
+    "word_hit": [
+     "e-tec",
+     "evinrude"
+    ]
+   },
+   {
+    "days": 12,
+    "firm_hit": [
+     "brp"
+    ],
+    "model_hit": [],
+    "other": "hc-50129",
+    "other_date": "2013-11-01",
+    "other_title": "BRP recalls ICON binnacle mount remote controls",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/brp-recalls-icon-binnacle-mount-remote-controls",
+    "uscg": "130011T",
+    "uscg_company": "BRP US INC.",
+    "uscg_date": "2013-11-13",
+    "uscg_model": "ICON BINNACLE",
+    "uscg_problem": "Throttle and Shift contro",
+    "uscg_src": "web",
+    "uscg_text": "A limited number of ICON binnacle mount remote control levers may be incorrectly assembled and pull away from the remote control resulting in loss of throttle and shift control.  2230 units may contain the problem.  DNR submitted.\r\n1/31/14 CUR 1 - 124 of 2230 corrected.  eaj\r\n4/28/14 CUR 2 - 156 of ",
+    "word_hit": [
+     "binnacle",
+     "icon"
+    ]
+   },
+   {
+    "days": 23,
+    "firm_hit": [
+     "brp"
+    ],
+    "model_hit": [],
+    "other": "hc-54932",
+    "other_date": "2016-03-03",
+    "other_title": "BRP recalls specific ICON and ICON II Binnacle Mount Remote Controls",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/brp-recalls-specific-icon-and-icon-ii-binnacle-mount-remote-controls",
+    "uscg": "150020T",
+    "uscg_company": "BRP",
+    "uscg_date": "2016-02-09",
+    "uscg_model": "ICON and ICON II",
+    "uscg_problem": "shift and throttle",
+    "uscg_src": "workbook",
+    "uscg_text": "Certain binnacle mount remote control levers of BRP US models ICON AND ICON II 2015 may be incorrectly assembled and pull away from the remote control resulting in loss of throttle and shift control.  Case reported in 11/20/2015, turned into Recall Campaign on 2/9/16 when DNR was received, indicatin",
+    "word_hit": [
+     "icon"
+    ]
+   }
+  ],
+  "hc_pairs": 6,
+  "hc_uscg_units_matched": 6,
+  "pool_from_web_list": 1705,
+  "pool_from_workbook_only": 98,
+  "pool_without_date": 31,
+  "rule": "USCG company token (stop words removed; one edit allowed for 7+ letters) in the notice title or firm names + a shared USCG model token with a digit or a shared model word that is not a firm word; |date difference| <= 400 days (CPSC RecallDate; HC Last updated, a proxy for the issue date)",
+  "uscg_units_in_pool": 1803,
+  "web_rows_printing_1970_01_01": 64
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 99,
+  "made_this_run": 34,
+  "source_bodies": 99
+ },
+ "run_date": "2026-12-13",
+ "terms": {
+  "overview_uscg_mil_disclaim": {
+   "error": "URLError",
+   "url": "https://www.overview.uscg.mil/Disclaim/"
+  },
+  "recall_page": {
+   "quotes": {
+    "Download Entire Recall Database Excel": true,
+    "The U.S. Coast Guard's Boating Safety Division (CG-BSX-2) is dedicated to reducing loss of life, injuries, and property damage that occur on U.S. waterways by improving the knowledge, skills, and abilities of recreational boaters.": true
+   },
+   "url": "https://uscgboating.org/content/recalls.php"
+  },
+  "uscg_mil_disclaim_status": 403,
+  "uscgboating_faq": {
+   "bytes": 48897,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://uscgboating.org/content/frequently-asked-questions.php"
+  },
+  "uscgboating_robots_status": 404
+ },
+ "uscg_detail_sample": {
+  "fields_filled": {
+   "Boat Type": 4,
+   "Campaign Close Date": 19,
+   "Campaign Open Date": 25,
+   "Case Close Date": 17,
+   "Case Open Date": 25,
+   "Company": 25,
+   "Disposition": 25,
+   "HIN": 13,
+   "Last Date": 24,
+   "MIC": 25,
+   "Model Name": 25,
+   "Model Year": 16,
+   "Problem 1": 0,
+   "Problem 2": 0,
+   "Severity": 0,
+   "Units": 25
+  },
+  "note": "detail pages also print a 'Company Official' field (staff initials); not kept",
+  "read": 25,
+  "seed": 20261213
+ },
+ "uscg_list_page_links_workbook": true,
+ "uscg_web_list": {
+  "by_year_recent": {
+   "2015": 27,
+   "2016": 21,
+   "2017": 28,
+   "2018": 33,
+   "2019": 38,
+   "2020": 35,
+   "2021": 45,
+   "2022": 53,
+   "2023": 47,
+   "2024": 28,
+   "2025": 24,
+   "2026": 19
+  },
+  "cg_numbers": 166,
+  "distinct_companies": 905,
+  "distinct_numbers": 1705,
+  "examples": [
+   {
+    "company": "IKON BOATS LLC",
+    "mic": "VKM",
+    "model": "VLX20/21, LX20/21",
+    "number": "26MF0631",
+    "opened": "2026-12-11",
+    "problem1": ""
+   },
+   {
+    "company": "XTREME MARINE CORP",
+    "mic": "",
+    "model": "XTREME WKB TOWER",
+    "number": "26MF0611",
+    "opened": "2026-11-18",
+    "problem1": ""
+   },
+   {
+    "company": "SKIER'S CHOICE INC",
+    "mic": "ISR",
+    "model": "SUPRA R225",
+    "number": "26MF0604",
+    "opened": "2026-11-16",
+    "problem1": ""
+   }
+  ],
+  "listing_pages": 69,
+  "mf_numbers": 152,
+  "newest_opened": "2026-12-11",
+  "number_patterns_top": {
+   "999999S": 549,
+   "999999T": 564,
+   "99CG9999": 97,
+   "99CG999S": 62,
+   "99MF9999": 152,
+   "99R9999S": 174
+  },
+  "oldest_opened": "1970-01-01",
+  "records_found_header": 1705,
+  "rows_read": 1705,
+  "rows_with_mic": 1703,
+  "rows_with_problem1_text": 0,
+  "rows_without_date": 0,
+  "since_2026_01_01": 19
+ },
+ "uscg_web_vs_workbook": {
+  "web_numbers_in_workbook": 1419,
+  "web_rows_opened_before_2019_10_18": 1449
+ },
+ "uscg_workbook": {
+  "campaign_comment_chars_median": 258,
+  "campaign_comments_with_hin_range": 186,
+  "campaign_comments_with_remedy_word": 408,
+  "campaign_newest": "2019-09-05",
+  "campaign_oldest": "1975-10-10",
+  "campaign_units_total": 2601185,
+  "campaigns": 1492,
+  "campaigns_with_units": 1481,
+  "columns": [
+   "MIC",
+   "Company",
+   "Severity",
+   "Problem 1",
+   "Problem 2",
+   "HIN",
+   "Officer",
+   "District",
+   "Source",
+   "Disposition",
+   "Model Year",
+   "Model Name",
+   "Record Type",
+   "Hotline",
+   "NMMA",
+   "Case Open Date",
+   "Case Close Date",
+   "Last Date",
+   "Next Date",
+   "Campaign Open Date",
+   "Campaign Close Date",
+   "Civil Admin Pen Date",
+   "Civil Admin Pen Close Date",
+   "Number",
+   "Comments",
+   "Other Company Name",
+   "Units",
+   "Boat Type",
+   "FromWebpage",
+   "FromMail",
+   "FromEmail",
+   "Form"
+  ],
+  "comment_chars_total": 3172112,
+  "comments_citing_cpsc_hc_tc_nhtsa": 12,
+  "created": "2019-10-18T18:20:13Z",
+  "distinct_numbers": 13200,
+  "modified": "2019-10-18T18:20:14Z",
+  "newest_open": "2025-07-24",
+  "oldest_open": "1930-07-12",
+  "personal_data_columns": {
+   "HIN_filled_in_CASE_rows": 6896,
+   "Officer_filled": 11998,
+   "Source_naming_after_dash": 134,
+   "Source_starting_CONSUMER_COMPLAINT": 509
+  },
+  "problem1_top": {
+   "ELECTRICAL SYSTEM": 163,
+   "FUEL FILL FITTING CRACKS": 195,
+   "FUEL SYSTEM": 221,
+   "HIN ASSIGNMENT": 329,
+   "HULL ID NUMBER": 1663,
+   "LABEL; CAPACITY": 773,
+   "LABEL; CERTIFICATION": 1337,
+   "LEVEL FLOTATION": 656,
+   "NAVIGATION LIGHTS": 206,
+   "NONE": 222,
+   "SAFE LOADING MAX WT": 256,
+   "VENTILATION": 173
+  },
+  "record_types": {
+   "": 19,
+   "CAMPAIGN": 1492,
+   "CASE": 8704,
+   "CASES": 1,
+   "NONCASE": 2738,
+   "TEST": 246
+  },
+  "rows": 13200,
+  "rows_opened_2019_or_later": 206,
+  "rows_with_comments": 12042,
+  "rows_with_problem1": 11984,
+  "url": "https://uscgboating.org/downloads/Cases%20and%20Campaigns.xlsx"
+ }
+}

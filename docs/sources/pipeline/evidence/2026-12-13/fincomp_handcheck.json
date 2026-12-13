@@ -1,0 +1,551 @@
+{
+ "dataset": "financial-consumer-complaints",
+ "join": "CFPB company name = FDIC institution NAME (normalised, unique)",
+ "seed": 20261213,
+ "method": "Read each CFPB company string with its complaint count and top complaint states against the FDIC BankFind record (name, cert, city, state, active flag, end date). Judged same legal entity when the full legal names agree after suffix normalisation and the charter's location or customer footprint is consistent with the complaint states.",
+ "checked": 20,
+ "correct": 20,
+ "pairs": [
+  {
+   "cfpb_company": "EAST WEST BANK",
+   "cfpb_complaints": 491,
+   "cfpb_top_states": [
+    [
+     "CA",
+     233
+    ],
+    [
+     "",
+     53
+    ],
+    [
+     "NY",
+     50
+    ]
+   ],
+   "fdic_name": "East West Bank",
+   "fdic_cert": 31628,
+   "fdic_city": "Pasadena",
+   "fdic_state": "CA",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "197478",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "FIRST NATIONAL BANK OF PENNSYLVANIA",
+   "cfpb_complaints": 1015,
+   "cfpb_top_states": [
+    [
+     "PA",
+     492
+    ],
+    [
+     "NC",
+     133
+    ],
+    [
+     "MD",
+     131
+    ]
+   ],
+   "fdic_name": "First National Bank of Pennsylvania",
+   "fdic_cert": 7888,
+   "fdic_city": "Greenville",
+   "fdic_state": "PA",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "379920",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "WESBANCO BANK, INC.",
+   "cfpb_complaints": 205,
+   "cfpb_top_states": [
+    [
+     "OH",
+     70
+    ],
+    [
+     "PA",
+     31
+    ],
+    [
+     "WV",
+     28
+    ]
+   ],
+   "fdic_name": "WesBanco Bank, Inc.",
+   "fdic_cert": 803,
+   "fdic_city": "Wheeling",
+   "fdic_state": "WV",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "645625",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "Northern Trust Company, The",
+   "cfpb_complaints": 136,
+   "cfpb_top_states": [
+    [
+     "IL",
+     26
+    ],
+    [
+     "FL",
+     26
+    ],
+    [
+     "CA",
+     21
+    ]
+   ],
+   "fdic_name": "The Northern Trust Company",
+   "fdic_cert": 913,
+   "fdic_city": "Chicago",
+   "fdic_state": "IL",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "210434",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (USA), NATIONAL ASSOCIATION",
+   "cfpb_complaints": 42,
+   "cfpb_top_states": [
+    [
+     "CA",
+     16
+    ],
+    [
+     "WA",
+     6
+    ],
+    [
+     "NY",
+     5
+    ]
+   ],
+   "fdic_name": "Industrial and Commercial Bank of China USA, National Association",
+   "fdic_cert": 24387,
+   "fdic_city": "New York",
+   "fdic_state": "NY",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "1015560",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "POPULAR BANK",
+   "cfpb_complaints": 654,
+   "cfpb_top_states": [
+    [
+     "NY",
+     189
+    ],
+    [
+     "FL",
+     85
+    ],
+    [
+     "CA",
+     83
+    ]
+   ],
+   "fdic_name": "Popular Bank",
+   "fdic_cert": 34967,
+   "fdic_city": "New York",
+   "fdic_state": "NY",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "2736291",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "HUNTINGTON NATIONAL BANK, THE",
+   "cfpb_complaints": 9607,
+   "cfpb_top_states": [
+    [
+     "OH",
+     3144
+    ],
+    [
+     "MI",
+     1891
+    ],
+    [
+     "IL",
+     931
+    ]
+   ],
+   "fdic_name": "The Huntington National Bank",
+   "fdic_cert": 6560,
+   "fdic_city": "Columbus",
+   "fdic_state": "OH",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "12311",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "STATE FARM BANK, FSB",
+   "cfpb_complaints": 929,
+   "cfpb_top_states": [
+    [
+     "CA",
+     116
+    ],
+    [
+     "FL",
+     104
+    ],
+    [
+     "TX",
+     72
+    ]
+   ],
+   "fdic_name": "State Farm Bank, F.S.B.",
+   "fdic_cert": 34617,
+   "fdic_city": "Bloomington",
+   "fdic_state": "IL",
+   "fdic_active": 0,
+   "fdic_end_date": "03/30/2021",
+   "fed_rssd": "2590037",
+   "verdict": "same entity",
+   "note": "FDIC record inactive since 2021-03-30; complaints are about the same charter before it closed."
+  },
+  {
+   "cfpb_company": "BMO BANK NATIONAL ASSOCIATION",
+   "cfpb_complaints": 7484,
+   "cfpb_top_states": [
+    [
+     "IL",
+     1566
+    ],
+    [
+     "CA",
+     1498
+    ],
+    [
+     "WI",
+     670
+    ]
+   ],
+   "fdic_name": "BMO Bank National Association",
+   "fdic_cert": 16571,
+   "fdic_city": "Chicago",
+   "fdic_state": "IL",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "75633",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "ASTORIA BANK",
+   "cfpb_complaints": 290,
+   "cfpb_top_states": [
+    [
+     "NY",
+     171
+    ],
+    [
+     "NJ",
+     20
+    ],
+    [
+     "VA",
+     17
+    ]
+   ],
+   "fdic_name": "Astoria Bank",
+   "fdic_cert": 29805,
+   "fdic_city": "Long Island City",
+   "fdic_state": "NY",
+   "fdic_active": 0,
+   "fdic_end_date": "10/02/2017",
+   "fed_rssd": "482772",
+   "verdict": "same entity",
+   "note": "FDIC record inactive since 2017-10-02 (Astoria Bank); complaints are historical against the same charter."
+  },
+  {
+   "cfpb_company": "WEBSTER BANK, NATIONAL ASSOCIATION",
+   "cfpb_complaints": 1676,
+   "cfpb_top_states": [
+    [
+     "CT",
+     570
+    ],
+    [
+     "NY",
+     225
+    ],
+    [
+     "MA",
+     133
+    ]
+   ],
+   "fdic_name": "Webster Bank, National Association",
+   "fdic_cert": 18221,
+   "fdic_city": "Stamford",
+   "fdic_state": "CT",
+   "fdic_active": 0,
+   "fdic_end_date": "08/20/2026",
+   "fed_rssd": "761806",
+   "verdict": "same entity",
+   "note": "FDIC record inactive since 2026-08-20; same charter, complaints filed while it operated."
+  },
+  {
+   "cfpb_company": "CITIBANK, N.A.",
+   "cfpb_complaints": 148203,
+   "cfpb_top_states": [
+    [
+     "CA",
+     24704
+    ],
+    [
+     "NY",
+     17296
+    ],
+    [
+     "FL",
+     14086
+    ]
+   ],
+   "fdic_name": "Citibank, National Association",
+   "fdic_cert": 7213,
+   "fdic_city": "Sioux Falls",
+   "fdic_state": "SD",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "476810",
+   "verdict": "same entity",
+   "note": "Complaints nationwide; FDIC main office Sioux Falls SD is the charter's home, same bank."
+  },
+  {
+   "cfpb_company": "FIRST HORIZON BANK",
+   "cfpb_complaints": 1673,
+   "cfpb_top_states": [
+    [
+     "TN",
+     551
+    ],
+    [
+     "FL",
+     173
+    ],
+    [
+     "NC",
+     167
+    ]
+   ],
+   "fdic_name": "First Horizon Bank",
+   "fdic_cert": 4977,
+   "fdic_city": "Memphis",
+   "fdic_state": "TN",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "485559",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "RBC BANK (GEORGIA), NATIONAL ASSOCIATION",
+   "cfpb_complaints": 28,
+   "cfpb_top_states": [
+    [
+     "",
+     10
+    ],
+    [
+     "FL",
+     3
+    ],
+    [
+     "CA",
+     3
+    ]
+   ],
+   "fdic_name": "RBC Bank, (Georgia) National Association",
+   "fdic_cert": 26342,
+   "fdic_city": "Atlanta",
+   "fdic_state": "GA",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "3783948",
+   "verdict": "same entity",
+   "note": "Small residual count (28); FDIC lists the same legal name in Atlanta GA; identical charter name, judged same."
+  },
+  {
+   "cfpb_company": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+   "cfpb_complaints": 193847,
+   "cfpb_top_states": [
+    [
+     "CA",
+     39234
+    ],
+    [
+     "FL",
+     22059
+    ],
+    [
+     "TX",
+     13978
+    ]
+   ],
+   "fdic_name": "Bank of America, National Association",
+   "fdic_cert": 3510,
+   "fdic_city": "Charlotte",
+   "fdic_state": "NC",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "480228",
+   "verdict": "same entity",
+   "note": "Complaints nationwide; FDIC main office Charlotte NC, same bank."
+  },
+  {
+   "cfpb_company": "AMERIPRISE BANK, FSB",
+   "cfpb_complaints": 6,
+   "cfpb_top_states": [
+    [
+     "FL",
+     1
+    ],
+    [
+     "CA",
+     1
+    ],
+    [
+     "WY",
+     1
+    ]
+   ],
+   "fdic_name": "Ameriprise Bank, FSB",
+   "fdic_cert": 58303,
+   "fdic_city": "Minneapolis",
+   "fdic_state": "MN",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "3470239",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "OPTUM BANK, INC.",
+   "cfpb_complaints": 977,
+   "cfpb_top_states": [
+    [
+     "CA",
+     110
+    ],
+    [
+     "TX",
+     96
+    ],
+    [
+     "NY",
+     64
+    ]
+   ],
+   "fdic_name": "Optum Bank, Inc.",
+   "fdic_cert": 57408,
+   "fdic_city": "Draper",
+   "fdic_state": "UT",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "3202702",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "BARCLAYS BANK DELAWARE",
+   "cfpb_complaints": 30130,
+   "cfpb_top_states": [
+    [
+     "CA",
+     4104
+    ],
+    [
+     "NY",
+     3528
+    ],
+    [
+     "FL",
+     3460
+    ]
+   ],
+   "fdic_name": "Barclays Bank Delaware",
+   "fdic_cert": 57203,
+   "fdic_city": "Wilmington",
+   "fdic_state": "DE",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "2980209",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "FIRSTBANK PUERTO RICO",
+   "cfpb_complaints": 894,
+   "cfpb_top_states": [
+    [
+     "PR",
+     598
+    ],
+    [
+     "FL",
+     112
+    ],
+    [
+     "VI",
+     38
+    ]
+   ],
+   "fdic_name": "FirstBank Puerto Rico",
+   "fdic_cert": 30387,
+   "fdic_city": "Santurce",
+   "fdic_state": "PR",
+   "fdic_active": 1,
+   "fdic_end_date": "12/31/9999",
+   "fed_rssd": "510871",
+   "verdict": "same entity",
+   "note": "Full legal name identical after normalisation; complaint states consistent with the charter's market."
+  },
+  {
+   "cfpb_company": "RABOBANK, NATIONAL ASSOCIATION",
+   "cfpb_complaints": 105,
+   "cfpb_top_states": [
+    [
+     "CA",
+     95
+    ],
+    [
+     "AZ",
+     3
+    ],
+    [
+     "FL",
+     2
+    ]
+   ],
+   "fdic_name": "Rabobank, National Association",
+   "fdic_cert": 23364,
+   "fdic_city": "Roseville",
+   "fdic_state": "CA",
+   "fdic_active": 0,
+   "fdic_end_date": "08/31/2019",
+   "fed_rssd": "877369",
+   "verdict": "same entity",
+   "note": "FDIC record inactive since 2019-08-31; complaints concentrated in CA, matching the Roseville CA charter."
+  }
+ ],
+ "not_covered": "Holding-company strings (JPMORGAN CHASE & CO., WELLS FARGO & COMPANY, CAPITAL ONE FINANCIAL CORPORATION, SYNCHRONY FINANCIAL) do not equal a bank charter name and are not matched; they need an RSSD holding-company link."
+}

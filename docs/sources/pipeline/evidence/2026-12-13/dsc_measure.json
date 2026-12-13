@@ -1,0 +1,3900 @@
+{
+ "dataset": "drug-safety-communications",
+ "ema": {
+  "dhpc": {
+   "category": {
+    "Human": 173,
+    "Veterinary": 4
+   },
+   "dhpc_type": {
+    "": 1,
+    "Adverse event": 21,
+    "Adverse event;Post-authorisation measure": 4,
+    "Adverse event;Post-authorisation measure;Restriction of indication": 1,
+    "Adverse event;Quality defect": 1,
+    "Adverse event;Referral - Article 31": 1,
+    "Adverse event;Restriction of indication": 1,
+    "Change in dosing recommendation": 2,
+    "Interim measures": 1,
+    "Interim measures;Referral - Article 20 procedure": 1,
+    "Lack of effect": 1,
+    "Lack of effect;Referral - Article 20 procedure": 1,
+    "Lack of effect;Safety signal": 1,
+    "Medication error": 4,
+    "Medication error;Quality defect": 1,
+    "Medicine shortage": 28,
+    "Medicine shortage;Quality defect": 2,
+    "New contraindication": 3,
+    "Periodic safety update report": 2,
+    "Periodic safety update single assessment": 2,
+    "Post-authorisation measure": 11,
+    "Quality defect": 42,
+    "Referral - Article 107i procedure": 1,
+    "Referral - Article 20 procedure": 6,
+    "Referral - Article 20 procedure;Restriction of indication": 1,
+    "Referral - Article 31": 8,
+    "Restriction of indication": 3,
+    "Safety signal": 17,
+    "Type II variation": 9
+   },
+   "first_published_max": "2026-11-17",
+   "first_published_min": "2020-02-14",
+   "meta": {
+    "timestamp": "2026-12-13T06:02:06Z",
+    "total_records": 177
+   },
+   "per_year": {
+    "2020": 27,
+    "2021": 32,
+    "2022": 23,
+    "2023": 31,
+    "2024": 29,
+    "2025": 18,
+    "2026": 17
+   },
+   "regulatory_outcome": {
+    "(blank)": 59,
+    "Maintenance": 21,
+    "Revocation": 5,
+    "Suspension": 7,
+    "Variation": 82,
+    "Withdrawal": 3
+   },
+   "rows": 177,
+   "with_active_substance": 177,
+   "with_atc": 151,
+   "with_procedure_number": 103,
+   "with_referral_name": 33
+  },
+  "referrals": {
+   "category": {
+    "Human": 462,
+    "Veterinary": 131
+   },
+   "current_status": {
+    "CHMP opinion": 1,
+    "CMDh final position": 21,
+    "CVMP opinion": 1,
+    "European Commission final decision": 566,
+    "Procedure started": 1,
+    "Under evaluation": 3
+   },
+   "first_published_min": "1996-05-06",
+   "human_safety_with_prac_recommendation_date": 27,
+   "last_updated_max": "2026-12-04",
+   "meta": {
+    "timestamp": "2026-12-13T06:12:53Z",
+    "total_records": 593
+   },
+   "referral_type": {
+    "": 131,
+    "Article 107 procedures (prior to July 2012)": 15,
+    "Article 107i procedures": 10,
+    "Article 20 procedures": 32,
+    "Article 29(4) referrals": 124,
+    "Article 30 referrals": 96,
+    "Article 31 referrals": 132,
+    "Article 6(12) referrals (prior to January 2010)": 21
+   },
+   "rows": 593,
+   "safety_referral": {
+    "No": 493,
+    "Yes": 100
+   },
+   "with_inn": 571
+  }
+ },
+ "fda_dsc": {
+  "index_date_max": "9-1-21",
+  "index_date_min": "2020-01-14",
+  "index_rows": 44,
+  "page_chars": {
+   "max": 34027,
+   "median": 12540,
+   "min": 3090,
+   "n": 44,
+   "total": 590367
+  },
+  "pages_citing_ema": 0,
+  "pages_citing_mhra": 0,
+  "pages_fetched": 44,
+  "pages_stating_case_counts": 22,
+  "per_year": {
+   "2020": 10,
+   "2021": 7,
+   "2022": 5,
+   "2023": 3,
+   "2024": 4,
+   "2025": 7,
+   "2026": 7,
+   "9-1-": 1
+  },
+  "pre_2020_note": "the index links 'archived versions of Drug Safety Communications published before 2020' on web.archive.org",
+  "title_action_hits": {
+   "boxed_warning_added": 5,
+   "boxed_warning_removed": 2,
+   "label_change_or_new_warning": 29,
+   "rems_or_minimisation": 3,
+   "restriction": 2,
+   "under_review": 3,
+   "warning_removed": 3,
+   "withdrawal_or_suspension": 2
+  },
+  "titles_with_any_action": 36,
+  "titles_with_parenthesised_name": 27
+ },
+ "fda_dsc_rows": [
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 9803,
+   "date": "2026-11-09",
+   "parenthesised": [
+    "GLP-1 RAs"
+   ],
+   "title": "FDA Requires Safety Labeling Changes for Glucagon-Like Peptide-1 Receptor Agonists (GLP-1 RAs) Due to Potential Increased Risk of Rare But Serious Eye Condition",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 6014,
+   "date": "2026-09-15",
+   "parenthesised": [
+    "Deoxycholic Acid"
+   ],
+   "title": "FDA Approves Additional Information in Labeling for Kybella (Deoxycholic Acid) Injection Warning of Adverse Reactions Associated with Unapproved Use",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-additional-information-labeling-kybella-deoxycholic-acid-injection-warning-adverse"
+  },
+  {
+   "actions_title": [
+    "boxed_warning_added",
+    "label_change_or_new_warning"
+   ],
+   "chars": 6259,
+   "date": "2026-09-01",
+   "parenthesised": [
+    "Injectafer"
+   ],
+   "title": "FDA Adds Boxed Warning to Labeling for Ferric Carboxymaltose Injection (Injectafer) to Describe Risk of Low Phosphate Levels",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-labeling-ferric-carboxymaltose-injection-injectafer-describe-risk-low"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 7141,
+   "date": "2026-06-10",
+   "parenthesised": [
+    "OTC",
+    "Orlistat"
+   ],
+   "title": "FDA Approves Labeling Changes for Over-the-Counter (OTC) Weight Loss Drug alli (Orlistat) to Warn of Risk of Kidney Stones and Kidney Injury",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-labeling-changes-over-counter-otc-weight-loss-drug-alli-orlistat-warn-risk-kidney"
+  },
+  {
+   "actions_title": [],
+   "chars": 5527,
+   "date": "2026-03-31",
+   "parenthesised": [
+    "avacopan",
+    "ANCA"
+   ],
+   "title": "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 7215,
+   "date": "2026-03-20",
+   "parenthesised": [],
+   "title": "FDA Is Requiring Warning about Vitamin B6 Deficiency and Associated Seizures for Drug Products Containing Carbidopa/Levodopa",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-warning-about-vitamin-b6-deficiency-and-associated-seizures-drug-products-containing"
+  },
+  {
+   "actions_title": [
+    "warning_removed",
+    "label_change_or_new_warning"
+   ],
+   "chars": 7811,
+   "date": "2026-01-13",
+   "parenthesised": [
+    "GLP-1 RA"
+   ],
+   "title": "FDA Requests Removal of Suicidal Behavior and Ideation Warning from Glucagon-Like Peptide-1 Receptor Agonist (GLP-1 RA) Medications",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp"
+  },
+  {
+   "actions_title": [
+    "rems_or_minimisation"
+   ],
+   "chars": 10348,
+   "date": "2025-08-28",
+   "parenthesised": [
+    "lecanemab"
+   ],
+   "title": "FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer’s disease taking Leqembi (lecanemab)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab"
+  },
+  {
+   "actions_title": [
+    "rems_or_minimisation",
+    "under_review"
+   ],
+   "chars": 11091,
+   "date": "2025-08-27",
+   "parenthesised": [
+    "REMS"
+   ],
+   "title": "FDA removes risk evaluation and mitigation strategy (REMS) program for the antipsychotic drug Clozapine",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 34027,
+   "date": "2025-07-31",
+   "parenthesised": [],
+   "title": "FDA is requiring opioid pain medicine manufacturers to update prescribing information regarding long-term use",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 11913,
+   "date": "2025-06-30",
+   "parenthesised": [],
+   "title": "FDA requires expanded labeling about weight loss risk in patients younger than 6 years taking extended-release stimulants for ADHD",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 14516,
+   "date": "2025-06-18",
+   "parenthesised": [
+    "scopolamine transdermal system"
+   ],
+   "title": "FDA adds warning about serious risk of heat-related complications with antinausea patch Transderm Scōp (scopolamine transdermal system)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-serious-risk-heat-related-complications-antinausea-patch-transderm-scop"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 14208,
+   "date": "2025-05-16",
+   "parenthesised": [
+    "Zyrtec, Xyzal, and other trade names"
+   ],
+   "title": "FDA requires warning about rare but severe itching after stopping long-term use of oral allergy medicines cetirizine or levocetirizine (Zyrtec, Xyzal, and other trade names)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-warning-about-rare-severe-itching-after-stopping-long-term-use-oral-allergy-medicines"
+  },
+  {
+   "actions_title": [
+    "boxed_warning_added",
+    "label_change_or_new_warning"
+   ],
+   "chars": 17343,
+   "date": "2025-01-22",
+   "parenthesised": [
+    "Copaxone, Glatopa"
+   ],
+   "title": "FDA adds Boxed Warning about a rare but serious allergic reaction called anaphylaxis with the multiple sclerosis medicine glatiramer acetate (Copaxone, Glatopa)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-about-rare-serious-allergic-reaction-called-anaphylaxis-multiple-sclerosis"
+  },
+  {
+   "actions_title": [],
+   "chars": 7689,
+   "date": "2024-12-12",
+   "parenthesised": [
+    "obeticholic acid"
+   ],
+   "title": "Serious liver injury being observed in patients without cirrhosis taking Ocaliva (obeticholic acid) to treat primary biliary cholangitis",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 13168,
+   "date": "2024-09-12",
+   "parenthesised": [
+    "fezolinetant"
+   ],
+   "title": "FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant) for hot flashes due to menopause",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due"
+  },
+  {
+   "actions_title": [
+    "boxed_warning_added",
+    "label_change_or_new_warning"
+   ],
+   "chars": 19438,
+   "date": "2024-01-19",
+   "parenthesised": [
+    "denosumab"
+   ],
+   "title": "FDA adds Boxed Warning for increased risk of severe hypocalcemia in patients with advanced chronic kidney disease taking osteoporosis medicine Prolia (denosumab)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning",
+    "under_review"
+   ],
+   "chars": 6084,
+   "date": "2024-01-11",
+   "parenthesised": [],
+   "title": "Update on FDA’s ongoing evaluation of reports of suicidal thoughts or actions in patients taking a certain type of medicines approved for type 2 diabetes and obesity",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/update-fdas-ongoing-evaluation-reports-suicidal-thoughts-or-actions-patients-taking-certain-type"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 16446,
+   "date": "2023-11-28",
+   "parenthesised": [
+    "Keppra, Keppra XR, Elepsia XR, Spritam",
+    "Onfi, Sympazan"
+   ],
+   "title": "FDA warns of rare but serious drug reaction to the antiseizure medicines levetiracetam (Keppra, Keppra XR, Elepsia XR, Spritam) and clobazam (Onfi, Sympazan)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-warns-rare-serious-drug-reaction-antiseizure-medicines-levetiracetam-keppra-keppra-xr-elepsia-xr"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 29322,
+   "date": "2023-05-11",
+   "parenthesised": [],
+   "title": "FDA updating warnings to improve safe use of prescription stimulants used to treat ADHD and other conditions",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 32968,
+   "date": "2023-04-13",
+   "parenthesised": [],
+   "title": "FDA updates prescribing information for all opioid pain medicines to provide additional guidance for safe use",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updates-prescribing-information-all-opioid-pain-medicines-provide-additional-guidance-safe-use"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 10719,
+   "date": "2022-06-30",
+   "parenthesised": [
+    "duvelisib"
+   ],
+   "title": "FDA warns about possible increased risk of death and serious side effects with cancer drug Copiktra (duvelisib)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-possible-increased-risk-death-and-serious-side-effects-cancer-drug-copiktra"
+  },
+  {
+   "actions_title": [
+    "withdrawal_or_suspension"
+   ],
+   "chars": 3597,
+   "date": "2022-06-01",
+   "parenthesised": [
+    "umbralisib"
+   ],
+   "title": "FDA approval of lymphoma medicine Ukoniq (umbralisib) is withdrawn due to safety concerns",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-approval-lymphoma-medicine-ukoniq-umbralisib-withdrawn-due-safety-concerns"
+  },
+  {
+   "actions_title": [
+    "rems_or_minimisation"
+   ],
+   "chars": 16272,
+   "date": "2022-03-30",
+   "parenthesised": [],
+   "title": "FDA recommends thyroid monitoring in babies and young children who receive injections of iodine-containing contrast media for medical imaging",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-thyroid-monitoring-babies-and-young-children-who-receive-injections-iodine-containing"
+  },
+  {
+   "actions_title": [
+    "under_review"
+   ],
+   "chars": 5221,
+   "date": "2022-02-03",
+   "parenthesised": [
+    "umbralisib"
+   ],
+   "title": "FDA investigating possible increased risk of death with lymphoma medicine Ukoniq (umbralisib)",
+   "url": "https://www.fda.gov/drugs/development-approval-process-drugs/fda-investigating-possible-increased-risk-death-lymphoma-medicine-ukoniq-umbralisib"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 20523,
+   "date": "2022-01-12",
+   "parenthesised": [],
+   "title": "FDA warns about dental problems with buprenorphine medicines dissolved in the mouth to treat opioid use disorder and pain",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-dental-problems-buprenorphine-medicines-dissolved-mouth-treat-opioid-use-disorder"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 15362,
+   "date": "2021-11-02",
+   "parenthesised": [],
+   "title": "FDA warns that getting alcohol-based hand sanitizer in the eyes can cause serious injury",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-getting-alcohol-based-hand-sanitizer-eyes-can-cause-serious-injury"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 19966,
+   "date": "9-1-21",
+   "parenthesised": [],
+   "title": "FDA requires warnings about increased risk of serious heart-related events, cancer, blood clots, and death for JAK inhibitors that treat certain chronic inflammatory conditions",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-warnings-about-increased-risk-serious-heart-related-events-cancer-blood-clots-and-death"
+  },
+  {
+   "actions_title": [
+    "boxed_warning_removed",
+    "warning_removed",
+    "label_change_or_new_warning"
+   ],
+   "chars": 19771,
+   "date": "2021-07-20",
+   "parenthesised": [],
+   "title": "FDA requests removal of strongest warning against using cholesterol-lowering statins during pregnancy; still advises most pregnant patients should stop taking statins",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 13737,
+   "date": "2021-06-16",
+   "parenthesised": [],
+   "title": "FDA warns that vapors from alcohol-based hand sanitizers can have side effects",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-vapors-alcohol-based-hand-sanitizers-can-have-side-effects"
+  },
+  {
+   "actions_title": [
+    "restriction"
+   ],
+   "chars": 14003,
+   "date": "2021-05-26",
+   "parenthesised": [
+    "obeticholic acid",
+    "PBC"
+   ],
+   "title": "Due to risk of serious liver injury, FDA restricts use of Ocaliva (obeticholic acid) in primary biliary cholangitis (PBC) patients with advanced cirrhosis",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/due-risk-serious-liver-injury-fda-restricts-use-ocaliva-obeticholic-acid-primary-biliary-cholangitis"
+  },
+  {
+   "actions_title": [],
+   "chars": 6285,
+   "date": "2021-03-31",
+   "parenthesised": [
+    "Lamictal"
+   ],
+   "title": "Studies show increased risk of heart rhythm problems with seizure and mental health medicine lamotrigine (Lamictal) in patients with heart disease",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/studies-show-increased-risk-heart-rhythm-problems-seizure-and-mental-health-medicine-lamotrigine"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 20150,
+   "date": "2021-03-25",
+   "parenthesised": [],
+   "title": "FDA warns that abuse and misuse of the nasal decongestant propylhexedrine causes serious harm",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-abuse-and-misuse-nasal-decongestant-propylhexedrine-causes-serious-harm"
+  },
+  {
+   "actions_title": [],
+   "chars": 5433,
+   "date": "2021-02-04",
+   "parenthesised": [
+    "tofacitinib"
+   ],
+   "title": "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+  },
+  {
+   "actions_title": [],
+   "chars": 22049,
+   "date": "2020-10-15",
+   "parenthesised": [],
+   "title": "FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 4391,
+   "date": "2020-09-24",
+   "parenthesised": [
+    "Benadryl"
+   ],
+   "title": "FDA warns about serious problems with high doses of the allergy medicine diphenhydramine (Benadryl)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-problems-high-doses-allergy-medicine-diphenhydramine-benadryl"
+  },
+  {
+   "actions_title": [
+    "boxed_warning_added",
+    "label_change_or_new_warning"
+   ],
+   "chars": 26875,
+   "date": "2020-09-23",
+   "parenthesised": [],
+   "title": "FDA requiring Boxed Warning updated to improve safe use of benzodiazepine drug class",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+  },
+  {
+   "actions_title": [
+    "boxed_warning_removed",
+    "warning_removed",
+    "label_change_or_new_warning"
+   ],
+   "chars": 4275,
+   "date": "2020-08-26",
+   "parenthesised": [
+    "Invokana, Invokamet, Invokamet XR"
+   ],
+   "title": "FDA removes Boxed Warning about risk of leg and foot amputations for the diabetes medicine canagliflozin (Invokana, Invokamet, Invokamet XR)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin"
+  },
+  {
+   "actions_title": [],
+   "chars": 17966,
+   "date": "2020-07-23",
+   "parenthesised": [],
+   "title": "FDA recommends health care professionals discuss naloxone with all patients when prescribing opioid pain relievers or medicines to treat opioid use disorder",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+  },
+  {
+   "actions_title": [],
+   "chars": 9048,
+   "date": "2020-04-24",
+   "parenthesised": [],
+   "title": "FDA cautions against use of hydroxychloroquine or chloroquine for COVID-19 outside of the hospital setting or a clinical trial due to risk of heart rhythm problems",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-cautions-against-use-hydroxychloroquine-or-chloroquine-covid-19-outside-hospital-setting-or"
+  },
+  {
+   "actions_title": [
+    "boxed_warning_added",
+    "restriction",
+    "label_change_or_new_warning"
+   ],
+   "chars": 20436,
+   "date": "2020-03-04",
+   "parenthesised": [
+    "Singulair"
+   ],
+   "title": "FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair); advises restricting use for allergic rhinitis",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug"
+  },
+  {
+   "actions_title": [
+    "withdrawal_or_suspension"
+   ],
+   "chars": 6250,
+   "date": "2020-02-13",
+   "parenthesised": [
+    "lorcaserin"
+   ],
+   "title": "FDA requests the withdrawal of the weight-loss drug Belviq, Belviq XR (lorcaserin) from the market",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-withdrawal-weight-loss-drug-belviq-belviq-xr-lorcaserin-market"
+  },
+  {
+   "actions_title": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 16617,
+   "date": "2020-01-28",
+   "parenthesised": [
+    "Clozaril"
+   ],
+   "title": "FDA strengthens warning that untreated constipation caused by schizophrenia medicine clozapine (Clozaril) can lead to serious bowel problems",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+  },
+  {
+   "actions_title": [],
+   "chars": 3090,
+   "date": "2020-01-14",
+   "parenthesised": [
+    "lorcaserin"
+   ],
+   "title": "Safety clinical trial shows possible increased risk of cancer with weight-loss medicine Belviq, Belviq XR (lorcaserin)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/safety-clinical-trial-shows-possible-increased-risk-cancer-weight-loss-medicine-belviq-belviq-xr"
+  }
+ ],
+ "fda_dsc_with_any_counterpart": "11/44",
+ "fda_mhra_distinct_fda": 5,
+ "fetched": {
+  "ema_dhpc-output-json-report_en.json": {
+   "bytes": 144981,
+   "sha256": "30142e74d0706a4013bb48650ada7138671f14f686b0bd00718c5655547be371",
+   "url": "https://www.ema.europa.eu/en/documents/report/dhpc-output-json-report_en.json"
+  },
+  "ema_referrals-output-json-report_en.json": {
+   "bytes": 730427,
+   "sha256": "57aa01b00cd33ed2358a35a961ccff17d038bd955d8346e63cdd33e82b94c803",
+   "url": "https://www.ema.europa.eu/en/documents/report/referrals-output-json-report_en.json"
+  },
+  "fda_dsc_00.html": {
+   "bytes": 47495,
+   "sha256": "b827c3b4b765c89d9d6f80f3016f5b9a62021802ef9eb48a19383773b2d3a010",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
+  },
+  "fda_dsc_01.html": {
+   "bytes": 42556,
+   "sha256": "f7d117536cbdcf9626045b7dc77ec18c3081863f10a841fb1f19a61347ed46d4",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-additional-information-labeling-kybella-deoxycholic-acid-injection-warning-adverse"
+  },
+  "fda_dsc_02.html": {
+   "bytes": 41768,
+   "sha256": "1f094a8351615f431be073fae2740ad387ee30aea4a1a887e1eba722dd212fc0",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-labeling-ferric-carboxymaltose-injection-injectafer-describe-risk-low"
+  },
+  "fda_dsc_03.html": {
+   "bytes": 43020,
+   "sha256": "20ae2d02c56648d422c6f00cebabcefb32c9cbc231a0e16437c0ac061e6a7b94",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-labeling-changes-over-counter-otc-weight-loss-drug-alli-orlistat-warn-risk-kidney"
+  },
+  "fda_dsc_04.html": {
+   "bytes": 42417,
+   "sha256": "5e0052e1b014342ff90a01a257f30bc173a0e22ee7d0f9f5733ee9535f7c869d",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti"
+  },
+  "fda_dsc_05.html": {
+   "bytes": 42646,
+   "sha256": "1e42913786c407e6695a1c03614259ad464083bf27c05ecb3149832390a30a61",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-warning-about-vitamin-b6-deficiency-and-associated-seizures-drug-products-containing"
+  },
+  "fda_dsc_06.html": {
+   "bytes": 45534,
+   "sha256": "aa427b328975e66ae0fc53837982716cc4b8da225360ebe92d4793459eabde09",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp"
+  },
+  "fda_dsc_07.html": {
+   "bytes": 49182,
+   "sha256": "cd173503ca1d205b2c838c8dccc0e5ad3f6393c593e3787313ba67f48c086db7",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab"
+  },
+  "fda_dsc_08.html": {
+   "bytes": 48968,
+   "sha256": "ff1edb6fe8bcd78b87b72a29d38eb17fdb109b7f7c70634754e8ef926dfc3ea7",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine"
+  },
+  "fda_dsc_09.html": {
+   "bytes": 79258,
+   "sha256": "b0ea69a761af8124e5e1685a1c15eedc6a4d9c6ed17558499a7b2244b9d6e073",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term"
+  },
+  "fda_dsc_10.html": {
+   "bytes": 54010,
+   "sha256": "07dfe09834b275d11e9f21b13ef7bbfaf75502c5c1a93af4f8cee3ffc1373a6f",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended"
+  },
+  "fda_dsc_11.html": {
+   "bytes": 58350,
+   "sha256": "2744bca25f1820bfd8cdceacd30c3ae995b13813f37771be4febe3404fd69fb3",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-serious-risk-heat-related-complications-antinausea-patch-transderm-scop"
+  },
+  "fda_dsc_12.html": {
+   "bytes": 61816,
+   "sha256": "6ed4e6610f5b2018bd7b9090479ac029dd5272d96bf2a685b80e6e326b718ef2",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-warning-about-rare-severe-itching-after-stopping-long-term-use-oral-allergy-medicines"
+  },
+  "fda_dsc_13.html": {
+   "bytes": 66062,
+   "sha256": "3dea504c4991f433f1093c8880f0de42e299e362bf2175238ea17bb80359f5a8",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-about-rare-serious-allergic-reaction-called-anaphylaxis-multiple-sclerosis"
+  },
+  "fda_dsc_14.html": {
+   "bytes": 45287,
+   "sha256": "4d960ec5bfb52821a7c4c0fb147317ba1ea5e981be2d30c67e289b52088f459d",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat"
+  },
+  "fda_dsc_15.html": {
+   "bytes": 56104,
+   "sha256": "250580516eb5715568b1c085673eaed65d27fec2d625765f3e28972e7777e4f5",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due"
+  },
+  "fda_dsc_16.html": {
+   "bytes": 64278,
+   "sha256": "90190b1dff48bf120ccccdaafc0bd486b988eb20b0dd8486e8fc9201a6ec7e95",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease"
+  },
+  "fda_dsc_17.html": {
+   "bytes": 44517,
+   "sha256": "d9668937dd185c71c754aa6ca16e549a23e556731a4002394782855f89903f7b",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/update-fdas-ongoing-evaluation-reports-suicidal-thoughts-or-actions-patients-taking-certain-type"
+  },
+  "fda_dsc_18.html": {
+   "bytes": 63127,
+   "sha256": "733fc87c85d2f3fa6ecb25013da80249868d9380b78dbf6e6f94c56c8839f905",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-warns-rare-serious-drug-reaction-antiseizure-medicines-levetiracetam-keppra-keppra-xr-elepsia-xr"
+  },
+  "fda_dsc_19.html": {
+   "bytes": 76722,
+   "sha256": "908642b155a9bf5f23433acd626c972ef685f42d388e35f9d1e85ad6290037bf",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions"
+  },
+  "fda_dsc_20.html": {
+   "bytes": 83069,
+   "sha256": "9e36893383cfb0c07324933be1a77cafd6f879f09cae740ee087f6515f29f0ce",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updates-prescribing-information-all-opioid-pain-medicines-provide-additional-guidance-safe-use"
+  },
+  "fda_dsc_21.html": {
+   "bytes": 59179,
+   "sha256": "c05aa5ea0e8c91bf3600e906222f1eb3fbe19cb6c1214f43fa48ee3a93546e51",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-possible-increased-risk-death-and-serious-side-effects-cancer-drug-copiktra"
+  },
+  "fda_dsc_22.html": {
+   "bytes": 44916,
+   "sha256": "86cc02298d9eb5452d66959f1fdba3732aad50603e8195c177e96968e07e703d",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-approval-lymphoma-medicine-ukoniq-umbralisib-withdrawn-due-safety-concerns"
+  },
+  "fda_dsc_23.html": {
+   "bytes": 66895,
+   "sha256": "e22b1aec43abfc113425c3d433e00068bc449e36c10bc10b731de152f539fe70",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-thyroid-monitoring-babies-and-young-children-who-receive-injections-iodine-containing"
+  },
+  "fda_dsc_24.html": {
+   "bytes": 44730,
+   "sha256": "d0a581a8712bb9b8bb121f8b1af2793cb983470afef68982bca8f14048863ba9",
+   "url": "https://www.fda.gov/drugs/development-approval-process-drugs/fda-investigating-possible-increased-risk-death-lymphoma-medicine-ukoniq-umbralisib"
+  },
+  "fda_dsc_25.html": {
+   "bytes": 72167,
+   "sha256": "500415aecf83e44d6b1de3b6d572cd13c0e483fcc6a09c5ddf7b2206c1367f8d",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-dental-problems-buprenorphine-medicines-dissolved-mouth-treat-opioid-use-disorder"
+  },
+  "fda_dsc_26.html": {
+   "bytes": 66586,
+   "sha256": "807ad1a56204fef8d229c592ba9955287f89f6926d527b767bde0267917fb291",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-getting-alcohol-based-hand-sanitizer-eyes-can-cause-serious-injury"
+  },
+  "fda_dsc_27.html": {
+   "bytes": 72210,
+   "sha256": "46aa47b704f471af93265d58bb8535d6814cc0f9d12e71276843c2777b3055e5",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-warnings-about-increased-risk-serious-heart-related-events-cancer-blood-clots-and-death"
+  },
+  "fda_dsc_28.html": {
+   "bytes": 69753,
+   "sha256": "c8966b66fb04ef650d54d9a7ccedc76c5e4e82ee8f6dc81e2274b996e05168ad",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
+  },
+  "fda_dsc_29.html": {
+   "bytes": 63655,
+   "sha256": "fb5fbe56b5c389801a562aec55353d3d7e016e20510b0b47757a36c8314ad27d",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-vapors-alcohol-based-hand-sanitizers-can-have-side-effects"
+  },
+  "fda_dsc_30.html": {
+   "bytes": 64599,
+   "sha256": "e462a0dd36f19da27e86deba4cff04dbfb8e7dc023974c9aded498fe8060813b",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/due-risk-serious-liver-injury-fda-restricts-use-ocaliva-obeticholic-acid-primary-biliary-cholangitis"
+  },
+  "fda_dsc_31.html": {
+   "bytes": 49457,
+   "sha256": "7ded17a6ee6daea1242524cb13a3e346c75d95dad8284e223b144f328254bd7f",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/studies-show-increased-risk-heart-rhythm-problems-seizure-and-mental-health-medicine-lamotrigine"
+  },
+  "fda_dsc_32.html": {
+   "bytes": 70557,
+   "sha256": "66e938803d501611c175420d53436247f209741dfeca5bba7c2ca3d479dfc916",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-abuse-and-misuse-nasal-decongestant-propylhexedrine-causes-serious-harm"
+  },
+  "fda_dsc_33.html": {
+   "bytes": 47504,
+   "sha256": "04e34f13244fb8c60dbca93297ea7f6a3d1346d960c570979fe89ebb233bf748",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+  },
+  "fda_dsc_34.html": {
+   "bytes": 74205,
+   "sha256": "b76dcc34a867dd0ba44f3b8ba3379e0b7cda41ba222226af1dfc2d44045cca70",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic"
+  },
+  "fda_dsc_35.html": {
+   "bytes": 45083,
+   "sha256": "57ea92dfdc4c428c6d3fba298ec16a36c0ff040d287e43fb08ebf0416e5423a5",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-problems-high-doses-allergy-medicine-diphenhydramine-benadryl"
+  },
+  "fda_dsc_36.html": {
+   "bytes": 78974,
+   "sha256": "e3c8cd23639ae87ec08cb1ff20969a9ef0975cc5ef29c5bc12b3847a81e70f4b",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+  },
+  "fda_dsc_37.html": {
+   "bytes": 44593,
+   "sha256": "b4427694cee8f61736d22d9693d1f3c712c861d5078362c3f60ac08f7527b67f",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin"
+  },
+  "fda_dsc_38.html": {
+   "bytes": 60943,
+   "sha256": "fadf855c6faa69039e8baeebcf140d9fb8f3f2cac8825110cc703da7ae885ba6",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+  },
+  "fda_dsc_39.html": {
+   "bytes": 51890,
+   "sha256": "0e7c9faebfbdffa1e7cf27c16fd647abe5a2ca7014d75bab5ca5581e85db2c87",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-cautions-against-use-hydroxychloroquine-or-chloroquine-covid-19-outside-hospital-setting-or"
+  },
+  "fda_dsc_40.html": {
+   "bytes": 67089,
+   "sha256": "a8516df8f67e95a498e6dde799e17b85d93e94c90d47e975abe50570ed8f4386",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug"
+  },
+  "fda_dsc_41.html": {
+   "bytes": 45088,
+   "sha256": "3ebeace70bf91ad21e25779bcd5655930ff48b2eb42b71d79c4e45c54b4e2f5c",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-withdrawal-weight-loss-drug-belviq-belviq-xr-lorcaserin-market"
+  },
+  "fda_dsc_42.html": {
+   "bytes": 60242,
+   "sha256": "d3901f42e799250a57217005e7e2d83d6f702db42eb1ac4e79e96ababe3929f8",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+  },
+  "fda_dsc_43.html": {
+   "bytes": 37022,
+   "sha256": "e8ba4d27bef825870413940b809c7d108707cdf9fbab91f90c28927c80c0e61d",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/safety-clinical-trial-shows-possible-increased-risk-cancer-weight-loss-medicine-belviq-belviq-xr"
+  },
+  "fda_dsc_index.html": {
+   "bytes": 60289,
+   "sha256": "6cdd665702c9aef4431650f7238df987caca5d64e40fb87ee73acdbb6ed10b24",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications"
+  },
+  "hc_page_57617.html": {
+   "bytes": 30285,
+   "sha256": "790ca8460bd99a62d490ee2c0245277ce92b360dca9044defbf25e32ec33e1c7",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/ofev-nintedanib-risk-drug-induced-liver-injury-and-need-regular-monitoring-liver"
+  },
+  "hc_page_59371.html": {
+   "bytes": 32415,
+   "sha256": "389b2f35ef9b09f9380e76f44ec3c12d8161dff338d753b641f45bc5a8448644",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/alertec-modafinil-and-risk-congenital-anomalies"
+  },
+  "hc_page_59479.html": {
+   "bytes": 68708,
+   "sha256": "b2781e9d9d173c5616916c9d3f9ba3ad92cf314c9d1c3cb3a659be85ca03b1bb",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/paclitaxel-coated-balloons-pcb-and-paclitaxel-eluting-stents-pes-treatment-peripheral"
+  },
+  "hc_page_60837.html": {
+   "bytes": 38736,
+   "sha256": "facbcd29b0255d243ec1c5d812bb4c1af743b7d2aca244439881dda9578dc89f",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/percutaneous-radiofrequency-ablation-catheter-and-potential-risk-atrioesophageal"
+  },
+  "hc_page_61388.html": {
+   "bytes": 32866,
+   "sha256": "60bb8ab231eb2cf59004230f421c1c05a45728a55f3e1e868f6beb4283b27bf2",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/mabcampath-alemtuzumab-risk-haemophagocytic-lymphohistiocytosis-stroke-including"
+  },
+  "hc_page_61399.html": {
+   "bytes": 31726,
+   "sha256": "3b903696be039683e0561a381a98f033c3005630d6892b2919c79ae26a67e1d4",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/nardil-phenelzine-sulfate-shortage"
+  },
+  "hc_page_61726.html": {
+   "bytes": 33401,
+   "sha256": "ef3cb029699e8f1ef3737f02a6ceef71a947d2d40ebf36ebdaaacc3711f91ae1",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/fibristal-ulipristal-acetate-tablets-5-mg-voluntary-withdrawal-canada-due-risk-drug"
+  },
+  "hc_page_61887.html": {
+   "bytes": 38377,
+   "sha256": "7d127d7ac9f9d6388f342389d0dc5a2bb0fdd90ac9acdcf3896ad1f5d49fc71a",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-us-labelled-dexrazoxane-injection-distributed-mylan-pharmaceuticals-ulc"
+  },
+  "hc_page_61911.html": {
+   "bytes": 39838,
+   "sha256": "1064ee6f9d040f4848b6bab2c6e37d6ba084899b5142a954e1c5c3bf98af0c26",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/authorization-pfizer-biontech-covid-19-vaccine-english-only-carton-and-vial-labels"
+  },
+  "hc_page_61914.html": {
+   "bytes": 31760,
+   "sha256": "05776a89a6983318404ad8644929373538fd4d1d904c559df66f510600295c6c",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/elmiron-pentosan-polysulfate-sodium-and-risk-pigmentary-maculopathy"
+  },
+  "hc_page_62370.html": {
+   "bytes": 36637,
+   "sha256": "d0a23f0ebb2ebb75105dd4513fed2bb1b29bb453f7e097cb8754d52961dbfd59",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/janssen-covid-19-vaccine-and-risk-thrombosis-thrombocytopenia"
+  },
+  "hc_page_62553.html": {
+   "bytes": 33161,
+   "sha256": "2f8a1ab4db211c89301bb785af1e723f6d508a775deeb2d4a6bd406111c11625",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/medtronic-heartware-ventricular-assist-device-system-recall-due-risk-neurological"
+  },
+  "hc_page_63371.html": {
+   "bytes": 31770,
+   "sha256": "1da3936a70118b1535345f1c042caf85166ab37428bce6b554db088d9f809f09",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-us-labelled-pancuronium-bromide-injection-due-shortage-neuromuscular"
+  },
+  "hc_page_63814.html": {
+   "bytes": 68664,
+   "sha256": "0bf55783f706ef5eff4065a94a2b34c56666bcdb08de0682fcf90ad3b363cd89",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/xeljanzxeljanz-xr-tofacitinib-risk-major-adverse-cardiovascular-events-malignancy"
+  },
+  "hc_page_64603.html": {
+   "bytes": 239228,
+   "sha256": "10f9fc3e262a988e8fc65f5379bda3f452b091b71844dfda86a1158b31585e68",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/comirnaty-original-omicron-ba4ba5-bivalent-vaccine-english-only-vial-and-carton-labels"
+  },
+  "hc_page_72726.html": {
+   "bytes": 54989,
+   "sha256": "9015a0f3ec7779b41109e4d0d7325523f82da5633c6364a20968597fe951aded",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/zejula-niraparib-update-maintenance-treatment-recurrent-ovarian-fallopian-tube-or"
+  },
+  "hc_page_75277.html": {
+   "bytes": 385285,
+   "sha256": "a150e8f872c4a57ae35e95823ab1cc7242c0be82866db3a6e113d4b5d41b9019",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-italian-authorized-cisatracurio-hikma-2-mgml-ampoules-due-current-shortage"
+  },
+  "hc_page_75612.html": {
+   "bytes": 84744,
+   "sha256": "4ea33ee10607591a5f862977721f143b0675e299e9325bef53c0e0cc36dbd4c5",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-usa-authorized-carbamazepine-extended-release-tablets-usp-200-mg-and-400"
+  },
+  "hc_page_75908.html": {
+   "bytes": 95337,
+   "sha256": "de611cca401a688f308066cc866f3ab09972afdbdc3034b80eff6f1fbfdba2ac",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/importation-danish-authorized-marcain-adrenalin-5-mgml-and-5-mcgml-due-current"
+  },
+  "hc_page_81344.html": {
+   "bytes": 59277,
+   "sha256": "8e0bf2d010f1b1fb17caba019736880fbcb7e5e0ca003aec06be3da22b55dc50",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/important-safety-information-yescarta-axicabtagene-ciloleucel-and-risk-cerebral-edema"
+  },
+  "hc_rsam.json": {
+   "bytes": 15976517,
+   "sha256": "d8dadba57836468c0952c233e27d2d83b2b8b17a252eca600c11e9efbba36330",
+   "url": "https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json"
+  },
+  "mhra_c_abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults.json": {
+   "bytes": 24252,
+   "sha256": "409a808837f32222a89f50ed20f458b1ed12deb09293f01633435342d38a154e",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/abrysvov-pfizer-rsv-vaccine-and-arexvyv-gsk-rsv-vaccine-be-alert-to-a-small-risk-of-guillain-barre-syndrome-following-vaccination-in-older-adults"
+  },
+  "mhra_c_ace-inhibitors-be-aware-of-the-distinction-between-bradykinin-and-histamine-mediated-angioedema-as-treatment-strategies-differ-significantly.json": {
+   "bytes": 23743,
+   "sha256": "8b94bcb0e4c956a30d45afd167a5943d3f95b4d2eccd53ac8ea53a676964cf4b",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/ace-inhibitors-be-aware-of-the-distinction-between-bradykinin-and-histamine-mediated-angioedema-as-treatment-strategies-differ-significantly"
+  },
+  "mhra_c_adrenaline-auto-injectors-aais-new-guidance-and-resources-for-safe-use.json": {
+   "bytes": 19639,
+   "sha256": "e7b7832d76b3615baa357c39119e230915a43183b33df23fd6e747c641ed3f5f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/adrenaline-auto-injectors-aais-new-guidance-and-resources-for-safe-use"
+  },
+  "mhra_c_adrenaline-auto-injectors-reminder-for-prescribers-to-support-safe-and-effective-use.json": {
+   "bytes": 24134,
+   "sha256": "c13d1b20473275147efad5407f3f2b59559eb736fd27b0eb8cbfb6a35426edda",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/adrenaline-auto-injectors-reminder-for-prescribers-to-support-safe-and-effective-use"
+  },
+  "mhra_c_alkindi-hydrocortisone-granules-risk-of-acute-adrenal-insufficiency-in-children-when-switching-from-hydrocortisone-tablet-formulations-to-granules.json": {
+   "bytes": 17702,
+   "sha256": "6442c6096198263fe776d8646faa693711da08643d2c117eee0953205a24f009",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/alkindi-hydrocortisone-granules-risk-of-acute-adrenal-insufficiency-in-children-when-switching-from-hydrocortisone-tablet-formulations-to-granules"
+  },
+  "mhra_c_amiodarone-cordarone-x-reminder-of-risks-of-treatment-and-need-for-patient-monitoring-and-supervision.json": {
+   "bytes": 22222,
+   "sha256": "8a0253a51939b05de998618d10e6e008916ff3e569b9973d971c306ac5f866a7",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/amiodarone-cordarone-x-reminder-of-risks-of-treatment-and-need-for-patient-monitoring-and-supervision"
+  },
+  "mhra_c_antidepressants-new-safety-measures-for-all-patients-to-improve-communication-of-the-risk-of-suicidal-thoughts-and-behaviours-and-persistent-sexual-dy.json": {
+   "bytes": 26734,
+   "sha256": "96de60a9b03cb44f92f792d3b9768571d5385adac0335aba89c730ced930ab04",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/antidepressants-new-safety-measures-for-all-patients-to-improve-communication-of-the-risk-of-suicidal-thoughts-and-behaviours-and-persistent-sexual-dysfunction"
+  },
+  "mhra_c_antiepileptic-drugs-in-pregnancy-updated-advice-following-comprehensive-safety-review.json": {
+   "bytes": 34824,
+   "sha256": "b03455a548480a097a9dde749241dacba28d18a9a16e709703063dce37833c9a",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/antiepileptic-drugs-in-pregnancy-updated-advice-following-comprehensive-safety-review"
+  },
+  "mhra_c_antiepileptics-adverse-effects-on-bone.json": {
+   "bytes": 14088,
+   "sha256": "c7ed3c9fdfbbec202520e4f54eb981bf62f6051f4c9af3f26ec7a801e65b4024",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/antiepileptics-adverse-effects-on-bone"
+  },
+  "mhra_c_aripiprazole-abilify-and-generic-brands-risk-of-pathological-gambling.json": {
+   "bytes": 19325,
+   "sha256": "a9d8dee5a3c9ff9b10c816e48cbebde9311887c4d1fa57f8bf216e1318314843",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/aripiprazole-abilify-and-generic-brands-risk-of-pathological-gambling"
+  },
+  "mhra_c_atezolizumab-tecentriqv-and-other-immune-stimulatory-anti-cancer-drugs-risk-of-severe-cutaneous-adverse-reactions-scars.json": {
+   "bytes": 22170,
+   "sha256": "08d0dce472a291a75859fec47193c6fa97cbf0839942ac22b88344fbfae75792",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/atezolizumab-tecentriqv-and-other-immune-stimulatory-anti-cancer-drugs-risk-of-severe-cutaneous-adverse-reactions-scars"
+  },
+  "mhra_c_bendamustine-levact-increased-risk-of-non-melanoma-skin-cancer-and-progressive-multifocal-encephalopathy-pml.json": {
+   "bytes": 22538,
+   "sha256": "97efbbae0dc798ac6b427a679dfe076f742ce221fee5234d5533cda5cc816c07",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/bendamustine-levact-increased-risk-of-non-melanoma-skin-cancer-and-progressive-multifocal-encephalopathy-pml"
+  },
+  "mhra_c_botulinum-toxin-type-a-products-updated-warnings-regarding-risk-of-iatrogenic-botulism.json": {
+   "bytes": 25244,
+   "sha256": "1ead5aeca7ce94b95465f2dc5f05c69f83644fa093601bf4d545951ade7884df",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/botulinum-toxin-type-a-products-updated-warnings-regarding-risk-of-iatrogenic-botulism"
+  },
+  "mhra_c_brolucizumab-beovuv-risk-of-intraocular-inflammation-and-retinal-vascular-occlusion-increased-with-short-dosing-intervals.json": {
+   "bytes": 22854,
+   "sha256": "645a76d2ceb31a7a158008b47851d796d7bb4d3fed75c182d5535716e766ab16",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/brolucizumab-beovuv-risk-of-intraocular-inflammation-and-retinal-vascular-occlusion-increased-with-short-dosing-intervals"
+  },
+  "mhra_c_bromocriptine-monitor-blood-pressure-when-prescribing-bromocriptine-for-prevention-or-inhibition-of-post-partum-physiological-lactation.json": {
+   "bytes": 20663,
+   "sha256": "c913e55021c0b2842e8f0d75e0892dc5cdb5c8caa1e9c247a0522fed4031d205",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/bromocriptine-monitor-blood-pressure-when-prescribing-bromocriptine-for-prevention-or-inhibition-of-post-partum-physiological-lactation"
+  },
+  "mhra_c_calcium-chloride-calcium-gluconate-potential-risk-of-underdosing-with-calcium-gluconate-in-severe-hyperkalaemia.json": {
+   "bytes": 21503,
+   "sha256": "d095f2f2d0047ab10bc983f2cc0f597b1ef2d673b8ca942af46802429fd65a18",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/calcium-chloride-calcium-gluconate-potential-risk-of-underdosing-with-calcium-gluconate-in-severe-hyperkalaemia"
+  },
+  "mhra_c_cdk4-slash-6-inhibitors-abemaciclibv-palbociclibv-ribociclibv-reports-of-interstitial-lung-disease-and-pneumonitis-including-severe-cases.json": {
+   "bytes": 21808,
+   "sha256": "2564d28e12c51e7a3148e0f8cbe20cb2e816f0c88ba09db2e02987f796444831",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/cdk4-slash-6-inhibitors-abemaciclibv-palbociclibv-ribociclibv-reports-of-interstitial-lung-disease-and-pneumonitis-including-severe-cases"
+  },
+  "mhra_c_chloral-hydrate-cloral-betaine-welldorm-restriction-of-paediatric-indication.json": {
+   "bytes": 20313,
+   "sha256": "18474c414dd0a2860611bfd7ac897254a460eda7419b59db14b3130ce255da88",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/chloral-hydrate-cloral-betaine-welldorm-restriction-of-paediatric-indication"
+  },
+  "mhra_c_chloramphenicol-eye-drops-containing-borax-or-boric-acid-buffers-use-in-children-younger-than-2-years.json": {
+   "bytes": 24761,
+   "sha256": "1dc2d7979443fe25f6b47076058c40775d3734dac6725d33915d7ecbeb7a5f29",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/chloramphenicol-eye-drops-containing-borax-or-boric-acid-buffers-use-in-children-younger-than-2-years"
+  },
+  "mhra_c_cladribine-mavenclad-new-advice-to-minimise-risk-of-serious-liver-injury.json": {
+   "bytes": 20295,
+   "sha256": "577541e2ca195b2dcb5126a9f5330f0f7afd59077c8defa0fcd94d0bc8e5599d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/cladribine-mavenclad-new-advice-to-minimise-risk-of-serious-liver-injury"
+  },
+  "mhra_c_codeine-linctus-codeine-oral-solutions-reclassification-to-prescription-only-medicine.json": {
+   "bytes": 24128,
+   "sha256": "96e997770d73a45f619e324316fa0cc3ebfc865e62658975384771790a54f884",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/codeine-linctus-codeine-oral-solutions-reclassification-to-prescription-only-medicine"
+  },
+  "mhra_c_codeine-linctus-public-consultation-on-the-proposal-to-reclassify-to-a-prescription-only-medicine.json": {
+   "bytes": 14202,
+   "sha256": "72163f2a2c1fad48197caa560509e24603c682321edc0531f0d0fe21b38b7dfd",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/codeine-linctus-public-consultation-on-the-proposal-to-reclassify-to-a-prescription-only-medicine"
+  },
+  "mhra_c_consultation-with-healthcare-professionals-please-complete-our-consultation-to-help-influence-how-we-communicate-with-you.json": {
+   "bytes": 14167,
+   "sha256": "e27b491af2ef545e59736b17907c020be36a48a77aff9cb9a80458cf8893d81d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/consultation-with-healthcare-professionals-please-complete-our-consultation-to-help-influence-how-we-communicate-with-you"
+  },
+  "mhra_c_covid-19-antivirals-reporting-to-the-uk-covid-19-antivirals-pregnancy-registry.json": {
+   "bytes": 22251,
+   "sha256": "7a8c5cc57eda7b24c2684cd4fcf5e40f6aa9d1643d886f6ccce777260d250c65",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-antivirals-reporting-to-the-uk-covid-19-antivirals-pregnancy-registry"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-april-2022.json": {
+   "bytes": 20621,
+   "sha256": "bd2cc9a43bfe7c8034bbaf969b25e0424fea714b024083657e21ff98d916955d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-april-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-august-2022.json": {
+   "bytes": 16145,
+   "sha256": "99b7d4fb0af63b247314de549972c6658bca2ee56fcbc0e0f75c5914fddc43ef",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-august-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-december-2021.json": {
+   "bytes": 17800,
+   "sha256": "563287b22485ba8caf6b26ac904f991482014999addbb9d63f1a7bdc91da13ec",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-december-2021"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-december-2022.json": {
+   "bytes": 15663,
+   "sha256": "bb1b3f51b10fcbee70e17ee4fbae4af08f29096124ff423d54a5e093cab79f6b",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-december-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-february-2021.json": {
+   "bytes": 16649,
+   "sha256": "a062ae40f2c04aa954052443814ee726e9543eaa4c952d4764352738339fe836",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-february-2021"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-february-2022.json": {
+   "bytes": 16331,
+   "sha256": "c5a113df0ea0f915b9ee1097929d9ce58926b1c177d3eb7a32bfb53a598353f1",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-february-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-february-2023.json": {
+   "bytes": 14400,
+   "sha256": "817b4e8a2a0bcca7dc729440cf1d732de6eec5546090dbde37241db17721950a",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-february-2023"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-january-2022.json": {
+   "bytes": 18958,
+   "sha256": "39c1188e984275c76069837dcfcf572960e23d8b9014d6e64a165759c37d7532",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-january-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-january-2023.json": {
+   "bytes": 15239,
+   "sha256": "1d97d5042da5fb10fbbc5aaaffc7b12057cb0ff41e96b5d2057727b76a8150fe",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-january-2023"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-july-2022.json": {
+   "bytes": 15452,
+   "sha256": "1339016c308db245389f4258a885c41cc3223778bb8844a05249e449b7a870df",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-july-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-june-2022.json": {
+   "bytes": 15749,
+   "sha256": "2fc750b64dd7cfb0c6347cfd90c2f6de35c7219877abb87b957adc35774791bf",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-june-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-march-2021.json": {
+   "bytes": 14045,
+   "sha256": "fae1c3529d32f514fe7703898e706c5748f3bb8c84b73de46d422e89f395e526",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-march-2021"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-march-2022.json": {
+   "bytes": 15045,
+   "sha256": "d17170366e1a5ff32205eca8e7b245f413d2ff962e291139e66128a91efcd2b8",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-march-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-march-2023.json": {
+   "bytes": 14221,
+   "sha256": "4cfcf99cad9cee3559f12a7242fb2631cbf1e1b6666a5120a592a11779262fea",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-march-2023"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-may-2022.json": {
+   "bytes": 15837,
+   "sha256": "b19cb30a59d78897e0694afec8bdb8e05b76e619248e64cadddf88c0bf57c324",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-may-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-november-2021.json": {
+   "bytes": 17445,
+   "sha256": "4f30ee66cd83d6da52ca9e771c3f35982855417afea0a3a88700ae52644cdadc",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-november-2021"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-november-2022.json": {
+   "bytes": 16650,
+   "sha256": "938c2aadc53c7821d50f3598af004b985d9fbc81364a1c4dfae20f79ff39f716",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-november-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-october-2022.json": {
+   "bytes": 15108,
+   "sha256": "4b4fa9e0b8ea09a6545399fb41d431f0d407dcdd3353277d661d98cff37d18b2",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-october-2022"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-september-2021.json": {
+   "bytes": 15945,
+   "sha256": "49078abaa51c482d9578cdb2e1cae59ca8fd8777180faa0ee646a55db87f9aa6",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-september-2021"
+  },
+  "mhra_c_covid-19-vaccines-and-medicines-updates-for-september-2022.json": {
+   "bytes": 18218,
+   "sha256": "a8b5d17e77e57211114ec8b3e5d55b4e5d7d31cf238f22da6e5785908fa4de99",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-and-medicines-updates-for-september-2022"
+  },
+  "mhra_c_covid-19-vaccines-pfizer-slash-biontech-and-covid-19-vaccine-astrazeneca-current-advice.json": {
+   "bytes": 17478,
+   "sha256": "667a550c4aefc73bdb4c6e8c721635985c62f2aa944d7fb0a10cae5ca3a949c7",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-pfizer-slash-biontech-and-covid-19-vaccine-astrazeneca-current-advice"
+  },
+  "mhra_c_covid-19-vaccines-updates-for-april-2021.json": {
+   "bytes": 13405,
+   "sha256": "844c727075bcbfee29e4873b4b301fc31c0d258cd98b192f77175feaf75fd806",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-updates-for-april-2021"
+  },
+  "mhra_c_covid-19-vaccines-updates-for-august-2021.json": {
+   "bytes": 18638,
+   "sha256": "d9b9f8a20435d4e7492d97842027c003f436085558b55e1288bc8e6fb00b4157",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-updates-for-august-2021"
+  },
+  "mhra_c_covid-19-vaccines-updates-for-july-2021.json": {
+   "bytes": 19901,
+   "sha256": "a9ad2c9661d79147bec49d4bf49d21e8200c8bab23d2fad99ba76c7f6fb2c1b0",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-updates-for-july-2021"
+  },
+  "mhra_c_covid-19-vaccines-updates-for-june-2021.json": {
+   "bytes": 13991,
+   "sha256": "a817540b587b0529b2c202faae456ab781cdc6cd155d1484d9c63a59cb4d57f8",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-updates-for-june-2021"
+  },
+  "mhra_c_covid-19-vaccines-updates-for-may-2021.json": {
+   "bytes": 12713,
+   "sha256": "0bd0869e64ad5a70b9c320a89b00708ea52ce8479d405b7ee466c58dfe6a475b",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-updates-for-may-2021"
+  },
+  "mhra_c_covid-19-vaccines-updates-for-october-2021.json": {
+   "bytes": 14499,
+   "sha256": "a546089c528b707fd07f3290b54b7bfe832f86405897c2c47ed63c6a917b87c8",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/covid-19-vaccines-updates-for-october-2021"
+  },
+  "mhra_c_daclizumab-zinbryta-and-risk-of-severe-liver-injury-initiation-in-multiple-sclerosis-now-restricted-promptly-review-patients-already-on-treatment.json": {
+   "bytes": 21293,
+   "sha256": "31cd9f8319770d0cda04c93f60b5392ad4818794e8ac3e80368e784518cfc680",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/daclizumab-zinbryta-and-risk-of-severe-liver-injury-initiation-in-multiple-sclerosis-now-restricted-promptly-review-patients-already-on-treatment"
+  },
+  "mhra_c_dapagliflozin-forxiga-no-longer-authorised-for-treatment-of-type-1-diabetes-mellitus.json": {
+   "bytes": 19793,
+   "sha256": "57352327500b672dec9b35c0da7e12bba2dbe9e20d39ed71ce7d8c5e06b63290",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/dapagliflozin-forxiga-no-longer-authorised-for-treatment-of-type-1-diabetes-mellitus"
+  },
+  "mhra_c_denosumab-60mg-prolia-increased-risk-of-multiple-vertebral-fractures-after-stopping-or-delaying-ongoing-treatment.json": {
+   "bytes": 20977,
+   "sha256": "db831b66bd52896338d49a0258f0d74ebf4d27d4f47eaf73cc72a1e9e11b2fc5",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/denosumab-60mg-prolia-increased-risk-of-multiple-vertebral-fractures-after-stopping-or-delaying-ongoing-treatment"
+  },
+  "mhra_c_denosumab-60mg-prolia-should-not-be-used-in-patients-under-18-years-due-to-the-risk-of-serious-hypercalcaemia.json": {
+   "bytes": 21420,
+   "sha256": "e671dd895e16d1e951c302463a87074ee63a5ff63833b21df55752b01e478a9d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/denosumab-60mg-prolia-should-not-be-used-in-patients-under-18-years-due-to-the-risk-of-serious-hypercalcaemia"
+  },
+  "mhra_c_denosumab-prolia-xgeva-reports-of-osteonecrosis-of-the-external-auditory-canal.json": {
+   "bytes": 14475,
+   "sha256": "28faf13959ad5029792f64cb9c7976a6fc8c468a6a4695b1107baf589a399ff2",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/denosumab-prolia-xgeva-reports-of-osteonecrosis-of-the-external-auditory-canal"
+  },
+  "mhra_c_dimethyl-fumarate-tecfidera-updated-advice-on-the-risk-of-progressive-multifocal-leukoencephalopathy-pml-associated-with-mild-lymphopenia.json": {
+   "bytes": 22138,
+   "sha256": "727e7b8b28567a3673bd578a5fe90e8dd7891bc303daaf992bef33f80fc35832",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/dimethyl-fumarate-tecfidera-updated-advice-on-the-risk-of-progressive-multifocal-leukoencephalopathy-pml-associated-with-mild-lymphopenia"
+  },
+  "mhra_c_direct-acting-oral-anticoagulants-doacs-paediatric-formulations-reminder-of-dose-adjustments-in-patients-with-renal-impairment.json": {
+   "bytes": 23963,
+   "sha256": "79da61d4503ca37041efb1c8b8e0b5a8646520178b55e86f00953a0de31f9359",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/direct-acting-oral-anticoagulants-doacs-paediatric-formulations-reminder-of-dose-adjustments-in-patients-with-renal-impairment"
+  },
+  "mhra_c_domperidone-new-contraindication-in-patients-with-phaeochromocytoma-due-to-the-risk-of-severe-hypertension.json": {
+   "bytes": 22630,
+   "sha256": "b5d2ff23a78cf7c5d981e80b5f326d291abdbd60d267a2712de8562534a38021",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/domperidone-new-contraindication-in-patients-with-phaeochromocytoma-due-to-the-risk-of-severe-hypertension"
+  },
+  "mhra_c_dupilumab-dupixentv-risk-of-ocular-adverse-reactions-and-need-for-prompt-management.json": {
+   "bytes": 34467,
+   "sha256": "595ea08ec1555cb44a8fa78e2f7c7d176121853a36b7cbef9d23c10ee6ce1c8f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/dupilumab-dupixentv-risk-of-ocular-adverse-reactions-and-need-for-prompt-management"
+  },
+  "mhra_c_duvyzat-r-v-givinostat-interim-advice-on-risk-mitigation-measures-following-reports-of-deaths-in-patients-while-taking-givinostat.json": {
+   "bytes": 22082,
+   "sha256": "785581f8891683c29951891ee3659e2f6e531802a829ab493887d8e1f4ad1d2f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/duvyzat-r-v-givinostat-interim-advice-on-risk-mitigation-measures-following-reports-of-deaths-in-patients-while-taking-givinostat"
+  },
+  "mhra_c_e-cigarette-use-or-vaping-reminder-to-remain-vigilant-for-suspected-adverse-reactions-and-safety-concerns-and-report-them-to-the-yellow-card-scheme.json": {
+   "bytes": 22393,
+   "sha256": "24280caa00231f4a8e75573efd1936b589ce7f9e0127214b17686c4bc0147c18",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/e-cigarette-use-or-vaping-reminder-to-remain-vigilant-for-suspected-adverse-reactions-and-safety-concerns-and-report-them-to-the-yellow-card-scheme"
+  },
+  "mhra_c_electronic-prescribing-and-medicines-administration-systems-report-adverse-incidents-on-a-yellow-card.json": {
+   "bytes": 15698,
+   "sha256": "5be2686eec60de493f3bda55eb161bb29febd3c5ab043cf488a29b2e6904e6d0",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/electronic-prescribing-and-medicines-administration-systems-report-adverse-incidents-on-a-yellow-card"
+  },
+  "mhra_c_emollients-and-risk-of-severe-and-fatal-burns-new-resources-available.json": {
+   "bytes": 15954,
+   "sha256": "52ad2bb1dafe98981a071592106139685b597bca456a41dba3bf9a3bb8cc5cf3",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/emollients-and-risk-of-severe-and-fatal-burns-new-resources-available"
+  },
+  "mhra_c_epidermal-growth-factor-receptor-egfr-inhibitors-serious-cases-of-keratitis-and-ulcerative-keratitis.json": {
+   "bytes": 15076,
+   "sha256": "26854770df08acf3589a1ab4e85efe110003da60888daa1679dc075d894c9850",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/epidermal-growth-factor-receptor-egfr-inhibitors-serious-cases-of-keratitis-and-ulcerative-keratitis"
+  },
+  "mhra_c_epimax-ointment-and-epimax-paraffin-free-ointment-reports-of-ocular-surface-toxicity-and-ocular-chemical-injury.json": {
+   "bytes": 18217,
+   "sha256": "2c437af91e0ec12a95849a77f3b67fcad9ade5af09b1f3fa49805673a9ce19ce",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/epimax-ointment-and-epimax-paraffin-free-ointment-reports-of-ocular-surface-toxicity-and-ocular-chemical-injury"
+  },
+  "mhra_c_falsified-mounjaro-kwikpen-15mg-pre-filled-pens.json": {
+   "bytes": 21857,
+   "sha256": "a463c73a89aebba24e249a203017bab726883bfc41ca2f59c97b59dded757ac6",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/falsified-mounjaro-kwikpen-15mg-pre-filled-pens"
+  },
+  "mhra_c_febuxostat-updated-advice-for-the-treatment-of-patients-with-a-history-of-major-cardiovascular-disease.json": {
+   "bytes": 26470,
+   "sha256": "4dc4352470697a3d7bf889bf94f22ef535a61f5f10164a2b522ac2b6fc73fff9",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/febuxostat-updated-advice-for-the-treatment-of-patients-with-a-history-of-major-cardiovascular-disease"
+  },
+  "mhra_c_fezolinetantv-veoza-risk-of-liver-injury-new-recommendations-to-minimise-risk.json": {
+   "bytes": 20970,
+   "sha256": "0de67c6ee01586acacb12f6012f0bbe18e2b084df7ee17e4d9ce924f960f65ff",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/fezolinetantv-veoza-risk-of-liver-injury-new-recommendations-to-minimise-risk"
+  },
+  "mhra_c_filters-should-be-used-during-the-administration-of-parenteral-nutrition-for-patients-in-all-care-settings.json": {
+   "bytes": 22884,
+   "sha256": "cfafd251342723f1eedd3c6836fa7507b69a690c7e392e3850eb62da39f17f11",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/filters-should-be-used-during-the-administration-of-parenteral-nutrition-for-patients-in-all-care-settings"
+  },
+  "mhra_c_finasteride-and-dutasteride-updated-safety-warnings-for-psychiatric-side-effects-and-sexual-dysfunction.json": {
+   "bytes": 23535,
+   "sha256": "753e0988a94f872e9c70d39a72ef2f4b8a79b9e637e760f564cf2c6b8c3453c1",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/finasteride-and-dutasteride-updated-safety-warnings-for-psychiatric-side-effects-and-sexual-dysfunction"
+  },
+  "mhra_c_finasteride-reminder-of-the-risk-psychiatric-side-effects-and-of-sexual-side-effects-which-may-persist-after-discontinuation-of-treatment.json": {
+   "bytes": 20294,
+   "sha256": "6a1953f97f400151f2277b0476638286dccecb972ed6fadcf8981e33de5f6481",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/finasteride-reminder-of-the-risk-psychiatric-side-effects-and-of-sexual-side-effects-which-may-persist-after-discontinuation-of-treatment"
+  },
+  "mhra_c_fingolimod-gilenya-risks-of-progressive-multifocal-leukoencephalopathy-basal-cell-carcinoma-and-opportunistic-infections.json": {
+   "bytes": 22560,
+   "sha256": "c2645844e5a67fce11cf7f574fe0f12c48b86d3131518de79afda17814775179",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/fingolimod-gilenya-risks-of-progressive-multifocal-leukoencephalopathy-basal-cell-carcinoma-and-opportunistic-infections"
+  },
+  "mhra_c_fingolimod-gilenyav-updated-advice-about-the-risks-of-serious-liver-injury-and-herpes-meningoencephalitis.json": {
+   "bytes": 21924,
+   "sha256": "6a5b6717da6a4452a481cb0359554ce868c1528a71124521b5fa2c2f6a8223a8",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/fingolimod-gilenyav-updated-advice-about-the-risks-of-serious-liver-injury-and-herpes-meningoencephalitis"
+  },
+  "mhra_c_fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate.json": {
+   "bytes": 23336,
+   "sha256": "69a76cb47390660a5eba1cee53a047e044f7474f89846d97bbb07ddc1a0f7542",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate"
+  },
+  "mhra_c_fluoroquinolone-antibiotics-reminder-of-the-risk-of-disabling-and-potentially-long-lasting-or-irreversible-side-effects.json": {
+   "bytes": 25709,
+   "sha256": "d771f7d1232303e30243592fe72146637c09d51598006f5e28bf88373a46cd03",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/fluoroquinolone-antibiotics-reminder-of-the-risk-of-disabling-and-potentially-long-lasting-or-irreversible-side-effects"
+  },
+  "mhra_c_fluoroquinolone-antibiotics-suicidal-thoughts-and-behaviour.json": {
+   "bytes": 17918,
+   "sha256": "32cafae21d8bf13a573c21613708d89ca82e3e53e6a2e0bdc4e4340e67bbb9f8",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/fluoroquinolone-antibiotics-suicidal-thoughts-and-behaviour"
+  },
+  "mhra_c_glp-1-and-dual-gip-slash-glp-1-receptor-agonists-potential-risk-of-pulmonary-aspiration-during-general-anaesthesia-or-deep-sedation.json": {
+   "bytes": 22004,
+   "sha256": "9cd1532508b7f8553eac144edf79cb85053af94b274e1a495e11ccdbd3af4965",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/glp-1-and-dual-gip-slash-glp-1-receptor-agonists-potential-risk-of-pulmonary-aspiration-during-general-anaesthesia-or-deep-sedation"
+  },
+  "mhra_c_glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases.json": {
+   "bytes": 21854,
+   "sha256": "fe9897e9b72346be0a57c267b517c032ded8fd449aa647ad4db89adb42250d99",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases"
+  },
+  "mhra_c_glp-1-receptor-agonists-reminder-of-the-potential-side-effects-and-to-be-aware-of-the-potential-for-misuse.json": {
+   "bytes": 24288,
+   "sha256": "6fc8688260dd075d2897f337892549965d0820654bdf7809a28124d42c4ecdf3",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/glp-1-receptor-agonists-reminder-of-the-potential-side-effects-and-to-be-aware-of-the-potential-for-misuse"
+  },
+  "mhra_c_glucose-solutions-recommendations-to-minimise-the-risks-associated-with-the-accidental-use-of-glucose-solutions-instead-of-saline-solutions-in-arteria.json": {
+   "bytes": 19490,
+   "sha256": "1d251f869b2abad80cbed6ad8c46dc8d879bd26e1ba77fd7090b85dc5a06b74a",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/glucose-solutions-recommendations-to-minimise-the-risks-associated-with-the-accidental-use-of-glucose-solutions-instead-of-saline-solutions-in-arterial-lines"
+  },
+  "mhra_c_haloperidol-haldol-reminder-of-risks-when-used-in-elderly-patients-for-the-acute-treatment-of-delirium.json": {
+   "bytes": 24187,
+   "sha256": "9a6946b89e874f93472a32bf85dbbc6ceeb5437e2b26e6b86fa1337bd3266023",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/haloperidol-haldol-reminder-of-risks-when-used-in-elderly-patients-for-the-acute-treatment-of-delirium"
+  },
+  "mhra_c_herbal-and-homeopathic-medicines-reminder-to-be-vigilant-for-suspected-adverse-reactions-and-to-report-them-to-the-yellow-card-scheme.json": {
+   "bytes": 23136,
+   "sha256": "75e3297971891c34330d6d63f1c2a7ef5abcb0576489ee1a36fed9353cab80c0",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/herbal-and-homeopathic-medicines-reminder-to-be-vigilant-for-suspected-adverse-reactions-and-to-report-them-to-the-yellow-card-scheme"
+  },
+  "mhra_c_hormone-replacement-therapy-updated-advice.json": {
+   "bytes": 37807,
+   "sha256": "67aecfb335db9e90f6fc783f9fcad2f97bedbb1080f71ec979f15b5e3cd58884",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/hormone-replacement-therapy-updated-advice"
+  },
+  "mhra_c_hydroxychloroquine-chloroquine-increased-risk-of-cardiovascular-events-when-used-with-macrolide-antibiotics-reminder-of-psychiatric-reactions.json": {
+   "bytes": 25178,
+   "sha256": "85470200629afb5e9e36f5665e75e8c18ccf90fa8512ab4db4fc64a58ce6c3f3",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/hydroxychloroquine-chloroquine-increased-risk-of-cardiovascular-events-when-used-with-macrolide-antibiotics-reminder-of-psychiatric-reactions"
+  },
+  "mhra_c_hyoscine-hydrobromide-patches-scopoderm-1-dot-5mg-patch-or-scopoderm-tts-patch-risk-of-anticholinergic-side-effects-including-hyperthermia.json": {
+   "bytes": 20214,
+   "sha256": "293d862bb2a8320e4652433fa1ce0047b72d22c1eeebc05bc59a68a263d1249c",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/hyoscine-hydrobromide-patches-scopoderm-1-dot-5mg-patch-or-scopoderm-tts-patch-risk-of-anticholinergic-side-effects-including-hyperthermia"
+  },
+  "mhra_c_improving-information-supplied-with-gabapentinoids-pregabalin-slash-gabapentin-benzodiazepines-and-z-drugs.json": {
+   "bytes": 33917,
+   "sha256": "b2199af9ee10aea548525b9ca810ca2d286e4b40f6139383c4526223ded748fa",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/improving-information-supplied-with-gabapentinoids-pregabalin-slash-gabapentin-benzodiazepines-and-z-drugs"
+  },
+  "mhra_c_inhaled-corticosteroids-pneumonia.json": {
+   "bytes": 16853,
+   "sha256": "6ce1f1265222dc32c5eace5d9b62b0c67938d1e8e0c75fb68461b454755d6b4f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/inhaled-corticosteroids-pneumonia"
+  },
+  "mhra_c_insulin-pumps-and-continuous-glucose-monitoring-cgm-equipment-guidance-for-users-on-reporting-suspected-adverse-incidents-and-safety-concerns-to-the-m.json": {
+   "bytes": 17888,
+   "sha256": "8cd979db2bac5a4a38a9e5867c81c6121d5e5eda1f581e5348e51c4b13ff7ad1",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/insulin-pumps-and-continuous-glucose-monitoring-cgm-equipment-guidance-for-users-on-reporting-suspected-adverse-incidents-and-safety-concerns-to-the-mhras-yellow-card-scheme"
+  },
+  "mhra_c_isotretinoin-changes-to-prescribing-guidance-and-additional-risk-minimisation-measures.json": {
+   "bytes": 32826,
+   "sha256": "96d4e5cbfad4c3b120b6b6406edfa181d84e3ce47219ae01608100b452c72b40",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/isotretinoin-changes-to-prescribing-guidance-and-additional-risk-minimisation-measures"
+  },
+  "mhra_c_isotretinoin-roaccutane-reminder-of-important-risks-and-precautions.json": {
+   "bytes": 20493,
+   "sha256": "d7e84d98eb161a7167723d4a5c52b478ad3a9e61dee2e1fb29ee12c8cabb9a03",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/isotretinoin-roaccutane-reminder-of-important-risks-and-precautions"
+  },
+  "mhra_c_isotretinoin-roaccutanev-introduction-of-new-safety-measures-including-additional-oversight-of-the-initiation-of-treatment-for-patients-under-18-years.json": {
+   "bytes": 27197,
+   "sha256": "568f30d4a623afe2120082aec138e7aaf7dfaf7adca80023a57890c7845015e5",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/isotretinoin-roaccutanev-introduction-of-new-safety-measures-including-additional-oversight-of-the-initiation-of-treatment-for-patients-under-18-years-of-age"
+  },
+  "mhra_c_isotretinoin-roaccutanev-new-safety-measures-to-be-introduced-in-the-coming-months-including-additional-oversight-on-initiation-of-treatment-for-patie.json": {
+   "bytes": 29304,
+   "sha256": "4d4a16e90df4aa92bb77c12e47d78a10a2171754a509d9009c740706efef0a52",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/isotretinoin-roaccutanev-new-safety-measures-to-be-introduced-in-the-coming-months-including-additional-oversight-on-initiation-of-treatment-for-patients-under-18-years"
+  },
+  "mhra_c_isotretinoin-updates-to-prescribing-guidance-and-survey-of-services.json": {
+   "bytes": 22450,
+   "sha256": "f434c2955fec8a2bcc4ba5c1b8aa171cf98b27a19c5486dac8f36c8f1354587c",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/isotretinoin-updates-to-prescribing-guidance-and-survey-of-services"
+  },
+  "mhra_c_ivacaftor-tezacaftor-elexacaftor-kaftriov-in-combination-with-ivacaftor-kalydeco-risk-of-serious-liver-injury-updated-advice-on-liver-function-testing.json": {
+   "bytes": 22629,
+   "sha256": "3a27fc207ed0672ba38e804aeb8aabc69983eff3624245186fc42934b6de6748",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/ivacaftor-tezacaftor-elexacaftor-kaftriov-in-combination-with-ivacaftor-kalydeco-risk-of-serious-liver-injury-updated-advice-on-liver-function-testing"
+  },
+  "mhra_c_ixchiq-chikungunya-vaccine-temporary-suspension-in-people-aged-65-years-or-older.json": {
+   "bytes": 21458,
+   "sha256": "b5bf42591d0537636e9b9f026a2d79ef377adb1da1b6d5dfd2cc8df79e45f845",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/ixchiq-chikungunya-vaccine-temporary-suspension-in-people-aged-65-years-or-older"
+  },
+  "mhra_c_ixchiq-chikungunya-vaccine-uk-marketing-authorisation-withdrawn-following-safety-review.json": {
+   "bytes": 18397,
+   "sha256": "9415f6c3e7a40c85f0cdd57af28223a9666bb25ebdb4db72228e61c2f426bd0e",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/ixchiq-chikungunya-vaccine-uk-marketing-authorisation-withdrawn-following-safety-review"
+  },
+  "mhra_c_ixchiq-chikungunya-vaccine-updates-to-restrictions-of-use-following-safety-review.json": {
+   "bytes": 22124,
+   "sha256": "66c507d5329580772152b2cb329be985c27e7b245fe4bb789bbd87f8e08b35db",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/ixchiq-chikungunya-vaccine-updates-to-restrictions-of-use-following-safety-review"
+  },
+  "mhra_c_janus-kinase-jak-inhibitors-new-measures-to-reduce-risks-of-major-cardiovascular-events-malignancy-venous-thromboembolism-serious-infections-and-incre.json": {
+   "bytes": 27381,
+   "sha256": "a56f443661718c3f82888c39b06b3124c17b010b1b6ee043c7263ea7f45b634a",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/janus-kinase-jak-inhibitors-new-measures-to-reduce-risks-of-major-cardiovascular-events-malignancy-venous-thromboembolism-serious-infections-and-increased-mortality"
+  },
+  "mhra_c_kaftriov-ivacaftor-tezacaftor-elexacaftor-risk-of-psychological-side-effects.json": {
+   "bytes": 22568,
+   "sha256": "f625e3b2675e7485edf6e4fd5bc5c94ec294afcb09e9769740b0aa6695073c04",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/kaftriov-ivacaftor-tezacaftor-elexacaftor-risk-of-psychological-side-effects"
+  },
+  "mhra_c_lenalidomide-revlimid-risk-of-serious-hepatic-adverse-drug-reactions.json": {
+   "bytes": 17660,
+   "sha256": "c7b8eddcfd381f489f698bdf513913780a8ebf7a5ff244f0f9f3786b370fb9dd",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/lenalidomide-revlimid-risk-of-serious-hepatic-adverse-drug-reactions"
+  },
+  "mhra_c_letters-and-drug-alerts-sent-to-healthcare-professionals-in-february-2021.json": {
+   "bytes": 19249,
+   "sha256": "6aeafed7695f041d384c20c74cbde15aa8e29f14823ef1bb1427a7be7040b92a",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-drug-alerts-sent-to-healthcare-professionals-in-february-2021"
+  },
+  "mhra_c_letters-and-drug-alerts-sent-to-healthcare-professionals-in-january-2021.json": {
+   "bytes": 15711,
+   "sha256": "6b9788e860c5082614ed0fce621ea810dd9353e70b38a296a0a7c9bfcd5b0e0c",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-drug-alerts-sent-to-healthcare-professionals-in-january-2021"
+  },
+  "mhra_c_letters-and-drug-alerts-sent-to-healthcare-professionals-in-june-2019.json": {
+   "bytes": 20598,
+   "sha256": "b3df7c28d34d007e060379cf890fee28e2ab8a0058ae334c095f916c7b3599f5",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-drug-alerts-sent-to-healthcare-professionals-in-june-2019"
+  },
+  "mhra_c_letters-and-drug-alerts-sent-to-healthcare-professionals-in-may-2019.json": {
+   "bytes": 20905,
+   "sha256": "543f5ea25172056033e70f854097427e02cda33ff0ae0eec15d4fd70c24daba3",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-drug-alerts-sent-to-healthcare-professionals-in-may-2019"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-april-2021.json": {
+   "bytes": 14727,
+   "sha256": "424e9839dae976bbd69c3e6e6c7dec156d444a3613f7a7540a5a23aa5a297b18",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-april-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-april-2022.json": {
+   "bytes": 20786,
+   "sha256": "a229a8419986681b1700c384bd2b84cbbc89c04a36456176feb41029e8ea7f86",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-april-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-april-2023.json": {
+   "bytes": 25139,
+   "sha256": "5b9c95d6663ac47fe44cbe3e41479950c4c0b20ba553324e14d35e64e64a81c9",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-april-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-april-2024.json": {
+   "bytes": 24984,
+   "sha256": "dd7912ff2fafe401c501b77dd481c34bc5aa94851b91c0b362cd6cea25fd26d9",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-april-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-august-2021.json": {
+   "bytes": 16881,
+   "sha256": "8f66775f476c6451f048d3c55324632701aa8012402de10031f2c7d14b0d996e",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-august-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-august-2022.json": {
+   "bytes": 20881,
+   "sha256": "6eba67164d9b7dee7b24199137403fb23e5c6d1c00eb6ce9cc90541ed58f32a0",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-august-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-august-2023.json": {
+   "bytes": 27034,
+   "sha256": "cabd49b70e240dcb37498694226e40c3624b8396a33fceab122193a90eba92d5",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-august-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-august-2024.json": {
+   "bytes": 21282,
+   "sha256": "7d40ab0ccf2f785fd71597eb788289c92615d37026c3c45cc94b0107125df154",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-august-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-december-2021.json": {
+   "bytes": 21257,
+   "sha256": "da12e8722a4955a21c65be6584dad30e7766a30b6599fb4b3ef278eb5205bdbc",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-december-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-december-2022.json": {
+   "bytes": 20397,
+   "sha256": "5ac1998256e659e5a89fa35263dd536f5f4a65f760e1b9bf1ae62d44a1fde4c0",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-december-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-december-2023.json": {
+   "bytes": 17942,
+   "sha256": "25c703b44caaa132cce358c9ea547259928d46a2a7fd93f6cb25f756eeb1d0ed",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-december-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-december-2024.json": {
+   "bytes": 22166,
+   "sha256": "f3d545d376c932831398fa2c855f273802e0893f93e64dba54237240a25cd6b8",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-december-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-february-2022.json": {
+   "bytes": 22086,
+   "sha256": "8c98e08f62e5a7562f4af2e4f5b74b91be4ca7ad52ddb7fbbac37cf532c180cc",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-february-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-february-2023.json": {
+   "bytes": 18974,
+   "sha256": "e15b336d9dfb19c75786681f6efd00e8eaac681a7bf9f96c9c300d0fed67070e",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-february-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-february-2024.json": {
+   "bytes": 19328,
+   "sha256": "9078c1aa3183bde1d594126f9d413289de3adc25c0d196ee1522903b3ed676d7",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-february-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-january-2022.json": {
+   "bytes": 20011,
+   "sha256": "b4705696f5a895f2f8fbafb6217bdcc655d27506c094b597ffb1dc7c86ae23f7",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-january-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-january-2023.json": {
+   "bytes": 27699,
+   "sha256": "358a76df9e4749798029a5182edf6d6f723ad3576b90f229191e0ee452e67735",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-january-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-january-2024.json": {
+   "bytes": 22095,
+   "sha256": "3bde2c07f92ebf1acf39392b3d79cc4fd48e31781b1b0d73241f85552b1cfbef",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-january-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-january-2025.json": {
+   "bytes": 18975,
+   "sha256": "8b82dae580af3d84ee2ce1008f98b9184e9434e4305f473f31262ccb0b3edb83",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-january-2025"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-july-2021.json": {
+   "bytes": 20262,
+   "sha256": "350d39d2093dc91cf6fdfd54b595ebb89d700f76c339e53929143f0afaddf7db",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-july-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-july-2022.json": {
+   "bytes": 21646,
+   "sha256": "42402b6d8cd9c9bf04197371a8e70965668bd40b0d22bc1f13c31377a56b9636",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-july-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-july-2023.json": {
+   "bytes": 21936,
+   "sha256": "5c7ee579e9a5ef87df15ef9df27b182d8431b322cf5e258ca275bba8ffa6225a",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-july-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-july-2024.json": {
+   "bytes": 20854,
+   "sha256": "7a50d59e08b7a0c70529e5c368e19af55628f60985603e98beb62a7001802ee5",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-july-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-june-2021.json": {
+   "bytes": 22281,
+   "sha256": "08d93f8ba51dcf325a6f7044675f90d49e52a0021692ec94c59dea1bf85d25eb",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-june-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-june-2022.json": {
+   "bytes": 18841,
+   "sha256": "6bee8e337f5fb2ac9a003d90419e75a7ea8e6bf1e04368236515f16243a722e3",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-june-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-june-2023.json": {
+   "bytes": 17620,
+   "sha256": "f74498d5356f85f074a2a8ffe4faac80f8e907d3c71f2664cf345e702c6aa17e",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-june-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-june-2024.json": {
+   "bytes": 17143,
+   "sha256": "ae941d8d2032a87c7c48d5b7cf926952a38d1c5ad9e3c06bc256fa842f748b1d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-june-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-march-2021.json": {
+   "bytes": 20537,
+   "sha256": "d41171d1cb7b04015a9998faebdbc427e13916541ff0728df45a86ec9d4ebc9f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-march-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-march-2022.json": {
+   "bytes": 22588,
+   "sha256": "bb5c2d99c1cf33d8cb4c85eb87d583ceb4b6706a0221af40992d0e00a0c4067a",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-march-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-march-2023.json": {
+   "bytes": 24926,
+   "sha256": "374d280f5de62fe9cb986ae163f34734643553f14947ab7d0226f5fd89bab509",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-march-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-march-2024.json": {
+   "bytes": 19666,
+   "sha256": "50b2dc560bbc8e1d63e50dba81bd6cb3b9d751317a3c0560a7f5afdaa95db100",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-march-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-may-2021.json": {
+   "bytes": 17081,
+   "sha256": "f33e448499fdfdfb904b88e31a527d8379f7fed2e6deab6e20b5127e23e958ea",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-may-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-may-2022.json": {
+   "bytes": 27130,
+   "sha256": "e0c96ff9a91097ae334a83140eb693aa8662037e32c6dcc9ea7e6a9b6ff4e2b1",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-may-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-may-2023.json": {
+   "bytes": 23900,
+   "sha256": "f6a3a32bdf46770a6d9d7d4a747593ce503fea163d9e4f096b8c48401bb45527",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-may-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-may-2024.json": {
+   "bytes": 14198,
+   "sha256": "1930b1ced4908f08b9e9fb167e1abe5a570bab8235c242f709a28db167a7c29e",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-may-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-november-2021.json": {
+   "bytes": 25116,
+   "sha256": "8a53c9f99ae4be86b1391cebc293e3a9d32892256fd6476979a49454160bc0ba",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-november-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-november-2022.json": {
+   "bytes": 19642,
+   "sha256": "70b836c53412783444334926dceece4592581a919b6f7b560c7c9ad74425e045",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-november-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-november-2023.json": {
+   "bytes": 18573,
+   "sha256": "98b5b8652f670a4ccd0ffca8be9b136dd5179c15159d5194fed875b882e7edfe",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-november-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-november-2024.json": {
+   "bytes": 18414,
+   "sha256": "8fc1d74c10351bf526406e5d820b6768daa79ad293e69707e082f072707fa300",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-november-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-october-2021.json": {
+   "bytes": 22921,
+   "sha256": "0e1fdc1c7478356062b3c96ea7a7eced5d52b7ab9c43a0fa14e23f312707cb9e",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-october-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-october-2022.json": {
+   "bytes": 26621,
+   "sha256": "3b59c4ba6a8c8fe93e1cf40e35fe9f858fbb29b35253c12b585da95956a343f1",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-october-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-october-2023.json": {
+   "bytes": 15533,
+   "sha256": "5bccedbdf00345f8f0467d0b98f2928ee821fcc0f7036916a8ecd4aff1b12e4d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-october-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-october-2024.json": {
+   "bytes": 23675,
+   "sha256": "9b4de38c67fbf45a2718a577a4a30a00c992905c9c36097f7a0fed445d91988c",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-october-2024"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-september-2021.json": {
+   "bytes": 14406,
+   "sha256": "ba2be5a5fcf22db5917011f12f4d2a0be8a2fe39b8d945f9914e52d7619ae58c",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-september-2021"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-september-2022.json": {
+   "bytes": 22489,
+   "sha256": "fe361d9776c3aa6b872b5882ba263eaa35275b3b339ac251e72ec9d51e5c64c0",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-september-2022"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-september-2023.json": {
+   "bytes": 22468,
+   "sha256": "3a7f33fe4b69e9f2e4a149788c6f77a3c927615e52fee03f7dc1113eaccb6c92",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-september-2023"
+  },
+  "mhra_c_letters-and-medicine-recalls-sent-to-healthcare-professionals-in-september-2024.json": {
+   "bytes": 19190,
+   "sha256": "3d1be4599c41ff3423b986f90910d853e7159668c2e4b9aa53a3e5949213ddac",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-and-medicine-recalls-sent-to-healthcare-professionals-in-september-2024"
+  },
+  "mhra_c_letters-sent-to-healthcare-professionals-in-december-2016.json": {
+   "bytes": 12123,
+   "sha256": "bff69f40b33ce63d2ee7f425a58a413d96e1a8bf16cf503bea3c04905ce7af28",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-sent-to-healthcare-professionals-in-december-2016"
+  },
+  "mhra_c_letters-sent-to-healthcare-professionals-in-may-2018.json": {
+   "bytes": 14971,
+   "sha256": "dfef4f64ff356a5787e46790c08cf8f08e4542d973274dabefb8c39f0704e5a5",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/letters-sent-to-healthcare-professionals-in-may-2018"
+  },
+  "mhra_c_levothyroxine-new-prescribing-advice-for-patients-who-experience-symptoms-on-switching-between-different-levothyroxine-products.json": {
+   "bytes": 26114,
+   "sha256": "eb74704d1013687439e352f86815b7e837a4af04d41e8884c088ce083b3bfb50",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/levothyroxine-new-prescribing-advice-for-patients-who-experience-symptoms-on-switching-between-different-levothyroxine-products"
+  },
+  "mhra_c_liposomal-and-lipid-complex-formulations-name-change-to-reduce-medication-errors.json": {
+   "bytes": 21017,
+   "sha256": "6412be47879b9852dd73708eb4a72083a37d9c81dcac4227cb6eba0acbf5ea6d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/liposomal-and-lipid-complex-formulations-name-change-to-reduce-medication-errors"
+  },
+  "mhra_c_live-attenuated-vaccines-avoid-use-in-those-who-are-clinically-immunosuppressed.json": {
+   "bytes": 19105,
+   "sha256": "c80895b65a005d397bc832ffd3ea485b4afe9829297046bf347f7cd01ee08176",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/live-attenuated-vaccines-avoid-use-in-those-who-are-clinically-immunosuppressed"
+  },
+  "mhra_c_medical-device-alerts-issued-in-february-2019.json": {
+   "bytes": 13432,
+   "sha256": "c9d2574a567bc61e15e54fc03a2f07336b8822645606f8591419261b65a0ef94",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/medical-device-alerts-issued-in-february-2019"
+  },
+  "mhra_c_medicines-in-pregnancy-and-breastfeeding-new-initiative-for-consistent-guidance-report-on-optimising-data-for-medicines-used-during-pregnancy.json": {
+   "bytes": 16963,
+   "sha256": "dc5ac09759fca85be81f53795b340bcaba5dbf492a071752909e57dd031bc819",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/medicines-in-pregnancy-and-breastfeeding-new-initiative-for-consistent-guidance-report-on-optimising-data-for-medicines-used-during-pregnancy"
+  },
+  "mhra_c_medsafetyweek-november-2021-support-the-safety-of-vaccines.json": {
+   "bytes": 20610,
+   "sha256": "3a6894882cc1581c609ea9909728bab8b6c8d7a4f28daf31be0ecd3d74f9b9ab",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/medsafetyweek-november-2021-support-the-safety-of-vaccines"
+  },
+  "mhra_c_medsafetyweek-november-2022-every-yellow-card-report-helps-to-improve-patient-safety.json": {
+   "bytes": 19968,
+   "sha256": "2d456b6315f4fcffa3aa0a65462d74561d50f6d341a74dc60d321dcdb087869c",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/medsafetyweek-november-2022-every-yellow-card-report-helps-to-improve-patient-safety"
+  },
+  "mhra_c_medsafetyweek-november-2023-your-yellow-card-report-helps-to-improve-patient-safety.json": {
+   "bytes": 18747,
+   "sha256": "979c2b3451fbe975716f3de601f45f17bf450edc5a1f6e416b21ce6bc5a04743",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/medsafetyweek-november-2023-your-yellow-card-report-helps-to-improve-patient-safety"
+  },
+  "mhra_c_medsafetyweek-november-2024-your-yellow-card-report-helps-prevent-future-harm-to-others-and-improves-patient-safety.json": {
+   "bytes": 24572,
+   "sha256": "4cbf982d1253e0a322fbb134338496b7395609bba6856cf3f9f7c12f74c8e461",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/medsafetyweek-november-2024-your-yellow-card-report-helps-prevent-future-harm-to-others-and-improves-patient-safety"
+  },
+  "mhra_c_mesalazine-and-idiopathic-intracranial-hypertension.json": {
+   "bytes": 25029,
+   "sha256": "bc9d9ac56c6a403863ce6f9e5f5c3c8aa79758b9c88b36fb5c886427bb32a635",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/mesalazine-and-idiopathic-intracranial-hypertension"
+  },
+  "mhra_c_metformin-and-reduced-vitamin-b12-levels-new-advice-for-monitoring-patients-at-risk.json": {
+   "bytes": 22933,
+   "sha256": "7630d54c0a78f3b088d4dc52ae4d24d5c97ebef1fc6062ea3aadc5fb003f72eb",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/metformin-and-reduced-vitamin-b12-levels-new-advice-for-monitoring-patients-at-risk"
+  },
+  "mhra_c_metformin-in-pregnancy-study-shows-no-safety-concerns.json": {
+   "bytes": 17826,
+   "sha256": "5471564623a33be95d136f5332a3ebc7f2e792cc1a9b585f6a9a7d93f6aa130a",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/metformin-in-pregnancy-study-shows-no-safety-concerns"
+  },
+  "mhra_c_methotrexate-advise-patients-to-take-precautions-in-the-sun-to-avoid-photosensitivity-reactions.json": {
+   "bytes": 18810,
+   "sha256": "a1b8c73a8439c110644f2784b87016f0662933dc7421aa4eaa79a4384ef37f1f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/methotrexate-advise-patients-to-take-precautions-in-the-sun-to-avoid-photosensitivity-reactions"
+  },
+  "mhra_c_methylphenidate-long-acting-modified-release-preparations-caution-if-switching-between-products-due-to-differences-in-formulations.json": {
+   "bytes": 22686,
+   "sha256": "2b0b4476a2ee34252aca465865fd65b7452041edb6c0953121c2e45ce7147bcf",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/methylphenidate-long-acting-modified-release-preparations-caution-if-switching-between-products-due-to-differences-in-formulations"
+  },
+  "mhra_c_methylthioninium-chloride-methylene-blue-update-on-central-nervous-system-cns-toxicity.json": {
+   "bytes": 16442,
+   "sha256": "ff66164fe0e363f27ba3c46cc64b20c899403bbb652bc33b06ff73415726b2a1",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/methylthioninium-chloride-methylene-blue-update-on-central-nervous-system-cns-toxicity"
+  },
+  "mhra_c_modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy.json": {
+   "bytes": 22409,
+   "sha256": "74cf42987c79292636adc5bc97fbfae1778a9d3ea2ec0250ea537200edf1c049",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/modafinil-provigil-increased-risk-of-congenital-malformations-if-used-during-pregnancy"
+  },
+  "mhra_c_montelukast-reminder-of-the-risk-of-neuropsychiatric-reactions.json": {
+   "bytes": 20142,
+   "sha256": "2a554504cef87304954679d919c27f7ee7af155d8e98fb101ee2296484f2cf85",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/montelukast-reminder-of-the-risk-of-neuropsychiatric-reactions"
+  },
+  "mhra_c_nasal-decongestant-sprays-and-drops-containing-xylometazoline-hydrochloride-slash-oxymetazoline-hydrochloride-increased-risk-of-rebound-congestion-rhi.json": {
+   "bytes": 28693,
+   "sha256": "3c4b085d251887dd1ce713490e5e98e7a42df5c24a268ea051bc2f05cfe2e77b",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/nasal-decongestant-sprays-and-drops-containing-xylometazoline-hydrochloride-slash-oxymetazoline-hydrochloride-increased-risk-of-rebound-congestion-rhinitis-medicamentosa-and-tachyphylaxis-with-overuse"
+  },
+  "mhra_c_nebulised-asthma-rescue-therapy-in-children-home-use-of-nebulisers-in-paediatric-asthma-should-be-initiated-and-managed-only-by-specialists.json": {
+   "bytes": 21366,
+   "sha256": "6179b5482e04d048cc2df3eee7697b757851e32d911b12290dd53d1259754394",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/nebulised-asthma-rescue-therapy-in-children-home-use-of-nebulisers-in-paediatric-asthma-should-be-initiated-and-managed-only-by-specialists"
+  },
+  "mhra_c_nicotine-replacement-therapy-and-harm-reduction.json": {
+   "bytes": 14723,
+   "sha256": "c0cb12469c7b11067b85ab49e4ab055a7b62b3637404ca438ebc5f37e14ec8f0",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/nicotine-replacement-therapy-and-harm-reduction"
+  },
+  "mhra_c_nirmatrelvir-ritonavir-paxlovidv-be-alert-to-the-risk-of-drug-interactions-with-ritonavir.json": {
+   "bytes": 21855,
+   "sha256": "79c386922413c671856fb97114596447dcf3e1962ce0c719f75d8aa4a19186a0",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/nirmatrelvir-ritonavir-paxlovidv-be-alert-to-the-risk-of-drug-interactions-with-ritonavir"
+  },
+  "mhra_c_nitrofurantoin-reminder-of-the-risks-of-pulmonary-and-hepatic-adverse-drug-reactions.json": {
+   "bytes": 21925,
+   "sha256": "0aea513ec0b71d9b018363c60e4b074d7768c0f32caf84f89016b608a08da425",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/nitrofurantoin-reminder-of-the-risks-of-pulmonary-and-hepatic-adverse-drug-reactions"
+  },
+  "mhra_c_nitrous-oxide-neurological-and-haematological-toxic-effects.json": {
+   "bytes": 13133,
+   "sha256": "ae78c31d2775bc10db7fb3403f3b8e2482152e7a72523d95b37aeaac296b5285",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/nitrous-oxide-neurological-and-haematological-toxic-effects"
+  },
+  "mhra_c_nivolumab-opdivo-pembrolizumab-keytruda-reports-of-organ-transplant-rejection.json": {
+   "bytes": 14127,
+   "sha256": "f3e771c00a9654cd65f28d7f63d92605786178be07db7fc7bc797d0783c2600f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/nivolumab-opdivo-pembrolizumab-keytruda-reports-of-organ-transplant-rejection"
+  },
+  "mhra_c_non-steroidal-anti-inflammatory-drugs-nsaids-potential-risks-following-prolonged-use-after-20-weeks-of-pregnancy.json": {
+   "bytes": 26916,
+   "sha256": "0a2ba537443d8b59bc7e33347104c4a28afbfe55face7173fee090286610652d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/non-steroidal-anti-inflammatory-drugs-nsaids-potential-risks-following-prolonged-use-after-20-weeks-of-pregnancy"
+  },
+  "mhra_c_number-medsafetyweek-2-to-8-november-2026-dont-ignore-suspected-side-effects-report-them-updates-to-the-yellow-card-website-and-app.json": {
+   "bytes": 24818,
+   "sha256": "1532b92b87603d9f187909da23471d79e5218a39fc79e61bccafbaa0b0f223ba",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/number-medsafetyweek-2-to-8-november-2026-dont-ignore-suspected-side-effects-report-them-updates-to-the-yellow-card-website-and-app"
+  },
+  "mhra_c_number-medsafetyweek-3-9-november-2025-a-call-to-action-to-improve-patient-safety.json": {
+   "bytes": 22465,
+   "sha256": "dfd2cc0a7b10424fba713a0af81a20712ffb86cb029fc5e44af16433df5d5ce4",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/number-medsafetyweek-3-9-november-2025-a-call-to-action-to-improve-patient-safety"
+  },
+  "mhra_c_omega-3-acid-ethyl-ester-medicines-omacor-slash-teromeg-1000mg-capsules-dose-dependent-increased-risk-of-atrial-fibrillation-in-patients-with-establis.json": {
+   "bytes": 22511,
+   "sha256": "35f339653cd05bced962a770f3ee9d578cbf06c3e22d5ccd318fed0c89ee306b",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/omega-3-acid-ethyl-ester-medicines-omacor-slash-teromeg-1000mg-capsules-dose-dependent-increased-risk-of-atrial-fibrillation-in-patients-with-established-cardiovascular-diseases-or-cardiovascular-risk-factors"
+  },
+  "mhra_c_oral-retinoid-medicines-isotretinoinv-alitretinoinv-and-acitretinv-temporary-monitoring-advice-during-coronavirus-covid-19-pandemic.json": {
+   "bytes": 16977,
+   "sha256": "8c9daeea23eaa382f26b995315ecba5b1cb019b7ec20bb4f06a9762aa2dca3b3",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/oral-retinoid-medicines-isotretinoinv-alitretinoinv-and-acitretinv-temporary-monitoring-advice-during-coronavirus-covid-19-pandemic"
+  },
+  "mhra_c_oseltamivir-tamiflu-update-to-patient-information-leaflet.json": {
+   "bytes": 11516,
+   "sha256": "b323f53885d201de40142fa37498b718c3c843e973f3328759ada7e6c56754b8",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/oseltamivir-tamiflu-update-to-patient-information-leaflet"
+  },
+  "mhra_c_ozempicv-semaglutide-and-saxenda-liraglutide-vigilance-required-due-to-potentially-harmful-falsified-products.json": {
+   "bytes": 19703,
+   "sha256": "ef0b641a6278c19dce9a9b69b8d4098feab578b088764d85ee057645d3b657f1",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/ozempicv-semaglutide-and-saxenda-liraglutide-vigilance-required-due-to-potentially-harmful-falsified-products"
+  },
+  "mhra_c_paclitaxel-formulations-conventional-and-nab-paclitaxel-caution-required-due-to-potential-for-medication-error.json": {
+   "bytes": 18972,
+   "sha256": "2163532828ce360ea4c01cabf296920a23fd151a470a73e87880de21b6426cdf",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/paclitaxel-formulations-conventional-and-nab-paclitaxel-caution-required-due-to-potential-for-medication-error"
+  },
+  "mhra_c_paracetamol-and-pregnancy-reminder-that-taking-paracetamol-during-pregnancy-remains-safe.json": {
+   "bytes": 25507,
+   "sha256": "de63f38c32f769a3c96721ab5836fc2af4239dc87f74781fca5897393c0d92b1",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/paracetamol-and-pregnancy-reminder-that-taking-paracetamol-during-pregnancy-remains-safe"
+  },
+  "mhra_c_pholcodine-containing-cough-and-cold-medicines-withdrawal-from-uk-market-as-a-precautionary-measure.json": {
+   "bytes": 21086,
+   "sha256": "5452b9f5d08900c388781bde1c4471e1c756c020ae551d56d73bc520689dd784",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/pholcodine-containing-cough-and-cold-medicines-withdrawal-from-uk-market-as-a-precautionary-measure"
+  },
+  "mhra_c_polyethylene-glycol-peg-laxatives-and-starch-based-thickeners-potential-interactive-effect-when-mixed-leading-to-an-increased-risk-of-aspiration.json": {
+   "bytes": 17592,
+   "sha256": "325fb7e11dc68a9103707b307d9834afef8cf5c5fab9918a0aa179bb0a17af3c",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/polyethylene-glycol-peg-laxatives-and-starch-based-thickeners-potential-interactive-effect-when-mixed-leading-to-an-increased-risk-of-aspiration"
+  },
+  "mhra_c_ponatinib-iclusig-risk-of-vascular-occlusive-events-updated-advice-on-possible-dose-reduction.json": {
+   "bytes": 13937,
+   "sha256": "692abfebf92bde35118f88b5d6e9efe584d9a7fcacff8e7b17971a9921039b8a",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/ponatinib-iclusig-risk-of-vascular-occlusive-events-updated-advice-on-possible-dose-reduction"
+  },
+  "mhra_c_pregabalin-lyrica-findings-of-safety-study-on-risks-during-pregnancy.json": {
+   "bytes": 31595,
+   "sha256": "f3a6d2694264ea0562d7deca0237c8495780be4d74fee4f111dca9223655dd30",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/pregabalin-lyrica-findings-of-safety-study-on-risks-during-pregnancy"
+  },
+  "mhra_c_pregabalin-lyrica-reports-of-severe-respiratory-depression.json": {
+   "bytes": 20604,
+   "sha256": "94b98a7fc1c86648143663308e1a62bef3df3b6556cfb8e93c14e772d443fed8",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/pregabalin-lyrica-reports-of-severe-respiratory-depression"
+  },
+  "mhra_c_progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products.json": {
+   "bytes": 35130,
+   "sha256": "b3d122663dcaa6f4757dbd744abc05ea9af628ea40a6decc8fba6213d886275f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products"
+  },
+  "mhra_c_prolonged-release-opioids-removal-of-indication-for-relief-of-post-operative-pain.json": {
+   "bytes": 24994,
+   "sha256": "436d00c0b4115e14c79ba4e4ce5ce558d12af4c04b1ff32274c5bda65da3bd7c",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/prolonged-release-opioids-removal-of-indication-for-relief-of-post-operative-pain"
+  },
+  "mhra_c_pseudoephedrine-very-rare-risk-of-posterior-reversible-encephalopathy-syndrome-pres-and-reversible-cerebral-vasoconstriction-syndrome-rcvs.json": {
+   "bytes": 19701,
+   "sha256": "fded74910fe44a8478ba00bf1e0fb7360d05cee2ee234281c7abc47f1cb5d0a5",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/pseudoephedrine-very-rare-risk-of-posterior-reversible-encephalopathy-syndrome-pres-and-reversible-cerebral-vasoconstriction-syndrome-rcvs"
+  },
+  "mhra_c_roche-accu-chek-insight-insulin-pump-with-novorapid-pumpcart-insulin-cartridges-alert-following-cases-of-insulin-leakage.json": {
+   "bytes": 20112,
+   "sha256": "ac66de00075ae59e749d1c55850effb3322b597714ec8bb658ad912042a08a0d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/roche-accu-chek-insight-insulin-pump-with-novorapid-pumpcart-insulin-cartridges-alert-following-cases-of-insulin-leakage"
+  },
+  "mhra_c_rucaparib-rubracav-withdrawal-of-third-line-treatment-indication.json": {
+   "bytes": 15990,
+   "sha256": "f7f1a47dad4f03432a51411b66f8dbd4e68a038f7c4c7256a3b28f35eb21ffb3",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/rucaparib-rubracav-withdrawal-of-third-line-treatment-indication"
+  },
+  "mhra_c_rybelsus-r-semaglutide-tablets-transition-to-new-formulation-and-risk-of-medication-error.json": {
+   "bytes": 23897,
+   "sha256": "9f2ddd5769007ee6bcc315ac14b5c39de64d67beb28036f06ac0363cd40c6096",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/rybelsus-r-semaglutide-tablets-transition-to-new-formulation-and-risk-of-medication-error"
+  },
+  "mhra_c_semaglutide-wegovy-ozempic-and-rybelsus-risk-of-non-arteritic-anterior-ischemic-optic-neuropathy-naion.json": {
+   "bytes": 25525,
+   "sha256": "34edad856cdf6a5c9ebf23b3bb4ad749224715e8cd413f21f144c32af8cd7780",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/semaglutide-wegovy-ozempic-and-rybelsus-risk-of-non-arteritic-anterior-ischemic-optic-neuropathy-naion"
+  },
+  "mhra_c_short-acting-beta-2-agonists-saba-salbutamol-and-terbutaline-reminder-of-the-risks-from-overuse-in-asthma-and-to-be-aware-of-changes-in-the-saba-presc.json": {
+   "bytes": 27236,
+   "sha256": "4001da8ac9088b12eaa5359ee65ccd0e0aa389032a151360c8c539d898163b3f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/short-acting-beta-2-agonists-saba-salbutamol-and-terbutaline-reminder-of-the-risks-from-overuse-in-asthma-and-to-be-aware-of-changes-in-the-saba-prescribing-guidelines"
+  },
+  "mhra_c_ssri-slash-snri-antidepressant-medicines-small-increased-risk-of-postpartum-haemorrhage-when-used-in-the-month-before-delivery.json": {
+   "bytes": 25854,
+   "sha256": "bbcc0f52e7eb52310193ee469c7e6cc935611008e10dbcff53313cef307983b7",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/ssri-slash-snri-antidepressant-medicines-small-increased-risk-of-postpartum-haemorrhage-when-used-in-the-month-before-delivery"
+  },
+  "mhra_c_statins-very-infrequent-reports-of-myasthenia-gravis.json": {
+   "bytes": 21992,
+   "sha256": "9ed6fa346a059b2363214d0e9da6d8a62cd83571d04c6a1224e3a93bdcfdb743",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/statins-very-infrequent-reports-of-myasthenia-gravis"
+  },
+  "mhra_c_stimulant-laxatives-bisacodyl-senna-and-sennosides-sodium-picosulfate-available-over-the-counter-new-measures-to-support-safe-use.json": {
+   "bytes": 22764,
+   "sha256": "4e223b422162c1a3cd378356a624468dcf942b5e53e7cf80f13327f12db41fbb",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/stimulant-laxatives-bisacodyl-senna-and-sennosides-sodium-picosulfate-available-over-the-counter-new-measures-to-support-safe-use"
+  },
+  "mhra_c_support-our-second-social-media-campaign-for-suspected-adverse-drug-reactions.json": {
+   "bytes": 17244,
+   "sha256": "3d0a2c96f54ed064fe931217dc9e62dcdfb23460ef60e405d648f33c0d962a2b",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/support-our-second-social-media-campaign-for-suspected-adverse-drug-reactions"
+  },
+  "mhra_c_terlipressin-new-recommendations-to-reduce-risks-of-respiratory-failure-and-septic-shock-in-patients-with-type-1-hepatorenal-syndrome.json": {
+   "bytes": 25594,
+   "sha256": "f092e23e60fd321db7ac1ca7ed3d52dcd4d62944910c9d3ce71ef8edf1dbe34b",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/terlipressin-new-recommendations-to-reduce-risks-of-respiratory-failure-and-septic-shock-in-patients-with-type-1-hepatorenal-syndrome"
+  },
+  "mhra_c_thiopurines-and-intrahepatic-cholestasis-of-pregnancy.json": {
+   "bytes": 18867,
+   "sha256": "afcda6eb7b8ec25a2bbf1edb000a759f14e13191dfaa61bbfa9bcd484d205a48",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/thiopurines-and-intrahepatic-cholestasis-of-pregnancy"
+  },
+  "mhra_c_tiotropium.json": {
+   "bytes": 14798,
+   "sha256": "f1cf450470c3cabccc885753087e6aecda552999f4bf3551bb52f894cc81db43",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/tiotropium"
+  },
+  "mhra_c_tofacitinib-xeljanzv-new-measures-to-minimise-risk-of-major-adverse-cardiovascular-events-and-malignancies.json": {
+   "bytes": 26424,
+   "sha256": "ef9b7cae62fe6165ba2b02a4e501a4555eb2d69919e8d2f179f8583d0dec0acd",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/tofacitinib-xeljanzv-new-measures-to-minimise-risk-of-major-adverse-cardiovascular-events-and-malignancies"
+  },
+  "mhra_c_topical-corticosteroids-information-on-the-risk-of-topical-steroid-withdrawal-reactions.json": {
+   "bytes": 28735,
+   "sha256": "c60d1e7468d0a29945d66ad9812ad4e458fd582e14cf804737000acbe7686bed",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/topical-corticosteroids-information-on-the-risk-of-topical-steroid-withdrawal-reactions"
+  },
+  "mhra_c_topical-steroids-introduction-of-new-labelling-and-a-reminder-of-the-possibility-of-severe-side-effects-including-topical-steroid-withdrawal-reactions.json": {
+   "bytes": 26763,
+   "sha256": "544a9c14b86da1b94dc8bff3d23600f4f169038fe13648164ddbaa398033f529",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/topical-steroids-introduction-of-new-labelling-and-a-reminder-of-the-possibility-of-severe-side-effects-including-topical-steroid-withdrawal-reactions"
+  },
+  "mhra_c_topical-testosterone-testogel-risk-of-harm-to-children-following-accidental-exposure.json": {
+   "bytes": 19867,
+   "sha256": "2f46e18195f71e01fe26bdcb93f88822fb9fed5095b9b2e40ab5c80b83c7a6c0",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/topical-testosterone-testogel-risk-of-harm-to-children-following-accidental-exposure"
+  },
+  "mhra_c_topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme.json": {
+   "bytes": 30139,
+   "sha256": "04bb9e2b116893c4159982281d021c53437f45a65bad2d661bffa7c53720bfd7",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/topiramate-topamax-introduction-of-new-safety-measures-including-a-pregnancy-prevention-programme"
+  },
+  "mhra_c_topiramate-topamax-start-of-safety-review-triggered-by-a-study-reporting-an-increased-risk-of-neurodevelopmental-disabilities-in-children-with-prenata.json": {
+   "bytes": 33043,
+   "sha256": "8db2b4aba83f83c5bdbf752dd7326fc1446dae43a06346b663e655bd95b09970",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/topiramate-topamax-start-of-safety-review-triggered-by-a-study-reporting-an-increased-risk-of-neurodevelopmental-disabilities-in-children-with-prenatal-exposure"
+  },
+  "mhra_c_transdermal-fentanyl-patches-life-threatening-and-fatal-opioid-toxicity-from-accidental-exposure-particularly-in-children.json": {
+   "bytes": 19579,
+   "sha256": "8e16643ecb4ced1cc318c08dfc45046a8387287ea16d4bdc2765c83247d0218c",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/transdermal-fentanyl-patches-life-threatening-and-fatal-opioid-toxicity-from-accidental-exposure-particularly-in-children"
+  },
+  "mhra_c_tredaptive-combined-niacin-laropiprant-no-longer-for-prescribing.json": {
+   "bytes": 15383,
+   "sha256": "52ecd9a43ed5fe8aafaa602d32e61b2d8c90f4a4b574d8a072cd78e121efdbdb",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/tredaptive-combined-niacin-laropiprant-no-longer-for-prescribing"
+  },
+  "mhra_c_ulipristal-acetate-5mg-esmya-further-restrictions-due-to-risk-of-serious-liver-injury.json": {
+   "bytes": 23282,
+   "sha256": "f65289af521bf94abf01a9c7972af9badd80d2b1bd06d69de06018f558941e57",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/ulipristal-acetate-5mg-esmya-further-restrictions-due-to-risk-of-serious-liver-injury"
+  },
+  "mhra_c_valproate-belvo-convulex-depakote-dyzantil-epilim-epilim-chrono-or-chronosphere-episenta-epival-and-syonellv-new-safety-and-educational-materials-to-s.json": {
+   "bytes": 27518,
+   "sha256": "01fb6a1ccfe1c3b96c0bd9c78ffcdff6b971ce03150901857268d21f051ef17f",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/valproate-belvo-convulex-depakote-dyzantil-epilim-epilim-chrono-or-chronosphere-episenta-epival-and-syonellv-new-safety-and-educational-materials-to-support-regulatory-measures-in-men-and-women-under-55-years-of-age"
+  },
+  "mhra_c_valproate-belvo-convulex-depakote-dyzantil-epilim-epilim-chrono-or-chronosphere-episenta-epival-and-syonellv-review-by-two-specialists-is-required-for.json": {
+   "bytes": 27991,
+   "sha256": "5992ceed5d1630489cadd722d970ed71f4598b4bf307f74b6636126818a310e6",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/valproate-belvo-convulex-depakote-dyzantil-epilim-epilim-chrono-or-chronosphere-episenta-epival-and-syonellv-review-by-two-specialists-is-required-for-initiating-valproate-but-not-for-male-patients-already-taking-valproate"
+  },
+  "mhra_c_valproate-belvo-convulex-depakote-dyzantil-epilim-epilim-chrono-or-chronosphere-episenta-epival-and-syonellv-updated-safety-and-educational-materials-.json": {
+   "bytes": 25904,
+   "sha256": "327e302e274758da4aa06383c6c7d845fd0472f1db182b4916da2faf878e96ea",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/valproate-belvo-convulex-depakote-dyzantil-epilim-epilim-chrono-or-chronosphere-episenta-epival-and-syonellv-updated-safety-and-educational-materials-to-support-patient-discussion-on-reproductive-risks"
+  },
+  "mhra_c_valproate-dispense-full-packs-of-valproate-containing-medicines.json": {
+   "bytes": 14162,
+   "sha256": "621a5677890b883a7b750e97b52c71454fd4be3d41715f7529fc0eba342c9d11",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/valproate-dispense-full-packs-of-valproate-containing-medicines"
+  },
+  "mhra_c_valproate-medicines-and-serious-harms-in-pregnancy-new-annual-risk-acknowledgement-form-and-clinical-guidance-from-professional-bodies-to-support-comp.json": {
+   "bytes": 23952,
+   "sha256": "3566ca4933717bfb12d9179541cd39376eb119cd77f72810966b7d33b861c1a5",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/valproate-medicines-and-serious-harms-in-pregnancy-new-annual-risk-acknowledgement-form-and-clinical-guidance-from-professional-bodies-to-support-compliance-with-the-pregnancy-prevention-programme"
+  },
+  "mhra_c_valproate-re-analysis-of-study-on-risks-in-children-of-men-taking-valproate.json": {
+   "bytes": 23852,
+   "sha256": "482a3d9d28f2ae04cf8cfc5624fa3281929c196718f5f31088b5095da53f52ea",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/valproate-re-analysis-of-study-on-risks-in-children-of-men-taking-valproate"
+  },
+  "mhra_c_valproate-reminder-of-current-pregnancy-prevention-programme-requirements-information-on-new-safety-measures-to-be-introduced-in-the-coming-months.json": {
+   "bytes": 25691,
+   "sha256": "3420b2ed68eb78569b95b5bb0876475047960db24867b7691e10f45428309720",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/valproate-reminder-of-current-pregnancy-prevention-programme-requirements-information-on-new-safety-measures-to-be-introduced-in-the-coming-months"
+  },
+  "mhra_c_valproate-use-in-men-as-a-precaution-men-and-their-partners-should-use-effective-contraception.json": {
+   "bytes": 28068,
+   "sha256": "7595c2c32467151c4f3ac63f862448487fd6d2a76ceb0d5c2dcb61e5c8cd7294",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/valproate-use-in-men-as-a-precaution-men-and-their-partners-should-use-effective-contraception"
+  },
+  "mhra_c_venetoclax-venclyxtov-updated-recommendations-on-tumour-lysis-syndrome-tls.json": {
+   "bytes": 24546,
+   "sha256": "77e1145de05df56981b7b30e9ef869e0d7bb588dc2834a58b8400421eebd6a44",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/venetoclax-venclyxtov-updated-recommendations-on-tumour-lysis-syndrome-tls"
+  },
+  "mhra_c_vitamin-b12-hydroxocobalamin-cyanocobalamin-advise-patients-with-known-cobalt-allergy-to-be-vigilant-for-sensitivity-reactions.json": {
+   "bytes": 20116,
+   "sha256": "695ca1c25ef242e8053d5b55c90b5ab11111f9ee6307f3317d96d0764b180d1e",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/vitamin-b12-hydroxocobalamin-cyanocobalamin-advise-patients-with-known-cobalt-allergy-to-be-vigilant-for-sensitivity-reactions"
+  },
+  "mhra_c_warfarin-be-alert-to-the-risk-of-drug-interactions-with-tramadol.json": {
+   "bytes": 17693,
+   "sha256": "2505835903c1ebd1883279d54bf8e74007e2248476a7175e30449d75470fc624",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/warfarin-be-alert-to-the-risk-of-drug-interactions-with-tramadol"
+  },
+  "mhra_c_xaqua-metolazone-5mg-tablets-exercise-caution-when-switching-patients-between-metolazone-preparations.json": {
+   "bytes": 24711,
+   "sha256": "921e8f84f9f9263d31850a8335bbae992fb14d6a5a5a7411435cbbc283ec1ad1",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/xaqua-metolazone-5mg-tablets-exercise-caution-when-switching-patients-between-metolazone-preparations"
+  },
+  "mhra_c_yellow-card-biobank-call-to-contribute-to-study-of-genetic-links-to-side-effects.json": {
+   "bytes": 15667,
+   "sha256": "094f5a4190f8f758afd6ee1a631d66273037f0ebd5c633a2f7346b70533abbc3",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/yellow-card-biobank-call-to-contribute-to-study-of-genetic-links-to-side-effects"
+  },
+  "mhra_c_yellow-fever-vaccine-stamaril-new-pre-vaccination-checklist.json": {
+   "bytes": 21066,
+   "sha256": "a5030d6ccbc848d0780437a3908de733fe941730cfdd356ac07bcd48d94f5c6d",
+   "url": "https://www.gov.uk/api/content/drug-safety-update/yellow-fever-vaccine-stamaril-new-pre-vaccination-checklist"
+  },
+  "mhra_search.json": {
+   "bytes": 598480,
+   "sha256": "acc8a4bd2e89dee0be373ac4ace930ed6703cee89f984045edaa783ec7e941de",
+   "url": "https://www.gov.uk/api/search.json?filter_document_type=drug_safety_update&count=1000&fields=title,link,public_timestamp,description"
+  },
+  "ofda_bw_denosumab.json": {
+   "bytes": 717482,
+   "sha256": "0a304a3e43fe67db066e42253d7529d015ae32caf999cf4c69c1738c83b0ce25",
+   "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22denosumab%22+AND+_exists_:boxed_warning&limit=5"
+  },
+  "ofda_bw_total.json": {
+   "bytes": 131646,
+   "sha256": "cfa44d2c1b1fea20af001284c9e56c6191636f260ec90aba8e49832adb04c4f4",
+   "url": "https://api.fda.gov/drug/label.json?search=_exists_:boxed_warning&limit=1"
+  },
+  "ofda_total.json": {
+   "bytes": 3933,
+   "sha256": "2e11c8af54d899b929be3adbb6c532cd457e21c23b386155b46a98cf62f1e93f",
+   "url": "https://api.fda.gov/drug/label.json?limit=1"
+  },
+  "terms_ema.html": {
+   "bytes": 68173,
+   "sha256": "1ce7905ed3a6697f6dc05dd909b93c941377b989e63c376c45e0b1e893d21c22",
+   "url": "https://www.ema.europa.eu/en/about-us/legal-notice"
+  },
+  "terms_fda_policies.html": {
+   "bytes": 46420,
+   "sha256": "87ff2a3ece6e2b6b9c82cfa2d54ca947c6281b8af8cf13f0133310e6371cb6a1",
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  },
+  "terms_govuk.html": {
+   "bytes": 80624,
+   "sha256": "d106501c6b9d154cce762b4b78715a27576c7671b23cb9034885ee9deeee8efe",
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "terms_ogl3.html": {
+   "bytes": 10450,
+   "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5",
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "terms_oglc.html": {
+   "bytes": 23088,
+   "sha256": "0d5f257fc1cde895166cfdd07a7c6decbddb7d5bcb3f262b2dedd106888a088d",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "terms_openfda.html": {
+   "bytes": 130895,
+   "sha256": "b4f7b8502a7a9e79d3bbe5f751ca6d411fec4352cf724f0845f8e3ebdb2bd1e7",
+   "url": "https://open.fda.gov/terms/"
+  }
+ },
+ "handcheck_samples": {
+  "EMA-DHPC-FDA": [
+   {
+    "a": [
+     "FDA",
+     "2025-08-27",
+     "FDA removes risk evaluation and mitigation strategy (REMS) program for the antipsychotic drug Clozapine",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2025-09-09",
+     "Clozapine (clozapine): Safety signal",
+     "https://www.ema.europa.eu/en/medicines/dhpc/clozapine"
+    ],
+    "gap_days": 13,
+    "shared": [
+     "clozapine"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2020-07-23",
+     "FDA recommends health care professionals discuss naloxone with all patients when prescribing opioid pain relievers or medicines to treat opioid use disorder",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2020-06-18",
+     "Suboxone (buprenorphine;naloxone): Quality defect",
+     "https://www.ema.europa.eu/en/medicines/dhpc/suboxone"
+    ],
+    "gap_days": 35,
+    "shared": [
+     "naloxone"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2025-08-28",
+     "FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer’s disease taking Leqembi (lecanemab)",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2025-10-14",
+     "Leqembi (Lecanemab): Post-authorisation measure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/leqembi"
+    ],
+    "gap_days": 47,
+    "shared": [
+     "lecanemab"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2021-02-04",
+     "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)",
+     "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2021-03-24",
+     "Xeljanz (tofacitinib citrate): Safety signal",
+     "https://www.ema.europa.eu/en/medicines/dhpc/xeljanz"
+    ],
+    "gap_days": 48,
+    "shared": [
+     "tofacitinib"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2026-03-31",
+     "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2026-07-17",
+     "Tavneos (avacopan): Referral - Article 20 procedure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/tavneos"
+    ],
+    "gap_days": 108,
+    "shared": [
+     "avacopan"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2024-09-12",
+     "FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant) for hot flashes due to menopause",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2025-01-23",
+     "Veoza (fezolinetant): Adverse event",
+     "https://www.ema.europa.eu/en/medicines/dhpc/veoza"
+    ],
+    "gap_days": 133,
+    "shared": [
+     "fezolinetant"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2024-12-12",
+     "Serious liver injury being observed in patients without cirrhosis taking Ocaliva (obeticholic acid) to treat primary biliary cholangitis",
+     "https://www.fda.gov/drugs/drug-safety-communications/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2024-07-31",
+     "Ocaliva (obeticholic acid): Post-authorisation measure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/ocaliva-0"
+    ],
+    "gap_days": 134,
+    "shared": [
+     "obeticholic acid"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2021-02-04",
+     "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)",
+     "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2021-07-06",
+     "Xeljanz (tofacitinib citrate): Safety signal",
+     "https://www.ema.europa.eu/en/medicines/dhpc/xeljanz-0"
+    ],
+    "gap_days": 152,
+    "shared": [
+     "tofacitinib"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2025-01-22",
+     "FDA adds Boxed Warning about a rare but serious allergic reaction called anaphylaxis with the multiple sclerosis medicine glatiramer acetate (Copaxone, Glatopa)",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-about-rare-serious-allergic-reaction-called-anaphylaxis-multiple-sclerosis"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2024-08-14",
+     "Glatiramer acetate (Glatiramer acetate): Adverse event",
+     "https://www.ema.europa.eu/en/medicines/dhpc/glatiramer-acetate"
+    ],
+    "gap_days": 161,
+    "shared": [
+     "glatiramer"
+    ]
+   }
+  ],
+  "EMA-DHPC-HC": [
+   {
+    "a": [
+     "EMA-DHPC",
+     "2020-10-29",
+     "Esbriet (Pirfenidone): Type II variation",
+     "https://www.ema.europa.eu/en/medicines/dhpc/esbriet"
+    ],
+    "b": [
+     "HC",
+     "2020-09-14",
+     "  ESBRIET (pirfenidone) and the Risk of Drug-Induced Liver Injury ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/esbriet-pirfenidone-and-risk-drug-induced-liver-injury"
+    ],
+    "gap_days": 45,
+    "shared": [
+     "pirfenidone"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2020-11-10",
+     "Gilenya (Fingolimod): Periodic safety update report",
+     "https://www.ema.europa.eu/en/medicines/dhpc/gilenya"
+    ],
+    "b": [
+     "HC",
+     "2021-01-18",
+     "  GILENYA (fingolimod) - Risk of Liver Injury ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/gilenya-fingolimod-risk-liver-injury"
+    ],
+    "gap_days": 69,
+    "shared": [
+     "fingolimod"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2021-09-30",
+     "Champix (varenicline): Medicine shortage",
+     "https://www.ema.europa.eu/en/medicines/dhpc/champix-0"
+    ],
+    "b": [
+     "HC",
+     "2021-06-30",
+     "  CHAMPIX (varenicline) — Potential Risk Posed by Long-Term Exposure to Nitrosamine Impurity, N-nitrosovarenicline, Exceeding Acceptable Intake Limit ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/champix-varenicline-potential-risk-posed-long-term-exposure-nitrosamine-impurity-n"
+    ],
+    "gap_days": 92,
+    "shared": [
+     "varenicline"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2020-11-10",
+     "Gilenya (Fingolimod): Periodic safety update report",
+     "https://www.ema.europa.eu/en/medicines/dhpc/gilenya"
+    ],
+    "b": [
+     "HC",
+     "2019-12-19",
+     "  GILENYA (fingolimod) - Risk of Congenital Malformations ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/gilenya-fingolimod-risk-congenital-malformations"
+    ],
+    "gap_days": 327,
+    "shared": [
+     "fingolimod"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2020-02-14",
+     "Picato (Ingenol mebutate): Interim measures;Referral - Article 20 procedure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/picato"
+    ],
+    "b": [
+     "HC",
+     "2020-10-27",
+     "  PICATO (ingenol mebutate gel, 0.015% and 0.05%) - Product Withdrawal in Canada due to Potential Increased Risk of Skin Cancer ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/picato-ingenol-mebutate-gel-0015-and-005-product-withdrawal-canada-due-potential"
+    ],
+    "gap_days": 256,
+    "shared": [
+     "ingenol mebutate"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2021-11-05",
+     "Beovu (Brolucizumab): Type II variation",
+     "https://www.ema.europa.eu/en/medicines/dhpc/beovu"
+    ],
+    "b": [
+     "HC",
+     "2022-02-03",
+     "BEOVU (brolucizumab) – Risk of Intraocular Inflammation, Retinal Vasculitis and/or Retinal Vascular Occlusion",
+     "https://recalls-rappels.canada.ca/en/alert-recall/beovu-brolucizumab-risk-intraocular-inflammation-retinal-vasculitis-andor-retinal"
+    ],
+    "gap_days": 90,
+    "shared": [
+     "brolucizumab"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2022-11-03",
+     "Imbruvica (Ibrutinib): Post-authorisation measure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/imbruvica"
+    ],
+    "b": [
+     "HC",
+     "2022-08-29",
+     "IMBRUVICA (ibrutinib) - Risk of Serious and Fatal Cardiac Arrhythmias or Cardiac Failure",
+     "https://recalls-rappels.canada.ca/en/alert-recall/imbruvica-ibrutinib-risk-serious-and-fatal-cardiac-arrhythmias-or-cardiac-failure"
+    ],
+    "gap_days": 66,
+    "shared": [
+     "ibrutinib"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2023-02-17",
+     "Zolgensma (onasemnogene abeparvovec): Adverse event",
+     "https://www.ema.europa.eu/en/medicines/dhpc/zolgensma-0"
+    ],
+    "b": [
+     "HC",
+     "2022-09-12",
+     "ZOLGENSMA (onasemnogene abeparvovec) and Fatal Cases of Acute Liver Failure",
+     "https://recalls-rappels.canada.ca/en/alert-recall/zolgensma-onasemnogene-abeparvovec-and-fatal-cases-acute-liver-failure"
+    ],
+    "gap_days": 158,
+    "shared": [
+     "onasemnogene abeparvovec"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2024-11-08",
+     "Pegasys (peginterferon alfa-2a): Medicine shortage",
+     "https://www.ema.europa.eu/en/medicines/dhpc/pegasys"
+    ],
+    "b": [
+     "HC",
+     "2025-03-17",
+     "Importation of US-Authorized BESREMi (Ropeginterferon alfa-2b-njft) Injection Due to the Current Shortage of Canadian-Authorized PEGASYS (Peginterferon alfa-2a) Injection",
+     "https://recalls-rappels.canada.ca/en/alert-recall/importation-us-authorized-besremi-ropeginterferon-alfa-2b-njft-injection-due-current"
+    ],
+    "gap_days": 129,
+    "shared": [
+     "peginterferon alfa-2a"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2025-10-20",
+     "Crysvita (burosumab): Adverse event",
+     "https://www.ema.europa.eu/en/medicines/dhpc/crysvita"
+    ],
+    "b": [
+     "HC",
+     "2025-08-25",
+     "Important Safety Information on CRYSVITA (burosumab) and the Risk of Severe Hypercalcemia in Patients with Tertiary Hyperparathyroidism",
+     "https://recalls-rappels.canada.ca/en/alert-recall/important-safety-information-crysvita-burosumab-and-risk-severe-hypercalcemia-patients"
+    ],
+    "gap_days": 56,
+    "shared": [
+     "burosumab"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2021-03-24",
+     "Xeljanz (tofacitinib citrate): Safety signal",
+     "https://www.ema.europa.eu/en/medicines/dhpc/xeljanz"
+    ],
+    "b": [
+     "HC",
+     "2022-01-12",
+     "XELJANZ/XELJANZ XR (tofacitinib) – Risk of Major Adverse Cardiovascular Events, Malignancy, Thrombosis and Infection",
+     "https://recalls-rappels.canada.ca/en/alert-recall/xeljanzxeljanz-xr-tofacitinib-risk-major-adverse-cardiovascular-events-malignancy"
+    ],
+    "gap_days": 294,
+    "shared": [
+     "tofacitinib"
+    ]
+   },
+   {
+    "a": [
+     "EMA-DHPC",
+     "2021-07-06",
+     "Xeljanz (tofacitinib citrate): Safety signal",
+     "https://www.ema.europa.eu/en/medicines/dhpc/xeljanz-0"
+    ],
+    "b": [
+     "HC",
+     "2022-01-12",
+     "XELJANZ/XELJANZ XR (tofacitinib) – Risk of Major Adverse Cardiovascular Events, Malignancy, Thrombosis and Infection",
+     "https://recalls-rappels.canada.ca/en/alert-recall/xeljanzxeljanz-xr-tofacitinib-risk-major-adverse-cardiovascular-events-malignancy"
+    ],
+    "gap_days": 190,
+    "shared": [
+     "tofacitinib"
+    ]
+   }
+  ],
+  "EMA-DHPC-MHRA": [
+   {
+    "a": [
+     "MHRA",
+     "2022-01-18",
+     "Brolucizumab (Beovu▼): risk of intraocular inflammation and retinal vascular occlusion increased with short dosing intervals",
+     "https://www.gov.uk/drug-safety-update/brolucizumab-beovuv-risk-of-intraocular-inflammation-and-retinal-vascular-occlusion-increased-with-short-dosing-intervals"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2021-11-05",
+     "Beovu (Brolucizumab): Type II variation",
+     "https://www.ema.europa.eu/en/medicines/dhpc/beovu"
+    ],
+    "gap_days": 74,
+    "shared": [
+     "brolucizumab"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2024-01-22",
+     "Fluoroquinolone antibiotics: must now only be prescribed when other commonly recommended antibiotics are inappropriate",
+     "https://www.gov.uk/drug-safety-update/fluoroquinolone-antibiotics-must-now-only-be-prescribed-when-other-commonly-recommended-antibiotics-are-inappropriate"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2023-06-08",
+     "Fluoroquinolones (Fluoroquinolones): Post-authorisation measure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/fluoroquinolones"
+    ],
+    "gap_days": 228,
+    "shared": [
+     "fluoroquinolones"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2026-05-11",
+     "Finasteride and Dutasteride – updated safety warnings for psychiatric side effects and sexual dysfunction",
+     "https://www.gov.uk/drug-safety-update/finasteride-and-dutasteride-updated-safety-warnings-for-psychiatric-side-effects-and-sexual-dysfunction"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2025-10-07",
+     "Finasteride / dutasteride (Finasteride;dutasteride): Post-authorisation measure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/finasteride-dutasteride"
+    ],
+    "gap_days": 216,
+    "shared": [
+     "dutasteride",
+     "finasteride"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2021-10-06",
+     "Tofacitinib (Xeljanz▼): new measures to minimise risk of major adverse cardiovascular events and malignancies",
+     "https://www.gov.uk/drug-safety-update/tofacitinib-xeljanzv-new-measures-to-minimise-risk-of-major-adverse-cardiovascular-events-and-malignancies"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2021-07-06",
+     "Xeljanz (tofacitinib citrate): Safety signal",
+     "https://www.ema.europa.eu/en/medicines/dhpc/xeljanz-0"
+    ],
+    "gap_days": 92,
+    "shared": [
+     "tofacitinib"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2021-10-06",
+     "Tofacitinib (Xeljanz▼): new measures to minimise risk of major adverse cardiovascular events and malignancies",
+     "https://www.gov.uk/drug-safety-update/tofacitinib-xeljanzv-new-measures-to-minimise-risk-of-major-adverse-cardiovascular-events-and-malignancies"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2021-03-24",
+     "Xeljanz (tofacitinib citrate): Safety signal",
+     "https://www.ema.europa.eu/en/medicines/dhpc/xeljanz"
+    ],
+    "gap_days": 196,
+    "shared": [
+     "tofacitinib"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2023-03-23",
+     "Terlipressin: new recommendations to reduce risks of respiratory failure and septic shock in patients with type 1 hepatorenal syndrome ",
+     "https://www.gov.uk/drug-safety-update/terlipressin-new-recommendations-to-reduce-risks-of-respiratory-failure-and-septic-shock-in-patients-with-type-1-hepatorenal-syndrome"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2023-02-17",
+     "Terlipressin (terlipressin): Referral - Article 31",
+     "https://www.ema.europa.eu/en/medicines/dhpc/terlipressin"
+    ],
+    "gap_days": 34,
+    "shared": [
+     "terlipressin"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2024-02-20",
+     "Pseudoephedrine: very rare risk of posterior reversible encephalopathy syndrome (PRES) and reversible cerebral vasoconstriction syndrome (RCVS)",
+     "https://www.gov.uk/drug-safety-update/pseudoephedrine-very-rare-risk-of-posterior-reversible-encephalopathy-syndrome-pres-and-reversible-cerebral-vasoconstriction-syndrome-rcvs"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2024-02-08",
+     "Pseudoephedrine (pseudoephedrine): Referral - Article 31",
+     "https://www.ema.europa.eu/en/medicines/dhpc/pseudoephedrine"
+    ],
+    "gap_days": 12,
+    "shared": [
+     "pseudoephedrine"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2023-03-23",
+     "Pholcodine-containing cough and cold medicines: withdrawal from UK market as a precautionary measure ",
+     "https://www.gov.uk/drug-safety-update/pholcodine-containing-cough-and-cold-medicines-withdrawal-from-uk-market-as-a-precautionary-measure"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2023-03-27",
+     "Pholcodine (Pholcodine): Referral - Article 107i procedure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/pholcodine"
+    ],
+    "gap_days": 4,
+    "shared": [
+     "pholcodine"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2021-01-07",
+     "Dimethyl fumarate (Tecfidera): updated advice on the risk of progressive multifocal leukoencephalopathy (PML) associated with mild lymphopenia ",
+     "https://www.gov.uk/drug-safety-update/dimethyl-fumarate-tecfidera-updated-advice-on-the-risk-of-progressive-multifocal-leukoencephalopathy-pml-associated-with-mild-lymphopenia"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2020-11-12",
+     "Tecfidera (dimethyl fumarate): Type II variation",
+     "https://www.ema.europa.eu/en/medicines/dhpc/tecfidera"
+    ],
+    "gap_days": 56,
+    "shared": [
+     "dimethyl fumarate"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2025-02-13",
+     "Valproate (Belvo, Convulex, Depakote, Dyzantil, Epilim, Epilim Chrono or  Chronosphere, Episenta, Epival, and Syonell▼): review by  two specialists is required for initiating valproate but not for  male patients already taking valproate",
+     "https://www.gov.uk/drug-safety-update/valproate-belvo-convulex-depakote-dyzantil-epilim-epilim-chrono-or-chronosphere-episenta-epival-and-syonellv-review-by-two-specialists-is-required-for-initiating-valproate-but-not-for-male-patients-already-taking-valproate"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2024-02-19",
+     "Valproate (valproate): Post-authorisation measure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/valproate"
+    ],
+    "gap_days": 360,
+    "shared": [
+     "valproate"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2020-06-29",
+     "Direct-acting oral anticoagulants (DOACs): reminder of bleeding risk, including availability of reversal agents ",
+     "https://www.gov.uk/drug-safety-update/direct-acting-oral-anticoagulants-doacs-reminder-of-bleeding-risk-including-availability-of-reversal-agents"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2020-06-17",
+     "Ondexxya (andexanet alfa): Safety signal",
+     "https://www.ema.europa.eu/en/medicines/dhpc/ondexxya"
+    ],
+    "gap_days": 12,
+    "shared": [
+     "andexanet alfa"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2024-09-05",
+     "Valproate use in men: as a precaution, men and their partners should use effective contraception",
+     "https://www.gov.uk/drug-safety-update/valproate-use-in-men-as-a-precaution-men-and-their-partners-should-use-effective-contraception"
+    ],
+    "b": [
+     "EMA-DHPC",
+     "2024-02-19",
+     "Valproate (valproate): Post-authorisation measure",
+     "https://www.ema.europa.eu/en/medicines/dhpc/valproate"
+    ],
+    "gap_days": 199,
+    "shared": [
+     "valproate"
+    ]
+   }
+  ],
+  "FDA-HC": [
+   {
+    "a": [
+     "FDA",
+     "2026-03-31",
+     "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti"
+    ],
+    "b": [
+     "HC",
+     "2026-07-07",
+     "TAVNEOS (avacopan) and Health Canada’s Review of Data Integrity Concerns",
+     "https://recalls-rappels.canada.ca/en/alert-recall/tavneos-avacopan-and-health-canada-s-review-data-integrity-concerns"
+    ],
+    "gap_days": 98,
+    "shared": [
+     "avacopan"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2020-07-23",
+     "FDA recommends health care professionals discuss naloxone with all patients when prescribing opioid pain relievers or medicines to treat opioid use disorder",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+    ],
+    "b": [
+     "HC",
+     "2021-01-07",
+     "  Important Safety Information on SUBOXONE (buprenorphine and naloxone) and the Risk of Overdose or Underdose when Switching Between Dosage Forms or Routes of Administration ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/important-safety-information-suboxone-buprenorphine-and-naloxone-and-risk-overdose-or"
+    ],
+    "gap_days": 168,
+    "shared": [
+     "naloxone"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2025-01-22",
+     "FDA adds Boxed Warning about a rare but serious allergic reaction called anaphylaxis with the multiple sclerosis medicine glatiramer acetate (Copaxone, Glatopa)",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-about-rare-serious-allergic-reaction-called-anaphylaxis-multiple-sclerosis"
+    ],
+    "b": [
+     "HC",
+     "2025-08-21",
+     "Important Safety Information on COPAXONE (glatiramer acetate) and the Risk of Anaphylactic Reactions Which May Occur at Any Time Following Initiation of Treatment ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/important-safety-information-copaxone-glatiramer-acetate-and-risk-anaphylactic"
+    ],
+    "gap_days": 211,
+    "shared": [
+     "copaxone",
+     "glatiramer"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2026-03-31",
+     "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti"
+    ],
+    "b": [
+     "HC",
+     "2026-11-24",
+     "TAVNEOS (avacopan) - Canadian Patient Transition and Market Withdrawal Plan",
+     "https://recalls-rappels.canada.ca/en/alert-recall/tavneos-avacopan-canadian-patient-transition-and-market-withdrawal-plan"
+    ],
+    "gap_days": 238,
+    "shared": [
+     "avacopan"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2021-02-04",
+     "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)",
+     "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+    ],
+    "b": [
+     "HC",
+     "2022-01-12",
+     "XELJANZ/XELJANZ XR (tofacitinib) – Risk of Major Adverse Cardiovascular Events, Malignancy, Thrombosis and Infection",
+     "https://recalls-rappels.canada.ca/en/alert-recall/xeljanzxeljanz-xr-tofacitinib-risk-major-adverse-cardiovascular-events-malignancy"
+    ],
+    "gap_days": 342,
+    "shared": [
+     "tofacitinib"
+    ]
+   }
+  ],
+  "FDA-MHRA": [
+   {
+    "a": [
+     "FDA",
+     "2021-03-31",
+     "Studies show increased risk of heart rhythm problems with seizure and mental health medicine lamotrigine (Lamictal) in patients with heart disease",
+     "https://www.fda.gov/drugs/drug-safety-and-availability/studies-show-increased-risk-heart-rhythm-problems-seizure-and-mental-health-medicine-lamotrigine"
+    ],
+    "b": [
+     "MHRA",
+     "2021-01-07",
+     "Antiepileptic drugs in pregnancy: updated advice following comprehensive safety review ",
+     "https://www.gov.uk/drug-safety-update/antiepileptic-drugs-in-pregnancy-updated-advice-following-comprehensive-safety-review"
+    ],
+    "gap_days": 83,
+    "shared": [
+     "lamictal",
+     "lamotrigine"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2020-03-04",
+     "FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair); advises restricting use for allergic rhinitis",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug"
+    ],
+    "b": [
+     "MHRA",
+     "2019-09-19",
+     "Montelukast (Singulair): reminder of the risk of neuropsychiatric reactions",
+     "https://www.gov.uk/drug-safety-update/montelukast-singulair-reminder-of-the-risk-of-neuropsychiatric-reactions"
+    ],
+    "gap_days": 167,
+    "shared": [
+     "montelukast",
+     "singulair"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2024-09-12",
+     "FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant) for hot flashes due to menopause",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due"
+    ],
+    "b": [
+     "MHRA",
+     "2025-04-10",
+     "Fezolinetant▼(Veoza): risk of liver injury; new recommendations to minimise risk",
+     "https://www.gov.uk/drug-safety-update/fezolinetantv-veoza-risk-of-liver-injury-new-recommendations-to-minimise-risk"
+    ],
+    "gap_days": 210,
+    "shared": [
+     "fezolinetant"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2020-01-28",
+     "FDA strengthens warning that untreated constipation caused by schizophrenia medicine clozapine (Clozaril) can lead to serious bowel problems",
+     "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+    ],
+    "b": [
+     "MHRA",
+     "2020-08-26",
+     "Clozapine and other antipsychotics: monitoring blood concentrations for toxicity",
+     "https://www.gov.uk/drug-safety-update/clozapine-and-other-antipsychotics-monitoring-blood-concentrations-for-toxicity"
+    ],
+    "gap_days": 211,
+    "shared": [
+     "clozapine",
+     "clozaril"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2021-02-04",
+     "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)",
+     "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+    ],
+    "b": [
+     "MHRA",
+     "2021-10-06",
+     "Tofacitinib (Xeljanz▼): new measures to minimise risk of major adverse cardiovascular events and malignancies",
+     "https://www.gov.uk/drug-safety-update/tofacitinib-xeljanzv-new-measures-to-minimise-risk-of-major-adverse-cardiovascular-events-and-malignancies"
+    ],
+    "gap_days": 244,
+    "shared": [
+     "tofacitinib"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2021-02-04",
+     "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)",
+     "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+    ],
+    "b": [
+     "MHRA",
+     "2020-03-18",
+     "Tofacitinib (Xeljanz▼): new measures to minimise risk of venous thromboembolism and of serious and fatal infections ",
+     "https://www.gov.uk/drug-safety-update/tofacitinib-xeljanz-new-measures-to-minimise-risk-of-venous-thromboembolism-and-of-serious-and-fatal-infections"
+    ],
+    "gap_days": 323,
+    "shared": [
+     "tofacitinib"
+    ]
+   },
+   {
+    "a": [
+     "FDA",
+     "2021-02-04",
+     "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)",
+     "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+    ],
+    "b": [
+     "MHRA",
+     "2020-03-18",
+     "Letters and drug alerts sent to healthcare professionals in February 2020 ",
+     "https://www.gov.uk/drug-safety-update/letters-and-drug-alerts-sent-to-healthcare-professionals-in-february-2020"
+    ],
+    "gap_days": 323,
+    "shared": [
+     "tofacitinib"
+    ]
+   }
+  ],
+  "HC-MHRA": [
+   {
+    "a": [
+     "MHRA",
+     "2018-04-24",
+     "Letters sent to healthcare professionals in March 2018",
+     "https://www.gov.uk/drug-safety-update/letters-sent-to-healthcare-professionals-in-march-2018"
+    ],
+    "b": [
+     "HC",
+     "2018-03-16",
+     "  ZINBRYTA (daclizumab beta) - Voluntary Withdrawal in Canada due to Risk of Encephalitis ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/zinbryta-daclizumab-beta-voluntary-withdrawal-canada-due-risk-encephalitis"
+    ],
+    "gap_days": 39,
+    "shared": [
+     "daclizumab"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2014-12-11",
+     "Methylphenidate: safe and effective use to treat ADHD",
+     "https://www.gov.uk/drug-safety-update/methylphenidate-safe-and-effective-use-to-treat-adhd"
+    ],
+    "b": [
+     "HC",
+     "2015-04-21",
+     "  Methylphenidate Products - Risk of Priapism ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/methylphenidate-products-risk-priapism"
+    ],
+    "gap_days": 131,
+    "shared": [
+     "methylphenidate"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2019-09-19",
+     "Fingolimod (Gilenya▼): increased risk of congenital malformations; new contraindication during pregnancy and in women of childbearing potential not using effective contraception",
+     "https://www.gov.uk/drug-safety-update/fingolimod-gilenya-increased-risk-of-congenital-malformations-new-contraindication-during-pregnancy-and-in-women-of-childbearing-potential-not-using-effective-contraception"
+    ],
+    "b": [
+     "HC",
+     "2019-12-19",
+     "  GILENYA (fingolimod) - Risk of Congenital Malformations ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/gilenya-fingolimod-risk-congenital-malformations"
+    ],
+    "gap_days": 91,
+    "shared": [
+     "fingolimod"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2021-02-18",
+     "Ulipristal acetate 5mg (Esmya): further restrictions due to risk of serious liver injury ",
+     "https://www.gov.uk/drug-safety-update/ulipristal-acetate-5mg-esmya-further-restrictions-due-to-risk-of-serious-liver-injury"
+    ],
+    "b": [
+     "HC",
+     "2020-09-30",
+     "  FIBRISTAL (ulipristal acetate tablets, 5 mg) - Voluntary Withdrawal in Canada due to Risk of Drug-Induced Liver Injury ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/fibristal-ulipristal-acetate-tablets-5-mg-voluntary-withdrawal-canada-due-risk-drug"
+    ],
+    "gap_days": 141,
+    "shared": [
+     "ulipristal acetate"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2019-08-19",
+     "Letters and drug alerts sent to healthcare professionals in July 2019",
+     "https://www.gov.uk/drug-safety-update/letters-and-drug-alerts-sent-to-healthcare-professionals-in-july-2019"
+    ],
+    "b": [
+     "HC",
+     "2020-05-06",
+     "  Importation of US-Labelled Ketamine Hydrochloride for Injection due to Potential Shortage of Canadian-labelled Ketamine ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/importation-us-labelled-ketamine-hydrochloride-injection-due-potential-shortage"
+    ],
+    "gap_days": 261,
+    "shared": [
+     "ketamine"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2020-02-12",
+     "Lemtrada▼ (alemtuzumab): updated restrictions and strengthened monitoring requirements following review of serious cardiovascular and immune-mediated reactions",
+     "https://www.gov.uk/drug-safety-update/lemtrada-alemtuzumab-updated-restrictions-and-strengthened-monitoring-requirements-following-review-of-serious-cardiovascular-and-immune-mediated-reactions"
+    ],
+    "b": [
+     "HC",
+     "2020-06-22",
+     "  MabCampath (alemtuzumab) - Risk of Haemophagocytic Lymphohistiocytosis, Stroke (including ischaemic and haemorrhagic stroke), and Glomerulonephritis ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/mabcampath-alemtuzumab-risk-haemophagocytic-lymphohistiocytosis-stroke-including"
+    ],
+    "gap_days": 131,
+    "shared": [
+     "alemtuzumab"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2019-07-17",
+     "Tocilizumab (RoActemra): rare risk of serious liver injury including cases requiring transplantation",
+     "https://www.gov.uk/drug-safety-update/tocilizumab-roactemra-rare-risk-of-serious-liver-injury-including-cases-requiring-transplantation"
+    ],
+    "b": [
+     "HC",
+     "2019-05-21",
+     "  Important Safety Information on ACTEMRA® (tocilizumab) - Risk of Hepatotoxicity ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/important-safety-information-actemrar-tocilizumab-risk-hepatotoxicity"
+    ],
+    "gap_days": 57,
+    "shared": [
+     "tocilizumab"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2014-12-11",
+     "Methylphenidate: new patient information",
+     "https://www.gov.uk/drug-safety-update/methylphenidate-new-patient-information"
+    ],
+    "b": [
+     "HC",
+     "2015-04-21",
+     "  Methylphenidate Products - Risk of Priapism ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/methylphenidate-products-risk-priapism"
+    ],
+    "gap_days": 131,
+    "shared": [
+     "methylphenidate"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2020-02-12",
+     "Lemtrada▼ (alemtuzumab): updated restrictions and strengthened monitoring requirements following review of serious cardiovascular and immune-mediated reactions",
+     "https://www.gov.uk/drug-safety-update/lemtrada-alemtuzumab-updated-restrictions-and-strengthened-monitoring-requirements-following-review-of-serious-cardiovascular-and-immune-mediated-reactions"
+    ],
+    "b": [
+     "HC",
+     "2019-10-15",
+     "  LEMTRADA (alemtuzumab) - Risk of Autoimmune Hepatitis, Haemophagocytic Lymphohistiocytosis, and Associated Serious Cardiovascular Reactions ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/lemtrada-alemtuzumab-risk-autoimmune-hepatitis-haemophagocytic-lymphohistiocytosis-and"
+    ],
+    "gap_days": 120,
+    "shared": [
+     "alemtuzumab"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2014-12-11",
+     "Diclofenac: new contraindications and warnings ",
+     "https://www.gov.uk/drug-safety-update/diclofenac-new-contraindications-and-warnings"
+    ],
+    "b": [
+     "HC",
+     "2014-10-06",
+     "  Diclofenac - Update to Heart and Stroke Related Safety Information and Decrease in the Maximum Recommended Daily Dose for Tablets and Suppositories - For Health Professionals ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/diclofenac-update-heart-and-stroke-related-safety-information-and-decrease-maximum"
+    ],
+    "gap_days": 66,
+    "shared": [
+     "diclofenac"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2014-12-11",
+     "Dorzolamide hydrochloride/timolol maleate (Cosopt) preservative-free eye drops: new pipette design",
+     "https://www.gov.uk/drug-safety-update/dorzolamide-hydrochloride-timolol-maleate-cosopt-preservative-free-eye-drops-new-pipette-design"
+    ],
+    "b": [
+     "HC",
+     "2014-02-07",
+     "  Cosopt (dorzolamide hydrochloride/timolol maleate) Preservative-Free Ophthalmic Solution - Risk of Eye Injury - For Health Professionals ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/cosopt-dorzolamide-hydrochloridetimolol-maleate-preservative-free-ophthalmic-0"
+    ],
+    "gap_days": 307,
+    "shared": [
+     "timolol maleate"
+    ]
+   },
+   {
+    "a": [
+     "MHRA",
+     "2014-12-11",
+     "Ceftriaxone (rocephin): incompatible with solutions containing calcium",
+     "https://www.gov.uk/drug-safety-update/ceftriaxone-rocephin-incompatible-with-solutions-containing-calcium"
+    ],
+    "b": [
+     "HC",
+     "2014-09-21",
+     "  Baxter Calcium-45, 24 EA/CA - Recall of One (1) Lot Due to Missing Bottle Labels - Notice to Hospitals ",
+     "https://recalls-rappels.canada.ca/en/alert-recall/baxter-calcium-45-24-eaca-recall-one-1-lot-due-missing-bottle-labels-notice-hospitals"
+    ],
+    "gap_days": 81,
+    "shared": [
+     "calcium"
+    ]
+   }
+  ]
+ },
+ "health_canada": {
+  "archived": {
+   "0": 139,
+   "1": 1025
+  },
+  "category": {
+   "Biologic or vaccine": 218,
+   "Drugs": 704,
+   "Drugs - Biologic or vaccine": 5,
+   "Drugs - Medical devices": 4,
+   "General hospital and personal use - General and plastic surgery": 1,
+   "Health products": 15,
+   "Medical devices": 203,
+   "Natural health products": 9
+  },
+  "drug_or_biologic_rows": 934,
+  "file_rows": 34533,
+  "issue": {
+   "(blank)": 622,
+   "COVID - Product safety": 15,
+   "Contamination": 17,
+   "Medical devices": 11,
+   "New safety information": 47,
+   "New safety information - Product safety": 8,
+   "Product quality - Product safety": 8,
+   "Product safety": 360
+  },
+  "last_updated_max": "2026-11-24",
+  "last_updated_min": "1991-07-17",
+  "per_year_last_updated": {
+   "1991": 1,
+   "1994": 1,
+   "1995": 3,
+   "1997": 3,
+   "1998": 2,
+   "1999": 5,
+   "2000": 10,
+   "2001": 30,
+   "2002": 38,
+   "2003": 44,
+   "2004": 81,
+   "2005": 99,
+   "2006": 67,
+   "2007": 75,
+   "2008": 56,
+   "2009": 76,
+   "2010": 69,
+   "2011": 54,
+   "2012": 68,
+   "2013": 87,
+   "2014": 73,
+   "2015": 37,
+   "2016": 22,
+   "2017": 21,
+   "2018": 17,
+   "2019": 14,
+   "2020": 28,
+   "2021": 25,
+   "2022": 24,
+   "2023": 7,
+   "2024": 9,
+   "2025": 7,
+   "2026": 11
+  },
+  "sample_page_chars": {
+   "max": 13279,
+   "median": 8653,
+   "min": 6046,
+   "n": 20,
+   "total": 183599
+  },
+  "sample_pages": 20,
+  "sample_pages_citing_fda": 1,
+  "sample_pages_hcp_letter": 20,
+  "sample_pages_with_action": 20,
+  "slice_rows": 1164,
+  "title_actions": {
+   "label_change_or_new_warning": 204,
+   "rems_or_minimisation": 10,
+   "restriction": 29,
+   "under_review": 2,
+   "withdrawal_or_suspension": 43
+  },
+  "title_parenthesised": 691,
+  "title_risk_of": 218
+ },
+ "health_canada_sample": [
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 6046,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "63371",
+   "title": "  Importation of US-Labelled Pancuronium Bromide Injection Due to Shortage of Neuromuscular Blocker Products "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 10927,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "61911",
+   "title": "  Authorization of Pfizer-BioNTech COVID-19 Vaccine with English-only Carton and Vial Labels "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 8460,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "62370",
+   "title": "  Janssen COVID-19 Vaccine and the Risk of Thrombosis with Thrombocytopenia "
+  },
+  {
+   "actions": [
+    "withdrawal_or_suspension",
+    "label_change_or_new_warning"
+   ],
+   "chars": 10872,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "64603",
+   "title": "COMIRNATY Original & Omicron BA.4/BA.5 Bivalent Vaccine with English-only Vial and Carton Labels"
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 11911,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "63814",
+   "title": "XELJANZ/XELJANZ XR (tofacitinib) – Risk of Major Adverse Cardiovascular Events, Malignancy, Thrombosis and Infection"
+  },
+  {
+   "actions": [
+    "restriction",
+    "label_change_or_new_warning"
+   ],
+   "chars": 7362,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "61914",
+   "title": "  ELMIRON (pentosan polysulfate sodium) and the Risk of Pigmentary Maculopathy "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 11495,
+   "cites_ema": false,
+   "cites_fda": true,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "59479",
+   "title": "  Paclitaxel-Coated Balloons (PCB) and Paclitaxel-Eluting Stents (PES) for the Treatment of Peripheral Arterial Disease (PAD) and the Potential Risk of Long-Term All-Cause Mortality "
+  },
+  {
+   "actions": [
+    "rems_or_minimisation",
+    "label_change_or_new_warning"
+   ],
+   "chars": 13279,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "75612",
+   "title": "Importation of USA-authorized Carbamazepine Extended-Release Tablets, USP 200 mg and 400 mg due to the current shortage of Canadian-authorized carbamazepine "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning",
+    "under_review"
+   ],
+   "chars": 8017,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "61388",
+   "title": "  MabCampath (alemtuzumab) - Risk of Haemophagocytic Lymphohistiocytosis, Stroke (including ischaemic and haemorrhagic stroke), and Glomerulonephritis "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 9565,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "75277",
+   "title": "Importation of Italian-authorized Cisatracurio Hikma 2 mg/mL Ampoules due to the Current Shortage of Canadian-authorized Cisatracurium Omega"
+  },
+  {
+   "actions": [
+    "withdrawal_or_suspension",
+    "rems_or_minimisation",
+    "label_change_or_new_warning",
+    "under_review"
+   ],
+   "chars": 8363,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "61726",
+   "title": "  FIBRISTAL (ulipristal acetate tablets, 5 mg) - Voluntary Withdrawal in Canada due to Risk of Drug-Induced Liver Injury "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 8847,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "61887",
+   "title": "  Importation of US-labelled Dexrazoxane for Injection distributed by Mylan Pharmaceuticals ULC due to shortage of Canadian-labelled Dexrazoxane "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 7604,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "62553",
+   "title": "  Medtronic Heartware Ventricular Assist Device System - Recall Due to Risk of Neurological Adverse Events, Mortality and Delay or Failure to Restart "
+  },
+  {
+   "actions": [
+    "withdrawal_or_suspension",
+    "label_change_or_new_warning",
+    "under_review"
+   ],
+   "chars": 9188,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "81344",
+   "title": "Important Safety Information on Yescarta (axicabtagene ciloleucel) and the Risk of Cerebral Edema in Primary Mediastinal B Cell Lymphoma (PMBCL)"
+  },
+  {
+   "actions": [
+    "restriction",
+    "label_change_or_new_warning"
+   ],
+   "chars": 8356,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "59371",
+   "title": "  ALERTEC (modafinil) and the Risk of Congenital Anomalies "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 12481,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "60837",
+   "title": "  Percutaneous Radiofrequency Ablation Catheter and the Potential Risk of Atrioesophageal Fistula "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning",
+    "under_review"
+   ],
+   "chars": 8097,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "72726",
+   "title": "ZEJULA (niraparib) - Update on the Maintenance Treatment in Recurrent Ovarian, Fallopian Tube, or Primary Peritoneal Cancer in the Second or Later Line Setting"
+  },
+  {
+   "actions": [
+    "withdrawal_or_suspension",
+    "label_change_or_new_warning"
+   ],
+   "chars": 7323,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "61399",
+   "title": "  NARDIL (phenelzine sulfate) Shortage "
+  },
+  {
+   "actions": [
+    "label_change_or_new_warning"
+   ],
+   "chars": 9273,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "75908",
+   "title": "Importation of Danish-authorized Marcain–Adrenalin , 5 mg/mL and 5 mcg/mL due to the Current Shortage of Canadian-authorized SENSORCAINE with Epinephrine, 5 mg/mL and 5 mcg/mL"
+  },
+  {
+   "actions": [
+    "rems_or_minimisation"
+   ],
+   "chars": 6133,
+   "cites_ema": false,
+   "cites_fda": false,
+   "dhpc_or_hpc_letter": true,
+   "has_summary_or_issue": true,
+   "nid": "57617",
+   "title": "  OFEV (nintedanib) - Risk of Drug-Induced Liver Injury and the Need for Regular Monitoring of Liver Function "
+  }
+ ],
+ "mhra_cites_ema_dhpc": {
+  "citations": 0,
+  "resolved": 0,
+  "rows": []
+ },
+ "mhra_cites_ema_referral": {
+  "citations": 8,
+  "distinct_urls": 8,
+  "docs": 7,
+  "resolved": 8,
+  "unresolved_examples": []
+ },
+ "mhra_cites_ema_referral_sample": [
+  {
+   "ema_inn": "cyproterone",
+   "ema_name": "Cyproterone-containing medicinal products",
+   "ema_prac_date": "13/02/2020",
+   "ema_safety": "Yes",
+   "mhra": "/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
+   "mhra_date": "2026-12-07",
+   "mhra_title": "Progestogen containing medicines: be aware of a small increased risk of meningioma with certain products",
+   "resolves": true,
+   "url": "https://www.ema.europa.eu/en/medicines/human/referrals/cyproterone-containing-medicinal-products"
+  },
+  {
+   "ema_inn": "nomegestrol;chlormadinone",
+   "ema_name": "Nomegestrol and chlormadinone",
+   "ema_prac_date": "07/07/2022",
+   "ema_safety": "No",
+   "mhra": "/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
+   "mhra_date": "2026-12-07",
+   "mhra_title": "Progestogen containing medicines: be aware of a small increased risk of meningioma with certain products",
+   "resolves": true,
+   "url": "https://www.ema.europa.eu/en/medicines/human/referrals/nomegestrol-chlormadinone"
+  },
+  {
+   "ema_inn": "adrenaline (epinephrine)",
+   "ema_name": "Adrenaline auto-injectors",
+   "ema_prac_date": "",
+   "ema_safety": "No",
+   "mhra": "/drug-safety-update/adrenaline-auto-injectors-reminder-for-prescribers-to-support-safe-and-effective-use",
+   "mhra_date": "2021-11-16",
+   "mhra_title": "Adrenaline auto-injectors: reminder for prescribers to support safe and effective use",
+   "resolves": true,
+   "url": "https://www.ema.europa.eu/en/medicines/human/referrals/adrenaline-auto-injectors"
+  },
+  {
+   "ema_inn": "finasteride;dutasteride",
+   "ema_name": "Finasteride- and dutasteride-containing medicinal products",
+   "ema_prac_date": "",
+   "ema_safety": "Yes",
+   "mhra": "/drug-safety-update/finasteride-and-dutasteride-updated-safety-warnings-for-psychiatric-side-effects-and-sexual-dysfunction",
+   "mhra_date": "2026-05-11",
+   "mhra_title": "Finasteride and Dutasteride – updated safety warnings for psychiatric side effects and sexual dysfunction",
+   "resolves": true,
+   "url": "https://www.ema.europa.eu/en/medicines/human/referrals/finasteride-dutasteride-containing-medicinal-products"
+  },
+  {
+   "ema_inn": "sodium valproate;valproate magnesium;valproate semisodium;valproic acid;valpromide",
+   "ema_name": "Valproate and related substances",
+   "ema_prac_date": "08/02/2018",
+   "ema_safety": "No",
+   "mhra": "/drug-safety-update/valproate-re-analysis-of-study-on-risks-in-children-of-men-taking-valproate",
+   "mhra_date": "2023-08-30",
+   "mhra_title": "Valproate: re-analysis of study on risks in children of men taking valproate ",
+   "resolves": true,
+   "url": "https://www.ema.europa.eu/en/medicines/human/referrals/valproate-related-substances-0"
+  },
+  {
+   "ema_inn": "terlipressin",
+   "ema_name": "Terlipressin-containing medicinal products indicated in the treatment of hepatorenal syndrome",
+   "ema_prac_date": "29/09/2022",
+   "ema_safety": "No",
+   "mhra": "/drug-safety-update/terlipressin-new-recommendations-to-reduce-risks-of-respiratory-failure-and-septic-shock-in-patients-with-type-1-hepatorenal-syndrome",
+   "mhra_date": "2023-03-23",
+   "mhra_title": "Terlipressin: new recommendations to reduce risks of respiratory failure and septic shock in patients with type 1 hepatorenal syndrome ",
+   "resolves": true,
+   "url": "https://www.ema.europa.eu/en/medicines/human/referrals/terlipressin-containing-medicinal-products-indicated-treatment-hepatorenal-syndrome"
+  },
+  {
+   "ema_inn": "pholcodine",
+   "ema_name": "Pholcodine-containing medicinal products",
+   "ema_prac_date": "01/12/2022",
+   "ema_safety": "Yes",
+   "mhra": "/drug-safety-update/pholcodine-containing-cough-and-cold-medicines-withdrawal-from-uk-market-as-a-precautionary-measure",
+   "mhra_date": "2023-03-14",
+   "mhra_title": "Pholcodine-containing cough and cold medicines: withdrawal from UK market as a precautionary measure ",
+   "resolves": true,
+   "url": "https://www.ema.europa.eu/en/medicines/human/referrals/pholcodine-containing-medicinal-products"
+  },
+  {
+   "ema_inn": "tofacitinib;abrocitinib;baricitinib;upadacitinib;filgotinib",
+   "ema_name": "Janus kinase inhibitors (JAKi)",
+   "ema_prac_date": "12/01/2023",
+   "ema_safety": "Yes",
+   "mhra": "/drug-safety-update/janus-kinase-jak-inhibitors-new-measures-to-reduce-risks-of-major-cardiovascular-events-malignancy-venous-thromboembolism-serious-infections-and-increased-mortality",
+   "mhra_date": "2023-04-26",
+   "mhra_title": "Janus kinase (JAK) inhibitors: new measures to reduce risks of major cardiovascular events, malignancy, venous thromboembolism, serious infections and increased mortality",
+   "resolves": true,
+   "url": "https://www.ema.europa.eu/en/medicines/human/referrals/janus-kinase-inhibitors-jaki"
+  }
+ ],
+ "mhra_dsu": {
+  "action_hits_title_plus_lead": {
+   "label_change_or_new_warning": 132,
+   "rems_or_minimisation": 54,
+   "restriction": 44,
+   "under_review": 112,
+   "withdrawal_or_suspension": 32
+  },
+  "body_chars": {
+   "max": 16790,
+   "median": 6006,
+   "min": 355,
+   "n": 230,
+   "total": 1357055
+  },
+  "content_sample_recent_from": "2021-01-07",
+  "content_sampled": 230,
+  "date_max": "2026-12-07",
+  "date_min": "2009-10-03",
+  "description_chars": {
+   "max": 910,
+   "median": 162,
+   "min": 15,
+   "n": 869,
+   "total": 177942
+  },
+  "docs_citing_any_ema": 29,
+  "docs_citing_ema_dhpc": 0,
+  "docs_citing_ema_referral": 7,
+  "docs_citing_fda": 0,
+  "docs_with_any_action": 188,
+  "per_year": {
+   "2009": 1,
+   "2014": 328,
+   "2015": 48,
+   "2016": 44,
+   "2017": 59,
+   "2018": 66,
+   "2019": 63,
+   "2020": 61,
+   "2021": 51,
+   "2022": 43,
+   "2023": 44,
+   "2024": 29,
+   "2025": 16,
+   "2026": 19
+  },
+  "rows": 872,
+  "search_total": 872,
+  "title_action_hits": {
+   "label_change_or_new_warning": 135,
+   "rems_or_minimisation": 70,
+   "restriction": 86,
+   "under_review": 82,
+   "withdrawal_or_suspension": 36
+  },
+  "title_has_colon_prefix": 639,
+  "withdrawn_notices": 0
+ },
+ "openfda_boxed_warning": {
+  "checks": [
+   {
+    "date": "2026-09-01",
+    "dsc": "FDA Adds Boxed Warning to Labeling for Ferric Carboxymaltose Injection (Injectafer) to Describe Risk of Low Phosphate Levels",
+    "openfda": {
+     "error": "HTTP 404",
+     "name": "Injectafer"
+    }
+   },
+   {
+    "date": "2025-01-22",
+    "dsc": "FDA adds Boxed Warning about a rare but serious allergic reaction called anaphylaxis with the multiple sclerosis medicine glatiramer acetate (Copaxone, Glatopa)",
+    "openfda": {
+     "error": "HTTP 404",
+     "name": "Glatopa"
+    }
+   },
+   {
+    "date": "2024-01-19",
+    "dsc": "FDA adds Boxed Warning for increased risk of severe hypocalcemia in patients with advanced chronic kidney disease taking osteoporosis medicine Prolia (denosumab)",
+    "openfda": {
+     "bw_head": [
+      "WARNING: SEVERE HYPOCALCEMIA IN PATIENTS WITH ADVANCED KIDNEY DISEASE Patients with advanced chronic kidney disease (eGFR < 30 mL/min/1.73 m 2 ), including dialysis-dependent patients, are at greater risk of severe hypoc",
+      "WARNING: SEVERE HYPOCALCEMIA IN PATIENTS WITH ADVANCED KIDNEY DISEASE Patients with advanced chronic kidney disease (eGFR <30 mL/min/1.73 m 2 ), including dialysis-dependent patients, are at greater risk of severe hypoca"
+     ],
+     "effective_time": [
+      "20260205",
+      "20260327"
+     ],
+     "labels_with_bw": 11,
+     "name": "denosumab"
+    }
+   },
+   {
+    "date": "2020-09-23",
+    "dsc": "FDA requiring Boxed Warning updated to improve safe use of benzodiazepine drug class",
+    "openfda": null
+   },
+   {
+    "date": "2020-03-04",
+    "dsc": "FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair); advises restricting use for allergic rhinitis",
+    "openfda": {
+     "error": "HTTP 404",
+     "name": "Singulair"
+    }
+   }
+  ],
+  "dsc_boxed_warning_found_in_openfda": 1,
+  "dsc_boxed_warning_titles": 5,
+  "labels_total": 265657,
+  "labels_with_boxed_warning": 33509,
+  "last_updated": "2026-12-11"
+ },
+ "records_total_for_join": {
+  "EMA-DHPC": 173,
+  "FDA": 44,
+  "HC": 1164,
+  "MHRA": 872
+ },
+ "records_with_substance": {
+  "EMA-DHPC": 166,
+  "FDA": 29,
+  "HC": 345,
+  "MHRA": 366
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 5,
+  "made_this_run": 312,
+  "source_bodies": 308
+ },
+ "run_date": "2026-12-13",
+ "substance_vocab_size": 766,
+ "substance_window_pairs": {
+  "EMA-DHPC-FDA": 9,
+  "EMA-DHPC-HC": 18,
+  "EMA-DHPC-MHRA": 46,
+  "FDA-HC": 5,
+  "FDA-MHRA": 7,
+  "HC-MHRA": 104
+ },
+ "terms": {
+  "ema_legal_notice": {
+   "bytes": 68173,
+   "http_status": 200,
+   "keyword_sentences": [
+    "However, EMA accepts no responsibility or liability whatsoever (including, but not limited to, any direct or consequential loss or damage that might occur to you and/or any other third party) arising out of, or in connection with, the information on this site, including information relating to the documents it publishes.",
+    "Please note that it cannot be guaranteed that a document available online reproduces an officially adopted text precisely.",
+    "European Medicines Agency copyright and limited reproduction notices The contents of these webpages are © EMA [1995-2026] .",
+    "Information and documents made available on EMA's webpages are public and may be reproduced and / or distributed, totally or in part, irrespective of the means and / or the formats used, for non-commercial and commercial purposes, provided that EMA is always acknowledged as the source of the material.",
+    "The above-mentioned permissions do not apply to content supplied by third parties.",
+    "Therefore, for documents where the copyright vests in a third party, permission for reproduction must be obtained from this copyright holder."
+   ],
+   "quotes": {
+    "The above-mentioned permissions do not apply to content supplied by third parties.": true,
+    "for non-commercial and commercial purposes, provided that EMA is always acknowledged as the source of the material.": true
+   },
+   "url": "https://www.ema.europa.eu/en/about-us/legal-notice"
+  },
+  "fda_website_policies": {
+   "bytes": 46420,
+   "http_status": 200,
+   "keyword_sentences": [
+    "back to top Linking to or Copying Information on the FDA Website Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted.",
+    "They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA."
+   ],
+   "quotes": {
+    "Unless otherwise noted, the contents of the FDA website (www.fda.gov)--both text and graphics--are not copyrighted.": false
+   },
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  },
+  "govuk": {
+   "bytes": 80624,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Using GOV.UK content Most content on GOV.UK is subject to Crown copyright protection and is published under the Open Government Licence ( OGL ), which also sets out which content is exempt.",
+    "If any content is not subject to Crown copyright protection or published under the OGL , we’ll usually credit the author or copyright holder.",
+    "You can reproduce content published on GOV.UK under the OGL as long as you follow the licence’s conditions.",
+    "Contact us if you want to reproduce a piece of content but are not sure if it’s covered by Crown copyright or the OGL ."
+   ],
+   "quotes": {
+    "You can reproduce content published on GOV.UK under the OGL as long as you follow the licence’s conditions.": true
+   },
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "ogl_canada": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "ogl_v3": {
+   "bytes": 10450,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application.": true
+   },
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "openfda": {
+   "bytes": 130895,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Data Rights and Usage Unless otherwise noted, the content, data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication.",
+    "In short, FDA waives all rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law.",
+    "Some data on openFDA may not be public domain, such as copies of copyrightable works made available to the FDA by private entities.",
+    "FDA may make these works available under the fair use provision of the Copyright Act or as a result of regulatory directives.",
+    "Works where CC0 do not apply will be clearly marked by a warning in the relevant documentation (for example: “This data is not in the public domain."
+   ],
+   "quotes": {
+    "Unless otherwise noted, the content, data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication.": true
+   },
+   "url": "https://open.fda.gov/terms/"
+  },
+  "tga_copyright": {
+   "error": "TimeoutError",
+   "url": "https://www.tga.gov.au/copyright"
+  }
+ },
+ "tga": {
+  "https://www.tga.gov.au/": "HTTP 403",
+  "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts": "HTTP 403"
+ }
+}

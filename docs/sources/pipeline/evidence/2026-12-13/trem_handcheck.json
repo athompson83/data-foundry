@@ -1,0 +1,733 @@
+{
+ "run_date": "2026-12-13",
+ "criterion": "A cross-jurisdiction pair is correct when both records concern the same product from the same subject country (parallel measures in two jurisdictions; they are related cases, not one entity). Read: US title and scope paragraph (GovInfo), EU English title (CELLAR), UK case name, commodity and type.",
+ "us_orders_x_eu_regulations": {
+  "correct": 18,
+  "checked": 20,
+  "pairs": [
+   {
+    "us_doc": "2015-03179",
+    "us_date": "2015-02-18",
+    "us_title": "Certain Crystalline Silicon Photovoltaic Products From Taiwan: Antidumping Duty Order",
+    "us_scope": "Scope of the Order The merchandise covered by this order is crystalline silicon photovoltaic cells, and modules, laminates and/or panels consisting of crystalline silicon photovoltaic cells, whether or not partially or fully assembled into other products, including building integrated materials. Sub",
+    "eu_celex": "32013R0311",
+    "eu_date": "2013-04-03",
+    "eu_title": "Council Implementing Regulation (EU) No 311/2013 of 3 April 2013 extending the definitive anti-dumping duty imposed by Implementing Regulation (EU) No 467/2010 on imports of silicon originating in the People’s Republic of China to imports of silicon consigned from Taiwan, whether declared as originating in Taiwan or not",
+    "country": [
+     "taiwan"
+    ],
+    "same_product_and_country": false,
+    "note": "US crystalline silicon PV cells/modules from Taiwan vs EU silicon metal from China extended to Taiwan: different product"
+   },
+   {
+    "us_doc": "2025-14213",
+    "us_date": "2025-07-28",
+    "us_title": "Vanillin From the People's Republic of China: Antidumping and Countervailing Duty Orders",
+    "us_scope": "Scope of the Orders The product covered by these orders is vanillin from China. For a complete description of the scope of these orders, see the appendix to this notice. Antidumping Duty Order On July 18, 2025, in accordance with section 735(d) of the Act, the ITC notified Commerce of its final dete",
+    "eu_celex": "32025R1151",
+    "eu_date": "2025-06-11",
+    "eu_title": "Commission Implementing Regulation (EU) 2025/1151 of 11 June 2025 imposing a definitive anti-dumping duty on imports of vanillin originating in the People’s Republic of China",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "vanillin from China in both"
+   },
+   {
+    "us_doc": "C1-2017-28480",
+    "us_date": "2018-01-23",
+    "us_title": "Biodiesel From the Republic of Argentina and the Republic of Indonesia: Countervailing Duty Orders",
+    "eu_celex": "32019R0244R(01)",
+    "eu_date": "2019-03-28",
+    "eu_title": "Corrigendum to Commission Implementing Regulation (EU) 2019/244 of 11 February 2019 imposing a definitive countervailing duty on imports of biodiesel originating in Argentina (OJ L 40, 12.2.2019)",
+    "country": [
+     "argentina"
+    ],
+    "same_product_and_country": true,
+    "note": "biodiesel from Argentina (EU record is a corrigendum to the CVD regulation)"
+   },
+   {
+    "us_doc": "2020-11721",
+    "us_date": "2020-06-01",
+    "us_title": "Ceramic Tile From the People's Republic of China: Antidumping Duty Order",
+    "us_scope": "Scope of the Order The products covered by this order are ceramic tile from China. For a complete description of the scope of this order, see the appendix to this notice. Antidumping Duty Order On May 21, 2020, in accordance with section 735(d) of the Act, the ITC notified Commerce of its final dete",
+    "eu_celex": "32024R0493",
+    "eu_date": "2024-02-12",
+    "eu_title": "Commission Implementing Regulation (EU) 2024/493 of 12 February 2024 imposing a definitive anti-dumping duty on imports of ceramic tiles originating in the People’s Republic of China following an expiry review pursuant to Article 11(2) of Regulation (EU) 2016/1036 of the European Parliament and of the Council",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "ceramic tile(s) from China"
+   },
+   {
+    "us_doc": "2021-27003",
+    "us_date": "2021-12-14",
+    "us_title": "Polyester Textured Yarn From Indonesia, Malaysia, Thailand, and the Socialist Republic of Vietnam: Antidumping Duty Orders",
+    "us_scope": "Scope of the Orders The product covered by these orders is polyester textured yarn from Indonesia, Malaysia, Thailand, and Vietnam. For a complete description of the scope of these orders, see the appendix to this notice. Antidumping Duty Orders On December 7, 2021, in accordance with section 735(d)",
+    "eu_celex": "31997R1001",
+    "eu_date": "1997-06-02",
+    "eu_title": "Council Regulation (EC) No 1001/97 of 2 June 1997 imposing a definitive anti-dumping duty on imports of polyester textured filament yarn originating in Malaysia and collecting definitively the provisional duty imposed",
+    "country": [
+     "malaysia"
+    ],
+    "same_product_and_country": true,
+    "note": "polyester textured (filament) yarn from Malaysia; EU measure is from 1997"
+   },
+   {
+    "us_doc": "2017-28480",
+    "us_date": "2018-01-04",
+    "us_title": "Biodiesel From the Republic of Argentina and the Republic of Indonesia: Countervailing Duty Orders",
+    "us_scope": "Scope of the Order The product covered by these orders is biodiesel from Argentina and Indonesia. For a complete description of the scope of these orders, see the Appendix to this notice. Countervailing Duty Orders In accordance with sections 705(b)(1)(A)(i) and 705(d) of the Act, the ITC notified C",
+    "eu_celex": "32019R0244",
+    "eu_date": "2019-02-11",
+    "eu_title": "Commission Implementing Regulation (EU) 2019/244 of 11 February 2019 imposing a definitive countervailing duty on imports of biodiesel originating in Argentina",
+    "country": [
+     "argentina"
+    ],
+    "same_product_and_country": true,
+    "note": "biodiesel from Argentina, CVD in both"
+   },
+   {
+    "us_doc": "2025-11052",
+    "us_date": "2025-06-16",
+    "us_title": "Ceramic Tile From India: Countervailing Duty Order",
+    "us_scope": "Scope of the Order The product covered by this order is ceramic tile from India. For a complete description of the scope of this order, see the appendix to this notice. Countervailing Duty Order Based on the above-referenced affirmative final determination by the ITC that an industry in the United S",
+    "eu_celex": "32024R0804",
+    "eu_date": "2024-03-07",
+    "eu_title": "Commission Implementing Regulation (EU) 2024/804 of 7 March 2024 amending Implementing Regulation (EU) 2023/265 imposing a definitive anti-dumping duty on imports of ceramic tiles originating in India and Türkiye",
+    "country": [
+     "india"
+    ],
+    "same_product_and_country": true,
+    "note": "ceramic tile from India (US CVD, EU anti-dumping)"
+   },
+   {
+    "us_doc": "2021-25365",
+    "us_date": "2021-11-22",
+    "us_title": "Thermal Paper From Germany, Japan, the Republic of Korea, and Spain: Antidumping Duty Orders",
+    "us_scope": "Scope of the Orders The product covered by these orders is thermal paper from Germany, Japan, Korea, and Spain. For a complete description of the scope of these orders, see the appendix to this notice. Antidumping Duty Orders On November 15, 2021, in accordance with section 735(d) of the Act, the IT",
+    "eu_celex": "32023R0593",
+    "eu_date": "2023-03-16",
+    "eu_title": "Commission Implementing Regulation (EU) 2023/593 of 16 March 2023 re-imposing a definitive anti-dumping duty on imports of certain lightweight thermal paper originating in the Republic of Korea as regards the Hansol Group and amending the residual duty",
+    "country": [
+     "south korea"
+    ],
+    "same_product_and_country": true,
+    "note": "thermal paper from Korea; EU scope is lightweight thermal paper, inside the US product"
+   },
+   {
+    "us_doc": "2015-32632",
+    "us_date": "2015-12-28",
+    "us_title": "Melamine From the People's Republic of China: Antidumping Duty and Countervailing Duty Orders",
+    "us_scope": "Scope of the Orders The merchandise subject to these orders is melamine (Chemical Abstracts Service (``CAS'') registry number 108-78-01, molecular formula C 3 H 6 N 6 ).\\3\\ Melamine is a crystalline powder or granule typically (but not exclusively) used to manufacture melamine formaldehyde resins. A",
+    "eu_celex": "32023R2653",
+    "eu_date": "2023-11-27",
+    "eu_title": "Commission Implementing Regulation (EU) 2023/2653 of 27 November 2023 amending Implementing Regulation (EU) 2023/1776 imposing a definitive anti-dumping duty on imports of melamine originating in the People’s Republic of China following a new exporter review pursuant to Article 11(4) of Regulation (EU) 2016/1036 of the European Parliament and of the Council",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "melamine from China"
+   },
+   {
+    "us_doc": "2018-08775",
+    "us_date": "2018-04-26",
+    "us_title": "Biodiesel From Argentina and Indonesia: Antidumping Duty Orders",
+    "us_scope": "Scope of the Order The product covered by these orders is biodiesel from Argentina and Indonesia. For a complete description of the scope of these orders, see the Appendix to this notice. Antidumping Duty Orders In accordance with sections 735(b)(1)(A)(i) and 735(d) of the Act, the ITC notified Comm",
+    "eu_celex": "32026R0479",
+    "eu_date": "2026-03-03",
+    "eu_title": "Commission Implementing Regulation (EU) 2026/479 of 3 March 2026 imposing a definitive countervailing duty on imports of biodiesel originating in the Indonesia following an expiry review pursuant to Article 18 of Regulation (EU) 2016/1037 of the European Parliament and of the Council",
+    "country": [
+     "indonesia"
+    ],
+    "same_product_and_country": true,
+    "note": "biodiesel from Indonesia"
+   },
+   {
+    "us_doc": "2019-27128",
+    "us_date": "2019-12-16",
+    "us_title": "Refillable Stainless Steel Kegs From the Federal Republic of Germany and the People's Republic of China: Antidumping Duty Orders",
+    "us_scope": "Scope of the Orders The merchandise covered by these orders are refillable stainless steel kegs. For a complete description of the scope of the orders, see the appendix to this notice. Antidumping Duty Orders As stated above, on December 9, 2019, in accordance with sections 735(b)(1)(B) and 735(d) o",
+    "eu_celex": "32023R1404",
+    "eu_date": "2023-07-03",
+    "eu_title": "Commission Implementing Regulation (EU) 2023/1404 of 3 July 2023 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of stainless steel refillable kegs originating in the People’s Republic of China",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "refillable stainless steel kegs from China"
+   },
+   {
+    "us_doc": "2022-08014",
+    "us_date": "2022-04-14",
+    "us_title": "Certain Mobile Access Equipment and Subassemblies Thereof From the People's Republic of China: Antidumping Duty Order",
+    "us_scope": "Scope of the Order The products covered by this order are mobile access equipment from China. For a complete description of the scope of this order, see the appendix to this notice. Antidumping Duty Order On April 8, 2022, in accordance with section 735(d) of the Act, the ITC notified Commerce of it",
+    "eu_celex": "32025R0045",
+    "eu_date": "2025-01-08",
+    "eu_title": "Commission Implementing Regulation (EU) 2025/45 of 8 January 2025 imposing a definitive anti-dumping duty and definitely collecting the provisional duty imposed on imports of mobile access equipment originating in the People's Republic of China",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "mobile access equipment from China"
+   },
+   {
+    "us_doc": "2017-28481",
+    "us_date": "2018-01-04",
+    "us_title": "Certain Hardwood Plywood Products From the People's Republic of China: Countervailing Duty Order",
+    "us_scope": "Scope of the Order The scope of this order covers hardwood plywood from China. For a complete description of the scope, see the Appendix to this notice. Countervailing Duty Order On December 20, 2017, in accordance with sections 705(b)(1)(A)(i) and 705(d) of the Act, the ITC notified Commerce of its",
+    "eu_celex": "32025R2333",
+    "eu_date": "2025-11-19",
+    "eu_title": "Commission Implementing Regulation (EU) 2025/2333 of 19 November 2025 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of hardwood plywood originating in the People’s Republic of China",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "hardwood plywood from China"
+   },
+   {
+    "us_doc": "2026-23393",
+    "us_date": "2026-11-17",
+    "us_title": "Hardwood and Decorative Plywood From the People's Republic of China, Indonesia, and the Socialist Republic of Vietnam: Countervailing Duty Orders",
+    "us_scope": "Scope of the Orders,'' dated September 17, 2026. \\6\\ See Petitioner's Letter, ``Comments on Proposed Scope Revisions,'' dated September 23, 2026; see also M&G Respondent's Letter, ``Comments on the Scope of the Orders,'' dated September 23, 2026. The M&G Respondents are Affiliated Resources, LLC; Ar",
+    "eu_celex": "32025R2333",
+    "eu_date": "2025-11-19",
+    "eu_title": "Commission Implementing Regulation (EU) 2025/2333 of 19 November 2025 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of hardwood plywood originating in the People’s Republic of China",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "hardwood and decorative plywood from China vs EU hardwood plywood from China"
+   },
+   {
+    "us_doc": "2019-11015",
+    "us_date": "2019-05-24",
+    "us_title": "Certain Steel Wheels From the People's Republic of China: Antidumping and Countervailing Duty Orders",
+    "us_scope": "Scope of the Orders The products covered by these orders are steel wheels from China. For a complete description of the scope of the orders, see the Appendix to this notice. AD Order On May 13, 2019, in accordance with section 735(d) of the Act, the ITC notified Commerce of its final determination t",
+    "eu_celex": "32020R0353",
+    "eu_date": "2020-03-03",
+    "eu_title": "Commission Implementing Regulation (EU) 2020/353 of 3 March 2020 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of steel road wheels originating in the People’s Republic of China",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "steel wheels vs steel road wheels from China; overlapping scope"
+   },
+   {
+    "us_doc": "2016-17563",
+    "us_date": "2016-07-25",
+    "us_title": "Certain Corrosion-Resistant Steel Products From India, Italy, Republic of Korea and the People's Republic of China: Countervailing Duty Order",
+    "us_scope": "Scope of the Order The products covered by this investigation are certain corrosion- resistant steel products. For a complete description of the scope of the order, see Appendix I. Countervailing Duty Order In accordance with sections 705(b)(1)(A)(i) and 705(d) of the Act, the ITC has notified the D",
+    "eu_celex": "32024R0819",
+    "eu_date": "2024-03-08",
+    "eu_title": "Commission Implementing Regulation (EU) 2024/819 of 8 March 2024 imposing a definitive anti-dumping duty on imports of certain corrosion resistant steels originating in the People’s Republic of China following an expiry review pursuant to Article 11(2) of Regulation (EU) 2016/1036 of the European Parliament and of the Council",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "corrosion-resistant steel from China"
+   },
+   {
+    "us_doc": "2020-11722",
+    "us_date": "2020-06-01",
+    "us_title": "Ceramic Tile From the People's Republic of China: Countervailing Duty Order",
+    "us_scope": "Scope of the Order The products covered by this order are ceramic tile from China. For a complete description of the scope of this order, see the appendix to this notice. Countervailing Duty Order On May 21, 2020, in accordance with sections 705(b)(1)(A)(i) and 705(d) of the Act, the ITC notified Co",
+    "eu_celex": "32015R0782",
+    "eu_date": "2015-05-19",
+    "eu_title": "Commission Implementing Regulation (EU) 2015/782 of 19 May 2015 amending Council Implementing Regulation (EU) No 917/2011 imposing a definitive anti-dumping duty and collecting definitively the provisional duty imposed on imports of ceramic tiles originating in the People's Republic of China, by adding a company to the list of producers from the People's Republic of China listed in Annex I",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "ceramic tile from China"
+   },
+   {
+    "us_doc": "2026-23386",
+    "us_date": "2026-11-17",
+    "us_title": "Hardwood and Decorative Plywood From the People's Republic of China, Indonesia, and the Socialist Republic of Vietnam: Antidumping Duty Orders",
+    "us_scope": "Scope of the Orders,'' dated September 17, 2026. \\6\\ See Petitioner's Letter, ``Comments on Proposed Scope Revisions,'' dated September 23, 2026; see also M&G Respondent's Letter, ``Comments on the Scope of the Orders,'' dated September 23, 2026. The M&G Respondents are Affiliated Resources, LLC; Ar",
+    "eu_celex": "32025R2333",
+    "eu_date": "2025-11-19",
+    "eu_title": "Commission Implementing Regulation (EU) 2025/2333 of 19 November 2025 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of hardwood plywood originating in the People’s Republic of China",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "hardwood plywood from China (US AD order)"
+   },
+   {
+    "us_doc": "2018-24705",
+    "us_date": "2018-11-13",
+    "us_title": "Sodium Gluconate, Gluconic Acid, and Derivative Products From the People's Republic of China: Antidumping Duty and Countervailing Duty Orders",
+    "us_scope": "Scope of the Orders The scope of the orders covers all grades of sodium gluconate, gluconic acid, liquid gluconate, and glucono delta lactone (GDL) (collectively GNA Products), regardless of physical form (including, but not limited to substrates; solutions; dry granular form or powders, regardless ",
+    "eu_celex": "32017R0094",
+    "eu_date": "2017-01-19",
+    "eu_title": "Commission Implementing Regulation (EU) 2017/94 of 19 January 2017 imposing a definitive anti-dumping duty on imports of sodium gluconate originating in the People's Republic of China following an expiry review pursuant to Article 11(2) of Regulation (EU) 2016/1036 of the European Parliament and of the Council",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "US scope covers sodium gluconate; EU measure is sodium gluconate from China"
+   },
+   {
+    "us_doc": "2020-20011",
+    "us_date": "2020-09-10",
+    "us_title": "Polyethylene Terephthalate Sheet From the Republic of Korea and the Sultanate of Oman: Antidumping Duty Orders",
+    "us_scope": "Scope of the Orders The merchandise covered by these orders is PET sheet from Korea and Oman. For a complete description of the scope of the Orders, see the Appendix to this notice. Antidumping Duty Orders On September 3, 2020, in accordance with sections 735(b)(1)(A)(i) and 735(d) of the Act, the I",
+    "eu_celex": "32001R1676",
+    "eu_date": "2001-08-13",
+    "eu_title": "Council Regulation (EC) No 1676/2001 of 13 August 2001 imposing a definitive anti-dumping duty and collecting definitively the provisional duty imposed on imports of polyethylene terephthalate film originating in India and the Republic of Korea",
+    "country": [
+     "south korea"
+    ],
+    "same_product_and_country": false,
+    "note": "US PET sheet vs EU PET film from Korea: different product"
+   }
+  ]
+ },
+ "uk_cases_x_us_orders": {
+  "correct": 9,
+  "checked": 9,
+  "pairs": [
+   {
+    "uk_no": "TS0044",
+    "uk_case": "Biodiesel from Argentina",
+    "uk_commodity": "Biodiesel",
+    "uk_type": "Subsidy Investigation",
+    "uk_initiated": "2023-10-05",
+    "us_doc": "C1-2017-28480",
+    "us_title": "Biodiesel From the Republic of Argentina and the Republic of Indonesia: Countervailing Duty Orders",
+    "country": [
+     "argentina"
+    ],
+    "same_product_and_country": true,
+    "note": "same product and subject country (biodiesel Argentina/Indonesia, ceramic tiles China, corrosion-resistant steel China)"
+   },
+   {
+    "uk_no": "TS0065",
+    "uk_case": "Biodiesel originating in Indonesia",
+    "uk_commodity": "Biodiesel",
+    "uk_type": "Subsidy Investigation",
+    "uk_initiated": "2024-12-06",
+    "us_doc": "2017-28480",
+    "us_title": "Biodiesel From the Republic of Argentina and the Republic of Indonesia: Countervailing Duty Orders",
+    "country": [
+     "indonesia"
+    ],
+    "same_product_and_country": true,
+    "note": "same product and subject country (biodiesel Argentina/Indonesia, ceramic tiles China, corrosion-resistant steel China)"
+   },
+   {
+    "uk_no": "TD0027",
+    "uk_case": "Ceramic Tiles from China",
+    "uk_commodity": "Ceramic products that have been fired after shaping",
+    "uk_type": "Dumping Investigation",
+    "uk_initiated": "2022-09-22",
+    "us_doc": "2020-11722",
+    "us_title": "Ceramic Tile From the People's Republic of China: Countervailing Duty Order",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "same product and subject country (biodiesel Argentina/Indonesia, ceramic tiles China, corrosion-resistant steel China)"
+   },
+   {
+    "uk_no": "TS0065",
+    "uk_case": "Biodiesel originating in Indonesia",
+    "uk_commodity": "Biodiesel",
+    "uk_type": "Subsidy Investigation",
+    "uk_initiated": "2024-12-06",
+    "us_doc": "2018-08775",
+    "us_title": "Biodiesel From Argentina and Indonesia: Antidumping Duty Orders",
+    "country": [
+     "indonesia"
+    ],
+    "same_product_and_country": true,
+    "note": "same product and subject country (biodiesel Argentina/Indonesia, ceramic tiles China, corrosion-resistant steel China)"
+   },
+   {
+    "uk_no": "TD0031",
+    "uk_case": "Corrosion Resistant Steels",
+    "uk_commodity": "Corrosion Resistant Steels",
+    "uk_type": "Dumping Investigation",
+    "uk_initiated": "2023-02-02",
+    "us_doc": "2016-17563",
+    "us_title": "Certain Corrosion-Resistant Steel Products From India, Italy, Republic of Korea and the People's Republic of China: Countervailing Duty Order",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "same product and subject country (biodiesel Argentina/Indonesia, ceramic tiles China, corrosion-resistant steel China)"
+   },
+   {
+    "uk_no": "TS0044",
+    "uk_case": "Biodiesel from Argentina",
+    "uk_commodity": "Biodiesel",
+    "uk_type": "Subsidy Investigation",
+    "uk_initiated": "2023-10-05",
+    "us_doc": "2018-08775",
+    "us_title": "Biodiesel From Argentina and Indonesia: Antidumping Duty Orders",
+    "country": [
+     "argentina"
+    ],
+    "same_product_and_country": true,
+    "note": "same product and subject country (biodiesel Argentina/Indonesia, ceramic tiles China, corrosion-resistant steel China)"
+   },
+   {
+    "uk_no": "TS0065",
+    "uk_case": "Biodiesel originating in Indonesia",
+    "uk_commodity": "Biodiesel",
+    "uk_type": "Subsidy Investigation",
+    "uk_initiated": "2024-12-06",
+    "us_doc": "C1-2017-28480",
+    "us_title": "Biodiesel From the Republic of Argentina and the Republic of Indonesia: Countervailing Duty Orders",
+    "country": [
+     "indonesia"
+    ],
+    "same_product_and_country": true,
+    "note": "same product and subject country (biodiesel Argentina/Indonesia, ceramic tiles China, corrosion-resistant steel China)"
+   },
+   {
+    "uk_no": "TD0027",
+    "uk_case": "Ceramic Tiles from China",
+    "uk_commodity": "Ceramic products that have been fired after shaping",
+    "uk_type": "Dumping Investigation",
+    "uk_initiated": "2022-09-22",
+    "us_doc": "2020-11721",
+    "us_title": "Ceramic Tile From the People's Republic of China: Antidumping Duty Order",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "same product and subject country (biodiesel Argentina/Indonesia, ceramic tiles China, corrosion-resistant steel China)"
+   },
+   {
+    "uk_no": "TS0044",
+    "uk_case": "Biodiesel from Argentina",
+    "uk_commodity": "Biodiesel",
+    "uk_type": "Subsidy Investigation",
+    "uk_initiated": "2023-10-05",
+    "us_doc": "2017-28480",
+    "us_title": "Biodiesel From the Republic of Argentina and the Republic of Indonesia: Countervailing Duty Orders",
+    "country": [
+     "argentina"
+    ],
+    "same_product_and_country": true,
+    "note": "same product and subject country (biodiesel Argentina/Indonesia, ceramic tiles China, corrosion-resistant steel China)"
+   }
+  ]
+ },
+ "uk_cases_x_eu_regulations": {
+  "correct": 4,
+  "checked": 10,
+  "pairs": [
+   {
+    "uk_no": "CE0032",
+    "uk_case": "Certain Bicycle Parts from China",
+    "uk_commodity": "No commodity provided",
+    "uk_type": "Circumvention Exemption Review",
+    "uk_initiated": "2023-02-22",
+    "eu_celex": "32015R0776",
+    "eu_title": "Commission Implementing Regulation (EU) 2015/776 of 18 May 2015 extending the definitive anti-dumping duty imposed by Council Regulation (EU) No 502/2013 on imports of bicycles originating in the People's Republic of China to imports of bicycles consigned from Cambodia, Pakistan and the Philippines, whether declared as originating in Cambodia, Pakistan and the Philippines or not",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": false,
+    "note": "UK bicycle parts circumvention exemption vs EU bicycles extended to Cambodia/Pakistan/Philippines: bicycles, not parts"
+   },
+   {
+    "uk_no": "AD0012",
+    "uk_case": "Aluminium Extrusions from China",
+    "uk_commodity": "Aluminium Extrusions",
+    "uk_type": "Dumping Investigation",
+    "uk_initiated": "2021-06-21",
+    "eu_celex": "32021R0546",
+    "eu_title": "Commission Implementing Regulation (EU) 2021/546 of 29 March 2021 imposing a definitive anti-dumping duty and definitively collecting the provisional duty imposed on imports of aluminium extrusions originating in the People’s Republic of China",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "aluminium extrusions from China"
+   },
+   {
+    "uk_no": "NE0024",
+    "uk_case": "Electric bicycles from China",
+    "uk_commodity": "electric bicycles",
+    "uk_type": "New Exporter Review",
+    "uk_initiated": "2022-06-23",
+    "eu_celex": "32019R1997",
+    "eu_title": "Commission Implementing Regulation (EU) 2019/1997 of 29 November 2019 reopening the investigation following the judgment of 19 September 2019, in Case C‐251/18 Trace Sport SAS, with regard to Council Implementing Regulation (EU) No 501/2013 of 29 May 2013 extending the definitive anti-dumping duty imposed by Implementing Regulation (EU) No 990/2011 on imports of bicycles originating in the People’s Republic of China to imports of bicycles consigned from Indonesia, Malaysia, Sri Lanka and Tunisia, whether declared as originating in Indonesia, Malaysia, Sri Lanka and Tunisia or not",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": false,
+    "note": "UK electric bicycles vs EU reopening of the conventional-bicycle circumvention extension"
+   },
+   {
+    "uk_no": "CE0032",
+    "uk_case": "Certain Bicycle Parts from China",
+    "uk_commodity": "No commodity provided",
+    "uk_type": "Circumvention Exemption Review",
+    "uk_initiated": "2023-02-22",
+    "eu_celex": "32025R2146",
+    "eu_title": "Commission Implementing Regulation (EU) 2025/2146 of 22 October 2025 imposing a definitive anti-dumping duty on imports of bicycles originating in the People’s Republic of China as extended to imports of bicycles consigned from Indonesia, Malaysia, Sri Lanka, Tunisia, Cambodia, Pakistan and the Philippines, whether declared as originating in these countries or not, following an expiry review pursuant to Article 11(2) of Regulation (EU) 2016/1036 of the European Parliament and of the Council",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": false,
+    "note": "UK bicycle parts vs EU conventional bicycles expiry review"
+   },
+   {
+    "uk_no": "TD0034",
+    "uk_case": "Steel Ropes and Cables",
+    "uk_commodity": "Steel Ropes and Cables",
+    "uk_type": "Dumping Investigation",
+    "uk_initiated": "2023-03-30",
+    "eu_celex": "32012R0102",
+    "eu_title": "Council Implementing Regulation (EU) No 102/2012 of 27 January 2012 imposing a definitive anti-dumping duty on imports of steel ropes and cables originating in the People’s Republic of China and Ukraine as extended to imports of steel ropes and cables consigned from Morocco, Moldova and the Republic of Korea, whether declared as originating in these countries or not, following an expiry review pursuant to Article 11(2) of Regulation (EC) No 1225/2009 and terminating the expiry review proceeding concerning imports of steel ropes and cables originating in South Africa pursuant to Article 11(2) of Regulation (EC) No 1225/2009",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "steel ropes and cables from China"
+   },
+   {
+    "uk_no": "CE0028",
+    "uk_case": "Certain Bicycle Parts from China",
+    "uk_commodity": "Framesets [frames and forks] imported from China",
+    "uk_type": "Circumvention Exemption Review",
+    "uk_initiated": "2022-10-17",
+    "eu_celex": "32013R0502",
+    "eu_title": "Council Regulation (EU) No 502/2013 of 29 May 2013 amending Implementing Regulation (EU) No 990/2011 imposing a definitive anti-dumping duty on imports of bicycles originating in the People’s Republic of China following an interim review pursuant to Article 11(3) of Regulation (EC) No 1225/2009",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": false,
+    "note": "UK framesets (bicycle parts) vs EU bicycles regulation 502/2013"
+   },
+   {
+    "uk_no": "TD0063",
+    "uk_case": "Ironing Boards from China",
+    "uk_commodity": "Ironing Boards",
+    "uk_type": "Dumping Investigation",
+    "uk_initiated": "2024-09-30",
+    "eu_celex": "32025R2386",
+    "eu_title": "Commission Implementing Regulation (EU) 2025/2386 of 27 November 2025 imposing a definitive anti-dumping duty on imports of ironing boards originating in the People’s Republic of China following an expiry review pursuant to Article 11(2) of Regulation (EU) 2016/1036 of the European Parliament and of the Council",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "ironing boards from China"
+   },
+   {
+    "uk_no": "CE0032",
+    "uk_case": "Certain Bicycle Parts from China",
+    "uk_commodity": "No commodity provided",
+    "uk_type": "Circumvention Exemption Review",
+    "uk_initiated": "2023-02-22",
+    "eu_celex": "32025R0120",
+    "eu_title": "Commission Implementing Regulation (EU) 2025/120 of 23 January 2025 imposing a definitive anti-dumping duty on imports of electric bicycles, originating in the People’s Republic of China following an expiry review pursuant to Article 11(2) of Regulation (EU) 2016/1036 of the European Parliament and of the Council",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": false,
+    "note": "UK bicycle parts vs EU electric bicycles"
+   },
+   {
+    "uk_no": "TD0061",
+    "uk_case": "Bicycles and certain bicycle parts",
+    "uk_commodity": "Bicycles and certain bicycle parts",
+    "uk_type": "Dumping Investigation",
+    "uk_initiated": "2024-08-23",
+    "eu_celex": "32015R0776",
+    "eu_title": "Commission Implementing Regulation (EU) 2015/776 of 18 May 2015 extending the definitive anti-dumping duty imposed by Council Regulation (EU) No 502/2013 on imports of bicycles originating in the People's Republic of China to imports of bicycles consigned from Cambodia, Pakistan and the Philippines, whether declared as originating in Cambodia, Pakistan and the Philippines or not",
+    "country": [
+     "cambodia",
+     "china"
+    ],
+    "same_product_and_country": true,
+    "note": "bicycles from China (and Cambodia) in both"
+   },
+   {
+    "uk_no": "TD0037",
+    "uk_case": "Electric bicycles originating in China",
+    "uk_commodity": "Electric bicycles",
+    "uk_type": "Dumping Investigation",
+    "uk_initiated": "2023-05-22",
+    "eu_celex": "32022R0358",
+    "eu_title": "Commission Implementing Regulation (EU) 2022/358 of 2 March 2022 initiating a ‘new exporter’ review of Implementing Regulation (EU) 2019/1379 imposing a definitive anti-dumping duty on imports of bicycles originating in the People’s Republic of China for one Chinese exporting producer, repealing the duty with regard to imports from that exporting producer and making these imports subject to registration",
+    "country": [
+     "china"
+    ],
+    "same_product_and_country": false,
+    "note": "UK electric bicycles vs EU new-exporter review initiation for conventional bicycles"
+   }
+  ]
+ },
+ "itc_number_cited_by_commerce_x_itc_notice": {
+  "correct": 10,
+  "checked": 10,
+  "pairs": [
+   {
+    "case_numbers": [
+     "A-570-922",
+     "A-583-842",
+     "C-570-923"
+    ],
+    "commerce_doc": "2024-31724",
+    "commerce_title": "Raw Flexible Magnets From the People's Republic of China and Taiwan: Continuation of Antidumping Duty Orders a",
+    "itc_doc": "2018-28271",
+    "itc_number": "701-TA-452",
+    "itc_title": "Raw Flexible Magnets From China and Taiwan; Institution of Five-Year Reviews",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   },
+   {
+    "case_numbers": [
+     "A-533-502",
+     "A-549-502",
+     "A-489-501",
+     "A-201-805",
+     "A-580-809",
+     "A-583-008",
+     "A-583-814",
+     "C-489-502",
+     "A-351-809"
+    ],
+    "commerce_doc": "2024-00397",
+    "commerce_title": "Certain Welded Carbon Steel Pipes and Tubes From India, Thailand, and the Republic of Turkey; Certain Circular",
+    "itc_doc": "2017-11049",
+    "itc_number": "731-TA-132",
+    "itc_title": "Certain Circular Welded Pipe and Tube From Brazil, India, Korea, Mexico, Taiwan, Thailand, and Turkey; Institu",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   },
+   {
+    "case_numbers": [
+     "C-555-004",
+     "C-557-831",
+     "C-549-852",
+     "C-552-842"
+    ],
+    "commerce_doc": "2025-11589",
+    "commerce_title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled Into Modules, From Malaysia and Thailand: Ame",
+    "itc_doc": "2024-09307",
+    "itc_number": "731-TA-1691",
+    "itc_title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled Into Modules, From Cambodia, Malaysia, Thaila",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   },
+   {
+    "case_numbers": [
+     "A-570-174",
+     "A-489-853"
+    ],
+    "commerce_doc": "2025-15248",
+    "commerce_title": "Certain Brake Drums From the People's Republic of China and the Republic of Türkiye: Antidumping Duty Orders",
+    "itc_doc": "2024-13969",
+    "itc_number": "701-TA-730",
+    "itc_title": "Brake Drums From China and Turkey; Institution of Antidumping and Countervailing Duty Investigations and Sched",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   },
+   {
+    "case_numbers": [
+     "A-580-919",
+     "A-583-876",
+     "A-549-850"
+    ],
+    "commerce_doc": "2025-09454",
+    "commerce_title": "Certain Epoxy Resins From Taiwan: Amended Final Antidumping Duty Determination; Certain Epoxy Resins From the ",
+    "itc_doc": "2024-07458",
+    "itc_number": "731-TA-1685",
+    "itc_title": "Epoxy Resins From China, India, South Korea, Taiwan, and Thailand; Institution of Antidumping and Countervaili",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   },
+   {
+    "case_numbers": [
+     "A-555-002",
+     "A-301-805",
+     "A-533-917",
+     "A-557-825",
+     "A-471-808",
+     "A-583-872",
+     "A-570-152",
+     "A-552-836"
+    ],
+    "commerce_doc": "2024-15746",
+    "commerce_title": "Certain Paper Shopping Bags From Cambodia, Colombia, India, Malaysia, Portugal, Taiwan, the People's Republic ",
+    "itc_doc": "2023-11994",
+    "itc_number": "701-TA-691",
+    "itc_title": "Paper Shopping Bags From Cambodia, China, Colombia, India, Malaysia, Portugal, Taiwan, Turkey, and Vietnam; In",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   },
+   {
+    "case_numbers": [
+     "C-570-161",
+     "C-533-923"
+    ],
+    "commerce_doc": "2025-09453",
+    "commerce_title": "2,4-Dichlorophenoxyacetic Acid From the People's Republic of China and India: Countervailing Duty Orders",
+    "itc_doc": "2024-05917",
+    "itc_number": "701-TA-710",
+    "itc_title": "2,4-Dichlorophenoxyacetic Acid (“2,4-D”) From China and India; Institution of Antidumping and Countervailing D",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   },
+   {
+    "case_numbers": [
+     "A-570-981",
+     "A-552-814",
+     "C-570-982"
+    ],
+    "commerce_doc": "2024-25230",
+    "commerce_title": "Utility Scale Wind Towers From the People's Republic of China and the Socialist Republic of Vietnam: Continuat",
+    "itc_doc": "2017-28239",
+    "itc_number": "731-TA-1195",
+    "itc_title": "Utility Scale Wind Towers From China and Vietnam; Institution of Five-Year Reviews",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   },
+   {
+    "case_numbers": [
+     "C-570-165",
+     "C-552-840"
+    ],
+    "commerce_doc": "2025-04765",
+    "commerce_title": "Certain Paper Plates From the People's Republic of China and the Socialist Republic of Vietnam: Countervailing",
+    "itc_doc": "2024-01881",
+    "itc_number": "731-TA-1665",
+    "itc_title": "Paper Plates From China, Thailand, and Vietnam; Institution of Antidumping and Countervailing Duty Investigati",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   },
+   {
+    "case_numbers": [
+     "A-570-981",
+     "A-552-814",
+     "C-570-982"
+    ],
+    "commerce_doc": "2024-25230",
+    "commerce_title": "Utility Scale Wind Towers From the People's Republic of China and the Socialist Republic of Vietnam: Continuat",
+    "itc_doc": "2017-28239",
+    "itc_number": "731-TA-1196",
+    "itc_title": "Utility Scale Wind Towers From China and Vietnam; Institution of Five-Year Reviews",
+    "product_tokens_agree": true,
+    "same_investigation": true,
+    "note": "same product and proceeding"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1807 @@
+{
+ "afca": {
+  "https://service02.afca.org.au/": 403,
+  "https://www.afca.org.au/": 403,
+  "https://www.afca.org.au/terms-of-use": 403,
+  "https://www.afca.org.au/what-to-expect/search-published-decisions": 403
+ },
+ "afca_robots_content_signal": [
+  "Content-Signal: search=yes,ai-train=no,use=reference"
+ ],
+ "cfpb": {
+  "api_aggs_present": [
+   "company",
+   "company_public_response",
+   "company_response",
+   "issue",
+   "product",
+   "state",
+   "submitted_via",
+   "tags",
+   "timely"
+  ],
+  "api_has_narrative_filter_total_same_window": 124817,
+  "api_hit_fields": [
+   "company",
+   "company_public_response",
+   "company_response",
+   "complaint_id",
+   "date_received",
+   "date_sent_to_company",
+   "issue",
+   "product",
+   "state",
+   "sub_issue",
+   "sub_product",
+   "submitted_via",
+   "tags",
+   "timely",
+   "zip_code"
+  ],
+  "api_hits_with_complaint_what_happened": 0,
+  "api_meta": {
+   "break_points": {},
+   "has_data_issue": false,
+   "is_data_stale": false,
+   "last_indexed": "2026-12-13T12:00:00-05:00",
+   "last_updated": "2026-12-13T12:00:00-05:00",
+   "license": "CC0",
+   "total_record_count": 19846527
+  },
+  "api_newest_date_received": "2026-12-13T04:58:48.000Z",
+  "api_total": 19846527,
+  "api_window_2023_12_total": 124817,
+  "csv_by_year": {
+   "2011": 2536,
+   "2012": 72368,
+   "2013": 108214,
+   "2014": 152908,
+   "2015": 168272,
+   "2016": 191292,
+   "2017": 242745,
+   "2018": 257130,
+   "2019": 277239,
+   "2020": 444212,
+   "2021": 495940,
+   "2022": 800245,
+   "2023": 1292041,
+   "2024": 2734252,
+   "2025": 5442914,
+   "2026": 7164219
+  },
+  "csv_companies_top10": [
+   [
+    "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+    5492847
+   ],
+   [
+    "EQUIFAX, INC.",
+    5271557
+   ],
+   [
+    "Experian Information Solutions Inc.",
+    4990084
+   ],
+   [
+    "BANK OF AMERICA, NATIONAL ASSOCIATION",
+    193847
+   ],
+   [
+    "JPMORGAN CHASE & CO.",
+    182576
+   ],
+   [
+    "CAPITAL ONE FINANCIAL CORPORATION",
+    181188
+   ],
+   [
+    "WELLS FARGO & COMPANY",
+    180211
+   ],
+   [
+    "CITIBANK, N.A.",
+    148203
+   ],
+   [
+    "SYNCHRONY FINANCIAL",
+    87817
+   ],
+   [
+    "LEXISNEXIS",
+    78134
+   ]
+  ],
+  "csv_company_public_response_filled": 11007354,
+  "csv_company_response": [
+   [
+    "Closed with explanation",
+    12305097
+   ],
+   [
+    "Closed with non-monetary relief",
+    6587144
+   ],
+   [
+    "In progress",
+    647283
+   ],
+   [
+    "Closed with monetary relief",
+    228893
+   ],
+   [
+    "Untimely response",
+    37307
+   ],
+   [
+    "Closed without relief",
+    17867
+   ],
+   [
+    "Closed",
+    17611
+   ],
+   [
+    "Closed with relief",
+    5304
+   ],
+   [
+    "",
+    21
+   ]
+  ],
+  "csv_date_received_min_max": [
+   "2011-12-01",
+   "2026-12-13"
+  ],
+  "csv_distinct_companies": 8265,
+  "csv_has_narrative_column": false,
+  "csv_header": [
+   "Date received",
+   "Product",
+   "Sub-product",
+   "Issue",
+   "Sub-issue",
+   "Company public response",
+   "Company",
+   "State",
+   "ZIP code",
+   "Tags",
+   "Submitted via",
+   "Date sent to company",
+   "Company response to consumer",
+   "Timely response?",
+   "Complaint ID"
+  ],
+  "csv_member": {
+   "name": "complaints.csv",
+   "uncompressed_bytes": 6025611769
+  },
+  "csv_products_top12": [
+   [
+    "Credit reporting or other personal consumer reports",
+    14121616
+   ],
+   [
+    "Credit reporting, credit repair services, or other personal consumer reports",
+    2163768
+   ],
+   [
+    "Debt collection",
+    1259794
+   ],
+   [
+    "Mortgage",
+    470008
+   ],
+   [
+    "Checking or savings account",
+    421200
+   ],
+   [
+    "Credit card",
+    371823
+   ],
+   [
+    "Credit card or prepaid card",
+    206356
+   ],
+   [
+    "Money transfer, virtual currency, or money service",
+    202619
+   ],
+   [
+    "Credit reporting",
+    140426
+   ],
+   [
+    "Student loan",
+    137933
+   ],
+   [
+    "Vehicle loan or lease",
+    110173
+   ],
+   [
+    "Bank account or service",
+    86198
+   ]
+  ],
+  "csv_rows": 19846527,
+  "csv_rows_received_2026_11_13_on": 643367,
+  "csv_submitted_via": [
+   [
+    "Web",
+    19202999
+   ],
+   [
+    "Referral",
+    282032
+   ],
+   [
+    "Phone",
+    223488
+   ],
+   [
+    "Postal mail",
+    111941
+   ],
+   [
+    "Fax",
+    25644
+   ],
+   [
+    "Email",
+    423
+   ]
+  ],
+  "csv_tags": [
+   [
+    "",
+    18995896
+   ],
+   [
+    "Servicemember",
+    538908
+   ],
+   [
+    "Older American",
+    250344
+   ],
+   [
+    "Older American, Servicemember",
+    61379
+   ]
+  ]
+ },
+ "cfpb_terms": {
+  "data_use": {
+   "bytes": 146938,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "We publish complaints in the Consumer Complaint Database (without information that directly identifies you).": true
+   },
+   "url": "https://www.consumerfinance.gov/complaint/data-use/"
+  },
+  "data_use_mentions_of_narrative": 0,
+  "landing": {
+   "bytes": 155110,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All complaint data we publish is freely available for anyone to use, analyze, and build on.": true
+   },
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/"
+  }
+ },
+ "fdic": {
+  "active": 4193,
+  "institutions": 27839
+ },
+ "fetched": {
+  "afca_robots": {
+   "bytes": 2676,
+   "sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+   "url": "https://www.afca.org.au/robots.txt"
+  },
+  "cfpb_aggs": {
+   "bytes": 395564,
+   "sha256": "2c42ab8feb0877ef1ddc2ceaa857379127c45aa2a36747b5d5b6f254b662a393",
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0"
+  },
+  "cfpb_csv_zip": {
+   "bytes": 378248643,
+   "sha256": "9344de18f12825cf94772d7a4078ff04699b237d142426f7bf84c769f7e29cf1",
+   "url": "https://files.consumerfinance.gov/ccdb/complaints.csv.zip"
+  },
+  "cfpb_s1": {
+   "bytes": 4334,
+   "sha256": "eb7f603710c2ea161a4e916e5f96d581b26ceddb6a51cfce6041afae56083d31",
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=3&has_narrative=true&sort=created_date_desc&no_aggs=true"
+  },
+  "cfpb_s3": {
+   "bytes": 3791,
+   "sha256": "81bb9683f880fe3c56bdd3dc1c43894c622be5d9018387b86bbc5c2d21ca2c59",
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=2&has_narrative=true&no_aggs=true&date_received_max=2024-01-01&date_received_min=2023-12-01"
+  },
+  "cfpb_s5": {
+   "bytes": 372,
+   "sha256": "642ef7a1f8631d021e42d038830837289c84cdb42703112cc09242438946d390",
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0&no_aggs=true&date_received_max=2024-01-01&date_received_min=2023-12-01"
+  },
+  "fdic_inst_0": {
+   "bytes": 1691979,
+   "sha256": "e0603379f20fdb26e29f2011a3d4aef25a2310eda9d8bfda75a60d268db9ce01",
+   "url": "https://api.fdic.gov/banks/institutions?fields=NAME,CERT,CITY,STALP,ACTIVE,FED_RSSD,ENDEFYMD&limit=10000&offset=0&format=json"
+  },
+  "fdic_inst_10000": {
+   "bytes": 1755250,
+   "sha256": "53e5f3ec55783d8ed38ea5ad6eb006dc22ca21978ae641aa66c13fcf21190c9a",
+   "url": "https://api.fdic.gov/banks/institutions?fields=NAME,CERT,CITY,STALP,ACTIVE,FED_RSSD,ENDEFYMD&limit=10000&offset=10000&format=json"
+  },
+  "fdic_inst_20000": {
+   "bytes": 1327009,
+   "sha256": "3e622f4fed50a32819ceb0740cdd0f228109dd4e975a9b05e1f983ddd02d551f",
+   "url": "https://api.fdic.gov/banks/institutions?fields=NAME,CERT,CITY,STALP,ACTIVE,FED_RSSD,ENDEFYMD&limit=10000&offset=20000&format=json"
+  },
+  "fos_legal": {
+   "bytes": 74922,
+   "sha256": "6a0fdacb493a0124adbfcbcb5577d7c80b269d66b329c954da911b18b541d35e",
+   "url": "https://www.financial-ombudsman.org.uk/legal-policy"
+  },
+  "fos_pdf1": {
+   "bytes": 122869,
+   "sha256": "4db4def092a2930f4042cb0bdad4be17e1052c0552b2d83d2c9835a04057ade7",
+   "url": "https://www.financial-ombudsman.org.uk/decision/DRN-6636016.pdf"
+  },
+  "fos_res1": {
+   "bytes": 112093,
+   "sha256": "02f3b1dcda59695eb1c265ab345ea5fab2d37208160b051c0f6ea451a4c9f0d4",
+   "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/ombudsman-decisions/search?Keyword=&BusinessName=&Sort=date"
+  },
+  "fspo_2018_1": {
+   "bytes": 54350,
+   "sha256": "b94daef123abf8dadac12583067e0fecc31376c67136efc788ec659286574df6",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1"
+  },
+  "fspo_2018_10": {
+   "bytes": 28053,
+   "sha256": "730a42ac670aeb927d684b2586bc45b9fe424beff15a7df21346e949ad54eadd",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=10"
+  },
+  "fspo_2018_2": {
+   "bytes": 54463,
+   "sha256": "f918dd6fb2532dd39d5b2350c3f9b6bc2e0257638c67c135e2c4138dddcb60d6",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=2"
+  },
+  "fspo_2018_3": {
+   "bytes": 54358,
+   "sha256": "b7089c893ea3dbe78888e2cb8467096a97b7830b154f5fa210d1acc3548b3f0f",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=3"
+  },
+  "fspo_2018_4": {
+   "bytes": 54552,
+   "sha256": "1159af1db2675ce1b16e09c4aa3bb22c3d7c6f09b1a77d5e0e36337eb299be9e",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=4"
+  },
+  "fspo_2018_5": {
+   "bytes": 55242,
+   "sha256": "67f32362f72f53f911051fc340c847fe8891e5ae0f929e9763082755f38b058a",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=5"
+  },
+  "fspo_2018_6": {
+   "bytes": 54551,
+   "sha256": "fff0f7c4aa601f03cb6979f3c3496e223148da9c5ce2c4d5d0987639767189a2",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=6"
+  },
+  "fspo_2018_7": {
+   "bytes": 54554,
+   "sha256": "6294dddaea08d2e9cc627ccb7bed580ad7a868c0268f73e610421fdac6990c9a",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=7"
+  },
+  "fspo_2018_8": {
+   "bytes": 54843,
+   "sha256": "7dcd54b476490785ca4f48801b63db85eb4080c612f94e2da1277f8a1feaf975",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=8"
+  },
+  "fspo_2018_9": {
+   "bytes": 54170,
+   "sha256": "9e1e4b6707e2bc4860d34bc94869f238c101ebced2e9f71fda666df9638992b7",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2018&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=9"
+  },
+  "fspo_2019_1": {
+   "bytes": 52444,
+   "sha256": "802e652ee419b20cf77d674e6e4cc9b6bae5229e3dbc6e5d8a57725c7ff58fa7",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1"
+  },
+  "fspo_2019_10": {
+   "bytes": 54395,
+   "sha256": "9bd8b498e59002553073e4cf8eda2f4314ac20b9a98ef0574d2fcc0cbfd516c6",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=10"
+  },
+  "fspo_2019_11": {
+   "bytes": 55103,
+   "sha256": "d981c743407bf082718f915a1a88bc3879ff759bfe93da26d75ae450b5075d62",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=11"
+  },
+  "fspo_2019_12": {
+   "bytes": 54859,
+   "sha256": "dfc6f20abea96dd68640d1272e4fe8849f48259dd77c7dc30752707c75375b2e",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=12"
+  },
+  "fspo_2019_13": {
+   "bytes": 54669,
+   "sha256": "5b7bc5da56cdf27f55f3c3b43fe6fd877bcee6b4233f0020693f5fe18da27a08",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=13"
+  },
+  "fspo_2019_14": {
+   "bytes": 54680,
+   "sha256": "1e46da1c839f4a98f59ac024742e8a7826b20b3ded31d6edcdf92af3d40614e2",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=14"
+  },
+  "fspo_2019_15": {
+   "bytes": 54409,
+   "sha256": "5a316d2bed74f0385861348cd3199f6eabc5d686e885383fb9cd620c0569e7c6",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=15"
+  },
+  "fspo_2019_16": {
+   "bytes": 53814,
+   "sha256": "af4a253019c3c9b2f5f9d948b0db50cb387524679cfd0ef06d322a9266210b6e",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=16"
+  },
+  "fspo_2019_17": {
+   "bytes": 46948,
+   "sha256": "8abbf6a9e5a30d8d948376c41b8052a42875e1bcd517604cc70e9c3cd152c82f",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=17"
+  },
+  "fspo_2019_2": {
+   "bytes": 52764,
+   "sha256": "e579ae88e089c93ad1bd61901585d974e84becc4c93dbebb45639bdc5eeaf9db",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=2"
+  },
+  "fspo_2019_3": {
+   "bytes": 53486,
+   "sha256": "f2dea64c255e34f2cdfa4123534be72bf9355cf66590343b611237af6be37cab",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=3"
+  },
+  "fspo_2019_4": {
+   "bytes": 54181,
+   "sha256": "9657449f45f711ae855d3df9c113cda57542f9fbe51f55805e40ea53ad210a89",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=4"
+  },
+  "fspo_2019_5": {
+   "bytes": 54224,
+   "sha256": "28a21a666f506de4943aa83c1816ceb1eb7ae2fca87acde17594dffba6891bbb",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=5"
+  },
+  "fspo_2019_6": {
+   "bytes": 54280,
+   "sha256": "f42492c39f28233ec0daad235277d607ebcc262e67356a2849802f0244384692",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=6"
+  },
+  "fspo_2019_7": {
+   "bytes": 54759,
+   "sha256": "36108aa32af3ae34260c7d57f21050c5862242b5c77b367e92a500e734feaa8b",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=7"
+  },
+  "fspo_2019_8": {
+   "bytes": 54894,
+   "sha256": "2d3ed852df300b5746322026a99daeab50eca382878fc0a203225d63f8e9e606",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=8"
+  },
+  "fspo_2019_9": {
+   "bytes": 54450,
+   "sha256": "5b27b0f6cf13985fbfeb031526e55e02ef6cd6d69ae62b0431cf9e7a8d28f8c7",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2019&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=9"
+  },
+  "fspo_2020_1": {
+   "bytes": 52928,
+   "sha256": "a68b6de346002e51a422ec12417d7f62123b56476a934b7a964069f06617f382",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1"
+  },
+  "fspo_2020_10": {
+   "bytes": 54572,
+   "sha256": "a13d7864fe03e0558092c0c070ef579f7807731812600ccdde3c93b1e922c942",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=10"
+  },
+  "fspo_2020_11": {
+   "bytes": 55258,
+   "sha256": "966fd2d909c34742cb8bb25d14ab6dec28d98cc20f24de6f93ca3b013523badd",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=11"
+  },
+  "fspo_2020_12": {
+   "bytes": 54955,
+   "sha256": "5d859e964805413b195a7b5665c960990bc2ed6c85b8a84c51119624b1a1ef3f",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=12"
+  },
+  "fspo_2020_13": {
+   "bytes": 54857,
+   "sha256": "76078c18840ce67bad6c703d729968fab5c6c20df7e37e4f04c2e747d2f18bc0",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=13"
+  },
+  "fspo_2020_14": {
+   "bytes": 54964,
+   "sha256": "8f93d8d03ddcaedf25ac1b56b4676403d3730eb8f06fa25e018e2bbed4f0a127",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=14"
+  },
+  "fspo_2020_15": {
+   "bytes": 54525,
+   "sha256": "ba8765e3c0dd4c2ecd35d9aa2ad44a9c479e9315d78220921e4a92a4bb71072e",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=15"
+  },
+  "fspo_2020_16": {
+   "bytes": 54260,
+   "sha256": "2dc9a1c58955857b377c05e09e320e38e6176e5735edcb7515b4b962830e62c5",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=16"
+  },
+  "fspo_2020_17": {
+   "bytes": 54798,
+   "sha256": "6d187c84b1e4878064c1def0fc56174323081a184b742a2a2548787f3ac0bc4c",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=17"
+  },
+  "fspo_2020_18": {
+   "bytes": 53810,
+   "sha256": "737966f381901da90932ecadfd99f3ace42042d1525620b940b41c7adf2936ef",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=18"
+  },
+  "fspo_2020_19": {
+   "bytes": 39424,
+   "sha256": "2c24b5c190fbd4652fcd371a991dac1a18640ad27019dd3f493c444f71939cd1",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=19"
+  },
+  "fspo_2020_2": {
+   "bytes": 52585,
+   "sha256": "c6b9c6e3a077c3624a2355c7cec85b7d51da028f83f0cc5ba12efef78af4e7b1",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=2"
+  },
+  "fspo_2020_3": {
+   "bytes": 54310,
+   "sha256": "7f12a5b56adf8b034151cec3c084fde23b866a0a9f5fa987a6cb5061b8596419",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=3"
+  },
+  "fspo_2020_4": {
+   "bytes": 54356,
+   "sha256": "467abdeb8bc48f8b41871de5cabad5a887972600c84f75fe5b0932958a12d51f",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=4"
+  },
+  "fspo_2020_5": {
+   "bytes": 54486,
+   "sha256": "d48bb40ed0b3c7379ebad900976f52d88b1a026ddd7333b2f625823abe9967c4",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=5"
+  },
+  "fspo_2020_6": {
+   "bytes": 54807,
+   "sha256": "d6095f4424ecb8affd187084e3779f8084e94b6b138ce7142c59cd2c38ec6497",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=6"
+  },
+  "fspo_2020_7": {
+   "bytes": 55151,
+   "sha256": "ac18c2fb6fc41af0143d068ad0557cde6b643fe206397414489b475be52a6c2a",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=7"
+  },
+  "fspo_2020_8": {
+   "bytes": 54923,
+   "sha256": "2630b63ab6f80240dc7f17d1d14a2fda2fe703eda74362cc57ea8702faf41631",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=8"
+  },
+  "fspo_2020_9": {
+   "bytes": 54512,
+   "sha256": "eeefb1f75fdb235d82d6bf5c024c8e7d9cc904cc0a13bb8a60e76b56e7439a8e",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2020&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=9"
+  },
+  "fspo_2021_1": {
+   "bytes": 53004,
+   "sha256": "92eb59f7c1ba99608bf4035582ff6a74ffb316f4c08ccf061f4ada90c2bab371",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1"
+  },
+  "fspo_2021_10": {
+   "bytes": 54602,
+   "sha256": "83672249d2e74609c6d3f071a2349639be5277a0843a65484608fab241cb8634",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=10"
+  },
+  "fspo_2021_11": {
+   "bytes": 55003,
+   "sha256": "46d25c53c9209433fde8eb852995ae10b81e1d617b707363fbf26a98a8a88e33",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=11"
+  },
+  "fspo_2021_12": {
+   "bytes": 55130,
+   "sha256": "c575682a2c732e0ad57b7f08f0296ecc73792cfa516278e843bb5c2422e79907",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=12"
+  },
+  "fspo_2021_13": {
+   "bytes": 55183,
+   "sha256": "5301c13c1c57bfc278eaf7c0f0de2a380f974b39d77747891c4f41005b9470e5",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=13"
+  },
+  "fspo_2021_14": {
+   "bytes": 55176,
+   "sha256": "e0805a3f57735e1188c665de8cf4f1eb58f91bce63ad99e4a7232e8b36c20c7b",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=14"
+  },
+  "fspo_2021_15": {
+   "bytes": 54920,
+   "sha256": "b024cebd6eba378f868134056e652e812e780fe47e0ee3fa52e3513fa9045e2f",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=15"
+  },
+  "fspo_2021_16": {
+   "bytes": 54860,
+   "sha256": "5bb146fd531ec1f689d407ba643a71937564f1cfd7cfb9c4a47eac37b9198cb0",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=16"
+  },
+  "fspo_2021_17": {
+   "bytes": 55314,
+   "sha256": "7843f6802f2eb82db088336c8b5f303ed38bb57623d59e4d8f39d1b62f6dbcd0",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=17"
+  },
+  "fspo_2021_18": {
+   "bytes": 55107,
+   "sha256": "e5b3b8559191476447f7ee31da0e7828e0bd9fe5b2ab4bd6e7a830f20e5fb846",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=18"
+  },
+  "fspo_2021_19": {
+   "bytes": 54649,
+   "sha256": "3f3ce48480b6ac5d31f03c2f0340f3fddb61a28fdb4688adae5e81b100b51705",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=19"
+  },
+  "fspo_2021_2": {
+   "bytes": 53308,
+   "sha256": "983ff76486ef9da23fb3d2c79957524b12b2dad20bc406b1111bd8870f62ecb5",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=2"
+  },
+  "fspo_2021_20": {
+   "bytes": 54624,
+   "sha256": "8f1be7e31836a35308a00c9bea0521ef119b5b733aebbb67cbff706639f843bb",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=20"
+  },
+  "fspo_2021_21": {
+   "bytes": 53569,
+   "sha256": "3fe91e542493cfab212a97462fa1892df5d3d31d1fbf35e707ad91d3d227c89c",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=21"
+  },
+  "fspo_2021_22": {
+   "bytes": 42193,
+   "sha256": "42da8dcaa85ad1fae2b429a27ef99a9a4a75a2bb466abeb18834aff292220ef9",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=22"
+  },
+  "fspo_2021_3": {
+   "bytes": 53823,
+   "sha256": "443f1dac4172e351c4be075979628ed5d0ea42767ef3ec7872a5bdc8a388982f",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=3"
+  },
+  "fspo_2021_4": {
+   "bytes": 54441,
+   "sha256": "64f5116e241c22abbcc2cbd9c997654ff9b37c35db92579b2d27e33bdbcdc27e",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=4"
+  },
+  "fspo_2021_5": {
+   "bytes": 54662,
+   "sha256": "996bf6b560cee095cee234f8ba48ed40bd1f4c73ec17ff6e5b235b2c6572e7b7",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=5"
+  },
+  "fspo_2021_6": {
+   "bytes": 54804,
+   "sha256": "62e606139626d425b0e38a3bdefea2d25d255997443114fa0148370003ebf064",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=6"
+  },
+  "fspo_2021_7": {
+   "bytes": 55242,
+   "sha256": "0799fe2b0b55d3f36bb4f355c6bfaae0f77258fb878f503eb0849cc730ac10c6",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=7"
+  },
+  "fspo_2021_8": {
+   "bytes": 55024,
+   "sha256": "1006158095dc79c3c894669123def698785145161454587b6f99450d805d464a",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=8"
+  },
+  "fspo_2021_9": {
+   "bytes": 55331,
+   "sha256": "dc2a8bb6e6e16817342354922f488b9855e71b21ba50b4afa73238e81891cc3f",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2021&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=9"
+  },
+  "fspo_2022_1": {
+   "bytes": 53692,
+   "sha256": "9d0e280b72493e232ae7f52d8b69420c214bbceadac9d02a69ad364000d87eda",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1"
+  },
+  "fspo_2022_10": {
+   "bytes": 54887,
+   "sha256": "6e53becfcecba41621d247b1ef4eecc1f063965cfe2bcf754ab391415de85d09",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=10"
+  },
+  "fspo_2022_11": {
+   "bytes": 55627,
+   "sha256": "acecbb68b472aa0933a682acf168c0559c6f730c80cc9689bceab1a4dc040185",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=11"
+  },
+  "fspo_2022_12": {
+   "bytes": 54869,
+   "sha256": "ab386a62fe3a3f979058da24864cb4264a8534011665d42ebadd66f2b00e92d5",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=12"
+  },
+  "fspo_2022_13": {
+   "bytes": 54674,
+   "sha256": "289ba94609e5fdc3997e13c149176961ce0dc591c205421213b7ee8fee08bb7e",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=13"
+  },
+  "fspo_2022_14": {
+   "bytes": 54754,
+   "sha256": "11845d65118d6dbd56bb4002db53d4937b94c0256707747312dcd17db8755f8e",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=14"
+  },
+  "fspo_2022_15": {
+   "bytes": 55017,
+   "sha256": "9729ab33b15cba0d5faf3eb69e53cd70b4e45117f3ac8fab15ed15c7bed11616",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=15"
+  },
+  "fspo_2022_16": {
+   "bytes": 53567,
+   "sha256": "2b06ab1d0291cd2e3f36cb8f671359e7e62fc6bb9ca98d6456ca189e5a0217a0",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=16"
+  },
+  "fspo_2022_17": {
+   "bytes": 41946,
+   "sha256": "a0b549a87fe47e756e5c8a6793fcd1cea283ddd688b30cffb69d38e73ae71313",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=17"
+  },
+  "fspo_2022_2": {
+   "bytes": 53406,
+   "sha256": "3ae9838bd8ad5c9d6c74c3f4afd5742da66edc044e44427a8b72fd1b703fb400",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=2"
+  },
+  "fspo_2022_3": {
+   "bytes": 54244,
+   "sha256": "b4a4120a7ff4e6f4cd5c9366b656f2b61f6f2e244d6ef169d10b7bdbccc11b7b",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=3"
+  },
+  "fspo_2022_4": {
+   "bytes": 54541,
+   "sha256": "50c8c85a05c77c235c2706f3bcbc264dde997ff163fc9889eecbc6a1735f039c",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=4"
+  },
+  "fspo_2022_5": {
+   "bytes": 54448,
+   "sha256": "64291d82b2c940959cf531ea60b32a388c9b6e0fba20310fd530fb90839d2cb0",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=5"
+  },
+  "fspo_2022_6": {
+   "bytes": 55279,
+   "sha256": "25958b5b84c831353218871c276006bd5ae71815809aa82fd8f2049c7024f7e9",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=6"
+  },
+  "fspo_2022_7": {
+   "bytes": 55185,
+   "sha256": "aaeea8bd7e768ae1fdace479b0e53986fad336fb9f9a767ff0b825dc42358684",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=7"
+  },
+  "fspo_2022_8": {
+   "bytes": 55457,
+   "sha256": "ccd6f9eace033175eb9c160548ead8868e6eafedd5abf5f38df832f5b7b7a8dd",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=8"
+  },
+  "fspo_2022_9": {
+   "bytes": 54981,
+   "sha256": "3a2bbdd2d5c20e5030aee984972fc56a98480c08e7ec84e0f5f2aeb037d52daa",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2022&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=9"
+  },
+  "fspo_2023_1": {
+   "bytes": 52964,
+   "sha256": "f619201c222aa81269a50c372baedd8bbfa97192681fcff1cc55f2a4e1ded277",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1"
+  },
+  "fspo_2023_10": {
+   "bytes": 54056,
+   "sha256": "b2e22147be12ca79f4865d55dde4b0e1dc4326af5011e76cac2a77082c435d78",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=10"
+  },
+  "fspo_2023_11": {
+   "bytes": 53407,
+   "sha256": "6c1ccfe6c80f25cbb90cc788530767086ae2c5a898eb6839a59dac540e4190ef",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=11"
+  },
+  "fspo_2023_12": {
+   "bytes": 25623,
+   "sha256": "5e395951c368ffb7d430e9b3434c366722ce4aa26d3c462f261b2e1411b567a1",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=12"
+  },
+  "fspo_2023_2": {
+   "bytes": 53613,
+   "sha256": "9618b0c252a7601b786ee7c07a0cd8f67165dad8a0436fafc98cf5014cfdf89e",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=2"
+  },
+  "fspo_2023_3": {
+   "bytes": 54105,
+   "sha256": "50bd3e9fb64509fda40cbe7ec5542ff67620e50488b69c939369e90660764b50",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=3"
+  },
+  "fspo_2023_4": {
+   "bytes": 54594,
+   "sha256": "adab3b3a8dcfe5d38d025dcd37887ba25e5f32f0b801f77d0fb5a2f76cf66bf6",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=4"
+  },
+  "fspo_2023_5": {
+   "bytes": 54646,
+   "sha256": "f00dd4bd474cdc0d912ca30b993da7dbf750fa600ed06262d12bb37cedc3685b",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=5"
+  },
+  "fspo_2023_6": {
+   "bytes": 55199,
+   "sha256": "9c39bce1321c4285aff8f7783313a171c2542ee464c0d429c1db2631ce8f0883",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=6"
+  },
+  "fspo_2023_7": {
+   "bytes": 54727,
+   "sha256": "6e6c4ac667972a3937989fec9ab493a265f8dcb72b4678d9e783b29167d1c9ab",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=7"
+  },
+  "fspo_2023_8": {
+   "bytes": 54738,
+   "sha256": "e27feea5392fa0cc60152700599b49bce3a89edb8f2ed27a0abcd2a9d2506f4f",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=8"
+  },
+  "fspo_2023_9": {
+   "bytes": 54790,
+   "sha256": "92e882afd2068fb3a31997a0940d01b840608344d11eb4c0f3b26bbb7edf81e3",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2023&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=9"
+  },
+  "fspo_2024_1": {
+   "bytes": 54667,
+   "sha256": "4ccf9ded8290577082ffeba212ed8f6be68f0140bf01a637669c262b8d6c22bb",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1"
+  },
+  "fspo_2024_10": {
+   "bytes": 54393,
+   "sha256": "32ffacd38a230cd790c320a7721d3a8dd11c8a65077972b4554d9761210383bd",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=10"
+  },
+  "fspo_2024_2": {
+   "bytes": 54969,
+   "sha256": "0162fff246c005f74e2ff6f910da45b15958659ec0fec4683043d5c8b7b35d4d",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=2"
+  },
+  "fspo_2024_3": {
+   "bytes": 55467,
+   "sha256": "41a8b896c644db497af82bc7acffcd5fca2e92f44755bb1bd4ef934404a9fcf2",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=3"
+  },
+  "fspo_2024_4": {
+   "bytes": 55022,
+   "sha256": "c782569bf99faaa1f3c315ff8053e035ea133e5b4ba96bd3b54c6cdaa5dd63d4",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=4"
+  },
+  "fspo_2024_5": {
+   "bytes": 54715,
+   "sha256": "765c84987c1a5b28f86b48c51b1fd54dfaf88a375b3c659de958fbb6f70a1377",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=5"
+  },
+  "fspo_2024_6": {
+   "bytes": 55284,
+   "sha256": "9e2f8cb01a1c8c901ce0166b6d6a5d2a184ae8a02f77e939ec2afc1e4e57ef8b",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=6"
+  },
+  "fspo_2024_7": {
+   "bytes": 55377,
+   "sha256": "a7029e63af93795b202100440746c17c3b0ebeafb84f6dc8b6bc9c9987f72d18",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=7"
+  },
+  "fspo_2024_8": {
+   "bytes": 54878,
+   "sha256": "ce835091f39d392a392bd454d7191437cdbdfcbd20e676f1fbd9bb02288f9533",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=8"
+  },
+  "fspo_2024_9": {
+   "bytes": 54797,
+   "sha256": "ab43a51432d3fee3c1976203ca2cba038e97bb498b7fb12f7f40cd3e8d99e831",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2024&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=9"
+  },
+  "fspo_2025_1": {
+   "bytes": 54510,
+   "sha256": "f8aaa7f034ebed6f6b08e5451ff399a787b0d18d67621f72c45eda05526fe4fd",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2025&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1"
+  },
+  "fspo_2025_2": {
+   "bytes": 54416,
+   "sha256": "269cb2c24bc75314960990162887c17e8c0b6ed8285fa27efb439eabe0b1f286",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2025&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=2"
+  },
+  "fspo_2025_3": {
+   "bytes": 54915,
+   "sha256": "8b4142a47a56ecd42d5dcf615f1e04c399d175a7efde7a92f70f36e143533c65",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2025&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=3"
+  },
+  "fspo_2025_4": {
+   "bytes": 54980,
+   "sha256": "f11f948d7e8651bddd75d49cbc8df8c3e455e9046f70631b27a748c91f10b9d7",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2025&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=4"
+  },
+  "fspo_2025_5": {
+   "bytes": 54798,
+   "sha256": "80cfcd9664b92bc6d3dfa1338b92adcc65a43a2e77ac252172244c27fcd75087",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2025&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=5"
+  },
+  "fspo_2025_6": {
+   "bytes": 54995,
+   "sha256": "b1cc92eb692a5b6a6ffccfacaba80cca96b3cc91416ba7672f322431f7c664e5",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2025&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=6"
+  },
+  "fspo_2025_7": {
+   "bytes": 54944,
+   "sha256": "eb9a40e6367ce4bba0e6a251e135b93f70d90b6bbdbee2275514f2407e438d49",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2025&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=7"
+  },
+  "fspo_2025_8": {
+   "bytes": 54684,
+   "sha256": "e71b112d0d4fe21057c929ab86ce3ac1636f9ed674858ecb31695839cce9bb7f",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2025&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=8"
+  },
+  "fspo_2025_9": {
+   "bytes": 41899,
+   "sha256": "0a7b8f76c87015791c273d9d90a32c3d958b4da99f4ef3ac2173419aa5d769d3",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2025&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=9"
+  },
+  "fspo_2026_1": {
+   "bytes": 53191,
+   "sha256": "26d489623c99f0e7d8450b65fc86defe5dc69d53614fe2d0921b4baae3a8b693",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2026&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=1"
+  },
+  "fspo_2026_2": {
+   "bytes": 53630,
+   "sha256": "79f03805a00c77325997b5906365efefd40ee564c3dee017a04f01758753e167",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2026&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=2"
+  },
+  "fspo_2026_3": {
+   "bytes": 54001,
+   "sha256": "bd9e83a1fe825f2fec50cca1e8207db4089da0e3e76156bfb89ce47d4e05dbf9",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2026&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=3"
+  },
+  "fspo_2026_4": {
+   "bytes": 53372,
+   "sha256": "f4541d7e70a8e96d84efd5e08e99a406949fac7bac6b24cc974c8886229d2250",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2026&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=4"
+  },
+  "fspo_2026_5": {
+   "bytes": 23006,
+   "sha256": "cc7f857631e1ab1d9933268311d73318b678b993229ca5f99ab8ee0f6439c022",
+   "url": "https://www.fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/display.asp?dyear=2026&product=0&conduct=0&sector=0&outcome=0&decisionref=&mypage=5"
+  },
+  "fspo_dec": {
+   "bytes": 22146,
+   "sha256": "33fd4aae1009e58107fb1549e1de6f8d9730ca25201cd621e118c215fd82a54b",
+   "url": "https://www.fspo.ie/decisions/"
+  },
+  "fspo_pdf_2018-0047": {
+   "bytes": 481866,
+   "sha256": "fca8ce00f7ab6893bc45ea9e0e46f504dd86218edbf9331ee576726b25650e24",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2018-0047.pdf"
+  },
+  "fspo_pdf_2018-0062": {
+   "bytes": 510158,
+   "sha256": "9843a63fd9755f79b820a0ad1a1704c9d1fe0d6cb3663694a496dbe1c330e4cf",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2018-0062.pdf"
+  },
+  "fspo_pdf_2018-0150": {
+   "bytes": 490306,
+   "sha256": "e6dc0c8d90c786649ab1b35d8b3e1476b28a50d576398b3621259983da359097",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2018-0150.pdf"
+  },
+  "fspo_pdf_2019-0055": {
+   "bytes": 893706,
+   "sha256": "c24a33d603ff63e665bea3e6dc1471b49a9de70588f0ed4a8feae98e20dd527f",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2019-0055.pdf"
+  },
+  "fspo_pdf_2019-0065": {
+   "bytes": 775480,
+   "sha256": "e24a9cef31fba46346bc5193363bdd8fc7b6d53b4a79ade3b50b7a84f1836c5d",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2019-0065.pdf"
+  },
+  "fspo_pdf_2019-0245": {
+   "bytes": 893150,
+   "sha256": "c3b8f4e1340bf31fc03f003d91254e5112027305193c11ac12f9bb4d2bea9921",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2019-0245.pdf"
+  },
+  "fspo_pdf_2019-0255": {
+   "bytes": 896482,
+   "sha256": "e09b526e2dddbd6d5ba56a3126af612acb7e829a9cc21cb364821a580e6e8a2a",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2019-0255.pdf"
+  },
+  "fspo_pdf_2019-0277": {
+   "bytes": 921378,
+   "sha256": "54f282f9bd27fd9fbb0e63b688e8865c855081429fcad630763b9151d3343c45",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2019-0277.pdf"
+  },
+  "fspo_pdf_2019-0323": {
+   "bytes": 893944,
+   "sha256": "f38c1489cbd9c1b0fcc3b8580f09802175efce96999ecb849e68f9aa7b76c2f9",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2019-0323.pdf"
+  },
+  "fspo_pdf_2020-0147": {
+   "bytes": 1040770,
+   "sha256": "1111c4132e3de523bfe7f98459d98150c96a7e944ae779fa09492033c2aa899a",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2020-0147.pdf"
+  },
+  "fspo_pdf_2020-0226": {
+   "bytes": 1111487,
+   "sha256": "7ec0ec627a07e360ac2de31b680ba168a381d1d20e8749e7371918ecbaeabdb0",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2020-0226.pdf"
+  },
+  "fspo_pdf_2020-0230": {
+   "bytes": 1078520,
+   "sha256": "3ab28d6ed9d45f62a152383925287bd67a1ff074d362c16be2a95097b9386217",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2020-0230.pdf"
+  },
+  "fspo_pdf_2020-0308": {
+   "bytes": 1117919,
+   "sha256": "861d939ad56e242b4acb9b067f384cdcc968faf0d5a5bfafaade32d52b3f5452",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2020-0308.pdf"
+  },
+  "fspo_pdf_2021-0000": {
+   "bytes": 876762,
+   "sha256": "7511876ad36dc31cc5cd21290bf30b70554556b51d89e653c408b7431cb5864c",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2021-0000.pdf"
+  },
+  "fspo_pdf_2021-0296": {
+   "bytes": 473846,
+   "sha256": "5be495f4f7ed60d858d431d4ff63ceef16098409c8b35f16caf3f17c2e0b7a57",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2021-0296.pdf"
+  },
+  "fspo_pdf_2021-0342": {
+   "bytes": 559482,
+   "sha256": "f42139480873133702c2d43aa3c2d98d6648dec3a1d01d2e2728f10f58c4449a",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2021-0342.pdf"
+  },
+  "fspo_pdf_2022-0053": {
+   "bytes": 385137,
+   "sha256": "7e096fdc999aca3c2eecce1c96cdf1d2ba467d57d5e459fed7c7c25a91f5aae4",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2022-0053.pdf"
+  },
+  "fspo_pdf_2022-0061": {
+   "bytes": 353788,
+   "sha256": "0d27ac0851090a68cd345cc22458d81e4ea8d23497712bd963ad25951eaa284f",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2022-0061.pdf"
+  },
+  "fspo_pdf_2023-0043": {
+   "bytes": 450220,
+   "sha256": "5ffdf7c86eb8ed9205859840a4eb35cdcac1a7c8135c73cab981fe51218707a0",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2023-0043.pdf"
+  },
+  "fspo_pdf_2023-0138": {
+   "bytes": 706968,
+   "sha256": "3c41ff02e56054e591e536143ee1f37e6e57a194e2393f167ef83f8556f79409",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2023-0138.pdf"
+  },
+  "fspo_pdf_2023-0205": {
+   "bytes": 529557,
+   "sha256": "b17303eb5ace8d7cd6863270c42fb4ba60fa54c0a34e0e9598a889c49398df0b",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2023-0205.pdf"
+  },
+  "fspo_pdf_2024-0047": {
+   "bytes": 500103,
+   "sha256": "428e1be4b12fff795a154644faa45ed87d9d28a61f590a0a90083ba34b890717",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2024-0047.pdf"
+  },
+  "fspo_pdf_2024-0191": {
+   "bytes": 451920,
+   "sha256": "7afe2bd303c74bc8b3d9a62d13512daa61f8ce4267f320cc8fc94cea568e0ceb",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2024-0191.pdf"
+  },
+  "fspo_pdf_2025-0100": {
+   "bytes": 526928,
+   "sha256": "e148d338735ab33d6439a4a6c84ca1d001dc07d0714bc49469893b204a25fdf1",
+   "url": "https://fspo.ie/complaint-outcomes/investigation-services/legally-binding-decisions/documents/2025-0100.pdf"
+  },
+  "fspo_reuse": {
+   "bytes": 15143,
+   "sha256": "818a5554c2e5a5f226b182dfa25ba2957f4aa9069da0c9ec77940a461b2c438b",
+   "url": "https://www.fspo.ie/governance/reuse.asp"
+  },
+  "t___www_consumerfinance_gov_data_research_consumer_complaints_": {
+   "bytes": 155110,
+   "sha256": "65b869316b9844b162425bbbe4fad5a728c216dd8ee54ac3d5c2b521aa89902c",
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/"
+  },
+  "t_https___www_consumerfinance_gov_complaint_data_use_": {
+   "bytes": 146938,
+   "sha256": "e3abfd59b1c50ebd4291a2c36f035fc68566dbae22e13d6c15a52e462e5328a6",
+   "url": "https://www.consumerfinance.gov/complaint/data-use/"
+  }
+ },
+ "fos": {
+  "decisions_total": 419479,
+  "listing_initials_only": 24,
+  "newest_listed": [
+   "26 Oct 2026"
+  ],
+  "pdf_metadata_keys": [
+   "Business",
+   "ComplaintIssue",
+   "DecisionDate",
+   "Identifier",
+   "IndustrySector",
+   "Outcome",
+   "ProductType"
+  ]
+ },
+ "fos_terms": {
+  "bytes": 74922,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Copyright Unless otherwise stated, we own the copyright and any other rights in all the material on this site.",
+   "You must not reproduce our copyright material, or store any part of this site in any other website (or public or private electronic retrieval system), without our prior permission – unless the material specifically states that you can do so, in which case you must quote the source."
+  ],
+  "quotes": {
+   "You must not reproduce our copyright material, or store any part of this site in any other website (or public or private electronic retrieval system), without our prior permission": true
+  },
+  "url": "https://www.financial-ombudsman.org.uk/legal-policy"
+ },
+ "fspo": {
+  "by_year": {
+   "2018": 229,
+   "2019": 420,
+   "2020": 464,
+   "2021": 541,
+   "2022": 416,
+   "2023": 278,
+   "2024": 250,
+   "2025": 215,
+   "2026": 101
+  },
+  "last_updated": [
+   "24 September 2026",
+   "June 2026"
+  ],
+  "listing_distinct_refs": 2914,
+  "listing_rows_parsed": 2914,
+  "outcome": [
+   [
+    "Rejected",
+    2029
+   ],
+   [
+    "Partially upheld",
+    469
+   ],
+   [
+    "Upheld",
+    249
+   ],
+   [
+    "Substantially upheld",
+    167
+   ]
+  ],
+  "primary_conduct_top10": [
+   [
+    "Application of tracker interest rate",
+    807
+   ],
+   [
+    "Rejection of Claim",
+    456
+   ],
+   [
+    "Customer Service",
+    319
+   ],
+   [
+    "Maladministration",
+    315
+   ],
+   [
+    "Claim Handling",
+    199
+   ],
+   [
+    "Arrears handling",
+    150
+   ],
+   [
+    "Disputed Transactions",
+    113
+   ],
+   [
+    "Refusal to give product/service",
+    108
+   ],
+   [
+    "Mis-selling",
+    98
+   ],
+   [
+    "Advice Incorrect/Unsuitable (post sale)",
+    80
+   ]
+  ],
+  "product_group": [
+   [
+    "Mortgage",
+    1212
+   ],
+   [
+    "Health, Accident and Other",
+    244
+   ],
+   [
+    "Accounts",
+    224
+   ],
+   [
+    "Consumer Credit",
+    159
+   ],
+   [
+    "Life",
+    157
+   ],
+   [
+    "Commercial Insurance",
+    145
+   ],
+   [
+    "Travel",
+    135
+   ],
+   [
+    "Motor",
+    132
+   ],
+   [
+    "Home and/or Property",
+    113
+   ],
+   [
+    "Investment",
+    112
+   ],
+   [
+    "Pension",
+    78
+   ],
+   [
+    "Protection",
+    74
+   ]
+  ],
+  "sample": {
+   "chars_min_median_max": [
+    8600,
+    24726,
+    72660
+   ],
+   "chars_total": 667301,
+   "fetched": 24,
+   "hits": {
+    "amount": 23,
+    "date": 24,
+    "outcome_header": 24,
+    "outcome_phrase": 24,
+    "product_term": 23,
+    "redress_phrase": 9
+   },
+   "n": 24,
+   "provider_anonymised": 24,
+   "records": [
+    {
+     "amount": true,
+     "amounts_n": 11,
+     "chars": 20476,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 1078520,
+     "product_term": true,
+     "redress_phrase": true,
+     "ref": "2020-0230",
+     "the_complainant_mentions": 41,
+     "the_provider_mentions": 47
+    },
+    {
+     "amount": true,
+     "amounts_n": 57,
+     "chars": 72660,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [
+      "Bank of Ireland"
+     ],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 559482,
+     "product_term": true,
+     "redress_phrase": true,
+     "ref": "2021-0342",
+     "the_complainant_mentions": 126,
+     "the_provider_mentions": 136
+    },
+    {
+     "amount": true,
+     "amounts_n": 9,
+     "chars": 24945,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 450220,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2023-0043",
+     "the_complainant_mentions": 58,
+     "the_provider_mentions": 44
+    },
+    {
+     "amount": false,
+     "amounts_n": 0,
+     "chars": 11827,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 490306,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2018-0150",
+     "the_complainant_mentions": 21,
+     "the_provider_mentions": 13
+    },
+    {
+     "amount": true,
+     "amounts_n": 5,
+     "chars": 23625,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 876762,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2021-0000",
+     "the_complainant_mentions": 35,
+     "the_provider_mentions": 42
+    },
+    {
+     "amount": true,
+     "amounts_n": 1,
+     "chars": 22894,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 451920,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2024-0191",
+     "the_complainant_mentions": 37,
+     "the_provider_mentions": 22
+    },
+    {
+     "amount": true,
+     "amounts_n": 4,
+     "chars": 29193,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 893706,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2019-0055",
+     "the_complainant_mentions": 7,
+     "the_provider_mentions": 35
+    },
+    {
+     "amount": true,
+     "amounts_n": 29,
+     "chars": 28191,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 893944,
+     "product_term": true,
+     "redress_phrase": true,
+     "ref": "2019-0323",
+     "the_complainant_mentions": 56,
+     "the_provider_mentions": 58
+    },
+    {
+     "amount": true,
+     "amounts_n": 6,
+     "chars": 18961,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 481866,
+     "product_term": true,
+     "redress_phrase": true,
+     "ref": "2018-0047",
+     "the_complainant_mentions": 40,
+     "the_provider_mentions": 40
+    },
+    {
+     "amount": true,
+     "amounts_n": 33,
+     "chars": 45614,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 529557,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2023-0205",
+     "the_complainant_mentions": 99,
+     "the_provider_mentions": 99
+    },
+    {
+     "amount": true,
+     "amounts_n": 9,
+     "chars": 41212,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 500103,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2024-0047",
+     "the_complainant_mentions": 14,
+     "the_provider_mentions": 35
+    },
+    {
+     "amount": true,
+     "amounts_n": 1,
+     "chars": 21050,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [
+      "Bank of Ireland"
+     ],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 385137,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2022-0053",
+     "the_complainant_mentions": 36,
+     "the_provider_mentions": 31
+    },
+    {
+     "amount": true,
+     "amounts_n": 4,
+     "chars": 8600,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 775480,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2019-0065",
+     "the_complainant_mentions": 11,
+     "the_provider_mentions": 12
+    },
+    {
+     "amount": true,
+     "amounts_n": 2,
+     "chars": 45350,
+     "date": true,
+     "mr_ms_initial": 11,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 473846,
+     "product_term": true,
+     "redress_phrase": true,
+     "ref": "2021-0296",
+     "the_complainant_mentions": 88,
+     "the_provider_mentions": 59
+    },
+    {
+     "amount": true,
+     "amounts_n": 5,
+     "chars": 32218,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [
+      "Bank of Ireland",
+      "Zurich"
+     ],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 893150,
+     "product_term": true,
+     "redress_phrase": true,
+     "ref": "2019-0245",
+     "the_complainant_mentions": 39,
+     "the_provider_mentions": 56
+    },
+    {
+     "amount": true,
+     "amounts_n": 16,
+     "chars": 15315,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 1117919,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2020-0308",
+     "the_complainant_mentions": 29,
+     "the_provider_mentions": 33
+    },
+    {
+     "amount": true,
+     "amounts_n": 14,
+     "chars": 22062,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [
+      "An Post"
+     ],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 921378,
+     "product_term": true,
+     "redress_phrase": true,
+     "ref": "2019-0277",
+     "the_complainant_mentions": 26,
+     "the_provider_mentions": 40
+    },
+    {
+     "amount": true,
+     "amounts_n": 30,
+     "chars": 26969,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [
+      "Credit Union"
+     ],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 510158,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2018-0062",
+     "the_complainant_mentions": 65,
+     "the_provider_mentions": 3
+    },
+    {
+     "amount": true,
+     "amounts_n": 1,
+     "chars": 24726,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 1040770,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2020-0147",
+     "the_complainant_mentions": 50,
+     "the_provider_mentions": 27
+    },
+    {
+     "amount": true,
+     "amounts_n": 6,
+     "chars": 19807,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 353788,
+     "product_term": false,
+     "redress_phrase": false,
+     "ref": "2022-0061",
+     "the_complainant_mentions": 67,
+     "the_provider_mentions": 42
+    },
+    {
+     "amount": true,
+     "amounts_n": 11,
+     "chars": 20962,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 1111487,
+     "product_term": true,
+     "redress_phrase": true,
+     "ref": "2020-0226",
+     "the_complainant_mentions": 22,
+     "the_provider_mentions": 43
+    },
+    {
+     "amount": true,
+     "amounts_n": 9,
+     "chars": 17688,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 706968,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2023-0138",
+     "the_complainant_mentions": 20,
+     "the_provider_mentions": 26
+    },
+    {
+     "amount": true,
+     "amounts_n": 10,
+     "chars": 31580,
+     "date": true,
+     "mr_ms_initial": 1,
+     "named_irish_firm_tokens": [],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 896482,
+     "product_term": true,
+     "redress_phrase": false,
+     "ref": "2019-0255",
+     "the_complainant_mentions": 55,
+     "the_provider_mentions": 44
+    },
+    {
+     "amount": true,
+     "amounts_n": 18,
+     "chars": 41376,
+     "date": true,
+     "mr_ms_initial": 0,
+     "named_irish_firm_tokens": [
+      "Bank of Ireland"
+     ],
+     "outcome_header": true,
+     "outcome_phrase": true,
+     "pdf_bytes": 526928,
+     "product_term": true,
+     "redress_phrase": true,
+     "ref": "2025-0100",
+     "the_complainant_mentions": 58,
+     "the_provider_mentions": 64
+    }
+   ],
+   "with_mr_ms_initial": 2,
+   "with_named_irish_firm_token": 6
+  },
+  "sector": [
+   [
+    "Banking",
+    1686
+   ],
+   [
+    "Insurance",
+    1030
+   ],
+   [
+    "Investment",
+    198
+   ]
+  ],
+  "total_by_count": 2914
+ },
+ "fspo_terms": {
+  "bytes": 15143,
+  "http_status": 200,
+  "keyword_sentences": [
+   "The FSPO complies with the Regulations on the re-use of public sector information and we encourage the re-use of the information that we produce.",
+   "You may re-use the information on this website free of charge in any format.",
+   "Re-use includes copying, issuing copies to the public, publishing, broadcasting and translating into other languages.",
+   "Re-use is subject to the following conditions.",
+   "The FSPO does not authorise any user to have exclusive rights to re-use its information.",
+   "For further information on the re-use of information maintained by the FSPO please get in touch through our contact form ."
+  ],
+  "quotes": {
+   "You may re-use the information on this website free of charge in any format.": true,
+   "acknowledge the source and our copyright where you supply the information to others": true
+  },
+  "url": "https://www.fspo.ie/governance/reuse.asp"
+ },
+ "join_cfpb_fdic_name": {
+  "ambiguous_names": 13,
+  "cfpb_companies": 8265,
+  "complaints_covered_by_unique_match": 524715,
+  "handcheck_sample_file": "fincomp_handcheck_sample.json",
+  "largest_matched": [
+   [
+    193847,
+    "BANK OF AMERICA, NATIONAL ASSOCIATION",
+    "Bank of America, National Association",
+    3510,
+    "NC"
+   ],
+   [
+    148203,
+    "CITIBANK, N.A.",
+    "Citibank, National Association",
+    7213,
+    "SD"
+   ],
+   [
+    44503,
+    "DISCOVER BANK",
+    "Discover Bank",
+    5649,
+    "DE"
+   ],
+   [
+    33520,
+    "PNC Bank N.A.",
+    "PNC Bank, National Association",
+    6384,
+    "DE"
+   ],
+   [
+    30130,
+    "BARCLAYS BANK DELAWARE",
+    "Barclays Bank Delaware",
+    57203,
+    "DE"
+   ],
+   [
+    22758,
+    "GOLDMAN SACHS BANK USA",
+    "Goldman Sachs Bank USA",
+    33124,
+    "NY"
+   ],
+   [
+    9607,
+    "HUNTINGTON NATIONAL BANK, THE",
+    "The Huntington National Bank",
+    6560,
+    "OH"
+   ],
+   [
+    7484,
+    "BMO BANK NATIONAL ASSOCIATION",
+    "BMO Bank National Association",
+    16571,
+    "IL"
+   ],
+   [
+    4395,
+    "FIRST NATIONAL BANK OF OMAHA",
+    "First National Bank of Omaha",
+    5452,
+    "NE"
+   ],
+   [
+    4274,
+    "SANTANDER BANK, NATIONAL ASSOCIATION",
+    "Santander Bank, N.A.",
+    29950,
+    "DE"
+   ]
+  ],
+  "matched_active": 37,
+  "no_match": 8203,
+  "rule": "normalised CFPB company name equals a normalised FDIC institution NAME; one active institution (or one inactive when none is active)",
+  "top_complaint_state_equals_fdic_state": 23,
+  "unique_match": 49
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 101,
+  "made_this_run": 65,
+  "source_bodies": 161
+ },
+ "run_date": "2026-12-13"
+}

@@ -1,0 +1,2924 @@
+{
+ "au_ifis": {
+  "country_mapped_iso": 2662,
+  "csv_files_parsed": 87,
+  "date_max": "2026-08-31",
+  "date_min": "2019-01-11",
+  "dated": 2839,
+  "distinct_producers": 1400,
+  "failed": [],
+  "hazard_all_rows": {
+   "_any": 2026,
+   "aflatoxin": 304,
+   "allergen_label": 2,
+   "colour_additive": 537,
+   "cyanide": 200,
+   "e_coli_stec": 44,
+   "filth": 7,
+   "heavy_metal": 28,
+   "histamine": 232,
+   "listeria": 106,
+   "microbial_other": 43,
+   "pesticide_mrl": 373,
+   "salmonella": 218,
+   "sulphite": 2,
+   "vet_drug": 80
+  },
+  "headerless_files": [
+   "Imported Food Inspection Scheme – February 2025 Failing food report"
+  ],
+  "licence": "Creative Commons Attribution 4.0 International",
+  "metadata_modified": "2026-11-09T01:24:46.317824",
+  "producer_without_company_token": 406,
+  "reason_text": {
+   "chars": 110282,
+   "max": 170,
+   "median": 37.0,
+   "n": 2918
+  },
+  "resources": 87,
+  "rows": 3014,
+  "rows_per_year": {
+   "2019": 233,
+   "2020": 513,
+   "2021": 408,
+   "2022": 298,
+   "2023": 316,
+   "2024": 455,
+   "2025": 378,
+   "2026": 238
+  },
+  "sample_25": {
+   "country_iso": 22,
+   "date": 24,
+   "firm": 24,
+   "hazard": {
+    "_any": 15,
+    "aflatoxin": 3,
+    "colour_additive": 5,
+    "cyanide": 1,
+    "histamine": 1,
+    "pesticide_mrl": 2,
+    "salmonella": 4,
+    "vet_drug": 1
+   },
+   "reasons": [
+    "Iodine detected in excess of level permitted",
+    "Composition",
+    "Hydrocyanic acid",
+    "Salmonella",
+    "Aflatoxin",
+    "Fruit and vegetable residue screen",
+    "Chemical",
+    ""
+   ]
+  },
+  "top_countries": [
+   [
+    "India",
+    602
+   ],
+   [
+    "China",
+    521
+   ],
+   [
+    "Vietnam",
+    241
+   ],
+   [
+    "Sri Lanka",
+    143
+   ],
+   [
+    "",
+    139
+   ],
+   [
+    "Indonesia",
+    132
+   ],
+   [
+    "Thailand",
+    117
+   ],
+   [
+    "Japan",
+    94
+   ]
+  ],
+  "with_producer": 2874
+ },
+ "eu_rasff": {
+  "border_rejections_total": 10160,
+  "date_max": "2026-12-11",
+  "date_min": "2018-03-19",
+  "fetched": 10160,
+  "hazard_in_subject": {
+   "_any": 6173,
+   "aflatoxin": 2034,
+   "allergen_label": 210,
+   "colour_additive": 316,
+   "cyanide": 5,
+   "e_coli_stec": 29,
+   "filth": 24,
+   "heavy_metal": 86,
+   "histamine": 7,
+   "microbial_other": 241,
+   "ochratoxin": 431,
+   "pesticide_mrl": 1821,
+   "salmonella": 1029,
+   "sulphite": 56,
+   "vet_drug": 46
+  },
+  "per_year": {
+   "2018": 3,
+   "2019": 46,
+   "2020": 1056,
+   "2021": 1476,
+   "2022": 1513,
+   "2023": 1550,
+   "2024": 1688,
+   "2025": 1427,
+   "2026": 1401
+  },
+  "product_type": [
+   [
+    "food",
+    9456
+   ],
+   [
+    "food contact material",
+    353
+   ],
+   [
+    "feed",
+    343
+   ],
+   [
+    "other",
+    6
+   ]
+  ],
+  "risk": [
+   [
+    "serious",
+    5068
+   ],
+   [
+    "not serious",
+    1716
+   ],
+   [
+    "potential risk",
+    1134
+   ],
+   [
+    "undecided",
+    1077
+   ],
+   [
+    "potentially serious",
+    785
+   ]
+  ],
+  "sample_25_detail": {
+   "basis": [
+    [
+     "border control - consignment detained",
+     24
+    ],
+    [
+     "border control - consignment released",
+     1
+    ]
+   ],
+   "examples": [
+    {
+     "basis": "border control - consignment released",
+     "finding_names": [],
+     "findings": 0,
+     "has_operator_name_field": false,
+     "operator_country_flag": true,
+     "product_desc": "\"Peanuts\"",
+     "reference": "2025.7294"
+    },
+    {
+     "basis": "border control - consignment detained",
+     "finding_names": [],
+     "findings": 0,
+     "has_operator_name_field": false,
+     "operator_country_flag": true,
+     "product_desc": "Rice noodles",
+     "reference": "2026.8051"
+    },
+    {
+     "basis": "border control - consignment detained",
+     "finding_names": [],
+     "findings": 0,
+     "has_operator_name_field": false,
+     "operator_country_flag": true,
+     "product_desc": "Natural Mineral water",
+     "reference": "2024.0044"
+    },
+    {
+     "basis": "border control - consignment detained",
+     "finding_names": [
+      "Aflatoxin B1  - mycotoxins",
+      "aflatoxin total - mycotoxins"
+     ],
+     "findings": 2,
+     "has_operator_name_field": false,
+     "operator_country_flag": true,
+     "product_desc": "Shelled",
+     "reference": "2024.3016"
+    },
+    {
+     "basis": "border control - consignment detained",
+     "finding_names": [],
+     "findings": 0,
+     "has_operator_name_field": false,
+     "operator_country_flag": true,
+     "product_desc": "Food supplement",
+     "reference": "2024.4671"
+    },
+    {
+     "basis": "border control - consignment detained",
+     "finding_names": [
+      "Aflatoxin B1  - mycotoxins",
+      "aflatoxin total - mycotoxins"
+     ],
+     "findings": 2,
+     "has_operator_name_field": false,
+     "operator_country_flag": true,
+     "product_desc": "Pistachios in shell",
+     "reference": "2025.3965"
+    }
+   ],
+   "fetched": 25,
+   "operator_name_field": 0,
+   "with_findings": 21,
+   "with_product_desc": 25
+  },
+  "sample_25_subject_hazard": {
+   "_any": 17,
+   "aflatoxin": 5,
+   "allergen_label": 1,
+   "colour_additive": 1,
+   "ochratoxin": 2,
+   "pesticide_mrl": 4,
+   "salmonella": 4
+  },
+  "subject_text": {
+   "chars": 649978,
+   "max": 453,
+   "median": 53.0,
+   "n": 10160
+  },
+  "subject_with_cn_code": 15,
+  "top_origin": [
+   [
+    "TR",
+    2194
+   ],
+   [
+    "IN",
+    1133
+   ],
+   [
+    "CN",
+    837
+   ],
+   [
+    "BR",
+    623
+   ],
+   [
+    "US",
+    565
+   ],
+   [
+    "EG",
+    477
+   ],
+   [
+    "PK",
+    304
+   ],
+   [
+    "NG",
+    290
+   ]
+  ]
+ },
+ "fda_import_alerts": {
+  "alerts_listed": 154,
+  "fei_in_notes_resolving_in_irr_2019_on": "5/52",
+  "food_hazard_titles": 32,
+  "red_list_firm_name_in_irr_2019_on": "1571/3828",
+  "red_list_firms": 3828,
+  "sampled": [
+   {
+    "alert": "importalert_1168.html",
+    "bytes": 2339624,
+    "fei_mentions": 0,
+    "firm_blocks": 167,
+    "problems_lines": 1037,
+    "text_chars": 740982,
+    "title": "\"Detention Without Physical Examination Of Ready-To-Eat Human Food Products That Appear To Have Been Prepared, Packed, Or Held Under Insanitary Conditions\""
+   },
+   {
+    "alert": "importalert_1187.html",
+    "bytes": 48035,
+    "fei_mentions": 0,
+    "firm_blocks": 6,
+    "problems_lines": 23,
+    "text_chars": 19880,
+    "title": "Detention Without Physical Examination of Human Food Products That Appear To Have Been Prepared, Packed Or Held Under Insanitary Conditions Resulting in Chemica"
+   },
+   {
+    "alert": "importalert_19.html",
+    "bytes": 134769,
+    "fei_mentions": 0,
+    "firm_blocks": 135,
+    "problems_lines": 3,
+    "text_chars": 59526,
+    "title": "\"Detention Without Physical Examination of Fish and Fishery Products from Specific Manufacturers/Shippers Due to Decomposition and/or Histamine, and/or Indole\""
+   },
+   {
+    "alert": "importalert_25.html",
+    "bytes": 335100,
+    "fei_mentions": 0,
+    "firm_blocks": 221,
+    "problems_lines": 0,
+    "text_chars": 181722,
+    "title": "\"Detention Without Physical Examination of ***Fish and Fishery*** Products from Foreign Processors (Mfrs.) Not in Compliance with Seafood HACCP ***Regulation***"
+   },
+   {
+    "alert": "importalert_258.html",
+    "bytes": 1980708,
+    "fei_mentions": 30,
+    "firm_blocks": 2048,
+    "problems_lines": 3121,
+    "text_chars": 870984,
+    "title": "\"Detention Without Physical Examination Of Raw Agricultural Products for Pesticides\""
+   },
+   {
+    "alert": "importalert_263.html",
+    "bytes": 1993908,
+    "fei_mentions": 75,
+    "firm_blocks": 1233,
+    "problems_lines": 1776,
+    "text_chars": 741236,
+    "title": "\"Detention Without Physical Examination of Food Products Due to the Presence of Salmonella\""
+   },
+   {
+    "alert": "importalert_39.html",
+    "bytes": 46897,
+    "fei_mentions": 0,
+    "firm_blocks": 17,
+    "problems_lines": 0,
+    "text_chars": 16675,
+    "title": "\"Detention Without Physical Examination of Canned Shrimp from Thailand for Decomposition\""
+   },
+   {
+    "alert": "importalert_881.html",
+    "bytes": 32925,
+    "fei_mentions": 0,
+    "firm_blocks": 1,
+    "problems_lines": 0,
+    "text_chars": 10771,
+    "title": "Detention Without Physical Examination of Milk and Milk Products Manufactured under Insanitary Conditions"
+   }
+  ]
+ },
+ "fda_irr": {
+  "charge_ids_unresolved": 3,
+  "charge_statement_length": {
+   "chars": 79992,
+   "max": 1032,
+   "median": 225.0,
+   "n": 318
+  },
+  "charge_table_rows": 322,
+  "countries": 177,
+  "date_max": "2026-11-22",
+  "date_min": "2019-01-02",
+  "distinct_fei": 40647,
+  "fda_sample_analysis_Y": 10217,
+  "files": {
+   "REFUSAL_ENTRY_2019_2023.csv": 76819,
+   "REFUSAL_ENTRY_2024-Nov2026.csv": 109459
+  },
+  "industry_codes_top": [
+   [
+    "98",
+    41916
+   ],
+   [
+    "66",
+    11409
+   ],
+   [
+    "54",
+    8706
+   ],
+   [
+    "16",
+    7913
+   ],
+   [
+    "62",
+    7611
+   ],
+   [
+    "53",
+    7402
+   ],
+   [
+    "61",
+    6945
+   ],
+   [
+    "07",
+    6441
+   ]
+  ],
+  "landing": "https://www.accessdata.fda.gov/scripts/importrefusals/",
+  "latest_6_months": {
+   "2026-06": 4085,
+   "2026-07": 5569,
+   "2026-08": 4325,
+   "2026-09": 9594,
+   "2026-10": 5220,
+   "2026-11": 4384
+  },
+  "names_without_company_token": 64996,
+  "rows": 186278,
+  "rows_per_year": {
+   "2019": 14997,
+   "2020": 16877,
+   "2021": 13259,
+   "2022": 16026,
+   "2023": 15660,
+   "2024": 23356,
+   "2025": 36432,
+   "2026": 49671
+  },
+  "sample_25": {
+   "charge_resolved": 25,
+   "country": 25,
+   "firm": 25,
+   "hazard_in_charge_text": {
+    "_any": 8,
+    "allergen_label": 6,
+    "colour_additive": 1,
+    "pesticide_mrl": 1,
+    "salmonella": 1
+   },
+   "product_desc": 25
+  },
+  "top_charges": [
+   [
+    "UNAPPROVED-75",
+    38780
+   ],
+   [
+    "TP NO PMTA-3842",
+    32852
+   ],
+   [
+    "NOT LISTED-118",
+    28194
+   ],
+   [
+    "TP NO SE-3843",
+    27893
+   ],
+   [
+    "FRNMFGREG-3280",
+    21792
+   ],
+   [
+    "TPLKUSSLLB-3854",
+    12391
+   ],
+   [
+    "NUTRIT LBL-482",
+    10145
+   ],
+   [
+    "FILTHY-249",
+    9612
+   ],
+   [
+    "NO 510(K)-508",
+    9252
+   ],
+   [
+    "UNSAFE COL-11",
+    8450
+   ],
+   [
+    "NO ENGLISH-324",
+    7579
+   ],
+   [
+    "PESTICIDE-241",
+    6663
+   ]
+  ],
+  "top_countries": [
+   [
+    "IN",
+    26004
+   ],
+   [
+    "SE",
+    25161
+   ],
+   [
+    "CN",
+    22561
+   ],
+   [
+    "MX",
+    16492
+   ],
+   [
+    "DK",
+    6897
+   ],
+   [
+    "CA",
+    5874
+   ],
+   [
+    "KR",
+    5313
+   ],
+   [
+    "US",
+    4451
+   ]
+  ],
+  "with_fei": 186278
+ },
+ "fetched": {
+  "imprf_Import_Refusal_2019-2023.zip": {
+   "bytes": 6189098,
+   "sha256": "8eef93dc8d194fb438d9837165ed15cf69252a0292671535ad084e1120cb1502",
+   "url": "https://www.accessdata.fda.gov/scripts/importrefusals/downloads/Import_Refusal_2019-2023.zip"
+  },
+  "imprf_Import_Refusal_2024-present.zip": {
+   "bytes": 7017787,
+   "sha256": "bd40860cb7a5b13fb4ca7c21519adb16347f55866a69a81be76a9bd22ad98685",
+   "url": "https://www.accessdata.fda.gov/scripts/importrefusals/downloads/Import_Refusal_2024-present.zip"
+  },
+  "imprf_au_02b94e61-253e-4a0b-b063-c5e132b5366b": {
+   "bytes": 7164,
+   "sha256": "caae895092f9845a79ad5039b840607bbd5645db4fe614c0ebcc10ccbdd85bef",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/02b94e61-253e-4a0b-b063-c5e132b5366b/download/june-2021-failing-food-report-data.csv"
+  },
+  "imprf_au_0e4931eb-8123-4d2d-972b-1001118b971c": {
+   "bytes": 4060,
+   "sha256": "af230aee046974777a0950ec2954868d6eb694360329be049571d3f4124f25be",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/0e4931eb-8123-4d2d-972b-1001118b971c/download/failing-food-report-data-august-2019-for-publishing.csv"
+  },
+  "imprf_au_0e6cd0e2-566e-48b4-84f2-10f0f2d65122": {
+   "bytes": 4746,
+   "sha256": "c4277be5398b8a52b5587ba168bf43130a3f7aae27d16ab3b8eed2a6d1befbc4",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/0e6cd0e2-566e-48b4-84f2-10f0f2d65122/download/november-2023-failing-food-report-data.csv"
+  },
+  "imprf_au_0f9d5f1d-b102-4296-aad1-5cf03178012e": {
+   "bytes": 4761,
+   "sha256": "2544c8db6fa3e485686bca1de603a767dbe333079b9bf109762d7ae67460f5a8",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/0f9d5f1d-b102-4296-aad1-5cf03178012e/download/february-2026-ifis-failing-food-report.csv"
+  },
+  "imprf_au_10f954dd-49e6-4194-8b12-c456895c7c0b": {
+   "bytes": 6926,
+   "sha256": "261120fc0bb9603e8e92979a5f75732c8ad795565b6705223ea78f95a64ddf36",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/10f954dd-49e6-4194-8b12-c456895c7c0b/download/december-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_1c04ac05-2288-4ec9-bbae-1b6e575b1722": {
+   "bytes": 5181,
+   "sha256": "38455058eb6facd08a22d990ab2ebc12c3c6441dd1733543ae54a693e65d8d39",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/1c04ac05-2288-4ec9-bbae-1b6e575b1722/download/imported-food-inspection-scheme-september-2022.csv"
+  },
+  "imprf_au_202d9e34-4e6d-4f6b-bacd-5731aa59e30d": {
+   "bytes": 7948,
+   "sha256": "a86f3f33ba1e602a829e47149ed67aaed8afa84bc81a3a66ec98684c2ad3c6f1",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/202d9e34-4e6d-4f6b-bacd-5731aa59e30d/download/may-2026-failing-food-report-updated.csv"
+  },
+  "imprf_au_20ddaeaf-31a3-416b-8e7a-6273384be5ea": {
+   "bytes": 2860,
+   "sha256": "9d635d32491cb2b82da68de3dc7063c749a61f0f58f8530ed873cd758012c09a",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/20ddaeaf-31a3-416b-8e7a-6273384be5ea/download/imported-food-inspection-scheme-august-2021.csv"
+  },
+  "imprf_au_21241ed5-b912-49ef-abac-c299a60610fe": {
+   "bytes": 4875,
+   "sha256": "584cfa8bc9447561d8ce4684f9a2f854987ba85512a2d37dd55affe09ad99a6c",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/21241ed5-b912-49ef-abac-c299a60610fe/download/failing-food-report-data-october-2019-for-publishing.csv"
+  },
+  "imprf_au_26981698-1a9a-425f-a06a-95c8bd1afb62": {
+   "bytes": 5705,
+   "sha256": "8a012428fb92c9a56229ed547d665dc9d9fabcd08c0ea1240c16c3eb22ed50bc",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/26981698-1a9a-425f-a06a-95c8bd1afb62/download/april-2026-ifis-failing-food-report.csv"
+  },
+  "imprf_au_29c3776a-5e3f-4d3a-a307-51788c190ad1": {
+   "bytes": 3352,
+   "sha256": "95c4df27cbeff04d6b49ddb53d6578b2bd037575f1943c14c2b435708749e079",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/29c3776a-5e3f-4d3a-a307-51788c190ad1/download/imported-food-inspection-scheme-may-2023.csv"
+  },
+  "imprf_au_2c87c040-ab0e-4e86-81f6-f355d82d1008": {
+   "bytes": 4779,
+   "sha256": "543cba3b70c3a2189f37802b8c6be4ff0b6062c4216d558900bc7dd6bf5ed3f9",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/2c87c040-ab0e-4e86-81f6-f355d82d1008/download/march-2020-failing-food-report-data.csv"
+  },
+  "imprf_au_37ca430b-8ae6-495c-8baf-b971e531eadd": {
+   "bytes": 10070,
+   "sha256": "05670f9f1ed50d5439fedd138bfd085f2394aeb2e0539e5ff9dd4db957007e0e",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/37ca430b-8ae6-495c-8baf-b971e531eadd/download/august-2024-ff-report-for-data-gov.csv"
+  },
+  "imprf_au_3c387083-b4f9-43e6-91b5-f6bf5a2f6167": {
+   "bytes": 5224,
+   "sha256": "34012a2b0002fd38faa13f7b817501c96ce5e4348b3e1fe996061d055bc90ce8",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/3c387083-b4f9-43e6-91b5-f6bf5a2f6167/download/august-2023-failing-food-report.csv"
+  },
+  "imprf_au_3cd7eba3-76e0-49da-b98b-c73896ab317f": {
+   "bytes": 4319,
+   "sha256": "33231f35548c227decbd32e80f007f673c3e42cea99a31889784e704eb9ac988",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/3cd7eba3-76e0-49da-b98b-c73896ab317f/download/october-2023-failing-food-report-data.csv"
+  },
+  "imprf_au_3f420795-3a87-4d20-95df-b8c0f1e53141": {
+   "bytes": 3254,
+   "sha256": "7c10f2ba8220552ab48e46902c40848908f0f330844646d6570eb7863eaa35ec",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/3f420795-3a87-4d20-95df-b8c0f1e53141/download/imported-food-inspection-scheme-april-2023.csv"
+  },
+  "imprf_au_47858a97-ddd7-487a-9415-78bd6e059895": {
+   "bytes": 4239,
+   "sha256": "112019c6950cf60fc559663d83ee6aa4eba500d1ac3cb79fba425af276fe8614",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/47858a97-ddd7-487a-9415-78bd6e059895/download/imported-food-inspection-scheme-april-2022.csv"
+  },
+  "imprf_au_4825dacd-f6a7-4daf-ab31-1671f41df7c1": {
+   "bytes": 4412,
+   "sha256": "03b3d0a923c3ad5e8b993e80007b14b2e9eb480c334c79eb6cf5c2c09ed21ff3",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/4825dacd-f6a7-4daf-ab31-1671f41df7c1/download/imported-food-inspection-scheme-february-2023.csv"
+  },
+  "imprf_au_487ec9d9-db52-4c0a-9178-fe0f064549ea": {
+   "bytes": 4450,
+   "sha256": "5f0845baef8e348d201fb645ebce68d903d9a701262fef17dfdd89a74c05a810",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/487ec9d9-db52-4c0a-9178-fe0f064549ea/download/september-2023-failing-food-report.csv"
+  },
+  "imprf_au_4bfcb627-8d67-4d20-b3f8-99af084a8482": {
+   "bytes": 5383,
+   "sha256": "d3430a4024aeac8bd634d6327a35c4117b0b69c4fd01b549bfbd0b72c370ce66",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/4bfcb627-8d67-4d20-b3f8-99af084a8482/download/imported-food-inspection-scheme-july-2021.csv"
+  },
+  "imprf_au_4ec16b29-56be-4238-abf0-dc38f332307d": {
+   "bytes": 5227,
+   "sha256": "4f71f420671a86181168f4678a9477a1adc0edbeafc7e3de7a55637c645e7b5e",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/4ec16b29-56be-4238-abf0-dc38f332307d/download/march-2024-failing-food-report-data.csv"
+  },
+  "imprf_au_4fa5d6fe-2d0e-4f63-9e4e-6b2ea1c5f240": {
+   "bytes": 5078,
+   "sha256": "bc0b6f4bf017cbc96addbb53e8c7343b3032801b4dbda48df9c768dc4a51f8db",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/4fa5d6fe-2d0e-4f63-9e4e-6b2ea1c5f240/download/may-2021-failing-food-report-data.csv"
+  },
+  "imprf_au_5d5c1ae3-bc48-4388-b3c3-6db1e9fbef8f": {
+   "bytes": 5456,
+   "sha256": "2eae2421af2593fd1ad12b94a03fce7b5facf89aa41146b1f9f48943d0fc83ab",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/5d5c1ae3-bc48-4388-b3c3-6db1e9fbef8f/download/january-2026-ifis-failing-food-report.csv"
+  },
+  "imprf_au_610c9ee2-5801-498e-87eb-dd2f9be5da23": {
+   "bytes": 4016,
+   "sha256": "27f551681163fea350aeea5f8272d4c7e882a21c8b614d8887b2977945abd076",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/610c9ee2-5801-498e-87eb-dd2f9be5da23/download/imported-food-inspection-scheme-january-2022.csv"
+  },
+  "imprf_au_614d8121-15fe-43d8-9258-d6f2264c852d": {
+   "bytes": 11362,
+   "sha256": "6cc494fcadc3722ed7bc39100e707c37027442348ab90402c47a560a5d6cca56",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/614d8121-15fe-43d8-9258-d6f2264c852d/download/august-2020-failing-food-report-data.csv"
+  },
+  "imprf_au_64da9175-6330-4027-95ac-09dd9e3f1b24": {
+   "bytes": 6842,
+   "sha256": "84fd94e317b2e722ed3a0b10f769eb516be5d16288f9524164492f186d48350b",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/64da9175-6330-4027-95ac-09dd9e3f1b24/download/imported-food-inspection-scheme-november-2024.csv"
+  },
+  "imprf_au_65fb4ba8-d457-4863-a22c-a99608ae351f": {
+   "bytes": 4322,
+   "sha256": "f0b6731879e3488fbe0dd68969f9a0994bdf00e88debbd9d196b657ec1367581",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/65fb4ba8-d457-4863-a22c-a99608ae351f/download/imported-food-inspection-scheme-january-2023.csv"
+  },
+  "imprf_au_678927dc-a3a4-413f-87b8-62f26a67d5ab": {
+   "bytes": 4129,
+   "sha256": "c935a4263fab85f3bdac659bdc2e6b8aab1cf4a0992cb21320c2ca5269076da4",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/678927dc-a3a4-413f-87b8-62f26a67d5ab/download/imported-food-inspection-scheme-august-2022.csv"
+  },
+  "imprf_au_68cec8f7-58aa-44f6-923d-de1becfd1cd5": {
+   "bytes": 5497,
+   "sha256": "81b86db603516097ee9f5458acc9e1ea28eecadfb49293e897a1b72df80ab2e9",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/68cec8f7-58aa-44f6-923d-de1becfd1cd5/download/february-2020-failing-food-report-data.csv"
+  },
+  "imprf_au_6ca86f3a-cf53-4014-9df5-35ba176b8ee3": {
+   "bytes": 3593,
+   "sha256": "d67842f5c9f4f30af68b266a364872bb08b7b350d507f3003a247cfcdbb3411a",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/6ca86f3a-cf53-4014-9df5-35ba176b8ee3/download/imported-food-inspection-scheme-december-2022.csv"
+  },
+  "imprf_au_6d1f96a0-a022-4e81-bda0-24e73dfd3ea6": {
+   "bytes": 6680,
+   "sha256": "3f54fb5ed707702388fe590836c1d0050c65d6e94046e7a15b3dc1052966a388",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/6d1f96a0-a022-4e81-bda0-24e73dfd3ea6/download/july-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_71e43c01-a133-4f1e-8b8e-5391b9b0cdd9": {
+   "bytes": 5429,
+   "sha256": "6308ffb3ccb49af3cf4d2d9754f076555f383bd72c8496f5da71a4716c7d0668",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/71e43c01-a133-4f1e-8b8e-5391b9b0cdd9/download/january-2024-failing-food-report-data.csv"
+  },
+  "imprf_au_7341debb-f202-456c-88fb-2b1b3cbef02a": {
+   "bytes": 3973,
+   "sha256": "9f5bd8697f06fb94d3f09cee1dbe4a5985732cad1ce4f1c6013728c978405a77",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/7341debb-f202-456c-88fb-2b1b3cbef02a/download/imported-food-inspection-scheme-november-2021.csv"
+  },
+  "imprf_au_736e1585-c05f-4ff6-8e50-569ea094ce6d": {
+   "bytes": 4978,
+   "sha256": "2dcdb8e265f5fd1e725f9e518bd2e554818ef5697aa72a454d7acc92016765f0",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/736e1585-c05f-4ff6-8e50-569ea094ce6d/download/imported-food-inspection-scheme-june-2019-failing-food-report-data.csv"
+  },
+  "imprf_au_75bec67c-df8a-44ca-bdd3-597d375ad783": {
+   "bytes": 3749,
+   "sha256": "a1012cbd7e7e4e9d1cea8e2fdd7bde96b06c4ec0bf87bce0f97a0037251b1471",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/75bec67c-df8a-44ca-bdd3-597d375ad783/download/may-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_7b104538-33c0-4669-b8c7-17c289d30fd1": {
+   "bytes": 4752,
+   "sha256": "434ac592ea9326de6eaf6660007ecb5364c048cbaae2de82239e5a68207ceeba",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/7b104538-33c0-4669-b8c7-17c289d30fd1/download/august-2026-failing-food-report.csv"
+  },
+  "imprf_au_7f2e3a5a-2474-4dee-8ce9-193d3001e85f": {
+   "bytes": 3246,
+   "sha256": "9fb9603000dd1f6825971a256e9c9392622440214ba56ad47dbf6c0ef0365423",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/7f2e3a5a-2474-4dee-8ce9-193d3001e85f/download/april-2021-ifis-failing-food-report-data.csv"
+  },
+  "imprf_au_7f773d5c-971f-4fbc-bcd7-8cedf7121daf": {
+   "bytes": 6012,
+   "sha256": "4273f38becd9c1b94513b79d163ef239bf76a1a2290cc7a8a2aca1d3c4425238",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/7f773d5c-971f-4fbc-bcd7-8cedf7121daf/download/september-2020-failing-food-report-data.csv"
+  },
+  "imprf_au_80ab99ab-813c-4892-bad7-181eb5169d3e": {
+   "bytes": 4266,
+   "sha256": "87c8f4d920b7c375397e92532b6230cb3002bf2d832123eabe8fccb1d55c2f03",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/80ab99ab-813c-4892-bad7-181eb5169d3e/download/imported-food-inspection-scheme-november-2022.csv"
+  },
+  "imprf_au_84442779-2641-4835-a228-3f287b1a2b2b": {
+   "bytes": 6211,
+   "sha256": "434f863cbb8651d4f03971441461765048365a0f2ae31859d9d1654fb3e44603",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/84442779-2641-4835-a228-3f287b1a2b2b/download/imported-food-inspection-scheme-february-2022.csv"
+  },
+  "imprf_au_8b9ddc30-54dc-4325-ace5-cb9facf2a5fb": {
+   "bytes": 4023,
+   "sha256": "a13cf4ddc2ff621150693840dabd50fee559f516ea04f89f53ab43653c060591",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/8b9ddc30-54dc-4325-ace5-cb9facf2a5fb/download/imported-food-inspection-scheme-may-2022.csv"
+  },
+  "imprf_au_8c0cfbda-119e-4734-b761-421f5f0e9071": {
+   "bytes": 6957,
+   "sha256": "ab5f7a5210076663df8dbd8902f2307968c05296531d853914ef3b9ab6288ef1",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/8c0cfbda-119e-4734-b761-421f5f0e9071/download/january-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_8e982c10-e9b6-4c5b-9779-7815805be311": {
+   "bytes": 4849,
+   "sha256": "b5cdcd1cf61d9a9916c88387846ab3666f0dfd08b2a4fc5a16350a0e54be9135",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/8e982c10-e9b6-4c5b-9779-7815805be311/download/imported-food-inspection-scheme-march-2023.csv"
+  },
+  "imprf_au_8f3df433-71da-4681-87ab-530d20bf5584": {
+   "bytes": 2968,
+   "sha256": "09a69baa3ea2546b41c7032a62ee9a8d43f5af1acd0e7ed006fe0c4fb9fcb904",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/8f3df433-71da-4681-87ab-530d20bf5584/download/imported-food-inspection-scheme-october-2022.csv"
+  },
+  "imprf_au_92481deb-bfaf-463d-ba4b-352b1eb2ddb9": {
+   "bytes": 6144,
+   "sha256": "4cb15b6d403cf944d097a995d01aae9fc0bbfbba24f6d2456e54b0ba75f4c3f2",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/92481deb-bfaf-463d-ba4b-352b1eb2ddb9/download/january-2021-failing-food-report-data.csv"
+  },
+  "imprf_au_928784e9-8695-441a-ae49-86e1f28007f9": {
+   "bytes": 9597,
+   "sha256": "c8fa111a1fa3e7da7f224574dae46f17d786cb95e73276d71ae85b3ab1c4d8f0",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/928784e9-8695-441a-ae49-86e1f28007f9/download/imported-food-inspection-scheme-september-2021.csv"
+  },
+  "imprf_au_93eb8732-044b-444d-8e78-b3f1eabcb2c9": {
+   "bytes": 7640,
+   "sha256": "18eb11ebe960f4d75a435129c002e742e1ed95400e9a6cca0142cf7322cec7ad",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/93eb8732-044b-444d-8e78-b3f1eabcb2c9/download/may-2024-failing-food-report-data.csv"
+  },
+  "imprf_au_9e536bf0-5af5-4c24-a1cb-73cb4268bfd2": {
+   "bytes": 4685,
+   "sha256": "374686388a5c84e1ef1f801d58609188712d6c56b80bb8bc2f4cf653fc941c71",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/9e536bf0-5af5-4c24-a1cb-73cb4268bfd2/download/april-2024-failing-food-report-data.csv"
+  },
+  "imprf_au_a10c060c-a896-4b8e-8272-ecc92b9fd532": {
+   "bytes": 6509,
+   "sha256": "dbbcf0f54fe269ede9de5aec6b39f40214109f7e197a60dd7d1012d23d5a50fb",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/a10c060c-a896-4b8e-8272-ecc92b9fd532/download/failing-food-report-data-july-2019.csv"
+  },
+  "imprf_au_a1a71b60-1d16-44f8-9850-9b04dee4fdae": {
+   "bytes": 3883,
+   "sha256": "f4252eddc4f0a62169c967b646c50eface8794c4a7191641ea97310ce5a0f5e0",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/a1a71b60-1d16-44f8-9850-9b04dee4fdae/download/imported-food-inspection-scheme-december-2021.csv"
+  },
+  "imprf_au_a75154c8-1913-4a90-a498-ac78b02379c0": {
+   "bytes": 3987,
+   "sha256": "c1e96483ef440a2d18a16c650fc1c7ffc794ecf30c679967efd21ddd11461d3a",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/a75154c8-1913-4a90-a498-ac78b02379c0/download/july-2026-ifis-failing-food-report.csv"
+  },
+  "imprf_au_a90fd918-5ced-49c5-84d1-9729a65392bb": {
+   "bytes": 6115,
+   "sha256": "4aa3523c9562671c4f37b6d45ef4c2fc612ca29345c2325ec91ab05835bfbe98",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/a90fd918-5ced-49c5-84d1-9729a65392bb/download/september-2024-failing-food-report.csv"
+  },
+  "imprf_au_ae59d705-e7bb-4687-a462-a2fcaccb39ba": {
+   "bytes": 5132,
+   "sha256": "245c7db2765145c51eeb8c9b148c85780632dc497f91f2bb1c8126e4c13e204e",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/ae59d705-e7bb-4687-a462-a2fcaccb39ba/download/february-2024-failing-food-report-data.csv"
+  },
+  "imprf_au_aeefec41-d476-4642-90da-c35b4bacad87": {
+   "bytes": 5373,
+   "sha256": "f0aeebc7ca782eaccd8aeb5782055f0dc6a14158e47268099de3c30ed4a3e8e6",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/aeefec41-d476-4642-90da-c35b4bacad87/download/imported-food-inspection-scheme-june-2023.csv"
+  },
+  "imprf_au_af293b52-f7a5-4f34-911d-4c88ae5d40c6": {
+   "bytes": 4514,
+   "sha256": "902f717bb00883daad0530138b586078c2767e70ca4ac9d1de281519bc146d73",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/af293b52-f7a5-4f34-911d-4c88ae5d40c6/download/july-2023-failing-food-report-data.csv"
+  },
+  "imprf_au_afeefd96-4260-4e95-969a-35611a461f16": {
+   "bytes": 3874,
+   "sha256": "c9f6e214f5776f0b16cb07912d0dc93a1e785924dcb0a7f6d612138cfc45a415",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/afeefd96-4260-4e95-969a-35611a461f16/download/imported-food-inspection-scheme-october-2021.csv"
+  },
+  "imprf_au_b0950e17-c23b-4d8e-8122-4397459b4cec": {
+   "bytes": 4953,
+   "sha256": "75b8dfdb97b8bcd70d9de842ebf3408ce9683fd96eb1614f696ebe2cf5cce146",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/b0950e17-c23b-4d8e-8122-4397459b4cec/download/failing-food-report-june-2026.csv"
+  },
+  "imprf_au_b3117183-8d5e-4078-b580-eebcacb30358": {
+   "bytes": 5256,
+   "sha256": "51dd4cc70d457fea01aad5943c728e22e101c7bd30d969d8bff7238a2a7e391f",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/b3117183-8d5e-4078-b580-eebcacb30358/download/april-2020-failing-food-report-data.csv"
+  },
+  "imprf_au_b58082e7-2728-4a17-9500-6f044687a3c6": {
+   "bytes": 5298,
+   "sha256": "04e87b658a39f67138c48b38d754a10d6fa7a43169defed4a781026011bc3f39",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/b58082e7-2728-4a17-9500-6f044687a3c6/download/september-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_c11ff727-45f5-48e0-b72c-325ab835bca1": {
+   "bytes": 4490,
+   "sha256": "6505b1ffcf9116e5398e09e8d1d5309d71f28155d1f113948a856c4dd8f808ed",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/c11ff727-45f5-48e0-b72c-325ab835bca1/download/failing-food-report-july-2020.csv"
+  },
+  "imprf_au_c49d51f0-8d33-4526-b3eb-d9a157f9f03e": {
+   "bytes": 5955,
+   "sha256": "806d19d8eab6008f2885c0565dd3936d9b868bc10edf0031c0872a1863b8e88b",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/c49d51f0-8d33-4526-b3eb-d9a157f9f03e/download/imported-food-inspection-scheme-march-2022.csv"
+  },
+  "imprf_au_c614abd7-ab87-4e65-9e02-6240736f0ba6": {
+   "bytes": 5099,
+   "sha256": "903cd1270a57359b9cb942800894094da1bdbd357a15f18f27b766a67e9e61f3",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/c614abd7-ab87-4e65-9e02-6240736f0ba6/download/march-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_c6da1067-fa75-48f0-85e2-17865294fb63": {
+   "bytes": 4781,
+   "sha256": "580efc7774e8aa43a1cbdc20703375af9573af999db03cfede43e45200c64e83",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/c6da1067-fa75-48f0-85e2-17865294fb63/download/failing-food-report-data-december-2019.csv"
+  },
+  "imprf_au_c87f3095-2923-4433-b49b-b0ae34fc9480": {
+   "bytes": 4056,
+   "sha256": "f2b1e579bcacb80eb53cacfe53b46c00cbd2a740e4db1ef9878a6f3c1ab4cec6",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/c87f3095-2923-4433-b49b-b0ae34fc9480/download/june-failing-food-report-data.csv"
+  },
+  "imprf_au_c980932e-2464-45d2-be52-4fc3b46584be": {
+   "bytes": 3653,
+   "sha256": "81450b6cc3b6e2f8a14421dfcf3b41996a24f86a2c3cfe7ce0f814003f95ce14",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/c980932e-2464-45d2-be52-4fc3b46584be/download/april-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_cbd582c3-195b-4d10-b22c-ebe09bca3003": {
+   "bytes": 5368,
+   "sha256": "cedd934fdd30adcce93729c0845c581c0417c177f492c3765ca33132b8dbd451",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/cbd582c3-195b-4d10-b22c-ebe09bca3003/download/june-2020-failing-food-report-data.csv"
+  },
+  "imprf_au_cbd82d42-58b6-401d-a4cc-174cb1d7b100": {
+   "bytes": 3937,
+   "sha256": "edcae1294c6401c96d3ec3625bc08e5bfcbacb77dbdd373f932226ba53f6e168",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/cbd82d42-58b6-401d-a4cc-174cb1d7b100/download/imported-food-amended-failing-food-report-data-january-2020.csv"
+  },
+  "imprf_au_cc192add-4819-4a43-b36c-36ccd7eada16": {
+   "bytes": 8394,
+   "sha256": "dfef9350e44e67297a9542c3d73c7991553c5c6ec101627f541e5cc17e328ebd",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/cc192add-4819-4a43-b36c-36ccd7eada16/download/july-2024-failing-food-data.csv"
+  },
+  "imprf_au_ccceaf7c-6493-40fe-88b3-0924d7f8af4e": {
+   "bytes": 6633,
+   "sha256": "68789e4cec2af9e84577559d465ea1f0b3f3771234fc47ad49642811379ab577",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/ccceaf7c-6493-40fe-88b3-0924d7f8af4e/download/august-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_cd1da8fb-840c-4df8-acea-a118e93a9fc3": {
+   "bytes": 5160,
+   "sha256": "4f468ce519a5cff85253ae2a745c8311cede76cac02f9f317e4f46897e681e40",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/cd1da8fb-840c-4df8-acea-a118e93a9fc3/download/march-2021-failing-food-report-data.csv"
+  },
+  "imprf_au_d30ef38e-17d2-4099-8b70-e6d5079f4e06": {
+   "bytes": 7492,
+   "sha256": "8b9f8f03638e448315e967a510611e0d79f05ca2bb66d0d83f272470a1ec0864",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/d30ef38e-17d2-4099-8b70-e6d5079f4e06/download/imported-food-inspection-scheme-october-2024.csv"
+  },
+  "imprf_au_d49031f6-1329-44c3-89b2-b0daf0ea9bc6": {
+   "bytes": 2759,
+   "sha256": "c3161bc82c6f354903b3bdce21db51524fde081bb7fd9cc006922bb59e107145",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/d49031f6-1329-44c3-89b2-b0daf0ea9bc6/download/imported-food-inspection-scheme-july-2022.csv"
+  },
+  "imprf_au_d7b675a2-6204-439c-bf27-12d0b824effb": {
+   "bytes": 4896,
+   "sha256": "59e05e77a22df7685e33b0c672f2b4edaa8d5cc1d8ce669f76b0b90f281ca36c",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/d7b675a2-6204-439c-bf27-12d0b824effb/download/october-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_da578ea8-0a2c-45eb-9486-e5a021a6c257": {
+   "bytes": 3914,
+   "sha256": "d281cdb62e46e1d4a2bd9a4c2525b172651f5210ff42fe900a68a0fe0622d9c0",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/da578ea8-0a2c-45eb-9486-e5a021a6c257/download/december-2023-failing-food-report-data.csv"
+  },
+  "imprf_au_dbfc36ea-7592-42d2-aabf-2a6fdc663fcf": {
+   "bytes": 4849,
+   "sha256": "8f3cb006032d2f1cb0fd9ea6686b0f0afe679f9e20e7dc42cd444e84943226c2",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/dbfc36ea-7592-42d2-aabf-2a6fdc663fcf/download/december-2020-data.csv"
+  },
+  "imprf_au_dc397869-5249-42f0-b86f-329698d51457": {
+   "bytes": 6998,
+   "sha256": "f3e395770379c9d38d58fb49a03f84f058e55936c9359f650b47449b7a643a96",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/dc397869-5249-42f0-b86f-329698d51457/download/june-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_dfe7b0c3-9ca5-47fc-bb35-5b15f4015189": {
+   "bytes": 6901,
+   "sha256": "5903f13b7f25a3211926d5be3235fec723ce263b77c12ac79daac683ba1e99d6",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/dfe7b0c3-9ca5-47fc-bb35-5b15f4015189/download/october-2020-failing-food-report-data.csv"
+  },
+  "imprf_au_e466723f-9bcf-4f26-9829-bd17ade70a15": {
+   "bytes": 4562,
+   "sha256": "e919e30b679eedad35cabb4691824941352e194b67dc9eba36351275bd6a282f",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/e466723f-9bcf-4f26-9829-bd17ade70a15/download/november-2025-ifis-failing-food-report.csv"
+  },
+  "imprf_au_e849a374-3335-4bfd-b6fe-d20b18f8e7f5": {
+   "bytes": 3635,
+   "sha256": "f4ed3bb08b29cf126cc88f5784e23aee78f3476121e8469b18ea8e2b926ff7c5",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/e849a374-3335-4bfd-b6fe-d20b18f8e7f5/download/imported-food-inspection-scheme-june-2022.csv"
+  },
+  "imprf_au_e87db3de-7bb8-4801-ba50-6aa8345f1d15": {
+   "bytes": 4461,
+   "sha256": "45b300d61c03fadd36cdbc4d03fe6d270c85d0d49a1739ef1b33a999dd1e1f40",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/e87db3de-7bb8-4801-ba50-6aa8345f1d15/download/failing-food-report-data-november-2019.csv"
+  },
+  "imprf_au_ed75943c-4ea4-4f64-8634-be9d133be639": {
+   "bytes": 4230,
+   "sha256": "45de9342b88aceb0738599ccedeb697f872700b06b9565e807d9016a27a9e6ae",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/ed75943c-4ea4-4f64-8634-be9d133be639/download/failing-food-report-data-september-2019-for-publishing_correction.csv"
+  },
+  "imprf_au_f09752ed-8d0a-411d-9d32-cfd0f30c7deb": {
+   "bytes": 6978,
+   "sha256": "a22e2a2527e170cca9b428165470eec208c996307bd819a8fde67a11006273af",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/f09752ed-8d0a-411d-9d32-cfd0f30c7deb/download/november-2020-failing-food-report-data.csv"
+  },
+  "imprf_au_f2d61812-81ba-4e31-bebf-2a601c205809": {
+   "bytes": 5168,
+   "sha256": "48d9ea3359aa2ed37838dd1a77a7b384042f0188919f7b49dd3a8a31cfe3b963",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/f2d61812-81ba-4e31-bebf-2a601c205809/download/december-2024-failing-food-report-data.csv"
+  },
+  "imprf_au_f30cf8a4-2f60-4cba-9ecc-b8932d5ff8b6": {
+   "bytes": 8634,
+   "sha256": "4408f3f86df9378fd2ccdf757ebc7fced085d568b40f52551afa0ba4986eba60",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/f30cf8a4-2f60-4cba-9ecc-b8932d5ff8b6/download/may-2020-failing-food-report-data.csv"
+  },
+  "imprf_au_f318112a-80af-4760-b440-315497d1f9d0": {
+   "bytes": 5145,
+   "sha256": "62fa4f50d1bfeff13500132d695c55ca1ab2d052af4e5bc6ac1f78747688981f",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/f318112a-80af-4760-b440-315497d1f9d0/download/february-2021-failing-food-data.csv"
+  },
+  "imprf_au_f3c73006-e3a2-4ed5-88fe-a6336ea77d51": {
+   "bytes": 4041,
+   "sha256": "4f1ac8729e9f00992679605f4c293f1d5c1bc062653345873d0201432945121c",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/f3c73006-e3a2-4ed5-88fe-a6336ea77d51/download/march-2026-ifis-failing-food-report.csv"
+  },
+  "imprf_au_fa825f50-d2a4-4221-9462-5d6705764972": {
+   "bytes": 4419,
+   "sha256": "0c7a2486b5da42633c2bf2b4607f58c8fc4c3ef4131814adbb75e56025cac5d3",
+   "url": "https://data.gov.au/data/dataset/e56bcf6a-7bfb-4cb5-8c65-8ec18bd4b7d5/resource/fa825f50-d2a4-4221-9462-5d6705764972/download/february-2025ifis-failing-food-report.csv"
+  },
+  "imprf_au_pkg": {
+   "bytes": 111228,
+   "sha256": "812e13904065f6195ceaaebdcb72f129380757dbac3c205995279d8c65a60d8a",
+   "url": "https://data.gov.au/data/api/3/action/package_show?id=imported-food-inspection-scheme-monthly-failing-food-reports"
+  },
+  "imprf_ialist": {
+   "bytes": 66389,
+   "sha256": "0961fc1223873c852c779205e1a24f954697f1de03909ff052aad70a8b76bbd2",
+   "url": "https://www.accessdata.fda.gov/cms_ia/ialist.html"
+  },
+  "imprf_importalert_1168.html": {
+   "bytes": 2339624,
+   "sha256": "ef22951b74112e8a330fd7dc80bbd10ff46fd8d6c85c8fc404775bfd62e93b46",
+   "url": "https://www.accessdata.fda.gov/cms_ia/importalert_1168.html"
+  },
+  "imprf_importalert_1187.html": {
+   "bytes": 48035,
+   "sha256": "3802e4309b60cfd7706894cf940f184bb5ade391c72d38336aad9bd619242aa7",
+   "url": "https://www.accessdata.fda.gov/cms_ia/importalert_1187.html"
+  },
+  "imprf_importalert_19.html": {
+   "bytes": 134769,
+   "sha256": "e1640faf7c4452a607b4756ad61f66634268042d6cbc65bc8a885880ca2f0285",
+   "url": "https://www.accessdata.fda.gov/cms_ia/importalert_19.html"
+  },
+  "imprf_importalert_25.html": {
+   "bytes": 335100,
+   "sha256": "bf29a40ee8bfd7268604bff06dba1dcc1c3994b7824a3926b0560e00b5bae3c0",
+   "url": "https://www.accessdata.fda.gov/cms_ia/importalert_25.html"
+  },
+  "imprf_importalert_258.html": {
+   "bytes": 1980708,
+   "sha256": "286a431bf0eda23d14bf9c378fa9776d9fe9a4f369f329948f55a3874cc596a5",
+   "url": "https://www.accessdata.fda.gov/cms_ia/importalert_258.html"
+  },
+  "imprf_importalert_263.html": {
+   "bytes": 1993908,
+   "sha256": "b5345e1c0533c6c506bc959a2fc6751a590157583251d832f62efbcf5b8ed992",
+   "url": "https://www.accessdata.fda.gov/cms_ia/importalert_263.html"
+  },
+  "imprf_importalert_39.html": {
+   "bytes": 46897,
+   "sha256": "f9eb1f06d73a30edd6982bf2ed72ce168c75f2a4f0f075353d5e5fa2c7f43b3e",
+   "url": "https://www.accessdata.fda.gov/cms_ia/importalert_39.html"
+  },
+  "imprf_importalert_881.html": {
+   "bytes": 32925,
+   "sha256": "989764508a4edca4395554389a56b467a3f7ebb961ef13b0bf032fd40520a762",
+   "url": "https://www.accessdata.fda.gov/cms_ia/importalert_881.html"
+  },
+  "imprf_jp_fy2026": {
+   "bytes": 79241,
+   "sha256": "6d75210b7f4414ca58133ddf8093a9a9075e3c3d1e855f83d935f91ce49978e6",
+   "url": "https://www.mhlw.go.jp/content/001778806.xlsx"
+  },
+  "imprf_jp_index": {
+   "bytes": 66153,
+   "sha256": "baab494fe9d0b9b1af137eaf5708790e33982081e0f16a718f517c0f1b27f1be",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yunyu_kanshi/ihan/index.html"
+  },
+  "imprf_rasff_d426114": {
+   "bytes": 2990,
+   "sha256": "35a057ac26c910cf9b17e200d542f89271869789e42f260b7db59bbaf79c7426",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/426114/"
+  },
+  "imprf_rasff_d433021": {
+   "bytes": 2955,
+   "sha256": "04763ca13b56b18dff675e84da4fa479d7e4c757c86348d7fa3f2e5d98483a94",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/433021/"
+  },
+  "imprf_rasff_d451010": {
+   "bytes": 3285,
+   "sha256": "e33cbc7cfb210669d7b01ebcdcaf9ec590298323d39e0b6edf25329a5502c900",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/451010/"
+  },
+  "imprf_rasff_d462684": {
+   "bytes": 3659,
+   "sha256": "89d21a0f4430ecf5a23be3346150cc062fb0ecad4d50bc1a1aff01b9da9f11d7",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/462684/"
+  },
+  "imprf_rasff_d463280": {
+   "bytes": 2731,
+   "sha256": "7bc9f8103d1ec86356da752b4fc0d0a5a782ab0e2c4f06713ca700f8fd0384f8",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/463280/"
+  },
+  "imprf_rasff_d486261": {
+   "bytes": 3883,
+   "sha256": "5219894e25bd83fba9b47f385a1d0a1568c1e41dfc26070d5e4bbd8c7083cfbe",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/486261/"
+  },
+  "imprf_rasff_d532884": {
+   "bytes": 3038,
+   "sha256": "5275c873a0972f9e7ddc29c76a8e2dd288946feb437154441257b7e83f244254",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/532884/"
+  },
+  "imprf_rasff_d548483": {
+   "bytes": 3624,
+   "sha256": "90a2deb655f0ed3238f21e82075d288d71a76b318032e488279deb639fe38d85",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/548483/"
+  },
+  "imprf_rasff_d550261": {
+   "bytes": 5707,
+   "sha256": "ba8591bf1e6a3b9b4de5dc7cf2d5f1e04f80c470dc4858b69b2718e94b01dd6d",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/550261/"
+  },
+  "imprf_rasff_d654877": {
+   "bytes": 1800,
+   "sha256": "517fdc2d9e569f52efb236ff8dc18064429432347179041cb6ddb93b7bdc249a",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/654877/"
+  },
+  "imprf_rasff_d678446": {
+   "bytes": 4662,
+   "sha256": "8fc15a9c32f37acb81f4946b6c3bd16b786b8a68bea8f2f4619c07590e2702b3",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/678446/"
+  },
+  "imprf_rasff_d685429": {
+   "bytes": 4463,
+   "sha256": "fe70cbcb56588855bcacb6a1da09750ee94ad2a8d6e6cd661601a9911fef14d8",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/685429/"
+  },
+  "imprf_rasff_d692250": {
+   "bytes": 2625,
+   "sha256": "bf9a94ac7fd7a6f2bc67a93331fb26091fcc41053b772ca68f4c8a5059dab3cd",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/692250/"
+  },
+  "imprf_rasff_d693803": {
+   "bytes": 6043,
+   "sha256": "59153e52b57e6ceef5551b598dc5c0e8a2ad33e7535e48d7444873c9df84d88c",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/693803/"
+  },
+  "imprf_rasff_d695755": {
+   "bytes": 3068,
+   "sha256": "f556bc426b2a300a317d74aa796b7fcfaad656fdd593684a1b91bf75925553d4",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/695755/"
+  },
+  "imprf_rasff_d715816": {
+   "bytes": 3127,
+   "sha256": "17305c4d71be9c14d668900d32c83869769c167117e12c108909c46189495603",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/715816/"
+  },
+  "imprf_rasff_d765740": {
+   "bytes": 3773,
+   "sha256": "79771bc37daf7dea73c5c9de30a961b92ab38fc6a80fd6eb3cd3ceec2c710d85",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/765740/"
+  },
+  "imprf_rasff_d791397": {
+   "bytes": 1827,
+   "sha256": "6044f59813539596b7d15baeebfb35b1528f16dc394dd173b51cf87bb965315f",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/791397/"
+  },
+  "imprf_rasff_d801591": {
+   "bytes": 2723,
+   "sha256": "784be7191b177ccf31c203388c16ea305a9d5e4770e8b3a1bdda201c476a41e3",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/801591/"
+  },
+  "imprf_rasff_d808884": {
+   "bytes": 3026,
+   "sha256": "996752073a83f8ecc4577f1a80c26154defe0551d0f189097ea32266eb668966",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/808884/"
+  },
+  "imprf_rasff_d812679": {
+   "bytes": 4015,
+   "sha256": "eb5457471d261d2f70842d385b1d9ee81e09b98c9098e9252a8fa0714dde07ca",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/812679/"
+  },
+  "imprf_rasff_d865239": {
+   "bytes": 4824,
+   "sha256": "e3f9b895dbe47e01223f18733ce2e3de5756d50ec6fd070aa1f7a0d9a5174ac1",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/865239/"
+  },
+  "imprf_rasff_d867732": {
+   "bytes": 4898,
+   "sha256": "b6f8e6a09b39cae106ae7910fcb8737095fbd6a010b363fa095468d09952b566",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/867732/"
+  },
+  "imprf_rasff_d867757": {
+   "bytes": 4895,
+   "sha256": "e86ee2c3a513fa934f606e44e980ce123471d38e6c20e2f9306f656c4538cf17",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/867757/"
+  },
+  "imprf_rasff_d872390": {
+   "bytes": 2796,
+   "sha256": "c4948743464c2b0a9ef5a3f3b0806fc8e68c327d5bffe39fe22153d158a2b3a5",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/view/id/872390/"
+  },
+  "imprf_rasff_p1": {
+   "bytes": 57796,
+   "post": "{\"parameters\": {\"pageNumber\": 1, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "b61e87aa442fe912b3de3181d84c169479f6b6a806a4fe4b3804ee6d195e38d1",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p10": {
+   "bytes": 56707,
+   "post": "{\"parameters\": {\"pageNumber\": 10, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "0088e068df96fa689fb1569a85eb0972ecf34ae0a07a3c906d913b997d4f7f22",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p100": {
+   "bytes": 54791,
+   "post": "{\"parameters\": {\"pageNumber\": 100, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "25ebb1bf8190fd31ff6684e0452c0fc00ea7e9fa92bc9ea987ea66adf85e66ab",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p101": {
+   "bytes": 54952,
+   "post": "{\"parameters\": {\"pageNumber\": 101, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "09b3c11062b894f103b05994a5430e6c15e04e9169fbfbf8fed366ebbcb34f3c",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p102": {
+   "bytes": 35680,
+   "post": "{\"parameters\": {\"pageNumber\": 102, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "ae9cb3342f3ff379dceb1fa3d439bcdc41713391a7cea1659932963d90a743bf",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p11": {
+   "bytes": 57075,
+   "post": "{\"parameters\": {\"pageNumber\": 11, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "fb40f90a8f14ab5e5d6281f006d04b9a2c3ece8dcffdb23eb27fc71c73f687ea",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p12": {
+   "bytes": 56709,
+   "post": "{\"parameters\": {\"pageNumber\": 12, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "ebca4dbd1109cb8e456d3bb47ff44e117cce82bed3823be84127108df5306890",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p13": {
+   "bytes": 57330,
+   "post": "{\"parameters\": {\"pageNumber\": 13, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "1e5f3ffd6bfda35dcdccf3a2e2e90e7fa77c2f2284f34cba85256fe3b6520471",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p14": {
+   "bytes": 58699,
+   "post": "{\"parameters\": {\"pageNumber\": 14, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "f78e0644c2d7316fe34742917bd663fd0c3934ca975517fb440a592c0b71eef9",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p15": {
+   "bytes": 58136,
+   "post": "{\"parameters\": {\"pageNumber\": 15, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "3a5090ac8832a30480d9dfadb0ae7b9fd5eafae30151158826bb0e952a0e6a30",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p16": {
+   "bytes": 57955,
+   "post": "{\"parameters\": {\"pageNumber\": 16, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "139c9ebccc543895bcd1790535dbdff18a8b4b5fc4cd732ede474f287e0a927f",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p17": {
+   "bytes": 58590,
+   "post": "{\"parameters\": {\"pageNumber\": 17, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "507ff6819c7c7e3d02b425bc4a7209fdecd8a1a40f7f2695b1343623449425aa",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p18": {
+   "bytes": 57476,
+   "post": "{\"parameters\": {\"pageNumber\": 18, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "477593e6c9f070c4edaf4562880ce1a1690e2cf35f414655685f2c25a4979ff5",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p19": {
+   "bytes": 56860,
+   "post": "{\"parameters\": {\"pageNumber\": 19, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "692f6f728025d4c807f4b95bfb78b70670a9f4fb8b81ab32e68be6fa168561b6",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p2": {
+   "bytes": 56650,
+   "post": "{\"parameters\": {\"pageNumber\": 2, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "a47b05a0d045ccb8c5a9843d12db35bda14b4cb8b0782f618259b1fa51f668bd",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p20": {
+   "bytes": 57647,
+   "post": "{\"parameters\": {\"pageNumber\": 20, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "2a7f68992031f3b1ec1819f5f822e5299adf59740e59a88aee7a7da1024205b5",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p21": {
+   "bytes": 59074,
+   "post": "{\"parameters\": {\"pageNumber\": 21, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "5d5ae400f947e7bcb77e67c534bc6c4ecd390fcfe3537de2cbeea7c1118ea378",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p22": {
+   "bytes": 59217,
+   "post": "{\"parameters\": {\"pageNumber\": 22, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "687ae7d3cb2df59046478a64457dd7bd7a11ae2f329266a256454b1503f0e63f",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p23": {
+   "bytes": 58132,
+   "post": "{\"parameters\": {\"pageNumber\": 23, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "809f6fe409e824458b1c6c4a54e301313faa650451f741271b3e94b89c69b076",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p24": {
+   "bytes": 58078,
+   "post": "{\"parameters\": {\"pageNumber\": 24, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "6afa1ac0f2dd19e259038fd0bc675d9697f95b7d4fc8648478f8ded7f3fdc952",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p25": {
+   "bytes": 58106,
+   "post": "{\"parameters\": {\"pageNumber\": 25, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "9762668536cb84489036a8b14f0f3a2618398ce0a3f70be6a37bd4d04ffeea1c",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p26": {
+   "bytes": 57281,
+   "post": "{\"parameters\": {\"pageNumber\": 26, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "c762ff2dc8f162e1e71cf530a6c537a6be39569360d4ec377906e0aa01d16b37",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p27": {
+   "bytes": 57617,
+   "post": "{\"parameters\": {\"pageNumber\": 27, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "01c895aa7063b73868c69a328e659b57c909fb712936ced049e95f2b167026f4",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p28": {
+   "bytes": 57454,
+   "post": "{\"parameters\": {\"pageNumber\": 28, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "23837b926ea3d72bed60836b18beb081fa5a121d19d1b5737400de430a793851",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p29": {
+   "bytes": 57577,
+   "post": "{\"parameters\": {\"pageNumber\": 29, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "1700f7aef697ab14537e4715ad3ff35f3185704c2776499f3ef9e5b12d3ee733",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p3": {
+   "bytes": 58274,
+   "post": "{\"parameters\": {\"pageNumber\": 3, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "39c4f8ab93704504c11534164343ed188d51bb953fc679488306b1938cc599ea",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p30": {
+   "bytes": 56865,
+   "post": "{\"parameters\": {\"pageNumber\": 30, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "84b5efeb9a8227c176d14210fcab53c7c0a2eb9f591dd29cd47307099a5c9f74",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p31": {
+   "bytes": 56644,
+   "post": "{\"parameters\": {\"pageNumber\": 31, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "da957d8506ec7e67358710e33b09027ca21c642b3a2a02200c5d3015df5996bf",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p32": {
+   "bytes": 56499,
+   "post": "{\"parameters\": {\"pageNumber\": 32, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "b9cac32c00a95453cb0354d3cb8fc2335d338925154d42abf4e397ac66b30c5c",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p33": {
+   "bytes": 57945,
+   "post": "{\"parameters\": {\"pageNumber\": 33, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "a014c20d4ca38201ee9712a2f46031e375f3dd6ffe7b82081f9e1e6bae9ecba1",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p34": {
+   "bytes": 57796,
+   "post": "{\"parameters\": {\"pageNumber\": 34, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "6f6a7d97a06de798cdfe248d5111bb4cebb755b23687766e12ed54d1b647b9f7",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p35": {
+   "bytes": 59008,
+   "post": "{\"parameters\": {\"pageNumber\": 35, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "cf3b1d6ddc7acf772743b87002998281a09900433800f43e530064160050e29a",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p36": {
+   "bytes": 56990,
+   "post": "{\"parameters\": {\"pageNumber\": 36, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "126c0f769dc3b17965ec5e67a01ed7711b3110d90ac5d908a971a58a4e0e1ccb",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p37": {
+   "bytes": 57815,
+   "post": "{\"parameters\": {\"pageNumber\": 37, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "1ce3874a05296d40280e6c55926700c7fe73755634ff46a99792c3d0345aaabf",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p38": {
+   "bytes": 56964,
+   "post": "{\"parameters\": {\"pageNumber\": 38, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "e79ef1934b3b92ee83dd5a85be9937dae0934cde0a48425cde8d687250a3e40a",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p39": {
+   "bytes": 56930,
+   "post": "{\"parameters\": {\"pageNumber\": 39, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "eccf3c53574152790f5d615f359a065a2b8ab59cfa6c1a5c34bcf6cc3b800d59",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p4": {
+   "bytes": 58295,
+   "post": "{\"parameters\": {\"pageNumber\": 4, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "6bc93a57c6ebd0baa6bdfed022872c9d919637392eb249e4835a0a2c2b8929c9",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p40": {
+   "bytes": 57048,
+   "post": "{\"parameters\": {\"pageNumber\": 40, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "e355b72d624fa4d250e6c79fa3d36c8696c0f937e1f43f5e1b27a2698a7c6abe",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p41": {
+   "bytes": 57405,
+   "post": "{\"parameters\": {\"pageNumber\": 41, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "3d381247d028623b1f0cf6e60530af28799c47374af2c3343937fb5b82c9e558",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p42": {
+   "bytes": 56928,
+   "post": "{\"parameters\": {\"pageNumber\": 42, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "8d7dd9e5ceb0f3b0bcdb0601e0d5bf7d008959e2528f7deb880df66d448b13fb",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p43": {
+   "bytes": 57198,
+   "post": "{\"parameters\": {\"pageNumber\": 43, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "54a1b1035a27573cc1bc5eadc8d5e75d7693c8655e186763c9cd489109c2f823",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p44": {
+   "bytes": 58360,
+   "post": "{\"parameters\": {\"pageNumber\": 44, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "b6022faf9a98c2c3318eff2258fae155ee6ec1a98c5d209775c820e8f1f99779",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p45": {
+   "bytes": 57989,
+   "post": "{\"parameters\": {\"pageNumber\": 45, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "f268cd521d9d43fb36e944e9b131672efda82d94817a87d30077f2c40b129eac",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p46": {
+   "bytes": 57469,
+   "post": "{\"parameters\": {\"pageNumber\": 46, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "a8627603bf40656f6da9d8b559e59dc0b5d597bac2ff73bf76383dd7bdb681b0",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p47": {
+   "bytes": 56965,
+   "post": "{\"parameters\": {\"pageNumber\": 47, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "8f1728edb02bba981e0ce5753db2bd06e9859de61c0b56eef2324543fea6ee7a",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p48": {
+   "bytes": 57053,
+   "post": "{\"parameters\": {\"pageNumber\": 48, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "9d4ba0107d19eee9e5ea8888c6df14db92b23468407d479ffb98bf143841fe96",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p49": {
+   "bytes": 57566,
+   "post": "{\"parameters\": {\"pageNumber\": 49, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "6d180e3600a6b50988abe52e3763d92cf03b56a4f116ae703faf4db523b9a542",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p5": {
+   "bytes": 57722,
+   "post": "{\"parameters\": {\"pageNumber\": 5, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "2fad9eab7c5fdb46aefcca4276baccaf01b05f5b8c427afa04a10d64b95123fc",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p50": {
+   "bytes": 58055,
+   "post": "{\"parameters\": {\"pageNumber\": 50, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "61937661433ee738d1ad817e652bd2c8ea726993913c437fc147cc9b513e2724",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p51": {
+   "bytes": 58385,
+   "post": "{\"parameters\": {\"pageNumber\": 51, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "a9c3439025009868af75c8cf4235ef4970bc49d107a0af66cf4cfd745b9feb54",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p52": {
+   "bytes": 59049,
+   "post": "{\"parameters\": {\"pageNumber\": 52, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "89c4c7e2e8903c240f3622ef88be47ee4744f44a30d511c98b447f8ec94194ec",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p53": {
+   "bytes": 57136,
+   "post": "{\"parameters\": {\"pageNumber\": 53, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "b25351452901512e57979f820ef81354dafe3decbf13d5cce971605710368b87",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p54": {
+   "bytes": 56658,
+   "post": "{\"parameters\": {\"pageNumber\": 54, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "30729d133e0ff9ca4f46debc75478c26372bf6ac8a47b8dc3729e418bd0e4251",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p55": {
+   "bytes": 56437,
+   "post": "{\"parameters\": {\"pageNumber\": 55, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "430afb16469197d751fc5a8b1d4ef3fbc0450b94c975c8601d64107051731bb5",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p56": {
+   "bytes": 57063,
+   "post": "{\"parameters\": {\"pageNumber\": 56, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "b5d6a0e36022919b5566750766a76535c44f544a3948dc5c092cb09e96a463b0",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p57": {
+   "bytes": 56900,
+   "post": "{\"parameters\": {\"pageNumber\": 57, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "594b6a32b2c2c388846549968e7aa0841d88e3300c17d2b5c8777b6fd92f453e",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p58": {
+   "bytes": 57054,
+   "post": "{\"parameters\": {\"pageNumber\": 58, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "79da04c304956e7f973ecd4e4decdaf155e81b10009afad38bf70c052c47a59a",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p59": {
+   "bytes": 57713,
+   "post": "{\"parameters\": {\"pageNumber\": 59, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "b4cbf3d3aac6204b0fdd7a25298a959c7d671917291ac7421feb4d683dce295b",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p6": {
+   "bytes": 57695,
+   "post": "{\"parameters\": {\"pageNumber\": 6, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "2ff92fa925efc4f9f791ef60f839362c4b96e02c8fd5d916bb9050a1a0a34cf3",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p60": {
+   "bytes": 57068,
+   "post": "{\"parameters\": {\"pageNumber\": 60, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "b78b7e3491a36be175cbba2fad7daac465f21802142e25351e9461fac0cb361f",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p61": {
+   "bytes": 56562,
+   "post": "{\"parameters\": {\"pageNumber\": 61, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "6ebf4d7604eed51c702c7adde6cf2461f9c4334e7b64a06a5ee4a8d192d3e456",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p62": {
+   "bytes": 57354,
+   "post": "{\"parameters\": {\"pageNumber\": 62, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "dced182560bf995fe8571d4773fc96db832576baa8442874098f23684480a469",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p63": {
+   "bytes": 57503,
+   "post": "{\"parameters\": {\"pageNumber\": 63, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "e85d4a541cbbc61ec54c559c54159f82b4c4cf1a7aa1da5332451ec1cf2bd6ee",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p64": {
+   "bytes": 56904,
+   "post": "{\"parameters\": {\"pageNumber\": 64, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "da38f2537ddd48bcc2101f050912c58387ffbb9f9b69c9d96b13ead6c7f3e514",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p65": {
+   "bytes": 56753,
+   "post": "{\"parameters\": {\"pageNumber\": 65, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "d2ef06e5f819276ff04d67cdd58b591ad4c3de0895fde74521b271b805d39025",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p66": {
+   "bytes": 56665,
+   "post": "{\"parameters\": {\"pageNumber\": 66, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "d0b5f84a99eeee17e4c13494699789de5b524d20fe87642436bb7e0c9993bc17",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p67": {
+   "bytes": 57178,
+   "post": "{\"parameters\": {\"pageNumber\": 67, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "416cdfd431f32c5553759d4c2ef3211a539c31528f7c2508d014326dfcaee63f",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p68": {
+   "bytes": 56826,
+   "post": "{\"parameters\": {\"pageNumber\": 68, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "6e33b8f1c906635ca7cef0a950e31420d04317f5a7026a8a2e5d79ea66aa945d",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p69": {
+   "bytes": 56649,
+   "post": "{\"parameters\": {\"pageNumber\": 69, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "4edc92f7f5a3d41b92a2b237151e550623011484eecf59bb5de89c77bcd941d5",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p7": {
+   "bytes": 56531,
+   "post": "{\"parameters\": {\"pageNumber\": 7, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "98ea76811f4c5ad1c5b3fef44852cb18c60b7f8923afbb719a19e8a4dc6a25d0",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p70": {
+   "bytes": 57018,
+   "post": "{\"parameters\": {\"pageNumber\": 70, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "f8162f006d595aed862d5addc33f8458a679337c57f5c578dc823eef9488a406",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p71": {
+   "bytes": 55544,
+   "post": "{\"parameters\": {\"pageNumber\": 71, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "ee8a2ff70cd6e76aa996be9b78afb05449216e11cc735d6406650e74730f179e",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p72": {
+   "bytes": 57285,
+   "post": "{\"parameters\": {\"pageNumber\": 72, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "1e10a181bf75e0422fb35969870f97da65c43d07b6306342597acdc27c53da8a",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p73": {
+   "bytes": 57740,
+   "post": "{\"parameters\": {\"pageNumber\": 73, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "0b231aed00583c7aedd728e30d8ed7fe9ebaffba2aa77507985ec407f1f8cce6",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p74": {
+   "bytes": 56452,
+   "post": "{\"parameters\": {\"pageNumber\": 74, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "42d86f64f051c06f2977cf5b3e7bd138a455aa4d19dde49318c3119c0048835d",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p75": {
+   "bytes": 57847,
+   "post": "{\"parameters\": {\"pageNumber\": 75, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "90caea13d9d0a9dce3134f0f6acc19e648d9a30297a187cc079a389d3c78534f",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p76": {
+   "bytes": 57591,
+   "post": "{\"parameters\": {\"pageNumber\": 76, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "5c65b3631eb13e677939e1125a9300e8b3d65ed4fd97717e8f9910dba8f7c7c3",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p77": {
+   "bytes": 57864,
+   "post": "{\"parameters\": {\"pageNumber\": 77, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "148503cb125e366e3c45168066ef27c216f260cc2fae6257dd96a9613ddf6585",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p78": {
+   "bytes": 56363,
+   "post": "{\"parameters\": {\"pageNumber\": 78, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "1e7b040c61fc268a6acb96def483d63297ad1fc4ee6204473c756c6c1ddd71b5",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p79": {
+   "bytes": 56793,
+   "post": "{\"parameters\": {\"pageNumber\": 79, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "7412a9e4818ca6c1204337aba8649248d82ba8b32cb2c6b619196e3b7cd4ae25",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p8": {
+   "bytes": 57938,
+   "post": "{\"parameters\": {\"pageNumber\": 8, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "021dc767837f7e17d1e56c30ca2ac12eeb82e46209039fc6f0d18dd7e2ebc477",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p80": {
+   "bytes": 57538,
+   "post": "{\"parameters\": {\"pageNumber\": 80, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "8457623dc38e43bd4a4a5a6a96106f94b6aade480c6839ff54e2e966ba711d78",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p81": {
+   "bytes": 56772,
+   "post": "{\"parameters\": {\"pageNumber\": 81, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "74cbb7f99323cdd97f18be9e0b1fec76bf021e8ef3703466802b146ae48d5f73",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p82": {
+   "bytes": 57145,
+   "post": "{\"parameters\": {\"pageNumber\": 82, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "805be9459dd309233ba3c8e6471ea757b6ed5a778d387fe60075ccd1671e2220",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p83": {
+   "bytes": 57974,
+   "post": "{\"parameters\": {\"pageNumber\": 83, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "c5fbe9169c9a127a2db01731a741d3b5d976fee1f62048ef427f2a245cb9f0f4",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p84": {
+   "bytes": 58691,
+   "post": "{\"parameters\": {\"pageNumber\": 84, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "ad129c566b04286b8019c493841e90dbcb35a0244bc47cbff8991e58d33504ed",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p85": {
+   "bytes": 56942,
+   "post": "{\"parameters\": {\"pageNumber\": 85, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "b36770d6f4ac33713ef387a81d6de5d9cb3b5067e1be115fa93c1adf84d7ad87",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p86": {
+   "bytes": 55754,
+   "post": "{\"parameters\": {\"pageNumber\": 86, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "c32ee16c756789dee7239bc84449d0faf24247c85522a16e096865b6c8bc2367",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p87": {
+   "bytes": 56677,
+   "post": "{\"parameters\": {\"pageNumber\": 87, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "08a1b24fbfe909b0558e0158d66214ccbceec10d033e04b8650e2a4514ffbc29",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p88": {
+   "bytes": 55836,
+   "post": "{\"parameters\": {\"pageNumber\": 88, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "39c75abdc84b4ea596b6732394c38894b8b9866f610ba729463a95b84627f7c9",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p89": {
+   "bytes": 55435,
+   "post": "{\"parameters\": {\"pageNumber\": 89, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "231226ecae50074131d4928651af70f05c9c9af3f4535e41e801fc22962d8a59",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p9": {
+   "bytes": 57516,
+   "post": "{\"parameters\": {\"pageNumber\": 9, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "7fb925bd38a2173db9f08607e359ea645e5ac02d5d22bbb2f20eb1c8fd4d6836",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p90": {
+   "bytes": 54601,
+   "post": "{\"parameters\": {\"pageNumber\": 90, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "05bbd164c4cee8f16d4d2566736faae181cfb9bb8c27c591b236dd29da7377f5",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p91": {
+   "bytes": 54189,
+   "post": "{\"parameters\": {\"pageNumber\": 91, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "bbc71c65465a92b3b686a6f10157998e8fc408f134a48411a0eaf795d2ccb1ea",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p92": {
+   "bytes": 54833,
+   "post": "{\"parameters\": {\"pageNumber\": 92, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "b5c919bbefde583085a19758cd2480c0a0cad63e8537485ef89b8b8555c55cb7",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p93": {
+   "bytes": 55398,
+   "post": "{\"parameters\": {\"pageNumber\": 93, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "0c97bf799cc04023ac07f2497f36326c722971c79c9ffc190927b7c116c325f5",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p94": {
+   "bytes": 54575,
+   "post": "{\"parameters\": {\"pageNumber\": 94, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "fd48f7859408b29ec9be0ee5146061a7cff49a164a1d0f91c3f29f0bab82461e",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p95": {
+   "bytes": 55637,
+   "post": "{\"parameters\": {\"pageNumber\": 95, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "8e8a324fa240f2b482e5156d3a69a57e07c897caf4261d843b22cb8760f0a8ac",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p96": {
+   "bytes": 55989,
+   "post": "{\"parameters\": {\"pageNumber\": 96, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "3e16ce9a343c9efddd430b31b55a72e86efdacf94ce2fdc5d1a83951ace805d6",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p97": {
+   "bytes": 55034,
+   "post": "{\"parameters\": {\"pageNumber\": 97, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "ef8b7df90bc1c9d5fa0174b2b16ff31a2d53addc7dce3f63cfebf40cb8c908c3",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p98": {
+   "bytes": 54651,
+   "post": "{\"parameters\": {\"pageNumber\": 98, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "7cd0f379c0fa7032ab8edd82b35b4a9f32e069b2600232fa7c8bd1ed2e44e58e",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_rasff_p99": {
+   "bytes": 54728,
+   "post": "{\"parameters\": {\"pageNumber\": 99, \"itemsPerPage\": 100}, \"notificationClassification\": [305]}",
+   "sha256": "a7c1f5bd841b6130c5aff028208d83abd55f9680172f98bf70fe3385680a7180",
+   "url": "https://webgate.ec.europa.eu/rasff-window/backend/public/notification/search/consolidated/"
+  },
+  "imprf_t_au": {
+   "bytes": 966955,
+   "sha256": "3e6aebdefb9052c20df049460556d4fdc910d4b8cb558e3b90b09a95144a2ac4",
+   "url": "https://data.gov.au/data/dataset/imported-food-inspection-scheme-monthly-failing-food-reports"
+  },
+  "imprf_t_ec": {
+   "bytes": 154909,
+   "sha256": "6d39d01eec5fa39d1172cde9d2d56eb4cb7b981009523199398759a106fdb918",
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "imprf_t_fda": {
+   "bytes": 46420,
+   "sha256": "c9d30508bbfa949b09cb7f5e5bd5acd3934494702198b138c9a9e4b5b6e271aa",
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  },
+  "imprf_t_mhlw": {
+   "bytes": 51555,
+   "sha256": "91a43756ebd1ae3fa274af08fca01ee3919c6c49d3c648c643631f1d51926700",
+   "url": "https://www.mhlw.go.jp/chosakuken/index.html"
+  },
+  "imprf_t_rasff": {
+   "bytes": 97195,
+   "sha256": "bb2b1dc23ff20e5dd29fbf078034e9874a9caf75a8351fb0d6923e5352f628e1",
+   "url": "https://food.ec.europa.eu/food-safety/rasff_en"
+  }
+ },
+ "join_au_fda": {
+  "firms_keyed": 1245,
+  "firms_matched": "208/1245",
+  "handcheck_sample": [
+   {
+    "au": {
+     "country": "Indonesia",
+     "date": "2024-05-28",
+     "name": "Cv Sentosa Enterprise",
+     "product": "Dried unsalted anchovies fish",
+     "reason": "Histamine detected in excess of level permitted"
+    },
+    "fda": {
+     "address": "Jalan Raya Mundu Serancang KM 3, Cirebon, Jawa Barat",
+     "charges": [
+      "801CERTREQ-3910"
+     ],
+     "country": "ID",
+     "date": "2026-01-14",
+     "fda_refusals_for_key": 3,
+     "fei": "3011569828",
+     "name": "CV Sentosa Trading",
+     "product": "SPICES AND SEASONING, GROUND, CRACKED, WITH SALT, N.E.C."
+    },
+    "key": "SENTOSA | ID"
+   },
+   {
+    "au": {
+     "country": "China",
+     "date": "2019-09-19",
+     "name": "Bozhou Haomen Chinese Herbal Medicine Co Ltd",
+     "product": "Dried Chinese dates",
+     "reason": "Fruit and vegetable residue screen"
+    },
+    "fda": {
+     "address": "Industrial Park, Bozhou, Anhui",
+     "charges": [
+      "FILTHY-249"
+     ],
+     "country": "CN",
+     "date": "2019-09-24",
+     "fda_refusals_for_key": 2,
+     "fei": "3012262099",
+     "name": "BOZHOU HAOMEN CHINESE HERBAL MEDICINE CO., LTD.",
+     "product": "CHINESE RED DATE (JUJUBES, ZIZIPHUS JUJUBA), DRIED OR PASTE"
+    },
+    "key": "BOZHOU HAOMEN CHINESE HERBAL MEDICINE | CN"
+   },
+   {
+    "au": {
+     "country": "India",
+     "date": "2024-12-05",
+     "name": "Ajmi Flour Mills Pvt Ltd",
+     "product": "Chilli powder",
+     "reason": "Salmonella detected"
+    },
+    "fda": {
+     "address": "V/158 Ajmi Gardens, Kottayam, Kerala",
+     "charges": [
+      "FILTHY-249"
+     ],
+     "country": "IN",
+     "date": "2025-08-27",
+     "fda_refusals_for_key": 3,
+     "fei": "3036826206",
+     "name": "AJMI FLOUR MILLS (INDIA) PRIVATE LIMITED",
+     "product": "PAPAD"
+    },
+    "key": "AJMI FLOUR MILLS | IN"
+   },
+   {
+    "au": {
+     "country": "Kenya",
+     "date": "2025-08-13",
+     "name": "Tropical Heat Ltd",
+     "product": "Black pepper ground",
+     "reason": "Salmonella detected"
+    },
+    "fda": {
+     "address": "Red Hill, Nairobi, Nairobi",
+     "charges": [
+      "SALMONELLA-9"
+     ],
+     "country": "KE",
+     "date": "2020-03-09",
+     "fda_refusals_for_key": 1,
+     "fei": "3003008878",
+     "name": "Tropical Heat Ltd.",
+     "product": "MIXED SPICE AND SEASONINGS, GROUND, CRACKED, WITHOUT SALT, N.E.C."
+    },
+    "key": "TROPICAL HEAT | KE"
+   },
+   {
+    "au": {
+     "country": "India",
+     "date": "2019-11-29",
+     "name": "Haldiram Foods International Pvt Ltd",
+     "product": "Spice coated fried peanuts",
+     "reason": "Aflatoxin"
+    },
+    "fda": {
+     "address": "20 Km Stone, Vill. Gumthala, Tah. Kamptee, Nagpur, Maharashtra",
+     "charges": [
+      "SALMONELLA-9"
+     ],
+     "country": "IN",
+     "date": "2019-05-10",
+     "fda_refusals_for_key": 23,
+     "fei": "3001005110",
+     "name": "Haldiram Foods International Pvt. Ltd",
+     "product": "FRIED SNACK FOODS, N.E.C."
+    },
+    "key": "HALDIRAM FOODS | IN"
+   },
+   {
+    "au": {
+     "country": "Philippines",
+     "date": "2020-01-30",
+     "name": "Golden Hands Mfg Corp",
+     "product": "Salted anchovies",
+     "reason": "Histamine"
+    },
+    "fda": {
+     "address": "Bldg 12 Santos Industrial Compound, Malabon, National Capital Region",
+     "charges": [
+      "FILTHY-249"
+     ],
+     "country": "PH",
+     "date": "2019-07-16",
+     "fda_refusals_for_key": 8,
+     "fei": "3006288373",
+     "name": "Golden Hands Manufacturing Corporation",
+     "product": "SHRIMP PASTE, FISHERY PRODUCTS, N.E.C."
+    },
+    "key": "GOLDEN HANDS | PH"
+   },
+   {
+    "au": {
+     "country": "China",
+     "date": "2020-06-12",
+     "name": "Fujian Ningde Yongjia Trade Co Ltd",
+     "product": "Sliced lotus root",
+     "reason": "Composition"
+    },
+    "fda": {
+     "address": "Xifu Yangzhong Jiaocheng, Ningde, Fujian",
+     "charges": [
+      "LIST INGRE-218"
+     ],
+     "country": "CN",
+     "date": "2025-11-25",
+     "fda_refusals_for_key": 2,
+     "fei": "3011436317",
+     "name": "FUJIAN NINGDE YONGJIA TRADE CO.,LTD",
+     "product": "MUSHROOMS AND OTHER FUNGI PRODUCTS, WHOLE (BUTTON), N.E.C."
+    },
+    "key": "FUJIAN NINGDE YONGJIA TRADE | CN"
+   },
+   {
+    "au": {
+     "country": "Taiwan",
+     "date": "2025-11-03",
+     "name": "Chang Ruen Seafood International Co.Ltd",
+     "product": "Farm raised frozen tilapia (fish)",
+     "reason": "Quinolones: Flumequine not permitted in this food"
+    },
+    "fda": {
+     "address": "No. 392 Xin Cuo Zai, Jia Yi Xian, Chiayi - District",
+     "charges": [
+      "VETDRUGRES-2860"
+     ],
+     "country": "TW",
+     "date": "2020-05-21",
+     "fda_refusals_for_key": 1,
+     "fei": "3016019753",
+     "name": "CHANG RUEN SEAFOOD INTERNATIONAL CO., LTD.",
+     "product": "TILAPIA, AQUACULTURE HARVESTED FISHERY/SEAFOOD PRODUCTS"
+    },
+    "key": "CHANG RUEN SEAFOOD | TW"
+   },
+   {
+    "au": {
+     "country": "Vietnam",
+     "date": "2020-01-07",
+     "name": "Trong Nhan Seafood Company",
+     "product": "Frozen cooked black tiger prawns",
+     "reason": "Vibrio alginolyticus"
+    },
+    "fda": {
+     "address": "Ward 6, Ca Mau, Ca Mau",
+     "charges": [
+      "VETDRUGRES-2860",
+      "NITROFURAN-3220"
+     ],
+     "country": "VN",
+     "date": "2022-08-18",
+     "fda_refusals_for_key": 1,
+     "fei": "3011182713",
+     "name": "TRONG NHAN SEAFOOD COMPANY LIMITED",
+     "product": "SHRIMP AND PRAWNS, AQUACULTURE HARVESTED FISHERY/SEAFOOD PRODUCTS"
+    },
+    "key": "TRONG NHAN SEAFOOD | VN"
+   },
+   {
+    "au": {
+     "country": "Vietnam",
+     "date": "2025-07-24",
+     "name": "Binh Tay Food Company",
+     "product": "Seaweed - wakame",
+     "reason": "Iodine detected in excess of level permitted"
+    },
+    "fda": {
+     "address": "Zone A, Lo L01-03-05-07-09a, Road 8, Tan Thuan Epz, Ho Chi Minh, Ho Chi Minh",
+     "charges": [
+      "LACKS N/C-321",
+      "NO ENGLISH-324",
+      "USUAL NAME-328"
+     ],
+     "country": "VN",
+     "date": "2023-03-24",
+     "fda_refusals_for_key": 10,
+     "fei": "3009053985",
+     "name": "Binh Tay Food Company",
+     "product": "NOODLES, INSTANT"
+    },
+    "key": "BINH TAY FOOD | VN"
+   },
+   {
+    "au": {
+     "country": "Bangladesh",
+     "date": "2023-12-28",
+     "name": "Square Consumer Products (Bangladesh)",
+     "product": "Chilli powder",
+     "reason": "Salmonella detected"
+    },
+    "fda": {
+     "address": "48 Mohakhali C/A, Dhaka, ",
+     "charges": [
+      "FILTHY-249"
+     ],
+     "country": "BD",
+     "date": "2026-01-14",
+     "fda_refusals_for_key": 21,
+     "fei": "3004178457",
+     "name": "Square Consumer Products ltd",
+     "product": "TAMARIND, TOPPING OR SYRUP"
+    },
+    "key": "SQUARE CONSUMER PRODUCTS | BD"
+   },
+   {
+    "au": {
+     "country": "Philippines",
+     "date": "2024-01-15",
+     "name": "Nutritive Snack Corporation Food",
+     "product": "BBQ flavoured snack",
+     "reason": "Composition - additive (E127) Erythrosine not permitted in this food"
+    },
+    "fda": {
+     "address": "# 58 Gen. Luis, Quezon City, National Capital Region",
+     "charges": [
+      "UNSAFE COL-11",
+      "COLOR LBLG-274"
+     ],
+     "country": "PH",
+     "date": "2024-12-02",
+     "fda_refusals_for_key": 1,
+     "fei": "3011599663",
+     "name": "Nutritive Snack Food Corporation",
+     "product": "CHEESE PUFFS, FIRED"
+    },
+    "key": "NUTRITIVE SNACK FOOD | PH"
+   },
+   {
+    "au": {
+     "country": "Bangladesh",
+     "date": "2022-03-10",
+     "name": "Bd Seafood Limited",
+     "product": "Cooked prawn",
+     "reason": "Nitrofurans - Nitrofurazone not permitted in this food"
+    },
+    "fda": {
+     "address": "CDA Plot Number 68-W (P), Sagarika Road, Chittagong, Chittagong",
+     "charges": [
+      "VETDRUGRES-2860"
+     ],
+     "country": "BD",
+     "date": "2022-05-15",
+     "fda_refusals_for_key": 4,
+     "fei": "3006662292",
+     "name": "BD Seafood Limited",
+     "product": "SHRIMP & PRAWNS"
+    },
+    "key": "BD SEAFOOD | BD"
+   },
+   {
+    "au": {
+     "country": "China",
+     "date": "2023-10-11",
+     "name": "Qingdao Bolan Group Co Ltd",
+     "product": "Red pepper powder",
+     "reason": "Salmonella detected"
+    },
+    "fda": {
+     "address": "845 North Guangzhou Road, Qingdao, Shandong",
+     "charges": [
+      "POISONOUS-251",
+      "MELAMINE-3421",
+      "UNFIT4FOOD-3422"
+     ],
+     "country": "CN",
+     "date": "2024-04-03",
+     "fda_refusals_for_key": 5,
+     "fei": "3009837048",
+     "name": "Qingdao Bolan Group Co., Ltd.",
+     "product": "DOUGHNUT PREPARED DRY MIX WITHOUT CUSTARD OR CREAM FILLING"
+    },
+    "key": "QINGDAO BOLAN | CN"
+   },
+   {
+    "au": {
+     "country": "Vietnam",
+     "date": "2026-07-07",
+     "name": "Lucky Shing",
+     "product": "Frozen chilli",
+     "reason": "Fruit & vegetable residue screen"
+    },
+    "fda": {
+     "address": "An Thanh Village, Ben Luc District, Long An Province, ",
+     "charges": [
+      "SALMONELLA-9"
+     ],
+     "country": "VN",
+     "date": "2026-09-18",
+     "fda_refusals_for_key": 29,
+     "fei": "3013272933",
+     "name": "Lucky Shing Company Ltd",
+     "product": "LEAF & STEM VEGETABLES, N.E.C."
+    },
+    "key": "LUCKY SHING | VN"
+   },
+   {
+    "au": {
+     "country": "India",
+     "date": "2026-08-20",
+     "name": "Anand Food And Dairy Products",
+     "product": "Chilli powder",
+     "reason": "Salmonella detected"
+    },
+    "fda": {
+     "address": "At & Po Chickhodara, Bedva, Gujarat",
+     "charges": [
+      "FILTHY-249"
+     ],
+     "country": "IN",
+     "date": "2026-10-08",
+     "fda_refusals_for_key": 30,
+     "fei": "3013281351",
+     "name": "Anand Food & Dairy Products",
+     "product": "TAMARIND, JAM, JELLY, PRESERVES, MARMALADE, BUTTER OR CANDIED"
+    },
+    "key": "ANAND FOOD DAIRY PRODUCTS | IN"
+   },
+   {
+    "au": {
+     "country": "Lebanon",
+     "date": "2019-11-01",
+     "name": "Al Dayaa Products Sarl",
+     "product": "Sliced pickled turnips",
+     "reason": "Composition"
+    },
+    "fda": {
+     "address": "Daher El-Mazeraa, Al-Koura, Kfarakka, Liban-Nord",
+     "charges": [
+      "UNSAFE COL-11"
+     ],
+     "country": "LB",
+     "date": "2020-11-13",
+     "fda_refusals_for_key": 3,
+     "fei": "3010128004",
+     "name": "Al Dayaa Products sarl",
+     "product": "TURNIP (ROOT & TUBER VEGETABLE)"
+    },
+    "key": "AL DAYAA PRODUCTS | LB"
+   },
+   {
+    "au": {
+     "country": "Republic Of Korea",
+     "date": "2026-07-21",
+     "name": "Beolgyocodfish Co.,Ltd",
+     "product": "Ark shell frozen cooked cockle meat",
+     "reason": "E.coli detected in excess of levels permitted"
+    },
+    "fda": {
+     "address": "185-95 Jangam-Gil, Boseong-gun, Jeonranam-do",
+     "charges": [
+      "INCONSPICU-256",
+      "FALSE-260"
+     ],
+     "country": "KR",
+     "date": "2023-06-23",
+     "fda_refusals_for_key": 1,
+     "fei": "3013467448",
+     "name": "BEOLGYOCODFISH.,LTD.",
+     "product": "ARKSHELLS"
+    },
+    "key": "BEOLGYOCODFISH | KR"
+   },
+   {
+    "au": {
+     "country": "India",
+     "date": "2025-12-23",
+     "name": "Frumar Agri Foods Pvt Ltd",
+     "product": "Tapioca finger chips",
+     "reason": "Hydrocyanic acid detected in excess of level permitted"
+    },
+    "fda": {
+     "address": "Plot #53, Richmond park, beside Golden Tulip colony, Kondapur, Hyderabad, Telangana",
+     "charges": [
+      "PESTICIDE-241"
+     ],
+     "country": "IN",
+     "date": "2026-03-19",
+     "fda_refusals_for_key": 16,
+     "fei": "3013259526",
+     "name": "Frumar Agri Foods Pvt ltd",
+     "product": "RICE, PLAIN (WHITE OR POLISHED) PROCESSED (PACKAGED)"
+    },
+    "key": "FRUMAR AGRI FOODS | IN"
+   },
+   {
+    "au": {
+     "country": "Myanmar",
+     "date": "2020-01-21",
+     "name": "Gallant Ocean Trading Co., Ltd.",
+     "product": "Frozen soft shell crab",
+     "reason": "Seafood antimicrobial tests"
+    },
+    "fda": {
+     "address": "Min Gyi Ma Har Min Gaung Street, Rangoon, Rangoon",
+     "charges": [
+      "SALMONELLA-9"
+     ],
+     "country": "MM",
+     "date": "2020-01-29",
+     "fda_refusals_for_key": 16,
+     "fei": "3013277194",
+     "name": "GALLANT OCEAN TRADING CO., LTD.",
+     "product": "CRAB"
+    },
+    "key": "GALLANT OCEAN | MM"
+   }
+  ],
+  "label": "AU IFIS producer + country = FDA IRR LGL_NAME + ISO country (normalised)",
+  "rows_keyed": 2538,
+  "rows_matched": "599/2538",
+  "rows_matched_within_365d": 307
+ },
+ "join_jp_au": {
+  "firms_keyed_jp": 261,
+  "firms_matched": "5/261",
+  "keys": [
+   "BAC LIEU FISHERIES | VN",
+   "DANDONG SHENGHAI FOODSTUFF | CN",
+   "DESAI FOODS | IN",
+   "EMILIO MAURI | IT",
+   "WIN WIN FOOD | MY"
+  ]
+ },
+ "join_jp_fda": {
+  "firms_keyed": 261,
+  "firms_matched": "19/261",
+  "handcheck_sample": [
+   {
+    "fda": {
+     "address": "290 Le Chi Dan Street, Hamlet 2 Tan An Wark, Thu Dau Mot Town, Binh Doung",
+     "charges": [
+      "PESTICIDE-241"
+     ],
+     "country": "VN",
+     "date": "2024-06-02",
+     "fda_refusals_for_key": 2,
+     "fei": "3003813870",
+     "name": "Dan On Foods Corporation",
+     "product": "CASHEW, SHELLED"
+    },
+    "jp": {
+     "country": "ベトナム",
+     "date": "2026-06-19",
+     "name": "DAN ON FOODS CORPORATION",
+     "product": "いったもの揚げたもの:アーモンド（ココナッツアーモンド COCONUT ALMONDS）",
+     "reason": "アフラトキシン 64 μg/kg(B1:53.9 μg/kg、B2:9.7 μg/kg)検出"
+    },
+    "key": "DAN ON FOODS | VN"
+   },
+   {
+    "fda": {
+     "address": "Aci Center, 245 Tejgaon Industial Area, Dhaka, ",
+     "charges": [
+      "UNAPPROVED-75",
+      "NOT LISTED-118"
+     ],
+     "country": "BD",
+     "date": "2026-08-20",
+     "fda_refusals_for_key": 4,
+     "fei": "3007720212",
+     "name": "ACI FOODS LTD",
+     "product": "SPINOSAD (ANTIPARASITIC)"
+    },
+    "jp": {
+     "country": "バングラデシュ",
+     "date": "2026-11-04",
+     "name": "ACI FOODS LTD.",
+     "product": "その他の果実の調整品（ACI PURE MANGO PICKLE）",
+     "reason": "使用基準不適合（安息香酸ナトリウムを対象外使用）)"
+    },
+    "key": "ACI FOODS | BD"
+   },
+   {
+    "fda": {
+     "address": "R 322, Care Of Burhaniindustries, Thane, Maharashtra 40, ",
+     "charges": [
+      "FILTHY-249"
+     ],
+     "country": "IN",
+     "date": "2023-08-08",
+     "fda_refusals_for_key": 3,
+     "fei": "3020610207",
+     "name": "GLOBAL MERCHANTS",
+     "product": "HERBALS & BOTANICALS (NOT TEAS), N.E.C."
+    },
+    "jp": {
+     "country": "インド",
+     "date": "2026-10-28",
+     "name": "GLOBAL MERCHANTS",
+     "product": "カフェイン(抽出物)",
+     "reason": "成分規格不適合（純度試験（２）硫酸塩　不適）"
+    },
+    "key": "GLOBAL MERCHANTS | IN"
+   },
+   {
+    "fda": {
+     "address": "Near Honest Hotel Provi, Rajkot, ",
+     "charges": [
+      "UNSAFE COL-11",
+      "COLOR LBLG-274"
+     ],
+     "country": "IN",
+     "date": "2025-01-15",
+     "fda_refusals_for_key": 17,
+     "fei": "3015259023",
+     "name": "GANDHI SPICES PVT LTD",
+     "product": "SNACK FOODS NOT ELSEWHERE MENTIONED, N.E.C."
+    },
+    "jp": {
+     "country": "インド",
+     "date": "2026-10-08",
+     "name": "GANDHI SPICES PVT.LTD.",
+     "product": "野草加工品及び香辛料：クミン（CUMIN SEEDS）",
+     "reason": "製造、加工及び調理基準不適合（放射線照射）"
+    },
+    "key": "GANDHI SPICES | IN"
+   },
+   {
+    "fda": {
+     "address": "Xuanzhong391, Zhangzhou, Fujian",
+     "charges": [
+      "VETDRUGRES-2860"
+     ],
+     "country": "CN",
+     "date": "2025-06-05",
+     "fda_refusals_for_key": 1,
+     "fei": "3019012836",
+     "name": "ZHANGZHOU HANLONG FOOD CO.,LTD.",
+     "product": "EEL, AQUACULTURE HARVESTED FISHERY/SEAFOOD PRODUCTS"
+    },
+    "jp": {
+     "country": "中華人民共和国",
+     "date": "2026-04-22",
+     "name": "ZHANGZHOU HANLONG FOOD CO.,LTD.",
+     "product": "加熱後摂取冷凍食品（凍結直前未加熱）：白焼うなぎ",
+     "reason": "成分規格不適合（E.coli 陽性）"
+    },
+    "key": "ZHANGZHOU HANLONG FOOD | CN"
+   },
+   {
+    "fda": {
+     "address": "57, Muang Samut Sakhon, Samut Sakhon",
+     "charges": [
+      "SALMONELLA-9",
+      "FILTHY-249"
+     ],
+     "country": "TH",
+     "date": "2024-11-01",
+     "fda_refusals_for_key": 4,
+     "fei": "3006897011",
+     "name": "Chocksamut Marine",
+     "product": "SHRIMP & PRAWNS"
+    },
+    "jp": {
+     "country": "タイ",
+     "date": "2026-11-04",
+     "name": "CHOCKSAMUT MARINE CO.,LTD.",
+     "product": "生食用冷凍鮮魚介類：えび類（アルゼンチンアカエビ開き(生食用））",
+     "reason": "成分規格不適合（大腸菌群　陽性）"
+    },
+    "key": "CHOCKSAMUT MARINE | TH"
+   },
+   {
+    "fda": {
+     "address": "R.S No: 460, 461/1, 461/2, 462, 462/1, Aarugolanu Village, Arugolanu (Krishna), Andhra Pradesh",
+     "charges": [
+      "FILTHY-249"
+     ],
+     "country": "IN",
+     "date": "2025-04-16",
+     "fda_refusals_for_key": 1,
+     "fei": "3034599850",
+     "name": "Mulpuri Aqua Processors",
+     "product": "SHRIMP AND PRAWNS, AQUACULTURE HARVESTED FISHERY/SEAFOOD PRODUCTS"
+    },
+    "jp": {
+     "country": "インド",
+     "date": "2026-08-19",
+     "name": "MULPURI AQUA PROCESSORS",
+     "product": "加熱後摂取冷凍食品（凍結直前未加熱）：えび類（バナメイエビ）（FROZEN RAW PEELED AND DEVEINED TAIL OFF VANNAMEI TREATED SHRIMP(BACK ",
+     "reason": "成分規格不適合（細菌数 6.8×10⁶ /g）"
+    },
+    "key": "MULPURI AQUA PROCESSORS | IN"
+   },
+   {
+    "fda": {
+     "address": "P.O,BOX 133, Sonapur, NP-KO",
+     "charges": [
+      "NUTRIT LBL-482"
+     ],
+     "country": "NP",
+     "date": "2025-01-27",
+     "fda_refusals_for_key": 2,
+     "fei": "3010287974",
+     "name": "Asian Thai Foods (P)",
+     "product": "HARD CANDY WITHOUT NUTS AND FRUIT, N.E.C.  (WITHOUT CHOCOLATE)"
+    },
+    "jp": {
+     "country": "ネパール",
+     "date": "2026-06-16",
+     "name": "ASIAN THAI FOODS LTD.",
+     "product": "即席めん（フライめん）（PREETI INSTANT NOODLE）",
+     "reason": "指定外添加物（TBHQ 0.013 g/kg 検出）"
+    },
+    "key": "ASIAN THAI FOODS | NP"
+   },
+   {
+    "fda": {
+     "address": "Gangwei Town, Longhai City, Fujian",
+     "charges": [
+      "VETDRUGRES-2860"
+     ],
+     "country": "CN",
+     "date": "2019-03-27",
+     "fda_refusals_for_key": 6,
+     "fei": "3004248242",
+     "name": "LONGHAI GELIN FOODS CO., LTD",
+     "product": "TILAPIA, AQUACULTURE HARVESTED FISHERY/SEAFOOD PRODUCTS"
+    },
+    "jp": {
+     "country": "中華人民共和国",
+     "date": "2026-05-14",
+     "name": "LONGHAI GELIN FOODS CO.,LTD.",
+     "product": "加熱後摂取冷凍食品（凍結直前未加熱）：にんじん",
+     "reason": "13条3項に基づき人の健康を損なうおそれのない量として定める量を超えて残留（メピコートクロリド 0.02 ppm 検出）"
+    },
+    "key": "LONGHAI GELIN FOODS | CN"
+   },
+   {
+    "fda": {
+     "address": "Kundasale, Kandy, Kandy, Kandy",
+     "charges": [
+      "FILTHY-249"
+     ],
+     "country": "LK",
+     "date": "2021-07-13",
+     "fda_refusals_for_key": 1,
+     "fei": "3013738157",
+     "name": "Ruhunu Foods",
+     "product": "TAMARIND, DRIED OR PASTE"
+    },
+    "jp": {
+     "country": "スリランカ",
+     "date": "2026-05-14",
+     "name": "RUHUNU FOODS(PVT)LTD.",
+     "product": "うるち米の粉(White Rice String Hopper Flour・RUHUNU FOODS)",
+     "reason": "アフラトキシン 27 μg/kg（B1:23.9 μg/kg、B2：2.7 μg/kg）検出"
+    },
+    "key": "RUHUNU FOODS | LK"
+   },
+   {
+    "fda": {
+     "address": "Km 5 Via Juan Tanca Marengo, Guayaquil, Guayas",
+     "charges": [
+      "SALMONELLA-9"
+     ],
+     "country": "EC",
+     "date": "2026-06-16",
+     "fda_refusals_for_key": 20,
+     "fei": "3010798999",
+     "name": "Industrial Pesquera Santa Priscila S.A. (Factory 2)",
+     "product": "SHRIMP AND PRAWNS, AQUACULTURE HARVESTED FISHERY/SEAFOOD PRODUCTS"
+    },
+    "jp": {
+     "country": "エクアドル",
+     "date": "2026-06-19",
+     "name": "INDUSTRIAL PESQUERA SANTA PRISCILA S. A.",
+     "product": "冷凍養殖くるまえび類（FROZEN VANNAMEI SHRIMP）",
+     "reason": "使用基準不適合(二酸化硫黄 0.12 g/kg 検出)"
+    },
+    "key": "PESQUERA SANTA PRISCILA S A | EC"
+   },
+   {
+    "fda": {
+     "address": "Km 2132, National Road 1a, Soc Trang, Soc Trang",
+     "charges": [
+      "ADDED BULK-315"
+     ],
+     "country": "VN",
+     "date": "2026-01-06",
+     "fda_refusals_for_key": 5,
+     "fei": "3013271213",
+     "name": "Fimex Vn",
+     "product": "SHRIMP AND PRAWNS, AQUACULTURE HARVESTED FISHERY/SEAFOOD PRODUCTS"
+    },
+    "jp": {
+     "country": "ベトナム",
+     "date": "2026-10-28",
+     "name": "FIMEX VN",
+     "product": "加熱後摂取冷凍食品(凍結直前未加熱)：えび類（R手作りエビフライ）",
+     "reason": "成分規格不適合（細菌数 4.5×10⁶/g）"
+    },
+    "key": "FIMEX VN | VN"
+   },
+   {
+    "fda": {
+     "address": "South District,, Xinghua, Jiangsu",
+     "charges": [
+      "PESTICIDE-241"
+     ],
+     "country": "CN",
+     "date": "2026-02-19",
+     "fda_refusals_for_key": 5,
+     "fei": "3026856166",
+     "name": "XINGHUA LIANFU FOOD CO., LTD.",
+     "product": "CARROT (ROOT & TUBER VEGETABLE)"
+    },
+    "jp": {
+     "country": "中華人民共和国",
+     "date": "2026-08-14",
+     "name": "XINGHUA LIANFU FOOD CO.,LTD.",
+     "product": "乾燥にんじん（DEHYDRATED CARROT STRIP）",
+     "reason": "13条3項に基づき人の健康を損なうおそれのない量として定める量を超えて残留（メピコートクロリド 0.03 ppm 検出）(生鮮状態に換算した値)"
+    },
+    "key": "XINGHUA LIANFU FOOD | CN"
+   },
+   {
+    "fda": {
+     "address": "No. 168 Yunguang Beilu, Weihai, Shandong",
+     "charges": [
+      "807REFUSAL-3846"
+     ],
+     "country": "CN",
+     "date": "2025-01-06",
+     "fda_refusals_for_key": 2,
+     "fei": "3009883095",
+     "name": "RONGCHENG SANYUE FOODSTUFF CO.,LTD",
+     "product": "PUMPKINS, DRIED OR PASTE"
+    },
+    "jp": {
+     "country": "中華人民共和国",
+     "date": "2026-07-03",
+     "name": "RONGCHENG SANYUE FOODSTUFF CO.,LTD.",
+     "product": "加熱後摂取冷凍食品（凍結直前未加熱）：その他の食料品(FROZEN BREADED OCTOPUS VEGETABLE CAKE たこベジカツ(勾玉))",
+     "reason": "成分規格不適合（E.coli 陽性）"
+    },
+    "key": "RONGCHENG SANYUE FOODSTUFF | CN"
+   },
+   {
+    "fda": {
+     "address": "Aksaray Yolu 15. Km., Nevsehir, Nevsehir",
+     "charges": [
+      "UNSAFE COL-11",
+      "COLOR LBLG-274"
+     ],
+     "country": "TR",
+     "date": "2025-02-14",
+     "fda_refusals_for_key": 13,
+     "fei": "3017145127",
+     "name": "Doganlar Gida Tur. Ins. Iml. San. ve Tic. Ltd. Sti",
+     "product": "GEL CUPS, FRUIT FLAVORED"
+    },
+    "jp": {
+     "country": "トルコ",
+     "date": "2026-08-19",
+     "name": "DOGANLAR GIDA TUR. INS. IML. SAN VE TIC. LTD STI",
+     "product": "キャンディー類（WATERMELON SLICES(SWEET)）",
+     "reason": "指定外添加物(アゾルビン 検出)"
+    },
+    "key": "DOGANLAR GIDA TUR INS IML SAN VE TIC STI | TR"
+   },
+   {
+    "fda": {
+     "address": "209 Laureano Avendano Street, Pulilan, Bulacan",
+     "charges": [
+      "LIST INGRE-218",
+      "USUAL NAME-328",
+      "NUTRIT LBL-482"
+     ],
+     "country": "PH",
+     "date": "2025-12-30",
+     "fda_refusals_for_key": 3,
+     "fei": "3011317272",
+     "name": "Jocker's Foods Industries",
+     "product": "CORN CHIPS, FRIED"
+    },
+    "jp": {
+     "country": "フィリピン",
+     "date": "2026-07-23",
+     "name": "JOCKER'S FOODS INDUSTRIES",
+     "product": "その他のピーナッツ製品(GREASELESS SALTED PEANUTS WITH GARLIC （ピーナッツ 塩&ガーリック味）)",
+     "reason": "アフラトキシン 49 μg/kg（B1:41.8 μg/kg、B2:7.4 μg/kg）検出\r\n"
+    },
+    "key": "JOCKER S FOODS | PH"
+   },
+   {
+    "fda": {
+     "address": "Gat No: 246, Pune, Maharashtra",
+     "charges": [
+      "FILTHY-249"
+     ],
+     "country": "IN",
+     "date": "2026-03-07",
+     "fda_refusals_for_key": 15,
+     "fei": "3007650739",
+     "name": "Desai Foods Private Limited",
+     "product": "TAMARIND, DRIED OR PASTE"
+    },
+    "jp": {
+     "country": "インド",
+     "date": "2026-10-08",
+     "name": "DESAI FOODS PRIVATE LTD.",
+     "product": "その他の野菜の調整品（ANDHRA GONGURA PICKLE）",
+     "reason": "指定外添加物(TBHQ 0.004 g/kg 検出)"
+    },
+    "key": "DESAI FOODS | IN"
+   },
+   {
+    "fda": {
+     "address": "24 Moo 1 Thonburi-Paktor Road,, Muang Samutsakorn,, Samut Sakhon",
+     "charges": [
+      "VETDRUGRES-2860"
+     ],
+     "country": "TH",
+     "date": "2020-10-29",
+     "fda_refusals_for_key": 4,
+     "fei": "2000018823",
+     "name": "PHATTHANA FROZEN FOOD CO., LTD.",
+     "product": "SHRIMP AND PRAWNS, AQUACULTURE HARVESTED FISHERY/SEAFOOD PRODUCTS"
+    },
+    "jp": {
+     "country": "タイ",
+     "date": "2026-08-24",
+     "name": "PHATTHANA FROZEN FOOD CO.,LTD.",
+     "product": "無加熱摂取冷凍食品：えび類（バナメイエビ）（FROZEN COOKED THEN PEELED PULL VEINED TAIL OFF VANNAMEI WHITE SHRIMP,IQF）",
+     "reason": "成分規格不適合（大腸菌群 陽性）"
+    },
+    "key": "PHATTHANA FROZEN FOOD | TH"
+   },
+   {
+    "fda": {
+     "address": "124-K-Block-2, P.E.C.H.S., Karachi, Sindh",
+     "charges": [
+      "UNSAFE COL-11"
+     ],
+     "country": "PK",
+     "date": "2021-05-27",
+     "fda_refusals_for_key": 1,
+     "fei": "3015099419",
+     "name": "Rehmat-e-Shereen",
+     "product": "SWEET GOODS WITHOUT CUSTARD OR CREAM FILLING, N.E.C."
+    },
+    "jp": {
+     "country": "パキスタン",
+     "date": "2026-11-27",
+     "name": "REHMAT-E-SHEREEN",
+     "product": "無加熱摂取冷凍食品：その他の食料品(ZARDA(SWEETENED RICE DELIGHT))",
+     "reason": "指定外添加物(オレンジⅡ、メタニルイエロー　検出）、成分規格不適合（細菌数 2.1×10⁵/g）"
+    },
+    "key": "REHMAT E SHEREEN | PK"
+   }
+  ],
+  "label": "MHLW maker + country = FDA IRR LGL_NAME + ISO country (normalised)",
+  "rows_keyed": 324,
+  "rows_matched": "31/324",
+  "rows_matched_within_365d": 12
+ },
+ "jp_mhlw": {
+  "articles": [
+   [
+    "第13条第２項",
+    232
+   ],
+   [
+    "第13条第３項",
+    64
+   ],
+   [
+    "第６条第２号",
+    53
+   ],
+   [
+    "第12条",
+    43
+   ],
+   [
+    "第６条第１号",
+    30
+   ],
+   [
+    "第18条第２項",
+    16
+   ]
+  ],
+  "country_mapped_iso": 444,
+  "file": "https://www.mhlw.go.jp/content/001778806.xlsx",
+  "finding_text": {
+   "chars": 15118,
+   "max": 162,
+   "median": 26.0,
+   "n": 444
+  },
+  "hazard_all_rows": {
+   "_any": 372,
+   "additive": 83,
+   "aflatoxin": 49,
+   "bacteria_count": 64,
+   "cyanide": 5,
+   "e_coli": 62,
+   "heavy_metal": 9,
+   "listeria": 2,
+   "mould": 30,
+   "pesticide_mrl": 7,
+   "radioactive_gmo": 2,
+   "spec_fail": 206,
+   "vet_drug": 3
+  },
+  "index_xls_links": 32,
+  "index_xlsx_links": 24,
+  "inspection_type": [
+   [
+    "自主検査",
+    198
+   ],
+   [
+    "モニタリング検査",
+    95
+   ],
+   [
+    "検査命令",
+    88
+   ],
+   [
+    "行政検査",
+    60
+   ],
+   [
+    "検査命令、モニタリング検査",
+    3
+   ]
+  ],
+  "published_max": "2026-12-10",
+  "published_min": "2026-04-06",
+  "rows": 444,
+  "rows_per_month": {
+   "2026-04": 38,
+   "2026-05": 49,
+   "2026-06": 52,
+   "2026-07": 83,
+   "2026-08": 46,
+   "2026-09": 30,
+   "2026-10": 73,
+   "2026-11": 47,
+   "2026-12": 26
+  },
+  "sample_25": {
+   "country_iso": 25,
+   "date": 25,
+   "hazard": {
+    "_any": 22,
+    "additive": 2,
+    "aflatoxin": 4,
+    "bacteria_count": 2,
+    "e_coli": 2,
+    "heavy_metal": 3,
+    "mould": 2,
+    "spec_fail": 14
+   },
+   "maker": 17,
+   "numeric_value_in_finding": 14
+  },
+  "top_countries": [
+   [
+    "中華人民共和国",
+    131
+   ],
+   [
+    "アメリカ合衆国",
+    45
+   ],
+   [
+    "ベトナム",
+    45
+   ],
+   [
+    "タイ",
+    27
+   ],
+   [
+    "インド",
+    19
+   ],
+   [
+    "大韓民国",
+    17
+   ]
+  ],
+  "unmapped_countries": [],
+  "with_maker": 332
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 232,
+  "made_this_run": 1,
+  "source_bodies": 233
+ },
+ "seed": 42,
+ "terms": {
+  "datagovau": {
+   "bytes": 966955,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "With the exception of the Commonwealth Coat of Arms and where otherwise noted, this work is licensed under the CC BY 4.0 license.": true
+   },
+   "url": "https://data.gov.au/data/dataset/imported-food-inspection-scheme-monthly-failing-food-reports"
+  },
+  "ec": {
+   "bytes": 154909,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "This means that reuse is allowed, provided appropriate credit is given and changes are indicated.": true
+   },
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "fda": {
+   "bytes": 46420,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.": true
+   },
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  },
+  "mhlw": {
+   "bytes": 51555,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "権利表記の記載がない限り「 公共データ利用規約（第1.0版） 」（PDL1.0）に準拠した利用条件の下で、利用することができます。": true
+   },
+   "url": "https://www.mhlw.go.jp/chosakuken/index.html"
+  },
+  "rasff_page": {
+   "bytes": 97195,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Notifications in RASFF Window do however, not reveal commercial details such as brands and business operators.": true
+   },
+   "url": "https://food.ec.europa.eu/food-safety/rasff_en"
+  }
+ }
+}
