@@ -1,0 +1,113 @@
+{
+ "cpsc": {
+  "citations_with_recall_number": 81,
+  "citations_without_recall_number": 3,
+  "date_gap_days_max": 415,
+  "date_gap_days_median": 59,
+  "date_gap_within_30_days": 9,
+  "newest_citing_notice": "2026-09-10",
+  "notices": 10105,
+  "notices_citing_tc": 84,
+  "resolved_by_tc_category": {
+   "A.T.V.": 25,
+   "Competition Vehicle": 4,
+   "Equipment": 2,
+   "Motorcycle": 3,
+   "Restricted-Use Vehicle": 25,
+   "Snowmobile": 21
+  },
+  "resolved_to_vrdb_recall": 76,
+  "tc_citations": 84,
+  "unresolved": [
+   "2023565",
+   "2023565",
+   "2023458",
+   "2023081",
+   "2021734"
+  ]
+ },
+ "fetched": {
+  "cpsc_recalls.json": {
+   "bytes": 27907067,
+   "sha256": "20934b0683672a17b50f23fa6dff786cd83c2aec7e688c4fd79d5f9f8537f862",
+   "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json"
+  },
+  "vrdb_60days_daily.csv": {
+   "bytes": 1522409,
+   "sha256": "b50c1792d993532554ff6bc0a15e14c6b8e9735fcfadf83712f32167d21eaa54",
+   "url": "https://opendatatc.tc.canada.ca/vrdb_60days_daily.csv"
+  },
+  "vrdb_full_monthly.csv": {
+   "bytes": 204757551,
+   "sha256": "f213e8bb3cbd3695bcd641ea277d9f568a455595883c773321ee8639c9b64b22",
+   "url": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv"
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 1,
+  "made_this_run": 2,
+  "source_bodies": 3
+ },
+ "run_date": "2026-12-01",
+ "sample_seed": 20261201,
+ "vrdb": {
+  "consumer_equipment_categories": {
+   "Booster Seat": 43,
+   "Child Car Seat": 226,
+   "Equipment": 236,
+   "Tire": 270
+  },
+  "daily_rows": 904,
+  "distinct_recalls_union": 18071,
+  "full_rows": 147678,
+  "newest_recall_date": "2026-11-19",
+  "recalls_by_category": {
+   "A.T.V.": 280,
+   "Booster Seat": 43,
+   "Bus": 1027,
+   "Car": 4645,
+   "Chassis Cab": 94,
+   "Child Car Seat": 226,
+   "Competition Vehicle": 19,
+   "Equipment": 236,
+   "Heavy Trailer": 564,
+   "Light Trailer": 95,
+   "Light Truck & Van": 1778,
+   "Low Speed Motorcycle": 11,
+   "Low Speed Vehicle": 16,
+   "Minibike/ Moped /Scooter": 45,
+   "Minivan": 341,
+   "Motor Tricycle": 33,
+   "Motorcycle": 1063,
+   "Motorhome": 1465,
+   "RV Chassis": 31,
+   "RV Trailer": 1201,
+   "Restricted-Use Vehicle": 58,
+   "SUV": 2621,
+   "School Bus": 615,
+   "Snowmobile": 233,
+   "Snowmobile Cutter": 2,
+   "Three Wheeled Vehicle": 28,
+   "Tire": 270,
+   "Truck - Med. & H.D.": 2628
+  },
+  "recalls_only_in_daily": 0
+ },
+ "vrdb_columns": [
+  "RECALL_NUMBER_NUM",
+  "YEAR",
+  "MANUFACTURER_RECALL_NO_TXT",
+  "CATEGORY_ETXT",
+  "CATEGORY_FTXT",
+  "MAKE_NAME_NM",
+  "MODEL_NAME_NM",
+  "UNIT_AFFECTED_NBR",
+  "SYSTEM_TYPE_ETXT",
+  "SYSTEM_TYPE_FTXT",
+  "NOTIFICATION_TYPE_ETXT",
+  "NOTIFICATION_TYPE_FTXT",
+  "COMMENT_ETXT",
+  "COMMENT_FTXT",
+  "RECALL_DATE_DTE"
+ ]
+}

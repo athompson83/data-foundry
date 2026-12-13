@@ -1,0 +1,1309 @@
+{
+ "apvma": {
+  "products": 19119,
+  "veterinary_by_regcode": {
+   "R": 3423
+  },
+  "veterinary_by_type": {
+   "V - Veterinary": 2,
+   "VM - Veterinary Medicine": 3333,
+   "VP - Veterinary Pesticide": 88
+  },
+  "veterinary_distinct_registrants": 196,
+  "veterinary_products": 3423,
+  "veterinary_with_active_constituent": 3419
+ },
+ "ema_register": {
+  "authorised_with_active_substance": 308,
+  "authorised_with_atcvet": 4,
+  "authorised_with_epar_url": 311,
+  "authorised_with_holder": 2,
+  "authorised_with_indication": 0,
+  "authorised_with_product_number_EMEA_V_C": 311,
+  "authorised_with_species": 2,
+  "generated": "12/12/2026 - 06:00",
+  "indication_chars_median": 0,
+  "newest_last_updated": "2026/12/02",
+  "rows": 2778,
+  "terms": {
+   "bytes": 68171,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Information and documents made available on EMA's webpages are public and may be reproduced and / or distributed, totally or in part, irrespective of the means and / or the formats used, for non-commercial and commercial purposes, provided that EMA is always acknowledged as the source of the material.": true
+   },
+   "url": "https://www.ema.europa.eu/en/about-us/legal-notice"
+  },
+  "veterinary_by_status": {
+   "Application withdrawn": 18,
+   "Authorised": 311,
+   "Expired": 2,
+   "Lapsed": 2,
+   "Opinion": 6,
+   "Refused": 4,
+   "Suspended": 1,
+   "Withdrawn": 58
+  },
+  "veterinary_rows": 402,
+  "withdrawal_period_in_indication": 0
+ },
+ "fda_animal_drugs": {
+  "by_type_status": {
+   "A/A": 529,
+   "A/W": 64,
+   "C/A": 7,
+   "N/A": 1220,
+   "N/None": 1,
+   "N/W": 609
+  },
+  "distinct_active_ingredient_strings": 847,
+  "distinct_application_numbers": 2430,
+  "distinct_sponsors": 270,
+  "monthly_green_book_updates": {
+   "files": 132,
+   "first": "2016-01",
+   "latest": "2026-12"
+  },
+  "preview_sample": {
+   "approved_sampled": 60,
+   "field_hits": {
+    "dosage_text": 56,
+    "indication_text": 56,
+    "ingredient_tolerance_text": 36,
+    "marketing_status_rx_otc_vfd": 56,
+    "species": 56,
+    "specifications_text": 54,
+    "withdrawal_days_or_hours": 14,
+    "withdrawal_text": 30
+   },
+   "indication_chars_median": 320,
+   "read": 60,
+   "seed": 20261212,
+   "withdrawal_chars_total": 12701
+  },
+  "rows": 2430,
+  "rows_read": 2430,
+  "terms": {
+   "bytes": 46413,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.": true
+   },
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  }
+ },
+ "fetched": {
+  "ada_all.json": {
+   "bytes": 828800,
+   "post_json": {
+    "isExact": false,
+    "pageNumber": 1,
+    "pageSize": 5000,
+    "sortDirection": "false",
+    "sortField": "applicationNumber"
+   },
+   "sha256": "b799914471e1ba67a6e2c36496dcd54616ef3cedc6984ec58e9896910f067927",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/advancedSearch"
+  },
+  "ada_monthly.json": {
+   "bytes": 19347,
+   "sha256": "8bea5fbf84d196a1aac1db4c331090efc0cd1d7ddd8667bbca835040e3cc6f61",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/monthlyUpdates"
+  },
+  "ada_prev_1006.json": {
+   "bytes": 11075,
+   "sha256": "9c9b65f4b1e791d4679efa1c5808c8a1a7c1ec12e44e52fa7ab7bc5b23358e94",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1006"
+  },
+  "ada_prev_10380.json": {
+   "bytes": 3842,
+   "sha256": "5eaab91f9803e23fccd8e2aed6e63c6944fb426e18c5c4fa3272aebfb6a26917",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/10380"
+  },
+  "ada_prev_1119.json": {
+   "bytes": 2992,
+   "sha256": "66d058c1c82186d78225a77dee8b2c15ac252046d0ac669ada68bcb59ed306bd",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1119"
+  },
+  "ada_prev_118.json": {
+   "bytes": 3702,
+   "sha256": "a2bbc91455ea12e20d8371e766ad9fb81a75cda8996f8cd246ecd259facb6d83",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/118"
+  },
+  "ada_prev_1223.json": {
+   "bytes": 1728,
+   "sha256": "381b6bb324c33993bfb1e89a9fb808ffa2e51a6e77076cc4e89bc55166694f60",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1223"
+  },
+  "ada_prev_1312.json": {
+   "bytes": 2910,
+   "sha256": "3a0c98828d78cb2d76c9dfc63f0fe2b226b299e200607f155acebb5085724c09",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1312"
+  },
+  "ada_prev_13883.json": {
+   "bytes": 5870,
+   "sha256": "44e6eaf3a254609e72264b15e39827e88464f6e5b11d908575f0a314a8c8b9d0",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/13883"
+  },
+  "ada_prev_1407.json": {
+   "bytes": 2241,
+   "sha256": "9b51aa509ff1f7fbfcdb65ba9c999f3c7d1e245caad906daaab120ec393ab4cc",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1407"
+  },
+  "ada_prev_1410.json": {
+   "bytes": 6301,
+   "sha256": "2c759dee8360cb6d4e635684d30e4330b3d60fe4dae2ee88d19b84a145b63b89",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1410"
+  },
+  "ada_prev_14150.json": {
+   "bytes": 4117,
+   "sha256": "2352198b3704853997243ecc585a4e67279386116bdffdffbc97b180248b3670",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/14150"
+  },
+  "ada_prev_1436.json": {
+   "bytes": 3093,
+   "sha256": "884c14e1ae7f219b40f6af56a18f40f1686fe2cb3a667120c4f9670ea9d044ce",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1436"
+  },
+  "ada_prev_148.json": {
+   "bytes": 2114,
+   "sha256": "32b5a54215577100313fedf458933ee94c6524b80e2ba2d10790217c8f6f0b79",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/148"
+  },
+  "ada_prev_14890.json": {
+   "bytes": 1043,
+   "sha256": "4dcb9ba7b0a42f2536f96726fdb23567a2de98bb6095d1a29af62280d4683abe",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/14890"
+  },
+  "ada_prev_1564.json": {
+   "bytes": 2422,
+   "sha256": "e914c402fc3dce53863ac3a302e134a0af5646ce4cf53c9f4d9c49f55d591d67",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1564"
+  },
+  "ada_prev_15975.json": {
+   "bytes": 6033,
+   "sha256": "5e555faacc7e0cb6fa570ad874c9c9a80edd4b7bfefcff2ebe5eb91aa05cbc6c",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/15975"
+  },
+  "ada_prev_1617.json": {
+   "bytes": 2730,
+   "sha256": "b3c666d2a3a5dc3d1fc8eb28365d92df84c79438c93934587cc956d4c03d59b0",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1617"
+  },
+  "ada_prev_17062.json": {
+   "bytes": 2195,
+   "sha256": "233d30dfc4b7e91e28ded802c3f853c2f9f4b0f1ef53c6a5090ae86387cb790d",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/17062"
+  },
+  "ada_prev_1732.json": {
+   "bytes": 7261,
+   "sha256": "dc717d1ac161fe38b15e4b4ef143af11915e3cf440c30faa723471bcb1a3e329",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1732"
+  },
+  "ada_prev_17532.json": {
+   "bytes": 2212,
+   "sha256": "e43add7eb3369b0f4fc9eca56e443887da9fc28f8fed55d7257d3c03cc8b2222",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/17532"
+  },
+  "ada_prev_17758.json": {
+   "bytes": 2365,
+   "sha256": "26205bab3e27de11335c7644c07a5d0b584ac81a0b57800f238602ac12a49d26",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/17758"
+  },
+  "ada_prev_1808.json": {
+   "bytes": 6032,
+   "sha256": "f8498f32ac217d81199d68e12ef7378c16b84ad7b4f81fe22efeef53a797b05c",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1808"
+  },
+  "ada_prev_1863.json": {
+   "bytes": 13699,
+   "sha256": "826a46e432571d5c25ad90b20b922627b1b4cfa54123f718478af985b5920170",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1863"
+  },
+  "ada_prev_1875.json": {
+   "bytes": 1046,
+   "sha256": "9e0a21824e32bd111668bac55f715cc4b5cefc5813cd2aaa9d19468d0837cf61",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1875"
+  },
+  "ada_prev_1883.json": {
+   "bytes": 8911,
+   "sha256": "27eb539e43b4c9452c714872b3bf72976b570b6fd2bd28a6b433e0241e961bfe",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1883"
+  },
+  "ada_prev_19.json": {
+   "bytes": 11188,
+   "sha256": "172cf295899a51f4bcc456915749d97c13c0e7e9eb3aa1d22c1cab0b7db5dccd",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/19"
+  },
+  "ada_prev_1956.json": {
+   "bytes": 1066,
+   "sha256": "9318078ac5d9dcb51036feb6d6ad45386491682db94d6995236097984bd593bc",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1956"
+  },
+  "ada_prev_1958.json": {
+   "bytes": 1071,
+   "sha256": "4a763aaa6babce15388ea5c974f667c4ef3779498a1f4fff617ab05e175030c2",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1958"
+  },
+  "ada_prev_1982.json": {
+   "bytes": 2778,
+   "sha256": "3eafd5edb577e94d04e2a8311d814323e498be85df02e3948b83fabae0e380c4",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/1982"
+  },
+  "ada_prev_2003.json": {
+   "bytes": 4067,
+   "sha256": "23420884be10332ce88b7bfb892a0391862652ca0bc04ebb9bcbee316fbfc838",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/2003"
+  },
+  "ada_prev_2030.json": {
+   "bytes": 7207,
+   "sha256": "4effd87604bf211d9b3b7005122e5b59fb78b9c36cfae47548ebc53e161109a5",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/2030"
+  },
+  "ada_prev_209.json": {
+   "bytes": 5858,
+   "sha256": "b75427b723128a76649aa3eb9a9c19f3061f15b95acf227aed81c166eb677098",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/209"
+  },
+  "ada_prev_21.json": {
+   "bytes": 3528,
+   "sha256": "6b378ce95fac4d9849317b753d5b4d6f7b15b4e49dd608bddb7ce17a213c35df",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/21"
+  },
+  "ada_prev_2120.json": {
+   "bytes": 6880,
+   "sha256": "8d3c6ca0a3e41b4ea47b4a5692d1092d08ce5e53bd984e742d2f9530b88538f1",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/2120"
+  },
+  "ada_prev_2556.json": {
+   "bytes": 4690,
+   "sha256": "123c35a7d6c8a441de779017c07351725102e849c66072cb1586f6d3bcecd473",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/2556"
+  },
+  "ada_prev_2640.json": {
+   "bytes": 4497,
+   "sha256": "391222e3787db62d921b7e9e02c01d3da327e8d7399ee385c2436c6b4cd0bc70",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/2640"
+  },
+  "ada_prev_265.json": {
+   "bytes": 7988,
+   "sha256": "cca8202427a22f62966681dcf1183c583f8213f3424fe242aae02e2d14beb1c3",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/265"
+  },
+  "ada_prev_309.json": {
+   "bytes": 6917,
+   "sha256": "02909c3dfe5d60ff9e8ba62d092f67d8c83444b409a42b8da0e33f0cc226600e",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/309"
+  },
+  "ada_prev_310.json": {
+   "bytes": 3236,
+   "sha256": "e3b486c9675efd93993ab6d52b64bce751968778c1a3e1f8d3d3b5c03910d4b6",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/310"
+  },
+  "ada_prev_350.json": {
+   "bytes": 1824,
+   "sha256": "28fe32b8926c45b894550c8cb3a9c227a454050809a69857153d6993cb0d42af",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/350"
+  },
+  "ada_prev_378.json": {
+   "bytes": 3055,
+   "sha256": "2f68289f5081feaae5500b945a0ee1acb260c6ac47f31d4ea2eabdd9b068c1e8",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/378"
+  },
+  "ada_prev_507.json": {
+   "bytes": 3298,
+   "sha256": "3ea1b3ce1678757705c93a9f71a0a8cedc39a19935c450b4ab8dafe7a0a5500f",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/507"
+  },
+  "ada_prev_531.json": {
+   "bytes": 1951,
+   "sha256": "f1fd47374dbcf3fcb41bc95ecc2d902411a92f4575a02343ebc33053a097c708",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/531"
+  },
+  "ada_prev_60.json": {
+   "bytes": 20573,
+   "sha256": "34514cc5eedbbb3f9947c797e1e9f006714ba100337737edcccdd0780aee3d0f",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/60"
+  },
+  "ada_prev_634.json": {
+   "bytes": 11845,
+   "sha256": "471e31e88bb5590c836c23c33870fdd5b6fcb7c369eb1ade73595953304117f4",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/634"
+  },
+  "ada_prev_6699.json": {
+   "bytes": 7411,
+   "sha256": "8fbbca0850037c642a97739d349f2ba16480a223bc8dae1a116f6571ef94afb3",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/6699"
+  },
+  "ada_prev_68.json": {
+   "bytes": 5274,
+   "sha256": "a35744ef1afc0c9a4e556100eae470fb3b8586aaad099260353525c2a369c688",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/68"
+  },
+  "ada_prev_730.json": {
+   "bytes": 2001,
+   "sha256": "83b6bad5d6719b34976fa6f16335cd2d25fb76b5be0f57569698130b0ca35d93",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/730"
+  },
+  "ada_prev_737.json": {
+   "bytes": 4911,
+   "sha256": "c951f1cfe21f50f6e56b62d1590f296fd98c37ca0ac49470f9a242643f56595e",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/737"
+  },
+  "ada_prev_755.json": {
+   "bytes": 8151,
+   "sha256": "9d651949ac33fe0d438c697f51aef832b27093b2b980a9d1bd33fd02806c145c",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/755"
+  },
+  "ada_prev_790.json": {
+   "bytes": 88829,
+   "sha256": "25c034f17f26a106cb458188d19d53a354de71c5f5f272310f6c82c38c0a0b7a",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/790"
+  },
+  "ada_prev_814.json": {
+   "bytes": 3392,
+   "sha256": "f4bdf602d72c05b54b62dc8f17415da386fbb8762c6a1d4773e5d685f8fe5821",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/814"
+  },
+  "ada_prev_837.json": {
+   "bytes": 1609,
+   "sha256": "12df211128740c7ecec2313480e2b9f903f6bd606adc01146f4dd52987c43bda",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/837"
+  },
+  "ada_prev_85.json": {
+   "bytes": 13648,
+   "sha256": "d895bfaf170d4422e6bd440217e8ba1099b1bf2ee8642e496d9d134d12179257",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/85"
+  },
+  "ada_prev_87.json": {
+   "bytes": 3608,
+   "sha256": "07b67c492792d7c5da4a1b40a6e87e2f2738b79e6b90a63e410095e7e920017e",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/87"
+  },
+  "ada_prev_9183.json": {
+   "bytes": 4486,
+   "sha256": "923a5f591c2d9bfd097a2c0d36c7f30d30aa6f77b32b4cdee383c94e37470b93",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/9183"
+  },
+  "ada_prev_94.json": {
+   "bytes": 9262,
+   "sha256": "adceb11ffd14b18935811e30c874aeaecd5ec70e5539d3e8c1fab2efb306ade0",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/94"
+  },
+  "ada_prev_9543.json": {
+   "bytes": 4006,
+   "sha256": "3de36c335348727cd0ee310d2dc146481bf2e7d04b13ce41b8e5cb46f695c0cb",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/9543"
+  },
+  "ada_prev_9720.json": {
+   "bytes": 3214,
+   "sha256": "ad648c09b14873caa5a204e800eb4ea3157d75012998da38bf42b2f7501e0b34",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/9720"
+  },
+  "ada_prev_981.json": {
+   "bytes": 2192,
+   "sha256": "994fbbd2b98b3ff16da86592ad376c939c8a2aa47fdb2cb4c61a7f41b18eaa50",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/981"
+  },
+  "ada_prev_995.json": {
+   "bytes": 2750,
+   "sha256": "b4bdabb5a3f6de44053b4c895a54a480cadcebf0322910f68983c9967601d9e7",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/retrievePreviewBean/995"
+  },
+  "apvma_constit.csv": {
+   "bytes": 142741,
+   "sha256": "2ff60b2bc6c2412118727c92ffc7c790f3c2d37d54f56606986b109bdcdb782e",
+   "url": "https://data.gov.au/data/dataset/0de37904-43e0-4814-b21b-5b64fafefe6f/resource/de913672-c51a-483a-b467-f2f9df51f671/download/constit.csv"
+  },
+  "apvma_prodcon.csv": {
+   "bytes": 1214747,
+   "sha256": "ea7daf3b173fe14317cb888075f98f734e264ec23ae94efae21f0f49b729c87f",
+   "url": "https://data.gov.au/data/dataset/0de37904-43e0-4814-b21b-5b64fafefe6f/resource/eb08d8fc-bb61-4191-9a4b-a20ee44dac1f/download/prodcon.csv"
+  },
+  "apvma_product.csv": {
+   "bytes": 3690225,
+   "sha256": "0888f648bdfc5ec9d18a34faf21bb3f80fc29e7f71f6f3f3f30af354c6b97887",
+   "url": "https://data.gov.au/data/dataset/0de37904-43e0-4814-b21b-5b64fafefe6f/resource/b4bb5394-b60b-4602-8bde-2e206ffc498f/download/product.csv"
+  },
+  "dpd_allfiles.zip": {
+   "bytes": 1510753,
+   "sha256": "505409bc9b8addebc5f4d8fb68bdc2c11dfd22fcddafcd469a0fa2c0d646bbaf",
+   "url": "https://www.canada.ca/content/dam/hc-sc/documents/services/drug-product-database/allfiles.zip"
+  },
+  "ema_legal.html": {
+   "bytes": 68171,
+   "sha256": "283c179ec42824af73e66dd97b6e1a5e0e5576e60b5936f0aaa05a05dedabb37",
+   "url": "https://www.ema.europa.eu/en/about-us/legal-notice"
+  },
+  "ema_medicines.xlsx": {
+   "bytes": 910023,
+   "sha256": "9998be545198fef589dd932ee3262b9917b4e030d69d7e2eda48653f97075fb1",
+   "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+  },
+  "fda_policies.html": {
+   "bytes": 46413,
+   "sha256": "34860a833a19c308cbf6335d75e70ac912889a52da2555b12e2ee756c69d4bb3",
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  },
+  "ofda_license.html": {
+   "bytes": 123017,
+   "sha256": "8f26e6332765ff48608678ca42ee3543624e2c5ef09940e454940dd741ea01e9",
+   "url": "https://open.fda.gov/license/"
+  },
+  "ofda_regs.json": {
+   "bytes": 69824,
+   "sha256": "726f30b7080beac2124c403873174fa3527ac39775368afdee8f704349f9419d",
+   "url": "https://api.fda.gov/animalandveterinary/event.json?count=drug.manufacturer.registration_number&limit=1000"
+  },
+  "ofda_total.json": {
+   "bytes": 3103,
+   "sha256": "89101f313a374291782ce1b457f49242e754c7692e2c3d30fbdee97eb492d831",
+   "url": "https://api.fda.gov/animalandveterinary/event.json?limit=1"
+  },
+  "ogl_canada.html": {
+   "bytes": 23088,
+   "sha256": "0d5f257fc1cde895166cfdd07a7c6decbddb7d5bcb3f262b2dedd106888a088d",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "upd_index_A.html": {
+   "bytes": 75841,
+   "sha256": "033904707a1be4518da1d2337cbe336345a250d9a125a3148e7721373b00a20b",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/A"
+  },
+  "upd_index_B.html": {
+   "bytes": 78087,
+   "sha256": "76a505e404eeb565ee77107fc027147683313f2c8b02edf8186ea849dd3e6391",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/B"
+  },
+  "upd_index_C.html": {
+   "bytes": 76672,
+   "sha256": "8ba8b356a638ed24fb356977a27d3a7895f02656706cc2c930f57417e5ad5e64",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/C"
+  },
+  "upd_index_D.html": {
+   "bytes": 76955,
+   "sha256": "8e38ce3776c9668dd28486a9a9efb7206089fc638efd14552d770639847c55ba",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/D"
+  },
+  "upd_index_E.html": {
+   "bytes": 97790,
+   "sha256": "5a430bdf1db9a5ef9a08ab49c4cc5d29b171719151e91af251c60a660adaa2be",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/E"
+  },
+  "upd_index_F.html": {
+   "bytes": 75474,
+   "sha256": "350993a1c0951a04043ea43f981017d9c3169327316969de9e8c1188e347fc59",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/F"
+  },
+  "upd_index_G.html": {
+   "bytes": 77351,
+   "sha256": "804911f155a253b41c23d5196d8a532aac3b68ef5b296cebc3b6f6bffe6dd8e2",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/G"
+  },
+  "upd_index_H.html": {
+   "bytes": 119163,
+   "sha256": "806ca78ef58773fc13252d0f8f205a140a4a5f1db3680504db7cbeebcf500b95",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/H"
+  },
+  "upd_index_I.html": {
+   "bytes": 367824,
+   "sha256": "3c5d20517f87d146910af63333d240956a6c90847b62865f30c4da33e4f2fd03",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/I"
+  },
+  "upd_index_J.html": {
+   "bytes": 41153,
+   "sha256": "5e8fec07fbde49db0bbe3d2efd7a0724379d93bc63079ddb404a80fdb6a258d0",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/J"
+  },
+  "upd_index_K.html": {
+   "bytes": 76421,
+   "sha256": "fded79f98479d1a4adb434186c4bcbfaa0367ac57833e782858f4bb6d77591e7",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/K"
+  },
+  "upd_index_L.html": {
+   "bytes": 75780,
+   "sha256": "7ce9211c1d0d5c49375177322c3aa7775df2a25647c012409872d41c3338809b",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/L"
+  },
+  "upd_index_M.html": {
+   "bytes": 75031,
+   "sha256": "2ecaa4955dd4bd8edeceb52add93e19c1b6df2fda89976336f067d0e68d2ae16",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/M"
+  },
+  "upd_index_N.html": {
+   "bytes": 76408,
+   "sha256": "e1361e86c89ea92b21215f0d067fa8feb8d95dbc08d007da572bc0fa61582e94",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/N"
+  },
+  "upd_index_O.html": {
+   "bytes": 76273,
+   "sha256": "83bfb8fe00880821edd4a9a2c5db3b40c636d18448c04eb9e9f20624b6b6f64b",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/O"
+  },
+  "upd_index_P.html": {
+   "bytes": 142156,
+   "sha256": "3ad05bc9edacdc5329571406afe242b8cc47894f21b189ab076fc885e2c3d41c",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/P"
+  },
+  "upd_index_Q.html": {
+   "bytes": 186691,
+   "sha256": "9ca8b125453b60757235f771f006ed267b5efba416a9b8c9f00e99fb0abb563e",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/Q"
+  },
+  "upd_index_R.html": {
+   "bytes": 97319,
+   "sha256": "12fd1ac1e1f7d615b03829e4271c18e98786f640c1c51ed9764d9167b93d6e5f",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/R"
+  },
+  "upd_index_S.html": {
+   "bytes": 76427,
+   "sha256": "7ca233033c12658a46f74dc71e7623b80ad675a82520583eba787fe1e4d0f108",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/S"
+  },
+  "upd_index_T.html": {
+   "bytes": 75712,
+   "sha256": "7d89a88538ed0e6afa844e6398adf13c12be8889bee906037fd158243f92271f",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/T"
+  },
+  "upd_index_U.html": {
+   "bytes": 98360,
+   "sha256": "d53545ae76a5dc313dcd94e77f72a306083a9792ec9905036de590036d939b1e",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/U"
+  },
+  "upd_index_V.html": {
+   "bytes": 76000,
+   "sha256": "4ab7e6180809ceeb4d6cb9609e9367f6c8a59a1b1254e69931f3da105df100cb",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/V"
+  },
+  "upd_index_W.html": {
+   "bytes": 76118,
+   "sha256": "0fb410801b53953907b2686ff89862dc8ad271ba4c6a4c1da0ac2156db9efb75",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/W"
+  },
+  "upd_index_X.html": {
+   "bytes": 74814,
+   "sha256": "5c57924bc5ce44fb6ed3263d7015231a2a853e1c2e85dae0471e8fbffa24e3c8",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/X"
+  },
+  "upd_index_Y.html": {
+   "bytes": 148142,
+   "sha256": "7e30008dc7b2c191eb8108ff2c6ec5e2e9e4bdb3d610c7f9ede4f9c76fa35b36",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/Y"
+  },
+  "upd_index_Z.html": {
+   "bytes": 141344,
+   "sha256": "4a8479123c612d3cdf1c38c9e1cb9961cd102bd4690e44ded87cecadc53b9f15",
+   "url": "https://medicines.health.europa.eu/veterinary/en/medicine-index/Z"
+  },
+  "upd_p_600000031104.html": {
+   "bytes": 73183,
+   "sha256": "a61ad46c4626f82d9bece73738af3d423f43709602fad55b5ee737839eef5a7c",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000031104"
+  },
+  "upd_p_600000032002.html": {
+   "bytes": 53040,
+   "sha256": "ff467d1848c766ecb8e5562dee756b713af29ac05095c6cd5f41713830ce35c6",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000032002"
+  },
+  "upd_p_600000038895.html": {
+   "bytes": 81802,
+   "sha256": "4b197476a2d5fc23919edf7ca33f89c4dd9fcef0d0de8e679a4ffe44c80d9269",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000038895"
+  },
+  "upd_p_600000041735.html": {
+   "bytes": 48763,
+   "sha256": "612f7510f33826079bb53301025735a6c63db72ec15bd4da6065a2a679586b05",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000041735"
+  },
+  "upd_p_600000046287.html": {
+   "bytes": 55067,
+   "sha256": "ae4a6e79dc2b584d578a5304d0367ec05bbb19eef2a36553a2234f3c675f0eae",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000046287"
+  },
+  "upd_p_600000047522.html": {
+   "bytes": 60549,
+   "sha256": "e5c3c5567585dc0480e67f2421b300c86c1c17529bb89029b1fe58345e64fba3",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000047522"
+  },
+  "upd_p_600000047952.html": {
+   "bytes": 60928,
+   "sha256": "ae0465fed9a8e6c307e87b7bdb07eda58cc24a8d68ffad4830b2bb76b3ed5394",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000047952"
+  },
+  "upd_p_600000048702.html": {
+   "bytes": 56614,
+   "sha256": "033294c1f6ae1739372d36faba05f24f6c654fa3a6fe1c8499b20e9fc9642465",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000048702"
+  },
+  "upd_p_600000053073.html": {
+   "bytes": 71695,
+   "sha256": "01e189eca2faab586e930b528579630ca33bc61e918ef3751d8d1d45b3f1ac9a",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000053073"
+  },
+  "upd_p_600000065157.html": {
+   "bytes": 51106,
+   "sha256": "ec4cf8765ebba53fba46a79079a43e786f61d4836e8ab61755cd1cd04b308eb0",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000065157"
+  },
+  "upd_p_600000075818.html": {
+   "bytes": 48100,
+   "sha256": "cdf73d88379b5d2691bb57355ad2a641927466584a006bb823629e0450dd1c60",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000075818"
+  },
+  "upd_p_600000077447.html": {
+   "bytes": 69481,
+   "sha256": "de001916290db92a5382e87e2bd7fdc8f33f429f2f8f6707905ffb4dfe071790",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000077447"
+  },
+  "upd_p_600000085802.html": {
+   "bytes": 67641,
+   "sha256": "ae433a1ecc59629729aa6621acffc0d94d41f03ce359ab1c202d22d17d268635",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000085802"
+  },
+  "upd_p_600000097459.html": {
+   "bytes": 55397,
+   "sha256": "3a02dab0151b40b415f4894f29952ccfd81e643a1ed06ebab172db5497f3388e",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000097459"
+  },
+  "upd_p_600000097986.html": {
+   "bytes": 48052,
+   "sha256": "223af9701138fb1c06078c55a878003e0af8f9f37cbd45bf3cc8f0e9cc159e87",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000097986"
+  },
+  "upd_p_600000100161.html": {
+   "bytes": 79231,
+   "sha256": "a2bc42c03dedfa64f2becec56e7d8a06a84cafdf8e816ae9df19d2a46a79a6ba",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000100161"
+  },
+  "upd_p_600000992616.html": {
+   "bytes": 86525,
+   "sha256": "2062114c8d65503e43be306699e89e4727ce65e37df7f02b32e9d34038c2e132",
+   "url": "https://medicines.health.europa.eu/veterinary/en/600000992616"
+  }
+ },
+ "hc_dpd": {
+  "extract": "allfiles.zip (marketed products)",
+  "newest_last_update": "24-NOV-2026",
+  "products": 13400,
+  "species_top": {
+   "CATS": 151,
+   "CATTLE": 391,
+   "DOGS": 358,
+   "GOATS": 24,
+   "HORSES": 144,
+   "POULTRY": 89,
+   "SHEEP": 92,
+   "SWINE (PIGS)": 177
+  },
+  "terms": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "veterinary_current_status": {
+   "MARKETED": 929
+  },
+  "veterinary_distinct_companies": 82,
+  "veterinary_products": 929,
+  "veterinary_with_din": 929,
+  "veterinary_with_species": 928
+ },
+ "joins": {
+  "ema_to_apvma": {
+   "family_level_matched": 102,
+   "matched": 74,
+   "measured": "74/311 ema products share the first brand word and the same active-ingredient set with a apvma product (210 pairs); 102 share the brand word and >=1 ingredient",
+   "pairs": 210,
+   "total": 311
+  },
+  "fda_to_apvma": {
+   "family_level_matched": 395,
+   "matched": 294,
+   "measured": "294/1756 fda products share the first brand word and the same active-ingredient set with a apvma product (778 pairs); 395 share the brand word and >=1 ingredient",
+   "pairs": 778,
+   "total": 1756
+  },
+  "fda_to_ema": {
+   "family_level_matched": 102,
+   "matched": 96,
+   "measured": "96/1756 fda products share the first brand word and the same active-ingredient set with a ema product (96 pairs); 102 share the brand word and >=1 ingredient",
+   "pairs": 96,
+   "total": 1756
+  },
+  "fda_to_hc": {
+   "family_level_matched": 482,
+   "matched": 321,
+   "measured": "321/1756 fda products share the first brand word and the same active-ingredient set with a hc product (721 pairs); 482 share the brand word and >=1 ingredient",
+   "pairs": 721,
+   "total": 1756
+  },
+  "fda_to_hc_brand_only_no_shared_ingredient": 41,
+  "hc_to_ema": {
+   "family_level_matched": 183,
+   "matched": 172,
+   "measured": "172/929 hc products share the first brand word and the same active-ingredient set with a ema product (172 pairs); 183 share the brand word and >=1 ingredient",
+   "pairs": 172,
+   "total": 929
+  },
+  "nada_anada_openfda_to_ada": "814/855 openFDA registration numbers carrying an N/A + 6-digit application number resolve to an Animal Drugs @ FDA application (1402534/1409452 drug entries)",
+  "review_sample": [
+   {
+    "a": {
+     "holder": "Intervet, Inc.",
+     "id": "N141177",
+     "ing_text": "Clotrimazole\nGentamicin Sulfate\nMometasone Furoate Monohydrate",
+     "name": "Mometamax™ Otic Suspension"
+    },
+    "b": {
+     "holder": "INTERVET CANADA CORP",
+     "id": "02344688",
+     "ing_text": "MOMETASONE FUROATE (MOMETASONE FUROATE MONOHYDRATE); CLOTRIMAZOLE; GENTAMICIN (GENTAMICIN SULFATE)",
+     "name": "MOMETAMAX"
+    },
+    "join": "fda_to_hc"
+   },
+   {
+    "a": {
+     "holder": "Zoetis Inc.",
+     "id": "N141238",
+     "ing_text": "Ceftiofur Hydrochloride",
+     "name": "Spectramast® LC Sterile Suspension"
+    },
+    "b": {
+     "holder": "ZOETIS CANADA INC",
+     "id": "02298325",
+     "ing_text": "CEFTIOFUR (CEFTIOFUR HYDROCHLORIDE)",
+     "name": "SPECTRAMAST LC"
+    },
+    "join": "fda_to_hc"
+   },
+   {
+    "a": {
+     "holder": "Zoetis Inc.",
+     "id": "N141209",
+     "ing_text": "Ceftiofur Crystalline Free Acid",
+     "name": "EXCEDE®"
+    },
+    "b": {
+     "holder": "ZOETIS CANADA INC",
+     "id": "02305453",
+     "ing_text": "CEFTIOFUR (CEFTIOFUR CRYSTALLINE FREE ACID)",
+     "name": "EXCEDE 100"
+    },
+    "join": "fda_to_hc"
+   },
+   {
+    "a": {
+     "holder": "Intervet, Inc.",
+     "id": "N101479",
+     "ing_text": "Flunixin Meglumine",
+     "name": "Banamine® \nBanamine®-S"
+    },
+    "b": {
+     "holder": "INTERVET CANADA CORP",
+     "id": "00465305",
+     "ing_text": "FLUNIXIN (FLUNIXIN MEGLUMINE)",
+     "name": "BANAMINE"
+    },
+    "join": "fda_to_hc"
+   },
+   {
+    "a": {
+     "holder": "Intervet, Inc.",
+     "id": "N131310",
+     "ing_text": "Altrenogest",
+     "name": "Regu-Mate®"
+    },
+    "b": {
+     "holder": "INTERVET CANADA CORP",
+     "id": "00641987",
+     "ing_text": "ALTRENOGEST",
+     "name": "REGU-MATE SOLUTION 0.22%"
+    },
+    "join": "fda_to_hc"
+   },
+   {
+    "a": {
+     "holder": "Huvepharma EOOD",
+     "id": "A200108",
+     "ing_text": "Dexamethasone",
+     "name": "Dexamethasone Solution"
+    },
+    "b": {
+     "holder": "DOMINION VETERINARY LABORATORIES LTD.",
+     "id": "00416010",
+     "ing_text": "DEXAMETHASONE",
+     "name": "DEXAMETHASONE POWDER"
+    },
+    "join": "fda_to_hc"
+   },
+   {
+    "a": {
+     "holder": "Intervet, Inc.",
+     "id": "N141426",
+     "ing_text": "Fluralaner",
+     "name": "Bravecto®"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/002526",
+     "ing_text": "fluralaner",
+     "name": "Bravecto"
+    },
+    "join": "fda_to_ema"
+   },
+   {
+    "a": {
+     "holder": "Zoetis Inc.",
+     "id": "N141452",
+     "ing_text": "Sarolaner",
+     "name": "SIMPARICA®"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/003991",
+     "ing_text": "sarolaner",
+     "name": "Simparica"
+    },
+    "join": "fda_to_ema"
+   },
+   {
+    "a": {
+     "holder": "Elanco US Inc.",
+     "id": "N141443",
+     "ing_text": "Robenacoxib",
+     "name": "onsior® injection"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/000127",
+     "ing_text": "robenacoxib",
+     "name": "Onsior"
+    },
+    "join": "fda_to_ema"
+   },
+   {
+    "a": {
+     "holder": "Zoetis Inc.",
+     "id": "N141262",
+     "ing_text": "Maropitant",
+     "name": "Cerenia® Tablets"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/000106",
+     "ing_text": "maropitant citrate",
+     "name": "Cerenia"
+    },
+    "join": "fda_to_ema"
+   },
+   {
+    "a": {
+     "holder": "Boehringer lngelheim Animal Health USA, Inc.",
+     "id": "N141297",
+     "ing_text": "Insulin",
+     "name": "ProZinc®"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/002634",
+     "ing_text": "insulin human",
+     "name": "ProZinc"
+    },
+    "join": "fda_to_ema"
+   },
+   {
+    "a": {
+     "holder": "Ceva Sante Animale",
+     "id": "A200711",
+     "ing_text": "Tulathromycin",
+     "name": "TULAVEN™ 100"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/005153",
+     "ing_text": "tulathromycin",
+     "name": "Tulaven"
+    },
+    "join": "fda_to_ema"
+   },
+   {
+    "a": {
+     "holder": "ZOETIS CANADA INC",
+     "id": "02452022",
+     "ing_text": "SAROLANER",
+     "name": "SIMPARICA"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/003991",
+     "ing_text": "sarolaner",
+     "name": "Simparica"
+    },
+    "join": "hc_to_ema"
+   },
+   {
+    "a": {
+     "holder": "INTERVET CANADA CORP",
+     "id": "02454920",
+     "ing_text": "FLURALANER",
+     "name": "BRAVECTO"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/002526",
+     "ing_text": "fluralaner",
+     "name": "Bravecto"
+    },
+    "join": "hc_to_ema"
+   },
+   {
+    "a": {
+     "holder": "ZOETIS CANADA INC",
+     "id": "02452057",
+     "ing_text": "SAROLANER",
+     "name": "SIMPARICA"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/003991",
+     "ing_text": "sarolaner",
+     "name": "Simparica"
+    },
+    "join": "hc_to_ema"
+   },
+   {
+    "a": {
+     "holder": "BOEHRINGER INGELHEIM ANIMAL HEALTH CANADA INC.",
+     "id": "02318997",
+     "ing_text": "MELOXICAM",
+     "name": "METACAM"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/000033",
+     "ing_text": "meloxicam",
+     "name": "Metacam"
+    },
+    "join": "hc_to_ema"
+   },
+   {
+    "a": {
+     "holder": "VIRBAC AH, INC.",
+     "id": "02376482",
+     "ing_text": "HYDROCORTISONE ACEPONATE",
+     "name": "CORTAVANCE"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/000110",
+     "ing_text": "hydrocortisone aceponate",
+     "name": "Cortavance"
+    },
+    "join": "hc_to_ema"
+   },
+   {
+    "a": {
+     "holder": "ZOETIS CANADA INC",
+     "id": "02563452",
+     "ing_text": "RELFOVETMAB",
+     "name": "PORTELA"
+    },
+    "b": {
+     "holder": "",
+     "id": "EMEA/V/C/005890",
+     "ing_text": "relfovetmab",
+     "name": "Portela"
+    },
+    "join": "hc_to_ema"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/005094",
+     "ing_text": "eprinomectin;esafoxolaner;praziquantel",
+     "name": "NexGard Combo"
+    },
+    "b": {
+     "holder": "Boehringer Ingelheim Animal Health Australia Pty. Ltd.",
+     "id": "90860",
+     "ing_text": "EPRINOMECTIN ; PRAZIQUANTEL; ESAFOXOLANER",
+     "name": "Nexgard Spectra Spot-On for Cats 2.5 - 7.5 kg"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/003939",
+     "ing_text": "lokivetmab",
+     "name": "Cytopoint"
+    },
+    "b": {
+     "holder": "ZOETIS AUSTRALIA PTY LTD",
+     "id": "83539",
+     "ing_text": "LOKIVETMAB",
+     "name": "CYTOPOINT Solution for Injection for Dogs 40 mg"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/005345",
+     "ing_text": "omeprazole",
+     "name": "Omeprazole TriviumVet"
+    },
+    "b": {
+     "holder": "AVET HEALTH LIMITED",
+     "id": "90371",
+     "ing_text": "OMEPRAZOLE",
+     "name": "Omeprazole Paste for Horses"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/004331",
+     "ing_text": "maropitant",
+     "name": "Prevomax"
+    },
+    "b": {
+     "holder": "DECHRA REGULATORY B.V.",
+     "id": "90801",
+     "ing_text": "MAROPITANT AS MAROPITANT CITRATE",
+     "name": "Prevomax 10 mg/mL Solution for Injection"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/000126",
+     "ing_text": "porcine circovirus type 2 ORF2 protein",
+     "name": "Ingelvac CircoFLEX"
+    },
+    "b": {
+     "holder": "Boehringer Ingelheim Animal Health Australia Pty. Ltd.",
+     "id": "63448",
+     "ing_text": "PORCINE CIRCOVIRUS TYPE 2 ORF2 PROTEIN",
+     "name": "INGELVAC CIRCOFLEX SUSPENSION FOR INJECTION IN PIGS"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "",
+     "id": "EMEA/V/C/000076",
+     "ing_text": "imidacloprid;moxidectin",
+     "name": "Advocate"
+    },
+    "b": {
+     "holder": "ELANCO AUSTRALASIA PTY LTD",
+     "id": "55320",
+     "ing_text": "MOXIDECTIN; IMIDACLOPRID",
+     "name": "ADVOCATE SPOT-ON FOR PUPPIES AND SMALL DOGS UP TO 4 KG"
+    },
+    "join": "ema_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Zoetis Inc.",
+     "id": "N141262",
+     "ing_text": "Maropitant",
+     "name": "Cerenia® Tablets"
+    },
+    "b": {
+     "holder": "ZOETIS AUSTRALIA PTY LTD",
+     "id": "61840",
+     "ing_text": "MAROPITANT AS MAROPITANT CITRATE",
+     "name": "CERENIA INJECTABLE SOLUTION"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Intervet, Inc.",
+     "id": "N141305",
+     "ing_text": "Orbifloxacin",
+     "name": "Orbax®"
+    },
+    "b": {
+     "holder": "INTERVET AUSTRALIA PTY LIMITED",
+     "id": "50764",
+     "ing_text": "ORBIFLOXACIN",
+     "name": "ORBAX 6.25 MG TABLETS FOR DOGS AND CATS"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Phibro Animal Health Corp.",
+     "id": "N141281",
+     "ing_text": "Semduramicin Sodium",
+     "name": "Aviax® II"
+    },
+    "b": {
+     "holder": "PHIBRO ANIMAL HEALTH PTY LIMITED",
+     "id": "48882",
+     "ing_text": "SEMDURAMICIN (AS SEMDURAMICIN SODIUM 51.3 G/KG)",
+     "name": "AVIAX"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Elanco US Inc.",
+     "id": "N111607",
+     "ing_text": "Praziquantel",
+     "name": "Droncit™ 5.68% Injectible Solution"
+    },
+    "b": {
+     "holder": "VETOQUINOL AUSTRALIA PTY LTD",
+     "id": "51272",
+     "ing_text": "PRAZIQUANTEL",
+     "name": "DRONCIT TAPEWORMER FOR DOGS AND CATS"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Huvepharma EOOD",
+     "id": "N138955",
+     "ing_text": "Tylosin",
+     "name": "Tylovet® 200 mg/mL Injection"
+    },
+    "b": {
+     "holder": "ABBEY LABORATORIES PTY LTD",
+     "id": "54322",
+     "ing_text": "TYLOSIN AS TARTRATE",
+     "name": "TYLOVET TYLOSIN TARTRATE SOLUBLE"
+    },
+    "join": "fda_to_apvma"
+   },
+   {
+    "a": {
+     "holder": "Norbrook Laboratories, Ltd.",
+     "id": "A200498",
+     "ing_text": "Carprofen",
+     "name": "CARPRIEVE®"
+    },
+    "b": {
+     "holder": "NORBROOK LABORATORIES AUSTRALIA PTY LIMITED",
+     "id": "54884",
+     "ing_text": "CARPROFEN",
+     "name": "CARPRIEVE 50 MG TABLETS FOR DOGS"
+    },
+    "join": "fda_to_apvma"
+   }
+  ]
+ },
+ "openfda_ae": {
+  "drug_entries_in_those_terms": 1417893,
+  "drug_entries_resolving": 1402534,
+  "drug_entries_with_nada_anada": 1409452,
+  "last_updated": "2026-10-05",
+  "prefix_counts": {
+   "AUS-AUSAPVMA-": 9,
+   "CAN-CANHCVDD-": 14,
+   "DEU-DEUBVLVP-": 7,
+   "FRA-FRAANMVF-": 8,
+   "GBR-GBRUKVMD-": 9,
+   "JPN-UNSPECIF-": 6,
+   "USA-USFDACVM-": 901,
+   "ZZZ-UNSPECIF-": 26
+  },
+  "registration_terms_read": 1000,
+  "reports_total": 1378854,
+  "terms": {
+   "bytes": 123017,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "public domain by waiving all rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law.": true
+   },
+   "url": "https://open.fda.gov/license/"
+  },
+  "terms_resolving_to_ada_application": 814,
+  "terms_with_nada_anada": 855
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 99,
+  "made_this_run": 36,
+  "source_bodies": 116
+ },
+ "run_date": "2026-12-12",
+ "uk_vmd": {
+  "product_information_database": "URLError"
+ },
+ "upd": {
+  "http_429_retries": {
+   "p": 18
+  },
+  "index_entries_counted": 51089,
+  "index_letter_counts": {
+   "A": 4146,
+   "B": 2950,
+   "C": 5758,
+   "D": 3240,
+   "E": 2984,
+   "F": 3664,
+   "G": 902,
+   "H": 859,
+   "I": 1155,
+   "J": 17,
+   "K": 1118,
+   "L": 1077,
+   "M": 3512,
+   "N": 2185,
+   "O": 1032,
+   "P": 4791,
+   "Q": 165,
+   "R": 1744,
+   "S": 3147,
+   "T": 2997,
+   "U": 345,
+   "V": 2222,
+   "W": 127,
+   "X": 215,
+   "Y": 13,
+   "Z": 724
+  },
+  "product_ids_on_index_first_pages": 1230,
+  "product_page_sample": {
+   "field_hits": {
+    "active_substance": 17,
+    "atcvet": 17,
+    "authorisation_number_given": 17,
+    "authorisation_status_valid": 15,
+    "authorised_in_more_than_one_country": 0,
+    "error_HTTP 429": 3,
+    "holder": 17,
+    "product_information_pdf": 17,
+    "responsible_authority": 17,
+    "target_species": 17
+   },
+   "read": 17,
+   "responsible_authorities": {
+    "Agency For Medicinal Products And Medical Devices Of The Republic Of Slovenia": 1,
+    "Austrian Agency For Health And Food Safety": 2,
+    "Croatian Veterinary Institute": 1,
+    "Directorate General For Food And Veterinary": 1,
+    "Federal Office Of Consumer Protection And Food Safety": 1,
+    "Institute For State Control Of Veterinary Biologicals And Medicaments": 2,
+    "State Agency Of Medicines": 1,
+    "Swedish Medical Products Agency": 1,
+    "Veterinary Services Directorate": 1,
+    "Veterinary Services, Ministry Of Agriculture, Natural Resources And Environment": 1
+   },
+   "sampled": 20,
+   "seed": 20261212
+  }
+ }
+}

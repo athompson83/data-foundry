@@ -1,0 +1,2269 @@
+{
+ "celestrak_satcat": {
+  "not_requested_this_run": true,
+  "status_2026_12_05": "connection reset by peer on /pub/satcat.csv and /satcat/records.php; /usage-policy.php 200"
+ },
+ "fetched": {
+  "celestrak_usage.html": {
+   "bytes": 16642,
+   "sha256": "24b2d4297f5d6cc83d86c9e9238d9be1ecd75fa3477bb5767c60f6ef50fb3730",
+   "url": "https://celestrak.org/usage-policy.php"
+  },
+  "gcat_home.html": {
+   "bytes": 12850,
+   "sha256": "9c50b1ddf229d5ad76760a5045b44b2f80a271159ce2c87b8036a37b881f4eb4",
+   "url": "https://planet4589.org/space/gcat/"
+  },
+  "gcat_satcat.tsv": {
+   "bytes": 19299861,
+   "sha256": "2c6ae1eaa806175e7d082659907ee66359fb16e0fca96e803f8115e0a46b81be",
+   "url": "https://planet4589.org/space/gcat/tsv/cat/satcat.tsv"
+  },
+  "nssdca_1964-038A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-038A"
+  },
+  "nssdca_1964-054A.html": {
+   "bytes": 8267,
+   "sha256": "413c1ef3beb6e55d64d24f2926bd447a50f68429ae6f2fec747545f65b83126a",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-054A"
+  },
+  "nssdca_1964-066A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-066A"
+  },
+  "nssdca_1964-077A.html": {
+   "bytes": 14520,
+   "sha256": "5eaed22d275c6d93e93d232bf81811eaf4e1c7d98cd811b922c70af122fe255f",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1964-077A"
+  },
+  "nssdca_1965-005A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1965-005A"
+  },
+  "nssdca_1965-010A.html": {
+   "bytes": 12303,
+   "sha256": "0ca68c991f3f8b6a2c9426ed9e57dc8fd2778269f7c7be909b0fc621592e6b2f",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1965-010A"
+  },
+  "nssdca_1965-016D.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1965-016D"
+  },
+  "nssdca_1965-024A.html": {
+   "bytes": 16593,
+   "sha256": "0bef988a43e7dd0aa160d5ec8e98a79fcf64d3dd0c0489a8a10bca2cb477bdbf",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1965-024A"
+  },
+  "nssdca_1966-014A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1966-014A"
+  },
+  "nssdca_1967-111A.html": {
+   "bytes": 7864,
+   "sha256": "7bbe8f1a18580bdbd71379c7dda83de1f92a361ee699b29b7ae57d008b410a83",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1967-111A"
+  },
+  "nssdca_1967-113A.html": {
+   "bytes": 7658,
+   "sha256": "599de14271c82f24b7eb4b6c865f5222b616103c7f0afa385e57a6c6fef5a705",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1967-113A"
+  },
+  "nssdca_1968-118A.html": {
+   "bytes": 9737,
+   "sha256": "b8e3fa3c29df6505a537a6c366284e20ac5345f2a20337c2ae507d5099584678",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1968-118A"
+  },
+  "nssdca_1969-009A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-009A"
+  },
+  "nssdca_1969-059A.html": {
+   "bytes": 16549,
+   "sha256": "ee37a0ccfeaaa0f00edfe17f28145fbb22a1b3e48178145dfc24360aaae07b74",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-059A"
+  },
+  "nssdca_1969-073A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-073A"
+  },
+  "nssdca_1969-099A.html": {
+   "bytes": 17039,
+   "sha256": "45b2d375ed848c45cfc05b6012c39b0ad4b1cc6133bf628fe59d51b9973e8120",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1969-099A"
+  },
+  "nssdca_1971-083B.html": {
+   "bytes": 6725,
+   "sha256": "3de9ad2e1c3b0701953103e9fb802e6d332c3867557c962217b37d321ffaa800",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1971-083B"
+  },
+  "nssdca_1971-096A.html": {
+   "bytes": 8143,
+   "sha256": "66dafdbb988fe4c4452d9aab06c244b79e9313ff44c7b76c599a16df53200c97",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1971-096A"
+  },
+  "nssdca_1972-073A.html": {
+   "bytes": 8511,
+   "sha256": "1fb31890725f26dbdeace1b91298c9504df9dc24d20660c8c8bd8f14c0c38240",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1972-073A"
+  },
+  "nssdca_1972-096B.html": {
+   "bytes": 6444,
+   "sha256": "ca1620a57a5e8a57ab5fe0934b7ed8ea4f378d28213413563030b5ebb93417b5",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1972-096B"
+  },
+  "nssdca_1974-024D.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1974-024D"
+  },
+  "nssdca_1974-046A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1974-046A"
+  },
+  "nssdca_1974-071A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1974-071A"
+  },
+  "nssdca_1975-083A.html": {
+   "bytes": 13411,
+   "sha256": "6567a45c742445089af5878f1bb797d5ccacf251c15659cd8b829382f5f1fe5a",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1975-083A"
+  },
+  "nssdca_1976-079A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1976-079A"
+  },
+  "nssdca_1977-122A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1977-122A"
+  },
+  "nssdca_1978-098B.html": {
+   "bytes": 5809,
+   "sha256": "6617a05ed6a4d092e5b1bcb6bbd7da34bbd1284de35dae520a849b5ce3a82de5",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1978-098B"
+  },
+  "nssdca_1981-022F.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-022F"
+  },
+  "nssdca_1981-059A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-059A"
+  },
+  "nssdca_1981-110A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-110A"
+  },
+  "nssdca_1983-026A.html": {
+   "bytes": 6204,
+   "sha256": "1efe9cd80c26eaa4248a9139d97be7af87b9601ed621392bbddf6c51cb4eab87",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1983-026A"
+  },
+  "nssdca_1983-034V.html": {
+   "bytes": 3866,
+   "sha256": "f56319a64114535e50258f8ff6e5b777b1fb2db024d5c21abb11ada15c91008e",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1983-034V"
+  },
+  "nssdca_1983-115A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1983-115A"
+  },
+  "nssdca_1984-001A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1984-001A"
+  },
+  "nssdca_1984-028A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1984-028A"
+  },
+  "nssdca_1984-112A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1984-112A"
+  },
+  "nssdca_1985-078A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1985-078A"
+  },
+  "nssdca_1985-107A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1985-107A"
+  },
+  "nssdca_1988-065Y.html": {
+   "bytes": 3866,
+   "sha256": "f56319a64114535e50258f8ff6e5b777b1fb2db024d5c21abb11ada15c91008e",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1988-065Y"
+  },
+  "nssdca_1988-091B.html": {
+   "bytes": 7786,
+   "sha256": "4b675e741de445d945df9131d6fb2a66ebc942f615192a19f6846395e72e02b1",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1988-091B"
+  },
+  "nssdca_1988-113Q.html": {
+   "bytes": 3866,
+   "sha256": "f56319a64114535e50258f8ff6e5b777b1fb2db024d5c21abb11ada15c91008e",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1988-113Q"
+  },
+  "nssdca_1989-096A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1989-096A"
+  },
+  "nssdca_1990-114F.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1990-114F"
+  },
+  "nssdca_1991-011A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1991-011A"
+  },
+  "nssdca_1991-054B.html": {
+   "bytes": 7945,
+   "sha256": "5480456463ea831f2d6bec2d15212999a887537ae72fd6d1a6487b11247ffeb3",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1991-054B"
+  },
+  "nssdca_1991-056A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1991-056A"
+  },
+  "nssdca_1991-085A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1991-085A"
+  },
+  "nssdca_1992-002A.html": {
+   "bytes": 6839,
+   "sha256": "73a1087046e06aa719630be321cfbf6cf67ef7e0deee62fa4b7457b48568a834",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1992-002A"
+  },
+  "nssdca_1992-026A.html": {
+   "bytes": 7611,
+   "sha256": "8d9a2ab56108e9e4ae5af451c8db240242d416605e066e68190a86ee2d65aa5e",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1992-026A"
+  },
+  "nssdca_1995-011B.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1995-011B"
+  },
+  "nssdca_1995-025A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1995-025A"
+  },
+  "nssdca_1995-074A.html": {
+   "bytes": 9076,
+   "sha256": "534c0331b198d92f394c56d18ba184ecf5067e310b61c6bc658a223aa6c87df5",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1995-074A"
+  },
+  "nssdca_1996-021A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1996-021A"
+  },
+  "nssdca_1997-051F.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1997-051F"
+  },
+  "nssdca_1997-057A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1997-057A"
+  },
+  "nssdca_1998-036F.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-036F"
+  },
+  "nssdca_1998-064C.html": {
+   "bytes": 6032,
+   "sha256": "a0e09e651a80c231b762b46fe5eab101892fb276f62736f7d20e44c243a749e5",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-064C"
+  },
+  "nssdca_1998-067GX.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-067GX"
+  },
+  "nssdca_1998-067XV.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-067XV"
+  },
+  "nssdca_1999-003A.html": {
+   "bytes": 25135,
+   "sha256": "f77d2f1a2b436de7c2dadcec75aa62807e27ed947068db0cc203be39a373d900",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1999-003A"
+  },
+  "nssdca_1999-022A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1999-022A"
+  },
+  "nssdca_2002-034A.html": {
+   "bytes": 13577,
+   "sha256": "01a6e1167b554531a137d0b6d873243127611b41c30fd97ba5ee981622f305f2",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2002-034A"
+  },
+  "nssdca_2003-028A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2003-028A"
+  },
+  "nssdca_2006-008A.html": {
+   "bytes": 6456,
+   "sha256": "3270ba5c6de5315d8b3a419eafcf646151fd19c0d7a8893affb9c0e55ce70ae8",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2006-008A"
+  },
+  "nssdca_2010-062C.html": {
+   "bytes": 5861,
+   "sha256": "1f45cc6ffd90c24a0ab21b1153f2c52e7ecf3121a537df5be7da3a2d247f335f",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2010-062C"
+  },
+  "nssdca_2014-033AK.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2014-033AK"
+  },
+  "nssdca_2015-072A.html": {
+   "bytes": 9501,
+   "sha256": "1aa2216ba209e20d3b72830a3bff46889028e555ceb40d682aa446cb98349596",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2015-072A"
+  },
+  "nssdca_2016-046A.html": {
+   "bytes": 6289,
+   "sha256": "e256916cb6e13887cf029c18a99c951339b6564a27ba8f2cd7e9f94b2f855a74",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2016-046A"
+  },
+  "nssdca_2017-008BC.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2017-008BC"
+  },
+  "nssdca_2018-038A.html": {
+   "bytes": 6381,
+   "sha256": "cb4ec96366aef10108bf3f53a48da37c018c8fd23b5e0214799b6dd49765f5f7",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2018-038A"
+  },
+  "nssdca_2018-042A.html": {
+   "bytes": 11361,
+   "sha256": "d06172721f5f65cdd209aa5dd80b2d89612cc9dcd3dea888855866b999cde1b6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2018-042A"
+  },
+  "nssdca_2018-099A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2018-099A"
+  },
+  "nssdca_2018-099V.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2018-099V"
+  },
+  "nssdca_2019-029D.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2019-029D"
+  },
+  "nssdca_2020-012Q.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2020-012Q"
+  },
+  "nssdca_2020-070C.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2020-070C"
+  },
+  "nssdca_2020-070P.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2020-070P"
+  },
+  "nssdca_2021-072A.html": {
+   "bytes": 6137,
+   "sha256": "8bd0dc73155cd222a75e7ef7a6a83afb2536df0b9f482fa802cce47fc6a57579",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2021-072A"
+  },
+  "nssdca_2021-082AQ.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2021-082AQ"
+  },
+  "nssdca_2021-125G.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2021-125G"
+  },
+  "nssdca_2022-009A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2022-009A"
+  },
+  "nssdca_2022-048F.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2022-048F"
+  },
+  "nssdca_2022-077AA.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2022-077AA"
+  },
+  "nssdca_2022-089A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2022-089A"
+  },
+  "nssdca_2022-177AT.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2022-177AT"
+  },
+  "nssdca_2023-062C.html": {
+   "bytes": 6379,
+   "sha256": "790bef6850ab48542a8379113310d41879bea82a5d2990f7afe2666015a56882",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2023-062C"
+  },
+  "nssdca_2023-100C.html": {
+   "bytes": 5609,
+   "sha256": "14f2327fb98de5a6cf67f994c49fec252e51c92faede48ff5e5fceb3b5f68802",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2023-100C"
+  },
+  "nssdca_2023-105V.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2023-105V"
+  },
+  "nssdca_2023-186V.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2023-186V"
+  },
+  "nssdca_2024-046C.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2024-046C"
+  },
+  "nssdca_2024-074R.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2024-074R"
+  },
+  "nssdca_2024-108A.html": {
+   "bytes": 5426,
+   "sha256": "1f70f4ab4e73ea766c5a6aaca267a36e0f1f04f745b16cf7e5027507926a70df",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2024-108A"
+  },
+  "nssdca_2024-149CY.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2024-149CY"
+  },
+  "nssdca_2024-219C.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2024-219C"
+  },
+  "nssdca_2024-240C.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2024-240C"
+  },
+  "nssdca_2025-009DG.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2025-009DG"
+  },
+  "nssdca_2025-030G.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2025-030G"
+  },
+  "nssdca_2025-063A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2025-063A"
+  },
+  "nssdca_2025-095G.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2025-095G"
+  },
+  "nssdca_2025-113F.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2025-113F"
+  },
+  "nssdca_2025-137W.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2025-137W"
+  },
+  "nssdca_2025-158T.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2025-158T"
+  },
+  "nssdca_2025-179Z.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2025-179Z"
+  },
+  "nssdca_2025-203F.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2025-203F"
+  },
+  "nssdca_2026-033A.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2026-033A"
+  },
+  "nssdca_2026-047F.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2026-047F"
+  },
+  "nssdca_2026-053V.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2026-053V"
+  },
+  "nssdca_2026-054U.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2026-054U"
+  },
+  "nssdca_2026-072AC.html": {
+   "bytes": 3730,
+   "sha256": "f65348629b915bbd1ce7af7821056bd7dc1837e7d2fe1874b0d1631bb74638c6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2026-072AC"
+  },
+  "nssdca_2026-072D.html": {
+   "bytes": 3762,
+   "sha256": "9e81134a6fe2f09aad7b7babce8fa90608de6c6813440ae0743c5a45bae2e140",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2026-072D"
+  },
+  "nssdca_list.html": {
+   "bytes": 115224,
+   "sha256": "17408d9ef06f2a05cb790aa26f0da9fc87ea3477a4090aeb46980ea93f13dbb6",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/query.action?discipline=Astronomy"
+  },
+  "unoosa_doc_1326.html": {
+   "bytes": 47822,
+   "sha256": "a90c4a8f80b1af1bda248d855e0cb7d253bab387dd6036ff79f97c2d32c610a0",
+   "url": "https://www.unoosa.org/oosa/osoindex/data/documents/ru/st/stsgser.e1326.html"
+  },
+  "unoosa_page0.json": {
+   "bytes": 63124,
+   "sha256": "77fbfb5cba85963049904000c8e022a8b8572b6e7a3444bc7902764a4212c0a3",
+   "url": "https://www.unoosa.org/oosa/osoindex/waxs-search.json?criteria=%7B%22filters%22%3A%20%5B%5D%2C%20%22startAt%22%3A%200%2C%20%22sortings%22%3A%20%5B%7B%22fieldName%22%3A%20%22object.launch.dateOfLaunch_s1%22%2C%20%22dir%22%3A%20%22desc%22%7D%5D%7D"
+  },
+  "unoosa_page1.json": {
+   "bytes": 46273,
+   "sha256": "f38acbbc0c0aaa7db4fec76a3976e1d1619266543ed856337a046e28ffa2b868",
+   "url": "https://www.unoosa.org/oosa/osoindex/waxs-search.json?criteria=%7B%22filters%22%3A%20%5B%5D%2C%20%22startAt%22%3A%2040%2C%20%22sortings%22%3A%20%5B%7B%22fieldName%22%3A%20%22object.launch.dateOfLaunch_s1%22%2C%20%22dir%22%3A%20%22desc%22%7D%5D%7D"
+  },
+  "unoosa_page2.json": {
+   "bytes": 38926,
+   "sha256": "315f98ec983011adca044e8b0cad99136a62967e05c40b2e9e39b6224698a7a7",
+   "url": "https://www.unoosa.org/oosa/osoindex/waxs-search.json?criteria=%7B%22filters%22%3A%20%5B%5D%2C%20%22startAt%22%3A%2080%2C%20%22sortings%22%3A%20%5B%7B%22fieldName%22%3A%20%22object.launch.dateOfLaunch_s1%22%2C%20%22dir%22%3A%20%22desc%22%7D%5D%7D"
+  },
+  "unoosa_terms.html": {
+   "bytes": 56990,
+   "sha256": "90a92667de8463816aec430d4ceac7424e87395657c9c812d2dc6b42d3909a81",
+   "url": "https://www.unoosa.org/oosa/en/aboutus/terms-of-use.html"
+  },
+  "usa_gov_copyright.html": {
+   "bytes": 40560,
+   "sha256": "450ce10fdf3ed29662e509be3bce0bc0c6888a5f03c28f64f73e7b0738c068ac",
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "gated": {
+  "esa_discosweb_api_without_token": 401,
+  "space_track_query_without_login": 401
+ },
+ "gcat_satcat": {
+  "columns": [
+   "JCAT",
+   "Satcat",
+   "Launch_Tag",
+   "Piece",
+   "Type",
+   "Name",
+   "PLName",
+   "LDate",
+   "Parent",
+   "SDate",
+   "Primary",
+   "DDate",
+   "Status",
+   "Dest",
+   "Owner",
+   "State",
+   "Manufacturer",
+   "Bus",
+   "Motor",
+   "Mass",
+   "MassFlag",
+   "DryMass",
+   "DryFlag",
+   "TotMass",
+   "TotFlag",
+   "Length",
+   "LFlag",
+   "Diameter",
+   "DFlag",
+   "Span",
+   "SpanFlag",
+   "Shape",
+   "ODate",
+   "Perigee",
+   "PF",
+   "Apogee",
+   "AF",
+   "Inc",
+   "IF",
+   "OpOrbit",
+   "OQUAL",
+   "AltNames"
+  ],
+  "launch_date_range": [
+   "1957-10-04",
+   "2026-07-11"
+  ],
+  "rows": 69999,
+  "status_codes": [
+   [
+    "R",
+    33519
+   ],
+   [
+    "O",
+    32039
+   ],
+   [
+    "OX",
+    1180
+   ],
+   [
+    "L",
+    1074
+   ],
+   [
+    "DK",
+    473
+   ],
+   [
+    "DSO",
+    461
+   ],
+   [
+    "N",
+    337
+   ],
+   [
+    "AR",
+    296
+   ]
+  ],
+  "type_first_letter": [
+   [
+    "D",
+    27908
+   ],
+   [
+    "P",
+    27852
+   ],
+   [
+    "C",
+    7922
+   ],
+   [
+    "R",
+    6291
+   ],
+   [
+    "Z",
+    26
+   ]
+  ],
+  "with_cospar_piece": 69282,
+  "with_norad": 69438
+ },
+ "handcheck_pairs": [
+  {
+   "cospar": "1967-113A",
+   "description_chars": 1777,
+   "gcat_launch": "1967-11-09",
+   "gcat_name": "Apollo 4",
+   "norad": "03032",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1967-11-09",
+   "nssdca_name": "Apollo 4"
+  },
+  {
+   "cospar": "2023-100C",
+   "description_chars": 478,
+   "gcat_launch": "2023-07-18",
+   "gcat_name": "Starling 1",
+   "norad": "57388",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "2023-07-18",
+   "nssdca_name": "Starling 1"
+  },
+  {
+   "cospar": "1969-059A",
+   "description_chars": 9140,
+   "gcat_launch": "1969-07-16",
+   "gcat_name": "Apollo 11 CSM",
+   "norad": "04039",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1969-07-16",
+   "nssdca_name": "Apollo 11 Command and Service Module (CSM)"
+  },
+  {
+   "cospar": "1968-118A",
+   "description_chars": 3325,
+   "gcat_launch": "1968-12-21",
+   "gcat_name": "Apollo 8",
+   "norad": "03626",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1968-12-21",
+   "nssdca_name": "Apollo 8"
+  },
+  {
+   "cospar": "1998-064C",
+   "description_chars": 541,
+   "gcat_launch": "1998-10-29",
+   "gcat_name": "Spartan 201",
+   "norad": "25521",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1998-11-01",
+   "nssdca_name": "Spartan 201-05"
+  },
+  {
+   "cospar": "1992-026A",
+   "description_chars": 2436,
+   "gcat_launch": "1992-05-07",
+   "gcat_name": "Endeavour (STS-49)",
+   "norad": "21963",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1992-05-07",
+   "nssdca_name": "STS 49"
+  },
+  {
+   "cospar": "1975-083A",
+   "description_chars": 5379,
+   "gcat_launch": "1975-09-09",
+   "gcat_name": "Viking Orbiter 2",
+   "norad": "08199",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1975-09-09",
+   "nssdca_name": "Viking 2 Orbiter"
+  },
+  {
+   "cospar": "1972-073A",
+   "description_chars": 1786,
+   "gcat_launch": "1972-09-23",
+   "gcat_name": "IMP 7",
+   "norad": "06197",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1972-09-23",
+   "nssdca_name": "IMP-H"
+  },
+  {
+   "cospar": "2015-072A",
+   "description_chars": 4250,
+   "gcat_launch": "2015-12-06",
+   "gcat_name": "SS Deke Slayton II",
+   "norad": "41101",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "2015-12-06",
+   "nssdca_name": "Cygnus Orb-4"
+  },
+  {
+   "cospar": "1988-091B",
+   "description_chars": 1760,
+   "gcat_launch": "1988-09-29",
+   "gcat_name": "TDRS 3",
+   "norad": "19548",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1988-09-29",
+   "nssdca_name": "TDRS-C"
+  },
+  {
+   "cospar": "2023-062C",
+   "description_chars": 1167,
+   "gcat_launch": "2023-05-08",
+   "gcat_name": "TROPICS SV06",
+   "norad": "56444",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "2023-05-08",
+   "nssdca_name": "TROPICS 06"
+  },
+  {
+   "cospar": "2002-034A",
+   "description_chars": 4858,
+   "gcat_launch": "2002-07-03",
+   "gcat_name": "Contour",
+   "norad": "27457",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "2002-07-03",
+   "nssdca_name": "CONTOUR"
+  },
+  {
+   "cospar": "2010-062C",
+   "description_chars": 605,
+   "gcat_launch": "2010-11-20",
+   "gcat_name": "O/OREOS",
+   "norad": "37224",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "2010-11-20",
+   "nssdca_name": "O/OREOS (USA 219)"
+  },
+  {
+   "cospar": "1965-024A",
+   "description_chars": 8549,
+   "gcat_launch": "1965-03-23",
+   "gcat_name": "Gemini III",
+   "norad": "01301",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1965-03-23",
+   "nssdca_name": "Gemini 3"
+  },
+  {
+   "cospar": "2018-038A",
+   "description_chars": 943,
+   "gcat_launch": "2018-04-18",
+   "gcat_name": "TESS",
+   "norad": "43435",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "2018-04-18",
+   "nssdca_name": "Transiting Exoplanet Survey Satellite"
+  },
+  {
+   "cospar": "1969-099A",
+   "description_chars": 9561,
+   "gcat_launch": "1969-11-14",
+   "gcat_name": "Apollo 12 CSM",
+   "norad": "04225",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1969-11-14",
+   "nssdca_name": "Apollo 12 Command and Service Module (CSM)"
+  },
+  {
+   "cospar": "1999-003A",
+   "description_chars": 10577,
+   "gcat_launch": "1999-02-07",
+   "gcat_name": "Stardust",
+   "norad": "25618",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1999-02-07",
+   "nssdca_name": "Stardust/NExT"
+  },
+  {
+   "cospar": "1967-111A",
+   "description_chars": 1775,
+   "gcat_launch": "1967-11-05",
+   "gcat_name": "ATS 3",
+   "norad": "03029",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1967-11-05",
+   "nssdca_name": "ATS 3"
+  },
+  {
+   "cospar": "1971-083B",
+   "description_chars": 1279,
+   "gcat_launch": "1971-09-29",
+   "gcat_name": "TETR 3",
+   "norad": "05492",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1971-09-29",
+   "nssdca_name": "TETR 4"
+  },
+  {
+   "cospar": "1978-098B",
+   "description_chars": 402,
+   "gcat_launch": "1978-10-24",
+   "gcat_name": "CAMEO",
+   "norad": "11081",
+   "norad_in_alternate_names": true,
+   "nssdca_launch": "1978-10-24",
+   "nssdca_name": "CAMEO"
+  }
+ ],
+ "nssdca_listing": {
+  "cospar_form_ids": 641,
+  "in_gcat_payload": 570,
+  "in_gcat_piece": 588,
+  "listed": 901
+ },
+ "nssdca_records": [
+  {
+   "cospar": "1964-038A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1964-07-10",
+   "gcat_name": "Elektron-3",
+   "norad": "00829",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1983-034V",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1983-04-19",
+   "gcat_name": "Kosmos-1453 SS 18",
+   "norad": "15018",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1995-011B",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1995-03-18",
+   "gcat_name": "Himawari-5",
+   "norad": "23522",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1965-005A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1965-01-23",
+   "gcat_name": "OPS 4703",
+   "norad": "00980",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1964-066A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1964-10-14",
+   "gcat_name": "Kosmos-48",
+   "norad": "00908",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1996-021A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1996-04-08",
+   "gcat_name": "Astra 1F",
+   "norad": "23842",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1984-001A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1984-01-05",
+   "gcat_name": "Kosmos-1522",
+   "norad": "14611",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1985-107A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1985-11-15",
+   "gcat_name": "Raduga",
+   "norad": "16250",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1991-056A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1991-08-15",
+   "gcat_name": "Meteor-3",
+   "norad": "21655",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1974-024D",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1974-04-23",
+   "gcat_name": "Kosmos-644",
+   "norad": "07268",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1969-073A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1969-08-22",
+   "gcat_name": "Kosmos-295",
+   "norad": "04076",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1989-096A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1989-12-01",
+   "gcat_name": "Granat",
+   "norad": "20352",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1991-011A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1991-02-15",
+   "gcat_name": "Kosmos-2134",
+   "norad": "21116",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1997-051F",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1997-09-14",
+   "gcat_name": "Iridium 30",
+   "norad": "24949",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1999-003A",
+   "description_chars": 10577,
+   "facts": [
+    "mass_kg",
+    "altitude_km",
+    "inclination",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1999-02-07",
+   "gcat_name": "Stardust",
+   "norad": "25618",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1999-003A",
+   "nssdca_launch": "1999-02-07",
+   "nssdca_name": "Stardust/NExT",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1967-111A",
+   "description_chars": 1775,
+   "facts": [
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1967-11-05",
+   "gcat_name": "ATS 3",
+   "norad": "03029",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1967-111A",
+   "nssdca_launch": "1967-11-05",
+   "nssdca_name": "ATS 3",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1995-025A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1995-05-23",
+   "gcat_name": "GOES 9",
+   "norad": "23581",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1999-022A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1999-04-28",
+   "gcat_name": "ABRIXAS",
+   "norad": "25721",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1977-122A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1977-12-23",
+   "gcat_name": "Kosmos-971",
+   "norad": "10536",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1971-083B",
+   "description_chars": 1279,
+   "facts": [
+    "altitude_km",
+    "perigee_apogee",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1971-09-29",
+   "gcat_name": "TETR 3",
+   "norad": "05492",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1971-083B",
+   "nssdca_launch": "1971-09-29",
+   "nssdca_name": "TETR 4",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1990-114F",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1990-12-22",
+   "gcat_name": "Kosmos-2119",
+   "norad": "21033",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1965-016D",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1965-03-09",
+   "gcat_name": "SR 7B",
+   "norad": "01291",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1984-028A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1984-03-16",
+   "gcat_name": "Ekran",
+   "norad": "14821",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1985-078A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1985-08-29",
+   "gcat_name": "Kosmos-1679",
+   "norad": "15999",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1983-115A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1983-11-24",
+   "gcat_name": "Kosmos-1510",
+   "norad": "14521",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1984-112A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1984-10-31",
+   "gcat_name": "Kosmos-1607",
+   "norad": "15378",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1981-059A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1981-06-23",
+   "gcat_name": "NOAA 7",
+   "norad": "12553",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1976-079A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1976-08-04",
+   "gcat_name": "Kosmos-847",
+   "norad": "09214",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1981-110A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1981-11-04",
+   "gcat_name": "Venera-14",
+   "norad": "12938",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1969-009A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1969-01-30",
+   "gcat_name": "Isis 1",
+   "norad": "03669",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1966-014A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1966-02-19",
+   "gcat_name": "Kosmos-109",
+   "norad": "02019",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1974-046A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1974-06-24",
+   "gcat_name": "Salyut-3",
+   "norad": "07342",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1978-098B",
+   "description_chars": 402,
+   "facts": [],
+   "found": true,
+   "gcat_launch": "1978-10-24",
+   "gcat_name": "CAMEO",
+   "norad": "11081",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1978-098B",
+   "nssdca_launch": "1978-10-24",
+   "nssdca_name": "CAMEO",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1981-022F",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1981-03-06",
+   "gcat_name": "Kosmos-1255",
+   "norad": "12325",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1988-065Y",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1988-07-28",
+   "gcat_name": "Kosmos-1960 SS 17",
+   "norad": "20383",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1991-085A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1991-12-17",
+   "gcat_name": "Kosmos-2174",
+   "norad": "21816",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1974-071A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1974-09-11",
+   "gcat_name": "Kosmos-676",
+   "norad": "07433",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1997-057A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1997-09-29",
+   "gcat_name": "IRS-1D",
+   "norad": "24971",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1988-113Q",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1988-12-23",
+   "gcat_name": "Kosmos-1985 SS 13",
+   "norad": "19959",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "1998-036F",
+   "error": null,
+   "found": false,
+   "gcat_launch": "1998-06-15",
+   "gcat_name": "Kosmos-2357",
+   "norad": "25368",
+   "stratum": "pre_2000"
+  },
+  {
+   "cospar": "2024-074R",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2024-04-18",
+   "gcat_name": "Starlink 31722",
+   "norad": "59549",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2018-099V",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2018-12-03",
+   "gcat_name": "ENOCH",
+   "norad": "43777",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2025-095G",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-05-10",
+   "gcat_name": "Starlink 34143",
+   "norad": "63896",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2024-219C",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2024-11-25",
+   "gcat_name": "Kineis-5E",
+   "norad": "62083",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2018-099A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2018-12-03",
+   "gcat_name": "MinXSS 2",
+   "norad": "43758",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2026-047F",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2026-03-12",
+   "gcat_name": "WHDW 20-06",
+   "norad": "68134",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "1998-067XV",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-09-14",
+   "gcat_name": "CU Alpha",
+   "norad": "66908",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2003-028A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2003-06-11",
+   "gcat_name": "BSAT-2c",
+   "norad": "27830",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2025-137W",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-06-25",
+   "gcat_name": "Starlink 34440",
+   "norad": "64614",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2023-105V",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2023-07-24",
+   "gcat_name": "Starlink 30225",
+   "norad": "57449",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2026-053V",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2026-03-17",
+   "gcat_name": "Starlink 37038",
+   "norad": "68226",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2025-203F",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-09-10",
+   "gcat_name": "Praetorian SDA-607",
+   "norad": "65570",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2026-072AC",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2026-04-04",
+   "gcat_name": "Kuiper-00304",
+   "norad": "68599",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2025-158T",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-07-27",
+   "gcat_name": "Starlink 34689",
+   "norad": "64949",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2025-030G",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-02-11",
+   "gcat_name": "WHDW 02-07",
+   "norad": "62977",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2022-089A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2022-08-01",
+   "gcat_name": "Kosmos-2558",
+   "norad": "53323",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2017-008BC",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2017-02-15",
+   "gcat_name": "Lemur-2-Mia-Grace",
+   "norad": "41998",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2014-033AK",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2014-06-19",
+   "gcat_name": "Tigris",
+   "norad": "40043",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2023-186V",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2023-12-03",
+   "gcat_name": "Starlink 30986",
+   "norad": "58492",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2025-113F",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-05-28",
+   "gcat_name": "Starlink 34231",
+   "norad": "64175",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2024-149CY",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2024-08-16",
+   "gcat_name": "Hyperfield-1A",
+   "norad": "60562",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "1998-067GX",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2015-08-19",
+   "gcat_name": "SERPENS",
+   "norad": "40897",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2021-125G",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2021-12-18",
+   "gcat_name": "Starlink 3303",
+   "norad": "50162",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2020-070P",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2020-10-06",
+   "gcat_name": "Starlink 1696",
+   "norad": "46545",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2020-012Q",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2020-02-17",
+   "gcat_name": "Starlink 1237",
+   "norad": "45192",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2025-179Z",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-08-18",
+   "gcat_name": "Starlink 34980",
+   "norad": "65258",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2019-029D",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2019-05-24",
+   "gcat_name": "Starlink 24",
+   "norad": "44238",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2026-033A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2026-02-16",
+   "gcat_name": "Starlink 36644",
+   "norad": "67821",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2024-046C",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2024-03-11",
+   "gcat_name": "Starlink 31577",
+   "norad": "59203",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2022-009A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2022-02-02",
+   "gcat_name": "USA 326",
+   "norad": "51445",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2021-082AQ",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2021-09-14",
+   "gcat_name": "Starlink 3101",
+   "norad": "49168",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2024-240C",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2024-12-16",
+   "gcat_name": "WHDW 01-03",
+   "norad": "62325",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2026-072D",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2026-04-04",
+   "gcat_name": "Kuiper-00193",
+   "norad": "68576",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2026-054U",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2026-03-17",
+   "gcat_name": "Starlink 37087",
+   "norad": "68250",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2022-177AT",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2022-12-28",
+   "gcat_name": "Starlink 5400",
+   "norad": "54861",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2025-009DG",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-01-14",
+   "gcat_name": "Lemur-2 RoundTripper",
+   "norad": "62711",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2022-048F",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2022-05-05",
+   "gcat_name": "Jilin-1 GaoFen 03D 31 xing",
+   "norad": "52448",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2022-077AA",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2022-07-11",
+   "gcat_name": "Starlink 4306",
+   "norad": "53067",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2025-063A",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2025-03-26",
+   "gcat_name": "Starlink 32840",
+   "norad": "63363",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "2020-070C",
+   "error": null,
+   "found": false,
+   "gcat_launch": "2020-10-06",
+   "gcat_name": "Starlink 1659",
+   "norad": "46534",
+   "stratum": "2000_on"
+  },
+  {
+   "cospar": "1967-113A",
+   "description_chars": 1777,
+   "facts": [
+    "altitude_km",
+    "inclination",
+    "perigee_apogee",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1967-11-09",
+   "gcat_name": "Apollo 4",
+   "norad": "03032",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1967-113A",
+   "nssdca_launch": "1967-11-09",
+   "nssdca_name": "Apollo 4",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2023-100C",
+   "description_chars": 478,
+   "facts": [],
+   "found": true,
+   "gcat_launch": "2023-07-18",
+   "gcat_name": "Starling 1",
+   "norad": "57388",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2023-100C",
+   "nssdca_launch": "2023-07-18",
+   "nssdca_name": "Starling 1",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1969-059A",
+   "description_chars": 9140,
+   "facts": [
+    "mass_kg",
+    "altitude_km",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1969-07-16",
+   "gcat_name": "Apollo 11 CSM",
+   "norad": "04039",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1969-059A",
+   "nssdca_launch": "1969-07-16",
+   "nssdca_name": "Apollo 11 Command and Service Module (CSM)",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1968-118A",
+   "description_chars": 3325,
+   "facts": [
+    "mass_kg",
+    "altitude_km",
+    "inclination"
+   ],
+   "found": true,
+   "gcat_launch": "1968-12-21",
+   "gcat_name": "Apollo 8",
+   "norad": "03626",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1968-118A",
+   "nssdca_launch": "1968-12-21",
+   "nssdca_name": "Apollo 8",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1998-064C",
+   "description_chars": 541,
+   "facts": [
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1998-10-29",
+   "gcat_name": "Spartan 201",
+   "norad": "25521",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1998-064C",
+   "nssdca_launch": "1998-11-01",
+   "nssdca_name": "Spartan 201-05",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1992-026A",
+   "description_chars": 2436,
+   "facts": [
+    "perigee_apogee",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1992-05-07",
+   "gcat_name": "Endeavour (STS-49)",
+   "norad": "21963",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1992-026A",
+   "nssdca_launch": "1992-05-07",
+   "nssdca_name": "STS 49",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1975-083A",
+   "description_chars": 5379,
+   "facts": [
+    "mass_kg",
+    "altitude_km",
+    "inclination",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1975-09-09",
+   "gcat_name": "Viking Orbiter 2",
+   "norad": "08199",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1975-083A",
+   "nssdca_launch": "1975-09-09",
+   "nssdca_name": "Viking 2 Orbiter",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1972-073A",
+   "description_chars": 1786,
+   "facts": [
+    "mass_kg",
+    "altitude_km",
+    "inclination",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1972-09-23",
+   "gcat_name": "IMP 7",
+   "norad": "06197",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1972-073A",
+   "nssdca_launch": "1972-09-23",
+   "nssdca_name": "IMP-H",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2015-072A",
+   "description_chars": 4250,
+   "facts": [
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "2015-12-06",
+   "gcat_name": "SS Deke Slayton II",
+   "norad": "41101",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2015-072A",
+   "nssdca_launch": "2015-12-06",
+   "nssdca_name": "Cygnus Orb-4",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1988-091B",
+   "description_chars": 1760,
+   "facts": [],
+   "found": true,
+   "gcat_launch": "1988-09-29",
+   "gcat_name": "TDRS 3",
+   "norad": "19548",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1988-091B",
+   "nssdca_launch": "1988-09-29",
+   "nssdca_name": "TDRS-C",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2023-062C",
+   "description_chars": 1167,
+   "facts": [],
+   "found": true,
+   "gcat_launch": "2023-05-08",
+   "gcat_name": "TROPICS SV06",
+   "norad": "56444",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2023-062C",
+   "nssdca_launch": "2023-05-08",
+   "nssdca_name": "TROPICS 06",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2002-034A",
+   "description_chars": 4858,
+   "facts": [
+    "mass_kg",
+    "altitude_km",
+    "perigee_apogee",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "2002-07-03",
+   "gcat_name": "Contour",
+   "norad": "27457",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2002-034A",
+   "nssdca_launch": "2002-07-03",
+   "nssdca_name": "CONTOUR",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2010-062C",
+   "description_chars": 605,
+   "facts": [
+    "mass_kg",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "2010-11-20",
+   "gcat_name": "O/OREOS",
+   "norad": "37224",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2010-062C",
+   "nssdca_launch": "2010-11-20",
+   "nssdca_name": "O/OREOS (USA 219)",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1965-024A",
+   "description_chars": 8549,
+   "facts": [
+    "mass_kg",
+    "altitude_km",
+    "inclination",
+    "perigee_apogee",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1965-03-23",
+   "gcat_name": "Gemini III",
+   "norad": "01301",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1965-024A",
+   "nssdca_launch": "1965-03-23",
+   "nssdca_name": "Gemini 3",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2018-038A",
+   "description_chars": 943,
+   "facts": [],
+   "found": true,
+   "gcat_launch": "2018-04-18",
+   "gcat_name": "TESS",
+   "norad": "43435",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2018-038A",
+   "nssdca_launch": "2018-04-18",
+   "nssdca_name": "Transiting Exoplanet Survey Satellite",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1969-099A",
+   "description_chars": 9561,
+   "facts": [
+    "mass_kg",
+    "altitude_km",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1969-11-14",
+   "gcat_name": "Apollo 12 CSM",
+   "norad": "04225",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1969-099A",
+   "nssdca_launch": "1969-11-14",
+   "nssdca_name": "Apollo 12 Command and Service Module (CSM)",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2006-008A",
+   "description_chars": 957,
+   "facts": [
+    "mass_kg"
+   ],
+   "found": true,
+   "gcat_launch": "2006-03-22",
+   "gcat_name": "ST-5 SC155",
+   "norad": "28980",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2006-008A",
+   "nssdca_launch": "2006-03-22",
+   "nssdca_name": "ST5-A",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1992-002A",
+   "description_chars": 1646,
+   "facts": [
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1992-01-22",
+   "gcat_name": "Discovery (STS-42)",
+   "norad": "21846",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1992-002A",
+   "nssdca_launch": "1992-01-22",
+   "nssdca_name": "STS 42/IML 1",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2016-046A",
+   "description_chars": 1068,
+   "facts": [
+    "mass_kg",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "2016-07-18",
+   "gcat_name": "Dragon CRS-9",
+   "norad": "41672",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2016-046A",
+   "nssdca_launch": "2016-07-18",
+   "nssdca_name": "SpaceX CRS-9",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1983-026A",
+   "description_chars": 431,
+   "facts": [],
+   "found": true,
+   "gcat_launch": "1983-04-04",
+   "gcat_name": "Challenger (STS-6)",
+   "norad": "13968",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1983-026A",
+   "nssdca_launch": "1983-04-04",
+   "nssdca_name": "STS 6",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1965-010A",
+   "description_chars": 4742,
+   "facts": [
+    "altitude_km",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1965-02-17",
+   "gcat_name": "Ranger 8",
+   "norad": "01086",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1965-010A",
+   "nssdca_launch": "1965-02-17",
+   "nssdca_name": "Ranger 8",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1964-077A",
+   "description_chars": 7175,
+   "facts": [
+    "altitude_km",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1964-11-28",
+   "gcat_name": "Mariner 4",
+   "norad": "00938",
+   "norad_in_alternate_names": false,
+   "nssdca_id": "1964-077A",
+   "nssdca_launch": "1964-11-28",
+   "nssdca_name": "Mariner 4",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1971-096A",
+   "description_chars": 2103,
+   "facts": [
+    "perigee_apogee",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1971-11-15",
+   "gcat_name": "SSS 1",
+   "norad": "05598",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1971-096A",
+   "nssdca_launch": "1971-11-15",
+   "nssdca_name": "S-Cubed A",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2021-072A",
+   "description_chars": 953,
+   "facts": [],
+   "found": true,
+   "gcat_launch": "2021-08-10",
+   "gcat_name": "S.S. Ellison Onizuka",
+   "norad": "49064",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2021-072A",
+   "nssdca_launch": "2021-08-10",
+   "nssdca_name": "Cygnus NG-16",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1972-096B",
+   "description_chars": 936,
+   "facts": [
+    "altitude_km"
+   ],
+   "found": true,
+   "gcat_launch": "1972-12-07",
+   "gcat_name": "Saturn S-IVB-512",
+   "norad": "06301",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1972-096B",
+   "nssdca_launch": "1972-12-07",
+   "nssdca_name": "Apollo 17 SIVB",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2018-042A",
+   "description_chars": 4425,
+   "facts": [
+    "mass_kg",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "2018-05-05",
+   "gcat_name": "Mars InSight Lander",
+   "norad": "43457",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2018-042A",
+   "nssdca_launch": "2018-05-05",
+   "nssdca_name": "InSight",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1964-054A",
+   "description_chars": 2655,
+   "facts": [
+    "altitude_km",
+    "inclination",
+    "perigee_apogee",
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1964-09-05",
+   "gcat_name": "OGO 1",
+   "norad": "00879",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1964-054A",
+   "nssdca_launch": "1964-09-05",
+   "nssdca_name": "OGO 1",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "2024-108A",
+   "description_chars": 238,
+   "facts": [
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "2024-06-05",
+   "gcat_name": "PREFIRE 1",
+   "norad": "59965",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "2024-108A",
+   "nssdca_launch": "2024-06-05",
+   "nssdca_name": "PREFIRE 2",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1991-054B",
+   "description_chars": 2010,
+   "facts": [],
+   "found": true,
+   "gcat_launch": "1991-08-02",
+   "gcat_name": "TDRS 5",
+   "norad": "21639",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1991-054B",
+   "nssdca_launch": "1991-08-02",
+   "nssdca_name": "TDRS-E",
+   "stratum": "nssdca_listed"
+  },
+  {
+   "cospar": "1995-074A",
+   "description_chars": 1490,
+   "facts": [
+    "instrument_or_experiment"
+   ],
+   "found": true,
+   "gcat_launch": "1995-12-30",
+   "gcat_name": "Rossi X-ray Timing Explorer",
+   "norad": "23757",
+   "norad_in_alternate_names": true,
+   "nssdca_id": "1995-074A",
+   "nssdca_launch": "1995-12-30",
+   "nssdca_name": "X-Ray Timing Explorer",
+   "stratum": "nssdca_listed"
+  }
+ ],
+ "nssdca_sample": {
+  "description_chars_median": 1777,
+  "description_chars_total": 101417,
+  "fact_hits": {
+   "altitude_km": 14,
+   "inclination": 7,
+   "instrument_or_experiment": 23,
+   "mass_kg": 12,
+   "perigee_apogee": 7
+  },
+  "found": 34,
+  "found_by_stratum": {
+   "nssdca_listed": 30,
+   "pre_2000": 4
+  },
+  "id_echoes_cospar": 34,
+  "launch_date_agrees": 33,
+  "norad_in_alternate_names": 33,
+  "requested": 110,
+  "requested_by_stratum": {
+   "2000_on": 40,
+   "nssdca_listed": 30,
+   "pre_2000": 40
+  },
+  "with_description": 34
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 90,
+  "made_this_run": 32,
+  "source_bodies": 120
+ },
+ "retried": [],
+ "run_date": "2026-12-05",
+ "terms": {
+  "celestrak_usage_policy": {
+   "bytes": 16642,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "M2M (machine-to-machine) software should immediately stop querying when it receives any non-HTTP 200 responses and report the results to a human for investigation.": true
+   },
+   "url": "https://celestrak.org/usage-policy.php"
+  },
+  "gcat_licence": {
+   "bytes": 12850,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "GCAT is released under the Creative Commons CC-BY licence.": true
+   },
+   "url": "https://planet4589.org/space/gcat/"
+  },
+  "unoosa_terms": {
+   "bytes": 56990,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The United Nations grants permission to Users to visit the Site and to download and copy the information, documents and materials (collectively, \"Materials\") from the Site for the User's personal, non-commercial use, without any right to resell or redistribute them or to compile or create derivative works therefrom": true
+   },
+   "url": "https://www.unoosa.org/oosa/en/aboutus/terms-of-use.html"
+  },
+  "us_government_works": {
+   "bytes": 40560,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "unoosa_index": {
+  "designator_assigned": 67,
+  "designator_in_gcat": 67,
+  "designator_pending": 53,
+  "found": 24866,
+  "launch_date_range": [
+   "2025-12-17",
+   "2026-01-16"
+  ],
+  "remark_chars": 12198,
+  "sampled": 120,
+  "with_registration_document": 49,
+  "with_remark": 120
+ },
+ "unoosa_registration_document": {
+  "bytes": 47822,
+  "visible_chars": 7811
+ }
+}

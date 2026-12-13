@@ -1,0 +1,329 @@
+{
+ "method": "Each pair is the first FDA IRR refusal (nearest date) for an AU IFIS producer or MHLW maker whose normalised name (upper case, punctuation and legal-form/generic tokens removed) and ISO country equal the FDA LGL_NAME and ISO_CNTRY_CODE. Seeded sample (random.Random(42)) of the matched firm keys from imprf_measure.json handcheck_sample. Verdict judged on name, address, product line and hazard; the refusal events are different shipments, the question is whether the exporter is the same firm.",
+ "joins": {
+  "join_au_fda": {
+   "checked": 20,
+   "correct": 19,
+   "verdicts": [
+    {
+     "key": "SENTOSA | ID",
+     "other": "Cv Sentosa Enterprise",
+     "fda_fei": "3011569828",
+     "fda_name": "CV Sentosa Trading",
+     "same_firm": false,
+     "note": "Different trading names (Sentosa Enterprise vs Sentosa Trading) after suffix removal; anchovies vs ground spices; same country only. Not confirmed."
+    },
+    {
+     "key": "BOZHOU HAOMEN CHINESE HERBAL MEDICINE | CN",
+     "other": "Bozhou Haomen Chinese Herbal Medicine Co Ltd",
+     "fda_fei": "3012262099",
+     "fda_name": "BOZHOU HAOMEN CHINESE HERBAL MEDICINE CO., LTD.",
+     "same_firm": true,
+     "note": "Same name; dried Chinese dates/jujubes on both sides, refusals 5 days apart. Same firm."
+    },
+    {
+     "key": "AJMI FLOUR MILLS | IN",
+     "other": "Ajmi Flour Mills Pvt Ltd",
+     "fda_fei": "3036826206",
+     "fda_name": "AJMI FLOUR MILLS (INDIA) PRIVATE LIMITED",
+     "same_firm": true,
+     "note": "Ajmi Flour Mills (India) Pvt Ltd, Kottayam, Kerala; chilli powder vs papad, both Ajmi-brand foods. Same firm."
+    },
+    {
+     "key": "TROPICAL HEAT | KE",
+     "other": "Tropical Heat Ltd",
+     "fda_fei": "3003008878",
+     "fda_name": "Tropical Heat Ltd.",
+     "same_firm": true,
+     "note": "Tropical Heat Ltd, Nairobi; ground pepper vs ground spice mix, both Salmonella. Same firm."
+    },
+    {
+     "key": "HALDIRAM FOODS | IN",
+     "other": "Haldiram Foods International Pvt Ltd",
+     "fda_fei": "3001005110",
+     "fda_name": "Haldiram Foods International Pvt. Ltd",
+     "same_firm": true,
+     "note": "Haldiram Foods International, Nagpur; fried snacks both sides. Same firm."
+    },
+    {
+     "key": "GOLDEN HANDS | PH",
+     "other": "Golden Hands Mfg Corp",
+     "fda_fei": "3006288373",
+     "fda_name": "Golden Hands Manufacturing Corporation",
+     "same_firm": true,
+     "note": "Golden Hands Mfg Corp = Golden Hands Manufacturing Corporation, Malabon; anchovies vs shrimp paste. Same firm."
+    },
+    {
+     "key": "FUJIAN NINGDE YONGJIA TRADE | CN",
+     "other": "Fujian Ningde Yongjia Trade Co Ltd",
+     "fda_fei": "3011436317",
+     "fda_name": "FUJIAN NINGDE YONGJIA TRADE CO.,LTD",
+     "same_firm": true,
+     "note": "Exact name; Ningde, Fujian vegetable/fungi trader. Same firm."
+    },
+    {
+     "key": "CHANG RUEN SEAFOOD | TW",
+     "other": "Chang Ruen Seafood International Co.Ltd",
+     "fda_fei": "3016019753",
+     "fda_name": "CHANG RUEN SEAFOOD INTERNATIONAL CO., LTD.",
+     "same_firm": true,
+     "note": "Exact name; farmed tilapia with veterinary drug residues on both sides. Same firm."
+    },
+    {
+     "key": "TRONG NHAN SEAFOOD | VN",
+     "other": "Trong Nhan Seafood Company",
+     "fda_fei": "3011182713",
+     "fda_name": "TRONG NHAN SEAFOOD COMPANY LIMITED",
+     "same_firm": true,
+     "note": "Trong Nhan Seafood, Ca Mau; prawns both sides. Same firm."
+    },
+    {
+     "key": "BINH TAY FOOD | VN",
+     "other": "Binh Tay Food Company",
+     "fda_fei": "3009053985",
+     "fda_name": "Binh Tay Food Company",
+     "same_firm": true,
+     "note": "Binh Tay Food Company (Bibica group), Ho Chi Minh; seaweed vs instant noodles. Same firm."
+    },
+    {
+     "key": "SQUARE CONSUMER PRODUCTS | BD",
+     "other": "Square Consumer Products (Bangladesh)",
+     "fda_fei": "3004178457",
+     "fda_name": "Square Consumer Products ltd",
+     "same_firm": true,
+     "note": "Square Consumer Products, Dhaka; chilli powder vs tamarind products. Same firm."
+    },
+    {
+     "key": "NUTRITIVE SNACK FOOD | PH",
+     "other": "Nutritive Snack Corporation Food",
+     "fda_fei": "3011599663",
+     "fda_name": "Nutritive Snack Food Corporation",
+     "same_firm": true,
+     "note": "Word order differs (Nutritive Snack Corporation Food / Nutritive Snack Food Corporation), Quezon City; snacks with non-permitted colour on both sides. Same firm."
+    },
+    {
+     "key": "BD SEAFOOD | BD",
+     "other": "Bd Seafood Limited",
+     "fda_fei": "3006662292",
+     "fda_name": "BD Seafood Limited",
+     "same_firm": true,
+     "note": "BD Seafood Limited, Chittagong; prawns with vet-drug residues on both sides, 2 months apart. Same firm."
+    },
+    {
+     "key": "QINGDAO BOLAN | CN",
+     "other": "Qingdao Bolan Group Co Ltd",
+     "fda_fei": "3009837048",
+     "fda_name": "Qingdao Bolan Group Co., Ltd.",
+     "same_firm": true,
+     "note": "Exact name, Qingdao; pepper powder vs dry mix. Same firm."
+    },
+    {
+     "key": "LUCKY SHING | VN",
+     "other": "Lucky Shing",
+     "fda_fei": "3013272933",
+     "fda_name": "Lucky Shing Company Ltd",
+     "same_firm": true,
+     "note": "Lucky Shing Company Ltd, Long An; frozen chilli vs leaf vegetables. Same firm."
+    },
+    {
+     "key": "ANAND FOOD DAIRY PRODUCTS | IN",
+     "other": "Anand Food And Dairy Products",
+     "fda_fei": "3013281351",
+     "fda_name": "Anand Food & Dairy Products",
+     "same_firm": true,
+     "note": "Anand Food & Dairy Products, Gujarat; chilli powder vs tamarind products. Same firm."
+    },
+    {
+     "key": "AL DAYAA PRODUCTS | LB",
+     "other": "Al Dayaa Products Sarl",
+     "fda_fei": "3010128004",
+     "fda_name": "Al Dayaa Products sarl",
+     "same_firm": true,
+     "note": "Exact name; pickled turnips vs turnip, Lebanon. Same firm."
+    },
+    {
+     "key": "BEOLGYOCODFISH | KR",
+     "other": "Beolgyocodfish Co.,Ltd",
+     "fda_fei": "3013467448",
+     "fda_name": "BEOLGYOCODFISH.,LTD.",
+     "same_firm": true,
+     "note": "Beolgyocodfish, Boseong; ark shell on both sides. Same firm."
+    },
+    {
+     "key": "FRUMAR AGRI FOODS | IN",
+     "other": "Frumar Agri Foods Pvt Ltd",
+     "fda_fei": "3013259526",
+     "fda_name": "Frumar Agri Foods Pvt ltd",
+     "same_firm": true,
+     "note": "Frumar Agri Foods, Hyderabad; tapioca chips vs rice. Same firm."
+    },
+    {
+     "key": "GALLANT OCEAN | MM",
+     "other": "Gallant Ocean Trading Co., Ltd.",
+     "fda_fei": "3013277194",
+     "fda_name": "GALLANT OCEAN TRADING CO., LTD.",
+     "same_firm": true,
+     "note": "Exact name, Yangon; crab on both sides, 8 days apart. Same firm."
+    }
+   ]
+  },
+  "join_jp_fda": {
+   "checked": 19,
+   "correct": 18,
+   "verdicts": [
+    {
+     "key": "DAN ON FOODS | VN",
+     "other": "DAN ON FOODS CORPORATION",
+     "fda_fei": "3003813870",
+     "fda_name": "Dan On Foods Corporation",
+     "same_firm": true,
+     "note": "Dan On Foods Corporation, Binh Duong; almonds vs cashews. Same firm."
+    },
+    {
+     "key": "ACI FOODS | BD",
+     "other": "ACI FOODS LTD.",
+     "fda_fei": "3007720212",
+     "fda_name": "ACI FOODS LTD",
+     "same_firm": true,
+     "note": "ACI Foods Ltd, ACI Center Tejgaon, Dhaka; mango pickle vs a mis-coded FDA product line. Same firm."
+    },
+    {
+     "key": "GLOBAL MERCHANTS | IN",
+     "other": "GLOBAL MERCHANTS",
+     "fda_fei": "3020610207",
+     "fda_name": "GLOBAL MERCHANTS",
+     "same_firm": false,
+     "note": "Generic name (Global Merchants, India); caffeine extract vs botanicals in Thane; no product or address evidence. Not confirmed."
+    },
+    {
+     "key": "GANDHI SPICES | IN",
+     "other": "GANDHI SPICES PVT.LTD.",
+     "fda_fei": "3015259023",
+     "fda_name": "GANDHI SPICES PVT LTD",
+     "same_firm": true,
+     "note": "Gandhi Spices Pvt Ltd, Rajkot; cumin vs snack foods. Same firm."
+    },
+    {
+     "key": "ZHANGZHOU HANLONG FOOD | CN",
+     "other": "ZHANGZHOU HANLONG FOOD CO.,LTD.",
+     "fda_fei": "3019012836",
+     "fda_name": "ZHANGZHOU HANLONG FOOD CO.,LTD.",
+     "same_firm": true,
+     "note": "Exact name; eel on both sides. Same firm."
+    },
+    {
+     "key": "CHOCKSAMUT MARINE | TH",
+     "other": "CHOCKSAMUT MARINE CO.,LTD.",
+     "fda_fei": "3006897011",
+     "fda_name": "Chocksamut Marine",
+     "same_firm": true,
+     "note": "Chocksamut Marine, Samut Sakhon; shrimp on both sides. Same firm."
+    },
+    {
+     "key": "MULPURI AQUA PROCESSORS | IN",
+     "other": "MULPURI AQUA PROCESSORS",
+     "fda_fei": "3034599850",
+     "fda_name": "Mulpuri Aqua Processors",
+     "same_firm": true,
+     "note": "Mulpuri Aqua Processors, Krishna district; shrimp on both sides. Same firm."
+    },
+    {
+     "key": "ASIAN THAI FOODS | NP",
+     "other": "ASIAN THAI FOODS LTD.",
+     "fda_fei": "3010287974",
+     "fda_name": "Asian Thai Foods (P)",
+     "same_firm": true,
+     "note": "Asian Thai Foods (Preeti noodles), Nepal; noodles vs candy. Same firm."
+    },
+    {
+     "key": "LONGHAI GELIN FOODS | CN",
+     "other": "LONGHAI GELIN FOODS CO.,LTD.",
+     "fda_fei": "3004248242",
+     "fda_name": "LONGHAI GELIN FOODS CO., LTD",
+     "same_firm": true,
+     "note": "Exact distinctive name, Longhai, Fujian; carrots vs tilapia (diversified exporter). Same firm."
+    },
+    {
+     "key": "RUHUNU FOODS | LK",
+     "other": "RUHUNU FOODS(PVT)LTD.",
+     "fda_fei": "3013738157",
+     "fda_name": "Ruhunu Foods",
+     "same_firm": true,
+     "note": "Ruhunu Foods, Sri Lanka; rice flour vs tamarind. Same firm."
+    },
+    {
+     "key": "PESQUERA SANTA PRISCILA S A | EC",
+     "other": "INDUSTRIAL PESQUERA SANTA PRISCILA S. A.",
+     "fda_fei": "3010798999",
+     "fda_name": "Industrial Pesquera Santa Priscila S.A. (Factory 2)",
+     "same_firm": true,
+     "note": "Industrial Pesquera Santa Priscila, Guayaquil; shrimp on both sides, 3 days apart. Same firm."
+    },
+    {
+     "key": "FIMEX VN | VN",
+     "other": "FIMEX VN",
+     "fda_fei": "3013271213",
+     "fda_name": "Fimex Vn",
+     "same_firm": true,
+     "note": "Fimex VN, Soc Trang; shrimp on both sides. Same firm."
+    },
+    {
+     "key": "XINGHUA LIANFU FOOD | CN",
+     "other": "XINGHUA LIANFU FOOD CO.,LTD.",
+     "fda_fei": "3026856166",
+     "fda_name": "XINGHUA LIANFU FOOD CO., LTD.",
+     "same_firm": true,
+     "note": "Exact name; carrots with pesticide residue on both sides. Same firm."
+    },
+    {
+     "key": "RONGCHENG SANYUE FOODSTUFF | CN",
+     "other": "RONGCHENG SANYUE FOODSTUFF CO.,LTD.",
+     "fda_fei": "3009883095",
+     "fda_name": "RONGCHENG SANYUE FOODSTUFF CO.,LTD",
+     "same_firm": true,
+     "note": "Exact name, Rongcheng/Weihai; breaded seafood vs dried pumpkin. Same firm."
+    },
+    {
+     "key": "DOGANLAR GIDA TUR INS IML SAN VE TIC STI | TR",
+     "other": "DOGANLAR GIDA TUR. INS. IML. SAN VE TIC. LTD STI",
+     "fda_fei": "3017145127",
+     "fda_name": "Doganlar Gida Tur. Ins. Iml. San. ve Tic. Ltd. Sti",
+     "same_firm": true,
+     "note": "Doganlar Gida, Nevsehir; sweets with non-permitted colour on both sides. Same firm."
+    },
+    {
+     "key": "JOCKER S FOODS | PH",
+     "other": "JOCKER'S FOODS INDUSTRIES",
+     "fda_fei": "3011317272",
+     "fda_name": "Jocker's Foods Industries",
+     "same_firm": true,
+     "note": "Jocker's Foods Industries, Bulacan; peanuts vs corn chips. Same firm."
+    },
+    {
+     "key": "DESAI FOODS | IN",
+     "other": "DESAI FOODS PRIVATE LTD.",
+     "fda_fei": "3007650739",
+     "fda_name": "Desai Foods Private Limited",
+     "same_firm": true,
+     "note": "Desai Foods Private Limited, Pune; pickle vs tamarind. Same firm."
+    },
+    {
+     "key": "PHATTHANA FROZEN FOOD | TH",
+     "other": "PHATTHANA FROZEN FOOD CO.,LTD.",
+     "fda_fei": "2000018823",
+     "fda_name": "PHATTHANA FROZEN FOOD CO., LTD.",
+     "same_firm": true,
+     "note": "Exact name, Samut Sakhon; shrimp on both sides. Same firm."
+    },
+    {
+     "key": "REHMAT E SHEREEN | PK",
+     "other": "REHMAT-E-SHEREEN",
+     "fda_fei": "3015099419",
+     "fda_name": "Rehmat-e-Shereen",
+     "same_firm": true,
+     "note": "Rehmat-e-Shereen, Karachi (sweets maker); sweet rice with non-permitted colour vs sweet goods with unsafe colour. Same firm."
+    }
+   ]
+  }
+ }
+}

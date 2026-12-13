@@ -1,0 +1,597 @@
+{
+ "call_sign_ised_fcc": {
+  "checked": 20,
+  "correct": 19,
+  "pairs": [
+   {
+    "call_sign": "CBZF-FM-1",
+    "ised_freq": "95.5",
+    "fcc_freq": "95.5  MHz",
+    "ised_city": "McAdam",
+    "fcc_city": "MCADAM",
+    "ised_prov": "NB",
+    "fcc_prov": "NB",
+    "fcc_facility_id": "201832",
+    "same_station": true
+   },
+   {
+    "call_sign": "CBJ-FM-4",
+    "ised_freq": "101.9",
+    "fcc_freq": "101.9 MHz",
+    "ised_city": "L'Anse-St-Jean",
+    "fcc_city": "L'ANSE ST JEAN",
+    "ised_prov": "QC",
+    "fcc_prov": "QC",
+    "fcc_facility_id": "743681",
+    "same_station": true
+   },
+   {
+    "call_sign": "CFKC",
+    "ised_freq": "1.34",
+    "fcc_freq": "1340  kHz",
+    "ised_city": "Creston",
+    "fcc_city": "CRESTON",
+    "ised_prov": "BC",
+    "fcc_prov": "BC",
+    "fcc_facility_id": "105284",
+    "same_station": true
+   },
+   {
+    "call_sign": "CHSJ-FM",
+    "ised_freq": "94.1",
+    "fcc_freq": "94.1  MHz",
+    "ised_city": "Saint John",
+    "fcc_city": "SAINT JOHN",
+    "ised_prov": "NB",
+    "fcc_prov": "NB",
+    "fcc_facility_id": "95088",
+    "same_station": true
+   },
+   {
+    "call_sign": "CHKS-FM",
+    "ised_freq": "106.3",
+    "fcc_freq": "106.3 MHz",
+    "ised_city": "Sarnia",
+    "fcc_city": "SARNIA",
+    "ised_prov": "ON",
+    "fcc_prov": "ON",
+    "fcc_facility_id": "189655",
+    "same_station": true
+   },
+   {
+    "call_sign": "CBU",
+    "ised_freq": ".69",
+    "fcc_freq": "690   kHz",
+    "ised_city": "Vancouver",
+    "fcc_city": "VANCOUVER",
+    "ised_prov": "BC",
+    "fcc_prov": "BC",
+    "fcc_facility_id": "98800",
+    "same_station": true
+   },
+   {
+    "call_sign": "CKIR",
+    "ised_freq": ".87",
+    "fcc_freq": "870   kHz",
+    "ised_city": "Invermere",
+    "fcc_city": "INVERMERE",
+    "ised_prov": "BC",
+    "fcc_prov": "BC",
+    "fcc_facility_id": "98917",
+    "same_station": true
+   },
+   {
+    "call_sign": "CING-FM",
+    "ised_freq": "95.3",
+    "fcc_freq": "95.3  MHz",
+    "ised_city": "Hamilton",
+    "fcc_city": "HAMILTON",
+    "ised_prov": "ON",
+    "fcc_prov": "ON",
+    "fcc_facility_id": "778317",
+    "same_station": true
+   },
+   {
+    "call_sign": "CFAB",
+    "ised_freq": "1.45",
+    "fcc_freq": "1450  kHz",
+    "ised_city": "Windsor",
+    "fcc_city": "WINDSOR",
+    "ised_prov": "NS",
+    "fcc_prov": "NS",
+    "fcc_facility_id": "105816",
+    "same_station": true
+   },
+   {
+    "call_sign": "CBUB-FM",
+    "ised_freq": "95.3",
+    "fcc_freq": "95.3  MHz",
+    "ised_city": "Osoyoos",
+    "fcc_city": "OSOYOOS",
+    "ised_prov": "BC",
+    "fcc_prov": "BC",
+    "fcc_facility_id": "780461",
+    "same_station": true
+   },
+   {
+    "call_sign": "VF2049",
+    "ised_freq": "90.5",
+    "fcc_freq": "90.5  MHz",
+    "ised_city": "Dawson City",
+    "fcc_city": "DAWSON CITY",
+    "ised_prov": "YT",
+    "fcc_prov": "YT",
+    "fcc_facility_id": "189664",
+    "same_station": true
+   },
+   {
+    "call_sign": "CKGL",
+    "ised_freq": ".57",
+    "fcc_freq": "570   kHz",
+    "ised_city": "Kitchener",
+    "fcc_city": "KITCHENER",
+    "ised_prov": "ON",
+    "fcc_prov": "ON",
+    "fcc_facility_id": "106078",
+    "same_station": true
+   },
+   {
+    "call_sign": "CJCL",
+    "ised_freq": ".59",
+    "fcc_freq": "590   kHz",
+    "ised_city": "Toronto",
+    "fcc_city": "TORONTO",
+    "ised_prov": "ON",
+    "fcc_prov": "ON",
+    "fcc_facility_id": "106096",
+    "same_station": true
+   },
+   {
+    "call_sign": "CJHR-FM",
+    "ised_freq": "98.7",
+    "fcc_freq": "98.7  MHz",
+    "ised_city": "Renfrew",
+    "fcc_city": "RENFREW",
+    "ised_prov": "ON",
+    "fcc_prov": "ON",
+    "fcc_facility_id": "169774",
+    "same_station": true
+   },
+   {
+    "call_sign": "CFCO-FM",
+    "ised_freq": "91.3",
+    "fcc_freq": "91.3  MHz",
+    "ised_city": "Chatham",
+    "fcc_city": "CHATHAM",
+    "ised_prov": "ON",
+    "fcc_prov": "ON",
+    "fcc_facility_id": "790552",
+    "same_station": true
+   },
+   {
+    "call_sign": "CJCB",
+    "ised_freq": "1.27",
+    "fcc_freq": "1270  kHz",
+    "ised_city": "Sydney",
+    "fcc_city": "SYDNEY",
+    "ised_prov": "NS",
+    "fcc_prov": "NS",
+    "fcc_facility_id": "104206",
+    "same_station": true
+   },
+   {
+    "call_sign": "CHRN",
+    "ised_freq": "1.61",
+    "fcc_freq": "1610  kHz",
+    "ised_city": "Montreal",
+    "fcc_city": "MONTREAL",
+    "ised_prov": "QC",
+    "fcc_prov": "QC",
+    "fcc_facility_id": "199745",
+    "same_station": true
+   },
+   {
+    "call_sign": "CKMW-FM",
+    "ised_freq": "88.9",
+    "fcc_freq": "88.9  MHz",
+    "ised_city": "Winkler",
+    "fcc_city": "WINKLER",
+    "ised_prov": "MB",
+    "fcc_prov": "MB",
+    "fcc_facility_id": "191085",
+    "same_station": true
+   },
+   {
+    "call_sign": "CHJM-FM",
+    "ised_freq": "99.7",
+    "fcc_freq": "99.7  MHz",
+    "ised_city": "St-Georges-De-Beauce",
+    "fcc_city": "ST-GEORGE-BEAUCE",
+    "ised_prov": "QC",
+    "fcc_prov": "QC",
+    "fcc_facility_id": "96083",
+    "same_station": true
+   },
+   {
+    "call_sign": "CKNW",
+    "ised_freq": ".73",
+    "fcc_freq": "980   kHz",
+    "ised_city": "Vancouver",
+    "fcc_city": "NEW WESTMINSTER",
+    "ised_prov": "BC",
+    "fcc_prov": "BC",
+    "fcc_facility_id": "99133",
+    "same_station": false
+   }
+  ]
+ },
+ "facility_id_fr_fcc": {
+  "checked": 20,
+  "correct": 17,
+  "state_consistent_only": 2,
+  "rule": "the 120 characters either side of the cited id name the FCC row's call sign (base, without suffix) or community",
+  "pairs": [
+   {
+    "document_number": "E8-5662",
+    "facility_id": "169030",
+    "fcc_call_signs": [
+     "KBGS-TV"
+    ],
+    "fcc_community": [
+     "BILLINGS"
+    ],
+    "fcc_state": [
+     "MT"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "System (``MSU''). MSU is the permittee of new single-channel television stations on Channel 21 at Great Falls, Montana (Facility ID No. 169030) and Channel 16 at Billings, Montana (Facility ID No. 169028). MSU filed petitions for rulemaking that resulted in thes",
+    "sentence_names_fcc_state": false,
+    "same_station": false,
+    "read_note": "the notice puts Facility ID 169030 at Great Falls, MT (channel 21); the window matched Billings, the community of the next facility it names (169028); the FCC row for 169030 is KBGS-TV Billings, so the community differs: not confirmed"
+   },
+   {
+    "document_number": "2013-27576",
+    "facility_id": "61281",
+    "fcc_call_signs": [
+     "WLEE-FM"
+    ],
+    "fcc_community": [
+     "SHERMAN"
+    ],
+    "fcc_state": [
+     "MS"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "PED-20130814ADM, From SPEAKER TOWNSHIP, MI, To GRANT TOWNSHIP, MI; SOUTHERN ELECTRONICS COMPANY, INC., Station WONA-FM, Facility ID 61281, BPH-20130620AAY, From WINONA, MS, To SHERMAN, MS; SOUTHERN WABASH COMMUNICATIONS OF MIDDLE TENNESSEE, INC., Station WB",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E8-13009",
+    "facility_id": "166061",
+    "fcc_call_signs": [
+     "KIML-FM"
+    ],
+    "fcc_community": [
+     "ANTELOPE VALLEY-CRES"
+    ],
+    "fcc_state": [
+     "WY"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": " KLLP, Facility ID 8413, BPH- 20080429AAD, From CHUBBUCK, ID, To FILER, ID; HORIZON CHRISTIAN FELLOWSHIP, Station KWDU, Facility ID 166061, BMPH-20080506AAP, From UPTON, WY, To ANTELOPE VALLEY-CRES, WY; KZLZ, LLC, Station KZLZ, Facility ID 36022, BPH-2008042",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "2010-9094",
+    "facility_id": "170971",
+    "fcc_call_signs": [
+     "KFAH"
+    ],
+    "fcc_community": [
+     "PINELAND"
+    ],
+    "fcc_state": [
+     "TX"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "ion WETZ-FM, Facility ID 18534, BPH- 20100329AFI, From NEW MARTINSVILLE, WV, To VIENNA, WV; LOUT, JAMES M, Station NEW, Facility ID 170971, BMPH-20100301ABS, From PINELAND, TX, To BROWNDELL, TX; MIRIAM MEDIA, INC., Station KTTQ, Facility ID 170986, BMPH-2010",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E8-13009",
+    "facility_id": "171002",
+    "fcc_call_signs": [
+     "KIND-FM"
+    ],
+    "fcc_community": [
+     "ELK CITY"
+    ],
+    "fcc_state": [
+     "KS"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "KXML, Facility ID 164259, BMPH-20080411AHN, From SALMON, ID, To BELLEVUE, ID; TALLGRASS BROADCASTING, LLC, Station NEW, Facility ID 171002, BMPH- 20080409ACF, From PAWHUSKA, OK, To ELK CITY, KS; THE CROMWELL GROUP, INC. OF ILLINOIS, Station WEJT, Facility ID",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E9-19527",
+    "facility_id": "69986",
+    "fcc_call_signs": [
+     "WNLT"
+    ],
+    "fcc_community": [
+     "DELHI HILLS"
+    ],
+    "fcc_state": [
+     "OH"
+    ],
+    "sentence_names_fcc_call_sign": true,
+    "sentence_names_fcc_community": true,
+    "context": "tation KRID, Facility ID 164126, BMPH-20080404AEF, From ASHTON, ID, To UCON, ID; VERNON R. BALDWIN, INC., Station WNLT, Facility ID 69986, BPH- 20090715AAL, From HARRISON, OH, To DELHI HILLS, OH; WESTERN FAMILY TELEVISION, INC., Station NEW, Facility ID 177",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "2010-9094",
+    "facility_id": "47425",
+    "fcc_call_signs": [
+     "WTRJ-FM"
+    ],
+    "fcc_community": [
+     "ORANGE PARK"
+    ],
+    "fcc_state": [
+     "FL"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "592, BPH-20100301ADX, From CARPINTERIA, CA, To ISLA VISTA, CA; WEST JACKSONVILLE BAPTIST CHURCH, INC., Station WJBC-FM, Facility ID 47425, BMPED-20100310AAK, From FERNANDINA BEACH, FL, To ORANGE PARK, FL; WOMAN'S WORLD BROADCASTING, INC., Station WTSH-FM, F",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E9-15136",
+    "facility_id": "53473",
+    "fcc_call_signs": [
+     "KEGI"
+    ],
+    "fcc_community": [
+     "TRUMANN"
+    ],
+    "fcc_state": [
+     "AR"
+    ],
+    "sentence_names_fcc_call_sign": true,
+    "sentence_names_fcc_community": true,
+    "context": "ity ID 16819, BPH-20090416ACO, From WARRENTON, VA, To BUCKLAND, VA; SAGA COMMUNICATIONS OF ARKANSAS, LLC, Station KEGI, Facility ID 53473, BPH-20090417AAL, From JONESBORO, AR, To TRUMANN, AR; SAGA COMMUNICATIONS OF ARKANSAS, LLC, Station KJBX, Facility ID 1",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "2010-13383",
+    "facility_id": "173562",
+    "fcc_call_signs": [
+     "DWOPR"
+    ],
+    "fcc_community": [
+     "MADISON"
+    ],
+    "fcc_state": [
+     "NC"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "75363, BMPED-20100510ABP, From FRASER, CO, To SILVERTHORNE, CO; CHURCH PLANTERS OF AMERICA, Station [[Page 31438]] NEW, Facility ID 173562, BMPED-20100426ADA, From DANBURY, NC, To MADISON, NC; ENTERPRISE COPORATION OF THE DELTA, Station NEW, Facility ID 1753",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E8-4284",
+    "facility_id": "88203",
+    "fcc_call_signs": [
+     "KZID"
+    ],
+    "fcc_community": [
+     "CULDESAC"
+    ],
+    "fcc_state": [
+     "ID"
+    ],
+    "sentence_names_fcc_call_sign": true,
+    "sentence_names_fcc_community": false,
+    "context": "n KTGG, Facility ID 61993, BP- 20080124ACW, From SPRING ARBOR, MI, To OKEMOS, MI; TODD P. ROBINSON, INC., Station KZID, Facility ID 88203, BMPH-20080116AAX, From OROFINO, ID, To JULIAETTA, ID; WVJT, LLC, Station WXCF-FM, Facility ID 28340, BPH-20080114ACM, ",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "2015-26756",
+    "facility_id": "43653",
+    "fcc_call_signs": [
+     "WJUX"
+    ],
+    "fcc_community": [
+     "SOUTH FALLSBURG"
+    ],
+    "fcc_state": [
+     "NY"
+    ],
+    "sentence_names_fcc_call_sign": true,
+    "sentence_names_fcc_community": true,
+    "context": "., Station NEW, Facility ID 198781, BNPH-20150910ABY, From Bastrop, LA, To Calhoun, LA; Bridgelight, LLC, Station WJUX, Facility ID 43653, BPED-20150923ALI, From Monticello, NY, To South Fallsburg, NY; Catholic Radio Network, Inc., Station KQOH, Facility ID",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E7-2424",
+    "facility_id": "166030",
+    "fcc_call_signs": [
+     "WSWW-FM"
+    ],
+    "fcc_community": [
+     "CRAIGSVILLE"
+    ],
+    "fcc_state": [
+     "WV"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "tion WQOK, Facility ID 69559, From SOUTH BOSTON, VA, To CARRBORO, NC; RADIOACTIVE, LLC, BMPH- 20070119ABH, Station NEW, Facility ID 166030, From BURNSVILLE, WV, To CRAIGSVILLE, WV; RADIOACTIVE, LLC, BMPH-20070119AGU, Station WANK, Facility ID 164242, From MO",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E7-2424",
+    "facility_id": "165993",
+    "fcc_call_signs": [
+     "KRRW"
+    ],
+    "fcc_community": [
+     "WINTHROP"
+    ],
+    "fcc_state": [
+     "MN"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "Station WNFZ, Facility ID 31837, From OAK RIDGE, TN, To POWELL, TN; KETELSEN, MATTHEW L, BMPH-20070119ACS, Station NEW, Facility ID 165993, From BELVIEW, MN, To WINTHROP, MN; KEVIN J. YOUNGERS, BMPH-20070119AET, Station KPCR, Facility ID 165960, From BURLING",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E7-15369",
+    "facility_id": "66956",
+    "fcc_call_signs": [
+     "WALV-FM"
+    ],
+    "fcc_community": [
+     "OOLTEWAH"
+    ],
+    "fcc_state": [
+     "TN"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "ID 41825, BPH-20070619AAN, From MUNISING, MI, To PALMER, MI; J. L. BREWER BROADCASTING OF CLEVELAND, LLC, Station WHJK, Facility ID 66956, BPH-20070629BXS, From CLEVELAND, TN, To OOLTEWAH, TN; KONA COAST RADIO, LLC, Station NEW, Facility ID 170962, BNPH-200",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E7-19341",
+    "facility_id": "859",
+    "fcc_call_signs": [
+     "WWAI"
+    ],
+    "fcc_community": [
+     "BARTLETT"
+    ],
+    "fcc_state": [
+     "TN"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": false,
+    "context": "M, Facility ID 34428, BPH- 20070911ACO, from Preston, MN, to Chatfield, MN; Educational Media Foundation, Station WKVF, Facility ID 859, BPH-20070830ADZ, from Byhalia, MS, to Germantown, TN; Educational Media Foundation, Station WKVZ, Facility ID 64493, B",
+    "sentence_names_fcc_state": true,
+    "same_station": false
+   },
+   {
+    "document_number": "E7-2424",
+    "facility_id": "66643",
+    "fcc_call_signs": [
+     "WPDT"
+    ],
+    "fcc_community": [
+     "COWARD"
+    ],
+    "fcc_state": [
+     "SC"
+    ],
+    "sentence_names_fcc_call_sign": true,
+    "sentence_names_fcc_community": true,
+    "context": "ity ID 24230, From CLEWISTON, FL, To PALM BEACH GARDENS, FL; GLORY COMMUNICATIONS, INC., BPH-20070119AGD, Station WPDT, Facility ID 66643, From JOHNSONVILLE, SC, To COWARD, SC; GLORY COMMUNICATIONS, INC., BP-20070119AGC, Station WALD, Facility ID 27463, Fro",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "E7-17029",
+    "facility_id": "55461",
+    "fcc_call_signs": [
+     "KCLS"
+    ],
+    "fcc_community": [
+     "LEEDS"
+    ],
+    "fcc_state": [
+     "UT"
+    ],
+    "sentence_names_fcc_call_sign": true,
+    "sentence_names_fcc_community": false,
+    "context": "HKZ, Facility ID 36166, BPH- 20070803ACP, From MERCEDES, TX, To SAN BENITO, TX; COLLEGE CREEK MEDIA, LLC, Station KCLS, Facility ID 55461, BPH-20070803ADM, From ELY, NV, To PIOCHE, NV; CSN INTERNATIONAL, Station KGSF, Facility ID 92987, BMPED- 20070430AEP, ",
+    "sentence_names_fcc_state": false,
+    "same_station": true
+   },
+   {
+    "document_number": "E8-19646",
+    "facility_id": "82692",
+    "fcc_call_signs": [
+     "KLKA"
+    ],
+    "fcc_community": [
+     "GLOBE"
+    ],
+    "fcc_state": [
+     "AZ"
+    ],
+    "sentence_names_fcc_call_sign": true,
+    "sentence_names_fcc_community": true,
+    "context": "nts filed AM or FM proposals to change the community of license: AMERICAN EDUCATIONAL BROADCASTING, INC., Station KLKA, Facility ID 82692, BPED-20080627ABN, From GLOBE, AZ, To CASA GRANDE, AZ; CHRISTIAN BROADCASTING SYSTEM, LTD., Station WLCM, Facility ID 4",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "2011-9859",
+    "facility_id": "61987",
+    "fcc_call_signs": [
+     "KNRQ"
+    ],
+    "fcc_community": [
+     "HARRISBURG"
+    ],
+    "fcc_state": [
+     "OR"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": true,
+    "context": "ility ID 25549, BPH-20110302ABP, From SAVANNAH, GA, To TYBEE ISLAND, GA; EDUCATIONAL MEDIA FOUNDATION, Station KXPC-FM, Facility ID 61987, BPH-20110302ACD, From LEBANON, OR, To HARRISBURG, OR; EDUCATIONAL PUBLIC RADIO, INC., Station WRTH, Facility ID 175255",
+    "sentence_names_fcc_state": true,
+    "same_station": true
+   },
+   {
+    "document_number": "2013-21774",
+    "facility_id": "183371",
+    "fcc_call_signs": [
+     "KLMB"
+    ],
+    "fcc_community": [
+     "KLEIN"
+    ],
+    "fcc_state": [
+     "MT"
+    ],
+    "sentence_names_fcc_call_sign": false,
+    "sentence_names_fcc_community": false,
+    "context": "lity ID 10809, BPH-20130801AOK, From LUDINGTON, MI, To THOMPSONVILLE, MI; THE MONTANA RADIO COMPANY, LLC, Station KTRO, Facility ID 183371, BPH-20130625ADB, From ROUNDUP, MT, To STANFORD, MT; THE WORSHIP CENTER OF KINGSVILLE, Station KZTX, Facility ID 174991",
+    "sentence_names_fcc_state": true,
+    "same_station": false
+   }
+  ]
+ }
+}

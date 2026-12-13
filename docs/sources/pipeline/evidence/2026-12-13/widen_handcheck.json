@@ -1,0 +1,371 @@
+{
+ "run_date": "2026-12-13",
+ "method": "Every candidate pair from widen_measure.json was read: the USCG list row and workbook comments against the Health Canada notice page (fetched 2026-12-13) or the CPSC recall title and product. Verdict = same recall campaign (same firm, same product/model, same defect).",
+ "uscg_vs_health_canada": {
+  "checked": 6,
+  "correct": 6,
+  "pairs": [
+   {
+    "uscg": "190042T",
+    "uscg_company": "TORQUEEDO",
+    "uscg_model": "TRAVEL AND ULTRALIGHT",
+    "uscg_date": "2019-07-12",
+    "other": "hc-59789",
+    "other_title": "Lithium Ion Batteries used in Torqeedo Travel and Ultralight Outboard Engines recalled due to fire hazard",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/lithium-ion-batteries-used-torqeedo-travel-and-ultralight-outboard-engines-recalled",
+    "correct": true,
+    "note": "Same recall: Torqeedo Travel and Ultralight outboard battery compartments not watertight, lithium-ion fire risk; USCG opened 2019-07-12, HC notice (incidents counted to 2019-07-02) last updated 2019-07-22. USCG spells the firm TORQUEEDO."
+   },
+   {
+    "uscg": "170014T",
+    "uscg_company": "BRP U.S. INC",
+    "uscg_model": "E-TEC G2 150-300",
+    "uscg_date": "2017-08-21",
+    "other": "hc-57432",
+    "other_title": "BOMBARDIER RECREATIONAL PRODUCTS (BRP) recalls specific Evinrude® E-TEC® G2 150-300 HP Outboard Models",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/bombardier-recreational-products-brp-recalls-specific-evinruder-e-tecr-g2-150-300-hp",
+    "correct": true,
+    "note": "Same recall: Evinrude E-TEC G2 150-300 HP outboards built June-July 2017; both print serial range 5497168 to 5503167 and the loosening gearcase nuts."
+   },
+   {
+    "uscg": "160002T",
+    "uscg_company": "BRP US",
+    "uscg_model": "E TECH ICON AND ICON II",
+    "uscg_date": "2016-02-19",
+    "other": "hc-54932",
+    "other_title": "BRP recalls specific ICON and ICON II Binnacle Mount Remote Controls",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/brp-recalls-specific-icon-and-icon-ii-binnacle-mount-remote-controls",
+    "correct": true,
+    "note": "Same recall: BRP ICON and ICON II binnacle-mount remote control levers incorrectly assembled, loss of throttle and shift control; USCG DNR 2016-02-19, HC updated 2016-03-03."
+   },
+   {
+    "uscg": "150010T",
+    "uscg_company": "BRP US INC",
+    "uscg_model": "EVINRUDE E-TEC G2 74� V6 3.4 L",
+    "uscg_date": "2015-06-22",
+    "other": "hc-54115",
+    "other_title": "BOMBARDIER RECREATIONAL PRODUCTS (BRP) recalls specific Evinrude® E-TEC® G2 74° V6 (3.4 L) Outboards",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/bombardier-recreational-products-brp-recalls-specific-evinruder-e-tecr-g2-74deg-v6-34",
+    "correct": true,
+    "note": "Same recall, judged on content: Evinrude E-TEC G2 74 degree V6 (3.4 L) outboards, stern-and-swivel steering assembly defect, loss of steering; USCG cites BRP bulletin 2015-08(W), HC prints serials 5420001-5448220 (USCG prints no serials). HC Last updated (2015-12-07) is later than the USCG opening (2015-06-22)."
+   },
+   {
+    "uscg": "130011T",
+    "uscg_company": "BRP US INC.",
+    "uscg_model": "ICON BINNACLE",
+    "uscg_date": "2013-11-13",
+    "other": "hc-50129",
+    "other_title": "BRP recalls ICON binnacle mount remote controls",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/brp-recalls-icon-binnacle-mount-remote-controls",
+    "correct": true,
+    "note": "Same recall: BRP ICON binnacle mount remote control levers incorrectly assembled (2,230 units in USCG), HC lists the ICON single and dual lever part numbers; 2013-11-13 vs 2013-11-01."
+   },
+   {
+    "uscg": "150020T",
+    "uscg_company": "BRP",
+    "uscg_model": "ICON and ICON II",
+    "uscg_date": "2016-02-09",
+    "other": "hc-54932",
+    "other_title": "BRP recalls specific ICON and ICON II Binnacle Mount Remote Controls",
+    "other_url": "https://recalls-rappels.canada.ca/en/alert-recall/brp-recalls-specific-icon-and-icon-ii-binnacle-mount-remote-controls",
+    "correct": true,
+    "note": "Same recall as 160002T (USCG carries the 2015 ICON/ICON II campaign under two numbers, both 1,369 units); HC 54932 lists the ICON and ICON II part numbers."
+   }
+  ]
+ },
+ "uscg_vs_cpsc": {
+  "checked": 32,
+  "correct": 0,
+  "pairs": [
+   {
+    "uscg": "22MF0454",
+    "uscg_company": "DOMETIC (COMPONENT)",
+    "uscg_model": "STEERING CABLE",
+    "other": "cpsc-22006",
+    "other_title": "Specialized Bicycle Components Recalls Tarmac SL7 Bicycles and Framesets Due to Fall and Injury Hazards",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "170016T",
+    "uscg_company": "AMERICAN HONDA MOTOR CO",
+    "uscg_model": "BF 115 TO BF 250",
+    "other": "cpsc-18154",
+    "other_title": "illy Recalls 8.8-Ounce Whole Bean Coffee Cans Due to Injury Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "170016T",
+    "uscg_company": "AMERICAN HONDA MOTOR CO",
+    "uscg_model": "BF 115 TO BF 250",
+    "other": "cpsc-17027",
+    "other_title": "KTM North America Recalls Closed-Course/Competition Off-Road Motorcycles Due to Crash Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "17CG098S",
+    "uscg_company": "RHINO MARINE INC",
+    "uscg_model": "16 WIDE JON",
+    "other": "cpsc-16191",
+    "other_title": "Rhino Metals Recalls Handgun Security Safes Due to a Serious Risk of Injury",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "170001T",
+    "uscg_company": "AMERICAN HONDA MOTOR CO. INC",
+    "uscg_model": "BF-250",
+    "other": "cpsc-17027",
+    "other_title": "KTM North America Recalls Closed-Course/Competition Off-Road Motorcycles Due to Crash Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "170001T",
+    "uscg_company": "AMERICAN HONDA MOTOR CO. INC",
+    "uscg_model": "BF-250",
+    "other": "cpsc-16255",
+    "other_title": "KTM North America Recalls Motocross Competition Off-Road Motorcycles Due to Crash Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "150010T",
+    "uscg_company": "BRP US INC",
+    "uscg_model": "EVINRUDE E-TEC G2 74� V6 3.4 L",
+    "other": "cpsc-16709",
+    "other_title": "BRP Recalls Snowmobiles Due to Fire Hazard (Recall Alert)",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "13R5365S",
+    "uscg_company": "STARDUST CRUISERS (DBA)",
+    "uscg_model": "�1508� GASOLINE POWERED",
+    "other": "cpsc-13158",
+    "other_title": "Definitive Technology Recalls SuperCube 2000 Subwoofers Due to Risk of Shock",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "13R5211S",
+    "uscg_company": "\"ALLIED BOAT WORKS, LLC\"",
+    "uscg_model": "'SPORTSMAN' OB POWERED BOAT",
+    "other": "cpsc-13117",
+    "other_title": "BlueStar Wall Ovens Recalled by Prizer Painter Stove Works Due to Fire Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "11R4200S",
+    "uscg_company": "WELDCRAFT MARINE SERVICES",
+    "uscg_model": "'240 CUDDY KING' OB POWERED BOAT",
+    "other": "cpsc-11174",
+    "other_title": "Kawasaki Motor Recalls Backpack Blowers Due to Fire Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "11R4200S",
+    "uscg_company": "WELDCRAFT MARINE SERVICES",
+    "uscg_model": "'240 CUDDY KING' OB POWERED BOAT",
+    "other": "cpsc-11175",
+    "other_title": "Maruyama U.S. Recalls Backpack Blowers and Mister Dusters Due to Fire Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "11R4200S",
+    "uscg_company": "WELDCRAFT MARINE SERVICES",
+    "uscg_model": "'240 CUDDY KING' OB POWERED BOAT",
+    "other": "cpsc-11107",
+    "other_title": "Family Dollar Stores Recalls Remote Controlled Toy Tanks Due to Burn Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "090049S",
+    "uscg_company": "BOMBARDIER RECREATIONAL PROD",
+    "uscg_model": "\"E-TEC DPL, DEL, DRL, AND WDR\"",
+    "other": "cpsc-08610",
+    "other_title": "Ski-Doo® Snowmobiles Recalled by BRP US Inc. Due to Drive Axle Failure; Riders Can Be Thrown From Snowmobile",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "090021T",
+    "uscg_company": "BOMBARDIER RECREATIONAL PROD",
+    "uscg_model": "EVINRUDE E-TEC",
+    "other": "cpsc-08610",
+    "other_title": "Ski-Doo® Snowmobiles Recalled by BRP US Inc. Due to Drive Axle Failure; Riders Can Be Thrown From Snowmobile",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "09R3283S",
+    "uscg_company": "ALL FAMILY CRAFT INC",
+    "uscg_model": "\"\"\"BAY CHARGER\"\" 22 FOOT OUTBOAR",
+    "other": "cpsc-08578",
+    "other_title": "QVC Recalls Tomato Planters Due to Collapse Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "090008T",
+    "uscg_company": "VOLVO PENTA OF THE AMERICAS",
+    "uscg_model": "3.0GXI GASOLINE MARINE ENGINES",
+    "other": "cpsc-09727",
+    "other_title": "Kubota Recalls Riding Mowers Due to Fire Hazard",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "080045S",
+    "uscg_company": "\"BRP US, INC.\"",
+    "uscg_model": "EVINRUDE E-TEC",
+    "other": "cpsc-08610",
+    "other_title": "Ski-Doo® Snowmobiles Recalled by BRP US Inc. Due to Drive Axle Failure; Riders Can Be Thrown From Snowmobile",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "04R0145S",
+    "uscg_company": "FISH BROTHERS MARINE SERVICE",
+    "uscg_model": "19 FOOT BARRELBACK",
+    "other": "cpsc-04056",
+    "other_title": "CPSC, Family Dollar Services Inc. Announce Recall of Extension Cords",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "030125T",
+    "uscg_company": "BOMBARDIER MOTOR CORP OF AMER",
+    "uscg_model": "SEA-DOO SPORTSTER 4-TEC",
+    "other": "cpsc-03543",
+    "other_title": "CPSC, Bombardier Motor Corporation of America Announce Recall of Snowmobiles",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "010023T",
+    "uscg_company": "KAWASAKI MOTORS CORP USA",
+    "uscg_model": "JT-1100 C-1 (2000) & F-1 (2001)",
+    "other": "cpsc-01065",
+    "other_title": "CPSC, Kawasaki Motors Corp. Announce Recall of Motocross Motorcycles",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "010023T",
+    "uscg_company": "KAWASAKI MOTORS CORP USA",
+    "uscg_model": "JT-1100 C-1 (2000) & F-1 (2001)",
+    "other": "cpsc-01037",
+    "other_title": "CPSC, Kawasaki Motors Corp. Announce Recall of Off-Road Motorcycles",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "000225T",
+    "uscg_company": "KAWASAKI",
+    "uscg_model": "JH 1200-A1 AND JH 1200-A2",
+    "other": "cpsc-00180",
+    "other_title": "CPSC, Kawasaki Announce Recall of All-Terrain Vehicles",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "990011T",
+    "uscg_company": "FRERS N AMERICAN",
+    "uscg_model": "SEA LAND SANI PUMP",
+    "other": "cpsc-99158",
+    "other_title": "Home Heating & Air Conditioning Components Recall",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "990011T",
+    "uscg_company": "FRERS N AMERICAN",
+    "uscg_model": "SEA LAND SANI PUMP",
+    "other": "cpsc-99155a",
+    "other_title": "Sprayer Bottles Recalled by Root-Lowell Manufacturing",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "971523S",
+    "uscg_company": "LITTLE RIVER MARINE",
+    "uscg_model": "WHITE DORY SINGLE",
+    "other": "cpsc-97130",
+    "other_title": "Infants' Garments Recall by Little Laura of California",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "971523S",
+    "uscg_company": "LITTLE RIVER MARINE",
+    "uscg_model": "WHITE DORY SINGLE",
+    "other": "cpsc-97083",
+    "other_title": "Little Miracles Rompers Recall by Wear Me Apparel",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "971523S",
+    "uscg_company": "LITTLE RIVER MARINE",
+    "uscg_model": "WHITE DORY SINGLE",
+    "other": "cpsc-97041",
+    "other_title": "Toys and Rattle Recall",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "971523S",
+    "uscg_company": "LITTLE RIVER MARINE",
+    "uscg_model": "WHITE DORY SINGLE",
+    "other": "cpsc-97006",
+    "other_title": "Little Wood Wagon Recalled by Radio Flyer",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "950293T",
+    "uscg_company": "POLARIS INDUSTRIES LP",
+    "uscg_model": "ALL 1995 PWC",
+    "other": "cpsc-96116",
+    "other_title": "Snowmobile Recalled by Polaris",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "950293T",
+    "uscg_company": "POLARIS INDUSTRIES LP",
+    "uscg_model": "ALL 1995 PWC",
+    "other": "cpsc-96109",
+    "other_title": "Snowmobile Retrofit by Polaris",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of another product of the same firm (snowmobile, ATV, off-road motorcycle)."
+   },
+   {
+    "uscg": "950238T",
+    "uscg_company": "DELTA STAR INDUSTRIES INC",
+    "uscg_model": "DS-100",
+    "other": "cpsc-94117",
+    "other_title": "CPSC Recalls Dangerously Flammable Imported Chiffon Skirts",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   },
+   {
+    "uscg": "030062T",
+    "uscg_company": "BLUE SEA SYSTEMS",
+    "uscg_model": "T-1 CIRCUIT BREAKER",
+    "other": "cpsc-03174",
+    "other_title": "CPSC, Hayward Pool Products Inc. Announce Recall Pool Heaters",
+    "correct": false,
+    "note": "Different product: a boat, engine or boat component against a CPSC recall of an unrelated firm that shares a generic word."
+   }
+  ]
+ },
+ "near_misses_not_counted": "HC 57526 (Honda Canada outboard engines, updated 2017-10-31) and USCG 170016T (American Honda BF115-BF250, opened 2017-11-15) share firm and period but the HC title names no model, so the rule does not pair them; HC 74498 and 77773 (Honda outboards 2023, 2025) face USCG 23MF0502 and 25MF0276, whose list date prints 1970-01-01. Not read; not counted."
+}

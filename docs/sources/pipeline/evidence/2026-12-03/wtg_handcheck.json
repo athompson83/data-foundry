@@ -1,0 +1,8 @@
+{
+ "run_date": "2026-12-03",
+ "method": "Seeded (20261203) random samples written by wtg_measure.py to wtg_handcheck_pairs.json; each pair read by the scout. A pair is correct when both sides describe the same physical turbine (FAA ASN join: same state, a wind structure type, coordinates within 10 m, and a determination dated before or at the built or repower date) or the same wind plant (EIA plant code join: same state and the same project named, allowing owner or phase wording).",
+ "faa_asn_join": {"checked": 20, "correct": 20,
+  "notes": "All 20: same state, structure type WINDMILL, 0.0 to 5.7 m apart. Six cited ASNs are repower or refiling studies of an existing turbine (USWTDB p_year earlier than the ASN year, e.g. Glenrock 2008 / 2018-WTW-448-OE 'PacifiCorp is proposing to repower 126 of the 158 wind turbines'); USWTDB keeps the newest ASN for the physical turbine, so the join names the turbine's current FAA study, not its first one."},
+ "eia_plant_code_join": {"checked": 20, "correct": 20,
+  "notes": "All 20 in the same state and naming the same project; wording differs in 8 (e.g. 'Nestle Waters' / 'Foundation NWNA', 'Northern Divide (Burke)' / 'Burke Wind, LLC', 'North Dakota Wind I' / 'FPL Energy North Dakota Wind I/II')."}
+}

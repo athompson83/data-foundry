@@ -1,0 +1,1846 @@
+{
+ "california_pubinfo": {
+  "bill_tbl_rows": 140,
+  "bill_version_text_files": 147,
+  "bill_version_text_median_chars": 3219,
+  "daily_zip_members": 167,
+  "files_listed": 38,
+  "measure_types": [
+   [
+    "AB",
+    82
+   ],
+   [
+    "SB",
+    40
+   ],
+   [
+    "SR",
+    6
+   ],
+   [
+    "ACR",
+    5
+   ],
+   [
+    "HR",
+    3
+   ],
+   [
+    "SCR",
+    3
+   ]
+  ],
+  "session_zips": [
+   "pubinfo_2023.zip",
+   "pubinfo_2025.zip",
+   "pubinfo_2027.zip"
+  ],
+  "sessions": [
+   [
+    "20272028",
+    140
+   ]
+  ]
+ },
+ "congress_gov_api": {
+  "bills_with_law": 164,
+  "error": null,
+  "newest_update": "2026-12-12",
+  "public_laws": 162
+ },
+ "data_type": "legislative-bills",
+ "federal_register_public_law_citations": {
+  "abstract_plus_excerpts": {
+   "citations": 480,
+   "citations_top": [
+    [
+     "119-21",
+     236
+    ],
+    [
+     "119-75",
+     56
+    ],
+    [
+     "119-4",
+     39
+    ],
+    [
+     "119-27",
+     30
+    ],
+    [
+     "119-37",
+     23
+    ],
+    [
+     "119-60",
+     21
+    ],
+    [
+     "119-90",
+     18
+    ],
+    [
+     "119-74",
+     7
+    ],
+    [
+     "119-26",
+     5
+    ],
+    [
+     "119-101",
+     5
+    ]
+   ],
+   "distinct_laws_cited": 31,
+   "documents": 472,
+   "median_chars": 1058,
+   "with_a_119th_public_law_citation": 465
+  },
+  "documents_collected_first_pages": 472,
+  "full_text_endpoint_probe": [
+   {
+    "document_number": "2026-04479",
+    "error": null,
+    "request_access_page": true
+   },
+   {
+    "document_number": "2026-05791",
+    "error": null,
+    "request_access_page": true
+   },
+   {
+    "document_number": "2026-04745",
+    "error": null,
+    "request_access_page": true
+   }
+  ],
+  "publication_date_range_collected": [
+   "2008-08-19",
+   "2026-12-14"
+  ],
+  "search_counts": {
+   "\"Pub. L. 119\"": 225,
+   "\"Public Law 119\"": 299
+  },
+  "type_top": [
+   [
+    "Notice",
+    243
+   ],
+   [
+    "Proposed Rule",
+    124
+   ],
+   [
+    "Rule",
+    102
+   ],
+   [
+    "Presidential Document",
+    3
+   ]
+  ]
+ },
+ "fetched": {
+  "BILLSTATUS-119hjres130.xml": {
+   "bytes": 25936,
+   "sha256": "ebf78b5d6819aed5608f827d0fa990419cbd1d8f1c58a140b4cc80bf5858faed",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres130.xml"
+  },
+  "BILLSTATUS-119hjres131.xml": {
+   "bytes": 25932,
+   "sha256": "ebd6013f48a1a8205c2a99494870511d29683661c12ebba4abf2df20c16993e9",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres131.xml"
+  },
+  "BILLSTATUS-119hjres25.xml": {
+   "bytes": 31194,
+   "sha256": "816e0d483d69528e39a17f12ddb3212338c613a7849efc9e575148e2ac17213b",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres25.xml"
+  },
+  "BILLSTATUS-119hjres42.xml": {
+   "bytes": 28389,
+   "sha256": "75ced70c99b85549c21154b7b9e1f2e8f952730a3d57556ae0089f641752a41c",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres42.xml"
+  },
+  "BILLSTATUS-119hjres60.xml": {
+   "bytes": 26411,
+   "sha256": "0c8d8a22421f875c157d9d43b0a8a5c490ac052da3f4da582b24d777ceaa9b75",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres60.xml"
+  },
+  "BILLSTATUS-119hjres61.xml": {
+   "bytes": 32572,
+   "sha256": "a6baf1b557bff255049b66fa81e5622ac487396cd8199bcc774bbe097133e87e",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres61.xml"
+  },
+  "BILLSTATUS-119hjres87.xml": {
+   "bytes": 35885,
+   "sha256": "6e6d7691da366ca4fb1be51ee32d381e52863290a9d688dd8fc0676a312d6605",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres87.xml"
+  },
+  "BILLSTATUS-119hjres88.xml": {
+   "bytes": 43138,
+   "sha256": "73173e808a9de8349368509a7f5f06db2cf28aa6b87203b4afb58d8724252d21",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres88.xml"
+  },
+  "BILLSTATUS-119hjres89.xml": {
+   "bytes": 38786,
+   "sha256": "bf732cc6f4c438c651845072a410f5de69f47ddc474efb332956ddc6b9f2dfd0",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres89.xml"
+  },
+  "BILLSTATUS-119hr1.xml": {
+   "bytes": 1979603,
+   "sha256": "95644d3867530f8d99b4134948e7c47e1b3e5c50882e9cb73f30778628b81fda",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml"
+  },
+  "BILLSTATUS-119hr10167.xml": {
+   "bytes": 23010,
+   "sha256": "3eb9d776316be03f3522fb086ecb5f9ed757a4994a370b57df3eb6de5cfb7b0b",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10167.xml"
+  },
+  "BILLSTATUS-119hr1043.xml": {
+   "bytes": 29621,
+   "sha256": "7365f512d1b86c821712974ab08d4ed88882251ab43cb9dd791a96d1028a1ffd",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1043.xml"
+  },
+  "BILLSTATUS-119hr1276.xml": {
+   "bytes": 23067,
+   "sha256": "57b7aa8996daf688b146f700d16f5297dc80e17d4119a9b1de9799db6956cc89",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1276.xml"
+  },
+  "BILLSTATUS-119hr1316.xml": {
+   "bytes": 22819,
+   "sha256": "56168b3561d2c7816861be09f85007a81f3cd6935bdee8ad44ab8512add067a2",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1316.xml"
+  },
+  "BILLSTATUS-119hr1491.xml": {
+   "bytes": 28051,
+   "sha256": "c726d51a5dbda7a78a63a319165758145bf3c8da2eb103ddb25408d34383cf88",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1491.xml"
+  },
+  "BILLSTATUS-119hr165.xml": {
+   "bytes": 24319,
+   "sha256": "d46d161f189e92c470633c2ed8285e7b4a346a7a1b47a4a3c096f29da19b105e",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr165.xml"
+  },
+  "BILLSTATUS-119hr1815.xml": {
+   "bytes": 27818,
+   "sha256": "9da34897a34c916e1b4b63256ed254c15f6c9c30137f1248d533973de2000411",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1815.xml"
+  },
+  "BILLSTATUS-119hr1823.xml": {
+   "bytes": 24330,
+   "sha256": "d3ecffe18ba2b5b14e2f2b6cae786c55b8ee2aaf4533fc221bb8d35f2aaf7bb7",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1823.xml"
+  },
+  "BILLSTATUS-119hr1968.xml": {
+   "bytes": 155334,
+   "sha256": "e76bef88c341833e2cef8adf4319f8e2684f7988e45bae30138cdc428f206e84",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1968.xml"
+  },
+  "BILLSTATUS-119hr2170.xml": {
+   "bytes": 21474,
+   "sha256": "fe1898f367742942ad396272ac7cdebd68c3e6d3c8c1a65bdba2aa60475574a1",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2170.xml"
+  },
+  "BILLSTATUS-119hr224.xml": {
+   "bytes": 24582,
+   "sha256": "07dc638b10e2bd1e5c7da8e46efa4976ba1ceecb8877ab6825ecb562427421bb",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr224.xml"
+  },
+  "BILLSTATUS-119hr2302.xml": {
+   "bytes": 26936,
+   "sha256": "0d60adde6de8f9c5b6651d2dd02de419ff09f14b507fdd19c38fb004d5ec8dd6",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2302.xml"
+  },
+  "BILLSTATUS-119hr2400.xml": {
+   "bytes": 29979,
+   "sha256": "261d9f6f645ce6581ad25afa41a1aec2fd226e08fca739cbea0de5bf4c655eaf",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2400.xml"
+  },
+  "BILLSTATUS-119hr2483.xml": {
+   "bytes": 85912,
+   "sha256": "aa2c86651fd06f8e0b35144283b4d342c8d63b97b153ce178d60dbcf6468d7a3",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2483.xml"
+  },
+  "BILLSTATUS-119hr42.xml": {
+   "bytes": 16477,
+   "sha256": "27af6d6f6d36df7ade8e7506758f3a9f907922dd1e27c1be3ef710ae97b9408f",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr42.xml"
+  },
+  "BILLSTATUS-119hr4405.xml": {
+   "bytes": 31824,
+   "sha256": "6f1f8ac364fae3e7cc16c8fdd3c75c76b443b4507f3828ce9a07e6299a96f60c",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4405.xml"
+  },
+  "BILLSTATUS-119hr517.xml": {
+   "bytes": 27912,
+   "sha256": "d9c6ed372d565c8d6db59c1f3082b42da1d337b0b747d8aa6d7dc027ab3287cd",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr517.xml"
+  },
+  "BILLSTATUS-119hr5371.xml": {
+   "bytes": 309721,
+   "sha256": "044b0c48f481ee87e898f7a7c58aa2e85e9c7ca5ac555523b5e78ce8a4a58947",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5371.xml"
+  },
+  "BILLSTATUS-119hr6380.xml": {
+   "bytes": 28377,
+   "sha256": "a789af466ad337770a8a6acf3fd38a298f57c11fc8e5db6d4218e761da33098d",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6380.xml"
+  },
+  "BILLSTATUS-119hr6500.xml": {
+   "bytes": 154031,
+   "sha256": "e49f8d1a6f3750dab1a0b8e40e796cfdf3651e18b3d423de3e71ffdc088fc801",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6500.xml"
+  },
+  "BILLSTATUS-119hr6644.xml": {
+   "bytes": 406697,
+   "sha256": "c3c9b7583f77afe6410006e66b33b4772afd0bf7a2165bec787e80a7e9dc6a78",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6644.xml"
+  },
+  "BILLSTATUS-119hr6938.xml": {
+   "bytes": 261830,
+   "sha256": "b0b85c83eb5a7e265695d1bcd9bde88945794363c27ad77b3e9f531c98f55b69",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6938.xml"
+  },
+  "BILLSTATUS-119hr695.xml": {
+   "bytes": 20995,
+   "sha256": "fa54f6b8d794301f1519c44d049bef27228e2a5a3c16c9637c38e1c362fb7601",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr695.xml"
+  },
+  "BILLSTATUS-119hr7022.xml": {
+   "bytes": 26923,
+   "sha256": "a903cc6553ea7fa393314872ff2df336ca39ba3cd411f901476cd680c1a5c164",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7022.xml"
+  },
+  "BILLSTATUS-119hr7147.xml": {
+   "bytes": 119611,
+   "sha256": "94ee286b5a47dfceeb620cfeb7a3f655121f6561f1564e0c35f0e6b868e5b8c4",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7147.xml"
+  },
+  "BILLSTATUS-119hr7148.xml": {
+   "bytes": 377532,
+   "sha256": "0f61d374526686c46b06541f1c2123acae1e38381a9819a69e31d0c933dd4eb6",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7148.xml"
+  },
+  "BILLSTATUS-119hr7730.xml": {
+   "bytes": 23258,
+   "sha256": "f504e6ef660b66d336fec8654fd829c81bdf0925c2ec0666a91d5d695233c626",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7730.xml"
+  },
+  "BILLSTATUS-119hr952.xml": {
+   "bytes": 20845,
+   "sha256": "e4a51626413f8c1e840b2d76652e4944d6d49c6e939548427f21a6997c41ab8e",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr952.xml"
+  },
+  "BILLSTATUS-119hr983.xml": {
+   "bytes": 21021,
+   "sha256": "434f32c57fad34538e1409ba9dcbf21fae62b1189303df230602ecae56913008",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr983.xml"
+  },
+  "BILLSTATUS-119s1020.xml": {
+   "bytes": 21540,
+   "sha256": "873cf640bb932def07be16bff40c603c52937a13a400c972d7b6343a9725f7d0",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1020.xml"
+  },
+  "BILLSTATUS-119s1071.xml": {
+   "bytes": 179739,
+   "sha256": "8e9a2111b5d8fa552009412db911fbf8529bb99e2d042249849ab3eff2bb914c",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1071.xml"
+  },
+  "BILLSTATUS-119s1582.xml": {
+   "bytes": 359992,
+   "sha256": "43ac5572487c0604f84292116caad45ade9e9f97153de0b77e94987eb4566559",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1582.xml"
+  },
+  "BILLSTATUS-119s216.xml": {
+   "bytes": 21018,
+   "sha256": "9a5bb1301db15453ab671d29281e43c982529dd33b7f2d92b71d6213e5361161",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s216.xml"
+  },
+  "BILLSTATUS-119s222.xml": {
+   "bytes": 28819,
+   "sha256": "7f132921dc286f2f94acf7a635cdb38f34ee9a276d518a403d7851705af49369",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s222.xml"
+  },
+  "BILLSTATUS-119s2392.xml": {
+   "bytes": 33800,
+   "sha256": "456b2131e3def3fce6edf9d787e67103b9c1c1e6757967a99f75094138bae58e",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2392.xml"
+  },
+  "BILLSTATUS-119s254.xml": {
+   "bytes": 23627,
+   "sha256": "439677268f50c567c6f60d9db4cefbe32ad35cd76dba102cca3d0b1f3aa9b200",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s254.xml"
+  },
+  "BILLSTATUS-119s260.xml": {
+   "bytes": 22803,
+   "sha256": "7ee8b57361cecd79c85e731b1ad6d91647457dc990da40236c14645620578765",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s260.xml"
+  },
+  "BILLSTATUS-119s307.xml": {
+   "bytes": 20708,
+   "sha256": "ad3a66109cd30e569f23ae009136e0d8cd5134ca8108853ba1c691b7625ea46f",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s307.xml"
+  },
+  "BILLSTATUS-119s32.xml": {
+   "bytes": 20990,
+   "sha256": "9a6b8fab965082dcb01bfee6e29577d37053a39cf7a942839cf950cffb5145e4",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s32.xml"
+  },
+  "BILLSTATUS-119s331.xml": {
+   "bytes": 131313,
+   "sha256": "d4133ef06c2b44d81e8ad3e074fdbfd4c54693b403ba8a3395cfff60ee245232",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s331.xml"
+  },
+  "BILLSTATUS-119s3424.xml": {
+   "bytes": 16735,
+   "sha256": "c1070f5e41bc54c1f6475d84e602704089916256f13dac6c3f6a906518c6c00f",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3424.xml"
+  },
+  "BILLSTATUS-119s3971.xml": {
+   "bytes": 19773,
+   "sha256": "77e72ac5167a9848c454ecdc04a20eccbc290858fd2fb2b8ecf074bc12387a6d",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3971.xml"
+  },
+  "BILLSTATUS-119s550.xml": {
+   "bytes": 18669,
+   "sha256": "b7d93e0b114d6a9fcdfad366f92cf89dede9567eeb60951bf071777337ae34fd",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s550.xml"
+  },
+  "BILLSTATUS-119s616.xml": {
+   "bytes": 18205,
+   "sha256": "c5de4e7d6cc46690fbc36e4870a5782fc5cb1be2552c3b1f31795cdab7e6e2cf",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s616.xml"
+  },
+  "BILLSTATUS-119sjres28.xml": {
+   "bytes": 28644,
+   "sha256": "1c68cd23cd2a4eaab04023f29d0966557c27855f9b231c572041a19f6fae79f5",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres28.xml"
+  },
+  "BILLSTATUS-119sjres80.xml": {
+   "bytes": 25951,
+   "sha256": "418acf4cdd4756b29ddaf60a0f9eddfcab6899a24c0e69510f487da043927914",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres80.xml"
+  },
+  "PLAW-119-public.zip": {
+   "bytes": 3446282,
+   "sha256": "a8f35b41466f537df0a95ace67bfde70d58c1bb2610cc3193a66778ea1ff73e8",
+   "url": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
+  },
+  "bills_swagger.json": {
+   "bytes": 91021,
+   "sha256": "a42c90010c4d4153db7ce76566c9f96f89b231c487a86fc12755fb5398d3b201",
+   "url": "https://bills-api.parliament.uk/swagger/v1/swagger.json"
+  },
+  "billstatus_119_hconres.json": {
+   "bytes": 48730,
+   "sha256": "8a09eb33beb795c133eeb98eb5d643aa25e74d4c2a960eb7942afe317ae19c33",
+   "url": "https://www.govinfo.gov/bulkdata/json/BILLSTATUS/119/hconres"
+  },
+  "billstatus_119_hjres.json": {
+   "bytes": 84848,
+   "sha256": "573e70dcde8d0e6017d6bb48653085a6e5bcf9d3614edee9fc4a396fd43f0e7f",
+   "url": "https://www.govinfo.gov/bulkdata/json/BILLSTATUS/119/hjres"
+  },
+  "billstatus_119_hr.json": {
+   "bytes": 4063653,
+   "sha256": "7169a07d47a53a6aa33c928cf57381d0ceaf21c4cf34afcaa150c6927e26d655",
+   "url": "https://www.govinfo.gov/bulkdata/json/BILLSTATUS/119/hr"
+  },
+  "billstatus_119_hres.json": {
+   "bytes": 617660,
+   "sha256": "4a3146420fa9c377df77479b97268cb24a7ba730187f11c48e20038e4c7c716c",
+   "url": "https://www.govinfo.gov/bulkdata/json/BILLSTATUS/119/hres"
+  },
+  "billstatus_119_s.json": {
+   "bytes": 2083103,
+   "sha256": "6bca5ace5dd18003c620f16035a8be811cf99ae59325dbae9d99797400f81c88",
+   "url": "https://www.govinfo.gov/bulkdata/json/BILLSTATUS/119/s"
+  },
+  "billstatus_119_sconres.json": {
+   "bytes": 15673,
+   "sha256": "b61a37f2485d916d858dc4896edd67a13cd1e9a17127ca43ca53d755f8f2dd00",
+   "url": "https://www.govinfo.gov/bulkdata/json/BILLSTATUS/119/sconres"
+  },
+  "billstatus_119_sjres.json": {
+   "bytes": 81155,
+   "sha256": "a666f243fa1176b63509a03501bbf8e343ae932d1d8ddbbe299c14bcbdac487a",
+   "url": "https://www.govinfo.gov/bulkdata/json/BILLSTATUS/119/sjres"
+  },
+  "billstatus_119_sres.json": {
+   "bytes": 362295,
+   "sha256": "ba2f2bdde53d2dfebdbc1912c4b0cb7fc29b76984621cfd8142eed8cbde65de6",
+   "url": "https://www.govinfo.gov/bulkdata/json/BILLSTATUS/119/sres"
+  },
+  "ca_index.html": {
+   "bytes": 8735,
+   "sha256": "6fbb220da1de618a98d9df2eb1b4bee4fc68b9e6defe33f087ecc8aafbbca29f",
+   "url": "https://downloads.leginfo.legislature.ca.gov/"
+  },
+  "ca_pubinfo_daily_Fri.zip": {
+   "bytes": 2269544,
+   "sha256": "b8d96cbd78a1c3929eb6892fbe015a2b26fb5cce42ca0283d4e481440d780628",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Fri.zip"
+  },
+  "congress_law_119_0.json": {
+   "bytes": 125824,
+   "sha256": "248135c8279f30dda621c243284b990eff2fd11292fde5971044a4af2bd0c435",
+   "url": "https://api.congress.gov/v3/law/119?api_key=DEMO_KEY&format=json&limit=250&offset=0"
+  },
+  "fr__Pub._L._119__p1.json": {
+   "bytes": 152068,
+   "sha256": "8e0bc6333241c3c23338431d528e5e879538b8c7cf3d8dce33512e23de521ee1",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Pub.+L.+119%22&per_page=100&order=newest&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=raw_text_url&fields%5B%5D=excerpts&fields%5B%5D=abstract"
+  },
+  "fr__Pub._L._119__p2.json": {
+   "bytes": 149195,
+   "sha256": "244c779499f2aed0a7d6ad2420db14fb4ffe5838baf8b1008f4daa4344c6a2c4",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Pub.+L.+119%22&per_page=100&order=newest&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=raw_text_url&fields%5B%5D=excerpts&fields%5B%5D=abstract&page=2"
+  },
+  "fr__Pub._L._119__p3.json": {
+   "bytes": 42306,
+   "sha256": "06518fd398d10fc38cea9a6a0b85d7ca562bb36af6efd2cd0b681e5b15dc8dd6",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Pub.+L.+119%22&per_page=100&order=newest&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=raw_text_url&fields%5B%5D=excerpts&fields%5B%5D=abstract&page=3"
+  },
+  "fr__Public_Law_119__p1.json": {
+   "bytes": 148494,
+   "sha256": "e805f1b20ec288ec37d3e1158ad40da8f7f4a333213d05e309e291af8190d16e",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Public+Law+119%22&per_page=100&order=newest&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=raw_text_url&fields%5B%5D=excerpts&fields%5B%5D=abstract"
+  },
+  "fr__Public_Law_119__p2.json": {
+   "bytes": 156776,
+   "sha256": "df9e07420ff2c84184a0c4113ba998d336d7347ad10c25dd6d5a5c46d1411a74",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Public+Law+119%22&per_page=100&order=newest&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=raw_text_url&fields%5B%5D=excerpts&fields%5B%5D=abstract&page=2"
+  },
+  "fr__Public_Law_119__p3.json": {
+   "bytes": 163714,
+   "sha256": "718dffce76586f2fd71b31b403080542532ca1a872d236c610a7e68c64a64dbe",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Public+Law+119%22&per_page=100&order=newest&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=raw_text_url&fields%5B%5D=excerpts&fields%5B%5D=abstract&page=3"
+  },
+  "fr_raw_2026-04479.txt": {
+   "bytes": 10596,
+   "sha256": "0080bb478329504d75d97635ca38817b21a2b2e222053d090b7ca4b6fe092315",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/03/06/2026-04479.txt"
+  },
+  "fr_raw_2026-04745.txt": {
+   "bytes": 10596,
+   "sha256": "b4407a379b8df03321fdde8b97dead858c8e2374a3662e441762c03dc194a478",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/03/11/2026-04745.txt"
+  },
+  "fr_raw_2026-05791.txt": {
+   "bytes": 10596,
+   "sha256": "b4407a379b8df03321fdde8b97dead858c8e2374a3662e441762c03dc194a478",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/03/25/2026-05791.txt"
+  },
+  "leg_ukla_2012_p1.csv": {
+   "bytes": 2076,
+   "sha256": "41994eb259af621aafad0d7f76276d9077cb2a63588a9d21565f652aec6ee78f",
+   "url": "https://www.legislation.gov.uk/ukla/2012/data.csv"
+  },
+  "leg_ukla_2022_p1.csv": {
+   "bytes": 2175,
+   "sha256": "0f22888811921b170e7a65f27fc77d552d26429e88e412b9df81e1e34053407a",
+   "url": "https://www.legislation.gov.uk/ukla/2022/data.csv"
+  },
+  "leg_ukla_2024_p1.csv": {
+   "bytes": 1227,
+   "sha256": "ea763cb0e7b7bbba295b6b45a598e55404710c22549cc50349aea981548cb073",
+   "url": "https://www.legislation.gov.uk/ukla/2024/data.csv"
+  },
+  "leg_ukpga_2006_p1.csv": {
+   "bytes": 22768,
+   "sha256": "67c68a120d5e98dffb96dfbb5ffb8a6a540622760cd9811a48cbbae5510269b2",
+   "url": "https://www.legislation.gov.uk/ukpga/2006/data.csv"
+  },
+  "leg_ukpga_2006_p2.csv": {
+   "bytes": 22796,
+   "sha256": "e722cb055e512be32d3f19dccb1b8789c7b6ba98a6c401ba29f37be6a01e17a2",
+   "url": "https://www.legislation.gov.uk/ukpga/2006/data.csv?page=2"
+  },
+  "leg_ukpga_2006_p3.csv": {
+   "bytes": 16354,
+   "sha256": "1d2ca104cdbd4ddba7665e9536fbdf04c8d8cfa9ab43a42346093f5c59419f5e",
+   "url": "https://www.legislation.gov.uk/ukpga/2006/data.csv?page=3"
+  },
+  "leg_ukpga_2011_p1.csv": {
+   "bytes": 23601,
+   "sha256": "6c6718db78c5e60937908ce85981c1a07010ca995a5f3ecdf5815d86783e6017",
+   "url": "https://www.legislation.gov.uk/ukpga/2011/data.csv"
+  },
+  "leg_ukpga_2011_p2.csv": {
+   "bytes": 6038,
+   "sha256": "764f8e940be78f9611d3b4a23aa59b5716aac69820c8b525bf3761d494ba6834",
+   "url": "https://www.legislation.gov.uk/ukpga/2011/data.csv?page=2"
+  },
+  "leg_ukpga_2012_p1.csv": {
+   "bytes": 24836,
+   "sha256": "3a20a5d8698f61bd64197b9ff76d8fe1a265100b3250a680f096ac232436d222",
+   "url": "https://www.legislation.gov.uk/ukpga/2012/data.csv"
+  },
+  "leg_ukpga_2012_p2.csv": {
+   "bytes": 3268,
+   "sha256": "13285f484613e412c298b20f0457047f76adb3fb4e32f0ba484f25e16f7cb00d",
+   "url": "https://www.legislation.gov.uk/ukpga/2012/data.csv?page=2"
+  },
+  "leg_ukpga_2013_p1.csv": {
+   "bytes": 21606,
+   "sha256": "4e8eee012954dde1a60d0ff8153c76d92aebc5ac04da7f8be86679eafb50bcb9",
+   "url": "https://www.legislation.gov.uk/ukpga/2013/data.csv"
+  },
+  "leg_ukpga_2013_p2.csv": {
+   "bytes": 13360,
+   "sha256": "33c29d61c636e5bebcef8c0fd35470335ae92ebdc1b30ea165de75bce5c1c54f",
+   "url": "https://www.legislation.gov.uk/ukpga/2013/data.csv?page=2"
+  },
+  "leg_ukpga_2014_p1.csv": {
+   "bytes": 22087,
+   "sha256": "979b35cc56e231479e0004ca593ea50ab1d14365b0975ddf8cf3d68b9d5d9253",
+   "url": "https://www.legislation.gov.uk/ukpga/2014/data.csv"
+  },
+  "leg_ukpga_2014_p2.csv": {
+   "bytes": 11182,
+   "sha256": "4df56e2e570cba97b8193a7da93f2c0ee78e1b8f61ed21e746f455d12af92b19",
+   "url": "https://www.legislation.gov.uk/ukpga/2014/data.csv?page=2"
+  },
+  "leg_ukpga_2015_p1.csv": {
+   "bytes": 21718,
+   "sha256": "906fd22ca51481b27550940e38ecddde27a342bcc16c12249261bcc889899fb5",
+   "url": "https://www.legislation.gov.uk/ukpga/2015/data.csv"
+  },
+  "leg_ukpga_2015_p2.csv": {
+   "bytes": 20208,
+   "sha256": "ca63e8dfb37f5c3b7e4b7d8e625103fb62cc4d266fd68e30ea2682ae47ae341e",
+   "url": "https://www.legislation.gov.uk/ukpga/2015/data.csv?page=2"
+  },
+  "leg_ukpga_2016_p1.csv": {
+   "bytes": 21106,
+   "sha256": "b6046a29537edf604fa0451d30c29973ff24aebb90a0dc5e52c81eb785097282",
+   "url": "https://www.legislation.gov.uk/ukpga/2016/data.csv"
+  },
+  "leg_ukpga_2016_p2.csv": {
+   "bytes": 5227,
+   "sha256": "5fa0a39b9df8686dd8bb93d5a4066baf013d76abbf0ccf6430bc111315bbb88d",
+   "url": "https://www.legislation.gov.uk/ukpga/2016/data.csv?page=2"
+  },
+  "leg_ukpga_2017_p1.csv": {
+   "bytes": 20756,
+   "sha256": "4fc497845b5d51d2372d7cade8bf275148d34419ca9475b2b9da6ffa110ba85b",
+   "url": "https://www.legislation.gov.uk/ukpga/2017/data.csv"
+  },
+  "leg_ukpga_2017_p2.csv": {
+   "bytes": 17113,
+   "sha256": "25299626e191a74e33805d7e0809330d7562b790b7ae9913b1dd2582758283b1",
+   "url": "https://www.legislation.gov.uk/ukpga/2017/data.csv?page=2"
+  },
+  "leg_ukpga_2018_p1.csv": {
+   "bytes": 20164,
+   "sha256": "78fce486de5366ba2c9bcd43af32f4f145f752d1d97f7e1f1c64d259ab95f285",
+   "url": "https://www.legislation.gov.uk/ukpga/2018/data.csv"
+  },
+  "leg_ukpga_2018_p2.csv": {
+   "bytes": 15141,
+   "sha256": "14895f166930d161489a603523c51e7ee203a977591cce6edc5791687f2f8925",
+   "url": "https://www.legislation.gov.uk/ukpga/2018/data.csv?page=2"
+  },
+  "leg_ukpga_2019_p1.csv": {
+   "bytes": 20325,
+   "sha256": "41e608ce7f47696f69963df1cfbd63088216e81497b43db6da357177e531cbad",
+   "url": "https://www.legislation.gov.uk/ukpga/2019/data.csv"
+  },
+  "leg_ukpga_2019_p2.csv": {
+   "bytes": 11350,
+   "sha256": "aac6702c85ac5352cef214ccef8a5bfd8273f0af71351f6d5da9c30d74639d4c",
+   "url": "https://www.legislation.gov.uk/ukpga/2019/data.csv?page=2"
+  },
+  "leg_ukpga_2020_p1.csv": {
+   "bytes": 21426,
+   "sha256": "98fb1cd55439f71929b29d30e1566f511da649257ebb86946daf9e03d5e0f2ff",
+   "url": "https://www.legislation.gov.uk/ukpga/2020/data.csv"
+  },
+  "leg_ukpga_2020_p2.csv": {
+   "bytes": 8902,
+   "sha256": "60ea0cc9381232a7dc0f692a8b8d273e995849761fe0fbd73918dfb8f6d5045a",
+   "url": "https://www.legislation.gov.uk/ukpga/2020/data.csv?page=2"
+  },
+  "leg_ukpga_2021_p1.csv": {
+   "bytes": 21214,
+   "sha256": "58266c5f25e3f6fdae6c52491b3f82cca1e6d9a3927565d823f6dca1c9f5b4c9",
+   "url": "https://www.legislation.gov.uk/ukpga/2021/data.csv"
+  },
+  "leg_ukpga_2021_p2.csv": {
+   "bytes": 15120,
+   "sha256": "1b32eca552d3c00aab29d97bf32315386ebd2f8f327baa40fe2983245218a35d",
+   "url": "https://www.legislation.gov.uk/ukpga/2021/data.csv?page=2"
+  },
+  "leg_ukpga_2022_p1.csv": {
+   "bytes": 21720,
+   "sha256": "8359466721d0dea1c655e0f83430127e9b066868bff53dc3f0e9d110ad63c44a",
+   "url": "https://www.legislation.gov.uk/ukpga/2022/data.csv"
+  },
+  "leg_ukpga_2022_p2.csv": {
+   "bytes": 19517,
+   "sha256": "abbf36592bfb044c2279c94c796e59f9317c44c37c3ac5c932408c6e50c53d6d",
+   "url": "https://www.legislation.gov.uk/ukpga/2022/data.csv?page=2"
+  },
+  "leg_ukpga_2022_p3.csv": {
+   "bytes": 8439,
+   "sha256": "2d9bd7194d592ac893fa1a032ec4a4c66639d698c42732c7569d56835deb07c2",
+   "url": "https://www.legislation.gov.uk/ukpga/2022/data.csv?page=3"
+  },
+  "leg_ukpga_2023_p1.csv": {
+   "bytes": 21493,
+   "sha256": "4828875221d6b357af8d4acab2cc01131596337092cf58763df6c3f256ba3a87",
+   "url": "https://www.legislation.gov.uk/ukpga/2023/data.csv"
+  },
+  "leg_ukpga_2023_p2.csv": {
+   "bytes": 21067,
+   "sha256": "7148d16f899b2d61947e4df1d0fc2dce335eedfbb68e24d538ef0a6327692c23",
+   "url": "https://www.legislation.gov.uk/ukpga/2023/data.csv?page=2"
+  },
+  "leg_ukpga_2023_p3.csv": {
+   "bytes": 17200,
+   "sha256": "20adcbc353c9d49a06e43932b69ab63e08e1636d62d1f65e36dc656a9a38bb21",
+   "url": "https://www.legislation.gov.uk/ukpga/2023/data.csv?page=3"
+  },
+  "leg_ukpga_2024_p1.csv": {
+   "bytes": 20577,
+   "sha256": "043d281f68fdc53aa349113b97b355bd12816b4bfe1b62403f0cfc83740507cd",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/data.csv"
+  },
+  "leg_ukpga_2024_p2.csv": {
+   "bytes": 5145,
+   "sha256": "ede2bb0dc240d039de9468400c56141791effccc86c2c7198ae8fdf46ebb1cb4",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/data.csv?page=2"
+  },
+  "leg_ukpga_2026_p1.csv": {
+   "bytes": 21700,
+   "sha256": "580048f155ed98614aec6f93ff3cd981c06e779a2bb09fc4f88be2aa975613ea",
+   "url": "https://www.legislation.gov.uk/ukpga/2026/data.csv"
+  },
+  "leg_ukpga_2026_p2.csv": {
+   "bytes": 8101,
+   "sha256": "1343428e49e13751a48c359338af2853fa572cbb7be749ccc76042f131613846",
+   "url": "https://www.legislation.gov.uk/ukpga/2026/data.csv?page=2"
+  },
+  "plaw_119_public.json": {
+   "bytes": 50868,
+   "sha256": "7ffd0c3d71364ccf6d82c69aed2d7eb6869acea3a3f0e73af1f0235d8acae256",
+   "url": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public"
+  },
+  "terms_billsapi.html": {
+   "bytes": 25995,
+   "sha256": "90f5cb893d4b8a87652ea795b42af1c7581d58eb7a71d48d861e3a6aa05a678b",
+   "url": "https://bills-api.parliament.uk/index.html"
+  },
+  "terms_congress_readme.md": {
+   "bytes": 4318,
+   "sha256": "06ee3f7c0b3f62af12f8cb929f15be990bc986a55529dca4e3943c8b897dd444",
+   "url": "https://raw.githubusercontent.com/LibraryOfCongress/api.congress.gov/main/README.md"
+  },
+  "terms_fr.html": {
+   "bytes": 10596,
+   "sha256": "0080bb478329504d75d97635ca38817b21a2b2e222053d090b7ca4b6fe092315",
+   "url": "https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register"
+  },
+  "terms_govinfo.html": {
+   "bytes": 64169,
+   "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "terms_leg.html": {
+   "bytes": 28164,
+   "sha256": "d7229075df205a65199d454db522f92ea37bb56b3c6cd0c6bb4d586c3fe44777",
+   "url": "https://www.legislation.gov.uk/developer/formats/xml"
+  },
+  "uk_bill_1089.json": {
+   "bytes": 2013,
+   "sha256": "ec8c172aa4ac080fd3c4ea39ea8ac1a682e0c2ccb26f40ae8798a765b0f89e30",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1089"
+  },
+  "uk_bill_1089_pubs.json": {
+   "bytes": 7799,
+   "sha256": "6100b847096647f453b4f2b3aff2447f99149b07701a36a03eaa0db3070e963d",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1089/Publications"
+  },
+  "uk_bill_1165.json": {
+   "bytes": 1775,
+   "sha256": "74dd6cc27ab7d9fc859856cb36a0ed711e0aafa14ec762bb272120181b392bfc",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1165"
+  },
+  "uk_bill_1165_pubs.json": {
+   "bytes": 106957,
+   "sha256": "6bddda27839eb41a1a17b7057d54fa81c87550951680b3fe1f0a848f7bf390a6",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1165/Publications"
+  },
+  "uk_bill_125.json": {
+   "bytes": 1593,
+   "sha256": "3b37f6f17bdedb21d5502e22399a1b4f07f22dcae1a94beadc7e5884c094cd07",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/125"
+  },
+  "uk_bill_125_pubs.json": {
+   "bytes": 32,
+   "sha256": "9ffc32f1c36e8c2281a56c8f88c7b1e91322a67b597251ca1b6dfedae084dea7",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/125/Publications"
+  },
+  "uk_bill_1298.json": {
+   "bytes": 1740,
+   "sha256": "58f43d5b5d14b0ef8f999806321117c99010774fdfc96678be763e9ab93035a2",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1298"
+  },
+  "uk_bill_1298_pubs.json": {
+   "bytes": 66880,
+   "sha256": "41b72bfd3ffbf91354cf6a0b9e5bfb3fffd2a084c9f830410a2c20ee09da8e10",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1298/Publications"
+  },
+  "uk_bill_1360.json": {
+   "bytes": 1650,
+   "sha256": "e846d95677d78132715d1ebe54a6c4f220b19af94923596574aa87596c8ffc91",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1360"
+  },
+  "uk_bill_1360_pubs.json": {
+   "bytes": 49440,
+   "sha256": "77b50b8283708e1db8693995e1cb90dcbb7890093ea26d27119049a6ef1597e6",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1360/Publications"
+  },
+  "uk_bill_146.json": {
+   "bytes": 1347,
+   "sha256": "9c3d14aa6e906aad0e08c9b36847a989becf675092377dabc4b2b5730734cd7c",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/146"
+  },
+  "uk_bill_146_pubs.json": {
+   "bytes": 32,
+   "sha256": "6641b8568793afc5184b4974dfc730b2029f71b9daea14e173179d4283c479dc",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/146/Publications"
+  },
+  "uk_bill_1537.json": {
+   "bytes": 1594,
+   "sha256": "c61f8b4e6152519315ab72a56ac6d700775d0281632580a8a9e86f3a9431aa22",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1537"
+  },
+  "uk_bill_1537_pubs.json": {
+   "bytes": 19183,
+   "sha256": "24fcf2aa3109a5fa14c5c513e4d9e029583473e3c12d1b6728ada70ebb0442bc",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1537/Publications"
+  },
+  "uk_bill_1566.json": {
+   "bytes": 1651,
+   "sha256": "849fff74e88ee8da409b7da934b2149b6d2857f02442924bd513b65c719d313e",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1566"
+  },
+  "uk_bill_1566_pubs.json": {
+   "bytes": 4209,
+   "sha256": "eb1c010f026338d45481634075dab20af3ade3f1f32f4e0654d65810972c4a14",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1566/Publications"
+  },
+  "uk_bill_1592.json": {
+   "bytes": 1608,
+   "sha256": "cc8c2fbc5618ad1483266f1c1147abcc7842ec12f7b96fa755de5136643af369",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1592"
+  },
+  "uk_bill_1592_pubs.json": {
+   "bytes": 43066,
+   "sha256": "7d73cb7fac873f58c24b6800e02e04225b4c0b2b4f717a0ad3a2a52ba9c10e6c",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1592/Publications"
+  },
+  "uk_bill_1598.json": {
+   "bytes": 1701,
+   "sha256": "70f851c336634c5fda6fdcc1def7411834423607c39c87630cc6c342467ccbcf",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1598"
+  },
+  "uk_bill_1598_pubs.json": {
+   "bytes": 54272,
+   "sha256": "a96f1be0f1b2952fa33bfef5a166b5245eef761fabd61a04d5c91287b32d7bf0",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1598/Publications"
+  },
+  "uk_bill_1599.json": {
+   "bytes": 1402,
+   "sha256": "f588a22b5f5f02ebac13c03e49a8acc9716f0078e58338dd5532d6053850dc3c",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1599"
+  },
+  "uk_bill_1599_pubs.json": {
+   "bytes": 8888,
+   "sha256": "9643040ee95552a79e02c87cd5ae4e9c2ea0fdda5cb9a6b78c02f9f8afc61df5",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1599/Publications"
+  },
+  "uk_bill_164.json": {
+   "bytes": 1623,
+   "sha256": "3ccb96c694b0f6ab063aa3352a1426fc9288190da958d8e1581521a4e4d7ba52",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/164"
+  },
+  "uk_bill_164_pubs.json": {
+   "bytes": 32,
+   "sha256": "8a874a45f521b02e50044017d6a2a39b5565f00c2cb1ef246d4b50565f53db94",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/164/Publications"
+  },
+  "uk_bill_1749.json": {
+   "bytes": 2041,
+   "sha256": "06b4b4e1bc7a1536f7d8ff56a54bba7367ef4bf07bbdce21e9fdc7ddae47ac10",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1749"
+  },
+  "uk_bill_1749_pubs.json": {
+   "bytes": 97051,
+   "sha256": "d3bf9640c8046fadab5dce57651780a60f31b1b752359e94ab291a5f9c3619e8",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1749/Publications"
+  },
+  "uk_bill_1859.json": {
+   "bytes": 2036,
+   "sha256": "b4c29b553fba02e59430adc6b0e58d31a9c92caf17996cc4c20b464e880feb7c",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1859"
+  },
+  "uk_bill_1859_pubs.json": {
+   "bytes": 105073,
+   "sha256": "69634bb1b61ca63a8b043c15d47b8c35e433f50cee9190354513ad648635e45c",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1859/Publications"
+  },
+  "uk_bill_1970.json": {
+   "bytes": 1647,
+   "sha256": "0b7f2ed8858f81c996d2202605f20de8a2284565c8a6542648e6b4929335d483",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1970"
+  },
+  "uk_bill_1970_pubs.json": {
+   "bytes": 12043,
+   "sha256": "dfa752135bd159d8deb16f68dc301fef290c765526e898cd4dd2b5bc4b8297f1",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/1970/Publications"
+  },
+  "uk_bill_2002.json": {
+   "bytes": 1208,
+   "sha256": "35ffb5bfce11ced385cd40858de4aba3d5dbfa5aad07790339aad5e8461cb216",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2002"
+  },
+  "uk_bill_2002_pubs.json": {
+   "bytes": 27563,
+   "sha256": "f06b8d1110619b0c4e1aa18cac0abb84d14ddb528161da236c99053e15a0ca2b",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2002/Publications"
+  },
+  "uk_bill_207.json": {
+   "bytes": 2516,
+   "sha256": "9b6fc0b57bad31c039eeefdd3a8a261fd0a79cbeb9dc0a77caafa7636cef5d0e",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/207"
+  },
+  "uk_bill_2073.json": {
+   "bytes": 1412,
+   "sha256": "b6b6b096fea56095c83a361db33c53ae5dbba295b320b3c3bcfd37574d12d843",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2073"
+  },
+  "uk_bill_2073_pubs.json": {
+   "bytes": 30322,
+   "sha256": "e735b25910ba1e1a93ba3527736e3f80ac8ec6c0fd0f2fdc48b2fb26a81a8ca6",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2073/Publications"
+  },
+  "uk_bill_207_pubs.json": {
+   "bytes": 21453,
+   "sha256": "3ecf125465355bf643597bc7815df8bf1287ea9436de11480ad00d36300cf5dc",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/207/Publications"
+  },
+  "uk_bill_2145.json": {
+   "bytes": 1472,
+   "sha256": "57176eef5f65ec5ec055639db4b548ce07518843eabc5916a0d98b94facef7a2",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2145"
+  },
+  "uk_bill_2145_pubs.json": {
+   "bytes": 11237,
+   "sha256": "a17dfa636f02c45ee35ed969ba2286838715c67143f27f15a219776b9e53c4db",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2145/Publications"
+  },
+  "uk_bill_2230.json": {
+   "bytes": 1739,
+   "sha256": "775cd0ed8caaa947adda13272a0d7cf2457f739f6dbc749be84bf74c3f45ed2f",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2230"
+  },
+  "uk_bill_2230_pubs.json": {
+   "bytes": 6923,
+   "sha256": "ebcea834d95dd512d7f759c3bf1569903413b4a8967a03a8ae8727bab7a35de7",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2230/Publications"
+  },
+  "uk_bill_2242.json": {
+   "bytes": 2102,
+   "sha256": "6af652c1467d0263419ba41b8b0de8e3fa1ad2372b4ea4eb8f22bd343755379c",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2242"
+  },
+  "uk_bill_2242_pubs.json": {
+   "bytes": 46284,
+   "sha256": "894de9e9b41ddd6ea87782205481e2b02a2adf5c6e79e8deeb9781f8ff6f9530",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2242/Publications"
+  },
+  "uk_bill_2274.json": {
+   "bytes": 1806,
+   "sha256": "fcef649f12a001a1862c9a2bfa8ece31ec7a7a54404f885f7f138e425a3b206a",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2274"
+  },
+  "uk_bill_2274_pubs.json": {
+   "bytes": 1188,
+   "sha256": "defeea138efb42e7e0194626fa7dbadf81311815edff4fb52d612f56b973d7e3",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2274/Publications"
+  },
+  "uk_bill_2391.json": {
+   "bytes": 1949,
+   "sha256": "11e93f2646864ea35dac9b0905c3f48fe8e96e4fbc5affc9f2fbf4bcc87ebc8f",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2391"
+  },
+  "uk_bill_2391_pubs.json": {
+   "bytes": 5510,
+   "sha256": "283715a9eede93f651f73fd9a9c5d9ff8153aead60d0b10e23b90621d42e5adc",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2391/Publications"
+  },
+  "uk_bill_2519.json": {
+   "bytes": 1630,
+   "sha256": "97d06c141c8cfa35e8d9713dd084fc131315002ea6ec076d18c3f1c8215a1a3e",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2519"
+  },
+  "uk_bill_2519_pubs.json": {
+   "bytes": 10478,
+   "sha256": "ae6feee03439216dae76a2413c1ea2bb1084e31bd697b06a263a9ad6cfd8fec1",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2519/Publications"
+  },
+  "uk_bill_2524.json": {
+   "bytes": 1678,
+   "sha256": "1a01aabfb6588c19f0c3d6546236e35f41d6851a6959c26fb45d68210a8a027b",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2524"
+  },
+  "uk_bill_2524_pubs.json": {
+   "bytes": 21625,
+   "sha256": "74064af9cff5580a48679504fbc0208114718b67f5af32e54e61a1de41dcd11a",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2524/Publications"
+  },
+  "uk_bill_2700.json": {
+   "bytes": 1868,
+   "sha256": "add51ee6092166dcace4fe3227242acb5776f2c1a38d1563db7cdb1aa3309f00",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2700"
+  },
+  "uk_bill_2700_pubs.json": {
+   "bytes": 81396,
+   "sha256": "919460a4a33edebaf5784797ada03211f207affd78146216efde4085bd1edaef",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2700/Publications"
+  },
+  "uk_bill_2717.json": {
+   "bytes": 1555,
+   "sha256": "c0ff489e0f9f26788cf7e193e21369cc239a6a74c86c5012f0479152673c95c3",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2717"
+  },
+  "uk_bill_2717_pubs.json": {
+   "bytes": 9629,
+   "sha256": "f56146749e092b48a92d74a92d9d47dc23a134f33bf298c9b21de5f387a42e38",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2717/Publications"
+  },
+  "uk_bill_2729.json": {
+   "bytes": 1823,
+   "sha256": "25a59ca716094662c39365d733510b387dc490a9393f91a143ec974b24e194da",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2729"
+  },
+  "uk_bill_2729_pubs.json": {
+   "bytes": 102502,
+   "sha256": "534194b26c417af0a6105ddbb6e3a526d406b8f150b6a05cd81091160481a523",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2729/Publications"
+  },
+  "uk_bill_2738.json": {
+   "bytes": 1737,
+   "sha256": "dde7d917f67b4f1eae1e2506646e1482ac4d2715543fe4bf57fabe29f3cc6a21",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2738"
+  },
+  "uk_bill_2738_pubs.json": {
+   "bytes": 47664,
+   "sha256": "dabecd376145d806a20acb59e44b603a322676ed054a33a916a2166630b166fd",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2738/Publications"
+  },
+  "uk_bill_2740.json": {
+   "bytes": 1775,
+   "sha256": "535f37a73d377eb427741bde5f9fd8e1983b1c8b9de4001ae389057664dc7dc8",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2740"
+  },
+  "uk_bill_2740_pubs.json": {
+   "bytes": 49171,
+   "sha256": "c63c01a519eef54162a2cc2e10f07f67cf19e1a1a1ec77b6ee772877a570e007",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2740/Publications"
+  },
+  "uk_bill_2860.json": {
+   "bytes": 1583,
+   "sha256": "53920ea72b2ecb9fdf16fc6de86f0c4e4af51d26d00f062edd3d5c00d709741f",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2860"
+  },
+  "uk_bill_2860_pubs.json": {
+   "bytes": 35380,
+   "sha256": "f4e6652d6969df43f440deb075bc278f9d20be09febf98a9777751916d9468d8",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2860/Publications"
+  },
+  "uk_bill_2862.json": {
+   "bytes": 2042,
+   "sha256": "8b319eadd56a8ddecf9c8c14ae9231a939c0980298e32fec6be36b0255eca35b",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2862"
+  },
+  "uk_bill_2862_pubs.json": {
+   "bytes": 80139,
+   "sha256": "464f41ab5b963a74de11faca224637ecfe2d5201ea73f70dc3b1372e44010453",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/2862/Publications"
+  },
+  "uk_bill_3032.json": {
+   "bytes": 2228,
+   "sha256": "81070f99677f5680393d96a1aa72fea7216143d388dac298602d865a1b4b6fd9",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3032"
+  },
+  "uk_bill_3032_pubs.json": {
+   "bytes": 42001,
+   "sha256": "ffa4c5b9ae8516182fa0c16ee0a657fa49bf653bcdc414a6492e4a5c196da17a",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3032/Publications"
+  },
+  "uk_bill_3120.json": {
+   "bytes": 1824,
+   "sha256": "a4b3686651851179bbff09f1d54f7bc377c32925424e73f3b30920d88739b331",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3120"
+  },
+  "uk_bill_3120_pubs.json": {
+   "bytes": 21815,
+   "sha256": "3aa0925575ad3aaf3e8d9a7ec5d175391d6add004d86af67b52080c6b998dd65",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3120/Publications"
+  },
+  "uk_bill_3154.json": {
+   "bytes": 1916,
+   "sha256": "e9ba384e895adbe14e785e498429a3a4a6a866b508273f946793cfa5b7e684f8",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3154"
+  },
+  "uk_bill_3154_pubs.json": {
+   "bytes": 93590,
+   "sha256": "18e9a93cdd01d5aaba761c8c574af03668b070497d15c17fda9b9c8044cbb29f",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3154/Publications"
+  },
+  "uk_bill_3192.json": {
+   "bytes": 1477,
+   "sha256": "fa86decf7ec05d78460857d427413f805150afcbbeda2ff83a951675ff884ba5",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3192"
+  },
+  "uk_bill_3192_pubs.json": {
+   "bytes": 5536,
+   "sha256": "03261d8637d18ef0eae0200e4602e5b8b70591b613996150e10eb336dd719f83",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3192/Publications"
+  },
+  "uk_bill_3216.json": {
+   "bytes": 1529,
+   "sha256": "9fbe2beadcb4c6fbef532b338f7705308e364b343ef55cdd91ed7b3a2d828229",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3216"
+  },
+  "uk_bill_3216_pubs.json": {
+   "bytes": 7428,
+   "sha256": "51ae56d1ff4f7d9fcf4c19e3b1c2da8585c1388514d01d1e9704b3ad2c1d077e",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3216/Publications"
+  },
+  "uk_bill_3268.json": {
+   "bytes": 1426,
+   "sha256": "65956ae1690be8580e2ef7b610ecca4133945949d5d8b3a66c9ecff93fabd9db",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3268"
+  },
+  "uk_bill_3268_pubs.json": {
+   "bytes": 4523,
+   "sha256": "7b7267e042497486ec6dda2395ec34bea972902342833bb5731e3ceaef2c210c",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3268/Publications"
+  },
+  "uk_bill_3380.json": {
+   "bytes": 1329,
+   "sha256": "a033edcf95dae120fd078132f3d0a525bb5ceb72501aaf13223b8ae38b1c6974",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3380"
+  },
+  "uk_bill_3380_pubs.json": {
+   "bytes": 13469,
+   "sha256": "79e33598d2ce918183f2b214215d0e7a00a3c6dc3431ce381c95fe0702d2f397",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3380/Publications"
+  },
+  "uk_bill_3410.json": {
+   "bytes": 1687,
+   "sha256": "90be7188c4d7ea4df72699427938d55796cb12ea98f48ceb5a732d92d33b0bf0",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3410"
+  },
+  "uk_bill_3410_pubs.json": {
+   "bytes": 30386,
+   "sha256": "84b88a91046c17441709607490da240d4176699d1e41039dd80b1c951149194e",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3410/Publications"
+  },
+  "uk_bill_3435.json": {
+   "bytes": 1522,
+   "sha256": "714fea3c4748c2159bcae3e2097d0ba747472872e81a263d4ebdbdabde628a9a",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3435"
+  },
+  "uk_bill_3435_pubs.json": {
+   "bytes": 45706,
+   "sha256": "4006eb0979575f5ded3ccc4a6a684b8a37251e1677250aae274e3471eab44ac3",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3435/Publications"
+  },
+  "uk_bill_3514.json": {
+   "bytes": 1527,
+   "sha256": "ab0503df080af6537bcb00dc187d2364d61b31d864cc4a5e1ea8ab97183ea0f5",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3514"
+  },
+  "uk_bill_3514_pubs.json": {
+   "bytes": 31931,
+   "sha256": "30a6615a319c53d4e7d61bc5fb81a36a689b03cdc91f167916569053375f5123",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3514/Publications"
+  },
+  "uk_bill_3732.json": {
+   "bytes": 1687,
+   "sha256": "62b11fdc8b5fa79d77d7a3d33e9ab7827227fbf562fdde270ad5fa9226dd47e7",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3732"
+  },
+  "uk_bill_3732_pubs.json": {
+   "bytes": 32620,
+   "sha256": "d68e46d0602f1f5f8a396c2ec76ae090719d3b898661cd3aacaa4271d9ec3ec4",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/3732/Publications"
+  },
+  "uk_bill_398.json": {
+   "bytes": 2839,
+   "sha256": "2addb54edb81a4347dd10df2f03cb7d8aabd055257de26f404f28e4d272b54d9",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/398"
+  },
+  "uk_bill_398_pubs.json": {
+   "bytes": 31093,
+   "sha256": "3c72085251f53a930711448d388b4e4e89d37262a0a589c0b2d1548c611aa2fc",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/398/Publications"
+  },
+  "uk_bill_4002.json": {
+   "bytes": 1910,
+   "sha256": "7a4c60ce6121f30121ed5b70426f40c9a56001f9484bfecb3a749a5be91f2689",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/4002"
+  },
+  "uk_bill_4002_pubs.json": {
+   "bytes": 170542,
+   "sha256": "97dea3615162361da2cb884eb27eddf59e09b58bf33613852d32902c61770a2c",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/4002/Publications"
+  },
+  "uk_bill_4012.json": {
+   "bytes": 1731,
+   "sha256": "185147eab40e74296552630c5226c3826dd86a15e187f26af52b29deaded2eb2",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/4012"
+  },
+  "uk_bill_4012_pubs.json": {
+   "bytes": 54484,
+   "sha256": "9f25265069dea482a9a3f99cd0427e7fee4cbf2cdc32716cfb679c5264b4f6b3",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/4012/Publications"
+  },
+  "uk_bill_4140.json": {
+   "bytes": 1680,
+   "sha256": "07a611b9d4b5fb036f05ad4c5b82a4f6d83bcb5b1c6485cc039ec839c4ff44f5",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/4140"
+  },
+  "uk_bill_4140_pubs.json": {
+   "bytes": 25584,
+   "sha256": "d61240aeda31b5d0a58c38bee9692656baccf33d8f8379b103a137f1c9459300",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/4140/Publications"
+  },
+  "uk_bill_47.json": {
+   "bytes": 2194,
+   "sha256": "eea72c924413a3e674b93febbbb35c8bc8f650011dd44987385add28ee277996",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/47"
+  },
+  "uk_bill_47_pubs.json": {
+   "bytes": 31,
+   "sha256": "2ec623b42432d9473e4c1d677ea5234a7ae82e9ed6e3422f1c54896af5f69255",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/47/Publications"
+  },
+  "uk_bill_567.json": {
+   "bytes": 1987,
+   "sha256": "77ceaf6186154275fcb73513464cc5fccf48db65811bab94813d882653eba814",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/567"
+  },
+  "uk_bill_567_pubs.json": {
+   "bytes": 4023,
+   "sha256": "bddb2cfd8bfc6d1b50440b090d3c186ed22822acd0770093ae07604d4e9a283f",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/567/Publications"
+  },
+  "uk_bill_67.json": {
+   "bytes": 1938,
+   "sha256": "137304ec595f9c777453fe896d7ab1cc6ceb8b52302351f392299eb19c34c4d4",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/67"
+  },
+  "uk_bill_671.json": {
+   "bytes": 3125,
+   "sha256": "dfd4d75d464911f5de1f6fe1a53f9e2cbb45286775190a32de1289f237c6a057",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/671"
+  },
+  "uk_bill_671_pubs.json": {
+   "bytes": 154559,
+   "sha256": "fb53d4efa5bdb3ccf6afc111fba5c8afeae491e72f4966dddbe0831982d16244",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/671/Publications"
+  },
+  "uk_bill_67_pubs.json": {
+   "bytes": 622,
+   "sha256": "0852a31f4b4635a87093a20fad639696e23a85617db73ee036f16c0797ad262f",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/67/Publications"
+  },
+  "uk_bill_783.json": {
+   "bytes": 2385,
+   "sha256": "a47de95bebcb5b5d233ae09357f461d65d874a27691bf8422d6a637046e53013",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/783"
+  },
+  "uk_bill_783_pubs.json": {
+   "bytes": 26046,
+   "sha256": "3d85ea255c0bdb82a5aeb3ca9443460e1ab74632036e932b21a322846137b07c",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/783/Publications"
+  },
+  "uk_bill_797.json": {
+   "bytes": 3061,
+   "sha256": "d6c9937ecea54acde8aba8b1548e73c99ceba75d99a63fbc1be394f09cc4c3d9",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/797"
+  },
+  "uk_bill_797_pubs.json": {
+   "bytes": 6280,
+   "sha256": "81ac69bf4ea43832d7919807748a519097bf9b20c6358dc34c345b23dcffd893",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/797/Publications"
+  },
+  "uk_bill_808.json": {
+   "bytes": 4944,
+   "sha256": "07f2c57459472795227ef0d0ecf582d8ec88ca5641eb4537480255538d7f6dda",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/808"
+  },
+  "uk_bill_808_pubs.json": {
+   "bytes": 126214,
+   "sha256": "0a3e07a52cc0487eab3a1cfdad37fde79f4d437e42a0325f19a385a45f9edb63",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/808/Publications"
+  },
+  "uk_bill_830.json": {
+   "bytes": 4196,
+   "sha256": "130f042621faa62be8bdfab00ba45b82602b200ab4794675e97c0e4177df82ba",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/830"
+  },
+  "uk_bill_830_pubs.json": {
+   "bytes": 92090,
+   "sha256": "90ad57834770b44d852232c7f9b84b1676f055771f20b8b55ba6285a5e3ca17e",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/830/Publications"
+  },
+  "uk_bill_932.json": {
+   "bytes": 1953,
+   "sha256": "e937e7e8faad22972751a7f1b4db6a96cae084e1fa67d36e6237eb8c9738fa2a",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/932"
+  },
+  "uk_bill_932_pubs.json": {
+   "bytes": 90596,
+   "sha256": "2d862c17fd0f84b0ce6b045b1e7777efd7919d2cae751afcb6300bff08576759",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/932/Publications"
+  },
+  "uk_bill_983.json": {
+   "bytes": 2517,
+   "sha256": "63da6a056eebfc3b7bfc70826de7c43614fb6adff781505d9ba87eec5da530c3",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/983"
+  },
+  "uk_bill_983_pubs.json": {
+   "bytes": 47096,
+   "sha256": "b65a4b7ef78696c392f962e01abfe88e315f749ebef6a646aeebb0ec7b0624c7",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/983/Publications"
+  },
+  "uk_bill_985.json": {
+   "bytes": 1721,
+   "sha256": "a5b20f187e466850bdd552ea9e2c6366ff383c9224c1b9c22ba57d4e4cdb9bbc",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/985"
+  },
+  "uk_bill_985_pubs.json": {
+   "bytes": 44711,
+   "sha256": "30c2c38983fd3e657906247c27b623306123da96c67050c8dc29c6c577b53ce3",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/985/Publications"
+  },
+  "uk_bill_987.json": {
+   "bytes": 1847,
+   "sha256": "764acfff2ffa95a3ae9e38e70bf5a0e86c7aeb3a74a0ae8d3d6b59c1f929570f",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/987"
+  },
+  "uk_bill_987_pubs.json": {
+   "bytes": 88409,
+   "sha256": "2c612b7d94940fbe698f8e628a68cf81f63b0bf1660b1d61cc49061d48ffa917",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/987/Publications"
+  },
+  "uk_bill_993.json": {
+   "bytes": 2084,
+   "sha256": "ea0d3d6be855068b72a286f4d5732ba96ab3376ff417ad1baa0a6778bae1fbf5",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/993"
+  },
+  "uk_bill_993_pubs.json": {
+   "bytes": 50638,
+   "sha256": "d184ae818c0d572ea05a616ce1d618559385c0ede41316d5522a921feff2bd5f",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills/993/Publications"
+  },
+  "uk_bills_ra_p0.json": {
+   "bytes": 112529,
+   "sha256": "dc2b274b2bba2a5753a5e960f8c86e4d62b493453e35516bacf753fbee1b35e2",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills?BillStage=11&Take=200&Skip=0&SortOrder=DateUpdatedDescending"
+  },
+  "uk_bills_ra_p200.json": {
+   "bytes": 111810,
+   "sha256": "1963601c75f84b35fa3359c8e9e5f2935fb6491911a13d49393864997986bde1",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills?BillStage=11&Take=200&Skip=200&SortOrder=DateUpdatedDescending"
+  },
+  "uk_bills_ra_p400.json": {
+   "bytes": 109288,
+   "sha256": "b2c5db98629ba550213d2598e9615ed01dda796ba4a1671565cef95ac98c5859",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills?BillStage=11&Take=200&Skip=400&SortOrder=DateUpdatedDescending"
+  },
+  "uk_bills_ra_p600.json": {
+   "bytes": 54808,
+   "sha256": "3b1ab3a2cd724ac834147cd4e51664f3fcbc41d843a1e534cb45a28060659fac",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills?BillStage=11&Take=200&Skip=600&SortOrder=DateUpdatedDescending"
+  },
+  "uk_bills_total.json": {
+   "bytes": 629,
+   "sha256": "32f9fe70c98e031bba77529e9f972355c59de495b1fd62b5807ef8c5e131667f",
+   "url": "https://bills-api.parliament.uk/api/v1/Bills?Take=1"
+  }
+ },
+ "gated": {
+  "note": "congress.gov needs an api.data.gov key; the shared DEMO_KEY answered this run (it answered HTTP 429 on 2026-10-31)"
+ },
+ "govinfo_billstatus_119": {
+  "enacted_sample": {
+   "bills": 56,
+   "fetched": 56,
+   "law_number_agrees_with_plaw": "56/56",
+   "median_summary_chars": 1636,
+   "newest_update": "2026-12-10T22:41:32Z",
+   "with_crs_summary": 56,
+   "with_policy_area": 56,
+   "with_sponsor": 56,
+   "with_title": 56
+  },
+  "files_by_type": {
+   "hconres": {
+    "files": 129
+   },
+   "hjres": {
+    "files": 231
+   },
+   "hr": {
+    "files": 11388
+   },
+   "hres": {
+    "files": 1696
+   },
+   "s": {
+    "files": 5942
+   },
+   "sconres": {
+    "files": 41
+   },
+   "sjres": {
+    "files": 221
+   },
+   "sres": {
+    "files": 1000
+   }
+  },
+  "total_files": 20648
+ },
+ "govinfo_plaw_119": {
+  "approved_range": [
+   "2025-01-29",
+   "2026-12-02"
+  ],
+  "files_listed": 153,
+  "highest_law_number": "119-153",
+  "public_laws_parsed": 152,
+  "with_bill_number": 152,
+  "with_statutes_at_large_citation": 152
+ },
+ "handcheck_sample": {
+  "public_law_congress_gov_to_plaw": [
+   {
+    "congress_gov_bill": "S. 616",
+    "law": "119-57",
+    "plaw_bill": "S. 616",
+    "plaw_title": "Public Law 119–57: To amend title 36, United States Code, to revise the Federal charter for the Foundation of the Federal Bar Association."
+   },
+   {
+    "congress_gov_bill": "H.R. 837",
+    "law": "119-126",
+    "plaw_bill": "H.R. 837",
+    "plaw_title": "Public Law 119–126: To require the Secretary of Agriculture to convey the Pleasant Valley Ranger District Administrative Site to Gila County, Arizona."
+   },
+   {
+    "congress_gov_bill": "H.R. 224",
+    "law": "119-70",
+    "plaw_bill": "H.R. 224",
+    "plaw_title": "Public Law 119–70: To amend section 102(a)(20) of the Housing and Community Development Act of 1974 to require the exclusion of service-connected disability com"
+   },
+   {
+    "congress_gov_bill": "H.R. 8552",
+    "law": "119-149",
+    "plaw_bill": "H.R. 8552",
+    "plaw_title": "Public Law 119–149: To increase, effective as of December 1, 2026, the rates of compensation for veterans with service-connected disabilities and the rates of d"
+   },
+   {
+    "congress_gov_bill": "H.R. 410",
+    "law": "119-63",
+    "plaw_bill": "H.R. 410",
+    "plaw_title": "Public Law 119–63: To extend the Alaska Native Vietnam era veterans land allotment program, and for other purposes."
+   },
+   {
+    "congress_gov_bill": "S. 222",
+    "law": "119-69",
+    "plaw_bill": "S. 222",
+    "plaw_title": "Public Law 119–69: To amend the Richard B. Russell National School Lunch Act to allow schools that participate in the school lunch program to serve whole milk, "
+   },
+   {
+    "congress_gov_bill": "H.J.Res. 142",
+    "law": "119-78",
+    "plaw_bill": "H.J.Res. 142",
+    "plaw_title": "Public Law 119–78: Disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary "
+   },
+   {
+    "congress_gov_bill": "H.R. 7211",
+    "law": "119-81",
+    "plaw_bill": "H.R. 7211",
+    "plaw_title": "Public Law 119–81: To authorize the President to award the Medal of Honor to John W. Ripley for acts of valor during the Vietnam War, and for other purposes."
+   }
+  ],
+  "public_law_fr_to_billstatus": [
+   {
+    "bill": "S. 1071",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "A bill to increase competition in Defense contracting, and for other purposes.",
+    "context": "e of their status as Indian Tribes. Tribe's eligibility for services and benefits provided by the Federal government to federally recognized Indian Tribes. See Public Law 119 -60, section 8803. Conditions include the Secretary of the Interior's verification ",
+    "document_number": "2026-01899",
+    "fr_type": "Notice",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–60: To authorize appropriations for fiscal year 2026 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Ene",
+    "public_law": "119-60",
+    "publication_date": "2026-01-30"
+   },
+   {
+    "bill": "H.J.Res. 25",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting b",
+    "context": " CRA, 5 U.S.C. 801 et seq. The United States Senate passed H.J. Res. 25 on March 26, 2025. The President signed the joint resolution of disapproval into law as Public Law 119 -5 on April 10, 2025. Under Public Law 119 -5 and by operation of the CRA, the Fin",
+    "document_number": "2025-12967",
+    "fr_type": "Rule",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–5: Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to “Gross Proceeds Reporting by",
+    "public_law": "119-5",
+    "publication_date": "2025-07-11"
+   },
+   {
+    "bill": "H.R. 2483",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "Safer Response Act of 2025",
+    "context": "o publish guidance to facilitate the use of in-home safe disposal systems for applicable drugs (SUPPORT for Patients and Communities Reauthorization Act, 2025, Pub. L. 119 -44). 1 Under the SUPPORT Act, nonretrievable was defined with an explicit cross-re",
+    "document_number": "2026-04479",
+    "fr_type": "Notice",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–44: To reauthorize certain programs that provide for opioid use disorder prevention, treatment, and recovery, and for other purposes.",
+    "public_law": "119-44",
+    "publication_date": "2026-03-06"
+   },
+   {
+    "bill": "H.R. 1",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "Small Business Tax Cut Act",
+    "context": "ation Services I. Background and Authority A. H.R.1—One Big Beautiful Bill Act On July 4, 2025, the President signed into law H.R.1—One Big Beautiful Bill Act, Public Law 119 -21, 139 Stat. 72 (“HR-1”). HR-1 was a comprehensive legislative package that chang",
+    "document_number": "2025-13738",
+    "fr_type": "Notice",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–21: To provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+    "public_law": "119-21",
+    "publication_date": "2025-07-22"
+   },
+   {
+    "bill": "H.J.Res. 87",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Mo",
+    "context": " CARB standards cannot be justified as policies properly incorporated in the analytical baseline for EPCA purposes. 399 See 49 U.S.C. 32919. 400 H.J. Res. 87 ( Pub. L. 119 -15); H.J. Res. 88 ( Pub. L. 119 -16); H.J. Res. 89 ( Pub. L. 119 -17); see also Th",
+    "document_number": "2025-22014",
+    "fr_type": "Proposed Rule",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–15: Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to “California State Motor ",
+    "public_law": "119-15",
+    "publication_date": "2025-12-05"
+   },
+   {
+    "bill": "H.R. 1043",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "La Paz County Solar Energy and Job Creation Act",
+    "context": "rt and a sequestration order, if necessary. encompasses laws enacted between January 3, 2025 at noon and January 3, 2026 at 11:55 a.m. (Pub. L. 118-225 through Pub. L. 119 -68). 2 References to years on the PAYGO scorecards are to fiscal years. The budget",
+    "document_number": "2026-01651",
+    "fr_type": "Notice",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–68: To direct the Secretary of the Interior to convey certain Federal land in Arizona to La Paz County, Arizona, and for other purposes.",
+    "public_law": "119-68",
+    "publication_date": "2026-01-28"
+   },
+   {
+    "bill": "H.J.Res. 60",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Park Service relating to \"Glen Canyon National Recreati",
+    "context": "hapter 8 of title 5, United States Code, of the rule submitted by the National Park Service relating to “Glen Canyon National Recreation Area: Motor Vehicles.” Public Law 119 -13. The NPS published the final rule that was disapproved by H.R. Res. 60 on Janua",
+    "document_number": "2026-05312",
+    "fr_type": "Rule",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–13: Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Park Service relating to “Glen Canyon National Recreati",
+    "public_law": "119-13",
+    "publication_date": "2026-03-18"
+   },
+   {
+    "bill": "H.R. 6938",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "Commerce, Justice, Science, and Related Agencies Appropriations Act, 2026",
+    "context": "rior and Environment Appropriations Act, 2026 (the Act), signed by the President on January 23, 2026, provides funding for the Commission for fiscal year 2026. Public Law 119 -74. A report of the House of Representatives Committee on Appropriations (Committe",
+    "document_number": "2026-04100",
+    "fr_type": "Notice",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–74: Making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+    "public_law": "119-74",
+    "publication_date": "2026-03-02"
+   },
+   {
+    "bill": "S. 222",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "Protecting Children with Food Allergies Act of 2025",
+    "context": "ericans, 2025-2030. Available at: https://cdn.realfood.gov/Scientific%20Report_508.pdf . Additionally, the Whole Milk for Healthy Kids Act of 2025 3 (WMFHKA) ( Pub. L. 119 -69), enacted on January 14, 2026, amended the National School Lunch Act 4 (NSLA) b",
+    "document_number": "2026-09212",
+    "fr_type": "Rule",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–69: To amend the Richard B. Russell National School Lunch Act to allow schools that participate in the school lunch program to serve whole milk, and for other purposes.",
+    "public_law": "119-69",
+    "publication_date": "2026-05-08"
+   },
+   {
+    "bill": "H.J.Res. 88",
+    "billstatus_cites_same_law": true,
+    "billstatus_title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Mo",
+    "context": "ed as policies properly incorporated in the analytical baseline for EPCA purposes. 399 See 49 U.S.C. 32919. 400 H.J. Res. 87 ( Pub. L. 119 -15); H.J. Res. 88 ( Pub. L. 119 -16); H.J. Res. 89 ( Pub. L. 119 -17); see also The White House, Statement by the P",
+    "document_number": "2025-22014",
+    "fr_type": "Proposed Rule",
+    "in_plaw": true,
+    "plaw_title": "Public Law 119–16: Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to “California State Motor ",
+    "public_law": "119-16",
+    "publication_date": "2025-12-05"
+   }
+  ],
+  "uk_act_chapter": [
+   {
+    "act": "ukpga/2021/11",
+    "bill_id": 2740,
+    "leg_title": "Counter-Terrorism and Sentencing Act 2021",
+    "long_title_equal": true,
+    "royal_assent_leg": "2021-04-29",
+    "short_title": "Counter-Terrorism and Sentencing Act 2021",
+    "title_equal_ignoring_year": true
+   },
+   {
+    "act": "ukpga/2016/6",
+    "bill_id": 1598,
+    "leg_title": "Education and Adoption Act 2016",
+    "long_title_equal": true,
+    "royal_assent_leg": "2016-03-16",
+    "short_title": "Education and Adoption Act",
+    "title_equal_ignoring_year": true
+   },
+   {
+    "act": "ukpga/2020/11",
+    "bill_id": 2524,
+    "leg_title": "Divorce, Dissolution and Separation Act 2020",
+    "long_title_equal": true,
+    "royal_assent_leg": "2020-06-25",
+    "short_title": "Divorce, Dissolution and Separation Act 2020",
+    "title_equal_ignoring_year": true
+   },
+   {
+    "act": "ukpga/2024/25",
+    "bill_id": 3732,
+    "leg_title": "Passenger Railway Services (Public Ownership) Act 2024",
+    "long_title_equal": true,
+    "royal_assent_leg": "2024-11-28",
+    "short_title": "Passenger Railway Services (Public Ownership) Act 2024",
+    "title_equal_ignoring_year": true
+   },
+   {
+    "act": "ukpga/2013/26",
+    "bill_id": 983,
+    "leg_title": "Defamation Act 2013",
+    "long_title_equal": false,
+    "royal_assent_leg": "2013-04-25",
+    "short_title": "Defamation Act",
+    "title_equal_ignoring_year": true
+   },
+   {
+    "act": "ukpga/2023/16",
+    "bill_id": 2862,
+    "leg_title": "Higher Education (Freedom of Speech) Act 2023",
+    "long_title_equal": true,
+    "royal_assent_leg": "2023-05-11",
+    "short_title": "Higher Education (Freedom of Speech) Act 2023",
+    "title_equal_ignoring_year": true
+   },
+   {
+    "act": "ukpga/2022/9",
+    "bill_id": 2860,
+    "leg_title": "National Insurance Contributions Act 2022",
+    "long_title_equal": true,
+    "royal_assent_leg": "2022-03-15",
+    "short_title": "National Insurance Contributions Act 2022",
+    "title_equal_ignoring_year": true
+   },
+   {
+    "act": "ukpga/2017/10",
+    "bill_id": 1970,
+    "leg_title": "Finance Act 2017",
+    "long_title_equal": true,
+    "royal_assent_leg": "2017-04-27",
+    "short_title": "Finance Act 2017",
+    "title_equal_ignoring_year": true
+   },
+   {
+    "act": "ukpga/2020/17",
+    "bill_id": 2717,
+    "leg_title": "Sentencing Act 2020",
+    "long_title_equal": true,
+    "royal_assent_leg": "2020-10-22",
+    "short_title": "Sentencing Act 2020",
+    "title_equal_ignoring_year": true
+   },
+   {
+    "act": "ukpga/2023/34",
+    "bill_id": 3192,
+    "leg_title": "Equipment Theft (Prevention) Act 2023",
+    "long_title_equal": true,
+    "royal_assent_leg": "2023-07-20",
+    "short_title": "Equipment Theft (Prevention) Act 2023",
+    "title_equal_ignoring_year": true
+   }
+  ],
+  "uk_unresolved_or_unequal": [
+   {
+    "act": "ukla/2012/1",
+    "bill_id": 797,
+    "leg_title": "Bank of Ireland (UK) plc Act 2012",
+    "long_title_equal": false,
+    "short_title": "Bank of Ireland (UK) plc",
+    "title_equal": false
+   }
+  ]
+ },
+ "joins": {
+  "public_law_number_congress_gov_to_plaw": {
+   "congress_gov_laws_in_plaw": "152/162",
+   "differing": [],
+   "plaw_laws_in_congress_gov": "152/152",
+   "same_bill_number": "152/152"
+  },
+  "public_law_number_fr_to_billstatus": {
+   "citations_resolved": "479/480",
+   "distinct_cited_laws_in_plaw": "30/31",
+   "distinct_cited_laws_whose_billstatus_record_names_the_same_public_law": "30/31",
+   "unresolved": [
+    {
+     "bill": null,
+     "context": "8 is reflected in the tentative Table 1C of the Addendum to this final rule. (As explained in this preamble and the Addendum to this final rule, section 124 of Pub. L. 119 -275 will require us to recalculate the final rates and publish such rates in a sepa",
+     "document_number": "E8-17914",
+     "in_plaw": false,
+     "public_law": "119-275",
+     "publication_date": "2008-08-19"
+    }
+   ]
+  },
+  "uk_act_chapter_bills_api_to_legislation_gov_uk": {
+   "act_links_resolved": "47/47",
+   "acts_listed_for_those_years": 555,
+   "long_title_equal": "30/47",
+   "short_title_equal": "38/47",
+   "short_title_equal_ignoring_year": "46/47",
+   "years_listed": 19
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 251,
+  "made_this_run": 2,
+  "source_bodies": 247
+ },
+ "run_date": "2026-12-12",
+ "terms": {
+  "bills_api_docs": {
+   "bytes": 25995,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://bills-api.parliament.uk/index.html"
+  },
+  "bills_api_swagger_info": {
+   "license": null,
+   "termsOfService": null,
+   "title": "Bills API",
+   "version": "v1"
+  },
+  "congress_gov_api_readme": {
+   "bytes": 4318,
+   "http_status": 200,
+   "keyword_sentences": [
+    "## Keys An API key is required for access.",
+    "Sign up for a key [here](https://api.congress.gov/sign-up/).",
+    "Learn more on how you can use your API key to access the Congress.gov API on [api.data.gov](https://api.data.gov/docs/api-key/).",
+    "### Key Revocation/Deactivation Please visit https://api.congress.gov/sign-up/#/deactivate-api-key if you need to revoke/deactivate your API key.",
+    "## Rate Limit The rate limit is set to 5,000 requests per hour.",
+    "### Reporting suspected missing, inaccurate, or incomplete data Congress.gov maintains data exchanges with both chambers of Congress."
+   ],
+   "quotes": {
+    "Congress.gov maintains data exchanges with both chambers of Congress.": true,
+    "The rate limit is set to 5,000 requests per hour.": true
+   },
+   "url": "https://raw.githubusercontent.com/LibraryOfCongress/api.congress.gov/main/README.md"
+  },
+  "federalregister_understanding": {
+   "bytes": 10596,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "programmatic access to these sites is limited to access to our extensive developer APIs": true
+   },
+   "url": "https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register"
+  },
+  "govinfo_policies": {
+   "bytes": 64169,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Copyright protection under this title is not available for any work of the United States Government": true
+   },
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "leginfo_ca_home": {
+   "http_status": 403,
+   "url": "https://leginfo.legislature.ca.gov/faces/home.xhtml"
+  },
+  "legislation_gov_uk": {
+   "bytes": 28164,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All content is available under the Open Government Licence v3.0 except where otherwise stated": true
+   },
+   "url": "https://www.legislation.gov.uk/developer/formats/xml"
+  },
+  "parliament_open_parliament_licence": {
+   "http_status": 403,
+   "url": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+  }
+ },
+ "uk_bills_api": {
+  "all_bills": 4095,
+  "introduced_session_ids": [
+   18,
+   40
+  ],
+  "isAct_true": 697,
+  "newest_update": "2026-12-11T10:00:31",
+  "royal_assent_bills": 701,
+  "royal_assent_listed": 701,
+  "sample": {
+   "act_types": [
+    [
+     "ukpga",
+     44
+    ],
+    [
+     "ukla",
+     3
+    ]
+   ],
+   "bills": 60,
+   "with_act_of_parliament_legislation_gov_uk_link": 47,
+   "with_long_title": 60,
+   "with_sponsor": 56
+  }
+ }
+}

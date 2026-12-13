@@ -1,0 +1,1584 @@
+{
+ "canadian_drought_monitor": {
+  "frequency": "P1M",
+  "geojson_years": {
+   "2019": 0,
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 0,
+   "2025": 1,
+   "2026": 10
+  },
+  "license_id": "ca-ogl-lgo",
+  "metadata_modified": "2026-06-12T13:11:34.307955",
+  "newest_categories": [
+   [
+    "2",
+    18
+   ],
+   [
+    "1",
+    15
+   ],
+   [
+    "3",
+    11
+   ],
+   [
+    "0",
+    5
+   ]
+  ],
+  "newest_features": 49,
+  "newest_file": "2026/cdm_2610_drought_areas_json.zip",
+  "newest_properties": [
+   "AREA_AC",
+   "DM",
+   "OBJECTID",
+   "Shape_Area",
+   "Shape_Length"
+  ],
+  "newest_zip_members": [
+   "CDM_2610_D0_LR.geojson",
+   "CDM_2610_D1_LR.geojson",
+   "CDM_2610_D2_LR.geojson",
+   "CDM_2610_D3_LR.geojson"
+  ],
+  "resources": 12,
+  "title": "Canadian Drought Monitor"
+ },
+ "fetched": {
+  "cdm_cdm_2610_drought_areas_json.zip": {
+   "bytes": 7802370,
+   "sha256": "4dafe550cdd58b481a86171888c7d034a0d9b874ffe66b15f19fddb8df5554a6",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/2026/cdm_2610_drought_areas_json.zip"
+  },
+  "cdm_geojson_areas.html": {
+   "bytes": 2314,
+   "sha256": "f20a95720bddb6106078cdc7ff54c3666d43a769f3d9864512ee8c621d630d41",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/"
+  },
+  "cdm_geojson_areas_2019.html": {
+   "bytes": 3312,
+   "sha256": "660327c370566dbbb613c20df84ded0305a016e393654c55c32ba8d4288351b9",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/2019/"
+  },
+  "cdm_geojson_areas_2020.html": {
+   "bytes": 3312,
+   "sha256": "86aa16bcae19debfc9376496c81cb3b0d05402d60662e9fd4b97091792b00ff4",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/2020/"
+  },
+  "cdm_geojson_areas_2021.html": {
+   "bytes": 3312,
+   "sha256": "4e0be7413b14c5079789df0553f5e7e7b8904d709d61efa0869ee4d83892b66e",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/2021/"
+  },
+  "cdm_geojson_areas_2022.html": {
+   "bytes": 3312,
+   "sha256": "0bb5492962aee6fa5f6d5b0b76f5e304484cc81fe500d8fe6c7b01057f915752",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/2022/"
+  },
+  "cdm_geojson_areas_2023.html": {
+   "bytes": 3312,
+   "sha256": "94ce191ccdc1909f32baef510f90361fa17e75027a0f745b5751ed5ad9fcec55",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/2023/"
+  },
+  "cdm_geojson_areas_2024.html": {
+   "bytes": 3312,
+   "sha256": "dd4d7f6d1c469f003f211526aaf2ecf606cf2c152796ce77c7b0f7933ca08cfc",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/2024/"
+  },
+  "cdm_geojson_areas_2025.html": {
+   "bytes": 3327,
+   "sha256": "0aa117c5654afe248785c061ab22ffe738ec59ab8861484217053e69a913a5b5",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/2025/"
+  },
+  "cdm_geojson_areas_2026.html": {
+   "bytes": 3040,
+   "sha256": "d67b7093f6f1c64aea7bf7829f049c9e3a7be912f210c1e79038f5565a73a1db",
+   "url": "https://agriculture.canada.ca/atlas/data_donnees/canadianDroughtMonitor/data_donnees/geoJSON/areasofDrought/2026/"
+  },
+  "cdm_package.json": {
+   "bytes": 19913,
+   "sha256": "12e70717a0eb3ad4e38d88f7bfe2567d2ccb1df19f77c4efad9f2670d7be0024",
+   "url": "https://open.canada.ca/data/api/action/package_show?id=292646cd-619f-4200-afb1-8b2c52f984a2"
+  },
+  "ncei_stormevents_listing.html": {
+   "bytes": 74619,
+   "sha256": "3e4fcc82d36f624d9e6b0a73fccbaf0e1455421b8d158d3369426cc4e1f0992a",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
+  },
+  "nws_disclaimer.html": {
+   "bytes": 41679,
+   "sha256": "c08c1597ebd52b31e3ba749f76d2217c290dcd16dc894cb4c109655566ecbbd1",
+   "url": "https://www.weather.gov/disclaimer"
+  },
+  "nws_zone_county_bp16ap26.dbx": {
+   "bytes": 350723,
+   "sha256": "69d3472d4d576b8a4924efb7a43108f7c64111f503e15efd650f43dc617a6f12",
+   "url": "https://www.weather.gov/source/gis/Shapefiles/County/bp16ap26.dbx"
+  },
+  "ogl_canada.html": {
+   "bytes": 23088,
+   "sha256": "86cd4537f556b52d41f25b60b6f4d685e55ac532786fc99a4ac621494516506b",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz": {
+   "bytes": 15571365,
+   "sha256": "dfa4627401446932774886035c4921f339ca74fe69d505bed319751553d739b9",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz"
+  },
+  "se_StormEvents_details-ftp_v1.0_d2026_c20261119.csv.gz": {
+   "bytes": 11624261,
+   "sha256": "dc9f5ada3c40a567a3035a01617c400135fbc4fa64ed79ab9f00aeff1169a237",
+   "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2026_c20261119.csv.gz"
+  },
+  "usdm_county_AK_2025_2026.json": {
+   "bytes": 758628,
+   "sha256": "510ed54944b25f7bc089dd9c516726aecdc7750b1edf9ab7ce68ce727d5e7c86",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=AK&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_AL_2025_2026.json": {
+   "bytes": 1642737,
+   "sha256": "ed3f18cf8666658c9515eb655f626bf791f589d9da8ebef8b82ddb6a53983fea",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=AL&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_AR_2025_2026.json": {
+   "bytes": 1847959,
+   "sha256": "3487a2d61e5172ebabaed2a0c16199c971f0b9a0a55a0fcf631d140779aa866b",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=AR&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_AZ_2025_2026.json": {
+   "bytes": 369905,
+   "sha256": "bde53e3c822b1eee3b7cdb6bb30deee40aff8f6c8a69c06f5605176fad70e8db",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=AZ&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_CA_2025_2026.json": {
+   "bytes": 1421862,
+   "sha256": "c8d54f498007f7731e84a91370ab6981675d6511da48941cc30b0a3b47b153f6",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CA&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_CO_2025_2026.json": {
+   "bytes": 1577485,
+   "sha256": "868f2b36ef846b3ecb8fbc116659d6d34c6bfc6a3011697fdc2b5fd94de2647c",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CO&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_CT_2025_2026.json": {
+   "bytes": 240109,
+   "sha256": "edae824164664a40e962cb189c9298f0207da3c26d73cb8d5ce7c12b6ac30cc2",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=CT&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_DC_2025_2026.json": {
+   "bytes": 25225,
+   "sha256": "491a844edda4d6ac94379d4a20a127e5fa68838221d496be90384a23e6a4b9c9",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=DC&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_DE_2025_2026.json": {
+   "bytes": 73612,
+   "sha256": "e9bb36283e74014a27762b068b604cc2eee058170fa64a2cd8f0ddf8a96495d7",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=DE&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_FL_2025_2026.json": {
+   "bytes": 1651283,
+   "sha256": "628cd6f4dffe987046aa723bdc6138e2fdd2d890696361fe5aaf66f3efc0df76",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=FL&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_GA_2025_2026.json": {
+   "bytes": 3901968,
+   "sha256": "e6b275688815d00a54cf8402e81ed7f902f19d08fcc8936f0b941eb03e39434e",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=GA&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_HI_2025_2026.json": {
+   "bytes": 122121,
+   "sha256": "c0923c159dd83cd6258ac8d9a6013ba67b12105f82c6e4926c3a64badc6ac31d",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=HI&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_IA_2025_2026.json": {
+   "bytes": 2419550,
+   "sha256": "6bee78ca8d06ff3bc5028549fc2efd89a2b68f9adcfe86a89f4080461614ee94",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=IA&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_IL_2025_2026.json": {
+   "bytes": 2497145,
+   "sha256": "aeff8bcd4729141ac9acf756980d1ab96392a9fc7ade317574647e8d745d3dbe",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=IL&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_IN_2025_2026.json": {
+   "bytes": 2248445,
+   "sha256": "862f148f8bad954cee922ead08d9e1e96f0cde346aec04a8ef63601607997631",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=IN&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_KS_2025_2026.json": {
+   "bytes": 2566622,
+   "sha256": "5853b9d3a04b16ce33ec22b47eacfb0c4e7ed4e5f216cced4e6cba9cafb5dfe7",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=KS&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_KY_2025_2026.json": {
+   "bytes": 2932182,
+   "sha256": "9ee37580fc5d8323ec379a41f8ccf38d303d663f0097f129cde9f410b65eb2d1",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=KY&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_LA_2025_2026.json": {
+   "bytes": 1587301,
+   "sha256": "ae1570584fae673cc2441f423052125e76ca00aecf9b6a7f270307e74701164f",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=LA&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_MA_2025_2026.json": {
+   "bytes": 344360,
+   "sha256": "06294fd6a088d589ef4ab95424b63971ce3ed95ff85220be5e4f944c4e02d791",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MA&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_MD_2025_2026.json": {
+   "bytes": 593577,
+   "sha256": "4277ea1e107f86874eefba336d837e96233430517cad55f4142bc3a3a56b0f91",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MD&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_ME_2025_2026.json": {
+   "bytes": 395852,
+   "sha256": "7188c4f9157689950fee48a2959ed61f9f4e964fbd9e9bb97f01292cfef58a81",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ME&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_MI_2025_2026.json": {
+   "bytes": 2033406,
+   "sha256": "f07d2d01c13b358a40b52209055edba6465e2adba045f64a9dad2e1682cb6537",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MI&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_MN_2025_2026.json": {
+   "bytes": 2131858,
+   "sha256": "1c6e42bc84bf26fe5818663aa49e3ca6caa00dcd3de83e1922d4c9337543beca",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MN&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_MO_2025_2026.json": {
+   "bytes": 2815656,
+   "sha256": "614e676a4f397ad1e7dcd0119bdfe683e8fec23d82e13c4ea825d9679d6e969b",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MO&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_MS_2025_2026.json": {
+   "bytes": 2012357,
+   "sha256": "d4eca0810b88de990247989b92a808b0d8c36c5183b21e956da648e875135845",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=MS&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_NC_2025_2026.json": {
+   "bytes": 2460882,
+   "sha256": "ac60c213d568cb3567d5ae245d06aa4a59767398ac8adfc3177fb3009782a384",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=NC&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_ND_2025_2026.json": {
+   "bytes": 1296135,
+   "sha256": "ac8fbe4174e79141b19a22fcde22b3752e8937c71c088ad1f7d1c81d06c49c46",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=ND&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_NE_2025_2026.json": {
+   "bytes": 2282063,
+   "sha256": "959e7f10375640bd67189934230dd9be209250ef5fe5f7fea7d669eb4f33c937",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=NE&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_NH_2025_2026.json": {
+   "bytes": 247043,
+   "sha256": "ad0e5eaf45237bb0a8637497e2b5953884acfd045e9b7a0b07c86ed4db17854f",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=NH&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_NJ_2025_2026.json": {
+   "bytes": 516045,
+   "sha256": "d6b4f5d222b192347293a2931b3208548d7c7f864510626fcf5bdbf10ac3b60b",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=NJ&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_NM_2025_2026.json": {
+   "bytes": 814396,
+   "sha256": "7b85322f18c1344b89c56b1f93edccf8bcb9d02e7fc64e9567399e24bbe52c50",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=NM&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_NV_2025_2026.json": {
+   "bytes": 416636,
+   "sha256": "cb7e64a124059df890e5837d5ddcd6535c11aff76b19211ae54bac4730f3699e",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=NV&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_NY_2025_2026.json": {
+   "bytes": 1518917,
+   "sha256": "3b80f6c0a818037b7679e6150f3ec5f347c943349033b4e2e098a33e9dd5767e",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=NY&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_OH_2025_2026.json": {
+   "bytes": 2149996,
+   "sha256": "e798e0bfff539bc2d5b4ed24cb50c6fb53b184540842eb1c52111dd9faae7a91",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=OH&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_OK_2025_2026.json": {
+   "bytes": 1892167,
+   "sha256": "3bf0889913effea3e156273a14b3d9a797b497dd6972dc46b30f5a139c0530a1",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=OK&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_OR_2025_2026.json": {
+   "bytes": 883364,
+   "sha256": "04a42f750931d235c4721cc38e7e0e11e93819d676d37026fd7dc53cba14f79d",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=OR&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_PA_2025_2026.json": {
+   "bytes": 1642352,
+   "sha256": "b2ad982889fb3301e04b6c7bba6d65e1021e8090682cb8fcf72c97240c5e110e",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=PA&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_PR_2025_2026.json": {
+   "bytes": 1938672,
+   "sha256": "c736e973651a9592d3d365f86da8203676e5c53c6b8638183cd52394d7fbb3d8",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=PR&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_RI_2025_2026.json": {
+   "bytes": 122686,
+   "sha256": "db291c92c96eb995df10de1957d8593fedd6ff04e025bd3e3ada132d7e951c61",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=RI&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_SC_2025_2026.json": {
+   "bytes": 1135690,
+   "sha256": "5826a722d4dbf7886c62ba69d887570ac0e474e90f4cfc3d73673f42cbf71883",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SC&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_SD_2025_2026.json": {
+   "bytes": 1618452,
+   "sha256": "153c1f4cd03d8c0847b2cd12f52621a0f3669f6465ddba07f624686a4f7b9caf",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=SD&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_TN_2025_2026.json": {
+   "bytes": 2328839,
+   "sha256": "dd8fa84277877f39a3e5043dd000256a966ea612d33b96040cbe015666893279",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TN&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_TX_2025_2026.json": {
+   "bytes": 6239488,
+   "sha256": "307663f93ff767edc5db1a4ea022d4be3cff0649c4ecbbc74a64fce212ddbf0a",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=TX&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_UT_2025_2026.json": {
+   "bytes": 714453,
+   "sha256": "0ee7106a64d46045e89e9c179db074edb2105de40263a4d10f6b8cd47dd5da0b",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=UT&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_VA_2025_2026.json": {
+   "bytes": 3281720,
+   "sha256": "11f5f72749b6f67844f71c659e21bf569173574953f5b1c05d5f90e09189dbfb",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=VA&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_VT_2025_2026.json": {
+   "bytes": 344373,
+   "sha256": "2d5cdaa1dc7d51d125048b6397009746223c95f61b474ec704b48a3b175ce483",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=VT&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_WA_2025_2026.json": {
+   "bytes": 958875,
+   "sha256": "66878cbdee1b8f1106a8456672c9f40e665b3032e59bb70d949a786d6428846d",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WA&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_WI_2025_2026.json": {
+   "bytes": 1763149,
+   "sha256": "3032c4d98e97b82e98c9e9bc051f8b83fbde9349f0d028a32e771688de94581b",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WI&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_WV_2025_2026.json": {
+   "bytes": 1345276,
+   "sha256": "19743a3bfcb691b114b6a71d58a4e6090580a32b7a190d2f80012aa3e542bb46",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WV&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_county_WY_2025_2026.json": {
+   "bytes": 567915,
+   "sha256": "7910965140d8c5f0ad3f387292b97dd510f7b14ab0d686f1b3537fb3265e64c9",
+   "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=WY&startdate=1/1/2025&enddate=12/1/2026&statisticsType=1"
+  },
+  "usdm_permission.html": {
+   "bytes": 29618,
+   "sha256": "d1f9d5ebb5d949b90f6227bdb087af567cada0296603396da30418491df7c676",
+   "url": "https://droughtmonitor.unl.edu/About/Permission.aspx"
+  },
+  "usdm_robots.txt": {
+   "bytes": 251,
+   "sha256": "9ac430caed11ca582a1cf2d22654164e0c792b8da050470af3ad00e2a89decea",
+   "url": "https://droughtmonitor.unl.edu/robots.txt"
+  },
+  "usdm_summary_20260609.xml": {
+   "bytes": 16068,
+   "sha256": "8a31f896ada3d26f2abc4bf0a884c2a73c58780260ef541c6397091e3246ef67",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260609.xml"
+  },
+  "usdm_summary_20260616.xml": {
+   "bytes": 19184,
+   "sha256": "12474663302ed06b93f33840a65a517fb56e55e99796770b36f00c8e4d83ac94",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260616.xml"
+  },
+  "usdm_summary_20260623.xml": {
+   "bytes": 16476,
+   "sha256": "37dcd18c0ec5fe3cd691d6b72518de91bf8a1a8401116c45d103d65998adc2fc",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260623.xml"
+  },
+  "usdm_summary_20260630.xml": {
+   "bytes": 16087,
+   "sha256": "6904b4a204d42486a68d2a34bced3f6890ae00ab14079dd5ee7a61611aa0d9e8",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260630.xml"
+  },
+  "usdm_summary_20260707.xml": {
+   "bytes": 24400,
+   "sha256": "f64c6d0b4fef22d495ef0a8978b94d6702f9668c5ef8e5d86a596ae58b9b8695",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260707.xml"
+  },
+  "usdm_summary_20260714.xml": {
+   "bytes": 25522,
+   "sha256": "8cab19a0b7af872406ce2fc26891eabc6a1bcd957d17ea1f46d58a759c63c374",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260714.xml"
+  },
+  "usdm_summary_20260721.xml": {
+   "bytes": 14887,
+   "sha256": "e18694b2326e22469b83fa98d42a4b5b6c5834cc575ad71ca1899c569ebdeca4",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260721.xml"
+  },
+  "usdm_summary_20260728.xml": {
+   "bytes": 15935,
+   "sha256": "fbf1d5a56a55d33f689bb5d350051816cb869fcf510e2f8f6659cf3283e72ea2",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260728.xml"
+  },
+  "usdm_summary_20260804.xml": {
+   "bytes": 27372,
+   "sha256": "7b5c0510fb35990cb23a5ee50d4f362b1ae79167a60c7a848524a5ba7a334ce4",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260804.xml"
+  },
+  "usdm_summary_20260811.xml": {
+   "bytes": 22975,
+   "sha256": "1350c40e7881d4424e0028077b16dcdcb9ff602ca9712061417750a6acd6226a",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260811.xml"
+  },
+  "usdm_summary_20260818.xml": {
+   "bytes": 12812,
+   "sha256": "b6732d65ac3cb361803b5562072c402fd94b69d6a2a3cc17c3a33108670a8465",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260818.xml"
+  },
+  "usdm_summary_20260825.xml": {
+   "bytes": 14643,
+   "sha256": "d031039ff7f49c45133ce9974fb6184f2b62d73b7247bbc96f2d2150bfa613b4",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260825.xml"
+  },
+  "usdm_summary_20260901.xml": {
+   "bytes": 21937,
+   "sha256": "235296502a59ec58d11b0d14f5e247e7a07ef119aa2de2c6c6f38cdf63b11c94",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260901.xml"
+  },
+  "usdm_summary_20260908.xml": {
+   "bytes": 21983,
+   "sha256": "47000e138c8975c47d9c44f26371162f96dad453bf5e052b6f64f91dfeb2be9c",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260908.xml"
+  },
+  "usdm_summary_20260915.xml": {
+   "bytes": 13202,
+   "sha256": "81f0579fc789a5e50db9273f4aa2f54fcad1bc91c0ac1998e9960c325b6ec0c6",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260915.xml"
+  },
+  "usdm_summary_20260922.xml": {
+   "bytes": 12678,
+   "sha256": "c511478a27f8778765f7172265464b882f4ff32c09934fbe6c924af07b21a698",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260922.xml"
+  },
+  "usdm_summary_20260929.xml": {
+   "bytes": 14478,
+   "sha256": "74f407bc1737c03a25f1c0ef5d0b7874c0710ab5149def8782432ee998bc725a",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20260929.xml"
+  },
+  "usdm_summary_20261006.xml": {
+   "bytes": 25256,
+   "sha256": "70b4655ce2f75157088c702a77c20859a30379b3a87c0908a65e8c69e409d96a",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261006.xml"
+  },
+  "usdm_summary_20261013.xml": {
+   "bytes": 29215,
+   "sha256": "7b5190ff3c94e55f2b4aef05c9272f819b73d04552093eafcd7ebd28a6aa7146",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261013.xml"
+  },
+  "usdm_summary_20261020.xml": {
+   "bytes": 24325,
+   "sha256": "ef9b9ff222174a42e7b28283b8d0afe39aff68120f164ce35e51cd45c4dd5daa",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261020.xml"
+  },
+  "usdm_summary_20261027.xml": {
+   "bytes": 15961,
+   "sha256": "7f59fd32388ee018c883c3b290492760cb314aa9e35fca01c1f7f338383cfec1",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261027.xml"
+  },
+  "usdm_summary_20261103.xml": {
+   "bytes": 13253,
+   "sha256": "e7e3ebde3f114aadc2cf0cde4941d60193f59747f39454953439984c2eaa7f38",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261103.xml"
+  },
+  "usdm_summary_20261110.xml": {
+   "bytes": 16076,
+   "sha256": "0e41f458ad54c4a9d56ef02f8534496a09c0afe71c3dc8197740b87aa8efc925",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261110.xml"
+  },
+  "usdm_summary_20261117.xml": {
+   "bytes": 14731,
+   "sha256": "180d6a7727fb58412e0fc20459f9acbf5325e0b11724e1827fdf6eb590880529",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261117.xml"
+  },
+  "usdm_summary_20261124.xml": {
+   "bytes": 18961,
+   "sha256": "f5f220b36a14085052d62a29f7f2a6cc991f9aeed23b3511206e233b5ee86e08",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261124.xml"
+  },
+  "usdm_summary_20261201.xml": {
+   "bytes": 22963,
+   "sha256": "de64f7fe469988abc7b81b5d55a15947cbf65f6029c64c53a840f98471cdb6d1",
+   "url": "https://droughtmonitor.unl.edu/services/data/summary/xml/usdm_summary_20261201.xml"
+  },
+  "usdm_summary_page.html": {
+   "bytes": 246231,
+   "sha256": "c41f765355e6fea300d496662f8e6ad0facdf6d376a96375f17ff47b35296dfc",
+   "url": "https://droughtmonitor.unl.edu/Summary.aspx"
+  }
+ },
+ "ncei_drought": {
+  "cz_type": {
+   "C": 2,
+   "Z": 8824
+  },
+  "episodes": 1144,
+  "event_narrative_chars": 2374515,
+  "files": {
+   "2025": "StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+   "2026": "StormEvents_details-ftp_v1.0_d2026_c20261119.csv.gz"
+  },
+  "narrative_regex_hits_rows": {
+   "burn_ban_or_fire": 1404,
+   "crop_or_livestock": 1767,
+   "d_category": 8422,
+   "rainfall_deficit": 3683,
+   "usdm_named": 1850,
+   "water_restriction": 957
+  },
+  "newest_end": "2026-08-31",
+  "per_month": {
+   "2025-01": 202,
+   "2025-02": 240,
+   "2025-03": 243,
+   "2025-04": 298,
+   "2025-05": 251,
+   "2025-06": 186,
+   "2025-07": 162,
+   "2025-08": 123,
+   "2025-09": 402,
+   "2025-10": 432,
+   "2025-11": 426,
+   "2025-12": 326,
+   "2026-01": 503,
+   "2026-02": 664,
+   "2026-03": 910,
+   "2026-04": 1085,
+   "2026-05": 998,
+   "2026-06": 608,
+   "2026-07": 363,
+   "2026-08": 404
+  },
+  "rows": 8826,
+  "states": 41,
+  "with_episode_narrative": 8826,
+  "with_event_narrative": 6708
+ },
+ "ncei_drought_to_usdm": {
+  "county_fips_in_usdm": 10190,
+  "county_fips_pairs": 10196,
+  "drought_rows": 8826,
+  "no_d2_in_window": 130,
+  "some_county_in_usdm": 8725,
+  "usdm_d2_ge_50pct_in_window": 7199,
+  "usdm_d2_or_worse_in_window": 8595,
+  "usdm_d3_or_worse_in_window": 4887,
+  "zone_resolves_to_county_fips": 8731
+ },
+ "ncei_drought_to_usdm_sample": [
+  {
+   "begin": "2025-02-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "46097"
+   ],
+   "cz_name": "MINER",
+   "end": "2025-02-28",
+   "event_id": "1230497",
+   "max_d2": 25.5,
+   "max_d3": 0,
+   "state": "SOUTH DAKOTA",
+   "usdm_county_names": [
+    "Miner County, SD"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z054"
+  },
+  {
+   "begin": "2025-05-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "48177"
+   ],
+   "cz_name": "GONZALES",
+   "end": "2025-05-31",
+   "event_id": "1265447",
+   "max_d2": 100.0,
+   "max_d3": 83.39,
+   "state": "TEXAS",
+   "usdm_county_names": [
+    "Gonzales County, TX"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z223"
+  },
+  {
+   "begin": "2025-01-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "48265"
+   ],
+   "cz_name": "KERR",
+   "end": "2025-01-31",
+   "event_id": "1230390",
+   "max_d2": 96.75,
+   "max_d3": 63.14,
+   "state": "TEXAS",
+   "usdm_county_names": [
+    "Kerr County, TX"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z186"
+  },
+  {
+   "begin": "2025-07-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "56013"
+   ],
+   "cz_name": "CENTRAL AND SOUTHERN VALLEY",
+   "end": "2025-07-31",
+   "event_id": "1272541",
+   "max_d2": 5.93,
+   "max_d3": 0,
+   "state": "MONTANA",
+   "usdm_county_names": [
+    "Fremont County, WY"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z017"
+  },
+  {
+   "begin": "2025-01-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "27005"
+   ],
+   "cz_name": "EAST BECKER",
+   "end": "2025-01-31",
+   "event_id": "1239068",
+   "max_d2": 19.35,
+   "max_d3": 0,
+   "state": "MINNESOTA",
+   "usdm_county_names": [
+    "Becker County, MN"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z028"
+  },
+  {
+   "begin": "2025-05-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "35003"
+   ],
+   "cz_name": "SAN FRANCISCO RIVER VALLEY",
+   "end": "2025-05-31",
+   "event_id": "1252805",
+   "max_d2": 100.0,
+   "max_d3": 98.15,
+   "state": "NEW MEXICO",
+   "usdm_county_names": [
+    "Catron County, NM"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z209"
+  },
+  {
+   "begin": "2025-04-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "48019"
+   ],
+   "cz_name": "BANDERA",
+   "end": "2025-04-30",
+   "event_id": "1250889",
+   "max_d2": 100.0,
+   "max_d3": 100.0,
+   "state": "TEXAS",
+   "usdm_county_names": [
+    "Bandera County, TX"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z187"
+  },
+  {
+   "begin": "2025-09-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "23023"
+   ],
+   "cz_name": "SAGADAHOC",
+   "end": "2025-09-30",
+   "event_id": "1295783",
+   "max_d2": 100.0,
+   "max_d3": 0,
+   "state": "MAINE",
+   "usdm_county_names": [
+    "Sagadahoc County, ME"
+   ],
+   "weeks_in_window": 6,
+   "zone_or_county": "Z025"
+  },
+  {
+   "begin": "2025-03-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "46035"
+   ],
+   "cz_name": "DAVISON",
+   "end": "2025-03-31",
+   "event_id": "1253881",
+   "max_d2": 100.0,
+   "max_d3": 0,
+   "state": "SOUTH DAKOTA",
+   "usdm_county_names": [
+    "Davison County, SD"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z059"
+  },
+  {
+   "begin": "2025-09-09",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "29043"
+   ],
+   "cz_name": "CHRISTIAN",
+   "end": "2025-09-30",
+   "event_id": "1289353",
+   "max_d2": 100.0,
+   "max_d3": 0,
+   "state": "MISSOURI",
+   "usdm_county_names": [
+    "Christian County, MO"
+   ],
+   "weeks_in_window": 4,
+   "zone_or_county": "Z095"
+  },
+  {
+   "begin": "2025-12-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "55115"
+   ],
+   "cz_name": "SHAWANO",
+   "end": "2025-12-31",
+   "event_id": "1307007",
+   "max_d2": 83.71,
+   "max_d3": 0,
+   "state": "WISCONSIN",
+   "usdm_county_names": [
+    "Shawano County, WI"
+   ],
+   "weeks_in_window": 6,
+   "zone_or_county": "Z031"
+  },
+  {
+   "begin": "2025-12-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "35003"
+   ],
+   "cz_name": "SAN FRANCISCO RIVER VALLEY",
+   "end": "2025-12-31",
+   "event_id": "1300596",
+   "max_d2": 100.0,
+   "max_d3": 25.7,
+   "state": "NEW MEXICO",
+   "usdm_county_names": [
+    "Catron County, NM"
+   ],
+   "weeks_in_window": 6,
+   "zone_or_county": "Z209"
+  },
+  {
+   "begin": "2025-10-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "47075"
+   ],
+   "cz_name": "HAYWOOD",
+   "end": "2025-10-13",
+   "event_id": "1296954",
+   "max_d2": 80.99,
+   "max_d3": 0,
+   "state": "TENNESSEE",
+   "usdm_county_names": [
+    "Haywood County, TN"
+   ],
+   "weeks_in_window": 2,
+   "zone_or_county": "Z050"
+  },
+  {
+   "begin": "2025-10-01",
+   "counties": 2,
+   "counties_in_usdm": 2,
+   "county_fips": [
+    "49019",
+    "49047"
+   ],
+   "cz_name": "TAVAPUTS PLATEAU",
+   "end": "2025-10-31",
+   "event_id": "1296845",
+   "max_d2": 100.0,
+   "max_d3": 86.32,
+   "state": "UTAH",
+   "usdm_county_names": [
+    "Uintah County, UT",
+    "Grand County, UT"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z025"
+  },
+  {
+   "begin": "2025-11-18",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "55041"
+   ],
+   "cz_name": "FOREST",
+   "end": "2025-11-30",
+   "event_id": "1301025",
+   "max_d2": 61.04,
+   "max_d3": 0,
+   "state": "WISCONSIN",
+   "usdm_county_names": [
+    "Forest County, WI"
+   ],
+   "weeks_in_window": 2,
+   "zone_or_county": "Z011"
+  },
+  {
+   "begin": "2026-04-14",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "01047"
+   ],
+   "cz_name": "DALLAS",
+   "end": "2026-04-30",
+   "event_id": "1325015",
+   "max_d2": 100.0,
+   "max_d3": 63.35,
+   "state": "ALABAMA",
+   "usdm_county_names": [
+    "Dallas County, AL"
+   ],
+   "weeks_in_window": 3,
+   "zone_or_county": "Z040"
+  },
+  {
+   "begin": "2026-03-24",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "47053"
+   ],
+   "cz_name": "GIBSON",
+   "end": "2026-03-31",
+   "event_id": "1323753",
+   "max_d2": 63.7,
+   "max_d3": 0,
+   "state": "TENNESSEE",
+   "usdm_county_names": [
+    "Gibson County, TN"
+   ],
+   "weeks_in_window": 2,
+   "zone_or_county": "Z020"
+  },
+  {
+   "begin": "2026-05-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "48025"
+   ],
+   "cz_name": "BEE",
+   "end": "2026-05-31",
+   "event_id": "1332171",
+   "max_d2": 100.0,
+   "max_d3": 100.0,
+   "state": "TEXAS",
+   "usdm_county_names": [
+    "Bee County, TX"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z232"
+  },
+  {
+   "begin": "2026-06-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "12099"
+   ],
+   "cz_name": "COASTAL PALM BEACH COUNTY",
+   "end": "2026-06-30",
+   "event_id": "1355012",
+   "max_d2": 87.23,
+   "max_d3": 30.41,
+   "state": "FLORIDA",
+   "usdm_county_names": [
+    "Palm Beach County, FL"
+   ],
+   "weeks_in_window": 6,
+   "zone_or_county": "Z168"
+  },
+  {
+   "begin": "2026-02-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "22085"
+   ],
+   "cz_name": "SABINE",
+   "end": "2026-02-28",
+   "event_id": "1319424",
+   "max_d2": 100.0,
+   "max_d3": 0,
+   "state": "LOUISIANA",
+   "usdm_county_names": [
+    "Sabine Parish, LA"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z017"
+  },
+  {
+   "begin": "2026-02-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "12037"
+   ],
+   "cz_name": "COASTAL FRANKLIN",
+   "end": "2026-02-28",
+   "event_id": "1311769",
+   "max_d2": 100.0,
+   "max_d3": 100.0,
+   "state": "FLORIDA",
+   "usdm_county_names": [
+    "Franklin County, FL"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z115"
+  },
+  {
+   "begin": "2026-05-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "01111"
+   ],
+   "cz_name": "RANDOLPH",
+   "end": "2026-05-31",
+   "event_id": "1329084",
+   "max_d2": 99.44,
+   "max_d3": 0,
+   "state": "ALABAMA",
+   "usdm_county_names": [
+    "Randolph County, AL"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z029"
+  },
+  {
+   "begin": "2026-04-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "48405"
+   ],
+   "cz_name": "SAN AUGUSTINE",
+   "end": "2026-04-30",
+   "event_id": "1332717",
+   "max_d2": 73.15,
+   "max_d3": 2.91,
+   "state": "TEXAS",
+   "usdm_county_names": [
+    "San Augustine County, TX"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z166"
+  },
+  {
+   "begin": "2026-01-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "35035"
+   ],
+   "cz_name": "SOUTHEAST TULAROSA BASIN",
+   "end": "2026-01-31",
+   "event_id": "1306112",
+   "max_d2": 65.54,
+   "max_d3": 0,
+   "state": "NEW MEXICO",
+   "usdm_county_names": [
+    "Otero County, NM"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z429"
+  },
+  {
+   "begin": "2026-05-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "22013"
+   ],
+   "cz_name": "BIENVILLE",
+   "end": "2026-05-31",
+   "event_id": "1340487",
+   "max_d2": 100.0,
+   "max_d3": 100.0,
+   "state": "LOUISIANA",
+   "usdm_county_names": [
+    "Bienville Parish, LA"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z012"
+  },
+  {
+   "begin": "2026-03-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "48175"
+   ],
+   "cz_name": "GOLIAD",
+   "end": "2026-03-31",
+   "event_id": "1317290",
+   "max_d2": 100.0,
+   "max_d3": 100.0,
+   "state": "TEXAS",
+   "usdm_county_names": [
+    "Goliad County, TX"
+   ],
+   "weeks_in_window": 6,
+   "zone_or_county": "Z233"
+  },
+  {
+   "begin": "2026-07-28",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "27083"
+   ],
+   "cz_name": "LYON",
+   "end": "2026-07-31",
+   "event_id": "1352221",
+   "max_d2": 3.07,
+   "max_d3": 0,
+   "state": "MINNESOTA",
+   "usdm_county_names": [
+    "Lyon County, MN"
+   ],
+   "weeks_in_window": 1,
+   "zone_or_county": "Z072"
+  },
+  {
+   "begin": "2026-04-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "31183"
+   ],
+   "cz_name": "WHEELER",
+   "end": "2026-04-30",
+   "event_id": "1325062",
+   "max_d2": 100.0,
+   "max_d3": 100.0,
+   "state": "NEBRASKA",
+   "usdm_county_names": [
+    "Wheeler County, NE"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z029"
+  },
+  {
+   "begin": "2026-05-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "54039"
+   ],
+   "cz_name": "KANAWHA",
+   "end": "2026-05-31",
+   "event_id": "1335627",
+   "max_d2": 100.0,
+   "max_d3": 0,
+   "state": "WEST VIRGINIA",
+   "usdm_county_names": [
+    "Kanawha County, WV"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z015"
+  },
+  {
+   "begin": "2026-04-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "47147"
+   ],
+   "cz_name": "ROBERTSON",
+   "end": "2026-04-30",
+   "event_id": "1322397",
+   "max_d2": 100.0,
+   "max_d3": 100.0,
+   "state": "TENNESSEE",
+   "usdm_county_names": [
+    "Robertson County, TN"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z007"
+  },
+  {
+   "begin": "2026-03-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "13085"
+   ],
+   "cz_name": "DAWSON",
+   "end": "2026-03-31",
+   "event_id": "1316034",
+   "max_d2": 100.0,
+   "max_d3": 95.58,
+   "state": "GEORGIA",
+   "usdm_county_names": [
+    "Dawson County, GA"
+   ],
+   "weeks_in_window": 6,
+   "zone_or_county": "Z014"
+  },
+  {
+   "begin": "2026-06-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "22013"
+   ],
+   "cz_name": "BIENVILLE",
+   "end": "2026-06-24",
+   "event_id": "1354019",
+   "max_d2": 100.0,
+   "max_d3": 12.98,
+   "state": "LOUISIANA",
+   "usdm_county_names": [
+    "Bienville Parish, LA"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z012"
+  },
+  {
+   "begin": "2026-04-14",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "21055"
+   ],
+   "cz_name": "CRITTENDEN",
+   "end": "2026-04-30",
+   "event_id": "1331115",
+   "max_d2": 67.45,
+   "max_d3": 9.18,
+   "state": "KENTUCKY",
+   "usdm_county_names": [
+    "Crittenden County, KY"
+   ],
+   "weeks_in_window": 3,
+   "zone_or_county": "Z010"
+  },
+  {
+   "begin": "2026-05-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "45047"
+   ],
+   "cz_name": "GREENWOOD",
+   "end": "2026-05-31",
+   "event_id": "1344190",
+   "max_d2": 100.0,
+   "max_d3": 100.0,
+   "state": "SOUTH CAROLINA",
+   "usdm_county_names": [
+    "Greenwood County, SC"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z019"
+  },
+  {
+   "begin": "2026-05-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "13121"
+   ],
+   "cz_name": "NORTH FULTON",
+   "end": "2026-05-31",
+   "event_id": "1330731",
+   "max_d2": 100.0,
+   "max_d3": 99.29,
+   "state": "GEORGIA",
+   "usdm_county_names": [
+    "Fulton County, GA"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z033"
+  },
+  {
+   "begin": "2026-04-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "13269"
+   ],
+   "cz_name": "TAYLOR",
+   "end": "2026-04-30",
+   "event_id": "1321571",
+   "max_d2": 100.0,
+   "max_d3": 100.0,
+   "state": "GEORGIA",
+   "usdm_county_names": [
+    "Taylor County, GA"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z080"
+  },
+  {
+   "begin": "2026-08-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "35009"
+   ],
+   "cz_name": "CURRY COUNTY",
+   "end": "2026-08-31",
+   "event_id": "1359988",
+   "max_d2": 93.2,
+   "max_d3": 0.97,
+   "state": "NEW MEXICO",
+   "usdm_county_names": [
+    "Curry County, NM"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z235"
+  },
+  {
+   "begin": "2026-04-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "54079"
+   ],
+   "cz_name": "PUTNAM",
+   "end": "2026-04-30",
+   "event_id": "1330465",
+   "max_d2": 0,
+   "max_d3": 0,
+   "state": "WEST VIRGINIA",
+   "usdm_county_names": [
+    "Putnam County, WV"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z014"
+  },
+  {
+   "begin": "2026-05-01",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "08007"
+   ],
+   "cz_name": "SAN JUAN RIVER BASIN",
+   "end": "2026-05-31",
+   "event_id": "1357585",
+   "max_d2": 100.0,
+   "max_d3": 36.15,
+   "state": "COLORADO",
+   "usdm_county_names": [
+    "Archuleta County, CO"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z023"
+  },
+  {
+   "begin": "2026-03-03",
+   "counties": 1,
+   "counties_in_usdm": 1,
+   "county_fips": [
+    "31047"
+   ],
+   "cz_name": "DAWSON",
+   "end": "2026-03-31",
+   "event_id": "1331291",
+   "max_d2": 100.0,
+   "max_d3": 56.76,
+   "state": "NEBRASKA",
+   "usdm_county_names": [
+    "Dawson County, NE"
+   ],
+   "weeks_in_window": 5,
+   "zone_or_county": "Z060"
+  }
+ ],
+ "ncei_drought_unresolved_zones": [
+  [
+   "ARKANSAS",
+   "Z019"
+  ],
+  [
+   "ARKANSAS",
+   "Z020"
+  ],
+  [
+   "ARKANSAS",
+   "Z029"
+  ],
+  [
+   "FLORIDA",
+   "Z107"
+  ],
+  [
+   "GUAM",
+   "Z002"
+  ],
+  [
+   "GUAM",
+   "Z003"
+  ],
+  [
+   "GUAM",
+   "Z006"
+  ],
+  [
+   "GUAM",
+   "Z007"
+  ],
+  [
+   "GUAM",
+   "Z008"
+  ],
+  [
+   "ILLINOIS",
+   "Z022"
+  ],
+  [
+   "LOUISIANA",
+   "Z059"
+  ],
+  [
+   "LOUISIANA",
+   "Z060"
+  ],
+  [
+   "LOUISIANA",
+   "Z065"
+  ],
+  [
+   "LOUISIANA",
+   "Z066"
+  ],
+  [
+   "LOUISIANA",
+   "Z067"
+  ],
+  [
+   "LOUISIANA",
+   "Z068"
+  ],
+  [
+   "LOUISIANA",
+   "Z069"
+  ],
+  [
+   "LOUISIANA",
+   "Z088"
+  ],
+  [
+   "MONTANA",
+   "Z061"
+  ],
+  [
+   "MONTANA",
+   "Z062"
+  ],
+  [
+   "OKLAHOMA",
+   "Z054"
+  ],
+  [
+   "OKLAHOMA",
+   "Z072"
+  ],
+  [
+   "PUERTO RICO",
+   "Z001"
+  ],
+  [
+   "PUERTO RICO",
+   "Z002"
+  ],
+  [
+   "PUERTO RICO",
+   "Z003"
+  ],
+  [
+   "PUERTO RICO",
+   "Z004"
+  ],
+  [
+   "PUERTO RICO",
+   "Z005"
+  ],
+  [
+   "PUERTO RICO",
+   "Z006"
+  ],
+  [
+   "PUERTO RICO",
+   "Z007"
+  ],
+  [
+   "PUERTO RICO",
+   "Z009"
+  ]
+ ],
+ "nws_zone_county": {
+  "counties": 3269,
+  "zone_county_pairs": 4848,
+  "zones": 4080
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 96,
+  "made_this_run": 2,
+  "source_bodies": 96
+ },
+ "run_date": "2026-12-06",
+ "terms": {
+  "nws_disclaimer": {
+   "chars": 13973,
+   "found": {
+    "are in the public domain": "® NOAAPORT National Weather Service Offices and Centers Use of NOAA/NWS Data and Products The information on National Weather Service (NWS) Web pages are in the public domain, unless specifically noted otherwise, and may be used without charge for any lawful purpose so long as you do not: 1) claim it is your own (e.g., by claiming copyright for NWS information -- see below), 2) use it in a manner ",
+    "claim it is your own": " pages are in the public domain, unless specifically noted otherwise, and may be used without charge for any lawful purpose so long as you do not: 1) claim it is your own (e.g., by claiming copyright for NWS information -- see below), 2) use it in a manner that implies an endorsement or affiliation with NOAA/NWS, or 3) modify its content and then present it as official government material. You als"
+   },
+   "url": "https://www.weather.gov/disclaimer"
+  },
+  "ogl_canada": {
+   "chars": 4595,
+   "found": {
+    "You are free to": "ou a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose. You must, where you do any of the above: Acknowledge the source of the Information by includin",
+    "copy, modify, publish, translate, adapt, distribute": null
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "usdm_permission": {
+   "chars": 4386,
+   "found": {
+    "authorized for use by third parties, including by commercial and non-commercial entities": " Indices USDM Inputs USGS Streamflow Ag in Drought En Español NADM Home Permission The U.S. Drought Monitor map and associated data are available and authorized for use by third parties, including by commercial and non-commercial entities. Credit must be properly attributed using the following: The U.S. Drought Monitor is jointly produced by the National Drought Mitigation Center at the University",
+    "courtesy of NDMC": "at the University of Nebraska-Lincoln, the U.S. Department of Agriculture, the National Oceanic and Atmospheric Administration and NASA. [Map / Data] courtesy of NDMC, via https://droughtmonitor.unl.edu. The U.S. Drought Monitor is produced through a partnership between the National Drought Mitigation Center at the University of Nebraska-Lincoln, the United States Department of Agriculture, the Na"
+   },
+   "url": "https://droughtmonitor.unl.edu/About/Permission.aspx"
+  }
+ },
+ "usda_fsa": {
+  "fsa_designation_page": {
+   "bytes": 0,
+   "error": "RemoteDisconnected",
+   "url": "https://www.fsa.usda.gov/resources/disaster-assistance-program/disaster-designation-information"
+  },
+  "fsa_home": {
+   "bytes": 0,
+   "error": "RemoteDisconnected",
+   "url": "https://www.fsa.usda.gov/"
+  }
+ },
+ "usdm_county": {
+  "counties": 3122,
+  "errors": {},
+  "fields": [
+   "county",
+   "d0",
+   "d1",
+   "d2",
+   "d3",
+   "d4",
+   "fips",
+   "mapDate",
+   "none",
+   "state",
+   "statisticFormatID",
+   "validEnd",
+   "validStart"
+  ],
+  "first_week": "2024-12-31",
+  "last_week": "2026-12-01",
+  "last_week_any_d1": 1510,
+  "last_week_any_d2": 840,
+  "last_week_any_d3": 435,
+  "last_week_any_d4": 196,
+  "last_week_counties": 3122,
+  "rows": 315322,
+  "state_requests": 50,
+  "weeks": 101
+ },
+ "usdm_narrative": {
+  "chars": 463020,
+  "errors": [],
+  "median_states_named": 41,
+  "newest_listed": "20261201",
+  "oldest_listed": "20000104",
+  "regions_per_week": [
+   [
+    8,
+    26
+   ]
+  ],
+  "weeks_listed": 1405,
+  "weeks_read": 26,
+  "weeks_with": {
+   "d_category": 24,
+   "degradation": 26,
+   "impact": 25,
+   "improvement": 26,
+   "precip_amount": 26
+  }
+ },
+ "usdm_robots_disallow": [
+  "/DmData/DataArchive.aspx",
+  "/data/",
+  "/nadmdata/",
+  "/webfiles/"
+ ]
+}

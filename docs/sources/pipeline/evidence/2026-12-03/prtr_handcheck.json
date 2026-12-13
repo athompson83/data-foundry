@@ -1,0 +1,6 @@
+{
+ "run_date": "2026-12-03",
+ "method": "20 seeded (20261203) TRI parent-company / NPRI company pairs whose names are equal after normalisation (prtr_handcheck_pairs.json), read by the scout with both sides' industry codes. Correct = the two names denote the same corporate group (a US parent and its Canadian operating company, or the same company). This is a company-level link: it never says two facilities are the same, and it stays a review candidate (AGENTS.md rules 3 and 7).",
+ "company_name_join_tri_npri": {"checked": 20, "correct": 20,
+  "notes": "All 20 are the same corporate group with matching or adjacent industries (e.g. Sherwin-Williams / Sherwin-Williams Canada Inc, both NAICS 3255; Michelin North America / Michelin North America (Canada), 326; Lamb Weston / Lamb Weston Canada ULC, 311; Thompson Creek Metals, 212). Industry differs at the 3-digit level in 3 (Mosaic 325 / 212396 potash mining, Firan Technology Group 334 / 336410, Cargill 311-325 / 418390) because the groups run different plants in each country. 5 of the 20 NPRI companies last reported before 2012 (2001 to 2011) and one in 2017, so a link can point to a closed Canadian facility."}
+}

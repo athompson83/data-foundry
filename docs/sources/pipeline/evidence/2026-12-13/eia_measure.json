@@ -1,0 +1,1725 @@
+{
+ "ceaa92_screenings": {
+  "columns": 241,
+  "decision_date_in_decision_fields": "42356/42356",
+  "decision_top": {
+   "": 36172,
+   "Agriculture and Agri-Food Canada has used the class screening report \"Small Scal": 3462,
+   "Agriculture and Agri-Food Canada has used the class screening report \"Water Well": 306,
+   "Fisheries and Oceans Canada has used the class screening report \"Fixed Aids to N": 216,
+   "The Parks Canada Agency has used the class screening report \"Routine In-Water Wo": 445,
+   "The Parks Canada Agency has used the class screening report \"Routine Projects in": 745
+  },
+  "decision_year": {
+   "1900": 1,
+   "2000": 1,
+   "2001": 1,
+   "2003": 94,
+   "2004": 4781,
+   "2005": 6051,
+   "2006": 5636,
+   "2007": 7411,
+   "2008": 4527,
+   "2009": 3579,
+   "2010": 3510,
+   "2011": 2630,
+   "2012": 4134
+  },
+  "description_chars": 18311786,
+  "description_chars_median": 331,
+  "description_date_hit": "791/42356",
+  "description_decision_year_top": {
+   "1964": 1,
+   "1986": 1,
+   "1991": 1,
+   "1995": 2,
+   "1996": 1,
+   "1997": 1,
+   "1998": 1,
+   "2000": 1,
+   "2001": 2,
+   "2002": 4,
+   "2003": 3,
+   "2004": 275,
+   "2005": 79,
+   "2006": 80,
+   "2007": 68,
+   "2008": 49,
+   "2009": 47,
+   "2010": 101,
+   "2011": 44,
+   "2012": 28,
+   "2013": 2
+  },
+  "description_rows": 36145,
+  "distinct_project_id": 42356,
+  "ea_type": {
+   "Screening": 36172,
+   "Screening using a class screening report": 6184
+  },
+  "final_decision_may_exercise": 30381,
+  "final_decision_may_not": 5,
+  "outside_canada_location": 966,
+  "province_1_top": {
+   "": 1262,
+   "Alberta": 6733,
+   "British Columbia": 4174,
+   "Manitoba": 4067,
+   "New Brunswick": 1542,
+   "Newfoundland and Labrador": 2981,
+   "Nova Scotia": 2236,
+   "Ontario": 7359,
+   "Quebec": 3826,
+   "Saskatchewan": 6828
+  },
+  "reference_number_registry_form": 42356,
+  "rows": 42356,
+  "sample20_extraction": {
+   "authority_named_in_description": "1/20",
+   "decision_date_in_decision_text": "20/20",
+   "decision_date_in_description": "0/20",
+   "description_present": "16/20",
+   "outcome_in_decision_text": "18/20",
+   "province": "19/20",
+   "sample_project_ids": [
+    "22677",
+    "12022",
+    "17513",
+    "29637",
+    "7584",
+    "6554",
+    "33785",
+    "7145",
+    "31852",
+    "30246",
+    "63024",
+    "21594",
+    "2645",
+    "43293",
+    "54137",
+    "9441",
+    "33689",
+    "5518",
+    "56408",
+    "24542"
+   ]
+  },
+  "titles_naming_a_dwelling_possible_private_person": 582,
+  "url": "https://open.canada.ca/data/dataset/5f676365-2a0f-4195-b174-40b0b5156579/resource/75a175cc-f92e-4f8f-9fbb-daa16e0499cd/download/screenings-and-class-sreenings-dataset2.csv",
+  "with_decision": 6184,
+  "with_final_decision": 36172,
+  "with_lat_1": 41390,
+  "with_responsible_authority": 36171
+ },
+ "dataset": "environmental-impact-assessments",
+ "date": "2026-12-13",
+ "epa_eis_database": {
+  "by_fr_year": {
+   "1987": 424,
+   "1988": 432,
+   "1989": 370,
+   "1990": 482,
+   "1991": 454,
+   "1992": 516,
+   "1993": 463,
+   "1994": 529,
+   "1995": 610,
+   "1996": 598,
+   "1997": 496,
+   "1998": 533,
+   "1999": 501,
+   "2000": 469,
+   "2001": 496,
+   "2002": 538,
+   "2003": 581,
+   "2004": 616,
+   "2005": 549,
+   "2006": 547,
+   "2007": 555,
+   "2008": 549,
+   "2009": 461,
+   "2010": 484,
+   "2011": 442,
+   "2012": 404,
+   "2013": 386,
+   "2014": 386,
+   "2015": 375,
+   "2016": 322,
+   "2017": 257,
+   "2018": 323,
+   "2019": 315,
+   "2020": 265,
+   "2021": 186,
+   "2022": 193,
+   "2023": 182,
+   "2024": 238,
+   "2025": 172,
+   "2026": 175
+  },
+  "ceq_number_8_digits": 16873,
+  "distinct_ceq_numbers": 16874,
+  "document_type": {
+   "DC": 15,
+   "Draft": 7307,
+   "Draft Supplement": 1054,
+   "Final": 7077,
+   "Final Supplement": 717,
+   "LD": 32,
+   "LF": 17,
+   "Revised Draft": 113,
+   "Revised Final": 41,
+   "Second Draft": 58,
+   "Second Draft Supplemental": 146,
+   "Second Final": 73,
+   "Second Final Supplemental": 83,
+   "Third Draft Supplemental": 52,
+   "Third Final Supplemental": 40
+  },
+  "export_columns": [
+   "Title",
+   "CEQ Number",
+   "Document",
+   "EPA Comment Letter Date",
+   "Federal Register Date",
+   "Unique Identification Number",
+   "Lead Agency",
+   "Federal Cooperating Agency(ies)",
+   "State"
+  ],
+  "fr_date_range": [
+   "1987-01-09",
+   "2026-12-11"
+  ],
+  "lead_agencies_distinct": 105,
+  "lead_agency_top": {
+   "Bureau of Land Management": 1520,
+   "Bureau of Reclamation": 375,
+   "Department of Energy": 425,
+   "Federal Energy Regulatory Commission": 599,
+   "Federal Highway Administration": 2276,
+   "Fish and Wildlife Service": 428,
+   "Forest Service": 3735,
+   "National Oceanic and Atmospheric Administration": 527,
+   "National Park Service": 799,
+   "U.S. Army Corps of Engineers": 1701,
+   "United States Air Force": 356,
+   "United States Navy": 396
+  },
+  "rows": 16942,
+  "since_2026_11_01": 17,
+  "state_top": {
+   "AK": 664,
+   "CA": 2586,
+   "CO": 510,
+   "FL": 474,
+   "ID": 664,
+   "MT": 683,
+   "NV": 451,
+   "OR": 727,
+   "Other": 1321,
+   "TX": 468,
+   "UT": 511,
+   "WA": 728
+  },
+  "title_chars_median": 151.0,
+  "windows": 80,
+  "windows_split_at_500_cap": 0,
+  "with_comment_letter_date": 15591,
+  "with_cooperating_agencies": 1462,
+  "with_unique_identification_number": 236
+ },
+ "epbc_referrals": {
+  "by_year_recent": {
+   "2018": 223,
+   "2019": 165,
+   "2020": 259,
+   "2021": 248,
+   "2022": 211,
+   "2023": 228,
+   "2024": 269,
+   "2025": 336,
+   "2026": 270
+  },
+  "category_top": {
+   "Commercial Development": 648,
+   "Energy Generation and Supply (renewable)": 695,
+   "Exploration (mineral, oil and gas - marine)": 436,
+   "Mining": 1266,
+   "Residential Development": 1199,
+   "Tourism and Recreation": 452,
+   "Transport - Land": 870,
+   "Water Management and Use": 459
+  },
+  "copyright_text": "EPBC Referrals Spatial Database © Australian Government Department of the Environment",
+  "count": 8141,
+  "data_gov_au": {
+   "license_title": "Creative Commons Attribution 4.0 International",
+   "metadata_modified": "2022-05-12T00:07:23.473679"
+  },
+  "distinct_reference_number": 8122,
+  "exceeded_transfer_limit": null,
+  "fetched": 8141,
+  "fields": [
+   "SHAPE",
+   "REFERENCE_NUMBER",
+   "PROPOSAL_ID",
+   "NAME",
+   "PRIMARY_JURISDICTION",
+   "REFERRAL_DECISION",
+   "STANDARD_DETERMINATION",
+   "STATUS_DESCRIPTION",
+   "STAGE_NAME",
+   "REFERRAL_TYPE",
+   "YEAR",
+   "CATEGORY",
+   "REFERRAL_URL",
+   "CRM_ID",
+   "OBJECTID",
+   "SHAPE.AREA",
+   "SHAPE.LEN"
+  ],
+  "jurisdiction": {
+   "ACT": 273,
+   "CI": 61,
+   "CKI": 22,
+   "CM": 420,
+   "NI": 26,
+   "NSW": 1549,
+   "NT": 189,
+   "QLD": 2021,
+   "SA": 379,
+   "TAS": 302,
+   "VIC": 1292,
+   "WA": 1586
+  },
+  "max_record_count": 10000,
+  "reference_number_form_yyyy_n": 8141,
+  "referral_decision": {
+   "67d85a8a-a0ad-ec11-983f-002248182c59": 1,
+   "Action Clearly Unacceptable": 13,
+   "Controlled Action": 1857,
+   "None": 1754,
+   "Not Controlled Action": 3150,
+   "Not Controlled Action (Particular Manner)": 1025,
+   "Referral Decision": 340,
+   "Refuse to accept referral - part of larger action": 1
+  },
+  "referral_url_values": {
+   "http:\\\\epbcnotices.environment.gov.au\\referralslist": 8141
+  },
+  "stage": {
+   "Approval": 55,
+   "Assessment": 508,
+   "Assessment Approach": 85,
+   "Completed": 4763,
+   "Further Information Request": 49,
+   "Post-Approval": 2483,
+   "Referral Decision": 142,
+   "Referral Publication": 27
+  },
+  "year_range": [
+   2000,
+   2026
+  ]
+ },
+ "fetched": {
+  "ceaa92_screenings.csv": {
+   "bytes": 66583284,
+   "sha256": "61f9cd8620d74a8be9f361af8acc31ad8728767904b289c3ad8c34fdaf95c8c1",
+   "url": "https://open.canada.ca/data/dataset/5f676365-2a0f-4195-b174-40b0b5156579/resource/75a175cc-f92e-4f8f-9fbb-daa16e0499cd/download/screenings-and-class-sreenings-dataset2.csv"
+  },
+  "datagovau_referrals.json": {
+   "bytes": 7911,
+   "sha256": "e6dda5b359a03313504d4508fc816bed59c5ab4f39b06c1f0b9090e74b757efb",
+   "url": "https://data.gov.au/data/api/3/action/package_show?id=referrals-spatial-database"
+  },
+  "epa_01011987_06301987.csv": {
+   "bytes": 36324,
+   "sha256": "bf6489beb1db638f651afa6f35080acfeae21a6424198c1f6922dfb39edac906",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1987&searchCriteria.endFRDate=06%2F30%2F1987&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011988_06301988.csv": {
+   "bytes": 44704,
+   "sha256": "94bf95c16232efedc119a3c93391757f04d1c04a2f6f9fe0abf05e7ba2d2e247",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1988&searchCriteria.endFRDate=06%2F30%2F1988&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011989_06301989.csv": {
+   "bytes": 40736,
+   "sha256": "72e7d75aceeffb452db74bf3fce7fc06e07728220b6cf8aa002a0a038d9b17ea",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1989&searchCriteria.endFRDate=06%2F30%2F1989&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011990_06301990.csv": {
+   "bytes": 52444,
+   "sha256": "880bc9650e991651197f19639b8f3d02b55227367f7c44d4251ede0c5dcf59d9",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1990&searchCriteria.endFRDate=06%2F30%2F1990&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011991_06301991.csv": {
+   "bytes": 49031,
+   "sha256": "6075156f33b1ce8c61111805aab9967b5a5060eeabcf5ac1a7a3fbbf836e418b",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1991&searchCriteria.endFRDate=06%2F30%2F1991&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011992_06301992.csv": {
+   "bytes": 59782,
+   "sha256": "29ae76e2c478ef01b2d70e89039d23c53eb6ee3cc4f2556088e624ce2b674701",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1992&searchCriteria.endFRDate=06%2F30%2F1992&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011993_06301993.csv": {
+   "bytes": 49203,
+   "sha256": "6b010ef31dfb158b651f3f8c0096873682af653bd2623300d5422d3d531c190b",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1993&searchCriteria.endFRDate=06%2F30%2F1993&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011994_06301994.csv": {
+   "bytes": 57392,
+   "sha256": "28f894d38c42d3491215e8526ae7bcc741df376be2058b16e043df24b82ed29e",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1994&searchCriteria.endFRDate=06%2F30%2F1994&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011995_06301995.csv": {
+   "bytes": 67980,
+   "sha256": "bac17baa958e1eac59887c4a678e6db7104ac9aaf8fc50fd9c6d4e69136eca66",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1995&searchCriteria.endFRDate=06%2F30%2F1995&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011996_06301996.csv": {
+   "bytes": 73313,
+   "sha256": "20e1eda93a9c03ab9111d46c256f222340a98e6956478fda2d37fe8b72a0f03b",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1996&searchCriteria.endFRDate=06%2F30%2F1996&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011997_06301997.csv": {
+   "bytes": 59794,
+   "sha256": "1e7e4721d7fe44e2bd8ee0ea34d46b801d2d063a6feeb258b6d3d46801011cad",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1997&searchCriteria.endFRDate=06%2F30%2F1997&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011998_06301998.csv": {
+   "bytes": 61944,
+   "sha256": "dc37bc0c5154b1283be8571b09d70136e5807ff84c2833c6fdbd4064b3403b17",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1998&searchCriteria.endFRDate=06%2F30%2F1998&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01011999_06301999.csv": {
+   "bytes": 52857,
+   "sha256": "e6a50838db95f288e961ac06a8b41b09b5b6f8ce5be1e9c40485e44a4ee036d5",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F1999&searchCriteria.endFRDate=06%2F30%2F1999&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012000_06302000.csv": {
+   "bytes": 54130,
+   "sha256": "aad77d59c1f28de2dee7165c8b6f2cb37c735688b9f34196eb057baf3939ae99",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2000&searchCriteria.endFRDate=06%2F30%2F2000&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012001_06302001.csv": {
+   "bytes": 61982,
+   "sha256": "c12b6d20b03c87e08881fd17459cef91dbf81b5d60324d2d48c0c2fb8a529127",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2001&searchCriteria.endFRDate=06%2F30%2F2001&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012002_06302002.csv": {
+   "bytes": 77592,
+   "sha256": "d6e40c0d50677901c236f1b7238e089b6ba9ec2ef7d611950caa8f7c9f0c238d",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2002&searchCriteria.endFRDate=06%2F30%2F2002&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012003_06302003.csv": {
+   "bytes": 78994,
+   "sha256": "f38e39272c4d3c6cf9af1528b236743ff0f002bcae83af2dd464b63bbfa3e2f4",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2003&searchCriteria.endFRDate=06%2F30%2F2003&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012004_06302004.csv": {
+   "bytes": 82033,
+   "sha256": "0ec865b31b23c889af61d97e105e7eec59254ecdfd5df254ca4371aecc83e1f4",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2004&searchCriteria.endFRDate=06%2F30%2F2004&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012005_06302005.csv": {
+   "bytes": 66811,
+   "sha256": "243273cbad369419d0fc0da50feb70b335288e28cac063da2a43b4c5fdba4a99",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2005&searchCriteria.endFRDate=06%2F30%2F2005&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012006_06302006.csv": {
+   "bytes": 69602,
+   "sha256": "c2d6feade4348a769e446cb5c8917fb74ad14020eb564db2bd5bd37a38b2004d",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2006&searchCriteria.endFRDate=06%2F30%2F2006&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012007_06302007.csv": {
+   "bytes": 70407,
+   "sha256": "2d5c1e9bedd029d0738750943f53b4c4e09a7b9dd9441b01c098bc039488eb1d",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2007&searchCriteria.endFRDate=06%2F30%2F2007&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012008_06302008.csv": {
+   "bytes": 72978,
+   "sha256": "dcdc28ee9d78a5f80df16b973cc0ebbfabf229714d8a9139720481a6b7e45508",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2008&searchCriteria.endFRDate=06%2F30%2F2008&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012009_06302009.csv": {
+   "bytes": 60401,
+   "sha256": "f04ec134542faa6c33fbe420e4f606a29a6f3cc956a26bdeb02bca292c0e057a",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2009&searchCriteria.endFRDate=06%2F30%2F2009&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012010_06302010.csv": {
+   "bytes": 60463,
+   "sha256": "f3faf0436eabca63407cf728d9124eac1938788448f8e0b6a791ebbe13f6f5a6",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2010&searchCriteria.endFRDate=06%2F30%2F2010&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012011_06302011.csv": {
+   "bytes": 52248,
+   "sha256": "2a8a62975ada8d4317a144e1b623c669e42953218d4ec23afce2b66090c9b926",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2011&searchCriteria.endFRDate=06%2F30%2F2011&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012012_06302012.csv": {
+   "bytes": 56497,
+   "sha256": "27dba74beb31438138fef5538e1b21f36143436b00d5f168e892f0ed79c3ce9a",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2012&searchCriteria.endFRDate=06%2F30%2F2012&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012013_06302013.csv": {
+   "bytes": 28380,
+   "sha256": "3f21eeebc094f74bf80c74b76e8397efe433d41a6d0f6fff9d0e741286d7d6de",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2013&searchCriteria.endFRDate=06%2F30%2F2013&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012014_06302014.csv": {
+   "bytes": 25295,
+   "sha256": "a636d124ece4b8fac422f467bbb17f95b8f0eadce8de329eca1551017a7820d6",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2014&searchCriteria.endFRDate=06%2F30%2F2014&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012015_06302015.csv": {
+   "bytes": 25955,
+   "sha256": "7bfad3d112980ca7ac5523fb19a242e9bd3a1104a720fadb744821de390e9b35",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2015&searchCriteria.endFRDate=06%2F30%2F2015&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012016_06302016.csv": {
+   "bytes": 20325,
+   "sha256": "4dd5c0ecec83381a188914115a78b462ec46f5f1f7821b798035cd8d79e223d3",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2016&searchCriteria.endFRDate=06%2F30%2F2016&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012017_06302017.csv": {
+   "bytes": 17196,
+   "sha256": "925fd6c324cb710db69bd42bf0bbad76ef0bd7faf429970a2916e546c960777a",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2017&searchCriteria.endFRDate=06%2F30%2F2017&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012018_06302018.csv": {
+   "bytes": 21846,
+   "sha256": "b97d6bc13b1d94669e84b0f39aee2f042d8b8aae7100394e68b80672d89ee99a",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2018&searchCriteria.endFRDate=06%2F30%2F2018&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012019_06302019.csv": {
+   "bytes": 23054,
+   "sha256": "fd84285746bb15a42109aabfee377f9cfe9215a9a07e898c95404c6ad084151c",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2019&searchCriteria.endFRDate=06%2F30%2F2019&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012020_06302020.csv": {
+   "bytes": 19882,
+   "sha256": "c5cfd29eb844ad9b49623e249f63304a69203a360b7083464966627282c8792d",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2020&searchCriteria.endFRDate=06%2F30%2F2020&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012021_06302021.csv": {
+   "bytes": 12445,
+   "sha256": "3a8a9e4796dfd8ce67fb9ed6018cc161675ac74e732ff5a349ddd82cc644ad8b",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2021&searchCriteria.endFRDate=06%2F30%2F2021&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012022_06302022.csv": {
+   "bytes": 12260,
+   "sha256": "b114261ce3ebbce588534640a8fbc4db0406d43de9cf33195872f22b2389a851",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2022&searchCriteria.endFRDate=06%2F30%2F2022&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012023_06302023.csv": {
+   "bytes": 12073,
+   "sha256": "4cf7f50ef97767cd864f414c3508bae2a39e5d2af768edea248e635dbe2ccb85",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2023&searchCriteria.endFRDate=06%2F30%2F2023&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012024_06302024.csv": {
+   "bytes": 18230,
+   "sha256": "03e356d5cf330125c4ccecd2becbd7e9ce38d39727e216461a9b9aafbe5592a4",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2024&searchCriteria.endFRDate=06%2F30%2F2024&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012025_06302025.csv": {
+   "bytes": 15883,
+   "sha256": "583bfffefa2dfd9cfefb87443e0c290e56c96b4204dd63e2432134823cb3fb39",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2025&searchCriteria.endFRDate=06%2F30%2F2025&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_01012026_06302026.csv": {
+   "bytes": 15973,
+   "sha256": "32481e8799a57ae005ec22063a2724a3e38ca4ec2107fa7944582b2448c20b1f",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=01%2F01%2F2026&searchCriteria.endFRDate=06%2F30%2F2026&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011987_12311987.csv": {
+   "bytes": 49518,
+   "sha256": "68f2fa25505dca4e75716e6360c9a2d929b99691591e4554c1175e2a4cb3b08a",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1987&searchCriteria.endFRDate=12%2F31%2F1987&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011988_12311988.csv": {
+   "bytes": 50565,
+   "sha256": "e20998a4fbbc42fc66b2759602577227ce6daf47fa611f684973e7cb8aa83125",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1988&searchCriteria.endFRDate=12%2F31%2F1988&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011989_12311989.csv": {
+   "bytes": 38962,
+   "sha256": "57d882acdd683a07323fb3e77d562afc4e1b00ebe141a6112bfda2ef354bcbfc",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1989&searchCriteria.endFRDate=12%2F31%2F1989&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011990_12311990.csv": {
+   "bytes": 55368,
+   "sha256": "e6af902f7a18dbff8ec88c3d73b16177f7d07033b3db29407fe0e42adccaf3da",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1990&searchCriteria.endFRDate=12%2F31%2F1990&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011991_12311991.csv": {
+   "bytes": 54480,
+   "sha256": "19f023baad04f4023656b35f3abfce42980ec2fef7ad0c446202795357beedb4",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1991&searchCriteria.endFRDate=12%2F31%2F1991&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011992_12311992.csv": {
+   "bytes": 63757,
+   "sha256": "fd2c0a58ada3cecad9eb2d42d2a1afbde397e45684921e9715e81a1368f2995b",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1992&searchCriteria.endFRDate=12%2F31%2F1992&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011993_12311993.csv": {
+   "bytes": 59363,
+   "sha256": "53d296d28e7a21416b1d63c6798fc46e5d485edd0c7d1125ddb0a57aed60176b",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1993&searchCriteria.endFRDate=12%2F31%2F1993&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011994_12311994.csv": {
+   "bytes": 65805,
+   "sha256": "e3cb861c4ea94fda65f30f1c1fba3b497f07e54a8d36b74ddf280f4d4cca808c",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1994&searchCriteria.endFRDate=12%2F31%2F1994&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011995_12311995.csv": {
+   "bytes": 75953,
+   "sha256": "9bea07197d08a30148601603e8ad6b174229d91c15dfa832fb32d7ae7d54c62b",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1995&searchCriteria.endFRDate=12%2F31%2F1995&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011996_12311996.csv": {
+   "bytes": 71003,
+   "sha256": "a0e75ccbf2d1a89f844d9ec35024688e98733abcf0aac9f28f82c3f721f99dc2",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1996&searchCriteria.endFRDate=12%2F31%2F1996&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011997_12311997.csv": {
+   "bytes": 61865,
+   "sha256": "f0a8ba29d618fe752f627956bcf9f342e3bc16e806351b92af46ff992d55337f",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1997&searchCriteria.endFRDate=12%2F31%2F1997&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011998_12311998.csv": {
+   "bytes": 65445,
+   "sha256": "89b60c7754a9a1b3d96d4f88dca884169763e3a1d31240adc3ec7737ea3a89ad",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1998&searchCriteria.endFRDate=12%2F31%2F1998&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07011999_12311999.csv": {
+   "bytes": 67562,
+   "sha256": "e9cb86ee0f80a40f99139d84c8146eda1d44799bb5a37c8b8541e2d054eb9c33",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F1999&searchCriteria.endFRDate=12%2F31%2F1999&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012000_12312000.csv": {
+   "bytes": 60377,
+   "sha256": "196c49e32944b715cc5fe5cf989d7dedcdcc475fffa69eefe9cf8bc6ec08056e",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2000&searchCriteria.endFRDate=12%2F31%2F2000&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012001_12312001.csv": {
+   "bytes": 65589,
+   "sha256": "2021891ed46a5a7ce2b4cc526a0b2f72b3116af32315aacef3fa4745de579dad",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2001&searchCriteria.endFRDate=12%2F31%2F2001&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012002_12312002.csv": {
+   "bytes": 69780,
+   "sha256": "30ba26371153cef29bc6f891a51a016b325851d2675b38d2a20183a31664d8b1",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2002&searchCriteria.endFRDate=12%2F31%2F2002&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012003_12312003.csv": {
+   "bytes": 76080,
+   "sha256": "8a3429e3bdfe8d1497aba89727b6e5500389f0e42ce3d7f40673a4c2799b21a1",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2003&searchCriteria.endFRDate=12%2F31%2F2003&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012004_12312004.csv": {
+   "bytes": 77725,
+   "sha256": "89adaabb2c3385ab43b1fe507512d3bd1235991f7e965eb7182b78295e386908",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2004&searchCriteria.endFRDate=12%2F31%2F2004&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012005_12312005.csv": {
+   "bytes": 73216,
+   "sha256": "44dcaf48ad2eff6e78c6cd1781c270dddb16c57226c45f5b7b6e9dbf52fd9111",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2005&searchCriteria.endFRDate=12%2F31%2F2005&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012006_12312006.csv": {
+   "bytes": 71881,
+   "sha256": "8f2382b559e16d02384c37be209a32108c1450e90272ce7ddd936784b15c7eab",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2006&searchCriteria.endFRDate=12%2F31%2F2006&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012007_12312007.csv": {
+   "bytes": 75322,
+   "sha256": "7af950c818271094c0d96e870ac33127f80cd6768f51d9f34f16660b6e8c1f9a",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2007&searchCriteria.endFRDate=12%2F31%2F2007&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012008_12312008.csv": {
+   "bytes": 77386,
+   "sha256": "c56df0de13bbcf156edad92eb2db0afb0bb786212d34bc76f0f5508e7a9ea2cb",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2008&searchCriteria.endFRDate=12%2F31%2F2008&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012009_12312009.csv": {
+   "bytes": 63564,
+   "sha256": "b5716573866212c361695e7648f0e8e95a522d1d948611e6d3b068c41d36c3a9",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2009&searchCriteria.endFRDate=12%2F31%2F2009&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012010_12312010.csv": {
+   "bytes": 65797,
+   "sha256": "3b62d197f2a4e317d15bbc611169beaeebcae19b62198a0afd6aab6965b3c29d",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2010&searchCriteria.endFRDate=12%2F31%2F2010&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012011_12312011.csv": {
+   "bytes": 63237,
+   "sha256": "9a6be457160d449f459a16a338c511f183403608f0ce2d92748718112d84c22f",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2011&searchCriteria.endFRDate=12%2F31%2F2011&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012012_12312012.csv": {
+   "bytes": 42301,
+   "sha256": "d84dfd60ebde21ff6bc0e907fab8e40ffba634920afd6c48bbc219d23d27c2c7",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2012&searchCriteria.endFRDate=12%2F31%2F2012&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012013_12312013.csv": {
+   "bytes": 26545,
+   "sha256": "4558467586bf6cd4c482470e5e63c24ee9c0910b2ed7c176d812af225e6164e8",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2013&searchCriteria.endFRDate=12%2F31%2F2013&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012014_12312014.csv": {
+   "bytes": 25971,
+   "sha256": "f2dcdab766298603dabe8d4557aa4299a03c0d9373128d7f8c9113a5e0cd85aa",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2014&searchCriteria.endFRDate=12%2F31%2F2014&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012015_12312015.csv": {
+   "bytes": 25555,
+   "sha256": "535fa9199cd4804478f129d7358db79c92233a478bd8077152cd92d5e652796a",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2015&searchCriteria.endFRDate=12%2F31%2F2015&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012016_12312016.csv": {
+   "bytes": 25984,
+   "sha256": "363f34c6348e65a2f16869cd4cd0bb1c6d886ffe1075cbe37b1030be9b73ba18",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2016&searchCriteria.endFRDate=12%2F31%2F2016&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012017_12312017.csv": {
+   "bytes": 18520,
+   "sha256": "71540bf00f3e8990b1ede94d9704a3abddc09759f22931dceb22265802d8e896",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2017&searchCriteria.endFRDate=12%2F31%2F2017&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012018_12312018.csv": {
+   "bytes": 26283,
+   "sha256": "60ad2a0e5bbf9dcdf799d35038f0e53c5f0b62e93f12ba4cd601baffe8a45f47",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2018&searchCriteria.endFRDate=12%2F31%2F2018&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012019_12312019.csv": {
+   "bytes": 24642,
+   "sha256": "c578ed2320ca65ad3bdd457317e8f33df42e9579d87679254a0ed8de356f872e",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2019&searchCriteria.endFRDate=12%2F31%2F2019&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012020_12312020.csv": {
+   "bytes": 19628,
+   "sha256": "0418b2068883696c2ecac7cfd8398f9e53c6db6272f7a5f54774b772994761f3",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2020&searchCriteria.endFRDate=12%2F31%2F2020&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012021_12312021.csv": {
+   "bytes": 15788,
+   "sha256": "8a92aafa37e7f2eece97f0e975aa7b1d35c57dfd9cea2b6720888a912413c628",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2021&searchCriteria.endFRDate=12%2F31%2F2021&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012022_12312022.csv": {
+   "bytes": 15920,
+   "sha256": "7a4135ccebc3c90290fa19d1240bb09e2cfc4a438356e5294224ddf84c71ea11",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2022&searchCriteria.endFRDate=12%2F31%2F2022&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012023_12312023.csv": {
+   "bytes": 15807,
+   "sha256": "3740ced1b9dec3ce792cc524df458917c5b44fcfce6851af45734ce0aa560cb8",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2023&searchCriteria.endFRDate=12%2F31%2F2023&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012024_12312024.csv": {
+   "bytes": 20468,
+   "sha256": "724f3ac370c21e32122cfacdb506fa6fc14d8a1db301d7a0b9bbe54ac3703754",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2024&searchCriteria.endFRDate=12%2F31%2F2024&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012025_12312025.csv": {
+   "bytes": 14140,
+   "sha256": "dac73f03a82b414138442a80b60656e3a18621882d8d9157a82495c187112925",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2025&searchCriteria.endFRDate=12%2F31%2F2025&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epa_07012026_12312026.csv": {
+   "bytes": 12999,
+   "sha256": "f9556911d7794cce84ab0169a04e5ff37e8b0a783b15016bc3768675b37fc96d",
+   "url": "https://cdxapps.epa.gov/cdx-enepa-II/public/action/eis/search/search?_csrf=SESSION&searchCriteria.startFRDate=07%2F01%2F2026&searchCriteria.endFRDate=12%2F31%2F2026&d-446779-e=1&6578706f7274=1&searchRecords=Search"
+  },
+  "epbc_all.json": {
+   "bytes": 4751593,
+   "sha256": "8bf0f94dbe647591faf9d98ca7819a8bd122fdeff586a4706f54747e1b3638b1",
+   "url": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/EPBC_Referrals/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json"
+  },
+  "epbc_count.json": {
+   "bytes": 14,
+   "sha256": "e3be2e24cd353b58ec503e705dd47fa8d44d45f7319e30531eccb48d16716f34",
+   "url": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/EPBC_Referrals/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "epbc_layer.json": {
+   "bytes": 12238,
+   "sha256": "386d73da0c272527036e0e0a54325404d16dfef247b613a8f067aa9bc874687b",
+   "url": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/EPBC_Referrals/MapServer/0?f=json"
+  },
+  "epbc_service.json": {
+   "bytes": 3005,
+   "sha256": "6f174c2a839e7a1764f2e4cc258d037f8fb20623d7ab24ae77c90b72287e18f8",
+   "url": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/EPBC_Referrals/MapServer?f=json"
+  },
+  "fr_00-16656.htm": {
+   "bytes": 7210,
+   "sha256": "8de17422075971b9ad71a6a0cc2cc19a03182bc367e0efc1c417f9fd9cabc976",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2000-06-30/html/00-16656.htm"
+  },
+  "fr_00-18552.htm": {
+   "bytes": 4058,
+   "sha256": "e8bd0b26a0f7276b1d08eb96c99f8364704137908344aae2140ce0bcaac91181",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2000-07-21/html/00-18552.htm"
+  },
+  "fr_00-20436.htm": {
+   "bytes": 4433,
+   "sha256": "73e8360243146fb4b7e3049591dd1bffaaf6dd4c98bd7d4dd63d72fa9f6286d9",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2000-08-11/html/00-20436.htm"
+  },
+  "fr_00-21785.htm": {
+   "bytes": 3131,
+   "sha256": "95abf49a954c3891f36b7877bc3ae3d3c63b576291227b9bc4a1e2182eee4a3f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2000-08-25/html/00-21785.htm"
+  },
+  "fr_01-25025.htm": {
+   "bytes": 4995,
+   "sha256": "3be6b19c0cad6350fa10b298296314aea79437b6e0bf4509b9778233d82b477c",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2001-10-05/html/01-25025.htm"
+  },
+  "fr_01-28747.htm": {
+   "bytes": 7568,
+   "sha256": "d32c2d69f32a2b809ea316169991d2132d84b104f2e8bfe93944baea3236b146",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2001-11-16/html/01-28747.htm"
+  },
+  "fr_02-1344.htm": {
+   "bytes": 5376,
+   "sha256": "c3685c21ebe1b8e72c2981a24a2fd5a7ffb34c63c71a737947948ebf0bfd591a",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2002-01-18/html/02-1344.htm"
+  },
+  "fr_02-26594.htm": {
+   "bytes": 3830,
+   "sha256": "2543e34849b37e8dc69e6fe8e8163d9899d0b1b04d0c950e275f99b37e035a5e",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2002-10-18/html/02-26594.htm"
+  },
+  "fr_02-7647.htm": {
+   "bytes": 4859,
+   "sha256": "ad566040af9750346f1b0befd9c8e00e4768552bd9114f449164de8dbd4d2fa5",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2002-03-29/html/02-7647.htm"
+  },
+  "fr_04-12618.htm": {
+   "bytes": 8013,
+   "sha256": "ae0511ffff6a75f417b9cf4321ce4a5ddf0e2ba6b6b7a4c859bbe7d183e2d98a",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2004-06-04/html/04-12618.htm"
+  },
+  "fr_04-14570.htm": {
+   "bytes": 2155,
+   "sha256": "2802b04b2e74956740907c914d429de753edda693f95234b5b645dfc6b9501b9",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2004-06-25/html/04-14570.htm"
+  },
+  "fr_04-20145.htm": {
+   "bytes": 7293,
+   "sha256": "d8db3f6111189580c384f064451f18970750dc7b397964ce1f13079cdf6beead",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2004-09-03/html/04-20145.htm"
+  },
+  "fr_04-26160.htm": {
+   "bytes": 5559,
+   "sha256": "99a507a8a4fd95ef82e7eb67321d3f208637f9ca11f9744c2b24350050866fd2",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2004-11-26/html/04-26160.htm"
+  },
+  "fr_2015-20728.htm": {
+   "bytes": 4205,
+   "sha256": "f1fb6c45173c79ad16a9b223c208049f5d3820f848f53a19124aba4a94a6bfcc",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-08-24/html/2015-20728.htm"
+  },
+  "fr_2017-06376.htm": {
+   "bytes": 2288,
+   "sha256": "d8f02f77c2cdb94443bf9ebcb3cb91867ed5f7ef6e7ba3ca49337b75b428b861",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2017-03-31/html/2017-06376.htm"
+  },
+  "fr_2018-00450.htm": {
+   "bytes": 1489,
+   "sha256": "8b441bccd3d92e7b9eeb11bae410195f64b544474e326d46371f0903370832f0",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2018-01-12/html/2018-00450.htm"
+  },
+  "fr_2018-25590.htm": {
+   "bytes": 1528,
+   "sha256": "c25058a0a2af83676f12b6891558d4833771549b45d7393e6a675d9a37fb8c1e",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2018-11-23/html/2018-25590.htm"
+  },
+  "fr_2019-04767.htm": {
+   "bytes": 3698,
+   "sha256": "97334ac304f01e54e3de807baa004ff175014c99c15d81d277159ee0b7fb332c",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2019-03-15/html/2019-04767.htm"
+  },
+  "fr_2019-26353.htm": {
+   "bytes": 2137,
+   "sha256": "527d80bf89a0973d34f0f0b5da72afb6258fa3cca8f4124b9b36c3dc7263b89c",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2019-12-06/html/2019-26353.htm"
+  },
+  "fr_2020-18984.htm": {
+   "bytes": 3305,
+   "sha256": "456f9f87a3f96346fe417f21a929b7b255a6ec9035b5ed4f4ae484cc7a2c130e",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2020-08-28/html/2020-18984.htm"
+  },
+  "fr_2021-25776.htm": {
+   "bytes": 1515,
+   "sha256": "08c800cafa5d4c795af5d4da2b42a6717872cde7b787d1afaf2a267b51c688e4",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-11-26/html/2021-25776.htm"
+  },
+  "fr_2021-27863.htm": {
+   "bytes": 1914,
+   "sha256": "5d43c19ed5cd836ee44da94745322931ab6c0c00c72c03b2fc9ac0cdfca1f56f",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-12-23/html/2021-27863.htm"
+  },
+  "fr_2021-28344.htm": {
+   "bytes": 1692,
+   "sha256": "7fcc63624c5966d9488765cc91601c9ab1c712977410a4d133e60ff1d1eac1ef",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-12-30/html/2021-28344.htm"
+  },
+  "fr_2024-30399.htm": {
+   "bytes": 2755,
+   "sha256": "14758293a7b55297b3867fe8821d0f53e2c5b097fe5dfebdeb906dac52e6f9c2",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-20/html/2024-30399.htm"
+  },
+  "fr_E6-16568.htm": {
+   "bytes": 4817,
+   "sha256": "5eab4146f8655e078d1717b349f3069025880a22fbcc60fd5759c94cdc2704cc",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2006-10-06/html/E6-16568.htm"
+  },
+  "fr_list_p1.json": {
+   "bytes": 146894,
+   "sha256": "18c020aa851834ab18cfbbd30003458175319222ff18124ab6d3424747f27a7d",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Environmental+Impact+Statements%3B+Notice+of+Availability%22&conditions%5Bagencies%5D%5B%5D=environmental-protection-agency&per_page=1000&page=1&order=oldest&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=title&fields%5B%5D=type"
+  },
+  "fr_list_p2.json": {
+   "bytes": 45082,
+   "sha256": "9e9e7276cbf842866cc1f9563c7caa9917ea272c1e72f8878718fd41801b3aa9",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Environmental+Impact+Statements%3B+Notice+of+Availability%22&conditions%5Bagencies%5D%5B%5D=environmental-protection-agency&per_page=1000&page=2&order=oldest&fields%5B%5D=document_number&fields%5B%5D=publication_date&fields%5B%5D=title&fields%5B%5D=type"
+  },
+  "iaac_exploration.html": {
+   "bytes": 301795,
+   "sha256": "ea255228f2c121303cfa02bfd33d81c20d93eaaa76255fec098cddc6e03b2d92",
+   "url": "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA"
+  },
+  "iaac_proj_90889.html": {
+   "bytes": 207890,
+   "sha256": "b565d1481fe434818eba8a40b1bf332d6b69ea50cab3b8925c59b64f8185a7fc",
+   "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90889?culture=en-CA"
+  },
+  "t_canada_terms.html": {
+   "bytes": 35421,
+   "sha256": "82f071dabe7899debbde2cb335a4be8590036ca1988cbedff1c9153e3872cf10",
+   "url": "https://www.canada.ca/en/transparency/terms.html"
+  },
+  "t_epa_license.html": {
+   "bytes": 10968,
+   "sha256": "deff40a15da6593a56f4c3bf4a975b1430c809635d382da95cb9dbd3da4ef052",
+   "url": "https://edg.epa.gov/EPA_Data_License.html"
+  },
+  "t_epbc_pkg.json": {
+   "bytes": 7911,
+   "sha256": "e6dda5b359a03313504d4508fc816bed59c5ab4f39b06c1f0b9090e74b757efb",
+   "url": "https://data.gov.au/data/api/3/action/package_show?id=referrals-spatial-database"
+  },
+  "t_fr_understanding.html": {
+   "bytes": 10596,
+   "sha256": "ba95af943b7cbedde53c9d54fd61bde919224bbfdccb3abb5aef18075bd2fb89",
+   "url": "https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register"
+  },
+  "t_govinfo_policies.html": {
+   "bytes": 64169,
+   "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "t_ogl.html": {
+   "bytes": 23088,
+   "sha256": "0d5f257fc1cde895166cfdd07a7c6decbddb7d5bcb3f262b2dedd106888a088d",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  }
+ },
+ "fr_weekly_notices": {
+  "api_count_for_term": 1303,
+  "by_year": {
+   "1994": 37,
+   "1995": 47,
+   "1996": 55,
+   "1997": 51,
+   "1998": 53,
+   "1999": 52,
+   "2000": 51,
+   "2001": 51,
+   "2002": 50,
+   "2003": 51,
+   "2004": 53,
+   "2005": 17,
+   "2006": 12,
+   "2007": 6,
+   "2008": 12,
+   "2009": 16,
+   "2010": 13,
+   "2011": 6,
+   "2013": 10,
+   "2014": 52,
+   "2015": 53,
+   "2016": 53,
+   "2017": 51,
+   "2018": 53,
+   "2019": 48,
+   "2020": 53,
+   "2021": 49,
+   "2022": 51,
+   "2023": 52,
+   "2024": 52,
+   "2025": 42,
+   "2026": 49
+  },
+  "doc_types": {
+   "DRAFT EIS": 15,
+   "DRAFT SUPPLEMENT": 2,
+   "Draft": 19,
+   "Draft EIS": 63,
+   "Draft Supplement": 12,
+   "FINAL EIS": 13,
+   "FINAL SUPPLEMENT": 2,
+   "Final": 19,
+   "Final EIS": 55,
+   "Final Supplement": 15,
+   "Revised Draft": 2,
+   "Revised Draft EIS": 2
+  },
+  "extraction_hits": {
+   "agency": "222/224",
+   "amended_entries": 29,
+   "contact_present_not_copied": "222/224",
+   "doc_type": "223/224",
+   "eis_no_printed_6_digits_pre_2005": "159/224",
+   "eis_no_printed_8_digits": "65/224",
+   "period_end_date": "136/224",
+   "revision_or_extension_note": 12,
+   "state": "210/224",
+   "title": "205/224"
+  },
+  "fulltext_route": "federalregister.gov /documents/full_text/* answers 302 to unblock.federalregister.gov (CAPTCHA) for automated clients; govinfo.gov /content/pkg/FR-<date>/html/<doc>.htm is used",
+  "listed": 1303,
+  "period_kinds": {
+   "Comment": 28,
+   "Due": 81,
+   "None": 88,
+   "Review": 20,
+   "Wait": 7
+  },
+  "publication_range": [
+   "1994-01-07",
+   "2026-12-11"
+  ],
+  "sample_seed42": {
+   "entries": 224,
+   "entries_per_notice": [
+    21,
+    10,
+    12,
+    8,
+    11,
+    18,
+    12,
+    11,
+    9,
+    19,
+    1,
+    16,
+    11,
+    13,
+    13,
+    6,
+    1,
+    1,
+    11,
+    3,
+    7,
+    1,
+    3,
+    1,
+    5
+   ],
+   "entry_chars_median": 274.5,
+   "errors": [],
+   "fetched": 25,
+   "notice_chars_median": 3557,
+   "notices": 25
+  },
+  "title_is_weekly_notice": 1301
+ },
+ "iaac_registry": {
+  "assessment_type": {
+   "Impact Assessment by the Agency": 1,
+   "Integrated assessment by Review Panel": 1,
+   "Planning Phase for Impact Assessment": 3,
+   "Project on federal lands": 44,
+   "Request for designation not applicable": 1
+  },
+  "links_canada_terms": true,
+  "pager_last_page": 2614,
+  "project_page_90889": {
+   "chars": 37630,
+   "fields": [
+    "Start date",
+    "Proponent",
+    "Authorities",
+    "Assessment type",
+    "Reference number"
+   ]
+  },
+  "registry_root_status": 403,
+  "results_per_page": 50,
+  "search_page_projects": 50,
+  "status": {
+   "Completed": 12,
+   "In progress": 38
+  }
+ },
+ "join_eis_no_to_ceq_number": {
+  "fr_date_equal": "163/223",
+  "handcheck_sample_seed42": [
+   {
+    "amended": true,
+    "eis_no": "20040398",
+    "epa_document": "Final Supplement",
+    "epa_fr_date": "2004-08-27",
+    "epa_lead_agency": "Environmental Protection Agency",
+    "epa_state": "MS - AL",
+    "epa_title": "Eastern Gulf of Mexico Offshore Oil and Gas Extraction  Updated Information Issuance of National Pollutant Discharge Elimination System General Permit and the Ocean Discharge Criteria Evaluation  MS  AL  and FL",
+    "fr_agency": "EPA",
+    "fr_doc_type": "Final Supplement",
+    "fr_state": "MS",
+    "fr_title": "Eastern Gulf of Mexico Offshore Oil and Gas Extraction, Updated Information on Issuance of New National Pollutant Discharge Elimination System General Permit and the Ocean Discharge Criteria Evaluation, MS, AL and FL",
+    "notice_date": "2004-09-03",
+    "resolved": true,
+    "title_jaccard": 0.96
+   },
+   {
+    "amended": false,
+    "eis_no": "20000292",
+    "epa_document": "Final",
+    "epa_fr_date": "2000-08-25",
+    "epa_lead_agency": "General Services Administration",
+    "epa_state": "MA",
+    "epa_title": "U. S. Courthouse Springfield  Construction  Hampden County  MA",
+    "fr_agency": "GSA",
+    "fr_doc_type": "FINAL EIS",
+    "fr_state": "MA",
+    "fr_title": "U.S. Courthouse Springfield, Construction, Hampden County, MA",
+    "notice_date": "2000-08-25",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": true,
+    "eis_no": "20150088",
+    "epa_document": "Draft",
+    "epa_fr_date": "2015-04-03",
+    "epa_lead_agency": "United States Marine Corps",
+    "epa_state": "Other",
+    "epa_title": "Commonwealth of the Northern Mariana Islands (CJMT) Joint Military Training",
+    "fr_agency": "USMC",
+    "fr_doc_type": "Draft",
+    "fr_state": "",
+    "fr_title": null,
+    "notice_date": "2015-08-24",
+    "resolved": true,
+    "title_jaccard": 0.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20060402",
+    "epa_document": "Draft",
+    "epa_fr_date": "2006-10-06",
+    "epa_lead_agency": "National Oceanic and Atmospheric Administration",
+    "epa_state": "CA",
+    "epa_title": "Cordell Bank  Gulf of the Farallones and Monterey Bay National Marine Sanctuaries  Proposes a Series of Regulatory Changes  Offshore of Northern/Central  CA",
+    "fr_agency": "NOA",
+    "fr_doc_type": "Draft EIS",
+    "fr_state": "CA",
+    "fr_title": "Cordell Bank, Gulf of the Farallones and Monterey Bay National Marine Sanctuaries, Proposes a Series of Regulatory Changes, Offshore of Northern/Central, CA",
+    "notice_date": "2006-10-06",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20150233",
+    "epa_document": "Final",
+    "epa_fr_date": "2015-08-21",
+    "epa_lead_agency": "Federal Energy Regulatory Commission",
+    "epa_state": "LA",
+    "epa_title": "Lake Charles Liquefaction Project",
+    "fr_agency": "FERC",
+    "fr_doc_type": "Final",
+    "fr_state": "LA",
+    "fr_title": "Lake Charles Liquefaction Project",
+    "notice_date": "2015-08-24",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20040414",
+    "epa_document": "Draft",
+    "epa_fr_date": "2004-09-03",
+    "epa_lead_agency": "Department of Energy",
+    "epa_state": "WA",
+    "epa_title": "Salmon Creek Project  Water Flow Restoration and Streambed Rehabilitation Providing Passage for Summer Steelhead and Spring  Chinook  Funding  Okanogan County  WA",
+    "fr_agency": "BPA",
+    "fr_doc_type": "Draft EIS",
+    "fr_state": "WA",
+    "fr_title": "Salmon Creek Project, Water Flow Restoration and Streambed Rehabilitation, Providing Passage for Summer Steelhead and Spring Chinook, Funding, Okanogan County, WA",
+    "notice_date": "2004-09-03",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20020424",
+    "epa_document": "Second Final Supplemental",
+    "epa_fr_date": "2002-10-18",
+    "epa_lead_agency": "Federal Energy Regulatory Commission",
+    "epa_state": "WA",
+    "epa_title": "Rocky Creek Hydroelectric Project  (FERC No. 10311-002) Construction and Operation of a 8.3-megawatt (Mw) Project  Application for License  Rocky Creek  Skagit County  WA",
+    "fr_agency": "FRC",
+    "fr_doc_type": "Final Supplement",
+    "fr_state": "WA",
+    "fr_title": "Rocky Creek Hydroelectric Project, (FERC No. 10311-002) Construction and Operation of a 8.3 megawatt (Mw) Project, Application for License, Rocky Creek, Skagit County, WA",
+    "notice_date": "2002-10-18",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20010367",
+    "epa_document": "Draft",
+    "epa_fr_date": "2001-10-05",
+    "epa_lead_agency": "Bureau of Indian Affairs",
+    "epa_state": "CA",
+    "epa_title": "Truckee River Water Quality Settlement Agreement - Federal Water Right Acquisition  Implementation  Truckee River  Placer County  CA and Washoe  Storey and Lyon Counties  NV",
+    "fr_agency": "BIA",
+    "fr_doc_type": "Draft EIS",
+    "fr_state": "CA",
+    "fr_title": "Truckee River Water Quality Settlement Agreement-Federal Water Right Acquisition, Implementation, Truckee River, Placer County, CA and Washoe, Storey and Lyon Counties, NV",
+    "notice_date": "2001-10-05",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20040236",
+    "epa_document": "Draft",
+    "epa_fr_date": "2004-05-28",
+    "epa_lead_agency": "National Park Service",
+    "epa_state": "VA",
+    "epa_title": "Petersburg National Battlefield General Management Plan  Implementation  Petersburg  VA",
+    "fr_agency": "NPS",
+    "fr_doc_type": "Draft EIS",
+    "fr_state": "VA",
+    "fr_title": "Petersburg National Battlefield General Management Plan, Implementation, Petersburg, VA",
+    "notice_date": "2004-06-04",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20040539",
+    "epa_document": "Final",
+    "epa_fr_date": "2004-11-26",
+    "epa_lead_agency": "Federal Highway Administration",
+    "epa_state": "TX",
+    "epa_title": "Eastern Extension of the President George Bush Turnpike (PGBT) from TX-78 to I-30  New Controlled Access Tollway Construction at a New Location  Cities of Garland  Sachse  Rowlett and Dallas   Dallas County  TX",
+    "fr_agency": "FHW",
+    "fr_doc_type": "Final EIS",
+    "fr_state": "TX",
+    "fr_title": "Eastern Extension of the President George Bush Turnpike (PGBT) from TX-78 to I-30, New Controlled Access Tollway Construction at a New Location, Cities of Garland, Sachse, Rowlett and Dallas, Dallas County, TX",
+    "notice_date": "2004-11-26",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20010427",
+    "epa_document": "Draft",
+    "epa_fr_date": "2001-11-16",
+    "epa_lead_agency": "Forest Service",
+    "epa_state": "MT",
+    "epa_title": "PROGRAMMATIC - Kootenai  Idaho Panhandle  and Lolo National Forest Plan Amendments for Access Management within the Selkirk and Cabinet-Yaak Grizzly Bear Recovery Zones  ID  WA  MT",
+    "fr_agency": "AFS",
+    "fr_doc_type": "Draft EIS",
+    "fr_state": "MT",
+    "fr_title": "Programmatic EIS--Kootena, Idaho Panhandle, and Lolo National Forests, Forest Plan Amendments for Access Management within the Selkirk and Cabinet-Yaak Grizzly Bear Recovery Zones, ID, WA, MT",
+    "notice_date": "2001-11-16",
+    "resolved": true,
+    "title_jaccard": 0.88
+   },
+   {
+    "amended": false,
+    "eis_no": "20200173",
+    "epa_document": "Final Supplement",
+    "epa_fr_date": "2020-08-28",
+    "epa_lead_agency": "General Services Administration",
+    "epa_state": "DC",
+    "epa_title": "St. Elizabeth's Master Plan Amendment 2",
+    "fr_agency": "GSA",
+    "fr_doc_type": "Final Supplement",
+    "fr_state": "DC",
+    "fr_title": "St. Elizabeth's Master Plan Amendment 2",
+    "notice_date": "2020-08-28",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20240240",
+    "epa_document": "Revised Draft",
+    "epa_fr_date": "2024-12-20",
+    "epa_lead_agency": "U.S. Army Corps of Engineers",
+    "epa_state": "NJ",
+    "epa_title": "New Jersey Back Bays Coastal Storm Risk Management Supplemental Draft Integrated Feasibility Report and Environmental Impact Statement",
+    "fr_agency": "USACE",
+    "fr_doc_type": "Revised Draft",
+    "fr_state": "NJ",
+    "fr_title": "New Jersey Back Bays Coastal Storm Risk Management Supplemental Draft Integrated Feasibility Report and Environmental Impact Statement",
+    "notice_date": "2024-12-20",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20000202",
+    "epa_document": "Final",
+    "epa_fr_date": "2000-06-30",
+    "epa_lead_agency": "U.S. Army Corps of Engineers",
+    "epa_state": "AZ",
+    "epa_title": "Tres Rios Feasibility Study Project  Ecosystem Restoration  Located at thte Salt  Gila and Agua Fria Rivers  City of Phoenix  Maricopa County  AZ",
+    "fr_agency": "COE",
+    "fr_doc_type": "Final EIS",
+    "fr_state": "AZ",
+    "fr_title": "Tres Rios Feasibility Study Project, Ecosystem Restoration, Located at the Salt, Gila and Agua Fria Rivers, City of Phoenix, Maricopa County, AZ",
+    "notice_date": "2000-06-30",
+    "resolved": true,
+    "title_jaccard": 0.94
+   },
+   {
+    "amended": false,
+    "eis_no": "20190025",
+    "epa_document": "Draft",
+    "epa_fr_date": "2019-03-15",
+    "epa_lead_agency": "Forest Service",
+    "epa_state": "NM",
+    "epa_title": "South Sacramento Restoration Project",
+    "fr_agency": "USFS",
+    "fr_doc_type": "Draft",
+    "fr_state": "NM",
+    "fr_title": "South Sacramento Restoration Project",
+    "notice_date": "2019-03-15",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20200172",
+    "epa_document": "Final",
+    "epa_fr_date": "2020-08-28",
+    "epa_lead_agency": "Utah Department of Transportation",
+    "epa_state": "UT",
+    "epa_title": "Parley's Interchange; I-80/I-215 Eastside",
+    "fr_agency": "UDOT",
+    "fr_doc_type": "Final",
+    "fr_state": "UT",
+    "fr_title": null,
+    "notice_date": "2020-08-28",
+    "resolved": true,
+    "title_jaccard": 0.0
+   },
+   {
+    "amended": true,
+    "eis_no": "20000196",
+    "epa_document": "Draft",
+    "epa_fr_date": "2000-06-23",
+    "epa_lead_agency": "National Park Service",
+    "epa_state": "MN",
+    "epa_title": "Voyageurs National Park General Management  Visitor Use and Facilities Plans  Implementation  Koochiching and St. Louis Counties  MN",
+    "fr_agency": "NPS",
+    "fr_doc_type": "Draft EIS",
+    "fr_state": "MN",
+    "fr_title": "Voyageurs National Park General Management, Visitor Use and Facilities Plans, Implementation, Koochiching and St. Louis Counties, MN",
+    "notice_date": "2000-08-11",
+    "resolved": true,
+    "title_jaccard": 1.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20150232",
+    "epa_document": "Draft",
+    "epa_fr_date": "2015-08-21",
+    "epa_lead_agency": "Animal and Plant Health Inspection Service",
+    "epa_state": "PRO",
+    "epa_title": "Carcass Management During A Mass Animal Health Emergency, Draft Programmatic EIS",
+    "fr_agency": "APHIS",
+    "fr_doc_type": "Draft",
+    "fr_state": "",
+    "fr_title": null,
+    "notice_date": "2015-08-24",
+    "resolved": true,
+    "title_jaccard": 0.0
+   },
+   {
+    "amended": false,
+    "eis_no": "20020425",
+    "epa_document": "Final",
+    "epa_fr_date": "2002-10-18",
+    "epa_lead_agency": "Federal Highway Administration",
+    "epa_state": "NY",
+    "epa_title": "County Road (Mill Hill Road and Glen Road) Improvements  Howard Drive to NY- 9N including a New Bridge over the East Branch of the Ausable River  Funding and US Army COE Section 404 Permit Issuance  Essex County  NY",
+    "fr_agency": "FHW",
+    "fr_doc_type": "Final EIS",
+    "fr_state": "NY",
+    "fr_title": "County Road (Mill Hill Road and Glen Road) Improvements, From Howard Drive to State Route 9N including a New Bridge over the East Branch of the Ausable River, Funding and COE Section 404. Permit, Essex County, NY",
+    "notice_date": "2002-10-18",
+    "resolved": true,
+    "title_jaccard": 0.8
+   },
+   {
+    "amended": false,
+    "eis_no": "20020018",
+    "epa_document": "Draft",
+    "epa_fr_date": "2002-01-18",
+    "epa_lead_agency": "National Oceanic and Atmospheric Administration",
+    "epa_state": "WA",
+    "epa_title": "U. S. West Coast Fisheries for Highly Migratory Species Fishery Management Plan (FMP)  Approval and Implementation  Ocean Waters off the States of Washington  Oregon and California a portion of the Exclusive Economic Zone (EEZ)  WA  OR and CA",
+    "fr_agency": "NOA",
+    "fr_doc_type": "DRAFT EIS",
+    "fr_state": "WA",
+    "fr_title": "US West Coast Fisheries for Highly Migratory Species Fishery Management Plan (FMP), Approval and Implementation, Ocean Waters off the States of Washington, Oregon and California a portion of the Exclusive Economic Zone (EEZ), WA, OR and CA",
+    "notice_date": "2002-01-18",
+    "resolved": true,
+    "title_jaccard": 0.96
+   }
+  ],
+  "mode": "declared",
+  "resolved": "223/224",
+  "state_agrees": "197/223",
+  "title_jaccard_ge_0_5": "202/223",
+  "unresolved": [
+   {
+    "eis_no": "20010429",
+    "fr_title": "Bayport Channel Container/Cruise Terminal Project, To Construct and Operate a Marine Terminal Complex on the Bayport Ship Channel, Issuance of Permit, Section 404 and 10 Permits, Harris County, TX",
+    "notice_date": "2001-11-16",
+    "resolved": false
+   }
+  ]
+ },
+ "join_epa_title_to_ceaa92_title": {
+  "distinct_ceaa": 28,
+  "distinct_epa": 53,
+  "epa_border_state_eis": 5802,
+  "handcheck_set": [
+   {
+    "ceaa_project_id": "18170",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Detroit River International Crossing",
+    "ceq_number": "20080067",
+    "epa_document": "Draft",
+    "epa_fr_date": "2008-02-29",
+    "epa_lead_agency": "Federal Highway Administration",
+    "epa_state": "MI",
+    "epa_title": "Detroit River International Crossing Study  Propose Border Crossing System between the International Border Cities of Detroit  Michigan and Windsor  Ontario  Wayne County  MI",
+    "jaccard": 1.0
+   },
+   {
+    "ceaa_project_id": "18170",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Detroit River International Crossing",
+    "ceq_number": "20080488",
+    "epa_document": "Final",
+    "epa_fr_date": "2008-12-05",
+    "epa_lead_agency": "Federal Highway Administration",
+    "epa_state": "MI",
+    "epa_title": "Detroit River International Crossing Study  Propose Border Crossing System between the International Border Cities of Detroit  Michigan and Windsor  Ontario  Wayne County  MI",
+    "jaccard": 1.0
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20100126",
+    "epa_document": "Draft",
+    "epa_fr_date": "2010-04-16",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "Other",
+    "epa_title": "Keystone XL Oil Pipeline Project  Presidential Permit for the Proposed Construction  Connection  Operation  and Maintenance of a Pipeline and Associated Facilities at the United States Border for Importation of Crude Oil from Canada",
+    "jaccard": 0.75
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20110125",
+    "epa_document": "Draft Supplement",
+    "epa_fr_date": "2011-04-22",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "Other",
+    "epa_title": "Keystone XL Oil Pipeline Project   Additional Information  Presidential Permit for the Proposed Construction  Connection  Operation  and Maintenance of a Pipeline and Associated Facilities at the United States Border for Importation of Crude Oil from Canada",
+    "jaccard": 0.75
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20110290",
+    "epa_document": "Final",
+    "epa_fr_date": "2011-09-02",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "Other",
+    "epa_title": "Keystone XL Oil Pipeline Project   Additional Information  Presidential Permit for the Proposed Construction  Connection  Operation  and Maintenance of a Pipeline and Associated Facilities at the United States Border for Importation of Crude Oil from Canada",
+    "jaccard": 0.75
+   },
+   {
+    "ceaa_project_id": "32400",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "Kelowna International Airport Runway Extension",
+    "ceq_number": "19910008",
+    "epa_document": "Draft",
+    "epa_fr_date": "1991-01-18",
+    "epa_lead_agency": "Federal Aviation Administration",
+    "epa_state": "WA",
+    "epa_title": "Bellingham International Airport Runway Extension  Construction and Operation  Airport Layout Plan  Approval and Funding  Whatcom County  WA",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "32400",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "Kelowna International Airport Runway Extension",
+    "ceq_number": "19910129",
+    "epa_document": "Final",
+    "epa_fr_date": "1991-05-03",
+    "epa_lead_agency": "Federal Aviation Administration",
+    "epa_state": "WA",
+    "epa_title": "Bellingham International Airport Runway Extension  Construction and Operation  Airport Layout Plan  Approval and Funding  Whatcom County  WA",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20130056",
+    "epa_document": "Second Draft Supplemental",
+    "epa_fr_date": "2013-03-08",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "Other",
+    "epa_title": "Keystone XL Project",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20190244",
+    "epa_document": "Second Draft Supplemental",
+    "epa_fr_date": "2019-10-04",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "MT - NE - SD",
+    "epa_title": "Keystone XL Project",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "43013",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceq_number": "20190301",
+    "epa_document": "Second Final Supplemental",
+    "epa_fr_date": "2019-12-20",
+    "epa_lead_agency": "Department of State",
+    "epa_state": "MT - NE - SD",
+    "epa_title": "Keystone XL Project",
+    "jaccard": 0.67
+   },
+   {
+    "ceaa_project_id": "21181",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Upper Kettle Creek Watershed Council",
+    "ceq_number": "19870055",
+    "epa_document": "Final",
+    "epa_fr_date": "1987-02-20",
+    "epa_lead_agency": "Soil Conservation Service",
+    "epa_state": "Other",
+    "epa_title": "Upper Locust Creek Watershed  Protection and Flood Prevention  MO and IA.",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "37709",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Construction of a new outfall for the Morrisburg Wastewater Treatment Plant",
+    "ceq_number": "19910179",
+    "epa_document": "Draft",
+    "epa_fr_date": "1991-06-07",
+    "epa_lead_agency": "Environmental Protection Agency",
+    "epa_state": "Other",
+    "epa_title": "International Wastewater Treatment Plant and Outfall Facilities  Construction  Operation and Maintenance  Construction Grants  CA and Mexico Published FR  01-23-98 - Review Period extended.",
+    "jaccard": 0.57
+   },
+   {
+    "ceaa_project_id": "67133",
+    "ceaa_province": "Alberta",
+    "ceaa_title": "River Realignment - Little Red Deer River - Water Valley",
+    "ceq_number": "20050554",
+    "epa_document": "Draft",
+    "epa_fr_date": "2006-01-06",
+    "epa_lead_agency": "Bureau of Reclamation",
+    "epa_state": "ND",
+    "epa_title": "Red River Valley Water Supply Project  Development and Delivery of a Bulk Water Supply to meet Long-Term Water Needs of the Red River Valley  Implementation   ND and MN",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "32699",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "Kamloops Airport Runway Extension",
+    "ceq_number": "19910129",
+    "epa_document": "Final",
+    "epa_fr_date": "1991-05-03",
+    "epa_lead_agency": "Federal Aviation Administration",
+    "epa_state": "WA",
+    "epa_title": "Bellingham International Airport Runway Extension  Construction and Operation  Airport Layout Plan  Approval and Funding  Whatcom County  WA",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "31918",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Umbata Falls Hydroelectric Project",
+    "ceq_number": "19900017",
+    "epa_document": "Draft",
+    "epa_fr_date": "1990-01-26",
+    "epa_lead_agency": "Federal Energy Regulatory Commission",
+    "epa_state": "NH",
+    "epa_title": "Livermore Falls Hydroelectric Project  Construction  Operation and Maintenance  License Section 404 and Section 10 Permits  Pemigewasset River  Grafton County  NH",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "44380",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "East Courtenay Reservoir Twinning",
+    "ceq_number": "20140216",
+    "epa_document": "Second Final",
+    "epa_fr_date": "2014-08-08",
+    "epa_lead_agency": "Forest Service",
+    "epa_state": "MT",
+    "epa_title": "East Reservoir",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "37709",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Construction of a new outfall for the Morrisburg Wastewater Treatment Plant",
+    "ceq_number": "19980006",
+    "epa_document": "Second Draft Supplemental",
+    "epa_fr_date": "1998-01-23",
+    "epa_lead_agency": "Environmental Protection Agency",
+    "epa_state": "Other",
+    "epa_title": "International Wastewater Treatment Plant and Outfall Facilities  Construction  Operation and Maintenance  Construction Grants  CA and Mexico",
+    "jaccard": 0.57
+   },
+   {
+    "ceaa_project_id": "44380",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "East Courtenay Reservoir Twinning",
+    "ceq_number": "20140081",
+    "epa_document": "Final",
+    "epa_fr_date": "2014-03-21",
+    "epa_lead_agency": "Forest Service",
+    "epa_state": "MT",
+    "epa_title": "East Reservoir Project",
+    "jaccard": 0.5
+   },
+   {
+    "ceaa_project_id": "37709",
+    "ceaa_province": "Ontario",
+    "ceaa_title": "Construction of a new outfall for the Morrisburg Wastewater Treatment Plant",
+    "ceq_number": "19940043",
+    "epa_document": "Final",
+    "epa_fr_date": "1994-02-18",
+    "epa_lead_agency": "Environmental Protection Agency",
+    "epa_state": "Other",
+    "epa_title": "International Wastewater Treatment Plant and Outfall Facilities  Construction  Operation and Maintenance  Construction Grants  CA and Mexico Published FR  01-23-98 - Review Period extended.",
+    "jaccard": 0.57
+   },
+   {
+    "ceaa_project_id": "40761",
+    "ceaa_province": "British Columbia",
+    "ceaa_title": "Viewscape Maintenance at Fort Langley National Historic Site",
+    "ceq_number": "20040000",
+    "epa_document": "Final",
+    "epa_fr_date": "2004-01-16",
+    "epa_lead_agency": "National Park Service",
+    "epa_state": "WA",
+    "epa_title": "Fort Vancouver National Historic Site  General Management Plan and Development Concept Plans  Implementation  Oregon County  WA",
+    "jaccard": 0.5
+   }
+  ],
+  "mode": "candidate",
+  "pairs": 75,
+  "pairs_jaccard_ge_0_6": 10
+ },
+ "permitting_dashboard": {
+  "https://www.permits.performance.gov/": 403,
+  "https://www.permits.performance.gov/projects": 403
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 121,
+  "made_this_run": 3,
+  "source_bodies": 121
+ },
+ "seed": 42,
+ "terms": {
+  "canada_terms": {
+   "bytes": 35421,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Unless otherwise specified, you may not reproduce materials on this site, in whole or in part, for the purposes of commercial redistribution without prior written permission from the copyright administrator.": true
+   },
+   "url": "https://www.canada.ca/en/transparency/terms.html"
+  },
+  "epa_data_license": {
+   "bytes": 10968,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain and is not subject to domestic copyright protection": true
+   },
+   "url": "https://edg.epa.gov/EPA_Data_License.html"
+  },
+  "epbc_license": {
+   "bytes": 7911,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Creative Commons Attribution 4.0 International": true
+   },
+   "url": "https://data.gov.au/data/api/3/action/package_show?id=referrals-spatial-database"
+  },
+  "federal_register": {
+   "bytes": 10596,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "programmatic access to these sites is limited to access to our extensive developer APIs": true
+   },
+   "url": "https://www.federalregister.gov/reader-aids/using-federalregister-gov/understanding-the-federal-register"
+  },
+  "govinfo": {
+   "bytes": 64169,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Copyright protection under this title is not available for any work of the United States Government": true
+   },
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "ogl_canada": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  }
+ }
+}

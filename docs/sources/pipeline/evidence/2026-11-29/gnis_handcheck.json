@@ -1,0 +1,333 @@
+{
+ "checked_on": "2026-11-29",
+ "method": "20 Census gazetteer places of the four states whose ANSICODE is a GNIS feature id, drawn by gnis_measure.py (seed 20261129); name, type and coordinates were read on both sides.",
+ "checked": 20,
+ "feature_id_resolves": 20,
+ "same_place": 20,
+ "gnis_class_civil": 11,
+ "gnis_class_census": 9,
+ "points_more_than_0_5_km_apart": 3,
+ "note": "All 20 are the same place: the Census name with its type word (city, town, village, CDP) equals the GNIS name (City of ..., ... Census Designated Place). The two points are within about 1 km in every pair; Beavercreek, Blue Jay and Clyattville differ by 0.5 to 1 km because the Census internal point is not the GNIS primary point.",
+ "pairs": [
+  {
+   "ansicode": "02410242",
+   "census_name": "Cottonwood city",
+   "census_point": [
+    "34.750834",
+    "-111.984004"
+   ],
+   "gnis_county": "Yavapai",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Cottonwood",
+   "gnis_point": [
+    "34.7508635",
+    "-111.9839859"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "02628926",
+   "census_name": "Little Hocking CDP",
+   "census_point": [
+    "39.25775",
+    "-81.702448"
+   ],
+   "gnis_county": "Washington",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Little Hocking Census Designated Place",
+   "gnis_point": [
+    "39.2606852",
+    "-81.7018869"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02394102",
+   "census_name": "Beavercreek city",
+   "census_point": [
+    "39.738361",
+    "-84.065783"
+   ],
+   "gnis_county": "Greene",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Beavercreek",
+   "gnis_point": [
+    "39.7309696",
+    "-84.0623818"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02404203",
+   "census_name": "De Soto city",
+   "census_point": [
+    "31.95479",
+    "-84.063639"
+   ],
+   "gnis_county": "Sumter",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of De Soto",
+   "gnis_point": [
+    "31.95479",
+    "-84.0636392"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02582803",
+   "census_name": "Joseph City CDP",
+   "census_point": [
+    "34.963714",
+    "-110.329008"
+   ],
+   "gnis_county": "Navajo",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Joseph City Census Designated Place",
+   "gnis_point": [
+    "34.9613628",
+    "-110.3274055"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "01085972",
+   "census_name": "Highland Heights city",
+   "census_point": [
+    "41.551783",
+    "-81.469127"
+   ],
+   "gnis_county": "Cuyahoga",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Highland Heights",
+   "gnis_point": [
+    "41.5517841",
+    "-81.469126"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02585500",
+   "census_name": "Blue Jay CDP",
+   "census_point": [
+    "39.238473",
+    "-84.743972"
+   ],
+   "gnis_county": "Hamilton",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Blue Jay Census Designated Place",
+   "gnis_point": [
+    "39.2308243",
+    "-84.7441325"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02404234",
+   "census_name": "Donalsonville city",
+   "census_point": [
+    "31.039691",
+    "-84.878424"
+   ],
+   "gnis_county": "Seminole",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Donalsonville",
+   "gnis_point": [
+    "31.0404328",
+    "-84.8791695"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02404806",
+   "census_name": "Johns Creek city",
+   "census_point": [
+    "34.032739",
+    "-84.203848"
+   ],
+   "gnis_county": "Fulton",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Johns Creek",
+   "gnis_point": [
+    "34.033332",
+    "-84.202669"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02807166",
+   "census_name": "Wardsboro CDP",
+   "census_point": [
+    "43.043815",
+    "-72.788421"
+   ],
+   "gnis_county": "Windham",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Wardsboro Census Designated Place",
+   "gnis_point": [
+    "43.0437062",
+    "-72.7888283"
+   ],
+   "usps": "VT"
+  },
+  {
+   "ansicode": "02582773",
+   "census_name": "Donovan Estates CDP",
+   "census_point": [
+    "32.709358",
+    "-114.678148"
+   ],
+   "gnis_county": "Yuma",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Donovan Estates Census Designated Place",
+   "gnis_point": [
+    "32.7093591",
+    "-114.6781451"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "02412592",
+   "census_name": "Sahuarita town",
+   "census_point": [
+    "31.932238",
+    "-110.965395"
+   ],
+   "gnis_county": "Pima",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "Town of Sahuarita",
+   "gnis_point": [
+    "31.9322526",
+    "-110.9653977"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "02399523",
+   "census_name": "North Star village",
+   "census_point": [
+    "40.324306",
+    "-84.568932"
+   ],
+   "gnis_county": "Darke",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "Village of North Star",
+   "gnis_point": [
+    "40.3243075",
+    "-84.5689327"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02812689",
+   "census_name": "Clyattville CDP",
+   "census_point": [
+    "30.681515",
+    "-83.310948"
+   ],
+   "gnis_county": "Lowndes",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Clyattville Census Designated Place",
+   "gnis_point": [
+    "30.688042",
+    "-83.3154106"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02582818",
+   "census_name": "Lupton CDP",
+   "census_point": [
+    "35.354743",
+    "-109.052817"
+   ],
+   "gnis_county": "Apache",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Lupton Census Designated Place",
+   "gnis_point": [
+    "35.3547434",
+    "-109.0528163"
+   ],
+   "usps": "AZ"
+  },
+  {
+   "ansicode": "02407220",
+   "census_name": "Rincon city",
+   "census_point": [
+    "32.295645",
+    "-81.233312"
+   ],
+   "gnis_county": "Effingham",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Rincon",
+   "gnis_point": [
+    "32.2946903",
+    "-81.2353495"
+   ],
+   "usps": "GA"
+  },
+  {
+   "ansicode": "02398976",
+   "census_name": "Glenmont village",
+   "census_point": [
+    "40.519139",
+    "-82.092613"
+   ],
+   "gnis_county": "Holmes",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "Village of Glenmont",
+   "gnis_point": [
+    "40.5190755",
+    "-82.0924601"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "01085998",
+   "census_name": "Shaker Heights city",
+   "census_point": [
+    "41.47609",
+    "-81.549197"
+   ],
+   "gnis_county": "Cuyahoga",
+   "gnis_feature_class": "Civil",
+   "gnis_feature_name": "City of Shaker Heights",
+   "gnis_point": [
+    "41.4744071",
+    "-81.5495403"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02628961",
+   "census_name": "Robertsville CDP",
+   "census_point": [
+    "40.76198",
+    "-81.193778"
+   ],
+   "gnis_county": "Stark",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "Robertsville Census Designated Place",
+   "gnis_point": [
+    "40.7619799",
+    "-81.1937778"
+   ],
+   "usps": "OH"
+  },
+  {
+   "ansicode": "02582869",
+   "census_name": "South Komelik CDP",
+   "census_point": [
+    "31.714472",
+    "-111.774415"
+   ],
+   "gnis_county": "Pima",
+   "gnis_feature_class": "Census",
+   "gnis_feature_name": "South Komelik Census Designated Place",
+   "gnis_point": [
+    "31.7144722",
+    "-111.7744147"
+   ],
+   "usps": "AZ"
+  }
+ ]
+}

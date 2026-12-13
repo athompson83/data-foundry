@@ -1,0 +1,1348 @@
+{
+ "method": "Two samples, each read by the scout against the archived DATES text and abstract. (1) random: 30 rules drawn with mulberry32 seed 20261212 from all 120,069 rules in file order by the runner's --sample=30; (2) stratified: the 30 rules of evidence/2026-12-12/results/fr_assess.json (10 random, 10 with a compliance clause, 10 with a delay or stay action), structured by the same parser. Every top-level field (effective_date, effective_until, compliance_dates, compliance_date_elsewhere, comment_deadline, direct_final, action kind/amends/from/to) was compared.",
+ "random": [
+  {
+   "index": 15093,
+   "document_number": "98-3971",
+   "publication_date": "1998-02-18",
+   "citation": "63 FR 8099",
+   "title": "Amendment to Class E Airspace; Jefferson City, MO",
+   "effective_on": "1998-04-23",
+   "dates": "The direct final rule published at 62 FR 60778 is effective on 0901 UTC April 23, 1998.",
+   "structured": {
+    "effective_date": "1998-04-23",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "14 CFR 71"
+    ],
+    "roles": [
+     "1998-04-23:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 114622,
+   "document_number": "2024-26127",
+   "publication_date": "2024-11-13",
+   "citation": "89 FR 89481",
+   "title": "Burma Sanctions Regulations",
+   "effective_on": "2024-11-13",
+   "dates": "This rule is effective November 13, 2024.",
+   "structured": {
+    "effective_date": "2024-11-13",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "31 CFR 525"
+    ],
+    "roles": [
+     "2024-11-13:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 90893,
+   "document_number": "2017-12920",
+   "publication_date": "2017-06-21",
+   "citation": "82 FR 28235",
+   "title": "Safety Zones; Sector Upper Mississippi River Annual and Recurring Safety Zones Update",
+   "effective_on": "2017-07-06",
+   "dates": "This rule is effective July 6, 2017.",
+   "structured": {
+    "effective_date": "2017-07-06",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "33 CFR 165"
+    ],
+    "roles": [
+     "2017-07-06:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 44161,
+   "document_number": "04-20132",
+   "publication_date": "2004-09-09",
+   "citation": "69 FR 54574",
+   "title": "Approval and Promulgation of Air Quality Implementation Plans; Virginia; NOX RACT Determinations for Two Individual Sources",
+   "effective_on": "2004-11-08",
+   "dates": "This rule is effective on November 8, 2004, without further notice, unless EPA receives adverse written comment by October 12, 2004. If EPA receives such comments, it will publish a timely withdrawal of the direct final rule in the Federal Register and inform the public that the rule will not take effect.",
+   "structured": {
+    "effective_date": "2004-11-08",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "2004-10-12",
+    "direct_final": true,
+    "action": null,
+    "cfr_parts": [
+     "40 CFR 52"
+    ],
+    "roles": [
+     "2004-11-08:effective",
+     "2004-10-12:comment_deadline"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 49047,
+   "document_number": "05-23614",
+   "publication_date": "2005-12-05",
+   "citation": "70 FR 72372",
+   "title": "Asset-Backed Securities",
+   "effective_on": "2005-12-05",
+   "dates": "Effective Date: December 5, 2005. The Compliance Dates are the same as in Release No. 33-8518.",
+   "structured": {
+    "effective_date": "2005-12-05",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": true,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "17 CFR 229",
+     "17 CFR 239"
+    ],
+    "roles": [
+     "2005-12-05:effective"
+    ]
+   },
+   "verdict": "correct: compliance dates stated elsewhere (\"the same as in Release No. 33-8518\")"
+  },
+  {
+   "index": 31607,
+   "document_number": "01-23599",
+   "publication_date": "2001-09-25",
+   "citation": "66 FR 48968",
+   "title": "National Oil and Hazardous Substances Pollution Contingency Plan; National Priorities List",
+   "effective_on": null,
+   "dates": "September 25, 2001.",
+   "structured": {
+    "effective_date": "2001-09-25",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "40 CFR 300"
+    ],
+    "roles": [
+     "2001-09-25:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 8474,
+   "document_number": "96-23099",
+   "publication_date": "1996-09-16",
+   "citation": "61 FR 48614",
+   "title": "Airworthiness Directives; Jetstream Model 4101 Airplanes",
+   "effective_on": "1996-10-01",
+   "dates": "Effective October 1, 1996.",
+   "structured": {
+    "effective_date": "1996-10-01",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "14 CFR 39"
+    ],
+    "roles": [
+     "1996-10-01:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 81087,
+   "document_number": "2014-20676",
+   "publication_date": "2014-08-29",
+   "citation": "79 FR 51478",
+   "title": "Special Local Regulation and Safety Zone; Marine Events in Captain of the Port Long Island Sound Zone",
+   "effective_on": "2014-09-06",
+   "dates": "This rule is effective from September 6, 2014 to September 14, 2014.",
+   "structured": {
+    "effective_date": "2014-09-06",
+    "effective_until": "2014-09-14",
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "33 CFR 100",
+     "33 CFR 165"
+    ],
+    "roles": [
+     "2014-09-06:effective",
+     "2014-09-14:effective_until"
+    ]
+   },
+   "verdict": "correct: effective 2014-09-06 until 2014-09-14 (\"from ... to ...\")"
+  },
+  {
+   "index": 97252,
+   "document_number": "2019-11498",
+   "publication_date": "2019-06-04",
+   "citation": "84 FR 25679",
+   "title": "Amendment of Class E Airspace; Fort Payne, AL",
+   "effective_on": "2019-08-15",
+   "dates": "Effective 0901 UTC, August 15, 2019. The Director of the Federal Register approves this incorporation by reference action under Title 1 Code of Federal Regulations part 51, subject to the annual revision of FAA Order 7400.11 and publication of conforming amendments.",
+   "structured": {
+    "effective_date": "2019-08-15",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "14 CFR 71"
+    ],
+    "roles": [
+     "2019-08-15:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 90047,
+   "document_number": "2017-04515",
+   "publication_date": "2017-03-13",
+   "citation": "82 FR 13379",
+   "title": "Airworthiness Directives; Airbus Airplanes",
+   "effective_on": "2017-04-17",
+   "dates": "This AD is effective April 17, 2017.",
+   "structured": {
+    "effective_date": "2017-04-17",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "14 CFR 39"
+    ],
+    "roles": [
+     "2017-04-17:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 82718,
+   "document_number": "2015-05184",
+   "publication_date": "2015-03-06",
+   "citation": "80 FR 12081",
+   "title": "Oral Dosage Form New Animal Drugs",
+   "effective_on": null,
+   "dates": null,
+   "structured": {
+    "effective_date": null,
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "21 CFR 520"
+    ],
+    "roles": []
+   },
+   "verdict": "correct: no DATES text, nothing extracted"
+  },
+  {
+   "index": 14211,
+   "document_number": "97-32009",
+   "publication_date": "1997-12-09",
+   "citation": "62 FR 64956",
+   "title": "Employment of Student-Learners, Employment of Apprentices, Employment of Learners, Employment of Messengers, and Employment of Student Workers",
+   "effective_on": "1998-02-09",
+   "dates": "These rules are effective on February 9, 1998.",
+   "structured": {
+    "effective_date": "1998-02-09",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "29 CFR 520",
+     "29 CFR 521",
+     "29 CFR 522",
+     "29 CFR 523",
+     "29 CFR 527"
+    ],
+    "roles": [
+     "1998-02-09:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 73071,
+   "document_number": "2012-14847",
+   "publication_date": "2012-06-19",
+   "citation": "77 FR 36396",
+   "title": "Safety Zones; Fireworks Displays in Captain of the Port Long Island Sound Zone",
+   "effective_on": "2012-06-23",
+   "dates": "This rule is effective from June 23, 2012 until July 21, 2012.",
+   "structured": {
+    "effective_date": "2012-06-23",
+    "effective_until": "2012-07-21",
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "33 CFR 165"
+    ],
+    "roles": [
+     "2012-06-23:effective",
+     "2012-07-21:effective_until"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 103048,
+   "document_number": "2021-04821",
+   "publication_date": "2021-03-09",
+   "citation": "86 FR 13475",
+   "title": "Pacific Halibut Fisheries; Catch Sharing Plan",
+   "effective_on": "2021-02-18",
+   "dates": "The IPHC's 2021 annual management measures took effect February 18, 2021. The 2021 management measures are effective until superseded.",
+   "structured": {
+    "effective_date": "2021-02-18",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "50 CFR 300"
+    ],
+    "roles": [
+     "2021-02-18:effective"
+    ]
+   },
+   "verdict": "correct: \"took effect February 18, 2021\""
+  },
+  {
+   "index": 76648,
+   "document_number": "2013-14150",
+   "publication_date": "2013-06-18",
+   "citation": "78 FR 36411",
+   "title": "Amendment of Class E Airspace; Tuskegee, AL",
+   "effective_on": "2013-08-22",
+   "dates": "Effective 0901 UTC, August 22, 2013. The Director of the Federal Register approves this incorporation by reference action under title 1, Code of Federal Regulations, part 51, subject to the annual revision of FAA Order 7400.9 and publication of conforming amendments.",
+   "structured": {
+    "effective_date": "2013-08-22",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "14 CFR 71"
+    ],
+    "roles": [
+     "2013-08-22:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 86566,
+   "document_number": "2016-07911",
+   "publication_date": "2016-04-13",
+   "citation": "81 FR 21735",
+   "title": "Promulgation of Air Quality Implementation Plans; Arizona; Regional Haze Federal Implementation Plan; Reconsideration",
+   "effective_on": "2016-05-13",
+   "dates": "Effective date: This rule will be effective May 13, 2016.",
+   "structured": {
+    "effective_date": "2016-05-13",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "40 CFR 52"
+    ],
+    "roles": [
+     "2016-05-13:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 43908,
+   "document_number": "04-18635",
+   "publication_date": "2004-08-16",
+   "citation": "69 FR 50299",
+   "title": "Airworthiness Directives; General Electric Company CF34-3A1 and -3B1 Series Turbofan Engines",
+   "effective_on": "2004-08-31",
+   "dates": "Effective August 31, 2004. The incorporation of certain publications, as listed in the regulations, was approved previously by the Director of the Federal Register as of August 16, 2004 (69 FR 45562; July 30, 2004).",
+   "structured": {
+    "effective_date": "2004-08-31",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "14 CFR 39"
+    ],
+    "roles": [
+     "2004-08-31:effective",
+     "2004-08-16:referenced_publication",
+     "2004-07-30:referenced_publication"
+    ]
+   },
+   "verdict": "correct on every field; of its three dated clauses the second (August 16, 2004, the earlier incorporation-by-reference approval, followed by \"(69 FR 45562\") is labelled referenced_publication rather than incorporation_by_reference"
+  },
+  {
+   "index": 12184,
+   "document_number": "97-16964",
+   "publication_date": "1997-06-30",
+   "citation": "62 FR 35107",
+   "title": "Atlantic Tuna Fisheries; Annual Quotas",
+   "effective_on": "1997-06-25",
+   "dates": "The rule is effective June 25, 1997.",
+   "structured": {
+    "effective_date": "1997-06-25",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "50 CFR 285"
+    ],
+    "roles": [
+     "1997-06-25:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 5480,
+   "document_number": "96-3836",
+   "publication_date": "1996-02-23",
+   "citation": "61 FR 6931",
+   "title": "Airworthiness Directives; Airbus Model A320-231 Series Airplanes",
+   "effective_on": "1996-03-25",
+   "dates": "Effective March 25, 1996.",
+   "structured": {
+    "effective_date": "1996-03-25",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "14 CFR 39"
+    ],
+    "roles": [
+     "1996-03-25:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 55096,
+   "document_number": "E7-14560",
+   "publication_date": "2007-08-01",
+   "citation": "72 FR 41906",
+   "title": "Approval and Promulgation of Air Quality Implementation Plans; Pennsylvania; Redesignation of the Altoona 8-Hour Ozone Nonattainment Area to Attainment and Approval of the Area's Maintenance Plan and 2002 Base Year Inventory",
+   "effective_on": "2007-08-01",
+   "dates": "Effective Date: This final rule is effective on August 1, 2007 pursuant to the authority of 5 U.S.C. 553(d)(1).",
+   "structured": {
+    "effective_date": "2007-08-01",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "40 CFR 52",
+     "40 CFR 81"
+    ],
+    "roles": [
+     "2007-08-01:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 76953,
+   "document_number": "2013-16436",
+   "publication_date": "2013-07-12",
+   "citation": "78 FR 41837",
+   "title": "Establishment of Class E Airspace; Parkston, SD",
+   "effective_on": "2013-10-17",
+   "dates": "Effective date: 0901 UTC, October 17, 2013. The Director of the Federal Register approves this incorporation by reference action under 1 CFR Part 51, subject to the annual revision of FAA Order 7400.9 and publication of conforming amendments.",
+   "structured": {
+    "effective_date": "2013-10-17",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "14 CFR 71"
+    ],
+    "roles": [
+     "2013-10-17:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 106841,
+   "document_number": "2022-10093",
+   "publication_date": "2022-05-11",
+   "citation": "87 FR 28776",
+   "title": "Safety Zone; Potomac River, Between Charles County, MD, and King George County, VA",
+   "effective_on": "2022-05-16",
+   "dates": "This rule is effective from 7 a.m. on May 16, 2022, through 8 p.m. on June 18, 2022.",
+   "structured": {
+    "effective_date": "2022-05-16",
+    "effective_until": "2022-06-18",
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "33 CFR 165"
+    ],
+    "roles": [
+     "2022-05-16:effective",
+     "2022-06-18:effective_until"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 40160,
+   "document_number": "03-24371",
+   "publication_date": "2003-09-26",
+   "citation": "68 FR 55503",
+   "title": "Thiacloprid; Pesticide Tolerances",
+   "effective_on": "2003-09-26",
+   "dates": "This regulation is effective September 26, 2003. Objections and requests for hearings, identified by docket ID number OPP-2003-0304], must be received on or before November 25, 2003.",
+   "structured": {
+    "effective_date": "2003-09-26",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "2003-11-25",
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "40 CFR 180"
+    ],
+    "roles": [
+     "2003-09-26:effective",
+     "2003-11-25:comment_deadline"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 84698,
+   "document_number": "2015-24346",
+   "publication_date": "2015-09-25",
+   "citation": "80 FR 57709",
+   "title": "Reliance Standards for Making Good Faith Determinations",
+   "effective_on": "2015-09-25",
+   "dates": "Effective date: These regulations are effective on September 25, 2015.",
+   "structured": {
+    "effective_date": "2015-09-25",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "26 CFR 53"
+    ],
+    "roles": [
+     "2015-09-25:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 55027,
+   "document_number": "E7-14293",
+   "publication_date": "2007-07-24",
+   "citation": "72 FR 40215",
+   "title": "Practices and Procedures",
+   "effective_on": null,
+   "dates": "July 27, 2007.",
+   "structured": {
+    "effective_date": "2007-07-27",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "5 CFR 1201"
+    ],
+    "roles": [
+     "2007-07-27:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 40764,
+   "document_number": "03-28971",
+   "publication_date": "2003-11-20",
+   "citation": "68 FR 65403",
+   "title": "Organization and Functions of the Chemical Safety and Hazard Investigation Board",
+   "effective_on": "2003-11-20",
+   "dates": "This rule is effective November 20, 2003.",
+   "structured": {
+    "effective_date": "2003-11-20",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "40 CFR 1600"
+    ],
+    "roles": [
+     "2003-11-20:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 23006,
+   "document_number": "99-25704",
+   "publication_date": "1999-10-07",
+   "citation": "64 FR 54564",
+   "title": "1998 Biennial Regulatory ReviewSpectrum Aggregation Limits for Wireless Telecommunications Carriers",
+   "effective_on": "1999-11-08",
+   "dates": "Effective November 8, 1999.",
+   "structured": {
+    "effective_date": "1999-11-08",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "47 CFR 20",
+     "47 CFR 22"
+    ],
+    "roles": [
+     "1999-11-08:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 71214,
+   "document_number": "2011-31637",
+   "publication_date": "2011-12-23",
+   "citation": "76 FR 80674",
+   "title": "Registration of Foreign Boards of Trade",
+   "effective_on": "2012-02-21",
+   "dates": "Effective Date--February 21, 2012.",
+   "structured": {
+    "effective_date": "2012-02-21",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "17 CFR 48"
+    ],
+    "roles": [
+     "2012-02-21:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 1761,
+   "document_number": "95-11384",
+   "publication_date": "1995-05-10",
+   "citation": "60 FR 24784",
+   "title": "Thiodicarb; Extension of Pesticide Tolerances",
+   "effective_on": "1995-05-10",
+   "dates": "This regulation becomes effective May 10, 1995.",
+   "structured": {
+    "effective_date": "1995-05-10",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "40 CFR 180"
+    ],
+    "roles": [
+     "1995-05-10:effective"
+    ]
+   },
+   "verdict": "correct"
+  },
+  {
+   "index": 8318,
+   "document_number": "96-22288",
+   "publication_date": "1996-09-03",
+   "citation": "61 FR 46378",
+   "title": "Certifications and Exemptions Under the International Regulations for Preventing Collisions at Sea, 1972; Amendment",
+   "effective_on": "1996-08-01",
+   "dates": "August 1, 1996.",
+   "structured": {
+    "effective_date": "1996-08-01",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null,
+    "cfr_parts": [
+     "32 CFR 706"
+    ],
+    "roles": [
+     "1996-08-01:effective"
+    ]
+   },
+   "verdict": "correct"
+  }
+ ],
+ "stratified": [
+  {
+   "document_number": "02-33098",
+   "publication_date": "2003-01-02",
+   "effective_on": "2003-03-03",
+   "dates": "This final rule is effective March 3, 2003 unless within February 3, 2003 adverse or critical comments are received. If adverse comments are received, EPA will publish a timely withdrawal of the direct final rule in the Federal Register and inform the public that the rule will not take effect.",
+   "structured": {
+    "effective_date": "2003-03-03",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "2003-02-03",
+    "direct_final": true,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "04-2185",
+   "publication_date": "2004-02-03",
+   "effective_on": null,
+   "dates": "0901 UTC, April 15, 2004.",
+   "structured": {
+    "effective_date": "2004-04-15",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "03-14995",
+   "publication_date": "2003-06-13",
+   "effective_on": "2003-06-13",
+   "dates": "This rule is effective on June 13, 2003.",
+   "structured": {
+    "effective_date": "2003-06-13",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "97-27593",
+   "publication_date": "1997-10-17",
+   "effective_on": "1997-11-17",
+   "dates": "The rule is effective on November 17, 1997.",
+   "structured": {
+    "effective_date": "1997-11-17",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2026-15819",
+   "publication_date": "2026-08-04",
+   "effective_on": "2026-09-03",
+   "dates": "This final rule is effective September 3, 2026.",
+   "structured": {
+    "effective_date": "2026-09-03",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "99-17028",
+   "publication_date": "1999-07-07",
+   "effective_on": "1999-09-07",
+   "dates": "This rule is effective on September 7, 1999, unless EPA receives adverse written comments by August 6, 1999. If adverse written comment is received, EPA will publish a timely withdrawal of the rule in the Federal Register and inform the public that the rule will not take effect.",
+   "structured": {
+    "effective_date": "1999-09-07",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "1999-08-06",
+    "direct_final": true,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2018-02752",
+   "publication_date": "2018-02-12",
+   "effective_on": "2017-09-15",
+   "dates": "The reapportionment of Pacific whiting was applicable from 12 p.m. Pacific standard time, September 15, 2017, until December 31, 2017. The reapportionment of widow rockfish was applicable from 8 p.m. Pacific standard time, August 30, 2017, until December 31, 2017. Comments will be accepted through February 26, 2018.",
+   "structured": {
+    "effective_date": "2017-09-15",
+    "effective_until": "2017-12-31",
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "2018-02-26",
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2016-16364",
+   "publication_date": "2016-07-12",
+   "effective_on": "2016-07-12",
+   "dates": "This rule is effective without actual notice from July 12, 2016 through December 31, 2018. For the purposes of enforcement, actual notice will be used from June 22, 2016 through July 12, 2016. Comments and related material must be received by the Coast Guard on or before August 11, 2016.",
+   "structured": {
+    "effective_date": "2016-07-12",
+    "effective_until": "2018-12-31",
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "2016-08-11",
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2010-19822",
+   "publication_date": "2010-08-12",
+   "effective_on": "2010-10-12",
+   "dates": "This direct final rule will be effective October 12, 2010, unless EPA receives adverse comments by September 13, 2010. If adverse comments are received, EPA will publish a timely withdrawal of the direct final rule in the Federal Register informing the public that the rule will not take effect.",
+   "structured": {
+    "effective_date": "2010-10-12",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "2010-09-13",
+    "direct_final": true,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2016-07782",
+   "publication_date": "2016-04-06",
+   "effective_on": "2016-05-26",
+   "dates": "Effective 0901 UTC, May 26, 2016. The Director of the Federal Register approves this incorporation by reference action under Title 1, Code of Federal Regulations, part 51, subject to the annual revision of FAA Order 7400.9 and publication of conforming amendments.",
+   "structured": {
+    "effective_date": "2016-05-26",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "96-25650",
+   "publication_date": "1996-10-07",
+   "effective_on": "1996-11-20",
+   "dates": "This rule becomes effective on November 20, 1996. Persons who begin commercial manufacture, importation, or processing of listed benzidine-based chemical substances for any significant new use listed in this rule between August 30, 1995, and November 20, 1996 must comply with the requirements of this final SNUR. See Unit VII of this preamble for more information. In accordance with 40 CFR 23.5, this rule shall be promulgated for purposes of judicial review at 1 p.m. eastern time on October 21, 1996.",
+   "structured": {
+    "effective_date": "1996-11-20",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct: the \"between August 30, 1995, and November 20, 1996 must comply\" window is not read as a compliance date; October 21, 1996 is judicial review"
+  },
+  {
+   "document_number": "04-17016",
+   "publication_date": "2004-07-27",
+   "effective_on": "2004-07-27",
+   "dates": "This rule is effective July 27, 2004. The compliance date for each SIAP is specified in the amendatory provisions.",
+   "structured": {
+    "effective_date": "2004-07-27",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": true,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "E7-15565",
+   "publication_date": "2007-08-21",
+   "effective_on": "2007-11-01",
+   "dates": "Effective Date: November 1, 2007. For applicability and compliance dates see SUPPLEMENTARY INFORMATION.",
+   "structured": {
+    "effective_date": "2007-11-01",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": true,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2019-04652",
+   "publication_date": "2019-03-18",
+   "effective_on": null,
+   "dates": "As of March 18, 2019 the compliance dates for the agricultural water provisions (subpart E) in the Standards for the \"Growing, Harvesting, Packing, and Holding of Produce for Human Consumption\" rule (November 27, 2015, 80 FR 74354), for covered produce other than sprouts, are delayed to January 26, 2024, for very small businesses, January 26, 2023, for small businesses, and January 26, 2022, for all other businesses.",
+   "structured": {
+    "effective_date": "2019-03-18",
+    "effective_until": null,
+    "compliance_dates": [
+     "2024-01-26",
+     "2023-01-26",
+     "2022-01-26"
+    ],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": {
+     "kind": "extension",
+     "found_in": "title",
+     "amends": [
+      "80 FR 74354"
+     ],
+     "from_date": null,
+     "to_date": "2024-01-26",
+     "indefinite": false
+    }
+   },
+   "verdict": "correct: compliance delayed to 2024-01-26, 2023-01-26 and 2022-01-26 by business size; to_date is the first listed"
+  },
+  {
+   "document_number": "2024-14281",
+   "publication_date": "2024-07-01",
+   "effective_on": "2024-07-01",
+   "dates": "This rule is effective July 1, 2024. The compliance date for each SIAP, associated Takeoff Minimums, and ODP is specified in the amendatory provisions.",
+   "structured": {
+    "effective_date": "2024-07-01",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": true,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2012-13214",
+   "publication_date": "2012-05-31",
+   "effective_on": "2012-07-02",
+   "dates": "The effective date for this rule is July 2, 2012. The compliance date is extended to October 1, 2012 for the rule's requirements to adopt written policies addressing loan workouts and nonaccrual practices and to December 31, 2012 to collect nonaccrual status data.",
+   "structured": {
+    "effective_date": "2012-07-02",
+    "effective_until": null,
+    "compliance_dates": [
+     "2012-10-01",
+     "2012-12-31"
+    ],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": {
+     "kind": "extension",
+     "found_in": "dates",
+     "amends": [],
+     "from_date": null,
+     "to_date": "2012-10-01",
+     "indefinite": false
+    }
+   },
+   "verdict": "correct: compliance extended to 2012-10-01 and 2012-12-31; to_date is the first of the two"
+  },
+  {
+   "document_number": "2026-03629",
+   "publication_date": "2026-02-24",
+   "effective_on": "2026-02-24",
+   "dates": "This rule is effective February 24, 2026. The compliance date for each SIAP, associated Takeoff Minimums, and ODP is specified in the amendatory provisions. The incorporation by reference of certain publications listed in the regulations is approved by the Director of the Federal Register as of February 24, 2026.",
+   "structured": {
+    "effective_date": "2026-02-24",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": true,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2019-22799",
+   "publication_date": "2019-10-21",
+   "effective_on": "2019-10-21",
+   "dates": "This rule is effective October 21, 2019. The compliance date for each SIAP, associated Takeoff Minimums, and ODP is specified in the amendatory provisions.",
+   "structured": {
+    "effective_date": "2019-10-21",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": true,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2015-25566",
+   "publication_date": "2015-10-15",
+   "effective_on": "2015-10-15",
+   "dates": "This rule is effective October 15, 2015. The compliance date for each SIAP, associated Takeoff Minimums, and ODP is specified in the amendatory provisions.",
+   "structured": {
+    "effective_date": "2015-10-15",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": true,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "05-19659",
+   "publication_date": "2005-10-07",
+   "effective_on": "2005-11-07",
+   "dates": "Effective Date: November 7, 2005. SFAR Expiration Date: February 7, 2007. Compliance Date: February 7, 2007.",
+   "structured": {
+    "effective_date": "2005-11-07",
+    "effective_until": "2007-02-07",
+    "compliance_dates": [
+     "2007-02-07"
+    ],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2011-4007",
+   "publication_date": "2011-03-29",
+   "effective_on": "2011-03-29",
+   "dates": "Effective March 29, 2011, Sec. 87.195 is stayed until further notice.",
+   "structured": {
+    "effective_date": "2011-03-29",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": {
+     "kind": "stay",
+     "found_in": "dates",
+     "amends": [],
+     "from_date": null,
+     "to_date": null,
+     "indefinite": true
+    }
+   },
+   "verdict": "correct: stayed until further notice (indefinite)"
+  },
+  {
+   "document_number": "E9-17078",
+   "publication_date": "2009-07-20",
+   "effective_on": "2009-09-01",
+   "dates": "This final rule is effective September 1, 2009. Any petitions for reconsideration of today's final rule must be received by NHTSA not later than September 3, 2009.",
+   "structured": {
+    "effective_date": "2009-09-01",
+    "effective_until": null,
+    "compliance_dates": [
+     "2010-09-01"
+    ],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "2009-09-03",
+    "direct_final": false,
+    "action": {
+     "kind": "delay",
+     "found_in": "abstract",
+     "amends": [],
+     "from_date": "2009-09-01",
+     "to_date": "2010-09-01",
+     "indefinite": false
+    }
+   },
+   "verdict": "correct: compliance date 2010-09-01 read from the abstract; the September 3, 2009 petition deadline is a comment deadline"
+  },
+  {
+   "document_number": "2025-02582",
+   "publication_date": "2025-02-14",
+   "effective_on": "2025-03-20",
+   "dates": "The effective date of the rule published on December 20, 2024, at 89 FR 104318, is delayed until March 20, 2025. The incorporation by reference approval of certain publications listed in the rule by the Director of the Federal Register is delayed until March 20, 2025.",
+   "structured": {
+    "effective_date": null,
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": {
+     "kind": "delay",
+     "found_in": "dates",
+     "amends": [
+      "89 FR 104318"
+     ],
+     "from_date": null,
+     "to_date": "2025-03-20",
+     "indefinite": false
+    }
+   },
+   "verdict": "correct: no own effective date; delayed to 2025-03-20; amends 89 FR 104318"
+  },
+  {
+   "document_number": "00-2406",
+   "publication_date": "2000-02-03",
+   "effective_on": "2000-01-31",
+   "dates": "The effective date of January 31, 2000, for 14 CFR 93.301, 93.305, and 93.307 is delayed until 0900 UTC January 31, 2001. Section 9 of SFAR No. 50-2 is amended effective January 31, 2000. Comments on this action must be received on or before March 6, 2000.",
+   "structured": {
+    "effective_date": "2000-01-31",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "2000-03-06",
+    "direct_final": false,
+    "action": {
+     "kind": "delay",
+     "found_in": "dates",
+     "amends": [],
+     "from_date": "2000-01-31",
+     "to_date": "2001-01-31",
+     "indefinite": false
+    }
+   },
+   "verdict": "correct: January 31, 2000 effective date delayed to January 31, 2001 (read through \"14 CFR 93.301, 93.305\")"
+  },
+  {
+   "document_number": "99-27660",
+   "publication_date": "1999-10-22",
+   "effective_on": "1999-10-22",
+   "dates": "This rule is effective October 22, 1999.",
+   "structured": {
+    "effective_date": "1999-10-22",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": null
+   },
+   "verdict": "correct: no action (\"continue delaying\" describes history; the rule removes the guidelines)"
+  },
+  {
+   "document_number": "2024-24780",
+   "publication_date": "2024-10-31",
+   "effective_on": "2024-12-02",
+   "dates": "This final rule is effective December 2, 2024.",
+   "structured": {
+    "effective_date": "2024-12-02",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": {
+     "kind": "delay",
+     "found_in": "title",
+     "amends": [],
+     "from_date": null,
+     "to_date": "2029-05-08",
+     "indefinite": false
+    }
+   },
+   "verdict": "correct: the abstract tells the history (May 8, 2023, May 8, 2026) and the new date (May 8, 2029) last"
+  },
+  {
+   "document_number": "01-25960",
+   "publication_date": "2001-10-16",
+   "effective_on": "2001-09-25",
+   "dates": "The effective date of the direct final rule published on September 25, 2001 at 66 FR 48957 is delayed until December 17, 2001 unless adverse comments are received by November 15, 2001. If EPA receives such comment, EPA will publish a timely withdrawal in the Federal Register informing the public that this rule will not take effect.",
+   "structured": {
+    "effective_date": null,
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": "2001-11-15",
+    "direct_final": true,
+    "action": {
+     "kind": "delay",
+     "found_in": "title",
+     "amends": [
+      "66 FR 48957"
+     ],
+     "from_date": null,
+     "to_date": "2001-12-17",
+     "indefinite": false
+    }
+   },
+   "verdict": "correct: no own effective date; delayed to 2001-12-17 unless comments by 2001-11-15; amends 66 FR 48957"
+  },
+  {
+   "document_number": "98-10034",
+   "publication_date": "1998-04-16",
+   "effective_on": "1998-05-18",
+   "dates": "May 18, 1998.",
+   "structured": {
+    "effective_date": "1998-05-18",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": {
+     "kind": "stay_lifted",
+     "found_in": "title",
+     "amends": [],
+     "from_date": null,
+     "to_date": null,
+     "indefinite": false
+    }
+   },
+   "verdict": "correct: lift of stay from the title; DATES \"May 18, 1998.\" read as the effective date"
+  },
+  {
+   "document_number": "2011-28917",
+   "publication_date": "2011-11-08",
+   "effective_on": "2011-06-02",
+   "dates": "The effective date for the temporary rule published at 76 FR 31874, June 2, 2011, is extended from November 30, 2011, to June 2, 2012, unless NMFS publishes a superseding document in the Federal Register or until suspended by another final rule.",
+   "structured": {
+    "effective_date": null,
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": {
+     "kind": "extension",
+     "found_in": "dates",
+     "amends": [
+      "76 FR 31874"
+     ],
+     "from_date": "2011-11-30",
+     "to_date": "2012-06-02",
+     "indefinite": false
+    }
+   },
+   "verdict": "correct"
+  },
+  {
+   "document_number": "2014-19958",
+   "publication_date": "2014-08-22",
+   "effective_on": "2014-08-22",
+   "dates": "Effective on August 22, 2014, the effective date of the interim final rule published December 9, 2013 (78 FR 73928) is delayed from September 1, 2014 to December 1, 2014.",
+   "structured": {
+    "effective_date": "2014-08-22",
+    "effective_until": null,
+    "compliance_dates": [],
+    "compliance_date_elsewhere": false,
+    "comment_deadline": null,
+    "direct_final": false,
+    "action": {
+     "kind": "delay",
+     "found_in": "dates",
+     "amends": [
+      "78 FR 73928"
+     ],
+     "from_date": "2014-09-01",
+     "to_date": "2014-12-01",
+     "indefinite": false
+    }
+   },
+   "verdict": "correct"
+  }
+ ]
+}

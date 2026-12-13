@@ -1,0 +1,683 @@
+{
+ "run_date": "2026-12-06",
+ "sample": "every 4th pair of each committed pair list in govagency_measure.json (first 20)",
+ "usagov_website_to_fr_agency_url": {
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "fr_id": 49,
+    "fr_name": "Children and Families Administration",
+    "fr_slug": "children-and-families-administration",
+    "key": "acf.hhs.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Administration for Children and Families (ACF)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree after word order, acronym or 'United States' prefix differences"
+   },
+   {
+    "fr_id": 4,
+    "fr_name": "United States African Development Foundation",
+    "fr_slug": "african-development-foundation",
+    "key": "usadf.gov",
+    "same_normalised_name": false,
+    "usagov_name": "African Development Foundation (USADF)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree after word order, acronym or 'United States' prefix differences"
+   },
+   {
+    "fr_id": 20,
+    "fr_name": "American Battle Monuments Commission",
+    "fr_slug": "american-battle-monuments-commission",
+    "key": "abmc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "American Battle Monuments Commission (ABMC)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 44,
+    "fr_name": "Centers for Disease Control and Prevention",
+    "fr_slug": "centers-for-disease-control-and-prevention",
+    "key": "cdc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Centers for Disease Control and Prevention (CDC)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 84,
+    "fr_name": "Consumer Product Safety Commission",
+    "fr_slug": "consumer-product-safety-commission",
+    "key": "cpsc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Consumer Product Safety Commission (CPSC)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 101,
+    "fr_name": "Defense Contract Audit Agency",
+    "fr_slug": "defense-contract-audit-agency",
+    "key": "dcaa.mil",
+    "same_normalised_name": true,
+    "usagov_name": "Defense Contract Audit Agency (DCAA)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 624,
+    "fr_name": "Delta Regional Authority",
+    "fr_slug": "delta-regional-authority",
+    "key": "dra.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Delta Regional Authority (DRA)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 138,
+    "fr_name": "Energy Information Administration",
+    "fr_slug": "energy-information-administration",
+    "key": "eia.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Energy Information Administration (EIA)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 151,
+    "fr_name": "Export-Import Bank",
+    "fr_slug": "export-import-bank",
+    "key": "exim.gov",
+    "same_normalised_name": false,
+    "usagov_name": "Export-Import Bank of the United States (EXIM)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree after word order, acronym or 'United States' prefix differences"
+   },
+   {
+    "fr_id": 159,
+    "fr_name": "Federal Aviation Administration",
+    "fr_slug": "federal-aviation-administration",
+    "key": "faa.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Aviation Administration (FAA)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 165,
+    "fr_name": "Federal Election Commission",
+    "fr_slug": "federal-election-commission",
+    "key": "fec.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Election Commission (FEC)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 176,
+    "fr_name": "Federal Labor Relations Authority",
+    "fr_slug": "federal-labor-relations-authority",
+    "key": "flra.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Labor Relations Authority (FLRA)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 181,
+    "fr_name": "Federal Motor Carrier Safety Administration",
+    "fr_slug": "federal-motor-carrier-safety-administration",
+    "key": "fmcsa.dot.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Federal Motor Carrier Safety Administration (FMCSA)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 197,
+    "fr_name": "Fish and Wildlife Service",
+    "fr_slug": "fish-and-wildlife-service",
+    "key": "fws.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Fish and Wildlife Service (FWS)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 204,
+    "fr_name": "Foreign Claims Settlement Commission",
+    "fr_slug": "foreign-claims-settlement-commission",
+    "key": "justice.gov/fcsc",
+    "same_normalised_name": true,
+    "usagov_name": "Foreign Claims Settlement Commission (FCSC)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 217,
+    "fr_name": "Government Publishing Office",
+    "fr_slug": "government-publishing-office",
+    "key": "gpo.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Government Publishing Office (GPO)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 237,
+    "fr_name": "Indian Health Service",
+    "fr_slug": "indian-health-service",
+    "key": "ihs.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Indian Health Service (IHS)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 276,
+    "fr_name": "Legal Services Corporation",
+    "fr_slug": "legal-services-corporation",
+    "key": "lsc.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Legal Services Corporation",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 285,
+    "fr_name": "Merit Systems Protection Board",
+    "fr_slug": "merit-systems-protection-board",
+    "key": "mspb.gov",
+    "same_normalised_name": true,
+    "usagov_name": "Merit Systems Protection Board (MSPB)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   },
+   {
+    "fr_id": 301,
+    "fr_name": "National Aeronautics and Space Administration",
+    "fr_slug": "national-aeronautics-and-space-administration",
+    "key": "nasa.gov",
+    "same_normalised_name": true,
+    "usagov_name": "National Aeronautics and Space Administration (NASA)",
+    "verdict": "correct",
+    "note": "same organisation: the USA.gov website and the Federal Register agency_url share the host/path key and the names agree"
+   }
+  ],
+  "outside_sample": "Postal Regulatory Commission (USA.gov, prc.gov) links to the Federal Register record 'Postal Rate Commission' (id 564, the pre-2006 name), while the FR also keeps a separate current record (id 409) with no URL: a site key can land on a predecessor record."
+ },
+ "usaspending_name_to_fr": {
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "fr_id": 27,
+    "fr_name": "Architect of the Capitol",
+    "fr_parent": null,
+    "fr_slug": "architect-of-the-capitol",
+    "usaspending_cgac": "001",
+    "usaspending_code": "0100",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Architect of the Capitol",
+    "usaspending_toptier": "Architect of the Capitol",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 325,
+    "fr_name": "National Commission on Terrorist Attacks Upon the United States",
+    "fr_parent": null,
+    "fr_slug": "national-commission-on-terrorist-attacks-upon-the-united-states",
+    "usaspending_cgac": "009",
+    "usaspending_code": "0973",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Commission on Terrorist Attacks Upon the United States",
+    "usaspending_toptier": "Legislative Branch Boards and Commissions",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 538,
+    "fr_name": "Executive Office of the President",
+    "fr_parent": null,
+    "fr_slug": "executive-office-of-the-president",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1100",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Executive Office of the President",
+    "usaspending_toptier": "Executive Office of the President",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 612,
+    "fr_name": "National Space Council",
+    "fr_parent": "Executive Office of the President",
+    "fr_slug": "national-space-council",
+    "usaspending_cgac": "011",
+    "usaspending_code": "1130",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Space Council",
+    "usaspending_toptier": "Executive Office of the President",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 12,
+    "fr_name": "Agriculture Department",
+    "fr_parent": null,
+    "fr_slug": "agriculture-department",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1200",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Department of Agriculture",
+    "usaspending_toptier": "Department of Agriculture",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 10,
+    "fr_name": "Agricultural Research Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "agricultural-research-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1230",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Agricultural Research Service",
+    "usaspending_toptier": "Department of Agriculture",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 201,
+    "fr_name": "Food Safety and Inspection Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "food-safety-and-inspection-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "1252",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Food Safety and Inspection Service",
+    "usaspending_toptier": "Department of Agriculture",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 157,
+    "fr_name": "Farm Service Agency",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "farm-service-agency",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12D2",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Farm Service Agency",
+    "usaspending_toptier": "Department of Agriculture",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 456,
+    "fr_name": "Rural Business-Cooperative Service",
+    "fr_parent": "Agriculture Department",
+    "fr_slug": "rural-business-cooperative-service",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12E4",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Rural Business Cooperative Service",
+    "usaspending_toptier": "Department of Agriculture",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 218,
+    "fr_name": "Grain Inspection, Packers and Stockyards Administration",
+    "fr_parent": "Agricultural Marketing Service",
+    "fr_slug": "grain-inspection-packers-and-stockyards-administration",
+    "usaspending_cgac": "012",
+    "usaspending_code": "12K4",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Grain Inspection, Packers and Stockyards Administration",
+    "usaspending_toptier": "Department of Agriculture",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 373,
+    "fr_name": "National Telecommunications and Information Administration",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "national-telecommunications-and-information-administration",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1335",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Telecommunications and Information Administration",
+    "usaspending_toptier": "Department of Commerce",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 291,
+    "fr_name": "Minority Business Development Agency",
+    "fr_parent": "Commerce Department",
+    "fr_slug": "minority-business-development-agency",
+    "usaspending_cgac": "013",
+    "usaspending_code": "1352",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Minority Business Development Agency",
+    "usaspending_toptier": "Department of Commerce",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 362,
+    "fr_name": "National Park Service",
+    "fr_parent": "Interior Department",
+    "fr_slug": "national-park-service",
+    "usaspending_cgac": "014",
+    "usaspending_code": "1443",
+    "usaspending_level": "subtier",
+    "usaspending_name": "National Park Service",
+    "usaspending_toptier": "Department of the Interior",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 116,
+    "fr_name": "Drug Enforcement Administration",
+    "fr_parent": "Justice Department",
+    "fr_slug": "drug-enforcement-administration",
+    "usaspending_cgac": "015",
+    "usaspending_code": "1524",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Drug Enforcement Administration",
+    "usaspending_toptier": "Department of Justice",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 271,
+    "fr_name": "Labor Department",
+    "fr_parent": null,
+    "fr_slug": "labor-department",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1600",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Department of Labor",
+    "usaspending_toptier": "Department of Labor",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 133,
+    "fr_name": "Employment and Training Administration",
+    "fr_parent": "Labor Department",
+    "fr_slug": "employment-and-training-administration",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1630",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Employment and Training Administration",
+    "usaspending_toptier": "Department of Labor",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 386,
+    "fr_name": "Occupational Safety and Health Administration",
+    "fr_parent": "Labor Department",
+    "fr_slug": "occupational-safety-and-health-administration",
+    "usaspending_cgac": "016",
+    "usaspending_code": "1650",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Occupational Safety and Health Administration",
+    "usaspending_toptier": "Department of Labor",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 41,
+    "fr_name": "Broadcasting Board of Governors",
+    "fr_parent": null,
+    "fr_slug": "broadcasting-board-of-governors",
+    "usaspending_cgac": "019",
+    "usaspending_code": "195C",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Broadcasting Board of Governors",
+    "usaspending_toptier": "Department of State",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation; the board was renamed U.S. Agency for Global Media in 2018, both sources keep the old name on this record"
+   },
+   {
+    "fr_id": 513,
+    "fr_name": "United States Mint",
+    "fr_parent": "Treasury Department",
+    "fr_slug": "united-states-mint",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2044",
+    "usaspending_level": "subtier",
+    "usaspending_name": "United States Mint",
+    "usaspending_toptier": "Department of the Treasury",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation"
+   },
+   {
+    "fr_id": 276,
+    "fr_name": "Legal Services Corporation",
+    "fr_parent": null,
+    "fr_slug": "legal-services-corporation",
+    "usaspending_cgac": "020",
+    "usaspending_code": "2095",
+    "usaspending_level": "subtier",
+    "usaspending_name": "Legal Services Corporation",
+    "usaspending_toptier": "Department of the Treasury",
+    "verdict": "correct",
+    "note": "same organisation: the USAspending name equals the Federal Register name after normalisation; USAspending files Legal Services Corporation under the Treasury toptier (a funding route), the FR record has no parent"
+   }
+  ]
+ },
+ "wikidata_website_to_fr_agency_url": {
+  "checked": 20,
+  "correct": 19,
+  "pairs": [
+   {
+    "fr_id": 501,
+    "fr_name": "U.S. Customs and Border Protection",
+    "key": "cbp.gov",
+    "qid": "Q368804",
+    "same_normalised_name": true,
+    "wikidata_label": "U.S. Customs and Border Protection",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 356,
+    "fr_name": "National Library of Medicine",
+    "key": "nlm.nih.gov",
+    "qid": "Q611833",
+    "same_normalised_name": false,
+    "wikidata_label": "United States National Library of Medicine",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 271,
+    "fr_name": "Labor Department",
+    "key": "dol.gov",
+    "qid": "Q628807",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Department of Labor",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 145,
+    "fr_name": "Environmental Protection Agency",
+    "key": "epa.gov",
+    "qid": "Q460173",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Environmental Protection Agency",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 6,
+    "fr_name": "Agency for International Development",
+    "key": "usaid.gov",
+    "qid": "Q217072",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Agency for International Development",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 44,
+    "fr_name": "Centers for Disease Control and Prevention",
+    "key": "cdc.gov",
+    "qid": "Q583725",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Centers for Disease Control and Prevention",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 277,
+    "fr_name": "Library of Congress",
+    "key": "loc.gov",
+    "qid": "Q131454",
+    "same_normalised_name": true,
+    "wikidata_label": "Library of Congress",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 18,
+    "fr_name": "Alcohol and Tobacco Tax and Trade Bureau",
+    "key": "ttb.gov",
+    "qid": "Q2478827",
+    "same_normalised_name": true,
+    "wikidata_label": "Alcohol and Tobacco Tax and Trade Bureau",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 615,
+    "fr_name": "Strategic Preparedness and Response Administration",
+    "key": "aspr.hhs.gov",
+    "qid": "Q7079334",
+    "same_normalised_name": false,
+    "wikidata_label": "Administration for Strategic Preparedness and Response",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 586,
+    "fr_name": "Natural Resources Revenue Office",
+    "key": "onrr.gov",
+    "qid": "Q7079274",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Natural Resources Revenue",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 285,
+    "fr_name": "Merit Systems Protection Board",
+    "key": "mspb.gov",
+    "qid": "Q7890747",
+    "same_normalised_name": false,
+    "wikidata_label": "United States Merit Systems Protection Board",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 622,
+    "fr_name": "Inspector General Office, Treasury Department",
+    "key": "oig.treasury.gov",
+    "qid": "Q60172298",
+    "same_normalised_name": false,
+    "wikidata_label": "Office of Inspector General, Department of the Treasury",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 536,
+    "fr_name": "Energy Policy and New Uses Office",
+    "key": "usda.gov/oce",
+    "qid": "Q8035341",
+    "same_normalised_name": false,
+    "wikidata_label": "World Agricultural Outlook Board",
+    "verdict": "incorrect",
+    "note": "different organisations under the USDA Office of the Chief Economist path: World Agricultural Outlook Board vs Office of Energy Policy and New Uses"
+   },
+   {
+    "fr_id": 192,
+    "fr_name": "Federal Trade Commission",
+    "key": "ftc.gov",
+    "qid": "Q786713",
+    "same_normalised_name": true,
+    "wikidata_label": "Federal Trade Commission",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 613,
+    "fr_name": "Office of the National Cyber Director",
+    "key": "whitehouse.gov/oncd",
+    "qid": "Q108470873",
+    "same_normalised_name": true,
+    "wikidata_label": "Office of the National Cyber Director",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 272,
+    "fr_name": "Labor Statistics Bureau",
+    "key": "bls.gov",
+    "qid": "Q2928428",
+    "same_normalised_name": false,
+    "wikidata_label": "Bureau of Labor Statistics",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 102,
+    "fr_name": "Defense Criminal Investigative Service",
+    "key": "dodig.mil/inv",
+    "qid": "Q3021205",
+    "same_normalised_name": true,
+    "wikidata_label": "Defense Criminal Investigative Service",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 303,
+    "fr_name": "National Agricultural Statistics Service",
+    "key": "nass.usda.gov",
+    "qid": "Q861855",
+    "same_normalised_name": true,
+    "wikidata_label": "National Agricultural Statistics Service",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 619,
+    "fr_name": "Farm Production and Conservation Business Center",
+    "key": "fpacbc.usda.gov",
+    "qid": "Q130487703",
+    "same_normalised_name": false,
+    "wikidata_label": "Farm Production and Conservation (USDA)",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   },
+   {
+    "fr_id": 608,
+    "fr_name": "United States Agency for Global Media",
+    "key": "usagm.gov",
+    "qid": "Q922454",
+    "same_normalised_name": false,
+    "wikidata_label": "U.S. Agency for Global Media",
+    "verdict": "correct",
+    "note": "same organisation: Wikidata official website and the Federal Register agency_url share the host/path key; names differ only by 'United States' prefix or word order"
+   }
+  ]
+ }
+}

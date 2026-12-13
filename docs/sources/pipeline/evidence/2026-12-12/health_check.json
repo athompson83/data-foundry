@@ -1,0 +1,129 @@
+{
+ "cpsc_source": {
+  "distinct_recall_ids": 10126,
+  "newest_recall_date": "2026-12-10",
+  "oldest_recall_date": "1973-06-08",
+  "recalls_since_2026_12_01": 21,
+  "rows": 10126
+ },
+ "fda_ours": {
+  "categories": [
+   {
+    "category": "device",
+    "latest_report": "2026-12-02",
+    "recalls": 40739
+   },
+   {
+    "category": "drug",
+    "latest_report": "2026-12-02",
+    "recalls": 18203
+   },
+   {
+    "category": "food",
+    "latest_report": "2026-12-02",
+    "recalls": 29670
+   }
+  ],
+  "last_successful_sync": "2026-12-12T12:18:01.690Z",
+  "source_sync": {
+   "device": {
+    "last_successful_sync": "2026-12-12T12:18:01.690Z",
+    "status": "SUCCEEDED"
+   },
+   "drug": {
+    "last_successful_sync": "2026-12-12T12:17:54.055Z",
+    "status": "SUCCEEDED"
+   },
+   "food": {
+    "last_successful_sync": "2026-12-12T12:17:52.368Z",
+    "status": "SUCCEEDED"
+   }
+  }
+ },
+ "hc_source": {
+  "by_organization": {
+   "CFIA": 5369,
+   "Communications and Public Affairs Branch": 1814,
+   "Consumer product safety": 5257,
+   "Controlled substances and cannabis": 106,
+   "Drugs and health products": 1957,
+   "HC": 62,
+   "Marketed health products": 1164,
+   "Medical devices": 8763,
+   "TC": 10039
+  },
+  "consumer_product_newest_last_updated": "2026-12-10",
+  "consumer_product_rows": 5257,
+  "field_names": [
+   "Archived",
+   "Category",
+   "Issue",
+   "Last updated",
+   "NID",
+   "Organization",
+   "Product",
+   "Recall class",
+   "Title",
+   "URL",
+   "What you should do"
+  ],
+  "newest_last_updated_any_organization": "2026-12-11",
+  "rows": 34531
+ },
+ "hc_source_cdn_copy_plain_url": {
+  "consumer_product_newest_last_updated": "2026-12-10",
+  "consumer_product_rows": 5257,
+  "newest_last_updated_any_organization": "2026-12-10",
+  "rows": 34519
+ },
+ "openfda": {
+  "device": {
+   "last_updated": "2026-12-02",
+   "newest_report_date": "20261202",
+   "total": 40740
+  },
+  "drug": {
+   "last_updated": "2026-12-02",
+   "newest_report_date": "20261202",
+   "total": 18205
+  },
+  "food": {
+   "last_updated": "2026-12-02",
+   "newest_report_date": "20261202",
+   "total": 29673
+  }
+ },
+ "product_ours": {
+  "agencies": [
+   {
+    "agency": "CPSC",
+    "latest": "2026-12-10",
+    "no_longer_listed": 0,
+    "notices": 10126
+   },
+   {
+    "agency": "HC",
+    "latest": "2026-12-10",
+    "no_longer_listed": 1,
+    "notices": 5258
+   }
+  ],
+  "declared_cross_agency_links": 358,
+  "last_successful_sync": {
+   "CPSC": "2026-12-12T12:18:02.979Z",
+   "HC": "2026-12-12T12:18:05.865Z"
+  },
+  "source_sync": {
+   "CPSC": {
+    "status": "SUCCEEDED",
+    "window_from": "2026-11-12"
+   },
+   "HC": {
+    "status": "SUCCEEDED",
+    "window_from": "full"
+   }
+  }
+ },
+ "requests": 8,
+ "run_date": "2026-12-12"
+}

@@ -1,0 +1,8 @@
+{
+ "run_date": "2026-12-05",
+ "method": "Seeded (20261205) random samples of 20 matched pairs per join, written by bathing_measure.py to bathing_handcheck_pairs.json and read by the scout. A pair is correct when both records describe the same designated bathing water: the same water body and site wording (allowing case, umlaut transliteration and site/water ordering) in the same district, and coordinates consistent with one site.",
+ "sh_bfg_eu_bathing_water_identifier": {"checked": 20, "correct": 20,
+  "notes": "All 20 carry the identical site name on both sides (one wording difference: DESH_PR_0239 'BADESTELLE BORDESHOLM' in the state file and 'BADEANSTALT BORDESHOLM' in the federal file). Every pair is 189 to 207 m apart; the offset is constant across all 329 pairs (p50 198.6 m, p90 204.0 m), which points to a datum difference in the state file's GEOGR_LAENGE/GEOGR_BREITE columns, not to different sites. Use the federal ETRS89 point."},
+ "nrw_bfg_eu_bathing_water_identifier": {"checked": 20, "correct": 20,
+  "notes": "All 20 name the same water and site ('Möhnesee' + 'Strandbad Körbecke Nord' / 'MÖHNESEE/STRANDBAD KÖRBECKE NORD'), 1.8 to 37.6 m apart after converting the state UTM 32N coordinates. The federal record names the competent authority as LANUV, the predecessor of LANUK, so the federal layer lags the state's 2025 agency rename."}
+}

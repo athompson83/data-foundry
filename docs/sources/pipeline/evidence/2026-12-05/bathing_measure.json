@@ -1,0 +1,412 @@
+{
+ "bfg_germany": {
+  "by_state_prefix": {
+   "DEBB": 250,
+   "DEBE": 39,
+   "DEBW": 312,
+   "DEBY": 374,
+   "DEHB": 11,
+   "DEHE": 61,
+   "DEHH": 17,
+   "DEMV": 295,
+   "DENI": 274,
+   "DENW": 116,
+   "DERP": 66,
+   "DESH": 329,
+   "DESL": 4,
+   "DESN": 32,
+   "DEST": 72,
+   "DETH": 39
+  },
+  "competent_authorities": 16,
+  "designated_since_2020": 58,
+  "distinct_identifiers": 2291,
+  "features": 2291,
+  "feed_updated": "2026-10-07T08:00:00+01:00",
+  "identifier_scheme_euProtectedAreaCode": 2291,
+  "lifespan_begin_values": {
+   "2025-05-31": 2291
+  },
+  "with_point": 2291
+ },
+ "fetched": {
+  "bfg_bathing.gml": {
+   "bytes": 11848641,
+   "sha256": "700fcf3d0ba720ad82ead4afded1a5ded1f0213220f7fbce5e9b02e745595516",
+   "url": "https://geoportal.bafg.de/inspire/download/AM/bathingWaters/AM_bathingWaters-DE.gml"
+  },
+  "bfg_bathing_feed.xml": {
+   "bytes": 3437,
+   "sha256": "aebe308d541704e3c2ef4004ded2ad467a53ba5aac8061465f499397373fb047",
+   "url": "https://geoportal.bafg.de/inspire/download/AM/bathingWaters/datasetfeed.xml"
+  },
+  "ie_alerts.json": {
+   "bytes": 99,
+   "sha256": "194a93edb0d5d810881952553f38dc3e9dbf235846c9753bdbb897de20adbe8e",
+   "url": "https://data.epa.ie/bw/api/v1/alerts?page=1&per_page=100"
+  },
+  "ie_locations_p1.json": {
+   "bytes": 347875,
+   "sha256": "3fd1ce37de194d0721918dd8cac5ccc48edd6d0fc7736563b87f852a06e0e7ae",
+   "url": "https://data.epa.ie/bw/api/v1/locations?page=1&per_page=100"
+  },
+  "ie_locations_p2.json": {
+   "bytes": 291011,
+   "sha256": "2d195f74195c68747cb72c5c202ec396b5af675389f959d0aecea9b01c132315",
+   "url": "https://data.epa.ie/bw/api/v1/locations?page=2&per_page=100"
+  },
+  "ie_locations_p3.json": {
+   "bytes": 118702,
+   "sha256": "f99f50fba479b4e5f3050a99eff502b642cf2ad5c248854e53e651ea817b08b1",
+   "url": "https://data.epa.ie/bw/api/v1/locations?page=3&per_page=100"
+  },
+  "nrw2025.zip": {
+   "bytes": 795864,
+   "sha256": "cc57b0c770f00a6943c1957271daa446acdcb530483eb12ff1c76c6f86efea65",
+   "url": "https://www.opengeodata.nrw.de/produkte/umwelt_klima/wasser/oberflaechengewaesser/badegewaesser/Badegewaesser-NRW-2025_EPSG25832_GeoPackage.zip"
+  },
+  "sh_einstufung.csv": {
+   "bytes": 406405,
+   "sha256": "c68720c790dfc1d45274d1192b0f26987b984dfd71f3aee93fd4d55a69f64752",
+   "url": "https://efi2.schleswig-holstein.de/bg/opendata/v_einstufung_odata.csv"
+  },
+  "sh_stammdaten.csv": {
+   "bytes": 230143,
+   "sha256": "680064622c032296027e9c468da51aa5bd2c2c0cba2f5edda566b0a303efea54",
+   "url": "https://efi2.schleswig-holstein.de/bg/opendata/v_badegewaesser_odata.csv"
+  },
+  "sh_stammdaten_schema.json": {
+   "bytes": 6033,
+   "sha256": "ddc478d33ba4cf22b8fd5678012756ae49fe413e56169228900204a149511117",
+   "url": "https://opendata.schleswig-holstein.de/dataset/8049b860-6d5c-4ad8-a584-43bec41a6220/resource/13269a62-71af-499e-b4b2-e28882c4d6c1/download/badegewasser-stammdaten-aktuell.json"
+  },
+  "terms_bfg.xml": {
+   "bytes": 3437,
+   "sha256": "aebe308d541704e3c2ef4004ded2ad467a53ba5aac8061465f499397373fb047",
+   "url": "https://geoportal.bafg.de/inspire/download/AM/bathingWaters/datasetfeed.xml"
+  },
+  "terms_ccby.html": {
+   "bytes": 32708,
+   "sha256": "b50a41ceeda16673bf99e5ba38b0a578a4ff8d3e72b5fd6cdc6b80155531554b",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "terms_ie.html": {
+   "bytes": 80688,
+   "sha256": "953cae5b9fddb435e8abf0fe6179058f4bab0c22b0aec3cc82d7e275b26ef12e",
+   "url": "https://data.epa.ie/api-list/bathing-water-open-data/"
+  },
+  "terms_nrw.html": {
+   "bytes": 876,
+   "sha256": "635d7b3d30dee0b5941ea1ff6d02b76472bb9adc623e7a707925e4c5c50b08a7",
+   "url": "https://www.opengeodata.nrw.de/produkte/"
+  },
+  "terms_sh.html": {
+   "bytes": 37614,
+   "sha256": "f96724ee39d372b96173ae68d534c6b5e912c293ab140e71a30851daf22b2fca",
+   "url": "https://opendata.schleswig-holstein.de/dataset/8049b860-6d5c-4ad8-a584-43bec41a6220"
+  },
+  "terms_wales.xml": {
+   "bytes": 3684647,
+   "sha256": "9c25e01428d8fe1ee8cb3fbf4f361703b373e890ee46adcf3a85da562164514c",
+   "url": "https://datamap.gov.wales/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities"
+  },
+  "wales_bathing.json": {
+   "bytes": 42483,
+   "sha256": "3b27315cd008602be808eff60d1625448bf2036920290b3e95e9f03ca51675f5",
+   "url": "https://datamap.gov.wales/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=geonode:nrw_bathing_waters&outputFormat=application/json"
+  }
+ },
+ "handcheck_pairs_written_to": "bathing_handcheck_pairs.json",
+ "ireland_epa": {
+  "alerts_open_now": 0,
+  "all_season_restriction_yes": 1,
+  "beach_id_shape_IE": 159,
+  "count_reported": 243,
+  "current_classification": {
+   "Excellent Quality": 120,
+   "Good Quality": 23,
+   "None": 2,
+   "Not classified": 1,
+   "Poor Quality": 1,
+   "Sufficient Quality": 7
+  },
+  "current_classification_year": {
+   "2025": 152,
+   "None": 2
+  },
+  "free_text": {
+   "annual_water_quality_assessment": {
+    "chars": 70818,
+    "rows": 154
+   },
+   "beach_description": {
+    "chars": 106044,
+    "rows": 243
+   },
+   "reason_for_all_season_bathing_restriction": {
+    "chars": 747,
+    "rows": 4
+   }
+  },
+  "identified": 154,
+  "rows": 243,
+  "short_term_pollution_risk_yes": 143,
+  "with_profile_pdf_url": 153
+ },
+ "join_nrw_bfg": {
+  "bfg_DENW_records": 116,
+  "cited": 116,
+  "distance_m": {
+   "p50": 6.4,
+   "p90": 11.4,
+   "pairs": 116,
+   "within_250_m": 115
+  },
+  "missing_sample": [],
+  "resolve_to_bfg": 116
+ },
+ "join_sh_bfg": {
+  "active_cited": 329,
+  "active_resolve_to_bfg": 329,
+  "bfg_DESH_records": 329,
+  "cited": 329,
+  "distance_m": {
+   "p50": 198.6,
+   "p90": 204.0,
+   "pairs": 329,
+   "within_250_m": 328
+  },
+  "missing_sample": [],
+  "resolve_to_bfg": 329
+ },
+ "nrw_north_rhine_westphalia": {
+  "assessment_year": {
+   "2025": 116
+  },
+  "classification": {
+   "ausgezeichnete Wasserqualität": 103,
+   "ausreichende Wasserqualität": 2,
+   "gute Wasserqualität": 7,
+   "noch keine Bewertung": 4
+  },
+  "columns": [
+   "OBJECTID",
+   "messstelle_id",
+   "messstelle_bezeichnung",
+   "badegewaesser_id",
+   "badegewaesser_bezeichnung",
+   "e32",
+   "n32",
+   "jahr",
+   "eu_guete",
+   "eu_guete_bezeichnung",
+   "bathingwaterid",
+   "link"
+  ],
+  "distinct_bathingwaterid": 116,
+  "rows": 116,
+  "zip_members": [
+   "badegewaesser_nrw_2025.gpkg",
+   "badestellen_nrw_2025.xlsx",
+   "Hinweise zur Bereitstellung der Daten zu Badegewässern in NRW.pdf"
+  ]
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 17,
+  "made_this_run": 5,
+  "source_bodies": 17
+ },
+ "run_date": "2026-12-05",
+ "sh_schleswig_holstein": {
+  "category": {
+   "Fließgewässer": 12,
+   "Küstengewässer": 159,
+   "See": 157,
+   "Übergangsgewässer": 1
+  },
+  "columns": [
+   "BADEGEWAESSERID",
+   "BADEGEWAESSERNAME",
+   "KURZNAME",
+   "ALLGEMEIN_GEBRAEUCHL_NAME",
+   "GEWAESSERKATEGORIE",
+   "KUESTENGEWAESSER",
+   "BADEGEWAESSERTYP",
+   "WEITEREBESCHREIBUNG",
+   "BADESTELLENLAENGE",
+   "EUANMELDUNG",
+   "EUABMELDUNG",
+   "FLUSSGEBIETSEINHEITID",
+   "FLUSSGEBIETSEINHEITNAME",
+   "WASSERKOERPERID",
+   "WASSERKOERPERNAME",
+   "NATWASSERKOERPERID",
+   "NATWASSERKOERPERNAME",
+   "SCHLUESSELWOERTER",
+   "KREISNR",
+   "KREIS",
+   "GEMEINDENR",
+   "GEMEINDE",
+   "UTM_OST",
+   "UTM_NORD",
+   "GEOGR_LAENGE",
+   "GEOGR_BREITE",
+   "BADESTELLENINFORMATION",
+   "AUSWIRKUNGEN_AUF_BADEGEWAESSER",
+   "MOEGLICHEBELASTUNGEN"
+  ],
+  "free_text": {
+   "AUSWIRKUNGEN_AUF_BADEGEWAESSER": {
+    "chars": 36346,
+    "rows": 325
+   },
+   "BADESTELLENINFORMATION": {
+    "chars": 69831,
+    "rows": 329
+   },
+   "MOEGLICHEBELASTUNGEN": {
+    "chars": 9320,
+    "rows": 290
+   },
+   "WEITEREBESCHREIBUNG": {
+    "chars": 3121,
+    "rows": 329
+   }
+  },
+  "free_text_regex_hits_rows": {
+   "names_a_lifeguard_or_dlrg": 18,
+   "names_agriculture_or_runoff": 0,
+   "names_cercariae": 139,
+   "names_cyanobacteria_or_blue_green_algae": 244,
+   "names_sewage_or_treatment_plant": 0,
+   "names_waterfowl_or_animals": 31,
+   "states_a_distance_in_m_or_km": 151,
+   "states_no_known_impact": 236
+  },
+  "profile_review_classes": {
+   "---": 63,
+   "ausgezeichnet (Überprüfung nur bei Änderung der Einstufung)": 4343,
+   "ausreichend (Überprüfung mindestens alle 3 J)": 107,
+   "changes": 35,
+   "gut (Überprüfung mindestens alle vier Jahre)": 395,
+   "neu": 59
+  },
+  "profile_review_newest_to_year": "2026",
+  "profile_review_rows": 5044,
+  "profile_review_sites": 356,
+  "registered_since_2020": 6,
+  "rows": 329,
+  "rows_with_wrong_field_count": 0,
+  "withdrawn_from_eu_list": 0
+ },
+ "terms": {
+  "bfg": {
+   "bytes": 3437,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Dieser Datensatz kann gemäß der Lizenz \"Creative Commons Namensnennung – 4.0 International (CC BY 4.0)\" (https://creativecommons.org/licenses/by/4.0/) genutzt werden.": true
+   },
+   "url": "https://geoportal.bafg.de/inspire/download/AM/bathingWaters/datasetfeed.xml"
+  },
+  "cc_by": {
+   "bytes": 32708,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Share — copy and redistribute the material in any medium or format for any purpose, even commercially.": true
+   },
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "ireland": {
+   "bytes": 80688,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The data provided in the API is licensed under a Creative Commons Attribution 4.0 International License": true
+   },
+   "url": "https://data.epa.ie/api-list/bathing-water-open-data/"
+  },
+  "nrw_portal_root": {
+   "bytes": 876,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.opengeodata.nrw.de/produkte/"
+  },
+  "sh": {
+   "bytes": 37614,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Lizenz: Creative Commons Namensnennung – 4.0 International (CC BY 4.0) (Sozialministerium S-H)": true
+   },
+   "url": "https://opendata.schleswig-holstein.de/dataset/8049b860-6d5c-4ad8-a584-43bec41a6220"
+  },
+  "wales_capabilities": {
+   "bytes": 3684647,
+   "http_status": 200,
+   "keyword_sentences": [
+    "RA derivation does not include environmental factors, the assessment of which must be undertaken before issuing a licence; at which point more detail is known on any proposal.",
+    "Ordnance Survey Licence number 100019741.",
+    "Ordnance Survey Licence number 100019741.",
+    "Ordnance Survey Licence number 100019741."
+   ],
+   "quotes": {},
+   "url": "https://datamap.gov.wales/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities"
+  }
+ },
+ "unavailable_hosts": {
+  "ea_bathing_water_api": {
+   "body_says_too_many_requests": false,
+   "page_title": null,
+   "result": "HTTP 429",
+   "url": "https://environment.data.gov.uk/doc/bathing-water.json?_pageSize=2"
+  },
+  "ea_bwq_profiles": {
+   "body_says_too_many_requests": false,
+   "page_title": null,
+   "result": "HTTP 429",
+   "url": "https://environment.data.gov.uk/bwq/profiles/"
+  },
+  "eea_discodata": {
+   "body_says_too_many_requests": false,
+   "page_title": null,
+   "result": "HTTP 503",
+   "url": "https://discodata.eea.europa.eu/"
+  },
+  "eea_sdi_catalogue": {
+   "body_says_too_many_requests": false,
+   "page_title": null,
+   "result": "HTTP 503",
+   "url": "https://sdi.eea.europa.eu/catalogue/srv/api/search/records/_search"
+  },
+  "eea_water_discomap": {
+   "body_says_too_many_requests": false,
+   "page_title": null,
+   "result": "HTTP 503",
+   "url": "https://water.discomap.eea.europa.eu/arcgis/rest/services?f=json"
+  }
+ },
+ "wales_nrw": {
+  "classification": {
+   "Excellent": 78,
+   "Good": 26,
+   "Poor": 2,
+   "Sufficient": 6
+  },
+  "designated_since_2020": 7,
+  "features": 112,
+  "fields": [
+   "awdurdod_lleol",
+   "bathing_water_id",
+   "blwyddyn_dynodi",
+   "classification",
+   "dosbarthiad",
+   "enw",
+   "local_authority",
+   "name",
+   "year_of_designation"
+  ]
+ }
+}

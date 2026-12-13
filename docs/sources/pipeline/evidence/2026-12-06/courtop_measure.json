@@ -1,0 +1,4670 @@
+{
+ "cap": {
+  "jurisdictions": 61,
+  "reporters": 401,
+  "us_volume_max": 572,
+  "us_volumes": 572,
+  "volumes": 40622,
+  "volumes_by_publication_decade": [
+   [
+    0,
+    658
+   ],
+   [
+    1780,
+    1
+   ],
+   [
+    1790,
+    5
+   ],
+   [
+    1800,
+    19
+   ],
+   [
+    1810,
+    59
+   ],
+   [
+    1820,
+    115
+   ],
+   [
+    1830,
+    176
+   ],
+   [
+    1840,
+    289
+   ],
+   [
+    1850,
+    459
+   ],
+   [
+    1860,
+    563
+   ],
+   [
+    1870,
+    890
+   ],
+   [
+    1880,
+    1114
+   ],
+   [
+    1890,
+    1617
+   ],
+   [
+    1900,
+    1852
+   ],
+   [
+    1910,
+    2037
+   ],
+   [
+    1920,
+    1853
+   ],
+   [
+    1930,
+    2005
+   ],
+   [
+    1940,
+    1669
+   ],
+   [
+    1950,
+    1974
+   ],
+   [
+    1960,
+    2340
+   ],
+   [
+    1970,
+    2966
+   ],
+   [
+    1980,
+    4073
+   ],
+   [
+    1990,
+    4352
+   ],
+   [
+    2000,
+    5258
+   ],
+   [
+    2010,
+    4278
+   ]
+  ]
+ },
+ "cap_us_556_up": {
+  "cases_with_official_cite": 2988,
+  "decision_date_max": "2014-06-02",
+  "decision_date_min": "2009-03-09",
+  "volumes_read": 17,
+  "with_docket": 2988,
+  "with_parallel_l_ed": 1194,
+  "with_parallel_s_ct": 1202
+ },
+ "courtlistener_api_unauthenticated_status": 401,
+ "courtlistener_citations": {
+  "distinct_reporters": 989,
+  "header": [
+   "id",
+   "volume",
+   "reporter",
+   "page",
+   "type",
+   "cluster_id",
+   "date_created",
+   "date_modified"
+  ],
+  "rows": 18130235,
+  "top_reporters": [
+   [
+    "WL",
+    1271774
+   ],
+   [
+    "So. 2d",
+    561632
+   ],
+   [
+    "U.S. App. LEXIS",
+    524536
+   ],
+   [
+    "N.Y.S.2d",
+    509693
+   ],
+   [
+    "F.2d",
+    506638
+   ],
+   [
+    "U.S.",
+    456590
+   ],
+   [
+    "U.S. Dist. LEXIS",
+    385833
+   ],
+   [
+    "N.Y. App. Div. LEXIS",
+    349415
+   ],
+   [
+    "S. Ct.",
+    337927
+   ],
+   [
+    "A.2d",
+    322724
+   ],
+   [
+    "F. App'x",
+    319312
+   ],
+   [
+    "N.E.2d",
+    318763
+   ],
+   [
+    "A.D.2d",
+    291126
+   ],
+   [
+    "P.2d",
+    282677
+   ],
+   [
+    "S.W.2d",
+    273705
+   ]
+  ],
+  "us_cites_on_more_than_one_cluster": 38012,
+  "us_reports_cites": 67617
+ },
+ "courtlistener_courts": {
+  "jurisdiction": [
+   [
+    "ST",
+    2618
+   ],
+   [
+    "F",
+    127
+   ],
+   [
+    "FD",
+    125
+   ],
+   [
+    "SA",
+    111
+   ],
+   [
+    "FB",
+    95
+   ],
+   [
+    "SS",
+    86
+   ],
+   [
+    "S",
+    55
+   ],
+   [
+    "FS",
+    42
+   ],
+   [
+    "TRA",
+    18
+   ],
+   [
+    "SAG",
+    16
+   ],
+   [
+    "TRT",
+    14
+   ],
+   [
+    "MA",
+    11
+   ],
+   [
+    "FBP",
+    8
+   ],
+   [
+    "TRS",
+    6
+   ],
+   [
+    "TT",
+    6
+   ],
+   [
+    "C",
+    5
+   ],
+   [
+    "TS",
+    5
+   ],
+   [
+    "TRX",
+    4
+   ],
+   [
+    "I",
+    3
+   ],
+   [
+    "T",
+    2
+   ],
+   [
+    "TA",
+    2
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "St",
+    1
+   ]
+  ],
+  "rows": 3361
+ },
+ "fetched": {
+  "cap_f3d_906.json": {
+   "bytes": 1916356,
+   "sha256": "b5eb0ede174160ca6ad9e398a86ee2fb556ff7e24b688ac6fff55d02f3c82068",
+   "url": "https://static.case.law/f3d/906/CasesMetadata.json"
+  },
+  "cap_f3d_907.json": {
+   "bytes": 1890366,
+   "sha256": "d8e3c10222aaa8fbcffd88bda52b6099902ac5aca9e10acb45a41ecd786901e4",
+   "url": "https://static.case.law/f3d/907/CasesMetadata.json"
+  },
+  "cap_f3d_908.json": {
+   "bytes": 1894868,
+   "sha256": "8ad3bc91e1193de1e96144858c2301f3ebeee22872aa54c2b2cfb9d743f31e9d",
+   "url": "https://static.case.law/f3d/908/CasesMetadata.json"
+  },
+  "cap_f3d_909.json": {
+   "bytes": 1943535,
+   "sha256": "44d8a6c233e91d08cf8ddfc2e7ac231075d594ac0603cf47b9b72edf72c1c0ca",
+   "url": "https://static.case.law/f3d/909/CasesMetadata.json"
+  },
+  "cap_f3d_910.json": {
+   "bytes": 1992187,
+   "sha256": "78ad803eff0466bafc7063849fb883636725169f169a7c5e47816f837c5f396e",
+   "url": "https://static.case.law/f3d/910/CasesMetadata.json"
+  },
+  "cap_f3d_911.json": {
+   "bytes": 1745901,
+   "sha256": "2f0378212953fa2b44ed6cd8bfce9adc3f887aa5a5b20cb3ccbc74384a236e9f",
+   "url": "https://static.case.law/f3d/911/CasesMetadata.json"
+  },
+  "cap_f3d_912.json": {
+   "bytes": 1989719,
+   "sha256": "cc8c6ca0959e566d3e6c6f26ad3965d01dd655ecabb20bfbd69334fed686aacd",
+   "url": "https://static.case.law/f3d/912/CasesMetadata.json"
+  },
+  "cap_f3d_913.json": {
+   "bytes": 2008885,
+   "sha256": "25e092aef9f47caeb2ef17045c2325765031ae1b80ef1126565922ca16ce24b8",
+   "url": "https://static.case.law/f3d/913/CasesMetadata.json"
+  },
+  "cap_f3d_914.json": {
+   "bytes": 1951301,
+   "sha256": "28f795832924b56990d8642a146b04fec6fc910b079a3bb3b16d8d63c93f8fd0",
+   "url": "https://static.case.law/f3d/914/CasesMetadata.json"
+  },
+  "cap_f3d_915.json": {
+   "bytes": 1991576,
+   "sha256": "c4249907bd60a5c3759a534455d603f4b2da03abe9437ad8208a42f1ab74ccb8",
+   "url": "https://static.case.law/f3d/915/CasesMetadata.json"
+  },
+  "cap_f3d_916.json": {
+   "bytes": 1857928,
+   "sha256": "07ad192592ad4c97b41930a6af6299ac0f574e644532b96e4f2274b539f1b853",
+   "url": "https://static.case.law/f3d/916/CasesMetadata.json"
+  },
+  "cap_f3d_917.json": {
+   "bytes": 2007019,
+   "sha256": "ec2b99e9eeaaffc328465b3f05cf499c548bee372b275b7bd4bade30d5767da5",
+   "url": "https://static.case.law/f3d/917/CasesMetadata.json"
+  },
+  "cap_f3d_918.json": {
+   "bytes": 1891864,
+   "sha256": "99ec001845846ff254d4354e8e7250c0053550ed161fb554c1191b0fa754abf2",
+   "url": "https://static.case.law/f3d/918/CasesMetadata.json"
+  },
+  "cap_f3d_919.json": {
+   "bytes": 2003765,
+   "sha256": "8053b828860b3f360ffb049ae94ce3d7fc03841f23175581061afc8598b07872",
+   "url": "https://static.case.law/f3d/919/CasesMetadata.json"
+  },
+  "cap_f3d_920.json": {
+   "bytes": 1976849,
+   "sha256": "47072a768efae69638ce511e6f0eadd6316339edf5c3849d2c05bad3dc0bb4ab",
+   "url": "https://static.case.law/f3d/920/CasesMetadata.json"
+  },
+  "cap_f3d_921.json": {
+   "bytes": 1937738,
+   "sha256": "f4ddeba7d3d6388585a877cba1d7ad7ef3ccf247fbe6285c8b91da1515b37a97",
+   "url": "https://static.case.law/f3d/921/CasesMetadata.json"
+  },
+  "cap_f3d_922.json": {
+   "bytes": 1871247,
+   "sha256": "e68b2b793b9293342e0f31b506370cc56596caea7b9389fd03816a10aa2be9b7",
+   "url": "https://static.case.law/f3d/922/CasesMetadata.json"
+  },
+  "cap_f3d_923.json": {
+   "bytes": 1860063,
+   "sha256": "2817411ef876c32f424f04aa65c9ea9216715843f143bd7dd60929964913b666",
+   "url": "https://static.case.law/f3d/923/CasesMetadata.json"
+  },
+  "cap_f3d_924.json": {
+   "bytes": 1921853,
+   "sha256": "e7b930ab8fc6d501ab72873893f57b09ffec340ee10c502e6eb6872f6c88fd05",
+   "url": "https://static.case.law/f3d/924/CasesMetadata.json"
+  },
+  "cap_f3d_925.json": {
+   "bytes": 1957238,
+   "sha256": "d282ff8331e4b2f31dc2a2b832e53d6e7eacd5e592d728933c474bf10eb5fdff",
+   "url": "https://static.case.law/f3d/925/CasesMetadata.json"
+  },
+  "cap_f3d_926.json": {
+   "bytes": 1978046,
+   "sha256": "123d7f9d07a0eb4967457a922ae5705e6e66d178a204d3a401f672e4e7e6ca3c",
+   "url": "https://static.case.law/f3d/926/CasesMetadata.json"
+  },
+  "cap_f3d_927.json": {
+   "bytes": 1861081,
+   "sha256": "d3555da2c00acd9cfcc0be72fb47f45c5ed15c291a0169d12aff7d6ec4e5a029",
+   "url": "https://static.case.law/f3d/927/CasesMetadata.json"
+  },
+  "cap_f3d_928.json": {
+   "bytes": 1949259,
+   "sha256": "734c8316f528fab8ab168efad5ffbb55ec649b81e77ccf17f82d0652be2a13af",
+   "url": "https://static.case.law/f3d/928/CasesMetadata.json"
+  },
+  "cap_f3d_929.json": {
+   "bytes": 1858248,
+   "sha256": "8d11b2ecb70690081a075b792d4b8326c01aee147cb0a42c8c58d3524576b509",
+   "url": "https://static.case.law/f3d/929/CasesMetadata.json"
+  },
+  "cap_f3d_930.json": {
+   "bytes": 2036474,
+   "sha256": "9574936aa0786043cd69317a29be0e0f236b8469b34cf88c1dfd702ce43d2b02",
+   "url": "https://static.case.law/f3d/930/CasesMetadata.json"
+  },
+  "cap_f3d_931.json": {
+   "bytes": 1950101,
+   "sha256": "0ef88bd8d8d0700d10d2f38a396b214db27d490a131694329806ab733b27b491",
+   "url": "https://static.case.law/f3d/931/CasesMetadata.json"
+  },
+  "cap_f3d_932.json": {
+   "bytes": 1934802,
+   "sha256": "215e6e4d75c2d96329f932fe8f52f7e29e5d144b959a5f0242c284d26bdc0b90",
+   "url": "https://static.case.law/f3d/932/CasesMetadata.json"
+  },
+  "cap_f3d_933.json": {
+   "bytes": 1910282,
+   "sha256": "c7e2f17ca2981c3f1f510ac7536bce46d14caf745b2089398d4f8ed8cfe65b64",
+   "url": "https://static.case.law/f3d/933/CasesMetadata.json"
+  },
+  "cap_f3d_934.json": {
+   "bytes": 1854298,
+   "sha256": "fdc0f910e1ed03ed774ce53e8dc7894760bfaacac39b1395646a36f7ed3bfa2c",
+   "url": "https://static.case.law/f3d/934/CasesMetadata.json"
+  },
+  "cap_f3d_935.json": {
+   "bytes": 1883748,
+   "sha256": "20f926def12aafa61caeb881355c98f727e365a2e99828499b8b7245b4586c45",
+   "url": "https://static.case.law/f3d/935/CasesMetadata.json"
+  },
+  "cap_f3d_volumes.json": {
+   "bytes": 567526,
+   "sha256": "163434950783f96aabc57fde58f148b7dfc86b7fe4657b9457751bff896680af",
+   "url": "https://static.case.law/f3d/VolumesMetadata.json"
+  },
+  "cap_jurisdictions.json": {
+   "bytes": 136880,
+   "sha256": "1b3e25514142b552aa2fd69b78c9322e6eeaa43fb67c3efbab90edd639dc97bc",
+   "url": "https://static.case.law/JurisdictionsMetadata.json"
+  },
+  "cap_reporters.json": {
+   "bytes": 146015,
+   "sha256": "fb40c4837c795785076350939afd8b8cc135fe4a6e7b8302967460d9e821f6e5",
+   "url": "https://static.case.law/ReportersMetadata.json"
+  },
+  "cap_us_556.json": {
+   "bytes": 704429,
+   "sha256": "55e415f1e9f4311db695e1870e2d9e04cd195df14313a6fbac86a023d70a7f4c",
+   "url": "https://static.case.law/us/556/CasesMetadata.json"
+  },
+  "cap_us_557.json": {
+   "bytes": 509083,
+   "sha256": "7de9c98300094f33a0e25d99a20c60b22aac7fd39c6a8d0238b9fbf87158e710",
+   "url": "https://static.case.law/us/557/CasesMetadata.json"
+  },
+  "cap_us_558.json": {
+   "bytes": 370822,
+   "sha256": "2eda366e4aa1784298856a438c2b44c5d42be56fec0fd0c8154cef5efc6bc4d8",
+   "url": "https://static.case.law/us/558/CasesMetadata.json"
+  },
+  "cap_us_559.json": {
+   "bytes": 707325,
+   "sha256": "b32a7e2c3a890ff55824d236e8352472584cb49d3355a62ea61e42de97e831e5",
+   "url": "https://static.case.law/us/559/CasesMetadata.json"
+  },
+  "cap_us_560.json": {
+   "bytes": 634505,
+   "sha256": "16002d58f865e85201436591644a702a3fe3bbee4889ba18afbe067766d386fb",
+   "url": "https://static.case.law/us/560/CasesMetadata.json"
+  },
+  "cap_us_561.json": {
+   "bytes": 668818,
+   "sha256": "0403a49a23876b1f309ceef0c976e3af94c2f36920cc65b48da4b7c807a91d3a",
+   "url": "https://static.case.law/us/561/CasesMetadata.json"
+  },
+  "cap_us_562.json": {
+   "bytes": 7093719,
+   "sha256": "ea377edc0ef2fc7d1faba5adeccfb94df682f25b71db0c5367f4a9e9c1bfe894",
+   "url": "https://static.case.law/us/562/CasesMetadata.json"
+  },
+  "cap_us_563.json": {
+   "bytes": 2811855,
+   "sha256": "fdd663fed76e43a8cd95daaff06b3f090b33e4053266d0176af324da06dbc5a7",
+   "url": "https://static.case.law/us/563/CasesMetadata.json"
+  },
+  "cap_us_564.json": {
+   "bytes": 1682250,
+   "sha256": "7947d70059ee8c17214b8099cbaa3e09a81c63f0686fbe5388a314adc7cee6af",
+   "url": "https://static.case.law/us/564/CasesMetadata.json"
+  },
+  "cap_us_565.json": {
+   "bytes": 6779065,
+   "sha256": "093c9d421668d5ef3d10d0c39fdf46dbf14200fdc484647e3d84371e82c2b6a5",
+   "url": "https://static.case.law/us/565/CasesMetadata.json"
+  },
+  "cap_us_566.json": {
+   "bytes": 2648798,
+   "sha256": "22ee987a9aafc9f0b44b8ef49aef05d5342995717649b889661bc2aa14d690a1",
+   "url": "https://static.case.law/us/566/CasesMetadata.json"
+  },
+  "cap_us_567.json": {
+   "bytes": 1388772,
+   "sha256": "4c456f9cc0851350e6838b332a5960e8295b49b99756696e994f470e25d87a58",
+   "url": "https://static.case.law/us/567/CasesMetadata.json"
+  },
+  "cap_us_568.json": {
+   "bytes": 6863226,
+   "sha256": "e8266020e0478d2ef996094c49892a4c00347e3ff235e12c27902e1b1db38a03",
+   "url": "https://static.case.law/us/568/CasesMetadata.json"
+  },
+  "cap_us_569.json": {
+   "bytes": 3078144,
+   "sha256": "3fa8a6be9890ec7fe5a80425d7c58e671f059d36da111c99ab222ee8946aa11c",
+   "url": "https://static.case.law/us/569/CasesMetadata.json"
+  },
+  "cap_us_570.json": {
+   "bytes": 1368992,
+   "sha256": "93ee96ccfc46a27ecba12d19c81f641b996eea5e6db60f004e24575b21425a89",
+   "url": "https://static.case.law/us/570/CasesMetadata.json"
+  },
+  "cap_us_571.json": {
+   "bytes": 7713572,
+   "sha256": "4a0b6178e0b55c949232b55608cb9f89437b3e821399038943009a6568a7d56e",
+   "url": "https://static.case.law/us/571/CasesMetadata.json"
+  },
+  "cap_us_572.json": {
+   "bytes": 3431196,
+   "sha256": "060b07614622e8a8174f88b430da0fee8d928d19a739ade287a5e3d3d8c2f32a",
+   "url": "https://static.case.law/us/572/CasesMetadata.json"
+  },
+  "cap_us_volumes.json": {
+   "bytes": 377905,
+   "sha256": "4378385206734c62b04115ea9294fa296a33cefe3e47eefcc12da18c5d830414",
+   "url": "https://static.case.law/us/VolumesMetadata.json"
+  },
+  "cap_volumes.json": {
+   "bytes": 30302826,
+   "sha256": "df5da71c76b6d75b59cfbb07387c71fb255e7a9f8d095c8a676559527532204d",
+   "url": "https://static.case.law/VolumesMetadata.json"
+  },
+  "cl_citations_2026-09-30.csv.bz2": {
+   "bytes": 127468518,
+   "sha256": "f8ab2a9a8722733c5573ce7ef8e3863a32b66a5e8a1dabdf38d8c9180cc8b75d",
+   "url": "https://com-courtlistener-storage.s3-us-west-2.amazonaws.com/bulk-data/citations-2026-09-30.csv.bz2"
+  },
+  "cl_courts_2026-09-30.csv.bz2": {
+   "bytes": 81226,
+   "sha256": "f33e4c12e5a1d73574f7ecaafa8676887321dccae3ea29cc91d6a5935508baf3",
+   "url": "https://com-courtlistener-storage.s3-us-west-2.amazonaws.com/bulk-data/courts-2026-09-30.csv.bz2"
+  },
+  "govinfo_mods_USCOURTS-caDC-16-03078.xml": {
+   "bytes": 6540,
+   "sha256": "965149e3a45b9172f5839681e8edf5b7613f6b2cdcea140c7e5e2aa3af05321e",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-16-03078/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-01155.xml": {
+   "bytes": 25883,
+   "sha256": "5004f2ff47ac397c5bd618f393edb9412c0e6b5d875b752c55bf3e12bcae290f",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-01155/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-01188.xml": {
+   "bytes": 6546,
+   "sha256": "24df310d053e49ec01bd0573284c75a8f4497d171d4998f3ce2040eb6925df98",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-01188/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-01266.xml": {
+   "bytes": 6432,
+   "sha256": "88a12a68ea464779814646ea4946122ee838ac15d6edb4102ec98cc540c49db0",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-01266/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-01273.xml": {
+   "bytes": 15777,
+   "sha256": "6d39d3d846a3805a1fc1d7a38b127b1c6050e80ae95008ff338dd25e4e45eff6",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-01273/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-05068.xml": {
+   "bytes": 9164,
+   "sha256": "a8e1c6f5e61c476cf8c27e53bd87a84a9c20150de930567107a5b60e3a380338",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-05068/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-05082.xml": {
+   "bytes": 10796,
+   "sha256": "b4dd73c85825a508e7dce58f5991a4bb31a871848b84c066530739eed6e4cd77",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-05082/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-05149.xml": {
+   "bytes": 12615,
+   "sha256": "686a151a2433a4542e964ce7d5cab7881150aee259b379fe5d27f735d7bf0b61",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-05149/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-05203.xml": {
+   "bytes": 7598,
+   "sha256": "c7754fe4061537f4058d331a4bcd45509b7da3079378116f2d4516faf2ec3eb1",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-05203/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-05207.xml": {
+   "bytes": 37909,
+   "sha256": "a31209ed767ebe40834a62369e554d06c932500631413470ed7aae48983dc1cf",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-05207/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-07071.xml": {
+   "bytes": 25184,
+   "sha256": "0afa3ed61ee5a1f637775086fc7c4a4eb21a6f5ea2b6f352ad0d450295f661a5",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-07071/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-17-07152.xml": {
+   "bytes": 16491,
+   "sha256": "5f2ee5a6325450aa2f15eccb026fcf069dae96762d925b5a7988df8d327e3095",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-17-07152/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-18-01028.xml": {
+   "bytes": 6437,
+   "sha256": "2f109d6cb25096237d6e98b1eaa14bd3a596b480d6d2f5236187646e0538f8d3",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-18-01028/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-18-01037.xml": {
+   "bytes": 8641,
+   "sha256": "0a418d09ac74bdc8ab5dea101b7790ca7c14f526641ec4293f938c334e93cde0",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-18-01037/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-18-01160.xml": {
+   "bytes": 7552,
+   "sha256": "271d19ed9689afb35706062cb3f72c7d606d274e7fe204e6660a377361301907",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-18-01160/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-18-03003.xml": {
+   "bytes": 6257,
+   "sha256": "f5f476073bd461b6582bec07e2b22b7fdc069499660fa901e39c0165b59a8cbf",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-18-03003/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-18-03052.xml": {
+   "bytes": 5869,
+   "sha256": "adbde1a398940658a743002f6c9fea8586e50a7353a576d330a830b56753042c",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-18-03052/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-18-07028.xml": {
+   "bytes": 6614,
+   "sha256": "dddbaf47b8b4a462b762b25d6c7ce09cb02e203410305e8e8c92e2508219c4e0",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-18-07028/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-18-07052.xml": {
+   "bytes": 10636,
+   "sha256": "e86d1af3994a7f70b911accd63a96c17f6999e8d6162ba4eeac3c329dfb43039",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-18-07052/mods.xml"
+  },
+  "govinfo_mods_USCOURTS-caDC-18-07066.xml": {
+   "bytes": 8248,
+   "sha256": "cf895e628a69105b62e710057204d5422db2f43795bb411f6d0a026e01e0a4d0",
+   "url": "https://www.govinfo.gov/metadata/pkg/USCOURTS-caDC-18-07066/mods.xml"
+  },
+  "govinfo_uscourts_caDC_2015.xml": {
+   "bytes": 83594,
+   "sha256": "e09f83ddfb6bec89296a896fc2de46bd5f75c7c78f3c23d822b1e78d19e298e9",
+   "url": "https://www.govinfo.gov/sitemap/USCOURTS/USCOURTS_caDC_2015_sitemap.xml"
+  },
+  "govinfo_uscourts_caDC_2016.xml": {
+   "bytes": 99174,
+   "sha256": "0851453cc6129174f3b4acc2f97e876c2e7c35a7220ce79ff9401d3388aca3f1",
+   "url": "https://www.govinfo.gov/sitemap/USCOURTS/USCOURTS_caDC_2016_sitemap.xml"
+  },
+  "govinfo_uscourts_caDC_2017.xml": {
+   "bytes": 99364,
+   "sha256": "aa5772ab5caca69450ddc69132eef95f03ff1c21e0d11491a7204d59de1d7915",
+   "url": "https://www.govinfo.gov/sitemap/USCOURTS/USCOURTS_caDC_2017_sitemap.xml"
+  },
+  "govinfo_uscourts_caDC_2018.xml": {
+   "bytes": 100504,
+   "sha256": "e839c397444a569706986915bed2973cf3b4e23a6def5240b20ae0edb7c7f0e8",
+   "url": "https://www.govinfo.gov/sitemap/USCOURTS/USCOURTS_caDC_2018_sitemap.xml"
+  },
+  "govinfo_uscourts_caDC_2019.xml": {
+   "bytes": 90814,
+   "sha256": "5531f0a97cafddb2b5f4e23d50d15091a1cfb5d098e6ef487fad0088eb62755b",
+   "url": "https://www.govinfo.gov/sitemap/USCOURTS/USCOURTS_caDC_2019_sitemap.xml"
+  },
+  "govinfo_uscourts_caDC_2020.xml": {
+   "bytes": 85319,
+   "sha256": "c6683b1115ff0a9db3b3fdcf7456b9e9c0c788fc04cb9ba484f17067221eb729",
+   "url": "https://www.govinfo.gov/sitemap/USCOURTS/USCOURTS_caDC_2020_sitemap.xml"
+  },
+  "govinfo_uscourts_index.xml": {
+   "bytes": 588289,
+   "sha256": "74cb3e14e3e6461abe126324ebc6c894c3943d7ff713ff771d798f2b5d76667d",
+   "url": "https://www.govinfo.gov/sitemap/USCOURTS_sitemap_index.xml"
+  },
+  "scotus_slip_08.html": {
+   "bytes": 244245,
+   "sha256": "d01e8437cf0fe1b9283d975021b8dab10e3d3e71d672898cb880cc5d1fe3335f",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/08"
+  },
+  "scotus_slip_09.html": {
+   "bytes": 244245,
+   "sha256": "b11c2316bb99f72be97e788c248e652dde5706fff2d7e8f589bad327c3dcc604",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/09"
+  },
+  "scotus_slip_10.html": {
+   "bytes": 244245,
+   "sha256": "9ba1b43e2a31bb1a53bebfa25d007b5906a0ccde5d35f3bcbf7c97841e3fdcb5",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/10"
+  },
+  "scotus_slip_11.html": {
+   "bytes": 244242,
+   "sha256": "90b0773822d0a3eaf915a8651bce1ebe280d18ca467652a9dc89dba83025cdf1",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/11"
+  },
+  "scotus_slip_12.html": {
+   "bytes": 244243,
+   "sha256": "ea3fd8a1221064c5b59b8e287795c028ae863c5ec2be1f3f2039b79e0de33616",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/12"
+  },
+  "scotus_slip_13.html": {
+   "bytes": 244245,
+   "sha256": "3315bca20cde2d7e93c737738cd494d2264a0d5d087c55b10ad027da6662217b",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/13"
+  },
+  "scotus_slip_14.html": {
+   "bytes": 244244,
+   "sha256": "48cd9bbe3fc8471c142759e73db52e990483973ffa65d1f6d961b191d6da236b",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/14"
+  },
+  "scotus_slip_15.html": {
+   "bytes": 244245,
+   "sha256": "4b2ecbf42ff1e9a0eeae7fd1ba9f55281fb159637ec2737bdddb48050f50f5ee",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/15"
+  },
+  "scotus_slip_16.html": {
+   "bytes": 244243,
+   "sha256": "c39837ee6a63817b6e2cec2df03f33a2ce611668ffdfd96f00cae5d07dcddf8c",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/16"
+  },
+  "scotus_slip_17.html": {
+   "bytes": 93138,
+   "sha256": "e843062c6120d99f878fdee77b599d545d1137464e852137fa83799aae548eb2",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/17"
+  },
+  "scotus_slip_18.html": {
+   "bytes": 111804,
+   "sha256": "20c75ead8cfef10d30c73efe20bc10ec4c83cb202e565aebf0f6c79dd6153662",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/18"
+  },
+  "scotus_slip_19.html": {
+   "bytes": 103805,
+   "sha256": "59c9b08f89cb2d443365864e3b70171858196f71315b315484734af43710c59b",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/19"
+  },
+  "scotus_slip_20.html": {
+   "bytes": 107740,
+   "sha256": "be9a96f922ba12ba408f5a1f1ec73a2972f0987acc259a636e4651c83f6bd51b",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/20"
+  },
+  "scotus_slip_21.html": {
+   "bytes": 105478,
+   "sha256": "73b143653db72095649c20cd1ffe6012da8e12e4bd396787f2b26810ee01bff5",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/21"
+  },
+  "scotus_slip_22.html": {
+   "bytes": 99496,
+   "sha256": "9254c6119de40ba40d93caf5c015a1a1bff8429e03e16151816bf9710cd1e7f0",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/22"
+  },
+  "scotus_slip_23.html": {
+   "bytes": 100394,
+   "sha256": "f54e12fd36e60c96f587e4a4c7d189f3590ab1181cc2a5dfc900f65fd2dbc1e6",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/23"
+  },
+  "scotus_slip_24.html": {
+   "bytes": 103585,
+   "sha256": "e42382b1feebfc80ab4803db9ae1401290ba9ad92eb97b8754bc9a9d389b1f1a",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/24"
+  },
+  "scotus_slip_25.html": {
+   "bytes": 110127,
+   "sha256": "ca16ab81836b6132d1cda681938bf3705155f481bbb7ad0b96c741f120528c77",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/25"
+  },
+  "scotus_slip_26.html": {
+   "bytes": 48618,
+   "sha256": "59217245f42fc96a69b574f77509def3792bd9648b6d03656cdafb567fd7032c",
+   "url": "https://www.supremecourt.gov/opinions/slipopinion/26"
+  },
+  "terms_cap_about.js": {
+   "bytes": 18458,
+   "sha256": "049043d594700751d1d720efdec0149233bf07dfb28d69c98cd1ff02da7659aa",
+   "url": "https://case.law/templates/cap-about-page.js"
+  },
+  "terms_cl_bulk.html": {
+   "bytes": 42189,
+   "sha256": "bbd77adef6825932d698eb59119f8359f595e1347f65b39b8d3724f7833a2863",
+   "url": "https://www.courtlistener.com/help/api/bulk-data/"
+  },
+  "terms_govinfo_policies.html": {
+   "bytes": 64169,
+   "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "terms_scotus_policies.html": {
+   "bytes": 45506,
+   "sha256": "a43a446163f734fc44da82bae0b8ba91cfc4482aa90401a0eb3fde0cef3a41a0",
+   "url": "https://www.supremecourt.gov/policies/web_policies_and_notices.aspx"
+  },
+  "terms_usagov_copyright.html": {
+   "bytes": 40560,
+   "sha256": "450ce10fdf3ed29662e509be3bce0bc0c6888a5f03c28f64f73e7b0738c068ac",
+   "url": "https://www.usa.gov/government-copyright"
+  },
+  "wd_court_ids.json": {
+   "bytes": 2639358,
+   "sha256": "f0925aa346f6827a2dd5dad2c8557dd33010a4e5671b208d70d64a13fc26d8fe",
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fitem%20%3Flabel%20%3Fdocket%20%3Fusr%20%3Fcap%20WHERE%20%7B%20%7B%20%3Fitem%20wdt%3AP7063%20%3Fdocket%20%7D%20UNION%20%7B%20%3Fitem%20wdt%3AP3147%20%3Fusr%20%7D%20UNION%20%7B%20%3Fitem%20wdt%3AP6090%20%3Fcap%20%7D%0A%20OPTIONAL%20%7B%20%3Fitem%20rdfs%3Alabel%20%3Flabel%20FILTER%28lang%28%3Flabel%29%3D%22en%22%29%20%7D%20%7D"
+  }
+ },
+ "govinfo_api_demo_key_status": 429,
+ "govinfo_uscourts": {
+  "caDC_packages_2015_2020_sitemaps": 2929,
+  "court_types": [
+   [
+    "district or other",
+    75
+   ],
+   [
+    "bankruptcy",
+    74
+   ],
+   [
+    "ca",
+    7
+   ]
+  ],
+  "court_year_sitemaps": 3684,
+  "courts": 156,
+  "years": [
+   "1970",
+   "2026"
+  ]
+ },
+ "join_cap_cite_to_courtlistener": {
+  "cap_us_556_up_cites": 2988,
+  "found_in_courtlistener": 2988
+ },
+ "join_cap_dc_circuit_docket_to_govinfo": {
+  "cap_f3d_volumes_read": [
+   906,
+   935
+  ],
+  "dc_circuit_cases": 169,
+  "decision_years": [
+   [
+    "2018",
+    27
+   ],
+   [
+    "2019",
+    142
+   ]
+  ],
+  "docket_in_govinfo_caDC_2015_2020": 167,
+  "sampled_cap_decision_date_in_package": 19,
+  "sampled_caption_overlap_ge_0_5": 13,
+  "sampled_with_mods": 20
+ },
+ "join_cap_dc_circuit_docket_to_govinfo_pairs": [
+  {
+   "cap_cite": "906 F.3d 1049",
+   "cap_date": "2018-08-17",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-1155; C/w 17-1181",
+   "cap_id": 12518842,
+   "govinfo_caption_overlap": 0.5,
+   "govinfo_opinion_dates": [
+    "2018-08-17"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-01155"
+  },
+  {
+   "cap_cite": "909 F.3d 1162",
+   "cap_date": "2018-12-07",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-1188",
+   "cap_id": 12519239,
+   "govinfo_caption_overlap": 0.75,
+   "govinfo_opinion_dates": [
+    "2018-12-07"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-01188"
+  },
+  {
+   "cap_cite": "910 F.3d 1245",
+   "cap_date": "2018-12-21",
+   "cap_date_in_govinfo_package": false,
+   "cap_docket": "No. 16-3078",
+   "cap_id": 12519383,
+   "govinfo_caption_overlap": 0.33,
+   "govinfo_opinion_dates": [
+    "2018-07-03"
+   ],
+   "govinfo_package": "USCOURTS-caDC-16-03078"
+  },
+  {
+   "cap_cite": "912 F.3d 605",
+   "cap_date": "2018-08-21",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-5068",
+   "cap_id": 12519685,
+   "govinfo_caption_overlap": 0.5,
+   "govinfo_opinion_dates": [
+    "2018-08-21",
+    "2018-12-21"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-05068"
+  },
+  {
+   "cap_cite": "913 F.3d 117",
+   "cap_date": "2019-01-15",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-5082",
+   "cap_id": 12519744,
+   "govinfo_caption_overlap": 0.5,
+   "govinfo_opinion_dates": [
+    "2019-01-15"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-05082"
+  },
+  {
+   "cap_cite": "916 F.3d 1047",
+   "cap_date": "2019-02-26",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 18-3052",
+   "cap_id": 12520127,
+   "govinfo_caption_overlap": 1.0,
+   "govinfo_opinion_dates": [
+    "2019-02-26"
+   ],
+   "govinfo_package": "USCOURTS-caDC-18-03052"
+  },
+  {
+   "cap_cite": "916 F.3d 1",
+   "cap_date": "2019-02-19",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-5207",
+   "cap_id": 12520122,
+   "govinfo_caption_overlap": 1.0,
+   "govinfo_opinion_dates": [
+    "2019-02-19"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-05207"
+  },
+  {
+   "cap_cite": "918 F.3d 944",
+   "cap_date": "2019-03-15",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 18-7066",
+   "cap_id": 12520484,
+   "govinfo_caption_overlap": 1.0,
+   "govinfo_opinion_dates": [
+    "2019-03-15"
+   ],
+   "govinfo_package": "USCOURTS-caDC-18-07066"
+  },
+  {
+   "cap_cite": "920 F.3d 842",
+   "cap_date": "2019-04-05",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-5149",
+   "cap_id": 12520733,
+   "govinfo_caption_overlap": 1.0,
+   "govinfo_opinion_dates": [
+    "2019-04-05"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-05149"
+  },
+  {
+   "cap_cite": "921 F.3d 257",
+   "cap_date": "2019-04-23",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-1273",
+   "cap_id": 12520793,
+   "govinfo_caption_overlap": 1.0,
+   "govinfo_opinion_dates": [
+    "2019-04-23"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-01273"
+  },
+  {
+   "cap_cite": "923 F.3d 1095",
+   "cap_date": "2019-05-10",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 18-7052; C/w 18-7053; No. 18-7060; C/w 18-7065; 18-7090; No. 18-7122",
+   "cap_id": 12521006,
+   "govinfo_caption_overlap": 1.0,
+   "govinfo_opinion_dates": [
+    "2019-05-10"
+   ],
+   "govinfo_package": "USCOURTS-caDC-18-07052"
+  },
+  {
+   "cap_cite": "924 F.3d 1261",
+   "cap_date": "2019-05-24",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-1266",
+   "cap_id": 12521139,
+   "govinfo_caption_overlap": 0.0,
+   "govinfo_opinion_dates": [
+    "2019-05-24"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-01266"
+  },
+  {
+   "cap_cite": "925 F.3d 1240",
+   "cap_date": "2019-06-07",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-7071",
+   "cap_id": 12521268,
+   "govinfo_caption_overlap": 0.33,
+   "govinfo_opinion_dates": [
+    "2019-06-07"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-07071"
+  },
+  {
+   "cap_cite": "925 F.3d 503",
+   "cap_date": "2019-06-04",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-5203",
+   "cap_id": 12521310,
+   "govinfo_caption_overlap": 0.4,
+   "govinfo_opinion_dates": [
+    "2019-06-04"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-05203"
+  },
+  {
+   "cap_cite": "926 F.3d 837",
+   "cap_date": "2019-06-14",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 18-1037; C/w 18-1043",
+   "cap_id": 12521455,
+   "govinfo_caption_overlap": 0.33,
+   "govinfo_opinion_dates": [
+    "2019-06-14"
+   ],
+   "govinfo_package": "USCOURTS-caDC-18-01037"
+  },
+  {
+   "cap_cite": "927 F.3d 532",
+   "cap_date": "2019-06-25",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 18-1028",
+   "cap_id": 12521553,
+   "govinfo_caption_overlap": 0.5,
+   "govinfo_opinion_dates": [
+    "2019-06-25"
+   ],
+   "govinfo_package": "USCOURTS-caDC-18-01028"
+  },
+  {
+   "cap_cite": "928 F.3d 1070",
+   "cap_date": "2019-07-05",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 17-7152",
+   "cap_id": 12521607,
+   "govinfo_caption_overlap": 0.33,
+   "govinfo_opinion_dates": [
+    "2019-07-05"
+   ],
+   "govinfo_package": "USCOURTS-caDC-17-07152"
+  },
+  {
+   "cap_cite": "929 F.3d 737",
+   "cap_date": "2019-07-12",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 18-1160",
+   "cap_id": 12521809,
+   "govinfo_caption_overlap": 0.67,
+   "govinfo_opinion_dates": [
+    "2019-07-12"
+   ],
+   "govinfo_package": "USCOURTS-caDC-18-01160"
+  },
+  {
+   "cap_cite": "930 F.3d 519",
+   "cap_date": "2019-07-19",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 18-7028",
+   "cap_id": 12521907,
+   "govinfo_caption_overlap": 0.67,
+   "govinfo_opinion_dates": [
+    "2019-07-19"
+   ],
+   "govinfo_package": "USCOURTS-caDC-18-07028"
+  },
+  {
+   "cap_cite": "932 F.3d 957",
+   "cap_date": "2019-08-02",
+   "cap_date_in_govinfo_package": true,
+   "cap_docket": "No. 18-3003",
+   "cap_id": 12522220,
+   "govinfo_caption_overlap": 0.33,
+   "govinfo_opinion_dates": [
+    "2019-08-02"
+   ],
+   "govinfo_package": "USCOURTS-caDC-18-03003"
+  },
+  {
+   "cap_cite": "906 F.3d 1069",
+   "cap_date": "2018-10-19",
+   "cap_docket": "No. 16-1314; C/w 16-1318, 16-1384",
+   "cap_id": 12518843,
+   "govinfo_package": "USCOURTS-caDC-16-01314"
+  },
+  {
+   "cap_cite": "906 F.3d 124",
+   "cap_date": "2018-10-12",
+   "cap_docket": "No. 17-5246",
+   "cap_id": 12518859,
+   "govinfo_package": "USCOURTS-caDC-17-05246"
+  },
+  {
+   "cap_cite": "907 F.3d 606",
+   "cap_date": "2018-10-26",
+   "cap_docket": "No. 17-7154",
+   "cap_id": 12519053,
+   "govinfo_package": "USCOURTS-caDC-17-07154"
+  },
+  {
+   "cap_cite": "907 F.3d 612",
+   "cap_date": "2018-11-02",
+   "cap_docket": "No. 17-5269",
+   "cap_id": 12519055,
+   "govinfo_package": "USCOURTS-caDC-17-05269"
+  },
+  {
+   "cap_cite": "907 F.3d 623",
+   "cap_date": "2018-11-02",
+   "cap_docket": "No. 17-1204; C/w 17-1205, 17-1207",
+   "cap_id": 12519056,
+   "govinfo_package": "USCOURTS-caDC-17-01204"
+  },
+  {
+   "cap_cite": "909 F.3d 1148",
+   "cap_date": "2018-11-30",
+   "cap_docket": "No. 17-5095",
+   "cap_id": 12519237,
+   "govinfo_package": "USCOURTS-caDC-17-05095"
+  },
+  {
+   "cap_cite": "909 F.3d 1155",
+   "cap_date": "2018-12-04",
+   "cap_docket": "No. 17-1116",
+   "cap_id": 12519238,
+   "govinfo_package": "USCOURTS-caDC-17-01116"
+  },
+  {
+   "cap_cite": "909 F.3d 1177",
+   "cap_date": "2018-12-07",
+   "cap_docket": "No. 17-7151",
+   "cap_id": 12519240,
+   "govinfo_package": "USCOURTS-caDC-17-07151"
+  },
+  {
+   "cap_cite": "909 F.3d 1186",
+   "cap_date": "2018-12-07",
+   "cap_docket": "No. 17-7169",
+   "cap_id": 12519242,
+   "govinfo_package": "USCOURTS-caDC-17-07169"
+  },
+  {
+   "cap_cite": "909 F.3d 1199",
+   "cap_date": "2018-12-11",
+   "cap_docket": "No. 17-3052",
+   "cap_id": 12519243,
+   "govinfo_package": "USCOURTS-caDC-17-03052"
+  },
+  {
+   "cap_cite": "909 F.3d 427",
+   "cap_date": "2018-08-10",
+   "cap_docket": "No. 16-1320; C/w 16-1369",
+   "cap_id": 12519290,
+   "govinfo_package": "USCOURTS-caDC-16-01320"
+  },
+  {
+   "cap_cite": "909 F.3d 438",
+   "cap_date": "2018-11-27",
+   "cap_docket": "No. 17-1272; C/w 18-5016",
+   "cap_id": 12519291,
+   "govinfo_package": "USCOURTS-caDC-17-01272"
+  },
+  {
+   "cap_cite": "909 F.3d 446",
+   "cap_date": "2018-11-30",
+   "cap_docket": "No. 18-5176; C/w 18-5177",
+   "cap_id": 12519292,
+   "govinfo_package": "USCOURTS-caDC-18-05176"
+  },
+  {
+   "cap_cite": "910 F.3d 1232",
+   "cap_date": "2018-12-18",
+   "cap_docket": "No. 17-5225",
+   "cap_id": 12519382,
+   "govinfo_package": "USCOURTS-caDC-17-05225"
+  },
+  {
+   "cap_cite": "910 F.3d 1248",
+   "cap_date": "2018-12-21",
+   "cap_docket": "No. 17-7171",
+   "cap_id": 12519384,
+   "govinfo_package": "USCOURTS-caDC-17-07171"
+  },
+  {
+   "cap_cite": "910 F.3d 527",
+   "cap_date": "2018-12-07",
+   "cap_docket": "No. 17-5238",
+   "cap_id": 12519443,
+   "govinfo_package": "USCOURTS-caDC-17-05238"
+  },
+  {
+   "cap_cite": "910 F.3d 538",
+   "cap_date": "2018-12-07",
+   "cap_docket": "No. 17-1213",
+   "cap_id": 12519444,
+   "govinfo_package": "USCOURTS-caDC-17-01213"
+  },
+  {
+   "cap_cite": "911 F.3d 1167",
+   "cap_date": "2018-12-28",
+   "cap_docket": "No. 17-7056",
+   "cap_id": 12519513,
+   "govinfo_package": "USCOURTS-caDC-17-07056"
+  },
+  {
+   "cap_cite": "911 F.3d 1195",
+   "cap_date": "2018-12-28",
+   "cap_docket": "No. 16-1028; C/w 16-1063; 16-1064",
+   "cap_id": 12519515,
+   "govinfo_package": "USCOURTS-caDC-16-01028"
+  },
+  {
+   "cap_cite": "911 F.3d 1236",
+   "cap_date": "2018-12-28",
+   "cap_docket": "No. 17-1275",
+   "cap_id": 12519516,
+   "govinfo_package": "USCOURTS-caDC-17-01275"
+  }
+ ],
+ "join_scotus_cite_to_courtlistener": {
+  "by_term_missing": [
+   [
+    2019,
+    8
+   ],
+   [
+    2025,
+    73
+   ],
+   [
+    2026,
+    2
+   ]
+  ],
+  "found_in_courtlistener": 502,
+  "one_cluster": 265,
+  "slip_opinions_with_us_cite": 585
+ },
+ "join_scotus_cite_to_courtlistener_pairs": [
+  {
+   "cite": "605 U.S. 327",
+   "cl_cluster_ids": [
+    10599006,
+    10776843
+   ],
+   "docket": "24-304",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 303",
+   "cl_cluster_ids": [
+    10599010,
+    10776847
+   ],
+   "docket": "23-1039",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 280",
+   "cl_cluster_ids": [
+    10599005,
+    10776842
+   ],
+   "docket": "23-1141",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 238",
+   "cl_cluster_ids": [
+    10599007,
+    10599914,
+    10776844
+   ],
+   "docket": "24-154",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 223",
+   "cl_cluster_ids": [
+    10599008,
+    10776845
+   ],
+   "docket": "23-1201",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 204",
+   "cl_cluster_ids": [
+    10599009,
+    10599915,
+    10776846
+   ],
+   "docket": "23-1259",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 168",
+   "cl_cluster_ids": [
+    10594741,
+    10776848
+   ],
+   "docket": "23-975",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 165",
+   "cl_cluster_ids": [
+    10589835,
+    10776849
+   ],
+   "docket": "24-394",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 114",
+   "cl_cluster_ids": [
+    10589836,
+    10776850
+   ],
+   "docket": "23-909",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 91",
+   "cl_cluster_ids": [
+    10585849,
+    10776851
+   ],
+   "docket": "24A1007",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 73",
+   "cl_cluster_ids": [
+    10584846,
+    10776852
+   ],
+   "docket": "23-1239",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 38",
+   "cl_cluster_ids": [
+    10419644,
+    10776853
+   ],
+   "docket": "23-861",
+   "term": 2024
+  },
+  {
+   "cite": "605 U.S. 1",
+   "cl_cluster_ids": [
+    10402066,
+    10776854
+   ],
+   "docket": "23-715",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 712",
+   "cl_cluster_ids": [
+    10382235,
+    10776855
+   ],
+   "docket": "23-929",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 693",
+   "cl_cluster_ids": [
+    10380479,
+    10776856
+   ],
+   "docket": "23-1007",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 670",
+   "cl_cluster_ids": [
+    10373795,
+    10776857
+   ],
+   "docket": "24A931",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 650",
+   "cl_cluster_ids": [
+    10373019,
+    10776858
+   ],
+   "docket": "24A910",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 593",
+   "cl_cluster_ids": [
+    10371243,
+    10776859
+   ],
+   "docket": "23-365",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 542",
+   "cl_cluster_ids": [
+    10371320,
+    10776860
+   ],
+   "docket": "23-1038",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 518",
+   "cl_cluster_ids": [
+    10364524,
+    10776861
+   ],
+   "docket": "23-824",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 458",
+   "cl_cluster_ids": [
+    10364525,
+    10371244,
+    10776862
+   ],
+   "docket": "23-852",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 423",
+   "cl_cluster_ids": [
+    10360913,
+    10776864
+   ],
+   "docket": "23-825",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 408",
+   "cl_cluster_ids": [
+    10360912,
+    10776863
+   ],
+   "docket": "23-1095",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 369",
+   "cl_cluster_ids": [
+    10350373,
+    10776865
+   ],
+   "docket": "23-713",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 334",
+   "cl_cluster_ids": [
+    10349494,
+    10776866
+   ],
+   "docket": "23-753",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 321",
+   "cl_cluster_ids": [
+    10339958,
+    10776868
+   ],
+   "docket": "23-900",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 305",
+   "cl_cluster_ids": [
+    10339957,
+    10776867
+   ],
+   "docket": "23-971",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 226",
+   "cl_cluster_ids": [
+    10339023,
+    10339193,
+    10776870
+   ],
+   "docket": "22-7466",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 192",
+   "cl_cluster_ids": [
+    10339022,
+    10776869
+   ],
+   "docket": "23-621",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 168",
+   "cl_cluster_ids": [
+    10337235,
+    10776872
+   ],
+   "docket": "23-191",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 140",
+   "cl_cluster_ids": [
+    10337234,
+    10776871
+   ],
+   "docket": "23-1127",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 115",
+   "cl_cluster_ids": [
+    10337236,
+    10776873
+   ],
+   "docket": "23-867",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 86",
+   "cl_cluster_ids": [
+    10318017,
+    10776874
+   ],
+   "docket": "23-6573",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 56",
+   "cl_cluster_ids": [
+    10316651,
+    10316927,
+    10776875
+   ],
+   "docket": "24-656",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 45",
+   "cl_cluster_ids": [
+    10314190,
+    10776877
+   ],
+   "docket": "23-217",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 22",
+   "cl_cluster_ids": [
+    10314189,
+    10776876
+   ],
+   "docket": "23-677",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 20",
+   "cl_cluster_ids": [
+    10291448,
+    10776878
+   ],
+   "docket": "23-970",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 6",
+   "cl_cluster_ids": [
+    10291046,
+    10776879
+   ],
+   "docket": "23-583",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 4",
+   "cl_cluster_ids": [
+    10282191,
+    10776880
+   ],
+   "docket": "23-980",
+   "term": 2024
+  },
+  {
+   "cite": "604 U.S. 1",
+   "cl_cluster_ids": [
+    10232425,
+    10776881
+   ],
+   "docket": "23-167",
+   "term": 2024
+  }
+ ],
+ "join_wikidata_P3147_to_cap_us_556_up": {
+  "resolve": 37
+ },
+ "join_wikidata_P3147_to_courtlistener": {
+  "P3147_values": 3517,
+  "also_in_cap_556_up": 37,
+  "caption_overlap_with_cap_ge_0_5": 37,
+  "non_us_reporter_values": 1,
+  "parse_as_volume_page": 3516,
+  "resolve_to_courtlistener_us_cite": 3515
+ },
+ "join_wikidata_P6090_to_cap_us_556_up": {
+  "P6090_values": 7,
+  "resolve_in_cap_us_556_up": 0
+ },
+ "join_wikidata_P7063_to_scotus_slip": {
+  "P7063_values": 4283,
+  "P7063_values_of_docket_form": 1813,
+  "caption_overlap_ge_0_5": 285,
+  "caption_overlap_lt_0_5": 2,
+  "resolve_to_slip_opinion_docket": 287,
+  "slip_cite_equals_wikidata_P3147": 2,
+  "slip_opinions_with_docket_form": 555
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 86,
+  "made_this_run": 22,
+  "source_bodies": 106
+ },
+ "run_date": "2026-12-06",
+ "scotus_slip": {
+  "by_term": [
+   [
+    2017,
+    56
+   ],
+   [
+    2018,
+    73
+   ],
+   [
+    2019,
+    63
+   ],
+   [
+    2020,
+    68
+   ],
+   [
+    2021,
+    66
+   ],
+   [
+    2022,
+    58
+   ],
+   [
+    2023,
+    60
+   ],
+   [
+    2024,
+    67
+   ],
+   [
+    2025,
+    74
+   ],
+   [
+    2026,
+    2
+   ]
+  ],
+  "distinct_dockets": 585,
+  "opinions": 587,
+  "summary_chars": 143211,
+  "summary_mentions_usc": 191,
+  "summary_states_disposition": 73,
+  "terms_read": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "with_pdf": 587,
+  "with_summary": 586,
+  "with_us_cite": 585
+ },
+ "scotus_slip_vs_cap_overlap": {
+  "slip_dockets_in_cap_us": 5
+ },
+ "scotus_terms_2008_2016_page_title": {
+  "2008": "U.S. Reports",
+  "2009": "U.S. Reports",
+  "2010": "U.S. Reports",
+  "2011": "U.S. Reports",
+  "2012": "U.S. Reports",
+  "2013": "U.S. Reports",
+  "2014": "U.S. Reports",
+  "2015": "U.S. Reports",
+  "2016": "U.S. Reports"
+ },
+ "terms": {
+  "cap": {
+   "bytes": 18458,
+   "http_status": 200,
+   "keyword_sentences": [
+    "court decisions freely available to the public online in a consistent format, digitized from the collection of the Harvard Law School Library.",
+    "This process was funded in part by an industry partner who worked with us for the first few years post-digitization to provide access to the data to researchers and the public, rather than other commercial entities.",
+    "Members of our team created metadata for each volume, including a unique barcode, reporter name, title, jurisdiction, publication date and other volume-level information.",
+    "In addition, for cases from volumes not yet in the public domain, our vendor redacted any headnotes.",
+    "Usage and Access The CAP data is free for the public to use and access.",
+    "Learning to conduct legal research: If you have access to a public law library , its librarians should be able to help you learn legal research skills."
+   ],
+   "quotes": {
+    "The CAP data is free for the public to use and access.": true
+   },
+   "url": "https://case.law/templates/cap-about-page.js"
+  },
+  "courtlistener": {
+   "bytes": 42189,
+   "http_status": 200,
+   "keyword_sentences": [
+    "[gh-285]: https://github.com/freelawproject/courtlistener/issues/285 [gh-1983]: https://github.com/freelawproject/courtlistener/issues/1983 [scanned-case-law]: #courtlistener/help/case-law/scanned-case-law ### Copyright Our bulk data files are free of known copyright restrictions.",
+    "Copyright Our bulk data files are free of known copyright restrictions.",
+    "15,318 views Last updated 3 days, 4 hours ago Creator: mike On this page Overview Browse the Data Files Data Format and Field Definitions Schema Diagrams Data Types Case Law Financial Disclosures Judges Oral Arguments Case Law Embeddings Odds and Ends Generation Schedule Adding Features and Fixing Bugs Release Notes Copyright A project of Free Law Project Help"
+   ],
+   "quotes": {
+    "Our bulk data files are free of known copyright restrictions.": true
+   },
+   "url": "https://www.courtlistener.com/help/api/bulk-data/"
+  },
+  "govinfo": {
+   "bytes": 64169,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The intent of the section is to place in the public domain all work of the United States Government, which is defined in 17 U.S.C. § 101 as work prepared by an officer or employee of the United States Government as part of the person's official duties.": true
+   },
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "scotus_site_policies": {
+   "bytes": 45506,
+   "http_status": 200,
+   "keyword_sentences": [
+    "The Supreme Court cannot authorize the use of copyrighted materials contained in linked websites."
+   ],
+   "quotes": {},
+   "url": "https://www.supremecourt.gov/policies/web_policies_and_notices.aspx"
+  },
+  "us_government_work": {
+   "bytes": 40560,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Learn about copyright and federal government materials | USAGov Skip to main content An official website of the United States government Here's how you know Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States.",
+    "Home Close Search 1-844-USAGOV1 Laws and legal issues Federal laws and regulations Research federal laws How laws are made Your government files through the Privacy Act Copyrighted government works Impeachment process Menu Call us at 1-844-USAGOV1 Search All topics and services The U.S.",
+    "government materials you can use The Library of Congress (LOC) has a special collection of federal government materials that are not subject to copyright protection.",
+    "Find copyright-free images from the federal government.",
+    "Search LOC’s digital collections to find copyright-free books, newspapers, maps, music, films, and more .",
+    "In other cases, agencies may release copyright-protected materials under a Creative Commons “CC-BY” or similar license, which requires attribution for use."
+   ],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "wikidata": {
+  "P3147_samples": [
+   "163/us/537",
+   "226/us/137",
+   "242/us/195",
+   "246/us/289",
+   "255/f3d/849",
+   "255/us/298",
+   "282/us/101",
+   "293/us/55/pflueger-v-sherman"
+  ],
+  "P7063_samples": [
+   "00-1021",
+   "00-1045",
+   "00-1073",
+   "00-1089",
+   "00-1167",
+   "00-1187",
+   "00-1214",
+   "00-1293"
+  ],
+  "items": 4282,
+  "with_P3147_us_reports_id": 3510,
+  "with_P6090_cap_id": 7,
+  "with_P7063_docket": 4243
+ },
+ "wikidata_pairs": {
+  "P3147": [
+   {
+    "P3147": "561/us/661",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "561 U.S. 661",
+    "cl_cluster_ids": [
+     150544,
+     6797303
+    ],
+    "qid": "Q5109841"
+   },
+   {
+    "P3147": "562/us/44",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "562 U.S. 44",
+    "cl_cluster_ids": [
+     182568,
+     7341383
+    ],
+    "qid": "Q6797513"
+   },
+   {
+    "P3147": "557/us/519",
+    "caption_overlap_with_cap": 0.75,
+    "cite": "557 U.S. 519",
+    "cl_cluster_ids": [
+     145849
+    ],
+    "qid": "Q5194392"
+   },
+   {
+    "P3147": "556/us/568",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "556 U.S. 568",
+    "cl_cluster_ids": [
+     145881
+    ],
+    "qid": "Q5246683"
+   },
+   {
+    "P3147": "561/us/186",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "561 U.S. 186",
+    "cl_cluster_ids": [
+     150541,
+     6797289
+    ],
+    "qid": "Q5288068"
+   },
+   {
+    "P3147": "557/us/404",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "557 U.S. 404",
+    "cl_cluster_ids": [
+     145851
+    ],
+    "qid": "Q4816540"
+   },
+   {
+    "P3147": "560/us/474",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "560 U.S. 474",
+    "cl_cluster_ids": [
+     147954
+    ],
+    "qid": "Q4859600"
+   },
+   {
+    "P3147": "556/us/1",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "556 U.S. 1",
+    "cl_cluster_ids": [
+     145901
+    ],
+    "qid": "Q4865425"
+   },
+   {
+    "P3147": "561/us/593",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "561 U.S. 593",
+    "cl_cluster_ids": [
+     149649,
+     6797301
+    ],
+    "qid": "Q4913598"
+   },
+   {
+    "P3147": "557/us/230",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "557 U.S. 230",
+    "cl_cluster_ids": [
+     145855
+    ],
+    "qid": "Q5468892"
+   },
+   {
+    "P3147": "561/us/477",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "561 U.S. 477",
+    "cl_cluster_ids": [
+     149586,
+     149703,
+     6797299
+    ],
+    "qid": "Q5499814"
+   },
+   {
+    "P3147": "558/us/310",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "558 U.S. 310",
+    "cl_cluster_ids": [
+     1741
+    ],
+    "qid": "Q1092602"
+   },
+   {
+    "P3147": "564/us/647",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "564 U.S. 647",
+    "cl_cluster_ids": [
+     219509,
+     7345720
+    ],
+    "qid": "Q4996700"
+   },
+   {
+    "P3147": "561/us/1",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "561 U.S. 1",
+    "cl_cluster_ids": [
+     149008,
+     6797285
+    ],
+    "qid": "Q5879622"
+   },
+   {
+    "P3147": "556/us/163",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "556 U.S. 163",
+    "cl_cluster_ids": [
+     145894
+    ],
+    "qid": "Q16842285"
+   },
+   {
+    "P3147": "556/us/81",
+    "caption_overlap_with_cap": 0.5,
+    "cite": "556 U.S. 81",
+    "cl_cluster_ids": [
+     145899
+    ],
+    "qid": "Q16960158"
+   },
+   {
+    "P3147": "569/us/278",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "569 U.S. 278",
+    "cl_cluster_ids": [
+     867645
+    ],
+    "qid": "Q16985033"
+   },
+   {
+    "P3147": "561/us/742",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "561 U.S. 742",
+    "cl_cluster_ids": [
+     149702
+    ],
+    "qid": "Q5360440"
+   },
+   {
+    "P3147": "563/us/804",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "563 U.S. 804",
+    "cl_cluster_ids": [
+     218178,
+     7345361
+    ],
+    "qid": "Q5387907"
+   },
+   {
+    "P3147": "556/us/247",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "556 U.S. 247",
+    "cl_cluster_ids": [
+     145890
+    ],
+    "qid": "Q4549948"
+   },
+   {
+    "P3147": "560/us/183",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "560 U.S. 183",
+    "cl_cluster_ids": [
+     146986,
+     6796077
+    ],
+    "qid": "Q4744573"
+   },
+   {
+    "P3147": "556/us/148",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "556 U.S. 148",
+    "cl_cluster_ids": [
+     145895
+    ],
+    "qid": "Q7338059"
+   },
+   {
+    "P3147": "557/us/1",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "557 U.S. 1",
+    "cl_cluster_ids": [
+     145862
+    ],
+    "qid": "Q7209053"
+   },
+   {
+    "P3147": "557/us/364",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "557 U.S. 364",
+    "cl_cluster_ids": [
+     145852
+    ],
+    "qid": "Q7398718"
+   },
+   {
+    "P3147": "560/us/305",
+    "caption_overlap_with_cap": 1.0,
+    "cite": "560 U.S. 305",
+    "cl_cluster_ids": [
+     147531
+    ],
+    "qid": "Q7408608"
+   }
+  ],
+  "P6090": [],
+  "P7063": [
+   {
+    "P7063": "18-956",
+    "caption_overlap": 1.0,
+    "qid": "Q7099310",
+    "slip_cite": "593 U.S. 1",
+    "slip_date": "4/05/21",
+    "slip_docket": "18-956",
+    "term": 2020
+   },
+   {
+    "P7063": "17-1678",
+    "caption_overlap": 0.5,
+    "qid": "Q17421026",
+    "slip_cite": "589 U.S. 93",
+    "slip_date": "2/25/20",
+    "slip_docket": "17-1678",
+    "term": 2019
+   },
+   {
+    "P7063": "21-5726",
+    "caption_overlap": 1.0,
+    "qid": "Q19084084",
+    "slip_cite": "596 U.S. 528",
+    "slip_date": "6/13/22",
+    "slip_docket": "21-5726",
+    "term": 2021
+   },
+   {
+    "P7063": "16-402",
+    "caption_overlap": 1.0,
+    "qid": "Q19023931",
+    "slip_cite": "585 U.S. 296",
+    "slip_date": "6/22/18",
+    "slip_docket": "16-402",
+    "term": 2017
+   },
+   {
+    "P7063": "16-111",
+    "caption_overlap": 0.83,
+    "qid": "Q20714241",
+    "slip_cite": "584 U.S. 617",
+    "slip_date": "6/04/18",
+    "slip_docket": "16-111",
+    "term": 2017
+   },
+   {
+    "P7063": "17-2",
+    "caption_overlap": 1.0,
+    "qid": "Q22906897",
+    "slip_cite": "584 U.S. 236",
+    "slip_date": "4/17/18",
+    "slip_docket": "17-2",
+    "term": 2017
+   },
+   {
+    "P7063": "17-2",
+    "caption_overlap": 1.0,
+    "qid": "Q25206425",
+    "slip_cite": "584 U.S. 236",
+    "slip_date": "4/17/18",
+    "slip_docket": "17-2",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1161",
+    "caption_overlap": 1.0,
+    "qid": "Q28407485",
+    "slip_cite": "585 U.S. 48",
+    "slip_date": "6/18/18",
+    "slip_docket": "16-1161",
+    "term": 2017
+   },
+   {
+    "P7063": "16-476",
+    "caption_overlap": 0.8,
+    "qid": "Q39056055",
+    "slip_cite": "584 U.S. 453",
+    "slip_date": "5/14/18",
+    "slip_docket": "16-476",
+    "term": 2017
+   },
+   {
+    "P7063": "17-654",
+    "caption_overlap": 1.0,
+    "qid": "Q42954591",
+    "slip_cite": "584 U.S. 726",
+    "slip_date": "6/04/18",
+    "slip_docket": "17-654",
+    "term": 2017
+   },
+   {
+    "P7063": "16-285",
+    "caption_overlap": 1.0,
+    "qid": "Q42972815",
+    "slip_cite": "584 U.S. 497",
+    "slip_date": "5/21/18",
+    "slip_docket": "16-285",
+    "term": 2017
+   },
+   {
+    "P7063": "19-518",
+    "caption_overlap": 0.75,
+    "qid": "Q43078921",
+    "slip_cite": "591 U.S. 655",
+    "slip_date": "7/06/20",
+    "slip_docket": "19-518",
+    "term": 2019
+   },
+   {
+    "P7063": "16-1027",
+    "caption_overlap": 1.0,
+    "qid": "Q43082145",
+    "slip_cite": "584 U.S. 586",
+    "slip_date": "5/29/18",
+    "slip_docket": "16-1027",
+    "term": 2017
+   },
+   {
+    "P7063": "18-587",
+    "caption_overlap": 0.67,
+    "qid": "Q48743236",
+    "slip_cite": "591 U.S. 1",
+    "slip_date": "6/18/20",
+    "slip_docket": "18-587",
+    "term": 2019
+   },
+   {
+    "P7063": "17-494",
+    "caption_overlap": 1.0,
+    "qid": "Q48814594",
+    "slip_cite": "585 U.S. 162",
+    "slip_date": "6/21/18",
+    "slip_docket": "17-494",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1140",
+    "caption_overlap": 1.0,
+    "qid": "Q48815554",
+    "slip_cite": "585 U.S. 755",
+    "slip_date": "6/26/18",
+    "slip_docket": "16-1140",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1466",
+    "caption_overlap": 0.5,
+    "qid": "Q50638467",
+    "slip_cite": "585 U.S. 878",
+    "slip_date": "6/27/18",
+    "slip_docket": "16-1466",
+    "term": 2017
+   },
+   {
+    "P7063": "17-965",
+    "caption_overlap": 1.0,
+    "qid": "Q55222820",
+    "slip_cite": "585 U.S. 667",
+    "slip_date": "6/26/18",
+    "slip_docket": "17-965",
+    "term": 2017
+   },
+   {
+    "P7063": "17-586",
+    "caption_overlap": 1.0,
+    "qid": "Q55390614",
+    "slip_cite": "585 U.S. 579",
+    "slip_date": "6/25/18",
+    "slip_docket": "17-586",
+    "term": 2017
+   },
+   {
+    "P7063": "16-712",
+    "caption_overlap": 1.0,
+    "qid": "Q55390639",
+    "slip_cite": "584 U.S. 325",
+    "slip_date": "4/24/18",
+    "slip_docket": "16-712",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1371",
+    "caption_overlap": 1.0,
+    "qid": "Q55391067",
+    "slip_cite": "584 U.S. 395",
+    "slip_date": "5/14/18",
+    "slip_docket": "16-1371",
+    "term": 2017
+   },
+   {
+    "P7063": "16-8255",
+    "caption_overlap": 1.0,
+    "qid": "Q55391080",
+    "slip_cite": "584 U.S. 414",
+    "slip_date": "5/14/18",
+    "slip_docket": "16-8255",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1150",
+    "caption_overlap": 1.0,
+    "qid": "Q55391092",
+    "slip_cite": "584 U.S. 59",
+    "slip_date": "3/27/18",
+    "slip_docket": "16-1150",
+    "term": 2017
+   },
+   {
+    "P7063": "16-969",
+    "caption_overlap": 1.0,
+    "qid": "Q55391223",
+    "slip_cite": "584 U.S. 357",
+    "slip_date": "4/24/18",
+    "slip_docket": "16-969",
+    "term": 2017
+   },
+   {
+    "P7063": "17-204",
+    "caption_overlap": 1.0,
+    "qid": "Q55391760",
+    "slip_cite": "587 U.S. 273",
+    "slip_date": "5/13/19",
+    "slip_docket": "17-204",
+    "term": 2018
+   },
+   {
+    "P7063": "17-130",
+    "caption_overlap": 0.5,
+    "qid": "Q55391828",
+    "slip_cite": "585 U.S. 237",
+    "slip_date": "6/21/18",
+    "slip_docket": "17-130",
+    "term": 2017
+   },
+   {
+    "P7063": "17-333",
+    "caption_overlap": 1.0,
+    "qid": "Q55605215",
+    "slip_cite": "585 U.S. 155",
+    "slip_date": "6/18/18",
+    "slip_docket": "17-333",
+    "term": 2017
+   },
+   {
+    "P7063": "17-961",
+    "caption_overlap": 1.0,
+    "qid": "Q55611994",
+    "slip_cite": "586 U.S. 485",
+    "slip_date": "3/20/19",
+    "slip_docket": "17-961",
+    "term": 2018
+   },
+   {
+    "P7063": "16-499",
+    "caption_overlap": 1.0,
+    "qid": "Q55615033",
+    "slip_cite": "584 U.S. 241",
+    "slip_date": "4/24/18",
+    "slip_docket": "16-499",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1435",
+    "caption_overlap": 1.0,
+    "qid": "Q55623358",
+    "slip_cite": "585 U.S. 1",
+    "slip_date": "6/14/18",
+    "slip_docket": "16-1435",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1454",
+    "caption_overlap": 1.0,
+    "qid": "Q55627371",
+    "slip_cite": "585 U.S. 529",
+    "slip_date": "6/25/18",
+    "slip_docket": "16-1454",
+    "term": 2017
+   },
+   {
+    "P7063": "15-1498",
+    "caption_overlap": 1.0,
+    "qid": "Q55632910",
+    "slip_cite": "584 U.S. 148",
+    "slip_date": "4/17/18",
+    "slip_docket": "15-1498",
+    "term": 2017
+   },
+   {
+    "P7063": "17-269",
+    "caption_overlap": 1.0,
+    "qid": "Q55637440",
+    "slip_cite": "584 U.S. 837",
+    "slip_date": "6/11/18",
+    "slip_docket": "17-269",
+    "term": 2017
+   },
+   {
+    "P7063": "16-6855",
+    "caption_overlap": 1.0,
+    "qid": "Q55637783",
+    "slip_cite": "584 U.S. 122",
+    "slip_date": "4/17/18",
+    "slip_docket": "16-6855",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1220",
+    "caption_overlap": 0.83,
+    "qid": "Q56274393",
+    "slip_cite": "585 U.S. 33",
+    "slip_date": "6/14/18",
+    "slip_docket": "16-1220",
+    "term": 2017
+   },
+   {
+    "P7063": "17-571",
+    "caption_overlap": 0.86,
+    "qid": "Q56274602",
+    "slip_cite": "586 U.S. 296",
+    "slip_date": "3/04/19",
+    "slip_docket": "17-571",
+    "term": 2018
+   },
+   {
+    "P7063": "17-432",
+    "caption_overlap": 1.0,
+    "qid": "Q56289928",
+    "slip_cite": "584 U.S. 732",
+    "slip_date": "6/11/18",
+    "slip_docket": "17-432",
+    "term": 2017
+   },
+   {
+    "P7063": "17-646",
+    "caption_overlap": 1.0,
+    "qid": "Q60745610",
+    "slip_cite": "587 U.S. 678",
+    "slip_date": "6/17/19",
+    "slip_docket": "17-646",
+    "term": 2018
+   },
+   {
+    "P7063": "17-71",
+    "caption_overlap": 0.83,
+    "qid": "Q60747398",
+    "slip_cite": "586 U.S. 9",
+    "slip_date": "11/27/18",
+    "slip_docket": "17-71",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1091",
+    "caption_overlap": 1.0,
+    "qid": "Q60754683",
+    "slip_cite": "586 U.S. 146",
+    "slip_date": "2/20/19",
+    "slip_docket": "17-1091",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1107",
+    "caption_overlap": 0.5,
+    "qid": "Q60754707",
+    "slip_cite": "591 U.S. 977",
+    "slip_date": "7/09/20",
+    "slip_docket": "17-1107",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1174",
+    "caption_overlap": 1.0,
+    "qid": "Q60755606",
+    "slip_cite": "587 U.S. 391",
+    "slip_date": "5/28/19",
+    "slip_docket": "17-1174",
+    "term": 2018
+   },
+   {
+    "P7063": "16-980",
+    "caption_overlap": 1.0,
+    "qid": "Q39057692",
+    "slip_cite": "584 U.S. 756",
+    "slip_date": "6/11/18",
+    "slip_docket": "16-980",
+    "term": 2017
+   },
+   {
+    "P7063": "19-438",
+    "caption_overlap": 1.0,
+    "qid": "Q106075882",
+    "slip_cite": "592 U.S. 224",
+    "slip_date": "3/04/21",
+    "slip_docket": "19-438",
+    "term": 2020
+   },
+   {
+    "P7063": "20-107",
+    "caption_overlap": 1.0,
+    "qid": "Q106371991",
+    "slip_cite": "594 U.S. 139",
+    "slip_date": "6/23/21",
+    "slip_docket": "20-107",
+    "term": 2020
+   },
+   {
+    "P7063": "19-368",
+    "caption_overlap": 1.0,
+    "qid": "Q106609883",
+    "slip_cite": "592 U.S. 351",
+    "slip_date": "3/25/21",
+    "slip_docket": "19-368",
+    "term": 2020
+   },
+   {
+    "P7063": "20-843",
+    "caption_overlap": 0.86,
+    "qid": "Q106626962",
+    "slip_cite": "597 U.S. 1",
+    "slip_date": "6/23/22",
+    "slip_docket": "20-843",
+    "term": 2021
+   },
+   {
+    "P7063": "19-508",
+    "caption_overlap": 1.0,
+    "qid": "Q106742479",
+    "slip_cite": "593 U.S. 67",
+    "slip_date": "4/22/21",
+    "slip_docket": "19-508",
+    "term": 2020
+   },
+   {
+    "P7063": "19-251",
+    "caption_overlap": 1.0,
+    "qid": "Q106819213",
+    "slip_cite": "594 U.S. 595",
+    "slip_date": "7/01/21",
+    "slip_docket": "19-251",
+    "term": 2020
+   },
+   {
+    "P7063": "20-804",
+    "caption_overlap": 1.0,
+    "qid": "Q106854860",
+    "slip_cite": "595 U.S. 468",
+    "slip_date": "3/24/22",
+    "slip_docket": "20-804",
+    "term": 2021
+   },
+   {
+    "P7063": "19-1392",
+    "caption_overlap": 1.0,
+    "qid": "Q107058269",
+    "slip_cite": "597 U.S. 215",
+    "slip_date": "6/24/22",
+    "slip_docket": "19-1392",
+    "term": 2021
+   },
+   {
+    "P7063": "20-157",
+    "caption_overlap": 1.0,
+    "qid": "Q107073109",
+    "slip_cite": "593 U.S. 194",
+    "slip_date": "5/17/21",
+    "slip_docket": "20-157",
+    "term": 2020
+   },
+   {
+    "P7063": "20-382",
+    "caption_overlap": 1.0,
+    "qid": "Q107176510",
+    "slip_cite": "593 U.S. 310",
+    "slip_date": "5/24/21",
+    "slip_docket": "20-382",
+    "term": 2020
+   },
+   {
+    "P7063": "20-315",
+    "caption_overlap": 1.0,
+    "qid": "Q107313624",
+    "slip_cite": "593 U.S. 409",
+    "slip_date": "6/07/21",
+    "slip_docket": "20-315",
+    "term": 2020
+   },
+   {
+    "P7063": "19-5410",
+    "caption_overlap": 1.0,
+    "qid": "Q107342191",
+    "slip_cite": "593 U.S. 420",
+    "slip_date": "6/10/21",
+    "slip_docket": "19-5410",
+    "term": 2020
+   },
+   {
+    "P7063": "20-5904",
+    "caption_overlap": 1.0,
+    "qid": "Q107366401",
+    "slip_cite": "593 U.S. 486",
+    "slip_date": "6/14/21",
+    "slip_docket": "20-5904",
+    "term": 2020
+   },
+   {
+    "P7063": "19-416",
+    "caption_overlap": 1.0,
+    "qid": "Q107394815",
+    "slip_cite": "593 U.S. 628",
+    "slip_date": "6/17/21",
+    "slip_docket": "19-416",
+    "term": 2020
+   },
+   {
+    "P7063": "19-1434",
+    "caption_overlap": 1.0,
+    "qid": "Q107427790",
+    "slip_cite": "594 U.S. 1",
+    "slip_date": "6/21/21",
+    "slip_docket": "19-1434",
+    "term": 2020
+   },
+   {
+    "P7063": "20-543",
+    "caption_overlap": 1.0,
+    "qid": "Q107473401",
+    "slip_cite": "594 U.S. 338",
+    "slip_date": "6/25/21",
+    "slip_docket": "20-543",
+    "term": 2020
+   },
+   {
+    "P7063": "20-18",
+    "caption_overlap": 1.0,
+    "qid": "Q107473491",
+    "slip_cite": "594 U.S. 295",
+    "slip_date": "6/23/21",
+    "slip_docket": "20-18",
+    "term": 2020
+   },
+   {
+    "P7063": "20-297",
+    "caption_overlap": 1.0,
+    "qid": "Q107482047",
+    "slip_cite": "594 U.S. 413",
+    "slip_date": "6/25/21",
+    "slip_docket": "20-297",
+    "term": 2020
+   },
+   {
+    "P7063": "20-472",
+    "caption_overlap": 1.0,
+    "qid": "Q107482081",
+    "slip_cite": "594 U.S. 382",
+    "slip_date": "6/25/21",
+    "slip_docket": "20-472",
+    "term": 2020
+   },
+   {
+    "P7063": "19-1039",
+    "caption_overlap": 1.0,
+    "qid": "Q107525042",
+    "slip_cite": "594 U.S. 482",
+    "slip_date": "6/29/21",
+    "slip_docket": "19-1039",
+    "term": 2020
+   },
+   {
+    "P7063": "20-222",
+    "caption_overlap": 1.0,
+    "qid": "Q107570814",
+    "slip_cite": "594 U.S. 113",
+    "slip_date": "6/21/21",
+    "slip_docket": "20-222",
+    "term": 2020
+   },
+   {
+    "P7063": "20-303",
+    "caption_overlap": 1.0,
+    "qid": "Q107583848",
+    "slip_cite": "596 U.S. 159",
+    "slip_date": "4/21/22",
+    "slip_docket": "20-303",
+    "term": 2021
+   },
+   {
+    "P7063": "19-1108",
+    "caption_overlap": 1.0,
+    "qid": "Q107619280",
+    "slip_cite": "592 U.S. 1",
+    "slip_date": "11/02/20",
+    "slip_docket": "19-1108",
+    "term": 2020
+   },
+   {
+    "P7063": "20-827",
+    "caption_overlap": 1.0,
+    "qid": "Q107694353",
+    "slip_cite": "595 U.S. 195",
+    "slip_date": "3/03/22",
+    "slip_docket": "20-827",
+    "term": 2021
+   },
+   {
+    "P7063": "20-440",
+    "caption_overlap": 1.0,
+    "qid": "Q107694679",
+    "slip_cite": "594 U.S. 559",
+    "slip_date": "6/29/21",
+    "slip_docket": "20-440",
+    "term": 2020
+   },
+   {
+    "P7063": "21-463",
+    "caption_overlap": 1.0,
+    "qid": "Q108582235",
+    "slip_cite": "595 U.S. 30",
+    "slip_date": "12/10/21",
+    "slip_docket": "21-463",
+    "term": 2021
+   },
+   {
+    "P7063": "20-1800",
+    "caption_overlap": 1.0,
+    "qid": "Q108907081",
+    "slip_cite": "596 U.S. 243",
+    "slip_date": "5/02/22",
+    "slip_docket": "20-1800",
+    "term": 2021
+   },
+   {
+    "P7063": "21-588",
+    "caption_overlap": 1.0,
+    "qid": "Q109253054",
+    "slip_cite": "595 U.S. 74",
+    "slip_date": "12/10/21",
+    "slip_docket": "21-588 (21A85)",
+    "term": 2021
+   },
+   {
+    "P7063": "19-863",
+    "caption_overlap": 1.0,
+    "qid": "Q109297554",
+    "slip_cite": "593 U.S. 155",
+    "slip_date": "4/29/21",
+    "slip_docket": "19-863",
+    "term": 2020
+   },
+   {
+    "P7063": "20-1530",
+    "caption_overlap": 1.0,
+    "qid": "Q109535930",
+    "slip_cite": "597 U.S. 697",
+    "slip_date": "6/30/22",
+    "slip_docket": "20-1530",
+    "term": 2021
+   },
+   {
+    "P7063": "21-147",
+    "caption_overlap": 1.0,
+    "qid": "Q109976090",
+    "slip_cite": "596 U.S. 482",
+    "slip_date": "6/08/22",
+    "slip_docket": "21-147",
+    "term": 2021
+   },
+   {
+    "P7063": "19-897",
+    "caption_overlap": 1.0,
+    "qid": "Q110130673",
+    "slip_cite": "594 U.S. 523",
+    "slip_date": "6/29/21",
+    "slip_docket": "19-897",
+    "term": 2020
+   },
+   {
+    "P7063": "21-5592",
+    "caption_overlap": 1.0,
+    "qid": "Q110130679",
+    "slip_cite": "595 U.S. 411",
+    "slip_date": "3/24/22",
+    "slip_docket": "21-5592",
+    "term": 2021
+   },
+   {
+    "P7063": "20-1009",
+    "caption_overlap": 1.0,
+    "qid": "Q110130677",
+    "slip_cite": "596 U.S. 366",
+    "slip_date": "5/23/22",
+    "slip_docket": "20-1009",
+    "term": 2021
+   },
+   {
+    "P7063": "21-309",
+    "caption_overlap": 1.0,
+    "qid": "Q110223552",
+    "slip_cite": "596 U.S. 450",
+    "slip_date": "6/06/22",
+    "slip_docket": "21-309",
+    "term": 2021
+   },
+   {
+    "P7063": "20-1573",
+    "caption_overlap": 1.0,
+    "qid": "Q110223567",
+    "slip_cite": "596 U.S. 639",
+    "slip_date": "6/15/22",
+    "slip_docket": "20-1573",
+    "term": 2021
+   },
+   {
+    "P7063": "18-916",
+    "caption_overlap": 1.0,
+    "qid": "Q110223626",
+    "slip_cite": "590 U.S. 45",
+    "slip_date": "4/20/20",
+    "slip_docket": "18-916",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1269",
+    "caption_overlap": 1.0,
+    "qid": "Q110565463",
+    "slip_cite": "589 U.S. 132",
+    "slip_date": "2/25/20",
+    "slip_docket": "18-1269",
+    "term": 2019
+   },
+   {
+    "P7063": "18-15",
+    "caption_overlap": 1.0,
+    "qid": "Q60762267",
+    "slip_cite": "588 U.S. 558",
+    "slip_date": "6/26/19",
+    "slip_docket": "18-15",
+    "term": 2018
+   },
+   {
+    "P7063": "17-340",
+    "caption_overlap": 1.0,
+    "qid": "Q60772038",
+    "slip_cite": "586 U.S. 105",
+    "slip_date": "1/15/19",
+    "slip_docket": "17-340",
+    "term": 2018
+   },
+   {
+    "P7063": "17-7505",
+    "caption_overlap": 1.0,
+    "qid": "Q60775483",
+    "slip_cite": "586 U.S. 265",
+    "slip_date": "2/27/19",
+    "slip_docket": "17-7505",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1625",
+    "caption_overlap": 1.0,
+    "qid": "Q60785613",
+    "slip_cite": "586 U.S. 334",
+    "slip_date": "3/04/19",
+    "slip_docket": "17-1625",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1702",
+    "caption_overlap": 1.0,
+    "qid": "Q60785907",
+    "slip_cite": "587 U.S. 802",
+    "slip_date": "6/17/19",
+    "slip_docket": "17-1702",
+    "term": 2018
+   },
+   {
+    "P7063": "17-647",
+    "caption_overlap": 1.0,
+    "qid": "Q60787683",
+    "slip_cite": "588 U.S. 180",
+    "slip_date": "6/21/19",
+    "slip_docket": "17-647",
+    "term": 2018
+   },
+   {
+    "P7063": "18-1323",
+    "caption_overlap": 1.0,
+    "qid": "Q63872422",
+    "slip_cite": "591 U.S. 299",
+    "slip_date": "6/29/20",
+    "slip_docket": "18-1323",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1299",
+    "caption_overlap": 0.6,
+    "qid": "Q64434483",
+    "slip_cite": "587 U.S. 230",
+    "slip_date": "5/13/19",
+    "slip_docket": "17-1299",
+    "term": 2018
+   },
+   {
+    "P7063": "17-532",
+    "caption_overlap": 1.0,
+    "qid": "Q64707914",
+    "slip_cite": "587 U.S. 329",
+    "slip_date": "5/20/19",
+    "slip_docket": "17-532",
+    "term": 2018
+   },
+   {
+    "P7063": "18-483",
+    "caption_overlap": 1.0,
+    "qid": "Q65042020",
+    "slip_cite": "587 U.S. 490",
+    "slip_date": "5/28/19",
+    "slip_docket": "18-483",
+    "term": 2018
+   },
+   {
+    "P7063": "17-9572",
+    "caption_overlap": 1.0,
+    "qid": "Q65049995",
+    "slip_cite": "588 U.S. 284",
+    "slip_date": "6/21/19",
+    "slip_docket": "17-9572",
+    "term": 2018
+   },
+   {
+    "P7063": "18-431",
+    "caption_overlap": 1.0,
+    "qid": "Q65051117",
+    "slip_cite": "588 U.S. 445",
+    "slip_date": "6/24/19",
+    "slip_docket": "18-431",
+    "term": 2018
+   },
+   {
+    "P7063": "18-6210",
+    "caption_overlap": 1.0,
+    "qid": "Q65053194",
+    "slip_cite": "588 U.S. 840",
+    "slip_date": "6/27/19",
+    "slip_docket": "18-6210",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1618",
+    "caption_overlap": 0.0,
+    "qid": "Q65060154",
+    "slip_cite": "590 U.S. 644",
+    "slip_date": "6/15/20",
+    "slip_docket": "17-1618",
+    "term": 2019
+   },
+   {
+    "P7063": "17-8151",
+    "caption_overlap": 1.0,
+    "qid": "Q65062236",
+    "slip_cite": "587 U.S. 119",
+    "slip_date": "4/01/19",
+    "slip_docket": "17-8151",
+    "term": 2018
+   },
+   {
+    "P7063": "17-6086",
+    "caption_overlap": 1.0,
+    "qid": "Q65066844",
+    "slip_cite": "588 U.S. 128",
+    "slip_date": "6/20/19",
+    "slip_docket": "17-6086",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1672",
+    "caption_overlap": 1.0,
+    "qid": "Q65069867",
+    "slip_cite": "588 U.S. 634",
+    "slip_date": "6/26/19",
+    "slip_docket": "17-1672",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1484",
+    "caption_overlap": 1.0,
+    "qid": "Q65073516",
+    "slip_cite": "587 U.S. 566",
+    "slip_date": "6/03/19",
+    "slip_docket": "17-1484",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1594",
+    "caption_overlap": 1.0,
+    "qid": "Q65074900",
+    "slip_cite": "587 U.S. 618",
+    "slip_date": "6/10/19",
+    "slip_docket": "17-1594",
+    "term": 2018
+   },
+   {
+    "P7063": "18-302",
+    "caption_overlap": 1.0,
+    "qid": "Q65074965",
+    "slip_cite": "588 U.S. 388",
+    "slip_date": "6/24/19",
+    "slip_docket": "18-302",
+    "term": 2018
+   },
+   {
+    "P7063": "18-260",
+    "caption_overlap": 1.0,
+    "qid": "Q65075625",
+    "slip_cite": "590 U.S. 165",
+    "slip_date": "4/23/20",
+    "slip_docket": "18-260",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1717",
+    "caption_overlap": 0.75,
+    "qid": "Q65078543",
+    "slip_cite": "588 U.S. 29",
+    "slip_date": "6/20/19",
+    "slip_docket": "17-1717",
+    "term": 2018
+   },
+   {
+    "P7063": "16-1363",
+    "caption_overlap": 1.0,
+    "qid": "Q65084520",
+    "slip_cite": "586 U.S. 392",
+    "slip_date": "3/19/19",
+    "slip_docket": "16-1363",
+    "term": 2018
+   },
+   {
+    "P7063": "16-1498",
+    "caption_overlap": 1.0,
+    "qid": "Q65084630",
+    "slip_cite": "586 U.S. 347",
+    "slip_date": "3/19/19",
+    "slip_docket": "16-1498",
+    "term": 2018
+   },
+   {
+    "P7063": "18-280",
+    "caption_overlap": 0.86,
+    "qid": "Q65117231",
+    "slip_cite": "590 U.S. 336",
+    "slip_date": "4/27/20",
+    "slip_docket": "18-280",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1272",
+    "caption_overlap": 1.0,
+    "qid": "Q65118652",
+    "slip_cite": "586 U.S. 63",
+    "slip_date": "1/08/19",
+    "slip_docket": "17-1272",
+    "term": 2018
+   },
+   {
+    "P7063": "18-422",
+    "caption_overlap": 1.0,
+    "qid": "Q65119498",
+    "slip_cite": "588 U.S. 684",
+    "slip_date": "6/27/19",
+    "slip_docket": "18-422",
+    "term": 2018
+   },
+   {
+    "P7063": "18-966",
+    "caption_overlap": 1.0,
+    "qid": "Q65121983",
+    "slip_cite": "588 U.S. 752",
+    "slip_date": "6/27/19",
+    "slip_docket": "18-966",
+    "term": 2018
+   },
+   {
+    "P7063": "18-882",
+    "caption_overlap": 1.0,
+    "qid": "Q85744716",
+    "slip_cite": "589 U.S. 399",
+    "slip_date": "4/06/20",
+    "slip_docket": "18-882",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1618",
+    "caption_overlap": 1.0,
+    "qid": "Q85748361",
+    "slip_cite": "590 U.S. 644",
+    "slip_date": "6/15/20",
+    "slip_docket": "17-1618",
+    "term": 2019
+   },
+   {
+    "P7063": "19-465",
+    "caption_overlap": 1.0,
+    "qid": "Q85751865",
+    "slip_cite": "591 U.S. 578",
+    "slip_date": "7/06/20",
+    "slip_docket": "19-465",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1171",
+    "caption_overlap": 0.86,
+    "qid": "Q85753477",
+    "slip_cite": "589 U.S. 327",
+    "slip_date": "3/23/20",
+    "slip_docket": "18-1171",
+    "term": 2019
+   },
+   {
+    "P7063": "19-161",
+    "caption_overlap": 1.0,
+    "qid": "Q85756406",
+    "slip_cite": "591 U.S. 103",
+    "slip_date": "6/25/20",
+    "slip_docket": "19-161",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1011",
+    "caption_overlap": 1.0,
+    "qid": "Q85770565",
+    "slip_cite": "586 U.S. 199",
+    "slip_date": "2/27/19",
+    "slip_docket": "17-1011",
+    "term": 2018
+   },
+   {
+    "P7063": "18-6135",
+    "caption_overlap": 1.0,
+    "qid": "Q85773317",
+    "slip_cite": "589 U.S. 271",
+    "slip_date": "3/23/20",
+    "slip_docket": "18-6135",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1077",
+    "caption_overlap": 1.0,
+    "qid": "Q85782203",
+    "slip_cite": "587 U.S. 71",
+    "slip_date": "3/27/19",
+    "slip_docket": "17-1077",
+    "term": 2018
+   },
+   {
+    "P7063": "17-21",
+    "caption_overlap": 1.0,
+    "qid": "Q85782545",
+    "slip_cite": "585 U.S. 87",
+    "slip_date": "6/18/18",
+    "slip_docket": "17-21",
+    "term": 2017
+   },
+   {
+    "P7063": "18-485",
+    "caption_overlap": 1.0,
+    "qid": "Q85784545",
+    "slip_cite": "588 U.S. 109",
+    "slip_date": "6/20/19",
+    "slip_docket": "18-485",
+    "term": 2018
+   },
+   {
+    "P7063": "18-801",
+    "caption_overlap": 1.0,
+    "qid": "Q85792963",
+    "slip_cite": "589 U.S. 23",
+    "slip_date": "12/11/19",
+    "slip_docket": "18-801",
+    "term": 2019
+   },
+   {
+    "P7063": "17-9560",
+    "caption_overlap": 1.0,
+    "qid": "Q85796491",
+    "slip_cite": "588 U.S. 225",
+    "slip_date": "6/21/19",
+    "slip_docket": "17-9560",
+    "term": 2018
+   },
+   {
+    "P7063": "16-1094",
+    "caption_overlap": 1.0,
+    "qid": "Q85796618",
+    "slip_cite": "587 U.S. 1",
+    "slip_date": "3/26/19",
+    "slip_docket": "16-1094",
+    "term": 2018
+   },
+   {
+    "P7063": "18-328",
+    "caption_overlap": 1.0,
+    "qid": "Q85797983",
+    "slip_cite": "589 U.S. 8",
+    "slip_date": "12/10/19",
+    "slip_docket": "18-328",
+    "term": 2019
+   },
+   {
+    "P7063": "17-5554",
+    "caption_overlap": 1.0,
+    "qid": "Q85803566",
+    "slip_cite": "586 U.S. 73",
+    "slip_date": "1/15/19",
+    "slip_docket": "17-5554",
+    "term": 2018
+   },
+   {
+    "P7063": "19-715",
+    "caption_overlap": 1.0,
+    "qid": "Q85810851",
+    "slip_cite": "591 U.S. 848",
+    "slip_date": "7/09/20",
+    "slip_docket": "19-715",
+    "term": 2019
+   },
+   {
+    "P7063": "18-281",
+    "caption_overlap": 1.0,
+    "qid": "Q85813287",
+    "slip_cite": "587 U.S. 658",
+    "slip_date": "6/17/19",
+    "slip_docket": "18-281",
+    "term": 2018
+   },
+   {
+    "P7063": "16-1275",
+    "caption_overlap": 1.0,
+    "qid": "Q85813288",
+    "slip_cite": "587 U.S. 761",
+    "slip_date": "6/17/19",
+    "slip_docket": "16-1275",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1026",
+    "caption_overlap": 1.0,
+    "qid": "Q85845980",
+    "slip_cite": "586 U.S. 232",
+    "slip_date": "2/27/19",
+    "slip_docket": "17-1026",
+    "term": 2018
+   },
+   {
+    "P7063": "19-67",
+    "caption_overlap": 1.0,
+    "qid": "Q86753775",
+    "slip_cite": "590 U.S. 371",
+    "slip_date": "5/07/20",
+    "slip_docket": "19-67",
+    "term": 2019
+   },
+   {
+    "P7063": "18-6662",
+    "caption_overlap": 1.0,
+    "qid": "Q86754860",
+    "slip_cite": "589 U.S. 154",
+    "slip_date": "2/26/20",
+    "slip_docket": "18-6662",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1150",
+    "caption_overlap": 1.0,
+    "qid": "Q95982278",
+    "slip_cite": "590 U.S. 255",
+    "slip_date": "4/27/20",
+    "slip_docket": "18-1150",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1432",
+    "caption_overlap": 1.0,
+    "qid": "Q95982279",
+    "slip_cite": "590 U.S. 573",
+    "slip_date": "6/01/20",
+    "slip_docket": "18-1432",
+    "term": 2019
+   },
+   {
+    "P7063": "18-565",
+    "caption_overlap": 1.0,
+    "qid": "Q96374195",
+    "slip_cite": "589 U.S. 348",
+    "slip_date": "3/30/20",
+    "slip_docket": "18-565",
+    "term": 2019
+   },
+   {
+    "P7063": "19-840",
+    "caption_overlap": 1.0,
+    "qid": "Q96374288",
+    "slip_cite": "593 U.S. 659",
+    "slip_date": "6/17/21",
+    "slip_docket": "19-840",
+    "term": 2020
+   },
+   {
+    "P7063": "18-1334",
+    "caption_overlap": 0.88,
+    "qid": "Q96377924",
+    "slip_cite": "590 U.S. 448",
+    "slip_date": "6/01/20",
+    "slip_docket": "18-1334",
+    "term": 2019
+   },
+   {
+    "P7063": "17-834",
+    "caption_overlap": 1.0,
+    "qid": "Q96385341",
+    "slip_cite": "589 U.S. 191",
+    "slip_date": "3/03/20",
+    "slip_docket": "17-834",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1059",
+    "caption_overlap": 1.0,
+    "qid": "Q96385606",
+    "slip_cite": "590 U.S. 391",
+    "slip_date": "5/07/20",
+    "slip_docket": "18-1059",
+    "term": 2019
+   },
+   {
+    "P7063": "18-9526",
+    "caption_overlap": 1.0,
+    "qid": "Q96392414",
+    "slip_cite": "591 U.S. 894",
+    "slip_date": "7/09/20",
+    "slip_docket": "18-9526",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1268",
+    "caption_overlap": 1.0,
+    "qid": "Q96397512",
+    "slip_cite": "590 U.S. 418",
+    "slip_date": "5/18/20",
+    "slip_docket": "17-1268",
+    "term": 2019
+   },
+   {
+    "P7063": "18-5924",
+    "caption_overlap": 1.0,
+    "qid": "Q96401202",
+    "slip_cite": "590 U.S. 83",
+    "slip_date": "4/20/20",
+    "slip_docket": "18-5924",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1233",
+    "caption_overlap": 1.0,
+    "qid": "Q96402467",
+    "slip_cite": "590 U.S. 212",
+    "slip_date": "4/23/20",
+    "slip_docket": "18-1233",
+    "term": 2019
+   },
+   {
+    "P7063": "18-96",
+    "caption_overlap": 1.0,
+    "qid": "Q96407955",
+    "slip_cite": "588 U.S. 504",
+    "slip_date": "6/26/19",
+    "slip_docket": "18-96",
+    "term": 2018
+   },
+   {
+    "P7063": "19-122",
+    "caption_overlap": 1.0,
+    "qid": "Q96409840",
+    "slip_cite": "589 U.S. 1",
+    "slip_date": "11/25/19",
+    "slip_docket": "19-122",
+    "term": 2019
+   },
+   {
+    "P7063": "19-108",
+    "caption_overlap": 1.0,
+    "qid": "Q96412698",
+    "slip_cite": "592 U.S. 69",
+    "slip_date": "12/10/20",
+    "slip_docket": "19-108",
+    "term": 2020
+   },
+   {
+    "P7063": "17-988",
+    "caption_overlap": 1.0,
+    "qid": "Q96418778",
+    "slip_cite": "587 U.S. 176",
+    "slip_date": "4/24/19",
+    "slip_docket": "17-988",
+    "term": 2018
+   },
+   {
+    "P7063": "17-8995",
+    "caption_overlap": 1.0,
+    "qid": "Q96418981",
+    "slip_cite": "587 U.S. 514",
+    "slip_date": "6/03/19",
+    "slip_docket": "17-8995",
+    "term": 2018
+   },
+   {
+    "P7063": "18-877",
+    "caption_overlap": 1.0,
+    "qid": "Q96474817",
+    "slip_cite": "589 U.S. 248",
+    "slip_date": "3/23/20",
+    "slip_docket": "18-877",
+    "term": 2019
+   },
+   {
+    "P7063": "19-511",
+    "caption_overlap": 1.0,
+    "qid": "Q97163809",
+    "slip_cite": "592 U.S. 395",
+    "slip_date": "4/01/21",
+    "slip_docket": "19-511",
+    "term": 2020
+   },
+   {
+    "P7063": "18-1116",
+    "caption_overlap": 0.8,
+    "qid": "Q97172681",
+    "slip_cite": "589 U.S. 178",
+    "slip_date": "2/26/20",
+    "slip_docket": "18-1116",
+    "term": 2019
+   },
+   {
+    "P7063": "19-267",
+    "caption_overlap": 1.0,
+    "qid": "Q97172970",
+    "slip_cite": "591 U.S. 732",
+    "slip_date": "7/08/20",
+    "slip_docket": "19-267",
+    "term": 2019
+   },
+   {
+    "P7063": "19-431",
+    "caption_overlap": 1.0,
+    "qid": "Q97174732",
+    "slip_cite": "591 U.S. 657",
+    "slip_date": "7/08/20",
+    "slip_docket": "19-431",
+    "term": 2019
+   },
+   {
+    "P7063": "19-631",
+    "caption_overlap": 1.0,
+    "qid": "Q97175938",
+    "slip_cite": "591 U.S. 610",
+    "slip_date": "7/06/20",
+    "slip_docket": "19-631",
+    "term": 2019
+   },
+   {
+    "P7063": "18-556",
+    "caption_overlap": 1.0,
+    "qid": "Q97187034",
+    "slip_cite": "589 U.S. 376",
+    "slip_date": "4/06/20",
+    "slip_docket": "18-556",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1195",
+    "caption_overlap": 0.75,
+    "qid": "Q97188996",
+    "slip_cite": "591 U.S. 464",
+    "slip_date": "6/30/20",
+    "slip_docket": "18-1195",
+    "term": 2019
+   },
+   {
+    "P7063": "19-46",
+    "caption_overlap": 1.0,
+    "qid": "Q97189596",
+    "slip_cite": "591 U.S. 549",
+    "slip_date": "6/30/20",
+    "slip_docket": "19-46",
+    "term": 2019
+   },
+   {
+    "P7063": "19-635",
+    "caption_overlap": 1.0,
+    "qid": "Q97274910",
+    "slip_cite": "591 U.S. 786",
+    "slip_date": "7/09/20",
+    "slip_docket": "19-635",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1023",
+    "caption_overlap": 1.0,
+    "qid": "Q97354095",
+    "slip_cite": "590 U.S. 296",
+    "slip_date": "4/27/20",
+    "slip_docket": "18-1023",
+    "term": 2019
+   },
+   {
+    "P7063": "18-938",
+    "caption_overlap": 1.0,
+    "qid": "Q97355054",
+    "slip_cite": "589 U.S. 35",
+    "slip_date": "1/14/20",
+    "slip_docket": "18-938",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1584",
+    "caption_overlap": 1.0,
+    "qid": "Q97355260",
+    "slip_cite": "590 U.S. 604",
+    "slip_date": "6/15/20",
+    "slip_docket": "18-1584",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1501",
+    "caption_overlap": 1.0,
+    "qid": "Q97355953",
+    "slip_cite": "591 U.S. 71",
+    "slip_date": "6/22/20",
+    "slip_docket": "18-1501",
+    "term": 2019
+   },
+   {
+    "P7063": "19-7",
+    "caption_overlap": 1.0,
+    "qid": "Q97356698",
+    "slip_cite": "591 U.S. 197",
+    "slip_date": "6/29/20",
+    "slip_docket": "19-7",
+    "term": 2019
+   },
+   {
+    "P7063": "18-776",
+    "caption_overlap": 1.0,
+    "qid": "Q97366880",
+    "slip_cite": "589 U.S. 221",
+    "slip_date": "3/23/20",
+    "slip_docket": "18-776",
+    "term": 2019
+   },
+   {
+    "P7063": "19-783",
+    "caption_overlap": 1.0,
+    "qid": "Q97453045",
+    "slip_cite": "593 U.S. 374",
+    "slip_date": "6/03/21",
+    "slip_docket": "19-783",
+    "term": 2020
+   },
+   {
+    "P7063": "19-292",
+    "caption_overlap": 1.0,
+    "qid": "Q97516280",
+    "slip_cite": "592 U.S. 306",
+    "slip_date": "3/25/21",
+    "slip_docket": "19-292",
+    "term": 2020
+   },
+   {
+    "P7063": "20-366",
+    "caption_overlap": 1.0,
+    "qid": "Q100496432",
+    "slip_cite": "592 U.S. 125",
+    "slip_date": "12/18/20",
+    "slip_docket": "20-366",
+    "term": 2020
+   },
+   {
+    "P7063": "19-123",
+    "caption_overlap": 1.0,
+    "qid": "Q104848915",
+    "slip_cite": "593 U.S. 522",
+    "slip_date": "6/17/21",
+    "slip_docket": "19-123",
+    "term": 2020
+   },
+   {
+    "P7063": "17-1471",
+    "caption_overlap": 1.0,
+    "qid": "Q104854142",
+    "slip_cite": "587 U.S. 435",
+    "slip_date": "5/28/19",
+    "slip_docket": "17-1471",
+    "term": 2018
+   },
+   {
+    "P7063": "18-1259",
+    "caption_overlap": 1.0,
+    "qid": "Q104867953",
+    "slip_cite": "593 U.S. 98",
+    "slip_date": "4/22/21",
+    "slip_docket": "18-1259",
+    "term": 2020
+   },
+   {
+    "P7063": "19-5807",
+    "caption_overlap": 1.0,
+    "qid": "Q104878313",
+    "slip_cite": "593 U.S. 255",
+    "slip_date": "5/17/21",
+    "slip_docket": "19-5807",
+    "term": 2020
+   },
+   {
+    "P7063": "19-71",
+    "caption_overlap": 1.0,
+    "qid": "Q104880243",
+    "slip_cite": "592 U.S. 43",
+    "slip_date": "12/10/20",
+    "slip_docket": "19-71",
+    "term": 2020
+   },
+   {
+    "P7063": "18-725",
+    "caption_overlap": 1.0,
+    "qid": "Q104880695",
+    "slip_cite": "590 U.S. 222",
+    "slip_date": "4/23/20",
+    "slip_docket": "18-725",
+    "term": 2019
+   },
+   {
+    "P7063": "20-512",
+    "caption_overlap": 0.8,
+    "qid": "Q104881529",
+    "slip_cite": "594 U.S. 69",
+    "slip_date": "6/21/21",
+    "slip_docket": "20-512",
+    "term": 2020
+   },
+   {
+    "P7063": "19-1231",
+    "caption_overlap": 0.75,
+    "qid": "Q104882078",
+    "slip_cite": "592 U.S. 414",
+    "slip_date": "4/01/21",
+    "slip_docket": "19-1231",
+    "term": 2020
+   },
+   {
+    "P7063": "19-177",
+    "caption_overlap": 0.75,
+    "qid": "Q104901721",
+    "slip_cite": "591 U.S. 430",
+    "slip_date": "6/29/20",
+    "slip_docket": "19-177",
+    "term": 2019
+   },
+   {
+    "P7063": "19-422",
+    "caption_overlap": 1.0,
+    "qid": "Q104902434",
+    "slip_cite": "594 U.S. 220",
+    "slip_date": "6/23/21",
+    "slip_docket": "19-422",
+    "term": 2020
+   },
+   {
+    "P7063": "20-255",
+    "caption_overlap": 0.75,
+    "qid": "Q105041064",
+    "slip_cite": "594 U.S. 180",
+    "slip_date": "6/23/21",
+    "slip_docket": "20-255",
+    "term": 2020
+   },
+   {
+    "P7063": "19-968",
+    "caption_overlap": 1.0,
+    "qid": "Q105082114",
+    "slip_cite": "592 U.S. 279",
+    "slip_date": "3/08/21",
+    "slip_docket": "19-968",
+    "term": 2020
+   },
+   {
+    "P7063": "19-1189",
+    "caption_overlap": 1.0,
+    "qid": "Q105123506",
+    "slip_cite": "593 U.S. 230",
+    "slip_date": "5/17/21",
+    "slip_docket": "19-1189",
+    "term": 2020
+   },
+   {
+    "P7063": "19-351",
+    "caption_overlap": 1.0,
+    "qid": "Q105562781",
+    "slip_cite": "592 U.S. 169",
+    "slip_date": "2/03/21",
+    "slip_docket": "19-351",
+    "term": 2020
+   },
+   {
+    "P7063": "18-7739",
+    "caption_overlap": 1.0,
+    "qid": "Q105952667",
+    "slip_cite": "589 U.S. 169",
+    "slip_date": "2/26/20",
+    "slip_docket": "18-7739",
+    "term": 2019
+   },
+   {
+    "P7063": "19-1257",
+    "caption_overlap": 1.0,
+    "qid": "Q105973477",
+    "slip_cite": "594 U.S. 647",
+    "slip_date": "7/01/21",
+    "slip_docket": "19-1257",
+    "term": 2020
+   },
+   {
+    "P7063": "19-547",
+    "caption_overlap": 0.86,
+    "qid": "Q106040817",
+    "slip_cite": "592 U.S. 261",
+    "slip_date": "3/04/21",
+    "slip_docket": "19-547",
+    "term": 2020
+   },
+   {
+    "P7063": "21-418",
+    "caption_overlap": 0.75,
+    "qid": "Q110588839",
+    "slip_cite": "597 U.S. 507",
+    "slip_date": "6/27/22",
+    "slip_docket": "21-418",
+    "term": 2021
+   },
+   {
+    "P7063": "21-499",
+    "caption_overlap": 1.0,
+    "qid": "Q110612729",
+    "slip_cite": "597 U.S. 134",
+    "slip_date": "6/23/22",
+    "slip_docket": "21-499",
+    "term": 2021
+   },
+   {
+    "P7063": "21-439",
+    "caption_overlap": 1.0,
+    "qid": "Q110612849",
+    "slip_cite": "597 U.S. 159",
+    "slip_date": "6/23/22",
+    "slip_docket": "21-439",
+    "term": 2021
+   },
+   {
+    "P7063": "21-511",
+    "caption_overlap": 1.0,
+    "qid": "Q110612863",
+    "slip_cite": "596 U.S. 811",
+    "slip_date": "6/21/22",
+    "slip_docket": "21-511",
+    "term": 2021
+   },
+   {
+    "P7063": "21-429",
+    "caption_overlap": 1.0,
+    "qid": "Q110664503",
+    "slip_cite": "597 U.S. 629",
+    "slip_date": "6/29/22",
+    "slip_docket": "21-429",
+    "term": 2021
+   },
+   {
+    "P7063": "16-1423",
+    "caption_overlap": 1.0,
+    "qid": "Q110664519",
+    "slip_cite": "585 U.S. 427",
+    "slip_date": "6/22/18",
+    "slip_docket": "16-1423",
+    "term": 2017
+   },
+   {
+    "P7063": "21-404",
+    "caption_overlap": 1.0,
+    "qid": "Q110677647",
+    "slip_cite": "596 U.S. 832",
+    "slip_date": "6/21/22",
+    "slip_docket": "21-404",
+    "term": 2021
+   },
+   {
+    "P7063": "20-915",
+    "caption_overlap": 1.0,
+    "qid": "Q111913152",
+    "slip_cite": "595 U.S. 178",
+    "slip_date": "2/24/22",
+    "slip_docket": "20-915",
+    "term": 2021
+   },
+   {
+    "P7063": "20-5279",
+    "caption_overlap": 1.0,
+    "qid": "Q111944475",
+    "slip_cite": "595 U.S. 360",
+    "slip_date": "3/07/22",
+    "slip_docket": "20-5279",
+    "term": 2021
+   },
+   {
+    "P7063": "20-659",
+    "caption_overlap": 1.0,
+    "qid": "Q111947411",
+    "slip_cite": "596 U.S. 36",
+    "slip_date": "4/04/22",
+    "slip_docket": "20-659",
+    "term": 2021
+   },
+   {
+    "P7063": "20-1410",
+    "caption_overlap": 1.0,
+    "qid": "Q112182431",
+    "slip_cite": "597 U.S. 450",
+    "slip_date": "6/27/22",
+    "slip_docket": "20-1410",
+    "term": 2021
+   },
+   {
+    "P7063": "20-979",
+    "caption_overlap": 1.0,
+    "qid": "Q112261975",
+    "slip_cite": "596 U.S. 328",
+    "slip_date": "5/16/22",
+    "slip_docket": "20-979",
+    "term": 2021
+   },
+   {
+    "P7063": "21-441",
+    "caption_overlap": 1.0,
+    "qid": "Q112648521",
+    "slip_cite": "596 U.S. 464",
+    "slip_date": "6/06/22",
+    "slip_docket": "21-441",
+    "term": 2021
+   },
+   {
+    "P7063": "19-1414",
+    "caption_overlap": 1.0,
+    "qid": "Q112786209",
+    "slip_cite": "593 U.S. 345",
+    "slip_date": "6/01/21",
+    "slip_docket": "19-1414",
+    "term": 2020
+   },
+   {
+    "P7063": "19-896",
+    "caption_overlap": 1.0,
+    "qid": "Q112787475",
+    "slip_cite": "596 U.S. 573",
+    "slip_date": "6/13/22",
+    "slip_docket": "19-896",
+    "term": 2021
+   },
+   {
+    "P7063": "20-603",
+    "caption_overlap": 1.0,
+    "qid": "Q113101468",
+    "slip_cite": "597 U.S. 580",
+    "slip_date": "6/29/22",
+    "slip_docket": "20-603",
+    "term": 2021
+   },
+   {
+    "P7063": "19-1442",
+    "caption_overlap": 1.0,
+    "qid": "Q113127389",
+    "slip_cite": "593 U.S. 83",
+    "slip_date": "4/22/21",
+    "slip_docket": "19-1442",
+    "term": 2020
+   },
+   {
+    "P7063": "21-401",
+    "caption_overlap": 1.0,
+    "qid": "Q113993521",
+    "slip_cite": "596 U.S. 619",
+    "slip_date": "6/13/22",
+    "slip_docket": "21-401",
+    "term": 2021
+   },
+   {
+    "P7063": "20-493",
+    "caption_overlap": 1.0,
+    "qid": "Q114608234",
+    "slip_cite": "596 U.S. 685",
+    "slip_date": "6/15/22",
+    "slip_docket": "20-493",
+    "term": 2021
+   },
+   {
+    "P7063": "19-1261",
+    "caption_overlap": 1.0,
+    "qid": "Q115802022",
+    "slip_cite": "592 U.S. 7",
+    "slip_date": "11/02/20",
+    "slip_docket": "19-1261",
+    "term": 2020
+   },
+   {
+    "P7063": "20-1312",
+    "caption_overlap": 1.0,
+    "qid": "Q115802593",
+    "slip_cite": "597 U.S. 424",
+    "slip_date": "6/24/22",
+    "slip_docket": "20-1312",
+    "term": 2021
+   },
+   {
+    "P7063": "17-459",
+    "caption_overlap": 1.0,
+    "qid": "Q115817347",
+    "slip_cite": "585 U.S. 198",
+    "slip_date": "6/21/18",
+    "slip_docket": "17-459",
+    "term": 2017
+   },
+   {
+    "P7063": "22-506",
+    "caption_overlap": 1.0,
+    "qid": "Q115817619",
+    "slip_cite": "600 U.S. 477",
+    "slip_date": "6/30/23",
+    "slip_docket": "22-506",
+    "term": 2022
+   },
+   {
+    "P7063": "21-887",
+    "caption_overlap": 1.0,
+    "qid": "Q117459824",
+    "slip_cite": "598 U.S. 142",
+    "slip_date": "3/21/23",
+    "slip_docket": "21-887",
+    "term": 2022
+   },
+   {
+    "P7063": "20-637",
+    "caption_overlap": 1.0,
+    "qid": "Q117459828",
+    "slip_cite": "595 U.S. 140",
+    "slip_date": "1/20/22",
+    "slip_docket": "20-637",
+    "term": 2021
+   },
+   {
+    "P7063": "16-1432",
+    "caption_overlap": 1.0,
+    "qid": "Q117790187",
+    "slip_cite": "584 U.S. 811",
+    "slip_date": "6/11/18",
+    "slip_docket": "16-1432",
+    "term": 2017
+   },
+   {
+    "P7063": "22-451",
+    "caption_overlap": 1.0,
+    "qid": "Q119398674",
+    "slip_cite": "603 U.S. 369",
+    "slip_date": "6/28/24",
+    "slip_docket": "22-451",
+    "term": 2023
+   },
+   {
+    "P7063": "21-1484",
+    "caption_overlap": 1.0,
+    "qid": "Q120487968",
+    "slip_cite": "599 U.S. 555",
+    "slip_date": "6/22/23",
+    "slip_docket": "21-1484",
+    "term": 2022
+   },
+   {
+    "P7063": "20-437",
+    "caption_overlap": 1.0,
+    "qid": "Q123171175",
+    "slip_cite": "593 U.S. 321",
+    "slip_date": "5/24/21",
+    "slip_docket": "20-437",
+    "term": 2020
+   },
+   {
+    "P7063": "22-200",
+    "caption_overlap": 1.0,
+    "qid": "Q124801809",
+    "slip_cite": "598 U.S. 759",
+    "slip_date": "6/01/23",
+    "slip_docket": "22-200",
+    "term": 2022
+   },
+   {
+    "P7063": "19-1401",
+    "caption_overlap": 0.67,
+    "qid": "Q124807213",
+    "slip_cite": "595 U.S. 170",
+    "slip_date": "1/24/22",
+    "slip_docket": "19-1401",
+    "term": 2021
+   },
+   {
+    "P7063": "20-807",
+    "caption_overlap": 1.0,
+    "qid": "Q124807386",
+    "slip_cite": "596 U.S. 242",
+    "slip_date": "4/28/22",
+    "slip_docket": "20-807",
+    "term": 2021
+   },
+   {
+    "P7063": "20-1641",
+    "caption_overlap": 1.0,
+    "qid": "Q124807393",
+    "slip_cite": "596 U.S. 880",
+    "slip_date": "6/21/22",
+    "slip_docket": "20-1641",
+    "term": 2021
+   },
+   {
+    "P7063": "21-328",
+    "caption_overlap": 1.0,
+    "qid": "Q124807419",
+    "slip_cite": "596 U.S. 411",
+    "slip_date": "5/23/22",
+    "slip_docket": "21-328",
+    "term": 2021
+   },
+   {
+    "P7063": "20-1459",
+    "caption_overlap": 1.0,
+    "qid": "Q124807540",
+    "slip_cite": "596 U.S. 845",
+    "slip_date": "6/21/22",
+    "slip_docket": "20-1459",
+    "term": 2021
+   },
+   {
+    "P7063": "20-443",
+    "caption_overlap": 1.0,
+    "qid": "Q124807559",
+    "slip_cite": "595 U.S. 302",
+    "slip_date": "3/04/22",
+    "slip_docket": "20-443",
+    "term": 2021
+   },
+   {
+    "P7063": "19-546",
+    "caption_overlap": 1.0,
+    "qid": "Q124807976",
+    "slip_cite": "592 U.S. 209",
+    "slip_date": "2/25/21",
+    "slip_docket": "19-546",
+    "term": 2020
+   },
+   {
+    "P7063": "19-309",
+    "caption_overlap": 1.0,
+    "qid": "Q124807999",
+    "slip_cite": "592 U.S. 53",
+    "slip_date": "12/10/20",
+    "slip_docket": "19-309",
+    "term": 2020
+   },
+   {
+    "P7063": "19-930",
+    "caption_overlap": 0.33,
+    "qid": "Q124808172",
+    "slip_cite": "593 U.S. 209",
+    "slip_date": "5/17/21",
+    "slip_docket": "19-930",
+    "term": 2020
+   },
+   {
+    "P7063": "19-357",
+    "caption_overlap": 1.0,
+    "qid": "Q124808178",
+    "slip_cite": "592 U.S. 154",
+    "slip_date": "1/14/21",
+    "slip_docket": "19-357",
+    "term": 2020
+   },
+   {
+    "P7063": "19-1155",
+    "caption_overlap": 1.0,
+    "qid": "Q124812507",
+    "slip_cite": "593 U.S. 357",
+    "slip_date": "6/01/21",
+    "slip_docket": "19-1155",
+    "term": 2020
+   },
+   {
+    "P7063": "19-8709",
+    "caption_overlap": 1.0,
+    "qid": "Q124812526",
+    "slip_cite": "593 U.S. 503",
+    "slip_date": "6/14/21",
+    "slip_docket": "19-8709",
+    "term": 2020
+   },
+   {
+    "P7063": "18-1447",
+    "caption_overlap": 1.0,
+    "qid": "Q124812580",
+    "slip_cite": "592 U.S. 207",
+    "slip_date": "2/03/21",
+    "slip_docket": "18-1447",
+    "term": 2020
+   },
+   {
+    "P7063": "19-199",
+    "caption_overlap": 0.75,
+    "qid": "Q124812605",
+    "slip_cite": "592 U.S. 188",
+    "slip_date": "2/03/21",
+    "slip_docket": "19-199",
+    "term": 2020
+   },
+   {
+    "P7063": "20-334",
+    "caption_overlap": 1.0,
+    "qid": "Q124812617",
+    "slip_cite": "593 U.S. 330",
+    "slip_date": "5/27/21",
+    "slip_docket": "20-334",
+    "term": 2020
+   },
+   {
+    "P7063": "17-1498",
+    "caption_overlap": 1.0,
+    "qid": "Q124812835",
+    "slip_cite": "590 U.S. 1",
+    "slip_date": "4/20/20",
+    "slip_docket": "17-1498",
+    "term": 2019
+   },
+   {
+    "P7063": "18-6943",
+    "caption_overlap": 1.0,
+    "qid": "Q124812846",
+    "slip_cite": "590 U.S. 504",
+    "slip_date": "6/01/20",
+    "slip_docket": "18-6943",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1048",
+    "caption_overlap": 1.0,
+    "qid": "Q124812884",
+    "slip_cite": "590 U.S. 432",
+    "slip_date": "6/01/20",
+    "slip_docket": "18-1048",
+    "term": 2019
+   },
+   {
+    "P7063": "18-8369",
+    "caption_overlap": 1.0,
+    "qid": "Q124812917",
+    "slip_cite": "590 U.S. 595",
+    "slip_date": "6/08/20",
+    "slip_docket": "18-8369",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1086",
+    "caption_overlap": 1.0,
+    "qid": "Q124812929",
+    "slip_cite": "590 U.S. 405",
+    "slip_date": "5/14/20",
+    "slip_docket": "18-1086",
+    "term": 2019
+   },
+   {
+    "P7063": "18-935",
+    "caption_overlap": 1.0,
+    "qid": "Q124812961",
+    "slip_cite": "589 U.S. 68",
+    "slip_date": "2/25/20",
+    "slip_docket": "18-935",
+    "term": 2019
+   },
+   {
+    "P7063": "18-1165",
+    "caption_overlap": 0.8,
+    "qid": "Q124813030",
+    "slip_cite": "589 U.S. 49",
+    "slip_date": "1/14/20",
+    "slip_docket": "18-1165",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1712",
+    "caption_overlap": 1.0,
+    "qid": "Q124816715",
+    "slip_cite": "590 U.S. 538",
+    "slip_date": "6/01/20",
+    "slip_docket": "17-1712",
+    "term": 2019
+   },
+   {
+    "P7063": "17-1104",
+    "caption_overlap": 1.0,
+    "qid": "Q124816846",
+    "slip_cite": "586 U.S. 446",
+    "slip_date": "3/19/19",
+    "slip_docket": "17-1104",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1184",
+    "caption_overlap": 1.0,
+    "qid": "Q124816878",
+    "slip_cite": "587 U.S. 97",
+    "slip_date": "4/01/19",
+    "slip_docket": "17-1184",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1042",
+    "caption_overlap": 1.0,
+    "qid": "Q124816895",
+    "slip_cite": "586 U.S. 310",
+    "slip_date": "3/04/19",
+    "slip_docket": "17-1042",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1660",
+    "caption_overlap": 1.0,
+    "qid": "Q124816920",
+    "slip_cite": "586 U.S. 38",
+    "slip_date": "1/07/19",
+    "slip_docket": "17-1660",
+    "term": 2018
+   },
+   {
+    "P7063": "18-315",
+    "caption_overlap": 1.0,
+    "qid": "Q124816931",
+    "slip_cite": "587 U.S. 262",
+    "slip_date": "5/13/19",
+    "slip_docket": "18-315",
+    "term": 2018
+   },
+   {
+    "P7063": "17-773",
+    "caption_overlap": 1.0,
+    "qid": "Q124816938",
+    "slip_cite": "586 U.S. 53",
+    "slip_date": "1/08/19",
+    "slip_docket": "17-773",
+    "term": 2018
+   },
+   {
+    "P7063": "17-419",
+    "caption_overlap": 1.0,
+    "qid": "Q124816942",
+    "slip_cite": "586 U.S. 171",
+    "slip_date": "2/20/19",
+    "slip_docket": "17-419",
+    "term": 2018
+   },
+   {
+    "P7063": "18-459",
+    "caption_overlap": 1.0,
+    "qid": "Q124816958",
+    "slip_cite": "587 U.S. 175",
+    "slip_date": "4/23/19",
+    "slip_docket": "18-459",
+    "term": 2018
+   },
+   {
+    "P7063": "18-481",
+    "caption_overlap": 1.0,
+    "qid": "Q124816977",
+    "slip_cite": "588 U.S. 427",
+    "slip_date": "6/24/19",
+    "slip_docket": "18-481",
+    "term": 2018
+   },
+   {
+    "P7063": "18-525",
+    "caption_overlap": 1.0,
+    "qid": "Q124817001",
+    "slip_cite": "587 U.S. 541",
+    "slip_date": "6/03/19",
+    "slip_docket": "18-525",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1229",
+    "caption_overlap": 1.0,
+    "qid": "Q124820405",
+    "slip_cite": "586 U.S. 123",
+    "slip_date": "1/22/19",
+    "slip_docket": "17-1229",
+    "term": 2018
+   },
+   {
+    "P7063": "17-290",
+    "caption_overlap": 1.0,
+    "qid": "Q124820542",
+    "slip_cite": "587 U.S. 299",
+    "slip_date": "5/20/19",
+    "slip_docket": "17-290",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1657",
+    "caption_overlap": 1.0,
+    "qid": "Q124820548",
+    "slip_cite": "587 U.S. 370",
+    "slip_date": "5/20/19",
+    "slip_docket": "17-1657",
+    "term": 2018
+   },
+   {
+    "P7063": "18-443",
+    "caption_overlap": 1.0,
+    "qid": "Q124820565",
+    "slip_cite": "586 U.S. 133",
+    "slip_date": "2/19/19",
+    "slip_docket": "18-443",
+    "term": 2018
+   },
+   {
+    "P7063": "17-587",
+    "caption_overlap": 0.8,
+    "qid": "Q124820576",
+    "slip_cite": "586 U.S. 1",
+    "slip_date": "11/06/18",
+    "slip_docket": "17-587",
+    "term": 2018
+   },
+   {
+    "P7063": "18-457",
+    "caption_overlap": 0.9,
+    "qid": "Q124820588",
+    "slip_cite": "588 U.S. 262",
+    "slip_date": "6/21/19",
+    "slip_docket": "18-457",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1094",
+    "caption_overlap": 1.0,
+    "qid": "Q124820596",
+    "slip_cite": "586 U.S. 188",
+    "slip_date": "2/26/19",
+    "slip_docket": "17-1094",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1307",
+    "caption_overlap": 1.0,
+    "qid": "Q124820602",
+    "slip_cite": "586 U.S. 466",
+    "slip_date": "3/20/19",
+    "slip_docket": "17-1307",
+    "term": 2018
+   },
+   {
+    "P7063": "18-389",
+    "caption_overlap": 1.0,
+    "qid": "Q124820609",
+    "slip_cite": "587 U.S. 601",
+    "slip_date": "6/10/19",
+    "slip_docket": "18-389",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1705",
+    "caption_overlap": 1.0,
+    "qid": "Q124820619",
+    "slip_cite": "588 U.S. 1",
+    "slip_date": "6/20/19",
+    "slip_docket": "17-1705",
+    "term": 2018
+   },
+   {
+    "P7063": "17-778",
+    "caption_overlap": 1.0,
+    "qid": "Q124820633",
+    "slip_cite": "587 U.S. 645",
+    "slip_date": "6/10/19",
+    "slip_docket": "17-778",
+    "term": 2018
+   },
+   {
+    "P7063": "18-56",
+    "caption_overlap": 1.0,
+    "qid": "Q124820667",
+    "slip_cite": "586 U.S. 45",
+    "slip_date": "1/07/19",
+    "slip_docket": "18-56",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1606",
+    "caption_overlap": 1.0,
+    "qid": "Q124820677",
+    "slip_cite": "587 U.S. 471",
+    "slip_date": "5/28/19",
+    "slip_docket": "17-1606",
+    "term": 2018
+   },
+   {
+    "P7063": "18-489",
+    "caption_overlap": 1.0,
+    "qid": "Q124820693",
+    "slip_cite": "587 U.S. 554",
+    "slip_date": "6/03/19",
+    "slip_docket": "18-489",
+    "term": 2018
+   },
+   {
+    "P7063": "17-1201",
+    "caption_overlap": 0.5,
+    "qid": "Q124820708",
+    "slip_cite": "587 U.S. 218",
+    "slip_date": "4/29/19",
+    "slip_docket": "17-1201",
+    "term": 2018
+   },
+   {
+    "P7063": "18-266",
+    "caption_overlap": 1.0,
+    "qid": "Q124820723",
+    "slip_cite": "588 U.S. 358",
+    "slip_date": "6/24/19",
+    "slip_docket": "18-266",
+    "term": 2018
+   },
+   {
+    "P7063": "17-765",
+    "caption_overlap": 1.0,
+    "qid": "Q124820742",
+    "slip_cite": "586 U.S. 27",
+    "slip_date": "12/10/18",
+    "slip_docket": "17-765",
+    "term": 2018
+   },
+   {
+    "P7063": "18-272",
+    "caption_overlap": 1.0,
+    "qid": "Q124820770",
+    "slip_cite": "586 U.S. 181",
+    "slip_date": "2/25/19",
+    "slip_docket": "18-272",
+    "term": 2018
+   },
+   {
+    "P7063": "16-6795",
+    "caption_overlap": 1.0,
+    "qid": "Q124823368",
+    "slip_cite": "584 U.S. 28",
+    "slip_date": "3/21/18",
+    "slip_docket": "16-6795",
+    "term": 2017
+   },
+   {
+    "P7063": "17-5639",
+    "caption_overlap": 1.0,
+    "qid": "Q124823393",
+    "slip_cite": "585 U.S. 109",
+    "slip_date": "6/18/18",
+    "slip_docket": "17-5639",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1495",
+    "caption_overlap": 1.0,
+    "qid": "Q124823404",
+    "slip_cite": "584 U.S. 615",
+    "slip_date": "5/29/18",
+    "slip_docket": "16-1495",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1017",
+    "caption_overlap": 1.0,
+    "qid": "Q124823422",
+    "slip_cite": "585 U.S. 528",
+    "slip_date": "6/22/18",
+    "slip_docket": "16-1017",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1348",
+    "caption_overlap": 1.0,
+    "qid": "Q124823430",
+    "slip_cite": "585 U.S. 493",
+    "slip_date": "6/22/18",
+    "slip_docket": "16-1348",
+    "term": 2017
+   },
+   {
+    "P7063": "17-43",
+    "caption_overlap": 1.0,
+    "qid": "Q124823440",
+    "slip_cite": "584 U.S. 440",
+    "slip_date": "5/14/18",
+    "slip_docket": "17-43",
+    "term": 2017
+   },
+   {
+    "P7063": "16-961",
+    "caption_overlap": 1.0,
+    "qid": "Q124823445",
+    "slip_cite": "585 U.S. 527",
+    "slip_date": "6/22/18",
+    "slip_docket": "16-961",
+    "term": 2017
+   },
+   {
+    "P7063": "23-939",
+    "caption_overlap": 1.0,
+    "qid": "Q124842709",
+    "slip_cite": "603 U.S. 593",
+    "slip_date": "7/01/24",
+    "slip_docket": "23-939",
+    "term": 2023
+   },
+   {
+    "P7063": "17-155",
+    "caption_overlap": 1.0,
+    "qid": "Q124894100",
+    "slip_cite": "584 U.S. 675",
+    "slip_date": "6/04/18",
+    "slip_docket": "17-155",
+    "term": 2017
+   },
+   {
+    "P7063": "17-467",
+    "caption_overlap": 1.0,
+    "qid": "Q124915525",
+    "slip_cite": "584 U.S. 100",
+    "slip_date": "4/02/18",
+    "slip_docket": "17-467",
+    "term": 2017
+   },
+   {
+    "P7063": "17-5716",
+    "caption_overlap": 1.0,
+    "qid": "Q124915642",
+    "slip_cite": "584 U.S. 700",
+    "slip_date": "6/04/18",
+    "slip_docket": "17-5716",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1519",
+    "caption_overlap": 1.0,
+    "qid": "Q124918943",
+    "slip_cite": "584 U.S. 577",
+    "slip_date": "5/29/18",
+    "slip_docket": "16-1519",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1215",
+    "caption_overlap": 1.0,
+    "qid": "Q124919028",
+    "slip_cite": "584 U.S. 709",
+    "slip_date": "6/04/18",
+    "slip_docket": "16-1215",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1144",
+    "caption_overlap": 1.0,
+    "qid": "Q124919310",
+    "slip_cite": "584 U.S. 1",
+    "slip_date": "3/21/18",
+    "slip_docket": "16-1144",
+    "term": 2017
+   },
+   {
+    "P7063": "17-1364",
+    "caption_overlap": 1.0,
+    "qid": "Q124924517",
+    "slip_cite": "585 U.S. 969",
+    "slip_date": "6/28/18",
+    "slip_docket": "17-1364",
+    "term": 2017
+   },
+   {
+    "P7063": "16-9493",
+    "caption_overlap": 1.0,
+    "qid": "Q124924993",
+    "slip_cite": "585 U.S. 129",
+    "slip_date": "6/18/18",
+    "slip_docket": "16-9493",
+    "term": 2017
+   },
+   {
+    "P7063": "17-742",
+    "caption_overlap": 1.0,
+    "qid": "Q124925379",
+    "slip_cite": "585 U.S. 957",
+    "slip_date": "6/28/18",
+    "slip_docket": "17-742",
+    "term": 2017
+   },
+   {
+    "P7063": "17-1106",
+    "caption_overlap": 1.0,
+    "qid": "Q124925670",
+    "slip_cite": "585 U.S. 961",
+    "slip_date": "6/28/18",
+    "slip_docket": "17-1106",
+    "term": 2017
+   },
+   {
+    "P7063": "23-250",
+    "caption_overlap": 1.0,
+    "qid": "Q126688435",
+    "slip_cite": "602 U.S. 222",
+    "slip_date": "6/06/24",
+    "slip_docket": "23-250",
+    "term": 2023
+   },
+   {
+    "P7063": "17-312",
+    "caption_overlap": 1.0,
+    "qid": "Q126871884",
+    "slip_cite": "584 U.S. 381",
+    "slip_date": "5/14/18",
+    "slip_docket": "17-312",
+    "term": 2017
+   },
+   {
+    "P7063": "17-387",
+    "caption_overlap": 1.0,
+    "qid": "Q126873154",
+    "slip_cite": "584 U.S. 554",
+    "slip_date": "5/21/18",
+    "slip_docket": "17-387",
+    "term": 2017
+   },
+   {
+    "P7063": "16-1011",
+    "caption_overlap": 1.0,
+    "qid": "Q126876349",
+    "slip_cite": "585 U.S. 407",
+    "slip_date": "6/22/18",
+    "slip_docket": "16-1011",
+    "term": 2017
+   },
+   {
+    "P7063": "17-530",
+    "caption_overlap": 1.0,
+    "qid": "Q126876543",
+    "slip_cite": "585 U.S. 274",
+    "slip_date": "6/21/18",
+    "slip_docket": "17-530",
+    "term": 2017
+   },
+   {
+    "P7063": "24-1287",
+    "caption_overlap": 1.0,
+    "qid": "Q136260440",
+    "slip_cite": "607 U.S. 229",
+    "slip_date": "2/20/26",
+    "slip_docket": "24-1287",
+    "term": 2025
+   }
+  ]
+ }
+}

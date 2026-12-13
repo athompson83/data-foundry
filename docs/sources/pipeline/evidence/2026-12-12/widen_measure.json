@@ -1,0 +1,1970 @@
+{
+ "argentina": {
+  "by_year": {
+   "2017": 2,
+   "2018": 65,
+   "2019": 37,
+   "2020": 48,
+   "2021": 64,
+   "2022": 36,
+   "2023": 77,
+   "2024": 59,
+   "2025": 72,
+   "2026": 85
+  },
+  "categories_folded": {
+   "articulos de puericultura y equipo para ninos": 1,
+   "belleza, cuidado personal e higiene": 1,
+   "electrodomesticos": 1,
+   "electronicos/ equipo audiovisual y de computadoras": 6,
+   "electronicos/equipo audiovisual y de computadoras": 1,
+   "herramientas manuales y electricas": 4,
+   "juguete": 3,
+   "juguetes": 10,
+   "motocicletas, partes y accesorios": 4,
+   "otros": 1,
+   "plomeria/calefaccion/ventilacion/aire acondicionado": 1,
+   "vehiculos, partes y accesorios": 500
+  },
+  "defect_text_chars_median": 328,
+  "defect_text_chars_total": 205153,
+  "field_hits": {
+   "cites_cpsc": 0,
+   "cites_health_canada": 0,
+   "model_token_with_digit": 101,
+   "model_year": 9,
+   "remedy": 17,
+   "units": 2,
+   "vin_or_serial": 41
+  },
+  "header": [
+   "Categoría",
+   "Fecha de Alertas",
+   "Marca del producto",
+   "Descripción producto. Tipo/número/modelo",
+   "Descripción del Defecto y Advertencias",
+   "Riesgos"
+  ],
+  "newest": "2026-12-06",
+  "non_vehicle_rows": 44,
+  "oldest": "2017-01-04",
+  "page_footer_licence": true,
+  "page_status": 200,
+  "rows": 549,
+  "rows_with_day_month_swapped": 20,
+  "rows_with_risk": 533,
+  "rows_without_date": 4,
+  "sheet_id": "1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs",
+  "since_2026_11_01": 3,
+  "terms": {
+   "bytes": 60794,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "El Administrador licencia todos sus contenidos bajo la licencia Creative Commons Atribución 4.0 Internacional, cuyo texto legal puede encontrarse en creativecommons.org/licenses/by/4.0/deed.es , excepto cuando se declare lo contrario.": true,
+    "Los contenidos de Argentina.gob.ar están licenciados bajo Creative Commons Atribución 4.0 Internacional": true
+   },
+   "url": "https://www.argentina.gob.ar/terminos-y-condiciones"
+  },
+  "vehicle_rows": 505
+ },
+ "cpsc": {
+  "newest": "2026-12-10",
+  "recalls_since_2016_06_01": 3344
+ },
+ "fallbacks_probed": {
+  "br_dados_gov_br_api_status": 401,
+  "es_consumo_red_alertas_page_status": 200,
+  "za_ncc_product_recalls_status": 200,
+  "za_ncc_terms": {
+   "bytes": 152066,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "No one may edit, vary, reproduce, or disseminate information accessed, acquired, or obtained through this Website without having obtained the necessary consent of the NCC.": true
+   },
+   "url": "https://thencc.org.za/terms-and-conditions-of-use-of-the-ncc-website/"
+  }
+ },
+ "fetched": {
+  "ar_alertas.csv": {
+   "bytes": 272417,
+   "sha256": "ad111f945088626492d07fda34272e271cfdf18da3848696e606b8b5b5a0359e",
+   "url": "https://docs.google.com/spreadsheets/d/1eUlKJFk-TYgZcmNd1-OMkMKSpeIOyNIgL4frzkKUnWs/export?format=csv&gid=0"
+  },
+  "ar_alertas.html": {
+   "bytes": 30642,
+   "sha256": "b81a20bafe19905cdfc6c47e4037386d9dae41fce5aa58e5f4956c6faa2e9255",
+   "url": "https://www.argentina.gob.ar/produccion/defensadelconsumidor/alertas-de-productos"
+  },
+  "ar_terminos.html": {
+   "bytes": 60794,
+   "sha256": "b2983c9c5fec968bf929b5299e3eb739ae592007d6ff6afb542cc4c7560251e0",
+   "url": "https://www.argentina.gob.ar/terminos-y-condiciones"
+  },
+  "cpsc_since_2016.json": {
+   "bytes": 10166447,
+   "sha256": "b9c244e9d8d45111112760eb9dc4568f8d56ed16ad7e23fb7b377b0af953f274",
+   "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=2016-06-01"
+  },
+  "gobmx_terminos.html": {
+   "bytes": 102716,
+   "sha256": "6b40ed85a601c84371392d12a3b9ea928239b8c4597826431e23986e27ff0d86",
+   "url": "https://www.gob.mx/terminos"
+  },
+  "hc_index.json": {
+   "bytes": 15974574,
+   "sha256": "43b9bd95179392228721bda57ff595d5904ab364a55ed91a3d84815e407b4eff",
+   "url": "https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json"
+  },
+  "ncc_terms.html": {
+   "bytes": 152066,
+   "sha256": "42c515972f0326de856192ea0900929e87701a69fd6b963f746b0f8242642ef7",
+   "url": "https://thencc.org.za/terms-and-conditions-of-use-of-the-ncc-website/"
+  },
+  "profeco_b_advierte-profeco-sobre-llamado-a-revision-de-algunos-modelos-de-autos-marca-volvo.html": {
+   "bytes": 55410,
+   "sha256": "a598e68ce123ca6454346b6a0e07ec3afcb8ca32cddf2a691290afdea1a50dac",
+   "url": "https://www.gob.mx/profeco/prensa/advierte-profeco-sobre-llamado-a-revision-de-algunos-modelos-de-autos-marca-volvo"
+  },
+  "profeco_b_alerta-profeco-sobre-llamado-a-revision-de-autos-fiat-500-modelos-2012-2019.html": {
+   "bytes": 54932,
+   "sha256": "3858255678f539b16051b81e1b61b5f2da9447a6394166e623533dd5c9f3e9d5",
+   "url": "https://www.gob.mx/profeco/prensa/alerta-profeco-sobre-llamado-a-revision-de-autos-fiat-500-modelos-2012-2019"
+  },
+  "profeco_b_boletin-de-prensa-066-2017-profeco-emite-alerta-rapida-tras-llamado-a-revision-de-volkswagen-mexico-por-posibles-fallas-en-camionetas-audi-q5.html": {
+   "bytes": 56478,
+   "sha256": "a679971cc76618b0d3aa7171fe3e09d76a3d6538d181cc4cd33a1a22cec3208b",
+   "url": "https://www.gob.mx/profeco/prensa/boletin-de-prensa-066-2017-profeco-emite-alerta-rapida-tras-llamado-a-revision-de-volkswagen-mexico-por-posibles-fallas-en-camionetas-audi-q5"
+  },
+  "profeco_b_difunde-profeco-llamado-a-revision-de-hino-motors.html": {
+   "bytes": 53897,
+   "sha256": "a29460ee0f941bb89e3baaad4544f0f366a72fc230182d14da241e7a57a4098e",
+   "url": "https://www.gob.mx/profeco/prensa/difunde-profeco-llamado-a-revision-de-hino-motors"
+  },
+  "profeco_b_difunde-profeco-llamado-a-revision-de-volkswagen-de-mexico-para-autos-porsche.html": {
+   "bytes": 54813,
+   "sha256": "71aadb3c2bffab61c529cf03842f3f4540e023d023384e222bd72ed4532bb139",
+   "url": "https://www.gob.mx/profeco/prensa/difunde-profeco-llamado-a-revision-de-volkswagen-de-mexico-para-autos-porsche"
+  },
+  "profeco_b_emite-profeco-llamado-a-revision-para-motocicletas-harley-davidson-de-mexico.html": {
+   "bytes": 55197,
+   "sha256": "787ff091c3ab670910412074e5856931249f9a6ba09f5b6174b369ea3d863b40",
+   "url": "https://www.gob.mx/profeco/prensa/emite-profeco-llamado-a-revision-para-motocicletas-harley-davidson-de-mexico"
+  },
+  "profeco_b_informa-profeco-de-llamado-a-revision-de-fca-mexico.html": {
+   "bytes": 54704,
+   "sha256": "55e4391b714207568984a5c59397bec6c392386b0c0e6ade58039283e9bba11b",
+   "url": "https://www.gob.mx/profeco/prensa/informa-profeco-de-llamado-a-revision-de-fca-mexico"
+  },
+  "profeco_b_informa-profeco-llamado-a-revision-de-autos-murano-de-nissan.html": {
+   "bytes": 54658,
+   "sha256": "8f1c777e540661a93ecd6c1a65bf9208a13beaa29d13e1db1b9c002fc0a759b8",
+   "url": "https://www.gob.mx/profeco/prensa/informa-profeco-llamado-a-revision-de-autos-murano-de-nissan"
+  },
+  "profeco_b_informa-profeco-sobre-llamado-a-revision-de-vehiculos-versa-ano-modelo-2020.html": {
+   "bytes": 55236,
+   "sha256": "2960dbc5462006d174d40e349996563479623d32dfb76dcbdd6ed3fccf49dc32",
+   "url": "https://www.gob.mx/profeco/prensa/informa-profeco-sobre-llamado-a-revision-de-vehiculos-versa-ano-modelo-2020"
+  },
+  "profeco_b_participa-profeco-de-llamado-a-revision-de-kia-mexico.html": {
+   "bytes": 54239,
+   "sha256": "b3e959738e5a3e202f2afe56d8fe7ed94b90f729bbd115027b6daaf2b9123f12",
+   "url": "https://www.gob.mx/profeco/prensa/participa-profeco-de-llamado-a-revision-de-kia-mexico"
+  },
+  "profeco_b_profeco-alerta-por-defecto-en-bolsas-de-aire-de-mas-de-7-mil-vehiculos-seat-lanza-llamado-a-revision.html": {
+   "bytes": 56049,
+   "sha256": "d448a7c021262b5e46834420526e0fec8256a7552d68928cb82f1803812460fb",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-alerta-por-defecto-en-bolsas-de-aire-de-mas-de-7-mil-vehiculos-seat-lanza-llamado-a-revision"
+  },
+  "profeco_b_profeco-comparte-llamado-a-revision-de-honda-de-mexico-para-mil-954-vehiculos.html": {
+   "bytes": 55221,
+   "sha256": "442e67c9c39660be3bc513588e45f3b65036aa0def15b7b20d01fc1807718bbb",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-comparte-llamado-a-revision-de-honda-de-mexico-para-mil-954-vehiculos"
+  },
+  "profeco_b_profeco-comparte-llamado-a-revision-de-hyundai-motor-de-mexico-para-vehiculos-palisade-hibrida-2026.html": {
+   "bytes": 55342,
+   "sha256": "6ace09628dba468cf2c1cb62f71be500fbc82b4069a9101f31c51eb4a4b039e5",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-comparte-llamado-a-revision-de-hyundai-motor-de-mexico-para-vehiculos-palisade-hibrida-2026"
+  },
+  "profeco_b_profeco-comparte-llamado-a-revision-de-vehiculos-seat-por-falla-en-bolsa-de-aire.html": {
+   "bytes": 55021,
+   "sha256": "7d4ac4e5762fa0f48d30bbb605ddf718b4d4bd20ad8acf577c32ad1fa5e025e4",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-comparte-llamado-a-revision-de-vehiculos-seat-por-falla-en-bolsa-de-aire"
+  },
+  "profeco_b_profeco-comparte-llamado-a-revision-para-mas-de-400-vehiculos-nissan.html": {
+   "bytes": 55199,
+   "sha256": "f587dd39f06b2259ac5fb01391cafd8006fede586b337f0499c19a984a4c19d0",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-comparte-llamado-a-revision-para-mas-de-400-vehiculos-nissan"
+  },
+  "profeco_b_profeco-difunde-llamado-a-revision-de-ford-motor-company-para-mil-120-vehiculos.html": {
+   "bytes": 56614,
+   "sha256": "60f6ef58f9b2f2d570e60ad22f0108c71d3c92f83483f7cf218ee1bc74b48e10",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-difunde-llamado-a-revision-de-ford-motor-company-para-mil-120-vehiculos"
+  },
+  "profeco_b_profeco-informa-de-llamados-a-revision-para-vehiculos-sierra-camaro-cadillac-maverick-mustang-y-volvo.html": {
+   "bytes": 60036,
+   "sha256": "445f27871b79949d661c1b08bd37e7abf65368d6b6aa8866e917aad13f29c9bb",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-informa-de-llamados-a-revision-para-vehiculos-sierra-camaro-cadillac-maverick-mustang-y-volvo"
+  },
+  "profeco_b_profeco-informa-del-llamado-a-revision-de-21-996-vehiculos-nissan-magnite-2025-por-fallo-en-luces-y-tuberia-abs.html": {
+   "bytes": 57105,
+   "sha256": "d54376b2a9db17df3e2c76fe385bf45d8a5ccc484aa9d65615d47db77425dddd",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-informa-del-llamado-a-revision-de-21-996-vehiculos-nissan-magnite-2025-por-fallo-en-luces-y-tuberia-abs"
+  },
+  "profeco_b_profeco-participa-en-el-llamado-a-revision-de-saic-international-mexico-para-seis-mil-vehiculos-mg.html": {
+   "bytes": 55734,
+   "sha256": "d7f6edf3fdd367166f44d5a10b90d7a01d1d5d47480d164ccdea4cf9c22a8581",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-participa-en-el-llamado-a-revision-de-saic-international-mexico-para-seis-mil-vehiculos-mg"
+  },
+  "profeco_b_profeco-y-ford-motor-company-emiten-llamado-a-revision-para-10-mil-556-bronco-sport-y-maverick.html": {
+   "bytes": 55567,
+   "sha256": "6624b048e3f59e25c084c4c48cb71de8da6d7e9a396f191d31ef0166f09a0747",
+   "url": "https://www.gob.mx/profeco/prensa/profeco-y-ford-motor-company-emiten-llamado-a-revision-para-10-mil-556-bronco-sport-y-maverick"
+  },
+  "profeco_prensa_1.js": {
+   "bytes": 11251,
+   "sha256": "a060b1602e4d813c24f283fbd126898ff01424b541c321f978b29d44b77fce86",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=1"
+  },
+  "profeco_prensa_10.js": {
+   "bytes": 11466,
+   "sha256": "1c0402a185b3b6652a8f3627989f2661a68a12299b3e6c4f13bf59ef9d4f8443",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=10"
+  },
+  "profeco_prensa_100.js": {
+   "bytes": 11632,
+   "sha256": "9d984b5216a296e518a4f7c24360c4ada833f4dd9435312fdc2c36d0852b60a7",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=100"
+  },
+  "profeco_prensa_101.js": {
+   "bytes": 11902,
+   "sha256": "3970c424859e62d5ff864fa2f430ee27c8142eee2472cc0e64dd6eaff7b12748",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=101"
+  },
+  "profeco_prensa_102.js": {
+   "bytes": 10822,
+   "sha256": "298750659cfa10f86b9885fdb07e61dbda61039f4ae77fb315202759b7aeff22",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=102"
+  },
+  "profeco_prensa_103.js": {
+   "bytes": 10345,
+   "sha256": "a5760df4bf9e18cba7b643bf0400fa51da5b0fdd2981e7fa91d8a3b063e76df0",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=103"
+  },
+  "profeco_prensa_104.js": {
+   "bytes": 10172,
+   "sha256": "c225c6150d30742a11e5322ec0153ed1169c77f43df30ac0e8abfd9a5d361eda",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=104"
+  },
+  "profeco_prensa_105.js": {
+   "bytes": 10102,
+   "sha256": "7f486d5d2461f4bb534d59ed96344f9ad17a8e40ed634be7fc6e235a51293b37",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=105"
+  },
+  "profeco_prensa_106.js": {
+   "bytes": 10756,
+   "sha256": "31e94f938d10ecb4a7d775d9f59aa129e28d1b4b3882a1e338c7e9b362ab15e9",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=106"
+  },
+  "profeco_prensa_107.js": {
+   "bytes": 10674,
+   "sha256": "c489d734da12a4b86e84a8ddd3b8437b8cea14f230105e445a3b4d02e98bb4be",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=107"
+  },
+  "profeco_prensa_108.js": {
+   "bytes": 11109,
+   "sha256": "392fe83b1d82b8a89b35df32d97a3c13b0d5568557b7cf23326195cb11a92eba",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=108"
+  },
+  "profeco_prensa_109.js": {
+   "bytes": 10584,
+   "sha256": "1bb66cb1b8d84558fc66cbeeea6555bf4ac1c551ef0b5b1d3de531eda19aff66",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=109"
+  },
+  "profeco_prensa_11.js": {
+   "bytes": 11677,
+   "sha256": "22fe6fe6cb892217cbbf2b4b506ff3244f8e8162f852e870a710951d1e785996",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=11"
+  },
+  "profeco_prensa_110.js": {
+   "bytes": 10513,
+   "sha256": "9a8ffdba81e185b740f4c364266020294e1d3eda99dd4c7a0129f20f00fe2558",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=110"
+  },
+  "profeco_prensa_111.js": {
+   "bytes": 10759,
+   "sha256": "26c453481375b7da8f6576d68ef97cc9585ce61f8d6eb6931bcd7605ebdd3e38",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=111"
+  },
+  "profeco_prensa_112.js": {
+   "bytes": 10883,
+   "sha256": "575754d20446214b03b2617cd6e8778d810b57438d1304fb7d1779eee2b9d623",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=112"
+  },
+  "profeco_prensa_113.js": {
+   "bytes": 10860,
+   "sha256": "afc62b6f07e20735751a7e4115a8ac5e10298269d2f022d7d542062261120545",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=113"
+  },
+  "profeco_prensa_114.js": {
+   "bytes": 10373,
+   "sha256": "9e6a3bcf68c048d0881f15b32d70614925c77646c7546e143ae8065df30b300b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=114"
+  },
+  "profeco_prensa_115.js": {
+   "bytes": 10858,
+   "sha256": "2f0827ca99fd691778c01d9b7955a872488187081d5e248bb018ec31368ce987",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=115"
+  },
+  "profeco_prensa_116.js": {
+   "bytes": 10213,
+   "sha256": "525424f46444c28265e8a0434f29176fdda79e8916122be453a483c1fd4f67e0",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=116"
+  },
+  "profeco_prensa_117.js": {
+   "bytes": 10788,
+   "sha256": "75f90189f2659a0c329617e6c3fa790cfb3fcbe5b449347d9a9390dae668f159",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=117"
+  },
+  "profeco_prensa_118.js": {
+   "bytes": 10906,
+   "sha256": "584344f0efaab9331a5fc33444e12e7eb6ecc69c825e63001c8d74d977ef58bf",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=118"
+  },
+  "profeco_prensa_119.js": {
+   "bytes": 10608,
+   "sha256": "9cd5f377c23daf602f5a8b07a2faf6d512cd878633c28154f81b4c3326827cd7",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=119"
+  },
+  "profeco_prensa_12.js": {
+   "bytes": 11745,
+   "sha256": "340d47f7d8edef3f8e349862e6e8c741fa7332d11d4cdd69d1e6e6915e5ab1cb",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=12"
+  },
+  "profeco_prensa_120.js": {
+   "bytes": 10843,
+   "sha256": "50fc77f7595c51443dc2adc16f3542249fd07437f8228c9ef945661b53082d04",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=120"
+  },
+  "profeco_prensa_121.js": {
+   "bytes": 11368,
+   "sha256": "ca600019ce637a542f54e1319a28077f9cf383a9b3a516356296ff16a8a440f6",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=121"
+  },
+  "profeco_prensa_122.js": {
+   "bytes": 11236,
+   "sha256": "a217e3e05cd73314f065d18da103fee6d1d4978e095cb547e9736841ec3371ae",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=122"
+  },
+  "profeco_prensa_123.js": {
+   "bytes": 11056,
+   "sha256": "871ec12f1d97851154d7b1fe44661dfb3d4eafd1e4ede7a9b59b690517844b7d",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=123"
+  },
+  "profeco_prensa_124.js": {
+   "bytes": 11233,
+   "sha256": "7278c79110c17e09e1c94e7bd05e6627216fae1a8144eb1396118b8255221cfc",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=124"
+  },
+  "profeco_prensa_125.js": {
+   "bytes": 10258,
+   "sha256": "b676be8cb8c6468e9a0c4c1d0ae7c742075b48d10a587fbdc497cb086c3f6da0",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=125"
+  },
+  "profeco_prensa_126.js": {
+   "bytes": 11160,
+   "sha256": "6a409a184b76d6e689f3b8fd6910ceccf9a97baf81e6e74922bc52348dc286de",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=126"
+  },
+  "profeco_prensa_127.js": {
+   "bytes": 11024,
+   "sha256": "681ef03f59d6aa618156f854da5a84cd23ba4aed3dc0e9b10f59b690b4ba4696",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=127"
+  },
+  "profeco_prensa_128.js": {
+   "bytes": 11060,
+   "sha256": "4038fecb856ec409cffb78b0e837aa461845c3e79b2f8114524393151c05662b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=128"
+  },
+  "profeco_prensa_129.js": {
+   "bytes": 11613,
+   "sha256": "afaf1720973c87688ee2d5653cd9c7057cba09fe7d54bb0dfdc7bfde82d346cb",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=129"
+  },
+  "profeco_prensa_13.js": {
+   "bytes": 11128,
+   "sha256": "0e6fbb8c29b2b2dff7fbc2f56fd021bcc26ad80294cb138a940c33e304b772ec",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=13"
+  },
+  "profeco_prensa_130.js": {
+   "bytes": 10950,
+   "sha256": "808ba99f8ec5d4c90d920c4f0cd4be12f04dc855f2f25b0fbef9742342f8b08b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=130"
+  },
+  "profeco_prensa_131.js": {
+   "bytes": 10707,
+   "sha256": "5f266fa60037a86b7ac5147c9ffce7a007062b8ce2f03ec500ce5bc7d1a86e12",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=131"
+  },
+  "profeco_prensa_132.js": {
+   "bytes": 10975,
+   "sha256": "6d459c51e977c2b6ea535f492a745e8f35845d83c874c859ad7b6f86cfec25f1",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=132"
+  },
+  "profeco_prensa_133.js": {
+   "bytes": 10866,
+   "sha256": "92829f5352107ec50d3032ce3f87043627e6b98ee69e26d6c34a0b1713900596",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=133"
+  },
+  "profeco_prensa_134.js": {
+   "bytes": 11207,
+   "sha256": "1fb1ad13ad0694da87a88198e4ee2a3a9df19962e95eb5fb2280aad19cb0d2b0",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=134"
+  },
+  "profeco_prensa_135.js": {
+   "bytes": 11130,
+   "sha256": "1e8f47fdac362d0b038789ccd3513c0cbe112fc79b644d7bbc9ba0a25a5af932",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=135"
+  },
+  "profeco_prensa_136.js": {
+   "bytes": 11515,
+   "sha256": "eefc2fb6efa0d25b9fa4a32d36001fd87f937420f0f4deb60052655d2b6fd637",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=136"
+  },
+  "profeco_prensa_137.js": {
+   "bytes": 11425,
+   "sha256": "d7710d2e48dd511d9eb6521cbaa2e7c0ae17cc55a357ccedb5cdc9b9818a2683",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=137"
+  },
+  "profeco_prensa_138.js": {
+   "bytes": 10855,
+   "sha256": "7e59f310a24f019160f29ab8a7c21a719148d1b54cb7fd7556457c92187e2ff6",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=138"
+  },
+  "profeco_prensa_139.js": {
+   "bytes": 11550,
+   "sha256": "c354a2df2863d436596d7425fa3fb3d1d866fc3712bb0298a2f91742c9504a8d",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=139"
+  },
+  "profeco_prensa_14.js": {
+   "bytes": 11812,
+   "sha256": "b5ad1ba74c15358df927d42939f44e14bcfca0b1bac828b9e7b0df86b2968ba9",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=14"
+  },
+  "profeco_prensa_140.js": {
+   "bytes": 11610,
+   "sha256": "21d6a83c81b80248b8e4beee8018b0b9d757438801135e37288eefca4d05d043",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=140"
+  },
+  "profeco_prensa_141.js": {
+   "bytes": 11187,
+   "sha256": "7c59bdd08c69156bcf378f64f0bf0c4d9fdfc47011b48aebff5de871a8a995aa",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=141"
+  },
+  "profeco_prensa_142.js": {
+   "bytes": 11406,
+   "sha256": "0c9a7844cc0b443a1b4480aee61d32a5228b9796b02ca4a6d3fb233409d5b415",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=142"
+  },
+  "profeco_prensa_143.js": {
+   "bytes": 11025,
+   "sha256": "5526b4e0f98e3a8749024449f6c3643040fb683fbd7548aa6e6eb16addd91dac",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=143"
+  },
+  "profeco_prensa_144.js": {
+   "bytes": 11819,
+   "sha256": "2a8314c2db906530f99e3d5854870f3f2de1b5baf93f674f23fa769ab6d93b53",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=144"
+  },
+  "profeco_prensa_145.js": {
+   "bytes": 11314,
+   "sha256": "d4979246d99278a6d921e63a6b205b474dd38c80a04fa963d99fbe8b473134da",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=145"
+  },
+  "profeco_prensa_146.js": {
+   "bytes": 11143,
+   "sha256": "9316c148d4af723e11691ca13bc383e0880fd0bd276af98f683711c628cdafce",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=146"
+  },
+  "profeco_prensa_147.js": {
+   "bytes": 11618,
+   "sha256": "111186688880ba0f20166ba5581979623fede877d793428dc6a5b67cc8c6de20",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=147"
+  },
+  "profeco_prensa_148.js": {
+   "bytes": 11310,
+   "sha256": "cd0428035026df5671d74cd82843037d5b9092d91900f2838eb4b35bf7116eb9",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=148"
+  },
+  "profeco_prensa_149.js": {
+   "bytes": 11954,
+   "sha256": "327b3e007da03907400899c740c99f3d73d9a718417e98c1798459cabb0281d8",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=149"
+  },
+  "profeco_prensa_15.js": {
+   "bytes": 11275,
+   "sha256": "1eed7dea04684e9885543c3653269cc3d2e47177e2db2feff5f11c577a32d443",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=15"
+  },
+  "profeco_prensa_150.js": {
+   "bytes": 11308,
+   "sha256": "e2374790787b41f0772b48b2bcf38f5e6555716d1f66b57736bc142eac134f14",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=150"
+  },
+  "profeco_prensa_151.js": {
+   "bytes": 10926,
+   "sha256": "26c0ab62f744c6aeda9a7ee223624d0a9a5fdab4bd92e4740841f907800e5069",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=151"
+  },
+  "profeco_prensa_152.js": {
+   "bytes": 11535,
+   "sha256": "b529de9b81a21a0434dc8da93dc72990ca00bc4722aee5966e5964dedf5bf2ec",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=152"
+  },
+  "profeco_prensa_153.js": {
+   "bytes": 11683,
+   "sha256": "2eeaaa98ccab1015dd45eac956bc0ffce3df8193f65acf44b3022f0e8f026981",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=153"
+  },
+  "profeco_prensa_154.js": {
+   "bytes": 11464,
+   "sha256": "72f1619d32d75965073285a7bd0ce5dcbc87a8771cf2d45d4a7cbceded0265df",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=154"
+  },
+  "profeco_prensa_155.js": {
+   "bytes": 11649,
+   "sha256": "2c5001808998c4c7730654ec244189ec6de3eb0a4e12105c3195ea25f32c4498",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=155"
+  },
+  "profeco_prensa_156.js": {
+   "bytes": 11412,
+   "sha256": "8b7c0c2d9e4d61fb68748e0e07a7fbad3f69ccde0749c2f7e176e863bd6dcb19",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=156"
+  },
+  "profeco_prensa_157.js": {
+   "bytes": 11252,
+   "sha256": "a0f17ea08e01d470dc2d44a393e43097940a14863dca439143cd396ea71dc29a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=157"
+  },
+  "profeco_prensa_158.js": {
+   "bytes": 12096,
+   "sha256": "be3be1f458577d34e4cb12c108f86be3855d1f39fbd4599bc84ef063c9c5dd42",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=158"
+  },
+  "profeco_prensa_159.js": {
+   "bytes": 11611,
+   "sha256": "ad70ddc407452231aa047ea39e7b42874acfdb1af5432a3eb871059e8c45c56b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=159"
+  },
+  "profeco_prensa_16.js": {
+   "bytes": 11656,
+   "sha256": "e858e5667846e43c667f20914d8aa0a1c258b0c2635a765a9070feed983ca160",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=16"
+  },
+  "profeco_prensa_160.js": {
+   "bytes": 11815,
+   "sha256": "e04f74ac327e8477b85566af63f2ae10fbac4bb504bdc4b16f7208b651732cea",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=160"
+  },
+  "profeco_prensa_161.js": {
+   "bytes": 11192,
+   "sha256": "c0e06d1b2f119aa6e8544a5f96584f59c415f6f0156e661a7ac5f55b6a3e8f9f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=161"
+  },
+  "profeco_prensa_162.js": {
+   "bytes": 11471,
+   "sha256": "ae361066e951212c14d94b87faa2bcc3be73d47abfe3762c95b0d3cf8218a821",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=162"
+  },
+  "profeco_prensa_163.js": {
+   "bytes": 11412,
+   "sha256": "9c23ab70a1496921c229137937e5ec30b2d8ae92c936825d6dbe35ed71a83599",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=163"
+  },
+  "profeco_prensa_164.js": {
+   "bytes": 11614,
+   "sha256": "9643aeb8bc89dbf5be9a380bbb6944fb24904b67e426352b893a2a7738d78211",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=164"
+  },
+  "profeco_prensa_165.js": {
+   "bytes": 10758,
+   "sha256": "365ec47194d967a8e634be15a0fda7c7ba9e3f4c96ec06e6adc20765a1a60926",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=165"
+  },
+  "profeco_prensa_166.js": {
+   "bytes": 11441,
+   "sha256": "6e4947d4241a1089fb929043b56143e50dd9116a26608cf00c60befc6b613c7a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=166"
+  },
+  "profeco_prensa_167.js": {
+   "bytes": 11323,
+   "sha256": "fcc92f479b77be22ea552b427d7906176ba510f698e5d5baae9283a5b18b281d",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=167"
+  },
+  "profeco_prensa_168.js": {
+   "bytes": 11191,
+   "sha256": "50e6946d65d05e425ff1404e7d8bd56601d3c738db400b876739f6d1be8026a8",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=168"
+  },
+  "profeco_prensa_169.js": {
+   "bytes": 11117,
+   "sha256": "b5e621167b690b185a9a7715ba92eaec98080d70b8ba03f1f957869153a92802",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=169"
+  },
+  "profeco_prensa_17.js": {
+   "bytes": 11677,
+   "sha256": "f6327ffb4f2f836ed1bb56128c5e7c6829d419ef22102b83f654ab8c90ae9a37",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=17"
+  },
+  "profeco_prensa_170.js": {
+   "bytes": 11047,
+   "sha256": "bef915eaac9da202e7a41ec776f1f6bfca8d31442383d28b1e3e46383ae6c38a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=170"
+  },
+  "profeco_prensa_171.js": {
+   "bytes": 11246,
+   "sha256": "11468277651e19e4976caa34696576f4f65b2be804087be1e6f2d061d56218aa",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=171"
+  },
+  "profeco_prensa_172.js": {
+   "bytes": 11045,
+   "sha256": "87563c69f59ff93b7d9bdfd7ef17a69ec14f3ca510ec207a8d71e414792297bc",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=172"
+  },
+  "profeco_prensa_173.js": {
+   "bytes": 10877,
+   "sha256": "e28c1a485d0794b86aeedefe1e31d67b059c226b79778f0306e884f930899699",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=173"
+  },
+  "profeco_prensa_174.js": {
+   "bytes": 11242,
+   "sha256": "0c73a5a44828ae3773d012a0377c4f20b6db27ec446690c00983cc55ecd96f58",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=174"
+  },
+  "profeco_prensa_175.js": {
+   "bytes": 11446,
+   "sha256": "682585fa6143e8e863fb8a619c567f4e9f3dc39e3df23974178c97eeede52531",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=175"
+  },
+  "profeco_prensa_176.js": {
+   "bytes": 11363,
+   "sha256": "66466e415bc56fb9ad9bc21b2ec3a4c4e180eccd9a85029ae2ad5faa0138104b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=176"
+  },
+  "profeco_prensa_177.js": {
+   "bytes": 10967,
+   "sha256": "49167d8c8fda0a50ba5a4b7f63705b0fb3cf767ad4362021b8a91cfbabd03f5b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=177"
+  },
+  "profeco_prensa_178.js": {
+   "bytes": 10834,
+   "sha256": "fbf0b7e2864ff163092029d9a974cd53a2c39c9db884a0d267fc2faaffc44922",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=178"
+  },
+  "profeco_prensa_179.js": {
+   "bytes": 11257,
+   "sha256": "532d59418a037aedc8081900b644dc8aeccbd5e99c1b9def1601f0c6ce01cf36",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=179"
+  },
+  "profeco_prensa_18.js": {
+   "bytes": 12120,
+   "sha256": "82f12bd8b154041b0715919f0a70c96d24a3454e7997ebb5345dc6ad218ecd5e",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=18"
+  },
+  "profeco_prensa_180.js": {
+   "bytes": 11422,
+   "sha256": "e18d72e7c05cbeb0f526db818471687e79ee8766097022afeddcce761ea08128",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=180"
+  },
+  "profeco_prensa_181.js": {
+   "bytes": 11540,
+   "sha256": "c9f75d3f0abaf377d1f465b95462a5bb177cde939e9f80a1c0c393cc98b6e45b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=181"
+  },
+  "profeco_prensa_182.js": {
+   "bytes": 11518,
+   "sha256": "6697d561266cbb7f31faa8723730f02c6de8b510c66855d4980ed25fceea00a6",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=182"
+  },
+  "profeco_prensa_183.js": {
+   "bytes": 11190,
+   "sha256": "11cf882e62f03ef51bbb66c854376475b26d168722e30b8ab52028f26e65ca15",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=183"
+  },
+  "profeco_prensa_184.js": {
+   "bytes": 11140,
+   "sha256": "f1ad46b041b6814da1649ecf9ec0f3c79a2c7d37d0e00efd0a351b366218d3aa",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=184"
+  },
+  "profeco_prensa_185.js": {
+   "bytes": 10804,
+   "sha256": "2a50706e3a885e82f37dd4db50c7c2822da6f6ce5227ecbe6b90cabd2e2905eb",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=185"
+  },
+  "profeco_prensa_186.js": {
+   "bytes": 11137,
+   "sha256": "7b48deaf4cdd8a1640e332b7ff20d91a160ef3b968f46d5e95b65ca76631d28b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=186"
+  },
+  "profeco_prensa_187.js": {
+   "bytes": 10797,
+   "sha256": "3b19a55cda400321990a17757c214d8b2fdac1a42238ec5327521229de2601c7",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=187"
+  },
+  "profeco_prensa_188.js": {
+   "bytes": 10856,
+   "sha256": "9a1f011327bedd98bbb17fb8be3f6b57386f6df93627a93b15f7875cf49d53f8",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=188"
+  },
+  "profeco_prensa_189.js": {
+   "bytes": 10849,
+   "sha256": "b12006126a11312165107c925136f5ba01a46792bd67358bd731d93d0cf1d56c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=189"
+  },
+  "profeco_prensa_19.js": {
+   "bytes": 11559,
+   "sha256": "748705612bb9490c4c403500b5256dd770765238dfcbece8cbee7f8f875fff68",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=19"
+  },
+  "profeco_prensa_190.js": {
+   "bytes": 11159,
+   "sha256": "78d18b9d36e43a6e87e327fa88d47a70bf3b3caa4327ba042976359c5df82494",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=190"
+  },
+  "profeco_prensa_191.js": {
+   "bytes": 11453,
+   "sha256": "f8917ed03551c2b0307fb6cc0872488df6f6b8814c6028a42fab22e50f8a0375",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=191"
+  },
+  "profeco_prensa_192.js": {
+   "bytes": 11040,
+   "sha256": "cafdcd11f1e5d46c59c6a0aa371bc31dce8427665690bbcb7169f805fe1987a5",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=192"
+  },
+  "profeco_prensa_193.js": {
+   "bytes": 11089,
+   "sha256": "137f84fa298918d197e9fd64f024c8027f923db5a5f801b1af73604df7de7f9c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=193"
+  },
+  "profeco_prensa_194.js": {
+   "bytes": 11106,
+   "sha256": "9d0f901b3b32337b8a5f915f89bc30ff6f413bd93c894c435a5dc415a46c5e66",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=194"
+  },
+  "profeco_prensa_195.js": {
+   "bytes": 11002,
+   "sha256": "1889960403d5511d231c9c1859e22a7d913140ce1cfc74c92be05e03cc3ea317",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=195"
+  },
+  "profeco_prensa_196.js": {
+   "bytes": 11221,
+   "sha256": "95ce9083102c703e30eff51b996cdb3fd448dacbf441b2de5d5738c151250db2",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=196"
+  },
+  "profeco_prensa_197.js": {
+   "bytes": 11206,
+   "sha256": "0bcc7892b4ca7f64c831b3382b40afdc645e1e5e1f93af793045c3cfb55dce1f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=197"
+  },
+  "profeco_prensa_198.js": {
+   "bytes": 10787,
+   "sha256": "2d14a29c66888881d159a5a41c26737a0e4c183bf1e9bb3b689709a08c9efb82",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=198"
+  },
+  "profeco_prensa_199.js": {
+   "bytes": 10511,
+   "sha256": "f757e26ec44c9c1d13660402295d510573cbefca01fa85dacfd7edaeada9c48a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=199"
+  },
+  "profeco_prensa_2.js": {
+   "bytes": 11478,
+   "sha256": "d54649a8f83a344df32f6e20af1e537ba8ca84f190c6f02c215fa35da98e4c35",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=2"
+  },
+  "profeco_prensa_20.js": {
+   "bytes": 11731,
+   "sha256": "c821f18c60744f6ff57bb3817a2994c3be5580e234d42ea0b7c6af32b484f789",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=20"
+  },
+  "profeco_prensa_200.js": {
+   "bytes": 11159,
+   "sha256": "f79c2441f21ff199c7843d8caeb523d9c7e4303ade340b68425552edffcbb48a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=200"
+  },
+  "profeco_prensa_201.js": {
+   "bytes": 10873,
+   "sha256": "af3578a77f9ac85e4556646c7dbc2edc2619b9e9260c6ca3364b2e3073b859a6",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=201"
+  },
+  "profeco_prensa_202.js": {
+   "bytes": 11815,
+   "sha256": "c780ed1ef8bba360f88e70879e7199ed6095fc65df4cb2e3cf439c0d1c1c2a7f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=202"
+  },
+  "profeco_prensa_203.js": {
+   "bytes": 11268,
+   "sha256": "5d165621fdfebd0429eaa677d36715c815da180b9da27b8d9ced6752f99eee05",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=203"
+  },
+  "profeco_prensa_204.js": {
+   "bytes": 11088,
+   "sha256": "3cebeee5c6ed9942f0ceef228fbab3e1b1f6234e20ea911dbaae519dbedc9091",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=204"
+  },
+  "profeco_prensa_205.js": {
+   "bytes": 11861,
+   "sha256": "fe85b84f0ea66ce6e3a3a62278aedc429f8661b889f1360e4dc10fdeebcec967",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=205"
+  },
+  "profeco_prensa_206.js": {
+   "bytes": 11758,
+   "sha256": "aa12fa3c808f4286dca5dec37849f77577d3c70cfb35cc7bbaf30097aa5eeba5",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=206"
+  },
+  "profeco_prensa_207.js": {
+   "bytes": 12773,
+   "sha256": "faeea9ad2e097f5dbb3028154822f51bb4a8c11ba427e61a92dc82539c4f5f59",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=207"
+  },
+  "profeco_prensa_208.js": {
+   "bytes": 11876,
+   "sha256": "d07b65870b81ce5c5437cdef34237306e88c50576bc9867101b08c7f78526ead",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=208"
+  },
+  "profeco_prensa_209.js": {
+   "bytes": 12751,
+   "sha256": "a9914ece3ef0a53a6dfb10f13dd28bc6017e49470ee4fea06cfafd1eec5b5a3c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=209"
+  },
+  "profeco_prensa_21.js": {
+   "bytes": 11547,
+   "sha256": "1c4f43c7bd4f7b8cf8c25232eeb0cea598cef35c6c0090762dbb2754bc33937e",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=21"
+  },
+  "profeco_prensa_210.js": {
+   "bytes": 12888,
+   "sha256": "e78ba5c49d9c7fbdcd83b9ac45779a9afdc2419002ff6c22afc34b7fce08cc29",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=210"
+  },
+  "profeco_prensa_211.js": {
+   "bytes": 12874,
+   "sha256": "16189964c01c3b4703dcffbbee42327eb89426ce4917913e194e577cb515b8e3",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=211"
+  },
+  "profeco_prensa_212.js": {
+   "bytes": 13021,
+   "sha256": "b2b3389401c2575123e0674ef60a411edb5d001ab21c7fa7a7b9b331f052d35a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=212"
+  },
+  "profeco_prensa_213.js": {
+   "bytes": 13072,
+   "sha256": "4bb73aef265a11310c359c0b5864127fd4b4e712e64c4dacfe9a524476ff804d",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=213"
+  },
+  "profeco_prensa_214.js": {
+   "bytes": 13202,
+   "sha256": "a25351bf842e6b7804f09214b220c56c339744393796709fd77ca6714c8b40e0",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=214"
+  },
+  "profeco_prensa_215.js": {
+   "bytes": 13655,
+   "sha256": "3c5eaeadda9b42e83ff5018a2b889adb7b706ff510ad93d9f3d0f99fe119da4f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=215"
+  },
+  "profeco_prensa_216.js": {
+   "bytes": 12777,
+   "sha256": "141ba76af2f46910264399f961d669c6360d18720e12dd36c9cc3cd1b29ec0ea",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=216"
+  },
+  "profeco_prensa_217.js": {
+   "bytes": 12389,
+   "sha256": "a3e4f03ea12397b1b0b3a28a9f2126b1f812a4a7f313c4affa600fc068c74898",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=217"
+  },
+  "profeco_prensa_218.js": {
+   "bytes": 13028,
+   "sha256": "91e22d1a4656623069bb85fed9f115e2d9ee207805531767573e9a26b8339653",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=218"
+  },
+  "profeco_prensa_219.js": {
+   "bytes": 12958,
+   "sha256": "a98720cad54ad808b68471d7881caccf183f6135d7aa661a1fa0a65debeeeace",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=219"
+  },
+  "profeco_prensa_22.js": {
+   "bytes": 11986,
+   "sha256": "3faed23faaba08bb089544c67a52ac4a7f45eab7111d9b9740cdd7be65bd7d72",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=22"
+  },
+  "profeco_prensa_220.js": {
+   "bytes": 13340,
+   "sha256": "2870ce4c133e91984984269cc3a4612bd6715134afb2724b1ee9257dd1b11087",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=220"
+  },
+  "profeco_prensa_221.js": {
+   "bytes": 13201,
+   "sha256": "c4a95469980cac44afc4ef69995d9bcf9039cf71e210a74f968c5e8d0549dae4",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=221"
+  },
+  "profeco_prensa_222.js": {
+   "bytes": 14455,
+   "sha256": "d898d7a5f5b36b8b219e83584d341e7c744a9f43e681e9e48bb39cc14eddea79",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=222"
+  },
+  "profeco_prensa_223.js": {
+   "bytes": 14024,
+   "sha256": "967be72a4051d6a05d8d0c6840eb512c4282ff7a0b0f86070ab776ee648e1df3",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=223"
+  },
+  "profeco_prensa_224.js": {
+   "bytes": 13741,
+   "sha256": "e3d0ba0b76496846ee97180eae52e0a29de28ce73894c7f57cb1689f357b01bc",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=224"
+  },
+  "profeco_prensa_225.js": {
+   "bytes": 13666,
+   "sha256": "6119887c975e493223273a5f8b03db6a3cb0a78dfcb7bd85e384ecb4ee7476bd",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=225"
+  },
+  "profeco_prensa_226.js": {
+   "bytes": 13728,
+   "sha256": "696e9813e8fc9bb09423311ca289ac273bd80099015cab27e0dbc26702d1d74f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=226"
+  },
+  "profeco_prensa_227.js": {
+   "bytes": 14007,
+   "sha256": "c869bd6a338bbb899ec4d534213a2b3eb45108b3597793674df0686800feb199",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=227"
+  },
+  "profeco_prensa_228.js": {
+   "bytes": 13474,
+   "sha256": "45c6ee8caedd42ff83a943c12ccc1d670516fb8e02e33b901b94abde45c83dce",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=228"
+  },
+  "profeco_prensa_229.js": {
+   "bytes": 13731,
+   "sha256": "0b3a4ba7964dd9fb102d1ebdf249b5b7a63a9d2b4d1bbb18f29321cbee72d019",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=229"
+  },
+  "profeco_prensa_23.js": {
+   "bytes": 11723,
+   "sha256": "ccf3fa2d2858693a6e3a8197deecd24c4de622c952aef5c0a25849ea40738b31",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=23"
+  },
+  "profeco_prensa_230.js": {
+   "bytes": 13663,
+   "sha256": "855049362b71417f64004f1cd09dc5a45732740cf7d8953d1aeb5207b99f62d8",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=230"
+  },
+  "profeco_prensa_231.js": {
+   "bytes": 13488,
+   "sha256": "c37ca485eb92adca5f83fa09509b523725abd28653d4b7585624e3e1f61aacef",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=231"
+  },
+  "profeco_prensa_232.js": {
+   "bytes": 13024,
+   "sha256": "191477b547d25ab9410af5fa89cc3e9c3ca8374d879ee680ceff38bfd5f29a1d",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=232"
+  },
+  "profeco_prensa_233.js": {
+   "bytes": 13267,
+   "sha256": "c8aa014f3b0cc66b31e5a440fb35d90480d45f711a2276562fff2cdb2f19dca5",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=233"
+  },
+  "profeco_prensa_234.js": {
+   "bytes": 13551,
+   "sha256": "8700dbe7be2f3c8bfa8d24c52ae30fa33ec1cf018ba55c2154e9070435d0a407",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=234"
+  },
+  "profeco_prensa_235.js": {
+   "bytes": 12852,
+   "sha256": "dc369f66b0783d0cfe22a0d553f73c7d5d24b9b05c5f64f4adf92b523dbf0213",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=235"
+  },
+  "profeco_prensa_236.js": {
+   "bytes": 13859,
+   "sha256": "5eb8d9e8cf67b02859b9608646eaa6146c01471b007b5d6967a965d9b916118e",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=236"
+  },
+  "profeco_prensa_237.js": {
+   "bytes": 13265,
+   "sha256": "32fd4f3c98110b87e30115c793a284ea2ccee8fd830b0b229ddd53b9f536fce7",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=237"
+  },
+  "profeco_prensa_238.js": {
+   "bytes": 12813,
+   "sha256": "894329fd7020542e78aa1e459a3a4b2621e39d5e19c956ba59bea157f376e3d5",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=238"
+  },
+  "profeco_prensa_239.js": {
+   "bytes": 12946,
+   "sha256": "ea262c9477fae64d1cc56a2d38d082ed661499dd124cd2d596c8bebc417ee2ad",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=239"
+  },
+  "profeco_prensa_24.js": {
+   "bytes": 11818,
+   "sha256": "ab457374a91bef59b1e2bde70fa5af0e2b673f9a23de65b0db987311c17080b2",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=24"
+  },
+  "profeco_prensa_240.js": {
+   "bytes": 13556,
+   "sha256": "691d4587d031faabc991e9cc77867b1597caa942bfdb84e63f56ddd843f5f85c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=240"
+  },
+  "profeco_prensa_241.js": {
+   "bytes": 13357,
+   "sha256": "3fdd4d5b49d1daffcf1258dc920957232d0f5d4229ee2b8765bf2f38b2993861",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=241"
+  },
+  "profeco_prensa_242.js": {
+   "bytes": 13233,
+   "sha256": "0d9a091e173c24c9696056e47f5ac0ecf53b7548e12d618fa45c79e8c6568eb5",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=242"
+  },
+  "profeco_prensa_243.js": {
+   "bytes": 12111,
+   "sha256": "ecee4ecee0de43504329deec9f915ffb83b1d68fd279a5fd3bca5c012bde189c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=243"
+  },
+  "profeco_prensa_244.js": {
+   "bytes": 12060,
+   "sha256": "f053e377b2cf99c89a43c1870f4071ccf1d06673d8655505d226fd0ddee06388",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=244"
+  },
+  "profeco_prensa_245.js": {
+   "bytes": 11703,
+   "sha256": "72a38791975c04258a7b5f5f329b1409bf0d76805ba3e1b62122e506391484b2",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=245"
+  },
+  "profeco_prensa_246.js": {
+   "bytes": 11391,
+   "sha256": "532efb32e118aa51fb9fb5e0d13ac7965c538d8455f30add31cac7c8c5dc40c0",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=246"
+  },
+  "profeco_prensa_247.js": {
+   "bytes": 12072,
+   "sha256": "ec9c68c1d3d161fdf233effd5515fc31dad0ba625a3043c59381ee4e8b5fdb14",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=247"
+  },
+  "profeco_prensa_248.js": {
+   "bytes": 11924,
+   "sha256": "83930efed3072c1da1071b28d0e84e61990757501a69a63fea018322f23c9917",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=248"
+  },
+  "profeco_prensa_249.js": {
+   "bytes": 11648,
+   "sha256": "ce1ba5b6fd8c892f8e3601482db1abff94f8ce5dcca5e5d4ffeb4d1d681a4ff8",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=249"
+  },
+  "profeco_prensa_25.js": {
+   "bytes": 11628,
+   "sha256": "3941c6ec09f533cc196d6abbc93a38ae7ba15c46c043562039ddfb50293c0d8f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=25"
+  },
+  "profeco_prensa_250.js": {
+   "bytes": 11001,
+   "sha256": "eacd28f81a831ae9e0863b94a5ddc29fa990a087f41354fd83beed57df56662b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=250"
+  },
+  "profeco_prensa_251.js": {
+   "bytes": 11428,
+   "sha256": "10926e5f8dad83e0fcc8ac01ff83fced7f4971e09dc58bfeaed69a7c7be294b2",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=251"
+  },
+  "profeco_prensa_252.js": {
+   "bytes": 10243,
+   "sha256": "4fac6a5bfa133016cc9676df1d1d07cb84b9488fcd9ab34460aa17decdd82a58",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=252"
+  },
+  "profeco_prensa_253.js": {
+   "bytes": 10355,
+   "sha256": "9b4f97105ff2e7cdd7b510148cc10a38040142f1658070688a7ecb0bbc0eb4e8",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=253"
+  },
+  "profeco_prensa_254.js": {
+   "bytes": 10393,
+   "sha256": "1fd51610aba8e7d8feaeffc8cbaeed99becb347aae2bffba874bdbac9936e2bf",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=254"
+  },
+  "profeco_prensa_255.js": {
+   "bytes": 10189,
+   "sha256": "0f984cc50703306c3f1c54d11a545d99c810b49d11daf7dfd4365c6d9aa5f900",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=255"
+  },
+  "profeco_prensa_256.js": {
+   "bytes": 10241,
+   "sha256": "1630999fd614fefb330c552e6787bf036ea57068a2e7ab03481de86e7915d651",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=256"
+  },
+  "profeco_prensa_257.js": {
+   "bytes": 10065,
+   "sha256": "63cc7cbe909bae96985a6e60ad5b94af0c2914b47e3fd7fd695eb67c943dbb75",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=257"
+  },
+  "profeco_prensa_258.js": {
+   "bytes": 10091,
+   "sha256": "eaba708ba818cf069cefacb615df23b745469be364366e5fd129ef94f16376d2",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=258"
+  },
+  "profeco_prensa_259.js": {
+   "bytes": 10252,
+   "sha256": "afca72cfa14322675cea0fbfb37e015ef0f94a55dab9933d7b21c358964fa9e8",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=259"
+  },
+  "profeco_prensa_26.js": {
+   "bytes": 11792,
+   "sha256": "17bdfbf30c0d56831926df09050e6db064bcd5258f2adeb24d6a479ca8a14902",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=26"
+  },
+  "profeco_prensa_260.js": {
+   "bytes": 9886,
+   "sha256": "19db105a5a727425dc6dc89450ad429e5dfb3abf85633a9bc80cc95308c2af01",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=260"
+  },
+  "profeco_prensa_261.js": {
+   "bytes": 10416,
+   "sha256": "3011a8f64342727029b04727870807352d40d0f2ca5fbcb81bf3f0a16358edf0",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=261"
+  },
+  "profeco_prensa_262.js": {
+   "bytes": 10110,
+   "sha256": "59ede419f8d7eeb8bc11408eae4b4a8ba2aaf28284ec94c0c8f345624bce8f3e",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=262"
+  },
+  "profeco_prensa_263.js": {
+   "bytes": 10548,
+   "sha256": "abdf0ddfd60357b70bb313f2f8fe12d3f28b548c0a412396c6b094e6d99c783c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=263"
+  },
+  "profeco_prensa_264.js": {
+   "bytes": 10397,
+   "sha256": "245addb1a626a2c6c64fd27c8b40540b7ebe5a7445f1161cde894d9eb57969ab",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=264"
+  },
+  "profeco_prensa_265.js": {
+   "bytes": 9952,
+   "sha256": "0a1d9ad1a99856ff2188012a8cdc896b3134bad3bdc01228f40025e6345662f2",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=265"
+  },
+  "profeco_prensa_266.js": {
+   "bytes": 9859,
+   "sha256": "edbe0a952627b0ce7f49f8e299baa63c89978fbd960fd3415a9efe13c582ff27",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=266"
+  },
+  "profeco_prensa_267.js": {
+   "bytes": 9985,
+   "sha256": "870743ab72413b1a6a4dac63ba0244b365cbbd6515f241f721c56819e272f0b0",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=267"
+  },
+  "profeco_prensa_268.js": {
+   "bytes": 10048,
+   "sha256": "b30198f1ab60bc79eb2b9ec84493c231bb3fc0d0a38011808357f48be0fad625",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=268"
+  },
+  "profeco_prensa_269.js": {
+   "bytes": 10214,
+   "sha256": "fd061e942f226e54f78b02cd6eb632320018a7abced87e260f32144252040602",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=269"
+  },
+  "profeco_prensa_27.js": {
+   "bytes": 11654,
+   "sha256": "1965bb0bcca53985bc2ad76ba0ed86e5911367a07bb7a6b65ddd03eae095fc0e",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=27"
+  },
+  "profeco_prensa_270.js": {
+   "bytes": 10206,
+   "sha256": "ebb4a98bec1980a90a86ec35d806e20b115052ca903090161879bd2ac417d149",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=270"
+  },
+  "profeco_prensa_271.js": {
+   "bytes": 9877,
+   "sha256": "3976a6e8178ca86c1fdbe56574fdc4c6fbb7bd50ff9db0f6910611b35de715ff",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=271"
+  },
+  "profeco_prensa_272.js": {
+   "bytes": 9770,
+   "sha256": "9c19f4dc4bf108d2c664ec104d6e41198e07d5a30214d1b6f4448a46c4784241",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=272"
+  },
+  "profeco_prensa_273.js": {
+   "bytes": 9694,
+   "sha256": "f4eac9727e303b93c8f6a556fb6cad21b6de41500c12b13ec074028aa90b2f36",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=273"
+  },
+  "profeco_prensa_274.js": {
+   "bytes": 9668,
+   "sha256": "3d5a6f6a09b30b870b502c2128f7055be3c4f98d092af39a037009a8cfd2c27d",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=274"
+  },
+  "profeco_prensa_275.js": {
+   "bytes": 9946,
+   "sha256": "dc24584cd3349b725c3189b8d16d4903dc8f5d2a160ed2fe86e44e145623621c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=275"
+  },
+  "profeco_prensa_276.js": {
+   "bytes": 9541,
+   "sha256": "2e654c02c23841229eb574257a60d81d39489e038949aad48ce41394df537500",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=276"
+  },
+  "profeco_prensa_277.js": {
+   "bytes": 10039,
+   "sha256": "ea13c8f66f6b964cd75f0897edddc144ddaa29d6eaac5a1d698f64e38d893d22",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=277"
+  },
+  "profeco_prensa_278.js": {
+   "bytes": 9874,
+   "sha256": "fcd5be3279b4569256bbabcf7e568bb2f753af9331989a6464864497221eed14",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=278"
+  },
+  "profeco_prensa_279.js": {
+   "bytes": 9634,
+   "sha256": "6562eb2c7f6b2806341fee2c7416d3a3045b690e926e727411d87d62345d4571",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=279"
+  },
+  "profeco_prensa_28.js": {
+   "bytes": 11917,
+   "sha256": "794e82cb023c57489642f7da885f1d7b4b42901e7ab85a351d892ec48a569b54",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=28"
+  },
+  "profeco_prensa_280.js": {
+   "bytes": 9706,
+   "sha256": "6a6d6d8701f1e87b0e6eeeef1e1a4b4b54988000d81be1e133d8997fee8ba7ac",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=280"
+  },
+  "profeco_prensa_281.js": {
+   "bytes": 9767,
+   "sha256": "711e2d3c43b20926240fdce89dd649bbe27d7cd4414d0b75f7c4e7af98001845",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=281"
+  },
+  "profeco_prensa_282.js": {
+   "bytes": 9766,
+   "sha256": "5c78583bbc47ebc70e71b126dc84739b7bf05e1cf862d21c26f9426335553999",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=282"
+  },
+  "profeco_prensa_283.js": {
+   "bytes": 9568,
+   "sha256": "d80babba4d2ddfe511364e7cc7e367e322ff79cc35c025c7ce4ab371a9ec0032",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=283"
+  },
+  "profeco_prensa_284.js": {
+   "bytes": 9927,
+   "sha256": "0a02d5c0a9295eb387509741473017b4a22e784dfae844625b09b1f89a757f14",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=284"
+  },
+  "profeco_prensa_285.js": {
+   "bytes": 9690,
+   "sha256": "bac08d0d95b53ba750ec5d97d933898238d92613f60a90d0e38986a742de5f5c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=285"
+  },
+  "profeco_prensa_286.js": {
+   "bytes": 9829,
+   "sha256": "363b8091e1aa4e65b5ca6e138a49d75fe1aba2dde682b43acbd7688d1e5ee548",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=286"
+  },
+  "profeco_prensa_287.js": {
+   "bytes": 10185,
+   "sha256": "c8b9ac3e90b2727f0eb7202d7a32e831d3df9ccd9b86fc8e5feabc229b60e1fb",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=287"
+  },
+  "profeco_prensa_288.js": {
+   "bytes": 10253,
+   "sha256": "a557f8b5895ae162dcbc61056ef4e00359f6199b998d983017a927f64d8462e1",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=288"
+  },
+  "profeco_prensa_289.js": {
+   "bytes": 9524,
+   "sha256": "0250b7587a73d65131feac6199cb796acb41db26627042789898384ad911cc0f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=289"
+  },
+  "profeco_prensa_29.js": {
+   "bytes": 11866,
+   "sha256": "8e6be4c50352fa749e917784efd939d97144d0045922a16d06f15573accf3bdb",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=29"
+  },
+  "profeco_prensa_290.js": {
+   "bytes": 9379,
+   "sha256": "30ea8f5c5e5c2a18365bdcfef2201f27112146897b80a8a43f4e545bd3b38ad9",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=290"
+  },
+  "profeco_prensa_291.js": {
+   "bytes": 9512,
+   "sha256": "7e80fb8aa0dee660a45dd300a0d3592f5fdc77933792ca8c0f4148218dfaf9e3",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=291"
+  },
+  "profeco_prensa_292.js": {
+   "bytes": 9270,
+   "sha256": "47b2714d94991c2597213c170add64efb2408ca10243d8fb2e267dc257da3197",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=292"
+  },
+  "profeco_prensa_293.js": {
+   "bytes": 10140,
+   "sha256": "707b62e299b975625ff05b2c917bc310f3e37f4fd8e9cabdab84f7f149054699",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=293"
+  },
+  "profeco_prensa_294.js": {
+   "bytes": 6920,
+   "sha256": "c2f98d8785738c501859aa3fd1c8b3be6d4a76eee85de1206f15c368ac287f76",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=294"
+  },
+  "profeco_prensa_3.js": {
+   "bytes": 11449,
+   "sha256": "5644a02d73c4ec838edcd474e2aee3af23994f9c344c667bb1d14499819373c4",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=3"
+  },
+  "profeco_prensa_30.js": {
+   "bytes": 11470,
+   "sha256": "bb319fd3ad56561afa262bd4de57ac891c738e15b1431f4b9a76d04345ea9de5",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=30"
+  },
+  "profeco_prensa_31.js": {
+   "bytes": 11918,
+   "sha256": "5eed839a6ecb619c234f931dc5766c925cff888f157d67da29050ef4f24a92ba",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=31"
+  },
+  "profeco_prensa_32.js": {
+   "bytes": 11893,
+   "sha256": "ab43f67b1eb93834c59e5258404598a5f545173f34ba131b92d7268511302646",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=32"
+  },
+  "profeco_prensa_33.js": {
+   "bytes": 11977,
+   "sha256": "bbd6400159388796fbcafd969ee27ab325d8e94b3635d2a2dbb7de8dfc594bf5",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=33"
+  },
+  "profeco_prensa_34.js": {
+   "bytes": 11637,
+   "sha256": "02d96ee2a12abb74771e88609704067ea2b45ea438c61af9da2fc4d80960da6f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=34"
+  },
+  "profeco_prensa_35.js": {
+   "bytes": 11603,
+   "sha256": "180c5d85c372ed167c971d9a9f051e98e94af27fc601970bf9a39f1ddc29a382",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=35"
+  },
+  "profeco_prensa_36.js": {
+   "bytes": 11620,
+   "sha256": "de52b7ca6897fbc1db8e981be3b664a24743bff5d7a6601d2a6057cf9eb5595a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=36"
+  },
+  "profeco_prensa_37.js": {
+   "bytes": 11622,
+   "sha256": "a73ef2c1d1f04158d73e1284b9b2b31a1e111a8cd8176d7796aa7a516ba2817b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=37"
+  },
+  "profeco_prensa_38.js": {
+   "bytes": 11811,
+   "sha256": "ad9f33cf763dd1abf0d2c397668be618ee274e46e9d42e9a867228dfdd400317",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=38"
+  },
+  "profeco_prensa_39.js": {
+   "bytes": 11845,
+   "sha256": "b57731f74a613a879fef564c9da8bb164dba78e09b5bb31d0d72108772ebd195",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=39"
+  },
+  "profeco_prensa_4.js": {
+   "bytes": 11706,
+   "sha256": "153fd441a2fad887708ac697939c837289e10040f25b585d4ed27d58194ec70a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=4"
+  },
+  "profeco_prensa_40.js": {
+   "bytes": 11932,
+   "sha256": "8410268e1c5cdea44e3c3c583da5afdb8d8d04f57d4bef6db8d2959339684833",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=40"
+  },
+  "profeco_prensa_41.js": {
+   "bytes": 11997,
+   "sha256": "d8e03f319cd8dc854f789c9edb33bc01e41f9677dd2a1f485bb11137b9d72d6e",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=41"
+  },
+  "profeco_prensa_42.js": {
+   "bytes": 12016,
+   "sha256": "77fa38003060a93a6b886f12e90cdad6c57fed96dd35d2ce0086b5aec982b8ef",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=42"
+  },
+  "profeco_prensa_43.js": {
+   "bytes": 11661,
+   "sha256": "edde4f4614cd95efb5c75fd925b6736d1c9265291fae468269b160889c6bf735",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=43"
+  },
+  "profeco_prensa_44.js": {
+   "bytes": 11263,
+   "sha256": "e11175236348bb65c4d94d01dece05f3da6b82151250ba0f60c827c5175c5b97",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=44"
+  },
+  "profeco_prensa_45.js": {
+   "bytes": 11475,
+   "sha256": "1b7824f5a245796980f86b03fe44e389eee206bd75e5b83b108cf2bbcd880a9e",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=45"
+  },
+  "profeco_prensa_46.js": {
+   "bytes": 11889,
+   "sha256": "2d6e92f94f84e11004b7b8857bbcaeb9463f53c0394071eb53bfc43d444a8564",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=46"
+  },
+  "profeco_prensa_47.js": {
+   "bytes": 11569,
+   "sha256": "df56c31adafcc5cc81b0740aaadd1416a630a947a4448f2ccb2f53fc6fd06b32",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=47"
+  },
+  "profeco_prensa_48.js": {
+   "bytes": 11354,
+   "sha256": "b5086c7514714742fb08793c9d55c196ce96254532b2fce1f8f7deb26dcaf192",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=48"
+  },
+  "profeco_prensa_49.js": {
+   "bytes": 12152,
+   "sha256": "9be0cec40a0acb594a7f0f4ca6fcfa072df0cd029591648ea35618190feb6bdc",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=49"
+  },
+  "profeco_prensa_5.js": {
+   "bytes": 12113,
+   "sha256": "15eee74692d681acd88616956e520d6efc7fd5c0c76a94192ae7f41567984fb4",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=5"
+  },
+  "profeco_prensa_50.js": {
+   "bytes": 11833,
+   "sha256": "aa1c11d3784f9699c2d34f29f41afa94d83c1dd9c159ff9d64e0a6f7287837d9",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=50"
+  },
+  "profeco_prensa_51.js": {
+   "bytes": 11908,
+   "sha256": "2ee182d3a6b63371887aa4c60dcce6b80c1098174cd0d849c1bfc13168541c5c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=51"
+  },
+  "profeco_prensa_52.js": {
+   "bytes": 11891,
+   "sha256": "07077082895df183f04d686abc850f61f39d00af1782e1de507ed168e4ff2395",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=52"
+  },
+  "profeco_prensa_53.js": {
+   "bytes": 11542,
+   "sha256": "ff9f19b1865968a43116a5e9ab339c9a3b8aa02e2acd568a9958212152c19df4",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=53"
+  },
+  "profeco_prensa_54.js": {
+   "bytes": 12256,
+   "sha256": "9a1a960df1a0faed911322890d7414c0397883d2b76227ad30f2e3e2dd304cd3",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=54"
+  },
+  "profeco_prensa_55.js": {
+   "bytes": 12391,
+   "sha256": "fc670785f0ee1aaf961d2091972377bef101c84e8b523366e061555c8e7268f4",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=55"
+  },
+  "profeco_prensa_56.js": {
+   "bytes": 11953,
+   "sha256": "86a7e50ae03179ba98d349279aeddda4ed243342304f9fcd9a36fd5017b88f0e",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=56"
+  },
+  "profeco_prensa_57.js": {
+   "bytes": 12011,
+   "sha256": "afc380394995b8e170c2b8c70910d21b5011b85f15b49591a02632eae30ecf9c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=57"
+  },
+  "profeco_prensa_58.js": {
+   "bytes": 11283,
+   "sha256": "747cb9ae7c697601742992f76e71650eafc9cf859166cabbc678e85d9c921de6",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=58"
+  },
+  "profeco_prensa_59.js": {
+   "bytes": 10889,
+   "sha256": "fca808d6d6818102eb0411108a15d01a0e955581b103536fbb239300569e5070",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=59"
+  },
+  "profeco_prensa_6.js": {
+   "bytes": 11495,
+   "sha256": "e3f511b2d1d98afdfacde9b69e5c5a07a603317a265c274851892564c36b7ee8",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=6"
+  },
+  "profeco_prensa_60.js": {
+   "bytes": 10722,
+   "sha256": "50cff2d2add1b0c13ab4331bab20fdbd60f6f9df469e25559f83edb88db73a17",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=60"
+  },
+  "profeco_prensa_61.js": {
+   "bytes": 10907,
+   "sha256": "9d71b40766773eb987c908838f4b11add7a087740092963acfd24013761b01ad",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=61"
+  },
+  "profeco_prensa_62.js": {
+   "bytes": 10815,
+   "sha256": "6cd5e30d5eb4cdcfdf0d90286b452f69101e70a9b189654a7c3d08c0e74d3272",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=62"
+  },
+  "profeco_prensa_63.js": {
+   "bytes": 11000,
+   "sha256": "d276ce3609ce75d90bb4436981f56aaf50c28627bed7733b2c5754f842b26295",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=63"
+  },
+  "profeco_prensa_64.js": {
+   "bytes": 10855,
+   "sha256": "d5958497d12d4faad4247fd19da9e680920f69acd53a6e47adb851becbd34422",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=64"
+  },
+  "profeco_prensa_65.js": {
+   "bytes": 10883,
+   "sha256": "80f1b07f3ac90a3cb8b8135c8f1eb8337c45e7708600c0d1cc98d4bc6229f91f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=65"
+  },
+  "profeco_prensa_66.js": {
+   "bytes": 10451,
+   "sha256": "354568e68d5fb2d13b8e0fb165c3c8fff05ca42a65e1988a61d4aa5ea9031320",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=66"
+  },
+  "profeco_prensa_67.js": {
+   "bytes": 11250,
+   "sha256": "d68797800b1eb634119b1b80da791f66f68b06e638b0c3b3399fb786444654bf",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=67"
+  },
+  "profeco_prensa_68.js": {
+   "bytes": 11121,
+   "sha256": "e818ef8d92b26ac0e25621fbfb859747d8f55ef83a8632a8de090cedcede0d4c",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=68"
+  },
+  "profeco_prensa_69.js": {
+   "bytes": 10904,
+   "sha256": "429fcbf157b38abaf65c2ac5e89de6258b3b52f7f4c767f1ea2976b48caa8fd8",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=69"
+  },
+  "profeco_prensa_7.js": {
+   "bytes": 11540,
+   "sha256": "af0fae37293a0a0f813d769a12c176918ed2a068d7a9802d0fd1deb37697c07a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=7"
+  },
+  "profeco_prensa_70.js": {
+   "bytes": 11054,
+   "sha256": "ae98e8aa631c4724725a35ae906c8b5274a978ef38b8feed7be2d51711a8728a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=70"
+  },
+  "profeco_prensa_71.js": {
+   "bytes": 10715,
+   "sha256": "de648476c83cd86193963e5cee8c140098625fe65dece9c8e1801b9a76501637",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=71"
+  },
+  "profeco_prensa_72.js": {
+   "bytes": 10815,
+   "sha256": "6819825e8d1df2330ef2d77d2c12bdb7b9a6ab26724b3985893ef57657e12b72",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=72"
+  },
+  "profeco_prensa_73.js": {
+   "bytes": 10570,
+   "sha256": "e7360873ccb026373b2704b39f3674597b11b30bf3d274cec0ea6ca5f00f3479",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=73"
+  },
+  "profeco_prensa_74.js": {
+   "bytes": 11075,
+   "sha256": "fc95783274f234095fcaf615de01c9678f1f39b6bb87e024a14df1d8a46aa497",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=74"
+  },
+  "profeco_prensa_75.js": {
+   "bytes": 11252,
+   "sha256": "5767cc43ce9f37cd0124ca448398bf69495b0696aff4b09df3045f7cf5a48ea1",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=75"
+  },
+  "profeco_prensa_76.js": {
+   "bytes": 11272,
+   "sha256": "8c788968896aa8291b50df52577037620b603ed07544f2a71a572851def7450b",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=76"
+  },
+  "profeco_prensa_77.js": {
+   "bytes": 10563,
+   "sha256": "0a06a4f11ab947256afdc19f0f70ddf697190a8d5d1ed51a9236a2b35cfe758e",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=77"
+  },
+  "profeco_prensa_78.js": {
+   "bytes": 10795,
+   "sha256": "fea4ae4ab924cb9535107c3aab8cdced67504dd4043f426d60fc2a25a9cde1f3",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=78"
+  },
+  "profeco_prensa_79.js": {
+   "bytes": 11353,
+   "sha256": "b40029ae49f1fc2c8ba4660a9fec977ec8ba552ef1f32f00a1ff0093d23adc91",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=79"
+  },
+  "profeco_prensa_8.js": {
+   "bytes": 11606,
+   "sha256": "54cb546d2a63ef0f5a60b3003349c9614d735afb8482ed9ad9d2e0e96dea6106",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=8"
+  },
+  "profeco_prensa_80.js": {
+   "bytes": 10913,
+   "sha256": "f648b808fe3c18d9bfbe9beaecf0133895848191eca4362b1f88e5b0c26fd066",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=80"
+  },
+  "profeco_prensa_81.js": {
+   "bytes": 10910,
+   "sha256": "d34149a44053e824751cb425fefa9d0f03732f8158bb39d49b832a67d8b139be",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=81"
+  },
+  "profeco_prensa_82.js": {
+   "bytes": 10716,
+   "sha256": "61d91cc16fc0ada0a2dae7743bdeda0ad06be1fc09b2de1af6702fbbe3d1e018",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=82"
+  },
+  "profeco_prensa_83.js": {
+   "bytes": 10881,
+   "sha256": "e79e33fba27d3293de0136900475cff8763a32cea61a61133451b4121decbb26",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=83"
+  },
+  "profeco_prensa_84.js": {
+   "bytes": 11117,
+   "sha256": "dec129193943abfb69460be8feec041c5c55a7237eaf2f2fad7c7658b98a9174",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=84"
+  },
+  "profeco_prensa_85.js": {
+   "bytes": 10961,
+   "sha256": "0801cab1b8159eb9b837b6e2b00a13c7046880bb4cf77e4ac36d6050ab886e67",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=85"
+  },
+  "profeco_prensa_86.js": {
+   "bytes": 10677,
+   "sha256": "3bc695572fc3948323109ccc7b2bce206a558a8b6c5e9721bd17334b986b1247",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=86"
+  },
+  "profeco_prensa_87.js": {
+   "bytes": 10509,
+   "sha256": "3cf2ea480c36ffd588d6b343e2dd273f04fe7e7064cc9e6927561a4d2fcad283",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=87"
+  },
+  "profeco_prensa_88.js": {
+   "bytes": 10492,
+   "sha256": "1e1b891ab85094bc224571474653fb8f87f58c5572d920a45a922f35bdd380fa",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=88"
+  },
+  "profeco_prensa_89.js": {
+   "bytes": 10440,
+   "sha256": "b8d764a2ac4dbbfda0ddf94717d39163ed750b8f93cc0c40bb563105313b6598",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=89"
+  },
+  "profeco_prensa_9.js": {
+   "bytes": 11984,
+   "sha256": "5e2840005365bb25daacf4b656e3c56b3c05024eaf450b83ae7e9a7bf6ee02c6",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=9"
+  },
+  "profeco_prensa_90.js": {
+   "bytes": 10173,
+   "sha256": "09c853f89e2d88def21c061138aff8fc10c278f82dd21341a29e3cad1f31dacb",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=90"
+  },
+  "profeco_prensa_91.js": {
+   "bytes": 10567,
+   "sha256": "36dde540834b3bdce9555843dc36e19acd0503d3b273d6e1f5a1aac1e1b8c256",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=91"
+  },
+  "profeco_prensa_92.js": {
+   "bytes": 10532,
+   "sha256": "9892af27672da79a3d53ae713c84901be58a9eb9d0211cde3ee9fe7772097c6a",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=92"
+  },
+  "profeco_prensa_93.js": {
+   "bytes": 10683,
+   "sha256": "85876308656f23d33dbfbac0afbf41efbc96f55709da6464930fe8b944b6b205",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=93"
+  },
+  "profeco_prensa_94.js": {
+   "bytes": 10237,
+   "sha256": "ef26d330a17a4614abf8df8894f2033bd8bf3cb0c8917f20a3340f8a5b275905",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=94"
+  },
+  "profeco_prensa_95.js": {
+   "bytes": 10500,
+   "sha256": "6ea645f63b5e6729cfe0bdbe26c0db76d9785ca8eaffefcbfc9275bdac91ab9d",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=95"
+  },
+  "profeco_prensa_96.js": {
+   "bytes": 10425,
+   "sha256": "29419acfff6907eb61222be215e246f37228395db257fe27c3f1b89d0debee6f",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=96"
+  },
+  "profeco_prensa_97.js": {
+   "bytes": 11300,
+   "sha256": "986f22992075adbbc6deb9a0d60d568d31db7e55a331cfc1dc46106361fa5f95",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=97"
+  },
+  "profeco_prensa_98.js": {
+   "bytes": 11286,
+   "sha256": "30ba422a5b196fba558d1dcaf8ed286b87e40ea3efe1ab7a9c9c78b02456ccfa",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=98"
+  },
+  "profeco_prensa_99.js": {
+   "bytes": 11861,
+   "sha256": "8174726dd7f820900511df278cb3cbdf224deb30864080664c0e5991c6290442",
+   "url": "https://www.gob.mx/profeco/es/archivo/prensa?idiom=es&order=DESC&page=99"
+  }
+ },
+ "health_canada": {
+  "consumer_product_safety_rows": 5257,
+  "index_rows": 34531,
+  "newest_last_updated": "2026-12-11"
+ },
+ "joins": {
+  "candidate_ar_to_cpsc_brand_model_400d": "7/44 non-vehicle Argentina rows match >=1 CPSC recall (brand token + model token or 2 product words, within 400 days)",
+  "candidate_ar_to_hc_brand_model": "3/44 non-vehicle Argentina rows match >=1 Health Canada consumer-product notice (brand token + model token or 2 product words; the index has no issue date)",
+  "declared_cited_cpsc_recall_number_or_url": "0/549 Argentina rows cite a CPSC recall number or cpsc.gov URL",
+  "pair_list": [
+   {
+    "ar_brand": "MixBin Electronics LLC",
+    "ar_date": "2017-01-09",
+    "ar_product": "Fundas de glitter para Iphone 6, 6s y 7",
+    "counterpart": "cpsc",
+    "cpsc_date": "2017-08-01",
+    "cpsc_recall_number": "17196",
+    "cpsc_title": "MixBin Electronics Recalls iPhone Cases Due to Risk of Skin Irritation and Burns",
+    "days_apart": 204,
+    "model_tokens": [],
+    "word_tokens": [
+     "iphone",
+     "glitter"
+    ]
+   },
+   {
+    "ar_brand": "MixBin Electronics LLC",
+    "ar_date": "2017-01-09",
+    "ar_product": "Fundas de glitter para Iphone 6, 6s y 7",
+    "counterpart": "health_canada",
+    "hc_title": "  MixBin Electronics, LLC recalls Liquid Glitter iPhone Case ",
+    "hc_url": "https://recalls-rappels.canada.ca/en/alert-recall/mixbin-electronics-llc-recalls-liquid-glitter-iphone-case",
+    "model_tokens": [],
+    "word_tokens": [
+     "iphone",
+     "glitter"
+    ]
+   },
+   {
+    "ar_brand": "Lenovo",
+    "ar_date": "2018-02-16",
+    "ar_product": "Thinkpad X1 Carbon 5ta Generación. 20HQ, 20 HR, 20K3, 20K4",
+    "counterpart": "cpsc",
+    "cpsc_date": "2018-02-06",
+    "cpsc_recall_number": "18094",
+    "cpsc_title": "Lenovo Recalls ThinkPad Laptops Due to Fire Hazard",
+    "days_apart": 10,
+    "model_tokens": [
+     "20hq",
+     "20k3",
+     "20k4"
+    ],
+    "word_tokens": [
+     "thinkpad",
+     "carbon"
+    ]
+   },
+   {
+    "ar_brand": "Lenovo",
+    "ar_date": "2018-02-16",
+    "ar_product": "Thinkpad X1 Carbon 5ta Generación. 20HQ, 20 HR, 20K3, 20K4",
+    "counterpart": "health_canada",
+    "hc_title": "  Lenovo recalls ThinkPad X1 Carbon Laptops (5th Generation) ",
+    "hc_url": "https://recalls-rappels.canada.ca/en/alert-recall/lenovo-recalls-thinkpad-x1-carbon-laptops-5th-generation",
+    "model_tokens": [],
+    "word_tokens": [
+     "thinkpad",
+     "carbon"
+    ]
+   },
+   {
+    "ar_brand": "Fisher-Price Inc.",
+    "ar_date": "2019-04-17",
+    "ar_product": "Mecedora Rock'n Play Sleeper",
+    "counterpart": "cpsc",
+    "cpsc_date": "2019-11-26",
+    "cpsc_recall_number": "20033",
+    "cpsc_title": "Recalled Products Sold by T.J. Maxx, Marshalls and HomeGoods After Recalls Were Announced",
+    "days_apart": 223,
+    "model_tokens": [],
+    "word_tokens": [
+     "sleeper",
+     "play"
+    ]
+   },
+   {
+    "ar_brand": "Fisher-Price Inc.",
+    "ar_date": "2019-04-17",
+    "ar_product": "Mecedora Rock'n Play Sleeper",
+    "counterpart": "cpsc",
+    "cpsc_date": "2019-06-27",
+    "cpsc_recall_number": "19151",
+    "cpsc_title": "Fisher-Price Recalls Inclined Sleeper Accessory Included with Ultra-Lite Day & Night Play Yards Due to Safety Concerns About Inclined Sleep Products",
+    "days_apart": 71,
+    "model_tokens": [],
+    "word_tokens": [
+     "sleeper",
+     "play"
+    ]
+   },
+   {
+    "ar_brand": "Fisher-Price Inc.",
+    "ar_date": "2019-04-17",
+    "ar_product": "Mecedora Rock'n Play Sleeper",
+    "counterpart": "cpsc",
+    "cpsc_date": "2019-04-12",
+    "cpsc_recall_number": "19105",
+    "cpsc_title": "Fisher-Price Recalls Rock 'n Play Sleepers Due to Reports of Deaths",
+    "days_apart": 5,
+    "model_tokens": [],
+    "word_tokens": [
+     "sleeper",
+     "play"
+    ]
+   },
+   {
+    "ar_brand": "Fisher-Price Inc.",
+    "ar_date": "2019-04-17",
+    "ar_product": "Mecedora Rock'n Play Sleeper",
+    "counterpart": "health_canada",
+    "hc_title": "  Fisher-Price Newborn Rock 'n Play Sleeper recalled due to reports of deaths in the United States ",
+    "hc_url": "https://recalls-rappels.canada.ca/en/alert-recall/fisher-price-newborn-rock-n-play-sleeper-recalled-due-reports-deaths-united-states",
+    "model_tokens": [],
+    "word_tokens": [
+     "sleeper",
+     "play"
+    ]
+   },
+   {
+    "ar_brand": "Yamaha Argentina S.A.",
+    "ar_date": "2020-03-18",
+    "ar_product": "Line 6 Relay G10",
+    "counterpart": "cpsc",
+    "cpsc_date": "2020-03-12",
+    "cpsc_recall_number": "20089",
+    "cpsc_title": "Yamaha Recalls Digital Wireless Equipment for Electric Guitars Due to Fire and Injury Hazards",
+    "days_apart": 6,
+    "model_tokens": [
+     "g10"
+    ],
+    "word_tokens": [
+     "relay",
+     "line"
+    ]
+   },
+   {
+    "ar_brand": "Fitbit LLC",
+    "ar_date": "2022-03-02",
+    "ar_product": "Ionic Smartwatch",
+    "counterpart": "cpsc",
+    "cpsc_date": "2022-03-02",
+    "cpsc_recall_number": "22089",
+    "cpsc_title": "Fitbit Recalls Ionic Smartwatches Due to Burn Hazard; One Million Sold in the U.S.",
+    "days_apart": 0,
+    "model_tokens": [],
+    "word_tokens": [
+     "smartwatch",
+     "ionic"
+    ]
+   },
+   {
+    "ar_brand": "Dewalt",
+    "ar_date": "2023-05-09",
+    "ar_product": "DWS780, DWS779 y DHS790 de 12 pulgadas",
+    "counterpart": "cpsc",
+    "cpsc_date": "2022-08-04",
+    "cpsc_recall_number": "22196",
+    "cpsc_title": "DeWALT Recalls Nearly 1.4 Million Miter Saws Due to Injury and Laceration Hazards",
+    "days_apart": 278,
+    "model_tokens": [
+     "dws779",
+     "dhs790",
+     "dws780"
+    ],
+    "word_tokens": []
+   },
+   {
+    "ar_brand": "Shimano Argentina",
+    "ar_date": "2023-11-22",
+    "ar_product": "Dura-Ace y Ultegra",
+    "counterpart": "cpsc",
+    "cpsc_date": "2023-09-21",
+    "cpsc_recall_number": "23294",
+    "cpsc_title": "Shimano Recalls Cranksets for Bicycles Due to Crash Hazard",
+    "days_apart": 62,
+    "model_tokens": [],
+    "word_tokens": [
+     "dura",
+     "ultegra"
+    ]
+   }
+  ],
+  "pairs": 12,
+  "pairs_by_counterpart": {
+   "cpsc": 9,
+   "health_canada": 3
+  }
+ },
+ "profeco": {
+  "bulletin_sample": {
+   "field_hits": {
+    "brand": 5,
+    "cites_cpsc": 0,
+    "cites_health_canada": 0,
+    "defect": 14,
+    "model": 19,
+    "remedy": 5,
+    "sale_period": 10,
+    "units": 20
+   },
+   "read": 20,
+   "sampled": 20,
+   "seed": 20261212
+  },
+  "datos_gob_mx_ckan_search_status": 403,
+  "datos_gob_mx_status": 403,
+  "home_status": 200,
+  "press_archive": {
+   "items_read": 2643,
+   "listing_pages": 294,
+   "newest": "2026-12-11",
+   "oldest": "2012-12-01",
+   "recall_newest": "2026-10-16",
+   "recall_oldest": "2016-10-13",
+   "recall_title_examples": [
+    "Profeco comparte llamado a revisión de Honda de México para mil 954 vehículos",
+    "Profeco difunde llamado a revisión de Ford Motor Company para más de 17 mil automóviles",
+    "Profeco difunde llamado a revisión de Ford Motor Company para más de seis mil automóviles",
+    "Profeco comparte llamado a revisión para 564 motocicletas Harley-Davidson",
+    "Profeco comparte llamado a revisión de HarleyDavidson de México",
+    "Profeco comparte llamado a revisión de Hyundai Motor de México para vehículos Palisade híbrida 2026",
+    "Profeco participa en el llamado a revisión de Saic International México para seis mil vehículos MG",
+    "Profeco y Kawasaki hacen un llamado a revisión para 691 motocicletas"
+   ],
+   "recall_titles": 49,
+   "recall_titles_by_year": {
+    "2016": 2,
+    "2017": 1,
+    "2019": 1,
+    "2020": 18,
+    "2021": 1,
+    "2024": 6,
+    "2025": 7,
+    "2026": 13
+   },
+   "recall_titles_naming_vehicles_or_vehicle_makers": 45,
+   "recall_titles_other": [
+    "2026-08-13 Profeco comparte llamado a revisión de HarleyDavidson de México",
+    "2024-12-29 Profeco hace llamado a revisión de estufas Wolf Appliance Inc.",
+    "2020-04-15 Alerta Profeco sobre llamado a revisión de autos Fiat 500 modelos 2012-2019",
+    "2016-10-13 Boletín 111. - Vigila la Profeco que se respeten derechos de usuarios afectados por el retiro del mercado del Samsung Galaxy Note 7"
+   ],
+   "titles_with_word_alerta": 84
+  },
+  "profeco_gob_mx_redirect_status": 200,
+  "revista_del_consumidor_status": 200,
+  "terms": {
+   "bytes": 102716,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "El Usuario no deberá modificar, reproducir o mostrar pública o comercialmente los materiales, ni podrá distribuir o utilizarlos con algún propósito público o comercial;": true,
+    "La información del portal gob.mx es pública a menos que se indique lo contrario, en cuyo caso antes de reproducirla, deberás observar si tiene derechos reservados y respetarlos en términos de las normas relativas a derechos de autor y propiedad industrial.": true,
+    "Se autoriza al Usuario a visualizar y descargar los materiales contenidos en el sitio solamente para su uso personal y no para un uso comercial.": true
+   },
+   "url": "https://www.gob.mx/terminos"
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 322,
+  "made_this_run": 8,
+  "source_bodies": 321
+ },
+ "run_date": "2026-12-12"
+}

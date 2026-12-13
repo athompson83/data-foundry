@@ -1,0 +1,1173 @@
+{
+ "fetched": {
+  "mdb_terms.html": {
+   "bytes": 188217,
+   "sha256": "4813f2024f9fe70ffb7a74e252eadc9e8759cf12148ed2610f4ca3ade210b61d",
+   "url": "https://mobilitydatabase.org/terms-and-conditions"
+  },
+  "mobilitydatabase_feeds_v2.csv": {
+   "bytes": 3128164,
+   "sha256": "2b6ba477b91e0d5c62c0bf876b1d1da644cd0bf0d093364346ba7127627113d4",
+   "url": "https://files.mobilitydatabase.org/feeds_v2.csv"
+  },
+  "ntd_2u7n-ub22.csv": {
+   "bytes": 516315,
+   "sha256": "c07fbd294785c27b38a4ee0c0571ee86f263d07699524014b2b9fc517f3c7948",
+   "url": "https://data.transportation.gov/resource/2u7n-ub22.csv?$limit=100000&$order=:id"
+  },
+  "ntd_2u7n-ub22_meta.json": {
+   "bytes": 47007,
+   "sha256": "f2523cc93242c84d8c25b63249ce52f45032df70556e49c96de8b4fe71268126",
+   "url": "https://data.transportation.gov/api/views/2u7n-ub22.json"
+  },
+  "ntd_jm7a-9hsy.csv": {
+   "bytes": 1429131,
+   "sha256": "1583535d085007a259353e72d006675082af5850fd36754aa507ad54473dfa16",
+   "url": "https://data.transportation.gov/resource/jm7a-9hsy.csv?$limit=100000&$order=:id"
+  },
+  "ntd_jm7a-9hsy_meta.json": {
+   "bytes": 102858,
+   "sha256": "893e7d0553fee734b1f4c908cb25a948a793c73732d4a8099ed2475eb8b573f6",
+   "url": "https://data.transportation.gov/api/views/jm7a-9hsy.json"
+  },
+  "sa_mdb-1385.pb": {
+   "bytes": 333,
+   "sha256": "2d990628de85b23dadd08c8bea29b41238e7ee57964387ab71b9ee68428cf23d",
+   "url": "http://api.bart.gov/gtfsrt/alerts.aspx"
+  },
+  "sa_mdb-1490.pb": {
+   "bytes": 28872,
+   "sha256": "02d3d9820e600cbb8ea6041365ab6f9415b7e4191d6a79f1c743c485449361d3",
+   "url": "https://tmgtfsprd.sorttrpcloud.com/TMGTFSRealTimeWebService/alert/alerts.pb"
+  },
+  "sa_mdb-1507.pb": {
+   "bytes": 15,
+   "sha256": "a9ad115cbe5bb5c9afc9f525edafa9514b76a6c9acdc1790fa7d76443db11b28",
+   "url": "https://thebuslive.com/gtfs-rt/alerts"
+  },
+  "sa_mdb-1625.pb": {
+   "bytes": 16118,
+   "sha256": "43ad467c536463d2b82b7d6a8c2414d87647a3dae5551b3ac636d51ff176b01f",
+   "url": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Flirr-alerts"
+  },
+  "sa_mdb-1628.pb": {
+   "bytes": 183670,
+   "sha256": "1880c8edc4d3b64897ee61ae215bab4c3b99edc87843e50cd9c6f557fbf36411",
+   "url": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fbus-alerts"
+  },
+  "sa_mdb-1682.pb": {
+   "bytes": 60891,
+   "sha256": "aa2173c79d189bb8c62109e77e1d69222fb806770eaa53eec5fbe3180d49e8e3",
+   "url": "https://svc.metrotransit.org/mtgtfs/alerts.pb"
+  },
+  "sa_mdb-1689.pb": {
+   "bytes": 15,
+   "sha256": "1f801ee1896631b89eb68b68f29ea7710866d5fb6e8fb3582e1788efc168ca0e",
+   "url": "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/thousandoaks-ca-us/service_alerts.proto"
+  },
+  "sa_mdb-1736.pb": {
+   "bytes": 15,
+   "sha256": "e35dec4facec8afc64f3c73be982476cc6c69de1f7571c3803b959f011c8cce5",
+   "url": "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/carta-sc-us/service_alerts.proto"
+  },
+  "sa_mdb-1769.pb": {
+   "bytes": 2114,
+   "sha256": "ee5bb7870d5d74ff44bf89d775121d2977e0c69748dfe2fe72af3b131556a11a",
+   "url": "https://www.ridedart.com/gtfs/real-time/alerts"
+  },
+  "sa_mdb-2694.pb": {
+   "bytes": 29399,
+   "sha256": "e6af1b8bb3c112b28d0f94308e85c8faa20649f756bcb28ef0e08f07a97c7b9b",
+   "url": "https://cdn.simplifytransit.com/kitsap-transit/alerts/service-alerts.pb"
+  },
+  "sa_mdb-3072.pb": {
+   "bytes": 15,
+   "sha256": "9e7969250c3f5b918676eea7307e49f1fa684126ca7898f4332bd0cfc815f9f0",
+   "url": "https://everett.mapstrat.com/current/gtfrealtime_ServiceAlerts.bin"
+  },
+  "sa_mdb-3078.pb": {
+   "bytes": 15,
+   "sha256": "b56023e021c3125861b1a66438d15dd76bfef77cc472f1f8982f910dc9c1ee34",
+   "url": "https://passio3.com/cecil/passioTransit/gtfs/realtime/serviceAlerts"
+  },
+  "sa_mdb-3194.pb": {
+   "bytes": 1013,
+   "sha256": "0ab01f8dca0c4f39621882c66308aa3df154b66d61000c72401b8f9224239e08",
+   "url": "https://cobb.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert&Debug=True"
+  },
+  "sa_tld-1125-sa.pb": {
+   "bytes": 37370,
+   "sha256": "ed16493c814296c3eb91edf24eb5f54376d39351b89838fafada134131526375",
+   "url": "http://gtfs.viainfo.net/alert/alerts.pb"
+  },
+  "sa_tld-4328-sa.pb": {
+   "bytes": 15,
+   "sha256": "5d339cc397a5cb9ea2cb28bb545a72a9aac647dd240eb3ba15e81a55833464d3",
+   "url": "http://apps.santaclaritatransit.com/rtt/public/utility/gtfsrealtime.aspx/alert"
+  },
+  "sa_tld-4438-sa.pb": {
+   "bytes": 659898,
+   "sha256": "e37dcca4a7fc5461a1e3f74089c6d0e0837f39f26209ad71e390f6f2dfe26817",
+   "url": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/camsys%2Fall-alerts"
+  },
+  "sa_tld-4532-sa.pb": {
+   "bytes": 5661,
+   "sha256": "c253983014831e85b05e2c8884baa5a63414e04522fda00b5ab321c888cc8dd5",
+   "url": "https://gtfsrealtime.ridetransit.org/GTFSRealTime/Alerts/Alerts.pb"
+  },
+  "sa_tld-4554-sa.pb": {
+   "bytes": 150,
+   "sha256": "d143029474154e0e2e30e50c60c72fd653a339c1b34c56fa01e7266f9eed9629",
+   "url": "https://coltsivl.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
+  },
+  "sa_tld-4689-sa.pb": {
+   "bytes": 15,
+   "sha256": "a5b3735e7af78aa5814c5e806f3e74d69dc6fe37f510b7df66d160a9c43fc1a1",
+   "url": "https://sts.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
+  },
+  "sa_tld-4783-sa.pb": {
+   "bytes": 1259,
+   "sha256": "b42db0ce27254d50ef78539159d0cd76c1f91c29ffc85014af45c757c82b6e6f",
+   "url": "https://bustracker.accgov.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
+  },
+  "sa_tld-4785-sa.pb": {
+   "bytes": 389,
+   "sha256": "05b415a39dc3dea7485b3f6f839b7713cef377a2d8c0fc367b97e827ca32db89",
+   "url": "https://realtimelanta.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
+  },
+  "sa_tld-4793-sa.pb": {
+   "bytes": 361,
+   "sha256": "37c39e52f961fca8e06ca9b2e2493317022401c732267aabe59ba7097ce81c01",
+   "url": "https://itransitnw.com/rtt/public/utility/gtfsrealtime.aspx/alert"
+  },
+  "sa_tld-4795-sa.pb": {
+   "bytes": 15,
+   "sha256": "1f801ee1896631b89eb68b68f29ea7710866d5fb6e8fb3582e1788efc168ca0e",
+   "url": "https://bt.mountainline.com/gtfsrt/alerts"
+  },
+  "sa_tld-5532-sa.pb": {
+   "bytes": 15,
+   "sha256": "b5e1a364ed4ae8045db06d83630677ba1d8e94e674a560e9dcf0ae738ef96df5",
+   "url": "https://realtime.lebanontransit.org/InfoPoint/gtfs-realtime.ashx?type=alert"
+  },
+  "sa_tld-5894-sa.pb": {
+   "bytes": 543,
+   "sha256": "e382c92d906a50e744b4f99ec8cd16acf417d60995742d4df46ca5016e3bf207",
+   "url": "https://passio3.com/billings/passioTransit/gtfs/realtime/serviceAlerts"
+  },
+  "sa_tld-5896-sa.pb": {
+   "bytes": 15,
+   "sha256": "8e0a98e50558b500b672de9734b5d04ba91989efc0164d0d28a10789a6dd8843",
+   "url": "https://strweb.skagittransit.org/GTFS/GTFS_ServiceAlerts.pb"
+  },
+  "sa_tld-5898-sa.pb": {
+   "bytes": 15,
+   "sha256": "f229a7c5cb78dfbfe3f5fa12becb08cd3a5a5478a4bc2e9c595a4f97647a966c",
+   "url": "https://www.ccbusinfo.com/InfoPoint/gtfs-realtime.ashx?type=alert"
+  },
+  "sa_tld-6626-sa.pb": {
+   "bytes": 958,
+   "sha256": "ee321b21e0a50f9ba5edab3b34c4779e74151ff09fbc1b20d2a98b8aba2fef69",
+   "url": "http://mychtransit.org/gtfs-rt/alerts"
+  },
+  "sa_tld-6774-sa.pb": {
+   "bytes": 472,
+   "sha256": "f24eae56e8f2f3d51fdf37583b0aeec72477c6e0fb7905369e35ba07a32e2788",
+   "url": "https://realtimemobile.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
+  },
+  "sa_tld-6784-sa.pb": {
+   "bytes": 1964,
+   "sha256": "a8ce5fea16fcd9b7eb74801d09a5c744fd2fd3a36c61d24bf05fc5dd7971b90d",
+   "url": "https://cats.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=alert"
+  },
+  "sa_tld-6786-sa.pb": {
+   "bytes": 396,
+   "sha256": "ea9dbfe3174c57311696004d4d1abe90cae27db81640ace7b55db33e58407356",
+   "url": "https://wcta.rideralerts.com/InfoPoint/gtfs-realtime.ashx?type=alert"
+  },
+  "sa_tld-6820-sa.pb": {
+   "bytes": 15,
+   "sha256": "750d13ddc63f864572c1e76fb76d81cf9a8240082639b804b470beed0f58cb73",
+   "url": "https://passio3.com/jacksonville/passioTransit/gtfs/realtime/serviceAlerts"
+  },
+  "sa_tld-6882-sa.pb": {
+   "bytes": 15,
+   "sha256": "9d8b0817a3663381f9dfccecc17519fd570066222056f6e77af4e6fc5cb80efa",
+   "url": "https://s3.amazonaws.com/etatransit.gtfs/bloomingtontransit.etaspot.net/alerts.pb"
+  },
+  "sa_tld-7028-sa.pb": {
+   "bytes": 15,
+   "sha256": "f3c55ce63fcfa0fbbf25b2b006ee75bb142725e2dd38cca7cd229aeee4f4c4a3",
+   "url": "https://fact.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
+  },
+  "sa_tld-7029-sa.pb": {
+   "bytes": 472,
+   "sha256": "499fa906c8c5a0dab64ac796220e15a58d830cde45f98309548eed4724eb027b",
+   "url": "https://freedom.rideralerts.com/InfoPoint/GTFS-Realtime.ashx?Type=Alert"
+  },
+  "usagov_copyright.html": {
+   "bytes": 40560,
+   "sha256": "b70ac3de52031e945744df6d12fa064043584fc3d2e74877dec9bdaa992bfa38",
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "join_mdb_feed_id_cites_ntd_id": {
+  "agree_with_weblink_url_join": 72,
+  "handcheck_sample": [
+   {
+    "mdb_feed": "ntd-40056",
+    "mdb_provider": "Pee Dee Regional Transportation Authority",
+    "mdb_subdivision": "South Carolina",
+    "ntd_agency_2025": "Pee Dee Regional Transportation Authority",
+    "ntd_id": "40056"
+   },
+   {
+    "mdb_feed": "ntd-20169",
+    "mdb_provider": "Trans-Bridge Lines",
+    "mdb_subdivision": "Pennsylvania",
+    "ntd_agency_2025": "Trans-Bridge Lines, Inc.",
+    "ntd_id": "20169"
+   },
+   {
+    "mdb_feed": "ntd-40190",
+    "mdb_provider": "Lakeway Transit",
+    "mdb_subdivision": "Tennessee",
+    "ntd_agency_2025": "East Tennessee Human Resource Agency, Inc.",
+    "ntd_id": "40190"
+   },
+   {
+    "mdb_feed": "ntd-50485",
+    "mdb_provider": "City of Marion",
+    "mdb_subdivision": "Indiana",
+    "ntd_agency_2025": "City of Marion",
+    "ntd_id": "50485"
+   },
+   {
+    "mdb_feed": "ntd-50205",
+    "mdb_provider": "Mankato Transit System",
+    "mdb_subdivision": "Minnesota",
+    "ntd_agency_2025": "City of Mankato",
+    "ntd_id": "50205"
+   },
+   {
+    "mdb_feed": "ntd-30002",
+    "mdb_provider": "Tri-State Transit Authority",
+    "mdb_subdivision": "West Virginia",
+    "ntd_agency_2025": "The Tri-State Transit Authority",
+    "ntd_id": "30002"
+   },
+   {
+    "mdb_feed": "ntd-60099",
+    "mdb_provider": "Metro McAllen",
+    "mdb_subdivision": "Texas",
+    "ntd_agency_2025": "City of McAllen",
+    "ntd_id": "60099"
+   },
+   {
+    "mdb_feed": "ntd-40060",
+    "mdb_provider": "City of Hattiesburg",
+    "mdb_subdivision": "Mississippi",
+    "ntd_agency_2025": "City of Hattiesburg",
+    "ntd_id": "40060"
+   },
+   {
+    "mdb_feed": "ntd-30054",
+    "mdb_provider": "Centre Area Transportation Authority (CATABUS)",
+    "mdb_subdivision": "Pennsylvania",
+    "ntd_agency_2025": "Centre Area Transportation Authority",
+    "ntd_id": "30054"
+   },
+   {
+    "mdb_feed": "ntd-99419",
+    "mdb_provider": "Yavapai Regional Transit",
+    "mdb_subdivision": "Arizona",
+    "ntd_agency_2025": "Yavapai Regional Transit",
+    "ntd_id": "99419"
+   },
+   {
+    "mdb_feed": "ntd-70016",
+    "mdb_provider": "Get Around Columbia (GoCOMO)",
+    "mdb_subdivision": "Missouri",
+    "ntd_agency_2025": "City of Columbia",
+    "ntd_id": "70016"
+   },
+   {
+    "mdb_feed": "ntd-70060",
+    "mdb_provider": "Developmental Services of NW Kansas/ACCESS Transportation",
+    "mdb_subdivision": "Kansas",
+    "ntd_agency_2025": "Developmental Services of Northwest Kansas, Inc.",
+    "ntd_id": "70060"
+   },
+   {
+    "mdb_feed": "ntd-40117",
+    "mdb_provider": "Municipality of Vega Baja",
+    "mdb_subdivision": "Puerto Rico",
+    "ntd_agency_2025": "Municipality of Vega Baja",
+    "ntd_id": "40117"
+   },
+   {
+    "mdb_feed": "ntd-50386",
+    "mdb_provider": "City of Houghton",
+    "mdb_subdivision": "Michigan",
+    "ntd_agency_2025": "City of Houghton",
+    "ntd_id": "50386"
+   },
+   {
+    "mdb_feed": "ntd-50163",
+    "mdb_provider": "Licking County Transit",
+    "mdb_subdivision": "Ohio",
+    "ntd_agency_2025": "Licking County, Ohio",
+    "ntd_id": "50163"
+   },
+   {
+    "mdb_feed": "ntd-90247",
+    "mdb_provider": "Alhambra Community Transit",
+    "mdb_subdivision": "California",
+    "ntd_agency_2025": "City of Alhambra",
+    "ntd_id": "90247"
+   },
+   {
+    "mdb_feed": "ntd-60161",
+    "mdb_provider": "Eureka Springs Transit",
+    "mdb_subdivision": "Arkansas",
+    "ntd_agency_2025": "City of Eureka Springs",
+    "ntd_id": "60161"
+   },
+   {
+    "mdb_feed": "ntd-20005",
+    "mdb_provider": "Chemung County (C-TRAN)",
+    "mdb_subdivision": "New York",
+    "ntd_agency_2025": "Chemung County",
+    "ntd_id": "20005"
+   },
+   {
+    "mdb_feed": "ntd-90237",
+    "mdb_provider": "The Kauai Bus",
+    "mdb_subdivision": "Hawaii",
+    "ntd_agency_2025": "County of Kaua'i",
+    "ntd_id": "90237"
+   },
+   {
+    "mdb_feed": "ntd-80013",
+    "mdb_provider": "Casper Area Transit",
+    "mdb_subdivision": "Wyoming",
+    "ntd_agency_2025": "City of Casper",
+    "ntd_id": "80013"
+   }
+  ],
+  "mdb_ids_with_ntd_prefix": 150,
+  "of_form_ntd_5digits": 139,
+  "resolve_to_agency_info_2025": 139,
+  "resolve_to_ntd_weblinks_or_agency_info": 139
+ },
+ "join_ntd_weblink_to_mobilitydb_url": {
+  "distinct_mdb_feeds_matched": 601,
+  "distinct_ntd_ids_matched": 608,
+  "handcheck_sample": [
+   {
+    "mdb_feed": "mdb-553",
+    "mdb_municipality": "Beacon Falls",
+    "mdb_provider": "Connecticut Transit",
+    "mdb_subdivision": "Connecticut",
+    "mode": "MB",
+    "ntd_agency": "Connecticut Department of Transportation - CTTransit New Britain -Dattco.",
+    "ntd_city_state": "New Britain, CT",
+    "ntd_id": "10045"
+   },
+   {
+    "mdb_feed": "mdb-121",
+    "mdb_municipality": "Josephine County",
+    "mdb_provider": "Josephine County Transit (JCT)",
+    "mdb_subdivision": "Oregon",
+    "mode": "MB",
+    "ntd_agency": "Josephine County",
+    "ntd_city_state": "Grants Pass, OR",
+    "ntd_id": "00059"
+   },
+   {
+    "mdb_feed": "mdb-524",
+    "mdb_municipality": "Ansonia",
+    "mdb_provider": "Metro-North Railroad",
+    "mdb_subdivision": "Connecticut",
+    "mode": "MB",
+    "ntd_agency": "Metro-North Commuter Railroad Company, dba: MTA Metro-North Railroad",
+    "ntd_city_state": "New York, NY",
+    "ntd_id": "20078"
+   },
+   {
+    "mdb_feed": "mdb-832",
+    "mdb_municipality": "Clifton Forge",
+    "mdb_provider": "RADAR",
+    "mdb_subdivision": "Virginia",
+    "mode": "MB",
+    "ntd_agency": "Unified Human Services Transportation Systems, Inc",
+    "ntd_city_state": "Roanoke, VA",
+    "ntd_id": "30178"
+   },
+   {
+    "mdb_feed": "mdb-1235",
+    "mdb_municipality": "New Castle County",
+    "mdb_provider": "Delaware Transit Corporation (DART First State)",
+    "mdb_subdivision": "Delaware",
+    "mode": "MB",
+    "ntd_agency": "Delaware Transit Corporation",
+    "ntd_city_state": "Dover, DE",
+    "ntd_id": "30075"
+   },
+   {
+    "mdb_feed": "tld-4661",
+    "mdb_municipality": "Blairsville",
+    "mdb_provider": "Indiana County Transit Authority",
+    "mdb_subdivision": "Pennsylvania",
+    "mode": "MB",
+    "ntd_agency": "Indiana County Transit Authority",
+    "ntd_city_state": "Indiana, PA",
+    "ntd_id": "30177"
+   },
+   {
+    "mdb_feed": "mdb-289",
+    "mdb_municipality": "Union County",
+    "mdb_provider": "Wallowa Community Connection (WCC), Northeast Oregon Public Transit",
+    "mdb_subdivision": "Oregon",
+    "mode": "MB",
+    "ntd_agency": "Community Connection of Northeast Oregon",
+    "ntd_city_state": "La Grande, OR",
+    "ntd_id": "00343"
+   },
+   {
+    "mdb_feed": "mdb-3419",
+    "mdb_municipality": "El Paso",
+    "mdb_provider": "El Paso Transportation Authority",
+    "mdb_subdivision": "Texas",
+    "mode": "MB",
+    "ntd_agency": "El Paso County",
+    "ntd_city_state": "El Paso, TX",
+    "ntd_id": "60179"
+   },
+   {
+    "mdb_feed": "mdb-331",
+    "mdb_municipality": "Miami-Dade County",
+    "mdb_provider": "Miami-Dade Transit",
+    "mdb_subdivision": "Florida",
+    "mode": "MB",
+    "ntd_agency": "County of Miami-Dade",
+    "ntd_city_state": "Miami, FL",
+    "ntd_id": "40034"
+   },
+   {
+    "mdb_feed": "mdb-553",
+    "mdb_municipality": "Beacon Falls",
+    "mdb_provider": "Connecticut Transit",
+    "mdb_subdivision": "Connecticut",
+    "mode": "MB",
+    "ntd_agency": "Connecticut Department of Transportation - CTTRANSIT New Haven Division",
+    "ntd_city_state": "Hartford, CT",
+    "ntd_id": "10055"
+   },
+   {
+    "mdb_feed": "mdb-2740",
+    "mdb_municipality": "Clackamas County",
+    "mdb_provider": "ClackCo Connects (Clackamas County)",
+    "mdb_subdivision": "Oregon",
+    "mode": "MB",
+    "ntd_agency": "Clackamas County",
+    "ntd_city_state": "Oregon City, OR",
+    "ntd_id": "00363"
+   },
+   {
+    "mdb_feed": "mdb-2350",
+    "mdb_municipality": "Honolulu County",
+    "mdb_provider": "TheBus",
+    "mdb_subdivision": "Hawaii",
+    "mode": "MB",
+    "ntd_agency": "City and County of Honolulu",
+    "ntd_city_state": "Honolulu, HI",
+    "ntd_id": "90002"
+   },
+   {
+    "mdb_feed": "mdb-160",
+    "mdb_municipality": "San Juan County",
+    "mdb_provider": "Red Apple Transit",
+    "mdb_subdivision": "New Mexico",
+    "mode": "MB",
+    "ntd_agency": "City of Farmington",
+    "ntd_city_state": "Farmington, NM",
+    "ntd_id": "60100"
+   },
+   {
+    "mdb_feed": "ntd-41136",
+    "mdb_municipality": "Sevier County",
+    "mdb_provider": "City of Pigeon Forge",
+    "mdb_subdivision": "Tennessee",
+    "mode": "MB",
+    "ntd_agency": "City of Pigeon Forge",
+    "ntd_city_state": "Pigeon Forge, TN",
+    "ntd_id": "41136"
+   },
+   {
+    "mdb_feed": "mdb-404",
+    "mdb_municipality": "Columbus",
+    "mdb_provider": "Central Ohio Transit Authority (COTA)",
+    "mdb_subdivision": "Ohio",
+    "mode": "MB",
+    "ntd_agency": "Central Ohio Transit Authority",
+    "ntd_city_state": "Columbus, OH",
+    "ntd_id": "50016"
+   },
+   {
+    "mdb_feed": "mdb-147",
+    "mdb_municipality": "Avondale",
+    "mdb_provider": "Valley Metro (VM)",
+    "mdb_subdivision": "Arizona",
+    "mode": "MB",
+    "ntd_agency": "Regional Public Transportation Authority",
+    "ntd_city_state": "Phoenix, AZ",
+    "ntd_id": "90136"
+   },
+   {
+    "mdb_feed": "mdb-28",
+    "mdb_municipality": "Los Angeles County",
+    "mdb_provider": "Los Angeles County Department of Public Works (the LINK and shuttles)",
+    "mdb_subdivision": "California",
+    "mode": "MB",
+    "ntd_agency": "Los Angeles County",
+    "ntd_city_state": "Alhambra, CA",
+    "ntd_id": "90276"
+   },
+   {
+    "mdb_feed": "mdb-2351",
+    "mdb_municipality": "Clark County",
+    "mdb_provider": "Regional Transportation Commission of Southern Nevada (RTC)",
+    "mdb_subdivision": "Nevada",
+    "mode": "MB",
+    "ntd_agency": "Regional Transportation Commission of Southern Nevada",
+    "ntd_city_state": "Las Vegas, NV",
+    "ntd_id": "90045"
+   },
+   {
+    "mdb_feed": "tld-4473",
+    "mdb_municipality": "Tolland County",
+    "mdb_provider": "University of Connecticut (UCONN / WRTD)",
+    "mdb_subdivision": "Connecticut",
+    "mode": "CB",
+    "ntd_agency": "Windham Region Transit District",
+    "ntd_city_state": "Mansfield Center, CT",
+    "ntd_id": "10149"
+   },
+   {
+    "mdb_feed": "mdb-3690",
+    "mdb_municipality": "Modesto",
+    "mdb_provider": "Blossom Express",
+    "mdb_subdivision": "California",
+    "mode": "MB",
+    "ntd_agency": "City of Ripon",
+    "ntd_city_state": "Ripon, CA",
+    "ntd_id": "90316"
+   }
+  ],
+  "matched_to_more_than_one_feed": 29,
+  "ntd_rows_matched": 808,
+  "ntd_rows_with_weblink": 1508
+ },
+ "mobility_database": {
+  "by_data_type": {
+   "gbfs": 1278,
+   "gtfs": 4760,
+   "gtfs_rt": 2034
+  },
+  "by_status": {
+   "active": 6096,
+   "deprecated": 1220,
+   "development": 7,
+   "future": 23,
+   "inactive": 726
+  },
+  "distinct_ids": 8072,
+  "gtfs_by_country_top": [
+   [
+    "US",
+    1729
+   ],
+   [
+    "FR",
+    788
+   ],
+   [
+    "JP",
+    660
+   ],
+   [
+    "CA",
+    239
+   ],
+   [
+    "ES",
+    193
+   ],
+   [
+    "IT",
+    174
+   ],
+   [
+    "AU",
+    76
+   ],
+   [
+    "PL",
+    74
+   ],
+   [
+    "IE",
+    68
+   ],
+   [
+    "DE",
+    62
+   ]
+  ],
+  "gtfs_rt_by_entity_type": {
+   "": 56,
+   "sa": 482,
+   "sa|tu": 3,
+   "sa|tu|vp": 44,
+   "tu": 732,
+   "tu|vp": 44,
+   "vp": 673
+  },
+  "gtfs_us": 1729,
+  "newest_bounding_box_extracted_on": "2026-12-01 02:01:44.667535+00:00",
+  "rows": 8072,
+  "rows_with_contact_email": 2149,
+  "rows_with_license_url": 4919
+ },
+ "ntd_agency_information_2025": {
+  "columns": [
+   "State/Parent NTD ID",
+   "NTD ID",
+   "Legacy NTD ID",
+   "Agency Name",
+   "Division/Department",
+   "Reporter Acronym",
+   "Doing Business As",
+   "Reporter Type",
+   "Reporting Module",
+   "Organization Type",
+   "Reported By NTD ID",
+   "Reported by Name",
+   "Public Sponsor",
+   "Subrecipient Type",
+   "FY End Date",
+   "Original Due Date",
+   "Address Line 1",
+   "Address Line 2",
+   "P.O. Box",
+   "City",
+   "State",
+   "Zip Code",
+   "Zip Code Ext",
+   "Region",
+   "URL",
+   "FTA Recipient ID",
+   "UEID",
+   "Voluntary Reporter Flag",
+   "Service Area Sq Miles",
+   "Service Area Pop",
+   "Primary UZA UACE Code",
+   "UZA Name",
+   "Tribal Area Name",
+   "Population",
+   "Density",
+   "Sq Miles",
+   "VOMS DO",
+   "VOMS PT",
+   "Total VOMS",
+   "Volunteer Drivers",
+   "Personal Vehicles",
+   "TAM Tier",
+   "Number of State Counties",
+   "Number of Counties with Service",
+   "State Admin Funds Expended",
+   "street_address_geo_reference"
+  ],
+  "distinct_ntd_ids": 2849,
+  "license": {
+   "name": "Public Domain U.S. Government",
+   "termsLink": "https://www.usa.gov/government-works"
+  },
+  "name": "2025 NTD Annual Data - Reporter Agency Information",
+  "ntd_id_column": "NTD ID",
+  "rows": 2897,
+  "rowsUpdatedAt_utc": "2026-10-05T18:03:09Z"
+ },
+ "ntd_gtfs_weblinks": {
+  "by_reporter_type": {
+   "Full Reporter": 704,
+   "Reduced Reporter": 409,
+   "Rural Reporter": 415
+  },
+  "columns": [
+   "NTD ID",
+   "Agency Name",
+   "Agency ID",
+   "City",
+   "State",
+   "Organization Type",
+   "Reporter Type",
+   "Agency VOMS",
+   "Mode Name",
+   "Mode",
+   "TOS",
+   "Mode VOMS",
+   "UACE Code",
+   "UZA Name",
+   "Primary UZA Population",
+   "Weblink",
+   "Weblink Justification",
+   "Waived",
+   "Certification Flag",
+   "Date Validated",
+   "Modified Date"
+  ],
+  "distinct_ntd_ids": 1212,
+  "license": {
+   "name": "Public Domain U.S. Government",
+   "termsLink": "https://www.usa.gov/government-works"
+  },
+  "name": "General Transit Feed Specification Weblinks",
+  "newest_modified_date": "2026-12-01T02:56:00.000",
+  "rows": 1528,
+  "rowsUpdatedAt_utc": "2026-12-01T13:36:20Z",
+  "waived": {
+   "": 1528
+  },
+  "with_justification_text": 15,
+  "with_weblink": 1508
+ },
+ "probes": [
+  {
+   "bytes": 24,
+   "http_status": 401,
+   "url": "https://transit.land/api/v2/rest/agencies"
+  },
+  {
+   "bytes": 380,
+   "http_status": 403,
+   "url": "https://www.transit.dot.gov/ntd"
+  },
+  {
+   "bytes": 416,
+   "http_status": 403,
+   "url": "https://www.transit.dot.gov/ntd/transit-agency-profiles"
+  }
+ ],
+ "requests": {
+  "bodies_reused_from_same_day_cache": 42,
+  "made_this_run": 8,
+  "source_bodies": 42
+ },
+ "run_date": "2026-12-03",
+ "service_alerts_per_feed": [
+  {
+   "alerts": 81,
+   "feed": "mdb-1682",
+   "provider": "Metro Transit"
+  },
+  {
+   "alerts": 0,
+   "feed": "mdb-1507",
+   "provider": "Merced County Transit (The Bus)"
+  },
+  {
+   "alerts": 5,
+   "feed": "mdb-1769",
+   "provider": "Des Moines Area Regional Transit Authority (DART)"
+  },
+  {
+   "feed": "mdb-3194",
+   "result": "not protobuf"
+  },
+  {
+   "alerts": 18,
+   "feed": "mdb-2694",
+   "provider": "Kitsap Transit"
+  },
+  {
+   "alerts": 0,
+   "feed": "tld-7028-sa",
+   "provider": "Fayette Area Coordinated Transportation"
+  },
+  {
+   "alerts": 12,
+   "feed": "mdb-1625",
+   "provider": "Metropolitan Transit Authority (MTA)"
+  },
+  {
+   "alerts": 2,
+   "feed": "tld-4785-sa",
+   "provider": "Lehigh and Northampton Transportation Authority"
+  },
+  {
+   "alerts": 66,
+   "feed": "tld-1125-sa",
+   "provider": "VIA Metropolitan Transit"
+  },
+  {
+   "alerts": 0,
+   "feed": "mdb-1689",
+   "provider": "Thousand Oaks Transit"
+  },
+  {
+   "alerts": 135,
+   "feed": "mdb-1628",
+   "provider": "Metropolitan Transit Authority (MTA)"
+  },
+  {
+   "alerts": 2,
+   "feed": "tld-5894-sa",
+   "provider": "Billings Metropolitan Transit"
+  },
+  {
+   "alerts": 7,
+   "feed": "tld-4783-sa",
+   "provider": "Athens Clarke County Transit"
+  },
+  {
+   "feed": "tld-4370-sa",
+   "result": "URLError"
+  },
+  {
+   "alerts": 348,
+   "feed": "tld-4438-sa",
+   "provider": "MTA Long Island Rail Road, MTA New York City Transit, MTA Metro-North Railroad"
+  },
+  {
+   "alerts": 9,
+   "feed": "tld-6784-sa",
+   "provider": "Capital Area Transit System"
+  },
+  {
+   "alerts": 3,
+   "feed": "tld-6774-sa",
+   "provider": "City of Mobile"
+  },
+  {
+   "alerts": 0,
+   "feed": "mdb-1736",
+   "provider": "Charleston Area Regional Transportation Authority"
+  },
+  {
+   "alerts": 0,
+   "feed": "tld-6820-sa",
+   "provider": "City of Jacksonville"
+  },
+  {
+   "alerts": 0,
+   "feed": "mdb-3078",
+   "provider": "Cecil Transit"
+  },
+  {
+   "alerts": 2,
+   "feed": "tld-7029-sa",
+   "provider": "Freedom Transit"
+  },
+  {
+   "alerts": 1,
+   "feed": "tld-4793-sa",
+   "provider": "Valley Transit"
+  },
+  {
+   "feed": "mdb-2671",
+   "result": "HTTP 401"
+  },
+  {
+   "alerts": 0,
+   "feed": "tld-4795-sa",
+   "provider": "Missoula Urban Transportation District (MUTD)"
+  },
+  {
+   "alerts": 2,
+   "feed": "tld-6786-sa",
+   "provider": "Westmoreland County Transit Authority"
+  },
+  {
+   "feed": "tld-4706-sa",
+   "result": "URLError"
+  },
+  {
+   "feed": "tld-6890-sa",
+   "result": "URLError"
+  },
+  {
+   "alerts": 0,
+   "feed": "tld-5898-sa",
+   "provider": "Lakeland Area Mass Transit District"
+  },
+  {
+   "alerts": 0,
+   "feed": "tld-4328-sa",
+   "provider": "City of Santa Clarita Transit"
+  },
+  {
+   "alerts": 33,
+   "feed": "mdb-1490",
+   "provider": "Cincinnati Metro"
+  },
+  {
+   "alerts": 0,
+   "feed": "tld-5896-sa",
+   "provider": "Skagit Transit"
+  },
+  {
+   "alerts": 0,
+   "feed": "tld-4689-sa",
+   "provider": "Schuylkill Transportation System"
+  },
+  {
+   "alerts": 1,
+   "feed": "tld-4554-sa",
+   "provider": "County of Lackawanna Transit System"
+  },
+  {
+   "alerts": 0,
+   "feed": "tld-6882-sa",
+   "provider": "Bloomington Transit"
+  },
+  {
+   "alerts": 8,
+   "feed": "tld-4532-sa",
+   "provider": "Charlotte Area Transit System"
+  },
+  {
+   "alerts": 1,
+   "feed": "mdb-1385",
+   "provider": "Bay Area Rapid Transit (BART)"
+  },
+  {
+   "alerts": 0,
+   "feed": "tld-5532-sa",
+   "provider": "Lebanon Transit"
+  },
+  {
+   "alerts": 3,
+   "feed": "tld-6626-sa",
+   "provider": "Chapel Hill Transit"
+  },
+  {
+   "feed": "mdb-1765",
+   "result": "HTTP 500"
+  },
+  {
+   "alerts": 0,
+   "feed": "mdb-3072",
+   "provider": "Everett Transit"
+  }
+ ],
+ "service_alerts_population": {
+  "static_reference_handcheck_sample": [
+   {
+    "sa_feed": "mdb-1682",
+    "sa_provider": "Metro Transit",
+    "sa_url_host": "svc.metrotransit.org",
+    "static_provider": "Metro Transit",
+    "static_reference": "mdb-205"
+   },
+   {
+    "sa_feed": "mdb-1507",
+    "sa_provider": "Merced County Transit (The Bus)",
+    "sa_url_host": "thebuslive.com",
+    "static_provider": "Merced County Transit (The Bus)",
+    "static_reference": "mdb-86"
+   },
+   {
+    "sa_feed": "mdb-1769",
+    "sa_provider": "Des Moines Area Regional Transit Authority (DART)",
+    "sa_url_host": "www.ridedart.com",
+    "static_provider": "Des Moines Area Regional Transit Authority (DART)",
+    "static_reference": "mdb-193"
+   },
+   {
+    "sa_feed": "mdb-3194",
+    "sa_provider": "CobbLinc",
+    "sa_url_host": "cobb.rideralerts.com",
+    "static_provider": "CobbLinc",
+    "static_reference": "mdb-3193"
+   },
+   {
+    "sa_feed": "mdb-2694",
+    "sa_provider": "Kitsap Transit",
+    "sa_url_host": "cdn.simplifytransit.com",
+    "static_provider": "Kitsap Transit",
+    "static_reference": "mdb-1304"
+   },
+   {
+    "sa_feed": "mdb-1625",
+    "sa_provider": "Metropolitan Transit Authority (MTA)",
+    "sa_url_host": "api-endpoint.mta.info",
+    "static_provider": "Metropolitan Transit Authority (MTA)",
+    "static_reference": "mdb-507"
+   },
+   {
+    "sa_feed": "tld-4832-sa",
+    "sa_provider": "Muskegon Area Transit System",
+    "sa_url_host": "muskegon.connexionz.net",
+    "static_provider": "Muskegon Area Transit System",
+    "static_reference": "tld-4831"
+   },
+   {
+    "sa_feed": "tld-1125-sa",
+    "sa_provider": "VIA Metropolitan Transit",
+    "sa_url_host": "gtfs.viainfo.net",
+    "static_provider": "VIA Metropolitan Transit",
+    "static_reference": "tld-217"
+   },
+   {
+    "sa_feed": "mdb-1689",
+    "sa_provider": "Thousand Oaks Transit",
+    "sa_url_host": "gtfs-realtime.trilliumtransit.com",
+    "static_provider": "Thousand Oaks Transit",
+    "static_reference": "mdb-33"
+   },
+   {
+    "sa_feed": "mdb-1628",
+    "sa_provider": "Metropolitan Transit Authority (MTA)",
+    "sa_url_host": "api-endpoint.mta.info",
+    "static_provider": "Metropolitan Transit Authority (MTA)",
+    "static_reference": "mdb-510"
+   },
+   {
+    "sa_feed": "tld-6669-sa",
+    "sa_provider": "Wichita Transit",
+    "sa_url_host": "bus.wichitatransit.org",
+    "static_provider": "Wichita Transit",
+    "static_reference": "tld-395"
+   },
+   {
+    "sa_feed": "tld-4793-sa",
+    "sa_provider": "Valley Transit",
+    "sa_url_host": "itransitnw.com",
+    "static_provider": "Valley Transit",
+    "static_reference": "tld-820"
+   },
+   {
+    "sa_feed": "tld-4437-sa",
+    "sa_provider": "Connecticut Department of Transportation (ConnDOT)",
+    "sa_url_host": "cttprdtmgtfs.ctttrpcloud.com",
+    "static_provider": "Connecticut Department of Transportation (ConnDOT)",
+    "static_reference": "tld-4436"
+   },
+   {
+    "sa_feed": "tld-4549-sa",
+    "sa_provider": "River Valley Transit",
+    "sa_url_host": "my.ridervt.com",
+    "static_provider": "River Valley Transit",
+    "static_reference": "tld-4548"
+   },
+   {
+    "sa_feed": "tld-6891-sa",
+    "sa_provider": "Jefferson Parish Transit",
+    "sa_url_host": "jetapp.jptransit.org",
+    "static_provider": "Jefferson Parish Transit",
+    "static_reference": "tld-3390"
+   },
+   {
+    "sa_feed": "tld-6882-sa",
+    "sa_provider": "Bloomington Transit",
+    "sa_url_host": "s3.amazonaws.com",
+    "static_provider": "Bloomington Transit",
+    "static_reference": "mdb-2066"
+   },
+   {
+    "sa_feed": "mdb-1736",
+    "sa_provider": "Charleston Area Regional Transportation Authority",
+    "sa_url_host": "gtfs-realtime.trilliumtransit.com",
+    "static_provider": "Charleston Area Regional Transportation Authority (CARTA)",
+    "static_reference": "mdb-352"
+   },
+   {
+    "sa_feed": "mdb-3078",
+    "sa_provider": "Cecil Transit",
+    "sa_url_host": "passio3.com",
+    "static_provider": "Cecil Transit",
+    "static_reference": "mdb-3034"
+   },
+   {
+    "sa_feed": "tld-5539-sa",
+    "sa_provider": "rabbittransit",
+    "sa_url_host": "realtime.rabbittransit.org",
+    "static_provider": "rabbittransit",
+    "static_reference": "tld-223"
+   },
+   {
+    "sa_feed": "mdb-2671",
+    "sa_provider": "Pioneer Valley Transit Authority",
+    "sa_url_host": "api.goswift.ly",
+    "static_provider": "Pioneer Valley Transit Authority (PVTA)",
+    "static_reference": "mdb-2416"
+   }
+  ],
+  "static_reference_resolves_to_gtfs_feed": 184,
+  "us_active_sa_feeds_without_auth": 192,
+  "with_static_reference": 184
+ },
+ "service_alerts_sample": {
+  "alerts": 739,
+  "alerts_naming_route_in_text": 180,
+  "alerts_with_description": 698,
+  "alerts_with_header": 739,
+  "alerts_with_route_id": 729,
+  "answered": 35,
+  "description_chars": 536187,
+  "errors": {
+   "HTTP 401": 1,
+   "HTTP 500": 1,
+   "URLError": 3,
+   "parse:ValueError": 1
+  },
+  "feeds_with_alerts": 20,
+  "header_chars": 133087,
+  "informed_entity_kinds": {
+   "1001": 2582,
+   "agency_id": 2886,
+   "direction_id": 1204,
+   "route_id": 3210,
+   "route_type": 253,
+   "stop_id": 2267,
+   "trip": 93
+  },
+  "languages": {
+   "(none)": 10,
+   "en": 1433,
+   "en-US": 2,
+   "en-html": 983,
+   "es": 22,
+   "fil": 22
+  },
+  "parsed": 34,
+  "parsed_feeds_with_license_url": 5,
+  "sampled_feeds": 40
+ },
+ "terms": {
+  "mobilitydatabase": {
+   "bytes": 188217,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Licenses for the contents of individual feeds: Content within the feeds is licensed by their respective data owners.": true,
+    "Metadata License: All metadata generated by MobilityData is licensed under CC0 1.0 Universal (CC0 1.0) Public Domain Dedication.": true
+   },
+   "url": "https://mobilitydatabase.org/terms-and-conditions"
+  },
+  "usa_gov_copyright": {
+   "bytes": 40560,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true,
+    "The U.S. government work designation does not apply to works of state and local governments.": true,
+    "You cannot use government materials in a way that implies endorsement by a government agency, official, or employee.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "weblinks_ntd_ids_in_agency_information": 1209
+}

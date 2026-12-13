@@ -1,0 +1,1291 @@
+{
+ "bls_monthly_listing": {
+  "by_start_year_since_2015": {
+   "2015": 12,
+   "2016": 15,
+   "2017": 7,
+   "2018": 20,
+   "2019": 25,
+   "2020": 8,
+   "2021": 16,
+   "2022": 23,
+   "2023": 33,
+   "2024": 31,
+   "2025": 31,
+   "2026": 28
+  },
+  "detail_2026_rows": 29,
+  "detail_2026_with_notes": 8,
+  "first_start": "1988-02-16",
+  "header": [
+   "Organizations involved",
+   "States",
+   "Areas",
+   "Ownership",
+   "Industry code[1]",
+   "Union",
+   "Union acronym",
+   "Union Local",
+   "Bargaining unit",
+   "Work stoppage beginning date",
+   "Work stoppage ending date",
+   "Number of workers[2]",
+   "Days idle, cumulative for this work stoppage[3]",
+   "Note"
+  ],
+  "last_start": "2026-11-10",
+  "listing_rows": 724,
+  "no_end_date": 2,
+  "note_chars": 14875,
+  "note_hits": {
+   "agreement or ratification": 11,
+   "dated step (month name or m/d/yy)": 52,
+   "lockout": 1,
+   "returned to work": 17,
+   "worker count change": 27
+  },
+  "ownership": {
+   "Local Government": 6,
+   "Local government": 121,
+   "Private Industry": 1,
+   "Private industry": 543,
+   "State Government": 11,
+   "State and local government": 1,
+   "State government": 70
+  },
+  "rows_with_2026_detail": 753,
+  "rows_with_note": 115
+ },
+ "bls_terms": {
+  "bytes": 47336,
+  "http_status": 200,
+  "keyword_sentences": [],
+  "quotes": {
+   "everything that we publish, both in hard copy and electronically, is in the public domain, except for previously copyrighted photographs and illustrations": true
+  },
+  "url": "https://www.bls.gov/opub/copyright-information.htm"
+ },
+ "esdc_tables": {
+  "first_header_cells": [
+   "Work stoppages started in specified period",
+   "Work stoppages terminated in specified period",
+   "Work stoppages in effect in specified period",
+   "Maximum number of workers involved in work stoppages",
+   "Duration of work stoppages in days (average) (Avg)",
+   "Person-days not worked"
+  ],
+  "has_employer_column": false,
+  "table_rows": 348
+ },
+ "fetched": {
+  "bls_copyright.html": {
+   "bytes": 47336,
+   "sha256": "d0930ab10ad1d4c150617171b4ab9be43f62e56d6cb206a5284857bcb8a065ee",
+   "url": "https://www.bls.gov/opub/copyright-information.htm"
+  },
+  "bls_monthly_listing.xlsx": {
+   "bytes": 100056,
+   "sha256": "0898c5fd71ede52c78cbb4c27b546845b5fb6da9ae3dd1714d3daa7b2ee738a8",
+   "url": "https://www.bls.gov/web/wkstp/monthly-listing.xlsx"
+  },
+  "bls_ws2026.xlsx": {
+   "bytes": 21000,
+   "sha256": "9db90ed5c5199c4166dfe963270199096979ca3708c6c6f13ec09e33d1c758a7",
+   "url": "https://www.bls.gov/wsp/publications/monthly-details/XLSX/work-stoppages-2026.xlsx"
+  },
+  "esdc_year_sector.html": {
+   "bytes": 744977,
+   "sha256": "4d70b492e593bcf474f0d099ee386a720596e7421a4d70093e98355b78eea874",
+   "url": "https://www.canada.ca/en/employment-social-development/services/collective-bargaining-data/work-stoppages/work-stoppages-year-sector.html"
+  },
+  "f7_2024-07.xlsx": {
+   "bytes": 295130,
+   "sha256": "1eba112bce06c961919bc2f0f0f463e0aaf5516052fbf5d5b312b6592170076d",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/08/July-2024-F7-Notices.xlsx"
+  },
+  "f7_2024-08.xlsx": {
+   "bytes": 255103,
+   "sha256": "c0a07af385cd9bef3e441ac803ea178e1979bb1aa897c1921cbf78a2ccdb4c41",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/09/August-2024-F7-Notices.xlsx"
+  },
+  "f7_2024-09.xlsx": {
+   "bytes": 188425,
+   "sha256": "451981672a0b35d3521e9a917467bada0169a16c19a957458ad250cf0b434ca2",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/10/September-2024-F7-Notices.xlsx"
+  },
+  "f7_2024-10.xlsx": {
+   "bytes": 307031,
+   "sha256": "902cb1f887b3891b6b4c1e14239747d19a18ca0edc8c48e7bde9f8128e9e0b8d",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/October-2024-F7-Notices.xlsx"
+  },
+  "f7_2024-11.xlsx": {
+   "bytes": 186302,
+   "sha256": "685c58438b42762644233c1cebfb9bacd962c71709c07731f6352163c1e48083",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/12/November-2024-F7-Notices.xlsx"
+  },
+  "f7_2024-12.xlsx": {
+   "bytes": 265024,
+   "sha256": "a58605effd58553f29f40938cce8c92e2a351d074ad9bfdab3f0f018b43299fe",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/01/December-2024-F7-Notices.xlsx"
+  },
+  "f7_2025-01.xlsx": {
+   "bytes": 400842,
+   "sha256": "ab51de5f881c16e618d5e41d7719a6c08c238f5a6909f9f6304a92c3573a1ddb",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/02/January-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-02.xlsx": {
+   "bytes": 416435,
+   "sha256": "06879f0ec17af9d696cb2379a1ceff80383f48769968bd2241335c7679913222",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/03/February-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-03.xlsx": {
+   "bytes": 427671,
+   "sha256": "9e9efdaa7931cd0880e7296e51b730bd26a8d34278c1bfc0e18954efe1628d8a",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/04/March-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-04.xlsx": {
+   "bytes": 332292,
+   "sha256": "3560ae8f07c40d29c3ddca0eadc34f4441f309f42c89caf1b58f4359b78c25f4",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/05/April-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-06.xlsx": {
+   "bytes": 309372,
+   "sha256": "d1e25ec5b1e8417fed2d55e19d152588b5efa49e9ebe898096da4dbf963d0287",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/07/June-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-07.xlsx": {
+   "bytes": 257243,
+   "sha256": "451f1bab7f15b0b1e6138b3fd112b28754859fb34785178f8379e8eabf5c827e",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/08/July-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-08.xlsx": {
+   "bytes": 219942,
+   "sha256": "0cb7d934b5d19b91759c50ba789571f4392832c0592f54fb91ee3f9190712536",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/09/August-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-09.xlsx": {
+   "bytes": 235842,
+   "sha256": "c31ad4842edb77a6deddab8b90de9a77a83918a9b158de63956b6cf5e1db31a0",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/11/September-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-10.xlsx": {
+   "bytes": 279941,
+   "sha256": "d63afbaecbb7134c58f4f86262c33fed5eeb91d7c30c5b90715a4d2437c11903",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/11/October-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-11.xlsx": {
+   "bytes": 206672,
+   "sha256": "47b659517319f22cc3d9b69568c11fef7e6f9730a9216836edad9007f1a4e02b",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/01/November-2025-F7-Notices.xlsx"
+  },
+  "f7_2025-12.xlsx": {
+   "bytes": 216322,
+   "sha256": "7cbffa4ab8f41948a8ce97380a7da24bdd6c88283c6693c863637212bc9c54ac",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/01/December-2025-F7-Notices.xlsx"
+  },
+  "f7_2026-01.xlsx": {
+   "bytes": 372329,
+   "sha256": "ddb4e7e8d72b3d6f8ebbe3391e6ad1172cf1878e2fd9c6aeb49cbfb9b321e07a",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/02/January-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-02.xlsx": {
+   "bytes": 439996,
+   "sha256": "c72de3d5ada585b173ea2bc5b95c96b4ee4eb5409c4089084088fd38f668e592",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/03/February-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-03.xlsx": {
+   "bytes": 402263,
+   "sha256": "2c55dd17e2218e8ee63bd8fc90c18c8de0496c1d1111b19f1d7eb3e7f474f84a",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/04/March-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-04.xlsx": {
+   "bytes": 383773,
+   "sha256": "392b153641612f20cb4af40d1e3c1d3b1f56af963d0a463aad58e4130b66e349",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/05/April-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-05.xlsx": {
+   "bytes": 245590,
+   "sha256": "92bcf77d951f4e2c40019710ff18243d38d0d06a2048065875d71e9f1f64fad9",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/06/May-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-06.xlsx": {
+   "bytes": 260411,
+   "sha256": "b1724371948a41cc5f6b2360c51e49470a4a09270f190522481a7fc46ff41f43",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/07/June-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-07.xlsx": {
+   "bytes": 249544,
+   "sha256": "2abde4beafd636b8acb06809788915f905fd5d58bb80532250f4cdd6a32d179f",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/08/July-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-08.xlsx": {
+   "bytes": 270069,
+   "sha256": "f1bd3e14bc40d13310e9072d7d283d0bbd6aa768d7a1acedd273bcb599bbf3e2",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/09/August-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-09.xlsx": {
+   "bytes": 205610,
+   "sha256": "dfdecbd132c70be4c7c4b3b10829611fb9e0f29c8cce38bd49ccf053574b81f8",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/10/September-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-10.xlsx": {
+   "bytes": 262980,
+   "sha256": "f98d446f06f213788b92fa47ac3ef38d2232689dde031fd882e7a948bf128294",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/12/October-2026-F7-Notices.xlsx"
+  },
+  "f7_2026-11.xlsx": {
+   "bytes": 191109,
+   "sha256": "d6742c5fb9e934342128fc131feefc292f175507f5b0f4863d8c3b8de4109712",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2026/12/November-2026-F7-Notices.xlsx"
+  },
+  "fmcs_documents.html": {
+   "bytes": 1466934,
+   "sha256": "f26d09873c127b0943985fe015059f423c70f147e503dc6868aca5503285128b",
+   "url": "https://www.fmcs.gov/resources/documents-and-data/"
+  },
+  "fmcs_media_strike.json": {
+   "bytes": 6407,
+   "sha256": "2315cc79634c542f290152d49290b57d5832c2b704a4d2e5796d61719d4c1c7a",
+   "url": "https://www.fmcs.gov/wp-json/wp/v2/media?search=strike&per_page=100&_fields=date%2Csource_url%2Ctitle%2Cmime_type"
+  },
+  "fmcs_media_work_stoppage.json": {
+   "bytes": 605,
+   "sha256": "2463932dbf25952d17c889ecf21eb5aa11e393d446c0e30d54c074071b04cf2f",
+   "url": "https://www.fmcs.gov/wp-json/wp/v2/media?search=work+stoppage&per_page=100&_fields=date%2Csource_url%2Ctitle%2Cmime_type"
+  },
+  "fmcs_pr_00.pdf": {
+   "bytes": 487638,
+   "sha256": "2e74c4970b10bdbef8fc097825484afb586c5f27b44b762bff54423e457e6940",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-10-FMCS-Mediates-Agreement-to-End-JTRAN-Strike.pdf"
+  },
+  "fmcs_pr_01.pdf": {
+   "bytes": 286116,
+   "sha256": "8f1224f2575b16ec20295c4896d324c07199db414b2fc0f19c0d69d29c8318bb",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-08-FMCS-Mediates-Critical-NY-Utility-Workers-Contract-Negotiations-to-Prevent-Heat-Wave-Strike.pdf"
+  },
+  "fmcs_pr_02.pdf": {
+   "bytes": 223736,
+   "sha256": "75200beeb126229934b9ae0bfb24cc84a5c34739f6652270569eca1195fa61e9",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-08-Federal-Mediator-Assists-Roofers-Assn-and-Union-in-Reaching-Agreement-to-End-Strike.pdf"
+  },
+  "fmcs_pr_03.pdf": {
+   "bytes": 330639,
+   "sha256": "c65773c3d3886a89f7cf370b9aaf84d5f716fcd1ab18325ea08b5d77b2062fd2",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-07-Federal-Mediator-Assists-St-Christophers-Hospital-and-Union-in-Reaching-Agreement-to-Avert-Strike.pdf"
+  },
+  "fmcs_pr_04.pdf": {
+   "bytes": 256267,
+   "sha256": "9c6700dd23d8857dc83b1735ee529f18204e783007bd718759aa0ddfc8965bfa",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-06-FMCS-Intervention-Brings-Resolution-Averts-Strike-in-Hospital-Nurses-Negotiations.pdf"
+  },
+  "fmcs_pr_05.pdf": {
+   "bytes": 197055,
+   "sha256": "47973e07f43e847f1f7a546797105d1dea557b8d010b0e9aab20ef6175efaf8e",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-06-Federal-Mediation-Helps-Chicago-Public-Schools-and-Support-Staff-Avert-Strike-With-New-Contract-Agreement.pdf"
+  },
+  "fmcs_pr_06.pdf": {
+   "bytes": 350793,
+   "sha256": "66f10d93596d658ebcd85ac32eda1803daeb0cb453222a206563deb93ef7ce19",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-05-Federal-Mediators-Secure-Agreement-Between-Chicago-Park-Distrct-and-SEIU-Local-Avoiding-Strike.pdf"
+  },
+  "fmcs_pr_07.pdf": {
+   "bytes": 143928,
+   "sha256": "545b5a1bd4fa8078b8fdbfc661f2a0cab6bf3d5b656d821bde04586c81fd878a",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-03-Federal-Mediation-Resolves-Kroger-Mid-Atlantic-Union-Negotiations-Averting-Strike.pdf"
+  },
+  "fmcs_pr_08.pdf": {
+   "bytes": 239648,
+   "sha256": "014fc60ee6e9fab128b665396ed22db962c476158ffe8d5ebc3a15c579906dd4",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-01-Strike-Averted-at-Century-Aluminum-with-FMCS-Mediation.pdf"
+  },
+  "fmcs_pr_09.pdf": {
+   "bytes": 230827,
+   "sha256": "131d05ffee1c75b29077f585edb2b5aa666c396a04f3eb02da025eae909d3983",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2023-11-Strikes-End-at-Nevada-National-Security-Site-with-FMCS-Mediation.pdf"
+  },
+  "fmcs_pr_10.pdf": {
+   "bytes": 368751,
+   "sha256": "495d04c812798924127f605a11621950bcdabe5e4018c6c9d7eb420194a57ee8",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2023-11-FMCS-Mediators-Successfully-Facilitate-Agreement-Averting-Strike-for-CenterPoint-Energy-and-IBEW.pdf"
+  },
+  "fmcs_pr_11.pdf": {
+   "bytes": 208139,
+   "sha256": "3dff083717f8aea866d5e8c2db04aac9b88e879bd47284939d9e09fda7f99258",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2023-10-FMCS-Mediators-Help-Wabtec-Corporation-and-Union-Reach-Agreement-Ending-Lengthy-Strike.pdf"
+  },
+  "fmcs_pr_12.pdf": {
+   "bytes": 246467,
+   "sha256": "50238651f86ebc22a5d8f1ac1ad577e40cacd0c3ca2c772a41eac07b769ad0b9",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2023-09-Federal-Mediator-Helps-St.-Charles-Medical-Center-and-Union-Reach-Agreement-Averting-Nurses-Strike.pdf"
+  },
+  "fmcs_pr_13.pdf": {
+   "bytes": 273513,
+   "sha256": "b0d5ad9ddb35367fa64c26df84d8087222caceeeac2ea28cbf66d01784f48dc6",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2023-05-FMCS-Helps-End-Strikes-at-Multiple-Illinois-Universities.pdf"
+  },
+  "fmcs_pr_14.pdf": {
+   "bytes": 213076,
+   "sha256": "c94aa9af99f0ff16c96384d8df871ff77bf083b5b2a37d52de9efd376cbce91c",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2023-05-FMCS-Helps-End-Strike-at-Rhode-Island-School-of-Design.pdf"
+  },
+  "fmcs_pr_15.pdf": {
+   "bytes": 288290,
+   "sha256": "a4ce243643567f9ce767dd170dbdaa4fe65feac2ea06fce75c3af71a7e13bec8",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2023-05-Federal-Mediator-Helps-Henry-Mayo-Newhall-Hospital-and-Union-Reach-Agreement-Following-Workers-Strike.pdf"
+  },
+  "fmcs_pr_16.pdf": {
+   "bytes": 363695,
+   "sha256": "4ffa0d9a3c9e6d857226229381a4dc552050e253100f975c58673f90703347c8",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2023-02-NYC-Nurses-Strike-Ends-After-Successful-Federal-Mediation.pdf"
+  },
+  "fmcs_pr_17.pdf": {
+   "bytes": 249821,
+   "sha256": "4b730fe37b6bdb643f9e3c12776bb8c3b7d305f677ccc5e686664c5e9350ed4e",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2023-02-Federal-Mediation-Averts-Massive-Minnesota-Nurses-Strike.pdf"
+  },
+  "fmcs_pr_18.pdf": {
+   "bytes": 233841,
+   "sha256": "5e0fcbc598fd7b2f8fcde24af04578a2caf4bd840da28256949b26a158f00387",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-11-FMCS-RESOLVES-CRITICAL-WORK-STOPPAGE-IN-HONOLULU.pdf"
+  },
+  "fmcs_pr_19.pdf": {
+   "bytes": 293952,
+   "sha256": "c16b8e28ff0edeaa9050d7da42612e36de7cf81da1bc0d262c9742e6cd112ba3",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2024/11/2024-10-Federal-Mediation-Helps-NEA-NEASO-Reach-Agreement-After-Work-Stoppage.pdf"
+  },
+  "fmcs_pr_20.pdf": {
+   "bytes": 273794,
+   "sha256": "f9a26102626748d2261f4e468f98dcd85b64e152efa212de7f199997666cf6fa",
+   "url": "https://www.fmcs.gov/wp-content/uploads/2025/02/GWU-Hospital-CIR.pdf"
+  },
+  "lat_about.html": {
+   "bytes": 23026,
+   "sha256": "adc5e7da8e924765075ce392b50ebd637434d243b7f252baa60b51965b0ea043",
+   "url": "https://striketracker.ilr.cornell.edu/about.html"
+  },
+  "lat_labor_actions.json": {
+   "bytes": 5379919,
+   "sha256": "de3db097ea6d788761cd497499fa554c28aa1f2a19aefff8b4c26db8958f1a7e",
+   "url": "https://striketracker.ilr.cornell.edu/labor_actions.json"
+  },
+  "ons_labour_disputes.html": {
+   "bytes": 43854,
+   "sha256": "c6296c9ec809f5c7b7f4773e927093a1a6f92c8bc04cc120ed69d5df596b8328",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/workplacedisputesandworkingconditions/datasets/labourdisputesbysectorlabd02"
+  },
+  "qc_3ed6a54e.xlsx": {
+   "bytes": 96506,
+   "sha256": "74de9acfc9a36b0f9cd00049885c862b81139909b5752fb1f4520056ba9cf27d",
+   "url": "https://www.donneesquebec.ca/recherche/dataset/2b9c7a3c-f655-4e3a-9a53-cc28609e4801/resource/3ed6a54e-a301-440c-91ef-9fe4d9a043cc/download/liste-donnees-non-regroupees-janvier-a-decembre-2025-v-1.xlsx"
+  },
+  "qc_5ada962a.xlsx": {
+   "bytes": 40779,
+   "sha256": "8c3e808566a2c2fcb54e0761733428303284a06d74a884973cc03aabd67bb694",
+   "url": "https://www.donneesquebec.ca/recherche/dataset/2b9c7a3c-f655-4e3a-9a53-cc28609e4801/resource/5ada962a-a4a0-46c8-8cd0-06e6b9f8caec/download/donnees-non-regroupees-2022.xlsx"
+  },
+  "qc_ae6cb055.xlsx": {
+   "bytes": 115103,
+   "sha256": "852935c2fdfac7583eb043fd7b32c1b1f25265bf763f9f0b0c6eef5d052a5329",
+   "url": "https://www.donneesquebec.ca/recherche/dataset/2b9c7a3c-f655-4e3a-9a53-cc28609e4801/resource/ae6cb055-aee0-49f3-8b63-6dfb068d8efa/download/donnees-non-regroupees-2023.xlsx"
+  },
+  "qc_dbd09fb3.xlsx": {
+   "bytes": 36106,
+   "sha256": "6ceb93f9780ec7d88b84dcedcd78c640059187136d00b11ed3f67aafc46e6cc1",
+   "url": "https://www.donneesquebec.ca/recherche/dataset/2b9c7a3c-f655-4e3a-9a53-cc28609e4801/resource/dbd09fb3-0485-4ac9-8ea0-c9e344229323/download/liste_donnees_non-regroupees_octobre_2026.xlsx"
+  },
+  "qc_f83f07df.xlsx": {
+   "bytes": 136102,
+   "sha256": "0294624e52d1aa2b3d8cedec844a14e4a36681e1adcf01ad854f7cd9a9e63056",
+   "url": "https://www.donneesquebec.ca/recherche/dataset/2b9c7a3c-f655-4e3a-9a53-cc28609e4801/resource/f83f07df-6106-41d9-9bee-1cdb59f9f7b8/download/donnees-non-regroupees-2024.xlsx"
+  },
+  "qc_licence.html": {
+   "bytes": 58541,
+   "sha256": "cd9aa7ee4e4cb1845905e2897a3c46489f31f00e0bd3311b27a042b1a41eb27c",
+   "url": "https://www.donneesquebec.ca/licence/"
+  },
+  "qc_package.json": {
+   "bytes": 25214,
+   "sha256": "1f5c7215db57b6dcaab0048160b01c4a3ca55b43966364d88a0453159a369bc4",
+   "url": "https://www.donneesquebec.ca/recherche/api/3/action/package_show?id=2b9c7a3c-f655-4e3a-9a53-cc28609e4801"
+  }
+ },
+ "fmcs_f7": {
+  "category": {
+   "": 1,
+   "Initial Contract": 2476,
+   "Renegotiation": 31445,
+   "Reopener": 4339
+  },
+  "columns": [
+   "Notice Date",
+   "Initiated Date",
+   "Employer",
+   "Employer Street",
+   "",
+   "Employer City",
+   "Employer State",
+   "Employer Zip",
+   "Employer Rep",
+   "Union Name & Local Number",
+   "Union Street",
+   "Union City",
+   "Union State",
+   "Union Zip",
+   "Union Rep",
+   "Location\nNegotiation City",
+   "Location\nNegotiation State",
+   "Location\nNegotiation Zip",
+   "Expiration Date",
+   "NAICS",
+   "Industry",
+   "Bargaining Unit Size",
+   "Notice Submitted By",
+   "Category",
+   "Healthcare Related"
+  ],
+  "files_listed": 87,
+  "files_read": 28,
+  "healthcare": {
+   "No": 33306,
+   "Yes": 4955
+  },
+  "industry_top": {
+   "Accommodation and Food Services": 1400,
+   "Arts, Entertainment, Leisure, and Recreation": 1725,
+   "Construction": 7343,
+   "Health Care entities treating patients (including hospitals, nursing and care facilities, clinics, HMOs, ambulatory care, etc.)": 5024,
+   "Manufacturing": 5466,
+   "Other Industry Not Specified Above": 7482,
+   "Retail Trade": 1439,
+   "Transportation and Warehousing": 3015
+  },
+  "listed_months_first_last": [
+   "2019-10",
+   "2026-11"
+  ],
+  "months_read": [
+   "2024-07",
+   "2024-08",
+   "2024-09",
+   "2024-10",
+   "2024-11",
+   "2024-12",
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10",
+   "2026-11"
+  ],
+  "notices": 38261,
+  "per_month_median": 1229,
+  "personal_name_columns_not_kept": [
+   "Employer Rep",
+   "Union Rep"
+  ],
+  "submitted_by": {
+   "F-7 from Organization": 2358,
+   "F-7 from Union": 34235,
+   "FLRA": 5,
+   "NLRB": 1663
+  },
+  "with_expiry": 35737,
+  "with_unit_size": 36561
+ },
+ "fmcs_press_releases": {
+  "chars": 70417,
+  "errors": [],
+  "hits": {
+   "averted a stoppage": 15,
+   "ended a stoppage": 12,
+   "full date": 11,
+   "strike or work stoppage": 21,
+   "union local number": 10,
+   "worker count": 10
+  },
+  "pdfs_found": 21,
+  "read": 21,
+  "release_year_from_file_name": {
+   "2023": 9,
+   "2024": 11,
+   "none": 1
+  }
+ },
+ "join_bls_to_f7": {
+  "expiry_within_45_days_of_start": 8,
+  "f7_notices_from": "2024-06-26",
+  "matched": 28,
+  "rule": "at least half of the BLS employer's distinctive tokens (place names excluded) in the F-7 employer, F-7 employer state among the BLS states, F-7 notice 0 to 548 days before the stoppage start, and a distinctive union-name token shared",
+  "total": 59
+ },
+ "join_bls_to_lat": {
+  "by_bls_year": {
+   "2021": "12/16",
+   "2022": "21/23",
+   "2023": "31/33",
+   "2024": "28/31",
+   "2025": "31/31",
+   "2026": "26/28"
+  },
+  "exact_start_date": 143,
+  "matched": 149,
+  "rule": "distinctive employer token shared, start dates within 7 days, a shared state where both give one",
+  "single_candidate": 130,
+  "total": 162
+ },
+ "join_press_release_to_bls_or_lat": {
+  "matched": 7,
+  "rule": "the full BLS or LAT employer name (legal suffixes removed, at least 8 characters) appears in the release text, and the stoppage started 400 days before to 45 days after the release month",
+  "total": 21,
+  "with_bls": 1,
+  "with_lat": 7
+ },
+ "lat": {
+  "actions": 5258,
+  "actions_with_notes": 854,
+  "by_start_year": {
+   "": 4,
+   "2021": 750,
+   "2022": 927,
+   "2023": 1065,
+   "2024": 809,
+   "2025": 900,
+   "2026": 802,
+   "2027": 1
+  },
+  "by_type": {
+   "": 16,
+   "Protest": 3211,
+   "Strike": 2031
+  },
+  "fields": [
+   "Action_type",
+   "Approximate_Number_of_Participants",
+   "Authorized",
+   "Bargaining_Unit_Size",
+   "Duration",
+   "Employer",
+   "End_date",
+   "Industry",
+   "Labor_Organization",
+   "Local",
+   "Manual_Duration",
+   "Notes",
+   "Start_date",
+   "Worker_demands",
+   "_order",
+   "id",
+   "locations",
+   "sources"
+  ],
+  "locations": 7209,
+  "max_start_date": "2027-01-05",
+  "nlrb_case_number_cited": 0,
+  "notes_chars": 127239,
+  "source_hosts_top": {
+   "archive.ph": 1399,
+   "bloomberglaw.com": 315,
+   "cbsnews.com": 121,
+   "facebook.com": 421,
+   "instagram.com": 150,
+   "twitter.com": 1360,
+   "web.archive.org": 2609,
+   "x.com": 432
+  },
+  "source_urls": 14004,
+  "strikes": 2031,
+  "strikes_1000_plus": 179,
+  "strikes_authorized": {
+   "": 561,
+   "N": 89,
+   "Y": 1381
+  },
+  "strikes_with_end_date": 1883,
+  "strikes_with_labor_org": 1880,
+  "strikes_with_participants": 1714,
+  "worker_demands_top": {
+   "COVID-19 protocols": 132,
+   "End to anti union retaliation": 361,
+   "First contract": 413,
+   "Health and safety": 1257,
+   "Healthcare": 830,
+   "Job Security": 753,
+   "Pay": 2898,
+   "Racial justice": 253,
+   "Retirement benefits": 280,
+   "Staffing": 1149,
+   "Union recognition": 303,
+   "scheduling": 421
+  }
+ },
+ "lat_terms": {
+  "bytes": 23026,
+  "http_status": 200,
+  "keyword_sentences": [],
+  "quotes": {
+   "Information we gather is from public sources and manually inputted into our tracker.": true
+  },
+  "url": "https://striketracker.ilr.cornell.edu/about.html"
+ },
+ "nlrb_case_search_status": 200,
+ "ons_labd02": {
+  "bytes": 43854,
+  "mentions_employer": false,
+  "title": "\n      \n        LABD02: Labour disputes by sector\n      - Office for National Statistics\n    ",
+  "xlsx_links": 1
+ },
+ "quebec": {
+  "accreditation_format_two_letters_8_digits": 2954,
+  "columns_latest": [
+   "# accreditation maitresse",
+   "# accreditation",
+   "Nom_employeur",
+   "Adresse_employeur",
+   "Nom_association",
+   "Syndicat",
+   "Statut_arret_de_travail",
+   "Secteur_Prive_Public",
+   "Secteur_activite_economique",
+   "Code_activite_economique",
+   "Region_administrative",
+   "Nombre_de_travailleurs_touches",
+   "Nombre_de_jours_personnes_perdus_dans_annee",
+   "Debut_du_conflit",
+   "Date_de_fin",
+   "Date_expiration_derniere_convention_collective",
+   "Nombre_ jours_personnes_perdus_depuis_debut_du_conflit",
+   "Duree_jours_ouvrables_depuis_debut "
+  ],
+  "columns_per_file": {
+   "Données non regroupées 2022": 18,
+   "Données non regroupées 2023": 18,
+   "Données non regroupées 2024": 18,
+   "Données non regroupées au 31 décembre 2025": 18,
+   "Données non regroupées au 31 octobre 2026": 18
+  },
+  "csv_files": [
+   "Données non regroupées au 31 octobre 2026",
+   "Données non regroupées au 31 décembre 2025",
+   "Données non regroupées 2024",
+   "Données non regroupées 2023",
+   "Données non regroupées 2022"
+  ],
+  "distinct_accreditation_numbers": 1774,
+  "distinct_events_by_master_or_accreditation_and_start": 1099,
+  "federation_top": {
+   "CSD": 24,
+   "CSN": 1280,
+   "CSQ": 594,
+   "FTQ": 574,
+   "IND LOC": 206,
+   "IND PRO": 269
+  },
+  "latest_file": "Données non regroupées au 31 octobre 2026",
+  "latest_file_ongoing_no_end_date": 128,
+  "licence": "cc-by",
+  "licence_title": "Attribution (CC-BY 4.0)",
+  "metadata_modified": "2026-11-19T17:10:14.730410",
+  "organization": "Ministère du Travail",
+  "rows_all_files": 2954,
+  "rows_latest_file": 171,
+  "sector": {
+   "Prive": 928,
+   "Privé": 322,
+   "Public": 1704
+  },
+  "start_max": "2026-10-15",
+  "start_min": "2021-04-14",
+  "status": {
+   "Greve": 1035,
+   "Greve et lock-out": 28,
+   "Grève": 1847,
+   "Grève et lock-out": 26,
+   "Lock-out": 18
+  },
+  "with_contract_expiry": 2860
+ },
+ "quebec_terms": {
+  "bytes": 58541,
+  "http_status": 200,
+  "keyword_sentences": [],
+  "quotes": {
+   "Cette licence permet à d’autres personnes de distribuer, remixer, arranger et adapter votre œuvre, même à des fins commerciales, tant qu’on vous attribue le crédit de la création originale en citant votre nom.": true
+  },
+  "url": "https://www.donneesquebec.ca/licence/"
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 66,
+  "made_this_run": 1,
+  "source_bodies": 66
+ },
+ "run_date": "2026-12-12",
+ "sample_pairs": {
+  "bls_f7": [
+   {
+    "bls_employer": "Providence Hospitals",
+    "bls_start": "2025-01-10",
+    "bls_states": "OR",
+    "bls_union": "Oregon Nurses Association",
+    "candidates": 8,
+    "days_notice_before_start": 114,
+    "f7_city": "Portland",
+    "f7_employer": "Providence Elderplace",
+    "f7_expiry": null,
+    "f7_notice": "2024-09-18",
+    "f7_state": "OR",
+    "f7_union": "Oregon Nurses Association",
+    "f7_unit_size": "300"
+   },
+   {
+    "bls_employer": "Cargill Meat Solutions",
+    "bls_start": "2026-05-20",
+    "bls_states": "Colorado",
+    "bls_union": "International Brotherhood of Teamsters",
+    "candidates": 1,
+    "days_notice_before_start": 149,
+    "f7_city": "Fort Morgan",
+    "f7_employer": "Cargill Meat Solutions",
+    "f7_expiry": "2026-02-22",
+    "f7_notice": "2025-12-22",
+    "f7_state": "CO",
+    "f7_union": "International Brotherhood of Teamsters Local 455",
+    "f7_unit_size": "2,000"
+   },
+   {
+    "bls_employer": "Pratt & Whitney",
+    "bls_start": "2025-05-05",
+    "bls_states": "CT",
+    "bls_union": "International Association of Machinists and Aerospace Workers",
+    "candidates": 2,
+    "days_notice_before_start": 70,
+    "f7_city": "East Hartford",
+    "f7_employer": "Pratt & Whitney/RTX",
+    "f7_expiry": "2025-05-04",
+    "f7_notice": "2025-02-24",
+    "f7_state": "CT",
+    "f7_union": "International Association of Machinists & Aerospace Workers District 26, LL 1746 & 700",
+    "f7_unit_size": "3,000"
+   },
+   {
+    "bls_employer": "Olin Winchester Ammunition",
+    "bls_start": "2026-04-04",
+    "bls_states": "Missouri",
+    "bls_union": "International Association of Machinists",
+    "candidates": 1,
+    "days_notice_before_start": 72,
+    "f7_city": "Independence",
+    "f7_employer": "Olin Winchester, LLC",
+    "f7_expiry": "2026-04-03",
+    "f7_notice": "2026-01-22",
+    "f7_state": "MO",
+    "f7_union": "International Association of Machinists & Aerospace Workers Local 778",
+    "f7_unit_size": "1,400"
+   },
+   {
+    "bls_employer": "Starbucks",
+    "bls_start": "2025-11-13",
+    "bls_states": "Nationwide",
+    "bls_union": "Starbucks Workers United",
+    "candidates": 1,
+    "days_notice_before_start": 344,
+    "f7_city": "New York",
+    "f7_employer": "Starbucks Corporation",
+    "f7_expiry": null,
+    "f7_notice": "2024-12-04",
+    "f7_state": "NY",
+    "f7_union": "Starbucks Workers United, affiliated with SEIU",
+    "f7_unit_size": "16"
+   },
+   {
+    "bls_employer": "Prime Healthcare",
+    "bls_start": "2026-09-03",
+    "bls_states": "California, Nevada, Illinois",
+    "bls_union": "National Nurses United",
+    "candidates": 4,
+    "days_notice_before_start": 3,
+    "f7_city": "Lynwood",
+    "f7_employer": "Prime Healthcare-St. Francis Medical Center",
+    "f7_expiry": "2026-12-11",
+    "f7_notice": "2026-08-31",
+    "f7_state": "CA",
+    "f7_union": "United Nurses Association Of California/Union of Health Care Professionals 1199",
+    "f7_unit_size": "709"
+   },
+   {
+    "bls_employer": "Swift Beef Co.",
+    "bls_start": "2026-03-16",
+    "bls_states": "Colorado",
+    "bls_union": "United Food and Commercial Workers",
+    "candidates": 1,
+    "days_notice_before_start": 25,
+    "f7_city": "Greeley",
+    "f7_employer": "JBS Swift & CO.",
+    "f7_expiry": "2026-06-14",
+    "f7_notice": "2026-02-19",
+    "f7_state": "CO",
+    "f7_union": "United Food & Commercial Workers Local 540",
+    "f7_unit_size": "3,631"
+   },
+   {
+    "bls_employer": "PECO Energy Company",
+    "bls_start": "2026-07-04",
+    "bls_states": "Pennsylvania",
+    "bls_union": "International Brotherhood of Electrical Workers",
+    "candidates": 6,
+    "days_notice_before_start": 222,
+    "f7_city": "Philadelphia",
+    "f7_employer": "PECO Energy Company",
+    "f7_expiry": "2026-03-31",
+    "f7_notice": "2025-11-24",
+    "f7_state": "PA",
+    "f7_union": "International Brotherhood Of Electrical Workers Local Union 614",
+    "f7_unit_size": "1,361"
+   },
+   {
+    "bls_employer": "Encore Boston Harbor",
+    "bls_start": "2026-09-04",
+    "bls_states": "Massachusetts",
+    "bls_union": "UNITE HERE, Teamsters",
+    "candidates": 1,
+    "days_notice_before_start": 72,
+    "f7_city": "Everett",
+    "f7_employer": "Encore Boston Harbor",
+    "f7_expiry": "2026-08-31",
+    "f7_notice": "2026-06-24",
+    "f7_state": "MA",
+    "f7_union": "International Brotherhood of Teamsters 25",
+    "f7_unit_size": "215"
+   },
+   {
+    "bls_employer": "Mass General Brigham",
+    "bls_start": "2026-07-08",
+    "bls_states": "Massachusetts",
+    "bls_union": "Massachusetts Nurses Association",
+    "candidates": 1,
+    "days_notice_before_start": 401,
+    "f7_city": "SOMERVILLE",
+    "f7_employer": "MASS GENERAL BRIGHAM",
+    "f7_expiry": null,
+    "f7_notice": "2025-06-02",
+    "f7_state": "MA",
+    "f7_union": "Massachusetts Nurses Association",
+    "f7_unit_size": "29"
+   },
+   {
+    "bls_employer": "Prime Healthcare",
+    "bls_start": "2026-09-15",
+    "bls_states": "California, Nevada, Illinois, Maine",
+    "bls_union": "National Nurses United",
+    "candidates": 4,
+    "days_notice_before_start": 15,
+    "f7_city": "Lynwood",
+    "f7_employer": "Prime Healthcare-St. Francis Medical Center",
+    "f7_expiry": "2026-12-11",
+    "f7_notice": "2026-08-31",
+    "f7_state": "CA",
+    "f7_union": "United Nurses Association Of California/Union of Health Care Professionals 1199",
+    "f7_unit_size": "709"
+   },
+   {
+    "bls_employer": "MarinHealth Medical Center",
+    "bls_start": "2026-02-18",
+    "bls_states": "California",
+    "bls_union": "California Nurses Association/National Nurses United, International Brotherhood of Teamsters",
+    "candidates": 2,
+    "days_notice_before_start": 330,
+    "f7_city": "Greenbrae",
+    "f7_employer": "MarinHealth Medical Center",
+    "f7_expiry": "2025-06-30",
+    "f7_notice": "2025-03-25",
+    "f7_state": "CA",
+    "f7_union": "California Nurses Association/National Nurses United",
+    "f7_unit_size": "670"
+   }
+  ],
+  "bls_lat": [
+   {
+    "bls_employer": "California State University",
+    "bls_start": "2024-01-22",
+    "bls_states": "CA",
+    "bls_union": "CFA",
+    "bls_workers": "29000",
+    "candidates": 1,
+    "lat_employer": "California State University",
+    "lat_id": 2793,
+    "lat_labor_org": "California Faculty Association (CFA) - SEIU/AAUP",
+    "lat_participants": 29000,
+    "lat_start": "2024-01-22",
+    "lat_states": [
+     "CA"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "MGM Grand Detroit, MotorCity Casino, and Hollywood Casino at Greektown",
+    "bls_start": "2023-10-17",
+    "bls_states": "MI",
+    "bls_union": "DCC",
+    "bls_workers": "3700",
+    "candidates": 1,
+    "lat_employer": "MGM Grand Detroit; MotorCity Casino; Hollywood Casino at Greektown",
+    "lat_id": 2440,
+    "lat_labor_org": "UNITE HERE; United Auto Workers (UAW); Teamsters (IBT); International Union of Operating Engineers (IUOE); Michigan Regional Council of Carpenters and Millwrights - UBC",
+    "lat_participants": 3700,
+    "lat_start": "2023-10-17",
+    "lat_states": [
+     "MI"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "Volvo Trucks North America",
+    "bls_start": "2021-04-17",
+    "bls_states": "VA",
+    "bls_union": "UAW",
+    "bls_workers": "2900",
+    "candidates": 1,
+    "lat_employer": "New River Valley Plant - Volvo Trucks",
+    "lat_id": 173,
+    "lat_labor_org": "United Auto Workers (UAW)",
+    "lat_participants": null,
+    "lat_start": "2021-04-17",
+    "lat_states": [
+     "VA"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "Allegheny Technologies Incorporated",
+    "bls_start": "2021-03-30",
+    "bls_states": "PA",
+    "bls_union": "USW",
+    "bls_workers": "1300",
+    "candidates": 1,
+    "lat_employer": "Allegheny Technologies",
+    "lat_id": 119,
+    "lat_labor_org": "United Steelworkers (USW)",
+    "lat_participants": null,
+    "lat_start": "2021-03-30",
+    "lat_states": [
+     "CT",
+     "MA",
+     "NY",
+     "OH",
+     "PA"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "Chukchansi Gold Resort and Casino",
+    "bls_start": "2025-07-12",
+    "bls_states": "CA",
+    "bls_union": "UNITE HERE",
+    "bls_workers": "1200",
+    "candidates": 1,
+    "lat_employer": "Chukchansi Gold Resort and Casino",
+    "lat_id": 4143,
+    "lat_labor_org": "UNITE HERE",
+    "lat_participants": null,
+    "lat_start": "2025-07-12",
+    "lat_states": [
+     "CA"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "UCSF Benioff  Children's Hospital - Oakland",
+    "bls_start": "2025-06-18",
+    "bls_states": "CA",
+    "bls_union": "NUHW",
+    "bls_workers": "1300",
+    "candidates": 1,
+    "lat_employer": "UCSF Benioff Children's Hospital Oakland",
+    "lat_id": 4032,
+    "lat_labor_org": "National Union of Healthcare Workers (NUHW)",
+    "lat_participants": 1300,
+    "lat_start": "2025-06-18",
+    "lat_states": [
+     "CA"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "University of California Health",
+    "bls_start": "2025-04-01",
+    "bls_states": "CA",
+    "bls_union": "UPTE-CWA",
+    "bls_workers": "20000",
+    "candidates": 1,
+    "lat_employer": "University of California; University of California Health",
+    "lat_id": 3831,
+    "lat_labor_org": "University Professional Technical Employees (UPTE) - (CWA); American Federation of State, County and Municpal Employees (AFSCME)",
+    "lat_participants": 57000,
+    "lat_start": "2025-04-01",
+    "lat_states": [
+     "CA"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "Cornell University",
+    "bls_start": "2024-08-18",
+    "bls_states": "NY",
+    "bls_union": "UAW",
+    "bls_workers": "1000",
+    "candidates": 1,
+    "lat_employer": "Cornell University",
+    "lat_id": 3298,
+    "lat_labor_org": "United Auto Workers (UAW)",
+    "lat_participants": 1000,
+    "lat_start": "2024-08-18",
+    "lat_states": [
+     "NY"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "University of California Health",
+    "bls_start": "2025-05-01",
+    "bls_states": "CA",
+    "bls_union": "UPTE-CWA",
+    "bls_workers": "20000",
+    "candidates": 1,
+    "lat_employer": "University of California; University of California Health",
+    "lat_id": 3921,
+    "lat_labor_org": "University Professional Technical Employees (UPTE) - (CWA); American Federation of State, County and Municpal Employees (AFSCME)",
+    "lat_participants": 57000,
+    "lat_start": "2025-05-01",
+    "lat_states": [
+     "CA"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "UCSF Benioff Children's Hospital Oakland",
+    "bls_start": "2023-04-19",
+    "bls_states": "CA",
+    "bls_union": "NUHW, IUOE",
+    "bls_workers": "1200",
+    "candidates": 1,
+    "lat_employer": "UCSF Benioff Children's Hospital - Oakland",
+    "lat_id": 1905,
+    "lat_labor_org": "NUHW; CNA - NNU; IUOE",
+    "lat_participants": 2000,
+    "lat_start": "2023-04-19",
+    "lat_states": [
+     "CA"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "Starbucks",
+    "bls_start": "2025-11-13",
+    "bls_states": "AR, AZ, CA, CO, GA, IL, IN, KY, MA, MI MN, MO, NH, NY, OH, OR, PA, SC, TN, TX, UT, VA, WA, WI",
+    "bls_union": "SBWU",
+    "bls_workers": "4500",
+    "candidates": 1,
+    "lat_employer": "Starbucks",
+    "lat_id": 4496,
+    "lat_labor_org": "Starbucks Workers United - SEIU",
+    "lat_participants": 4500,
+    "lat_start": "2025-11-13",
+    "lat_states": [
+     "AR",
+     "AZ",
+     "CA",
+     "CT",
+     "GA",
+     "IL",
+     "LA",
+     "MN",
+     "MO",
+     "NH",
+     "NY",
+     "OH",
+     "PA",
+     "SC",
+     "TN",
+     "TX",
+     "UT",
+     "VA",
+     "WA",
+     "WI"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "Pratt & Whitney",
+    "bls_start": "2025-05-05",
+    "bls_states": "CT",
+    "bls_union": "IAM",
+    "bls_workers": "3000",
+    "candidates": 1,
+    "lat_employer": "Pratt & Whitney - RTX Corporation",
+    "lat_id": 3922,
+    "lat_labor_org": "International Association of Machinists (IAM)",
+    "lat_participants": 3000,
+    "lat_start": "2025-05-05",
+    "lat_states": [
+     "CT"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "Bradford White",
+    "bls_start": "2026-09-16",
+    "bls_states": "Michigan",
+    "bls_union": "UAW",
+    "bls_workers": "1200",
+    "candidates": 1,
+    "lat_employer": "Bradford White",
+    "lat_id": 5143,
+    "lat_labor_org": "United Auto Workers (UAW)",
+    "lat_participants": 1200,
+    "lat_start": "2026-09-16",
+    "lat_states": [
+     "MI"
+    ],
+    "start_diff_days": 0
+   },
+   {
+    "bls_employer": "University of California and University of California Health",
+    "bls_start": "2025-11-17",
+    "bls_states": "CA",
+    "bls_union": "AFSCME",
+    "bls_workers": "40000",
+    "candidates": 1,
+    "lat_employer": "University of California; University of California Health",
+    "lat_id": 4506,
+    "lat_labor_org": "American Federation of State, County, and Municipal Employees (AFSCME)",
+    "lat_participants": 37000,
+    "lat_start": "2025-11-17",
+    "lat_states": [
+     "CA"
+    ],
+    "start_diff_days": 0
+   }
+  ],
+  "press_release": [
+   {
+    "bls": [],
+    "lat": [
+     [
+      3072,
+      "MV Transportation ",
+      "2024-04-27"
+     ]
+    ],
+    "pr": "2024-10-FMCS-Mediates-Agreement-to-End-JTRAN-Strike.pdf",
+    "release_date": "2024-10-15"
+   },
+   {
+    "bls": [],
+    "lat": [
+     [
+      1868,
+      "Chicago State University",
+      "2023-04-03"
+     ],
+     [
+      1878,
+      "Governors State University",
+      "2023-04-11"
+     ],
+     [
+      1879,
+      "Eastern Illinois University",
+      "2023-04-06"
+     ]
+    ],
+    "pr": "2023-05-FMCS-Helps-End-Strikes-at-Multiple-Illinois-Universities.pdf",
+    "release_date": "2023-05-15"
+   },
+   {
+    "bls": [],
+    "lat": [
+     [
+      1846,
+      "Rhode Island School of Design",
+      "2023-03-23"
+     ],
+     [
+      1870,
+      "Rhode Island School of Design",
+      "2023-04-03"
+     ]
+    ],
+    "pr": "2023-05-FMCS-Helps-End-Strike-at-Rhode-Island-School-of-Design.pdf",
+    "release_date": "2023-05-15"
+   },
+   {
+    "bls": [],
+    "lat": [
+     [
+      1844,
+      "Henry Mayo Newhall Hospital",
+      "2023-03-20"
+     ]
+    ],
+    "pr": "2023-05-Federal-Mediator-Helps-Henry-Mayo-Newhall-Hospital-and-Union-Reach-Agreement-Following-Workers-Strike.pdf",
+    "release_date": "2023-05-15"
+   },
+   {
+    "bls": [
+     [
+      "New York Times",
+      "2022-12-08"
+     ]
+    ],
+    "lat": [
+     [
+      1623,
+      "The New York Times",
+      "2022-12-08"
+     ]
+    ],
+    "pr": "2023-02-NYC-Nurses-Strike-Ends-After-Successful-Federal-Mediation.pdf",
+    "release_date": "2023-02-15"
+   },
+   {
+    "bls": [],
+    "lat": [
+     [
+      2794,
+      "Kapi'olani Medical Center",
+      "2024-01-21"
+     ]
+    ],
+    "pr": "2024-11-FMCS-RESOLVES-CRITICAL-WORK-STOPPAGE-IN-HONOLULU.pdf",
+    "release_date": "2024-11-15"
+   },
+   {
+    "bls": [],
+    "lat": [
+     [
+      3210,
+      "National Education Association (NEA)",
+      "2024-07-05"
+     ]
+    ],
+    "pr": "2024-10-Federal-Mediation-Helps-NEA-NEASO-Reach-Agreement-After-Work-Stoppage.pdf",
+    "release_date": "2024-10-15"
+   }
+  ]
+ }
+}

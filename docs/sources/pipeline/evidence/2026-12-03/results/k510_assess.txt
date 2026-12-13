@@ -1,0 +1,66 @@
+# fda-device-510k-pma-clearances, archived 2026-11-29
+openFDA last_updated: 510k 2026-11-27, pma 2026-11-27, classification 2026-11-27
+download.json export_date: 510k 2026-11-27, pma 2026-11-27, classification 2026-11-27
+terms quote present in archived open.fda.gov/terms page: True
+
+## 510(k) / De Novo
+records 176747, distinct k_number 176747, meta total 176747
+k_number prefix: {'D': 495, 'K': 176252}
+k_number shape [KD] + 6 digits: 176252
+decision_date oldest 1976-07-15, newest 2026-11-15; decided in 2026: 2952
+statement_or_summary: {'(empty)': 56395, 'Statement': 26000, 'Summary': 94352}
+decision_code top 6: [('SESE', 173176), ('SN', 1397), ('SESK', 499), ('DENG', 495), ('SESU', 434), ('SEKD', 254)]
+clearance_type: [('Traditional', 157315), ('Special', 16250), ('Abbreviated', 2604), ('Direct', 385), ('Post-NSE', 110)]
+third_party_flag Y: 3487; expedited_review_flag Y: 28
+product_code present 175302; resolves to a classification product_code 175100
+openfda.device_class present 175100; openfda.regulation_number present 171956
+personal-data fields non-empty (excluded from redistribution): contact 152103, address_1 176343
+distinct applicants 34771
+
+## PMA
+records 57548, distinct pma_number 1754, originals (no supplement_number) 1484, supplements 56064
+pma_number shape [PHN] + 6 digits: 55816; prefix {'N': 2027, 'P': 55521}
+decision_date oldest 1960-10-14, newest 2026-11-15
+supplement_type top 5: [('30-Day Notice', 28110), ('Normal 180 Day Track', 9993), ('Real-Time Process', 7264), ('Normal 180 Day Track No User Fee', 3413), ('', 3369)]
+product_code resolves 56752 of 56777
+
+## Free text in the archive
+PMA ao_statement non-empty 50862 of 57548, characters 7847138
+ao_statement opening 'Approval for' 19293
+ao_statement citing a 510(k)/De Novo number 13; citing a PMA number 315
+K/D numbers cited in ao_statement 15, resolving to a 510(k) record 15
+classification records 7105, distinct product_code 7105, with definition text 2618
+device_class: {'1': 2403, '2': 3652, '3': 530, 'N': 383, 'U': 86, 'f': 51}
+regulation_number present 6204; implant_flag Y 704; life_sustain_support_flag Y 226
+
+## Seeded sample (seed 20261203): 30 of 34843 Summary clearances decided 2015-01-01 or later
+K141237	2015-03-13	ONF	SESE	True
+K151456	2015-10-29	HSB	SESE	True
+K151681	2015-07-17	DSI	SESE	True
+K152273	2015-10-30	LEJ	SESE	True
+K162127	2016-12-05	LPH	SESE	True
+K162800	2017-02-22	KWS	SESE	True
+K171909	2017-12-17	PHL	SESE	True
+K172351	2017-10-30	KWS	SESE	True
+K172410	2018-06-01	BSP	SESE	True
+K180056	2018-03-28	OVE	SESE	True
+K181467	2019-02-08	CCK	SESE	True
+K182184	2019-10-10	FRG	SESE	True
+K182190	2018-12-19	KNG	SESE	True
+K202966	2020-11-13	LNH	SESE	True
+K203150	2022-02-25	GEI	SESE	True
+K212496	2021-11-04	NXC	SESE	True
+K212696	2023-03-03	DWM	SESE	True
+K212769	2023-09-29	OPL	SESE	True
+K223415	2023-01-26	LZA	SESE	True
+K232162	2023-08-14	KNS	SESE	True
+K232200	2024-04-12	FBK	SESE	True
+K240743	2024-03-20	KLE	SESE	True
+K240966	2024-07-09	DZE	SESE	True
+K242324	2025-02-06	EOQ	SESE	True
+K242390	2024-09-05	FRN	SESE	True
+K242394	2024-09-09	MQB	SESE	True
+K243239	2025-04-24	MYN	SESE	True
+K250122	2025-05-19	LRK	SESE	True
+K260852	2026-07-31	LNH	SESE	True
+K261869	2026-09-17	MBI	SESE	True

@@ -1,0 +1,890 @@
+{
+ "fetched": {
+  "nara_117692108.json": {
+   "bytes": 4652,
+   "sha256": "90eed77c4071fdde4c22adad647e327931474541faefff69093f58694ab6701e",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=117692108"
+  },
+  "nara_118997703.json": {
+   "bytes": 4457,
+   "sha256": "a5200af4d412d0053d30fb9f184a88e2bc9ccdea8a5bf14192db0975509fb799",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=118997703"
+  },
+  "nara_123847749.json": {
+   "bytes": 4338,
+   "sha256": "f868b1e0fc1e96560ce0d5329268d9d9fcdef66344c2ea9cff4db9b025fb8cbb",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=123847749"
+  },
+  "nara_123850942.json": {
+   "bytes": 4291,
+   "sha256": "68791950f1830bfa7b5ab47c182fd87eb99b0a4382e84ea56cd44ce805649b86",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=123850942"
+  },
+  "nara_123858115.json": {
+   "bytes": 4344,
+   "sha256": "3fc8cd79535d5e397a3df9dfa89560827c296337b90a575855506b5cf92d60c3",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=123858115"
+  },
+  "nara_123859436.json": {
+   "bytes": 4398,
+   "sha256": "e61538e1ed34ed9b1c30180a1c1d37062425223c1a5074ecd713f26adb0763d5",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=123859436"
+  },
+  "nara_25341098.json": {
+   "bytes": 4511,
+   "sha256": "62016e88b6afac9eb85aa8858dbb648a16829ac7c6195575a14f75bc0e48ab89",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=25341098"
+  },
+  "nara_41683650.json": {
+   "bytes": 4443,
+   "sha256": "cb2101f67e49fb56d9b16b700483856a0fcb00a3b32d233a3a0a3b04fabb2238",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=41683650"
+  },
+  "nara_47720248.json": {
+   "bytes": 4577,
+   "sha256": "ef4f1e59929b08ac5d99e631f7c2e1749cfbdf6cdcdc5643edb3c3a32fb66aa0",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=47720248"
+  },
+  "nara_63796473.json": {
+   "bytes": 4450,
+   "sha256": "6fc73ae7f81ca14a6f70a51041244e971061b30180da02db66e6e88b17d4f972",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=63796473"
+  },
+  "nara_63797162.json": {
+   "bytes": 4574,
+   "sha256": "5e921736143ba34cc979e4c7cdd93d78c0b0176ffcfbb91ae3a149fe0a7bab2c",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=63797162"
+  },
+  "nara_71989450.json": {
+   "bytes": 4357,
+   "sha256": "efffcdb5ade4892fb82205b0aac8f60d5ec6e867991822fcef182a4ab831a1da",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=71989450"
+  },
+  "nara_71993979.json": {
+   "bytes": 4354,
+   "sha256": "d6fb994ca7bf30a7716386fbf8eb72c62c6fbf1184b06babf50d48663d844837",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=71993979"
+  },
+  "nara_71995045.json": {
+   "bytes": 4334,
+   "sha256": "7f145f83dac63081cfcb2f7640a13fbec13a20d598b21bd36dc49efaf5253c9b",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=71995045"
+  },
+  "nara_72001932.json": {
+   "bytes": 4348,
+   "sha256": "cb0c0ae5bc0950b7307d464d5cfe3a18a1c02ea7f6d1866785f326922691b27d",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=72001932"
+  },
+  "nara_73973073.json": {
+   "bytes": 4513,
+   "sha256": "1c7a5bcf670465fa63e56f2b6e564838333415a23ee1e77473334be599d4926d",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=73973073"
+  },
+  "nara_75317368.json": {
+   "bytes": 4368,
+   "sha256": "e05441e2968de37481735842c8cad15e6a9a9b9f8a5ddaf4c52b7011774b8eb2",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=75317368"
+  },
+  "nara_75318473.json": {
+   "bytes": 4280,
+   "sha256": "33f0c3130b60a3ed47f183000f3f43cef0d8e06ae320db7e4600c091b83b1ed0",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=75318473"
+  },
+  "nara_75336909.json": {
+   "bytes": 4361,
+   "sha256": "b8f6a334e9896a5c11d8da9e0e08f3025901d62306b5c4ab7e0f944cb6488ece",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=75336909"
+  },
+  "nara_75338081.json": {
+   "bytes": 4426,
+   "sha256": "7ad4066d6b986179739a4681b439c369593fa6f5c9cd0268d65914f06f853ac8",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=75338081"
+  },
+  "nara_75339116.json": {
+   "bytes": 4363,
+   "sha256": "b9f6731659b7e456af1812b5d4ab1b528a5bd9c495e4a93f3a801076f0a62388",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=75339116"
+  },
+  "nara_75613541.json": {
+   "bytes": 4291,
+   "sha256": "415f5429c7ec98d964c326a15a002e7a20e71f919c23825bf6b56253d99a3f21",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=75613541"
+  },
+  "nara_77844331.json": {
+   "bytes": 4361,
+   "sha256": "351706732897f3da3d858dd61a2cb55710d62c9746900c581d8f777f6ef86620",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=77844331"
+  },
+  "nara_84250711.json": {
+   "bytes": 4346,
+   "sha256": "b2e43e4e0ad3c91b1790afe7c05798c4dec8578e4d2fc06d98f681e19d12efb1",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=84250711"
+  },
+  "nara_86534426.json": {
+   "bytes": 4380,
+   "sha256": "6523c17e0346c2d21eee6e326d52da623b4393013b135b843e077ea554dfbc52",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=86534426"
+  },
+  "nara_86534773.json": {
+   "bytes": 4397,
+   "sha256": "a30d345c496b16af84dd9bbab0ae9088e33a8d1019b7723aa941c335d205c954",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=86534773"
+  },
+  "nara_88687634.json": {
+   "bytes": 4516,
+   "sha256": "4054c3f502104faf13bbc4ebd0cb65d7cacf31329fe23da44b5514145be49286",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=88687634"
+  },
+  "nara_93200287.json": {
+   "bytes": 4331,
+   "sha256": "212ea0cf5c34b70b9b83f2a4cc054724e5e8dfd0de845a62a4131990011cf0f5",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=93200287"
+  },
+  "nara_93207452.json": {
+   "bytes": 4343,
+   "sha256": "6060a9eecb7782be8123a25512ae08378015a7f26989fb8404be169c73745b21",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=93207452"
+  },
+  "nara_93209790.json": {
+   "bytes": 4403,
+   "sha256": "45f699045fcdd05785fc4453308adecaea665a34cfdaebfe31cf44e4f6f6b9ff",
+   "url": "https://catalog.archives.gov/proxy/records/search?naId=93209790"
+  },
+  "nhle_count_0.json": {
+   "bytes": 16,
+   "sha256": "8f69db738e45acdc678cd3b768296f66f5dbc1913c8ae55982776c700922117d",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "nhle_count_10.json": {
+   "bytes": 14,
+   "sha256": "5602ad3b0c42879392bd704c44054f17546821f62f24d6212ad2617d19594e84",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/10/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "nhle_count_6.json": {
+   "bytes": 15,
+   "sha256": "eb37de616e8a6b27a3b1bee6ab5a4701eb2fd60c1e8e04090b73098f6fbf0576",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/6/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "nhle_count_7.json": {
+   "bytes": 16,
+   "sha256": "a60800e0c55192eb75a2534887a7579541190d2033c6fa5a3198b5543b05dd3d",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/7/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "nhle_count_8.json": {
+   "bytes": 12,
+   "sha256": "eba9945435a01a0ff7d485f477e857fed541c2d80c5fae5bfdf1e485dd67e598",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/8/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "nhle_count_9.json": {
+   "bytes": 14,
+   "sha256": "439465539c5f9e9e190f2d77a612b9669f3eaf17af942ac34e86fad0d1218fe3",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/9/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "nhle_item.json": {
+   "bytes": 22458,
+   "sha256": "b31a3409f18ed47750e712dc3856dcbaea37dfd57a5c1af02ee19f25d57432db",
+   "url": "https://www.arcgis.com/sharing/rest/content/items/767f279327a24845bf47dfe5eae9862b?f=json"
+  },
+  "nhle_sample_layer0.json": {
+   "bytes": 17795,
+   "form": {
+    "f": "json",
+    "outFields": "*",
+    "returnGeometry": "false",
+    "where": "ListEntry IN (1044473,1104722,1045413,1097124,1074509,1059752,1372904,1002151,1096888,1037856,1148786,1129026,1229809,1058828,1334420,1353710,1020167,1138078,1058030,1282617,1321655,1294948,1342257,1152290,1313444,1286463,1388335,1107265,1193661,1238571,1325342,1306946,1305807,1020413,1258451,1170023,1279472,1216684,1279174,1389597,1238472,1116301,1146097,1064368,1205835,1360072,1192242,1333909,1160701,1059474,1138889,1251247,1028924,1048462,1260572,1183899,1337547,1145687,1364465,1350836,1195692,1054137,1083766,1263867,1053020,1349208,1117027,1346722,1196975,1205870,1089067,1283854,1307893,1033364,1276812,1123289,1232426,1153748,1095674,1142363,1027299,1329816,1010530,1276506,1348181,1363506,1380147,1290858,1151000,1270297,1063698,1155917,1022099,1153018,1385800,1231822,1298351,1026615,1224765,1102690,1110376,1270700,1298417,1227122,1083189,1380094,1374155,1221869,1091276,1104453,1012766,1061412,1328681,1073121,1029834,1245974,1167326,1350838,1072466,1210387,1036507,1008487,1356355,1315147,1011435,1147710,1377608,1152793,1350550,1239111,1296575,1248364,1155523,1216793,1033916,1313746,1068899,1098184,1013385,1012343,1126074,1007112,1277220,1247750,1136836,1155955,1223058,1376946,1281077,1281082,1208083,1268634,1268773,1247985,1314662,1217676,1074615,1213283,1103933,1098414,1193581,1365202,1169282,1109737,1258304,1149002,1036766,1165902,1127362,1005028,1090714,1172436,1239967,1114920,1275066,1271379,1116007,1265019,1141581,1170991,1187481,1043284,1106695,1353991,1111978,1253233,1234400,1317180,1072825,1396254,1168211,1022568,1152243,1283987,1145950,1108504,1241426,1266701,1183701,1289066)"
+   },
+   "sha256": "7e9eb7ac34b4608e3bf5990456e5b76c5803484e1f8764f46d18efa738ca7da4",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/0/query"
+  },
+  "nhle_sample_layer6.json": {
+   "bytes": 6800,
+   "form": {
+    "f": "json",
+    "outFields": "*",
+    "returnGeometry": "false",
+    "where": "ListEntry IN (1002151,1020167,1020413,1010530,1012766,1008487,1356355,1011435,1013385,1012343,1007112,1005028)"
+   },
+   "sha256": "ef8361be4d6cd24d0eada30159a9c521083c0d19748f7875c8911196b178fd57",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/6/query"
+  },
+  "nhle_sample_layer7.json": {
+   "bytes": 131,
+   "form": {
+    "f": "json",
+    "outFields": "*",
+    "returnGeometry": "false",
+    "where": "ListEntry IN (1356355)"
+   },
+   "sha256": "1fc423ae159c0a6192968e2e21dcdcc14f433100443c8a90144534292b03c808",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/7/query"
+  },
+  "nhle_sample_layer8.json": {
+   "bytes": 131,
+   "form": {
+    "f": "json",
+    "outFields": "*",
+    "returnGeometry": "false",
+    "where": "ListEntry IN (1356355)"
+   },
+   "sha256": "1fc423ae159c0a6192968e2e21dcdcc14f433100443c8a90144534292b03c808",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/8/query"
+  },
+  "nhle_service.json": {
+   "bytes": 5121,
+   "sha256": "25ca27df5e66415ec4757fbb1cc3743b0147e2fdb18292b17a5a727884b654c4",
+   "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer?f=json"
+  },
+  "npgallery_00000149_text.pdf": {
+   "bytes": 545687,
+   "sha256": "dbf319b74c9a71d03b09933d58a6418336867b3eae5ca5da09923ad728012fa0",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/00000149_text"
+  },
+  "npgallery_04001112_text.pdf": {
+   "bytes": 1223016,
+   "sha256": "3829a8938d0774403a9005a5d612584d274b26ae77c2c33c8c7f09ea237d8ee9",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/04001112_text"
+  },
+  "npgallery_05000448_text.pdf": {
+   "bytes": 517896,
+   "sha256": "515f0034899f30eb927de64d31d511defcb98ec6bdaf67066000ee7e432a82fa",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/05000448_text"
+  },
+  "npgallery_05001188_text.pdf": {
+   "bytes": 266339,
+   "sha256": "8cf0c9324dd6b55f0e08e48f2928685f4ecb197e06493aae2f2dac88b4ecbc64",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/05001188_text"
+  },
+  "npgallery_05001571_text.pdf": {
+   "bytes": 35245908,
+   "sha256": "357836f46f3da425019f344ad257ac9f02bfa277c2ffe1045c4dd86c3c14edb5",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/05001571_text"
+  },
+  "npgallery_06001134_text.pdf": {
+   "bytes": 22151,
+   "sha256": "f0b8ff177968f4c0fb57869813efb4e45a5051cb0fd8d949a7072063d7e60dfc",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/06001134_text"
+  },
+  "npgallery_07000500_text.pdf": {
+   "bytes": 6809518,
+   "sha256": "b13003f9f3276cbd8cb42f8d51fb46384194ba1d82bd9ac4522b81f16d490e32",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/07000500_text"
+  },
+  "npgallery_07000979_text.pdf": {
+   "bytes": 817773,
+   "sha256": "2ed48113c8585295918aa79851110fb1c31efbdb51935f80e22ac8ee14a04613",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/07000979_text"
+  },
+  "npgallery_10000504_text.pdf": {
+   "bytes": 22151,
+   "sha256": "f0b8ff177968f4c0fb57869813efb4e45a5051cb0fd8d949a7072063d7e60dfc",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/10000504_text"
+  },
+  "npgallery_12000704_text.pdf": {
+   "bytes": 22151,
+   "sha256": "f0b8ff177968f4c0fb57869813efb4e45a5051cb0fd8d949a7072063d7e60dfc",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/12000704_text"
+  },
+  "npgallery_70000056_text.pdf": {
+   "bytes": 762292,
+   "sha256": "cbf9765baa6a558f7d097319b3614fedba902ef30d3f96d5bd1236d349ea0f12",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/70000056_text"
+  },
+  "npgallery_72000178_text.pdf": {
+   "bytes": 22151,
+   "sha256": "f0b8ff177968f4c0fb57869813efb4e45a5051cb0fd8d949a7072063d7e60dfc",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/72000178_text"
+  },
+  "npgallery_75000006_text.pdf": {
+   "bytes": 1223654,
+   "sha256": "1eb4eb4a296d2351a9221ea2ea4321e4bf13c2977a77a99765ab9cb924a383c3",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/75000006_text"
+  },
+  "npgallery_75000626_text.pdf": {
+   "bytes": 397123,
+   "sha256": "fabcec895aa132381a5f255906c07f88d8ae072f0a5eafdeb6910025896990cf",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/75000626_text"
+  },
+  "npgallery_76000102_text.pdf": {
+   "bytes": 302286,
+   "sha256": "6a044d5540af5cc3e49bfdb8aafcf7e570bbd05e9c266ebc2ecd8c2775debd30",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/76000102_text"
+  },
+  "npgallery_78001197_text.pdf": {
+   "bytes": 22151,
+   "sha256": "f0b8ff177968f4c0fb57869813efb4e45a5051cb0fd8d949a7072063d7e60dfc",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78001197_text"
+  },
+  "npgallery_78001210_text.pdf": {
+   "bytes": 250361,
+   "sha256": "5b080f4b78b10d6572c15d45e110dca7ac223a3bafc8f2b446e829cea4a11c43",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78001210_text"
+  },
+  "npgallery_78002089_text.pdf": {
+   "bytes": 22151,
+   "sha256": "f0b8ff177968f4c0fb57869813efb4e45a5051cb0fd8d949a7072063d7e60dfc",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002089_text"
+  },
+  "npgallery_80001960_text.pdf": {
+   "bytes": 407821,
+   "sha256": "4d0660c4c1ca2a41514879845b84a2dec128670a934a0f8652cc967e1d474aad",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80001960_text"
+  },
+  "npgallery_80004351_text.pdf": {
+   "bytes": 348366,
+   "sha256": "ae8c1dde5616ed2eedac7bbe373d04c9e1f82a4826cf98e3b09c4949abd51a6e",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80004351_text"
+  },
+  "npgallery_82000889_text.pdf": {
+   "bytes": 2534897,
+   "sha256": "c343ef03296dcc7e152e2f9e1bdf4405411d4c81321406267f6b8e4fd11164d7",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82000889_text"
+  },
+  "npgallery_82004210_text.pdf": {
+   "bytes": 116648,
+   "sha256": "e5d69e4e48900d27e49096aa2cb3c57fbe1af0fcc29d48e4f3a74b7d547a4057",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82004210_text"
+  },
+  "npgallery_89002318_text.pdf": {
+   "bytes": 395233,
+   "sha256": "24802e4b1de43819b8d094694184538822c1a20c0048e486683cfa4adb976244",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/89002318_text"
+  },
+  "npgallery_90000770_text.pdf": {
+   "bytes": 296233,
+   "sha256": "87a889578910c53b5e8de6afca9a5e911ad57675c9e52cf4bbf67cf2c20d6e14",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/90000770_text"
+  },
+  "npgallery_95001456_text.pdf": {
+   "bytes": 726556,
+   "sha256": "1ee0d041552fcf7e1790cbc705fcefa24bb4717aa7fd2096bfa66ccbdcb15ba7",
+   "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/95001456_text"
+  },
+  "nps_nr_data_downloads.html": {
+   "bytes": 44955,
+   "sha256": "9592730c59952fe78baf426b6d7f9df16a70c22d04896b39746b7aaa85b5eed8",
+   "url": "https://www.nps.gov/subjects/nationalregister/data-downloads.htm"
+  },
+  "nps_nr_listed.xlsx": {
+   "bytes": 14511749,
+   "sha256": "ccdce057ac8eb137bc501a2882b1b12a84cd950f306031c8cc8b932ce862d3ca",
+   "url": "https://www.nps.gov/subjects/nationalregister/upload/national-register-listed_20260522.xlsx"
+  },
+  "nps_nr_removed.xlsx": {
+   "bytes": 274712,
+   "sha256": "b54f5acf4a77c18213eee941273c92e3b38dd6d1d222d90fa990837e68c4387a",
+   "url": "https://www.nps.gov/subjects/nationalregister/upload/national-register-removed_20260522.xlsx"
+  },
+  "terms_nps_disclaimer.html": {
+   "bytes": 38448,
+   "sha256": "580872bf9e5105f3ccd03902bd778212d7cef3fb9b50fa63abeebae94f444ceb",
+   "url": "https://www.nps.gov/aboutus/disclaimer.htm"
+  },
+  "terms_wikidata_licensing.html": {
+   "bytes": 64924,
+   "sha256": "8a14de0d793c69a31b0ba1f27c329880904c0bc08895279baaec0ca9cf5db956",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+  },
+  "wikidata_p1216.csv": {
+   "bytes": 32653738,
+   "sha256": "dd1f19d531cae8ff627ebb554c4c82aa24ce20500f181858a9e59669122875a8",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Fle+%3Flabel+WHERE+%7B+%3Fitem+wdt%3AP1216+%3Fle+.+OPTIONAL+%7B+%3Fitem+rdfs%3Alabel+%3Flabel+FILTER%28lang%28%3Flabel%29%3D%22en%22%29+%7D+%7D"
+  },
+  "wikidata_p649.csv": {
+   "bytes": 6884368,
+   "sha256": "79e67e5ad409f1faf0a24ec3d4d5b6bc4564cbf68b65f77bedd912e7f11bd23e",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Fref+%3Flabel+WHERE+%7B+%3Fitem+wdt%3AP649+%3Fref+.+OPTIONAL+%7B+%3Fitem+rdfs%3Alabel+%3Flabel+FILTER%28lang%28%3Flabel%29%3D%22en%22%29+%7D+%7D"
+  },
+  "wikidata_p649_sample_places.csv": {
+   "bytes": 1236,
+   "sha256": "a4b92fcff999dc3e5f0c01826b6aa0068d7068ca9132b88a5eb24b84fdcbd43d",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FplaceLabel+%3FstateLabel+WHERE+%7B+VALUES+%3Fitem+%7B+wd%3AQ5976838+wd%3AQ7591747+wd%3AQ6275389+wd%3AQ7346905+wd%3AQ7056741+wd%3AQ6727170+wd%3AQ2065833+wd%3AQ5432472+wd%3AQ7429258+wd%3AQ5914609+wd%3AQ14715605+wd%3AQ4960348+wd%3AQ28123745+wd%3AQ6834724+wd%3AQ137734621+wd%3AQ141345900+wd%3AQ5452659+wd%3AQ14706191+wd%3AQ6250106+wd%3AQ110001840+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP131+%3Fplace+.+OPTIONAL+%7B+%3Fplace+wdt%3AP131%2A+%3Fstate+.+%3Fstate+wdt%3AP31+wd%3AQ35657+%7D+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D+%7D"
+  }
+ },
+ "handcheck_sample_wikidata_nrhp": [
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Honolulu",
+   "nps_county": "Honolulu",
+   "nps_name": "Moana Hotel",
+   "nps_other_names": "",
+   "nps_state": "HAWAII",
+   "nrhp_ref": "72000417",
+   "wikidata": "Q5976838",
+   "wikidata_label": "Moana Hotel",
+   "wikidata_located_in": [
+    "Hawaii",
+    "Honolulu"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Heathsville",
+   "nps_county": "Northumberland",
+   "nps_name": "St. Stephen's Church",
+   "nps_other_names": "St. Stephen's Episcopal Church",
+   "nps_state": "VIRGINIA",
+   "nrhp_ref": "79003060",
+   "wikidata": "Q7591747",
+   "wikidata_label": "St. Stephen's Church",
+   "wikidata_located_in": [
+    "Virginia"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Jonesboro",
+   "nps_county": "Washington",
+   "nps_name": "Jonesboro Union Church",
+   "nps_other_names": "",
+   "nps_state": "MAINE",
+   "nrhp_ref": "02000788",
+   "wikidata": "Q6275389",
+   "wikidata_label": "Jonesboro Union Church",
+   "wikidata_located_in": [
+    "Maine"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Enderlin",
+   "nps_county": "Cass",
+   "nps_name": "Lindemann, Robert, House",
+   "nps_other_names": "Karl Lindemann House",
+   "nps_state": "NORTH DAKOTA",
+   "nrhp_ref": "94001073",
+   "wikidata": "Q7346905",
+   "wikidata_label": "Robert Lindemann House",
+   "wikidata_located_in": [
+    "Cass County",
+    "North Dakota"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Jerome",
+   "nps_county": "Jerome",
+   "nps_name": "North Side Canal Company Slaughter House",
+   "nps_other_names": "22",
+   "nps_state": "IDAHO",
+   "nrhp_ref": "83002331",
+   "wikidata": "Q7056741",
+   "wikidata_label": "North Side Canal Company Slaughter House",
+   "wikidata_located_in": [
+    "Idaho"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Napoleonville",
+   "nps_county": "Assumption",
+   "nps_name": "Madewood",
+   "nps_other_names": "Madewood Plantation House",
+   "nps_state": "LOUISIANA",
+   "nrhp_ref": "73000860",
+   "wikidata": "Q6727170",
+   "wikidata_label": "Madewood Plantation House",
+   "wikidata_located_in": [
+    "Louisiana"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Medfield",
+   "nps_county": "Norfolk",
+   "nps_name": "Peak House",
+   "nps_other_names": "",
+   "nps_state": "MASSACHUSETTS",
+   "nrhp_ref": "75000288",
+   "wikidata": "Q2065833",
+   "wikidata_label": "Peak House",
+   "wikidata_located_in": [
+    "Massachusetts",
+    "Medfield"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Jerome",
+   "nps_county": "Jerome",
+   "nps_name": "Falls City School House",
+   "nps_other_names": "61",
+   "nps_state": "IDAHO",
+   "nrhp_ref": "83002352",
+   "wikidata": "Q5432472",
+   "wikidata_label": "Falls City School House",
+   "wikidata_located_in": [
+    "Idaho"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Lincoln",
+   "nps_county": "Providence",
+   "nps_name": "Saylesville Meetinghouse",
+   "nps_other_names": "Smithfield Lower Meetinghouse",
+   "nps_state": "RHODE ISLAND",
+   "nrhp_ref": "78000008",
+   "wikidata": "Q7429258",
+   "wikidata_label": "Saylesville Meetinghouse",
+   "wikidata_located_in": [
+    "Lincoln",
+    "Rhode Island"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Glendon",
+   "nps_county": "Moore",
+   "nps_name": "Alston House",
+   "nps_other_names": "House in the Horseshoe",
+   "nps_state": "NORTH CAROLINA",
+   "nrhp_ref": "70000462",
+   "wikidata": "Q5914609",
+   "wikidata_label": "House in the Horseshoe",
+   "wikidata_located_in": [
+    "North Carolina"
+   ]
+  },
+  {
+   "nps_category": "DISTRICT",
+   "nps_city": "Huntington",
+   "nps_county": "Hampshire",
+   "nps_name": "Huntington Village Historic District",
+   "nps_other_names": "",
+   "nps_state": "MASSACHUSETTS",
+   "nrhp_ref": "99001080",
+   "wikidata": "Q14715605",
+   "wikidata_label": "Huntington Village Historic District",
+   "wikidata_located_in": [
+    "Massachusetts"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Indiana",
+   "nps_county": "Indiana",
+   "nps_name": "Breezedale",
+   "nps_other_names": "Sutton-Elkin House",
+   "nps_state": "PENNSYLVANIA",
+   "nrhp_ref": "79002238",
+   "wikidata": "Q4960348",
+   "wikidata_label": "Breezedale",
+   "wikidata_located_in": [
+    "Pennsylvania"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Barre",
+   "nps_county": "Washington",
+   "nps_name": "Jones Brothers Granite Shed",
+   "nps_other_names": "",
+   "nps_state": "VERMONT",
+   "nrhp_ref": "02000413",
+   "wikidata": "Q28123745",
+   "wikidata_label": "Vermont Granite Museum",
+   "wikidata_located_in": [
+    "Barre",
+    "Vermont"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Wakefield",
+   "nps_county": "Middlesex",
+   "nps_name": "Sweetser, Michael, House",
+   "nps_other_names": "",
+   "nps_state": "MASSACHUSETTS",
+   "nrhp_ref": "89000699",
+   "wikidata": "Q6834724",
+   "wikidata_label": "Michael Sweetser House",
+   "wikidata_located_in": [
+    "Massachusetts"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Parma",
+   "nps_county": "Cuyahoga",
+   "nps_name": "Henninger, Phillip, House",
+   "nps_other_names": "",
+   "nps_state": "OHIO",
+   "nrhp_ref": "03000859",
+   "wikidata": "Q137734621",
+   "wikidata_label": "Phillip Henninger House",
+   "wikidata_located_in": [
+    "Ohio",
+    "Parma"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Appleton",
+   "nps_county": "Outagamie",
+   "nps_name": "Washington School",
+   "nps_other_names": "The New Fifth Ward School",
+   "nps_state": "WISCONSIN",
+   "nrhp_ref": "84003772",
+   "wikidata": "Q141345900",
+   "wikidata_label": "Washington School",
+   "wikidata_located_in": [
+    "Appleton",
+    "Wisconsin"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Belfast",
+   "nps_county": "Waldo",
+   "nps_name": "First Church of Belfast",
+   "nps_other_names": "",
+   "nps_state": "MAINE",
+   "nrhp_ref": "76000115",
+   "wikidata": "Q5452659",
+   "wikidata_label": "First Church of Belfast",
+   "wikidata_located_in": [
+    "Maine"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Beacon",
+   "nps_county": "Dutchess",
+   "nps_name": "Bogardus-DeWindt House",
+   "nps_other_names": "",
+   "nps_state": "NEW YORK",
+   "nrhp_ref": "93000280",
+   "wikidata": "Q14706191",
+   "wikidata_label": "Bogardus-DeWindt House",
+   "wikidata_located_in": [
+    "New York"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Orleans",
+   "nps_county": "Jefferson",
+   "nps_name": "Rottiers, John N., Farm",
+   "nps_other_names": "",
+   "nps_state": "NEW YORK",
+   "nrhp_ref": "96001022",
+   "wikidata": "Q6250106",
+   "wikidata_label": "John N. Rottiers Farm",
+   "wikidata_located_in": [
+    "New York"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Lancaster",
+   "nps_county": "Dallas",
+   "nps_name": "Rawlins, Capt. R. A., House",
+   "nps_other_names": "",
+   "nps_state": "TEXAS",
+   "nrhp_ref": "78002921",
+   "wikidata": "Q110001840",
+   "wikidata_label": "Rawlins, Capt. R. A., House",
+   "wikidata_located_in": [
+    "Lancaster",
+    "Texas"
+   ]
+  }
+ ],
+ "historic_england_list_entry_page": {
+  "bytes": 5613,
+  "cloudflare_challenge": true,
+  "http_status": 403,
+  "url": "https://historicengland.org.uk/listing/the-list/list-entry/1025371"
+ },
+ "join_wikidata_p1216_to_nhle_sample": {
+  "found": 199,
+  "found_by_layer": {
+   "0": 188,
+   "6": 11
+  },
+  "label_equals_nhle_name_after_normalising": 187,
+  "sampled": 200
+ },
+ "join_wikidata_p649_to_nps_listed": {
+  "citations": 90484,
+  "label_equals_nps_name_after_normalising": 57814,
+  "listed_property_ids": 100374,
+  "listed_refs_cited_by_wikidata": 87285,
+  "not_found": 2124,
+  "resolved_after_zero_padding": 50,
+  "resolved_to_listed": 87499,
+  "resolved_to_removed": 861
+ },
+ "nara_catalog_sample": {
+  "access_restriction_status": {
+   "Unrestricted": 30
+  },
+  "answered": 30,
+  "digital_object_named_for_ref": 29,
+  "note_cites_the_ref_number": 30,
+  "pdf_bytes_total": 2533781548,
+  "sampled": 30,
+  "use_restriction_status": {
+   "Restricted - Possibly": 30
+  },
+  "with_digital_object": 30
+ },
+ "nhle": {
+  "access_information_text": "© Crown Copyright 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. Released under OGL.",
+  "item_modified": "2026-11-04",
+  "item_title": "National Heritage List for England (NHLE)",
+  "layer_counts": {
+   "Battlefields": 47,
+   "Listed Building points": 379694,
+   "Parks and Gardens": 1721,
+   "Protected Wreck Sites": 57,
+   "Scheduled Monuments": 20006,
+   "World Heritage Sites": 28
+  },
+  "license_info_text": "Historic England Open Data Hub Terms and Conditions"
+ },
+ "npgallery_asset_detail": {
+  "bytes": 29460,
+  "cloudflare_challenge": false,
+  "http_status": 200,
+  "url": "https://npgallery.nps.gov/AssetDetail/NRIS/99000150"
+ },
+ "npgallery_text_sample": {
+  "by_listing_decade": {
+   "1970s": 8,
+   "1980s": 4,
+   "1990s": 3,
+   "2000s": 8,
+   "2010s": 2
+  },
+  "bytes_total": 53320513,
+  "not_pdf_or_error": {},
+  "pages_total": 246,
+  "pdf_returned": 25,
+  "sampled": 25,
+  "text_by_listing_decade": {
+   "1970s": 5,
+   "1980s": 4,
+   "1990s": 3,
+   "2000s": 7
+  },
+  "text_layer_chars_total": 711257,
+  "with_text_layer_over_1000_chars": 19
+ },
+ "nps_listed": {
+  "by_category": {
+   "": 100,
+   "BUILDING": 69314,
+   "DISTRICT": 18565,
+   "OBJECT": 469,
+   "SITE": 7121,
+   "STRUCTURE": 5297
+  },
+  "by_prefix": {
+   "(none)": 90772,
+   "AD": 997,
+   "BC": 294,
+   "MC": 1,
+   "MP": 1846,
+   "MV": 17,
+   "NL": 88,
+   "RS": 790,
+   "SG": 6061
+  },
+  "columns": [
+   "Ref#",
+   "Prefix",
+   "Property Name",
+   "State",
+   "County",
+   "City ",
+   "Street & Number",
+   "Status",
+   "Request Type",
+   "Restricted Address",
+   "Acreage of Property",
+   "Area of Significance",
+   "Category of Property",
+   "External Link",
+   "Level of Significance - International",
+   "Level of Significance - National",
+   "Level of Significance - State",
+   "Level of Significance - Local",
+   "Level of Significance - Not Indicated",
+   "Listed Date",
+   "NHL Designated Date",
+   "Other Names",
+   "Park Name",
+   "Property ID"
+  ],
+  "distinct_property_ids": 100374,
+  "distinct_ref_numbers": 100793,
+  "listed_in_2025": 883,
+  "listed_in_2026": 393,
+  "newest_listed_date": "2026-05-21",
+  "page_last_updated": "June 4, 2026",
+  "restricted_address": 5704,
+  "rows": 100866,
+  "rows_whose_ref_differs_from_property_id": 422,
+  "spreadsheet_url": "https://www.nps.gov/subjects/nationalregister/upload/national-register-listed_20260522.xlsx",
+  "states_and_territories": 62,
+  "with_area_of_significance": 100470,
+  "with_nara_catalog_link": 75846,
+  "with_nhl_designation": 2754,
+  "with_other_names": 46929
+ },
+ "nps_removed": {
+  "rows": 2527,
+  "spreadsheet_url": "https://www.nps.gov/subjects/nationalregister/upload/national-register-removed_20260522.xlsx"
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 75,
+  "made_this_run": 2,
+  "source_bodies": 75
+ },
+ "run_date": "2026-12-01",
+ "terms": {
+  "nps_disclaimer": {
+   "bytes": 38448,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Ownership Copyright law does not protect “any work of the U.S.",
+    "Thus, material created by the National Park Service and presented on this website, unless otherwise indicated, is generally considered in the public domain.",
+    "However, when such information is published or republished commercially, in part or in full, the copyright notice must include a reference to the original U.S.",
+    "Government works.” However, not all materials appearing on this website, social media, and associated National Park Service material are in the public domain.",
+    "Some content is protected by third party rights, such as copyright, trademark, rights of publicity, privacy, and contractual restrictions."
+   ],
+   "quotes": {
+    "Thus, material created by the National Park Service and presented on this website, unless otherwise indicated, is generally considered in the public domain.": true
+   },
+   "url": "https://www.nps.gov/aboutus/disclaimer.htm"
+  },
+  "wikidata": {
+   "bytes": 64924,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Other compatible copyright designations [ edit ] Wikidata requires a CC0 license, which is equivalent to public domain; anyone may freely designate any public-domain data to be CC0.",
+    "Other than public-domain data and CC0 data, no other data license or designation is compatible with Wikidata's copyright requirements.",
+    "Determining the copyright of a dataset [ edit ] All data in Wikidata has a CC0 license.",
+    "Wikidata avoids hosting data that lacks a CC0 license.",
+    "When any Wikidata user makes a contribution to Wikidata, that user applies a CC0 license to their contribution as a term of use of the Wikidata website.",
+    "For example, anyone who reads a book, selects information from that book and enters it into Wikidata can presume that their contributions come from sources which have no claim of copyright over the data they contain; if the Wikidata user has any claim to copyright ownership, they relinquish it under the compulsory CC0 license as soon as they post it to Wikidata."
+   ],
+   "quotes": {
+    "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+  }
+ },
+ "wikidata_p1216": {
+  "distinct_list_entries": 401245,
+  "items": 398648,
+  "rows": 401425
+ },
+ "wikidata_p649": {
+  "distinct_ref_numbers": 90458,
+  "items": 89067,
+  "items_with_more_than_one_ref": 1230,
+  "rows": 90484
+ }
+}

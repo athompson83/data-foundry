@@ -1,0 +1,319 @@
+{
+ "fetched": {
+  "cc_by_4.html": {
+   "bytes": 32708,
+   "sha256": "b50a41ceeda16673bf99e5ba38b0a578a4ff8d3e72b5fd6cdc6b80155531554b",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "epa_data_license.html": {
+   "bytes": 10968,
+   "sha256": "deff40a15da6593a56f4c3bf4a975b1430c809635d382da95cb9dbd3da4ef052",
+   "url": "https://edg.epa.gov/EPA_Data_License.html"
+  },
+  "npi_emission_reduction_techniques.csv": {
+   "bytes": 57673807,
+   "sha256": "795e7f518b8476b736be664469f2aea2845b5ac7e01797100addaf9fac84fbf3",
+   "url": "https://data.gov.au/data/dataset/043f58e0-a188-4458-b61c-04e5b540aea4/resource/44f7ae6f-8ed1-47e4-8a1c-4cb86da7c197/download/emission-reduction-techniques.csv"
+  },
+  "npi_facilities.csv": {
+   "bytes": 3248241,
+   "sha256": "a0be4c37d588b391ea81baf240f675b2c9f3d9ee0210f9c451c7371eac11d6c7",
+   "url": "https://data.gov.au/data/dataset/043f58e0-a188-4458-b61c-04e5b540aea4/resource/f83cdee9-ebcb-4f24-941b-34bb2f0996cf/download/facilities.csv"
+  },
+  "npi_package.json": {
+   "bytes": 36797,
+   "sha256": "e3db00e8925a0559981f6a5168f68d76d6e89c588d304eb39747ef1cf33513d1",
+   "url": "https://data.gov.au/data/api/3/action/package_show?id=npi"
+  },
+  "npri_comments.csv": {
+   "bytes": 174566882,
+   "sha256": "3a09c5bd304a843dda2c815626b98cc3579470f04d2548d6f3d31a9599960bfa",
+   "url": "https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fplansreports%2Freporting-facilities-pollutant-release-and-transfer-data%2Fbulk-data-files-for-all-years-releases-disposals-transfers-and-facility-locations%2FNPRI-INRP_CommentsCommentaires_1997-present.csv"
+  },
+  "npri_geolocations.csv": {
+   "bytes": 14012562,
+   "sha256": "6331822f2484981787ef35cfce42bf1bdb4f8e15e76cce80ee3f4bfb49c041a3",
+   "url": "https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fplansreports%2Freporting-facilities-pollutant-release-and-transfer-data%2Fbulk-data-files-for-all-years-releases-disposals-transfers-and-facility-locations%2FNPRI-INRP_GeolocationsGeolocalisation_1993-present.csv"
+  },
+  "npri_package.json": {
+   "bytes": 18771,
+   "sha256": "bf680627325c7bf4c644c5afed59222749d3c528ba84f75cc6fd8979b1769c60",
+   "url": "https://open.canada.ca/data/api/action/package_show?id=40e01423-7728-429c-ac9d-2954385ccdfb"
+  },
+  "ogl_canada.html": {
+   "bytes": 23088,
+   "sha256": "e62c3211e4bdc94fa4b6ca6bf541749c18b468c994ccae55e32603fafe7204cd",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "tri_2024_us.csv": {
+   "bytes": 60550684,
+   "sha256": "06dfa3a67bb4c5bd38d9e9f0f7b8bff10b95254a63169423632d7f6f251e1506",
+   "url": "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/2024_US/csv"
+  }
+ },
+ "join_company_name_npri_npi": {
+  "shared_normalised_names": 58
+ },
+ "join_company_name_tri_npi": {
+  "npi_facilities_under_a_shared_name": 290,
+  "shared_normalised_names": 55
+ },
+ "join_company_name_tri_npri": {
+  "npri_distinct_company_names_normalised": 5280,
+  "npri_facilities_under_a_shared_name": 1586,
+  "shared_normalised_names": 266,
+  "tri_distinct_parent_names_normalised": 4760
+ },
+ "npi": {
+  "ert_columns": [
+   "report_id",
+   "report_year",
+   "facility_id",
+   "jurisdiction_code",
+   "jurisdiction_facility_id",
+   "facility_name",
+   "registered_business_name",
+   "primary_anzsic_class_code",
+   "primary_anzsic_class_name",
+   "reduction_type",
+   "reduction_technique_id",
+   "reduction_technique_name",
+   "year_installed",
+   "comment_by_facility"
+  ],
+  "ert_comment_chars": 10763941,
+  "ert_comment_states_install_year_or_upgrade": 30589,
+  "ert_facility_ids_in_facilities": 5189,
+  "ert_report_years_top": [
+   [
+    "2022/2023",
+    12910
+   ],
+   [
+    "2023/2024",
+    12827
+   ],
+   [
+    "2024/2025",
+    12799
+   ]
+  ],
+  "ert_reports": 53195,
+  "ert_rows": 228701,
+  "ert_with_comment": 137764,
+  "facilities": 8140,
+  "facilities_reporting_newest_year": 4583,
+  "facility_columns": [
+   "facility_id",
+   "jurisdiction_code",
+   "jurisdiction_facility_id",
+   "registered_business_name",
+   "facility_name",
+   "abn",
+   "acn",
+   "street_address",
+   "suburb",
+   "state",
+   "postcode",
+   "latitude",
+   "longitude",
+   "primary_anzsic_class_code",
+   "primary_anzsic_class_name",
+   "main_activities",
+   "facility_website",
+   "first_report_year",
+   "latest_report_year",
+   "latest_report_id",
+   "latest_report_url",
+   "reports"
+  ],
+  "newest_latest_report_year": "2024/2025",
+  "with_abn": 7693
+ },
+ "npi_package": {
+  "csv_resources": [
+   "ANZSIC 2006",
+   "Data Dictionary",
+   "Emission Reduction Techniques",
+   "Emissions",
+   "Facilities",
+   "Facility Secondary ANZSICs",
+   "Report Change Log",
+   "Reports",
+   "Substances",
+   "Transfer Destinations",
+   "Transfers"
+  ],
+  "license_id": "cc-by-4.0",
+  "metadata_modified": "2026-10-01T00:33:02.210566",
+  "title": "National Pollutant Inventory"
+ },
+ "npri_comments": {
+  "by_comment_type": {
+   "Disposal comment": 97631,
+   "Nature of other releases to land": 2272,
+   "On-site releases comment": 249297,
+   "Reason why substance was added to the report ": 11785,
+   "Reason why substance was removed from the report": 4137,
+   "Reasons for excluding quantities in tailings or waste rock": 780,
+   "Recycling comment": 68615,
+   "Substance criteria comment": 15651
+  },
+  "columns": [
+   "Reporting_Year / Année",
+   "NPRI_ID / No_INRP",
+   "Company_Name / Dénomination_sociale_de_l'entreprise",
+   "Facility_Name / Installation",
+   "NAICS / Code_SCIAN",
+   "NAICS Title EN / Titre Code SCIAN EN",
+   "NAICS Title FR / Titre Code SCIAN FR",
+   "PROVINCE",
+   "CAS_Number / No_CAS",
+   "Substance Name (English) / Nom de substance (Anglais)",
+   "Substance Name (French) / Nom de substance (Français)",
+   "Comment_Type_Name (English) Type_de_commentaire (Anglais)",
+   "Comment_Type_Name (French) Type_de_commentaire (Français)",
+   "Comment / Commentaires"
+  ],
+  "distinct_npri_ids": 15752,
+  "extraction_hits": {
+   "names_a_cause_production_or_shutdown": 47345,
+   "names_an_estimation_method": 27417,
+   "states_a_quantity_with_unit": 29950,
+   "states_a_year_over_year_change": 120317
+  },
+  "newest_year": "2025",
+  "npri_ids_found_in_geolocations": 15746,
+  "oldest_year": "1997",
+  "rows": 450168,
+  "rows_newest_year": 26674,
+  "text_chars": 39510609,
+  "with_text": 449429
+ },
+ "npri_geolocations": {
+  "columns": [
+   "Year of last filed report / Année de déclaration la plus récente",
+   "NPRI ID / ID INRP",
+   "Company Name / Raison Sociale",
+   "Facility Name / Nom de l'installation",
+   "Address line 1 / Première ligne dadresse",
+   "Address line 2 / Deuxième ligne dadresse",
+   "City / Ville",
+   "Province / Province",
+   "Postal Code / Code postal",
+   "Physical Land Survey Description / Description de l'arpentage",
+   "National Topographical Description / Description topographique nationale",
+   "Latitude / Latitude",
+   "Longitude / Longitude",
+   "Datum / Datum",
+   "NAICS / Code SCIAN",
+   "NAICS Code Title (English) / Titre Code SCIAN (Anglais)",
+   "NAICS Code Title (French) / Titre Code SCIAN (Francais)",
+   "Key Industrial Sector Code / Code des Secteurs industriels clés",
+   "Key Industrial Sector (English) / Secteurs industriels clés (Anglais)",
+   "Key Industrial Sector (French) / Secteurs industriels clés (Français)",
+   "Census Division (CD) Unique ID / No unique de la Division de recensement (DR)",
+   "Census Division (CD) Name / Nom de la Division de recensement (DR)",
+   "Census Sub Division (CSD) Unique ID / No unique de la Subdivision de recensement (SDR)",
+   "Census Sub Division (CSD) Name / Nom de la Subdivision de recensement (SDR)",
+   "Census Metropolitan Area (CMA) Unique ID / No unique de la Région métropolitaine de recensement (RMR)",
+   "Census Metropolitan Area (CMA) Name / Nom de la Région métropolitaine de recensement (RMR)",
+   "Economic Region (ER) Unique ID / No unique de la Région économique (RE)",
+   "Economic Region (ER) Name / Nom de la Région économique (RE)",
+   "Forward Sortation Area (FSA) / Région de tri d'acheminement (RTA)",
+   "Ecozone Unique ID / No unique de lécozone",
+   "English Ecozone Name / Nom anglais de lécozone",
+   "French Ecozone Name / Nom français de lécozone",
+   "Unique ID of the Major Drainage Area from the Water Survey of Canada (WSC) / No unique de laire de drainage principale des Relevés hydrologiques du Canada (RHC)",
+   "Major Drainage Area English Name / Nom anglais de laire de drainage principale",
+   "Major Drainage Area French Name / Nom français de laire de drainage principale",
+   "Sulphur Oxide Management Area (SOMA) / Zone de gestion des oxydes de soufre (ZGOS)",
+   "Ontario Pollution Emission Management Area (PEMA) / Zone de gestion des émission de polluants (ZGEP) de l'Ontario",
+   "Quebec Pollution Emission Management Area (PEMA) / Zone de gestion des émission de polluants (ZGEP) du Québec",
+   "Quebec City-Windsor Corridor / Corridor Québec-Windsor"
+  ],
+  "distinct_companies": 6101,
+  "distinct_npri_ids": 25172,
+  "facilities_last_reporting_newest_year": 7819,
+  "newest_last_report_year": "2025",
+  "oldest_last_report_year": "1993",
+  "rows": 25182
+ },
+ "npri_package": {
+  "date_published": "2026-11-26 00:00:00",
+  "license_id": "ca-ogl-lgo",
+  "metadata_modified": "2026-11-26T14:42:04.064069",
+  "resources": [
+   "View ECCC Data Mart (English)",
+   "View ECCC Data Mart (French)",
+   "NPRI-INRP_ReleasesRejets_1993-present.csv",
+   "NPRI-INRP_DisposalsEliminations_1993-present.csv",
+   "NPRI-INRP_DisposalsEliminations_TransfersTransferts_1993-present.csv",
+   "NPRI-INRP_GeolocationsGeolocalisation_1993-present.csv",
+   "NPRI-INRP_CommentsCommentaires_1997-present.csv"
+  ],
+  "title": "Bulk data files for all years – releases, disposals, transfers and facility locations"
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 10,
+  "made_this_run": 1,
+  "source_bodies": 10
+ },
+ "run_date": "2026-12-03",
+ "terms": {
+  "cc_by_4": {
+   "bytes": 32708,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Share — copy and redistribute the material in any medium or format for any purpose, even commercially.": true
+   },
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "epa": {
+   "bytes": 10968,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain and is not subject to domestic copyright protection under 17 U.S.C.": true
+   },
+   "url": "https://edg.epa.gov/EPA_Data_License.html"
+  },
+  "ogl": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You are free to: Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  }
+ },
+ "tri_2024": {
+  "by_classification": {
+   "Dioxin": 721,
+   "PBT": 11940,
+   "TRI": 64634
+  },
+  "carcinogen_rows": 21886,
+  "columns": 122,
+  "distinct_chemicals": 577,
+  "distinct_foreign_parents": 739,
+  "distinct_form_doc_ctrl_num": 77295,
+  "distinct_frs_id": 20916,
+  "distinct_standard_parents": 4232,
+  "distinct_trifd": 21482,
+  "rows": 77295,
+  "rows_with_cas": 77295,
+  "rows_with_foreign_parent": 11250,
+  "rows_with_standard_parent": 68006,
+  "states": 56,
+  "total_releases_lb": 3290590847,
+  "years": {
+   "2024": 77295
+  }
+ },
+ "tri_year_probe": {
+  "2025": 404
+ }
+}

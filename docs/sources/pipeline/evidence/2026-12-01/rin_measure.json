@@ -1,0 +1,736 @@
+{
+ "agenda_editions_listed": {
+  "count": 58,
+  "newest": "202510",
+  "oldest": "199510"
+ },
+ "eo12866_reviews": {
+  "completed_ytd": {
+   "by_decision": {
+    "Consistent with Change": 751,
+    "Consistent without Change": 57,
+    "Emergency": 1,
+    "Statutory or Judicial Deadline": 14,
+    "Withdrawn": 28
+   },
+   "by_stage": {
+    "Final Rule": 277,
+    "Final Rule No Material Change": 3,
+    "Interim Final Rule": 53,
+    "Notice": 131,
+    "Prerule": 31,
+    "Proposed Rule": 356
+   },
+   "distinct_rins": 747,
+   "economically_significant": 0,
+   "file_run_date": "2026-12-01",
+   "newest_completed": "2026-11-30",
+   "newest_received": "2026-11-20",
+   "reviews": 851,
+   "rin_well_formed": 851,
+   "rins_in_latest_agenda": 504
+  },
+  "under_review": {
+   "by_decision": {
+    "": 183
+   },
+   "by_stage": {
+    "Final Rule": 62,
+    "Final Rule No Material Change": 1,
+    "Interim Final Rule": 3,
+    "Notice": 34,
+    "Prerule": 1,
+    "Proposed Rule": 82
+   },
+   "distinct_rins": 183,
+   "economically_significant": 2,
+   "file_run_date": "2026-12-01",
+   "newest_completed": null,
+   "newest_received": "2026-11-30",
+   "reviews": 183,
+   "rin_well_formed": 183,
+   "rins_in_latest_agenda": 114
+  }
+ },
+ "federal_register": {
+  "by_type": {
+   "Notice": 5174,
+   "Presidential Document": 62,
+   "Proposed Rule": 434,
+   "Rule": 664
+  },
+  "citing_by_type": {
+   "Notice": 14,
+   "Proposed Rule": 329,
+   "Rule": 382
+  },
+  "distinct_rins_cited": 417,
+  "documents_citing_a_rin": 725,
+  "documents_read": 6334,
+  "documents_reported": 6334,
+  "newest_publication_date": "2026-11-30",
+  "pages": 7,
+  "rin_citations": 744,
+  "rin_well_formed": 416,
+  "window": "2026-09-01..2026-11-30"
+ },
+ "fetched": {
+  "rin_EO_RULES_UNDER_REVIEW.xml": {
+   "bytes": 95917,
+   "sha256": "1f7c7938d22290bc8b02261b38e1dacb06e4c5e7f060226f8a4a0b9686989595",
+   "url": "https://www.reginfo.gov/public/do/XMLViewFileAction?f=EO_RULES_UNDER_REVIEW.xml"
+  },
+  "rin_EO_RULE_COMPLETED_YTD.xml": {
+   "bytes": 790145,
+   "sha256": "de84b7dfe0afe9f75708d699e9598145885105fd927602171e24d2c219448af2",
+   "url": "https://www.reginfo.gov/public/do/XMLViewFileAction?f=EO_RULE_COMPLETED_YTD.xml"
+  },
+  "rin_eagenda_xml_report.html": {
+   "bytes": 64386,
+   "sha256": "b09a12c1a12a4a6da541bbbdac8852131bcf16d7e5a133696df61d4d0eff0cfd",
+   "url": "https://www.reginfo.gov/public/do/eAgendaXmlReport"
+  },
+  "rin_fr_docs_2026-09_11_p1.json": {
+   "bytes": 710158,
+   "sha256": "032468b6fb5c35ce018cd3b4e16d129da4c7139b394578e47c00da4591873780",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=1000&order=oldest&conditions%5Bpublication_date%5D%5Bgte%5D=2026-09-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&fields%5B%5D=document_number&fields%5B%5D=regulation_id_numbers&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=agencies"
+  },
+  "rin_fr_docs_2026-09_11_p2.json": {
+   "bytes": 709427,
+   "sha256": "19e10f23f3f867ee3191c4559322f6423361607f29d2832d472a0e3f80f88152",
+   "url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-09-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&fields%5B%5D=document_number&fields%5B%5D=regulation_id_numbers&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=agencies&format=json&order=oldest&page=2&per_page=1000&search_after_cursor=WzE3ODk0MzA0MDAwMDAsIjIwMjYtMTg4MDYiXQ"
+  },
+  "rin_fr_docs_2026-09_11_p3.json": {
+   "bytes": 709612,
+   "sha256": "b21a37d25774c29d55e2cadd2e57eac50073a73dd2cd5b3c5f0e750db01273bd",
+   "url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-09-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&fields%5B%5D=document_number&fields%5B%5D=regulation_id_numbers&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=agencies&format=json&order=oldest&page=3&per_page=1000&search_after_cursor=WzE3OTA2NDAwMDAwMDAsIjIwMjYtMTk4MzkiXQ"
+  },
+  "rin_fr_docs_2026-09_11_p4.json": {
+   "bytes": 686042,
+   "sha256": "da7ccb667d23840b79c5b9f48bdf5b32768c712af1ff59b16b7c4cd8ba41f26d",
+   "url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-09-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&fields%5B%5D=document_number&fields%5B%5D=regulation_id_numbers&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=agencies&format=json&order=oldest&page=4&per_page=1000&search_after_cursor=WzE3OTE4NDk2MDAwMDAsIjIwMjYtMjA4NzIiXQ"
+  },
+  "rin_fr_docs_2026-09_11_p5.json": {
+   "bytes": 699968,
+   "sha256": "103407beda82d792e8a6c16831e3ace1c5aed52ce469666b1aea5dcb80b4dcc5",
+   "url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-09-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&fields%5B%5D=document_number&fields%5B%5D=regulation_id_numbers&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=agencies&format=json&order=oldest&page=5&per_page=1000&search_after_cursor=WzE3OTMwNTkyMDAwMDAsIjIwMjYtMjE5MDUiXQ"
+  },
+  "rin_fr_docs_2026-09_11_p6.json": {
+   "bytes": 691095,
+   "sha256": "07a9206ce298434c8f1f04f51737c3e94d4dac7b6fd9cc4d5761c9fc98508af6",
+   "url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-09-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&fields%5B%5D=document_number&fields%5B%5D=regulation_id_numbers&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=agencies&format=json&order=oldest&page=6&per_page=1000&search_after_cursor=WzE3OTQyNjg4MDAwMDAsIjIwMjYtMjI5NDQiXQ"
+  },
+  "rin_fr_docs_2026-09_11_p7.json": {
+   "bytes": 235617,
+   "sha256": "f1b8919a3f8d31ce85158b4654372e32756f2098f90458ba0af4f0a586b8eb45",
+   "url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bpublication_date%5D%5Bgte%5D=2026-09-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-11-30&fields%5B%5D=document_number&fields%5B%5D=regulation_id_numbers&fields%5B%5D=type&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=agencies&format=json&order=oldest&page=7&per_page=1000&search_after_cursor=WzE3OTU1NjQ4MDAwMDAsIjIwMjYtMjM5NjgiXQ"
+  },
+  "rin_terms_fr_reader_aids.html": {
+   "bytes": 10596,
+   "sha256": "bf1f9fbf6ef7395be564e9be594c12060942921a5caf58d5f0bcd5a29efa7684",
+   "url": "https://www.federalregister.gov/reader-aids/developer-resources/rest-api"
+  },
+  "rin_terms_reginfo_disclaimer.html": {
+   "bytes": 50266,
+   "sha256": "dc52d45e87480c3287c23305ac76bdcbed0f33c29b560a316544fff9aaac2118",
+   "url": "https://www.reginfo.gov/public/jsp/Utilities/disclaimer.myjsp"
+  },
+  "rin_ua_202504.xml": {
+   "bytes": 16586837,
+   "sha256": "b37f2aa0a464a572160621cd154e789db834c75b0ed9fcc948dbca3b99b9ba06",
+   "url": "https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_202504.xml"
+  },
+  "rin_ua_202510.xml": {
+   "bytes": 17624465,
+   "sha256": "4dc85fe08251eed1499dee5f2a2f7e3fcf4717baf468409c1f884dd68782b75f",
+   "url": "https://www.reginfo.gov/public/do/XMLViewFileAction?f=REGINFO_RIN_DATA_202510.xml"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "agenda_agency": "Office for Civil Rights",
+   "agenda_cfr": [
+    "45 CFR 160",
+    "45 CFR 164"
+   ],
+   "agenda_department": "HHS",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_title": "HIPAA Privacy Rule: Changes to Support Coordinated Care and Individual Engagement and Reduce Regulatory Burdens",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Health and Human Services Department",
+    "Office of the Secretary"
+   ],
+   "fr_document_number": "2026-23429",
+   "fr_publication_date": "2026-11-19",
+   "fr_title": "HIPAA Privacy Rule: Changes To Support Coordinated Care and Individual Engagement and Reduce Regulatory Burdens",
+   "fr_type": "Rule",
+   "rin": "0945-AA00"
+  },
+  {
+   "agenda_agency": "Wage and Hour Division",
+   "agenda_cfr": [
+    "29 CFR 500.20(h)(4)",
+    "29 CFR part 795",
+    "29 CFR 825.102"
+   ],
+   "agenda_department": "DOL",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Labor Department",
+    "Wage and Hour Division"
+   ],
+   "fr_document_number": "2026-23777",
+   "fr_publication_date": "2026-11-23",
+   "fr_title": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+   "fr_type": "Rule",
+   "rin": "1235-AA46"
+  },
+  {
+   "agenda_agency": "Administration for Children and Families",
+   "agenda_cfr": [
+    "45 CFR 1302.23",
+    "45 CFR 1302.90",
+    "45 CFR 1302.91"
+   ],
+   "agenda_department": "HHS",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Restoring Flexibility to Support Head Start Program Access",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Health and Human Services Department",
+    "Children and Families Administration"
+   ],
+   "fr_document_number": "2026-23279",
+   "fr_publication_date": "2026-11-16",
+   "fr_title": "Restoring Flexibility To Support Head Start Program Access",
+   "fr_type": "Rule",
+   "rin": "0970-AD21"
+  },
+  {
+   "agenda_agency": "Employee Benefits Security Administration",
+   "agenda_cfr": [
+    "29 CFR 2550.404a-1"
+   ],
+   "agenda_department": "DOL",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Prudence and Loyalty in Selecting Plan Investments and Exercising Shareholder Rights",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Labor Department",
+    "Employee Benefits Security Administration"
+   ],
+   "fr_document_number": "2026-23936",
+   "fr_publication_date": "2026-11-24",
+   "fr_title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+   "fr_type": "Proposed Rule",
+   "rin": "1210-AC37"
+  },
+  {
+   "agenda_agency": "National Park Service",
+   "agenda_cfr": [
+    "36 CFR 13.42"
+   ],
+   "agenda_department": "DOI",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_title": "Alaska; Hunting and Trapping in National Preserves",
+   "documents_in_window_citing_this_rin": 2,
+   "fr_agencies": [
+    "Interior Department",
+    "National Park Service"
+   ],
+   "fr_document_number": "2026-21299",
+   "fr_publication_date": "2026-10-19",
+   "fr_title": "Alaska; Wildlife, Harvest, and Access",
+   "fr_type": "Rule",
+   "rin": "1024-AE96"
+  },
+  {
+   "agenda_agency": "United States Fish and Wildlife Service",
+   "agenda_cfr": [
+    "50 CFR 17"
+   ],
+   "agenda_department": "DOI",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Endangered and Threatened Wildlife and Plants; Listing Determination and Critical Habitat Designation for Columbia Torrent Salamander and Cascade Torrent Salamander",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Interior Department",
+    "Fish and Wildlife Service"
+   ],
+   "fr_document_number": "2026-24220",
+   "fr_publication_date": "2026-11-30",
+   "fr_title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Cascade and Columbia Torrent Salamanders",
+   "fr_type": "Proposed Rule",
+   "rin": "1018-BH31"
+  },
+  {
+   "agenda_agency": "National Oceanic and Atmospheric Administration",
+   "agenda_cfr": [
+    "Not Yet Determined"
+   ],
+   "agenda_department": "DOC",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Taking and Importing Marine Mammals; Taking Marine Mammals Incidental to the Washington State Parks and Recreation Commission's Marine Facilities Replacement Program",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "fr_document_number": "2026-23365",
+   "fr_publication_date": "2026-11-17",
+   "fr_title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Washington State Parks and Recreation Commission's Marine Facilities Replacement Program in North Puget Sound, Washington",
+   "fr_type": "Rule",
+   "rin": "0648-BO18"
+  },
+  {
+   "agenda_agency": "Food and Drug Administration",
+   "agenda_cfr": [
+    "21 CFR 190.1"
+   ],
+   "agenda_department": "HHS",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Rulemaking to Provide by Regulation that an Ingredient Is Not Excluded From the Dietary Supplement Definition",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "fr_document_number": "2026-23351",
+   "fr_publication_date": "2026-11-17",
+   "fr_title": "Rulemaking To Provide That N-acetyl-L-cysteine Is Not Excluded From the Dietary Supplement Definition",
+   "fr_type": "Proposed Rule",
+   "rin": "0910-AI91"
+  },
+  {
+   "agenda_agency": "Employee Benefits Security Administration",
+   "agenda_cfr": [
+    "29 CFR 2550.408b-2"
+   ],
+   "agenda_department": "DOL",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_title": "Improving Transparency into Pharmacy Benefit Manager Fee Disclosure",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Labor Department",
+    "Employee Benefits Security Administration"
+   ],
+   "fr_document_number": "2026-22306",
+   "fr_publication_date": "2026-11-02",
+   "fr_title": "Improving Transparency Into Pharmacy Benefit Manager Fee Disclosure",
+   "fr_type": "Rule",
+   "rin": "1210-AB37"
+  },
+  {
+   "agenda_agency": "Centers for Medicare & Medicaid Services",
+   "agenda_cfr": [
+    "42 CFR 403",
+    "42 CFR 416",
+    "42 CFR 418",
+    "42 CFR 460"
+   ],
+   "agenda_department": "HHS",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Cutting Administrative Requirements for Excellence in Patient Care (CMS-3484)",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Health and Human Services Department",
+    "Centers for Medicare & Medicaid Services"
+   ],
+   "fr_document_number": "2026-22812",
+   "fr_publication_date": "2026-11-10",
+   "fr_title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
+   "fr_type": "Proposed Rule",
+   "rin": "0938-AW04"
+  },
+  {
+   "agenda_agency": "U.S. Immigration and Customs Enforcement",
+   "agenda_cfr": [
+    "8 CFR Part 281"
+   ],
+   "agenda_department": "DHS",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_title": "Imposition and Collection of Civil Penalties for Certain Immigration-Related Violations",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Homeland Security Department",
+    "Justice Department",
+    "Executive Office for Immigration Review"
+   ],
+   "fr_document_number": "2026-21024",
+   "fr_publication_date": "2026-10-14",
+   "fr_title": "Imposition and Collection of Civil Penalties for Certain Immigration-Related Violations",
+   "fr_type": "Rule",
+   "rin": "1653-AA96"
+  },
+  {
+   "agenda_agency": "Forest Service",
+   "agenda_cfr": [
+    "36 CFR 251",
+    "36 CFR 254"
+   ],
+   "agenda_department": "USDA",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Administrative Site Leases",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Agriculture Department",
+    "Forest Service"
+   ],
+   "fr_document_number": "2026-22296",
+   "fr_publication_date": "2026-11-02",
+   "fr_title": "Administrative Site Leases",
+   "fr_type": "Rule",
+   "rin": "0596-AD68"
+  },
+  {
+   "agenda_agency": "National Credit Union Administration",
+   "agenda_cfr": [
+    "12 CFR 711.3",
+    "12 CFR 711.6"
+   ],
+   "agenda_department": "NCUA",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Thresholds Increase for the Major Assets Prohibition of the Depository Institution Management Interlocks Act Rule",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "National Credit Union Administration"
+   ],
+   "fr_document_number": "2026-23994",
+   "fr_publication_date": "2026-11-25",
+   "fr_title": "Thresholds Increase for the Major Assets Prohibition of the Depository Institution Management Interlocks Act Rule",
+   "fr_type": "Rule",
+   "rin": "3133-AF89"
+  },
+  {
+   "agenda_agency": "United States Fish and Wildlife Service",
+   "agenda_cfr": [
+    "50 CFR 17"
+   ],
+   "agenda_department": "DOI",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Endangered and Threatened Wildlife and Plants; Listing Determination and Critical Habitat Designation for Ferris' Copper Butterfly",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Interior Department",
+    "Fish and Wildlife Service"
+   ],
+   "fr_document_number": "2026-24219",
+   "fr_publication_date": "2026-11-30",
+   "fr_title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Ferris's Copper",
+   "fr_type": "Proposed Rule",
+   "rin": "1018-BH95"
+  },
+  {
+   "agenda_agency": "Substance Abuse and Mental Health Services Administration",
+   "agenda_cfr": [
+    "None"
+   ],
+   "agenda_department": "HHS",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs using Oral Fluid (OFMG)",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Health and Human Services Department"
+   ],
+   "fr_document_number": "2026-22121",
+   "fr_publication_date": "2026-10-29",
+   "fr_title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Oral Fluid (OFMG)",
+   "fr_type": "Proposed Rule",
+   "rin": "0930-AA41"
+  },
+  {
+   "agenda_agency": "U.S. Citizenship and Immigration Services",
+   "agenda_cfr": [
+    "8 CFR Part(s) 106 and 216"
+   ],
+   "agenda_department": "DHS",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_title": "U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Homeland Security Department"
+   ],
+   "fr_document_number": "2026-20016",
+   "fr_publication_date": "2026-09-30",
+   "fr_title": "U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule",
+   "fr_type": "Rule",
+   "rin": "1615-AC93"
+  },
+  {
+   "agenda_agency": "Office of Postsecondary Education",
+   "agenda_cfr": [
+    "34 CFR 600",
+    "34 CFR 602"
+   ],
+   "agenda_department": "ED",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Accreditation Issues",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Education Department"
+   ],
+   "fr_document_number": "2026-22174",
+   "fr_publication_date": "2026-10-30",
+   "fr_title": "Accreditation, Innovation, and Modernization: The Secretary's Recognition of Accrediting Agencies; Institutional Eligibility Under the Higher Education Act of 1965, as Amended; Student Assistance General Provisions",
+   "fr_type": "Rule",
+   "rin": "1840-AD82"
+  },
+  {
+   "agenda_agency": "Office of the Secretary",
+   "agenda_cfr": [
+    "29 CFR 18A"
+   ],
+   "agenda_department": "DOL",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_title": "Office of Administrative Law Judges (OALJ) E-Filing",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Labor Department",
+    "Office of the Secretary"
+   ],
+   "fr_document_number": "2026-22761",
+   "fr_publication_date": "2026-11-09",
+   "fr_title": "Rules of Practice and Procedure for Administrative Hearings Before the Office of Administrative Law Judges",
+   "fr_type": "Rule",
+   "rin": "1290-AA36"
+  },
+  {
+   "agenda_agency": "National Highway Traffic Safety Administration",
+   "agenda_cfr": [
+    "49 CFR 1.95"
+   ],
+   "agenda_department": "DOT",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Amendments to FMVSS No. 127; Light Vehicle Automatic Emergency Braking",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Transportation Department",
+    "National Highway Traffic Safety Administration"
+   ],
+   "fr_document_number": "2026-24140",
+   "fr_publication_date": "2026-11-27",
+   "fr_title": "Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehicles",
+   "fr_type": "Proposed Rule",
+   "rin": "2127-AM69"
+  },
+  {
+   "agenda_agency": "Nuclear Regulatory Commission",
+   "agenda_cfr": [
+    "10 CFR 21",
+    "10 CFR 50",
+    "10 CFR 52",
+    "10 CFR 70"
+   ],
+   "agenda_department": "NRC",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_title": "Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight [NRC-2025-1138]",
+   "documents_in_window_citing_this_rin": 1,
+   "fr_agencies": [
+    "Nuclear Regulatory Commission"
+   ],
+   "fr_document_number": "2026-19568",
+   "fr_publication_date": "2026-09-24",
+   "fr_title": "Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight",
+   "fr_type": "Proposed Rule",
+   "rin": "3150-AL45"
+  }
+ ],
+ "join_fr_rin_to_latest_agenda": {
+  "citations_resolving": 584,
+  "citations_to_rins_cited_by_5_or_more_documents": 287,
+  "distinct_missing": 142,
+  "distinct_rins_cited": 417,
+  "distinct_rins_resolving": 275,
+  "documents_citing_a_rin": 725,
+  "documents_with_every_rin_resolving": 574,
+  "fr_agency_slug_vs_agenda_department_note": "not compared automatically; the hand check reads agency and title",
+  "fr_title_equals_agenda_title_after_normalising": 92,
+  "missing_but_in_an_eo12866_review_file": 49,
+  "missing_but_in_previous_edition_202504": 5,
+  "missing_examples": [
+   "0579-AE70",
+   "0596-AD78",
+   "0605-AA93",
+   "0605-AA95",
+   "0607-AA75",
+   "0625-XC06",
+   "0648-BO48",
+   "0648-BO57",
+   "0648-BO60",
+   "0648-BO61",
+   "0648-BO62",
+   "0693-XC14",
+   "0694-AK50",
+   "0694-AK57",
+   "0694-AK59"
+  ],
+  "missing_in_neither": 88,
+  "most_cited_resolving_rins": [
+   [
+    "2120-AA64",
+    173,
+    "Airworthiness Directives"
+   ],
+   [
+    "2120-AA66",
+    51,
+    "Airspace Actions"
+   ],
+   [
+    "1625-AA00",
+    44,
+    "Safety Zone Regulations"
+   ],
+   [
+    "1625-AA08",
+    10,
+    "Regatta and Marine Parade Regulations"
+   ],
+   [
+    "1625-AA09",
+    9,
+    "Drawbridge Regulations"
+   ],
+   [
+    "1545-BS05",
+    3,
+    "Guidance on the application of the fundamental public policy against racial discrimination in schools"
+   ],
+   [
+    "1545-BR82",
+    3,
+    "Information Returns and Statements with Respect to Qualified Opportunity Funds"
+   ],
+   [
+    "0938-AV88",
+    3,
+    "Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, Medicare Cost Plan Program, and PACE (CMS-4214)"
+   ]
+  ],
+  "resolving_by_document_type": {
+   "Notice": 4,
+   "Proposed Rule": 257,
+   "Rule": 323
+  },
+  "resolving_rins_cited_by_5_or_more_documents": 5,
+  "rin_citations": 744
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 14,
+  "made_this_run": 0,
+  "source_bodies": 14
+ },
+ "run_date": "2026-12-01",
+ "terms": {
+  "federal_register_api_page": {
+   "bytes": 10596,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "note": "a quote found here means the HTML page answered with its CAPTCHA wall; the API itself answered without one (section 3)",
+   "quotes": {
+    "Your request has been flagged as potentially automated.": true
+   },
+   "url": "https://www.federalregister.gov/reader-aids/developer-resources/rest-api"
+  },
+  "reginfo_disclaimer": {
+   "bytes": 50266,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.reginfo.gov/public/jsp/Utilities/disclaimer.myjsp"
+  }
+ },
+ "unified_agenda": {
+  "abstract_characters": 2531433,
+  "agency_contacts_counted_not_written": 4401,
+  "by_priority": {
+   "": 2,
+   "Economically Significant": 345,
+   "Info./Admin./Other": 101,
+   "Other Significant": 1275,
+   "Routine and Frequent": 41,
+   "Substantive, Nonsignificant": 2190
+  },
+  "by_rin_status": {
+   "First Time Published in The Unified Agenda": 1119,
+   "Previously Published in The Unified Agenda": 2835
+  },
+  "by_stage": {
+   "Completed Actions": 628,
+   "Final Rule Stage": 985,
+   "Long-Term Actions": 808,
+   "Prerule Stage": 96,
+   "Proposed Rule Stage": 1437
+  },
+  "departments": 76,
+  "departments_top": [
+   [
+    "DOI",
+    439
+   ],
+   [
+    "DOT",
+    390
+   ],
+   [
+    "TREAS",
+    312
+   ],
+   [
+    "DOC",
+    311
+   ],
+   [
+    "HHS",
+    253
+   ],
+   [
+    "EPA",
+    214
+   ],
+   [
+    "USDA",
+    171
+   ],
+   [
+    "DOL",
+    165
+   ],
+   [
+    "DOW",
+    136
+   ],
+   [
+    "FCC",
+    125
+   ],
+   [
+    "DOJ",
+    122
+   ],
+   [
+    "VA",
+    118
+   ]
+  ],
+  "distinct_rins": 3954,
+  "edition": "202510",
+  "entries": 3954,
+  "file_run_date": "2026-07-03-04:00",
+  "latest_timetable_month": "3000-12",
+  "other_free_text_characters (need, costs and benefits, legal basis, alternatives, risks, additional info, deadline text)": 414388,
+  "rin_well_formed": 3954,
+  "timetable_rows": 9995,
+  "with_abstract": 3954,
+  "with_cfr_citation": 3954,
+  "with_fr_citation_in_timetable": 1936,
+  "with_legal_authority": 3954,
+  "with_legal_deadline": 435,
+  "with_naics": 124,
+  "with_related_rin": 379,
+  "with_timetable": 3954
+ }
+}

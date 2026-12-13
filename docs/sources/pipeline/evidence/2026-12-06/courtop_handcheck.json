@@ -1,0 +1,482 @@
+{
+ "run_date": "2026-12-06",
+ "note": "Case captions were compared by hand from the cached source bodies and are not copied here; captions can name private parties. Rows hold identifiers only.",
+ "wikidata_P7063_to_scotus_slip": {
+  "join": "U.S. Supreme Court docket number (Wikidata P7063) = slip-opinion docket, terms 2017-2026",
+  "sample": "every 14th of the 287 resolved pairs",
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "qid": "Q7099310",
+    "wikidata_P7063": "18-956",
+    "slip_docket": "18-956",
+    "slip_cite": "593 U.S. 1",
+    "slip_date": "4/05/21",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q48814594",
+    "wikidata_P7063": "17-494",
+    "slip_docket": "17-494",
+    "slip_cite": "585 U.S. 162",
+    "slip_date": "6/21/18",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q55615033",
+    "wikidata_P7063": "16-499",
+    "slip_docket": "16-499",
+    "slip_cite": "584 U.S. 241",
+    "slip_date": "4/24/18",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q39057692",
+    "wikidata_P7063": "16-980",
+    "slip_docket": "16-980",
+    "slip_cite": "584 U.S. 756",
+    "slip_date": "6/11/18",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q107394815",
+    "wikidata_P7063": "19-416",
+    "slip_docket": "19-416",
+    "slip_cite": "593 U.S. 628",
+    "slip_date": "6/17/21",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q109253054",
+    "wikidata_P7063": "21-588",
+    "slip_docket": "21-588 (21A85)",
+    "slip_cite": "595 U.S. 74",
+    "slip_date": "12/10/21",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q60785613",
+    "wikidata_P7063": "17-1625",
+    "slip_docket": "17-1625",
+    "slip_cite": "586 U.S. 334",
+    "slip_date": "3/04/19",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q65073516",
+    "wikidata_P7063": "17-1484",
+    "slip_docket": "17-1484",
+    "slip_cite": "587 U.S. 566",
+    "slip_date": "6/03/19",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q85753477",
+    "wikidata_P7063": "18-1171",
+    "slip_docket": "18-1171",
+    "slip_cite": "589 U.S. 327",
+    "slip_date": "3/23/20",
+    "caption_overlap": 0.86,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 0.86)"
+   },
+   {
+    "qid": "Q85813288",
+    "wikidata_P7063": "16-1275",
+    "slip_docket": "16-1275",
+    "slip_cite": "587 U.S. 761",
+    "slip_date": "6/17/19",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q96402467",
+    "wikidata_P7063": "18-1233",
+    "slip_docket": "18-1233",
+    "slip_cite": "590 U.S. 212",
+    "slip_date": "4/23/20",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q97189596",
+    "wikidata_P7063": "19-46",
+    "slip_docket": "19-46",
+    "slip_cite": "591 U.S. 549",
+    "slip_date": "6/30/20",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q104878313",
+    "wikidata_P7063": "19-5807",
+    "slip_docket": "19-5807",
+    "slip_cite": "593 U.S. 255",
+    "slip_date": "5/17/21",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q110588839",
+    "wikidata_P7063": "21-418",
+    "slip_docket": "21-418",
+    "slip_cite": "597 U.S. 507",
+    "slip_date": "6/27/22",
+    "caption_overlap": 0.75,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 0.75)"
+   },
+   {
+    "qid": "Q112787475",
+    "wikidata_P7063": "19-896",
+    "slip_docket": "19-896",
+    "slip_cite": "596 U.S. 573",
+    "slip_date": "6/13/22",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q123171175",
+    "wikidata_P7063": "20-437",
+    "slip_docket": "20-437",
+    "slip_cite": "593 U.S. 321",
+    "slip_date": "5/24/21",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q124812580",
+    "wikidata_P7063": "18-1447",
+    "slip_docket": "18-1447",
+    "slip_cite": "592 U.S. 207",
+    "slip_date": "2/03/21",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q124816920",
+    "wikidata_P7063": "17-1660",
+    "slip_docket": "17-1660",
+    "slip_cite": "586 U.S. 38",
+    "slip_date": "1/07/19",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q124820602",
+    "wikidata_P7063": "17-1307",
+    "slip_docket": "17-1307",
+    "slip_cite": "586 U.S. 466",
+    "slip_date": "3/20/19",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   },
+   {
+    "qid": "Q124823422",
+    "wikidata_P7063": "16-1017",
+    "slip_docket": "16-1017",
+    "slip_cite": "585 U.S. 528",
+    "slip_date": "6/22/18",
+    "caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "Wikidata item and slip opinion carry the same docket and the case captions agree (word overlap 1.00)"
+   }
+  ],
+  "outside_sample": "2 of 287 resolved pairs have caption overlap below 0.5: Q65060154 cites docket 17-1618, which the slip table gives to the consolidated lead case (the Wikidata item is a companion case, docket 18-107); Q124808172 differs only by abbreviation (correct)."
+ },
+ "cap_dc_circuit_docket_to_govinfo_uscourts": {
+  "join": "D.C. Circuit docket number in CAP F.3d (volumes 906-935) = docket in the GovInfo USCOURTS-caDC package id",
+  "sample": "20 pairs spread evenly over the 167 matches; GovInfo MODS read for each",
+  "checked": 20,
+  "correct": 19,
+  "pairs": [
+   {
+    "cap_cite": "906 F.3d 1049",
+    "cap_id": 12518842,
+    "cap_docket": "No. 17-1155; C/w 17-1181",
+    "cap_date": "2018-08-17",
+    "govinfo_package": "USCOURTS-caDC-17-01155",
+    "govinfo_opinion_dates": [
+     "2018-08-17"
+    ],
+    "govinfo_caption_overlap": 0.5,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "909 F.3d 1162",
+    "cap_id": 12519239,
+    "cap_docket": "No. 17-1188",
+    "cap_date": "2018-12-07",
+    "govinfo_package": "USCOURTS-caDC-17-01188",
+    "govinfo_opinion_dates": [
+     "2018-12-07"
+    ],
+    "govinfo_caption_overlap": 0.75,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "910 F.3d 1245",
+    "cap_id": 12519383,
+    "cap_docket": "No. 16-3078",
+    "cap_date": "2018-12-21",
+    "govinfo_package": "USCOURTS-caDC-16-03078",
+    "govinfo_opinion_dates": [
+     "2018-07-03"
+    ],
+    "govinfo_caption_overlap": 0.33,
+    "verdict": "incorrect",
+    "note": "same docket and same case caption, but the GovInfo package holds only a 2018-07-03 opinion; the CAP opinion of 2018-12-21 is not in it, so the opinion-level link fails"
+   },
+   {
+    "cap_cite": "912 F.3d 605",
+    "cap_id": 12519685,
+    "cap_docket": "No. 17-5068",
+    "cap_date": "2018-08-21",
+    "govinfo_package": "USCOURTS-caDC-17-05068",
+    "govinfo_opinion_dates": [
+     "2018-08-21",
+     "2018-12-21"
+    ],
+    "govinfo_caption_overlap": 0.5,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "913 F.3d 117",
+    "cap_id": 12519744,
+    "cap_docket": "No. 17-5082",
+    "cap_date": "2019-01-15",
+    "govinfo_package": "USCOURTS-caDC-17-05082",
+    "govinfo_opinion_dates": [
+     "2019-01-15"
+    ],
+    "govinfo_caption_overlap": 0.5,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "916 F.3d 1047",
+    "cap_id": 12520127,
+    "cap_docket": "No. 18-3052",
+    "cap_date": "2019-02-26",
+    "govinfo_package": "USCOURTS-caDC-18-03052",
+    "govinfo_opinion_dates": [
+     "2019-02-26"
+    ],
+    "govinfo_caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "916 F.3d 1",
+    "cap_id": 12520122,
+    "cap_docket": "No. 17-5207",
+    "cap_date": "2019-02-19",
+    "govinfo_package": "USCOURTS-caDC-17-05207",
+    "govinfo_opinion_dates": [
+     "2019-02-19"
+    ],
+    "govinfo_caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "918 F.3d 944",
+    "cap_id": 12520484,
+    "cap_docket": "No. 18-7066",
+    "cap_date": "2019-03-15",
+    "govinfo_package": "USCOURTS-caDC-18-07066",
+    "govinfo_opinion_dates": [
+     "2019-03-15"
+    ],
+    "govinfo_caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "920 F.3d 842",
+    "cap_id": 12520733,
+    "cap_docket": "No. 17-5149",
+    "cap_date": "2019-04-05",
+    "govinfo_package": "USCOURTS-caDC-17-05149",
+    "govinfo_opinion_dates": [
+     "2019-04-05"
+    ],
+    "govinfo_caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "921 F.3d 257",
+    "cap_id": 12520793,
+    "cap_docket": "No. 17-1273",
+    "cap_date": "2019-04-23",
+    "govinfo_package": "USCOURTS-caDC-17-01273",
+    "govinfo_opinion_dates": [
+     "2019-04-23"
+    ],
+    "govinfo_caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "923 F.3d 1095",
+    "cap_id": 12521006,
+    "cap_docket": "No. 18-7052; C/w 18-7053; No. 18-7060; C/w 18-7065; 18-7090; No. 18-7122",
+    "cap_date": "2019-05-10",
+    "govinfo_package": "USCOURTS-caDC-18-07052",
+    "govinfo_opinion_dates": [
+     "2019-05-10"
+    ],
+    "govinfo_caption_overlap": 1.0,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "924 F.3d 1261",
+    "cap_id": 12521139,
+    "cap_docket": "No. 17-1266",
+    "cap_date": "2019-05-24",
+    "govinfo_package": "USCOURTS-caDC-17-01266",
+    "govinfo_opinion_dates": [
+     "2019-05-24"
+    ],
+    "govinfo_caption_overlap": 0.0,
+    "verdict": "correct",
+    "note": "same docket and decision date; CAP abbreviates the caption under a different party of the same partnership tax case, so the word overlap is 0"
+   },
+   {
+    "cap_cite": "925 F.3d 1240",
+    "cap_id": 12521268,
+    "cap_docket": "No. 17-7071",
+    "cap_date": "2019-06-07",
+    "govinfo_package": "USCOURTS-caDC-17-07071",
+    "govinfo_opinion_dates": [
+     "2019-06-07"
+    ],
+    "govinfo_caption_overlap": 0.33,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "925 F.3d 503",
+    "cap_id": 12521310,
+    "cap_docket": "No. 17-5203",
+    "cap_date": "2019-06-04",
+    "govinfo_package": "USCOURTS-caDC-17-05203",
+    "govinfo_opinion_dates": [
+     "2019-06-04"
+    ],
+    "govinfo_caption_overlap": 0.4,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "926 F.3d 837",
+    "cap_id": 12521455,
+    "cap_docket": "No. 18-1037; C/w 18-1043",
+    "cap_date": "2019-06-14",
+    "govinfo_package": "USCOURTS-caDC-18-01037",
+    "govinfo_opinion_dates": [
+     "2019-06-14"
+    ],
+    "govinfo_caption_overlap": 0.33,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "927 F.3d 532",
+    "cap_id": 12521553,
+    "cap_docket": "No. 18-1028",
+    "cap_date": "2019-06-25",
+    "govinfo_package": "USCOURTS-caDC-18-01028",
+    "govinfo_opinion_dates": [
+     "2019-06-25"
+    ],
+    "govinfo_caption_overlap": 0.5,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "928 F.3d 1070",
+    "cap_id": 12521607,
+    "cap_docket": "No. 17-7152",
+    "cap_date": "2019-07-05",
+    "govinfo_package": "USCOURTS-caDC-17-07152",
+    "govinfo_opinion_dates": [
+     "2019-07-05"
+    ],
+    "govinfo_caption_overlap": 0.33,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "929 F.3d 737",
+    "cap_id": 12521809,
+    "cap_docket": "No. 18-1160",
+    "cap_date": "2019-07-12",
+    "govinfo_package": "USCOURTS-caDC-18-01160",
+    "govinfo_opinion_dates": [
+     "2019-07-12"
+    ],
+    "govinfo_caption_overlap": 0.67,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "930 F.3d 519",
+    "cap_id": 12521907,
+    "cap_docket": "No. 18-7028",
+    "cap_date": "2019-07-19",
+    "govinfo_package": "USCOURTS-caDC-18-07028",
+    "govinfo_opinion_dates": [
+     "2019-07-19"
+    ],
+    "govinfo_caption_overlap": 0.67,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   },
+   {
+    "cap_cite": "932 F.3d 957",
+    "cap_id": 12522220,
+    "cap_docket": "No. 18-3003",
+    "cap_date": "2019-08-02",
+    "govinfo_package": "USCOURTS-caDC-18-03003",
+    "govinfo_opinion_dates": [
+     "2019-08-02"
+    ],
+    "govinfo_caption_overlap": 0.33,
+    "verdict": "correct",
+    "note": "same D.C. Circuit docket, the GovInfo opinion date equals the CAP decision date and the captions agree"
+   }
+  ]
+ }
+}

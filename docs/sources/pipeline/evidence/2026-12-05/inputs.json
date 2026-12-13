@@ -1,0 +1,173 @@
+{
+ "archive": {
+  "bucket": "data-foundry-raw-artifacts",
+  "key": "research/pipeline/snapshots/drug-cost-cms-nadac/2026-11-29/snapshot.tar.gz",
+  "bytes": 260804933,
+  "sha256": "e17a81781dbae4586a5df2ed5589a7ce152d9317eec964bb00b89782c8821670"
+ },
+ "note": "The round's inputs are the NADAC snapshot exactly as archived on 2026-11-29 by the Archive source snapshot workflow (run 46269819560): the fourteen yearly NADAC tables 2013 to 2026, First Time NADAC Rates, each table's metastore record, the archived licence-label URL and manifest.json. On 2026-12-05 the scout session fetched the object from R2 with wrangler and its SHA-256 matched. replay.sh fetches it again, checks the hash, extracts it and re-runs scripts/nadac_assess.py.",
+ "replay": [
+  [
+   "scripts/nadac_assess.py",
+   "results/nadac_assess.txt"
+  ]
+ ],
+ "acquisition_only": [],
+ "files": [
+  {
+   "path": "drug-cost-cms-nadac/manifest.json",
+   "bytes": 10032,
+   "sha256": "0242e102579a6637f0ea9f68a4e6bf17f7aec4cf438ee8a98c0b6fd2ebdd2d2f"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2013.csv",
+   "bytes": 9829601,
+   "sha256": "01437654b2296cc9a5a1fc07fc2ddcc3759b898e8945dfb4124a80987e642075"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2013.metadata.json",
+   "bytes": 1864,
+   "sha256": "e1b99c55bbcd4c41912a6ac062b912f77ba9d9c1fedf908d0a50739f50360c61"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2014.csv",
+   "bytes": 107196472,
+   "sha256": "00928f2ff53981a5609553f369894fab504f9b55054955fa48beff037fde7f77"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2014.metadata.json",
+   "bytes": 1864,
+   "sha256": "02f0956d75f0b3d4f9e6871f832799694e84bdd16d263a17ce71cd272777bd66"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2015.csv",
+   "bytes": 108077089,
+   "sha256": "5a756ffe7eb44b978ff589454e9cf790ae245edff742b4aaa656f24bbf4a33d4"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2015.metadata.json",
+   "bytes": 1840,
+   "sha256": "f3ec3a1c435649e971b03d98fb2cfd4e670259ec3615e3cb2d23c21ef7079fcb"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2016.csv",
+   "bytes": 110551092,
+   "sha256": "7b2a3959683470827ed4e51c61d1a3835e386eaaf1b1980d6414bbf94254f729"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2016.metadata.json",
+   "bytes": 1864,
+   "sha256": "32ce1c3716876dc066e8f6bc478273f7eb6a0c896c76ac2f6f0161b336437477"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2017.csv",
+   "bytes": 113309732,
+   "sha256": "8ccfb8877e0fd94cc6a6481d46c243a31ced3c14c5c62676489d8413ae8ea436"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2017.metadata.json",
+   "bytes": 1864,
+   "sha256": "53615a9db0ea8eb5cc875bc04793eb8601021d75cc401d8348cee3d3204b9f36"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2018.csv",
+   "bytes": 114714084,
+   "sha256": "aa341b4f33654e62d592b7568b83a0898c564598e8c57427144c42552344748a"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2018.metadata.json",
+   "bytes": 1864,
+   "sha256": "6ea4e91d750d86bd080281e9481ea9cd176fe87fa9f643e41749549b1d7ea90d"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2019.csv",
+   "bytes": 115514176,
+   "sha256": "e9ba97712a5aec999bf02b8430f738072cfdcc1445a12e28313cf7039f980e83"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2019.metadata.json",
+   "bytes": 1864,
+   "sha256": "e3df08ffbb5d0cd2dd92561849481b6ad596dcddeabe8d9e1ac1f58f107032ad"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2020.csv",
+   "bytes": 116131165,
+   "sha256": "82733a7ab7c537568ade0f331ebd2e53a36ea34e169b9d5ecdb41ac5af8088e8"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2020.metadata.json",
+   "bytes": 1864,
+   "sha256": "27d8c7c0634098b31bfff9a57b5819cb6025833ded6e941effbf0e8f3fac6115"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2021.csv",
+   "bytes": 114747272,
+   "sha256": "18abb722629bb4b22032e6cc3a033fe272744aad76e708716821ee0e355e22b5"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2021.metadata.json",
+   "bytes": 1828,
+   "sha256": "52546f98cde54b60278f902bbb12f4079d14d1d1ec35a16441b5ec1080c59291"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2022.csv",
+   "bytes": 116306476,
+   "sha256": "ba95f6046cfaa5c4a8ef48e5cd075f9691d3ca3dd10dbe445100319f35caae75"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2022.metadata.json",
+   "bytes": 1710,
+   "sha256": "6d4ca06763f24d3c33c97432836b9c389e8b94ea8b46ac1bd28743d42e39aaeb"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2023.csv",
+   "bytes": 121591624,
+   "sha256": "d5c6c17fba0bab0b26eefb3c39265181869b2a3052114d3a7d9d36dcae867db5"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2023.metadata.json",
+   "bytes": 1722,
+   "sha256": "b973d8899e76f6d010d3e4992a9acbd41270c46023f8a5c808b42a3b776fd029"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2024.csv",
+   "bytes": 132629966,
+   "sha256": "fc943e4936e0401a6b3f9088970285312e9119cdae576caa9cd3c9fea39d48dd"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2024.metadata.json",
+   "bytes": 1661,
+   "sha256": "60a97bd2a3417639736097818668b504bd4bbaf135d04525a666efd35fd5c70c"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2025.csv",
+   "bytes": 142640705,
+   "sha256": "9c7a384686d90c5689b968966dc3ccdcece9d33aba4f33b2b016349f3a463f4a"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2025.metadata.json",
+   "bytes": 1661,
+   "sha256": "0ca0b6e6a855d7506d150a9959da51cb2212a8ba6691b35b5f8a2e8f72b9ee7d"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2026.csv",
+   "bytes": 125810311,
+   "sha256": "7f091b19bd4a48b2bea4cf20f9f73dd7d722ed4b6954bfb7ad83e84f315e5f51"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-2026.metadata.json",
+   "bytes": 1661,
+   "sha256": "4ba2eefb406e62925f1bdce3cdaab36f6a4ab04ffb8f086376b3874c60dd66ac"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-first-time-rates.csv",
+   "bytes": 203536,
+   "sha256": "15527a5b541d44cb4388e98698bbeb6da30a66dc1e41a485dcfe8e9c98c8fb81"
+  },
+  {
+   "path": "drug-cost-cms-nadac/nadac-public-domain-label.html",
+   "bytes": 521,
+   "sha256": "b5128fd8bd0fbcb642b2cc21647a3352bfeea66030abe6221084b41db2cc1c71"
+  }
+ ]
+}

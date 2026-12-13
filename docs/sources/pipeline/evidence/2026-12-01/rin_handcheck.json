@@ -1,0 +1,382 @@
+{
+ "checked_on": "2026-12-01",
+ "method": "20 distinct RINs that a Federal Register document of 2026-09-01..2026-11-30 cites and that resolve to the Unified Agenda edition 202510, drawn by rin_measure.py (seed 20261201), one citing document each. The FR title, agencies and type were read against the agenda title, agency, stage and CFR citations of the RIN.",
+ "checked": 20,
+ "rin_resolves": 20,
+ "same_rulemaking": 19,
+ "not_confirmed": 1,
+ "titles_identical_or_case_punctuation_only": 10,
+ "note": "19 of 20 are the same rulemaking (10 with identical titles up to case or punctuation, 9 reworded); 1 (1290-AA36) is the same agency and CFR part but its agenda title names a narrower scope, so it is not counted. Separately, umbrella RINs (2120-AA64 Airworthiness Directives, 2120-AA66 Airspace Actions, 1625-AA00 Safety Zones) are cited by 173, 51 and 44 documents in the window: they link a document to a programme of routine actions, not to one rulemaking, and were kept out of this sample by drawing distinct RINs.",
+ "pairs": [
+  {
+   "rin": "0945-AA00",
+   "fr_document_number": "2026-23429",
+   "fr_type": "Rule",
+   "fr_title": "HIPAA Privacy Rule: Changes To Support Coordinated Care and Individual Engagement and Reduce Regulatory Burdens",
+   "fr_agencies": [
+    "Health and Human Services Department",
+    "Office of the Secretary"
+   ],
+   "agenda_title": "HIPAA Privacy Rule: Changes to Support Coordinated Care and Individual Engagement and Reduce Regulatory Burdens",
+   "agenda_agency": "Office for Civil Rights",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_cfr": [
+    "45 CFR 160",
+    "45 CFR 164"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  },
+  {
+   "rin": "1235-AA46",
+   "fr_document_number": "2026-23777",
+   "fr_type": "Rule",
+   "fr_title": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+   "fr_agencies": [
+    "Labor Department",
+    "Wage and Hour Division"
+   ],
+   "agenda_title": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+   "agenda_agency": "Wage and Hour Division",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "29 CFR 500.20(h)(4)",
+    "29 CFR part 795",
+    "29 CFR 825.102"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  },
+  {
+   "rin": "0970-AD21",
+   "fr_document_number": "2026-23279",
+   "fr_type": "Rule",
+   "fr_title": "Restoring Flexibility To Support Head Start Program Access",
+   "fr_agencies": [
+    "Health and Human Services Department",
+    "Children and Families Administration"
+   ],
+   "agenda_title": "Restoring Flexibility to Support Head Start Program Access",
+   "agenda_agency": "Administration for Children and Families",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "45 CFR 1302.23",
+    "45 CFR 1302.90",
+    "45 CFR 1302.91"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  },
+  {
+   "rin": "1210-AC37",
+   "fr_document_number": "2026-23936",
+   "fr_type": "Proposed Rule",
+   "fr_title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+   "fr_agencies": [
+    "Labor Department",
+    "Employee Benefits Security Administration"
+   ],
+   "agenda_title": "Prudence and Loyalty in Selecting Plan Investments and Exercising Shareholder Rights",
+   "agenda_agency": "Employee Benefits Security Administration",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "29 CFR 2550.404a-1"
+   ],
+   "verdict": "same",
+   "note": "Same EBSA rulemaking on 29 CFR 2550.404a-1; the FR title replaces 'Prudence and Loyalty' with 'Loyalty and the Exclusive Purpose Rule'."
+  },
+  {
+   "rin": "1024-AE96",
+   "fr_document_number": "2026-21299",
+   "fr_type": "Rule",
+   "fr_title": "Alaska; Wildlife, Harvest, and Access",
+   "fr_agencies": [
+    "Interior Department",
+    "National Park Service"
+   ],
+   "agenda_title": "Alaska; Hunting and Trapping in National Preserves",
+   "agenda_agency": "National Park Service",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_cfr": [
+    "36 CFR 13.42"
+   ],
+   "verdict": "same",
+   "note": "Same NPS Alaska preserves rulemaking (36 CFR 13.42); title reworded between agenda and FR."
+  },
+  {
+   "rin": "1018-BH31",
+   "fr_document_number": "2026-24220",
+   "fr_type": "Proposed Rule",
+   "fr_title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Cascade and Columbia Torrent Salamanders",
+   "fr_agencies": [
+    "Interior Department",
+    "Fish and Wildlife Service"
+   ],
+   "agenda_title": "Endangered and Threatened Wildlife and Plants; Listing Determination and Critical Habitat Designation for Columbia Torrent Salamander and Cascade Torrent Salamander",
+   "agenda_agency": "United States Fish and Wildlife Service",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "50 CFR 17"
+   ],
+   "verdict": "same",
+   "note": "Same FWS listing action for the Cascade and Columbia torrent salamanders; agenda says listing and critical habitat, FR says threatened status with 4(d) rule."
+  },
+  {
+   "rin": "0648-BO18",
+   "fr_document_number": "2026-23365",
+   "fr_type": "Rule",
+   "fr_title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Washington State Parks and Recreation Commission's Marine Facilities Replacement Program in North Puget Sound, Washington",
+   "fr_agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "agenda_title": "Taking and Importing Marine Mammals; Taking Marine Mammals Incidental to the Washington State Parks and Recreation Commission's Marine Facilities Replacement Program",
+   "agenda_agency": "National Oceanic and Atmospheric Administration",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "Not Yet Determined"
+   ],
+   "verdict": "same",
+   "note": "Same NMFS incidental take authorization for the Washington State Parks marine facilities programme."
+  },
+  {
+   "rin": "0910-AI91",
+   "fr_document_number": "2026-23351",
+   "fr_type": "Proposed Rule",
+   "fr_title": "Rulemaking To Provide That N-acetyl-L-cysteine Is Not Excluded From the Dietary Supplement Definition",
+   "fr_agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "agenda_title": "Rulemaking to Provide by Regulation that an Ingredient Is Not Excluded From the Dietary Supplement Definition",
+   "agenda_agency": "Food and Drug Administration",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "21 CFR 190.1"
+   ],
+   "verdict": "same",
+   "note": "Same FDA rulemaking; the agenda title is generic ('an Ingredient'), the FR title names N-acetyl-L-cysteine."
+  },
+  {
+   "rin": "1210-AB37",
+   "fr_document_number": "2026-22306",
+   "fr_type": "Rule",
+   "fr_title": "Improving Transparency Into Pharmacy Benefit Manager Fee Disclosure",
+   "fr_agencies": [
+    "Labor Department",
+    "Employee Benefits Security Administration"
+   ],
+   "agenda_title": "Improving Transparency into Pharmacy Benefit Manager Fee Disclosure",
+   "agenda_agency": "Employee Benefits Security Administration",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_cfr": [
+    "29 CFR 2550.408b-2"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  },
+  {
+   "rin": "0938-AW04",
+   "fr_document_number": "2026-22812",
+   "fr_type": "Proposed Rule",
+   "fr_title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
+   "fr_agencies": [
+    "Health and Human Services Department",
+    "Centers for Medicare & Medicaid Services"
+   ],
+   "agenda_title": "Cutting Administrative Requirements for Excellence in Patient Care (CMS-3484)",
+   "agenda_agency": "Centers for Medicare & Medicaid Services",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "42 CFR 403",
+    "42 CFR 416",
+    "42 CFR 418",
+    "42 CFR 460"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  },
+  {
+   "rin": "1653-AA96",
+   "fr_document_number": "2026-21024",
+   "fr_type": "Rule",
+   "fr_title": "Imposition and Collection of Civil Penalties for Certain Immigration-Related Violations",
+   "fr_agencies": [
+    "Homeland Security Department",
+    "Justice Department",
+    "Executive Office for Immigration Review"
+   ],
+   "agenda_title": "Imposition and Collection of Civil Penalties for Certain Immigration-Related Violations",
+   "agenda_agency": "U.S. Immigration and Customs Enforcement",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_cfr": [
+    "8 CFR Part 281"
+   ],
+   "verdict": "same",
+   "note": "Same civil-penalties rule; the FR lists DHS and DOJ EOIR as joint agencies, the agenda lists ICE."
+  },
+  {
+   "rin": "0596-AD68",
+   "fr_document_number": "2026-22296",
+   "fr_type": "Rule",
+   "fr_title": "Administrative Site Leases",
+   "fr_agencies": [
+    "Agriculture Department",
+    "Forest Service"
+   ],
+   "agenda_title": "Administrative Site Leases",
+   "agenda_agency": "Forest Service",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "36 CFR 251",
+    "36 CFR 254"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  },
+  {
+   "rin": "3133-AF89",
+   "fr_document_number": "2026-23994",
+   "fr_type": "Rule",
+   "fr_title": "Thresholds Increase for the Major Assets Prohibition of the Depository Institution Management Interlocks Act Rule",
+   "fr_agencies": [
+    "National Credit Union Administration"
+   ],
+   "agenda_title": "Thresholds Increase for the Major Assets Prohibition of the Depository Institution Management Interlocks Act Rule",
+   "agenda_agency": "National Credit Union Administration",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "12 CFR 711.3",
+    "12 CFR 711.6"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  },
+  {
+   "rin": "1018-BH95",
+   "fr_document_number": "2026-24219",
+   "fr_type": "Proposed Rule",
+   "fr_title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for Ferris's Copper",
+   "fr_agencies": [
+    "Interior Department",
+    "Fish and Wildlife Service"
+   ],
+   "agenda_title": "Endangered and Threatened Wildlife and Plants; Listing Determination and Critical Habitat Designation for Ferris' Copper Butterfly",
+   "agenda_agency": "United States Fish and Wildlife Service",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "50 CFR 17"
+   ],
+   "verdict": "same",
+   "note": "Same FWS listing action for Ferris's copper butterfly; wording differs as above."
+  },
+  {
+   "rin": "0930-AA41",
+   "fr_document_number": "2026-22121",
+   "fr_type": "Proposed Rule",
+   "fr_title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Oral Fluid (OFMG)",
+   "fr_agencies": [
+    "Health and Human Services Department"
+   ],
+   "agenda_title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs using Oral Fluid (OFMG)",
+   "agenda_agency": "Substance Abuse and Mental Health Services Administration",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "None"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  },
+  {
+   "rin": "1615-AC93",
+   "fr_document_number": "2026-20016",
+   "fr_type": "Rule",
+   "fr_title": "U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule",
+   "fr_agencies": [
+    "Homeland Security Department"
+   ],
+   "agenda_title": "U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule",
+   "agenda_agency": "U.S. Citizenship and Immigration Services",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_cfr": [
+    "8 CFR Part(s) 106 and 216"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  },
+  {
+   "rin": "1840-AD82",
+   "fr_document_number": "2026-22174",
+   "fr_type": "Rule",
+   "fr_title": "Accreditation, Innovation, and Modernization: The Secretary's Recognition of Accrediting Agencies; Institutional Eligibility Under the Higher Education Act of 1965, as Amended; Student Assistance General Provisions",
+   "fr_agencies": [
+    "Education Department"
+   ],
+   "agenda_title": "Accreditation Issues",
+   "agenda_agency": "Office of Postsecondary Education",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "34 CFR 600",
+    "34 CFR 602"
+   ],
+   "verdict": "same",
+   "note": "Same ED accreditation rulemaking (34 CFR 600 and 602); the agenda title is a short label."
+  },
+  {
+   "rin": "1290-AA36",
+   "fr_document_number": "2026-22761",
+   "fr_type": "Rule",
+   "fr_title": "Rules of Practice and Procedure for Administrative Hearings Before the Office of Administrative Law Judges",
+   "fr_agencies": [
+    "Labor Department",
+    "Office of the Secretary"
+   ],
+   "agenda_title": "Office of Administrative Law Judges (OALJ) E-Filing",
+   "agenda_agency": "Office of the Secretary",
+   "agenda_stage": "Final Rule Stage",
+   "agenda_cfr": [
+    "29 CFR 18A"
+   ],
+   "verdict": "unconfirmed",
+   "note": "Same agency (DOL Office of the Secretary) and the agenda cites 29 CFR 18A, the OALJ rules of practice, but the agenda title names only e-filing while the FR rule revises the rules of practice; the titles do not show the same scope, so this pair is not counted as confirmed."
+  },
+  {
+   "rin": "2127-AM69",
+   "fr_document_number": "2026-24140",
+   "fr_type": "Proposed Rule",
+   "fr_title": "Federal Motor Vehicle Safety Standards: Automatic Emergency Braking Systems for Light Vehicles",
+   "fr_agencies": [
+    "Transportation Department",
+    "National Highway Traffic Safety Administration"
+   ],
+   "agenda_title": "Amendments to FMVSS No. 127; Light Vehicle Automatic Emergency Braking",
+   "agenda_agency": "National Highway Traffic Safety Administration",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "49 CFR 1.95"
+   ],
+   "verdict": "same",
+   "note": "Same NHTSA light-vehicle automatic emergency braking (FMVSS No. 127) rulemaking."
+  },
+  {
+   "rin": "3150-AL45",
+   "fr_document_number": "2026-19568",
+   "fr_type": "Proposed Rule",
+   "fr_title": "Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight",
+   "fr_agencies": [
+    "Nuclear Regulatory Commission"
+   ],
+   "agenda_title": "Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight [NRC-2025-1138]",
+   "agenda_agency": "Nuclear Regulatory Commission",
+   "agenda_stage": "Proposed Rule Stage",
+   "agenda_cfr": [
+    "10 CFR 21",
+    "10 CFR 50",
+    "10 CFR 52",
+    "10 CFR 70"
+   ],
+   "verdict": "same",
+   "note": "Titles identical or differ only in case or punctuation; same agency."
+  }
+ ]
+}

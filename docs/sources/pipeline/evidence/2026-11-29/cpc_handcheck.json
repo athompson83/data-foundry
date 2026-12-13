@@ -1,0 +1,131 @@
+{
+ "checked_on": "2026-11-29",
+ "method": "20 concordance rows whose CPC group differs from the IPC group it names, drawn by cpc_measure.py (seed 20261129); the CPC title was read against the title of the IPC group.",
+ "checked": 20,
+ "ipc_group_resolves": 20,
+ "cpc_group_is_a_subdivision_of_the_named_ipc_group": 19,
+ "not_comparable": 1,
+ "note": "In 19 pairs the CPC group is a finer subdivision of the subject of the IPC group (for example H03M13/451, ordered statistics decoding, under H03M13/45, soft decoding). For A61B5/4337 the script read no title for IPC A61B5/00, so the pair is not counted. The concordance links a CPC group to the IPC group that contains it; it is not a one-to-one identity.",
+ "pairs": [
+  {
+   "cpc_group": "H03M13/451",
+   "cpc_title": "{using a set of candidate code words, e.g. ordered statistics decoding [OSD]}",
+   "ipc_group": "H03M13/45",
+   "ipc_title": "Soft decoding, i.e. using symbol reliability information takes precedence"
+  },
+  {
+   "cpc_group": "A23B2/205",
+   "cpc_title": "{with packages on a drum with horizontal axis (with packages moving on the spot while being transported A23B2/203)}",
+   "ipc_group": "A23B2/20",
+   "ipc_title": "by heating materials in packages which are progressively transported, continuously or stepwise, through the apparatus"
+  },
+  {
+   "cpc_group": "H01B13/002",
+   "cpc_title": "{for heat extraction}",
+   "ipc_group": "H01B13/00",
+   "ipc_title": "Apparatus or processes specially adapted for manufacturing conductors or cables"
+  },
+  {
+   "cpc_group": "A61B5/4337",
+   "cpc_title": "{of the vagina}",
+   "ipc_group": "A61B5/00",
+   "ipc_title": ""
+  },
+  {
+   "cpc_group": "B60P1/4421",
+   "cpc_title": "{the loading platform being carried in at least one vertical guide}",
+   "ipc_group": "B60P1/44",
+   "ipc_title": "having a loading platform thereon raising the load to the level of the load supporting or containing element"
+  },
+  {
+   "cpc_group": "H03M1/0658",
+   "cpc_title": "{by calculating a running average of a number of subsequent samples}",
+   "ipc_group": "H03M1/06",
+   "ipc_title": "Continuously compensating for, or preventing, undesired influence of physical parameters periodically"
+  },
+  {
+   "cpc_group": "B81C1/00825",
+   "cpc_title": "{Protect against mechanical threats, e.g. against shocks, or residues (B81C1/00261 take precedence)}",
+   "ipc_group": "B81C1/00",
+   "ipc_title": "Manufacture or treatment of devices or systems in or on a substrate takes precedence"
+  },
+  {
+   "cpc_group": "G02B6/29344",
+   "cpc_title": "{operating by modal interference or beating, i.e. of transverse modes, e.g. zero-gap directional coupler, MMI}",
+   "ipc_group": "G02B6/293",
+   "ipc_title": "with wavelength selective means"
+  },
+  {
+   "cpc_group": "B01D39/2041",
+   "cpc_title": "{the material being filamentary or fibrous}",
+   "ipc_group": "B01D39/20",
+   "ipc_title": "of inorganic material, e.g. asbestos paper or metallic filtering material of non-woven wires"
+  },
+  {
+   "cpc_group": "B29C2049/4294",
+   "cpc_title": "{Sealing means}",
+   "ipc_group": "B29C49/42",
+   "ipc_title": "Component parts, details or accessories Auxiliary operations"
+  },
+  {
+   "cpc_group": "A41D1/088",
+   "cpc_title": "{with crotch reinforcement}",
+   "ipc_group": "A41D1/08",
+   "ipc_title": "specially adapted for sporting purposes"
+  },
+  {
+   "cpc_group": "G01D5/34738",
+   "cpc_title": "{Axles; Driving or coupling means}",
+   "ipc_group": "G01D5/347",
+   "ipc_title": "using displacement encoding scales"
+  },
+  {
+   "cpc_group": "E05F15/6899",
+   "cpc_title": "{operated by rack bars and toothed wheels or other push-pull mechanisms}",
+   "ipc_group": "E05F15/689",
+   "ipc_title": "specially adapted for vehicle windows"
+  },
+  {
+   "cpc_group": "H01H2001/5888",
+   "cpc_title": "{Terminals of surface mounted devices [SMD]}",
+   "ipc_group": "H01H1/58",
+   "ipc_title": "Electric connections to or between contacts Terminals"
+  },
+  {
+   "cpc_group": "G11B25/063",
+   "cpc_title": "{using tape inside container}",
+   "ipc_group": "G11B25/06",
+   "ipc_title": "using web-form record carriers, e.g. tape"
+  },
+  {
+   "cpc_group": "B65H35/0066",
+   "cpc_title": "{this length being adjustable}",
+   "ipc_group": "B65H35/00",
+   "ipc_title": "Delivering articles from cutting or line-perforating machines Article or web delivery apparatus incorporating cutting or line-perforating devices, e.g. adhesive tape dispensers cutting or perforating "
+  },
+  {
+   "cpc_group": "F15B15/149",
+   "cpc_title": "{Fluid interconnections, e.g. fluid connectors, passages}",
+   "ipc_group": "F15B15/14",
+   "ipc_title": "of the straight-cylinder type"
+  },
+  {
+   "cpc_group": "B23K35/3053",
+   "cpc_title": "{Fe as the principal constituent}",
+   "ipc_group": "B23K35/30",
+   "ipc_title": "with the principal constituent melting at less than 1550°C"
+  },
+  {
+   "cpc_group": "E01H2001/0881",
+   "cpc_title": "{Details for pneumatically dislodging or removing not related to the mouth-piece}",
+   "ipc_group": "E01H1/08",
+   "ipc_title": "Pneumatically dislodging or taking-up undesirable matter suction cleaners in general Drying by heat only, or by streams of gas permanently-installed heating or blowing devices heating or drying for ro"
+  },
+  {
+   "cpc_group": "B29C2045/2722",
+   "cpc_title": "{Nozzles or runner channels provided with a pressure sensor}",
+   "ipc_group": "B29C45/27",
+   "ipc_title": "Sprue channels"
+  }
+ ]
+}
