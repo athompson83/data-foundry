@@ -17,9 +17,9 @@
   - `food-import-refusals`: FDA import refusals and Import Alerts, Australia IFIS failing food, Japan MHLW violations and EU RASFF border rejections. Australia to FDA by firm is a candidate (19/20), and Japan to FDA too (18/19).
   - `trade-remedy-measures`: Commerce ITA and USITC Federal Register notices, EU CELLAR trade-defence regulations and UK TRA cases. US order to EU regulation is a candidate (18/20). CBSA and WTO I-TIP are RED.
   - `environmental-impact-assessments`: the EPA EIS database (reopened), Federal Register weekly EIS notices, Canada CEAA 1992 screenings and Australia EPBC referrals. The EIS number cited in the notices is declared, 223/224 (20/20). The IAAC registry is RED.
-  - `drug-safety-communications`: FDA Drug Safety Communications, MHRA Drug Safety Update, EMA DHPCs and referrals, Health Canada health-product advisories and openFDA boxed warnings. The EMA referral URL cited by MHRA is declared, 16/17 (11/12).
+  - `drug-safety-communications`: FDA Drug Safety Communications, MHRA Drug Safety Update, EMA DHPCs and referrals, Health Canada health-product advisories and openFDA boxed warnings. The EMA referral URL cited by MHRA is a reviewed candidate, 16/17 (11/12): one article cites a referral on a different issue as background.
   - `disease-outbreak-reports`: CDC HAN, UKHSA news, ECDC CDTR and CDC NORS. HAN to UKHSA is a candidate (7/13). WHO DON and PAHO stay RED.
-  - 31 new candidates, 9 of them PARKED and 1 DISCOVERED. 6 existing candidates were reused, and 1 phrase was added to the declared-identifier regex.
+  - 31 new candidates, 9 of them PARKED and 1 DISCOVERED. 6 existing candidates were reused.
 - **Widening.** US Coast Guard recreational boat and equipment recalls (1,705 campaigns, 1975 to 2026) were added to `home-product-recalls-global`, with a candidate join to Health Canada (6/6 correct). They are staged for `consumer-product-recalls-north-america`, which accepts only members at BUILDING or later.
 - **Registry:** 899 candidates, 167 datasets.
 - **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 8,763 passed. The device-clearance-structuring tests give 39 passed. `pnpm typecheck`, `pnpm ingestion:check` and `pnpm collector:policy:check` pass. See `docs/sources/pipeline/research-2026-12-13.md`.

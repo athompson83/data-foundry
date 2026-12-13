@@ -20509,7 +20509,7 @@ candidates:
       - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
       - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
       - docs/sources/pipeline/evidence/2026-12-13/dsc_handcheck.json
-    next_action: "Measured 2026-12-13: 593 referrals (human 462, veterinary 131), file timestamp 2026-12-13T06:12:53Z, first published from 1996-05-06, last updated up to 2026-12-04; safety_referral Yes 100 (all human), 27 human safety referrals carry a PRAC recommendation date; 571 carry an INN; status EC final decision 566, CMDh position 21, under evaluation 3. 16 of 17 EMA referral URLs cited in MHRA Drug Safety Update articles resolve to a referral_url here. Next: keep the safety referrals as regulatory-action events and use referral_url as the declared link target."
+    next_action: "Measured 2026-12-13: 593 referrals (human 462, veterinary 131), file timestamp 2026-12-13T06:12:53Z, first published from 1996-05-06, last updated up to 2026-12-04; safety_referral Yes 100 (all human), 27 human safety referrals carry a PRAC recommendation date; 571 carry an INN; status EC final decision 566, CMDh position 21, under evaluation 3. 16 of 17 EMA referral URLs cited in MHRA Drug Safety Update articles resolve to a referral_url here. Next: keep the safety referrals as regulatory-action events and use referral_url as the target of a reviewed candidate link (a citing article may concern a different issue)."
   - key: dsc-au-tga-safety-alerts
     name: Australian TGA safety alerts and safety advisories for medicines
     category: health
@@ -28573,12 +28573,12 @@ datasets:
       - ca-recalls-food-health-open-data
       - drug-labeling-openfda
     join_keys:
-      - key: cited EMA referral URL in an MHRA Drug Safety Update article = EMA referrals referral_url (exact, normalised)
+      - key: cited EMA referral URL in an MHRA Drug Safety Update article = EMA referrals referral_url (exact, normalised; candidate, because an article may cite a referral on a different issue as background)
         between:
           - dsc-uk-mhra-drug-safety-update
           - dsc-ema-referrals
         measured: 16/17 citations (16 articles, 15 distinct URLs) resolve to a referral_url; the miss is a truncated fluorouracil/capecitabine URL. Hand check 11/12 the article reports the referral's substance and issue; the valproate paternal-exposure article cites the 2018 pregnancy-prevention referral as background (evidence/2026-12-13/dsc_handcheck.json).
-        mode: declared
+        mode: candidate
         reviewed:
           correct: 11
           checked: 12
@@ -28668,7 +28668,7 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
       - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
       - docs/sources/pipeline/evidence/2026-12-13/dsc_handcheck.json
-    next_action: "Add '\\bcited EMA referral URL\\b' to the declared-identifier list. Extract substance, issue and action per communication (title rules already give an action for 36/44 FDA and 744/872 MHRA records). Match across publishers on substance plus issue, not substance alone: substance plus date gives 29/57, and MHRA round-ups and lot recalls cause most misses. Recover pre-2020 FDA communications, get Health Canada issue dates from the detail pages after a rights check, and reopen TGA when it answers. Not for clinical decisions."
+    next_action: "Treat a cited EMA referral URL as a reviewed candidate (an article may cite a referral on another issue as background; Codex review of 99279b5), and confirm the issue before linking. Extract substance, issue and action per communication (title rules already give an action for 36/44 FDA and 744/872 MHRA records). Match across publishers on substance plus issue, not substance alone: substance plus date gives 29/57, and MHRA round-ups and lot recalls cause most misses. Recover pre-2020 FDA communications, get Health Canada issue dates from the detail pages after a rights check, and reopen TGA when it answers. Not for clinical decisions."
   - key: disease-outbreak-reports
     name: "Disease outbreak and public-health event reports: CDC Health Alert Network notices, UKHSA news stories, ECDC weekly threats reports and CDC's National Outbreak Reporting System"
     category: health
