@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "2c7b40d1c7b3181adb0ad5686ac237c3bb7f560a18bd88b661e9aee12507dc96",
+  "registry_sha256": "e92fe700b62231105cafe2e2d891c63dd5b0067824f245db0674de1d985dbeb5",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -1681,6 +1681,16 @@
         "dsc-ema-referrals",
         "ca-recalls-food-health-open-data",
         "drug-labeling-openfda"
+      ]
+    },
+    "disease-outbreak-reports": {
+      "name": "Disease outbreak and public-health event reports: CDC Health Alert Network notices, UKHSA news stories, ECDC weekly threats reports and CDC's National Outbreak Reporting System",
+      "stage": "SCREENED",
+      "sources": [
+        "outbk-cdc-han-notices",
+        "outbk-ukhsa-news-stories",
+        "outbk-ecdc-cdtr",
+        "outbk-cdc-nors-outbreaks"
       ]
     }
   },
@@ -13270,6 +13280,84 @@
       "blocked_because": [
         "no ADR-0013 rights record in the registry evidence",
         "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "outbk-cdc-han-notices": {
+      "name": "CDC Health Alert Network notices (Health Advisories, Updates and Alerts CDCHAN-00485 to 00534, 2023 to date: event, pathogen, places, case and death counts, recommendations)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "outbk-ukhsa-news-stories": {
+      "name": "UKHSA news stories on GOV.UK (outbreak and incident announcements: disease, place, case counts, public-health response)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "UK Health Security Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "outbk-cdc-nors-outbreaks": {
+      "name": "CDC National Outbreak Reporting System public dataset (one row per reported US enteric, foodborne, waterborne, person-to-person or animal-contact outbreak, 1971-2023)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "outbk-ecdc-cdtr": {
+      "name": "ECDC Communicable Disease Threats Reports (weekly epidemic-intelligence summaries since 2012: event, disease, countries, cases, deaths, ECDC assessment)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "European Centre for Disease Prevention and Control",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "outbk-paho-epi-alerts": {
+      "name": "PAHO epidemiological alerts and updates (Americas region outbreak documents with case and death counts by country)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Pan American Health Organization",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "outbk-africacdc-weekly-reports": {
+      "name": "Africa CDC epidemic intelligence weekly reports (continental event list by country, disease, cases and deaths)",
+      "rights": "UNKNOWN",
+      "stage": "DISCOVERED",
+      "format": "free-text",
+      "publisher": "Africa Centres for Disease Control and Prevention",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage DISCOVERED is before PROTOTYPED"
       ]
     }
   },

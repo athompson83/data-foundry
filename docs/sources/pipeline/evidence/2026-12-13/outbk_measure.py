@@ -6,8 +6,9 @@ Disease Threats Reports (weekly; landing-page topic list in HTML, body in PDF), 
 on data.cdc.gov (structured, one row per reported US enteric/waterborne outbreak), UKHSA news stories on GOV.UK
 (free text, OGL). Read and parked: WHO Disease Outbreak News API (copyright notice forbids commercial use), PAHO
 epidemiological alerts (documents under CC BY-NC-SA 3.0 IGO). Africa CDC weekly reports: listing read, no terms page.
-Joins: HAN notice to the ECDC CDTR issued 0-21 days later that lists the same disease (candidate, hand-checked from
-the PDF text); WHO DON item URLs and CDC HAN references written in the other publishers' texts (counted).
+Joins: HAN notice to the nearest UKHSA news story within 30 days naming the same disease (candidate, hand-checked by
+reading both texts); WHO DON item URLs and WHO/ECDC mentions in HAN texts (counted). ECDC answered HTTP 429 after a few
+requests, so the HAN-to-CDTR pairing was not completed and the CDTR PDFs were not read.
 No personal data: the notices name agencies and places; patient details are aggregate counts.
 """
 import collections, datetime, json, os, random, re, subprocess, sys, tempfile, time, urllib.parse
@@ -23,16 +24,16 @@ CACHE = os.environ.get("SCOUT_CACHE", tempfile.gettempdir())
 HC_FILE = os.path.join(CACHE, "outbk_handcheck_sample.json")
 
 
-def slow_get(name, url, pause=20.0, **kw):
-    """www.ecdc.europa.eu answered HTTP 429 to back-to-back requests on 2026-12-13, so ECDC calls wait between requests."""
+def slow_get(name, url, pause=45.0, **kw):
+    """www.ecdc.europa.eu answered HTTP 429 for several minutes after a few requests 20 s apart on 2026-12-13, so ECDC calls wait 45 s apart and back off 150 s on a 429."""
     cached = os.path.exists(os.path.join(CACHE, name))
-    for attempt in range(4):
+    for attempt in range(3):
         b, why = S.try_get(name, url, **kw)
         if not cached:
             time.sleep(pause)
         if b is not None or why != "HTTP 429":
             return b, why
-        time.sleep(90 * (attempt + 1))
+        time.sleep(150)
     return None, "HTTP 429"
 
 
@@ -114,17 +115,22 @@ for u in han_urls:
     t = strip(page)
     # cdc:first_published is the page-migration date for the 2023-2024 notices (2024-12-02 for most), so the issue date
     # is read from the "Distributed via the CDC Health Alert Network <date>" line, falling back to the meta tag.
-    dist = re.search(rf"Distributed via (?:the )?CDC Health Alert Network\s+((?:{MONTHS})\s+\d{{1,2}},\s+20\d\d)", t)
+    dist = re.search(rf"Distributed via (?:the )?CDC Health Alert Network\s+((?:{MONTHS})\s+\d{{1,2}},?\s+20\d\d)", t)
+    shown = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2}), (20\d\d) At a glance", t)
     first = re.search(r'cdc:first_published" content="([^"]+)"', page)
-    raw = dist.group(1) if dist else (first.group(1) if first else None)
-    d = datetime.datetime.strptime(re.sub(r"\s+", " ", raw), "%B %d, %Y").date() if raw else None
+    if dist:
+        d = datetime.datetime.strptime(re.sub(r",", "", re.sub(r"\s+", " ", dist.group(1))), "%B %d %Y").date()
+    elif shown:  # the 2025 notices print the issue date above "At a glance" (e.g. "Feb. 6, 2025") and omit it from the distribution line
+        d = datetime.datetime.strptime(" ".join(shown.groups()), "%b %d %Y").date()
+    else:
+        d = datetime.datetime.strptime(first.group(1), "%B %d, %Y").date() if first else None
     title = re.sub(r"\s*\|\s*HAN\s*\|\s*CDC\s*$", "", strip(re.search(r"<title>(.*?)</title>", page, re.S).group(1)))
     title = re.sub(r"^Health Alert Network \(HAN\) - \d{5} \|\s*", "", title)
     body = t[t.find("Distributed via"):] if "Distributed via" in t else t
     body = body[: body.find("Sign up for Email Updates")] if "Sign up for Email Updates" in body else body
     kind = re.search(r"HAN\)?\s+(Health Advisory|Health Update|Health Alert|Info Service)", body)
     han.append({"num": num, "url": u, "date": d.isoformat() if d else None, "title": title, "id_in_text": bool(re.search(rf"CDCHAN-{num}", body)),
-                "kind": kind.group(1) if kind else None, "date_from_distribution_line": bool(dist), "text": body, "diseases": diseases_in(title + " " + body[:1500]),
+                "kind": kind.group(1) if kind else None, "date_from_distribution_line": bool(dist), "date_from_heading": bool(shown) and not dist, "text": body, "diseases": diseases_in(title + " " + body[:1500]),
                 "countries": sorted(set(CRX.findall(title + " " + body[:1500])) - {"United States"})})
 han_texts = [h["text"] for h in han]
 han_sample = random.sample(han, min(20, len(han)))
@@ -133,7 +139,7 @@ out["cdc_han"] = {
     "last": max(h["date"] for h in han if h["date"]), "number_range": [han[0]["num"], han[-1]["num"]],
     "missing_numbers_in_range": sorted(set(f"{i:05d}" for i in range(int(han[0]["num"]), int(han[-1]["num"]) + 1)) - {h["num"] for h in han}),
     "per_year": dict(sorted(C(h["date"][:4] for h in han if h["date"]).items())), "kind": dict(C(h["kind"] for h in han).most_common()),
-    "with_cdchan_id_in_text": sum(h["id_in_text"] for h in han), "date_from_distribution_line": sum(h["date_from_distribution_line"] for h in han),
+    "with_cdchan_id_in_text": sum(h["id_in_text"] for h in han), "date_from_distribution_line": sum(h["date_from_distribution_line"] for h in han), "date_from_heading": sum(h["date_from_heading"] for h in han),
     "sitemap_han_urls": len(han_urls_all), "with_disease_in_title_or_summary": sum(1 for h in han if h["diseases"]),
     "diseases": dict(C(d for h in han for d in h["diseases"]).most_common()), "with_non_us_country": sum(1 for h in han if h["countries"]),
     "text_length": lens(han_texts), "extraction_hits_all": hits(han_texts),
@@ -182,79 +188,26 @@ out["ecdc_terms"] = T.check("ecdc_copyright.html", "https://www.ecdc.europa.eu/e
                             ["Unless otherwise stated, information and documents made publicly available on ECDC web pages and for which ECDC owns the copyright are licenced in accordance with the CC BY 4.0 licence"],
                             keywords=["licen", "third party"])
 
-# 3. Join: HAN notice -> CDTR issued 0-21 days later listing the same disease ---------------------------------
-landing = {}
-
-
-def cdtr_landing(c):
-    if c["url"] not in landing:
-        b, why = slow_get("cdtr_" + c["url"].rsplit("/", 1)[1][-60:] + ".html", c["url"])
-        if b is None:
-            landing[c["url"]] = {"error": why}
-        else:
-            h = b.decode("utf-8", "replace")
-            desc = re.search(r'<meta name="description" content="([^"]*)"', h)
-            pdf = re.search(r'href="(/sites/default/files/documents/[^"]+\.pdf)"', h)
-            landing[c["url"]] = {"description": T.visible(desc.group(1)) if desc else "", "pdf": "https://www.ecdc.europa.eu" + pdf.group(1) if pdf else None}
-    return landing[c["url"]]
-
-
-pairs = []
-# ECDC rate-limits this egress (HTTP 429), so only notices about an event outside the US (a non-US country named in the
-# title or summary) are paired, against at most the two CDTR issues dated 0-13 days after the notice.
-han_disease = [h for h in han if h["diseases"] and h["date"]]
-han_intl = [h for h in han_disease if h["countries"]]
-for h in han_intl:
-    d0 = datetime.date.fromisoformat(h["date"])
-    window = sorted((c for c in dated if 0 <= (c["end"] - d0).days <= 13), key=lambda c: c["end"])[:2]
-    match = None
-    for c in window:
-        L = cdtr_landing(c)
-        shared = [d for d in h["diseases"] if re.search(DISEASES[d], L.get("description", ""), flags=re.I)]
-        if shared:
-            match = (c, L, shared)
-            break
-    pairs.append({"han": h["num"], "han_date": h["date"], "han_title": h["title"], "han_diseases": h["diseases"], "han_countries": h["countries"],
-                  "cdtr_window": len(window), "cdtr": match[0]["url"] if match else None, "cdtr_week_end": match[0]["end"].isoformat() if match else None,
-                  "cdtr_topics": match[1]["description"] if match else None, "shared_disease": match[2] if match else []})
-matched = [p for p in pairs if p["cdtr"]]
-# Read the matched CDTR PDF: the paragraphs naming the shared disease, and whether they name the HAN country or cite CDC.
-cdtr_texts = {}
-for p in matched:
-    L = landing[p["cdtr"]]
-    if not L.get("pdf"):
-        continue
-    if L["pdf"] not in cdtr_texts:
-        b, why = slow_get("cdtrpdf_" + L["pdf"].rsplit("/", 1)[1], L["pdf"], timeout=180)
-        cdtr_texts[L["pdf"]] = pdf_text(b) if b else ""
-    txt = cdtr_texts[L["pdf"]]
-    paras = [x for x in re.split(r"\n\s*\n", txt) if any(re.search(DISEASES[d], x, flags=re.I) for d in p["shared_disease"])]
-    sec = " ".join(re.sub(r"\s+", " ", x) for x in paras)
-    p["cdtr_pdf"] = L["pdf"]
-    p["cdtr_section_chars"] = len(sec)
-    p["cdtr_names_han_country"] = [c for c in p["han_countries"] if c in sec] if p["han_countries"] else ("United States" in sec or "USA" in sec or "US " in sec)
-    p["cdtr_cites_cdc"] = bool(re.search(r"\bUS CDC\b|\bCDC\b|Centers for Disease Control", sec))
-    p["cdtr_cites_han"] = bool(re.search(RX["cdc_han_mention"], sec, flags=re.I))
-    p["excerpt"] = sec[:1500]
-json.dump([{k: v for k, v in p.items()} for p in pairs], open(HC_FILE, "w"), indent=1, ensure_ascii=False)
-cdtr_all_text = list(t for t in cdtr_texts.values() if t)
-out["join_han_cdtr"] = {
-    "han_with_disease": len(han_disease), "han_international_paired": len(han_intl), "pairs_with_cdtr_same_disease_0_13_days": len(matched),
-    "cdtr_landing_pages_read": len(landing), "cdtr_pdfs_read": len(cdtr_all_text),
-    "matched_where_cdtr_names_han_country_or_us": sum(1 for p in matched if p.get("cdtr_names_han_country")),
-    "matched_where_cdtr_section_cites_cdc": sum(1 for p in matched if p.get("cdtr_cites_cdc")),
-    "matched_where_cdtr_section_cites_han": sum(1 for p in matched if p.get("cdtr_cites_han")),
-    "unmatched_han": [(p["han"], p["han_title"][:80]) for p in pairs if not p["cdtr"]],
-    "handcheck_sample_file": "outbk_handcheck.json (verdicts by reading the HAN page and the CDTR PDF paragraphs)",
-}
-out["ecdc_cdtr"]["pdf_text_length"] = lens(cdtr_all_text)
-out["ecdc_cdtr"]["pdf_extraction_hits"] = hits(cdtr_all_text)
-out["ecdc_cdtr"]["pdf_who_don_urls"] = sum(len(re.findall(RX["who_don_url"], t)) for t in cdtr_all_text)
-out["ecdc_cdtr"]["pdf_cdc_han_mentions"] = sum(1 for t in cdtr_all_text if re.search(RX["cdc_han_mention"], t, flags=re.I))
+# 3. CDTR landing pages: topic lists ----------------------------------------------------------------------------
+# www.ecdc.europa.eu answered HTTP 429 to this egress for over ten minutes at a time on 2026-12-13 after a handful of
+# requests (45 s apart with 150 s back-off still drew 429s), so the CDTR PDFs were not read. Only the landing pages that
+# an earlier run of this script fetched before the block are read here; no further ECDC request is made.
+cdtr_seen = []
+for c in dated:
+    name = "cdtr_" + c["url"].rsplit("/", 1)[1][-60:] + ".html"
+    if os.path.exists(os.path.join(CACHE, name)):
+        h = S.get(name, c["url"]).decode("utf-8", "replace")
+        desc = re.search(r'<meta name="description" content="([^"]*)"', h)
+        pdf = re.search(r'href="(/sites/default/files/documents/[^"]+\.pdf)"', h)
+        cdtr_seen.append({"url": c["url"], "week_end": c["end"].isoformat(), "topics": T.visible(desc.group(1)) if desc else "",
+                          "pdf": pdf.group(1) if pdf else None, "diseases": diseases_in(desc.group(1) if desc else "")})
+out["ecdc_cdtr"]["landing_pages_read"] = cdtr_seen
+out["ecdc_cdtr"]["landing_pdf_name_patterns"] = sorted(set(re.sub(r"\d+", "N", (x["pdf"] or "").rsplit("/", 1)[-1]) for x in cdtr_seen))
+out["ecdc_cdtr"]["not_reached"] = "CDTR PDFs (body text): HTTP 429 from www.ecdc.europa.eu; no extraction rates measured."
 out["cdc_han"]["texts_citing_who_don_url"] = sum(1 for t in han_texts if re.search(RX["who_don_url"], t))
 out["cdc_han"]["texts_mentioning_ecdc"] = sum(1 for t in han_texts if re.search(RX["ecdc_mention"], t))
-# The HAN page text from strip() has no hrefs; read the raw HTML for WHO DON links.
-out["cdc_han"]["html_with_who_don_link"] = sum(1 for h in han if re.search(RX["who_don_url"], open(os.path.join(CACHE, f"han_{h['num']}.html"), encoding="utf-8", errors="replace").read())) if os.environ.get("SCOUT_CACHE") else None
+out["cdc_han"]["texts_mentioning_who_or_don"] = sum(1 for t in han_texts if re.search(r"World Health Organization|\bWHO\b", t))
+out["cdc_han"]["html_with_who_don_link"] = sum(1 for h in han if re.search(RX["who_don_url"], S.get(f"han_{h['num']}.html", h["url"]).decode("utf-8", "replace")))
 
 # 4. CDC National Outbreak Reporting System (structured) ------------------------------------------------------
 meta = json.loads(S.get("nors_meta.json", "https://data.cdc.gov/api/views/5xkq-dg7x.json"))
@@ -267,7 +220,7 @@ top_et = q("nors_etiology.json", {"$select": "etiology, count(*) as n", "$group"
 row1 = q("nors_rows.json", {"$limit": "25", "$order": "year desc"})
 out["cdc_nors"] = {
     "dataset": "https://data.cdc.gov/d/5xkq-dg7x", "name": meta.get("name"), "license": (meta.get("license") or {}).get("name"),
-    "rows_updated_at": datetime.datetime.utcfromtimestamp(meta["rowsUpdatedAt"]).date().isoformat() if meta.get("rowsUpdatedAt") else None,
+    "rows_updated_at": datetime.datetime.fromtimestamp(meta["rowsUpdatedAt"], datetime.timezone.utc).date().isoformat() if meta.get("rowsUpdatedAt") else None,
     "columns": [c["fieldName"] for c in meta.get("columns", [])], "rows": int(agg["n"]), "year_range": [agg["y0"], agg["y1"]],
     "sum_illnesses": agg.get("ill"), "sum_hospitalizations": agg.get("hosp"), "sum_deaths": agg.get("dead"),
     "by_primary_mode": {r.get("primary_mode"): int(r["n"]) for r in by_mode}, "by_year_last5": {r["year"]: int(r["n"]) for r in by_year[-5:]},
@@ -301,6 +254,46 @@ out["ukhsa"] = {
 out["govuk_terms"] = T.check("govuk_terms.html", "https://www.gov.uk/help/terms-conditions",
                              ["Most content on GOV.UK is subject to Crown copyright protection and is published under the Open Government Licence ( OGL ), which also sets out which content is exempt."],
                              keywords=["Open Government"])
+
+# 5b. Join: HAN notice -> UKHSA news story first published within 45 days that names the same disease --------------
+# GOV.UK search's public_timestamp is the last update, so every UKHSA news story is listed and its first_published_at is
+# read from the content API.
+allnews = json.loads(S.get("ukhsa_all_news.json", SEARCH + urllib.parse.urlencode({
+    "filter_organisations": "uk-health-security-agency", "filter_content_store_document_type": "news_story", "count": "500",
+    "order": "-public_timestamp", "fields": "title,link,public_timestamp,description"})))
+han_disease = [h for h in han if h["diseases"] and h["date"]]
+han_dz = {d for h in han_disease for d in h["diseases"]}
+uk_dz = []
+for r in allnews["results"]:
+    dz = [d for d in han_dz if re.search(DISEASES[d], r["title"] + " " + (r.get("description") or ""), flags=re.I)]
+    if not dz:
+        continue
+    c = json.loads(S.get("ukhsa_" + r["link"].rsplit("/", 1)[1][:80] + ".json", "https://www.gov.uk/api/content" + r["link"]))
+    body = strip((c.get("details") or {}).get("body", ""))
+    uk_dz.append({"link": "https://www.gov.uk" + r["link"], "title": r["title"], "first": (c.get("first_published_at") or r["public_timestamp"])[:10],
+                  "diseases": dz, "countries": sorted(set(CRX.findall(r["title"] + " " + body)) - {"United States", "United Kingdom", "England"}),
+                  "cites_cdc": bool(re.search(r"\bCDC\b|Centers for Disease Control", body)), "cites_who": bool(re.search(r"\bWHO\b|World Health Organization", body)),
+                  "body": body})
+pairs = []
+for h in han_disease:
+    d0 = datetime.date.fromisoformat(h["date"])
+    for u in uk_dz:
+        gap = (datetime.date.fromisoformat(u["first"]) - d0).days
+        if abs(gap) <= 45 and set(u["diseases"]) & set(h["diseases"]):
+            pairs.append({"han": h["num"], "han_date": h["date"], "han_title": h["title"], "han_countries": h["countries"], "ukhsa_link": u["link"],
+                          "ukhsa_first_published": u["first"], "ukhsa_title": u["title"], "days_apart": gap, "shared_disease": sorted(set(u["diseases"]) & set(h["diseases"])),
+                          "shared_country": sorted(set(u["countries"]) & set(h["countries"])), "ukhsa_cites_cdc": u["cites_cdc"], "ukhsa_cites_who": u["cites_who"],
+                          "han_excerpt": h["text"][:1500], "ukhsa_excerpt": u["body"][:1500]})
+json.dump(pairs, open(HC_FILE, "w"), indent=1, ensure_ascii=False)
+out["join_han_ukhsa"] = {
+    "rule": "HAN notice naming a disease -> UKHSA news story first published within +-45 days whose title or description names the same disease (candidate)",
+    "ukhsa_news_stories_listed": len(allnews["results"]), "ukhsa_stories_naming_a_han_disease": len(uk_dz),
+    "han_with_disease": len(han_disease), "pairs": len(pairs), "han_with_a_pair": len({p["han"] for p in pairs}),
+    "ukhsa_with_a_pair": len({p["ukhsa_link"] for p in pairs}), "pairs_with_shared_non_us_uk_country": sum(1 for p in pairs if p["shared_country"]),
+    "paired_ukhsa_citing_cdc": len({p["ukhsa_link"] for p in pairs if p["ukhsa_cites_cdc"]}), "paired_ukhsa_citing_who": len({p["ukhsa_link"] for p in pairs if p["ukhsa_cites_who"]}),
+    "pair_list": [{k: v for k, v in p.items() if not k.endswith("excerpt")} for p in pairs],
+    "handcheck": "outbk_handcheck.json (verdicts from reading both texts)",
+}
 
 # 6. WHO Disease Outbreak News (structured JSON API; RED) ----------------------------------------------------
 who = []
@@ -339,6 +332,22 @@ ah = S.get("africacdc_listing.html", "https://africacdc.org/resources/?wpv_aux_c
 areps = sorted(set(re.findall(r'href="(https://africacdc\.org/download/africa-cdc-epidemic-intelligence-weekly-report-[^"]+)"', ah)))
 out["africa_cdc"] = {"listing_reports_on_first_page": len(areps), "examples": areps[:3],
                      "terms_status": {"https://africacdc.org/terms-of-use/": S.status("https://africacdc.org/terms-of-use/")},
+                     "sample_month_page": "https://africacdc.org/download/africa-cdc-epidemic-intelligence-weekly-report-november-2026/",
                      "footer_terms_links_on_listing": sorted(set(l for l in re.findall(r'href="([^"]+)"', ah) if re.search("terms|copyright|licen|disclaim", l, re.I)))}
 
-S.write(__file__, out)
+
+
+def nokeys(o):
+    """Counters keyed by a missing value (None) are written under the key "(none)" so the JSON keys sort."""
+    if isinstance(o, dict):
+        return {("(none)" if k is None else str(k)): nokeys(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [nokeys(v) for v in o]
+    return o
+
+
+AU = "https://africacdc.org/download/africa-cdc-epidemic-intelligence-weekly-report-november-2026/?wpdmdl=24036&ind=1796648266489&refresh=b713f92d&filename=Epidemic-Intelligence_Weekly_Report_22_November_2026.pdf"
+apdf = S.get("africacdc_22nov2026.pdf", AU)
+out["africa_cdc"]["sample_pdf"] = {"url": AU, "bytes": len(apdf), "text_chars_from_pdftotext": len(pdf_text(apdf).strip()),
+                                   "producer_line": (re.search(rb"/Producer\s*\(([^)]*)\)", apdf) or [b"", b""])[1].decode("latin-1")}
+S.write(__file__, nokeys(out))

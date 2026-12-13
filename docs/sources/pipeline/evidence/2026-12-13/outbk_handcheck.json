@@ -1,0 +1,192 @@
+{
+ "dataset": "disease-outbreak-reports",
+ "run_date": "2026-12-13",
+ "join": "CDC HAN notice -> UKHSA news story first published within +-45 days naming the same disease (candidate)",
+ "method": "Read the HAN summary and background and the UKHSA story body for every one of the 13 pairs the rule produced; same_event is true when both texts report the same outbreak (same pathogen, place and period).",
+ "checked": 13,
+ "correct": 7,
+ "pairs": [
+  {
+   "han": "CDCHAN-00503",
+   "han_date": "2023-12-14",
+   "han_title": "Urgent Need to Increase Immunization Coverage for Influenza, COVID-19, and RSV and Use of Authorized/Approved Therapeutics in the Setting of Increased Respiratory Disease Activity During the 2023 – 2024 Winter Season",
+   "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-and-ons-release-latest-winter-covid-19-infection-study-data",
+   "ukhsa_first_published": "2023-12-21",
+   "ukhsa_title": "UKHSA and ONS release latest Winter COVID-19 Infection Study Data",
+   "days_apart": 7,
+   "shared_disease": [
+    "covid-19"
+   ],
+   "same_event": false,
+   "reason": "Different subjects: the HAN is a US winter vaccination advisory for influenza, COVID-19 and RSV; the UKHSA story reports the England/Scotland COVID-19 infection survey. No shared event."
+  },
+  {
+   "han": "CDCHAN-00513",
+   "han_date": "2024-08-07",
+   "han_title": "Mpox Caused by Human-to-Human Transmission of Monkeypox Virus in the Democratic Republic of the Congo with Spread to Neighboring Countries",
+   "ukhsa_link": "https://www.gov.uk/government/news/who-declares-mpox-outbreak-a-public-health-emergency-of-international-concern",
+   "ukhsa_first_published": "2024-08-15",
+   "ukhsa_title": "WHO declares mpox outbreak a public health emergency of international concern",
+   "days_apart": 8,
+   "shared_disease": [
+    "mpox"
+   ],
+   "same_event": true,
+   "reason": "Same event: HAN Health Update on the clade I mpox outbreak in DRC with spread to neighbouring countries; UKHSA reports WHO's PHEIC declaration for the same mpox upsurge in DRC and neighbouring African countries (clade Ib)."
+  },
+  {
+   "han": "CDCHAN-00516",
+   "han_date": "2024-09-23",
+   "han_title": "Prevention Strategies for Mpox, including Vaccinating People at Risk via Sexual Exposure, for U.S. Travelers Visiting Countries with Clade I Mpox Outbreaks",
+   "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-detects-first-case-of-clade-ib-mpox",
+   "ukhsa_first_published": "2024-10-30",
+   "ukhsa_title": "New mpox strain identified in England",
+   "days_apart": 37,
+   "shared_disease": [
+    "mpox"
+   ],
+   "same_event": false,
+   "reason": "Different event: HAN covers the clade I outbreak in Central and Eastern Africa; UKHSA reports a recombinant Ib/IIb mpox virus in one traveller returning to England from Asia."
+  },
+  {
+   "han": "CDCHAN-00516",
+   "han_date": "2024-09-23",
+   "han_title": "Prevention Strategies for Mpox, including Vaccinating People at Risk via Sexual Exposure, for U.S. Travelers Visiting Countries with Clade I Mpox Outbreaks",
+   "ukhsa_link": "https://www.gov.uk/government/news/uk-bolsters-support-to-tackle-mpox-and-marburg-in-central-africa",
+   "ukhsa_first_published": "2024-10-16",
+   "ukhsa_title": "UK bolsters support to tackle mpox and Marburg in central Africa",
+   "days_apart": 23,
+   "shared_disease": [
+    "mpox"
+   ],
+   "same_event": true,
+   "reason": "Same event: both describe the clade I mpox outbreak in DRC and neighbouring countries (UK funding and UK-PHRST deployment to it)."
+  },
+  {
+   "han": "CDCHAN-00516",
+   "han_date": "2024-09-23",
+   "han_title": "Prevention Strategies for Mpox, including Vaccinating People at Risk via Sexual Exposure, for U.S. Travelers Visiting Countries with Clade I Mpox Outbreaks",
+   "ukhsa_link": "https://www.gov.uk/government/news/who-declares-mpox-outbreak-a-public-health-emergency-of-international-concern",
+   "ukhsa_first_published": "2024-08-15",
+   "ukhsa_title": "WHO declares mpox outbreak a public health emergency of international concern",
+   "days_apart": -39,
+   "shared_disease": [
+    "mpox"
+   ],
+   "same_event": true,
+   "reason": "Same event: the clade I mpox outbreak in Central/Eastern Africa (HAN update) and WHO's PHEIC declaration on it."
+  },
+  {
+   "han": "CDCHAN-00517",
+   "han_date": "2024-10-03",
+   "han_title": "First Marburg Virus Disease Outbreak in the Republic of Rwanda",
+   "ukhsa_link": "https://www.gov.uk/government/news/uk-bolsters-support-to-tackle-mpox-and-marburg-in-central-africa",
+   "ukhsa_first_published": "2024-10-16",
+   "ukhsa_title": "UK bolsters support to tackle mpox and Marburg in central Africa",
+   "days_apart": 13,
+   "shared_disease": [
+    "marburg"
+   ],
+   "same_event": true,
+   "reason": "Same event: HAN on Rwanda's first Marburg virus disease outbreak (36 cases, 11 deaths at 2024-10-02); UKHSA story says the UK is working with Rwanda on its response plan to the Marburg virus outbreak."
+  },
+  {
+   "han": "CDCHAN-00519",
+   "han_date": "2024-11-18",
+   "han_title": "First Case of Clade I Monkeypox Diagnosed in the United States",
+   "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-detects-first-case-of-clade-ib-mpox",
+   "ukhsa_first_published": "2024-10-30",
+   "ukhsa_title": "New mpox strain identified in England",
+   "days_apart": -19,
+   "shared_disease": [
+    "mpox"
+   ],
+   "same_event": false,
+   "reason": "Different events: first clade I case diagnosed in California versus a recombinant mpox case in England."
+  },
+  {
+   "han": "CDCHAN-00519",
+   "han_date": "2024-11-18",
+   "han_title": "First Case of Clade I Monkeypox Diagnosed in the United States",
+   "ukhsa_link": "https://www.gov.uk/government/news/uk-bolsters-support-to-tackle-mpox-and-marburg-in-central-africa",
+   "ukhsa_first_published": "2024-10-16",
+   "ukhsa_title": "UK bolsters support to tackle mpox and Marburg in central Africa",
+   "days_apart": -33,
+   "shared_disease": [
+    "mpox"
+   ],
+   "same_event": false,
+   "reason": "Different report subjects: the HAN concerns one US clade I case; the UKHSA story concerns UK support to the African outbreak. Related outbreak, not the same report entity."
+  },
+  {
+   "han": "CDCHAN-00520",
+   "han_date": "2025-01-16",
+   "han_title": "Accelerated Subtyping of Influenza A in Hospitalized Patients",
+   "ukhsa_link": "https://www.gov.uk/government/news/human-case-of-avian-flu-detected-in-england",
+   "ukhsa_first_published": "2025-01-27",
+   "ukhsa_title": "Human case of avian flu detected in England",
+   "days_apart": 11,
+   "shared_disease": [
+    "avian influenza"
+   ],
+   "same_event": false,
+   "reason": "Different events: HAN asks US labs to subtype influenza A in hospitalised patients; UKHSA reports one H5N1 human case acquired on a West Midlands farm."
+  },
+  {
+   "han": "CDCHAN-00523",
+   "han_date": "2025-03-18",
+   "han_title": "Ongoing Risk of Dengue Virus Infections and Updated Testing Recommendations in the United States",
+   "ukhsa_link": "https://www.gov.uk/government/news/imported-dengue-cases-reach-record-high",
+   "ukhsa_first_published": "2025-03-27",
+   "ukhsa_title": "Imported dengue cases reach record high",
+   "days_apart": 9,
+   "shared_disease": [
+    "dengue"
+   ],
+   "same_event": false,
+   "reason": "Different events: US dengue testing update versus record imported dengue cases in England, Wales and Northern Ireland."
+  },
+  {
+   "han": "CDCHAN-00528",
+   "han_date": "2026-05-09",
+   "han_title": "2026 Multi-country Hantavirus Cluster Linked to Cruise Ship",
+   "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-update-on-the-hantavirus-cruise-ship-outbreak",
+   "ukhsa_first_published": "2026-05-06",
+   "ukhsa_title": "UKHSA update on the hantavirus cruise ship outbreak",
+   "days_apart": -3,
+   "shared_disease": [
+    "hantavirus"
+   ],
+   "same_event": true,
+   "reason": "Same event: HAN on the multi-country Andes hantavirus cluster on a cruise ship that departed Ushuaia on 2026-04-01; UKHSA updates on the hantavirus outbreak on the MV Hondius and its UK passengers."
+  },
+  {
+   "han": "CDCHAN-00529",
+   "han_date": "2026-05-18",
+   "han_title": "2026 Hantavirus Outbreak: Testing for Potential Infection",
+   "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-update-on-the-hantavirus-cruise-ship-outbreak",
+   "ukhsa_first_published": "2026-05-06",
+   "ukhsa_title": "UKHSA update on the hantavirus cruise ship outbreak",
+   "days_apart": -12,
+   "shared_disease": [
+    "hantavirus"
+   ],
+   "same_event": true,
+   "reason": "Same event: HAN Health Update cites CDCHAN-00528 for the cruise-ship Andes hantavirus outbreak; UKHSA story is the same MV Hondius outbreak."
+  },
+  {
+   "han": "CDCHAN-00530",
+   "han_date": "2026-05-19",
+   "han_title": "Ebola Disease Outbreak in the Democratic Republic of the Congo and Uganda",
+   "ukhsa_link": "https://www.gov.uk/government/news/uk-public-health-rapid-support-team-deploys-in-response-to-the-ebola-outbreak",
+   "ukhsa_first_published": "2026-06-16",
+   "ukhsa_title": "UK Public Health Rapid Support Team deploys in response to the Ebola outbreak",
+   "days_apart": 28,
+   "shared_disease": [
+    "ebola"
+   ],
+   "same_event": true,
+   "reason": "Same event: HAN on the 2026 Bundibugyo-virus Ebola outbreak in DRC and Uganda; UKHSA story deploys UK-PHRST to the current Ebola outbreak in Eastern DRC (June 2026)."
+  }
+ ]
+}

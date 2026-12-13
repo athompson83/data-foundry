@@ -1,6 +1,30 @@
 # Progress
 
-## Current session — 2026-12-12: daily dataset scout (round 41)
+## Current session — 2026-12-13: daily dataset scout (round 42)
+
+- **Step 0.** PR #119 was red: `pnpm ingestion:check` found the generated hvac ingestion runtime stale after round 41's lockfile change. This is a deterministic failure. The digest was regenerated (`e8cc60c`) and regenerated again after today's new package. `main` had nothing new. `tropical-cyclones` is still the only plan without an archive; it waits for this PR's multi-part upload fix to reach `main`, so no archive workflow was dispatched.
+- **Health.** No regression.
+  - FDA synced 2026-12-13 12:18Z. Newest report is 2026-12-02, equal to openFDA, and the gap is 2/2/1.
+  - CPSC: 10,126 = 10,126, newest 2026-12-10, complete back to 1973 (recall 15190 is missing at the source too).
+  - Health Canada: newest 2026-12-10 on both sides, 5,258 held = 5,257 listed + 1 no longer listed. Declared cross-agency links: 359.
+- **Capture gap still open.** 89 Health Canada consumer-type rows are filed under other organisations and fall outside the LIVE organisation filter. Most are general advisories. The fix needs its own reviewed PR, because it changes the LIVE sync, intake rule and reconciliation.
+- **Stage advance.** `fda-device-510k-pma-clearances` RIGHTS_DETERMINED → PROTOTYPED.
+  - Both R2 archives were read back and matched.
+  - New package `packages/device-clearance-structuring` with 39 golden tests, and runner `tooling/prototypes/fda-device-510k-pma-clearances.ts`. It has 0 errors over 241,400 records: 176,747 510(k)/De Novo, 57,548 PMA and 7,105 classification.
+  - Product code resolves for 175,100 of 175,302 510(k)s, agreeing with openFDA in every case. In the 30 archived summary PDFs, 77 of 78 predicate numbers resolve. The hand check of 30 random records found every structured field correct.
+- **Added 6 data types at SCREENED:**
+  - `financial-consumer-complaints`: CFPB complaints (19.8 million, structured; narratives are no longer published), Ireland FSPO decisions (free text) and FDIC institutions. CFPB company to FDIC institution is a candidate, 49 matches (20/20). UK FOS is RED.
+  - `food-import-refusals`: FDA import refusals and Import Alerts, Australia IFIS failing food, Japan MHLW violations and EU RASFF border rejections. Australia to FDA by firm is a candidate (19/20), and Japan to FDA too (18/19).
+  - `trade-remedy-measures`: Commerce ITA and USITC Federal Register notices, EU CELLAR trade-defence regulations and UK TRA cases. US order to EU regulation is a candidate (18/20). CBSA and WTO I-TIP are RED.
+  - `environmental-impact-assessments`: the EPA EIS database (reopened), Federal Register weekly EIS notices, Canada CEAA 1992 screenings and Australia EPBC referrals. The EIS number cited in the notices is declared, 223/224 (20/20). The IAAC registry is RED.
+  - `drug-safety-communications`: FDA Drug Safety Communications, MHRA Drug Safety Update, EMA DHPCs and referrals, Health Canada health-product advisories and openFDA boxed warnings. The EMA referral URL cited by MHRA is declared, 16/17 (11/12).
+  - `disease-outbreak-reports`: CDC HAN, UKHSA news, ECDC CDTR and CDC NORS. HAN to UKHSA is a candidate (7/13). WHO DON and PAHO stay RED.
+  - 31 new candidates, 9 of them PARKED and 1 DISCOVERED. 6 existing candidates were reused, and 1 phrase was added to the declared-identifier regex.
+- **Widening.** US Coast Guard recreational boat and equipment recalls (1,705 campaigns, 1975 to 2026) were added to `home-product-recalls-global`, with a candidate join to Health Canada (6/6 correct). They are staged for `consumer-product-recalls-north-america`, which accepts only members at BUILDING or later.
+- **Registry:** 899 candidates, 167 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 8,763 passed. The device-clearance-structuring tests give 39 passed. `pnpm typecheck`, `pnpm ingestion:check` and `pnpm collector:policy:check` pass. See `docs/sources/pipeline/research-2026-12-13.md`.
+
+## Previous session — 2026-12-12: daily dataset scout (round 41)
 
 - **Step 0.** PR #119 was green and Codex-clean, and `main` had nothing new, so today's round is added to the same PR. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`.
 - **Health.** No regression.

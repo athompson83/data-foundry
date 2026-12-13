@@ -7888,18 +7888,26 @@ candidates:
     publisher: World Health Organization
     stage: PARKED
     rights: RED
-    sources: [ 'https://www.who.int/api/news/diseaseoutbreaknews' ]
-    scores: { agent_demand: 4, rights_clarity: 1, acquisition_ease: 4, structuring_value: 4, freshness: 4, low_onboarding_cost: 3, poor_existing_access: 3 }
+    sources:
+      - https://www.who.int/api/news/diseaseoutbreaknews
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
     terms:
-      - {
-          url: 'https://www.who.int/about/policies/terms-of-use',
-          quote: 'Extracts of the information in the web site may be reviewed, reproduced or translated for research or private study but not for sale or for use in conjunction with commercial purposes.'
-        }
-    evidence: [ docs/sources/pipeline/research-2026-10-18.md, docs/sources/pipeline/evidence/2026-10-18/outbreak-notices/join.json ]
-    next_action: >-
-      Parked 2026-10-18 on rights: the WHO terms of use forbid commercial use and any use other than educational or non-commercial without prior written authorization. The API is open
-      and complete (3,200 notices, 2004-01-05 to 2026-10-15), and a candidate title join to ECDC epidemiological updates links 6 of 10 ECDC items, but a RED member cannot be used. ECDC publishes
-      under CC BY 4.0 alone, which is one publisher. Reopen if WHO publishes a commercial-reuse licence for Disease Outbreak News.
+      - url: https://www.who.int/about/policies/terms-of-use
+        quote: Extracts of the information in the web site may be reviewed, reproduced or translated for research or private study but not for sale or for use in conjunction with commercial purposes.
+    evidence:
+      - docs/sources/pipeline/research-2026-10-18.md
+      - docs/sources/pipeline/evidence/2026-10-18/outbreak-notices/join.json
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
+    next_action: "Parked 2026-10-18 on rights: the WHO terms of use forbid commercial use and any use other than educational or non-commercial without prior written authorization. The API is open and complete (3,200 notices, 2004-01-05 to 2026-10-15), and a candidate title join to ECDC epidemiological updates links 6 of 10 ECDC items, but a RED member cannot be used. ECDC publishes under CC BY 4.0 alone, which is one publisher. Reopen if WHO publishes a commercial-reuse licence for Disease Outbreak News. Re-measured 2026-12-13: the API returns 3,211 items, 2004-01-05 to 2026-12-04 (81 since 2025; DonId on 1,217). In a seeded sample of 20 since 2020, case counts appear in 17, death counts in 11 and a country in 14. The old terms URL (https://www.who.int/about/policies/terms-of-use) now answers 404. The copyright notice at https://www.who.int/about/policies/copyright-notice still reads 'Extracts of the information in the web site may be reviewed, reproduced or translated for research or private study but not for sale or for use in conjunction with commercial purposes.', and WHO publications use CC BY-NC-SA 3.0 IGO. It stays RED and outside disease-outbreak-reports; 6 CDC HAN pages link a DON item."
 
   - key: security-osv-package-advisories
     name: OSV.dev open-source package vulnerability advisories (affected versions, fixed versions, aliases)
@@ -20558,6 +20566,173 @@ candidates:
       - docs/sources/pipeline/evidence/2026-12-13/widen_measure.json
       - docs/sources/pipeline/evidence/2026-12-13/widen_handcheck.json
     next_action: "Measured 2026-12-13: the recall list holds 1,705 campaigns in 69 pages (number, MIC, company, model, opened date; 905 firms), dated 1975-10-10 to 2026-12-11 (64 print 1970-01-01), 19 opened in 2026; Problem 1 is empty on every list row and on 25/25 sampled detail pages, which add model year 16, units 25, HIN 13, disposition 25 and campaign open/close dates. The linked workbook (created 2019-10-18) holds 13,200 records 1930-07-12..2025-07-24 (CASE 8,704, NONCASE 2,738, CAMPAIGN 1,492, TEST 246); its 1,492 campaigns (1975-10-10..2019-09-05, 2,601,185 units) carry a problem code and comments (median 258 characters; 186 with a HIN range, 408 with a remedy word), and 1,419 list numbers are in it. Candidate link to Health Canada consumer notices: 6/1,803 USCG units pair with 5 notices, 6/6 correct (Torqeedo Travel/Ultralight batteries, Evinrude E-TEC G2 150-300 with the same serial range, E-TEC G2 74 V6 steering, BRP ICON binnacle controls x3); CPSC 0/32 correct (CPSC does not regulate boats). Next: archive the list weekly and the workbook once, parse HIN ranges, model lists and remedies from campaign comments, and look for a Canadian pleasure-craft recall list (Transport Canada) to pair with it."
+  - key: outbk-cdc-han-notices
+    name: "CDC Health Alert Network notices (Health Advisories, Updates and Alerts CDCHAN-00485 to 00534, 2023 to date: event, pathogen, places, case and death counts, recommendations)"
+    category: health
+    structuring: event-extraction
+    format: free-text
+    publisher: US Centers for Disease Control and Prevention
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.cdc.gov/han/wcms-auto-sitemap.xml
+      - https://www.cdc.gov/han/php/notices/index.html
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.cdc.gov/other/agencymaterials.html
+        quote: Most of the information on the CDC and ATSDR websites is not subject to copyright, is in the public domain, and may be freely used or reproduced without obtaining copyright permission.
+    conditions:
+      - Credit CDC as the agency page asks; leave out images and any third-party material on the page.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_handcheck.json
+    next_action: "Measured 2026-12-13: the HAN sitemap lists 49 notices (CDCHAN-00485 to 00534; 00490 missing), 2023-02-01 to 2026-12-04, 18 in 2023, 16 in 2024, 6 in 2025, 9 in 2026: Health Advisory 37, Health Update 6, Health Alert 2, unlabelled 4. 44 print their CDCHAN number; the cdc:first_published meta is a 2024-12-02 migration date for the 2023-2024 pages, so read the issue date from the 'Distributed via' line (44) or the page heading (4). Text median 14,614 characters. Seeded sample of 20: a disease or pathogen 19, a case count 16, a death count 6, a written date 20, an ISO date 3, a country 20. 6 pages link a WHO DON item and 2 mention ECDC. Next: add the pre-2023 notices from archive.cdc.gov and extract pathogen, place, counts and issue date per notice."
+  - key: outbk-ukhsa-news-stories
+    name: "UKHSA news stories on GOV.UK (outbreak and incident announcements: disease, place, case counts, public-health response)"
+    category: health
+    structuring: event-extraction
+    format: free-text
+    publisher: UK Health Security Agency
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.gov.uk/api/search.json?filter_organisations=uk-health-security-agency&filter_content_store_document_type=news_story
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.gov.uk/help/terms-conditions
+        quote: Most content on GOV.UK is subject to Crown copyright protection and is published under the Open Government Licence ( OGL ), which also sets out which content is exempt.
+    conditions:
+      - "OGL v3: attribute UKHSA; exclude images and any item marked as exempt. Quotes from named officials are attributed statements, not personal data to publish as records."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_handcheck.json
+    next_action: "Measured 2026-12-13: the GOV.UK search API lists 212 UKHSA news stories (oldest 2017-04-04); 64 name a disease that a HAN notice also names. The search public_timestamp is the last update, so take first_published_at from the content API. Seeded sample of 20 disease stories: a disease 20, a case count 13, a country 14, a written date 7, a death count 1 (text median 5,194 characters). 13 HAN-to-UKHSA candidate pairs, 7 the same event on reading. Next: add UKHSA's other outbreak outputs (Health Protection Report, official statistics) as members and keep only stories that report an outbreak or incident."
+  - key: outbk-cdc-nors-outbreaks
+    name: CDC National Outbreak Reporting System public dataset (one row per reported US enteric, foodborne, waterborne, person-to-person or animal-contact outbreak, 1971-2023)
+    category: health
+    structuring: normalization
+    format: structured
+    publisher: US Centers for Disease Control and Prevention
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.cdc.gov/resource/5xkq-dg7x.json
+      - https://data.cdc.gov/api/views/5xkq-dg7x.json
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    terms:
+      - url: https://www.cdc.gov/other/agencymaterials.html
+        quote: Most of the information on the CDC and ATSDR websites is not subject to copyright, is in the public domain, and may be freely used or reproduced without obtaining copyright permission.
+    conditions:
+      - The data.cdc.gov metadata licence reads 'Public Domain U.S. Government'. Rows carry state, year and month only, no outbreak identifier, so they link to notices only as reviewed candidates.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
+    next_action: "Measured 2026-12-13: 66,713 rows, 1971 to 2023 (rows updated 2024-12-20), 19 columns (year, month, state, primary_mode, etiology, serotype, setting, illnesses, hospitalizations, deaths, food vehicle, IFSAC category, water and animal type). Person-to-person 32,414, food 24,729, unknown 5,677, water 3,106, animal contact 655; 2,218,318 illnesses, 48,007 hospitalisations, 2,491 deaths. No HAN number or event id. Next: map etiology to the dataset's pathogen taxonomy and propose state, month and pathogen candidates against CDC outbreak notices for review."
+  - key: outbk-ecdc-cdtr
+    name: "ECDC Communicable Disease Threats Reports (weekly epidemic-intelligence summaries since 2012: event, disease, countries, cases, deaths, ECDC assessment)"
+    category: health
+    structuring: event-extraction
+    format: free-text
+    publisher: European Centre for Disease Prevention and Control
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.ecdc.europa.eu/en/publications-and-data/monitoring/weekly-threats-reports
+      - https://www.ecdc.europa.eu/sitemap.xml
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 2
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 4
+    terms:
+      - url: https://www.ecdc.europa.eu/en/copyright
+        quote: Unless otherwise stated, information and documents made publicly available on ECDC web pages and for which ECDC owns the copyright are licenced in accordance with the CC BY 4.0 licence
+    conditions:
+      - "CC BY 4.0: credit ECDC; third-party material inside a report needs its own permission."
+      - www.ecdc.europa.eu answered HTTP 429 to this egress for ten minutes and more after a few requests (2026-12-13); acquisition must be slow and resumable.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
+    next_action: "Measured 2026-12-13: the ECDC sitemap (11,868 URLs) lists 735 CDTR landing pages, 699 with a parseable week, from week ending 2012-02-10 to 2026-10-16 (about 50 a year). Each landing page names its topics in the meta description and links one PDF, but the PDF file names follow at least four patterns, so the landing page must be read first. Six landing pages were read before ECDC returned HTTP 429; the PDFs were not read, so no extraction rates exist yet. The sitemap also holds 306 epidemiological-update URLs (6 dated 2023 or later), and the RSS feed carries 10 living topic pages. Next: fetch landing pages and PDFs about one a minute, measure extraction, and pair CDTR events with HAN notices."
+  - key: outbk-paho-epi-alerts
+    name: PAHO epidemiological alerts and updates (Americas region outbreak documents with case and death counts by country)
+    category: health
+    structuring: event-extraction
+    format: free-text
+    publisher: Pan American Health Organization
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.paho.org/en/epidemiological-alerts-and-updates
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    terms:
+      - url: https://www.paho.org/sites/default/files/2026/12/10dec2026pheyellowfeveralertfinalen0.pdf
+        quote: © Pan American Health Organization, 2026. Some rights reserved. This work is available under license CC BY-NC-SA 3.0 IGO.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
+    next_action: "Parked 2026-12-13 on rights: the alert documents are CC BY-NC-SA 3.0 IGO (non-commercial), and the site terms (https://www.paho.org/en/terms-and-conditions-use-site) grant no wider licence. The listing's first page links 17 alerts and updates (latest 2026-12-11, hantavirus). The yellow fever alert of 2026-12-10 gives 111 confirmed cases and 51 deaths for EW 1-47 of 2026, broken down by country. Reopen if PAHO licenses the alerts for commercial reuse."
+  - key: outbk-africacdc-weekly-reports
+    name: Africa CDC epidemic intelligence weekly reports (continental event list by country, disease, cases and deaths)
+    category: health
+    structuring: event-extraction
+    format: free-text
+    publisher: Africa Centres for Disease Control and Prevention
+    stage: DISCOVERED
+    rights: UNKNOWN
+    sources:
+      - https://africacdc.org/resources/?wpv_aux_current_post_id=217&wpv_view_count=549&wpv-resource-type=ebs-weekly-reports
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 2
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
+    next_action: "Read 2026-12-13: the listing's first page links 18 monthly pages (June 2025 to November 2026), each with weekly PDFs. The 22 November 2026 report (5,190,278 bytes, produced by Skia/PDF from a DHIS2 'Reports' print) has no text layer: pdftotext returns 0 characters, so it needs OCR. https://africacdc.org/terms-of-use/ answers 404 and the listing has no terms or copyright link. Find Africa CDC's terms or licence, and a text or data form of the event list, before screening."
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -28494,3 +28669,48 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
       - docs/sources/pipeline/evidence/2026-12-13/dsc_handcheck.json
     next_action: "Add '\\bcited EMA referral URL\\b' to the declared-identifier list. Extract substance, issue and action per communication (title rules already give an action for 36/44 FDA and 744/872 MHRA records). Match across publishers on substance plus issue, not substance alone: substance plus date gives 29/57, and MHRA round-ups and lot recalls cause most misses. Recover pre-2020 FDA communications, get Health Canada issue dates from the detail pages after a rights check, and reopen TGA when it answers. Not for clinical decisions."
+  - key: disease-outbreak-reports
+    name: "Disease outbreak and public-health event reports: CDC Health Alert Network notices, UKHSA news stories, ECDC weekly threats reports and CDC's National Outbreak Reporting System"
+    category: health
+    entity: "one public-health outbreak or event report as issued by a health authority (identified by the publisher's notice number, such as CDCHAN-00528, or its URL): disease and pathogen, countries or regions, onset and report dates, case and death counts as at a date, and the public-health response and recommendations; reports on the same outbreak are grouped into one outbreak event only after review"
+    stage: SCREENED
+    description: "One record per issued report, grouped into outbreak events after review. CDC HAN gives 49 notices from 2023-02-01 to 2026-12-04 (median 14,614 characters; in a sample of 20, case counts appear in 16 and death counts in 6). UKHSA has 212 news stories on GOV.UK since 2017, 64 of them naming a disease that a HAN notice also names. ECDC lists 735 weekly CDTR issues from 2012 to 2026-10-16 (CC BY 4.0), but HTTP 429 stopped the PDF reads. NORS gives 66,713 structured US outbreak rows for 1971-2023 with etiology, state, month, illnesses, hospitalisations and deaths. Measured 2026-12-13: 13 HAN-to-UKHSA pairs on the same disease within 45 days, 7 of them the same outbreak when read (cruise-ship Andes hantavirus, Rwanda Marburg, clade I mpox, 2026 Bundibugyo Ebola). WHO Disease Outbreak News (3,211 items) and PAHO alerts stay out on non-commercial terms."
+    sources:
+      - outbk-cdc-han-notices
+      - outbk-ukhsa-news-stories
+      - outbk-ecdc-cdtr
+      - outbk-cdc-nors-outbreaks
+    join_keys:
+      - key: same disease named in a CDC HAN notice and a UKHSA news story first published within 45 days (candidate; reviewed for same outbreak, place and period)
+        between:
+          - outbk-cdc-han-notices
+          - outbk-ukhsa-news-stories
+        measured: "10/39 HAN notices that name a disease have at least one UKHSA story naming that disease within 45 days, giving 13 pairs with 8 distinct UKHSA stories. In 3 pairs both texts name the same non-US, non-UK country. Hand check 7/13 the same outbreak: the cruise-ship Andes hantavirus cluster (2 pairs), Rwanda Marburg 2024, the clade I mpox outbreak in DRC and neighbouring countries (3 pairs) and the 2026 Bundibugyo Ebola outbreak. The 6 misses are domestic events that share a disease, such as US against England dengue or H5N1 cases (evidence/2026-12-13/outbk_handcheck.json)."
+        mode: candidate
+        reviewed:
+          correct: 7
+          checked: 13
+    taxonomy:
+      - "report kind: alert | advisory | update | situation summary | weekly threat summary | outbreak record (HAN Health Alert/Advisory/Update, UKHSA news story, ECDC CDTR item, NORS row)"
+      - "disease and pathogen: a controlled list (measles, mpox clade I/II, Ebola by virus, Marburg, avian influenza by subtype, hantavirus/Andes virus, dengue, Oropouche, cholera, meningococcal disease, Salmonella, norovirus ...) mapped from HAN text, ECDC topic lists and NORS etiology"
+      - "place: ISO 3166 country and, where given, US state or subnational area; a separate flag for imported or travel-linked cases"
+      - "transmission mode: food | water | person-to-person | animal contact | vector-borne | environmental | unknown (NORS primary_mode, extended for notices)"
+    agent_questions:
+      - "Which outbreaks has CDC alerted US clinicians about this year, and what does each one ask them to do? (measured: 49 HAN notices from 2023-02-01 to 2026-12-04)"
+      - "How many cases and deaths were reported for this outbreak, and as of which date? (measured: case counts in 16 and death counts in 6 of a sample of 20 HAN notices)"
+      - "Which health authorities have reported on this outbreak (US CDC, UKHSA, ECDC)? (measured: 7 of 13 HAN-UKHSA candidate pairs are the same outbreak)"
+      - "How many US foodborne or waterborne outbreaks did this pathogen cause, by state and year? (measured: 66,713 NORS rows, 1971-2023)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.py
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
+      - docs/sources/pipeline/evidence/2026-12-13/outbk_handcheck.json
+    next_action: "Read the ECDC CDTR landing pages and PDFs about one a minute, measure extraction, and pair CDTR events with HAN notices. Add the pre-2023 HAN notices from archive.cdc.gov. Restrict UKHSA to stories that report an outbreak or incident. Then look for a declared link: a HAN or UKHSA text that cites another publisher's notice URL or number (HAN cites its own earlier CDCHAN numbers; 6 HAN pages link a WHO DON item, but WHO is RED). Keep WHO DON and PAHO out unless their licences change; screen Africa CDC once its terms are found."
