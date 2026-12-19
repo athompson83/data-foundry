@@ -1,0 +1,203 @@
+{
+ "run": "2026-12-19",
+ "method": "Narratives read side by side (scratchpad only; no narrative text committed). Same record = same place, date, source and released material.",
+ "declared_incidentnews_to_nrc": {
+  "checked": 72,
+  "consistent": 68,
+  "different": [
+   {
+    "incidentnews_id": "10888",
+    "nrc": "1410146",
+    "reason": "NRC report is a lift boat discharge at the Port of Iberia on 2024-09-07; the IncidentNews incident is an MGO discharge on the Neches River in December 2024 (the other two cited numbers match); citation typo"
+   },
+   {
+    "incidentnews_id": "10539",
+    "nrc": "1352522",
+    "reason": "NRC report is tar balls at Sea Rim State Park on 2022-11-14; IncidentNews incident is oil at Calcasieu Point Landing; citation typo"
+   },
+   {
+    "incidentnews_id": "10299",
+    "nrc": "1307083",
+    "reason": "NRC report is vessels dumping oil into a harbor river on 2021-06-07; IncidentNews incident is crude in a Baytown ditch on 2021-06-17; citation typo"
+   }
+  ],
+  "undetermined": [
+   {
+    "incidentnews_id": "10726",
+    "nrc": "1389950",
+    "reason": "NRC report says only 'unknown sheen sighting'; the IncidentNews incident is a sulfuric acid drum in the Corpus Christi Inner Harbor the same day; not determinable"
+   }
+  ],
+  "note": "All 72 resolved cited NRC numbers were read against the IncidentNews narrative. 68 describe the same release (same waterbody or OCS block, material and source, NRC date 0-28 days before the IncidentNews open date; several cite an NRC update report or several reports for one incident)."
+ },
+ "candidate_bsee_to_nrc": {
+  "checked": 15,
+  "correct": 10,
+  "different": 4,
+  "undetermined": 1,
+  "pairs": [
+   {
+    "bsee_sn_ev_masters": "-35219",
+    "date": "2024-02-06",
+    "ocs_area_block": "EAST BREAKS 160",
+    "nrc_seqnos": [
+     "1391004"
+    ],
+    "same_record": true,
+    "reason": "both: hydraulic oil from a platform crane onto the deck and into the Gulf, equipment failure"
+   },
+   {
+    "bsee_sn_ev_masters": "-35290",
+    "date": "2024-02-24",
+    "ocs_area_block": "GREEN CANYON 870",
+    "nrc_seqnos": [
+     "1392336"
+    ],
+    "same_record": false,
+    "reason": "BSEE: 400 gallons of hydraulic fluid during completion operations; NRC: 8 ounces from an ROV loose fitting; different release"
+   },
+   {
+    "bsee_sn_ev_masters": "-35365",
+    "date": "2024-03-05",
+    "ocs_area_block": "MISSISSIPPI CANYON 391",
+    "nrc_seqnos": [
+     "1393053",
+     "1393194",
+     "1393195"
+    ],
+    "same_record": true,
+    "reason": "both: synthetic base mud from the marine riser after the rig disconnected in a frontal passage; 1393194/1393195 are NRC updates of 1393053"
+   },
+   {
+    "bsee_sn_ev_masters": "-35340",
+    "date": "2024-03-11",
+    "ocs_area_block": "MISSISSIPPI CANYON 807",
+    "nrc_seqnos": [
+     "1393568",
+     "1393660",
+     "1393805"
+    ],
+    "same_record": true,
+    "reason": "both: trash fluid/drilling mud from a platform-to-vessel transfer hose onto the vessel deck and into the water; 1393660 is the retaken copy of 1393805"
+   },
+   {
+    "bsee_sn_ev_masters": "-35494",
+    "date": "2024-05-01",
+    "ocs_area_block": "MISSISSIPPI CANYON 607",
+    "nrc_seqnos": [
+     "1397635",
+     "1399907",
+     "1399921"
+    ],
+    "same_record": false,
+    "reason": "BSEE: crane boom-tip hydraulic fitting struck; NRC: thruster hydraulic oil loss on a MODU; different source"
+   },
+   {
+    "bsee_sn_ev_masters": "-35569",
+    "date": "2024-05-18",
+    "ocs_area_block": "GREEN CANYON 780",
+    "nrc_seqnos": [
+     "1399356"
+    ],
+    "same_record": true,
+    "reason": "both: a tote of sodium hypochlorite knocked over onto the deck and into the water (1399430/1399431 are separate ROV releases at the same block)"
+   },
+   {
+    "bsee_sn_ev_masters": "-35642",
+    "date": "2024-05-27",
+    "ocs_area_block": "GREEN CANYON 780",
+    "nrc_seqnos": [
+     "1400221"
+    ],
+    "same_record": false,
+    "reason": "BSEE: gas leak from a compressor cooler tube; NRC: 1 litre hydraulic oil from an ROV; different"
+   },
+   {
+    "bsee_sn_ev_masters": "-35814",
+    "date": "2024-07-14",
+    "ocs_area_block": "SOUTH PASS 60",
+    "nrc_seqnos": [
+     "1404525",
+     "1404728",
+     "1404743"
+    ],
+    "same_record": null,
+    "reason": "BSEE: sheen during flushing of pipeline segment 10268; NRC 1404728: 6 bbl crude from a subsea pipeline, 1404525: oily water from corroded piping during decommissioning; not determinable which, if any, is the same"
+   },
+   {
+    "bsee_sn_ev_masters": "-35888",
+    "date": "2024-08-06",
+    "ocs_area_block": "MISSISSIPPI CANYON 801",
+    "nrc_seqnos": [
+     "1407048"
+    ],
+    "same_record": true,
+    "reason": "both: managed-pressure choke serviced, the wrong choke functioned and oil-based mud discharged"
+   },
+   {
+    "bsee_sn_ev_masters": "-35877",
+    "date": "2024-08-11",
+    "ocs_area_block": "VERMILION 170",
+    "nrc_seqnos": [
+     "1407617"
+    ],
+    "same_record": true,
+    "reason": "both: fire/explosion of an expansion tank at the end of well testing on the lift boat at the platform"
+   },
+   {
+    "bsee_sn_ev_masters": "-36549",
+    "date": "2024-09-15",
+    "ocs_area_block": "MISSISSIPPI CANYON 547",
+    "nrc_seqnos": [
+     "1410939",
+     "1411012",
+     "1411082"
+    ],
+    "same_record": true,
+    "reason": "BSEE summary lists a 0.125 gallon sheen reported to NRC on 2024-09-15; NRC 1410939 is a 0.125 gallon crude sheen from the platform"
+   },
+   {
+    "bsee_sn_ev_masters": "-36528",
+    "date": "2024-09-29",
+    "ocs_area_block": "WALKER RIDGE 249",
+    "nrc_seqnos": [
+     "1412282"
+    ],
+    "same_record": true,
+    "reason": "both: under 2 bbl crude released when a subsea pump cartridge/module was pulled"
+   },
+   {
+    "bsee_sn_ev_masters": "-36668",
+    "date": "2024-10-21",
+    "ocs_area_block": "SOUTH PELTO 10",
+    "nrc_seqnos": [
+     "1414287",
+     "1414304",
+     "1414313"
+    ],
+    "same_record": true,
+    "reason": "both: satellite-detected sheen at South Pelto 10 confirmed by overflight; NRC 1414287 is the satellite report, 1414313 the operator report"
+   },
+   {
+    "bsee_sn_ev_masters": "-36701",
+    "date": "2024-10-25",
+    "ocs_area_block": "MISSISSIPPI CANYON 809",
+    "nrc_seqnos": [
+     "1414733"
+    ],
+    "same_record": true,
+    "reason": "both: synthetic base mud overflowed from the cuttings auger to the Gulf"
+   },
+   {
+    "bsee_sn_ev_masters": "-36891",
+    "date": "2024-11-03",
+    "ocs_area_block": "MISSISSIPPI CANYON 474",
+    "nrc_seqnos": [
+     "1415491"
+    ],
+    "same_record": false,
+    "reason": "BSEE: chemical totes tipped during crane offloading to a vessel; NRC: 32 ounces of crude from the platform; different"
+   }
+  ]
+ }
+}

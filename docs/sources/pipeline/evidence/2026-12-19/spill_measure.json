@@ -1,0 +1,1026 @@
+{
+ "aer_fis": {
+  "columns": 69,
+  "incident_type": {
+   "Release": 86601
+  },
+  "rows": 86601,
+  "years_min_max": [
+   "1932",
+   "2026"
+  ]
+ },
+ "bsee_cy2024": {
+  "columns": 66,
+  "date_max": "2024-12-31",
+  "date_min": "2024-01-02",
+  "distinct_sn_ev_masters": 1042,
+  "flags_Y": {
+   "Explosion": 2,
+   "Fire": 160,
+   "Leak": 1,
+   "Motor Vessel": 21,
+   "Overboard Fluid": 0,
+   "Pipeline": 11,
+   "Upset H2O": 0
+  },
+  "has_spill_volume_column": false,
+  "operators_distinct": 51,
+  "rows": 1042,
+  "spill_related_rows": 73,
+  "summary_chars": 1184985,
+  "summary_median_chars": 972.0,
+  "summary_mentions_nrc": 9,
+  "summary_redacted_internal_id_rows": 62,
+  "summary_redacted_name_rows": 560,
+  "with_area_and_block": 1042,
+  "with_lease": 927,
+  "xlsx_links_on_stats_page": 12
+ },
+ "candidate_pairs_ids": [
+  {
+   "area": "EAST BREAKS",
+   "block": "160",
+   "bsee": "-35219",
+   "date": "2024-02-06",
+   "nrc": [
+    "1391004"
+   ]
+  },
+  {
+   "area": "GREEN CANYON",
+   "block": "870",
+   "bsee": "-35290",
+   "date": "2024-02-24",
+   "nrc": [
+    "1392336"
+   ]
+  },
+  {
+   "area": "MISSISSIPPI CANYON",
+   "block": "391",
+   "bsee": "-35365",
+   "date": "2024-03-05",
+   "nrc": [
+    "1393053",
+    "1393194",
+    "1393195"
+   ]
+  },
+  {
+   "area": "MISSISSIPPI CANYON",
+   "block": "807",
+   "bsee": "-35340",
+   "date": "2024-03-11",
+   "nrc": [
+    "1393568",
+    "1393660",
+    "1393805"
+   ]
+  },
+  {
+   "area": "MISSISSIPPI CANYON",
+   "block": "607",
+   "bsee": "-35494",
+   "date": "2024-05-01",
+   "nrc": [
+    "1397635",
+    "1399907",
+    "1399921"
+   ]
+  },
+  {
+   "area": "GREEN CANYON",
+   "block": "780",
+   "bsee": "-35569",
+   "date": "2024-05-18",
+   "nrc": [
+    "1399356",
+    "1399430",
+    "1399431"
+   ]
+  },
+  {
+   "area": "GREEN CANYON",
+   "block": "780",
+   "bsee": "-35642",
+   "date": "2024-05-27",
+   "nrc": [
+    "1400221"
+   ]
+  },
+  {
+   "area": "SOUTH PASS",
+   "block": "60",
+   "bsee": "-35814",
+   "date": "2024-07-14",
+   "nrc": [
+    "1404525",
+    "1404728",
+    "1404743"
+   ]
+  },
+  {
+   "area": "MISSISSIPPI CANYON",
+   "block": "801",
+   "bsee": "-35888",
+   "date": "2024-08-06",
+   "nrc": [
+    "1407048"
+   ]
+  },
+  {
+   "area": "VERMILION",
+   "block": "170",
+   "bsee": "-35877",
+   "date": "2024-08-11",
+   "nrc": [
+    "1407617"
+   ]
+  },
+  {
+   "area": "MISSISSIPPI CANYON",
+   "block": "547",
+   "bsee": "-36549",
+   "date": "2024-09-15",
+   "nrc": [
+    "1410939",
+    "1411012",
+    "1411082"
+   ]
+  },
+  {
+   "area": "WALKER RIDGE",
+   "block": "249",
+   "bsee": "-36528",
+   "date": "2024-09-29",
+   "nrc": [
+    "1412282"
+   ]
+  },
+  {
+   "area": "SOUTH PELTO",
+   "block": "10",
+   "bsee": "-36668",
+   "date": "2024-10-21",
+   "nrc": [
+    "1414287",
+    "1414304",
+    "1414313"
+   ]
+  },
+  {
+   "area": "MISSISSIPPI CANYON",
+   "block": "809",
+   "bsee": "-36701",
+   "date": "2024-10-25",
+   "nrc": [
+    "1414733"
+   ]
+  },
+  {
+   "area": "MISSISSIPPI CANYON",
+   "block": "474",
+   "bsee": "-36891",
+   "date": "2024-11-03",
+   "nrc": [
+    "1415491"
+   ]
+  }
+ ],
+ "dataset": "oil-chemical-spill-incidents",
+ "declared_pairs_sample": [
+  {
+   "incidentnews_id": "11110",
+   "nrc": "1453174",
+   "nrc_incident_date": "2026-01-22",
+   "nrc_state": "LA",
+   "nrc_year": "CY26",
+   "open_date": "2026-01-22"
+  },
+  {
+   "incidentnews_id": "10996",
+   "nrc": "1435335",
+   "nrc_incident_date": "2025-06-27",
+   "nrc_state": "LA",
+   "nrc_year": "CY25",
+   "open_date": "2025-06-27"
+  },
+  {
+   "incidentnews_id": "10985",
+   "nrc": "1430993",
+   "nrc_incident_date": "2025-05-13",
+   "nrc_state": "LA",
+   "nrc_year": "CY25",
+   "open_date": "2025-05-13"
+  },
+  {
+   "incidentnews_id": "10948",
+   "nrc": "1428065",
+   "nrc_incident_date": "2025-04-08",
+   "nrc_state": "IN",
+   "nrc_year": "CY25",
+   "open_date": "2025-04-08"
+  },
+  {
+   "incidentnews_id": "10932",
+   "nrc": "1425362",
+   "nrc_incident_date": "2025-03-08",
+   "nrc_state": "LA",
+   "nrc_year": "CY25",
+   "open_date": "2025-03-08"
+  },
+  {
+   "incidentnews_id": "10905",
+   "nrc": "1421777",
+   "nrc_incident_date": "2025-01-24",
+   "nrc_state": "MN",
+   "nrc_year": "CY25",
+   "open_date": "2025-01-27"
+  },
+  {
+   "incidentnews_id": "10904",
+   "nrc": "1421912",
+   "nrc_incident_date": "2025-01-26",
+   "nrc_state": "LA",
+   "nrc_year": "CY25",
+   "open_date": "2025-01-27"
+  },
+  {
+   "incidentnews_id": "10888",
+   "nrc": "1410146",
+   "nrc_incident_date": "2024-09-07",
+   "nrc_state": "LA",
+   "nrc_year": "CY24",
+   "open_date": "2024-12-18"
+  },
+  {
+   "incidentnews_id": "10888",
+   "nrc": "1419153",
+   "nrc_incident_date": "2024-12-17",
+   "nrc_state": "TX",
+   "nrc_year": "CY24",
+   "open_date": "2024-12-18"
+  },
+  {
+   "incidentnews_id": "10888",
+   "nrc": "1419202",
+   "nrc_incident_date": "2024-12-17",
+   "nrc_state": "TX",
+   "nrc_year": "CY24",
+   "open_date": "2024-12-18"
+  },
+  {
+   "incidentnews_id": "10892",
+   "nrc": "1418404",
+   "nrc_incident_date": "2024-12-09",
+   "nrc_state": "LA",
+   "nrc_year": "CY24",
+   "open_date": "2024-12-10"
+  },
+  {
+   "incidentnews_id": "10892",
+   "nrc": "1418539",
+   "nrc_incident_date": "2024-12-10",
+   "nrc_state": "LA",
+   "nrc_year": "CY24",
+   "open_date": "2024-12-10"
+  },
+  {
+   "incidentnews_id": "10793",
+   "nrc": "1400428",
+   "nrc_incident_date": "2024-05-30",
+   "nrc_state": "TX",
+   "nrc_year": "CY24",
+   "open_date": "2024-05-31"
+  },
+  {
+   "incidentnews_id": "10784",
+   "nrc": "1398647",
+   "nrc_incident_date": "2024-05-11",
+   "nrc_state": "TX",
+   "nrc_year": "CY24",
+   "open_date": "2024-05-11"
+  },
+  {
+   "incidentnews_id": "10752",
+   "nrc": "1393204",
+   "nrc_incident_date": "2024-03-06",
+   "nrc_state": "LA",
+   "nrc_year": "CY24",
+   "open_date": "2024-03-08"
+  },
+  {
+   "incidentnews_id": "10727",
+   "nrc": "1390028",
+   "nrc_incident_date": "2024-01-26",
+   "nrc_state": "TX",
+   "nrc_year": "CY24",
+   "open_date": "2024-01-26"
+  },
+  {
+   "incidentnews_id": "10726",
+   "nrc": "1389950",
+   "nrc_incident_date": "2024-01-25",
+   "nrc_state": "CA",
+   "nrc_year": "CY24",
+   "open_date": "2024-01-25"
+  },
+  {
+   "incidentnews_id": "10701",
+   "nrc": "1385981",
+   "nrc_incident_date": "2023-12-05",
+   "nrc_state": "TX",
+   "nrc_year": "CY23",
+   "open_date": "2023-12-06"
+  },
+  {
+   "incidentnews_id": "10681",
+   "nrc": "1382574",
+   "nrc_incident_date": "2023-10-24",
+   "nrc_state": "LA",
+   "nrc_year": "CY23",
+   "open_date": "2023-10-24"
+  },
+  {
+   "incidentnews_id": "10682",
+   "nrc": "1382018",
+   "nrc_incident_date": "2023-10-17",
+   "nrc_state": "LA",
+   "nrc_year": "CY23",
+   "open_date": "2023-10-17"
+  },
+  {
+   "incidentnews_id": "10631",
+   "nrc": "1372901",
+   "nrc_incident_date": "2023-07-12",
+   "nrc_state": "TX",
+   "nrc_year": "CY23",
+   "open_date": "2023-07-13"
+  },
+  {
+   "incidentnews_id": "10602",
+   "nrc": "1365674",
+   "nrc_incident_date": "2023-04-26",
+   "nrc_state": "LA",
+   "nrc_year": "CY23",
+   "open_date": "2023-04-26"
+  },
+  {
+   "incidentnews_id": "10603",
+   "nrc": "1365308",
+   "nrc_incident_date": "2023-04-21",
+   "nrc_state": "LA",
+   "nrc_year": "CY23",
+   "open_date": "2023-04-21"
+  },
+  {
+   "incidentnews_id": "10599",
+   "nrc": "1364193",
+   "nrc_incident_date": "2023-04-07",
+   "nrc_state": "LA",
+   "nrc_year": "CY23",
+   "open_date": "2023-04-10"
+  },
+  {
+   "incidentnews_id": "10548",
+   "nrc": "1355879",
+   "nrc_incident_date": "2022-12-24",
+   "nrc_state": "TX",
+   "nrc_year": "CY22",
+   "open_date": "2022-12-27"
+  },
+  {
+   "incidentnews_id": "10548",
+   "nrc": "1355881",
+   "nrc_incident_date": "2022-12-24",
+   "nrc_state": "TX",
+   "nrc_year": "CY22",
+   "open_date": "2022-12-27"
+  },
+  {
+   "incidentnews_id": "10539",
+   "nrc": "1352522",
+   "nrc_incident_date": "2022-11-14",
+   "nrc_state": "TX",
+   "nrc_year": "CY22",
+   "open_date": "2022-11-28"
+  },
+  {
+   "incidentnews_id": "10532",
+   "nrc": "1351346",
+   "nrc_incident_date": "2022-10-31",
+   "nrc_state": "TX",
+   "nrc_year": "CY22",
+   "open_date": "2022-11-04"
+  },
+  {
+   "incidentnews_id": "10476",
+   "nrc": "1338758",
+   "nrc_incident_date": "2022-06-14",
+   "nrc_state": "LA",
+   "nrc_year": "CY22",
+   "open_date": "2022-06-16"
+  },
+  {
+   "incidentnews_id": "10466",
+   "nrc": "1337043",
+   "nrc_incident_date": "2022-05-26",
+   "nrc_state": "LA",
+   "nrc_year": "CY22",
+   "open_date": "2022-05-27"
+  },
+  {
+   "incidentnews_id": "10466",
+   "nrc": "1337165",
+   "nrc_incident_date": "2022-05-27",
+   "nrc_state": "LA",
+   "nrc_year": "CY22",
+   "open_date": "2022-05-27"
+  },
+  {
+   "incidentnews_id": "10450",
+   "nrc": "1334935",
+   "nrc_incident_date": "2022-05-02",
+   "nrc_state": "LA",
+   "nrc_year": "CY22",
+   "open_date": "2022-05-02"
+  },
+  {
+   "incidentnews_id": "10416",
+   "nrc": "1328589",
+   "nrc_incident_date": "2022-02-10",
+   "nrc_state": "LA",
+   "nrc_year": "CY22",
+   "open_date": "2022-02-10"
+  },
+  {
+   "incidentnews_id": "10299",
+   "nrc": "1307083",
+   "nrc_incident_date": "2021-06-07",
+   "nrc_state": "NC",
+   "nrc_year": "CY21",
+   "open_date": "2021-06-17"
+  },
+  {
+   "incidentnews_id": "10297",
+   "nrc": "1307727",
+   "nrc_incident_date": "2021-06-14",
+   "nrc_state": "LA",
+   "nrc_year": "CY21",
+   "open_date": "2021-06-15"
+  },
+  {
+   "incidentnews_id": "10285",
+   "nrc": "1305091",
+   "nrc_incident_date": "2021-05-14",
+   "nrc_state": "LA",
+   "nrc_year": "CY21",
+   "open_date": "2021-05-15"
+  },
+  {
+   "incidentnews_id": "10259",
+   "nrc": "1301360",
+   "nrc_incident_date": "2021-03-26",
+   "nrc_state": "LA",
+   "nrc_year": "CY21",
+   "open_date": "2021-03-27"
+  },
+  {
+   "incidentnews_id": "10193",
+   "nrc": "1291052",
+   "nrc_incident_date": "2020-10-30",
+   "nrc_state": "LA",
+   "nrc_year": "CY20",
+   "open_date": "2020-10-31"
+  },
+  {
+   "incidentnews_id": "10178",
+   "nrc": "1288318",
+   "nrc_incident_date": "2020-09-26",
+   "nrc_state": "LA",
+   "nrc_year": "CY20",
+   "open_date": "2020-09-30"
+  },
+  {
+   "incidentnews_id": "10178",
+   "nrc": "1288319",
+   "nrc_incident_date": "2020-09-26",
+   "nrc_state": "LA",
+   "nrc_year": "CY20",
+   "open_date": "2020-09-30"
+  }
+ ],
+ "fetched": {
+  "spill_aer_copyright.html": {
+   "bytes": 132047,
+   "sha256": "96d278275d87478edcfc0bec67d802430c41938c648dc8c11e41447f6e772b7e",
+   "url": "https://www.aer.ca/copyright-and-disclaimer"
+  },
+  "spill_aer_fis.csv": {
+   "bytes": 41884534,
+   "sha256": "12b42b1fd0c8a7f0772c0418388a27f1b84e12357275e0cfa3fec26e23e0c969",
+   "url": "https://static.aer.ca/prd/documents/data/FIS_EDD_Release_Report.csv"
+  },
+  "spill_bsee_cy2024.xlsx": {
+   "bytes": 38187999,
+   "sha256": "32d4e9529e17ef365561075b3428b1ff77bc5e90c1395ea891efb247f01dddb0",
+   "url": "https://www.bsee.gov/sites/bsee.gov/files/2026-04/cy-2024-excel-spreadsheet.xlsx"
+  },
+  "spill_bsee_disclaimer.html": {
+   "bytes": 43276,
+   "sha256": "a4216e0268e2dc805908394b122482de36de0c064ece60e52060310a8494b7cc",
+   "url": "https://www.bsee.gov/bsee.gov/privacy-disclaimer"
+  },
+  "spill_bsee_stats.html": {
+   "bytes": 89123,
+   "sha256": "f8c9fcf03a192620685ecc23c5cf85f705e7802d35f78ff9cb93cafd5d350745",
+   "url": "https://www.bsee.gov/stats-facts/offshore-incident-statistics"
+  },
+  "spill_noaa_incidents.csv": {
+   "bytes": 3230263,
+   "sha256": "893a92e6cdfdc6e99f59cb75537bfaa6248b80fd9a4717cee715b2548c993870",
+   "url": "https://incidentnews.noaa.gov/raw/incidents.csv"
+  },
+  "spill_noaa_raw_index.html": {
+   "bytes": 17375,
+   "sha256": "3ff48355304058d3bf7bd3d6e90e8ffdec2f6d9a73cf9d7e62e3c842a437cf79",
+   "url": "https://incidentnews.noaa.gov/raw/index"
+  },
+  "spill_nosdra_home.html": {
+   "bytes": 12239,
+   "sha256": "434caad06a1d88ef59cd557f0b55d83f4939ab29a78ae4c93e85f669efe2ce02",
+   "url": "https://oilspillmonitor.ng/"
+  },
+  "spill_nrc_CY19.xlsx": {
+   "bytes": 13545702,
+   "sha256": "dc84a0f1b234629b61276b10191beb2f14aea5a56ed28a4757d491f0a8b34f58",
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY19.xlsx"
+  },
+  "spill_nrc_CY20.xlsx": {
+   "bytes": 13998110,
+   "sha256": "bde99b7eb6f2accf03e003af71396ecb9057dcf167b4065b2ded6da04b402de4",
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY20.xlsx"
+  },
+  "spill_nrc_CY21.xlsx": {
+   "bytes": 14979248,
+   "sha256": "248e61b6335aa3e3411ebd5680fb48a6aa98a7aab6e21427a80430fc70d688c1",
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY21.xlsx"
+  },
+  "spill_nrc_CY22.xlsx": {
+   "bytes": 14738356,
+   "sha256": "38736e0010cdb43c0fe4dd5d161b167d3c40f0767f4515d41c2145e5c95d759f",
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY22.xlsx"
+  },
+  "spill_nrc_CY23.xlsx": {
+   "bytes": 14703606,
+   "sha256": "c177d1b7352360c69a7c316ec2b1237e5af9e75b2e63caaa78bd3878e5687a82",
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY23.xlsx"
+  },
+  "spill_nrc_CY24.xlsx": {
+   "bytes": 15151431,
+   "sha256": "3ec11e1c44a1a5c39fda9560018cacfd5a0dd8b9234056b896fb4d4ff97a26e1",
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY24.xlsx"
+  },
+  "spill_nrc_CY25.xlsx": {
+   "bytes": 18026065,
+   "sha256": "086da221569b5bbccb0f8170c54fd83c11cf8b7894258bfdea2c60a218407bda",
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY25.xlsx"
+  },
+  "spill_nrc_CY26.xlsx": {
+   "bytes": 12184468,
+   "sha256": "7841f863ad48463aed2f851bdc6726d3802674bcfb7dd7067957a20db42ed980",
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY26.xlsx"
+  },
+  "spill_nrc_home.html": {
+   "bytes": 32152,
+   "sha256": "032781c9843a1a2f5e1dfc1f3568dc566b9ab085cedc3716a8662bdb0be875d5",
+   "url": "https://nrc.uscg.mil/"
+  },
+  "spill_nrw_sharefile.html": {
+   "bytes": 81390,
+   "sha256": "dc0ac30fe68da90bcdfea2062e832509ae08434dcca2d2bb45b12d7e17e0d114",
+   "url": "https://naturalresourceswales.sharefile.eu/public/share/web-sf6ca79a442924e38bf08d8149b48c200"
+  },
+  "spill_rrc_h8.html": {
+   "bytes": 46635,
+   "sha256": "119b04ac3aeaa47510f1c6e0026fe7f3e45886686b44774fddcb21f04df3ca0a",
+   "url": "https://www.rrc.texas.gov/oil-and-gas/compliance-enforcement/h-8/"
+  },
+  "spill_rrc_h8_2026.xlsx": {
+   "bytes": 54536,
+   "sha256": "749507f0c3c73b1f931c756308e21f6d77b06c3d0b9a57d71f795b001a268e42",
+   "url": "https://www.rrc.texas.gov/media/tuxfgic4/h8s_2026.xlsx"
+  },
+  "spill_rrc_site_policies.html": {
+   "bytes": 68255,
+   "sha256": "b5cd3b5c3f03ed598b9c30030ae0f39f0406e64cb8f3959124806e4af078c8ad",
+   "url": "https://www.rrc.texas.gov/site-policies/"
+  }
+ },
+ "join_bsee_nrc_candidate": {
+  "bsee_spill_rows_with_area_block_date": 73,
+  "nrc_cy24_cy26_area_block_keys": 695,
+  "with_nrc_report_same_area_block_within_2_days": 15
+ },
+ "join_incidentnews_nrc_declared": {
+  "date_gap_count": 72,
+  "date_gap_days_median": 1.0,
+  "date_gap_within_3_days": 63,
+  "incidentnews_incidents_2019_on_citing_nrc": 62,
+  "incidents_with_a_resolving_number": 62,
+  "numbers_cited": 74,
+  "numbers_resolving_to_nrc_seqnos": 72,
+  "resolved_numbers_with_same_state": 36,
+  "resolved_numbers_with_state_in_both": 40
+ },
+ "noaa_incidentnews": {
+  "description_chars": 2500422,
+  "description_median_chars": 398,
+  "description_regex_rows": {
+   "phone_pattern": 17,
+   "pipeline_word": 328,
+   "platform_or_well": 457,
+   "uscg_named": 3690,
+   "vessel_word": 2436,
+   "volume_gallons_or_barrels": 2571
+  },
+  "description_rows": 4951,
+  "distinct_ids": 4953,
+  "incidents_citing_nrc_by_year": {
+   "2005": 1,
+   "2007": 1,
+   "2008": 1,
+   "2009": 12,
+   "2010": 1,
+   "2012": 6,
+   "2013": 4,
+   "2014": 9,
+   "2015": 1,
+   "2016": 3,
+   "2017": 3,
+   "2018": 4,
+   "2019": 10,
+   "2020": 20,
+   "2021": 4,
+   "2022": 7,
+   "2023": 7,
+   "2024": 7,
+   "2025": 6,
+   "2026": 1
+  },
+  "incidents_citing_nrc_number": 108,
+  "nrc_numbers_cited": 121,
+  "open_date_max": "2026-11-18",
+  "open_date_min": "1957-03-29",
+  "response_measure_true": {
+   "measure_bio": 19,
+   "measure_burn": 54,
+   "measure_disperse": 73,
+   "measure_shore": 215,
+   "measure_skim": 310
+  },
+  "rows": 4953,
+  "rows_by_year_2016_2026": {
+   "2016": 190,
+   "2017": 197,
+   "2018": 180,
+   "2019": 181,
+   "2020": 187,
+   "2021": 173,
+   "2022": 147,
+   "2023": 158,
+   "2024": 176,
+   "2025": 158,
+   "2026": 133
+  },
+  "tags_top": [
+   [
+    "Grounding",
+    304
+   ],
+   [
+    "Pipeline",
+    155
+   ],
+   [
+    "Collision",
+    138
+   ],
+   [
+    "Mystery Substance",
+    132
+   ],
+   [
+    "Hurricane",
+    50
+   ],
+   [
+    "Derelict",
+    40
+   ],
+   [
+    "Wellhead",
+    26
+   ],
+   [
+    "Adrift",
+    18
+   ],
+   [
+    "Search + Rescue",
+    18
+   ],
+   [
+    "Railcar",
+    15
+   ],
+   [
+    "Marine Mammal",
+    15
+   ],
+   [
+    "Coral",
+    14
+   ]
+  ],
+  "threat": {
+   "(blank)": 1340,
+   "Chemical": 337,
+   "Oil": 2952,
+   "Other": 324
+  },
+  "with_any_response_measure_true": 495,
+  "with_commodity": 3855,
+  "with_lat_lon": 4953,
+  "with_max_ptl_release_gallons": 2623
+ },
+ "nosdra": {
+  "bytes": 12239,
+  "http": 200,
+  "verification_page": true
+ },
+ "nrc": {
+  "cy26_detail": {
+   "description_chars": 5464780,
+   "description_median_chars": 214,
+   "description_phone_pattern_rows": 101,
+   "description_rows": 20771,
+   "details_remedial_action_chars": 1007366,
+   "details_with_body_of_water": 10546,
+   "details_with_remedial_action_text": 17510,
+   "details_with_state_agency_report_num": 2849,
+   "incident_cause_top": [
+    [
+     "UNKNOWN",
+     7695
+    ],
+    [
+     "EQUIPMENT FAILURE",
+     3851
+    ],
+    [
+     "OTHER",
+     1943
+    ],
+    [
+     "TRESPASSER",
+     1735
+    ],
+    [
+     "OPERATOR ERROR",
+     1506
+    ],
+    [
+     "DUMPING",
+     1156
+    ],
+    [
+     "VESSEL SINKING",
+     1137
+    ],
+    [
+     "DERAILMENT",
+     610
+    ],
+    [
+     "NATURAL PHENOMENON",
+     496
+    ],
+    [
+     "TRANSPORT ACCIDENT",
+     338
+    ]
+   ],
+   "incident_types_top": [
+    [
+     "FIXED",
+     6044
+    ],
+    [
+     "VESSEL",
+     3806
+    ],
+    [
+     "UNKNOWN SHEEN",
+     2818
+    ],
+    [
+     "RAILROAD NON-RELEASE",
+     2212
+    ],
+    [
+     "MOBILE",
+     1998
+    ],
+    [
+     "PIPELINE",
+     1389
+    ],
+    [
+     "STORAGE TANK",
+     1248
+    ],
+    [
+     "RAILROAD",
+     610
+    ],
+    [
+     "PLATFORM",
+     368
+    ],
+    [
+     "AIRCRAFT",
+     263
+    ]
+   ],
+   "material_incidents": 18469,
+   "material_rows": 20651,
+   "material_rows_amount_gt_0": 7572,
+   "material_rows_oil_like_name": 12427,
+   "material_rows_reached_water_yes": 11239,
+   "material_rows_real_cas": 1851,
+   "with_lat_deg": 4717,
+   "with_location_state": 20771
+  },
+  "years": {
+   "CY19": {
+    "bytes": 13545702,
+    "calls_rows": 25759,
+    "calltype": {
+     "INC": 25759
+    },
+    "distinct_seqnos": 25759,
+    "received_max": "2019-12-31",
+    "received_min": "2019-01-01"
+   },
+   "CY20": {
+    "bytes": 13998110,
+    "calls_rows": 22503,
+    "calltype": {
+     "INC": 22503
+    },
+    "distinct_seqnos": 22503,
+    "received_max": "2020-12-31",
+    "received_min": "2020-01-01"
+   },
+   "CY21": {
+    "bytes": 14979248,
+    "calls_rows": 24540,
+    "calltype": {
+     "INC": 24540
+    },
+    "distinct_seqnos": 24540,
+    "received_max": "2021-12-31",
+    "received_min": "2021-01-01"
+   },
+   "CY22": {
+    "bytes": 14738356,
+    "calls_rows": 23510,
+    "calltype": {
+     "INC": 23510
+    },
+    "distinct_seqnos": 23510,
+    "received_max": "2022-12-31",
+    "received_min": "2022-01-01"
+   },
+   "CY23": {
+    "bytes": 14703606,
+    "calls_rows": 23143,
+    "calltype": {
+     "INC": 23143
+    },
+    "distinct_seqnos": 23143,
+    "received_max": "2023-12-31",
+    "received_min": "2023-01-01"
+   },
+   "CY24": {
+    "bytes": 15151431,
+    "calls_rows": 22966,
+    "calltype": {
+     "INC": 22966
+    },
+    "distinct_seqnos": 22966,
+    "incidents_rows_with_ocs_area_and_block": 925,
+    "received_max": "2024-12-31",
+    "received_min": "2024-01-01"
+   },
+   "CY25": {
+    "bytes": 18026065,
+    "calls_rows": 21533,
+    "calltype": {
+     "INC": 21533
+    },
+    "distinct_seqnos": 21533,
+    "received_max": "2025-12-31",
+    "received_min": "2025-01-01"
+   },
+   "CY26": {
+    "bytes": 12184468,
+    "calls_rows": 20771,
+    "calltype": {
+     "INC": 20771
+    },
+    "distinct_seqnos": 20771,
+    "incidents_rows_with_ocs_area_and_block": 1013,
+    "received_max": "2026-12-13",
+    "received_min": "2026-01-01"
+   }
+  }
+ },
+ "nrw_pollution_incidents": {
+  "aws_waf_challenge_script": true,
+  "http": 200
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 0,
+  "made_this_run": 22,
+  "source_bodies": 21
+ },
+ "rrc_h8": {
+  "date_max_2026": "20261027",
+  "remarks_chars": 17385,
+  "rows_2026": 248,
+  "type_liquid": {
+   "Combined": 23,
+   "Crude": 215,
+   "Gas Well Liquid": 2,
+   "Normal Butane": 1,
+   "Oil & Produced Water": 1,
+   "Produced Water": 2,
+   "Recycled Base Oil": 1,
+   "TANK BOTTOMS": 1,
+   "Water": 2
+  },
+  "water_yes": 0,
+  "yearly_xlsx_links": 18
+ },
+ "run": "2026-12-19",
+ "terms": {
+  "aer": {
+   "bytes": 132047,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Reproduction of multiple copies of materials on this site, in whole or in part, for the purposes of commercial redistribution is prohibited except with prior written permission of the AER": true
+   },
+   "url": "https://www.aer.ca/copyright-and-disclaimer"
+  },
+  "bsee": {
+   "bytes": 43276,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Information presented on this website is considered public information and may be distributed or copied.": true
+   },
+   "url": "https://www.bsee.gov/bsee.gov/privacy-disclaimer"
+  },
+  "noaa": {
+   "bytes": 17375,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The contents are in the public domain; there is no copyright restriction.": true
+   },
+   "url": "https://incidentnews.noaa.gov/raw/index"
+  },
+  "nrc": {
+   "bytes": 32152,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The spreadsheets posted to the NRC website contain INITIAL incident data that has not been validated or investigated by a federal/state response agency.": true
+   },
+   "url": "https://nrc.uscg.mil/"
+  },
+  "rrc": {
+   "bytes": 68255,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "RRC grants permission to copy and distribute the information on its website for noncommercial use, as long as the content remains unaltered and is not presented in a misleading way.": true
+   },
+   "url": "https://www.rrc.texas.gov/site-policies/"
+  }
+ }
+}

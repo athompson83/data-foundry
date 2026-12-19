@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "2e9fbc4f1ef7a751c039938f5703bc25b47563e116ecb6fab44191f8f12b44ff",
+  "registry_sha256": "88f84431c47d84d23bf979dd405565a198175cd360083980669950d79b082b73",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -182,7 +182,7 @@
       ]
     },
     "food-and-health-recalls-global": {
-      "name": "Global food, drug and health-product recall notices (FDA, Health Canada and CFIA, UK FSA, UK MHRA, FSANZ, FSAI, Hong Kong CFS)",
+      "name": "Global food, drug and health-product recall notices (FDA, Health Canada and CFIA, UK FSA, UK MHRA, FSANZ, FSAI, Hong Kong CFS, France DGCCRF RappelConso)",
       "stage": "SCREENED",
       "sources": [
         "fda-recalls",
@@ -196,7 +196,8 @@
         "fda-openfda-device-recalls",
         "widen-hc-cannabis-recalls",
         "widen-hc-public-advisories",
-        "widen-nz-medsafe-recall-actions"
+        "widen-nz-medsafe-recall-actions",
+        "fr-rappelconso-v2"
       ]
     },
     "public-procurement-notices": {
@@ -1692,6 +1693,73 @@
         "outbk-ecdc-cdtr",
         "outbk-cdc-nors-outbreaks"
       ]
+    },
+    "securities-trading-halts": {
+      "name": "Securities trading halts and suspensions: SEC trading suspension orders with Wikidata CIK identity, and Taiwan TWSE and TPEx halt and resumption files with MOPS halt announcements",
+      "stage": "SCREENED",
+      "sources": [
+        "secur-sec-trading-suspensions",
+        "secur-wikidata-cik",
+        "halt-twse-suspended-securities",
+        "halt-tpex-halt-resumption-history",
+        "halt-mops-material-information"
+      ]
+    },
+    "iuu-fishing-vessel-listings": {
+      "name": "IUU fishing vessel listings: CCAMLR, ICCAT, NAFO, IOTC, NPFC and SIOFA IUU vessel lists, the EU Union list (Implementing Regulation (EU) 2026/2045) and NOAA's Report to Congress, linked by IMO number and cited RFMO references",
+      "stage": "SCREENED",
+      "sources": [
+        "iuu-ccamlr-vessel-lists",
+        "iuu-iccat-vessel-list",
+        "iuu-nafo-vessel-list",
+        "iuu-iotc-vessel-list",
+        "iuu-npfc-vessel-list",
+        "iuu-siofa-vessel-list",
+        "iuu-eu-union-list",
+        "iuu-noaa-report-to-congress"
+      ]
+    },
+    "oil-chemical-spill-incidents": {
+      "name": "Oil and chemical spill incidents: NOAA IncidentNews response narratives linked to the US Coast Guard National Response Center reports they cite and to BSEE offshore incident records",
+      "stage": "SCREENED",
+      "sources": [
+        "spill-noaa-incidentnews",
+        "hazmat-uscg-nrc-incident-reports",
+        "spill-bsee-offshore-incidents"
+      ]
+    },
+    "taxonomic-names": {
+      "name": "Taxonomic names: GBIF Backbone, Catalogue of Life, WoRMS, ITIS, NCBI Taxonomy and Plazi treatments, linked by declared authority identifiers",
+      "stage": "SCREENED",
+      "sources": [
+        "species-gbif-backbone-taxonomy",
+        "taxon-col-checklistbank",
+        "taxon-worms-aphia",
+        "species-itis-taxonomy",
+        "taxon-ncbi-taxonomy",
+        "taxon-plazi-treatmentbank"
+      ]
+    },
+    "vessel-detentions": {
+      "name": "Vessel detentions: port state control detentions from the Mediterranean MoU (EMSA THETIS-Med), Caribbean MoU, US Coast Guard PSIX and UK MCA notices, linked to the ship by IMO number",
+      "stage": "SCREENED",
+      "sources": [
+        "psc-med-mou-thetis-current",
+        "psc-caribbean-mou-detentions",
+        "psc-uscg-detentions",
+        "psc-uk-mca-detention-notices"
+      ]
+    },
+    "vehicle-emissions-certifications": {
+      "name": "Vehicle and engine emissions certifications: US EPA certificates of conformity and CARB executive orders, linked by the EPA test group / engine family name",
+      "stage": "SCREENED",
+      "sources": [
+        "vemis-epa-ld-vehicle-certification",
+        "vemis-epa-hd-engine-certification",
+        "vemis-carb-ldv-eo-summary",
+        "vemis-carb-ldv-zev-eo-pdfs",
+        "vemis-carb-hd-offroad-eo-summary"
+      ]
     }
   },
   "sources": {
@@ -1780,14 +1848,13 @@
     "sec-8k-events": {
       "name": "SEC 8-K item-level corporate events",
       "rights": "GREEN",
-      "stage": "EVIDENCED",
-      "format": null,
-      "publisher": null,
+      "stage": "RIGHTS_DETERMINED",
+      "format": "free-text",
+      "publisher": "US SEC (EDGAR; filings by registrants)",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "no ADR-0013 rights record in the registry evidence",
-        "stage EVIDENCED is before PROTOTYPED"
+        "stage RIGHTS_DETERMINED is before PROTOTYPED"
       ]
     },
     "vulnerability-intelligence": {
@@ -7862,7 +7929,7 @@
       ]
     },
     "psc-med-mou-thetis-current": {
-      "name": "Mediterranean MoU current detentions (EMSA THETIS-Med public portal JSON)",
+      "name": "Mediterranean MoU detentions (EMSA THETIS-Med public portal: current detentions JSON and public inspection search filtered to detained)",
       "rights": "AMBER",
       "stage": "SCREENED",
       "format": "structured",
@@ -7901,16 +7968,16 @@
       ]
     },
     "psc-uscg-detentions": {
-      "name": "USCG port state control detention list and PSIX",
-      "rights": "UNKNOWN",
-      "stage": "PARKED",
-      "format": "structured",
+      "name": "USCG port state control detentions via the PSIX web service (cgmix PSIXData.asmx: vessel by IMO number, cases, operational controls and deficiency narratives)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
       "publisher": "US Coast Guard",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "rights verdict is UNKNOWN",
-        "stage PARKED is before PROTOTYPED"
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
       ]
     },
     "psc-amsa-detentions": {
@@ -7953,16 +8020,16 @@
       ]
     },
     "psc-caribbean-mou-detentions": {
-      "name": "Caribbean MoU inspection and detention data",
-      "rights": "UNKNOWN",
-      "stage": "PARKED",
+      "name": "Caribbean MoU public detention list (all years) with per-inspection deficiency pages",
+      "rights": "AMBER",
+      "stage": "SCREENED",
       "format": "structured",
       "publisher": "Caribbean MoU on Port State Control",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "rights verdict is UNKNOWN",
-        "stage PARKED is before PROTOTYPED"
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
       ]
     },
     "psc-equasis": {
@@ -13358,6 +13425,604 @@
       "blocked_because": [
         "rights verdict is UNKNOWN",
         "stage DISCOVERED is before PROTOTYPED"
+      ]
+    },
+    "halt-twse-suspended-securities": {
+      "name": "Taiwan Stock Exchange suspended securities (open data TWTAWU: security code, name, halt date and time, resumption date and time; ROC calendar)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Taiwan Stock Exchange Corporation",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "halt-tpex-halt-resumption-history": {
+      "name": "Taipei Exchange (TPEx) halt and resumption history for OTC stocks and convertible bonds, plus OTC warrant halts with underlying code (open data)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Taipei Exchange (TPEx)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "halt-mops-material-information": {
+      "name": "MOPS daily material information of TWSE-listed and TPEx OTC companies (free text: subject and explanation; includes halt requests with the reason, e.g. material information pending)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Taiwan Stock Exchange Corporation",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "halt-finra-otc-trading-halts": {
+      "name": "FINRA OTC trading halts (OTCE tradingHaltsHistory and tradingHaltsCurrent API: symbol, security name, halt code such as H10 SEC trading suspension or U1 foreign regulatory halt, halt and resumption timestamps)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Financial Industry Regulatory Authority (FINRA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "halt-nyse-trade-halts": {
+      "name": "NYSE trade halts page (current JSON and historical CSV download covering all US listing exchanges: symbol, name, exchange, reason such as LULD pause or regulatory concern, halt and resume times)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Intercontinental Exchange, Inc. (NYSE)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "halt-nasdaqtrader-trade-halts": {
+      "name": "Nasdaq Trader trade halts RSS (halt date and time, symbol, issue name, market, reason code (T12 and H10 seen), resumption times)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Nasdaq, Inc.",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "halt-cboe-us-equities-halts": {
+      "name": "Cboe US equities current halts CSV (symbol, company name, market, halt date and time, reason, resume date, quote and resume times)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Cboe Global Markets, Inc.",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "halt-fca-official-list-suspended": {
+      "name": "FCA Official List suspended securities download (company, country, listed security, listing category, market status, venue, ISIN) and daily suspensions and restorations",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "UK Financial Conduct Authority",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "halt-ciro-trading-halts": {
+      "name": "CIRO (Canada) trading halts, resumptions and delays (formerly IIROC trading halt notices)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Canadian Investment Regulatory Organization (CIRO)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "halt-csa-cease-trade-orders": {
+      "name": "Canadian Securities Administrators cease trade orders (issuer, jurisdiction, order type such as failure-to-file CTO, date, revocation)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Canadian Securities Administrators",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "halt-bcsc-halt-trade-orders": {
+      "name": "BC Securities Commission halt trade orders (temporary orders of up to 15 business days stopping all trading in an issuer's securities; listed through the BCSC site search API)",
+      "rights": "UNKNOWN",
+      "stage": "DISCOVERED",
+      "format": "free-text",
+      "publisher": "British Columbia Securities Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage DISCOVERED is before PROTOTYPED"
+      ]
+    },
+    "iuu-ccamlr-vessel-lists": {
+      "name": "CCAMLR Non-Contracting Party and Contracting Party IUU vessel lists (vessel name and previous names, flag, IMO number, call sign, dated activities by CCAMLR statistical area, year listed, owner and ownership history)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Commission for the Conservation of Antarctic Marine Living Resources (CCAMLR)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "iuu-iccat-vessel-list": {
+      "name": "ICCAT list of vessels presumed to have carried out IUU fishing (IUU.xlsx: ICCAT serial, vessel name, flag, gear, call sign, IMO number, owner and operator, activity date, reporting flag and RFMO, area, additional information text, date included)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "International Commission for the Conservation of Atlantic Tunas (ICCAT)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "iuu-nafo-vessel-list": {
+      "name": "NAFO IUU vessel list (xlsx: IMO number, name, previous names, flag, previous flags, call sign, previous call signs, original date listed, originating RFMO)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Northwest Atlantic Fisheries Organization (NAFO)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "iuu-iotc-vessel-list": {
+      "name": "IOTC IUU Vessels List PDF (IOTC reference, current and previous names, flags, owners and operators, call signs, IMO number, LOA, date first included, summary of IUU activities, supporting document reference, action taken)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Indian Ocean Tuna Commission (IOTC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "iuu-npfc-vessel-list": {
+      "name": "NPFC IUU vessel list PDF (name and previous names, flag, owner, operator, call sign, IMO number, date first included, CMM paragraph violated, summary of activities and subsequent sightings as prose)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "North Pacific Fisheries Commission (NPFC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "iuu-siofa-vessel-list": {
+      "name": "SIOFA IUU vessel list PDF (list of vessels with IMO numbers and the dated update log of cross-listings from IOTC and other bodies)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Southern Indian Ocean Fisheries Agreement (SIOFA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "iuu-eu-union-list": {
+      "name": "EU list of vessels engaged in IUU fishing (Annex Part B of Regulation (EU) No 468/2010 as replaced by Commission Implementing Regulation (EU) 2026/2045; IMO number or cited RFMO references, names with per-RFMO previous names, flags, RFMOs that list the vessel, recitals on delistings)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "European Commission (Official Journal of the European Union)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "iuu-noaa-report-to-congress": {
+      "name": "NOAA Fisheries biennial Report to Congress on Improving International Fisheries Management (prose on nations identified for IUU fishing, with named vessels, their flags and the RFMO IUU lists they were placed on)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "NOAA National Marine Fisheries Service",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "iuu-ccsbt-vessel-list": {
+      "name": "CCSBT IUU vessel list (PDF, cross-listed vessels with original source listing organisation and date)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Commission for the Conservation of Southern Bluefin Tuna (CCSBT)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "iuu-neafc-vessel-lists": {
+      "name": "NEAFC IUU A and B lists, vessels de-listed from the B list, and the B list of vessels listed by other RFMOs (Article 44.6)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "North-East Atlantic Fisheries Commission (NEAFC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "iuu-tmt-combined-list": {
+      "name": "TMT Combined IUU Fishing Vessel List (iuu-vessels.org; merged RFMO lists with current and historic vessel identities, kept up to date by TMT)",
+      "rights": "AMBER",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Trygg Mat Tracking (TMT)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "iuu-gfcm-vessel-list": {
+      "name": "GFCM IUU vessel list (FAO General Fisheries Commission for the Mediterranean)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "FAO General Fisheries Commission for the Mediterranean (GFCM)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "iuu-sprfmo-vessel-lists": {
+      "name": "SPRFMO IUU vessel list (CMM 04)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "South Pacific Regional Fisheries Management Organisation (SPRFMO)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "iuu-wcpfc-vessel-list": {
+      "name": "WCPFC IUU vessel list",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Western and Central Pacific Fisheries Commission (WCPFC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "iuu-iattc-vessel-list": {
+      "name": "IATTC IUU vessel list (vessel register, IUU shortcut)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Inter-American Tropical Tuna Commission (IATTC)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "iuu-seafo-vessel-list": {
+      "name": "SEAFO IUU vessel list (PDF)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "South East Atlantic Fisheries Organisation (SEAFO)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "spill-noaa-incidentnews": {
+      "name": "NOAA IncidentNews raw incident data (incidents.csv): oil and chemical spills and other incidents where NOAA OR&R gave scientific support, with free-text incident narratives, location and coordinates, commodity, maximum potential release and response measures",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "NOAA Office of Response and Restoration, Emergency Response Division",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "spill-bsee-offshore-incidents": {
+      "name": "BSEE offshore incident statistics workbooks (one row per OCS incident: date, operator, OCS region, district, area, block, lease, water depth, structure, rig, pipeline segment, free-text incident summary, injury, fire, well-control, collision, release and cause flags)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Bureau of Safety and Environmental Enforcement (BSEE)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "spill-tx-rrc-h8-loss-reports": {
+      "name": "Texas Railroad Commission H-8 loss reports (crude oil, gas well liquids or associated products): operator, date, county, lease or pipeline id, liquid, gross, recovered and net loss, facility, cause, remedy, water flag, remarks",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Railroad Commission of Texas",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "spill-ab-aer-fis-releases": {
+      "name": "Alberta Energy Regulator Field Surveillance incident release report (FIS_EDD_Release_Report.csv): incident number, location, licence, source, cause, licensee, environment affected, pipeline attributes, substances and volumes released and recovered",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Alberta Energy Regulator",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "spill-ng-nosdra-oil-spill-monitor": {
+      "name": "Nigeria NOSDRA Oil Spill Monitor (oil spill incident reports with joint investigation visit records)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "National Oil Spill Detection and Response Agency (Nigeria)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "spill-wales-nrw-pollution-incidents": {
+      "name": "Natural Resources Wales environmental pollution incidents (substantiated category 1 and 2 incidents since 2013-04-01, quarterly)",
+      "rights": "AMBER",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Natural Resources Wales",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "taxon-worms-aphia": {
+      "name": "WoRMS World Register of Marine Species REST API (AphiaID, status, valid name, classification, external TSN and NCBI ids)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "WoRMS Data Management Team (Flanders Marine Institute, VLIZ)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "taxon-col-checklistbank": {
+      "name": "Catalogue of Life 2026 Base release via the ChecklistBank API (CoL usage id, status, accepted name, classification, source link)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Catalogue of Life Foundation (COL Secretariat)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "taxon-ncbi-taxonomy": {
+      "name": "NCBI Taxonomy via E-utilities (taxid, scientific name, rank, lineage)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US National Center for Biotechnology Information (NCBI, NLM)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "taxon-plazi-treatmentbank": {
+      "name": "Plazi TreatmentBank taxonomic treatments (published treatment text with marked-up names, CoL, ENA and LSID identifiers)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Plazi GmbH (Switzerland)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "vdet-abuja-mou-detentions": {
+      "name": "Abuja MoU (West and Central Africa) port state control detention list (AMIS public detention frame)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Abuja MoU on Port State Control (AMIS hosted by the Information and Coordinating Center, Moscow)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "vdet-riyadh-mou-detentions": {
+      "name": "Riyadh MoU (Gulf region) port state control detention list",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Riyadh MoU on Port State Control",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "vdet-vina-del-mar-ciala-detentions": {
+      "name": "Vina del Mar Agreement (Latin America) CIALA port state control detentions",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Acuerdo de Vina del Mar (CIALA, hosted by Prefectura Naval Argentina)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "vemis-epa-ld-vehicle-certification": {
+      "name": "US EPA light-duty vehicle certification data (vehicle models and test results, MY2014 to present: test group, certificate number, carlines, exhaust standard and bin, certification region)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "U.S. Environmental Protection Agency (Office of Transportation and Air Quality)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "vemis-epa-hd-engine-certification": {
+      "name": "US EPA heavy-duty gas and diesel engine certification data (MY2015 to present: engine family, certificate number, date issued, fuel, service class, pollutant results, standards and FELs)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "U.S. Environmental Protection Agency (Office of Transportation and Air Quality)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "vemis-carb-ldv-eo-summary": {
+      "name": "CARB light-duty executive order summary workbook (passenger cars, LDT, MDV: EO number, signed date, test group, vehicle class, LEV category, fuels, OBD status, evap family, vehicle models; ZEV orders with PDF links)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "California Air Resources Board",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "vemis-carb-ldv-zev-eo-pdfs": {
+      "name": "CARB light-duty ZEV executive order PDFs (free-text orders: EO number, test group, model year, vehicle models, ZEV type and range, regulations cited, execution date, regulatory caveats)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "California Air Resources Board",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "vemis-carb-hd-offroad-eo-summary": {
+      "name": "CARB on-road heavy-duty and off-road compression-ignition executive order summary workbook (EO number, engine family, power, fuels, emission controls, standards, FELs, certification levels, Omnibus status)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "California Air Resources Board",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "vemis-eea-co2-cars-type-approval": {
+      "name": "EEA CO2 emissions from new passenger cars monitoring data (per registration group: manufacturer, make, commercial name, type-approval number, type/variant/version, fuel, CO2, member state)",
+      "rights": "AMBER",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Environment Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
       ]
     }
   },

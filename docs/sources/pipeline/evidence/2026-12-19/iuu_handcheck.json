@@ -1,0 +1,37 @@
+{
+ "run": "2026-12-19",
+ "dataset": "iuu-fishing-vessel-listings",
+ "method": "Pairs read side by side from the cached bodies of iuu_measure.py (ICCAT IUU.xlsx, NAFO IUUList-NAFO-01-June-2026.xlsx, EU Implementing Regulation (EU) 2026/2045 annex, NOAA 2026 Report to Congress text). A pair is the same record when IMO number, call sign, flag history and listing date or listing body agree; name spelling alone is not decisive.",
+ "noaa_name_to_list_candidate": {
+  "checked": 3,
+  "correct": 3,
+  "pairs": [
+   {"noaa": "F/Vs Kiki and Lucas: flagged to The Gambia, placed on the ICCAT IUU vessel list in 2022", "list": "ICCAT 20220008 KIKI, flag Gambia, IMO 7929176, IRCS 6WMP, DateFrom 05/sep./2022, reporting RFMO ICCAT; NAFO row KIKI 7929176 originating ICCAT", "same": true, "reason": "same name, flag Gambia and ICCAT listing year 2022"},
+   {"noaa": "F/V Lucas (with Kiki)", "list": "ICCAT 20220006 LUCAS, flag Gambia, IMO 9038402, IRCS C5J128, DateFrom 28/may./2022, reporting RFMO ICCAT", "same": true, "reason": "same name, flag Gambia and ICCAT listing year 2022"},
+   {"noaa": "vessel Wan Tong (also known as the Zhong Fu Hao 11 and An Ton), added to the NPFC IUU vessel list in July 2023", "list": "NAFO row AN TON, previous names WAN TONG, ZHONG FU HAO 111, HUMBOLDY BAY, IMO 8907888, originating RFMO NPFC, original date listed Excel serial 45133 (2023-07-25); IMO 8907888 also in the NPFC 2026 PDF", "same": true, "reason": "names and aliases, NPFC as listing body and July 2023 listing agree; NOAA writes Zhong Fu Hao 11, the list Zhong Fu Hao 111"}
+  ],
+  "not_on_any_list": ["Ahmed Marzok", "Alpha Crux", "Humility", "Ocean Sentinel", "Palmer", "Queen Mary"],
+  "not_on_any_list_note": "These names are vessels the report discusses for other reasons (enforcement cases, patrol vessels, a CCAMLR reporting matter); they are not expected on an IUU list."
+ },
+ "imo_match_name_disagreement_review": {
+  "scope": "ICCAT~EU IMO matches where the normalised current or previous names did not compare equal (5 of 40)",
+  "checked": 5,
+  "correct": 5,
+  "pairs": [
+   {"imo": "8524492", "iccat": "HE LI 1 HAO (Sinar Abadi 69)", "eu": "HE LI 1 HAO (previous name ... SINAR ABADI 69)", "same": true, "reason": "ICCAT writes the previous name in brackets inside the name cell"},
+   {"imo": "7332218", "iccat": "IANNIS I", "eu": "IANNIS 1 [according to IATTC, NAFO, NEAFC], IANNIS I [according to GFCM, ICCAT ...]", "same": true, "reason": "per-RFMO spelling inside one EU cell"},
+   {"imo": "8665193", "iccat": "OCEAN STAR N\u00ba 2", "eu": "OCEAN STAR No. 2 (previous name ... WANG FA)", "same": true, "reason": "N\u00ba vs No."},
+   {"imo": "8692342", "iccat": "SEA VIEW, Cameroon", "eu": "SEA VIEW [according to ...], SEAVIEW [according to CCSBT], Cameroon [according to ICCAT]", "same": true, "reason": "bracketed per-RFMO annotation"},
+   {"imo": "8994295", "iccat": "WEN TENG NO. 688", "eu": "WEN TENG No. 688/MAHKOIA ABADI No. 196 [according to SIOFA], WEN TENG No. 688 [according to CCSBT ...]", "same": true, "reason": "bracketed per-RFMO annotation"}
+  ]
+ },
+ "ccamlr_to_iccat_imo_sample": {
+  "checked": 3,
+  "correct": 3,
+  "pairs": [
+   {"imo": "7322897", "ccamlr": "Asian Warrior, listed 2003", "iccat": "ASIAN WARRIOR, DateFrom 01/ene./2003", "same": true, "reason": "IMO, name and listing year agree"},
+   {"imo": "9042001", "ccamlr": "Atlantic Wind, listed 2004", "iccat": "ATLANTIC WIND", "same": true, "reason": "IMO and name agree"},
+   {"imo": "9319856", "ccamlr": "Pescacisne 1, Pescacisne 2, listed 2008", "iccat": "PESCACISNE 1 PESCACISNE 2, DateFrom 01/ene./2008", "same": true, "reason": "IMO, both names and listing year agree"}
+  ]
+ }
+}

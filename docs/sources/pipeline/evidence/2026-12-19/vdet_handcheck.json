@@ -1,0 +1,32 @@
+{
+ "round": "2026-12-19",
+ "dataset": "vessel-detentions",
+ "method": "Every IMO-number match between independent publishers in vdet_measure.json joins_imo was read by hand. The IMO number is permanent for a hull and names the ship, so a match links two detention events to the same ship; it never makes two detentions the same event (all matched pairs have different dates and ports). The check asks whether the other recorded attributes (name, flag, ship type) are consistent with one ship, allowing for renames and reflagging.",
+ "pairs": [
+  {"join": "psc-caribbean-mou-detentions x psc-uscg-detentions", "imo": "8203256",
+   "a": "Caribbean MoU: TURBULENCE, Gambia, general cargo, detained Kingston (Jamaica) 2026-11-06, released 2026-11-14",
+   "b": "USCG PSIX: TURBULENCE, GAMBIA; IMO Related Detention 2025-03-09 (Brownsville), 2025-10-07 and 2026-02-18 (Sector Miami)",
+   "same_ship": true, "same_event": false, "reason": "Name and flag equal; four separate detentions of the same ship by two authorities."},
+  {"join": "psc-caribbean-mou-detentions x psc-uscg-detentions", "imo": "6719885",
+   "a": "Caribbean MoU: STEENBORG, Guyana, general cargo, detained Kingstown (St Vincent) 2017-07-06",
+   "b": "USCG PSIX: LA TEMPERANCE, TANZANIA; IMO Related Detention 2023-09-13 and 2023-10-27 (Sector Miami)",
+   "same_ship": "unconfirmed", "same_event": false, "reason": "Name and flag differ (consistent with a rename and reflag between 2017 and 2023, PSIX shows the current name); only the IMO number links them, which is the declared key. Not counted as confirmed."},
+  {"join": "psc-med-mou-thetis-current x psc-caribbean-mou-detentions", "imo": "9118795",
+   "a": "Med MoU: PHOSPHERUS NH, Belize, general cargo/multipurpose, detained Adabiya (Egypt) 2024-02-04",
+   "b": "Caribbean MoU: Phospherus NH, Belize, general cargo/multi-purpose, detained Freeport (Bahamas) 2025-12-02",
+   "same_ship": true, "same_event": false, "reason": "Name, flag and ship type equal; two detentions 22 months apart in two regions."},
+  {"join": "psc-med-mou-thetis-current x psc-uk-mca-detention-notices", "imo": "9549267",
+   "a": "MCA notice: SAADET C, detained Immingham 2023-11-13 (the block appears twice in the November 2023 notice)",
+   "b": "Med MoU: SAADET C, Panama, bulk carrier, detained Istanbul 2025-06-20",
+   "same_ship": true, "same_event": false, "reason": "Name equal; separate detentions. The MCA duplicate block must be de-duplicated on IMO + date + port."},
+  {"join": "psc-med-mou-thetis-current x psc-uk-mca-detention-notices", "imo": "8806149",
+   "a": "MCA notice: INDIANA JONES, detained Bromborough Dock 2023-12-15",
+   "b": "Med MoU: INDIANA JONES 1, Palau, general cargo, detained Rijeka 2026-08-03",
+   "same_ship": true, "same_event": false, "reason": "Name differs only by the suffix 1 added on a later rename; IMO equal."},
+  {"join": "psc-med-mou-thetis-current x psc-uk-mca-detention-notices", "imo": "9630016",
+   "a": "MCA notice: WIND S, detained Belfast 2023-11-23",
+   "b": "Med MoU: TOPTERIX, Vanuatu, general cargo, detained Kocaeli 2025-07-17",
+   "same_ship": "unconfirmed", "same_event": false, "reason": "Different names (consistent with a rename); only the IMO number links them. Not counted as confirmed."}
+ ],
+ "summary": {"pairs_checked": 6, "same_ship_confirmed_by_other_attributes": 4, "unconfirmed_renames": 2, "same_event": 0}
+}

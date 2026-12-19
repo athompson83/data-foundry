@@ -1,0 +1,417 @@
+{
+ "date": "2026-12-19",
+ "join": "GBIF Backbone usage <-> Catalogue of Life 2026 Base usage on identical canonical name (candidate)",
+ "method": "20 pairs drawn with random.Random(1219) from the 111 names matched exactly in both (taxon_measure.json joins.gbif_col_handcheck_pairs). Same record = the two usages are the same scientific name with the same authorship (spelling of author initials and spacing ignored). Accepted-name and family agreement are recorded separately, because a correct name link can still carry different taxonomic opinions.",
+ "checked": 20,
+ "correct": 20,
+ "accepted_name_disagreements": 1,
+ "family_disagreements": 2,
+ "pairs": [
+  {
+   "name": "Cyrena jayensis",
+   "gbif_usageKey": 9837207,
+   "gbif": [
+    "Cyrena jayensis I.Lea, 1834",
+    "SYNONYM",
+    "Cyrenidae",
+    "Batissa violacea"
+   ],
+   "col_id": "7QZ8S",
+   "col": [
+    "I. Lea, 1834",
+    "synonym",
+    "Cyrenidae",
+    "Batissa violacea",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Rexithaerus hokkaidoensis",
+   "gbif_usageKey": 8964749,
+   "gbif": [
+    "Rexithaerus hokkaidoensis (Amano & Lutaenko, 1999)",
+    "ACCEPTED",
+    "Tellinidae",
+    "Rexithaerus hokkaidoensis"
+   ],
+   "col_id": "4RV5J",
+   "col": [
+    "(Amano & Lutaenko, 1999)",
+    "accepted",
+    "Tellinidae",
+    "Rexithaerus hokkaidoensis",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Hemibracon carpalis",
+   "gbif_usageKey": 1250257,
+   "gbif": [
+    "Hemibracon carpalis (Szepligeti, 1904)",
+    "ACCEPTED",
+    "Braconidae",
+    "Hemibracon carpalis"
+   ],
+   "col_id": "6LNV7",
+   "col": [
+    "(Szepligeti, 1904)",
+    "accepted",
+    "Braconidae",
+    "Hemibracon carpalis",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Stigonema mamillosum",
+   "gbif_usageKey": 3215769,
+   "gbif": [
+    "Stigonema mamillosum C.Agardh ex Bornet & Flahault",
+    "ACCEPTED",
+    "Nostocaceae",
+    "Stigonema mamillosum"
+   ],
+   "col_id": "CPM5T",
+   "col": [
+    "C. Agardh ex Bornet & Flahault",
+    "accepted",
+    "Stigonemataceae",
+    "Stigonema mamillosum",
+    1
+   ],
+   "same_record": true,
+   "reason": "same name and authorship (C. Agardh ex Bornet & Flahault); family differs (GBIF Nostocaceae, CoL Stigonemataceae): classification differs, name usage is the same"
+  },
+  {
+   "name": "Buccinum laciniatum",
+   "gbif_usageKey": 4364911,
+   "gbif": [
+    "Buccinum laciniatum Dillwyn, 1817",
+    "SYNONYM",
+    "Muricidae",
+    "Trophon plicatus"
+   ],
+   "col_id": "NLD4",
+   "col": [
+    "Dillwyn, 1817",
+    "synonym",
+    "Muricidae",
+    "Trophon plicatus",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Megaplatypus quaesitus",
+   "gbif_usageKey": 1213034,
+   "gbif": [
+    "Megaplatypus quaesitus Bright & Skidmore, 2002",
+    "ACCEPTED",
+    "Curculionidae",
+    "Megaplatypus quaesitus"
+   ],
+   "col_id": "3YWTJ",
+   "col": [
+    "Bright & Skidmore, 2002",
+    "provisionally accepted",
+    "Curculionidae",
+    "Megaplatypus quaesitus",
+    1
+   ],
+   "same_record": true,
+   "reason": "same name and authorship (Bright & Skidmore, 2002); CoL provisionally accepted, GBIF accepted"
+  },
+  {
+   "name": "Glycosmis parkinsonii",
+   "gbif_usageKey": 3832791,
+   "gbif": [
+    "Glycosmis parkinsonii Yu.Tanaka",
+    "ACCEPTED",
+    "Rutaceae",
+    "Glycosmis parkinsonii"
+   ],
+   "col_id": "3GFBN",
+   "col": [
+    "Yu.Tanaka",
+    "accepted",
+    "Rutaceae",
+    "Glycosmis parkinsonii",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Coralliophila leucostoma",
+   "gbif_usageKey": 6499305,
+   "gbif": [
+    "Coralliophila leucostoma Kosuge, 1986",
+    "ACCEPTED",
+    "Muricidae",
+    "Coralliophila leucostoma"
+   ],
+   "col_id": "5ZZX6",
+   "col": [
+    "S. Kosuge, 1986",
+    "accepted",
+    "Muricidae",
+    "Coralliophila leucostoma",
+    1
+   ],
+   "same_record": true,
+   "reason": "same name; authorship S. Kosuge, 1986 vs Kosuge, 1986 (same author, initial omitted)"
+  },
+  {
+   "name": "Panaeolus venezolanus",
+   "gbif_usageKey": 3317014,
+   "gbif": [
+    "Panaeolus venezolanus Guzmán",
+    "ACCEPTED",
+    "Bolbitiaceae",
+    "Panaeolus venezolanus"
+   ],
+   "col_id": "4C979",
+   "col": [
+    "Guzmán",
+    "accepted",
+    "Galeropsidaceae",
+    "Panaeolus venezolanus",
+    1
+   ],
+   "same_record": true,
+   "reason": "same name and authorship (Guzman); family differs (GBIF Bolbitiaceae, CoL Galeropsidaceae)"
+  },
+  {
+   "name": "Natica gilva",
+   "gbif_usageKey": 8370852,
+   "gbif": [
+    "Natica gilva R.A.Philippi, 1851",
+    "SYNONYM",
+    "Naticidae",
+    "Euspira gilva"
+   ],
+   "col_id": "45TMB",
+   "col": [
+    "R. A. Philippi, 1851",
+    "synonym",
+    "Naticidae",
+    "Laguncula gilva",
+    1
+   ],
+   "same_record": true,
+   "reason": "same name and authorship (R. A. Philippi, 1851), both synonym; accepted name differs (GBIF Euspira gilva, CoL Laguncula gilva): same name usage, the accepted-name decision disagrees and must be shown per source"
+  },
+  {
+   "name": "Nerita obscurata",
+   "gbif_usageKey": 8676628,
+   "gbif": [
+    "Nerita obscurata Récluz, 1842",
+    "SYNONYM",
+    "Neritidae",
+    "Clithon corona"
+   ],
+   "col_id": "9CX2G",
+   "col": [
+    "Récluz, 1842",
+    "synonym",
+    "Neritidae",
+    "Clithon corona",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Phyllanthus canaranus",
+   "gbif_usageKey": 5383172,
+   "gbif": [
+    "Phyllanthus canaranus Müll.Arg.",
+    "SYNONYM",
+    "Phyllanthaceae",
+    "Glochidion zeylanicum"
+   ],
+   "col_id": "4H3DV",
+   "col": [
+    "Müll.Arg.",
+    "synonym",
+    "Phyllanthaceae",
+    "Glochidion zeylanicum",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Aproaerema ochrofasciella",
+   "gbif_usageKey": 8847230,
+   "gbif": [
+    "Aproaerema ochrofasciella Toll, 1936",
+    "ACCEPTED",
+    "Gelechiidae",
+    "Aproaerema ochrofasciella"
+   ],
+   "col_id": "93DS8",
+   "col": [
+    "Toll, 1936",
+    "accepted",
+    "Gelechiidae",
+    "Aproaerema ochrofasciella",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Hendersonia maydis",
+   "gbif_usageKey": 6348452,
+   "gbif": [
+    "Hendersonia maydis Saccas",
+    "ACCEPTED",
+    "Phaeosphaeriaceae",
+    "Hendersonia maydis"
+   ],
+   "col_id": "6LQBY",
+   "col": [
+    "Saccas",
+    "accepted",
+    "Phaeosphaeriaceae",
+    "Hendersonia maydis",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Megacyclops gigas",
+   "gbif_usageKey": 2116907,
+   "gbif": [
+    "Megacyclops gigas (Claus, 1857)",
+    "ACCEPTED",
+    "Cyclopidae",
+    "Megacyclops gigas"
+   ],
+   "col_id": "BFSWC",
+   "col": [
+    "(Claus, 1857)",
+    "provisionally accepted",
+    "Cyclopidae",
+    "Megacyclops gigas",
+    2
+   ],
+   "same_record": true,
+   "reason": "same name and authorship ((Claus, 1857)); CoL holds 2 usages under this name, the provisionally accepted one was taken"
+  },
+  {
+   "name": "Mimocoedomea fusca",
+   "gbif_usageKey": 1148786,
+   "gbif": [
+    "Mimocoedomea fusca Breuning, 1940",
+    "ACCEPTED",
+    "Cerambycidae",
+    "Mimocoedomea fusca"
+   ],
+   "col_id": "73JYP",
+   "col": [
+    "Breuning, 1940",
+    "accepted",
+    "Cerambycidae",
+    "Mimocoedomea fusca",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Pseudocercospora bixae",
+   "gbif_usageKey": 2623967,
+   "gbif": [
+    "Pseudocercospora bixae (Allesch. & F.Noack) Crous, Alfenas & R.W.Barreto",
+    "ACCEPTED",
+    "Mycosphaerellaceae",
+    "Pseudocercospora bixae"
+   ],
+   "col_id": "6WDTS",
+   "col": [
+    "(Allesch. & F. Noack) Crous, Alfenas & R.W. Barreto",
+    "accepted",
+    "Mycosphaerellaceae",
+    "Pseudocercospora bixae",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Cortinarius ambiens",
+   "gbif_usageKey": 3349448,
+   "gbif": [
+    "Cortinarius ambiens Rob.Henry",
+    "ACCEPTED",
+    "Cortinariaceae",
+    "Cortinarius ambiens"
+   ],
+   "col_id": "YJX2",
+   "col": [
+    "Rob. Henry",
+    "accepted",
+    "Cortinariaceae",
+    "Cortinarius ambiens",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Goomorah karah",
+   "gbif_usageKey": 2396308,
+   "gbif": [
+    "Goomorah karah Russell, 1803",
+    "SYNONYM",
+    "Leiognathidae",
+    "Eubleekeria splendens"
+   ],
+   "col_id": "3H2KL",
+   "col": [
+    "Russell, 1803",
+    "synonym",
+    "Leiognathidae",
+    "Eubleekeria splendens",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  },
+  {
+   "name": "Riccia obtusa",
+   "gbif_usageKey": 7923613,
+   "gbif": [
+    "Riccia obtusa Meijer",
+    "ACCEPTED",
+    "Ricciaceae",
+    "Riccia obtusa"
+   ],
+   "col_id": "6X8YW",
+   "col": [
+    "Meijer",
+    "accepted",
+    "Ricciaceae",
+    "Riccia obtusa",
+    1
+   ],
+   "same_record": true,
+   "reason": "same canonical name and same authorship, same status, same family and same accepted name in both"
+  }
+ ],
+ "plazi_declared_ids_reviewed": {
+  "note": "Plazi ID-CoL values in the 21 seeded treatments (joins.plazi_stratum.rows) were resolved in CoL 3LR: 13 return the identical name, 2 return the same name written with its subgenus (Dicranotropis (Dicranotropis) remaniaca, Aedes (Stegomyia) albopictus), and 2 (7VCFB, BTQ2B, both sp. nov. treatments) do not resolve in the 2026 Base release. Cynocephalus variegatus resolves to a CoL synonym whose accepted name is Galeopterus variegatus.",
+  "resolved": 15,
+  "declared": 17,
+  "same_name_incl_subgenus": 15
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "run_date": "2026-12-19",
+ "method": "Each pair was read side by side in halt_measure.json (issuer names, codes and dates). No person names are involved.",
+ "sec_order_cik_to_wikidata_p5531": {
+  "mode": "declared",
+  "checked": 1,
+  "correct": 1,
+  "pairs": [
+   {"sec_release": "34-105675", "sec_date": "2026-06-12", "sec_company": "Happy City Holdings Limited", "cik": 2046656, "wikidata": "Q138028734 Happy City Holdings", "same_record": true, "reason": "Wikidata P5531 equals the CIK No. printed in the order; the label is the order's company name without the legal suffix."}
+  ]
+ },
+ "tpex_convertible_bond_halt_to_twse_stock_halt": {
+  "mode": "declared (Taiwan security code: a convertible bond code is the issuer's four-digit stock code plus a serial digit)",
+  "checked": 1,
+  "correct": 1,
+  "pairs": [
+   {"tpex": "69571 裕慶一KY, halt 2026-12-16 08:00, resumption row 2026-12-17 08:00", "twse": "6957 裕慶-KY, halt 2026-12-16 08:00, resumption 2026-12-17 08:00", "same_record": true, "reason": "Same issuer (裕慶-KY; the bond is its first domestic convertible), same halt and resumption dates and times on both exchanges. The 26 other TWSE rows on 2026-12-16 are warrants named for the same underlying (裕慶...購...), all with the same dates."}
+  ]
+ },
+ "reference_sec_listing_to_finra_h10": {
+  "note": "FINRA is parked RED; these checks only describe how the SEC orders would link to an exchange or FINRA halt record if a permitted feed were found.",
+  "mode": "candidate (normalised issuer name + halt dated 0 to 3 days after the order)",
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {"sec": "34-88623 2020-04-13 Arrayit Corporation", "finra": "ARYC Arrayit Corporation Common Stock, H10 2020-04-14 09:30", "same_record": true, "reason": "same issuer; FINRA H10 halt opens at 09:30 the next trading day, as the order's period starts"},
+   {"sec": "34-83043 2018-04-12 Corix Bioscience, Inc.", "finra": "CXBS, H10 2018-04-13 09:30", "same_record": true, "reason": "same issuer, next trading day"},
+   {"sec": "34-92992 2021-09-15 Intelligent Highway Solutions, Inc.", "finra": "IHSI, H10 2021-09-16 09:30", "same_record": true, "reason": "same issuer; the order PDF also gives (IHSI)"},
+   {"sec": "34-84543 2018-11-06 Vitality Biopharma, Inc.", "finra": "VBIO, H10 2018-11-07 09:30", "same_record": true, "reason": "same issuer, next trading day"},
+   {"sec": "34-75431 2015-07-13 Smart Ventures, Inc.", "finra": "SMVR Smart  Ventures, Inc, H10 2015-07-13 09:30", "same_record": true, "reason": "same issuer (double space in FINRA name), same day"},
+   {"sec": "34-91880 2021-05-12 Moregain Pictures, Inc.", "finra": "MGPC, H10 2021-05-13 09:30", "same_record": true, "reason": "same issuer, next trading day"},
+   {"sec": "34-88916 2020-05-20 WOD Retail Solutions Inc.", "finra": "WODI, H10 2020-05-21 09:30", "same_record": true, "reason": "same issuer, next trading day"},
+   {"sec": "34-88952 2020-05-26 Micron Waste Technologies Inc.", "finra": "MICWD, H10 2020-05-27 09:30", "same_record": true, "reason": "same issuer; fifth-character D suffix on the OTC symbol"},
+   {"sec": "34-93061 2021-09-20 Sports Field Holdings, Inc.", "finra": "SFHI, H10 2021-09-21 09:30", "same_record": true, "reason": "same issuer; the order PDF also gives (SFHI)"},
+   {"sec": "34-80667 2017-05-11 Global Quest, Ltd.", "finra": "GLBB, H10 2017-05-12 09:30", "same_record": true, "reason": "same issuer, next trading day"},
+   {"sec": "34-78059 2016-06-14 Enterprise Energy, Inc.", "finra": "EYGY, H10 2016-06-14 09:30", "same_record": true, "reason": "same issuer, same day"},
+   {"sec": "34-89682 2020-08-26 Spindle, Inc.", "finra": "SPDL, H10 2020-08-27 09:30", "same_record": true, "reason": "same issuer, next trading day"},
+   {"sec": "34-73841 2014-12-16 American Heritage International Inc.", "finra": "AHII, H10 2014-12-16 09:30", "same_record": true, "reason": "same issuer, same day"},
+   {"sec": "34-82918 2018-03-21 Efuel EFN Corp.", "finra": "EFLN eFUEL EFN Corp, H10 2018-03-22 09:30", "same_record": true, "reason": "same issuer, case differs"},
+   {"sec": "34-91971 2021-05-21 FreeSeas Inc.", "finra": "FREEF, H10 2021-05-24 09:30", "same_record": true, "reason": "same issuer; order on a Friday, halt the next Monday (3 days)"},
+   {"sec": "34-92472 2021-07-22 OrangeHook, Inc.", "finra": "ORHK, H10 2021-07-23 09:30", "same_record": true, "reason": "same issuer, next trading day"},
+   {"sec": "34-92978 2021-09-14 Brightlane Corp.", "finra": "BTLN, H10 2021-09-15 09:30", "same_record": true, "reason": "same issuer; the order PDF also gives (BTLN)"},
+   {"sec": "34-91188 2021-02-23 Renuen Corp.", "finra": "RENU Renuen Corporation, H10 2021-02-24 09:30", "same_record": true, "reason": "same issuer, Corp./Corporation"},
+   {"sec": "34-85810 2019-05-08 Perkins Oil & Gas Incorporated", "finra": "OOIL Perkins Oil & Gas Inc., H10 2019-05-09 09:30", "same_record": true, "reason": "same issuer, Incorporated/Inc."},
+   {"sec": "34-79238 2016-11-04 Instride, Inc.", "finra": "ITDP, H10 2016-11-04 09:30", "same_record": true, "reason": "same issuer, same day"}
+  ]
+ },
+ "reference_sec_to_nyse": {
+  "note": "NYSE (ICE terms) is parked RED; reference only.",
+  "checked": 1, "correct": 1,
+  "pairs": [{"sec": "34-104763 2026-02-02 TechCreate Group Ltd. (CIK 2047190, NYSE, TCGL)", "nyse": "TCGL halted 2026-02-02 on NYSE American, reason Regulatory Concern (two rows)", "same_record": true, "reason": "same symbol and date; the order names NYSE as the market"}]
+ }
+}

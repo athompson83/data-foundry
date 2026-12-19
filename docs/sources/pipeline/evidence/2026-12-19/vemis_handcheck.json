@@ -1,0 +1,510 @@
+{
+ "round": "2026-12-19",
+ "prefix": "vemis",
+ "note": "Declared joins (EPA test group / engine family name printed by both agencies) hand-read for same-record agreement. A match was judged correct when make or manufacturer, model year and model names or engine model agree.",
+ "carb_pdf_to_epa_ld": {
+  "checked": 18,
+  "correct": 18,
+  "pairs": [
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-374-0035",
+    "model_year": "2021",
+    "test_group": "MTSLV00.0L2S",
+    "carb_pdf_model_rows": [
+     "TESLA | PC | ZEV | LI+ | 566 . 92 | 4 . 00",
+     "TESLA | PC | ZEV | LI+ | 537 . 8 | 4.00",
+     "TESLA | PC | ZEV | LI+ | 462.57 | 4.00"
+    ],
+    "epa_carlines": [
+     "Tesla Motors Model S Long Range",
+     "Tesla Motors Model S Long Range Plus",
+     "Tesla Motors Model S Performance (19\" Wheels)"
+    ],
+    "epa_certificate": [
+     "MTSLV00.0L2S-004-R01"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "PDF model column (OCR) reads 'MODELS LONG RANGE PLUS' and 'MODELS PERFORMANCE' for make TESLA; EPA carlines Tesla Model S Long Range Plus / Performance; same model year 2021."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-508-0002",
+    "model_year": "2023",
+    "test_group": "PVTPT00.0C89",
+    "carb_pdf_model_rows": [
+     "VINFAST | VF8 | LDT4 | ZEV | LI+ | 323 | 3.73",
+     "VINFAST | VF9 | LDT4 | ZEV | LI+ | 323 | 3.73"
+    ],
+    "epa_carlines": [
+     "Hai Phong manufacturing plant  VF 8 Eco",
+     "Hai Phong manufacturing plant  VF 8 Plus",
+     "Hai Phong manufacturing plant  VF 9 Eco"
+    ],
+    "epa_certificate": [
+     "PVTPT00.0C89-002"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "PDF row 'VINFAST VF8 LDT4 ZEV' and VF9; EPA carlines VF 8 Eco/Plus, VF 9 Eco; same model year 2023."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-496-0003",
+    "model_year": "2025",
+    "test_group": "SAPFV00.0PF0",
+    "carb_pdf_model_rows": [
+     "BATTISTA | PC | ZEV | LI+ | 290.47 | 3.40"
+    ],
+    "epa_carlines": [
+     "Automobili Pininfarina Battista"
+    ],
+    "epa_certificate": [
+     "SAPFV00.0PF0-001"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "PDF row 'BATTISTA PC ZEV'; EPA carline Automobili Pininfarina Battista; MY2025."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-514-0004-1",
+    "model_year": "2025",
+    "test_group": "SOSHD00.0NGZ",
+    "carb_pdf_model_rows": [
+     "OSHKOSH | POSTAL DELIVERY FWD | MDV4 | ZEV | LI+ | 214.1 | *"
+    ],
+    "epa_carlines": [
+     "Oshkosh On-Road Heavy-Duty Postal Delivery EV"
+    ],
+    "epa_certificate": [
+     "SOSHD00.0NGZ-002"
+    ],
+    "epa_exhaust_standard": [
+     ""
+    ],
+    "same_record": true,
+    "reason": "Same make and the same model names in both (OSHKOSH | POSTAL DELIVERY FWD | MDV4 | ZEV | LI+ | 214.1 | * vs Oshkosh On-Road Heavy-Duty Postal Delivery EV), same model year."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-014-1275-1",
+    "model_year": "2026",
+    "test_group": "TTYXV00.0D11",
+    "carb_pdf_model_rows": [],
+    "epa_carlines": [
+     "LEXUS ES 350e(19inch Wheels)",
+     "LEXUS ES 350e(21inch Wheels)",
+     "LEXUS RZ 350e FWD (18 inch Wheels)"
+    ],
+    "epa_certificate": [
+     "TTYXV00.0D11-026-R01"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0"
+    ],
+    "same_record": true,
+    "reason": "Attachment row 'LEXUS ES 350E (19 INCH WHEELS)' and (21 INCH WHEELS); EPA carlines LEXUS ES 350e (19inch/21inch Wheels); MY2026."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-015-0963",
+    "model_year": "2024",
+    "test_group": "RNSXV0000D4A",
+    "carb_pdf_model_rows": [
+     "NISSAN | PC | ZEV | LI+ | 409.101 | 4.00",
+     "NISSAN | PC | ZEV | LI+ | 396.084 | 4.00",
+     "NISSAN | PC | ZEV | LI+ | 379.29 | 4.00"
+    ],
+    "epa_carlines": [
+     "NISSAN ARIYA ENGAGE+/EVOLVE+ e-4ORCE 87kWh",
+     "NISSAN ARIYA EVOLVE+ e-4ORCE 87kWh",
+     "NISSAN ARIYA PLATINUM+ e-4ORCE 87kWh"
+    ],
+    "epa_certificate": [
+     "RNSXV0000D4A-022"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "PDF rows 'ARIYA ENG+/EVO+ E-4ORCE', 'ARIYA PLAT+ E-4ORCE'; EPA carlines NISSAN ARIYA ENGAGE+/EVOLVE+ e-4ORCE, PLATINUM+ e-4ORCE; MY2024."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-374-0080",
+    "model_year": "2025",
+    "test_group": "STSLD00.0L2C",
+    "carb_pdf_model_rows": [
+     "TESLA | CYBERTRUCK AWD | MDV4 | ZEV | LI+ | 440.62 | *"
+    ],
+    "epa_carlines": [
+     "Tesla Motors Cybertruck AWD"
+    ],
+    "epa_certificate": [
+     "STSLD00.0L2C-008"
+    ],
+    "epa_exhaust_standard": [
+     "HDV1 (Federal HD chassis Class 2b GVW 8501-10000), ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "Same make and the same model names in both (TESLA | CYBERTRUCK AWD | MDV4 | ZEV | LI+ | 440.62 | * vs Tesla Motors Cybertruck AWD), same model year."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-480-0003",
+    "model_year": "2023",
+    "test_group": "PRIVD00.0V92",
+    "carb_pdf_model_rows": [
+     "RIVIAN | EDV 500 | MDV4 | ZEV | LI+ | 316.54 | *",
+     "RIVIAN | EDV 700 | MDV4 | ZEV | LI+ | 316.54 | *"
+    ],
+    "epa_carlines": [
+     "Rivian EDV 500",
+     "Rivian EDV 700"
+    ],
+    "epa_certificate": [
+     "PRIVD00.0V92-001"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV"
+    ],
+    "same_record": true,
+    "reason": "Same make and the same model names in both (RIVIAN | EDV 500 | MDV4 | ZEV | LI+ | 316.54 | * vs Rivian EDV 500), same model year."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-481-0014",
+    "model_year": "2027",
+    "test_group": "VLMUJ00.0GL2",
+    "carb_pdf_model_rows": [],
+    "epa_carlines": [
+     "Lucid USA Inc. Gravity GT w/20F21R wheels (2R)",
+     "Lucid USA Inc. Gravity GT w/20F21R wheels (3R)",
+     "Lucid USA Inc. Gravity GT w/21F22R wheels (2R)"
+    ],
+    "epa_certificate": [
+     "VLMUJ00.0GL2-001"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 4 Bin 0, ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "Attachment rows 'LUCID GRAVITY GT W/20F21R WHEELS (2R)' etc.; EPA carlines Lucid Gravity GT w/20F21R wheels (2R)/(3R); MY2027."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-009-1707",
+    "model_year": "2026",
+    "test_group": "TCRXV00.0512",
+    "carb_pdf_model_rows": [],
+    "epa_carlines": [
+     "Dodge Charger Daytona R/T AWD 245/55ZR18",
+     "Dodge Charger Daytona R/T AWD 255/45R20",
+     "Dodge Charger Daytona R/T AWD 275/40R20"
+    ],
+    "epa_certificate": [
+     "TCRXV00.0512-001"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV"
+    ],
+    "same_record": true,
+    "reason": "PDF rows 'CHARGER DAYTONA R/T AWD'; EPA carlines Dodge Charger Daytona R/T AWD (tyre sizes); MY2026."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-254-0721",
+    "model_year": "2027",
+    "test_group": "VHYXT00.0402",
+    "carb_pdf_model_rows": [],
+    "epa_carlines": [
+     "HYUNDAI MOTOR COMPANY Ioniq 9 RWD"
+    ],
+    "epa_certificate": [
+     "VHYXT00.0402-009"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0"
+    ],
+    "same_record": true,
+    "reason": "Attachment row 'HYUNDAI IONIQ 9 RWD LDT4 ZEV'; EPA carline Ioniq 9 RWD; MY2027."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-374-0060-1",
+    "model_year": "2024",
+    "test_group": "RTSLD00.0L3C",
+    "carb_pdf_model_rows": [
+     "TESLA | CYBERTRUCK BEAST | MDV4 | ZEV | LI+ | 411.82 | *"
+    ],
+    "epa_carlines": [
+     "Tesla Motors Cybertruck Beast"
+    ],
+    "epa_certificate": [
+     "RTSLD00.0L3C-001"
+    ],
+    "epa_exhaust_standard": [
+     "HDV1 (Federal HD chassis Class 2b GVW 8501-10000), ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "Same make and the same model names in both (TESLA | CYBERTRUCK BEAST | MDV4 | ZEV | LI+ | 411.82 | * vs Tesla Motors Cybertruck Beast), same model year."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-010-2373",
+    "model_year": "2022",
+    "test_group": "NFMXV00.0B3R",
+    "carb_pdf_model_rows": [
+     "FORD | MUSTANG MACH-E RWD | PC | ZEV | LI+ | 335 | 3.85"
+    ],
+    "epa_carlines": [
+     "Ford MUSTANG MACH-E RWD"
+    ],
+    "epa_certificate": [
+     "NFMXV00.0B3R-069"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0"
+    ],
+    "same_record": true,
+    "reason": "Same make and the same model names in both (FORD | MUSTANG MACH-E RWD | PC | ZEV | LI+ | 335 | 3.85 vs Ford MUSTANG MACH-E RWD), same model year."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-480-0020",
+    "model_year": "2026",
+    "test_group": "TRIVT00.01L2",
+    "carb_pdf_model_rows": [],
+    "epa_carlines": [
+     "Rivian R1S Dual Standard (20in)",
+     "Rivian R1S Dual Standard (22in)",
+     "Rivian R1T Dual Standard (20in)"
+    ],
+    "epa_certificate": [
+     "TRIVT00.01L2-003"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV"
+    ],
+    "same_record": true,
+    "reason": "Attachment row 'RIVIAN R1S DUAL STANDARD MDPV ZEV'; EPA carlines Rivian R1S/R1T Dual Standard; MY2026."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-078-0085",
+    "model_year": "2024",
+    "test_group": "RMAXV00.0189",
+    "carb_pdf_model_rows": [
+     "MASERATI | GRANCABRIO FOLGORE | PC | ZEV | LI+ | 304.167 | 3.54",
+     "MASERATI | GRANTURISMO FOLGORE | PC | ZEV | LI+ | 333.699 | 3.84"
+    ],
+    "epa_carlines": [
+     "MASERATI Grancabrio Folgore",
+     "MASERATI Granturismo Folgore"
+    ],
+    "epa_certificate": [
+     "RMAXV00.0189-007"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "Same make and the same model names in both (MASERATI | GRANCABRIO FOLGORE | PC | ZEV | LI+ | 304.167 | 3.54 vs MASERATI Grancabrio Folgore), same model year."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-008-0628",
+    "model_year": "2025",
+    "test_group": "SBMXV00.0G2S",
+    "carb_pdf_model_rows": [
+     "BMW | PC | ZEV | LI+ | 346.21 | 3.96",
+     "BMW | PC | ZEV | LI+ | 346.21 | 3.96",
+     "BMW | PC | ZEV | LI+ | 414.29 | 4.00"
+    ],
+    "epa_carlines": [
+     "BMW i4 eDrive35 Gran Coupe (18'' Wheels)",
+     "BMW i4 eDrive35 Gran Coupe (19'' Wheels)",
+     "BMW i4 eDrive40 Gran Coupe (18'' Wheels)"
+    ],
+    "epa_certificate": [
+     "SBMXV00.0G2S-019"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV"
+    ],
+    "same_record": true,
+    "reason": "PDF rows 'I4 EDRIVE35 GRAN (COUPE)'; EPA carlines BMW i4 eDrive35 Gran Coupe; MY2025."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-003-0883",
+    "model_year": "2025",
+    "test_group": "SMBXD00.0ED2",
+    "carb_pdf_model_rows": [
+     "MERCEDES-BENZ | ESPRINTER (80) | MDV4 | ZEV | LI+ | 201.58 | *",
+     "MERCEDES-BENZ | ESPRINTER (RED/80) | MDV4 | ZEV | LI+ | 198.04 | *"
+    ],
+    "epa_carlines": [
+     "Mercedes-Benz eSprinter (80)",
+     "Mercedes-Benz eSprinter (red/80)"
+    ],
+    "epa_certificate": [
+     "SMBXD00.0ED2-019"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 HD Class 2b Bin 0, ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "Same make and the same model names in both (MERCEDES-BENZ | ESPRINTER (80) | MDV4 | ZEV | LI+ | 201.58 | * vs Mercedes-Benz eSprinter (80)), same model year."
+   },
+   {
+    "join": "CARB EO PDF test group -> EPA light-duty models test group (declared)",
+    "carb_eo": "A-003-0789",
+    "model_year": "2023",
+    "test_group": "PMBXV00.0ED7",
+    "carb_pdf_model_rows": [
+     "MERCEDES-BENZ | EQE 350+ | PC | ZEV | LI+ | 413.57 | 4.00"
+    ],
+    "epa_carlines": [
+     "Mercedes-Benz EQE 350+"
+    ],
+    "epa_certificate": [
+     "PMBXV00.0ED7-020"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "same_record": true,
+    "reason": "Same make and the same model names in both (MERCEDES-BENZ | EQE 350+ | PC | ZEV | LI+ | 413.57 | 4.00 vs Mercedes-Benz EQE 350+), same model year."
+   }
+  ]
+ },
+ "carb_onhd_to_epa_hd": {
+  "checked": 10,
+  "correct": 10,
+  "pairs": [
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2017",
+    "carb_manufacturer": "ENCORE TEC LLC",
+    "engine_family": "HEL3E06.8BW6",
+    "carb_eo": "A-436-0002",
+    "epa_certificate": "HEL3E06.8BW6-002",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: Encore TEC LLC; 6.8L CNG."
+   },
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2021",
+    "carb_manufacturer": "POWER SOLUTIONS INTERNATIONAL, INC.",
+    "engine_family": "MPSIE08.8LN1",
+    "carb_eo": "A-415-0030",
+    "epa_certificate": "MPSIE08.8LN1-003",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: Power Solutions International; 8.8L LPG."
+   },
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2017",
+    "carb_manufacturer": "NAVISTAR, INC.",
+    "engine_family": "HNVXH05700SA",
+    "carb_eo": "A-004-0451",
+    "epa_certificate": "HNVXH05700SA-002",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: International Motors, LLC (Navistar's current name); S385H diesel."
+   },
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2018",
+    "carb_manufacturer": "CUMMINS INC.",
+    "engine_family": "JCEXH0540LAT",
+    "carb_eo": "A-021-0686-2",
+    "epa_certificate": "JCEXH0540LAT-015",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: Cummins Inc.; L9 330 diesel."
+   },
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2018",
+    "carb_manufacturer": "AGILITY POWERTRAIN SYSTEMS, LLC",
+    "engine_family": "JAGIE06.0584",
+    "carb_eo": "A-452-0001",
+    "epa_certificate": "JAGIE06.0584-003",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: Agility Powertrain Systems; 6.0L CNG."
+   },
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2022",
+    "carb_manufacturer": "FORD MOTOR COMPANY",
+    "engine_family": "NFMXH06.7P5C",
+    "carb_eo": "A-010-2344",
+    "epa_certificate": "NFMXH06.7P5C-004-R01",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: Ford Motor Company; F-Series diesel."
+   },
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2018",
+    "carb_manufacturer": "VOLVO GROUP TRUCKS TECHNOLOGY",
+    "engine_family": "JVPTH10.8G01",
+    "carb_eo": "A-242-0114",
+    "epa_certificate": "JVPTH10.8G01-002",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: Volvo Group Trucks Technology; MP7-395C diesel."
+   },
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2024",
+    "carb_manufacturer": "GENERAL MOTORS LLC.",
+    "engine_family": "RGMXE06.6002",
+    "carb_eo": "A-006-2411",
+    "epa_certificate": "RGMXE06.6002-003",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: General Motors LLC; L8T gasoline."
+   },
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2016",
+    "carb_manufacturer": "GREENKRAFT, INC.",
+    "engine_family": "GGKTE08.0GM8",
+    "carb_eo": "A-398-0020",
+    "epa_certificate": "GGKTE08.0GM8-003",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: Greenkraft Inc.; V8 CNG."
+   },
+   {
+    "join": "CARB on-road HD engine family -> EPA heavy-duty engine family (declared)",
+    "model_year": "2017",
+    "carb_manufacturer": "POWER SOLUTIONS INTERNATIONAL, INC.",
+    "engine_family": "HPSIE06.0CNG",
+    "carb_eo": "A-415-0009",
+    "epa_certificate": "HPSIE06.0CNG-002",
+    "same_record": true,
+    "reason": "EPA row for the same family, model year and manufacturer: Power Solutions International; PSI LC8 CNG."
+   }
+  ]
+ },
+ "unmatched_pdfs_read": [
+  {
+   "carb_eo": "A-019-0287-1 / A-016-0475 / A-254-0449 / A-254-0454 / A-346-0026",
+   "finding": "scanned orders: the printed test group has the letter O in digit positions (e.g. MPRXVOO.OEVT); after O->0 at positions 6, 7 and 9, 4 of 5 equal the summary workbook and the EPA test group (LCPCOOO.OSRA also has O at position 8)."
+  },
+  {
+   "carb_eo": "A-348-0023, A-348-0042, A-346-0026, A-544-0001, A-455-0003, A-455-0004, A-478-0001",
+   "finding": "neighborhood or low-speed electric vehicle makers (ZEV type NEV in the order); their test groups are absent from the EPA light-duty models file."
+  },
+  {
+   "carb_eo": "A-374-0104",
+   "finding": "MY2027 order executed November 2026; the EPA file on the page is the 2026-03 edition, so the test group VTSLT00.0L3C is not in it yet."
+  }
+ ]
+}

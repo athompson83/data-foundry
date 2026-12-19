@@ -3,7 +3,7 @@
 # applied to the evidence in the linked research record; they are not
 # measurements.
 version: 1
-updated: 2026-12-13
+updated: 2026-12-19
 candidates:
   - key: fda-recalls
     name: FDA Recall Intelligence (food, drug, device enforcement reports)
@@ -135,9 +135,12 @@ candidates:
         docs/sources/pipeline/research-2026-09-27.md,
         docs/sources/pipeline/research-2026-11-20.md,
         docs/sources/pipeline/evidence/2026-11-20/adv_measure.py,
-        docs/sources/pipeline/evidence/2026-11-20/adv_measure.json
+        docs/sources/pipeline/evidence/2026-11-20/adv_measure.json,
+        docs/sources/pipeline/research-2026-12-19.md,
+        docs/sources/pipeline/evidence/2026-12-19/widen_measure.py,
+        docs/sources/pipeline/evidence/2026-12-19/widen_measure.json
       ]
-    next_action: 'PARKED (unreachable; duplicate of us-fsis-recall-api-2026, which is the same API and is parked for the same reason): re-tested 2026-11-20 with the declared User-Agent, the recall API, /recalls, /policy and /robots.txt all answered HTTP 403 Akamai "Access Denied", so nothing could be counted and the terms are still unread (third failed screening after 2026-09-27 and 2026-10-03). Not a forward advance. Reopen one of the two keys, not both, when www.fsis.usda.gov answers from a Cloudflare Worker egress.'
+    next_action: 'PARKED (unreachable; duplicate of us-fsis-recall-api-2026, which is the same API and is parked for the same reason). Measured 2026-12-19 (fourth failed screening after 2026-09-27, 2026-10-03 and 2026-11-20): with the declared User-Agent the recall API (/fsis/api/recall/v/1), /robots.txt, /recalls and the website policies page all answered HTTP 403 Akamai "Access Denied", and www.foodsafety.gov/recalls-and-outbreaks (the HHS page that also lists FSIS recalls) answered 403 too; nothing could be counted and the terms are still unread. A 403 to the scout is a gate, not something to work around. Reopen this key (not the duplicate) when www.fsis.usda.gov answers from a Cloudflare Worker egress, or if FSIS publishes the recall list on data.gov or another open host; then measure establishment numbers against fda-recalls firms and against the EU health marks in fr-rappelconso-v2.'
 
   - key: clinical-trial-eligibility
     name: ClinicalTrials.gov structured eligibility criteria
@@ -283,32 +286,81 @@ candidates:
     name: SEC 8-K item-level corporate events
     category: finance
     structuring: event-extraction
-    stage: EVIDENCED
+    format: free-text
+    publisher: US SEC (EDGAR; filings by registrants)
+    stage: RIGHTS_DETERMINED
     rights: GREEN
     sources: [ https://data.sec.gov/submissions/, https://efts.sec.gov/LATEST/search-index ]
     scores:
       {
         agent_demand: 5,
-        rights_clarity: 4,
+        rights_clarity: 5,
         acquisition_ease: 4,
         structuring_value: 4,
         freshness: 5,
-        low_onboarding_cost: 2,
+        low_onboarding_cost: 3,
         poor_existing_access: 2
       }
     terms:
       - url: https://www.sec.gov/about/privacy-information
         quote: "Information presented on sec.gov is considered public information and may be copied or further
-          distributed by users of the web site without the SEC's permission."
-    evidence: [ docs/sources/pipeline/research-2026-09-27.md ]
+          distributed by users of the web site without the SEC’s permission."
+      - url: https://www.sec.gov/about/privacy-information
+        quote: "Please do not use the SEC seal or any of the other logos or artwork from this site."
+      - url: https://www.sec.gov/about/privacy-information
+        quote: "In addition, please be advised that “SEC,” the EDGAR logo, and the names EDGAR, EDGARLink, and
+          EDGARLink Online are the SEC's registered trademarks."
+      - url: https://www.sec.gov/about/privacy-information
+        quote: "Current guidelines limit users to a total of no more than 10 requests per second, regardless of the
+          number of machines used to submit requests."
+      - url: https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data
+        quote: "Anyone can access and download this information for free or query it through a variety of EDGAR
+          public searches"
+      - url: https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data
+        quote: "Please declare your user agent in request headers"
+    evidence:
+      [
+        docs/sources/pipeline/research-2026-09-27.md,
+        docs/sources/pipeline/research-2026-12-19.md,
+        docs/sources/sec-8k-events-rights-record-20261219.md,
+        docs/sources/pipeline/evidence/2026-12-19/sec8k_fetch.py,
+        docs/sources/pipeline/evidence/2026-12-19/sec8k_fetch.json,
+        docs/sources/pipeline/evidence/2026-12-19/sec8k_assess.py,
+        docs/sources/pipeline/evidence/2026-12-19/sec8k_assess.json,
+        docs/sources/pipeline/evidence/2026-12-19/sec8k_handcheck.json,
+        docs/sources/pipeline/evidence/2026-12-19/sec8k_terms.py,
+        docs/sources/pipeline/evidence/2026-12-19/sec8k_terms.json
+      ]
     conditions:
-      - Declared User-Agent with contact; at most 10 requests/second.
-      - No SEC or EDGAR in product names; no seal or logo; cite the SEC.
-      - Extracted facts plus links; no bulk republication of filer exhibits.
+      - Declared User-Agent with contact on every request; one request at a time, at most 5 requests/second (SEC
+        limit 10); back off at least 10 s after HTTP 403/429/5xx from efts.sec.gov.
+      - No SEC or EDGAR in product, trade or domain names; no SEC seal, EDGAR logo or artwork; cite the SEC and
+        the filing registrant as the source; no implied endorsement.
+      - Redistribute only the extracted facts, filing identifiers (accession, CIK, form, filing date, items) and
+        the sec.gov filing URL; never the narrative text or exhibits; never the names of individuals.
+      - 1.03 event and 4.01 change_date stay unserved until a fix reaches at least 18/20 on a new held-out hand
+        check.
     next_action: >-
-      Narrow MVP on Items 1.05 (cyber), 1.03 (bankruptcy), 4.01 (auditor change); measure extraction precision
-      over at least 100 filings per item before RIGHTS_DETERMINED (round 1 sampled only 4 per item).
-      sec-api.io is an incumbent for 5.02 and 4.01.
+      Measured 2026-12-19: efts.sec.gov with its items filter lists 87 Item 1.05 filings (all filed 2023-12-18
+      to 2026-12-08, so the 100-per-item target cannot be met for 1.05), 161 Item 1.03 filings since 2025-01-01
+      and 289 Item 4.01 filings since 2026-06-01. sec8k_assess.py (stdlib, replayed from the preserved inputs)
+      read all 87 Item 1.05 filings and the 120 most recent filings for each of 1.03 and 4.01. Sections were
+      located in 87/87, 117/120 and 119/120. Held-out hand check, 20 filings per item: 1.05 discovery date 17/20,
+      materiality 17/20, ransomware 20/20, data affected 17/20, operations disrupted 20/20, law enforcement 19/20.
+      1.03 court 18/20, chapter 20/20, case number 19/20, petition date 16/20, event 10/20 (follow-up 8-Ks on
+      sales, plans and DIP financing recite the petition). 4.01 change 18/20, former auditor 17/20, new auditor
+      18/20, going concern 20/20, adverse/disclaimer 20/20, disagreements and reportable events 17/20 and 16/20
+      (the successor-consultation clause is read as a statement), change date 12/20. Rights record
+      docs/sources/sec-8k-events-rights-record-20261219.md (GREEN; the SEC terms were re-read and quoted
+      verbatim). Next: add sec-8k-events to tooling/snapshots/plans.json (efts items listing plus primary
+      documents for 1.05, 1.03 and 4.01, raw HTML in R2). Prototype the extractor as a package with golden tests
+      from sec8k_handcheck.json. Fix the 1.03 event taxonomy (petition, sale or 363 order, plan or disclosure
+      statement, confirmation, effective date, conversion, dismissal, receivership, assignment), the 4.01 change
+      date, the scoping of the consultation clause, the split "I tem" heading and the line-break whitespace in
+      phrase patterns. Then re-check 20 held-out filings per item. Before PROTOTYPED the candidate also needs a
+      dataset: none lists it yet. Proposed: corporate material-event disclosures, adding a non-US issuer
+      disclosure feed or the PCAOB Form AP auditor register (join on firm ID) as a second member. sec-api.io is
+      an incumbent for 5.02 and 4.01.
 
   - key: vulnerability-intelligence
     name: NVD CVE + CISA KEV normalization
@@ -2643,8 +2695,9 @@ candidates:
       - "The contact number (numero_contact) is the recalling business's consumer line; serve it only as part of the notice, never as a separate contact list."
       - "Text fields are French and lower-cased by the publisher; serve them as published with the language tag, and mark any translation as ours."
       - "Keep the notice version (numero_version): 926 notices have been reissued, and a reissue replaces the earlier text."
-    evidence: [ docs/sources/pipeline/research-2026-11-21.md, docs/sources/pipeline/evidence/2026-11-21/widen_measure.py, docs/sources/pipeline/evidence/2026-11-21/widen_measure.json, docs/sources/pipeline/evidence/2026-11-21/widen_handcheck.json, docs/sources/pipeline/research-2026-09-27-composites.md, docs/sources/pipeline/evidence/2026-09-27-composites/recalls ]
-    next_action: 'Reopened 2026-11-21 (parked 2026-09-27 only because the licence text could not be read; it was read today and grants commercial reuse with attribution). Measured: 19,294 notices from 2018-01-19 to 2026-11-20 (168 since 2026-11-01), 34 fields; food 14,110, vehicles 1,931, baby and child 1,205, home 519, electrical and tools 386, hygiene and beauty 359, clothing 328, other 303, sports 146, communications 7; 11,186 notices carry a check-digit-valid GTIN (14,356 distinct); 2,173 non-food notices are numbered with a Safety Gate case number and all 2,173 resolve to a Safety Gate alert. Next: add the export to tooling/snapshots/plans.json once the rights record exists; measure the food notices against uk-fsa-food-alerts and fda-recalls before adding this source to food-and-health-recalls-global; measure the 1,931 vehicle notices against vehicle-safety-recalls.'
+      - "The EU health mark (marque_salubrite) names the approved establishment, not the recalling firm; serve it as an establishment identifier, never as a merge key between recall events."
+    evidence: [ docs/sources/pipeline/research-2026-11-21.md, docs/sources/pipeline/evidence/2026-11-21/widen_measure.py, docs/sources/pipeline/evidence/2026-11-21/widen_measure.json, docs/sources/pipeline/evidence/2026-11-21/widen_handcheck.json, docs/sources/pipeline/research-2026-09-27-composites.md, docs/sources/pipeline/evidence/2026-09-27-composites/recalls, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/widen_measure.py, docs/sources/pipeline/evidence/2026-12-19/widen_measure.json, docs/sources/pipeline/evidence/2026-12-19/widen_handcheck.json ]
+    next_action: 'Reopened 2026-11-21 (parked 2026-09-27 only because the licence text could not be read; it was read today and grants commercial reuse with attribution). Measured: 19,294 notices from 2018-01-19 to 2026-11-20 (168 since 2026-11-01), 34 fields; food 14,110, vehicles 1,931, baby and child 1,205, home 519, electrical and tools 386, hygiene and beauty 359, clothing 328, other 303, sports 146, communications 7; 11,186 notices carry a check-digit-valid GTIN (14,356 distinct); 2,173 non-food notices are numbered with a Safety Gate case number and all 2,173 resolve to a Safety Gate alert. Measured 2026-12-19 (food slice, added to food-and-health-recalls-global): 14,249 food notices 2021-03-26 to 2026-12-14 (dataset total 19,490; 85 food notices since 2026-12-01; a notice in 51 weeks of 2026, median 40 a week); 9,379 carry a check-digit-valid GTIN (10,621 distinct); 6,065 carry an EU health mark text and 3,637 parse to an approval number (870 distinct, FR 3,663, PL 6); reasons name Listeria 3,729, ethylene oxide 2,759, Salmonella 1,361, E. coli/STEC 623. GTIN join to openFDA food enforcement (29,681 rows): 13 notices share 20 GTINs with 20 FDA recall numbers (Strauss/Elite 2022, Vergani pandoro 2026), 21/21 pairs the same product and hazard on hand check. Brand-token join to UK FSA alerts: 16/39 FSA alerts hand-checked are the same recall event (15 distinct events). Next: add the export to tooling/snapshots/plans.json once the rights record exists; write the ADR-0013 record covering the food slice; measure the 1,931 vehicle notices against vehicle-safety-recalls; tighten the FSA rule to require a shared hazard class.'
   - key: oecd-globalrecalls-portal
     name: OECD GlobalRecalls portal (aggregated multi-country recalls)
     category: product-safety
@@ -4508,8 +4561,9 @@ candidates:
     conditions:
       - 'Attribute with "Contains public sector information licensed under the Open Government Licence v3.0" and link the licence.'
       - Exclude personal data and do not imply FSA endorsement.
-    evidence: [ docs/sources/pipeline/research-2026-10-01.md ]
-    next_action: 'Measured 2026-10-01: 1,359 alerts 2018-01-09 to 2026-09-25 in one JSON request; no barcode, lot or FDA reference in the API, so it links to FDA only by reviewed candidate; keep the raw JSON (allergen, pathogenRisk, country, modified, update chain).'
+      - 'The alertURL links in the API (www.food.gov.uk/news-alerts/alert/...) now answer HTTP 410 "Page Archived"; link to the API record or the UK Government Web Archive copy, not the dead page.'
+    evidence: [ docs/sources/pipeline/research-2026-10-01.md, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/widen_measure.py, docs/sources/pipeline/evidence/2026-12-19/widen_measure.json, docs/sources/pipeline/evidence/2026-12-19/widen_handcheck.json ]
+    next_action: 'Measured 2026-10-01: 1,359 alerts 2018-01-09 to 2026-09-25 in one JSON request; no barcode, lot or FDA reference in the API, so it links to FDA only by reviewed candidate; keep the raw JSON (allergen, pathogenRisk, country, modified, update chain). Capture check 2026-12-19: the API returns 1,395 alerts (AA 779, PRIN 599, FAFA 17) from 2018-01-09 to 2026-12-18 in one request with _limit=5000, so the full API history is acquirable in one call and the oldest record equals the registry claim; the API serves nothing before 2018-01-09 (whether older FSA alerts exist elsewhere was not measured). The alertURL of the first alert of every year 2018-2026 answers HTTP 410 (the archived-page notice points to the UK Government Web Archive, and the old alert search now redirects to alerts.food.gov.uk, which answers 403 to the scout), so the API record is the only live copy of the alert text; archive it in R2. Joined to fr-rappelconso-v2 by brand token: 16/39 alerts hand-checked correct. Next: archive the API JSON in R2 weekly and write the ADR-0013 record.'
 
   - key: ca-recalls-food-health-open-data
     name: Health Canada recalls and safety alerts index, food (CFIA), drug, device and health-product slice
@@ -6246,33 +6300,31 @@ candidates:
     stage: SCREENED
     rights: AMBER
     sources:
-      [
-        'https://api.gbif.org/v1/species/match',
-        'https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c'
-      ]
+      - https://api.gbif.org/v1/species/match
+      - https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c
     scores:
-      {
-        agent_demand: 4,
-        rights_clarity: 3,
-        acquisition_ease: 4,
-        structuring_value: 4,
-        freshness: 2,
-        low_onboarding_cost: 4,
-        poor_existing_access: 2
-      }
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 2
     terms:
-      - {
-          url: 'https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c',
-          quote: 'http://creativecommons.org/licenses/by/4.0/legalcode'
-        }
+      - url: https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c
+        quote: http://creativecommons.org/licenses/by/4.0/legalcode
     conditions:
-      [
-        'The backbone dataset record declares CC BY 4.0 (not CC0): attribute the GBIF Backbone Taxonomy, DOI 10.15468/39omei, in every published view.',
-        'gbif.org/terms and gbif.org/terms/data-user returned HTTP 403 from this egress, so the portal terms were not read and no workaround was attempted; rely on the dataset licence field only.',
-        'Backbone metadata modified 2023-11-17, so it is a stable name resolver, not a freshness source; the match API had frequent connection resets and needs retry with backoff at 2 req/s or less.'
-      ]
-    evidence: [ docs/sources/pipeline/research-2026-10-03.md ]
-    next_action: Decide whether to use the GBIF match API at runtime or load the backbone checklist download once; measure accepted-name resolution for synonyms across all four status publishers.
+      - The backbone dataset record declares CC BY 4.0 (not CC0); attribute the GBIF Backbone Taxonomy, DOI 10.15468/39omei, in every published view.
+      - gbif.org/terms returned HTTP 403 from this egress again on 2026-12-19, so the portal terms were not read and no workaround was attempted; rely on the dataset licence field only.
+      - Backbone metadata still modified 2023-11-17, so it is a stable name resolver, not a freshness source; the match API needs retry with backoff at 2 req/s or less.
+      - Usage keys of deleted backbone records still answer with a deleted timestamp (39 of 256 seeded keys on 2026-12-19); filter on it.
+    evidence:
+      - docs/sources/pipeline/research-2026-10-03.md
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_handcheck.json
+    next_action: "Measured 2026-12-19: the backbone holds 7,746,724 usages (4,994,322 at species rank), dataset modified 2023-11-17. 138/200 seeded names match exactly (98 of 100 random backbone species, 40 of 100 WoRMS-edited names), 68 as synonyms with an accepted usage key. Against Catalogue of Life 2026 Base on 111 names in both: authorship agrees for 98, accepted name for 98, family for 105 (hand check 20/20 the same name usage). Plazi treatment taxa in GBIF carry a backbone nubKey equal to the exact backbone match for 19/20. Next: member of taxonomic-names; load the backbone download once and keep CoL as the fresher accepted-name source, showing both opinions where they differ."
 
   - key: species-itis-taxonomy
     name: ITIS integrated taxonomic information system (TSN, valid name, hierarchy)
@@ -6283,27 +6335,26 @@ candidates:
     stage: SCREENED
     rights: GREEN
     sources:
-      [
-        'https://www.itis.gov/ITISWebService/jsonservice/searchByScientificName',
-        'https://www.itis.gov/downloads/index.html'
-      ]
+      - https://www.itis.gov/ITISWebService/jsonservice/searchByScientificName
+      - https://www.itis.gov/downloads/index.html
+      - https://services.itis.gov/
     scores:
-      {
-        agent_demand: 3,
-        rights_clarity: 5,
-        acquisition_ease: 4,
-        structuring_value: 3,
-        freshness: 4,
-        low_onboarding_cost: 4,
-        poor_existing_access: 2
-      }
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 2
     terms:
-      - {
-          url: 'https://www.itis.gov/privacy.html',
-          quote: 'Information presented on the ITIS website is considered public information and may be distributed or copied. Use of the appropriate citation is requested.'
-        }
-    evidence: [ docs/sources/pipeline/research-2026-10-03.md ]
-    next_action: Use the monthly export (1,000,636 scientific names on 22-Sep-2026) as the TSN lookup table, check accepted versus invalid names, and cite ITIS as requested.
+      - url: https://www.itis.gov/privacy.html
+        quote: Information presented on the ITIS website is considered public information and may be distributed or copied. Use of the appropriate citation is requested.
+    evidence:
+      - docs/sources/pipeline/research-2026-10-03.md
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.json
+    next_action: "Measured 2026-12-19: the services.itis.gov Solr index holds 1,004,738 name documents, 594,824 with usage valid or accepted, and answers batched OR queries (25 names a request). 32/200 seeded names are in ITIS by exact name. All 6 TSNs that WoRMS declares for the sample resolve in ITIS with the same name (6/6). Next: member of taxonomic-names; use the monthly export as the TSN table and cite ITIS as requested."
 
   - key: species-iucn-red-list
     name: IUCN Red List assessments (global threat category, criteria, habitat and threat text)
@@ -6893,12 +6944,13 @@ candidates:
       - url: https://nrc.uscg.mil/
         quote: 'The spreadsheets posted to the NRC website contain INITIAL incident data that has not been validated or investigated by a federal/state response agency.'
     conditions:
-      - 'The page states no licence; this rests on ADR-0018 free public access (free download, no login). The USCG privacy and security policy at uscg.mil/Disclaim returned HTTP 403 and was not read; read it from a permitted route before paid delivery.'
+      - 'The page states no licence; this rests on ADR-0018 free public access (free download, no login). The USCG privacy and security policy at uscg.mil/Disclaim returned HTTP 403 (again on 2026-12-19) and was not read; read it from a permitted route before paid delivery.'
       - 'Label every record as an initial, unvalidated report; exclude drills (CALLTYPE DRL).'
-      - 'Redact personal data in narratives (89 of 16,552 CY2026 descriptions match a phone-number pattern) and publish no caller identity.'
-      - 'Only 8.8% of material rows carry a real CAS number and UN_NUMBER is empty in CY2026, so oil and fuel releases link by name only.'
-    evidence: [ docs/sources/pipeline/research-2026-10-04.md ]
-    next_action: 'Parse the yearly workbooks and decade bundles (CY90 to CY26) into incident, material and narrative tables, extract cited NRC report numbers, and write the ADR-0013 rights record after reading the USCG policy.'
+      - 'Redact personal data in narratives (101 of 20,771 CY2026 descriptions match a phone-number pattern) and publish no caller identity.'
+      - 'Only 1,851 of 20,651 CY2026 material rows carry a real CAS number, so oil and fuel releases link by name only.'
+      - 'Update reports get their own SEQNOS and quote the original number in the narrative ("THIS IS AN UPDATE TO NRC REPORT ..."); resolve a cited number to its report chain, not to a single row.'
+    evidence: [ docs/sources/pipeline/research-2026-10-04.md, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/spill_measure.py, docs/sources/pipeline/evidence/2026-12-19/spill_measure.json, docs/sources/pipeline/evidence/2026-12-19/spill_handcheck.json ]
+    next_action: 'Measured 2026-12-19: the home page links yearly workbook names CY90 to CY29 (CY27 to CY29 not fetched), decade bundles and a data dictionary; CY26.xlsx (12,184,468 bytes, modified 2026-12-14) holds 20,771 reports received 2026-01-01 to 2026-12-13, CY19 to CY25 hold 21,533 to 25,759 a year. CY2026 types: fixed 6,044, vessel 3,806, unknown sheen 2,818, railroad non-release 2,212, mobile 1,998, pipeline 1,389, storage tank 1,248, platform 368; descriptions 20,771 rows, 5,464,780 characters (median 214); 20,651 material rows for 18,469 reports, 12,427 with an oil or fuel name, 11,239 reached water, 7,572 with an amount above 0; 10,546 detail rows name a body of water and 17,510 carry remedial-action text (1,007,366 characters). 72/74 NRC numbers cited by 2019-2026 NOAA IncidentNews narratives resolve to SEQNOS (hand check 68/72 the same release); 15/73 BSEE CY2024 spill incidents have an NRC report at the same OCS area and block within 2 days (10/15 confirmed). Next: parse all yearly workbooks into report, material and narrative tables with update chains, then write the ADR-0013 rights record after reading the USCG policy.'
 
   - key: pipeline-ca-cer-incidents
     name: Canada Energy Regulator pipeline incident data (2008 to present, cause, substance, volume, operator)
@@ -9393,10 +9445,10 @@ candidates:
     publisher: U.S. EPA / DOE
     stage: PARKED
     rights: GREEN
-    sources: [ 'https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip', 'https://vpic.nhtsa.dot.gov/api/vehicles/GetAllMakes', 'https://open.canada.ca/data/api/action/package_show?id=98f1a129-f628-4ce4-b24d-6f16bf24dd64' ]
+    sources: [ 'https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip', 'https://www.fueleconomy.gov/feg/epadata/emissions.csv.zip', 'https://vpic.nhtsa.dot.gov/api/vehicles/GetAllMakes', 'https://open.canada.ca/data/api/action/package_show?id=98f1a129-f628-4ce4-b24d-6f16bf24dd64' ]
     scores: { agent_demand: 3, rights_clarity: 4, acquisition_ease: 5, structuring_value: 2, freshness: 3, low_onboarding_cost: 4, poor_existing_access: 2 }
-    evidence: [ docs/sources/pipeline/research-2026-11-07.md, docs/sources/pipeline/evidence/2026-11-07/probe.out, docs/sources/pipeline/evidence/2026-11-07/probe2.out ]
-    next_action: 'Parked 2026-11-07: vehicles.csv.zip (2,228,192 bytes), the vPIC makes list (614,864 bytes) and the NRCan ratings package all answer, but all three are typed fields with no free-text member, so the dataset cannot pass the free-text-plus-structured gate and the make/model/year join is a candidate join only. Reopen with NHTSA technical-service-bulletin or investigation text (the TSB flat file path tried was 404 and api.nhtsa.gov/investigations answers 403).'
+    evidence: [ docs/sources/pipeline/research-2026-11-07.md, docs/sources/pipeline/evidence/2026-11-07/probe.out, docs/sources/pipeline/evidence/2026-11-07/probe2.out, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vemis_measure.py, docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json ]
+    next_action: 'Parked 2026-11-07: vehicles.csv.zip (2,228,192 bytes), the vPIC makes list (614,864 bytes) and the NRCan ratings package all answer, but all three are typed fields with no free-text member, so the dataset cannot pass the free-text-plus-structured gate and the make/model/year join is a candidate join only. Re-measured 2026-12-19 for vehicle-emissions-certifications: www.fueleconomy.gov answered HTTP 503 to vehicles.csv.zip, emissions.csv.zip and the privacy page (also 503 to a browser User-Agent), so the planned join of the emissions.csv engine-family id (efid) to the EPA test group was not measured. Stays PARKED. Reopen when fueleconomy.gov answers: measure efid against vemis-epa-ld-vehicle-certification test groups and, if it matches, add this source to vehicle-emissions-certifications.'
 
   - key: hazard-landslide-events-glc
     name: "Landslide events (NASA Global Landslide Catalog)"
@@ -10861,32 +10913,34 @@ candidates:
     rights: AMBER
     sources: [ 'https://www.gov.uk/api/search.json?filter_organisations=maritime-and-coastguard-agency&filter_format=press_release&count=1000', 'https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-july-2024-under-paris-mou' ]
     scores: { agent_demand: 3, rights_clarity: 4, acquisition_ease: 4, structuring_value: 4, freshness: 1, low_onboarding_cost: 4, poor_existing_access: 3 }
-    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json ]
+    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json, docs/sources/pipeline/evidence/2026-12-19/vdet_handcheck.json ]
     terms:
       - url: https://www.gov.uk/help/terms-conditions
         quote: "You can reproduce content published on GOV.UK under the OGL as long as you follow the licence’s conditions."
     conditions:
       - "Attribute the MCA under the Open Government Licence."
       - "The notices name operating companies (organisations); do not store natural-person names if any appear."
-    next_action: 'Measured 2026-11-15: 11 monthly detention notices indexed in the GOV.UK search API (2023-10-12 to 2024-08-08, none since), 103 detention blocks parsed: 92 with IMO number, 72 with parsed date and port of detention, 103 with deficiency code rows (code, defective item, nature of defect, ground for detention, release or still-detained note); median 751 characters of prose per detention. Next: find where the MCA publishes detentions after 2024-08 (older notices before 2023-10 are not in the search index) or park as historical.'
+      - "One November 2023 detention block appears twice; de-duplicate on IMO number, detention date and port."
+    next_action: 'Measured 2026-12-19: still 11 monthly detention notices in the GOV.UK search API (108 MCA press releases indexed), 2023-10-12 to 2024-08-08, none since. 103 detention blocks: 92 with an IMO number (92 check-digit valid), 72 with parsed date and port, 58 with a release date, 103 with deficiency code rows (defective item, nature of defect, ground for detention) and a classification society; 86,891 characters of prose (median 751 per detention). IMO join: 3/63 MCA IMOs are also among 1,030 Med MoU detained IMOs (2020-12 to 2026-12), all three different later detentions of the same hull (2 confirmed by name, 1 renamed). This is the historical free-text member of vessel-detentions. Next: parse all 103 blocks into deficiency rows; reopen as current only if the MCA resumes publishing.'
   - key: psc-med-mou-thetis-current
-    name: "Mediterranean MoU current detentions (EMSA THETIS-Med public portal JSON)"
+    name: "Mediterranean MoU detentions (EMSA THETIS-Med public portal: current detentions JSON and public inspection search filtered to detained)"
     category: maritime
     structuring: event-extraction
     format: structured
     publisher: Mediterranean MoU on Port State Control (hosted by EMSA THETIS-Med)
     stage: SCREENED
     rights: AMBER
-    sources: [ 'https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/detention/getCurrentDetentions.json', 'https://portal.emsa.europa.eu/web/thetis-med/current-detentions' ]
-    scores: { agent_demand: 3, rights_clarity: 3, acquisition_ease: 4, structuring_value: 2, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 3 }
-    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json ]
+    sources: [ 'https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/detention/getCurrentDetentions.json', 'https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getPublicInspections.json', 'https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json', 'https://portal.emsa.europa.eu/web/thetis-med/current-detentions' ]
+    scores: { agent_demand: 4, rights_clarity: 3, acquisition_ease: 4, structuring_value: 3, freshness: 5, low_onboarding_cost: 4, poor_existing_access: 3 }
+    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json, docs/sources/pipeline/evidence/2026-12-19/vdet_handcheck.json ]
     terms:
       - url: https://www.emsa.europa.eu/disclaimer.html
         quote: "Reproduction is authorised, provided the source is acknowledged, save where otherwise stated."
     conditions:
-      - "Acknowledge EMSA / Med MoU. The Paris MoU states otherwise for its own THETIS data (see psc-paris-mou-thetis-current); no Med MoU statement was found on medmou.org, so confirm before redistribution."
-      - "Current list only: a ship leaves the list on release, so snapshots must be taken daily to build history."
-    next_action: 'Measured 2026-11-15: 6 ships currently detained (Turkiye 4, Lebanon 1, Albania 1), detention dates 2024-01-15 to 2026-11-12, fields IMO, name, ship type, flag, port, reporting authority; no deficiencies in this endpoint. The same portal exposes getPublicInspections/getInspectionDetail. Next: measure the public inspection search for history and deficiencies.'
+      - "Acknowledge EMSA / Med MoU. The Paris MoU states otherwise for its own THETIS data (see psc-paris-mou-thetis-current); medmou.org carries no reuse statement (checked 2026-12-19), so the EMSA notice is the governing text until the Med MoU says otherwise."
+      - "The inspection detail names the ISM company (an organisation with an IMO company number) and its address; store the company IMO number and name only, never PSCO or contact names."
+      - "The public search is limited to a 3-year period per request; page by windows."
+    next_action: 'Measured 2026-12-19: 9 ships currently detained (Turkiye 6, Albania 2, Lebanon 1; detained 2024-01-15 to 2026-12-17). The public inspection search (form POST, no key or CAPTCHA, at most 3 years per request) filtered to result DETAINED returns 968 detentions for 2023-12-20 to 2026-12-19 and 385 for 2020-12-20 to 2023-12-19; 2017-12-20 to 2020-12-19 returns 0. In all 1,353 detentions of 1,030 ships from 2020-12-25 to 2026-12-15 (2021 103, 2022 133, 2023 158, 2024 201, 2025 441, 2026 315; 19 in the last 30 days), Turkiye 946, Egypt 93, Israel 61; all 1,353 IMO numbers pass the check digit; 23,623 deficiencies. A seeded sample of 25 inspection details: 25/25 have detention and release dates (median 5 days), coded deficiencies with a ground-for-detention flag (140 grounds), a class certificate issuer and an ISM company IMO number; 4/25 have a ground flagged RO-related; 0/25 carry additional-information text. Next: daily snapshot of the current list plus a nightly 3-year search, and resolve every detention detail.'
   - key: psc-paris-mou-thetis-current
     name: "Paris MoU current detentions (EMSA THETIS public portal JSON)"
     category: maritime
@@ -10918,17 +10972,26 @@ candidates:
         quote: "The data obtained from this site should not be used for any commercial purposes, reproduced in any other sites or any publications without prior permission by the Tokyo MOU."
     next_action: 'Parked 2026-11-15 (RED: the PSC database page forbids commercial use and reproduction without permission). Measured: monthly list by POST form, no CAPTCHA; 2026-09 140 and 2026-10 119 detentions, all with coded deficiencies; 3 of 5 Canadian-port rows match a Transport Canada 2026 detention on IMO number and date. Reopen only with Tokyo MOU permission.'
   - key: psc-uscg-detentions
-    name: "USCG port state control detention list and PSIX"
+    name: "USCG port state control detentions via the PSIX web service (cgmix PSIXData.asmx: vessel by IMO number, cases, operational controls and deficiency narratives)"
     category: maritime
     structuring: event-extraction
-    format: structured
+    format: free-text
     publisher: US Coast Guard
-    stage: PARKED
-    rights: UNKNOWN
-    sources: [ 'https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Prevention-Policy-CG-5P/Inspections-Compliance-CG-5PC-/Commercial-Vessel-Compliance/Foreign-Offshore-Compliance-Division/PortStateControl/', 'https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx' ]
-    scores: { agent_demand: 4, rights_clarity: 4, acquisition_ease: 1, structuring_value: 3, freshness: 4, low_onboarding_cost: 3, poor_existing_access: 3 }
-    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json ]
-    next_action: 'Parked 2026-11-15: dco.uscg.mil returned 403 "Access Denied" (edge block) to this client; cgmix PSIX search returned 200 but is a per-vessel ASP.NET form with no detention list. Retry the detention list from Worker egress; US federal work, so rights are expected to be GREEN once read.'
+    stage: SCREENED
+    rights: GREEN
+    sources: [ 'https://cgmix.uscg.mil/xml/PSIXData.asmx', 'https://cgmix.uscg.mil/xml/PSIXData.asmx?op=getOperationControls', 'https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx', 'https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Prevention-Policy-CG-5P/Inspections-Compliance-CG-5PC-/Commercial-Vessel-Compliance/Foreign-Offshore-Compliance-Division/PortStateControl/' ]
+    scores: { agent_demand: 4, rights_clarity: 5, acquisition_ease: 3, structuring_value: 4, freshness: 4, low_onboarding_cost: 3, poor_existing_access: 3 }
+    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json, docs/sources/pipeline/evidence/2026-12-19/vdet_handcheck.json ]
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: "Government work is something created by a U.S. government officer or employee as part of their official duties."
+      - url: https://www.usa.gov/government-copyright
+        quote: "You cannot use government materials in a way that implies endorsement by a government agency, official, or employee."
+    conditions:
+      - "US federal work; do not imply USCG endorsement."
+      - "Deficiency narratives are free text written by inspectors; do not publish natural-person names if any appear."
+      - "Per-vessel lookup, not a list: acquisition walks IMO numbers (from the other members and the agent's query) through getVesselSummary, getVesselCases, getOperationControls and getVesselDeficiencies."
+    next_action: 'Reopened 2026-12-19 through the public PSIX SOAP web service (cgmix.uscg.mil/xml/PSIXData.asmx answered every call; the cgmix HTML pages dropped the connection and dco.uscg.mil still answers 403). getVesselSummary takes the IMO number as VIN; getVesselCases (with a date range) lists inspections with a PSC flag; getOperationControls returns typed controls including "IMO Related Detention" with imposed and removed dates, reason and unit; getVesselDeficiencies returns prose. Measured: 46/69 Caribbean MoU ships and 15/40 sampled Med MoU ships resolve to a PSIX vessel; checking up to 6 PSC exams since 2021 per ship (50 calls) found 5 IMO-related detentions on 2 ships (IMO 8203256 three times in 2025-2026, IMO 6719885 twice in 2023). Those 5 detentions carry 53 deficiencies with 22,562 characters of narrative (median 3,905 per detention); 42/53 cite a convention (SOLAS, MARPOL, STCW, MLC, ISM, CFR). Next: build the per-IMO lookup with a nightly cache and look for a USCG list of IMO-related detentions to seed it.'
   - key: psc-amsa-detentions
     name: "AMSA (Australia) detained ships list and detention reports"
     category: maritime
@@ -10939,8 +11002,8 @@ candidates:
     rights: UNKNOWN
     sources: [ 'https://www.amsa.gov.au/vessels-operators/port-state-control/detained-ships' ]
     scores: { agent_demand: 4, rights_clarity: 2, acquisition_ease: 1, structuring_value: 4, freshness: 4, low_onboarding_cost: 3, poor_existing_access: 3 }
-    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json ]
-    next_action: 'Parked 2026-11-15: www.amsa.gov.au reset the connection twice and then returned a CloudFront 403 "The request could not be satisfied". Retry from Worker egress; Australian detentions also appear in the Tokyo MOU list, which is RED.'
+    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json ]
+    next_action: 'Parked 2026-11-15 and still parked 2026-12-19: the detained-ships page answers HTTP 403 to the scout (script), as did the home page and robots.txt in manual probes. Retry from Worker egress; Australian detentions also appear in the Tokyo MOU list, which is RED.'
   - key: psc-iomou-detentions
     name: "Indian Ocean MoU detention list (IOCIS)"
     category: maritime
@@ -10951,8 +11014,8 @@ candidates:
     rights: UNKNOWN
     sources: [ 'https://www.iomou.org/' ]
     scores: { agent_demand: 3, rights_clarity: 1, acquisition_ease: 1, structuring_value: 3, freshness: 4, low_onboarding_cost: 3, poor_existing_access: 4 }
-    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json ]
-    next_action: 'Parked 2026-11-15: www.iomou.org and iomou.org returned 403 "Service unavailable" to this client. Retry from Worker egress.'
+    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json ]
+    next_action: 'Parked 2026-11-15 and still parked 2026-12-19: www.iomou.org answers HTTP 403 (script; iomou.org/robots.txt also 403 in a manual probe). Retry from Worker egress.'
   - key: psc-bsmou-detentions
     name: "Black Sea MoU detention list (BSIS)"
     category: maritime
@@ -10963,20 +11026,27 @@ candidates:
     rights: UNKNOWN
     sources: [ 'https://www.bsmou.org/' ]
     scores: { agent_demand: 3, rights_clarity: 1, acquisition_ease: 1, structuring_value: 3, freshness: 4, low_onboarding_cost: 3, poor_existing_access: 4 }
-    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json ]
-    next_action: 'Parked 2026-11-15: www.bsmou.org reset the connection and www.bsis-bsmou.org failed with a proxy 502. Retry from Worker egress.'
+    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json ]
+    next_action: 'Parked 2026-11-15 and still parked 2026-12-19: www.bsmou.org reset the connection (script); manual probes of www.bsis-bsmou.org and bsmou.marinet.ru failed with a proxy 502. Retry from Worker egress.'
   - key: psc-caribbean-mou-detentions
-    name: "Caribbean MoU inspection and detention data"
+    name: "Caribbean MoU public detention list (all years) with per-inspection deficiency pages"
     category: maritime
     structuring: event-extraction
     format: structured
     publisher: Caribbean MoU on Port State Control
-    stage: PARKED
-    rights: UNKNOWN
-    sources: [ 'https://www.caribbeanmou.org/content/inspection-detention-data' ]
-    scores: { agent_demand: 2, rights_clarity: 1, acquisition_ease: 2, structuring_value: 2, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
-    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json ]
-    next_action: 'Parked 2026-11-15: the page returned 200 with one current detention (IMO, ship type, detaining authority, date blank); the Detentions and Inspections tabs load separately and were not measured; terms not read. Reopen to measure the history tabs and the "Bulk Data Availability" page.'
+    stage: SCREENED
+    rights: AMBER
+    sources: [ 'https://www.caribbeanmou.org/content/inspection-detention-data?qt-inspection_detention=1', 'https://www.caribbeanmou.org/content/inspection-detention-data', 'https://www.caribbeanmou.org/deficiency-data/13140' ]
+    scores: { agent_demand: 3, rights_clarity: 2, acquisition_ease: 3, structuring_value: 3, freshness: 3, low_onboarding_cost: 4, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-11-15.md, docs/sources/pipeline/evidence/2026-11-15/psc_measure.py, docs/sources/pipeline/evidence/2026-11-15/psc_measure.json, docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json, docs/sources/pipeline/evidence/2026-12-19/vdet_handcheck.json ]
+    terms:
+      - url: https://www.caribbeanmou.org/content/cmou-bulk-data-availability
+        quote: "The CMOU holds no responsibility or liability for any inaccuracies or omissions resulting from errors or omissions in the data provided to or obtained from the system."
+    conditions:
+      - "Free public pages with no reuse statement: AMBER under ADR-0018 (FREE_PUBLIC_ACCESS); attribute the Caribbean MoU and keep request rates low."
+      - "Use the public list pages only. The XML bulk download and API need an account requested through a form with a CAPTCHA, and are not used."
+      - "Drop the TEST rows (IMO 1999911) and rows with IMO 0; 24/99 detentions carry an IMO that fails the check digit."
+    next_action: 'Reopened and measured 2026-12-19: the Detentions tab is a public Drupal view over GET (7 pages, no token): 136 table rows, 99 distinct detentions after removing repeated rows and 3 TEST rows, detained 2014-06-04 to 2026-11-06 (2015 17, 2016 15, 2019 9, 2023 8, 2026 7), all 99 with a release date, 58 with a named class society, 75 with a check-digit-valid IMO (69 distinct ships); authorities Jamaica 26, France 21, the Netherlands 20. 33/99 link a deficiency page; in a seeded sample of 25, 25 list deficiency codes and 24 the grounds-for-detention text (median 513 characters). The Current Detentions tab lists 1 ship (IMO 8895126, detained 2026-12-16 by France). IMO join: 46/69 ships resolve to a USCG PSIX vessel and 2 have USCG IMO-related detentions since 2021; 1/69 is also detained in the Med MoU list. Next: snapshot weekly and read every deficiency page.'
   - key: psc-equasis
     name: "Equasis ship safety information (PSC inspections and detentions across MoUs)"
     category: maritime
@@ -18512,7 +18582,7 @@ candidates:
       - https://www.sec.gov/files/litigation/suspensions/2026/34-106668.pdf
       - https://www.sec.gov/about/privacy-information
     scores:
-      agent_demand: 3
+      agent_demand: 4
       rights_clarity: 4
       acquisition_ease: 4
       structuring_value: 4
@@ -18524,13 +18594,17 @@ candidates:
       - docs/sources/pipeline/evidence/2026-12-06/secur_measure.py
       - docs/sources/pipeline/evidence/2026-12-06/secur_measure.json
       - docs/sources/pipeline/evidence/2026-12-06/secur_handcheck.json
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/halt_handcheck.json
     terms:
       - url: https://www.sec.gov/about/privacy-information
         quote: "Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission."
     conditions:
       - "Orders are written by SEC staff (US Government work); cite the SEC release number and order URL, no SEC seal or logo, declared User-Agent and at most 10 requests a second."
       - "Some older orders describe promoters or officers by name: extract company-level facts only (company, CIK, symbol, market, reason, period) and store no names of people."
-    next_action: "Measured 2026-12-06: 14 listing pages hold 1,350 single-respondent orders from 1995-10-13 to 2026-10-15 (100 to 113 a year in 2013 to 2021, 2 to 12 a year since 2022), each linking an order PDF. In 70 orders read (the 50 newest plus 20 seeded older ones; 251,977 characters, 3 with no extractable text): CIK No. 24, symbol or parenthesised ticker 55, CIK or ticker 62, named market 15 (Nasdaq 13, NYSE 2), delinquent-filing reason 34, manipulation or social-media reason 18, accuracy-of-information reason 6; 11 of the 24 cited CIKs are in the current company_tickers_exchange.json. Next: parse all 1,350 PDFs (the 2021-and-earlier orders give the ticker in parentheses instead of a CIK, so resolve those by EDGAR company name plus ticker as reviewed candidates) and add the related Section 12(j) revocation orders."
+    next_action: "Measured 2026-12-19 (member of securities-trading-halts and listed-securities): 14 listing pages hold 1,351 single-respondent orders from 1995-10-13 to 2026-12-15 (new since 2026-12-06: Megan Holdings Limited, 34-107167, CIK 1995075, Nasdaq MGN). 120 orders read (the 60 newest plus 60 seeded from 2014-11-17 to 2023-11-14): 581,247 characters (median 2,198), CIK No. 26, parenthesised ticker 99, CIK or ticker 109, named market 21 (Nasdaq 14), delinquent filings 81, manipulation or social media 22, accuracy of information 12, period start 17 and end 18. 1 of the 26 cited CIKs has a Wikidata item (P5531). For reference only (FINRA is RED): 327 of 641 orders from 2014-11-17 to 2023-11-14 match a FINRA H10 halt by issuer name 0-3 days later and 83 of 87 read orders with a ticker match by symbol (hand check 20/20). Next: parse all 1,351 PDFs into company, CIK or ticker, market, reason class and period; add the Section 12(j) revocation orders; find a permitted exchange or FINRA halt feed for the resumption side."
   - key: secur-sec-form25-delisting-notices
     name: "EDGAR Form 25 and 25-NSE notifications of removal from listing (quarterly form index: form type, issuer CIK, filing date, accession path)"
     category: finance
@@ -18585,10 +18659,14 @@ candidates:
       - docs/sources/pipeline/evidence/2026-12-06/secur_measure.py
       - docs/sources/pipeline/evidence/2026-12-06/secur_measure.json
       - docs/sources/pipeline/evidence/2026-12-06/secur_handcheck.json
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/halt_handcheck.json
     terms:
       - url: https://www.wikidata.org/wiki/Wikidata:Copyright
         quote: "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License"
-    next_action: "Measured 2026-12-06: 3,691 items carry P5531 (3,783 values, 3,780 numeric); 1,776 carry an ISIN and 2,643 a ticker qualifier; 1,713 items (1,685 distinct CIKs) resolve to a CIK in company_tickers_exchange.json, 1,456 of the 1,566 resolved items with a ticker share one with the SEC file, and 1,278 have the same normalised name. Hand check 20/20 the same company (old tickers such as HCHC for INNOVATE and HTBI for HomeTrust remain on Wikidata). WDQS answered HTTP 429 twice before the query ran. Next: use it as the ISIN and cross-reference source for linked CIKs; resolve the other 1,978 items against the full EDGAR CIK list (delisted and non-listed filers)."
+    next_action: "Measured 2026-12-19 (member of securities-trading-halts and listed-securities): the P5531 query returns 3,796 bindings, 3,752 distinct numeric CIKs, 1,813 with an ISIN; 1 of 26 CIKs cited in sampled SEC trading suspension orders has an item (Happy City Holdings, Q138028734; hand check 1/1), since suspended issuers are mostly small shells. Earlier (2026-12-06): 3,691 items; 1,713 resolve to the SEC ticker file by CIK (hand check 20/20). Next: use it as the ISIN and cross-reference source for linked CIKs; resolve the other items against the full EDGAR CIK list (delisted and non-listed filers)."
   - key: secur-openfigi-mapping
     name: "OpenFIGI mapping API (ticker and exchange code to FIGI, composite FIGI, share-class FIGI, security type and market sector)"
     category: finance
@@ -20733,6 +20811,1316 @@ candidates:
       - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.py
       - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
     next_action: "Read 2026-12-13: the listing's first page links 18 monthly pages (June 2025 to November 2026), each with weekly PDFs. The 22 November 2026 report (5,190,278 bytes, produced by Skia/PDF from a DHIS2 'Reports' print) has no text layer: pdftotext returns 0 characters, so it needs OCR. https://africacdc.org/terms-of-use/ answers 404 and the listing has no terms or copyright link. Find Africa CDC's terms or licence, and a text or data form of the event list, before screening."
+
+  - key: halt-twse-suspended-securities
+    name: "Taiwan Stock Exchange suspended securities (open data TWTAWU: security code, name, halt date and time, resumption date and time; ROC calendar)"
+    category: finance
+    structuring: event-extraction
+    format: structured
+    publisher: Taiwan Stock Exchange Corporation
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.twse.com.tw/exchangeReport/TWTAWU?response=open_data
+      - https://openapi.twse.com.tw/v1/exchangeReport/TWTAWU
+      - https://data.gov.tw/dataset/11677
+      - https://data.gov.tw/license
+      - https://www.twse.com.tw/zh/terms/use.html
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/halt_handcheck.json
+    terms:
+      - url: https://data.gov.tw/license
+        quote: "各機關所提供之開放資料，授權使用者不限目的、時間及地域、非專屬、不可撤回、免授權金進行利用，利用之方式包括重製、散布"
+      - url: https://www.twse.com.tw/zh/terms/use.html
+        quote: "任何人除非事前取得台灣證券交易所或其他權利人之書面同意，不得逕自使用、修改、重製、公開播送、改作、散布、發行、公開發表、進行還原工程、解編或反向組譯，但臺灣證券交易所已授權「政府資料開放平臺」提供公眾使用之本網站資料，不在此限"
+    conditions:
+      - "Use only the files TWSE has released to data.gov.tw (dataset 11677 and the matching OpenAPI path); the rest of twse.com.tw stays under the site terms, which forbid automated download and reuse without consent."
+      - "Open Government Data Licence v1: cite the provider (Taiwan Stock Exchange via data.gov.tw) and keep the data unaltered where it is presented as the source value."
+    next_action: "Measured 2026-12-19: the open-data CSV and the OpenAPI both return the current list only: 27 rows (26 warrants with six-digit codes and 1 stock, 6957 裕慶-KY), all halted 2026-12-16 08:00 and resuming 2026-12-17 08:00; there is no reason field. data.gov.tw lists it under licence 1 (OGDL v1), free, irregular updates, contact opendata@twse.com.tw. Next: archive the file every trading day to R2 so a history accrues, convert ROC dates, and take the reason from the issuer's MOPS material-information announcement."
+
+  - key: halt-tpex-halt-resumption-history
+    name: "Taipei Exchange (TPEx) halt and resumption history for OTC stocks and convertible bonds, plus OTC warrant halts with underlying code (open data)"
+    category: finance
+    structuring: event-extraction
+    format: structured
+    publisher: Taipei Exchange (TPEx)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.tpex.org.tw/web/stock/aftertrading/spendi/sprc_result.php?l=zh-tw&o=data
+      - https://www.tpex.org.tw/web/stock/aftertrading/spendi/sprc_today_result.php?l=zh-tw&o=data
+      - https://www.tpex.org.tw/web/extend/warrant/suspd/wsprc_result.php?l=zh-tw&o=data
+      - https://data.gov.tw/dataset/48665
+      - https://data.gov.tw/license
+      - https://www.tpex.org.tw/zh-tw/gtsm_disclaimer.html?l=zh-tw
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/halt_handcheck.json
+    terms:
+      - url: https://data.gov.tw/license
+        quote: "各機關所提供之開放資料，授權使用者不限目的、時間及地域、非專屬、不可撤回、免授權金進行利用，利用之方式包括重製、散布"
+      - url: https://www.tpex.org.tw/zh-tw/gtsm_disclaimer.html?l=zh-tw
+        quote: "任何人除非事前取得櫃檯買賣中心或其他權利人之書面同意，不得逕自使用、修改、重製、公開播送、改作、散布、販售、發行、公開發表、進行還原工程、解編或反向組譯，但櫃檯買賣中心已授權「政府資料開放平臺」(http://data.gov.tw) 提供公眾使用之本網站資料，不在此限"
+    conditions:
+      - "Use only the files TPEx has released to data.gov.tw (datasets 48664, 48665, 52798, 52799 and the matching OpenAPI paths); cite Taipei Exchange via data.gov.tw (OGDL v1)."
+    next_action: "Measured 2026-12-19: the history file holds the current ROC year only (115 = 2026): 374 rows, 187 halts and 187 resumption rows, halts 2026-01-09 to 2026-12-16 (July 91, May 43, April 31), 186 distinct codes (18 four-digit stocks, 7 five-digit convertible bonds); every halt has a later resumption row of the same code (median 1 calendar day, longest 4). The OTC warrant history has 322 rows with the underlying stock code. The same-day file had no rows on Saturday 2026-12-19. No reason field. Next: archive both files daily before the year rolls over, pair halt and resumption rows into one event, and take the reason from MOPS."
+
+  - key: halt-mops-material-information
+    name: "MOPS daily material information of TWSE-listed and TPEx OTC companies (free text: subject and explanation; includes halt requests with the reason, e.g. material information pending)"
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: Taiwan Stock Exchange Corporation
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://openapi.twse.com.tw/v1/opendata/t187ap04_L
+      - https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap04_O
+      - https://data.gov.tw/dataset/18415
+      - https://data.gov.tw/dataset/18418
+      - https://data.gov.tw/license
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+    terms:
+      - url: https://data.gov.tw/license
+        quote: "各機關所提供之開放資料，授權使用者不限目的、時間及地域、非專屬、不可撤回、免授權金進行利用，利用之方式包括重製、散布"
+    conditions:
+      - "OGDL v1: cite Taiwan Stock Exchange (MOPS) via data.gov.tw. Announcements can name company officers; extract company-level facts (code, date, halt, reason, resumption) and store no names of people."
+    next_action: "Measured 2026-12-19: the catalogue CSVs on mopsfin.twse.com.tw answer the scout with a 'FOR SECURITY REASONS, THIS PAGE CAN NOT BE ACCESSED' page, so the same datasets were read from the TWSE and TPEx OpenAPIs: 199 listed and 87 OTC announcements, all dated 2026-12-18 (one day per file), 185,753 characters (median explanation 379). 4 mention a halt, resumption or delisting; 1 is a halt request (OTC company 6588: material information pending, halt from 2026-12-21), which is after the TPEx history file's newest row, so it could not yet be matched. Next: archive both files every day, select halt and resumption announcements, and link each to the TPEx or TWSE halt row by company code and date."
+
+  - key: halt-finra-otc-trading-halts
+    name: "FINRA OTC trading halts (OTCE tradingHaltsHistory and tradingHaltsCurrent API: symbol, security name, halt code such as H10 SEC trading suspension or U1 foreign regulatory halt, halt and resumption timestamps)"
+    category: finance
+    structuring: event-extraction
+    format: structured
+    publisher: Financial Industry Regulatory Authority (FINRA)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://api.finra.org/data/group/otcMarket/name/tradingHaltsHistory
+      - https://api.finra.org/data/group/otcMarket/name/tradingHaltsCurrent
+      - https://otce.finra.org/otce/tradingHalts
+      - https://www.finra.org/legal-notices
+      - https://developer.finra.org/docs
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/halt_handcheck.json
+    terms:
+      - url: https://www.finra.org/legal-notices
+        quote: "the content and material provided through the FINRA Website shall be used ONLY for your own non-commercial personal or professional use"
+      - url: https://developer.finra.org/docs
+        quote: "It is not intended for commercial purposes at this time."
+    next_action: "Parked RED 2026-12-19: the FINRA terms limit use to non-commercial personal or professional use and the API documentation says it is not intended for commercial purposes. Measured for reference only (no key needed): the 2026-12-18 history partition holds 24,756 rows (13,058 halts, 11,698 resumptions) from 2014-11-17 to 2026-12-18; 1,824 are H10 SEC trading suspensions (2014-11-17 to 2023-11-14, none since); 327 of 641 SEC orders in that window share issuer name and a halt 0-3 days later (hand check 20/20). Reopen only with written permission for commercial redistribution."
+
+  - key: halt-nyse-trade-halts
+    name: "NYSE trade halts page (current JSON and historical CSV download covering all US listing exchanges: symbol, name, exchange, reason such as LULD pause or regulatory concern, halt and resume times)"
+    category: finance
+    structuring: event-extraction
+    format: structured
+    publisher: "Intercontinental Exchange, Inc. (NYSE)"
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.nyse.com/trade-halt
+      - https://www.nyse.com/api/trade-halts/current
+      - https://www.ice.com/privacy-security-center/terms-of-use
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+    terms:
+      - url: https://www.ice.com/privacy-security-center/terms-of-use
+        quote: "to download and print copies of any content to which you have properly gained access, but only for your own personal, non-commercial use"
+    next_action: "Parked RED 2026-12-19: nyse.com links to the ICE terms of use, which license content for personal, non-commercial use only. Measured for reference only: current JSON 11 halts; the historical download for 2025-12-19 to 2026-12-18 returns 16,483 rows (Nasdaq 13,612, NYSE American 925, Cboe BZX 761, NYSE 742, NYSE Arca 388, TXSE 55; LULD pause 13,514, news pending 2,440, corporate action 255, regulatory concern 129) with a resume date on 15,142; a January 2016 range returned 0 rows. Reopen only with a redistribution licence."
+
+  - key: halt-nasdaqtrader-trade-halts
+    name: "Nasdaq Trader trade halts RSS (halt date and time, symbol, issue name, market, reason code (T12 and H10 seen), resumption times)"
+    category: finance
+    structuring: event-extraction
+    format: structured
+    publisher: "Nasdaq, Inc."
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts
+      - https://www.nasdaqtrader.com/Trader.aspx?id=CopyDisclaimMain
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+    terms:
+      - url: https://www.nasdaqtrader.com/Trader.aspx?id=CopyDisclaimMain
+        quote: "may not be copied, reproduced, transmitted, displayed, performed, distributed, rented, sublicensed, altered, stored for subsequent use or otherwise used in whole or in part in any manner without the prior written consent of Nasdaq"
+    next_action: "Parked RED 2026-12-19, same site terms as secur-nasdaqtrader-symbol-directory. Measured for reference only: the RSS carries 15 items (reason T12 14, H10 1) with fields HaltDate, HaltTime, IssueName, IssueSymbol, Market, ReasonCode; the channel says 'Copyright 2026. All rights reserved.' Reopen only with written consent."
+
+  - key: halt-cboe-us-equities-halts
+    name: "Cboe US equities current halts CSV (symbol, company name, market, halt date and time, reason, resume date, quote and resume times)"
+    category: finance
+    structuring: event-extraction
+    format: structured
+    publisher: "Cboe Global Markets, Inc."
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.cboe.com/us/equities/market_statistics/halts/downloads/market_data_halts.csv
+      - https://www.cboe.com/terms
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+    terms:
+      - url: https://www.cboe.com/terms
+        quote: "You may view, print and download one copy of the Materials for your personal non-commercial use in connection with products and services offered by Cboe"
+    next_action: "Parked RED 2026-12-19: one personal non-commercial copy only. Measured for reference only: 14 rows, all market NASDAQ (reason None 7, News pending 7); three are Nasdaq issuers still halted since their SEC suspension orders (HCHL, EFTY, LAWR). Reopen only with written consent."
+
+  - key: halt-fca-official-list-suspended
+    name: "FCA Official List suspended securities download (company, country, listed security, listing category, market status, venue, ISIN) and daily suspensions and restorations"
+    category: finance
+    structuring: event-extraction
+    format: structured
+    publisher: UK Financial Conduct Authority
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://marketsecurities.fca.org.uk/downloadOfficiallist/suspended
+      - https://marketsecurities.fca.org.uk/dailyactivities
+      - https://www.fca.org.uk/legal
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+    terms:
+      - url: https://www.fca.org.uk/legal
+        quote: "You must not reproduce or store any part of this site in any other website or include it in any public or private electronic retrieval system or service without our prior written permission."
+    next_action: "Parked RED 2026-12-19: the FCA copyright notice forbids storing any part of the site in a retrieval system without written permission (only the Handbook and some joint statistics are under the OGL). Measured for reference only: the suspended download (a Salesforce file redirect) lists 57 suspended listings, all with an ISIN (shell companies 18, debt 14, closed-ended funds 10, transition 8), with no suspension dates; the daily activities page shows suspensions and restorations for the current day only. Reopen if the Official List is put under the OGL."
+
+  - key: halt-ciro-trading-halts
+    name: "CIRO (Canada) trading halts, resumptions and delays (formerly IIROC trading halt notices)"
+    category: finance
+    structuring: event-extraction
+    format: structured
+    publisher: Canadian Investment Regulatory Organization (CIRO)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.ciro.ca/newsroom/trading-halts
+      - https://iiroc.mediaroom.com/trading-halts
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+    next_action: "Parked 2026-12-19: www.ciro.ca/newsroom/trading-halts and iiroc.mediaroom.com/trading-halts both answer HTTP 403 to the scout; no terms read and nothing counted. Reopen when the pages answer the declared User-Agent."
+
+  - key: halt-csa-cease-trade-orders
+    name: "Canadian Securities Administrators cease trade orders (issuer, jurisdiction, order type such as failure-to-file CTO, date, revocation)"
+    category: finance
+    structuring: event-extraction
+    format: structured
+    publisher: Canadian Securities Administrators
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.securities-administrators.ca/enforcement/cease-trade-orders/
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+    next_action: "Parked 2026-12-19: the CSA cease trade orders page answers HTTP 403 to the scout; BCSC says cease trade orders are searched on SEDAR+, which was not tried. Reopen when the CSA page answers or an open CTO export is found."
+
+  - key: halt-bcsc-halt-trade-orders
+    name: "BC Securities Commission halt trade orders (temporary orders of up to 15 business days stopping all trading in an issuer's securities; listed through the BCSC site search API)"
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: British Columbia Securities Commission
+    stage: DISCOVERED
+    rights: UNKNOWN
+    sources:
+      - https://www.bcsc.bc.ca/enforcement/early-intervention/halt-trade-orders
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence: []
+    next_action: "Discovered 2026-12-19 while screening CIRO: the page answers 200 and loads its order table from gateway.bcsc.bc.ca/api/SearchTable (Sitecore index, order-type facet). Next: read the BCSC legal page, count halt trade orders through the search API, and test the issuer join to SEC orders for cross-listed shells."
+
+  - key: iuu-ccamlr-vessel-lists
+    name: "CCAMLR Non-Contracting Party and Contracting Party IUU vessel lists (vessel name and previous names, flag, IMO number, call sign, dated activities by CCAMLR statistical area, year listed, owner and ownership history)"
+    category: fisheries
+    structuring: identifier-extraction
+    format: structured
+    publisher: Commission for the Conservation of Antarctic Marine Living Resources (CCAMLR)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.ccamlr.org/en/compliance/iuu-vessel-lists
+      - https://www.ccamlr.org/en/compliance/contracting-party-iuu-vessel-list
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.ccamlr.org/en/compliance/iuu-vessel-lists
+        quote: Copyright - the Commission for the Conservation of Antarctic Marine Living Resources 2026, All rights reserved.
+    conditions:
+      - "No reuse terms were found (terms-of-use and copyright guesses answer 404); the footer notice reserves rights without forbidding reuse, so FREE_PUBLIC_ACCESS applies with attribution to CCAMLR and a link to the list."
+      - "Owner and previous-owner cells are company names in the sampled rows; do not publish an owner that is a private individual until it is reviewed."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_handcheck.json
+    next_action: "Measured 2026-12-19: the 2026/27 Non-Contracting Party list (HTML table) has 18 vessels, all with a check-digit-valid IMO number, 16 with call signs, 16 with previous names (82 in all), 97 dated activity entries (3,059 characters, e.g. 'Fishing 58.4.3b (20 Jan 2009)') and listing years 2003 to 2023; the Contracting Party list says 'No vessels listed' (page modified 10 Nov 2026). All 18 IMO numbers are on the ICCAT, NAFO, SIOFA and EU lists (14 cross-listed by ICCAT from CCAMLR, 3 attributed to IOTC, 1 to SEAFO). Next: parse the per-vessel node pages for the full ownership history and archive the PDF versions."
+
+  - key: iuu-iccat-vessel-list
+    name: "ICCAT list of vessels presumed to have carried out IUU fishing (IUU.xlsx: ICCAT serial, vessel name, flag, gear, call sign, IMO number, owner and operator, activity date, reporting flag and RFMO, area, additional information text, date included)"
+    category: fisheries
+    structuring: identifier-extraction
+    format: structured
+    publisher: International Commission for the Conservation of Atlantic Tunas (ICCAT)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.iccat.int/en/IUU.asp
+      - https://www.iccat.int/Data/IUU/IUU.xlsx
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    conditions:
+      - "No terms, copyright or legal link was found on the list pages; FREE_PUBLIC_ACCESS with attribution to ICCAT and the Recommendation the list is adopted under (Rec. 23-16)."
+      - "Owner and operator cells carry company names and addresses; 79 of 166 rows name an owner. Do not publish an owner or operator that is a private individual until it is reviewed."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_handcheck.json
+    next_action: "Measured 2026-12-19: IUU.xlsx (28 columns) has 166 vessels, equal to the 166 records on the IUU.asp listing page, all Active=True; 40 carry a check-digit-valid IMO number (124 'Unknown'), 54 a call sign, 79 a named owner; included 2003 to 2026 (2015 44, 2023 14, 2024 13, 2026 3); reporting RFMO IOTC 98, ICCAT 28, CCAMLR 14, IATTC 12, SEAFO 8, WCPFC 4, GFCM 2. AddInfo text is filled in 138 rows (14,363 characters, median 43). 161/162 ICCAT serials cited in the EU Union list resolve to an ICCATID here. Next: parse ActvDate and DocRef, and map the reporting RFMO to the original listing body."
+
+  - key: iuu-nafo-vessel-list
+    name: "NAFO IUU vessel list (xlsx: IMO number, name, previous names, flag, previous flags, call sign, previous call signs, original date listed, originating RFMO)"
+    category: fisheries
+    structuring: identifier-extraction
+    format: structured
+    publisher: Northwest Atlantic Fisheries Organization (NAFO)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.nafo.int/Fisheries/IUU
+      - https://www.nafo.int/Portals/0/PDFs/Fisheries/IUU/IUUList-NAFO-01-June-2026.xlsx
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.nafo.int/Terms
+        quote: You may not obtain or attempt to obtain any materials or information through any means not intentionally made available or provided for through the Northwest Atlantic Fisheries Organization Web Sites.
+    conditions:
+      - "The NAFO terms are a generic website template; they claim copyright but contain no clause forbidding reuse of the published list. FREE_PUBLIC_ACCESS with attribution; acquire only the linked xlsx."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_handcheck.json
+    next_action: "Measured 2026-12-19: IUUList-NAFO-01-June-2026.xlsx has 203 vessels, 44 with a check-digit-valid IMO number, 40 with previous names, 59 with a call sign; originating RFMO IOTC 93, NPFC 40, ICCAT 28, CCAMLR 13, IATTC 12, NEAFC/NAFO 6, plus 8 multi-body rows such as 'CCAMLR/IOTC (2015)'. The original listing date mixes Excel serials and text ('May 2017'). This column is the only member field that records which body listed a vessel first. Next: normalise the dates and split the originating-RFMO cell into (body, year) pairs."
+
+  - key: iuu-iotc-vessel-list
+    name: "IOTC IUU Vessels List PDF (IOTC reference, current and previous names, flags, owners and operators, call signs, IMO number, LOA, date first included, summary of IUU activities, supporting document reference, action taken)"
+    category: fisheries
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Indian Ocean Tuna Commission (IOTC)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.iotc.org/iotc-iuu-list
+      - https://www.iotc.org/sites/default/files/documents/compliance/vessel_lists/IUU%20lists/IOTC_IUU_Vessels_List_20260515%28E%2BF%29.pdf
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    conditions:
+      - "No terms, copyright or legal link was found on the IOTC list page; FREE_PUBLIC_ACCESS with attribution to IOTC."
+      - "Owner and operator cells name individuals in some rows (11 of 201 record segments contain Mr/Mrs/Ms); never publish those names. Vessel photographs are not republished (rule 9)."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Measured 2026-12-19: the bilingual PDF 'IOTC IUU Vessels List_15-05-2026' (1,292,646 bytes; 127,562 characters with the stdlib extractor) holds 201 records keyed by IOTC reference (2005 to 2026; 2019 84, 2014 24, 2015 20, 2024 18), equal to the 201 vessels the EU Union list marks as listed in IOTC; 195/203 IOTC references cited by the EU resolve to a record here. 29 records carry a check-digit-valid IMO number and 62 a 'Contravention of IOTC Resolution' text. Cells run together in the extracted text, so names need a column-aware parser. Next: write a column-position parser and extract the summary-of-activities text per record."
+
+  - key: iuu-npfc-vessel-list
+    name: "NPFC IUU vessel list PDF (name and previous names, flag, owner, operator, call sign, IMO number, date first included, CMM paragraph violated, summary of activities and subsequent sightings as prose)"
+    category: fisheries
+    structuring: event-extraction
+    format: free-text
+    publisher: North Pacific Fisheries Commission (NPFC)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.npfc.int/2026-iuu-vessel-list
+      - https://www.npfc.int/system/files/2026-07/2026%20NPFC%20IUU%20VesselList_20260417.pdf
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    conditions:
+      - "No terms, copyright or legal link was found on the NPFC list page; FREE_PUBLIC_ACCESS with attribution to NPFC. Vessel photographs in the PDF are not republished (rule 9)."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Measured 2026-12-19: the 2026 list (updated 17 April 2026, adopted at the Tenth Commission Meeting; 3,991,631 bytes, mostly photographs, 33,042 characters of text) has 40 'Summary of activities' blocks and 40 first-included dates (2016 13, 2017 23, 2018 4); most vessels are unnamed or unknown-flag lift-net vessels identified by sightings, and only 4 carry an IMO number (8214645, 8819691, 8907888, 9017666), all also on NAFO, IOTC, SIOFA and EU. 50 sighting, patrol or transshipment phrases. Next: extract position, date and activity from each summary block."
+
+  - key: iuu-siofa-vessel-list
+    name: "SIOFA IUU vessel list PDF (list of vessels with IMO numbers and the dated update log of cross-listings from IOTC and other bodies)"
+    category: fisheries
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Southern Indian Ocean Fisheries Agreement (SIOFA)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://siofa.org/mcs/iuu-vessels
+      - https://siofa.org/sites/default/files/SIOFA-IUU-Vessels-List-2026-07-17.pdf
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 3
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    conditions:
+      - "No terms, copyright or legal link was found on the SIOFA list page; FREE_PUBLIC_ACCESS with attribution to SIOFA."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Measured 2026-12-19: the PDF dated 2026-07-17 (742,744 bytes, 55,524 characters) carries 44 check-digit-valid IMO numbers and an update log whose newest entry is '16-07-2026 Updates to the SIOFA IUU Vessel list following notifications from the IOTC'. 43 of its 44 IMO numbers are on the NAFO list and all 44 on the EU list. Next: parse records and the update log into listing and delisting events."
+
+  - key: iuu-eu-union-list
+    name: "EU list of vessels engaged in IUU fishing (Annex Part B of Regulation (EU) No 468/2010 as replaced by Commission Implementing Regulation (EU) 2026/2045; IMO number or cited RFMO references, names with per-RFMO previous names, flags, RFMOs that list the vessel, recitals on delistings)"
+    category: fisheries
+    structuring: identifier-extraction
+    format: free-text
+    publisher: European Commission (Official Journal of the European Union)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://publications.europa.eu/resource/celex/32026R2045
+      - https://eur-lex.europa.eu/eli/reg_impl/2026/2045/oj/eng
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    terms:
+      - url: https://commission.europa.eu/legal-notice_en
+        quote: This means that reuse is allowed, provided appropriate credit is given and changes are indicated.
+    conditions:
+      - "Credit the Official Journal act (Implementing Regulation (EU) 2026/2045) and state that the data is restructured from the annex."
+      - "EUR-Lex answers HTTP 202 with an empty body (a challenge page) to the scout; acquire through the Publications Office Cellar, which served the XHTML manifestation without a challenge."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_handcheck.json
+    next_action: "Measured 2026-12-19: Implementing Regulation (EU) 2026/2045 of 14 September 2026 (OJ L 15.9.2026; Cellar XHTML 204,816 bytes) replaces Annex Part B with 206 vessel rows: 46 lead with a check-digit-valid IMO number, 204 cite RFMO references (IOTC 203, ICCAT 162, NPFC 40, IATTC 17), 60 carry 'previous name according to <RFMO>' notes, and the listed-in column counts IATTC 203, SIOFA 203, NAFO 202, IOTC 201, GFCM 198, NEAFC 194, ICCAT 161, CCSBT 155, NPFC 41, SEAFO 25, CCAMLR 18, WCPFC 4, SPRFMO 1. 4 recitals record removals by an RFMO. The act cites 14 earlier amending acts since 2011, which give the listing history. Next: fetch the earlier amending acts from Cellar to build listed-from and delisted-on dates per vessel."
+
+  - key: iuu-noaa-report-to-congress
+    name: "NOAA Fisheries biennial Report to Congress on Improving International Fisheries Management (prose on nations identified for IUU fishing, with named vessels, their flags and the RFMO IUU lists they were placed on)"
+    category: fisheries
+    structuring: event-extraction
+    format: free-text
+    publisher: NOAA National Marine Fisheries Service
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.fisheries.noaa.gov/international/international-affairs/report-iuu-fishing-bycatch-and-shark-catch
+      - https://www.fisheries.noaa.gov/s3/2026-07/report-to-congress-intl-fish-mgmt-june2026-508.pdf
+      - https://www.fisheries.noaa.gov/s3/2023-08/2023RTC-ImprovingIFManagement.pdf
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 1
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    terms:
+      - url: https://www.fisheries.noaa.gov/website-policies-and-disclaimers
+        quote: Information presented on this website is considered public information and may be distributed or copied, unless specifically noted otherwise.
+    conditions:
+      - "Attribute NOAA Fisheries and the report edition; a nation identification is NOAA's determination under the Moratorium Protection Act, not an RFMO listing."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_handcheck.json
+    next_action: "Measured 2026-12-19: the June 2026 report PDF (2,405,254 bytes; 237,897 characters of text) uses 'vessel(s)' 245 times and 'IUU vessel list' 12 times, names RFMOs (ICCAT 127, IATTC 44, CCAMLR 33, WCPFC 26, NPFC 26, NAFO 24, SPRFMO 18, IOTC 16) and carries no IMO numbers. 9 vessel names were extracted by pattern; Kiki and Lucas match ICCAT, NAFO and EU rows and Wan Tong matches a NAFO row (AN TON, NPFC origin), hand check 3/3 the same vessel. The landing page links reports back to 2009 (biennial). Next: extract nation, vessel, RFMO and year triples from the 2019 to 2026 editions."
+
+  - key: iuu-ccsbt-vessel-list
+    name: CCSBT IUU vessel list (PDF, cross-listed vessels with original source listing organisation and date)
+    category: fisheries
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Commission for the Conservation of Southern Bluefin Tuna (CCSBT)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.ccsbt.org/en/content/iuu-vessel-lists
+      - https://www.ccsbt.org/sites/default/files/userfiles/file/docs_english/CCSBT%20IUU%20List.pdf
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 3
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 2
+    terms:
+      - url: https://www.ccsbt.org/en/content/disclaimer-and-copyright
+        quote: No part may be reproduced by any process without prior written permission from the CCSBT.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Parked 2026-12-19 (RED: the CCSBT copyright notice forbids reproduction without written permission). Measured: the PDF 'CCSBT IUU VESSEL LIST (as from 25 May 2026)' (762,447 bytes) carries 33 check-digit-valid IMO numbers; every CCSBT listing is a cross-listing that the EU Union list also records (155 rows listed in CCSBT). Reopen only with written permission."
+
+  - key: iuu-neafc-vessel-lists
+    name: NEAFC IUU A and B lists, vessels de-listed from the B list, and the B list of vessels listed by other RFMOs (Article 44.6)
+    category: fisheries
+    structuring: identifier-extraction
+    format: structured
+    publisher: North-East Atlantic Fisheries Commission (NEAFC)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.neafc.org/mcs/iuu/blist
+      - https://www.neafc.org/mcs/iuu/delisted
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 2
+    terms:
+      - url: https://www.neafc.org/policies/terms
+        quote: Reproduction is prohibited other than in accordance with the copyright notice, which forms part of these terms and conditions.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Parked 2026-12-19 (RED: the NEAFC terms prohibit reproduction, and the copyright notice reads 'All rights reserved'). Measured: the B list page shows 6 own-listed vessels, all with IMO numbers and last known situation; the Article 44.6 cross-listing PDF of 27 May 2026 carries 22 check-digit-valid IMO numbers; a de-listed page exists. Reopen only with NEAFC permission."
+
+  - key: iuu-tmt-combined-list
+    name: TMT Combined IUU Fishing Vessel List (iuu-vessels.org; merged RFMO lists with current and historic vessel identities, kept up to date by TMT)
+    category: fisheries
+    structuring: identifier-extraction
+    format: structured
+    publisher: Trygg Mat Tracking (TMT)
+    stage: PARKED
+    rights: AMBER
+    sources:
+      - https://iuu-vessels.org/
+      - https://iuu-vessels.org/Home/Download
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 1
+    terms:
+      - url: https://iuu-vessels.org/Content/Disclaimer.pdf
+        quote: It is emphasized that all content obtained from this website must be sourced appropriately.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Parked 2026-12-19 (gated): the Excel download sits behind a form that asks the user to 'tell us the reason you are downloading it' with an email sign-up, which the scout does not submit. The disclaimer asks only that content be 'sourced appropriately'. It is a secondary aggregator of the same RFMO lists and a free competitor for this use case. Reopen only through a documented open export; use it as a coverage benchmark, not a member."
+
+  - key: iuu-gfcm-vessel-list
+    name: GFCM IUU vessel list (FAO General Fisheries Commission for the Mediterranean)
+    category: fisheries
+    structuring: identifier-extraction
+    format: structured
+    publisher: FAO General Fisheries Commission for the Mediterranean (GFCM)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.fao.org/gfcm/data/public/fishing-fleet-and-ports/iuu-vessel-list/en
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Parked 2026-12-19: the list is served only inside a Power BI iframe (app.powerbi.com/view); the page HTML carries 0 IMO numbers and no download. The EU Union list marks 198 vessels as listed in GFCM. Reopen if GFCM publishes a file, or read GFCM listings from the EU annex."
+
+  - key: iuu-sprfmo-vessel-lists
+    name: SPRFMO IUU vessel list (CMM 04)
+    category: fisheries
+    structuring: identifier-extraction
+    format: structured
+    publisher: South Pacific Regional Fisheries Management Organisation (SPRFMO)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.sprfmo.int/fisheries/conservation-and-management-measures/cmm-04-iuu-fishing/iuu-lists/
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Parked 2026-12-19 (gated): both list URLs answer a bot-verification page ('Please wait while your request is being verified'), which the scout does not bypass. The EU annex marks 1 vessel as listed in SPRFMO. Retry from Worker egress."
+
+  - key: iuu-wcpfc-vessel-list
+    name: WCPFC IUU vessel list
+    category: fisheries
+    structuring: identifier-extraction
+    format: structured
+    publisher: Western and Central Pacific Fisheries Commission (WCPFC)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.wcpfc.int/vessels/iuu-vessel-list
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Parked 2026-12-19: the page (239,061 bytes) answers 200 but its HTML holds no list and 0 IMO numbers; the older /doc/wcpfc-iuu-vessel-list and /wcpfc-iuu-vessel-list links answer 404; the disclaimer link answers 404. The EU annex marks 4 vessels as listed in WCPFC. Next: find the list file in the WCPFC document library."
+
+  - key: iuu-iattc-vessel-list
+    name: IATTC IUU vessel list (vessel register, IUU shortcut)
+    category: fisheries
+    structuring: identifier-extraction
+    format: structured
+    publisher: Inter-American Tropical Tuna Commission (IATTC)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.iattc.org/en-US/Management/Vessel-register?shortcut=IUU
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Parked 2026-12-19: the register page loads the IUU table by script from /en-US/Vessel/FilterIUUBy, which answers 404 to a plain GET with type=IUU; the page HTML carries 0 IMO numbers. The EU annex marks 203 vessels as listed in IATTC (17 with IATTC references). Next: read the script for the request it expects (headers or POST), without bypassing any control."
+
+  - key: iuu-seafo-vessel-list
+    name: SEAFO IUU vessel list (PDF)
+    category: fisheries
+    structuring: identifier-extraction
+    format: free-text
+    publisher: South East Atlantic Fisheries Organisation (SEAFO)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - http://www.seafo.org/Management/IUU
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+    next_action: "Parked 2026-12-19 (unreachable): www.seafo.org/Management/IUU failed to connect, and the 2025 list PDF linked from ICCAT answered HTTP 503. The EU annex marks 25 vessels as listed in SEAFO. Retry later."
+
+  - key: spill-noaa-incidentnews
+    name: "NOAA IncidentNews raw incident data (incidents.csv): oil and chemical spills and other incidents where NOAA OR&R gave scientific support, with free-text incident narratives, location and coordinates, commodity, maximum potential release and response measures"
+    category: environment
+    structuring: event-extraction
+    format: free-text
+    publisher: NOAA Office of Response and Restoration, Emergency Response Division
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://incidentnews.noaa.gov/raw/index
+      - https://incidentnews.noaa.gov/raw/incidents.csv
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://incidentnews.noaa.gov/raw/index
+        quote: "The contents are in the public domain; there is no copyright restriction."
+    conditions:
+      - "Credit NOAA OR&R IncidentNews as the source; the page states the contents are in the public domain."
+      - "Records from 1957 to 1984 come from third-party databases (the raw-data page says so); flag them and keep them out of facts presented as NOAA observations until their provenance is checked."
+      - "17 of 4,951 descriptions match a phone-number pattern; redact contact details in narratives and publish no personal names."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/spill_handcheck.json
+    next_action: "Measured 2026-12-19: incidents.csv (3,230,263 bytes, one request) holds 4,953 incidents (4,953 distinct ids), open dates 1957-03-29 to 2026-11-18, 133 to 197 a year since 2016 (2026: 133); threat Oil 2,952, Chemical 337, Other 324, blank 1,340; every row has lat/lon, 3,855 a commodity, 2,623 a maximum potential release in gallons, 495 at least one response measure flag (skimming 310, shoreline 215, dispersant 73, burn 54). Descriptions: 4,951 rows, 2,500,422 characters (median 398); 2,571 rows state a volume in gallons or barrels, 2,436 name a vessel type, 328 a pipeline or flowline. 108 incidents cite 121 NRC report numbers; of the 62 incidents from 2019 on, all 62 have a cited number that resolves to an NRC SEQNOS (72/74 numbers; hand check 68/72 the same release, 3 citation typos). Next: archive the CSV and the per-incident post pages in R2, extract material, volume, source type and response from the narratives, and resolve every cited NRC number into the NRC report chain."
+
+  - key: spill-bsee-offshore-incidents
+    name: "BSEE offshore incident statistics workbooks (one row per OCS incident: date, operator, OCS region, district, area, block, lease, water depth, structure, rig, pipeline segment, free-text incident summary, injury, fire, well-control, collision, release and cause flags)"
+    category: environment
+    structuring: event-extraction
+    format: structured
+    publisher: Bureau of Safety and Environmental Enforcement (BSEE)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.bsee.gov/stats-facts/offshore-incident-statistics
+      - https://www.bsee.gov/sites/bsee.gov/files/2026-04/cy-2024-excel-spreadsheet.xlsx
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://www.bsee.gov/bsee.gov/privacy-disclaimer
+        quote: "Information presented on this website is considered public information and may be distributed or copied."
+    conditions:
+      - "Credit BSEE as the source (the disclaimer asks for appropriate byline and credit) and acquire from the BSEE server."
+      - "BSEE already redacts names ([REDACTED_NAME] in 560 of 1,042 CY2024 summaries) and internal ids, including the NRC report numbers the summaries mention; publish no personal data."
+      - "Spill volume is listed in the metadata sheet but has no column in the CY2024 data sheet; volumes come only from the summary text."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/spill_handcheck.json
+    next_action: "Measured 2026-12-19: the statistics page links 12 workbooks (FY2013 to CY2024, the CY2024 file posted 2026-04). CY2024 (38,187,999 bytes) has 1,042 incidents (1,042 distinct SN_EV_MASTERS), 2024-01-02 to 2024-12-31, 51 operators, 66 columns; every row has OCS area and block, 927 a lease. Summaries total 1,184,985 characters (median 972); 73 rows describe a spill, sheen or discharge or carry a leak flag; 9 mention the NRC but the report numbers are redacted. 15 of the 73 have an NRC report at the same OCS area and block within 2 days (hand check 10/15 the same release). Next: load the FY2013 to CY2023 workbooks, extract volume, material and cause from the summaries, and look for a BSEE spill table with volumes."
+
+  - key: spill-tx-rrc-h8-loss-reports
+    name: "Texas Railroad Commission H-8 loss reports (crude oil, gas well liquids or associated products): operator, date, county, lease or pipeline id, liquid, gross, recovered and net loss, facility, cause, remedy, water flag, remarks"
+    category: environment
+    structuring: event-extraction
+    format: structured
+    publisher: Railroad Commission of Texas
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.rrc.texas.gov/oil-and-gas/compliance-enforcement/h-8/
+      - https://www.rrc.texas.gov/media/tuxfgic4/h8s_2026.xlsx
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://www.rrc.texas.gov/site-policies/
+        quote: "RRC grants permission to copy and distribute the information on its website for noncommercial use, as long as the content remains unaltered and is not presented in a misleading way."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.json
+    next_action: "Parked RED (non-commercial grant, as for the North Carolina precedent). Measured 2026-12-19: the H-8 page links 18 yearly workbooks (2009 to 2026); 2026 has 248 reports to 2026-10-27 (crude 215, combined 23), 0 with the water flag set, remarks 17,385 characters. Reopen if RRC grants commercial redistribution in writing or publishes the data under an open licence."
+
+  - key: spill-ab-aer-fis-releases
+    name: "Alberta Energy Regulator Field Surveillance incident release report (FIS_EDD_Release_Report.csv): incident number, location, licence, source, cause, licensee, environment affected, pipeline attributes, substances and volumes released and recovered"
+    category: environment
+    structuring: event-extraction
+    format: structured
+    publisher: Alberta Energy Regulator
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.aer.ca/data-and-performance-reports/activity-and-data/lists-and-activities/field-surveillance-incident-inspection-list
+      - https://static.aer.ca/prd/documents/data/FIS_EDD_Release_Report.csv
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.aer.ca/copyright-and-disclaimer
+        quote: "Reproduction of multiple copies of materials on this site, in whole or in part, for the purposes of commercial redistribution is prohibited except with prior written permission of the AER"
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.json
+    next_action: "Parked RED (express commercial-redistribution prohibition). Measured 2026-12-19: the CSV (41,884,534 bytes, modified 2026-12-17) has 86,601 release rows, 69 columns, incident years 1932 to 2026, up to four substance/volume groups per row. Reopen if AER grants written permission or the data appears on open.alberta.ca under the Open Government Licence - Alberta."
+
+  - key: spill-ng-nosdra-oil-spill-monitor
+    name: "Nigeria NOSDRA Oil Spill Monitor (oil spill incident reports with joint investigation visit records)"
+    category: environment
+    structuring: event-extraction
+    format: structured
+    publisher: National Oil Spill Detection and Response Agency (Nigeria)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://oilspillmonitor.ng/
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 5
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.json
+    next_action: "Parked (gated): measured 2026-12-19, the site answers HTTP 200 with a 12,205-byte bot-verification page (\"Please wait while your request is being verified\") that reloads by script; no data or terms reached. Reopen if NOSDRA publishes a download or API reachable without a browser challenge."
+
+  - key: spill-wales-nrw-pollution-incidents
+    name: "Natural Resources Wales environmental pollution incidents (substantiated category 1 and 2 incidents since 2013-04-01, quarterly)"
+    category: environment
+    structuring: event-extraction
+    format: structured
+    publisher: Natural Resources Wales
+    stage: PARKED
+    rights: AMBER
+    sources:
+      - https://datamap.gov.wales/documents/2642
+      - https://naturalresourceswales.sharefile.eu/public/share/web-sf6ca79a442924e38bf08d8149b48c200
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.json
+    next_action: "Parked (gated): measured 2026-12-19, DataMapWales lists the dataset under the Open Government Licence (published 2026-12-14) but the file is served only from a ShareFile share page that loads an AWS WAF challenge script, so no file was read. Reopen if NRW serves the file from a direct URL or WFS."
+
+  - key: taxon-worms-aphia
+    name: WoRMS World Register of Marine Species REST API (AphiaID, status, valid name, classification, external TSN and NCBI ids)
+    category: biology
+    structuring: normalization
+    format: structured
+    publisher: WoRMS Data Management Team (Flanders Marine Institute, VLIZ)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.marinespecies.org/rest/
+      - https://www.marinespecies.org/rest/AphiaRecordsByMatchNames
+      - https://www.marinespecies.org/rest/AphiaExternalIDByAphiaID/126436?type=tsn
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.marinespecies.org/about.php
+        quote: The text on the WoRMS pages is open-access under the terms of the Creative Commons Attribution License (CC-BY)
+      - url: https://www.marinespecies.org/about.php
+        quote: This License permits unrestricted use, provided it is cited as requested on the WoRMS webpages, unless stated otherwise on the individual pages.
+      - url: https://www.marinespecies.org/about.php
+        quote: Images are by default open-access under the terms of the CC BY-NC-SA license
+    conditions:
+      - "CC-BY: cite WoRMS (and the per-record citation string the API returns, which names the contributing database) on every published record."
+      - Images are CC BY-NC-SA by default; do not cache or republish WoRMS images (AGENTS.md rule 9).
+      - Records carry a scrutiniser or citation naming taxonomic editors (public scientific authorship); publish only the citation string, no contact data.
+      - AphiaRecordsByMatchNames is batched (50 names a request); AphiaExternalIDByAphiaID is one request per AphiaID and type, so a full TSN/NCBI cross-reference table needs a bulk route (the WoRMS data download is by request) or a throttled crawl.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_handcheck.json
+    next_action: "Measured 2026-12-19: 124/200 seeded names match a WoRMS record exactly (all 100 WoRMS-seeded, 24/100 random GBIF Backbone species), 66 of them unaccepted with a valid_AphiaID and valid name. Declared external ids: 6 names carry an ITIS TSN (6/6 resolve in ITIS with the same name) and 8 an NCBI taxid (8/8 resolve; 6 same name, 2 WoRMS synonyms point to NCBI's Euspira gilva). Next: ask WoRMS for the bulk download terms, and measure TSN/NCBI coverage on accepted commercially traded marine species rather than recently edited records."
+
+  - key: taxon-col-checklistbank
+    name: Catalogue of Life 2026 Base release via the ChecklistBank API (CoL usage id, status, accepted name, classification, source link)
+    category: biology
+    structuring: normalization
+    format: structured
+    publisher: Catalogue of Life Foundation (COL Secretariat)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://api.checklistbank.org/dataset/3LR
+      - https://api.checklistbank.org/dataset/3LR/nameusage/search
+      - https://api.checklistbank.org/dataset/3LR/match/nameusage
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    conditions:
+      - "The ChecklistBank dataset record for the 2026 Base release (dataset 317052, DOI 10.48580/dgzzv) declares license 'cc by'; attribute Catalogue of Life with the release DOI and the source checklist of each sector on every record."
+      - www.catalogueoflife.org/about/licensing and www.checklistbank.org answered HTTP 403 to the scout, so the licensing page was not read; no workaround was attempted. Read it from an unchallenged route before RIGHTS_DETERMINED.
+      - "Usages carry a scrutinizer (named taxonomic editor) field: publish it only as source attribution."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_handcheck.json
+    next_action: "Measured 2026-12-19: release COL26 Base issued 2026-12-04 holds 5,470,051 usages (2,195,746 accepted species, 2,608,849 synonyms). 117/200 seeded names found exactly (68 not accepted). 43 of the 117 usages carry a source link (molluscabase 10, itis.gov 8, marinespecies 7, indexfungorum 4 ...); the 2 WoRMS AphiaIDs in those links that met a WoRMS match equal it (2/2). GBIF and CoL agree on authorship for 98/111 names matched in both, on accepted name for 98/111 (hand check 20/20 same name usage). Next: load the release export (ColDP) once a quarter rather than per-name API calls, and read the CoL licensing page."
+
+  - key: taxon-ncbi-taxonomy
+    name: NCBI Taxonomy via E-utilities (taxid, scientific name, rank, lineage)
+    category: biology
+    structuring: normalization
+    format: structured
+    publisher: US National Center for Biotechnology Information (NCBI, NLM)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=taxonomy
+      - https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=taxonomy
+      - https://eutils.ncbi.nlm.nih.gov/entrez/eutils/einfo.fcgi?db=taxonomy
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    terms:
+      - url: https://www.ncbi.nlm.nih.gov/home/about/policies/
+        quote: Therefore, NCBI itself places no restrictions on the use or distribution of the data contained therein.
+      - url: https://www.ncbi.nlm.nih.gov/home/about/policies/
+        quote: Information that is created by or for the US government on this site is within the public domain.
+    conditions:
+      - E-utilities calls carry tool and email parameters and stay under 3 requests a second; the usage-guideline page (www.ncbi.nlm.nih.gov/books/NBK25497/) answered the scout with a reCAPTCHA challenge page, so it was not read and not worked around.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.json
+    next_action: "Measured 2026-12-19: einfo reports 3,607,921 taxonomy records, last update 2026/12/18 21:05 (daily). 37/200 seeded names resolve to a taxid by exact scientific name (22 of 100 random GBIF species, 15 of 100 WoRMS names). All 8 WoRMS-declared taxids and both Plazi-declared ENA taxids from the seeded treatments resolve with the same or the WoRMS-accepted name. Next: use the taxdump (names.dmp, merged.dmp) from the NCBI FTP as the lookup table instead of per-name E-utilities calls."
+
+  - key: taxon-plazi-treatmentbank
+    name: Plazi TreatmentBank taxonomic treatments (published treatment text with marked-up names, CoL, ENA and LSID identifiers)
+    category: biology
+    structuring: normalization
+    format: free-text
+    publisher: Plazi GmbH (Switzerland)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://tb.plazi.org/GgServer/search
+      - https://tb.plazi.org/GgServer/xml/7ED20C11EEC591CB97F37E94743B2AF1
+      - https://plazi.org/treatmentbank/
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    terms:
+      - url: https://plazi.org/treatmentbank/
+        quote: All data are openly accessible in various formats and are searchable.
+      - url: https://plazi.org/treatmentbank/
+        quote: Published under CC0 Public Domain Dedication
+    conditions:
+      - "Treatment documents carry their own source licence (zenodo-license-document): in 21 seeded treatments none 11, CC-BY-4.0 4, CC-BY-NC-3.0 4, CLOSED 2. Publish the extracted facts (name, authority, status such as sp. nov., declared identifiers, bibliographic citation, treatment URL) under Plazi's CC0 statement, and reproduce treatment text only where the document licence is CC0 or CC-BY; otherwise link to treatment.plazi.org."
+      - Documents name the publication's authors (public scientific authorship); material citations can name specimen collectors, which are not copied out.
+      - The search endpoint answered HTTP 500 for 4 of 200 name queries and returns whole documents (up to about 700 KB for one name); use the per-treatment XML and throttle.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_handcheck.json
+    next_action: "Measured 2026-12-19: Plazi states 1.2 million treatments; GBIF lists 56,628 Plazi checklist datasets (one per article). 21 treatments seeded from 12 of them: text 116,463 characters (median 4,502); 17/21 nomenclature names carry ID-CoL, 15/17 resolve in CoL 2026 Base with the same name (13 identical, 2 with subgenus), the 2 misses are sp. nov.; 2/21 carry ID-ENA, both resolve to the same NCBI name. Name search: 13/200 seeded names have a treatment. Next: page treatments by Plazi GBIF dataset, extract nomenclatural acts (sp. nov., comb. nov., syn. nov.) as dated status events, and keep text only for CC0/CC-BY documents."
+
+  - key: vdet-abuja-mou-detentions
+    name: "Abuja MoU (West and Central Africa) port state control detention list (AMIS public detention frame)"
+    category: maritime
+    structuring: event-extraction
+    format: structured
+    publisher: Abuja MoU on Port State Control (AMIS hosted by the Information and Coordinating Center, Moscow)
+    stage: PARKED
+    rights: UNKNOWN
+    sources: [ 'https://abujamou.org/detention-list', 'https://abuja.marinet.ru/public_det/' ]
+    scores: { agent_demand: 3, rights_clarity: 1, acquisition_ease: 1, structuring_value: 3, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json ]
+    next_action: 'Parked 2026-12-19: abujamou.org/detention-list (200) embeds an iframe from abuja.marinet.ru/public_det/ (200, 1,954 bytes), which loads its table by POST ./?action=getinspections; that POST answered 200 with an empty body (0 bytes) in the script; manual probes with and without a session cookie gave the same empty body, and HTTP 500 once without the referring page. No rows and no terms were read. Retry from Worker egress, and read the Abuja MoU terms before measuring.'
+
+  - key: vdet-riyadh-mou-detentions
+    name: "Riyadh MoU (Gulf region) port state control detention list"
+    category: maritime
+    structuring: event-extraction
+    format: structured
+    publisher: Riyadh MoU on Port State Control
+    stage: PARKED
+    rights: UNKNOWN
+    sources: [ 'https://riyadhmou.org/detention-list/' ]
+    scores: { agent_demand: 3, rights_clarity: 1, acquisition_ease: 1, structuring_value: 3, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json ]
+    next_action: 'Parked 2026-12-19: riyadhmou.org/detention-list/ answers 200 (75,860 bytes) with no table rows; the page loads the hCaptcha script (hcaptcha.com/1/api.js); the www host failed with a proxy 502 in a manual probe. A CAPTCHA is not bypassed, so no rows or terms were read. Reopen only if the Riyadh MoU publishes the list without a CAPTCHA.'
+
+  - key: vdet-vina-del-mar-ciala-detentions
+    name: "Vina del Mar Agreement (Latin America) CIALA port state control detentions"
+    category: maritime
+    structuring: event-extraction
+    format: structured
+    publisher: Acuerdo de Vina del Mar (CIALA, hosted by Prefectura Naval Argentina)
+    stage: PARKED
+    rights: UNKNOWN
+    sources: [ 'https://alvm.prefecturanaval.gob.ar/', 'https://www.acuerdolatino.int.ar/' ]
+    scores: { agent_demand: 3, rights_clarity: 1, acquisition_ease: 1, structuring_value: 3, freshness: 3, low_onboarding_cost: 3, poor_existing_access: 4 }
+    evidence: [ docs/sources/pipeline/research-2026-12-19.md, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py, docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json ]
+    next_action: 'Parked 2026-12-19: alvm.prefecturanaval.gob.ar reset the connection and www.acuerdolatino.int.ar failed with a proxy 502 Bad Gateway, in the script and in earlier manual probes (also /cialalvm/). Nothing measured. Retry from Worker egress.'
+
+  - key: vemis-epa-ld-vehicle-certification
+    name: "US EPA light-duty vehicle certification data (vehicle models and test results, MY2014 to present: test group, certificate number, carlines, exhaust standard and bin, certification region)"
+    category: transport
+    structuring: identifier-extraction
+    format: structured
+    publisher: U.S. Environmental Protection Agency (Office of Transportation and Air Quality)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification-data-vehicles-engines-and-equipment
+      - https://www.epa.gov/system/files/documents/2026-03/light-duty-vehicle-models-2014-present.xlsx
+      - https://www.epa.gov/system/files/documents/2026-03/light-duty-vehicle-test-results-report-2014-present.xlsx
+      - https://www.epa.gov/sites/default/files/2018-02/light-duty-vehicle-archive1979-2013.zip
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://edg.epa.gov/EPA_Data_License.html
+        quote: "Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain and is not subject to domestic copyright protection under 17 U.S.C."
+    conditions:
+      - Show the edition of the EPA workbook (file path 2026-03; page last updated 2026-10-02) with every record; the files are annual snapshots, not a live register.
+      - Imply no EPA endorsement.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_handcheck.json
+    next_action: "Measured 2026-12-19: the vehicle models workbook holds 27,501 rows for MY2014 to MY2027 (MY2027 835 rows), 106 manufacturers, 5,009 division-carline pairs, 7,209 test groups (7,145 fit the 12-character pattern) and 9,593 certificate numbers; every certificate number is the test group plus a suffix (27,501/27,501). Exhaust standards include Federal Tier 2/Tier 3 bins (Tier 3 Bin 70 3,290 rows, Bin 30 2,920). The test results workbook (82 MB, 398,471 rows) adds certification region (for example 'California + CAA Section 177 states'), emission standard level and carline models covered. CARB executive orders print the same test group (declared join, 18/30 seeded EO PDFs and 4,717/4,836 summary rows). Next: load the 1979-2013 archive zip, parse the test results certification region per test group, and add the workbooks to tooling/snapshots/plans.json."
+
+  - key: vemis-epa-hd-engine-certification
+    name: "US EPA heavy-duty gas and diesel engine certification data (MY2015 to present: engine family, certificate number, date issued, fuel, service class, pollutant results, standards and FELs)"
+    category: transport
+    structuring: identifier-extraction
+    format: structured
+    publisher: U.S. Environmental Protection Agency (Office of Transportation and Air Quality)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.epa.gov/system/files/documents/2026-03/heavy-duty-gas-and-diesel-engines-2015-present.xlsx
+      - https://www.epa.gov/sites/default/files/2018-11/heavy-duty-gas-and-diesel-engines-archive1982-2016.zip
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://edg.epa.gov/EPA_Data_License.html
+        quote: "Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain and is not subject to domestic copyright protection under 17 U.S.C."
+    conditions:
+      - Show the workbook edition with every record; imply no EPA endorsement.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_handcheck.json
+    next_action: "Measured 2026-12-19: 7,910 pollutant rows for 708 engine families, each with one certificate number, MY2015 (3) to MY2027 (6), dates issued 2015-11-18 to 2026-07-24; fuels ULSD 368, CNG 87, gasoline 84, CNG/LNG 62, LPG 56. 715/937 CARB on-road heavy-duty engine families of MY2015-2027 carry the same engine family name (declared; MY2017-2026 nearly all), and CARB signed a median 28 days after EPA issued. Next: load the 1982-2016 archive and the nonroad CI and marine workbooks on the same page, and join the off-road CI families to CARB's OFCI sheet."
+
+  - key: vemis-carb-ldv-eo-summary
+    name: "CARB light-duty executive order summary workbook (passenger cars, LDT, MDV: EO number, signed date, test group, vehicle class, LEV category, fuels, OBD status, evap family, vehicle models; ZEV orders with PDF links)"
+    category: transport
+    structuring: identifier-extraction
+    format: structured
+    publisher: California Air Resources Board
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ww2.arb.ca.gov/applications/new-vehicle-and-engine-certification-executive-orders-light-duty-vehicles
+      - https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Summaries/LDV_EO_Summary.xlsx
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://ww2.arb.ca.gov/privacy-conditions-use
+        quote: "CARB shall not be responsible for any errors or omission in the content of CARBIS and reserves the right to make changes without notice."
+      - url: https://ww2.arb.ca.gov/privacy-conditions-use
+        quote: "The contents of the CARBIS do not necessarily reflect the views and policies of CARB, nor does any mention of trade names or commercial products constitute endorsement or recommendation of use."
+    conditions:
+      - FREE_PUBLIC_ACCESS (ADR-0018); the conditions page carries a disclaimer and no reuse restriction. Attribute CARB and show the workbook revision date.
+      - robots.txt disallows URLs with a query string for User-agent * and sets Crawl-delay 5; fetch only the static workbook and PDF paths, one request per 5 seconds.
+      - The page notes CARB may use copyrighted third-party material (photographs); publish factual fields only.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json
+    next_action: "Measured 2026-12-19: workbook revised December 14, 2026 (15,382,020 bytes, 9 data sheets). Non-ZEV sheet: 9,124 test-group orders (7,859 distinct test groups, 92 manufacturers) for MY2001-2010 and MY2014-2027 (no MY2011-2013 rows), signed 2000-11-30 to 2026-12-08, 52 orders signed since 2026-11-01; MY2024+ FTP categories LEV3 SULEV30 376, LEV3 ULEV70 224, LEV4 SULEV30 208, Alternative Pathway 109. ZEV sheet: 1,315 orders, every one with a PDF link. Vehicle models (non-ZEV): 22,599 rows. 4,717/4,836 MY2014-2027 non-ZEV (year, test group) pairs and 806/1,100 ZEV pairs are in the EPA light-duty models workbook (declared). Next: add the workbook to tooling/snapshots/plans.json (weekly), read the HMC, OHRV and OFSEC summaries, and find the PDF paths of the non-ZEV orders (not listed in the workbook; three name guesses answered 404)."
+
+  - key: vemis-carb-ldv-zev-eo-pdfs
+    name: "CARB light-duty ZEV executive order PDFs (free-text orders: EO number, test group, model year, vehicle models, ZEV type and range, regulations cited, execution date, regulatory caveats)"
+    category: transport
+    structuring: identifier-extraction
+    format: free-text
+    publisher: California Air Resources Board
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Summaries/LDV_EO_Summary.xlsx
+      - https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2022/pc-ldt-mdv_pc_a-10-2373__sdt--20211012.pdf
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 5
+    terms:
+      - url: https://ww2.arb.ca.gov/privacy-conditions-use
+        quote: "CARB shall not be responsible for any errors or omission in the content of CARBIS and reserves the right to make changes without notice."
+    conditions:
+      - FREE_PUBLIC_ACCESS (ADR-0018); attribute CARB and link the order PDF as evidence for every extracted fact.
+      - Respect robots.txt Crawl-delay 5 and fetch only the PDF links listed in the workbook.
+      - Orders carry the signing official's name and title (a public official acting in role); do not extract signatures.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_handcheck.json
+    next_action: "Measured 2026-12-19: the workbook links 1,315 ZEV order PDFs (1,169 for MY2019-2027). A seeded sample of 30 fetched 30/30: 179,084 characters of text (median 5,718), two layouts (table 24, 2025+ field labels 6). Labelled extraction finds the test group in 30/30 and it equals the workbook in 25/30; the other 5 are scans printing the letter O for zero. EO number 30/30, model year 30/30, execution date 30/30; 58 vehicle model rows in 24 table-layout orders; 5 orders carry the Emergency Vehicle Emissions Regulation caveat on Advanced Clean Cars II. 18/30 printed test groups equal an EPA light-duty test group of the same model year (hand check 18/18 same make and models); the 12 misses are 4 scans printing O for zero (they match after O->0), 7 neighborhood EVs (ZEV type NEV in the order) absent from the EPA file and 1 MY2027 order signed after the 2026-03 EPA edition. Next: parse all 1,169 PDFs, add the attachment model tables of the 2025+ layout, and decide whether to accept O->0 at digit positions as a reviewed correction (4 more matches)."
+
+  - key: vemis-carb-hd-offroad-eo-summary
+    name: "CARB on-road heavy-duty and off-road compression-ignition executive order summary workbook (EO number, engine family, power, fuels, emission controls, standards, FELs, certification levels, Omnibus status)"
+    category: transport
+    structuring: identifier-extraction
+    format: structured
+    publisher: California Air Resources Board
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ww2.arb.ca.gov/applications/new-vehicle-and-engine-certification-executive-orders-compression-ignition-and-heavy-0
+      - https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Summaries/CIHD_EO_Summary.xlsx
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://ww2.arb.ca.gov/privacy-conditions-use
+        quote: "CARB shall not be responsible for any errors or omission in the content of CARBIS and reserves the right to make changes without notice."
+    conditions:
+      - FREE_PUBLIC_ACCESS (ADR-0018); attribute CARB, show the workbook revision date, Crawl-delay 5.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_handcheck.json
+    next_action: "Measured 2026-12-19: workbook revised December 07, 2026 (3,904,732 bytes). On-road HD engine families: 1,585 orders MY2009-2027 (Pre-Omnibus Compliant 1,419, Omnibus Low NOx Compliant 78, Omnibus Legacy Exemption 60, High Horsepower Exemption 12); 584 list engine models only as 'See Attachment'. Off-road CI engine families: 12,911 orders. Also sheets for HD vehicles (1,723 rows), exempt engine families and third-party emission modifiers. 715/937 MY2015-2027 on-road families match an EPA heavy-duty engine family (declared; hand check 10/10). Next: join OFCI families to EPA's nonroad CI workbook and locate the order PDFs ('See Attachment')."
+
+  - key: vemis-eea-co2-cars-type-approval
+    name: "EEA CO2 emissions from new passenger cars monitoring data (per registration group: manufacturer, make, commercial name, type-approval number, type/variant/version, fuel, CO2, member state)"
+    category: transport
+    structuring: identifier-extraction
+    format: structured
+    publisher: European Environment Agency
+    stage: PARKED
+    rights: AMBER
+    sources:
+      - https://discodata.eea.europa.eu/sql?query=SELECT%20TOP%205%20*%20FROM%20%5BCO2Emission%5D.%5Blatest%5D.%5Bco2cars%5D
+      - https://www.eea.europa.eu/en/legal-notice
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    terms:
+      - url: https://www.eea.europa.eu/en/legal-notice
+        quote: "Information, documents and material available on this website and for which the EEA holds the rights of use are public and may be re-used without prior permission, free of charge, for commercial or non-commercial purposes, provided that the EEA is always acknowledged as the original source of the material and that the original meaning or message of the content is not distorted."
+    conditions:
+      - Acknowledge the EEA as source and do not distort the meaning; check the dataset page for a dataset-specific licence before use.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json
+    next_action: "Parked 2026-12-19 (unreachable): the discodata SQL endpoint answered HTTP 503, and a probe earlier the same day returned a page titled 'Temporary disruption to European Environment Agency online services'; the EEA legal notice (read, quoted) permits commercial reuse with acknowledgement. Reopen when discodata answers: measure rows, years and the type-approval number field, and look for an EU type-approval register that names the EPA/CARB-style family identifier (none is expected, so EU records would join only on make, commercial name and year as candidates)."
+
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -21700,11 +23088,11 @@ datasets:
     next_action: Add NDC|RxCUI to the declared-key regex, archive the openFDA, EMA and NLM inputs in R2, and decide ATC redistribution before advancing to EVIDENCED.
 
   - key: food-and-health-recalls-global
-    name: Global food, drug and health-product recall notices (FDA, Health Canada and CFIA, UK FSA, UK MHRA, FSANZ, FSAI, Hong Kong CFS)
+    name: Global food, drug and health-product recall notices (FDA, Health Canada and CFIA, UK FSA, UK MHRA, FSANZ, FSAI, Hong Kong CFS, France DGCCRF RappelConso)
     category: product-safety
     entity: recall_notice (one agency notice for a food, drug, device or health product) with affected products (lot, GTIN/UPC, NDC, establishment) and the recalling firm
     stage: SCREENED
-    description: 'One record per national agency notice, widening the LIVE fda-recalls feed (US FDA food, drug and device enforcement reports) with Health Canada and CFIA, the UK Food Standards Agency and FSANZ. Free text is parsed deterministically into allergens, pathogens, hazards, classes, check-digit-valid GTINs, lots and dates, under one hazard and class taxonomy. A check-digit-valid GTIN links a notice to the affected product and never merges two recall events. Name and product matches only propose a reviewed link.'
+    description: 'One record per national agency notice, widening the LIVE fda-recalls feed (US FDA food, drug and device enforcement reports) with Health Canada and CFIA, the UK Food Standards Agency, FSANZ and the food slice of France''s RappelConso (DGCCRF, 14,249 notices since 2021, with GTINs and EU health marks). USDA FSIS meat, poultry and egg recalls are not a member: the FSIS site answers 403 to the scout (2026-12-19). Free text is parsed deterministically into allergens, pathogens, hazards, classes, check-digit-valid GTINs, lots and dates, under one hazard and class taxonomy. A check-digit-valid GTIN links a notice to the affected product and never merges two recall events. Name and product matches only propose a reviewed link.'
     sources:
       - fda-recalls
       - fda-company-announcements
@@ -21718,6 +23106,7 @@ datasets:
       - widen-hc-cannabis-recalls
       - widen-hc-public-advisories
       - widen-nz-medsafe-recall-actions
+      - fr-rappelconso-v2
     join_keys:
       - key: manufacturer name and product name in the same year (Medsafe device recall action to an openFDA device recall record; review only)
         between:
@@ -21815,8 +23204,22 @@ datasets:
         measured: '6/197 MHRA alerts since 2024 (166 medicines, 31 device/NatPSA) have a candidate pair against 3,412 drug and 11,399 device rows since 2023; 1/6 is the same recall event (EL(25)A/28 Kimmtrak potency recall, batch series 3D009AA expiry 31/03/2026, matches D-0614-2025); 0/153 check-digit-valid MHRA GTINs from 86 alerts appear in openFDA code_info or product text; no alert cites an FDA or Health Canada notice (evidence/2026-11-16/widen_handcheck.json)'
         mode: candidate
         reviewed: { correct: 1, checked: 6 }
+      - key: GTIN-14 with a valid GS1 check digit (RappelConso identification_produits vs openFDA food enforcement code_info and product_description); links a notice to the product, never merges recall events
+        between:
+          - fr-rappelconso-v2
+          - fda-recalls
+        measured: '13/9,379 RappelConso food notices with a valid GTIN share one with an openFDA food enforcement report (29,681 rows, 13,121 distinct valid GTINs): 20 shared GTINs, 20 FDA recall numbers, two events (Strauss/Elite confectionery Salmonella 2022: 11 notices, 19 FDA numbers; Vergani pandoro PTFE fragments 2026: 2 notices, H-0540-2026); all-zero codes excluded. 21/21 pairs are the same product with the same hazard on hand check (evidence/2026-12-19/widen_handcheck.json)'
+        mode: declared
+        reviewed: { correct: 21, checked: 21 }
+      - key: RappelConso brand token (5+ letters, rare on both sides) in the FSA alert title, product names or reporting business, alert within 45 days of the notice (France DGCCRF notice vs UK FSA alert; review only)
+        between:
+          - fr-rappelconso-v2
+          - uk-fsa-food-alerts
+        measured: '113/14,249 RappelConso food notices pair with 39 FSA base alerts (1,395 alerts), 50 alert x brand units; 16/39 alerts are the same recall event on hand check (15 distinct events, e.g. Ferrero Kinder Salmonella 2022, Monts & Terroirs Morbier STEC 2023, Al''Fez tahini 2024, Nestle Alfamino 2026), 1 uncertain, 22 share only a common word such as ocean, coeur or party (evidence/2026-12-19/widen_handcheck.json)'
+        mode: candidate
+        reviewed: { correct: 16, checked: 39 }
     taxonomy:
-      - 'agency: FDA | HC-CFIA | HC | FSA | FSANZ | FSAI | CFS-HK | MHRA; jurisdiction: US | CA | UK | AU-NZ | IE | HK'
+      - 'agency: FDA | HC-CFIA | HC | FSA | FSANZ | FSAI | CFS-HK | MHRA | DGCCRF; jurisdiction: US | CA | UK | AU-NZ | IE | HK | FR'
       - 'product_class: food | drug | device | natural-health-product | veterinary | biologic'
       - 'hazard: undeclared-allergen | pathogen | foreign-material | chemical-contaminant | labelling | cgmp-deviation | mislabelled | other'
       - 'severity: FDA Class I-III | CFIA Class 1-3 | Health Canada Type I-III | MHRA Class 1-3 recall (Class 4 is a defect notice, not a recall), kept verbatim and mapped to I | II | III'
@@ -21825,6 +23228,7 @@ datasets:
       - Is this UPC, lot or NDC under a recall in the US, Canada, the UK or Australia, and what is the hazard and class?
       - Was this US food recall also issued in Canada, and by whom and when?
       - Which recalls name this firm or establishment across agencies since 2024, by hazard?
+      - Which French recalls name this EU health mark (approved establishment), and did the same product recall reach the US or UK?
       - Which allergen or pathogen recalls hit a given product category in the last 90 days, by country?
     scores:
       agent_demand: 4
@@ -21836,7 +23240,11 @@ datasets:
       poor_existing_access: 3
     evidence:
       - docs/sources/pipeline/research-2026-10-01.md
-    next_action: 'Extend the Health Canada rights record to the food/health slice and detail pages; build a notice-detail extractor for UPC, lot and best-before; PARKED members (FSIS 403, RASFF key) re-screened from Worker egress.'
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/widen_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/widen_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/widen_handcheck.json
+    next_action: 'Extend the Health Canada rights record to the food/health slice and detail pages; build a notice-detail extractor for UPC, lot and best-before; write the ADR-0013 record for the RappelConso food slice and archive its export; require a shared hazard class in the RappelConso-FSA candidate rule; link the UK FSA API record, not its alertURL (HTTP 410 since the FSA site move). PARKED members (FSIS 403 again on 2026-12-19, RASFF key) re-screened from Worker egress.'
 
   - key: public-procurement-notices
     name: Public tender and contract-award notices (CA, UK, EU), CPV/UNSPSC classified, supplier-registry linked
@@ -28714,3 +30122,414 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-13/outbk_measure.json
       - docs/sources/pipeline/evidence/2026-12-13/outbk_handcheck.json
     next_action: "Read the ECDC CDTR landing pages and PDFs about one a minute, measure extraction, and pair CDTR events with HAN notices. Add the pre-2023 HAN notices from archive.cdc.gov. Restrict UKHSA to stories that report an outbreak or incident. Then look for a declared link: a HAN or UKHSA text that cites another publisher's notice URL or number (HAN cites its own earlier CDCHAN numbers; 6 HAN pages link a WHO DON item, but WHO is RED). Keep WHO DON and PAHO out unless their licences change; screen Africa CDC once its terms are found."
+
+  - key: securities-trading-halts
+    name: "Securities trading halts and suspensions: SEC trading suspension orders with Wikidata CIK identity, and Taiwan TWSE and TPEx halt and resumption files with MOPS halt announcements"
+    category: finance
+    entity: "one trading halt or trading suspension of a security: issuer, symbol or exchange code (CIK and ISIN where given), market or regulator, halt date and time, reason code and reason text, resumption date and time, and for regulatory suspensions the order, its release number and stated grounds"
+    stage: SCREENED
+    description: "One record per halt or suspension event. The SEC has published 1,351 Section 12(k) trading suspension orders (1995-10-13 to 2026-12-15) that name the company, its CIK or ticker, often the market, the grounds and the 10-day period in prose. Wikidata gives CIK-to-ISIN identity under CC0 (3,752 CIKs, 1,813 with ISIN). Taiwan's two exchanges release halts as open data (OGDL v1): TWSE's current suspended list (27 rows on 2026-12-19) and TPEx's 2026 halt and resumption history (187 halts, each with a resumption row) plus OTC warrant halts; MOPS daily material information (286 announcements a day) carries the halt request and its reason. Every US exchange and FINRA halt feed screened (Nasdaq, NYSE, Cboe, FINRA) and the FCA Official List are parked RED by their terms. Measured 2026-12-19: 1/26 order CIKs resolve to Wikidata, and the one TWSE stock halt in the current file has the TPEx halt of its convertible bond on the same day (both hand-checked)."
+    sources:
+      - secur-sec-trading-suspensions
+      - secur-wikidata-cik
+      - halt-twse-suspended-securities
+      - halt-tpex-halt-resumption-history
+      - halt-mops-material-information
+    join_keys:
+      - key: "SEC CIK No. printed in the suspension order = Wikidata P5531 Central Index Key (exact integer)"
+        between:
+          - secur-sec-trading-suspensions
+          - secur-wikidata-cik
+        measured: "1/26 distinct CIKs cited in 120 read orders have a Wikidata item (Happy City Holdings Limited, CIK 2046656, Q138028734, no ISIN); suspended issuers are mostly small shells without items. Hand check 1/1 (evidence/2026-12-19/halt_handcheck.json)."
+        mode: declared
+        reviewed:
+          correct: 1
+          checked: 1
+      - key: "TPEx convertible-bond code (five digits; the first four are the issuer's stock code) + halt date = TWSE stock code + halt date (candidate: the bond code embeds the issuer code by convention, not as a cited counterpart identifier)"
+        between:
+          - halt-tpex-halt-resumption-history
+          - halt-twse-suspended-securities
+        measured: "1/1 TWSE stock halt in the current file (6957 裕慶-KY, 2026-12-16) has a TPEx halt of its bond 69571 the same day with the same resumption date (2026-12-17); 7 TPEx bond halts in 2026, 2 of them for TWSE-listed issuers, 1 on a date the TWSE file covers. The TWSE file is current-only, so the overlap grows only by daily archiving. Hand check 1/1."
+        mode: candidate
+        reviewed:
+          correct: 1
+          checked: 1
+      - key: "MOPS announcement company code + announcement date = TPEx or TWSE halt row code (or the bond code that embeds it) dated 0-5 days later"
+        between:
+          - halt-mops-material-information
+          - halt-tpex-halt-resumption-history
+        measured: "0/1: the one halt request in the 2026-12-18 MOPS files (OTC company 6588, halt from 2026-12-21) is later than the newest TPEx history row (2026-12-16); 4 announcements mention a halt, resumption or delisting. Needs a few days of archived files on both sides."
+        mode: candidate
+    taxonomy:
+      - "event: halt | resumption | regulatory trading suspension (SEC Section 12(k), 10 trading days) | registration revocation (Section 12(j)) | delisting"
+      - "halting body: securities regulator (SEC) | exchange (TWSE, TPEx) | self-regulatory organisation (FINRA, CIRO; parked)"
+      - "SEC suspension grounds: delinquent periodic reports | potential manipulation via social media or promotion | questions about the accuracy of public information | other"
+      - "exchange halt reason: material information pending (MOPS 重大訊息待公布) | company request | regulatory concern | other; the TWSE and TPEx files carry no reason, so it comes from the MOPS text"
+      - "security type: common stock | convertible bond | warrant (with underlying code) | ADR or depositary receipt"
+      - "identifier scheme: SEC CIK | ticker | ISIN (Wikidata) | TWSE/TPEx security code (bond and warrant codes carry the issuer or underlying code)"
+    agent_questions:
+      - "Has the SEC suspended trading in this company, when, on what grounds, and for which period? (measured: 1,351 orders 1995-2026; in 120 read, 109 give a CIK or ticker, 81 cite delinquent filings, 22 manipulation or social media, 12 accuracy of information)"
+      - "Is this Taiwan security halted now, since when, and when does it resume? (measured: TWSE 27 current rows with resumption dates; TPEx 187 halts in 2026, each paired with a resumption, median 1 calendar day)"
+      - "Why was this Taiwan company halted? (measured: MOPS 286 announcements on 2026-12-18, 1 halt request giving 'material information pending' as the reason)"
+      - "Which other securities of the same issuer were halted at the same time (bonds, warrants)? (measured: TWSE 26 warrants and TPEx bond 69571 halted with 6957 on 2026-12-16)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/halt_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/halt_handcheck.json
+    next_action: "The US side has no permitted structured halt feed: Nasdaq, NYSE (ICE), Cboe and FINRA are RED, and FINRA's H10 rows would otherwise link 327/641 SEC orders by name and date (hand check 20/20, reference only). Ask FINRA and Nasdaq for written redistribution permission; meanwhile parse all 1,351 SEC orders, archive the TWSE, TPEx and MOPS files daily so the Taiwan joins accrue history, and screen further open halt sources (BCSC halt trade orders, other open-data exchanges or regulators with halt or suspension lists) for a second structured member that links to the SEC orders by CIK or ticker."
+
+  - key: iuu-fishing-vessel-listings
+    name: "IUU fishing vessel listings: CCAMLR, ICCAT, NAFO, IOTC, NPFC and SIOFA IUU vessel lists, the EU Union list (Implementing Regulation (EU) 2026/2045) and NOAA's Report to Congress, linked by IMO number and cited RFMO references"
+    category: fisheries
+    entity: "one listing of a vessel on an illegal, unreported and unregulated (IUU) fishing vessel list: listing body, vessel name and previous names, IMO number, flag and previous flags, call sign, owner or operator company, date first listed (and delisting where recorded), originating RFMO for cross-listings, and the reason or activities as free text"
+    stage: SCREENED
+    description: "One record per (vessel, listing body). ICCAT publishes 166 listed vessels as xlsx, NAFO 203 with the originating RFMO and original listing date, CCAMLR 18 with dated activities and ownership history, IOTC 201 in a PDF, NPFC 40 sighting-based listings with prose summaries and SIOFA 44 IMO-numbered vessels; the EU Union list (206 rows, 14 September 2026) cites IOTC, ICCAT, NPFC and IATTC reference numbers and says which of 13 RFMOs list each vessel. NOAA's biennial Report to Congress adds prose on flag-state response. Measured 2026-12-19: 46 distinct check-digit-valid IMO numbers, 45 of them on two or more lists; all 18 CCAMLR IMO numbers are on the ICCAT list, and 161/162 ICCAT serials and 195/203 IOTC references cited by the EU resolve. Only 46 of about 206 listed vessels carry an IMO number, so name, call sign and RFMO reference matter as much as IMO."
+    sources:
+      - iuu-ccamlr-vessel-lists
+      - iuu-iccat-vessel-list
+      - iuu-nafo-vessel-list
+      - iuu-iotc-vessel-list
+      - iuu-npfc-vessel-list
+      - iuu-siofa-vessel-list
+      - iuu-eu-union-list
+      - iuu-noaa-report-to-congress
+    join_keys:
+      - key: IMO number (7 digits, check digit valid) on the CCAMLR list = IMONo on the ICCAT list (declared; the IMO number identifies the vessel, not the listing)
+        between:
+          - iuu-ccamlr-vessel-lists
+          - iuu-iccat-vessel-list
+        measured: "18/18 CCAMLR IMO numbers are on the ICCAT list (ICCAT has 40 valid IMO numbers among 166 vessels). Current or previous names agree in 18/18 pairs. ICCAT gives CCAMLR as the reporting RFMO for 14 of them, IOTC for 3 and SEAFO for 1. Sample hand check 3/3 the same vessel."
+        mode: declared
+      - key: IMO number on the IOTC PDF = IMO number on the NAFO xlsx (declared)
+        between:
+          - iuu-iotc-vessel-list
+          - iuu-nafo-vessel-list
+        measured: "29/29 IOTC IMO numbers are on the NAFO list (NAFO has 44 among 203 vessels; NAFO gives IOTC as the originating RFMO for 93 rows)."
+        mode: declared
+      - key: IMO number on any RFMO list = leading IMO number in the EU annex row (declared)
+        between:
+          - iuu-nafo-vessel-list
+          - iuu-eu-union-list
+        measured: "44/44 NAFO IMO numbers are in the EU annex (46 EU rows lead with a valid IMO). Names agree in 39/44 after normalisation; for the parallel ICCAT~EU comparison (40/40), all 5 pairs whose names did not compare equal were checked and are the same vessel, with spelling or bracketed per-RFMO annotations (5/5)."
+        mode: declared
+      - key: cited ICCAT reference number ('<n> [ICCAT]') in the EU annex = ICCATID in ICCAT IUU.xlsx (declared; a cited counterpart identifier)
+        between:
+          - iuu-eu-union-list
+          - iuu-iccat-vessel-list
+        measured: "161/162 cited ICCAT serials resolve to an ICCATID (unresolved: 2006003). The EU also cites 203 IOTC references, and 195/203 resolve to an IOTC PDF record."
+        mode: declared
+      - key: Vessel name and listing body named in the NOAA Report to Congress prose = vessel name or previous name on an RFMO list (candidate)
+        between:
+          - iuu-noaa-report-to-congress
+          - iuu-nafo-vessel-list
+        measured: "3/9 vessel names extracted from the 2026 report are on a list: Kiki and Lucas (ICCAT, NAFO, EU) and Wan Tong (a NAFO previous name of AN TON, IMO 8907888, NPFC origin). The other 6 are enforcement or patrol vessels that are not listed. Hand check 3/3 the same vessel, judged on flag, listing body and year."
+        mode: candidate
+        reviewed:
+          correct: 3
+          checked: 3
+    taxonomy:
+      - "listing body: CCAMLR | CCSBT | GFCM | IATTC | ICCAT | IOTC | NAFO | NEAFC | NPFC | SEAFO | SIOFA | SPRFMO | WCPFC | EU Union list (the EU listed-in column and NAFO's originating-RFMO column)"
+      - "listing basis: original listing | cross-listing from another RFMO (NAFO originating RFMO, ICCAT RepRFMO, EU listed-in)"
+      - "activity: fishing without authorisation | fishing in a closed area or with prohibited gear | unauthorised transshipment or supporting IUU vessels | undocumented landing | sighting only | failure to report or no VMS (CCAMLR activity entries, IOTC contravention text, NPFC summaries, ICCAT AddInfo)"
+      - "status: currently listed | delisted (EU recitals on removals; NEAFC de-listed page is RED)"
+      - "identity: IMO number | RFMO serial or reference | call sign | current and previous names and flags"
+    agent_questions:
+      - "Is the vessel with IMO 7322897 (or this call sign or name) on any IUU list, which bodies list it, and since when? (measured: 46 IMO numbers, 45 on 2 or more lists; CCAMLR lists Asian Warrior since 2003 with 16 dated activities)"
+      - "Which bodies originally listed this vessel, and which only cross-listed it? (measured: NAFO's originating-RFMO column on 203 rows; ICCAT RepRFMO on 166 rows)"
+      - "What has the vessel been called before, and under which flags? (measured: 82 previous names on 16 CCAMLR vessels; 60 EU rows with previous names per RFMO; 40 NAFO rows)"
+      - "Has the flag state acted on its IUU-listed vessels? (measured: NOAA 2026 report prose on Kiki and Lucas (The Gambia) and on India's 26 IOTC-listed vessels)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/iuu_handcheck.json
+    next_action: "Measured 2026-12-19: 8 members from 8 publishers (3 structured, 5 free text). Declared IMO joins: 18/18 CCAMLR to ICCAT, 29/29 IOTC to NAFO, 44/44 NAFO to EU. The EU cites ICCAT serials (161/162 resolve) and IOTC references (195/203 resolve). NOAA names: 3/9 on a list, hand check 3/3. Lists cross-list each other by design, so overlap is expected and NAFO's originating-RFMO column decides the original listing body. Cross-dataset note: 0/55 Paris MoU and 0/9 Med MoU currently detained IMO numbers are IUU-listed (EMSA THETIS JSON; Paris MoU is RED, measured only). Next: column-aware parsers for the IOTC and SIOFA PDFs; build the listing history from the 14 earlier EU amending acts in Cellar; retry SPRFMO, IATTC, WCPFC and SEAFO; keep CCSBT and NEAFC out (RED)."
+
+  - key: oil-chemical-spill-incidents
+    name: "Oil and chemical spill incidents: NOAA IncidentNews response narratives linked to the US Coast Guard National Response Center reports they cite and to BSEE offshore incident records"
+    category: environment
+    entity: "one reported release (or threatened release) of oil or a hazardous substance to water or land: date, location (coordinates, waterbody, state, OCS area and block), material and quantity released, source (vessel, facility, pipeline, platform, well), cause, response measures, and the report or incident identifiers (NRC report number, NOAA incident id, BSEE event id)"
+    stage: SCREENED
+    description: "One record per release, assembled from the National Response Center's initial reports (20,771 in 2026 so far; free-text descriptions, materials, amounts, waterbody and remedial-action text), NOAA IncidentNews (4,953 incidents since 1957 where NOAA OR&R supported the response; narratives, coordinates, commodity, potential release and response measures) and BSEE offshore incident statistics (1,042 OCS incidents in 2024 with operator, area, block, lease and summary). An NRC report number cited in an IncidentNews narrative links the two automatically (72/74 numbers resolve; hand check 68/72 the same release, 3 citation typos). BSEE redacts NRC numbers, so BSEE incidents link to NRC reports only as reviewed candidates on OCS area, block and date (10/15 confirmed). PHMSA and CER pipeline incidents stay in pipeline-hazmat-incidents. Texas RRC and Alberta AER are RED (non-commercial terms), NOSDRA and NRW are gated. Every fact carries its source; NRC reports are labelled initial and unvalidated."
+    sources:
+      - spill-noaa-incidentnews
+      - hazmat-uscg-nrc-incident-reports
+      - spill-bsee-offshore-incidents
+    join_keys:
+      - key: "cited NRC report reference number (NRC#, NRC Report No. in the IncidentNews description) = NRC SEQNOS in the CY19 to CY26 workbooks, exact"
+        between:
+          - spill-noaa-incidentnews
+          - hazmat-uscg-nrc-incident-reports
+        measured: "72/74 cited numbers from the 62 IncidentNews incidents opened 2019-2026 resolve to an NRC SEQNOS (62/62 incidents have at least one); NRC incident date within 3 days of the NOAA open date for 63/72 (median gap 1 day); hand check 68/72 the same release, 3 are citation typos in the narrative and 1 undetermined"
+        mode: declared
+      - key: "BSEE OCS area + block = NRC LOCATION_AREAID + LOCATION_BLOCKID, incident dates within 2 days (candidate)"
+        between:
+          - spill-bsee-offshore-incidents
+          - hazmat-uscg-nrc-incident-reports
+        measured: "15/73 BSEE CY2024 spill, sheen or discharge incidents have an NRC CY2024 report at the same area and block within 2 days; hand check 10/15 the same release (crane hydraulic oil at East Breaks 160, riser mud at Mississippi Canyon 391, subsea pump crude at Walker Ridge 249 ...), 4 different releases at the same block, 1 undetermined"
+        mode: candidate
+        reviewed:
+          correct: 10
+          checked: 15
+    taxonomy:
+      - "threat: oil | chemical | other (IncidentNews threat; NRC material name and CHRIS code mapped)"
+      - "source: vessel | fixed facility | storage tank | pipeline or flowline | platform or well | railroad | mobile | aircraft | unknown sheen (NRC TYPE_OF_INCIDENT, IncidentNews tags, BSEE operation flags)"
+      - "cause: equipment failure | operator error | collision, allision or grounding | weather or hurricane | dumping | sinking | unknown (NRC INCIDENT_CAUSE, IncidentNews tags, BSEE cause flags)"
+      - "medium reached: water (named waterbody, offshore OCS block) | land | air (NRC IF_REACHED_WATER, BODY_OF_WATER, MEDIUM_DESC)"
+      - "response: skimming | shoreline cleanup | dispersant | in-situ burn | bioremediation | boom (IncidentNews measure flags; NRC remedial-action text)"
+    agent_questions:
+      - "What spills were reported in West Cote Blanche Bay or Lake Hatch, what was released, how much, and what response was taken? (measured: 10,546 CY2026 NRC detail rows name a body of water; 495 IncidentNews incidents carry a response flag)"
+      - "Which releases were reported at this offshore block or by this operator, and do the NRC calls and the BSEE incident record describe the same event? (measured: 15/73 BSEE 2024 spill incidents have a same-block NRC report, 10/15 confirmed)"
+      - "For NOAA incident 11110, what did the NRC report it cites say about the source and volume? (measured: 72/74 cited NRC numbers resolve)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/spill_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/spill_handcheck.json
+    next_action: "Archive incidents.csv, the NRC CY90-CY26 workbooks and the BSEE workbooks in R2; resolve NRC update chains; extract material, volume, source and response from the three narrative fields; read the USCG policy (uscg.mil/Disclaim answered 403) for the NRC rights record; add non-US members with open terms (Canada CER is already in pipeline-hazmat-incidents; look for EU/UK national spill registers and state agencies such as California OES or Washington Ecology that publish under open terms)."
+
+  - key: taxonomic-names
+    name: "Taxonomic names: GBIF Backbone, Catalogue of Life, WoRMS, ITIS, NCBI Taxonomy and Plazi treatments, linked by declared authority identifiers"
+    category: biology
+    entity: "one taxon name usage: scientific name with authorship, rank, status (accepted or synonym, with the source's own status term), accepted name, parent classification, and each authority's identifier (GBIF usage key, CoL id, WoRMS AphiaID, ITIS TSN, NCBI taxid), plus the published treatment text and nomenclatural act where Plazi holds it"
+    stage: SCREENED
+    description: "One record per scientific name as written, resolved to every authority that holds it, with each authority's status and accepted name kept as separate facts. Catalogue of Life 2026 Base (issued 2026-12-04, 5,470,051 usages) and the GBIF Backbone (7,746,724 usages, last modified 2023-11-17) give the global spine; WoRMS adds marine names with declared ITIS TSN and NCBI cross-references; NCBI Taxonomy (3,607,921 records, updated daily) adds the taxid used by sequence and genomic data; Plazi adds the published treatment text, with CoL and ENA ids marked on the treated name. Measured 2026-12-19 on 200 seeded names: GBIF 138, CoL 117, WoRMS 124, NCBI 37, ITIS 32, Plazi 13. Of 74 names that some source calls unaccepted and at least two sources hold, 55 resolve to the same accepted name and 19 do not, which is the disagreement an agent cannot see from any single source."
+    sources:
+      - species-gbif-backbone-taxonomy
+      - taxon-col-checklistbank
+      - taxon-worms-aphia
+      - species-itis-taxonomy
+      - taxon-ncbi-taxonomy
+      - taxon-plazi-treatmentbank
+    join_keys:
+      - key: WoRMS AphiaExternalIDByAphiaID type=tsn = ITIS TSN (declared; checked against the ITIS Solr record)
+        between:
+          - taxon-worms-aphia
+          - species-itis-taxonomy
+        measured: 6/124 WoRMS-matched names declare a TSN; 6/6 resolve in ITIS with the same name. 14 further WoRMS-matched names are in ITIS by name with no declared TSN (not linked).
+        mode: declared
+      - key: WoRMS AphiaExternalIDByAphiaID type=ncbi = NCBI taxid (declared; checked against the esummary record)
+        between:
+          - taxon-worms-aphia
+          - taxon-ncbi-taxonomy
+        measured: 8/124 WoRMS-matched names declare an NCBI taxid; 8/8 resolve, 6 with the same name; the other 2 (Natica gilva, Lunatia gilva, WoRMS synonyms) point to taxid 2713330, which NCBI names Euspira gilva.
+        mode: declared
+      - key: CoL usage link to an Aphia taxdetails page (marinespecies.org or molluscabase.org, id=AphiaID) = WoRMS AphiaID or valid AphiaID (declared)
+        between:
+          - taxon-col-checklistbank
+          - taxon-worms-aphia
+        measured: 43/117 CoL-matched usages carry a source link; 17 link an AphiaID, 16 of those names also match WoRMS, and 16/16 equal the WoRMS AphiaID or valid AphiaID.
+        mode: declared
+      - key: Plazi treatment ID-CoL attribute on the treated taxon = CoL usage id in the 2026 Base release (declared by Plazi)
+        between:
+          - taxon-plazi-treatmentbank
+          - taxon-col-checklistbank
+        measured: 17/21 seeded treatments carry ID-CoL on the nomenclature name; 15/17 resolve in CoL 2026 Base with the same name (13 identical, 2 written with subgenus), 1 to a synonym with its accepted name; the 2 unresolved are sp. nov. treatments. Name-search stratum, 7 names with ID-CoL, 5 include the CoL usage found by name; Sinodiaptomus sarsi carries 8YKHN where the name search picked BF6PM.
+        mode: declared
+      - key: Plazi treatment ID-ENA attribute on the treated taxon = NCBI taxid (declared)
+        between:
+          - taxon-plazi-treatmentbank
+          - taxon-ncbi-taxonomy
+        measured: 2/21 seeded treatments carry ID-ENA; 2/2 resolve to the same NCBI scientific name.
+        mode: declared
+      - key: GBIF Backbone canonical name = CoL canonical name, exact (candidate; authorship, status and accepted name compared)
+        between:
+          - species-gbif-backbone-taxonomy
+          - taxon-col-checklistbank
+        measured: 111/200 names match exactly in both; authorship agrees (normalised) for 98, accepted-vs-synonym status for 104, accepted name for 98, family for 105; 6 names have more than one CoL usage. Hand check 20/20 the same name usage (1 accepted-name disagreement, Natica gilva; 2 family differences).
+        mode: candidate
+        reviewed:
+          correct: 20
+          checked: 20
+      - key: Plazi treatment taxon in its GBIF checklist dataset, nubKey = GBIF Backbone exact match of the same name (GBIF's interpretation, candidate)
+        between:
+          - taxon-plazi-treatmentbank
+          - species-gbif-backbone-taxonomy
+        measured: 20/21 seeded treatment taxa carry a nubKey; 19/20 equal the exact backbone match (the miss, Helicopsyche petri sp. nov., has its own nubKey while the match API returns another usage).
+        mode: candidate
+    taxonomy:
+      - "status: accepted | provisionally accepted | synonym (homotypic, heterotypic, ambiguous, misapplied) | unaccepted (WoRMS superseded combination, junior synonym, misspelling, unavailable, homonym) | doubtful | unassessed, each source's own term kept and mapped"
+      - "rank: kingdom to subspecies and variety, mapped from GBIF ranks, CoL ranks, WoRMS taxonRankID and NCBI rank"
+      - "code: zoological | botanical | bacterial | virus (CoL code field)"
+      - "environment: marine | brackish | freshwater | terrestrial (WoRMS flags, CoL environments)"
+      - "nomenclatural act: sp. nov. | comb. nov. | syn. nov. | stat. nov. (Plazi treatment status attribute)"
+    agent_questions:
+      - "Is this name (from a permit, seafood label or occurrence record) accepted, and if not, what is the accepted name according to each authority? (measured: 74 unaccepted names held by two or more sources, 55 agree, 19 differ)"
+      - "What are the GBIF, CoL, WoRMS, ITIS and NCBI identifiers for this species? (measured: declared WoRMS-ITIS 6/6, WoRMS-NCBI 8/8, CoL-WoRMS 16/16, Plazi-CoL 15/17)"
+      - "Where was this species described or its combination changed, and what does the treatment say? (measured: 21 seeded Plazi treatments, 116,463 characters; 1.2 million treatments stated)"
+      - "Which NCBI taxid should I use to fetch sequences for this name? (measured: 37/200 seeded names by exact name; 10 declared taxids resolve)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/taxon_handcheck.json
+    next_action: "Declared identifiers link automatically only at the name-usage level the identifier names; accepted-name decisions are never merged across authorities and are served per source. Load the CoL ColDP release, the GBIF backbone download, the ITIS monthly export and the NCBI taxdump as lookup tables instead of per-name calls; ask WoRMS about its bulk download; measure TSN/NCBI coverage on traded seafood and permit-listed species (FAO ASFIS, CITES) rather than recently edited records; page Plazi treatments by GBIF dataset and extract nomenclatural acts. species-conservation-status and invasive-species-records stay separate datasets and join to this one by CoL id or GBIF usage key. IPNI/POWO (plants) not reached this round."
+
+  - key: vessel-detentions
+    name: "Vessel detentions: port state control detentions from the Mediterranean MoU (EMSA THETIS-Med), Caribbean MoU, US Coast Guard PSIX and UK MCA notices, linked to the ship by IMO number"
+    category: maritime
+    entity: "one port state control detention of a ship: IMO number, ship name, flag, ship type, port and date of detention, detaining authority and MoU, deficiencies and grounds for detention (codes and free text), release date, class society or recognised organisation"
+    stage: SCREENED
+    description: "One record per detention event, keyed to the ship by its IMO number. The Med MoU public search returns 1,353 detentions of 1,030 ships from 2020-12-25 to 2026-12-15 with coded grounds, release dates and class (9 ships detained today). The Caribbean MoU lists 99 detentions since 2014 with release date and class. The USCG PSIX web service answers per IMO number with typed IMO-related detentions and prose deficiency narratives (median 3,905 characters per detention in a sample of 5). The UK MCA published 103 detentions in prose notices in 2023-2024. Measured 2026-12-19: 46/69 Caribbean ships resolve to a PSIX vessel and 2 of them have USCG detentions; 1/69 Caribbean and 3/63 MCA ships are also in the Med MoU list. The IMO number links detentions to the same ship, never two detentions to each other. The large lists (Paris MoU, Tokyo MOU, Transport Canada) stay RED and Equasis needs a login."
+    sources:
+      - psc-med-mou-thetis-current
+      - psc-caribbean-mou-detentions
+      - psc-uscg-detentions
+      - psc-uk-mca-detention-notices
+    join_keys:
+      - key: Caribbean MoU IMO number = USCG PSIX vessel Identification (getVesselSummary VIN), check-digit-valid IMO (declared; identifies the ship)
+        between:
+          - psc-caribbean-mou-detentions
+          - psc-uscg-detentions
+        measured: 46/69 check-digit-valid Caribbean MoU ship IMOs resolve to a PSIX vessel; 19 have a USCG PSC exam since 2016 and 2 have USCG IMO-related detentions since 2021 (IMO 8203256 TURBULENCE, Gambia, on both sides, detained by USCG 2025-03-09, 2025-10-07 and 2026-02-18 and by Jamaica 2026-11-06; IMO 6719885, STEENBORG in 2017 and LA TEMPERANCE in PSIX, a rename). Hand check 1/2 confirmed by name and flag, 1 unconfirmed rename; 0 same events.
+        mode: declared
+      - key: Med MoU IMO number = Caribbean MoU IMO number (declared; identifies the ship)
+        between:
+          - psc-med-mou-thetis-current
+          - psc-caribbean-mou-detentions
+        measured: 1/69 Caribbean ship IMOs is among the 1,030 Med MoU detained ships (IMO 9118795 PHOSPHERUS NH, Belize, general cargo on both sides; detained at Adabiya 2024-02-04 and at Freeport 2025-12-02). Hand check 1/1 the same ship, different events.
+        mode: declared
+      - key: Med MoU IMO number = UK MCA notice IMO number (declared; identifies the ship)
+        between:
+          - psc-med-mou-thetis-current
+          - psc-uk-mca-detention-notices
+        measured: 3/63 MCA ship IMOs (2023-10 to 2024-08) are among the 1,030 Med MoU detained ships (SAADET C, INDIANA JONES / INDIANA JONES 1, WIND S / TOPTERIX), all later detentions in Turkiye or Croatia. Hand check 2/3 confirmed by name, 1 unconfirmed rename; 0 same events.
+        mode: declared
+      - key: Med MoU IMO number = USCG PSIX vessel Identification (declared; identifies the ship)
+        between:
+          - psc-med-mou-thetis-current
+          - psc-uscg-detentions
+        measured: 15/40 seeded Med MoU detained ships (from 780 in 2023-12 to 2026-12) resolve to a PSIX vessel; 3 have a USCG PSC exam since 2016 and 0 a USCG IMO-related detention since 2021.
+        mode: declared
+      - key: Caribbean MoU IMO number = UK MCA notice IMO number (declared)
+        between:
+          - psc-caribbean-mou-detentions
+          - psc-uk-mca-detention-notices
+        measured: 0/63 MCA ship IMOs appear in the Caribbean list.
+        mode: declared
+    taxonomy:
+      - "regime: Paris MoU | Tokyo MOU | Mediterranean MoU | Caribbean MoU | Indian Ocean MoU | Black Sea MoU | Abuja MoU | Riyadh MoU | Vina del Mar | USCG (national); detaining authority as ISO country"
+      - "deficiency area: Paris/Tokyo-harmonised 5-digit defective-item code and area (01 certificates, 04 emergency systems, 07 fire safety, 10 safety of navigation, 11 life-saving appliances, 14 pollution prevention, 15 ISM, 18 MLC), mapped from THETIS-Med codes, Caribbean codes, MCA rows and USCG system names"
+      - "grounds: ground for detention yes/no, RO-related yes/no, convention cited (SOLAS, MARPOL, STCW, MLC, Load Lines, ISM Code, CFR)"
+      - "ship: IMO ship type class (general cargo, bulk carrier, tanker, container, ro-ro, passenger, other), flag and flag performance list"
+      - "outcome: released (with days detained) | still detained | allowed to proceed to repair yard | banned or refused access"
+    agent_questions:
+      - "Has IMO 8203256 been detained, where, when, why and by whom? (measured: 1 Caribbean detention plus 3 USCG IMO-related detentions with 43 narrative deficiencies)"
+      - "Which ships are detained in Mediterranean ports right now, under which flag, and since when? (measured: 9 current, 1,353 since 2020-12)"
+      - "What were the grounds for detention and was the class society or RO responsible? (measured: 140 coded grounds in 25 Med details, 4 with an RO-related ground)"
+      - "Has this ship been detained by more than one authority or region? (measured: 2 Caribbean ships with USCG detentions, 1 Caribbean and 3 MCA ships also in the Med list)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/vdet_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/vdet_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/vdet_handcheck.json
+    next_action: "Coverage is thin where it matters: the high-volume lists (Paris MoU, Tokyo MOU, Transport Canada) are RED and AMSA, Indian Ocean, Black Sea, Abuja, Riyadh and Vina del Mar are unreachable or CAPTCHA-gated, so cross-publisher overlap is small (1 to 3 ships per pair; 2 USCG detention matches). Next: snapshot the Med MoU search and current list daily, read every Caribbean deficiency page, build the per-IMO PSIX lookup with a cache, retry the parked MoUs from Worker egress, and ask the Paris MoU and Tokyo MOU for written permission, which would add the bulk of world detentions. Confirm the Med MoU reuse position before RIGHTS_DETERMINED."
+
+  - key: vehicle-emissions-certifications
+    name: "Vehicle and engine emissions certifications: US EPA certificates of conformity and CARB executive orders, linked by the EPA test group / engine family name"
+    category: transport
+    entity: "one emissions certificate for a vehicle test group or engine family: manufacturer, model year, test group or engine family identifier, vehicle models or engine models covered, fuel, emission standard and bin or LEV category, certification date, certifying authority (EPA federal, CARB California) and certificate or executive-order number"
+    stage: SCREENED
+    description: "One record per certificate. EPA's annual certification workbooks list 27,501 light-duty model rows for MY2014-2027 (7,209 test groups, 9,593 certificate numbers, each the test group plus a suffix) and 708 heavy-duty engine families with certificate number and date issued. CARB's summary workbooks list 9,124 non-ZEV and 1,315 ZEV light-duty executive orders (revised 2026-12-14) and 1,585 on-road heavy-duty engine-family orders (revised 2026-12-07); the ZEV orders link PDFs whose free text carries the test group, models, regulations cited and caveats. Measured 2026-12-19: the test group printed in 18/30 seeded CARB order PDFs equals an EPA test group of the same model year (hand check 18/18); 4,717/4,836 CARB non-ZEV summary rows and 715/937 on-road HD engine families match EPA (hand check 10/10). fueleconomy.gov and the EEA CO2 monitoring data were unreachable (HTTP 503)."
+    sources:
+      - vemis-epa-ld-vehicle-certification
+      - vemis-epa-hd-engine-certification
+      - vemis-carb-ldv-eo-summary
+      - vemis-carb-ldv-zev-eo-pdfs
+      - vemis-carb-hd-offroad-eo-summary
+    join_keys:
+      - key: EPA test group printed in a CARB executive order PDF = EPA light-duty Certified Engine Family/Testgroup, same MY (declared)
+        between:
+          - vemis-carb-ldv-zev-eo-pdfs
+          - vemis-epa-ld-vehicle-certification
+        measured: "18/30 seeded ZEV order PDFs (MY2019-2027) print a test group equal to an EPA test group of the same model year; hand check 18/18 same make and models (Ford Mustang Mach-E RWD, Rivian EDV 500/700, Mercedes-Benz eSprinter, Maserati Folgore ...). Misses: 4 scans print O for zero (match after O->0, not counted), 7 neighborhood EVs absent from EPA, 1 MY2027 order newer than the 2026-03 EPA edition."
+        mode: declared
+        reviewed:
+          correct: 18
+          checked: 18
+      - key: CARB LDV summary (MY, EPA test group) = EPA light-duty (MY, Certified Engine Family/Testgroup) (declared)
+        between:
+          - vemis-carb-ldv-eo-summary
+          - vemis-epa-ld-vehicle-certification
+        measured: "4,717/4,836 MY2014-2027 non-ZEV pairs match (MY2017 429/429, MY2022 397/397, MY2026 354/357; MY2027 198/309 because the EPA workbook is the 2026-03 edition); ZEV 806/1,100."
+        mode: declared
+      - key: CARB on-road HD EPA engine family = EPA heavy-duty Engine Family (declared)
+        between:
+          - vemis-carb-hd-offroad-eo-summary
+          - vemis-epa-hd-engine-certification
+        measured: "715/937 MY2015-2027 CARB engine families match (MY2015 0/124 since the EPA workbook holds 3 MY2015 families; MY2021 82/82, MY2024 63/63); CARB signed a median 28 days after EPA issued (635 later, 9 same day, 66 earlier). Hand check 10/10 same manufacturer and engine (Navistar appears as International Motors at EPA)."
+        mode: declared
+        reviewed:
+          correct: 10
+          checked: 10
+      - key: ZEV order PDF EPA test group = CARB LDV summary EPA test group (same publisher, declared)
+        between:
+          - vemis-carb-ldv-zev-eo-pdfs
+          - vemis-carb-ldv-eo-summary
+        measured: "30/30 PDFs yield a labelled test group; 25/30 equal the workbook row exactly, the 5 others are scans printing O for zero."
+        mode: declared
+    taxonomy:
+      - "authority: EPA certificate of conformity (federal, 49-state) | CARB executive order (California and CAA section 177 states) | EPA certification region code in the test results (federal, California + 177 states)"
+      - "standard: Federal Tier 2 bin | Federal Tier 3 bin (LD and HD class 2b/3) | CARB LEV III / LEV IV category (ULEV70, SULEV30 ...) | ZEV / NEV | HD Omnibus Low NOx | Pre-Omnibus | Omnibus exemptions | Alternative Pathway"
+      - "vehicle class: PC | LDT1-4 | MDPV | MDV | HD engine service class (light, medium, heavy heavy-duty; Otto or diesel)"
+      - "fuel: gasoline | diesel | CNG | LNG | LPG/propane | flexible fuel | hybrid | plug-in hybrid | battery electric | fuel cell"
+    agent_questions:
+      - "Which certificate covers a 2022 Ford Mustang Mach-E RWD, under which test group, for which authority and standard? (measured: CARB A-010-2373 and EPA NFMXV00.0B3R-069 share test group NFMXV00.0B3R)"
+      - "Is this test group certified in California as well as federally, and to what LEV category vs Tier 3 bin? (measured: 4,717/4,836 CARB non-ZEV test groups MY2014-2027 have the EPA counterpart)"
+      - "Which heavy-duty engine families are Omnibus Low NOx compliant in California, and when did EPA and CARB certify them? (measured: 78 Omnibus Low NOx orders; CARB median 28 days after EPA)"
+      - "Which ZEV orders carry the Emergency Vehicle Emissions Regulation caveat on Advanced Clean Cars II? (measured: 5 of 30 sampled orders, all MY2025-2027)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-19.md
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.py
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json
+      - docs/sources/pipeline/evidence/2026-12-19/vemis_handcheck.json
+    next_action: "Test group and engine family names are printed by both agencies and link automatically at the certificate-family level; models covered are compared, not merged. Parse all 1,169 MY2019-2027 ZEV order PDFs and find the non-ZEV order PDF paths; load the EPA archives (1979-2013 LD, 1982-2016 HD) and the test results certification region; join CARB OFCI to EPA nonroad CI. Re-try fueleconomy.gov (emissions.csv efid) and EEA discodata (type-approval numbers) when they answer; look for Canada (ECCC) and EU type-approval registers as further members."

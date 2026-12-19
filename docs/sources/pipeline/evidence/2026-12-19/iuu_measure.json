@@ -1,0 +1,977 @@
+{
+ "ccamlr": {
+  "lists": {
+   "contracting_party": {
+    "activity_chars": 0,
+    "activity_entries": 0,
+    "previous_names_total": 0,
+    "records": 0,
+    "sample_vessel_names": [],
+    "url": "https://www.ccamlr.org/en/compliance/contracting-party-iuu-vessel-list",
+    "with_call_sign": 0,
+    "with_imo_field_filled": 0,
+    "with_owner_text": 0,
+    "with_previous_names": 0,
+    "with_valid_imo": 0,
+    "year_listed": {}
+   },
+   "non_contracting_party": {
+    "activity_chars": 3059,
+    "activity_entries": 97,
+    "previous_names_total": 82,
+    "records": 18,
+    "sample_vessel_names": [
+     "Amorinn",
+     "Antony",
+     "Asian Warrior",
+     "Atlantic Wind",
+     "Baroon"
+    ],
+    "url": "https://www.ccamlr.org/en/compliance/iuu-vessel-lists",
+    "with_call_sign": 16,
+    "with_imo_field_filled": 18,
+    "with_owner_text": 18,
+    "with_previous_names": 16,
+    "with_valid_imo": 18,
+    "year_listed": {
+     "2003": 4,
+     "2004": 2,
+     "2006": 2,
+     "2007": 3,
+     "2008": 1,
+     "2011": 1,
+     "2016": 3,
+     "2020": 1,
+     "2023": 1
+    }
+   }
+  }
+ },
+ "dataset": "iuu-fishing-vessel-listings",
+ "eu": {
+  "amending_acts_cited": 2,
+  "annex_rows": 206,
+  "bytes": 204816,
+  "eur_lex_direct": {
+   "bytes": 0,
+   "http_status": 202,
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2045/oj/eng"
+  },
+  "eur_lex_eli": "https://eur-lex.europa.eu/eli/reg_impl/2026/2045/oj/eng",
+  "listed_in_rfmo_counts": {
+   "CCAMLR": 18,
+   "CCSBT": 155,
+   "GFCM": 198,
+   "IATTC": 203,
+   "ICCAT": 161,
+   "ICCAT NAFO": 1,
+   "IOTC": 201,
+   "NAFO": 202,
+   "NEAFC": 194,
+   "NPFC": 41,
+   "SEAFO": 25,
+   "SIOFA": 203,
+   "SPRFMO": 1,
+   "WCPFC": 4
+  },
+  "manifestation": "https://publications.europa.eu/resource/cellar/dd55fd4a-b09d-11f1-b9e5-01aa75ed71a1.0006.03/DOC_1",
+  "recital_delisting_mentions": 4,
+  "rfmo_reference_counts": {
+   "IATTC": 17,
+   "ICCAT": 162,
+   "IOTC": 203,
+   "NPFC": 40
+  },
+  "rows_with_previous_name_note": 60,
+  "rows_with_rfmo_reference": 204,
+  "rows_with_valid_imo_first": 46,
+  "text_chars": 60654,
+  "url": "https://publications.europa.eu/resource/celex/32026R2045"
+ },
+ "fetched": {
+  "ccamlr_contracting_party": {
+   "bytes": 25352,
+   "sha256": "f04f9263c4800f28d6e70eb78190e556d35422e8fe8e26a0fafa207b784176a1",
+   "url": "https://www.ccamlr.org/en/compliance/contracting-party-iuu-vessel-list"
+  },
+  "ccamlr_non_contracting_party": {
+   "bytes": 55164,
+   "sha256": "80e098c332251b4bc0d491a575fd267c0aca5bea7b11d08eb785b98daf436a03",
+   "url": "https://www.ccamlr.org/en/compliance/iuu-vessel-lists"
+  },
+  "ccsbt_pdf": {
+   "bytes": 762447,
+   "sha256": "ebd2cfbfc06c793768c45dd7657d048b5f2cfd29a24e93e293f28d6b2a5554b7",
+   "url": "https://www.ccsbt.org/sites/default/files/userfiles/file/docs_english/CCSBT%20IUU%20List.pdf"
+  },
+  "eu_2026_2045_xhtml": {
+   "bytes": 204816,
+   "sha256": "c3842abab3005e17bfa0e207d8cf4795fd14448a1a2528696bc80966cf96f40a",
+   "url": "https://publications.europa.eu/resource/cellar/dd55fd4a-b09d-11f1-b9e5-01aa75ed71a1.0006.03/DOC_1"
+  },
+  "gated_ccsbt": {
+   "bytes": 34021,
+   "sha256": "ebc2ca9591b042653c14ff2d0b1bcd27d6e5a149dd1effd2a128123db5fd7327",
+   "url": "https://www.ccsbt.org/en/content/iuu-vessel-lists"
+  },
+  "gated_gfcm": {
+   "bytes": 64744,
+   "sha256": "cea5aed4126df261907ad074f96c97b0f6d20c1e775e8b27fb6f04aebb5318b7",
+   "url": "https://www.fao.org/gfcm/data/public/fishing-fleet-and-ports/iuu-vessel-list/en"
+  },
+  "gated_iattc": {
+   "bytes": 90260,
+   "sha256": "31a5ed594eeee8348709838a2b7b35364fc0c49e0d60ad90ca454d2367cb7ae9",
+   "url": "https://www.iattc.org/en-US/Management/Vessel-register?shortcut=IUU"
+  },
+  "gated_neafc_blist": {
+   "bytes": 38586,
+   "sha256": "afbf12993c38ae8debb4e71bce23f51209d047bca0961d0de3f0d8bd4df3cf55",
+   "url": "https://www.neafc.org/mcs/iuu/blist"
+  },
+  "gated_sprfmo": {
+   "bytes": 12198,
+   "sha256": "29eb8a59f233e39c728de34e2f50658206a5e84447ed73c12b75e57c04d2b621",
+   "url": "https://www.sprfmo.int/fisheries/conservation-and-management-measures/cmm-04-iuu-fishing/iuu-lists/"
+  },
+  "gated_tmt_download": {
+   "bytes": 9685,
+   "sha256": "366bac6843b35231e17a83147b8290fc13a9ec10afc75c75f61017e1a7252a83",
+   "url": "https://iuu-vessels.org/Home/Download"
+  },
+  "gated_wcpfc": {
+   "bytes": 239061,
+   "sha256": "394b85a61c093f7011bd3b0dc918392361c1ead7d51c6bcc581fa6ce8539d0dd",
+   "url": "https://www.wcpfc.int/vessels/iuu-vessel-list"
+  },
+  "iccat_page": {
+   "bytes": 15926,
+   "sha256": "0669f3d28d89961ab1f50f4b4a33f7269385cadb7a7a008f3f5e8a2f49d31165",
+   "url": "https://www.iccat.int/en/IUU.asp"
+  },
+  "iccat_xlsx": {
+   "bytes": 75635,
+   "sha256": "4b554f0016fbf6b245e34a794f4bc97f20c325f02d64a924d425eae8720f7d89",
+   "url": "https://www.iccat.int/Data/IUU/IUU.xlsx"
+  },
+  "iotc_pdf": {
+   "bytes": 1292646,
+   "sha256": "1a7bd391f75e37fe9fd8940779b31391b29ef6258062815469615c987ae2b883",
+   "url": "https://www.iotc.org/sites/default/files/documents/compliance/vessel_lists/IUU%20lists/IOTC_IUU_Vessels_List_20260515%28E%2BF%29.pdf"
+  },
+  "nafo_xlsx": {
+   "bytes": 23470,
+   "sha256": "44ee1418c02629bdf011e0766c57d08a2c2656ffa830c05e7dda56b9d694e72d",
+   "url": "https://www.nafo.int/Portals/0/PDFs/Fisheries/IUU/IUUList-NAFO-01-June-2026.xlsx?ver=vww-RBAHn_h13i4UqDhHTA%3d%3d"
+  },
+  "neafc_crosslist_pdf": {
+   "bytes": 200393,
+   "sha256": "e9ba0974ccbbcc50597ab6a7440dfa791e79171cdbdb4a82668e3823f6da4ab7",
+   "url": "https://www.neafc.org/system/files/Confirmed%20IUU%20List%20B%20vessels%20listed%20by%20other%20RFMOs%20Article%2044.6%2027%20May%202026.pdf"
+  },
+  "noaa_rtc_2026": {
+   "bytes": 2405254,
+   "sha256": "0452f6fe5af9c9484b99749da88ea63fe2fae6bf5dc1078bb4d15ac029f219a4",
+   "url": "https://www.fisheries.noaa.gov/s3/2026-07/report-to-congress-intl-fish-mgmt-june2026-508.pdf"
+  },
+  "npfc_pdf": {
+   "bytes": 3991631,
+   "sha256": "f28be6be73ac438507e732f3c1fc773a619541f21831cb2ef8d87a323d5bf91b",
+   "url": "https://www.npfc.int/system/files/2026-07/2026%20NPFC%20IUU%20VesselList_20260417.pdf"
+  },
+  "psc_med_mou_current": {
+   "bytes": 14912,
+   "sha256": "948da796733b0f362af0ae51cc66d33c29e028b4e7d4a25e3339eb1a335f3997",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/detention/getCurrentDetentions.json"
+  },
+  "psc_paris_mou_current": {
+   "bytes": 604932,
+   "sha256": "0dd86698c200a14ee27dfcd1838ff176d921fd2fb26866e2f19a1588f29e9163",
+   "url": "https://portal.emsa.europa.eu/o/portlet-public/rest/detention/getCurrentDetentions.json"
+  },
+  "siofa_pdf": {
+   "bytes": 742744,
+   "sha256": "a518666709b47d8638c6e1800f38df85e6c6e2ad26f51abb0b1b19a3ae47e6a0",
+   "url": "https://siofa.org/sites/default/files/SIOFA-IUU-Vessels-List-2026-07-17.pdf"
+  },
+  "t_ccsbt": {
+   "bytes": 31972,
+   "sha256": "3a95b8877051cbba8b5238d43f3362d05ccdf0397d1be8388b90ba585a8bad3a",
+   "url": "https://www.ccsbt.org/en/content/disclaimer-and-copyright"
+  },
+  "t_ec": {
+   "bytes": 154912,
+   "sha256": "40a444700b0bbb2dfb91513d1c6e3f98bcf87d4fa29cbc75512dc8b9a9a1280b",
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "t_nafo": {
+   "bytes": 77879,
+   "sha256": "3b297d560fd670a70d2e400e8a67a606bc5d838099bb10099df5ed17cfe8ec43",
+   "url": "https://www.nafo.int/Terms"
+  },
+  "t_neafc": {
+   "bytes": 33303,
+   "sha256": "4ae1fe1b956791b599ad7beacbc347fbda367f20c7c9acd8f779172abc80fb7c",
+   "url": "https://www.neafc.org/policies/terms"
+  },
+  "t_noaa": {
+   "bytes": 139300,
+   "sha256": "6703565fc619475c92630bea15181d2548fbdaacc72ad8d11f517ab12f70a694",
+   "url": "https://www.fisheries.noaa.gov/website-policies-and-disclaimers"
+  },
+  "t_tmt_disclaimer": {
+   "bytes": 103157,
+   "sha256": "be7906778697491777acff0ea03faa383eeeece9ab1c01568cdaaf9aed838fe5",
+   "url": "https://iuu-vessels.org/Content/Disclaimer.pdf"
+  }
+ },
+ "gated_or_red": {
+  "ccsbt": {
+   "bytes": 34021,
+   "challenge": false,
+   "email_reason_form": false,
+   "powerbi_iframe": false,
+   "url": "https://www.ccsbt.org/en/content/iuu-vessel-lists",
+   "valid_imos_in_page": 0
+  },
+  "ccsbt_pdf": {
+   "bytes": 762447,
+   "valid_imos": 33
+  },
+  "gfcm": {
+   "bytes": 64744,
+   "challenge": false,
+   "email_reason_form": false,
+   "powerbi_iframe": true,
+   "url": "https://www.fao.org/gfcm/data/public/fishing-fleet-and-ports/iuu-vessel-list/en",
+   "valid_imos_in_page": 0
+  },
+  "iattc": {
+   "bytes": 90260,
+   "challenge": false,
+   "email_reason_form": false,
+   "powerbi_iframe": false,
+   "url": "https://www.iattc.org/en-US/Management/Vessel-register?shortcut=IUU",
+   "valid_imos_in_page": 0
+  },
+  "iattc_ajax": {
+   "http_status": 404,
+   "url": "https://www.iattc.org/en-US/Vessel/FilterIUUBy?type=IUU"
+  },
+  "neafc_blist": {
+   "bytes": 38586,
+   "challenge": false,
+   "email_reason_form": false,
+   "powerbi_iframe": false,
+   "url": "https://www.neafc.org/mcs/iuu/blist",
+   "valid_imos_in_page": 6
+  },
+  "neafc_crosslist_pdf": {
+   "bytes": 200393,
+   "valid_imos": 22
+  },
+  "seafo": {
+   "http_status": 503,
+   "url": "http://www.seafo.org/media/8508683f-678c-479a-aae4-5d38be52ab98/SEAFOweb/pdf/IUU/SEAFO%20IUU%20vessel%20list%202025_pdf"
+  },
+  "sprfmo": {
+   "bytes": 12198,
+   "challenge": true,
+   "email_reason_form": false,
+   "powerbi_iframe": false,
+   "url": "https://www.sprfmo.int/fisheries/conservation-and-management-measures/cmm-04-iuu-fishing/iuu-lists/",
+   "valid_imos_in_page": 0
+  },
+  "tmt_download": {
+   "bytes": 9685,
+   "challenge": false,
+   "email_reason_form": true,
+   "powerbi_iframe": false,
+   "url": "https://iuu-vessels.org/Home/Download",
+   "valid_imos_in_page": 0
+  },
+  "wcpfc": {
+   "bytes": 239061,
+   "challenge": false,
+   "email_reason_form": false,
+   "powerbi_iframe": false,
+   "url": "https://www.wcpfc.int/vessels/iuu-vessel-list",
+   "valid_imos_in_page": 0
+  }
+ },
+ "iccat": {
+  "active_true": 166,
+  "addinfo_chars": 14363,
+  "addinfo_filled": 138,
+  "addinfo_median_chars": 43,
+  "columns": [
+   "VesIUUID",
+   "ICCATID",
+   "VesselName",
+   "FlagIUU",
+   "Gear",
+   "IRCS",
+   "IMONo",
+   "LOAm",
+   "OwnerName",
+   "OwnerAddress",
+   "OwnerPlaceRegistration",
+   "OperatorName",
+   "OperatorAddress",
+   "ActvDate",
+   "Activity",
+   "RepFlag",
+   "RepRFMO",
+   "Area",
+   "ActvLat",
+   "ActvLon",
+   "ActvActions",
+   "ActvOutcome",
+   "AddInfo",
+   "Notes",
+   "DateFrom",
+   "DocRef",
+   "DocDate",
+   "Active"
+  ],
+  "imo_unknown": 124,
+  "listing_page": "https://www.iccat.int/en/IUU.asp",
+  "listing_page_total": 166,
+  "records": 166,
+  "reporting_rfmo": {
+   "Commission for the Conservation of Antarctic Marine Living Resources": 14,
+   "General Fisheries Commission for the Mediterranean": 2,
+   "Indian Ocean Tuna Commission": 98,
+   "Inter-American Tropical Tuna Commission": 12,
+   "International Commission for the Conservation of Atlantic Tunas": 28,
+   "South East Atlantic Fisheries Organisation": 8,
+   "Western and Central Pacific Fisheries Commission": 4
+  },
+  "url": "https://www.iccat.int/Data/IUU/IUU.xlsx",
+  "with_call_sign": 54,
+  "with_owner_named": 79,
+  "with_valid_imo": 40,
+  "year_included": {
+   "2003": 4,
+   "2004": 8,
+   "2005": 1,
+   "2006": 12,
+   "2007": 4,
+   "2008": 4,
+   "2009": 4,
+   "2010": 3,
+   "2011": 5,
+   "2013": 9,
+   "2015": 44,
+   "2016": 3,
+   "2017": 6,
+   "2018": 5,
+   "2019": 1,
+   "2020": 2,
+   "2021": 8,
+   "2022": 6,
+   "2023": 14,
+   "2024": 13,
+   "2025": 7,
+   "2026": 3
+  }
+ },
+ "iotc": {
+  "pdf_bytes": 1292646,
+  "records": 201,
+  "ref_years": {
+   "2005": 1,
+   "2007": 1,
+   "2008": 1,
+   "2010": 1,
+   "2013": 2,
+   "2014": 24,
+   "2015": 20,
+   "2017": 9,
+   "2018": 4,
+   "2019": 84,
+   "2021": 13,
+   "2022": 7,
+   "2023": 11,
+   "2024": 18,
+   "2025": 4,
+   "2026": 1
+  },
+  "segments_with_mr_mrs_ms": 11,
+  "text_chars": 127562,
+  "title": "IOTC IUU Vessels List_15-05-2026",
+  "url": "https://www.iotc.org/iotc-iuu-list",
+  "with_contravention_text": 62,
+  "with_valid_imo": 29
+ },
+ "joins": {
+  "ccamlr_to_iccat_imo_matches": [
+   {
+    "ccamlr_listed": "2003",
+    "ccamlr_name": "Asian Warrior",
+    "iccat_listed": "01/ene./2003",
+    "iccat_name": "ASIAN WARRIOR",
+    "iccat_reporting_rfmo": "Indian Ocean Tuna Commission",
+    "imo": "7322897",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2008",
+    "ccamlr_name": "Pescacisne 1, Pescacisne 2",
+    "iccat_listed": "01/ene./2008",
+    "iccat_name": "PESCACISNE 1 PESCACISNE 2 ",
+    "iccat_reporting_rfmo": "Indian Ocean Tuna Commission",
+    "imo": "9319856",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2004",
+    "ccamlr_name": "Atlantic Wind",
+    "iccat_listed": "01/ene./2004",
+    "iccat_name": "ATLANTIC WIND",
+    "iccat_reporting_rfmo": "Indian Ocean Tuna Commission",
+    "imo": "9042001",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2023",
+    "ccamlr_name": "Cobija",
+    "iccat_listed": "01/ene./2017",
+    "iccat_name": "COBIJA",
+    "iccat_reporting_rfmo": "South East Atlantic Fisheries Organisation",
+    "imo": "7330399",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2003",
+    "ccamlr_name": "Amorinn",
+    "iccat_listed": "01/ene./2003",
+    "iccat_name": "AMORINN",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "7036345",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2016",
+    "ccamlr_name": "Antony",
+    "iccat_listed": "01/ene./2016",
+    "iccat_name": "ANTONY",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "7236634",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2007",
+    "ccamlr_name": "Baroon",
+    "iccat_listed": "01/ene./2007",
+    "iccat_name": "BAROON",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "9037537",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2006",
+    "ccamlr_name": "Challenge",
+    "iccat_listed": "01/ene./2006",
+    "iccat_name": "CHALLENGE",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "6622642",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2007",
+    "ccamlr_name": "Good Hope",
+    "iccat_listed": "01/ene./2007",
+    "iccat_name": "GOOD HOPE",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "7020126",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2006",
+    "ccamlr_name": "Jinzhang",
+    "iccat_listed": "01/ene./2006",
+    "iccat_name": "JINZHANG",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "6607666",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2004",
+    "ccamlr_name": "Heavy Sea",
+    "iccat_listed": "01/ene./2004",
+    "iccat_name": "HEAVY SEA",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "7322926",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2011",
+    "ccamlr_name": "Koosha 4",
+    "iccat_listed": "01/ene./2011",
+    "iccat_name": "KOOSHA 4",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "7905443",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2003",
+    "ccamlr_name": "Limpopo",
+    "iccat_listed": "01/ene./2003",
+    "iccat_name": "LIMPOPO",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "7388267",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2016",
+    "ccamlr_name": "Northern Warrior",
+    "iccat_listed": "01/ene./2016",
+    "iccat_name": "NORTHERN WARRIOR",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "8808903",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2003",
+    "ccamlr_name": "Perlon",
+    "iccat_listed": "01/ene./2003",
+    "iccat_name": "PERLON",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "5062479",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2007",
+    "ccamlr_name": "Sea Urchin",
+    "iccat_listed": "01/ene./2007",
+    "iccat_name": "SEA URCHIN",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "7424891",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2016",
+    "ccamlr_name": "STS-50",
+    "iccat_listed": "20/feb./2025",
+    "iccat_name": "STS-50",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "8514772",
+    "name_equal_or_previous": true
+   },
+   {
+    "ccamlr_listed": "2020",
+    "ccamlr_name": "Nika",
+    "iccat_listed": "01/ene./2020",
+    "iccat_name": "NIKA",
+    "iccat_reporting_rfmo": "Commission for the Conservation of Antarctic Marine Living Resources",
+    "imo": "8808654",
+    "name_equal_or_previous": true
+   }
+  ],
+  "eu_cited_iccat_serials": {
+   "cited": 162,
+   "resolve_to_iccat_xlsx_ICCATID": 161,
+   "unresolved": [
+    "2006003"
+   ]
+  },
+  "eu_cited_iotc_refs": {
+   "cited": 203,
+   "resolve_to_iotc_pdf_ref": 195,
+   "unresolved": [
+    "2013003",
+    "2013004",
+    "3587",
+    "201943",
+    "201944",
+    "2016046",
+    "201963",
+    "41"
+   ]
+  },
+  "imo_in_2plus_bodies": 45,
+  "imo_pairwise": {
+   "CCAMLR~EU": {
+    "a_imos": 18,
+    "b_imos": 46,
+    "shared": 18
+   },
+   "CCAMLR~ICCAT": {
+    "a_imos": 18,
+    "b_imos": 40,
+    "shared": 18
+   },
+   "CCAMLR~IOTC": {
+    "a_imos": 18,
+    "b_imos": 29,
+    "shared": 10
+   },
+   "CCAMLR~NAFO": {
+    "a_imos": 18,
+    "b_imos": 44,
+    "shared": 18
+   },
+   "CCAMLR~NPFC": {
+    "a_imos": 18,
+    "b_imos": 4,
+    "shared": 0
+   },
+   "CCAMLR~SIOFA": {
+    "a_imos": 18,
+    "b_imos": 44,
+    "shared": 18
+   },
+   "ICCAT~EU": {
+    "a_imos": 40,
+    "b_imos": 46,
+    "shared": 40
+   },
+   "ICCAT~IOTC": {
+    "a_imos": 40,
+    "b_imos": 29,
+    "shared": 25
+   },
+   "ICCAT~NAFO": {
+    "a_imos": 40,
+    "b_imos": 44,
+    "shared": 40
+   },
+   "ICCAT~NPFC": {
+    "a_imos": 40,
+    "b_imos": 4,
+    "shared": 0
+   },
+   "ICCAT~SIOFA": {
+    "a_imos": 40,
+    "b_imos": 44,
+    "shared": 39
+   },
+   "IOTC~EU": {
+    "a_imos": 29,
+    "b_imos": 46,
+    "shared": 29
+   },
+   "IOTC~NPFC": {
+    "a_imos": 29,
+    "b_imos": 4,
+    "shared": 4
+   },
+   "IOTC~SIOFA": {
+    "a_imos": 29,
+    "b_imos": 44,
+    "shared": 29
+   },
+   "NAFO~EU": {
+    "a_imos": 44,
+    "b_imos": 46,
+    "shared": 44
+   },
+   "NAFO~IOTC": {
+    "a_imos": 44,
+    "b_imos": 29,
+    "shared": 29
+   },
+   "NAFO~NPFC": {
+    "a_imos": 44,
+    "b_imos": 4,
+    "shared": 4
+   },
+   "NAFO~SIOFA": {
+    "a_imos": 44,
+    "b_imos": 44,
+    "shared": 43
+   },
+   "NPFC~EU": {
+    "a_imos": 4,
+    "b_imos": 46,
+    "shared": 4
+   },
+   "NPFC~SIOFA": {
+    "a_imos": 4,
+    "b_imos": 44,
+    "shared": 4
+   },
+   "SIOFA~EU": {
+    "a_imos": 44,
+    "b_imos": 46,
+    "shared": 44
+   }
+  },
+  "imo_union_all_bodies": 46,
+  "imo_valid_by_body": {
+   "CCAMLR": 18,
+   "EU": 46,
+   "ICCAT": 40,
+   "IOTC": 29,
+   "NAFO": 44,
+   "NPFC": 4,
+   "SIOFA": 44
+  },
+  "name_agreement_on_imo_match": {
+   "CCAMLR~ICCAT": {
+    "name_or_previous_name_equal": 18,
+    "pairs": 18
+   },
+   "CCAMLR~NAFO": {
+    "name_or_previous_name_equal": 18,
+    "pairs": 18
+   },
+   "ICCAT~EU": {
+    "name_or_previous_name_equal": 35,
+    "pairs": 40
+   },
+   "ICCAT~NAFO": {
+    "name_or_previous_name_equal": 37,
+    "pairs": 40
+   },
+   "IOTC~EU": {
+    "name_or_previous_name_equal": 24,
+    "pairs": 29
+   },
+   "NAFO~EU": {
+    "name_or_previous_name_equal": 39,
+    "pairs": 44
+   }
+  },
+  "noaa_names_to_lists": {
+   "hits": {
+    "Ahmed Marzok": [],
+    "Alpha Crux": [],
+    "Humility": [],
+    "Kiki": [
+     "EU",
+     "ICCAT",
+     "IOTC",
+     "NAFO"
+    ],
+    "Lucas": [
+     "EU",
+     "ICCAT",
+     "NAFO"
+    ],
+    "Ocean Sentinel": [],
+    "Palmer": [],
+    "Queen Mary": [],
+    "Wan Tong": [
+     "IOTC",
+     "NAFO"
+    ]
+   },
+   "names_extracted": 9,
+   "names_on_a_list": 3
+  }
+ },
+ "nafo": {
+  "columns": [
+   "IMO Number",
+   "Name",
+   "Previous Name(s)",
+   "Flag",
+   "Previous Flag(s)",
+   "IRCS",
+   "Previous IRCS",
+   "Original Date listed",
+   "Originating RFMO",
+   "Additional Information"
+  ],
+  "file": "IUUList-NAFO-01-June-2026.xlsx",
+  "originating_rfmo": {
+   "CCAMLR": 13,
+   "CCAMLR/ SEAFO (2012)": 1,
+   "CCAMLR/IOTC (2015)": 3,
+   "GFCM": 1,
+   "IATTC": 12,
+   "ICCAT": 28,
+   "IOTC": 93,
+   "NEAFC/NAFO": 6,
+   "NPFC": 40,
+   "SEAFO / IOTC (2019) / CCAMLR (2023)": 1,
+   "SIOFA": 1,
+   "WCPFC": 2,
+   "WCPFC (2009)/ IOTC (2015)": 1,
+   "WCPFC/ IATTC": 1
+  },
+  "records": 203,
+  "url": "https://www.nafo.int/Fisheries/IUU",
+  "with_call_sign": 59,
+  "with_previous_names": 40,
+  "with_valid_imo": 44
+ },
+ "noaa_rtc": {
+  "iuu_vessel_list_phrases": 12,
+  "landing": "https://www.fisheries.noaa.gov/international/international-affairs/report-iuu-fishing-bycatch-and-shark-catch",
+  "pages_text_marker": true,
+  "pdf_bytes": 2405254,
+  "rfmo_mentions": {
+   "CCAMLR": 33,
+   "CCSBT": 3,
+   "GFCM": 0,
+   "IATTC": 44,
+   "ICCAT": 127,
+   "IOTC": 16,
+   "NAFO": 24,
+   "NEAFC": 3,
+   "NPFC": 26,
+   "SEAFO": 3,
+   "SIOFA": 7,
+   "SPRFMO": 18,
+   "WCPFC": 26
+  },
+  "text_chars": 237897,
+  "url": "https://www.fisheries.noaa.gov/s3/2026-07/report-to-congress-intl-fish-mgmt-june2026-508.pdf",
+  "valid_imos_in_text": [],
+  "vessel_names_extracted": [
+   "Ahmed Marzok",
+   "Alpha Crux",
+   "Humility",
+   "Kiki",
+   "Lucas",
+   "Ocean Sentinel",
+   "Palmer",
+   "Queen Mary",
+   "Wan Tong"
+  ],
+  "vessel_word": 245
+ },
+ "npfc": {
+  "listing_years_in_dates": {
+   "2016": 13,
+   "2017": 23,
+   "2018": 4,
+   "2026": 2
+  },
+  "patrol_or_sighting_phrases": 50,
+  "pdf_bytes": 3991631,
+  "summary_of_activities_headers": 40,
+  "text_chars": 33042,
+  "updated": "17 April 2026",
+  "url": "https://www.npfc.int/2026-iuu-vessel-list",
+  "valid_imos": [
+   "8214645",
+   "8819691",
+   "8907888",
+   "9017666"
+  ]
+ },
+ "psc_cross_dataset": {
+  "med_mou_current": {
+   "detentions": 9,
+   "overlap_with_iuu_imos": [],
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/detention/getCurrentDetentions.json",
+   "valid_imos": 9
+  },
+  "paris_mou_current": {
+   "detentions": 58,
+   "overlap_with_iuu_imos": [],
+   "url": "https://portal.emsa.europa.eu/o/portlet-public/rest/detention/getCurrentDetentions.json",
+   "valid_imos": 55
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 28,
+  "made_this_run": 5,
+  "source_bodies": 27
+ },
+ "run": "2026-12-19",
+ "siofa": {
+  "first_update_line": "16-07-2026 Updates to the SIOFA IUU Vessel list following notifications from the IOTC ",
+  "pdf_bytes": 742744,
+  "text_chars": 55524,
+  "url": "https://siofa.org/mcs/iuu-vessels",
+  "valid_imos": 44
+ },
+ "terms": {
+  "ccamlr_footer": {
+   "bytes": 55164,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Copyright - the Commission for the Conservation of Antarctic Marine Living Resources 2026, All rights reserved.": true
+   },
+   "url": "https://www.ccamlr.org/en/compliance/iuu-vessel-lists"
+  },
+  "ccsbt": {
+   "bytes": 31972,
+   "http_status": 200,
+   "keyword_sentences": [
+    "No part may be reproduced by any process without prior written permission from the CCSBT.",
+    "Requests and enquires concerning reproduction and rights should be addressed to: The Executive Secretary Commission for the Conservation of Southern Bluefin Tuna PO Box 37 Deakin West ACT 2600 Australia Telephone: (61 2) 6282 8396 Fax: (61 2) 6100 9461 About Disclaimer & Copyright Contact Details Links Back to top ^"
+   ],
+   "quotes": {
+    "No part may be reproduced by any process without prior written permission from the CCSBT.": true
+   },
+   "url": "https://www.ccsbt.org/en/content/disclaimer-and-copyright"
+  },
+  "eu_commission": {
+   "bytes": 154912,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Privacy policy Copyright notice © European Union, 1995-2026 The Commission's reuse policy is implemented by the Commission Decision of 12 December 2011 on the reuse of Commission documents .",
+    "This means that reuse is allowed, provided appropriate credit is given and changes are indicated.",
+    "Software or documents covered by industrial property rights, such as patents, trade marks, registered designs, logos and names, are excluded from the Commission's reuse policy and are not licensed to you."
+   ],
+   "quotes": {
+    "This means that reuse is allowed, provided appropriate credit is given and changes are indicated.": true
+   },
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "nafo": {
+   "bytes": 77879,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Materials uploaded to a Communication Service may be subject to posted limitations on usage, reproduction and/or dissemination.",
+    "COPYRIGHT AND TRADEMARK NOTICES: All contents of the Northwest Atlantic Fisheries Organization Web Site are: and/or its suppliers.",
+    "NOTICES AND PROCEDURE FOR MAKING CLAIMS OF COPYRIGHT INFRINGEMENT Pursuant to Title 17, United States Code, Section 512(c)(2), notifications of claimed copyright infringement under United States copyright law should be sent to Service Provider's Designated Agent.",
+    "See Notice and Procedure for Making Claims of Copyright Infringement.",
+    "Go to top Copyright (c) 2026 Northwest Atlantic Fisheries Organization Terms Of Use | Privacy Statement Login"
+   ],
+   "quotes": {
+    "You may not obtain or attempt to obtain any materials or information through any means not intentionally made available or provided for through the Northwest Atlantic Fisheries Organization Web Sites.": true
+   },
+   "url": "https://www.nafo.int/Terms"
+  },
+  "neafc": {
+   "bytes": 33303,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Reproduction is prohibited other than in accordance with the copyright notice, which forms part of these terms and conditions.",
+    "All trademarks, data and information reproduced in this website, which are not the property of, or licensed to the operator, are acknowledged on the website Unauthorised use of this website may give rise to a claim for damages and/or be a criminal offence.",
+    "Information Security and Management System for NEAFC --> Cookie Policy Terms and Conditions Data Protection Copyright © 2011 North East Atlantic Fisheries Commission (NEAFC) All rights reserved."
+   ],
+   "quotes": {
+    "Reproduction is prohibited other than in accordance with the copyright notice, which forms part of these terms and conditions.": true
+   },
+   "url": "https://www.neafc.org/policies/terms"
+  },
+  "noaa": {
+   "bytes": 139300,
+   "http_status": 200,
+   "keyword_sentences": [
+    "National On This Page Linking Policy/Disclaimer Copyright Policy Other Disclaimers More Information Linking Policy/Disclaimer When you see this icon on our site, it means you are leaving the .gov domain.",
+    "These particular external links must: Be necessary for presenting agency information or performing agency functions Provide accurate, relevant, and complete information Remain active and continue to provide information that is objective, useful, and reliable for visitors to our website Copyright Policy Information created by the U.S.",
+    "government websites is not subject to copyright in the United States.",
+    "When necessary, however, we post externally produced materials including text and graphics with permission from the copyright holder.",
+    "Website Text Most of the text found on our webpages or in publications for download is not protected by copyright in the United States.",
+    "Please note that copyrighted material may not be used in whole or in part without the express written permission of the copyright holder."
+   ],
+   "quotes": {
+    "Information presented on this website is considered public information and may be distributed or copied, unless specifically noted otherwise.": true
+   },
+   "url": "https://www.fisheries.noaa.gov/website-policies-and-disclaimers"
+  },
+  "silent": {
+   "ccamlr": [
+    404,
+    404
+   ],
+   "note": "No terms, copyright or legal-notice link on the CCAMLR, ICCAT, IOTC, NPFC or SIOFA list pages; the two CCAMLR guesses are recorded with their status."
+  },
+  "tmt_disclaimer": {
+   "quotes": {
+    "It is emphasized that all content obtained from this website must be sourced appropriately.": true
+   },
+   "url": "https://iuu-vessels.org/Content/Disclaimer.pdf"
+  }
+ }
+}

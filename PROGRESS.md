@@ -1,6 +1,31 @@
 # Progress
 
-## Current session — 2026-12-13: daily dataset scout (round 42)
+## Current session — 2026-12-19: daily dataset scout (round 43)
+
+- **Step 0.** PR #119 was green and Codex-clean on `10c5ff1`. No round was recorded from 2026-12-14 to 2026-12-18. `main` had two new commits (Health Canada no-longer-listed notices, the `automation_runs` containment record); the merge was clean. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`, so no archive workflow was dispatched.
+- **Health.** No regression.
+  - FDA synced 2026-12-19 12:18Z. Newest report is 2026-12-09, equal to openFDA, and the gap is 2/2/1.
+  - CPSC: 10,144 = 10,144, newest 2026-12-17, complete back to 1973.
+  - Health Canada: newest 2026-12-18 on both sides, 5,268 held = 5,267 listed + 1 no longer listed. Declared cross-agency links: 362.
+- **Capture gap still open.** Health Canada consumer-type rows filed under other organisations are still outside the LIVE organisation filter. The fix needs its own reviewed PR.
+- **Stage advance.** `sec-8k-events` EVIDENCED → RIGHTS_DETERMINED (GREEN, `docs/sources/sec-8k-events-rights-record-20261219.md`).
+  - 327 filings: the full census of 87 Item 1.05 filings (EDGAR holds no more), plus the 120 most recent 1.03 and the 120 most recent 4.01 filings.
+  - Hand-checked precision on 20 held-out filings per item is 16/20 to 20/20 for 17 fields. Two fields are not served until fixed: the 1.03 event (10/20) and the 4.01 change date (12/20).
+  - The inputs were uploaded to R2 (`research/pipeline/2026-12-19/inputs.tar.gz`, 2,123,908 bytes, SHA-256 `89e3355f…`). They were read back, and the replay matched the committed results byte for byte.
+- **Added 6 data types at SCREENED:**
+  - `vessel-detentions`: Med MoU (1,353 detentions since 2020), Caribbean MoU, USCG PSIX (free text) and UK MCA notices. The IMO number joins are declared but small (Caribbean to USCG 2 ships with USCG detentions). Paris MoU, Tokyo MOU and Transport Canada stay RED.
+  - `iuu-fishing-vessel-listings`: CCAMLR, ICCAT, NAFO, IOTC, NPFC, SIOFA, the EU Union list and NOAA's report to Congress. The IMO number joins are declared and match fully (18/18, 29/29, 44/44). The EU cites ICCAT and IOTC reference numbers, 161/162 and 195/203 of which resolve.
+  - `oil-chemical-spill-incidents`: NOAA IncidentNews (4,953 incidents), US National Response Center reports and BSEE offshore incidents. 72/74 NRC report numbers cited in the NOAA narratives resolve (declared). Texas RRC and Alberta AER are RED.
+  - `securities-trading-halts`: SEC trading suspensions (1,351 orders), Wikidata CIKs, TWSE, TPEx and MOPS. This one is thin: every US exchange and FINRA halt feed is RED, and the joins rest on 1 match each.
+  - `vehicle-emissions-certifications`: EPA light-duty and heavy-duty certification and CARB executive orders (workbooks and ZEV order PDFs). The EPA test group cited by CARB is declared: 18/30 in the PDFs (all 18 hand-checked correct), 4,717/4,836 in the summary, and 715/937 for heavy duty.
+  - `taxonomic-names`: GBIF, ITIS, WoRMS, Catalogue of Life, NCBI and Plazi treatments (free text). Five declared cross-identifier joins have matches (for example the WoRMS TSN in ITIS 6/6, and Plazi's CoL id 15/17). GBIF to CoL by name is a candidate, 20/20.
+  - 46 new candidates: 22 SCREENED, 23 PARKED (9 RED, 11 gated or unreachable, 3 AMBER but gated) and 1 DISCOVERED. 14 existing candidates were re-measured.
+- **Widening.** France's RappelConso food notices were added to `food-and-health-recalls-global`. A GTIN join to openFDA food enforcement is declared, 13 notices with 20 FDA recall numbers (21/21). A brand join to UK FSA alerts is a candidate (16/39). USDA FSIS still answers 403 to every request; Singapore SFA is RED. The UK FSA API still gives its full history (1,395 alerts since 2018-01-09), but its oldest alert pages now answer 410.
+- **Test change.** Six genuine authority identifiers were added to the declared-identifier list in `tooling/test/source-pipeline.test.ts`: EPA test group, EPA engine family, ITIS TSN, NCBI taxid, WoRMS AphiaID and CoL usage id. The TPEx bond-code join and the MOPS join were set to candidate.
+- **Registry:** 945 candidates, 173 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 9,201 passed. `pnpm collector:policy:check` and `pnpm ingestion:check` pass. See `docs/sources/pipeline/research-2026-12-19.md`.
+
+## Previous session — 2026-12-13: daily dataset scout (round 42)
 
 - **Step 0.** PR #119 was red: `pnpm ingestion:check` found the generated hvac ingestion runtime stale after round 41's lockfile change. This is a deterministic failure. The digest was regenerated (`e8cc60c`) and regenerated again after today's new package. `main` had nothing new. `tropical-cyclones` is still the only plan without an archive; it waits for this PR's multi-part upload fix to reach `main`, so no archive workflow was dispatched.
 - **Health.** No regression.
