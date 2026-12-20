@@ -53,12 +53,15 @@ export function createTestDatabase(): { db: D1Database; sqlite: DatabaseSync } {
   return { db, sqlite };
 }
 
-export function createTestBucket(): R2Bucket & { objects: Map<string, string> } {
+export function createTestBucket(): R2Bucket & { objects: Map<string, string>; metadata: Map<string, Record<string, string> | undefined> } {
   const objects = new Map<string, string>();
+  const metadata = new Map<string, Record<string, string> | undefined>();
   return {
     objects,
-    async put(key, value) {
+    metadata,
+    async put(key, value, options) {
       objects.set(key, value);
+      metadata.set(key, options?.customMetadata);
       return {};
     },
     async get(key, options) {

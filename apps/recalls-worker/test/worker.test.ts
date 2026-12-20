@@ -450,9 +450,11 @@ describe('sync', () => {
   it('inserts, then touches unchanged records, then rewrites changed ones, keeping raw pages in R2', async () => {
     const env = makeEnv();
     let records: Array<Record<string, unknown>> = [FOOD];
-    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ results: records }), { status: 200 })));
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ meta: { last_updated: '2026-09-24', results: { skip: 0, limit: 1000, total: records.length } }, results: records }), { status: 200 })));
 
     expect(await syncWindow(env, 'food', '2026-09-01', '2026-09-30', '2026-09-26T00:00:00.000Z')).toMatchObject({ fetched: 1, inserted: 1, changed: 0 });
+    // The response envelope is archived with the page: the dataset's last_updated and the window total.
+    expect([...env.bucket.metadata.values()][0]).toMatchObject({ source: 'openfda-enforcement', source_last_updated: '2026-09-24', source_total: '1' });
     expect(await syncWindow(env, 'food', '2026-09-01', '2026-09-30', '2026-09-26T06:00:00.000Z')).toMatchObject({ fetched: 1, inserted: 0, changed: 0 });
     records = [{ ...FOOD, status: 'Terminated', termination_date: '20260925' }];
     expect(await syncWindow(env, 'food', '2026-09-01', '2026-09-30', '2026-09-26T12:00:00.000Z')).toMatchObject({ fetched: 1, inserted: 0, changed: 1 });

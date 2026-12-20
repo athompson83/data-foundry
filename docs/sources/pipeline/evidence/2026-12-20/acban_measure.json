@@ -1,0 +1,4254 @@
+{
+ "dataset": "air-carrier-safety-bans",
+ "easa_tco": {
+  "distinct_tco_codes": 752,
+  "icao_codes_present": false,
+  "last_updated": "01/12/2026 07:00:50",
+  "pages": 45,
+  "rows_with_tco_code": 752,
+  "states": 89,
+  "top_states": [
+   [
+    "United States of America",
+    186
+   ],
+   [
+    "United Kingdom",
+    73
+   ],
+   [
+    "Türkiye",
+    55
+   ],
+   [
+    "Canada",
+    32
+   ],
+   [
+    "China",
+    29
+   ],
+   [
+    "India",
+    25
+   ],
+   [
+    "San Marino",
+    24
+   ],
+   [
+    "Australia",
+    21
+   ]
+  ]
+ },
+ "eu_page": {
+  "celex_links": [
+   "32005R2111",
+   "32026R2791"
+  ],
+  "facts_and_figures": {
+   "airlines_currently_banned": 145,
+   "states_lacking_oversight": 16,
+   "updates_since_2006": 49
+  },
+  "list_dated": "10 December 2026",
+  "pdf_languages": 24
+ },
+ "eu_pdf": {
+  "chars": 31179,
+  "footnote_markers": 3,
+  "legal_notice_present": true,
+  "numeric_aoc_in_xlsx_with_leading_zeros_in_pdf": {
+   "BADR AIR TRANSPORT": "064",
+   "BADR AIRLINES": "035",
+   "FLY BAGHDAD": "007",
+   "IRAQI AIRWAYS": "001"
+  },
+  "pages": 12,
+  "xlsx_icao_codes": 84,
+  "xlsx_icao_codes_found_in_pdf": 84
+ },
+ "eu_xlsx": {
+  "annex_a_carriers": 145,
+  "annex_a_individually_listed_outside_state_entries": 6,
+  "annex_b": [
+   {
+    "aircraft_type_restricted": "All aircraft of type Fokker F100  and of type Boeing B747",
+    "aoc": "FS100",
+    "icao": "IRA",
+    "name": "IRAN AIR",
+    "registrations_restricted": "Aircraft of type Fokker F100 as mentioned on the AOC; aircraft of type Boeing B747 as mentioned on the AOC",
+    "state": "Iran",
+    "state_of_registry": "Iran"
+   },
+   {
+    "aircraft_type_restricted": "All fleet with the exception of: 2 aircraft of type TU- 204.",
+    "aoc": "GAC-AOC/KOR-01",
+    "icao": "KOR",
+    "name": "AIR KORYO",
+    "registrations_restricted": "All fleet with the exception of: P-632, P-633.",
+    "state": "North Korea",
+    "state_of_registry": "North Korea"
+   }
+  ],
+  "annex_b_carriers": 2,
+  "aoc_digits_only": 28,
+  "by_state": [
+   [
+    "Tanzania",
+    33
+   ],
+   [
+    "Russia",
+    22
+   ],
+   [
+    "Nepal",
+    20
+   ],
+   [
+    "Libya",
+    15
+   ],
+   [
+    "Democratic Republic of the Congo (DRC)",
+    13
+   ],
+   [
+    "Suriname",
+    8
+   ],
+   [
+    "Armenia",
+    7
+   ],
+   [
+    "Angola",
+    6
+   ],
+   [
+    "Sudan",
+    4
+   ],
+   [
+    "Congo (Brazzaville)",
+    3
+   ],
+   [
+    "Iran",
+    2
+   ],
+   [
+    "Iraq",
+    2
+   ],
+   [
+    "Afghanistan",
+    2
+   ],
+   [
+    "Equatorial Guinea",
+    2
+   ],
+   [
+    "Eritrea",
+    2
+   ],
+   [
+    "Algeria",
+    1
+   ],
+   [
+    "Zimbabwe",
+    1
+   ],
+   [
+    "Venezuela",
+    1
+   ],
+   [
+    "Djibouti",
+    1
+   ],
+   [
+    "São Tomé and Príncipe",
+    1
+   ],
+   [
+    "North Korea",
+    1
+   ]
+  ],
+  "icao_unknown_or_blank": 63,
+  "state_entries": 17,
+  "state_entries_all_carriers": 16,
+  "state_entries_detail": [
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Afghanistan"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": "TAAG Angola Airlines and Heli Malongo",
+    "state": "Angola"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Armenia"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Congo (Brazzaville)"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Democratic Republic of the Congo (DRC)"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Djibouti"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Equatorial Guinea"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Eritrea"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Liberia"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Libya"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Nepal"
+   },
+   {
+    "all_carriers": false,
+    "exceptions_text": null,
+    "state": "Russia"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "São Tomé and Príncipe"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Sierra Leone"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Sudan"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Suriname"
+   },
+   {
+    "all_carriers": true,
+    "exceptions_text": null,
+    "state": "Tanzania"
+   }
+  ],
+  "states_with_listed_carriers": 21,
+  "with_aoc": 146,
+  "with_valid_icao": 84
+ },
+ "fetched": {
+  "cellar_32006R0474": {
+   "bytes": 188502,
+   "sha256": "9057b3b96f0928bdc59d0880e5076c9e12b858a0b91809352e4a08afa61ba2c0",
+   "url": "https://publications.europa.eu/resource/celex/32006R0474"
+  },
+  "cellar_32006R0910": {
+   "bytes": 157325,
+   "sha256": "e2ac76ed4d6cb0c056c244dc0446f1801e3a6f60bed1502d749fe0d8ae2a3274",
+   "url": "https://publications.europa.eu/resource/celex/32006R0910"
+  },
+  "cellar_32006R1543": {
+   "bytes": 163786,
+   "sha256": "9907c013d1af343cf747a314676cc7f41584c9c5369969e9011907d3226412ec",
+   "url": "https://publications.europa.eu/resource/celex/32006R1543"
+  },
+  "cellar_32007R0235": {
+   "bytes": 121271,
+   "sha256": "5288683169a887e677581ae7b437709724b6ff6c4dbac129006f1fe353ef66b5",
+   "url": "https://publications.europa.eu/resource/celex/32007R0235"
+  },
+  "cellar_32007R0787": {
+   "bytes": 182783,
+   "sha256": "bb15c48902975e42a8aeca8613a7947ed81ab3e8805310bb49219b315eaeffdc",
+   "url": "https://publications.europa.eu/resource/celex/32007R0787"
+  },
+  "cellar_32007R1043": {
+   "bytes": 135838,
+   "sha256": "36cdd1d8dd9209231302fc5656b19547f6a293e9bfb3518415bcd0ca8505b25c",
+   "url": "https://publications.europa.eu/resource/celex/32007R1043"
+  },
+  "cellar_32007R1400": {
+   "bytes": 155938,
+   "sha256": "81ad6ab187988dab8f7418ef8052b046bd67eca6aed17f70bbaf008c34d1afbe",
+   "url": "https://publications.europa.eu/resource/celex/32007R1400"
+  },
+  "cellar_32008R0331": {
+   "bytes": 174462,
+   "sha256": "a028261159ae2c760b36dac548e6f71b41647a1b720ded4ff62a5aa9ccda3a82",
+   "url": "https://publications.europa.eu/resource/celex/32008R0331"
+  },
+  "cellar_32008R0715": {
+   "bytes": 199899,
+   "sha256": "2a826c5b718fd1881fad35a8ca1014e04bf5b23d0bbfab89fba979487f5f89e9",
+   "url": "https://publications.europa.eu/resource/celex/32008R0715"
+  },
+  "cellar_32008R1131": {
+   "bytes": 165847,
+   "sha256": "31fe8c429ec97f40f87a183c15d718b9b5434acbd6748356ec34681e51dccfeb",
+   "url": "https://publications.europa.eu/resource/celex/32008R1131"
+  },
+  "cellar_32009R0298": {
+   "bytes": 261185,
+   "sha256": "897b4c4e2a30f326519fb437d899f84bbba32367a84deb1f79639faf23fed884",
+   "url": "https://publications.europa.eu/resource/celex/32009R0298"
+  },
+  "cellar_32009R0619": {
+   "bytes": 276189,
+   "sha256": "0ec8af76ee09431c008ef424a502d7e1c4f45743b8bd4ade39f47a06bb176898",
+   "url": "https://publications.europa.eu/resource/celex/32009R0619"
+  },
+  "cellar_32009R1144": {
+   "bytes": 297301,
+   "sha256": "b9c3b3b9b04e88587e6940e3e5efc142cfd84463fbeb641ecaab516c85951f41",
+   "url": "https://publications.europa.eu/resource/celex/32009R1144"
+  },
+  "cellar_32010R0273": {
+   "bytes": 313899,
+   "sha256": "f095e6c7d200191c330352352c79049f4f3429319e41f2d4a33e741f2ceb3eea",
+   "url": "https://publications.europa.eu/resource/celex/32010R0273"
+  },
+  "cellar_32010R0590": {
+   "bytes": 323521,
+   "sha256": "1a99e3f911c86563cb7f673a6ed1704d317107f44a748d04f2f0c27821a3d433",
+   "url": "https://publications.europa.eu/resource/celex/32010R0590"
+  },
+  "cellar_32010R0791": {
+   "bytes": 254188,
+   "sha256": "aa4ffb7b2c8bbc52d3a472490defcf4376eda7c6a8cd2d994ae9c4121c8703b7",
+   "url": "https://publications.europa.eu/resource/celex/32010R0791"
+  },
+  "cellar_32010R1071": {
+   "bytes": 356583,
+   "sha256": "0a2b078a2ca4345a1acca5dc3a83fc1862bc1e990e56a0433a996269df582424",
+   "url": "https://publications.europa.eu/resource/celex/32010R1071"
+  },
+  "cellar_32011R0390": {
+   "bytes": 365516,
+   "sha256": "fb9bd29f1f3f030c9ed6aa21507de550759cd8c49f80ee10353961d047fc3f5b",
+   "url": "https://publications.europa.eu/resource/celex/32011R0390"
+  },
+  "cellar_32011R1197": {
+   "bytes": 348504,
+   "sha256": "423cfb5801b70c93b37bd7b55df868c15ffc731561eedc7bde1d5f3faeebe41b",
+   "url": "https://publications.europa.eu/resource/celex/32011R1197"
+  },
+  "cellar_32012R0295": {
+   "bytes": 337623,
+   "sha256": "6330b4c11a7995275d1caec4745b7ace9a05164692b78b1a2dbcbb79ddddbf23",
+   "url": "https://publications.europa.eu/resource/celex/32012R0295"
+  },
+  "cellar_32012R1146": {
+   "bytes": 389240,
+   "sha256": "9be50c0c7d61fa449f53034e527598d46142d8fecee643d8432f4aad65c74bd3",
+   "url": "https://publications.europa.eu/resource/celex/32012R1146"
+  },
+  "cellar_32013R0659": {
+   "bytes": 343325,
+   "sha256": "5d7dbd1b565b38097036d1e4b2fec218dee0a19078cd35f1c57def5972728874",
+   "url": "https://publications.europa.eu/resource/celex/32013R0659"
+  },
+  "cellar_32013R1264": {
+   "bytes": 336252,
+   "sha256": "80ee451e555cad9a70881a1ca82410ef33d4e22db0010f8f72117ce26dd965e0",
+   "url": "https://publications.europa.eu/resource/celex/32013R1264"
+  },
+  "cellar_32014R0368": {
+   "bytes": 407936,
+   "sha256": "68d6b6d27a40e2dd6422765fecbf55d8dd4bb4c0671b8dd2c3d4f4344f9bef67",
+   "url": "https://publications.europa.eu/resource/celex/32014R0368"
+  },
+  "cellar_32014R1318": {
+   "bytes": 405556,
+   "sha256": "558aee7c99e26ffaaff2e4990981671e2888e36e53b5eb45f0c7bca6aa64ddcb",
+   "url": "https://publications.europa.eu/resource/celex/32014R1318"
+  },
+  "cellar_32015R1014": {
+   "bytes": 365877,
+   "sha256": "6a1c372ac2115360037e86c25d578c750e3c0a242df4e995bcb3d68108b16bbd",
+   "url": "https://publications.europa.eu/resource/celex/32015R1014"
+  },
+  "cellar_32015R2322": {
+   "bytes": 347540,
+   "sha256": "a9f28a062f3c44bfa4fd5c18f6bd84635baa8b180e858220cc93b8ac9a389810",
+   "url": "https://publications.europa.eu/resource/celex/32015R2322"
+  },
+  "cellar_32016R0963": {
+   "bytes": 365566,
+   "sha256": "7f8d199853c5c823f4c617d8153fa28a82f66d55c5cd40f28769899d159931f8",
+   "url": "https://publications.europa.eu/resource/celex/32016R0963"
+  },
+  "cellar_32016R2214": {
+   "bytes": 309086,
+   "sha256": "9e124783cc74fb58577c9fe34e62a4fb9d70dfa392a57e3a61d55edb66bd2ca2",
+   "url": "https://publications.europa.eu/resource/celex/32016R2214"
+  },
+  "cellar_32017R0830": {
+   "bytes": 291078,
+   "sha256": "47317bc1d19aec4dd3b44fe2c81189e3fdf1d929bfa17619897276a44822f997",
+   "url": "https://publications.europa.eu/resource/celex/32017R0830"
+  },
+  "cellar_32017R2215": {
+   "bytes": 266775,
+   "sha256": "7f67481fec399c10926e037eb467d498a313fbb41356aaf78dc97741efea7506",
+   "url": "https://publications.europa.eu/resource/celex/32017R2215"
+  },
+  "cellar_32018R0871": {
+   "bytes": 229637,
+   "sha256": "9cbfbcad8a24d13c66463f78617c9c2aefcc91d349e8d379a8296166d5b2201c",
+   "url": "https://publications.europa.eu/resource/celex/32018R0871"
+  },
+  "cellar_32018R1866": {
+   "bytes": 236762,
+   "sha256": "3e6c999a9199948f83d83e96d235c55316273b11f2d290e2b6e8ace83d0273bc",
+   "url": "https://publications.europa.eu/resource/celex/32018R1866"
+  },
+  "cellar_32019R0618": {
+   "bytes": 230112,
+   "sha256": "778d25b5acfcd61f037c76fc66c545263591dec26022e81f263faca54d571d81",
+   "url": "https://publications.europa.eu/resource/celex/32019R0618"
+  },
+  "cellar_32019R2105": {
+   "bytes": 203818,
+   "sha256": "4c807c4e26eae907289005f944b7f688074819212145531e35621ec0ea7ea777",
+   "url": "https://publications.europa.eu/resource/celex/32019R2105"
+  },
+  "cellar_32020R0736": {
+   "bytes": 203530,
+   "sha256": "b689b8c15e88a0f68f47d977abb8c0bfbcbc3a55fc72dda0cd1c95264cc992e6",
+   "url": "https://publications.europa.eu/resource/celex/32020R0736"
+  },
+  "cellar_32020R1992": {
+   "bytes": 166386,
+   "sha256": "f26d3d8a5a0c20b4c4920d2014789e8c4cb35428a181be9d65100cc6487bc697",
+   "url": "https://publications.europa.eu/resource/celex/32020R1992"
+  },
+  "cellar_32021R0883": {
+   "bytes": 183241,
+   "sha256": "574afe23c49b40e050b9f982f7f0012c9f8e3d737dfaeb0c714ebaa732003280",
+   "url": "https://publications.europa.eu/resource/celex/32021R0883"
+  },
+  "cellar_32021R2070": {
+   "bytes": 234536,
+   "sha256": "8bc338df8019a280bb962bf4894002b0906002d94235090bd7c1898f1ddfe7d5",
+   "url": "https://publications.europa.eu/resource/celex/32021R2070"
+  },
+  "cellar_32022R0594": {
+   "bytes": 155929,
+   "sha256": "7eb8b882bd4b41e07350e4f15ef1afcb1c90d5bd5c527095f6bb313c54a75936",
+   "url": "https://publications.europa.eu/resource/celex/32022R0594"
+  },
+  "cellar_32022R0862": {
+   "bytes": 208726,
+   "sha256": "780db1866dbd7829116a88d8eab9e6da7026c07a7a14b630237476c26720b1bc",
+   "url": "https://publications.europa.eu/resource/celex/32022R0862"
+  },
+  "cellar_32022R2295": {
+   "bytes": 178439,
+   "sha256": "35d8837d3280acbff6b0ce477aad80e8482b8cbb7249ed788acf9487bfc17f9b",
+   "url": "https://publications.europa.eu/resource/celex/32022R2295"
+  },
+  "cellar_32023R1111": {
+   "bytes": 181669,
+   "sha256": "12ca77557f5d1a02ca5c64e178cbc92d2687350e12fcda1c4cb909c9b4e532cc",
+   "url": "https://publications.europa.eu/resource/celex/32023R1111"
+  },
+  "cellar_32023R2691": {
+   "bytes": 223951,
+   "sha256": "8845d272fd51b219f94fe10bcc6cf5930815e95d1c720cac367deb98913c0fd7",
+   "url": "https://publications.europa.eu/resource/celex/32023R2691"
+  },
+  "cellar_32024R1601": {
+   "bytes": 220988,
+   "sha256": "7bd1cdf0a2e55b45482753750d6c9a5eef0b93ef934e257ed1e3b42d46c4464d",
+   "url": "https://publications.europa.eu/resource/celex/32024R1601"
+  },
+  "cellar_32024R3137": {
+   "bytes": 223918,
+   "sha256": "bca2c1e3616e29a0a04ce4cea86efe1b5f3b64a4a362dd743619bbdb00ae2eef",
+   "url": "https://publications.europa.eu/resource/celex/32024R3137"
+  },
+  "cellar_32025R1144": {
+   "bytes": 273053,
+   "sha256": "570b04e856819bceb43da55e13a243707f5d65a3cfbc77bc8e24140d011b6201",
+   "url": "https://publications.europa.eu/resource/celex/32025R1144"
+  },
+  "cellar_32025R2476": {
+   "bytes": 238316,
+   "sha256": "8bd32ca1df50546f9912e81a1b3b76306ab6617109fb8cc1b758bd59eb724d92",
+   "url": "https://publications.europa.eu/resource/celex/32025R2476"
+  },
+  "cellar_32026R1317": {
+   "bytes": 251567,
+   "sha256": "459ef1072842a9f2cf8afa2ba3b854c37820c8c691f18b9549d5f4c44b1eb1c3",
+   "url": "https://publications.europa.eu/resource/celex/32026R1317"
+  },
+  "cellar_32026R2791": {
+   "bytes": 232333,
+   "sha256": "51992afafed0ea3df1b01d9e33a9860992cbeb5592ff1e7993062b14411d908b",
+   "url": "https://publications.europa.eu/resource/celex/32026R2791"
+  },
+  "cellar_amending_acts": {
+   "bytes": 1191,
+   "sha256": "0f5e7608e9bffe627d167622a29feac5a7d5a40ea934d0d9506631205a521596",
+   "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E+SELECT+DISTINCT+%3Fcelex+%3Fdate+WHERE+%7B+%3Fact+cdm%3Aresource_legal_amends_resource_legal+%3Fbase+.+%3Fbase+cdm%3Aresource_legal_id_celex+%2232006R0474%22%5E%5E%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23string%3E+.+%3Fact+cdm%3Aresource_legal_id_celex+%3Fcelex+.+OPTIONAL+%7B+%3Fact+cdm%3Awork_date_document+%3Fdate+%7D+%7D+ORDER+BY+%3Fdate+%3Fcelex&format=text%2Fcsv"
+  },
+  "easa_tco_pdf": {
+   "bytes": 262295,
+   "sha256": "b8d666832e02ac2fb542aa0c119a06c4ef62326f1f260c93c29006489ce23569",
+   "url": "https://www.easa.europa.eu/download/tco-lists/TCO%20Status%20Report.pdf"
+  },
+  "ec_page": {
+   "bytes": 125888,
+   "sha256": "d13815650d1f5974f8d20470d7c7055a2687576a39c269bd75a07ea9e43916cf",
+   "url": "https://transport.ec.europa.eu/transport-themes/eu-air-safety-list_en"
+  },
+  "ec_pdf_en": {
+   "bytes": 318421,
+   "sha256": "32f68307310409c507789acbb56e6db92c771241cfbc695d4e3ef67bcc1589b8",
+   "url": "https://transport.ec.europa.eu/document/download/3195fabb-7575-4db9-85b9-ec5a77b481aa_en?filename=air-safety-list.pdf"
+  },
+  "ec_xlsx": {
+   "bytes": 28781,
+   "sha256": "d89f72268dc655483f3dd4c639f30df5fe9a919d8e087161b70cd4df19aee9de",
+   "url": "https://transport.ec.europa.eu/document/download/67b75752-d144-4366-9f4a-c04157840211_en?filename=air-safety-list.xlsx"
+  },
+  "icao_dataservices": {
+   "bytes": 40563,
+   "sha256": "faeaa38f089a241c961cd63bd1a0316b7ce251fcc9d8749a30a7e8194d3bdfb8",
+   "url": "https://dataservices.icao.int/default.aspx"
+  },
+  "icao_store_8585": {
+   "bytes": 223299,
+   "sha256": "33289c318f3c15622b3119410f22d74104d6a6e5d4105b15fedd633dd786aa53",
+   "url": "https://store.icao.int/en/catalogsearch/result/?q=8585"
+  },
+  "terms_easa": {
+   "bytes": 601105,
+   "sha256": "7561b14f7ec15cc4c49cb0b5394f870cdc9f469d8214d68f9f4e5997477fe175",
+   "url": "https://www.easa.europa.eu/en/copyright-disclaimer"
+  },
+  "terms_ec": {
+   "bytes": 154881,
+   "sha256": "4ff1f93612469f86505b2d0489f16cc25f55396379369e9ba6f9b7a0ebef69b4",
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "terms_govuk": {
+   "bytes": 80624,
+   "sha256": "a76353f2803bf7db14d4340a6ad6549b334b40ac7c9bd021ccfd54de421f92a4",
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "terms_op": {
+   "bytes": 382986,
+   "sha256": "d73afc8e77636c6c07583b58ea61a9f97066a5a3ece2533ca9b050b8dd8658ec",
+   "url": "https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright"
+  },
+  "terms_wikidata": {
+   "bytes": 105003,
+   "sha256": "b0ab0e834f047dd69d646c8569610bd3222f04c6aa11a1a8318cda517d3ef020",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  },
+  "uk_content": {
+   "bytes": 28767,
+   "sha256": "bd4751cc07c71f11513b629f9a7f105b67ca5f8deb06e223488521629de3cee8",
+   "url": "https://www.gov.uk/api/content/guidance/uk-air-safety-list"
+  },
+  "wikidata_p230": {
+   "bytes": 301331,
+   "sha256": "10c6a453d3a1a246a289be3f61b7eb95f0de3e6d89530bd128c3625fdca92d9b",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Ficao+%3FcountryLabel+%3FitemLabel+%3Fdissolved+WHERE+%7B+%3Fitem+wdt%3AP230+%3Ficao+.+OPTIONAL+%7B+%3Fitem+wdt%3AP17+%3Fcountry+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP576+%3Fdissolved+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22.+%7D+%7D"
+  }
+ },
+ "icao_dataservices_requires_key": true,
+ "icao_doc8585_store": {
+  "price": "USD 350.00",
+  "title": "Designators for Aircraft Operating Agencies, Aeronautical Authorities and Services (Doc 8585/218)"
+ },
+ "join_eu_aoc_tco": {
+  "eu_with_aoc": 146,
+  "matched_same_state_aoc": 0,
+  "matches": [],
+  "tco_name_key_equal_to_eu_listed_name_key": [
+   [
+    "United States of America",
+    "JET-A, LLC",
+    "USA-0267"
+   ],
+   [
+    "United States of America",
+    "UNITED AIRLINES, INC",
+    "USA-0116"
+   ]
+  ],
+  "tco_rows_in_states_under_eu_all_carrier_entries": [
+   [
+    "Angola",
+    "TAAG-LINHAS AEREAS DE ANGOLA, S.A.",
+    "AO-01/09-19/25DTA",
+    "AGO-0001"
+   ]
+  ]
+ },
+ "join_eu_icao_wikidata": {
+  "eu_with_icao": 84,
+  "matched": 73,
+  "matched_only_other_state": [
+   {
+    "eu_name": "AEROJET",
+    "eu_state": "Angola",
+    "icao": "TEJ",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q5665870",
+      "TAESA Lineas Aéreas",
+      "Mexico",
+      "2000-01-01"
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "ARMENIAN AIRLINES",
+    "eu_state": "Armenia",
+    "icao": "AAG",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q117810704",
+      "Armenian Airlines",
+      "",
+      ""
+     ],
+     [
+      "Q131897",
+      "Air Atlantique",
+      "United Kingdom",
+      "2022-05-01"
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "NOVAIR",
+    "eu_state": "Armenia",
+    "icao": "NAI",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q104879873",
+      "Novair",
+      "",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "SHIRAK AVIA",
+    "eu_state": "Armenia",
+    "icao": "SHS",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q112190882",
+      "Shirak Avia",
+      "",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JOINT STOCK COMPANY \"UVT AERO\"",
+    "eu_state": "Russia",
+    "icao": "UVT",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q4827251",
+      "Auvia Air",
+      "Indonesia",
+      "http://www"
+     ]
+    ],
+    "wikidata_items": 1
+   }
+  ],
+  "matched_same_state": 68,
+  "matched_several_items": 11,
+  "rows": [
+   {
+    "eu_name": "AIR ZIMBABWE (PVT)",
+    "eu_state": "Zimbabwe",
+    "icao": "AZW",
+    "same_state_items": [
+     "Q407920"
+    ],
+    "wikidata": [
+     [
+      "Q407920",
+      "Air Zimbabwe",
+      "Zimbabwe",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "AVIOR AIRLINES",
+    "eu_state": "Venezuela",
+    "icao": "ROI",
+    "same_state_items": [
+     "Q791117"
+    ],
+    "wikidata": [
+     [
+      "Q791117",
+      "Avior Airlines",
+      "Venezuela",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "IRAN ASEMAN AIRLINES",
+    "eu_state": "Iran",
+    "icao": "IRC",
+    "same_state_items": [
+     "Q1156082"
+    ],
+    "wikidata": [
+     [
+      "Q1156082",
+      "Q1156082",
+      "Iran",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "FLY BAGHDAD",
+    "eu_state": "Iraq",
+    "icao": "FBA",
+    "same_state_items": [
+     "Q20165812"
+    ],
+    "wikidata": [
+     [
+      "Q20165812",
+      "Fly Baghdad",
+      "Iraq",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "IRAQI AIRWAYS",
+    "eu_state": "Iraq",
+    "icao": "IAW",
+    "same_state_items": [
+     "Q853937"
+    ],
+    "wikidata": [
+     [
+      "Q853937",
+      "Iraqi Airways",
+      "Iraq",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "ARIANA AFGHAN AIRLINES",
+    "eu_state": "Afghanistan",
+    "icao": "AFG",
+    "same_state_items": [
+     "Q654953"
+    ],
+    "wikidata": [
+     [
+      "Q654953",
+      "Ariana Afghan Airlines",
+      "Afghanistan",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "KAM AIR",
+    "eu_state": "Afghanistan",
+    "icao": "KMF",
+    "same_state_items": [
+     "Q597485"
+    ],
+    "wikidata": [
+     [
+      "Q597485",
+      "Kam Air",
+      "Afghanistan",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "AEROJET",
+    "eu_state": "Angola",
+    "icao": "TEJ",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q5665870",
+      "TAESA Lineas Aéreas",
+      "Mexico",
+      "2000-01-01"
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "AIR JET",
+    "eu_state": "Angola",
+    "icao": "MBC",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "FLY ANGOLA",
+    "eu_state": "Angola",
+    "icao": "FYY",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "SONAIR",
+    "eu_state": "Angola",
+    "icao": "SOR",
+    "same_state_items": [
+     "Q662145"
+    ],
+    "wikidata": [
+     [
+      "Q19574831",
+      "Air Stord",
+      "Norway",
+      "1999-01-19"
+     ],
+     [
+      "Q662145",
+      "SonAir",
+      "Angola",
+      ""
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "ARMENIAN AIRLINES",
+    "eu_state": "Armenia",
+    "icao": "AAG",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q117810704",
+      "Armenian Airlines",
+      "",
+      ""
+     ],
+     [
+      "Q131897",
+      "Air Atlantique",
+      "United Kingdom",
+      "2022-05-01"
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "ARMENIA AIRWAYS",
+    "eu_state": "Armenia",
+    "icao": "AMW",
+    "same_state_items": [
+     "Q63441520"
+    ],
+    "wikidata": [
+     [
+      "Q4033617",
+      "Air Midwest",
+      "United States",
+      "2008-06-01"
+     ],
+     [
+      "Q63441520",
+      "Armenia Airways",
+      "Armenia",
+      ""
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "ARMENIAN HELICOPTERS",
+    "eu_state": "Armenia",
+    "icao": "KAV",
+    "same_state_items": [
+     "Q130271923"
+    ],
+    "wikidata": [
+     [
+      "Q130271923",
+      "Armenian Helicopters",
+      "Armenia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "FLYONE ARMENIA",
+    "eu_state": "Armenia",
+    "icao": "FIE",
+    "same_state_items": [
+     "Q109973625"
+    ],
+    "wikidata": [
+     [
+      "Q109973625",
+      "Q109973625",
+      "Armenia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "NOVAIR",
+    "eu_state": "Armenia",
+    "icao": "NAI",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q104879873",
+      "Novair",
+      "",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "SHIRAK AVIA",
+    "eu_state": "Armenia",
+    "icao": "SHS",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q112190882",
+      "Shirak Avia",
+      "",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "CANADIAN AIRWAYS CONGO",
+    "eu_state": "Congo (Brazzaville)",
+    "icao": "TWC",
+    "same_state_items": [
+     "Q2264069"
+    ],
+    "wikidata": [
+     [
+      "Q2264069",
+      "Q2264069",
+      "Republic of the Congo",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "BUSY BEE CONGO",
+    "eu_state": "Democratic Republic of the Congo (DRC)",
+    "icao": "RHT",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "COMPAGNIE AFRICAINE D’AVIATION (CAA)",
+    "eu_state": "Democratic Republic of the Congo (DRC)",
+    "icao": "DBP",
+    "same_state_items": [
+     "Q1121073"
+    ],
+    "wikidata": [
+     [
+      "Q1121073",
+      "Q1121073",
+      "Democratic Republic of the Congo",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "CONGO AIRWAYS",
+    "eu_state": "Democratic Republic of the Congo (DRC)",
+    "icao": "COG",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "DAALLO AIRLINES",
+    "eu_state": "Djibouti",
+    "icao": "DAO",
+    "same_state_items": [
+     "Q1094344"
+    ],
+    "wikidata": [
+     [
+      "Q1094344",
+      "Daallo Airlines",
+      "Djibouti",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "CEIBA INTERCONTINENTAL",
+    "eu_state": "Equatorial Guinea",
+    "icao": "CEL",
+    "same_state_items": [
+     "Q731312"
+    ],
+    "wikidata": [
+     [
+      "Q731312",
+      "CEIBA Intercontinental",
+      "Equatorial Guinea",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "ERITREAN AIRLINES",
+    "eu_state": "Eritrea",
+    "icao": "ERT",
+    "same_state_items": [
+     "Q685418"
+    ],
+    "wikidata": [
+     [
+      "Q685418",
+      "Eritrean Airlines",
+      "Eritrea",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "NASAIR ERITREA",
+    "eu_state": "Eritrea",
+    "icao": "NAS",
+    "same_state_items": [
+     "Q2663434"
+    ],
+    "wikidata": [
+     [
+      "Q2663434",
+      "Nasair",
+      "Eritrea",
+      "2014-01-01"
+     ],
+     [
+      "Q6960266",
+      "Nakanihon Air Service",
+      "Japan",
+      ""
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "AFRIQIYAH AIRWAYS",
+    "eu_state": "Libya",
+    "icao": "AAW",
+    "same_state_items": [
+     "Q387901"
+    ],
+    "wikidata": [
+     [
+      "Q387901",
+      "Q387901",
+      "Libya",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "AIR LIBYA",
+    "eu_state": "Libya",
+    "icao": "TLR",
+    "same_state_items": [
+     "Q407430"
+    ],
+    "wikidata": [
+     [
+      "Q407430",
+      "Air Libya",
+      "Libya",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "BERNIQ AIRWAYS",
+    "eu_state": "Libya",
+    "icao": "BNL",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "BURAQ AIR",
+    "eu_state": "Libya",
+    "icao": "BRQ",
+    "same_state_items": [
+     "Q1982661"
+    ],
+    "wikidata": [
+     [
+      "Q1982661",
+      "Buraq Air",
+      "Libya",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "CROWN AIRLINES",
+    "eu_state": "Libya",
+    "icao": "CWN",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "FLY OYA INTERNATIONAL",
+    "eu_state": "Libya",
+    "icao": "OYA",
+    "same_state_items": [
+     "Q140307240"
+    ],
+    "wikidata": [
+     [
+      "Q140307240",
+      "Q140307240",
+      "Libya",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "GHADAMES AIR",
+    "eu_state": "Libya",
+    "icao": "GMS",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "GLOBAL AIR TRANSPORT",
+    "eu_state": "Libya",
+    "icao": "GAK",
+    "same_state_items": [
+     "Q14628833"
+    ],
+    "wikidata": [
+     [
+      "Q14628833",
+      "Global Aviation and Services Group",
+      "Libya",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "HALA AIRLINES",
+    "eu_state": "Libya",
+    "icao": "HTP",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "LIBYAN AIRLINES",
+    "eu_state": "Libya",
+    "icao": "LAA",
+    "same_state_items": [
+     "Q1056939"
+    ],
+    "wikidata": [
+     [
+      "Q1056939",
+      "Libyan Airlines",
+      "Libya",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "LIBYAN EXPRESS",
+    "eu_state": "Libya",
+    "icao": "LXX",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "LIBYAN WINGS AIRLINES",
+    "eu_state": "Libya",
+    "icao": "LWA",
+    "same_state_items": [
+     "Q27967075"
+    ],
+    "wikidata": [
+     [
+      "Q27967075",
+      "Libyan Wings",
+      "Libya",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "MEDSKY AIRWAYS",
+    "eu_state": "Libya",
+    "icao": "MNS",
+    "same_state_items": [
+     "Q140299022"
+    ],
+    "wikidata": [
+     [
+      "Q140299022",
+      "Q140299022",
+      "Libya",
+      ""
+     ],
+     [
+      "Q6753169",
+      "Manunggal Air Service",
+      "Indonesia",
+      ""
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "PETRO AIR",
+    "eu_state": "Libya",
+    "icao": "PEO",
+    "same_state_items": [
+     "Q4204676"
+    ],
+    "wikidata": [
+     [
+      "Q4204676",
+      "Petro Air",
+      "Libya",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "BUDDHA AIR",
+    "eu_state": "Nepal",
+    "icao": "BHA",
+    "same_state_items": [
+     "Q734942"
+    ],
+    "wikidata": [
+     [
+      "Q1369827",
+      "Hawkair",
+      "Canada",
+      "2016-01-01"
+     ],
+     [
+      "Q734942",
+      "Buddha Air",
+      "Nepal",
+      ""
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "HIMALAYA AIRLINES",
+    "eu_state": "Nepal",
+    "icao": "HIM",
+    "same_state_items": [
+     "Q18349505"
+    ],
+    "wikidata": [
+     [
+      "Q18349505",
+      "Himalaya Airlines",
+      "Nepal",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "NEPAL AIRLINES CORPORATION",
+    "eu_state": "Nepal",
+    "icao": "RNA",
+    "same_state_items": [
+     "Q588909"
+    ],
+    "wikidata": [
+     [
+      "Q588909",
+      "Nepal Airlines",
+      "Nepal",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "SHREE AIRLINES",
+    "eu_state": "Nepal",
+    "icao": "SHA",
+    "same_state_items": [
+     "Q7503470"
+    ],
+    "wikidata": [
+     [
+      "Q7388568",
+      "SAHSA",
+      "Honduras",
+      "1994-01-01"
+     ],
+     [
+      "Q7503470",
+      "Shree Airlines",
+      "Nepal",
+      ""
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "YETI AIRLINES",
+    "eu_state": "Nepal",
+    "icao": "NYT",
+    "same_state_items": [
+     "Q1480118"
+    ],
+    "wikidata": [
+     [
+      "Q1480118",
+      "Yeti Airlines",
+      "Nepal",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "AURORA AIRLINES",
+    "eu_state": "Russia",
+    "icao": "SHU",
+    "same_state_items": [
+     "Q1332947",
+     "Q15222475"
+    ],
+    "wikidata": [
+     [
+      "Q1332947",
+      "SAT Airlines",
+      "Russia",
+      "2013-01-01"
+     ],
+     [
+      "Q15222475",
+      "Aurora",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "AVIACOMPANY \"AVIASTAR-TU\" CO. LTD",
+    "eu_state": "Russia",
+    "icao": "TUP",
+    "same_state_items": [
+     "Q2051563"
+    ],
+    "wikidata": [
+     [
+      "Q2051563",
+      "Aviastar-TU",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "IZHAVIA",
+    "eu_state": "Russia",
+    "icao": "IZA",
+    "same_state_items": [
+     "Q2671876"
+    ],
+    "wikidata": [
+     [
+      "Q2671876",
+      "Izhavia",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JOINT STOCK COMPANY \"AIR COMPANY \"YAKUTIA\"",
+    "eu_state": "Russia",
+    "icao": "SYL",
+    "same_state_items": [
+     "Q1364772"
+    ],
+    "wikidata": [
+     [
+      "Q1364772",
+      "Yakutia Airlines",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JOINT STOCK COMPANY \"RUSJET\"",
+    "eu_state": "Russia",
+    "icao": "RSJ",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "JOINT STOCK COMPANY \"UVT AERO\"",
+    "eu_state": "Russia",
+    "icao": "UVT",
+    "same_state_items": [],
+    "wikidata": [
+     [
+      "Q4827251",
+      "Auvia Air",
+      "Indonesia",
+      "http://www"
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JOINT STOCK COMPANY SIBERIA AIRLINES",
+    "eu_state": "Russia",
+    "icao": "SBI",
+    "same_state_items": [
+     "Q740844"
+    ],
+    "wikidata": [
+     [
+      "Q740844",
+      "Q740844",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JOINT STOCK COMPANY SMARTAVIA AIRLINES",
+    "eu_state": "Russia",
+    "icao": "AUL",
+    "same_state_items": [
+     "Q519211"
+    ],
+    "wikidata": [
+     [
+      "Q519211",
+      "Smartavia",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JOINT-STOCK COMPANY \"IRAERO\" AIRLINES",
+    "eu_state": "Russia",
+    "icao": "IAE",
+    "same_state_items": [
+     "Q2033681"
+    ],
+    "wikidata": [
+     [
+      "Q2033681",
+      "IrAero",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JOINT-STOCK COMPANY \"URAL AIRLINES\"",
+    "eu_state": "Russia",
+    "icao": "SVR",
+    "same_state_items": [
+     "Q581161"
+    ],
+    "wikidata": [
+     [
+      "Q581161",
+      "Ural Airlines",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JOINT–STOCK COMPANY ALROSA AIR COMPANY",
+    "eu_state": "Russia",
+    "icao": "DRU",
+    "same_state_items": [
+     "Q2573788"
+    ],
+    "wikidata": [
+     [
+      "Q2573788",
+      "ALROSA Air Company",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JOINT-STOCK COMPANY NORDSTAR AIRLINES",
+    "eu_state": "Russia",
+    "icao": "TYA",
+    "same_state_items": [
+     "Q152425"
+    ],
+    "wikidata": [
+     [
+      "Q152425",
+      "Taimyr Air Company",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JS AVIATION COMPANY \"RUSLINE\"",
+    "eu_state": "Russia",
+    "icao": "RLU",
+    "same_state_items": [
+     "Q1138501"
+    ],
+    "wikidata": [
+     [
+      "Q1138501",
+      "RusLine",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "JSC YAMAL AIRLINES",
+    "eu_state": "Russia",
+    "icao": "LLM",
+    "same_state_items": [
+     "Q1030192"
+    ],
+    "wikidata": [
+     [
+      "Q1030192",
+      "Yamal Airlines",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "LLC \"NORD WIND\"",
+    "eu_state": "Russia",
+    "icao": "NWS",
+    "same_state_items": [
+     "Q1858300"
+    ],
+    "wikidata": [
+     [
+      "Q1858300",
+      "Nordwind Airlines",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "LLC “AIRCOMPANY IKAR”",
+    "eu_state": "Russia",
+    "icao": "KAR",
+    "same_state_items": [
+     "Q5995362"
+    ],
+    "wikidata": [
+     [
+      "Q5995362",
+      "Ikar",
+      "Russia",
+      ""
+     ],
+     [
+      "Q6368011",
+      "Karair",
+      "Finland",
+      "1996-01-01"
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "LTD. I FLY",
+    "eu_state": "Russia",
+    "icao": "RSY",
+    "same_state_items": [
+     "Q1346236"
+    ],
+    "wikidata": [
+     [
+      "Q1346236",
+      "I-Fly",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "POBEDA AIRLINES LIMITED LIABILITY COMPANY",
+    "eu_state": "Russia",
+    "icao": "PBD",
+    "same_state_items": [
+     "Q18398469"
+    ],
+    "wikidata": [
+     [
+      "Q18398469",
+      "Pobeda",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "PUBLIC JOINT STOCK COMPANY \"AEROFLOT - RUSSIAN AIRLINES\"",
+    "eu_state": "Russia",
+    "icao": "AFL",
+    "same_state_items": [
+     "Q58707"
+    ],
+    "wikidata": [
+     [
+      "Q58707",
+      "Aeroflot",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "ROSSIYA AIRLINES, JOINT STOCK COMPANY",
+    "eu_state": "Russia",
+    "icao": "SDM",
+    "same_state_items": [
+     "Q727452"
+    ],
+    "wikidata": [
+     [
+      "Q727452",
+      "Rossiya",
+      "Russia",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "SKOL AIRLINE LLC",
+    "eu_state": "Russia",
+    "icao": "CDV",
+    "same_state_items": [
+     "Q14628848"
+    ],
+    "wikidata": [
+     [
+      "Q14628848",
+      "Skol Airlines",
+      "Russia",
+      "2022-01-01"
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "UTAIR AVIATION, JOINT-STOCK COMPANY",
+    "eu_state": "Russia",
+    "icao": "UTA",
+    "same_state_items": [
+     "Q1065835"
+    ],
+    "wikidata": [
+     [
+      "Q1065835",
+      "UTair Aviation",
+      "Russia",
+      ""
+     ],
+     [
+      "Q1372406",
+      "Union de Transports Aériens",
+      "France",
+      "1992-12-18"
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "STP AIRWAYS",
+    "eu_state": "São Tomé and Príncipe",
+    "icao": "STP",
+    "same_state_items": [
+     "Q1327224"
+    ],
+    "wikidata": [
+     [
+      "Q1327224",
+      "STP Airways",
+      "São Tomé and Príncipe",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "BADR AIRLINES",
+    "eu_state": "Sudan",
+    "icao": "BDR",
+    "same_state_items": [
+     "Q799679"
+    ],
+    "wikidata": [
+     [
+      "Q799679",
+      "Badr Airlines",
+      "Sudan",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "SUDAN AIRWAYS CO.",
+    "eu_state": "Sudan",
+    "icao": "SUD",
+    "same_state_items": [
+     "Q864117"
+    ],
+    "wikidata": [
+     [
+      "Q864117",
+      "Sudan Airways",
+      "Sudan",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "TARCO AVIATION CO. LTD.",
+    "eu_state": "Sudan",
+    "icao": "TQQ",
+    "same_state_items": [
+     "Q7685690"
+    ],
+    "wikidata": [
+     [
+      "Q7685690",
+      "Tarco Aviation",
+      "Sudan",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "BLUE WING AIRLINES N.V.",
+    "eu_state": "Suriname",
+    "icao": "BWI",
+    "same_state_items": [
+     "Q885944"
+    ],
+    "wikidata": [
+     [
+      "Q885944",
+      "Blue Wing Airlines",
+      "Suriname",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "FLY ALL WAYS N.V.",
+    "eu_state": "Suriname",
+    "icao": "EDR",
+    "same_state_items": [
+     "Q22234509"
+    ],
+    "wikidata": [
+     [
+      "Q22234509",
+      "Fly All Ways",
+      "Suriname",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "GUM AIR N.V.",
+    "eu_state": "Suriname",
+    "icao": "GUM",
+    "same_state_items": [
+     "Q1489383"
+    ],
+    "wikidata": [
+     [
+      "Q1489383",
+      "Gum Air",
+      "Suriname",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "HI-JET HELICOPTER SERVICES N.V",
+    "eu_state": "Suriname",
+    "icao": "HHS",
+    "same_state_items": [],
+    "wikidata": [],
+    "wikidata_items": 0
+   },
+   {
+    "eu_name": "SURINAAMSE LUCHTVAART MAATSCHAPPIJ N.V. (SURINAM AIRWAYS)",
+    "eu_state": "Suriname",
+    "icao": "SLM",
+    "same_state_items": [
+     "Q1059033"
+    ],
+    "wikidata": [
+     [
+      "Q1059033",
+      "Surinam Airways",
+      "Suriname",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "AIR EXCEL LTD",
+    "eu_state": "Tanzania",
+    "icao": "XLL",
+    "same_state_items": [
+     "Q407089"
+    ],
+    "wikidata": [
+     [
+      "Q407089",
+      "Air Excel",
+      "Tanzania",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "AIR TANZANIA CO. LTD",
+    "eu_state": "Tanzania",
+    "icao": "ATC",
+    "same_state_items": [
+     "Q407842",
+     "Q14628867"
+    ],
+    "wikidata": [
+     [
+      "Q14628867",
+      "Air Tanzania Corporation",
+      "Tanzania",
+      ""
+     ],
+     [
+      "Q407842",
+      "Air Tanzania",
+      "Tanzania",
+      ""
+     ]
+    ],
+    "wikidata_items": 2
+   },
+   {
+    "eu_name": "AURIC AIR SERVICES LTD.",
+    "eu_state": "Tanzania",
+    "icao": "AUK",
+    "same_state_items": [
+     "Q4822322"
+    ],
+    "wikidata": [
+     [
+      "Q4822322",
+      "Auric Air",
+      "Tanzania",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "COASTAL TRAVELS LTD",
+    "eu_state": "Tanzania",
+    "icao": "CSV",
+    "same_state_items": [
+     "Q5138255"
+    ],
+    "wikidata": [
+     [
+      "Q5138255",
+      "Coastal Aviation",
+      "Tanzania",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "FLIGHT LINK LIMITED",
+    "eu_state": "Tanzania",
+    "icao": "FLZ",
+    "same_state_items": [
+     "Q5459359"
+    ],
+    "wikidata": [
+     [
+      "Q5459359",
+      "Flightlink",
+      "Tanzania",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "PRECISION AIR SERVICES",
+    "eu_state": "Tanzania",
+    "icao": "PRF",
+    "same_state_items": [
+     "Q957305"
+    ],
+    "wikidata": [
+     [
+      "Q957305",
+      "Precision Air",
+      "Tanzania",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "REGIONAL AIR SERVICES LTD",
+    "eu_state": "Tanzania",
+    "icao": "REG",
+    "same_state_items": [
+     "Q745600"
+    ],
+    "wikidata": [
+     [
+      "Q745600",
+      "Regional Air Services",
+      "Tanzania",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "IRAN AIR",
+    "eu_state": "Iran",
+    "icao": "IRA",
+    "same_state_items": [
+     "Q461631"
+    ],
+    "wikidata": [
+     [
+      "Q461631",
+      "Q461631",
+      "Iran",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   },
+   {
+    "eu_name": "AIR KORYO",
+    "eu_state": "North Korea",
+    "icao": "KOR",
+    "same_state_items": [
+     "Q257502"
+    ],
+    "wikidata": [
+     [
+      "Q257502",
+      "Air Koryo",
+      "North Korea",
+      ""
+     ]
+    ],
+    "wikidata_items": 1
+   }
+  ],
+  "unmatched": [
+   [
+    "MBC",
+    "AIR JET",
+    "Angola"
+   ],
+   [
+    "FYY",
+    "FLY ANGOLA",
+    "Angola"
+   ],
+   [
+    "RHT",
+    "BUSY BEE CONGO",
+    "Democratic Republic of the Congo (DRC)"
+   ],
+   [
+    "COG",
+    "CONGO AIRWAYS",
+    "Democratic Republic of the Congo (DRC)"
+   ],
+   [
+    "BNL",
+    "BERNIQ AIRWAYS",
+    "Libya"
+   ],
+   [
+    "CWN",
+    "CROWN AIRLINES",
+    "Libya"
+   ],
+   [
+    "GMS",
+    "GHADAMES AIR",
+    "Libya"
+   ],
+   [
+    "HTP",
+    "HALA AIRLINES",
+    "Libya"
+   ],
+   [
+    "LXX",
+    "LIBYAN EXPRESS",
+    "Libya"
+   ],
+   [
+    "RSJ",
+    "JOINT STOCK COMPANY \"RUSJET\"",
+    "Russia"
+   ],
+   [
+    "HHS",
+    "HI-JET HELICOPTER SERVICES N.V",
+    "Suriname"
+   ]
+  ]
+ },
+ "join_eu_uk_carriers": {
+  "eu_carriers": 147,
+  "matched_banned_on_both": 72,
+  "matched_name_key_same_state": 73,
+  "matches": [
+   {
+    "eu": "ARIANA AFGHAN AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "AOC 009",
+    "eu_icao": "AFG",
+    "state": "Afghanistan",
+    "uk": "Ariana Afghan Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "KAM AIR",
+    "eu_annex": "A",
+    "eu_aoc": "AOC 001",
+    "eu_icao": "KMF",
+    "state": "Afghanistan",
+    "uk": "Kam Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AEROJET",
+    "eu_annex": "A",
+    "eu_aoc": "AO-008/11-07/17 TEJ",
+    "eu_icao": "TEJ",
+    "state": "Angola",
+    "uk": "Aerojet",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AIR JET",
+    "eu_annex": "A",
+    "eu_aoc": "AO-006/11-08/18 MBC",
+    "eu_icao": "MBC",
+    "state": "Angola",
+    "uk": "Air Jet",
+    "uk_permitted": false
+   },
+   {
+    "eu": "ARMENIA AIRWAYS",
+    "eu_annex": "A",
+    "eu_aoc": "AM AOC 063",
+    "eu_icao": "AMW",
+    "state": "Armenia",
+    "uk": "Aircompany Armenia",
+    "uk_permitted": false
+   },
+   {
+    "eu": "ARMENIA AIRWAYS",
+    "eu_annex": "A",
+    "eu_aoc": "AM AOC 063",
+    "eu_icao": "AMW",
+    "state": "Armenia",
+    "uk": "Armenia Airways",
+    "uk_permitted": false
+   },
+   {
+    "eu": "CANADIAN AIRWAYS CONGO",
+    "eu_annex": "A",
+    "eu_aoc": "CG-CTA 006",
+    "eu_icao": "TWC",
+    "state": "Congo (Brazzaville)",
+    "uk": "Canadian Airways Congo",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AIR FAST CONGO",
+    "eu_annex": "A",
+    "eu_aoc": "AAC/DG/OPS-09/03",
+    "eu_icao": "Unknown",
+    "state": "Democratic Republic of the Congo (DRC)",
+    "uk": "Air Fast Congo",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AIR KATANGA",
+    "eu_annex": "A",
+    "eu_aoc": "AAC/DG/OPS-09/08",
+    "eu_icao": "Unknown",
+    "state": "Democratic Republic of the Congo (DRC)",
+    "uk": "Air Katanga",
+    "uk_permitted": false
+   },
+   {
+    "eu": "BUSY BEE CONGO",
+    "eu_annex": "A",
+    "eu_aoc": "AAC/DG/OPS-09/04",
+    "eu_icao": "RHT",
+    "state": "Democratic Republic of the Congo (DRC)",
+    "uk": "Busy Bee Congo",
+    "uk_permitted": false
+   },
+   {
+    "eu": "COMPAGNIE AFRICAINE D’AVIATION (CAA)",
+    "eu_annex": "A",
+    "eu_aoc": "AAC/DG/OPS-09/02",
+    "eu_icao": "DBP",
+    "state": "Democratic Republic of the Congo (DRC)",
+    "uk": "Compagnie Africaine D’Aviation (CAA)",
+    "uk_permitted": false
+   },
+   {
+    "eu": "CONGO AIRWAYS",
+    "eu_annex": "A",
+    "eu_aoc": "AAC/DG/OPS-09/01",
+    "eu_icao": "COG",
+    "state": "Democratic Republic of the Congo (DRC)",
+    "uk": "Congo Airways",
+    "uk_permitted": false
+   },
+   {
+    "eu": "KIN AVIA",
+    "eu_annex": "A",
+    "eu_aoc": "AAC/DG/OPS-09/10",
+    "eu_icao": "Unknown",
+    "state": "Democratic Republic of the Congo (DRC)",
+    "uk": "Kin Avia",
+    "uk_permitted": false
+   },
+   {
+    "eu": "MALU AVIATION",
+    "eu_annex": "A",
+    "eu_aoc": "AAC/DG/OPS-09/05",
+    "eu_icao": "Unknown",
+    "state": "Democratic Republic of the Congo (DRC)",
+    "uk": "Malu Aviation",
+    "uk_permitted": false
+   },
+   {
+    "eu": "SERVE AIR CARGO",
+    "eu_annex": "A",
+    "eu_aoc": "AAC/DG/OPS-09/07",
+    "eu_icao": "Unknown",
+    "state": "Democratic Republic of the Congo (DRC)",
+    "uk": "Serve Air Cargo",
+    "uk_permitted": false
+   },
+   {
+    "eu": "SWALA AVIATION",
+    "eu_annex": "A",
+    "eu_aoc": "AAC/DG/OPS-09/06",
+    "eu_icao": "Unknown",
+    "state": "Democratic Republic of the Congo (DRC)",
+    "uk": "Swala Aviation",
+    "uk_permitted": false
+   },
+   {
+    "eu": "DAALLO AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "Unknown",
+    "eu_icao": "DAO",
+    "state": "Djibouti",
+    "uk": "Daallo Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "CEIBA INTERCONTINENTAL",
+    "eu_annex": "A",
+    "eu_aoc": "2011/0001/MTTCT/DGAC/SOPS",
+    "eu_icao": "CEL",
+    "state": "Equatorial Guinea",
+    "uk": "Ceiba Intercontinental",
+    "uk_permitted": false
+   },
+   {
+    "eu": "CRONOS AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "2011/0004/MTTCT/DGAC/SOPS",
+    "eu_icao": "Unknown",
+    "state": "Equatorial Guinea",
+    "uk": "Cronos Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "ERITREAN AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "AOC No 004",
+    "eu_icao": "ERT",
+    "state": "Eritrea",
+    "uk": "Eritrean Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "NASAIR ERITREA",
+    "eu_annex": "A",
+    "eu_aoc": "AOC No 005",
+    "eu_icao": "NAS",
+    "state": "Eritrea",
+    "uk": "Nasair Eritrea",
+    "uk_permitted": false
+   },
+   {
+    "eu": "IRAN ASEMAN AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "FS-102",
+    "eu_icao": "IRC",
+    "state": "Iran",
+    "uk": "Iran Aseman Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "IRAN AIR",
+    "eu_annex": "B",
+    "eu_aoc": "FS100",
+    "eu_icao": "IRA",
+    "state": "Iran",
+    "uk": "Iran Air, with the exception of their Fokker 100 and B747 aircraft which are banned",
+    "uk_permitted": true
+   },
+   {
+    "eu": "IRAQI AIRWAYS",
+    "eu_annex": "A",
+    "eu_aoc": "1",
+    "eu_icao": "IAW",
+    "state": "Iraq",
+    "uk": "Iraqi Airways",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AFRIQIYAH AIRWAYS",
+    "eu_annex": "A",
+    "eu_aoc": "007/01",
+    "eu_icao": "AAW",
+    "state": "Libya",
+    "uk": "Afriqiyah Airways",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AIR LIBYA",
+    "eu_annex": "A",
+    "eu_aoc": "004/01",
+    "eu_icao": "TLR",
+    "state": "Libya",
+    "uk": "Air Libya",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AL MAHA AVIATION",
+    "eu_annex": "A",
+    "eu_aoc": "030/18",
+    "eu_icao": "Unknown",
+    "state": "Libya",
+    "uk": "Al Maha Aviation",
+    "uk_permitted": false
+   },
+   {
+    "eu": "BURAQ AIR",
+    "eu_annex": "A",
+    "eu_aoc": "002/01",
+    "eu_icao": "BRQ",
+    "state": "Libya",
+    "uk": "Buraq Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "LIBYAN AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "001/01",
+    "eu_icao": "LAA",
+    "state": "Libya",
+    "uk": "Libyan Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "LIBYAN WINGS AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "029/15",
+    "eu_icao": "LWA",
+    "state": "Libya",
+    "uk": "Libyan Wings Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "PETRO AIR",
+    "eu_annex": "A",
+    "eu_aoc": "025/08",
+    "eu_icao": "PEO",
+    "state": "Libya",
+    "uk": "Petro Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AIR DYNASTY HELI. S.",
+    "eu_annex": "A",
+    "eu_aoc": "035/2001",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Air Dynasty Heli. S",
+    "uk_permitted": false
+   },
+   {
+    "eu": "ALTITUDE AIR",
+    "eu_annex": "A",
+    "eu_aoc": "085/2016",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Altitude Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "BUDDHA AIR",
+    "eu_annex": "A",
+    "eu_aoc": "014/1996",
+    "eu_icao": "BHA",
+    "state": "Nepal",
+    "uk": "Buddha Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "FISHTAIL AIR",
+    "eu_annex": "A",
+    "eu_aoc": "017/2001",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Fishtail Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "HELI EVEREST",
+    "eu_annex": "A",
+    "eu_aoc": "086/2016",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Heli Everest",
+    "uk_permitted": false
+   },
+   {
+    "eu": "HIMALAYA AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "084/2015",
+    "eu_icao": "HIM",
+    "state": "Nepal",
+    "uk": "Himalaya Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "KAILASH HELICOPTER SERVICES",
+    "eu_annex": "A",
+    "eu_aoc": "087/2018",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Kailash Helicopter Services",
+    "uk_permitted": false
+   },
+   {
+    "eu": "MOUNTAIN HELICOPTERS",
+    "eu_annex": "A",
+    "eu_aoc": "055/2009",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Mountain Helicopters",
+    "uk_permitted": false
+   },
+   {
+    "eu": "MUSTANG HELICOPTERS",
+    "eu_annex": "A",
+    "eu_aoc": "088/2021-01",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Mustang Helicopters",
+    "uk_permitted": false
+   },
+   {
+    "eu": "PRABHU HELICOPTERS",
+    "eu_annex": "A",
+    "eu_aoc": "081/2013",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Prabhu Helicopters",
+    "uk_permitted": false
+   },
+   {
+    "eu": "NEPAL AIRLINES CORPORATION",
+    "eu_annex": "A",
+    "eu_aoc": "003/2000",
+    "eu_icao": "RNA",
+    "state": "Nepal",
+    "uk": "Nepal Airlines Corporation",
+    "uk_permitted": false
+   },
+   {
+    "eu": "SAURYA AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "083/2014",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Saurya Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "SHREE AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "030/2002",
+    "eu_icao": "SHA",
+    "state": "Nepal",
+    "uk": "Shree Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "SIMRIK AIR",
+    "eu_annex": "A",
+    "eu_aoc": "034/2000",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Simrik Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "SITA AIR",
+    "eu_annex": "A",
+    "eu_aoc": "033/2000",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Sita Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "SUMMIT AIR",
+    "eu_annex": "A",
+    "eu_aoc": "064/2010",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Summit Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "TARA AIR",
+    "eu_annex": "A",
+    "eu_aoc": "053/2009",
+    "eu_icao": "Unknown",
+    "state": "Nepal",
+    "uk": "Tara Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "YETI AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "037/2004",
+    "eu_icao": "NYT",
+    "state": "Nepal",
+    "uk": "Yeti Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AVIACOMPANY \"AVIASTAR-TU\" CO. LTD",
+    "eu_annex": "A",
+    "eu_aoc": "458",
+    "eu_icao": "TUP",
+    "state": "Russia",
+    "uk": "Aviacompany Aviastar-Tu",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JOINT STOCK COMPANY \"AIR COMPANY \"YAKUTIA\"",
+    "eu_annex": "A",
+    "eu_aoc": "464",
+    "eu_icao": "SYL",
+    "state": "Russia",
+    "uk": "Joint Stock Company Air Company Yakutia",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JOINT-STOCK COMPANY \"IRAERO\" AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "480",
+    "eu_icao": "IAE",
+    "state": "Russia",
+    "uk": "Joint-Stock Company Iraero Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JOINT-STOCK COMPANY NORDSTAR AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "452",
+    "eu_icao": "TYA",
+    "state": "Russia",
+    "uk": "Joint Stock Company Nordstar Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JOINT STOCK COMPANY \"RUSJET\"",
+    "eu_annex": "A",
+    "eu_aoc": "498",
+    "eu_icao": "RSJ",
+    "state": "Russia",
+    "uk": "Joint Stock Company Rusjet",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JOINT STOCK COMPANY SIBERIA AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "31",
+    "eu_icao": "SBI",
+    "state": "Russia",
+    "uk": "Joint Stock Company Siberia Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JOINT STOCK COMPANY SMARTAVIA AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "466",
+    "eu_icao": "AUL",
+    "state": "Russia",
+    "uk": "Joint Stock Company Smartavia Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JOINT-STOCK COMPANY \"URAL AIRLINES\"",
+    "eu_annex": "A",
+    "eu_aoc": "18",
+    "eu_icao": "SVR",
+    "state": "Russia",
+    "uk": "Joint Stock Company Ural Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JOINT STOCK COMPANY \"UVT AERO\"",
+    "eu_annex": "A",
+    "eu_aoc": "567",
+    "eu_icao": "UVT",
+    "state": "Russia",
+    "uk": "Joint Stock Company Uvt Aero",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JS AVIATION COMPANY \"RUSLINE\"",
+    "eu_annex": "A",
+    "eu_aoc": "225",
+    "eu_icao": "RLU",
+    "state": "Russia",
+    "uk": "Js Aviation Company Rusline",
+    "uk_permitted": false
+   },
+   {
+    "eu": "JSC YAMAL AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "142",
+    "eu_icao": "LLM",
+    "state": "Russia",
+    "uk": "Jsc Yamal Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "LLC “AIRCOMPANY IKAR”",
+    "eu_annex": "A",
+    "eu_aoc": "36",
+    "eu_icao": "KAR",
+    "state": "Russia",
+    "uk": "Llc Aircompany Ikar",
+    "uk_permitted": false
+   },
+   {
+    "eu": "LLC \"NORD WIND\"",
+    "eu_annex": "A",
+    "eu_aoc": "516",
+    "eu_icao": "NWS",
+    "state": "Russia",
+    "uk": "Llc Nord Wind",
+    "uk_permitted": false
+   },
+   {
+    "eu": "LTD. I FLY",
+    "eu_annex": "A",
+    "eu_aoc": "533",
+    "eu_icao": "RSY",
+    "state": "Russia",
+    "uk": "Ltd I Fly",
+    "uk_permitted": false
+   },
+   {
+    "eu": "POBEDA AIRLINES LIMITED LIABILITY COMPANY",
+    "eu_annex": "A",
+    "eu_aoc": "562",
+    "eu_icao": "PBD",
+    "state": "Russia",
+    "uk": "Pobeda Airlines Limited Liability Company",
+    "uk_permitted": false
+   },
+   {
+    "eu": "ROSSIYA AIRLINES, JOINT STOCK COMPANY",
+    "eu_annex": "A",
+    "eu_aoc": "2",
+    "eu_icao": "SDM",
+    "state": "Russia",
+    "uk": "Rossiya Airlines Joint Stock Company",
+    "uk_permitted": false
+   },
+   {
+    "eu": "UTAIR AVIATION, JOINT-STOCK COMPANY",
+    "eu_annex": "A",
+    "eu_aoc": "6",
+    "eu_icao": "UTA",
+    "state": "Russia",
+    "uk": "Utair Aviation",
+    "uk_permitted": false
+   },
+   {
+    "eu": "UTAIR AVIATION, JOINT-STOCK COMPANY",
+    "eu_annex": "A",
+    "eu_aoc": "6",
+    "eu_icao": "UTA",
+    "state": "Russia",
+    "uk": "Utair Limited",
+    "uk_permitted": false
+   },
+   {
+    "eu": "STP AIRWAYS",
+    "eu_annex": "A",
+    "eu_aoc": "03/AOC/2006",
+    "eu_icao": "STP",
+    "state": "São Tomé and Príncipe",
+    "uk": "STP Airways",
+    "uk_permitted": false
+   },
+   {
+    "eu": "BADR AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "35",
+    "eu_icao": "BDR",
+    "state": "Sudan",
+    "uk": "Badr Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "SUDAN AIRWAYS CO.",
+    "eu_annex": "A",
+    "eu_aoc": "1",
+    "eu_icao": "SUD",
+    "state": "Sudan",
+    "uk": "Sudan Airways",
+    "uk_permitted": false
+   },
+   {
+    "eu": "TARCO AVIATION CO. LTD.",
+    "eu_annex": "A",
+    "eu_aoc": "62",
+    "eu_icao": "TQQ",
+    "state": "Sudan",
+    "uk": "Tarco Air",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AVIOR AIRLINES",
+    "eu_annex": "A",
+    "eu_aoc": "ROI-RNR-011",
+    "eu_icao": "ROI",
+    "state": "Venezuela",
+    "uk": "Avior Airlines",
+    "uk_permitted": false
+   },
+   {
+    "eu": "AIR ZIMBABWE (PVT)",
+    "eu_annex": "A",
+    "eu_aoc": "177/04",
+    "eu_icao": "AZW",
+    "state": "Zimbabwe",
+    "uk": "Air Zimbabwe pvt",
+    "uk_permitted": false
+   }
+  ],
+  "uk_named": 134,
+  "uk_named_banned": 130,
+  "uk_unmatched": [
+   [
+    "Angola",
+    "Bestfly Aircraft"
+   ],
+   [
+    "Angola",
+    "Guicango"
+   ],
+   [
+    "Angola",
+    "Heliang"
+   ],
+   [
+    "Angola",
+    "Sjl"
+   ],
+   [
+    "Angola",
+    "Taag-Linhas Aereas De Angola, S.A. dba Taag- Angola Airlines"
+   ],
+   [
+    "Angola",
+    "Heli Malongo Aviacao e Servicos De Angola, LDA dba Heli-Malongo"
+   ],
+   [
+    "Armenia",
+    "Armenia Helicopters"
+   ],
+   [
+    "Armenia",
+    "Atlantis Armenian Airlines"
+   ],
+   [
+    "Armenia",
+    "Atlantis European Airways"
+   ],
+   [
+    "Armenia",
+    "Mars Avia"
+   ],
+   [
+    "Armenia",
+    "Skyball"
+   ],
+   [
+    "Congo (Brazzaville)",
+    "Equaflight Services"
+   ],
+   [
+    "Congo (Brazzaville)",
+    "Equajet"
+   ],
+   [
+    "Congo (Brazzaville)",
+    "Societe Nouvelle Air Congo"
+   ],
+   [
+    "Congo (Brazzaville)",
+    "Trans Air Congo"
+   ],
+   [
+    "Democratic Republic of Congo (DRC)",
+    "Mwant Jet"
+   ],
+   [
+    "Kyrgyzstan",
+    "Air Company Air Kg"
+   ],
+   [
+    "Kyrgyzstan",
+    "Air Manas"
+   ],
+   [
+    "Kyrgyzstan",
+    "Avia Traffic Company"
+   ],
+   [
+    "Kyrgyzstan",
+    "Sky Kg Airlines"
+   ],
+   [
+    "Kyrgyzstan",
+    "Tez Jet"
+   ],
+   [
+    "Libya",
+    "Global Aviation and Services"
+   ],
+   [
+    "Nepal",
+    "Guna Airlines"
+   ],
+   [
+    "Nepal",
+    "Makalu Air"
+   ],
+   [
+    "Nepal",
+    "Manang Air Pvt"
+   ],
+   [
+    "North Korea",
+    "Air Koryo when operating TU-204 aircraft with registration P-632 or P-633 - all other aircraft operated by Air Koryo are banned"
+   ],
+   [
+    "The Russian Federation",
+    "Airbridgecargo Airlines Limited Liability Company"
+   ],
+   [
+    "The Russian Federation",
+    "Air Company Aviacon Zitotrans"
+   ],
+   [
+    "The Russian Federation",
+    "Aircompany North-West Llc"
+   ],
+   [
+    "The Russian Federation",
+    "Air Company Sirius-Aero Ltd"
+   ],
+   [
+    "The Russian Federation",
+    "Air Company Sky Gates Airlines Llc"
+   ],
+   [
+    "The Russian Federation",
+    "Atran Llc"
+   ],
+   [
+    "The Russian Federation",
+    "Azur Air Limited Liability Company"
+   ],
+   [
+    "The Russian Federation",
+    "Erofey Limited Liability Company"
+   ],
+   [
+    "The Russian Federation",
+    "Fsbi Aviation Rescue Company Of Emercom Of Russia"
+   ],
+   [
+    "The Russian Federation",
+    "Gazpromavia Aviation Company Limited"
+   ],
+   [
+    "The Russian Federation",
+    "Joint Stock Company Air Management Group"
+   ],
+   [
+    "The Russian Federation",
+    "Joint Stock Company Alrosa Air Company"
+   ],
+   [
+    "The Russian Federation",
+    "Joint Stock Company Azimuth Airlines"
+   ],
+   [
+    "The Russian Federation",
+    "Joint Stock Company Jet Air Group"
+   ],
+   [
+    "The Russian Federation",
+    "Joint Stock Company Red Wings"
+   ],
+   [
+    "The Russian Federation",
+    "Joint Stock Company Royal Flight Airlines"
+   ],
+   [
+    "The Russian Federation",
+    "Joint Stock Company The 224-th Flight Unit State Airlines"
+   ],
+   [
+    "The Russian Federation",
+    "Limited Liability Company Aviaservis"
+   ],
+   [
+    "The Russian Federation",
+    "Limited Liability Company Aviation Technology Investment Service"
+   ],
+   [
+    "The Russian Federation",
+    "Meridian Air Company"
+   ],
+   [
+    "The Russian Federation",
+    "Russian Airlines Aeroflot"
+   ],
+   [
+    "The Russian Federation",
+    "Severstal Aircompany Ltd"
+   ],
+   [
+    "The Russian Federation",
+    "Tulpar Air Ltd"
+   ],
+   [
+    "The Russian Federation",
+    "Turukhan Aviation"
+   ],
+   [
+    "The Russian Federation",
+    "Volga Dnepr Airlines"
+   ],
+   [
+    "São Tomé and Principe",
+    "Africa’s Connection"
+   ],
+   [
+    "Sudan",
+    "Alfa Airlines Sd"
+   ],
+   [
+    "Sudan",
+    "Blue Bird Aviation"
+   ],
+   [
+    "Sudan",
+    "Eldinder Aviation"
+   ],
+   [
+    "Sudan",
+    "Green Flag Aviation"
+   ],
+   [
+    "Sudan",
+    "Helejetic Air"
+   ],
+   [
+    "Sudan",
+    "Kata Air Transport"
+   ],
+   [
+    "Sudan",
+    "Kush Aviation"
+   ],
+   [
+    "Sudan",
+    "Nova Airways"
+   ],
+   [
+    "Sudan",
+    "Sun Air"
+   ]
+  ]
+ },
+ "join_eu_uk_states": {
+  "both_all_carrier": [
+   "afghanistan",
+   "angola",
+   "armenia",
+   "congo",
+   "djibouti",
+   "dr congo",
+   "equatorial guinea",
+   "eritrea",
+   "liberia",
+   "libya",
+   "nepal",
+   "sao tome and principe",
+   "sierra leone",
+   "sudan",
+   "suriname",
+   "tanzania"
+  ],
+  "eu_all_carrier_states": [
+   "afghanistan",
+   "angola",
+   "armenia",
+   "congo",
+   "djibouti",
+   "dr congo",
+   "equatorial guinea",
+   "eritrea",
+   "liberia",
+   "libya",
+   "nepal",
+   "sao tome and principe",
+   "sierra leone",
+   "sudan",
+   "suriname",
+   "tanzania"
+  ],
+  "eu_only_all_carrier": [],
+  "states_with_any_entry_both": [
+   "afghanistan",
+   "angola",
+   "armenia",
+   "congo",
+   "djibouti",
+   "dr congo",
+   "equatorial guinea",
+   "eritrea",
+   "iran",
+   "iraq",
+   "liberia",
+   "libya",
+   "nepal",
+   "north korea",
+   "russia",
+   "sao tome and principe",
+   "sierra leone",
+   "sudan",
+   "suriname",
+   "tanzania",
+   "venezuela",
+   "zimbabwe"
+  ],
+  "states_with_any_entry_eu": 23,
+  "states_with_any_entry_uk": 23,
+  "uk_all_carrier_states": [
+   "afghanistan",
+   "angola",
+   "armenia",
+   "congo",
+   "djibouti",
+   "dr congo",
+   "equatorial guinea",
+   "eritrea",
+   "kyrgyzstan",
+   "liberia",
+   "libya",
+   "nepal",
+   "russia",
+   "sao tome and principe",
+   "sierra leone",
+   "sudan",
+   "suriname",
+   "tanzania"
+  ],
+  "uk_only_all_carrier": [
+   "kyrgyzstan",
+   "russia"
+  ]
+ },
+ "join_uk_name_wikidata": {
+  "matched": 61,
+  "matches": [
+   {
+    "state": "Afghanistan",
+    "uk": "Ariana Afghan Airlines",
+    "wikidata": [
+     [
+      "Q654953",
+      "AFG",
+      "Ariana Afghan Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Afghanistan",
+    "uk": "Kam Air",
+    "wikidata": [
+     [
+      "Q597485",
+      "KMF",
+      "Kam Air"
+     ]
+    ]
+   },
+   {
+    "state": "Angola",
+    "uk": "Guicango",
+    "wikidata": [
+     [
+      "Q130260945",
+      "NCL",
+      "Air Guicango"
+     ]
+    ]
+   },
+   {
+    "state": "Armenia",
+    "uk": "Aircompany Armenia",
+    "wikidata": [
+     [
+      "Q1153216",
+      "ARR",
+      "Air Armenia"
+     ],
+     [
+      "Q63441520",
+      "AMW",
+      "Armenia Airways"
+     ]
+    ]
+   },
+   {
+    "state": "Armenia",
+    "uk": "Armenia Airways",
+    "wikidata": [
+     [
+      "Q1153216",
+      "ARR",
+      "Air Armenia"
+     ],
+     [
+      "Q63441520",
+      "AMW",
+      "Armenia Airways"
+     ]
+    ]
+   },
+   {
+    "state": "Armenia",
+    "uk": "Atlantis Armenian Airlines",
+    "wikidata": [
+     [
+      "Q4816711",
+      "LUR",
+      "Atlantis Armenian Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Democratic Republic of Congo (DRC)",
+    "uk": "Congo Airways",
+    "wikidata": [
+     [
+      "Q131292226",
+      "RDC",
+      "Air Congo"
+     ]
+    ]
+   },
+   {
+    "state": "Djibouti",
+    "uk": "Daallo Airlines",
+    "wikidata": [
+     [
+      "Q1094344",
+      "DAO",
+      "Daallo Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Equatorial Guinea",
+    "uk": "Ceiba Intercontinental",
+    "wikidata": [
+     [
+      "Q731312",
+      "CEL",
+      "CEIBA Intercontinental"
+     ]
+    ]
+   },
+   {
+    "state": "Equatorial Guinea",
+    "uk": "Cronos Airlines",
+    "wikidata": [
+     [
+      "Q2693168",
+      "CRA",
+      "Cronos Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Eritrea",
+    "uk": "Eritrean Airlines",
+    "wikidata": [
+     [
+      "Q685418",
+      "ERT",
+      "Eritrean Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Iraq",
+    "uk": "Iraqi Airways",
+    "wikidata": [
+     [
+      "Q853937",
+      "IAW",
+      "Iraqi Airways"
+     ]
+    ]
+   },
+   {
+    "state": "Kyrgyzstan",
+    "uk": "Air Manas",
+    "wikidata": [
+     [
+      "Q4698079",
+      "MBB",
+      "Air Manas"
+     ],
+     [
+      "Q6746971",
+      "KGM",
+      "Manas Air"
+     ]
+    ]
+   },
+   {
+    "state": "Kyrgyzstan",
+    "uk": "Avia Traffic Company",
+    "wikidata": [
+     [
+      "Q4034638",
+      "AVJ",
+      "Avia Traffic Company"
+     ]
+    ]
+   },
+   {
+    "state": "Libya",
+    "uk": "Air Libya",
+    "wikidata": [
+     [
+      "Q407430",
+      "TLR",
+      "Air Libya"
+     ]
+    ]
+   },
+   {
+    "state": "Libya",
+    "uk": "Buraq Air",
+    "wikidata": [
+     [
+      "Q1982661",
+      "BRQ",
+      "Buraq Air"
+     ]
+    ]
+   },
+   {
+    "state": "Libya",
+    "uk": "Libyan Airlines",
+    "wikidata": [
+     [
+      "Q1056939",
+      "LAA",
+      "Libyan Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Libya",
+    "uk": "Libyan Wings Airlines",
+    "wikidata": [
+     [
+      "Q27967075",
+      "LWA",
+      "Libyan Wings"
+     ]
+    ]
+   },
+   {
+    "state": "Libya",
+    "uk": "Petro Air",
+    "wikidata": [
+     [
+      "Q4204676",
+      "PEO",
+      "Petro Air"
+     ]
+    ]
+   },
+   {
+    "state": "Nepal",
+    "uk": "Buddha Air",
+    "wikidata": [
+     [
+      "Q734942",
+      "BHA",
+      "Buddha Air"
+     ]
+    ]
+   },
+   {
+    "state": "Nepal",
+    "uk": "Guna Airlines",
+    "wikidata": [
+     [
+      "Q5618464",
+      "GNA",
+      "Guna Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Nepal",
+    "uk": "Himalaya Airlines",
+    "wikidata": [
+     [
+      "Q18349505",
+      "HIM",
+      "Himalaya Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Nepal",
+    "uk": "Nepal Airlines Corporation",
+    "wikidata": [
+     [
+      "Q588909",
+      "RNA",
+      "Nepal Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Nepal",
+    "uk": "Saurya Airlines",
+    "wikidata": [
+     [
+      "Q18636606",
+      "SAU",
+      "Saurya Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Nepal",
+    "uk": "Shree Airlines",
+    "wikidata": [
+     [
+      "Q7503470",
+      "SHA",
+      "Shree Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Nepal",
+    "uk": "Simrik Air",
+    "wikidata": [
+     [
+      "Q17019623",
+      "RMK",
+      "Simrik Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Nepal",
+    "uk": "Yeti Airlines",
+    "wikidata": [
+     [
+      "Q1480118",
+      "NYT",
+      "Yeti Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Air Company Aviacon Zitotrans",
+    "wikidata": [
+     [
+      "Q2198388",
+      "AZS",
+      "Aviacon Zitotrans"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Air Company Sirius-Aero Ltd",
+    "wikidata": [
+     [
+      "Q2469266",
+      "CIG",
+      "Sirius-Aero"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Air Company Sky Gates Airlines Llc",
+    "wikidata": [
+     [
+      "Q55394542",
+      "SAY",
+      "Sky Gates Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Atran Llc",
+    "wikidata": [
+     [
+      "Q1141422",
+      "VAS",
+      "ATRAN"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint Stock Company Air Company Yakutia",
+    "wikidata": [
+     [
+      "Q1364772",
+      "SYL",
+      "Yakutia Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint Stock Company Air Management Group",
+    "wikidata": [
+     [
+      "Q4698076",
+      "DXT",
+      "Air Management Group"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint Stock Company Alrosa Air Company",
+    "wikidata": [
+     [
+      "Q2573788",
+      "DRU",
+      "ALROSA Air Company"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint Stock Company Azimuth Airlines",
+    "wikidata": [
+     [
+      "Q30890991",
+      "MUT",
+      "Azimuth"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint-Stock Company Iraero Airlines",
+    "wikidata": [
+     [
+      "Q2033681",
+      "IAE",
+      "IrAero"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint Stock Company Red Wings",
+    "wikidata": [
+     [
+      "Q1348402",
+      "RWZ",
+      "Red Wings Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint Stock Company Royal Flight Airlines",
+    "wikidata": [
+     [
+      "Q17492738",
+      "ABG",
+      "Royal Flight"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint Stock Company Smartavia Airlines",
+    "wikidata": [
+     [
+      "Q519211",
+      "AUL",
+      "Smartavia"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint Stock Company Ural Airlines",
+    "wikidata": [
+     [
+      "Q581161",
+      "SVR",
+      "Ural Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Joint Stock Company Uvt Aero",
+    "wikidata": [
+     [
+      "Q21482041",
+      "BUG",
+      "UVT Aero"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Jsc Yamal Airlines",
+    "wikidata": [
+     [
+      "Q1030192",
+      "LLM",
+      "Yamal Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Llc Aircompany Ikar",
+    "wikidata": [
+     [
+      "Q5995362",
+      "KAR",
+      "Ikar"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Ltd I Fly",
+    "wikidata": [
+     [
+      "Q1346236",
+      "RSY",
+      "I-Fly"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Rossiya Airlines Joint Stock Company",
+    "wikidata": [
+     [
+      "Q727452",
+      "SDM",
+      "Rossiya"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Severstal Aircompany Ltd",
+    "wikidata": [
+     [
+      "Q2068300",
+      "SSF",
+      "Severstal Air Company"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Tulpar Air Ltd",
+    "wikidata": [
+     [
+      "Q7852304",
+      "TUL",
+      "Tulpar Air"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Turukhan Aviation",
+    "wikidata": [
+     [
+      "Q55659638",
+      "TRH",
+      "Turukhan Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Utair Aviation",
+    "wikidata": [
+     [
+      "Q1065835",
+      "UTA",
+      "UTair Aviation"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Utair Limited",
+    "wikidata": [
+     [
+      "Q1065835",
+      "UTA",
+      "UTair Aviation"
+     ]
+    ]
+   },
+   {
+    "state": "The Russian Federation",
+    "uk": "Volga Dnepr Airlines",
+    "wikidata": [
+     [
+      "Q765297",
+      "VDA",
+      "Volga-Dnepr Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "São Tomé and Principe",
+    "uk": "STP Airways",
+    "wikidata": [
+     [
+      "Q1327224",
+      "STP",
+      "STP Airways"
+     ]
+    ]
+   },
+   {
+    "state": "Sudan",
+    "uk": "Badr Airlines",
+    "wikidata": [
+     [
+      "Q799679",
+      "BDR",
+      "Badr Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Sudan",
+    "uk": "Blue Bird Aviation",
+    "wikidata": [
+     [
+      "Q1915373",
+      "BLB",
+      "Blue Bird Aviation"
+     ]
+    ]
+   },
+   {
+    "state": "Sudan",
+    "uk": "Green Flag Aviation",
+    "wikidata": [
+     [
+      "Q5602554",
+      "GRF",
+      "Green Flag Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Sudan",
+    "uk": "Nova Airways",
+    "wikidata": [
+     [
+      "Q16959225",
+      "NOV",
+      "Nova Airways"
+     ],
+     [
+      "Q7064012",
+      "NOV",
+      "Nova Airline"
+     ]
+    ]
+   },
+   {
+    "state": "Sudan",
+    "uk": "Sudan Airways",
+    "wikidata": [
+     [
+      "Q864117",
+      "SUD",
+      "Sudan Airways"
+     ]
+    ]
+   },
+   {
+    "state": "Sudan",
+    "uk": "Sun Air",
+    "wikidata": [
+     [
+      "Q12857077",
+      "SNR",
+      "Sun Air"
+     ]
+    ]
+   },
+   {
+    "state": "Sudan",
+    "uk": "Tarco Air",
+    "wikidata": [
+     [
+      "Q7685690",
+      "TQQ",
+      "Tarco Aviation"
+     ]
+    ]
+   },
+   {
+    "state": "Venezuela",
+    "uk": "Avior Airlines",
+    "wikidata": [
+     [
+      "Q791117",
+      "ROI",
+      "Avior Airlines"
+     ]
+    ]
+   },
+   {
+    "state": "Zimbabwe",
+    "uk": "Air Zimbabwe pvt",
+    "wikidata": [
+     [
+      "Q407920",
+      "AZW",
+      "Air Zimbabwe"
+     ]
+    ]
+   }
+  ],
+  "uk_named": 134
+ },
+ "oj_acts": {
+  "amending_acts_listed": 49,
+  "by_year": {
+   "2006": 3,
+   "2007": 4,
+   "2008": 3,
+   "2009": 3,
+   "2010": 4,
+   "2011": 2,
+   "2012": 2,
+   "2013": 2,
+   "2014": 2,
+   "2015": 2,
+   "2016": 2,
+   "2017": 2,
+   "2018": 2,
+   "2019": 2,
+   "2020": 2,
+   "2021": 2,
+   "2022": 3,
+   "2023": 2,
+   "2024": 2,
+   "2025": 2,
+   "2026": 2
+  },
+  "carriers_with_name_in_an_act": 147,
+  "chars_median": 56411,
+  "chars_total": 2825522,
+  "dates": [
+   "2006-03-22",
+   "2026-12-10"
+  ],
+  "errors": {},
+  "fetched_html": 50,
+  "first_act_naming_carrier_by_year": {
+   "2006": 8,
+   "2007": 2,
+   "2008": 5,
+   "2009": 8,
+   "2011": 1,
+   "2012": 6,
+   "2013": 9,
+   "2014": 4,
+   "2015": 3,
+   "2016": 2,
+   "2017": 2,
+   "2018": 1,
+   "2020": 11,
+   "2021": 7,
+   "2022": 21,
+   "2023": 2,
+   "2025": 28,
+   "2026": 27
+  },
+  "first_act_naming_carrier_sample": {
+   "AB BUSINESS": [
+    "32023R1111",
+    "2023-06-06"
+   ],
+   "ADVENTURE ALOFT": [
+    "32025R1144",
+    "2025-06-03"
+   ],
+   "AEROJET": [
+    "32008R1131",
+    "2008-11-14"
+   ],
+   "AFRICAN SKYDIVE VENTURES LTD": [
+    "32026R2791",
+    "2026-12-10"
+   ],
+   "AFRIQIYAH AIRWAYS": [
+    "32012R0295",
+    "2012-04-03"
+   ],
+   "AIR DYNASTY HELI. S.": [
+    "32013R1264",
+    "2013-12-03"
+   ],
+   "AIR EXCEL LTD": [
+    "32025R1144",
+    "2025-06-03"
+   ],
+   "AIR EXPRESS ALGERIA": [
+    "32026R1317",
+    "2026-06-08"
+   ],
+   "AIR FAST CONGO": [
+    "32012R1146",
+    "2012-12-03"
+   ],
+   "AIR JET": [
+    "32008R1131",
+    "2008-11-14"
+   ],
+   "AIR KASAI": [
+    "32006R0474",
+    "2006-03-22"
+   ],
+   "AIR KATANGA": [
+    "32009R0298",
+    "2009-04-08"
+   ]
+  },
+  "latest": [
+   "32026R2791",
+   "2026-12-10"
+  ],
+  "latest_aoc_matching_xlsx": 145,
+  "latest_chars": 46875,
+  "latest_icao_codes_matching_xlsx": 84,
+  "latest_recitals": 79,
+  "with_base_regulation": 50,
+  "xlsx_icao_codes": 84
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 64,
+  "made_this_run": 5,
+  "source_bodies": 64
+ },
+ "round": "2026-12-20",
+ "status_checks": {
+  "eurlex_celex_latest": 202,
+  "faa_home": 403,
+  "faa_iasa": 403,
+  "faa_iasa_results": 403,
+  "icao_api_data_service_page": 403
+ },
+ "terms": {
+  "easa": {
+   "bytes": 601105,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Reproduction is authorised, provided the source is acknowledged, save where otherwise stated.": true
+   },
+   "url": "https://www.easa.europa.eu/en/copyright-disclaimer"
+  },
+  "ec": {
+   "bytes": 154881,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "This means that reuse is allowed, provided appropriate credit is given and changes are indicated.": true,
+    "Unless otherwise indicated (e.g. in individual copyright notices), content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence": true
+   },
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "gov_uk": {
+   "bytes": 80624,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You can reproduce content published on GOV.UK under the OGL as long as you follow the licence’s conditions.": true
+   },
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "op": {
+   "bytes": 382986,
+   "http_status": 200,
+   "keyword_sentences": [
+    "This means that you can reuse it provided you acknowledge the source and indicate any changes you have made.",
+    "Most of the publications on this website are freely available , many of them under Creative Commons licences, and can be downloaded and reproduced provided the source is acknowledged.",
+    "If you would like to reuse them, please check their respective copyright notices.",
+    "If you would like to reuse specific content available on the websites EUR-Lex , European Data , EU Tenders or CORDIS , please consult their respective copyright notices in the links provided."
+   ],
+   "quotes": {
+    "The editorial content of this website, which is owned by the EU, is licensed under the Creative Commons Attribution 4.0 International licence": true,
+    "This means that you can reuse it provided you acknowledge the source and indicate any changes you have made.": true
+   },
+   "url": "https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright"
+  },
+  "wikidata": {
+   "bytes": 105003,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  }
+ },
+ "uk_list": {
+  "all_carriers_state_bans": 18,
+  "body_chars": 14627,
+  "change_history": [
+   {
+    "note": "Comoros and Air Services Comores removed from the list. ",
+    "public_timestamp": "2025-10-31T12:00:01Z"
+   },
+   {
+    "note": "Tanzania added to the list and guidance for Suriname revised to include all airlines.",
+    "public_timestamp": "2025-08-06T16:00:01Z"
+   },
+   {
+    "note": "Pakistan removed from the list.",
+    "public_timestamp": "2025-07-16T08:30:07Z"
+   },
+   {
+    "note": "Corrections to the air line safety list made. ",
+    "public_timestamp": "2023-11-21T14:10:16Z"
+   },
+   {
+    "note": "Moldova removed from list.",
+    "public_timestamp": "2023-05-31T14:44:15Z"
+   },
+   {
+    "note": "First published.",
+    "public_timestamp": "2023-03-13T00:00:00Z"
+   }
+  ],
+  "entries_with_restriction_text": [
+   "Iran Air, with the exception of their Fokker 100 and B747 aircraft which are banned",
+   "Air Koryo when operating TU-204 aircraft with registration P-632 or P-633 - all other aircraft operated by Air Koryo are banned"
+  ],
+  "first_published": "2023-03-13T00:00:00+00:00",
+  "icao_codes_in_body": 7,
+  "named_banned_carriers": 130,
+  "named_permitted_or_exempt": 4,
+  "public_updated_at": "2025-10-31T12:00:01+00:00",
+  "state_sections": 23,
+  "states": [
+   {
+    "all_carriers": true,
+    "banned_listed": 2,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Afghanistan"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 6,
+    "other_than_exceptions": true,
+    "permitted_listed": 2,
+    "state": "Angola"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 7,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Armenia"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 5,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Congo (Brazzaville)"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 10,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Democratic Republic of Congo (DRC)"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 1,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Djibouti"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 2,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Equatorial Guinea"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 2,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Eritrea"
+   },
+   {
+    "all_carriers": false,
+    "banned_listed": 1,
+    "other_than_exceptions": true,
+    "permitted_listed": 1,
+    "state": "Iran"
+   },
+   {
+    "all_carriers": false,
+    "banned_listed": 1,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Iraq"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 5,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Kyrgyzstan"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 0,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Liberia"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 8,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Libya"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 21,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Nepal"
+   },
+   {
+    "all_carriers": false,
+    "banned_listed": 0,
+    "other_than_exceptions": false,
+    "permitted_listed": 1,
+    "state": "North Korea"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 43,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "The Russian Federation"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 2,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "São Tomé and Principe"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 0,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Sierra Leone"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 12,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Sudan"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 0,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Suriname"
+   },
+   {
+    "all_carriers": true,
+    "banned_listed": 0,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Tanzania"
+   },
+   {
+    "all_carriers": false,
+    "banned_listed": 1,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Venezuela"
+   },
+   {
+    "all_carriers": false,
+    "banned_listed": 1,
+    "other_than_exceptions": false,
+    "permitted_listed": 0,
+    "state": "Zimbabwe"
+   }
+  ]
+ },
+ "wikidata": {
+  "distinct_icao_values": 3174,
+  "icao_values_on_several_items": 413,
+  "icao_values_well_formed": 3141,
+  "items": 3633,
+  "items_with_dissolution_date": 1833
+ }
+}

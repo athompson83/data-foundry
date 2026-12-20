@@ -1,0 +1,5968 @@
+{
+ "cpab": {
+  "by_country_top": [
+   [
+    "Canada",
+    95
+   ],
+   [
+    "United States",
+    49
+   ],
+   [
+    "Australia",
+    16
+   ],
+   [
+    "Israel",
+    9
+   ],
+   [
+    "Hong Kong",
+    7
+   ],
+   [
+    "United Kingdom",
+    7
+   ]
+  ],
+  "distinct_firm_numbers": 217,
+  "distinct_names": 199,
+  "names_matching_a_pcaob_firm_name": 116,
+  "rows": 217
+ },
+ "dataset": "audit-firm-registry",
+ "fetched": {
+  "cpab_participating": {
+   "bytes": 227110,
+   "sha256": "06d01e3050ad71f566c1a6d4a22bafa29e04bf9895f45c9c15cca8726a9f4ca6",
+   "url": "https://www.cpab-ccrc.ca/registration/participating-audit-firms"
+  },
+  "pcaob_formap_zip": {
+   "bytes": 13429218,
+   "sha256": "a140a8e34080bd5d961d93d0efd8e683c36c62edf275bac578f5f1ab677b4e57",
+   "url": "https://assets.pcaobus.org/firm-filings/FirmFilings.zip"
+  },
+  "pcaob_insp_csv": {
+   "bytes": 2227654,
+   "sha256": "ef787561194dc58dd2339ef748cc441a658e3e1e594d3a58f29ae1a5279fcec0",
+   "url": "https://pcaobus.org/docs/default-source/generated-reports/inspection-reports-csv.csv?download=true"
+  },
+  "pcaob_part1a_csv": {
+   "bytes": 10038822,
+   "sha256": "fdd13ed1d475d4c1a3c6c916c83c708ad9b2b4b55c8fe9cff842ab4fb86fe020",
+   "url": "https://pcaobus.org/docs/default-source/generated-reports/part-i-a-flat-file-(csv).csv?download=true"
+  },
+  "pcaob_part1b_csv": {
+   "bytes": 1433876,
+   "sha256": "17e54dffe9e87c446767c7407af15beb3b407324ab2f108c6cc6fafbb16f5d8d",
+   "url": "https://pcaobus.org/docs/default-source/generated-reports/part-i-b-flat-file-(csv).csv?download=true"
+  },
+  "pcaob_pdf_1026_2024_06_12": {
+   "bytes": 719482,
+   "sha256": "2276ec020d7f702f1c0673cbc654ac24d5c4ddfc2e5cbb5a8ba4eb16733bc324",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2024-098-kpmg-taiwan.pdf?sfvrsn=c4bd6d01_2"
+  },
+  "pcaob_pdf_1141_2022_10_06": {
+   "bytes": 704139,
+   "sha256": "557a7769ba5b151b68d0c9e61641a2f7c392d298cd484a04ad30343f70325559",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2022-237-kpmg-mexico.pdf?sfvrsn=5f1f26c8_4"
+  },
+  "pcaob_pdf_1173_2024_08_22": {
+   "bytes": 711114,
+   "sha256": "6ae90324078811fa9e18934d803e02af3c240ed87155e88908a3268f117ff5aa",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2024-127-dale-matheson-canada.pdf?sfvrsn=2fe89f5_2"
+  },
+  "pcaob_pdf_1186_2023_03_28": {
+   "bytes": 3515014,
+   "sha256": "3f50cabe00797fbac35283b0b8c3de467135eddfade1c988e62b4629119da5b5",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2023-049-kpmg-china.pdf?sfvrsn=c577e6de_4"
+  },
+  "pcaob_pdf_128_2014_07_31": {
+   "bytes": 275199,
+   "sha256": "14417fc41009770ca0fe04876b2dcf4c941247fedb890465a6fd12de01ee00ad",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/2014_turlington_and_company_llp.pdf?sfvrsn=7be40b9b_0"
+  },
+  "pcaob_pdf_215_2023_04_20": {
+   "bytes": 1752630,
+   "sha256": "9ee11658ccbbfa1d29fc28c8eff6d19eb1777a6b85d4ee7a8835a16203f19024",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2023-053-frazierdeeter.pdf?sfvrsn=5e0217ed_4"
+  },
+  "pcaob_pdf_3501_2024_07_25": {
+   "bytes": 697243,
+   "sha256": "ac92918bd8909c8161368a20f1a66ef5330719bcfc53c21399cf60f7e87e02de",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2024-119-dbbmckennon.pdf?sfvrsn=d07080dc_2"
+  },
+  "pcaob_pdf_468_2024_10_24": {
+   "bytes": 741286,
+   "sha256": "b9b8291089b9000298dd0501e18bdb22709db409d388486b2f2542811799c8e0",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2024-172-rose-snyder.pdf?sfvrsn=d870bfa8_2"
+  },
+  "pcaob_pdf_549_2023_06_26": {
+   "bytes": 862841,
+   "sha256": "40ca9fbdc3c0fd125914ae0241aa04ed240f00e539e3f21e80b139c4c55dd6e4",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2023-115a-zwick.pdf?sfvrsn=f905199c_2"
+  },
+  "pcaob_pdf_5828_2022_03_10": {
+   "bytes": 531636,
+   "sha256": "3bad84426d974b0d15b37a18654cd01bfb49d25b6ad55588fa4d6c6b3e892955",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2022-091-srco-canada.pdf?sfvrsn=9f0323e1_4"
+  },
+  "pcaob_pdf_5968_2024_10_24": {
+   "bytes": 552821,
+   "sha256": "08b9b82f35953210265be23e43e4125e518533ea1701b690bc3b8323061f676d",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2024-170-olayinka-nigeria.pdf?sfvrsn=6fe16ac1_2"
+  },
+  "pcaob_pdf_6117_2022_03_24": {
+   "bytes": 2300710,
+   "sha256": "5a87a826d5e5ab2366355b2e57fa1f7c5b17025ddc4aed8f8ab76e9e1e931d37",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2022-097a-heaton.pdf?sfvrsn=d46c5ac_4"
+  },
+  "pcaob_pdf_688_2008_04_24": {
+   "bytes": 145211,
+   "sha256": "f7101e34186cf7b07aedbcc2a8990fee097fcd5d9eb5bbff8c37f9fc88b0f5d3",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/2008_marcum_kliegman.pdf?sfvrsn=8ef4664a_0"
+  },
+  "pcaob_pdf_788_2005_12_15": {
+   "bytes": 1088684,
+   "sha256": "b1ecd388760718419f1e2ee0c0e229352480b00e8cf608a82c2ab31006b9eaa0",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/2005_john_braden.pdf?sfvrsn=f52e62a8_0"
+  },
+  "pcaob_pdf_80_2023_08_24": {
+   "bytes": 1553915,
+   "sha256": "724cbcc6971bd974f3edbd596649fcfb30e40427cce1c982fadf302536ed5637",
+   "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2023-149-keiterstephens.pdf?sfvrsn=2ca8a74a_4"
+  },
+  "sec_doc_1104038": {
+   "bytes": 1644899,
+   "sha256": "f7a132008c3d485f07b9a1211d8a305e72cc0b2b8f88fef13e417bf6567bfbb9",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926004051/vm32026110k.htm"
+  },
+  "sec_doc_1157075": {
+   "bytes": 2185130,
+   "sha256": "6f57b4b6d5eea4d2b673484d360b6575149816ee780eeee2adb3f03560070553",
+   "url": "https://www.sec.gov/Archives/edgar/data/1157075/000168316826005836/pharmacyte_i10k-043026.htm"
+  },
+  "sec_doc_1162194": {
+   "bytes": 5035187,
+   "sha256": "e17ccd6c0abbba4e3a9b65b88adc3be2aae792a6379f17ef6cd34819e0001d11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1162194/000119312526108326/lab-20251231.htm"
+  },
+  "sec_doc_1289047": {
+   "bytes": 543594,
+   "sha256": "0448e5ae5a976c7267a9afc97c967deea433bb0ff2fe744df786fb1ab398f032",
+   "url": "https://www.sec.gov/Archives/edgar/data/1289047/000108671505000023/energenxform10ksb2004041305.htm"
+  },
+  "sec_doc_1357878": {
+   "bytes": 606872,
+   "sha256": "11d2297de257f0e53db77caef318046abbcb9d7f1aa2b8b2003ca3d9b41562a9",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357878/000147237525000070/ixform10k.htm"
+  },
+  "sec_doc_1358190": {
+   "bytes": 1877733,
+   "sha256": "1c599d8e7291d6e7606c47c26fc9f26dabc090ff8f339d347a84fb21fd8805b4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea0312401-10k_ittech.htm"
+  },
+  "sec_doc_1392694": {
+   "bytes": 3295310,
+   "sha256": "4e8c398fb0623e29cfc5e45f0e6cbb31210b42049e0319b612e04a1dc1592836",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226016889/form10-k.htm"
+  },
+  "sec_doc_1497130": {
+   "bytes": 863402,
+   "sha256": "1c7d5314ba9c90229f0d4390b8fbf8934bd6f384ff6d0896e8a3499c6b1c3379",
+   "url": "https://www.sec.gov/Archives/edgar/data/1497130/000166357717000146/mainbody.htm"
+  },
+  "sec_doc_1506929": {
+   "bytes": 3001035,
+   "sha256": "9efd6b5dc9b4e9b55f524db8bb48ca25725aa433ae4ab6974a5d6af9241809ab",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506929/000149315226042498/form10-k.htm"
+  },
+  "sec_doc_1530185": {
+   "bytes": 754612,
+   "sha256": "23fd1f07582d62dd55d5afc7c7fa7581d94c154a9f8f40a25e6758a9318b0add",
+   "url": "https://www.sec.gov/Archives/edgar/data/1530185/000121390026044162/ea0286450-10k_ameritek.htm"
+  },
+  "sec_doc_1559998": {
+   "bytes": 3527584,
+   "sha256": "c2cef2d56aade8d4f8fdb81095f2378b08d44b10592242c5868c3416d2c1620d",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559998/000149315224017110/form10-k.htm"
+  },
+  "sec_doc_1563568": {
+   "bytes": 1853428,
+   "sha256": "7d573bb7a8a3b022a25173b181401d27b7caa13d566fb5adb4b4f983cfc7bbac",
+   "url": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926012170/adom20251231_10k.htm"
+  },
+  "sec_doc_1624985": {
+   "bytes": 869202,
+   "sha256": "953013d5794547db92c7258e9bef0fbf523dc19d59073740a2be1bd6650795f1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1624985/000168316826002170/supa_i10k-123125.htm"
+  },
+  "sec_doc_1643154": {
+   "bytes": 5410989,
+   "sha256": "b6675e04a9d68a3995e5ef85a4f60ed808ce254454e4e1a0a918b74d0df9428a",
+   "url": "https://www.sec.gov/Archives/edgar/data/1643154/000119312526128941/ithuf-20251231.htm"
+  },
+  "sec_doc_1728328": {
+   "bytes": 1507692,
+   "sha256": "2682aac2687502519c231b3a5b6c5c37b4aec6ca2e245a288f5fca942296a52d",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026098419/ea0301263-10k_inmed.htm"
+  },
+  "sec_doc_1757499": {
+   "bytes": 1436055,
+   "sha256": "a481d809a11be3d3f31560055932f7d98e2942673fec11750cb1ffcbd1702a59",
+   "url": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226014131/form10-k.htm"
+  },
+  "sec_doc_1787297": {
+   "bytes": 2385543,
+   "sha256": "5add3f9d81ee238938b87a8c6446ce07225ca714d259c99b3db6fbad09bc56d9",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787297/000110465926022549/pasg-20251231x10k.htm"
+  },
+  "sec_doc_1800373": {
+   "bytes": 753830,
+   "sha256": "3d1f6a5805e2d71106164479c920dcddc9e55a9c29d9d504a8c85ffc41cb23de",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800373/000147793226004130/gdwl_10k.htm"
+  },
+  "sec_doc_1802450": {
+   "bytes": 3619301,
+   "sha256": "0a4d7dde2458caf9e900edb70a44f48278669ada482e59ddf0abc1881009dba9",
+   "url": "https://www.sec.gov/Archives/edgar/data/1802450/000095017025054434/mspr-20241231.htm"
+  },
+  "sec_doc_1814215": {
+   "bytes": 5385946,
+   "sha256": "09f9455262627fded0709c51642d74ece2c0539347b6d586beb019abd371de1f",
+   "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526134922/buru-20251231.htm"
+  },
+  "sec_doc_1816554": {
+   "bytes": 348130,
+   "sha256": "773a8650088ef90220298c08dab940207886dbb4c83de855657301e926b56be7",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816554/000168316825005216/eventiko_i10k-043025.htm"
+  },
+  "sec_doc_1820190": {
+   "bytes": 6944297,
+   "sha256": "b04964482e94201ff373d321921476a978c575e485114de058d93faaa164d3cd",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526151455/sclx-20251231.htm"
+  },
+  "sec_doc_1823635": {
+   "bytes": 1861173,
+   "sha256": "d646fa907529e98783435f44656e2f1a4b44324c3e23ac500c0a515851e29c1e",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226042301/form10-k.htm"
+  },
+  "sec_doc_1847345": {
+   "bytes": 2248011,
+   "sha256": "b6d5355f6702a39c08d1f6fb2dfd0998f7bd3cad63b68491277a4f7a5d92e315",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226013682/form10-k.htm"
+  },
+  "sec_doc_1854270": {
+   "bytes": 2257637,
+   "sha256": "78c1359e9c39a86a860120367b98cd52d5ba361840e89629b38f709a0ceae98a",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026021580/snti-20251231.htm"
+  },
+  "sec_doc_1857086": {
+   "bytes": 1797832,
+   "sha256": "bdf8c5bb5555b594d8c3135b4a82b5bce358ce1b58c9653df6088a43975299c2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857086/000149315226016882/form10-k.htm"
+  },
+  "sec_doc_1879403": {
+   "bytes": 3689451,
+   "sha256": "ce07891d1e526a9590fd2d6e32ac54d7804db28a3ae79015e68cc01c74411520",
+   "url": "https://www.sec.gov/Archives/edgar/data/1879403/000121390026065276/ea0285141-10k_larosa.htm"
+  },
+  "sec_doc_1889106": {
+   "bytes": 1630644,
+   "sha256": "a3bb97a770a8caf4519a0692d090c516c20bfa329ce026e9ceb5129d67bfd319",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226050839/form10-k.htm"
+  },
+  "sec_doc_1948864": {
+   "bytes": 1699407,
+   "sha256": "47f7a3c88fe90798405aa9ad6fcf38486e389d8ad6ab19fe058b3681caf4fb00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1948864/000149315226010208/form10-k.htm"
+  },
+  "sec_doc_1960262": {
+   "bytes": 1358834,
+   "sha256": "07a209fa210a57aa0284fe24efb8c3f324c5ab5c74147852cef7e58706959eb5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960262/000121390026028315/ea0279095-10k_ludwig.htm"
+  },
+  "sec_doc_1997296": {
+   "bytes": 1966601,
+   "sha256": "78f6da2eb5d5cb725a41a7b3344f6780cb4035c86a9c62c570b202ada6216765",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326001606/form10k.htm"
+  },
+  "sec_doc_2010982": {
+   "bytes": 472184,
+   "sha256": "c49fd4e963c8ae386638902e1414ff66a341bd81cff9d64f319c19850d58fdfd",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826001953/palisades_i10k-123125.htm"
+  },
+  "sec_doc_2026767": {
+   "bytes": 1346607,
+   "sha256": "023db23e88932461cf1bfb077e2d1db4096bfd5cf9d0c5842cbf88f25f65b9fc",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226012686/form10-k.htm"
+  },
+  "sec_doc_2067627": {
+   "bytes": 1386218,
+   "sha256": "827718e0d95daba8bd98964698389be910d5f7983d8a082dd7ff3a468c84d0b6",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026068933/ea0285850-10k_terra.htm"
+  },
+  "sec_doc_2070542": {
+   "bytes": 980179,
+   "sha256": "cf2d9e5780abbebbf31f89f6926fbab1b0bfc79a36b145b06d846071a7fe17dc",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026036810/ea0282624-10k_blockchain.htm"
+  },
+  "sec_doc_2074973": {
+   "bytes": 1219973,
+   "sha256": "02798acc615356b6e0c60409e6d353d1dd4c1a8015bba4d7ef8a6acdde822cbd",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026034863/ea0282743-10k_churchill11.htm"
+  },
+  "sec_doc_2079546": {
+   "bytes": 426454,
+   "sha256": "a2eaf25089dfa03ef6f0f101753ee0755883487510e7e1ecde1f734dbc52ae94",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/cibatella_i10k-063026.htm"
+  },
+  "sec_doc_314227": {
+   "bytes": 1658782,
+   "sha256": "b5bb6ce763d7057b553c1885414f590db99c4943abaf146b4dd14dc702973b58",
+   "url": "https://www.sec.gov/Archives/edgar/data/314227/000165495426003091/tomz_10k.htm"
+  },
+  "sec_doc_34285": {
+   "bytes": 1183422,
+   "sha256": "6300c5e2b01c16976b0d320ea49ce5b2d1fc7a947feb9eca0c55d8af35311116",
+   "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226014368/form10-k.htm"
+  },
+  "sec_doc_719413": {
+   "bytes": 12089154,
+   "sha256": "b96c024c26c623e444929eac9c4cf212ce4d97b52c212e38d59e0968423c37a7",
+   "url": "https://www.sec.gov/Archives/edgar/data/719413/000119312526055059/hl-20251231.htm"
+  },
+  "sec_doc_759944": {
+   "bytes": 6381452,
+   "sha256": "83844e78f4d11b85f49c6625dfac7f84ed265b9dbda9b04582ae6dfa63882439",
+   "url": "https://www.sec.gov/Archives/edgar/data/759944/000075994426000028/cfg-20251231.htm"
+  },
+  "sec_doc_866439": {
+   "bytes": 1548409,
+   "sha256": "fc269fe1f42baa98d4e9990b4437f9c71e15e03e40ce2e61aebd18a66fdecc21",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826002937/darkpulse_i10k-123125.htm"
+  },
+  "sec_doc_880984": {
+   "bytes": 1413925,
+   "sha256": "8abab9b5dc40fa09a4d2ce8c4e316ec2a5e1d3adbc40e823737610d5fc32c78c",
+   "url": "https://www.sec.gov/Archives/edgar/data/880984/000149315226008937/form10-k.htm"
+  },
+  "sec_doc_884269": {
+   "bytes": 1217905,
+   "sha256": "f3d539469af414b119f5eb507cd0e316efc6230ad45778ea764a20da5c4b2520",
+   "url": "https://www.sec.gov/Archives/edgar/data/884269/000143774926007797/apt20251231_10k.htm"
+  },
+  "sec_doc_928953": {
+   "bytes": 1379641,
+   "sha256": "1dfdbebaa5e1a0ea22e7020fd55c6b3e88fbff223fe2b8c3fdea3157da8bd820",
+   "url": "https://www.sec.gov/Archives/edgar/data/928953/000143774926032293/pscr20251231_10k.htm"
+  },
+  "sec_sub_1104038": {
+   "bytes": 154291,
+   "sha256": "64eea35967481503e3727dde7ece30ff2b5d955ea8c1d9e39a521a9913860a20",
+   "url": "https://data.sec.gov/submissions/CIK0001104038.json"
+  },
+  "sec_sub_1157075": {
+   "bytes": 82239,
+   "sha256": "4d2a3e16f8ec826d252187c1494ca63b3a90085b2af9a6ba9875d65e01eadcb4",
+   "url": "https://data.sec.gov/submissions/CIK0001157075.json"
+  },
+  "sec_sub_1162194": {
+   "bytes": 163972,
+   "sha256": "579ceceeaadf49421d8c3684f5c8bf6547d555ce6ecdadcb9998fccfe735d48c",
+   "url": "https://data.sec.gov/submissions/CIK0001162194.json"
+  },
+  "sec_sub_1289047": {
+   "bytes": 14032,
+   "sha256": "4ebea61229d415a20e7ae366b886af538c8abcc806229ca41b4f530aa7cb3433",
+   "url": "https://data.sec.gov/submissions/CIK0001289047.json"
+  },
+  "sec_sub_1357878": {
+   "bytes": 30794,
+   "sha256": "e1b11535c9dc00128a68dde62b4606c5add819bd5897f9c534231386a6d1a174",
+   "url": "https://data.sec.gov/submissions/CIK0001357878.json"
+  },
+  "sec_sub_1358190": {
+   "bytes": 83975,
+   "sha256": "af9a0c49564f31a13ad46f80cb33f37a1d25efc83cc43c1ee1137ae6494e712c",
+   "url": "https://data.sec.gov/submissions/CIK0001358190.json"
+  },
+  "sec_sub_1392694": {
+   "bytes": 75989,
+   "sha256": "e67dcf82908f8fe02757e87606e6ff359ef25757e8e8ad38e122331ac55d0a76",
+   "url": "https://data.sec.gov/submissions/CIK0001392694.json"
+  },
+  "sec_sub_1497130": {
+   "bytes": 26090,
+   "sha256": "b1de3d813b89454476e12e016261e8b701d252f783c3326e0eb9f014c883c3ba",
+   "url": "https://data.sec.gov/submissions/CIK0001497130.json"
+  },
+  "sec_sub_1506929": {
+   "bytes": 47359,
+   "sha256": "6129baaed887b0022bd52b25a2ef47f033900fb4246539b159d1cd701abacb0a",
+   "url": "https://data.sec.gov/submissions/CIK0001506929.json"
+  },
+  "sec_sub_1530185": {
+   "bytes": 27703,
+   "sha256": "ae76c8183f4038146116c64fe66436aef06ccf1056e10d2a603a0a83cf6c39ea",
+   "url": "https://data.sec.gov/submissions/CIK0001530185.json"
+  },
+  "sec_sub_1559998": {
+   "bytes": 99386,
+   "sha256": "439651e86a179153cadf0ed915b3f520feaf771ec28f1ae18aa4304637ce7d13",
+   "url": "https://data.sec.gov/submissions/CIK0001559998.json"
+  },
+  "sec_sub_1563568": {
+   "bytes": 73734,
+   "sha256": "3525723adfa6c494e1595f9fec393723b33ddf40e40148685781037d9a0a9183",
+   "url": "https://data.sec.gov/submissions/CIK0001563568.json"
+  },
+  "sec_sub_1624985": {
+   "bytes": 25362,
+   "sha256": "fc4705a3084ca87223d2fa6c72a9e4a6bc74e9559d05d3356e4bf3df59c4ac10",
+   "url": "https://data.sec.gov/submissions/CIK0001624985.json"
+  },
+  "sec_sub_1643154": {
+   "bytes": 37844,
+   "sha256": "947b07895e6f203235245400d718d5b9306f0eae0f612429cf5f02f3001cc530",
+   "url": "https://data.sec.gov/submissions/CIK0001643154.json"
+  },
+  "sec_sub_1728328": {
+   "bytes": 92300,
+   "sha256": "f9b119e398a5c4ae05c98edebb6e5c81d5c1eda6beb553fd6e217d2a804b6bdd",
+   "url": "https://data.sec.gov/submissions/CIK0001728328.json"
+  },
+  "sec_sub_1757499": {
+   "bytes": 49767,
+   "sha256": "c6e39b28437a36ab27768528235ef9076fe5289b033ae31cf48c4cbbed670a0c",
+   "url": "https://data.sec.gov/submissions/CIK0001757499.json"
+  },
+  "sec_sub_1787297": {
+   "bytes": 78012,
+   "sha256": "4b9c042acb22ad492cef9f3fe67a9277a4bd2a756bd39bc8a4ae91bde0f19ee6",
+   "url": "https://data.sec.gov/submissions/CIK0001787297.json"
+  },
+  "sec_sub_1800373": {
+   "bytes": 15054,
+   "sha256": "7eb81ac9451c38466010036c6d5f95ca75a1298bd7658bcc7ff8e1e41bea0ed1",
+   "url": "https://data.sec.gov/submissions/CIK0001800373.json"
+  },
+  "sec_sub_1802450": {
+   "bytes": 126743,
+   "sha256": "674562e760065779ce3ac7fde429b67ec6793dc0e0d2772c87fdafda4d3f96b6",
+   "url": "https://data.sec.gov/submissions/CIK0001802450.json"
+  },
+  "sec_sub_1814215": {
+   "bytes": 95053,
+   "sha256": "05041b33db852b1ed43752d150286481824f0aa64f52bfc36f5dfadc8a31fa49",
+   "url": "https://data.sec.gov/submissions/CIK0001814215.json"
+  },
+  "sec_sub_1816554": {
+   "bytes": 9255,
+   "sha256": "6d2d24a5442feb6d8f93b4f92cc1cb8e4932d9c718e0fc62bb856e39cc27b470",
+   "url": "https://data.sec.gov/submissions/CIK0001816554.json"
+  },
+  "sec_sub_1820190": {
+   "bytes": 122813,
+   "sha256": "b8ad9d43c916873525c8b99a78dd103cf04678c07f118a853920edcdb5310de6",
+   "url": "https://data.sec.gov/submissions/CIK0001820190.json"
+  },
+  "sec_sub_1823635": {
+   "bytes": 15140,
+   "sha256": "1b9f7c10db76d42a300e73b0c28afae0bf4b27783520edca7749f414c1456625",
+   "url": "https://data.sec.gov/submissions/CIK0001823635.json"
+  },
+  "sec_sub_1847345": {
+   "bytes": 39745,
+   "sha256": "01428055d5b9453f48719fcc4bd9a82412e901d37a29e3f1cb697f7f9fc33ddd",
+   "url": "https://data.sec.gov/submissions/CIK0001847345.json"
+  },
+  "sec_sub_1854270": {
+   "bytes": 63578,
+   "sha256": "ec2784aa9f0448c1faf42c271541e75555dea498aa5c864996a32ed5474b26ef",
+   "url": "https://data.sec.gov/submissions/CIK0001854270.json"
+  },
+  "sec_sub_1857086": {
+   "bytes": 40217,
+   "sha256": "eb16e3e206076b35a9fd63d4c61f1218ac4948300d982ba7f6006f7d5c91ddf8",
+   "url": "https://data.sec.gov/submissions/CIK0001857086.json"
+  },
+  "sec_sub_1879403": {
+   "bytes": 65315,
+   "sha256": "22d900e22ab698dee5fb3db01ac714f29d6abd01a3cab8479343091d716d166a",
+   "url": "https://data.sec.gov/submissions/CIK0001879403.json"
+  },
+  "sec_sub_1889106": {
+   "bytes": 22835,
+   "sha256": "c6fd4886a4073ac68cdb91fea80b0bb51ac5e8abafd35d6773d28a636c7146aa",
+   "url": "https://data.sec.gov/submissions/CIK0001889106.json"
+  },
+  "sec_sub_1948864": {
+   "bytes": 27709,
+   "sha256": "3a7a18e5bc00aa298e61eae2406d31441c44197ecac2ca6c4739e0c191621ead",
+   "url": "https://data.sec.gov/submissions/CIK0001948864.json"
+  },
+  "sec_sub_1960262": {
+   "bytes": 14316,
+   "sha256": "cadfdb6c2c37a0115f0e8932cb53a2e4313d5914e875a799cdeb0ce2d7d0338e",
+   "url": "https://data.sec.gov/submissions/CIK0001960262.json"
+  },
+  "sec_sub_1997296": {
+   "bytes": 61803,
+   "sha256": "1f631d1fddd8669d4c15e0373e19b8de061e715708866acf24eb70f4589ff9b9",
+   "url": "https://data.sec.gov/submissions/CIK0001997296.json"
+  },
+  "sec_sub_2010982": {
+   "bytes": 6413,
+   "sha256": "baf30a2d4d7c1097ff1e17e4b11c11d6a58720f9f19e2ad7be1a798d44e86b7f",
+   "url": "https://data.sec.gov/submissions/CIK0002010982.json"
+  },
+  "sec_sub_2026767": {
+   "bytes": 15091,
+   "sha256": "92131fb6247dee2f4faa7c1708ef26201c26235ad8bad3fe05e94c76002b8fbb",
+   "url": "https://data.sec.gov/submissions/CIK0002026767.json"
+  },
+  "sec_sub_2067627": {
+   "bytes": 18572,
+   "sha256": "237b99d7ffeccdfaccf85f2c0301e93d049d3c826f990ff4f06eab1386af744a",
+   "url": "https://data.sec.gov/submissions/CIK0002067627.json"
+  },
+  "sec_sub_2070542": {
+   "bytes": 15352,
+   "sha256": "d199c6b28b1cecaeab647e2a6a095bed40b5e8522cc5d6e9328f80d83bda83eb",
+   "url": "https://data.sec.gov/submissions/CIK0002070542.json"
+  },
+  "sec_sub_2074973": {
+   "bytes": 26805,
+   "sha256": "899eb9cccca1ae17787afcefe0d37ec0b1f9bbfa74a69447dd46270df5a1a4a4",
+   "url": "https://data.sec.gov/submissions/CIK0002074973.json"
+  },
+  "sec_sub_2079546": {
+   "bytes": 2897,
+   "sha256": "4ecdbb1a112bebd886472c3f0e3f1863fd5630ab81439f548f77d78df2a5d6f5",
+   "url": "https://data.sec.gov/submissions/CIK0002079546.json"
+  },
+  "sec_sub_2100704": {
+   "bytes": 7299,
+   "sha256": "8f7940cc72a0010c4c4edbd45be7c019f6f54fa088cdae2f27e5701f2b6a669e",
+   "url": "https://data.sec.gov/submissions/CIK0002100704.json"
+  },
+  "sec_sub_2128626": {
+   "bytes": 9725,
+   "sha256": "621c67d39db7534f77970db4a61ecf751703383482d5c82f7bf0cd8a5f185bc9",
+   "url": "https://data.sec.gov/submissions/CIK0002128626.json"
+  },
+  "sec_sub_2137360": {
+   "bytes": 2935,
+   "sha256": "4d4d7de4f8a25d22b5583ab0f0fb5a94cc18a34f9263a5e4b4476da9306da27c",
+   "url": "https://data.sec.gov/submissions/CIK0002137360.json"
+  },
+  "sec_sub_2145371": {
+   "bytes": 5828,
+   "sha256": "dae88bc9d7124a88a7c70ad36da2718a98ca5275d763185609c162014eb76041",
+   "url": "https://data.sec.gov/submissions/CIK0002145371.json"
+  },
+  "sec_sub_314227": {
+   "bytes": 73219,
+   "sha256": "daac374da6552e60725e0940f4fccf57163c299506475b1901a5b0e45600c8c5",
+   "url": "https://data.sec.gov/submissions/CIK0000314227.json"
+  },
+  "sec_sub_34285": {
+   "bytes": 74034,
+   "sha256": "a4f61b701e6650d1d992e878db90abda47870279514cabf50671926a626f7b3c",
+   "url": "https://data.sec.gov/submissions/CIK0000034285.json"
+  },
+  "sec_sub_719413": {
+   "bytes": 167656,
+   "sha256": "93eeff99e0b8155a325e6c6b7080a625ae1f96c67546449e114f4acc9963ca79",
+   "url": "https://data.sec.gov/submissions/CIK0000719413.json"
+  },
+  "sec_sub_759944": {
+   "bytes": 163557,
+   "sha256": "8336591edb4187330b252a0dedbf64a00c4addbf2540d4c8e4bdaec1b80b46a4",
+   "url": "https://data.sec.gov/submissions/CIK0000759944.json"
+  },
+  "sec_sub_866439": {
+   "bytes": 102635,
+   "sha256": "0fd846cb078a2d672d30a310b385a78df5568cd85313baa7674738e94d7f2cea",
+   "url": "https://data.sec.gov/submissions/CIK0000866439.json"
+  },
+  "sec_sub_880984": {
+   "bytes": 160299,
+   "sha256": "6076e2fff2644e48e8fa1cdac1989293cdb6c80ac3f01d06432a602b7520a668",
+   "url": "https://data.sec.gov/submissions/CIK0000880984.json"
+  },
+  "sec_sub_884269": {
+   "bytes": 131291,
+   "sha256": "7f322d3989a6b63e7e9eb8f58e91ca7f85904c85d83da0b64a4642bdb4e271ac",
+   "url": "https://data.sec.gov/submissions/CIK0000884269.json"
+  },
+  "sec_sub_928953": {
+   "bytes": 60809,
+   "sha256": "0b832c5b725a190c3ffdd442049045a2d3d6cf53606f656a36a2efe682661314",
+   "url": "https://data.sec.gov/submissions/CIK0000928953.json"
+  },
+  "sec_sub_96664": {
+   "bytes": 42246,
+   "sha256": "002842a29b8ca9a83e37d63fce31372c9a4f30c7797f99e2a572e6eb4f49c5b3",
+   "url": "https://data.sec.gov/submissions/CIK0000096664.json"
+  },
+  "terms_cpab": {
+   "bytes": 134747,
+   "sha256": "73bdc1d06f3111530e98aeefb0bc98d66953913d7b7ed114086ab847cb97b878",
+   "url": "https://www.cpab-ccrc.ca/terms"
+  },
+  "terms_frc": {
+   "bytes": 52027,
+   "sha256": "fedefd45014cc25ad34d345ec05b310544002cca6c1f9fa44950fe32ff717002",
+   "url": "https://www.frc.org.uk/about-us/policies-and-procedures/disclaimer-and-copyright/"
+  },
+  "terms_pcaob": {
+   "bytes": 114404,
+   "sha256": "9eb8fb0efc876a1fe4416fabb42995f854417bcef3033d152454463c7c846521",
+   "url": "https://pcaobus.org/privacypolicy"
+  },
+  "terms_pcaob_auditorsearch": {
+   "bytes": 58376,
+   "sha256": "6aebab5e21221584539e1e32dc6bca14901a234e504bd1bef2011b54987762be",
+   "url": "https://pcaobus.org/resources/auditorsearch"
+  },
+  "terms_sec": {
+   "bytes": 92716,
+   "sha256": "3db930506df1e876be4ab2ad74b49be2f429e909b8c9b5b230402caa29144598",
+   "url": "https://www.sec.gov/about/privacy-information"
+  },
+  "terms_uk_register": {
+   "bytes": 14454,
+   "sha256": "3125d4a00f9944929cb3f0dce8b50597ac61b8c2483ff444713e18bbc3c9bca1",
+   "url": "https://www.auditregister.org.uk/about"
+  },
+  "uk_firm_3953239": {
+   "bytes": 54268,
+   "sha256": "3f142d7a844d03b9f59a6d2c384c17b8d0ffe1d2784412083cadc971d3aa2216",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3953239"
+  },
+  "uk_firm_3953242": {
+   "bytes": 58652,
+   "sha256": "e8b55226b5116e3c2c28df53d7e8b730d80076c8816175fac849d8d720dc557a",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3953242"
+  },
+  "uk_firm_3953262": {
+   "bytes": 22509,
+   "sha256": "bc04d3302c0703f139d66ff0650599c174e155b59036ad17c956f913ac8c3567",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3953262"
+  },
+  "uk_firm_3953266": {
+   "bytes": 46098,
+   "sha256": "6c72b624a87642693bcc110981fe973a36490675b7e522682b510901ca41fb70",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3953266"
+  },
+  "uk_firm_3953357": {
+   "bytes": 21658,
+   "sha256": "946a085936b87b4345c36e55cb9d2853bc108cae05f53864d698c86736deb719",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3953357"
+  },
+  "uk_firm_3953539": {
+   "bytes": 18204,
+   "sha256": "926ed2af594d901a3339ca86bfe2db8a6c81b498a166a076500f10fbd831cc8c",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3953539"
+  },
+  "uk_firm_3953570": {
+   "bytes": 9951,
+   "sha256": "2b052079871abf2dda56e7489683446d68f77562787ef282db4caf289be73f41",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3953570"
+  },
+  "uk_firm_3953638": {
+   "bytes": 9732,
+   "sha256": "0e6b7e96e4058b1dfcfd40be2197f7b31c56b986699b75df8c513c7c32efb8b3",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3953638"
+  },
+  "uk_firm_3953724": {
+   "bytes": 548443,
+   "sha256": "6d18e3cf4a9e73e8dc48bdad19c5ebc12a4841ce0754ee662b68a4534e4f57d3",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3953724"
+  },
+  "uk_firm_3954005": {
+   "bytes": 674293,
+   "sha256": "3bf3865e3b28be1607ab534664b44378ab6ee4210209c2d4519621672b1e6b63",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954005"
+  },
+  "uk_firm_3954175": {
+   "bytes": 14481,
+   "sha256": "1f7d3c8524a604eeada4ec6aa3bc0e01880143e8b6e1f5d8738323e2f9c18306",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954175"
+  },
+  "uk_firm_3954218": {
+   "bytes": 100793,
+   "sha256": "782501fe73f2df897705b6e327bfe223856b4c78d32a97fb7746a38ff0510798",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954218"
+  },
+  "uk_firm_3954287": {
+   "bytes": 16960,
+   "sha256": "eb1b3e08eed7a6557d50dfdb852cfc9fa078a2a56d16c03a76787b0c0cc4578e",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954287"
+  },
+  "uk_firm_3954301": {
+   "bytes": 14692,
+   "sha256": "c54ff27f706927fd20067dd6b5adeff5b71b1b2094b6af9f35e6f7a53db712ef",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954301"
+  },
+  "uk_firm_3954433": {
+   "bytes": 28909,
+   "sha256": "7cd3bb602f8b6cff34144b51b4201bdba56ad44d19e259e35a2d3c66f56d0e6e",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954433"
+  },
+  "uk_firm_3954463": {
+   "bytes": 45535,
+   "sha256": "d7dcf3354ffda75693e7982198f2b9a71f4ade7157236612c53184f654650162",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954463"
+  },
+  "uk_firm_3954489": {
+   "bytes": 15624,
+   "sha256": "7a5815c8505c66078111a3fd5712985d3721a75e918f768c63af07b522387575",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954489"
+  },
+  "uk_firm_3954565": {
+   "bytes": 13594,
+   "sha256": "31b3ea441940af06591d7282c97d05c35573189362bde99b9164e2ea2e61c7cf",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954565"
+  },
+  "uk_firm_3954676": {
+   "bytes": 23181,
+   "sha256": "9892632b13108a5f11a94b97aefe8d2b6cedcadb9709a262a8ca1faad283259b",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954676"
+  },
+  "uk_firm_3954782": {
+   "bytes": 13735,
+   "sha256": "87568523173a18d023e3294d8ab2e45ba8c0061a0606520040c16d597a0971e9",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954782"
+  },
+  "uk_firm_3954848": {
+   "bytes": 14146,
+   "sha256": "2e07338d068d0eec18c6b91f79af516212b3dd9745b7b030c5219b1e533da131",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954848"
+  },
+  "uk_firm_3954850": {
+   "bytes": 13833,
+   "sha256": "d54c6d1b7fee5bcf4dc55354a720b08a1384501f81d4494d0b86a9467adae232",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954850"
+  },
+  "uk_firm_3954919": {
+   "bytes": 339487,
+   "sha256": "473c52ba039cf01c2eb2e347e3ece1ff01c9a6e9535d95eb259613a1018af938",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954919"
+  },
+  "uk_firm_3954957": {
+   "bytes": 631080,
+   "sha256": "dcfa3fe3c0d55c0129ff62a6bba2978f3ac07d1eaba0839aa3953cf70177195e",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3954957"
+  },
+  "uk_firm_3955025": {
+   "bytes": 15240,
+   "sha256": "eaef1f7b022b72ea49c48bf123311be5ff2a3ed6e0439a7f8d97b382e31845a3",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3955025"
+  },
+  "uk_firm_3955186": {
+   "bytes": 622968,
+   "sha256": "697249a0a1a03d990ef696e2ca99a1f2ee24226d32474ac8dea7856ef1605243",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3955186"
+  },
+  "uk_firm_3956627": {
+   "bytes": 97635,
+   "sha256": "d16634b7709b416b0eaad1538fd0fe1285bececfe44323e317bf9fe70b5b4048",
+   "url": "https://www.auditregister.org.uk/firm/firmdetails/3956627"
+  },
+  "uk_register_all": {
+   "bytes": 1253827,
+   "sha256": "303e5514502808aaa340b89745255baa2449875acd5e7e58ce6091e989ea085f",
+   "url": "https://www.auditregister.org.uk/firm?pageNumber=0&pageSize=4000&orderBy=ASC"
+  }
+ },
+ "join_8k_401_names_to_pcaob": {
+  "filings": 120,
+  "former": {
+   "ambiguous": 21,
+   "matched_any_firm_id": 95,
+   "names": 100,
+   "resolved_and_confirmed_by_form_ap_cik": 83,
+   "resolved_one_firm_id": 94,
+   "unmatched_names": [
+    "Cathedral CPAs & Advisors, LLP",
+    "Independent Registered Public Accounting Firms CBIZ CBIZ CPAs",
+    "Lawal & Co.",
+    "Raj Gupta & Co",
+    "Transaction, Haynie & Company"
+   ]
+  },
+  "new": {
+   "ambiguous": 19,
+   "matched_any_firm_id": 86,
+   "names": 94,
+   "resolved_and_confirmed_by_form_ap_cik": 14,
+   "resolved_one_firm_id": 67,
+   "unmatched_names": [
+    "Haynie & Co.",
+    "MBP Global LLP",
+    "MPB Global LLP",
+    "PricewaterhouseCoopers International Limited",
+    "Pronghorn Resources, LLC",
+    "RSM Cayman Ltd."
+   ]
+  },
+  "records": [
+   {
+    "adsh": "0001437749-26-030077",
+    "candidate_firm_ids": [
+     "6968"
+    ],
+    "cik": "1563568",
+    "file_date": "2026-09-10",
+    "form_ap_last_filing_cik_and_firm": "2026-04-14",
+    "form_ap_rows_cik_and_firm": 4,
+    "name": "Barton CPA, PLLC",
+    "resolved_firm_id": "6968",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001437749-26-030077",
+    "candidate_firm_ids": [
+     "5854"
+    ],
+    "cik": "1563568",
+    "file_date": "2026-09-10",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "TAAD LLP",
+    "resolved_firm_id": "5854",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-042171",
+    "candidate_firm_ids": [
+     "6901"
+    ],
+    "cik": "2100704",
+    "file_date": "2026-09-10",
+    "form_ap_last_filing_cik_and_firm": "2026-09-28",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Fortune CPA, Inc",
+    "resolved_firm_id": "6901",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-042171",
+    "candidate_firm_ids": [
+     "7285"
+    ],
+    "cik": "2100704",
+    "file_date": "2026-09-10",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Golden Ocean FAC PAC",
+    "resolved_firm_id": "7285",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001437749-26-030517",
+    "candidate_firm_ids": [
+     "270"
+    ],
+    "cik": "884269",
+    "file_date": "2026-09-16",
+    "form_ap_last_filing_cik_and_firm": "2026-03-17",
+    "form_ap_rows_cik_and_firm": 10,
+    "name": "Tanner LLP",
+    "resolved_firm_id": "270",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001437749-26-030517",
+    "candidate_firm_ids": [
+     "1930"
+    ],
+    "cik": "884269",
+    "file_date": "2026-09-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "MNP LLP",
+    "resolved_firm_id": "1930",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-042876",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "1559998",
+    "file_date": "2026-09-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "CBIZ CPAs P.C.",
+    "resolved_firm_id": "199",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-042938",
+    "candidate_firm_ids": [
+     "5854"
+    ],
+    "cik": "1392694",
+    "file_date": "2026-09-16",
+    "form_ap_last_filing_cik_and_firm": "2026-04-16",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "TAAD LLP",
+    "resolved_firm_id": "5854",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-042938",
+    "candidate_firm_ids": [
+     "3627"
+    ],
+    "cik": "1392694",
+    "file_date": "2026-09-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Sadler, Gibb & Associates, LLC",
+    "resolved_firm_id": "3627",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001640334-26-001562",
+    "candidate_firm_ids": [
+     "6993"
+    ],
+    "cik": "1794942",
+    "file_date": "2026-09-16",
+    "form_ap_last_filing_cik_and_firm": "2026-06-15",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Boladale Lawal & Co.",
+    "resolved_firm_id": "6993",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001640334-26-001562",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "1794942",
+    "file_date": "2026-09-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "CBIZ CPAs",
+    "resolved_firm_id": "199",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-043070",
+    "candidate_firm_ids": [
+     "1195",
+     "2672"
+    ],
+    "cik": "1882464",
+    "file_date": "2026-09-17",
+    "form_ap_last_filing_cik_and_firm": "2026-04-06",
+    "form_ap_rows_cik_and_firm": 9,
+    "name": "UHY LLP",
+    "resolved_firm_id": "1195",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-043135",
+    "candidate_firm_ids": [
+     "1195",
+     "2672"
+    ],
+    "cik": "1948864",
+    "file_date": "2026-09-17",
+    "form_ap_last_filing_cik_and_firm": "2026-03-20",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "UHY LLP",
+    "resolved_firm_id": "1195",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-043135",
+    "candidate_firm_ids": [
+     "213"
+    ],
+    "cik": "1948864",
+    "file_date": "2026-09-17",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Carr, Riggs & Ingram, L.L.C.",
+    "resolved_firm_id": "213",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007212",
+    "candidate_firm_ids": [
+     "6993"
+    ],
+    "cik": "866439",
+    "file_date": "2026-09-17",
+    "form_ap_last_filing_cik_and_firm": "2026-05-07",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "Boladale Lawal & Co.",
+    "resolved_firm_id": "6993",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007212",
+    "candidate_firm_ids": [
+     "2738"
+    ],
+    "cik": "866439",
+    "file_date": "2026-09-17",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "M&K CPAS, PLLC",
+    "resolved_firm_id": "2738",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-395292",
+    "candidate_firm_ids": [
+     "248",
+     "1232",
+     "1390",
+     "1402",
+     "1487",
+     "2791"
+    ],
+    "cik": "1591588",
+    "file_date": "2026-09-18",
+    "form_ap_last_filing_cik_and_firm": "2026-10-01",
+    "form_ap_rows_cik_and_firm": 10,
+    "name": "Grant Thornton LLP",
+    "resolved_firm_id": "248",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-395292",
+    "candidate_firm_ids": [
+     "85",
+     "185",
+     "1020",
+     "1025",
+     "1026",
+     "1051",
+     "1058",
+     "1116",
+     "1118",
+     "1168",
+     "1181",
+     "1216",
+     "1297",
+     "1323",
+     "1410",
+     "2115"
+    ],
+    "cik": "1591588",
+    "file_date": "2026-09-18",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "KPMG LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001213900-26-101435",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "1879403",
+    "file_date": "2026-09-18",
+    "form_ap_last_filing_cik_and_firm": "2026-06-05",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "CBIZ CPAs P.C.",
+    "resolved_firm_id": "199",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001213900-26-101435",
+    "candidate_firm_ids": [
+     "89"
+    ],
+    "cik": "1879403",
+    "file_date": "2026-09-18",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Rosenberg Rich Baker Berman, P.A.",
+    "resolved_firm_id": "89",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001213900-26-101474",
+    "candidate_firm_ids": [
+     "7222"
+    ],
+    "cik": "1358190",
+    "file_date": "2026-09-18",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "HCL, PLLC",
+    "resolved_firm_id": "7222",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-043719",
+    "candidate_firm_ids": [
+     "1195",
+     "2672"
+    ],
+    "cik": "1973056",
+    "file_date": "2026-09-22",
+    "form_ap_last_filing_cik_and_firm": "2025-04-28",
+    "form_ap_rows_cik_and_firm": 5,
+    "name": "UHY LLP",
+    "resolved_firm_id": "1195",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-043719",
+    "candidate_firm_ids": [
+     "7312"
+    ],
+    "cik": "1973056",
+    "file_date": "2026-09-22",
+    "form_ap_last_filing_cik_and_firm": "2026-10-13",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "INBERGO CPA LLP",
+    "resolved_firm_id": "7312",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-399300",
+    "candidate_firm_ids": [
+     "100"
+    ],
+    "cik": "1568385",
+    "file_date": "2026-09-23",
+    "form_ap_last_filing_cik_and_firm": "2026-03-27",
+    "form_ap_rows_cik_and_firm": 6,
+    "name": "WithumSmith+Brown, PC",
+    "resolved_firm_id": "100",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-399300",
+    "candidate_firm_ids": [
+     "606"
+    ],
+    "cik": "1568385",
+    "file_date": "2026-09-23",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Grassi & Co.",
+    "resolved_firm_id": "606",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-401110",
+    "candidate_firm_ids": [
+     "23"
+    ],
+    "cik": "1808898",
+    "file_date": "2026-09-24",
+    "form_ap_last_filing_cik_and_firm": "2026-09-28",
+    "form_ap_rows_cik_and_firm": 6,
+    "name": "Baker Tilly US, LLP",
+    "resolved_firm_id": "23",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-401110",
+    "candidate_firm_ids": [
+     "42",
+     "1247",
+     "1263",
+     "1277",
+     "1396",
+     "1409",
+     "1411",
+     "1415",
+     "1435",
+     "1438",
+     "1443",
+     "1555",
+     "1655",
+     "1698",
+     "1712",
+     "1721",
+     "5690"
+    ],
+    "cik": "1808898",
+    "file_date": "2026-09-24",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Ernst & Young LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044154",
+    "candidate_firm_ids": [
+     "483"
+    ],
+    "cik": "2068385",
+    "file_date": "2026-09-24",
+    "form_ap_last_filing_cik_and_firm": "2026-04-21",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "HoganTaylor LLP",
+    "resolved_firm_id": "483",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044154",
+    "candidate_firm_ids": [
+     "42",
+     "1247",
+     "1263",
+     "1277",
+     "1396",
+     "1409",
+     "1411",
+     "1415",
+     "1435",
+     "1438",
+     "1443",
+     "1555",
+     "1655",
+     "1698",
+     "1712",
+     "1721",
+     "5690"
+    ],
+    "cik": "2068385",
+    "file_date": "2026-09-24",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Ernst & Young",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007352",
+    "candidate_firm_ids": [
+     "6993"
+    ],
+    "cik": "866439",
+    "file_date": "2026-09-24",
+    "form_ap_last_filing_cik_and_firm": "2026-05-07",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "Boladale Lawal & Co.",
+    "resolved_firm_id": "6993",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007352",
+    "candidate_firm_ids": [
+     "2738"
+    ],
+    "cik": "866439",
+    "file_date": "2026-09-24",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "M&K CPAS, PLLC",
+    "resolved_firm_id": "2738",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044337",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "1847986",
+    "file_date": "2026-09-25",
+    "form_ap_last_filing_cik_and_firm": "2026-04-02",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "CBIZ CPAs P.C.",
+    "resolved_firm_id": "199",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044337",
+    "candidate_firm_ids": [
+     "206"
+    ],
+    "cik": "1847986",
+    "file_date": "2026-09-25",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "MaloneBailey LLP",
+    "resolved_firm_id": "206",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001731122-26-001287",
+    "candidate_firm_ids": [
+     "6651"
+    ],
+    "cik": "1701756",
+    "file_date": "2026-09-25",
+    "form_ap_last_filing_cik_and_firm": "2026-05-08",
+    "form_ap_rows_cik_and_firm": 5,
+    "name": "Kreit & Chiu CPA LLP",
+    "resolved_firm_id": "6651",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001731122-26-001287",
+    "candidate_firm_ids": [
+     "6967"
+    ],
+    "cik": "1701756",
+    "file_date": "2026-09-25",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "CT International LLP",
+    "resolved_firm_id": "6967",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001765107-26-000028",
+    "candidate_firm_ids": [
+     "238",
+     "271",
+     "876",
+     "1093",
+     "1128",
+     "1266",
+     "1308",
+     "1312",
+     "1324",
+     "1361",
+     "1364",
+     "1366",
+     "1371",
+     "1379",
+     "1380",
+     "1389",
+     "1403",
+     "2891"
+    ],
+    "cik": "1765107",
+    "file_date": "2026-09-25",
+    "form_ap_last_filing_cik_and_firm": "2026-04-08",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "PricewaterhouseCoopers, LLP",
+    "resolved_firm_id": "238",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001765107-26-000028",
+    "candidate_firm_ids": [
+     "34",
+     "1046",
+     "1060",
+     "1096",
+     "1106",
+     "1130",
+     "1208"
+    ],
+    "cik": "1765107",
+    "file_date": "2026-09-25",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Deloitte & Touche LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001883685-26-000034",
+    "candidate_firm_ids": [
+     "243"
+    ],
+    "cik": "1883685",
+    "file_date": "2026-09-25",
+    "form_ap_last_filing_cik_and_firm": "2026-02-16",
+    "form_ap_rows_cik_and_firm": 4,
+    "name": "BDO USA, P.C.",
+    "resolved_firm_id": "243",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001883685-26-000034",
+    "candidate_firm_ids": [
+     "34",
+     "1046",
+     "1060",
+     "1096",
+     "1106",
+     "1130",
+     "1208"
+    ],
+    "cik": "1883685",
+    "file_date": "2026-09-25",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Deloitte & Touche LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0000063754-26-000322",
+    "candidate_firm_ids": [
+     "42",
+     "1247",
+     "1263",
+     "1277",
+     "1396",
+     "1409",
+     "1411",
+     "1415",
+     "1435",
+     "1438",
+     "1443",
+     "1555",
+     "1655",
+     "1698",
+     "1712",
+     "1721",
+     "5690"
+    ],
+    "cik": "63754",
+    "file_date": "2026-09-28",
+    "form_ap_last_filing_cik_and_firm": "2026-02-02",
+    "form_ap_rows_cik_and_firm": 9,
+    "name": "Ernst & Young LLP",
+    "resolved_firm_id": "42",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0000063754-26-000322",
+    "candidate_firm_ids": [
+     "85",
+     "185",
+     "1020",
+     "1025",
+     "1026",
+     "1051",
+     "1058",
+     "1116",
+     "1118",
+     "1168",
+     "1181",
+     "1216",
+     "1297",
+     "1323",
+     "1410",
+     "2115"
+    ],
+    "cik": "63754",
+    "file_date": "2026-09-28",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "KPMG LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044432",
+    "candidate_firm_ids": [
+     "606"
+    ],
+    "cik": "1583771",
+    "file_date": "2026-09-28",
+    "form_ap_last_filing_cik_and_firm": "2026-03-17",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "Grassi & Co., CPAs, P.C.",
+    "resolved_firm_id": "606",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044432",
+    "candidate_firm_ids": [
+     "89"
+    ],
+    "cik": "1583771",
+    "file_date": "2026-09-28",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Rosenberg Rich Baker Berman P.A.",
+    "resolved_firm_id": "89",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001520138-26-000399",
+    "candidate_firm_ids": [
+     "6993"
+    ],
+    "cik": "1681769",
+    "file_date": "2026-09-28",
+    "form_ap_last_filing_cik_and_firm": "2026-05-11",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "Boladale Lawal & Co.",
+    "resolved_firm_id": "6993",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001520138-26-000399",
+    "candidate_firm_ids": [
+     "7080"
+    ],
+    "cik": "1681769",
+    "file_date": "2026-09-28",
+    "form_ap_last_filing_cik_and_firm": "2026-11-19",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "TQ International, PLLC",
+    "resolved_firm_id": "7080",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001477932-26-005892",
+    "candidate_firm_ids": [
+     "6108"
+    ],
+    "cik": "1800373",
+    "file_date": "2026-09-29",
+    "form_ap_last_filing_cik_and_firm": "2026-07-01",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Michael Gillespie & Associates, PLLC",
+    "resolved_firm_id": "6108",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001477932-26-005892",
+    "candidate_firm_ids": [
+     "7401"
+    ],
+    "cik": "1800373",
+    "file_date": "2026-09-29",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Privatco CPA Limited",
+    "resolved_firm_id": "7401",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044908",
+    "candidate_firm_ids": [
+     "76"
+    ],
+    "cik": "1847345",
+    "file_date": "2026-09-29",
+    "form_ap_last_filing_cik_and_firm": "2026-04-10",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Turner Stone & Company",
+    "resolved_firm_id": "76",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044908",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "1847345",
+    "file_date": "2026-09-29",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "CBIZ CPAs P.C.",
+    "resolved_firm_id": "199",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044921",
+    "candidate_firm_ids": [
+     "100"
+    ],
+    "cik": "1568385",
+    "file_date": "2026-09-29",
+    "form_ap_last_filing_cik_and_firm": "2026-03-27",
+    "form_ap_rows_cik_and_firm": 6,
+    "name": "WithumSmith+Brown, PC",
+    "resolved_firm_id": "100",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-044921",
+    "candidate_firm_ids": [
+     "606"
+    ],
+    "cik": "1568385",
+    "file_date": "2026-09-29",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Grassi & Co.",
+    "resolved_firm_id": "606",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007478",
+    "candidate_firm_ids": [
+     "7116"
+    ],
+    "cik": "1283789",
+    "file_date": "2026-09-29",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Beckles & Co.",
+    "resolved_firm_id": "7116",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-409052",
+    "candidate_firm_ids": [
+     "42",
+     "1247",
+     "1263",
+     "1277",
+     "1396",
+     "1409",
+     "1411",
+     "1415",
+     "1435",
+     "1438",
+     "1443",
+     "1555",
+     "1655",
+     "1698",
+     "1712",
+     "1721",
+     "5690"
+    ],
+    "cik": "1808898",
+    "file_date": "2026-09-30",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Ernst & Young LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-045097",
+    "candidate_firm_ids": [
+     "1195",
+     "2672"
+    ],
+    "cik": "1973056",
+    "file_date": "2026-09-30",
+    "form_ap_last_filing_cik_and_firm": "2025-04-28",
+    "form_ap_rows_cik_and_firm": 5,
+    "name": "UHY LLP",
+    "resolved_firm_id": "1195",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-045097",
+    "candidate_firm_ids": [
+     "7312"
+    ],
+    "cik": "1973056",
+    "file_date": "2026-09-30",
+    "form_ap_last_filing_cik_and_firm": "2026-10-13",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "INBERGO CPA LLP",
+    "resolved_firm_id": "7312",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-045193",
+    "candidate_firm_ids": [
+     "23"
+    ],
+    "cik": "1716166",
+    "file_date": "2026-10-01",
+    "form_ap_last_filing_cik_and_firm": "2026-05-18",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Baker Tilly US, LLP",
+    "resolved_firm_id": "23",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-045193",
+    "candidate_firm_ids": [
+     "457"
+    ],
+    "cik": "1716166",
+    "file_date": "2026-10-01",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Haynie & Company",
+    "resolved_firm_id": "457",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-045385",
+    "candidate_firm_ids": [
+     "1171"
+    ],
+    "cik": "2009312",
+    "file_date": "2026-10-01",
+    "form_ap_last_filing_cik_and_firm": "2026-04-06",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "WWC, P.C.",
+    "resolved_firm_id": "1171",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-045385",
+    "candidate_firm_ids": [
+     "243"
+    ],
+    "cik": "2009312",
+    "file_date": "2026-10-01",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "BDO USA, P.C.",
+    "resolved_firm_id": "243",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007522",
+    "candidate_firm_ids": [
+     "6816"
+    ],
+    "cik": "1343009",
+    "file_date": "2026-10-01",
+    "form_ap_last_filing_cik_and_firm": "2025-12-04",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "Elkana Amitai CPA",
+    "resolved_firm_id": "6816",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007522",
+    "candidate_firm_ids": [
+     "7424"
+    ],
+    "cik": "1343009",
+    "file_date": "2026-10-01",
+    "form_ap_last_filing_cik_and_firm": "2026-12-17",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Vilki & Co",
+    "resolved_firm_id": "7424",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-412301",
+    "candidate_firm_ids": [
+     "85",
+     "185",
+     "1020",
+     "1025",
+     "1026",
+     "1051",
+     "1058",
+     "1116",
+     "1118",
+     "1168",
+     "1181",
+     "1216",
+     "1297",
+     "1323",
+     "1410",
+     "2115"
+    ],
+    "cik": "1643303",
+    "file_date": "2026-10-02",
+    "form_ap_last_filing_cik_and_firm": "2026-04-30",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "KPMG LLP",
+    "resolved_firm_id": "185",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-412301",
+    "candidate_firm_ids": [],
+    "cik": "1643303",
+    "file_date": "2026-10-02",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "PricewaterhouseCoopers International Limited",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001477932-26-005980",
+    "candidate_firm_ids": [
+     "6108"
+    ],
+    "cik": "1289047",
+    "file_date": "2026-10-02",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Michael Gillespie & Associates, PLLC",
+    "resolved_firm_id": "6108",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001477932-26-005980",
+    "candidate_firm_ids": [
+     "5525"
+    ],
+    "cik": "1289047",
+    "file_date": "2026-10-02",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Fruci & Associates II, PLLC",
+    "resolved_firm_id": "5525",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001437749-26-032036",
+    "candidate_firm_ids": [
+     "1195",
+     "2672"
+    ],
+    "cik": "1757715",
+    "file_date": "2026-10-05",
+    "form_ap_last_filing_cik_and_firm": "2026-04-23",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "UHY LLP",
+    "resolved_firm_id": "1195",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001437749-26-032036",
+    "candidate_firm_ids": [
+     "200"
+    ],
+    "cik": "1757715",
+    "file_date": "2026-10-05",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Haskell & White LLP",
+    "resolved_firm_id": "200",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001079973-26-001329",
+    "candidate_firm_ids": [
+     "7333"
+    ],
+    "cik": "96664",
+    "file_date": "2026-10-06",
+    "form_ap_last_filing_cik_and_firm": "2026-07-24",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "JV CPA",
+    "resolved_firm_id": "7333",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001079973-26-001329",
+    "candidate_firm_ids": [],
+    "cik": "96664",
+    "file_date": "2026-10-06",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "MBP Global LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001213900-26-107056",
+    "candidate_firm_ids": [
+     "3487"
+    ],
+    "cik": "1358190",
+    "file_date": "2026-10-06",
+    "form_ap_last_filing_cik_and_firm": "2026-11-26",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Audit Alliance LLP",
+    "resolved_firm_id": "3487",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001960262-26-000006",
+    "candidate_firm_ids": [
+     "3523"
+    ],
+    "cik": "1960262",
+    "file_date": "2026-10-06",
+    "form_ap_last_filing_cik_and_firm": "2026-04-20",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Stephano Slack LLC",
+    "resolved_firm_id": "3523",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-417083",
+    "candidate_firm_ids": [
+     "238",
+     "271",
+     "876",
+     "1093",
+     "1128",
+     "1266",
+     "1308",
+     "1312",
+     "1324",
+     "1361",
+     "1364",
+     "1366",
+     "1371",
+     "1379",
+     "1380",
+     "1389",
+     "1403",
+     "2891"
+    ],
+    "cik": "2128626",
+    "file_date": "2026-10-07",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "PricewaterhouseCoopers LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001104659-26-114654",
+    "candidate_firm_ids": [
+     "100"
+    ],
+    "cik": "2063863",
+    "file_date": "2026-10-08",
+    "form_ap_last_filing_cik_and_firm": "2026-04-02",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "WithumSmith+Brown, PC",
+    "resolved_firm_id": "100",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001104659-26-114654",
+    "candidate_firm_ids": [],
+    "cik": "2063863",
+    "file_date": "2026-10-08",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "MPB Global LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001214659-26-012713",
+    "candidate_firm_ids": [
+     "206"
+    ],
+    "cik": "1104038",
+    "file_date": "2026-10-08",
+    "form_ap_last_filing_cik_and_firm": "2026-04-17",
+    "form_ap_rows_cik_and_firm": 10,
+    "name": "MaloneBailey, LLP",
+    "resolved_firm_id": "206",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001214659-26-012713",
+    "candidate_firm_ids": [],
+    "cik": "1104038",
+    "file_date": "2026-10-08",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "RSM Cayman Ltd.",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001213900-26-108552",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "1859807",
+    "file_date": "2026-10-09",
+    "form_ap_last_filing_cik_and_firm": "2026-04-20",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "CBIZ CPAs",
+    "resolved_firm_id": "199",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001213900-26-108552",
+    "candidate_firm_ids": [
+     "100"
+    ],
+    "cik": "1859807",
+    "file_date": "2026-10-09",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "WithumSmith+Brown, PC",
+    "resolved_firm_id": "100",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-046517",
+    "candidate_firm_ids": [],
+    "cik": "1506929",
+    "file_date": "2026-10-09",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "MBP Global LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007802",
+    "candidate_firm_ids": [
+     "7057"
+    ],
+    "cik": "1624985",
+    "file_date": "2026-10-13",
+    "form_ap_last_filing_cik_and_firm": "2026-04-06",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "Lao Professionals",
+    "resolved_firm_id": "7057",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007802",
+    "candidate_firm_ids": [
+     "2485"
+    ],
+    "cik": "1624985",
+    "file_date": "2026-10-13",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Simon & Edward, LLP",
+    "resolved_firm_id": "2485",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-047004",
+    "candidate_firm_ids": [
+     "3686"
+    ],
+    "cik": "1414767",
+    "file_date": "2026-10-14",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Adeptus Partners, LLC",
+    "resolved_firm_id": "3686",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001096906-26-001549",
+    "candidate_firm_ids": [
+     "7057"
+    ],
+    "cik": "2034161",
+    "file_date": "2026-10-15",
+    "form_ap_last_filing_cik_and_firm": "2026-06-18",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "LAO Professionals",
+    "resolved_firm_id": "7057",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001096906-26-001549",
+    "candidate_firm_ids": [
+     "2485"
+    ],
+    "cik": "2034161",
+    "file_date": "2026-10-15",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Simon & Edward, LLP",
+    "resolved_firm_id": "2485",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001376474-26-000649",
+    "candidate_firm_ids": [
+     "2807"
+    ],
+    "cik": "1530185",
+    "file_date": "2026-10-15",
+    "form_ap_last_filing_cik_and_firm": "2026-04-22",
+    "form_ap_rows_cik_and_firm": 7,
+    "name": "Bansal & Co LLP",
+    "resolved_firm_id": "2807",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-047156",
+    "candidate_firm_ids": [
+     "820"
+    ],
+    "cik": "34285",
+    "file_date": "2026-10-15",
+    "form_ap_last_filing_cik_and_firm": "2026-04-27",
+    "form_ap_rows_cik_and_firm": 10,
+    "name": "Ramirez Jimenez International CPAs",
+    "resolved_firm_id": "820",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001140361-26-039929",
+    "candidate_firm_ids": [
+     "1012"
+    ],
+    "cik": "2067627",
+    "file_date": "2026-10-16",
+    "form_ap_last_filing_cik_and_firm": "2026-07-20",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "KPMG Accountants N.V.",
+    "resolved_firm_id": "1012",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001140361-26-039929",
+    "candidate_firm_ids": [
+     "206"
+    ],
+    "cik": "2067627",
+    "file_date": "2026-10-16",
+    "form_ap_last_filing_cik_and_firm": "2025-07-21",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "MaloneBailey, LLP",
+    "resolved_firm_id": "206",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-047406",
+    "candidate_firm_ids": [
+     "3523"
+    ],
+    "cik": "1818274",
+    "file_date": "2026-10-16",
+    "form_ap_last_filing_cik_and_firm": "2026-10-27",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Stephano Slack LLC",
+    "resolved_firm_id": "3523",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-047406",
+    "candidate_firm_ids": [
+     "2738"
+    ],
+    "cik": "1818274",
+    "file_date": "2026-10-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "M&K CPAS, PLLC",
+    "resolved_firm_id": "2738",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007934",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "1157075",
+    "file_date": "2026-10-16",
+    "form_ap_last_filing_cik_and_firm": "2026-08-05",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "CBIZ CPAs P.C.",
+    "resolved_firm_id": "199",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001683168-26-007934",
+    "candidate_firm_ids": [
+     "606"
+    ],
+    "cik": "1157075",
+    "file_date": "2026-10-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Grassi & Co., CPAs, P.C.",
+    "resolved_firm_id": "606",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0002077096-26-000284",
+    "candidate_firm_ids": [
+     "100"
+    ],
+    "cik": "33533",
+    "file_date": "2026-10-16",
+    "form_ap_last_filing_cik_and_firm": "2026-09-25",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "WithumSmith+Brown, PC",
+    "resolved_firm_id": "100",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0002077096-26-000284",
+    "candidate_firm_ids": [
+     "127"
+    ],
+    "cik": "33533",
+    "file_date": "2026-10-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "PKF O’Connor Davies",
+    "resolved_firm_id": "127",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001376474-26-000654",
+    "candidate_firm_ids": [
+     "2807"
+    ],
+    "cik": "1530185",
+    "file_date": "2026-10-19",
+    "form_ap_last_filing_cik_and_firm": "2026-04-22",
+    "form_ap_rows_cik_and_firm": 7,
+    "name": "Bansal & Co LLP",
+    "resolved_firm_id": "2807",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001437749-26-033029",
+    "candidate_firm_ids": [
+     "243"
+    ],
+    "cik": "1056358",
+    "file_date": "2026-10-21",
+    "form_ap_last_filing_cik_and_firm": "2026-04-16",
+    "form_ap_rows_cik_and_firm": 10,
+    "name": "BDO USA, P.C.",
+    "resolved_firm_id": "243",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001437749-26-033029",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "1056358",
+    "file_date": "2026-10-21",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "CBIZ CPAs P.C.",
+    "resolved_firm_id": "199",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001079973-26-001389",
+    "candidate_firm_ids": [
+     "7333"
+    ],
+    "cik": "96664",
+    "file_date": "2026-10-22",
+    "form_ap_last_filing_cik_and_firm": "2026-07-24",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "JV CPA",
+    "resolved_firm_id": "7333",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001079973-26-001389",
+    "candidate_firm_ids": [],
+    "cik": "96664",
+    "file_date": "2026-10-22",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "MBP Global LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-048112",
+    "candidate_firm_ids": [
+     "686",
+     "1401",
+     "2136"
+    ],
+    "cik": "1757499",
+    "file_date": "2026-10-22",
+    "form_ap_last_filing_cik_and_firm": "2026-04-29",
+    "form_ap_rows_cik_and_firm": 4,
+    "name": "Forvis Mazars, LLP",
+    "resolved_firm_id": "686",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001903596-26-000374",
+    "candidate_firm_ids": [
+     "7020"
+    ],
+    "cik": "1497130",
+    "file_date": "2026-10-22",
+    "form_ap_last_filing_cik_and_firm": "2026-11-23",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "AOGB CPA Limited",
+    "resolved_firm_id": "7020",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001437749-26-033426",
+    "candidate_firm_ids": [
+     "243"
+    ],
+    "cik": "1056358",
+    "file_date": "2026-10-23",
+    "form_ap_last_filing_cik_and_firm": "2026-04-16",
+    "form_ap_rows_cik_and_firm": 10,
+    "name": "BDO USA, P.C.",
+    "resolved_firm_id": "243",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001437749-26-033426",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "1056358",
+    "file_date": "2026-10-23",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "CBIZ CPAs P.C.",
+    "resolved_firm_id": "199",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001140361-26-040902",
+    "candidate_firm_ids": [
+     "206"
+    ],
+    "cik": "2067627",
+    "file_date": "2026-10-27",
+    "form_ap_last_filing_cik_and_firm": "2025-07-21",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "MaloneBailey, LLP",
+    "resolved_firm_id": "206",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-048802",
+    "candidate_firm_ids": [
+     "659"
+    ],
+    "cik": "1378140",
+    "file_date": "2026-10-28",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Moss Adams LLP",
+    "resolved_firm_id": "659",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-048802",
+    "candidate_firm_ids": [
+     "213"
+    ],
+    "cik": "1378140",
+    "file_date": "2026-10-28",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Carr, Riggs & Ingram, L.L.C.",
+    "resolved_firm_id": "213",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-048997",
+    "candidate_firm_ids": [
+     "1195",
+     "2672"
+    ],
+    "cik": "1889106",
+    "file_date": "2026-10-28",
+    "form_ap_last_filing_cik_and_firm": "2025-04-22",
+    "form_ap_rows_cik_and_firm": 5,
+    "name": "UHY LLP",
+    "resolved_firm_id": "1195",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-048997",
+    "candidate_firm_ids": [
+     "7312"
+    ],
+    "cik": "1889106",
+    "file_date": "2026-10-28",
+    "form_ap_last_filing_cik_and_firm": "2026-11-29",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Inbergo CPA",
+    "resolved_firm_id": "7312",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001520138-26-000444",
+    "candidate_firm_ids": [
+     "7080"
+    ],
+    "cik": "1883835",
+    "file_date": "2026-10-29",
+    "form_ap_last_filing_cik_and_firm": "2026-04-08",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "TQ International, PLLC",
+    "resolved_firm_id": "7080",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001520138-26-000444",
+    "candidate_firm_ids": [
+     "7161"
+    ],
+    "cik": "1883835",
+    "file_date": "2026-10-29",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Shah Teelani & Associates",
+    "resolved_firm_id": "7161",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-441754",
+    "candidate_firm_ids": [
+     "238",
+     "271",
+     "876",
+     "1093",
+     "1128",
+     "1266",
+     "1308",
+     "1312",
+     "1324",
+     "1361",
+     "1364",
+     "1366",
+     "1371",
+     "1379",
+     "1380",
+     "1389",
+     "1403",
+     "2891"
+    ],
+    "cik": "759944",
+    "file_date": "2026-10-30",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "PricewaterhouseCoopers LLP",
+    "resolved_firm_id": null,
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001213900-26-116898",
+    "candidate_firm_ids": [
+     "100"
+    ],
+    "cik": "2074973",
+    "file_date": "2026-11-06",
+    "form_ap_last_filing_cik_and_firm": "2026-03-27",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "WithumSmith+Brown, PC",
+    "resolved_firm_id": "100",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001213900-26-116898",
+    "candidate_firm_ids": [
+     "248",
+     "1232",
+     "1390",
+     "1402",
+     "1487",
+     "2791"
+    ],
+    "cik": "2074973",
+    "file_date": "2026-11-06",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Grant Thornton LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-050532",
+    "candidate_firm_ids": [
+     "686",
+     "1401",
+     "2136"
+    ],
+    "cik": "1757499",
+    "file_date": "2026-11-06",
+    "form_ap_last_filing_cik_and_firm": "2026-04-29",
+    "form_ap_rows_cik_and_firm": 4,
+    "name": "Forvis Mazars, LLP",
+    "resolved_firm_id": "686",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-050532",
+    "candidate_firm_ids": [
+     "6797"
+    ],
+    "cik": "1757499",
+    "file_date": "2026-11-06",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Bush & Associates CPA LLC",
+    "resolved_firm_id": "6797",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001062993-26-005917",
+    "candidate_firm_ids": [
+     "731"
+    ],
+    "cik": "1790169",
+    "file_date": "2026-11-12",
+    "form_ap_last_filing_cik_and_firm": "2026-03-24",
+    "form_ap_rows_cik_and_firm": 7,
+    "name": "Davidson & Company, LLP",
+    "resolved_firm_id": "731",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-458735",
+    "candidate_firm_ids": [
+     "127"
+    ],
+    "cik": "1643154",
+    "file_date": "2026-11-12",
+    "form_ap_last_filing_cik_and_firm": "2026-04-02",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "PKF O’Connor Davies, LLP",
+    "resolved_firm_id": "127",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-458735",
+    "candidate_firm_ids": [
+     "324"
+    ],
+    "cik": "1643154",
+    "file_date": "2026-11-12",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Macias Gini & O’Connell LLP",
+    "resolved_firm_id": "324",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001437749-26-036721",
+    "candidate_firm_ids": [
+     "342"
+    ],
+    "cik": "928953",
+    "file_date": "2026-11-13",
+    "form_ap_last_filing_cik_and_firm": "2025-08-18",
+    "form_ap_rows_cik_and_firm": 9,
+    "name": "Pannell Kerr Forster of Texas, P.C.",
+    "resolved_firm_id": "342",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001437749-26-036721",
+    "candidate_firm_ids": [
+     "2738"
+    ],
+    "cik": "928953",
+    "file_date": "2026-11-13",
+    "form_ap_last_filing_cik_and_firm": "2026-10-07",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "M&K CPAS, PLLC",
+    "resolved_firm_id": "2738",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-051707",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "880984",
+    "file_date": "2026-11-13",
+    "form_ap_last_filing_cik_and_firm": "2026-03-06",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "CBIZ CPAs P.C.",
+    "resolved_firm_id": "199",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-051707",
+    "candidate_firm_ids": [
+     "2738"
+    ],
+    "cik": "880984",
+    "file_date": "2026-11-13",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "M&K CPAS, PLLC",
+    "resolved_firm_id": "2738",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001840425-26-000010",
+    "candidate_firm_ids": [
+     "1744"
+    ],
+    "cik": "1840425",
+    "file_date": "2026-11-13",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Shinhan Accounting Corporation",
+    "resolved_firm_id": "1744",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-465507",
+    "candidate_firm_ids": [
+     "207"
+    ],
+    "cik": "1820190",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": "2026-04-16",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "BPM LLP",
+    "resolved_firm_id": "207",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-465507",
+    "candidate_firm_ids": [
+     "6841"
+    ],
+    "cik": "1820190",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Pipara & Co",
+    "resolved_firm_id": "6841",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001213900-26-120969",
+    "candidate_firm_ids": [
+     "23"
+    ],
+    "cik": "1802450",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Baker Tilly US, LLP",
+    "resolved_firm_id": "23",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001213900-26-121407",
+    "candidate_firm_ids": [
+     "213"
+    ],
+    "cik": "2070542",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": "2026-04-09",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Carr, Riggs & Ingram, L.L.C.",
+    "resolved_firm_id": "213",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001213900-26-121407",
+    "candidate_firm_ids": [
+     "238",
+     "271",
+     "876",
+     "1093",
+     "1128",
+     "1266",
+     "1308",
+     "1312",
+     "1324",
+     "1361",
+     "1364",
+     "1366",
+     "1371",
+     "1379",
+     "1380",
+     "1389",
+     "1403",
+     "2891"
+    ],
+    "cik": "2070542",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "PricewaterhouseCoopers LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-052892",
+    "candidate_firm_ids": [
+     "5525"
+    ],
+    "cik": "1414767",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": "2025-08-25",
+    "form_ap_rows_cik_and_firm": 8,
+    "name": "Fruci & Associates II, PLLC",
+    "resolved_firm_id": "5525",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-052894",
+    "candidate_firm_ids": [
+     "3627"
+    ],
+    "cik": "1392694",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Sadler, Gibb & Associates, LLC",
+    "resolved_firm_id": "3627",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-052894",
+    "candidate_firm_ids": [
+     "5525"
+    ],
+    "cik": "1392694",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Fruci & Associates II, PLLC",
+    "resolved_firm_id": "5525",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001628280-26-074499",
+    "candidate_firm_ids": [
+     "248",
+     "1232",
+     "1390",
+     "1402",
+     "1487",
+     "2791"
+    ],
+    "cik": "2086716",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": "2026-07-09",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "Grant Thornton LLP",
+    "resolved_firm_id": "248",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001628280-26-074499",
+    "candidate_firm_ids": [
+     "34",
+     "1046",
+     "1060",
+     "1096",
+     "1106",
+     "1130",
+     "1208"
+    ],
+    "cik": "2086716",
+    "file_date": "2026-11-17",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Deloitte & Touche LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-468852",
+    "candidate_firm_ids": [],
+    "cik": "1728328",
+    "file_date": "2026-11-20",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Independent Registered Public Accounting Firms CBIZ CBIZ CPAs",
+    "resolved_firm_id": null,
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-468852",
+    "candidate_firm_ids": [
+     "34",
+     "1046",
+     "1060",
+     "1096",
+     "1106",
+     "1130",
+     "1208"
+    ],
+    "cik": "1728328",
+    "file_date": "2026-11-20",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Deloitte & Touche LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-053548",
+    "candidate_firm_ids": [],
+    "cik": "1857086",
+    "file_date": "2026-11-20",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Transaction, Haynie & Company",
+    "resolved_firm_id": null,
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-053548",
+    "candidate_firm_ids": [
+     "2485"
+    ],
+    "cik": "1857086",
+    "file_date": "2026-11-20",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Simon & Edward, LLP",
+    "resolved_firm_id": "2485",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001628280-26-075306",
+    "candidate_firm_ids": [
+     "85",
+     "185",
+     "1020",
+     "1025",
+     "1026",
+     "1051",
+     "1058",
+     "1116",
+     "1118",
+     "1168",
+     "1181",
+     "1216",
+     "1297",
+     "1323",
+     "1410",
+     "2115"
+    ],
+    "cik": "1854270",
+    "file_date": "2026-11-20",
+    "form_ap_last_filing_cik_and_firm": "2026-04-21",
+    "form_ap_rows_cik_and_firm": 4,
+    "name": "KPMG LLP",
+    "resolved_firm_id": "185",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001628280-26-075306",
+    "candidate_firm_ids": [
+     "2983"
+    ],
+    "cik": "1854270",
+    "file_date": "2026-11-20",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "KNAV CPA LLP",
+    "resolved_firm_id": "2983",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001625297-26-000036",
+    "candidate_firm_ids": [
+     "238",
+     "271",
+     "876",
+     "1093",
+     "1128",
+     "1266",
+     "1308",
+     "1312",
+     "1324",
+     "1361",
+     "1364",
+     "1366",
+     "1371",
+     "1379",
+     "1380",
+     "1389",
+     "1403",
+     "2891"
+    ],
+    "cik": "1625297",
+    "file_date": "2026-11-24",
+    "form_ap_last_filing_cik_and_firm": "2026-03-18",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "PricewaterhouseCoopers LLP",
+    "resolved_firm_id": "238",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001625297-26-000036",
+    "candidate_firm_ids": [
+     "85",
+     "185",
+     "1020",
+     "1025",
+     "1026",
+     "1051",
+     "1058",
+     "1116",
+     "1118",
+     "1168",
+     "1181",
+     "1216",
+     "1297",
+     "1323",
+     "1410",
+     "2115"
+    ],
+    "cik": "1625297",
+    "file_date": "2026-11-24",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "KPMG LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-478423",
+    "candidate_firm_ids": [
+     "34",
+     "1046",
+     "1060",
+     "1096",
+     "1106",
+     "1130",
+     "1208"
+    ],
+    "cik": "1739410",
+    "file_date": "2026-11-25",
+    "form_ap_last_filing_cik_and_firm": "2026-03-27",
+    "form_ap_rows_cik_and_firm": 5,
+    "name": "Deloitte & Touche LLP",
+    "resolved_firm_id": "34",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-478423",
+    "candidate_firm_ids": [
+     "42",
+     "1247",
+     "1263",
+     "1277",
+     "1396",
+     "1409",
+     "1411",
+     "1415",
+     "1435",
+     "1438",
+     "1443",
+     "1555",
+     "1655",
+     "1698",
+     "1712",
+     "1721",
+     "5690"
+    ],
+    "cik": "1739410",
+    "file_date": "2026-11-25",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Ernst & Young LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001829126-26-012883",
+    "candidate_firm_ids": [
+     "206"
+    ],
+    "cik": "2000775",
+    "file_date": "2026-11-25",
+    "form_ap_last_filing_cik_and_firm": "2026-03-16",
+    "form_ap_rows_cik_and_firm": 4,
+    "name": "MaloneBailey, LLP",
+    "resolved_firm_id": "206",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001829126-26-012883",
+    "candidate_firm_ids": [
+     "273",
+     "4054"
+    ],
+    "cik": "2000775",
+    "file_date": "2026-11-25",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Prager Metis CPAs LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001437749-26-038355",
+    "candidate_firm_ids": [
+     "206"
+    ],
+    "cik": "2030617",
+    "file_date": "2026-11-27",
+    "form_ap_last_filing_cik_and_firm": "2026-04-03",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "MaloneBailey, LLP",
+    "resolved_firm_id": "206",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001437749-26-038355",
+    "candidate_firm_ids": [
+     "2485"
+    ],
+    "cik": "2030617",
+    "file_date": "2026-11-27",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Simon & Edward, LLP",
+    "resolved_firm_id": "2485",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001062993-26-006335",
+    "candidate_firm_ids": [
+     "85",
+     "185",
+     "1020",
+     "1025",
+     "1026",
+     "1051",
+     "1058",
+     "1116",
+     "1118",
+     "1168",
+     "1181",
+     "1216",
+     "1297",
+     "1323",
+     "1410",
+     "2115"
+    ],
+    "cik": "1997296",
+    "file_date": "2026-11-30",
+    "form_ap_last_filing_cik_and_firm": "2026-04-28",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "KPMG LLP",
+    "resolved_firm_id": "185",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001062993-26-006335",
+    "candidate_firm_ids": [
+     "274"
+    ],
+    "cik": "1997296",
+    "file_date": "2026-11-30",
+    "form_ap_last_filing_cik_and_firm": "2025-03-31",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "EisnerAmper LLP",
+    "resolved_firm_id": "274",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-482130",
+    "candidate_firm_ids": [
+     "85",
+     "185",
+     "1020",
+     "1025",
+     "1026",
+     "1051",
+     "1058",
+     "1116",
+     "1118",
+     "1168",
+     "1181",
+     "1216",
+     "1297",
+     "1323",
+     "1410",
+     "2115"
+    ],
+    "cik": "1787297",
+    "file_date": "2026-11-30",
+    "form_ap_last_filing_cik_and_firm": "2026-03-31",
+    "form_ap_rows_cik_and_firm": 8,
+    "name": "KPMG LLP",
+    "resolved_firm_id": "185",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-482130",
+    "candidate_firm_ids": [
+     "34",
+     "1046",
+     "1060",
+     "1096",
+     "1106",
+     "1130",
+     "1208"
+    ],
+    "cik": "1787297",
+    "file_date": "2026-11-30",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Deloitte & Touche LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001213900-26-124939",
+    "candidate_firm_ids": [
+     "2015"
+    ],
+    "cik": "1739174",
+    "file_date": "2026-11-30",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Barzily & Co.",
+    "resolved_firm_id": "2015",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001213900-26-124939",
+    "candidate_firm_ids": [
+     "7424"
+    ],
+    "cik": "1739174",
+    "file_date": "2026-11-30",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Vilki & Co Chartered Accountants",
+    "resolved_firm_id": "7424",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-483756",
+    "candidate_firm_ids": [
+     "207"
+    ],
+    "cik": "1820190",
+    "file_date": "2026-12-01",
+    "form_ap_last_filing_cik_and_firm": "2026-04-16",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "BPM LLP",
+    "resolved_firm_id": "207",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-483756",
+    "candidate_firm_ids": [
+     "6841"
+    ],
+    "cik": "1820190",
+    "file_date": "2026-12-01",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Pipara & Co",
+    "resolved_firm_id": "6841",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001477932-26-007363",
+    "candidate_firm_ids": [
+     "457"
+    ],
+    "cik": "1425627",
+    "file_date": "2026-12-02",
+    "form_ap_last_filing_cik_and_firm": "2026-04-10",
+    "form_ap_rows_cik_and_firm": 3,
+    "name": "Haynie",
+    "resolved_firm_id": "457",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-055151",
+    "candidate_firm_ids": [
+     "6727"
+    ],
+    "cik": "1414767",
+    "file_date": "2026-12-03",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Suri & Co., Chartered Accountants",
+    "resolved_firm_id": "6727",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-055151",
+    "candidate_firm_ids": [
+     "3686"
+    ],
+    "cik": "1414767",
+    "file_date": "2026-12-03",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Adeptus Partners, LLC",
+    "resolved_firm_id": "3686",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001520138-26-000541",
+    "candidate_firm_ids": [
+     "7080"
+    ],
+    "cik": "2137360",
+    "file_date": "2026-12-03",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "TQ International, PLLC",
+    "resolved_firm_id": "7080",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001520138-26-000541",
+    "candidate_firm_ids": [
+     "6993"
+    ],
+    "cik": "2137360",
+    "file_date": "2026-12-03",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Boladale Lawal & Co.",
+    "resolved_firm_id": "6993",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-009247",
+    "candidate_firm_ids": [
+     "6771"
+    ],
+    "cik": "2079546",
+    "file_date": "2026-12-03",
+    "form_ap_last_filing_cik_and_firm": "2026-09-30",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "Victor Mokuolu, CPA",
+    "resolved_firm_id": "6771",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0002136853-26-000008",
+    "candidate_firm_ids": [
+     "238",
+     "271",
+     "876",
+     "1093",
+     "1128",
+     "1266",
+     "1308",
+     "1312",
+     "1324",
+     "1361",
+     "1364",
+     "1366",
+     "1371",
+     "1379",
+     "1380",
+     "1389",
+     "1403",
+     "2891"
+    ],
+    "cik": "2136853",
+    "file_date": "2026-12-03",
+    "form_ap_last_filing_cik_and_firm": "2026-08-19",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "PricewaterhouseCoopers LLP",
+    "resolved_firm_id": "238",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-055550",
+    "candidate_firm_ids": [
+     "76"
+    ],
+    "cik": "1575858",
+    "file_date": "2026-12-07",
+    "form_ap_last_filing_cik_and_firm": "2026-03-23",
+    "form_ap_rows_cik_and_firm": 7,
+    "name": "Turner, Stone & Company, L.L.P.",
+    "resolved_firm_id": "76",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-055550",
+    "candidate_firm_ids": [
+     "2738"
+    ],
+    "cik": "1575858",
+    "file_date": "2026-12-07",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "M&K CPAs, PLLC",
+    "resolved_firm_id": "2738",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-055592",
+    "candidate_firm_ids": [],
+    "cik": "1358633",
+    "file_date": "2026-12-07",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Cathedral CPAs & Advisors, LLP",
+    "resolved_firm_id": null,
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-055592",
+    "candidate_firm_ids": [
+     "6258"
+    ],
+    "cik": "1358633",
+    "file_date": "2026-12-07",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "MAC Accounting Group & CPAs, LLP",
+    "resolved_firm_id": "6258",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001654954-26-010441",
+    "candidate_firm_ids": [
+     "89"
+    ],
+    "cik": "314227",
+    "file_date": "2026-12-08",
+    "form_ap_last_filing_cik_and_firm": "2026-04-27",
+    "form_ap_rows_cik_and_firm": 5,
+    "name": "Rosenberg Rich Baker Berman P.A.",
+    "resolved_firm_id": "89",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001654954-26-010441",
+    "candidate_firm_ids": [
+     "207"
+    ],
+    "cik": "314227",
+    "file_date": "2026-12-08",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "BPM LLP",
+    "resolved_firm_id": "207",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-009348",
+    "candidate_firm_ids": [],
+    "cik": "2010982",
+    "file_date": "2026-12-08",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Raj Gupta & Co",
+    "resolved_firm_id": null,
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001882781-26-000049",
+    "candidate_firm_ids": [
+     "6108"
+    ],
+    "cik": "1882781",
+    "file_date": "2026-12-08",
+    "form_ap_last_filing_cik_and_firm": "2025-09-23",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "Michael Gillespie & Associates, PLLC",
+    "resolved_firm_id": "6108",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-492234",
+    "candidate_firm_ids": [
+     "199"
+    ],
+    "cik": "2102713",
+    "file_date": "2026-12-09",
+    "form_ap_last_filing_cik_and_firm": "2026-03-19",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "CBIZ CPAs P.C.",
+    "resolved_firm_id": "199",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-492234",
+    "candidate_firm_ids": [
+     "243"
+    ],
+    "cik": "2102713",
+    "file_date": "2026-12-09",
+    "form_ap_last_filing_cik_and_firm": "2026-09-25",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "BDO USA, P.C.",
+    "resolved_firm_id": "243",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-493365",
+    "candidate_firm_ids": [
+     "238",
+     "271",
+     "876",
+     "1093",
+     "1128",
+     "1266",
+     "1308",
+     "1312",
+     "1324",
+     "1361",
+     "1364",
+     "1366",
+     "1371",
+     "1379",
+     "1380",
+     "1389",
+     "1403",
+     "2891"
+    ],
+    "cik": "1162194",
+    "file_date": "2026-12-10",
+    "form_ap_last_filing_cik_and_firm": "2026-03-26",
+    "form_ap_rows_cik_and_firm": 10,
+    "name": "PricewaterhouseCoopers LLP",
+    "resolved_firm_id": "238",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001193125-26-493365",
+    "candidate_firm_ids": [
+     "42",
+     "1247",
+     "1263",
+     "1277",
+     "1396",
+     "1409",
+     "1411",
+     "1415",
+     "1435",
+     "1438",
+     "1443",
+     "1555",
+     "1655",
+     "1698",
+     "1712",
+     "1721",
+     "5690"
+    ],
+    "cik": "1162194",
+    "file_date": "2026-12-10",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Ernst & Young LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001437749-26-039335",
+    "candidate_firm_ids": [
+     "3968"
+    ],
+    "cik": "1654948",
+    "file_date": "2026-12-10",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "FGMK LLC",
+    "resolved_firm_id": "3968",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001104659-26-136595",
+    "candidate_firm_ids": [
+     "324"
+    ],
+    "cik": "1604191",
+    "file_date": "2026-12-11",
+    "form_ap_last_filing_cik_and_firm": "2026-05-13",
+    "form_ap_rows_cik_and_firm": 2,
+    "name": "Macias Gini & O’Connell LLP",
+    "resolved_firm_id": "324",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001104659-26-136595",
+    "candidate_firm_ids": [],
+    "cik": "1604191",
+    "file_date": "2026-12-11",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Pronghorn Resources, LLC",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001193125-26-494638",
+    "candidate_firm_ids": [
+     "100"
+    ],
+    "cik": "1814215",
+    "file_date": "2026-12-11",
+    "form_ap_last_filing_cik_and_firm": "2026-04-06",
+    "form_ap_rows_cik_and_firm": 12,
+    "name": "WithumSmith+Brown, PC",
+    "resolved_firm_id": "100",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-056661",
+    "candidate_firm_ids": [
+     "2738"
+    ],
+    "cik": "924396",
+    "file_date": "2026-12-14",
+    "form_ap_last_filing_cik_and_firm": "2026-02-05",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "M&K CPAS, PLLC",
+    "resolved_firm_id": "2738",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-056661",
+    "candidate_firm_ids": [],
+    "cik": "924396",
+    "file_date": "2026-12-14",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Haynie & Co.",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001213900-26-129771",
+    "candidate_firm_ids": [
+     "1056",
+     "1147",
+     "1200",
+     "1208",
+     "5230"
+    ],
+    "cik": "1999261",
+    "file_date": "2026-12-15",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Deloitte LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001213900-26-129796",
+    "candidate_firm_ids": [
+     "2015"
+    ],
+    "cik": "1739174",
+    "file_date": "2026-12-15",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Barzily & Co.",
+    "resolved_firm_id": "2015",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001213900-26-129796",
+    "candidate_firm_ids": [
+     "7424"
+    ],
+    "cik": "1739174",
+    "file_date": "2026-12-15",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Vilki & Co Chartered Accountants",
+    "resolved_firm_id": "7424",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001520138-26-000591",
+    "candidate_firm_ids": [
+     "7080"
+    ],
+    "cik": "1681769",
+    "file_date": "2026-12-15",
+    "form_ap_last_filing_cik_and_firm": "2026-11-19",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "TQ International, PLLC",
+    "resolved_firm_id": "7080",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-009528",
+    "candidate_firm_ids": [],
+    "cik": "1980295",
+    "file_date": "2026-12-15",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Lawal & Co.",
+    "resolved_firm_id": null,
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001683168-26-009528",
+    "candidate_firm_ids": [
+     "7424"
+    ],
+    "cik": "1980295",
+    "file_date": "2026-12-15",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Vilki & Co.",
+    "resolved_firm_id": "7424",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001437749-26-040042",
+    "candidate_firm_ids": [
+     "243"
+    ],
+    "cik": "719413",
+    "file_date": "2026-12-16",
+    "form_ap_last_filing_cik_and_firm": "2026-06-19",
+    "form_ap_rows_cik_and_firm": 20,
+    "name": "BDO USA, P.C.",
+    "resolved_firm_id": "243",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001437749-26-040042",
+    "candidate_firm_ids": [
+     "34",
+     "1046",
+     "1060",
+     "1096",
+     "1106",
+     "1130",
+     "1208"
+    ],
+    "cik": "719413",
+    "file_date": "2026-12-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Deloitte & Touche LLP",
+    "resolved_firm_id": null,
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001493152-26-057073",
+    "candidate_firm_ids": [
+     "206"
+    ],
+    "cik": "2026767",
+    "file_date": "2026-12-16",
+    "form_ap_last_filing_cik_and_firm": "2026-06-19",
+    "form_ap_rows_cik_and_firm": 5,
+    "name": "MaloneBailey, LLP",
+    "resolved_firm_id": "206",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001493152-26-057073",
+    "candidate_firm_ids": [
+     "6651"
+    ],
+    "cik": "2026767",
+    "file_date": "2026-12-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Kreit and Chiu CPA",
+    "resolved_firm_id": "6651",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001683168-26-009552",
+    "candidate_firm_ids": [
+     "6993"
+    ],
+    "cik": "1816554",
+    "file_date": "2026-12-16",
+    "form_ap_last_filing_cik_and_firm": "2025-07-20",
+    "form_ap_rows_cik_and_firm": 1,
+    "name": "Boladale Lawal & Co.",
+    "resolved_firm_id": "6993",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001683168-26-009552",
+    "candidate_firm_ids": [
+     "7424"
+    ],
+    "cik": "1816554",
+    "file_date": "2026-12-16",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "Vilki & Co.",
+    "resolved_firm_id": "7424",
+    "role": "new_auditor"
+   },
+   {
+    "adsh": "0001213900-26-130533",
+    "candidate_firm_ids": [
+     "223"
+    ],
+    "cik": "1074871",
+    "file_date": "2026-12-17",
+    "form_ap_last_filing_cik_and_firm": "2026-07-22",
+    "form_ap_rows_cik_and_firm": 9,
+    "name": "Farber Hass Hurley LLP",
+    "resolved_firm_id": "223",
+    "role": "former_auditor"
+   },
+   {
+    "adsh": "0001213900-26-130533",
+    "candidate_firm_ids": [
+     "100"
+    ],
+    "cik": "1074871",
+    "file_date": "2026-12-17",
+    "form_ap_last_filing_cik_and_firm": null,
+    "form_ap_rows_cik_and_firm": 0,
+    "name": "WithumSmith+Brown, PC",
+    "resolved_firm_id": "100",
+    "role": "new_auditor"
+   }
+  ]
+ },
+ "join_form_ap_uk_firms_to_uk_register": {
+  "as_lead": 10,
+  "checked_with_a_candidate_whose_main_office_is_in_the_form_ap_city": 11,
+  "matched_and_checked": 13,
+  "matched_by_normalised_name": 13,
+  "pcaob_uk_firm_ids": 20,
+  "records": [
+   {
+    "cities": [
+     "London"
+    ],
+    "firm_id": "236",
+    "names": [
+     "Moore Stephens LLP"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": []
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "Birmingham",
+     "Bristol",
+     "Cambridge",
+     "Glasgow",
+     "London",
+     "London - Embankment Place",
+     "London - Hay's Galleria",
+     "London - More London",
+     "Manchester",
+     "Reading",
+     "Uxbridge",
+     "Watford"
+    ],
+    "details": [
+     {
+      "city_match": false,
+      "id": "3953242",
+      "main_office": "One Spencer Dock North Wall Quay Dublin 1 D01 X9R7",
+      "reg_no": "223671",
+      "registered_by": "Chartered Accountants Ireland"
+     },
+     {
+      "city_match": false,
+      "id": "3953539",
+      "main_office": "20-22 Wellington Place Belfast Co. Antrim BT1 6GE",
+      "reg_no": "64333",
+      "registered_by": "Chartered Accountants Ireland"
+     },
+     {
+      "city_match": true,
+      "id": "3954005",
+      "main_office": "1 Embankment Place LONDON WC2N 6RH",
+      "reg_no": "C001004062",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     },
+     {
+      "city_match": false,
+      "id": "3954301",
+      "main_office": "Sixty Circular Road Circular Road Douglas ISLE OF MAN IM1 1SA",
+      "reg_no": "C002587889",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "876",
+    "names": [
+     "PricewaterhouseCoopers LLP"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3953242",
+     "3953539",
+     "3954005",
+     "3954301"
+    ]
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "Birmingham",
+     "Cambridge",
+     "Glasgow",
+     "London",
+     "Reading"
+    ],
+    "details": [
+     {
+      "city_match": false,
+      "id": "3953266",
+      "main_office": "Harcourt Square Harcourt Street Dublin 2 D02 W3F9",
+      "reg_no": "223937",
+      "registered_by": "Chartered Accountants Ireland"
+     },
+     {
+      "city_match": true,
+      "id": "3954957",
+      "main_office": "15 Canada Square LONDON E14 5GL",
+      "reg_no": "C009188307",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "1118",
+    "names": [
+     "KPMG LLP"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3953266",
+     "3954957"
+    ]
+   },
+   {
+    "any_city_match": false,
+    "checked": true,
+    "cities": [
+     "London",
+     "Manchester"
+    ],
+    "details": [
+     {
+      "city_match": false,
+      "id": "3954433",
+      "main_office": "37 Esplanade St Helier JERSEY JE4 8WQ",
+      "reg_no": "C001075020",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     },
+     {
+      "city_match": false,
+      "id": "3954850",
+      "main_office": "Heritage Court 41 Athol Street Douglas ISLE OF MAN IM1 1LA",
+      "reg_no": "C009224063",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "1119",
+    "names": [
+     "KPMG AUDIT PLC"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3954433",
+     "3954850"
+    ]
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "Cambridge",
+     "Leeds",
+     "London",
+     "Manchester",
+     "Newcastle upon Tyne",
+     "Reading"
+    ],
+    "details": [
+     {
+      "city_match": false,
+      "id": "3953357",
+      "main_office": "The Ewart 3 Bedford Square Belfast Co. Antrim BT2 7EP",
+      "reg_no": "3042211",
+      "registered_by": "Chartered Accountants Ireland"
+     },
+     {
+      "city_match": true,
+      "id": "3955186",
+      "main_office": "1 New Street Square LONDON EC4A 3HQ",
+      "reg_no": "C009201919",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "1147",
+    "names": [
+     "Deloitte LLP"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3953357",
+     "3955186"
+    ]
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "London",
+     "Manchester",
+     "Reading"
+    ],
+    "details": [
+     {
+      "city_match": false,
+      "id": "3953262",
+      "main_office": "Block 3 Miesian Plaza 50-58 Baggot Street Lower Dublin 2 D02 Y754",
+      "reg_no": "223876",
+      "registered_by": "Chartered Accountants Ireland"
+     },
+     {
+      "city_match": false,
+      "id": "3953570",
+      "main_office": "Block 3 Miesian Plaza 50-58 Baggot Street Lower Dublin 2 D02 Y754",
+      "reg_no": "2238761",
+      "registered_by": "Chartered Accountants Ireland"
+     },
+     {
+      "city_match": false,
+      "id": "3953638",
+      "main_office": "Floor 3, Block 3 Miesian Plaza 50-58 Baggot Street Lower Dublin 2 D02 Y754",
+      "reg_no": null,
+      "registered_by": "Chartered Accountants Ireland"
+     },
+     {
+      "city_match": true,
+      "id": "3954782",
+      "main_office": "55 Baker Street LONDON W1U 7EU",
+      "reg_no": "C006462248",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     },
+     {
+      "city_match": false,
+      "id": "3954848",
+      "main_office": "PO Box 180. Second Floor, Plaza House Admiral Park St Peter Port GUERNSEY GY1 3LL",
+      "reg_no": "C008672799",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     },
+     {
+      "city_match": true,
+      "id": "3954919",
+      "main_office": "55 Baker Street LONDON W1U 7EU",
+      "reg_no": "C001055835",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     },
+     {
+      "city_match": false,
+      "id": "3955025",
+      "main_office": "Windward House La Route de la Liberation St Helier JERSEY JE1 1BG",
+      "reg_no": "C003052308",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "1295",
+    "names": [
+     "BDO LLP"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3953262",
+     "3953570",
+     "3953638",
+     "3954782",
+     "3954848",
+     "3954919",
+     "3955025"
+    ]
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "London"
+    ],
+    "details": [
+     {
+      "city_match": true,
+      "id": "3954218",
+      "main_office": "8 Finsbury Circus LONDON EC2M 7EA",
+      "reg_no": "C001110317",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "1337",
+    "names": [
+     "Grant Thornton UK LLP"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3954218"
+    ]
+   },
+   {
+    "cities": [
+     "London"
+    ],
+    "firm_id": "1401",
+    "names": [
+     "Mazars LLP"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": []
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "BELFAST",
+     "Cambridge",
+     "Edinburgh",
+     "Guernsey",
+     "LONDON",
+     "London",
+     "Manchester",
+     "Reading"
+    ],
+    "details": [
+     {
+      "city_match": false,
+      "id": "3953239",
+      "main_office": "Two Wilton Park Wilton Place Dublin 2 D02 YE35",
+      "reg_no": "222237",
+      "registered_by": "Chartered Accountants Ireland"
+     },
+     {
+      "city_match": true,
+      "id": "3953724",
+      "main_office": "1 More London Place LONDON SE1 2AF",
+      "reg_no": "C009126168",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     },
+     {
+      "city_match": false,
+      "id": "3954175",
+      "main_office": "Rose House 51-59 Circular Road Douglas ISLE OF MAN IM1 1AZ",
+      "reg_no": "C001265660",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "1438",
+    "names": [
+     "Ernst & Young LLP"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3953239",
+     "3953724",
+     "3954175"
+    ]
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "London"
+    ],
+    "details": [
+     {
+      "city_match": true,
+      "id": "3956627",
+      "main_office": "25 Farringdon Street LONDON EC4A 4AB",
+      "reg_no": "3341",
+      "registered_by": "The Institute of Chartered Accountants of Scotland"
+     }
+    ],
+    "firm_id": "1545",
+    "names": [
+     "RSM UK Audit LLP"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3956627"
+    ]
+   },
+   {
+    "cities": [
+     "London"
+    ],
+    "firm_id": "1746",
+    "names": [
+     "Saffery Champness LLP",
+     "Saffery LLP"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": []
+   },
+   {
+    "cities": [
+     "London"
+    ],
+    "firm_id": "1776",
+    "names": [
+     "Nexia Smith & Williamson Audit Limited"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": []
+   },
+   {
+    "cities": [
+     "Milton Keynes"
+    ],
+    "firm_id": "2010",
+    "names": [
+     "MacIntyre Hudson LLP"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": []
+   },
+   {
+    "cities": [
+     "Castle Donington"
+    ],
+    "firm_id": "2044",
+    "names": [
+     "Cooper Parry LLP",
+     "PKF Cooper Parry LLP"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": []
+   },
+   {
+    "any_city_match": false,
+    "checked": true,
+    "cities": [
+     "Norwich"
+    ],
+    "details": [
+     {
+      "city_match": false,
+      "id": "3954676",
+      "main_office": "Sixty Six North Quay GREAT YARMOUTH NORFOLK NR30 1HE",
+      "reg_no": "C002613207",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "2186",
+    "names": [
+     "Lovewell Blake LLP"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3954676"
+    ]
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "Sheffield"
+    ],
+    "details": [
+     {
+      "city_match": true,
+      "id": "3954489",
+      "main_office": "Europa Link Sheffield Business Park SHEFFIELD S9 1XU",
+      "reg_no": "C001227294",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "2385",
+    "names": [
+     "Hart Shaw LLP"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3954489"
+    ]
+   },
+   {
+    "cities": [
+     "London"
+    ],
+    "firm_id": "2530",
+    "names": [
+     "PricewaterhouseCoopers AS LLP"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": []
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "London"
+    ],
+    "details": [
+     {
+      "city_match": true,
+      "id": "3954463",
+      "main_office": "30 Churchill Place LONDON E14 5RE",
+      "reg_no": "C002139029",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "2814",
+    "names": [
+     "PKF Littlejohn LLP"
+    ],
+    "role": [
+     "lead",
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3954463"
+    ]
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "Reading",
+     "Spencers Wood, Reading"
+    ],
+    "details": [
+     {
+      "city_match": true,
+      "id": "3954565",
+      "main_office": "2nd Floor, NOW Building Thames Valley Park READING RG6 1RB",
+      "reg_no": "C004419224",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "6326",
+    "names": [
+     "Nortons Assurance Limited"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3954565"
+    ]
+   },
+   {
+    "any_city_match": true,
+    "checked": true,
+    "cities": [
+     "London"
+    ],
+    "details": [
+     {
+      "city_match": true,
+      "id": "3954287",
+      "main_office": "3rd Floor Waverley House 7-12 Noel Street LONDON W1F 8GQ",
+      "reg_no": "C009175532",
+      "registered_by": "Institute of Chartered Accountants in England and Wales"
+     }
+    ],
+    "firm_id": "6562",
+    "names": [
+     "Ecovis Wingrave Yeats LLP"
+    ],
+    "role": [
+     "participant"
+    ],
+    "uk_register_ids": [
+     "3954287"
+    ]
+   }
+  ],
+  "uk_register_ids_per_match": [
+   [
+    1,
+    7
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    3,
+    1
+   ]
+  ],
+  "unmatched": [
+   [
+    "Moore Stephens LLP"
+   ],
+   [
+    "Mazars LLP"
+   ],
+   [
+    "Saffery Champness LLP",
+    "Saffery LLP"
+   ],
+   [
+    "Nexia Smith & Williamson Audit Limited"
+   ],
+   [
+    "MacIntyre Hudson LLP"
+   ],
+   [
+    "Cooper Parry LLP",
+    "PKF Cooper Parry LLP"
+   ],
+   [
+    "PricewaterhouseCoopers AS LLP"
+   ]
+  ]
+ },
+ "join_sec_dei_to_form_ap": {
+  "cik_and_firm_id_in_form_ap": 41,
+  "cik_firm_id_and_fiscal_period_end": 41,
+  "dei_name_equals_form_ap_name_normalised": 40,
+  "dei_with_firm_id": 43,
+  "firm_id_in_form_ap": 41,
+  "records": [
+   {
+    "cik": "34285",
+    "dei_name": "Ramirez Jimenez International CPAs PCAOB ID No.820",
+    "firm_id": "820",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Ramirez Jimenez International CPA's",
+     "Ramirez Jimenez International CPAs"
+    ],
+    "form_ap_rows_cik_and_firm": 10,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": false
+   },
+   {
+    "cik": "314227",
+    "dei_name": "Rosenberg Rich Baker Berman P.A.",
+    "firm_id": "89",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Rosenberg Rich Baker Berman & Company",
+     "Rosenberg Rich Baker Berman & Company, P.A.",
+     "Rosenberg Rich Baker Berman, P.A."
+    ],
+    "form_ap_rows_cik_and_firm": 5,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "719413",
+    "dei_name": "BDO USA, P.C.",
+    "firm_id": "243",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "BDO USA, LLP",
+     "BDO USA, P.A.",
+     "BDO USA, P.C.",
+     "N/A",
+     "Texas"
+    ],
+    "form_ap_rows_cik_and_firm": 20,
+    "form_ap_rows_for_cik": 20,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "759944",
+    "dei_name": "Deloitte & Touche LLP",
+    "firm_id": "34",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Deloitte &  Touche LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 10,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "866439",
+    "dei_name": "Boladale Lawal & Co",
+    "firm_id": "6993",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Boladale Lawal & Co ( Chartered Accountants)"
+    ],
+    "form_ap_rows_cik_and_firm": 3,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "880984",
+    "dei_name": "CBIZ CPAs P.C.",
+    "firm_id": "199",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "CBIZ CPAs P.C.",
+     "Mayer Hoffman McCann CPAs",
+     "Mayer Hoffman McCann P.C."
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "884269",
+    "dei_name": "Tanner LLP",
+    "firm_id": "270",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Tanner LLC",
+     "Tanner LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 10,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "928953",
+    "dei_name": "M&K CPAS, PLLC",
+    "firm_id": "2738",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "M&K CPAS, PLLC"
+    ],
+    "form_ap_rows_cik_and_firm": 3,
+    "form_ap_rows_for_cik": 12,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1104038",
+    "dei_name": "MaloneBailey, LLP",
+    "firm_id": "206",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "MaloneBailey, LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 10,
+    "form_ap_rows_for_cik": 11,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1157075",
+    "dei_name": "CBIZ CPAs P.C",
+    "firm_id": "199",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "CBIZ CPAs P.C.",
+     "Mayer Hoffman McCann CPAs",
+     "Mayer Hoffman McCann P.C."
+    ],
+    "form_ap_rows_cik_and_firm": 2,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1162194",
+    "dei_name": "PricewaterhouseCoopers LLP",
+    "firm_id": "238",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "PricewaterhouseCoopers LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 10,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1357878",
+    "dei_name": "dbbmckennon",
+    "firm_id": "3501",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "DBBMCKENNON"
+    ],
+    "form_ap_rows_cik_and_firm": 8,
+    "form_ap_rows_for_cik": 8,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1358190",
+    "dei_name": "Audit Alliance LLP",
+    "firm_id": "3487",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "AUDIT ALLIANCE LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1392694",
+    "dei_name": "TAAD, LLP",
+    "firm_id": "5854",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "TAAD LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 11,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1506929",
+    "dei_name": "J&S Associate PLT",
+    "firm_id": "6743",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "J&S ASSOCIATE",
+     "J&S Associate",
+     "J&S Associate PLT"
+    ],
+    "form_ap_rows_cik_and_firm": 7,
+    "form_ap_rows_for_cik": 12,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1530185",
+    "dei_name": "Bansal & Co. LLP",
+    "firm_id": "2807",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "BANSAL & CO LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 7,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1559998",
+    "dei_name": "Marcum LLP",
+    "firm_id": "688",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Marcum LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 7,
+    "form_ap_rows_for_cik": 7,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1563568",
+    "dei_name": "Barton CPA PLLC",
+    "firm_id": "6968",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "BARTON CPA",
+     "Barton CPA PLLC"
+    ],
+    "form_ap_rows_cik_and_firm": 4,
+    "form_ap_rows_for_cik": 9,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1624985",
+    "dei_name": "LAO PROFESSIONALS",
+    "firm_id": "7057",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "LAO PROFESSIONALS"
+    ],
+    "form_ap_rows_cik_and_firm": 2,
+    "form_ap_rows_for_cik": 6,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1643154",
+    "dei_name": "PKF O’Connor Davies, LLP",
+    "firm_id": "127",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "2020-06-30",
+     "PKF O'Connor Davies, LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 3,
+    "form_ap_rows_for_cik": 9,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1728328",
+    "dei_name": "CBIZ CPAs P.C.",
+    "firm_id": "199",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "CBIZ CPAs P.C.",
+     "Mayer Hoffman McCann CPAs",
+     "Mayer Hoffman McCann P.C."
+    ],
+    "form_ap_rows_cik_and_firm": 2,
+    "form_ap_rows_for_cik": 9,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1757499",
+    "dei_name": "Forvis Mazars, LLP",
+    "firm_id": "686",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "BKD, LLP",
+     "FORVIS, LLP",
+     "Forvis Mazars, LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 4,
+    "form_ap_rows_for_cik": 4,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1787297",
+    "dei_name": "KPMG LLP",
+    "firm_id": "185",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "KPMG LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 8,
+    "form_ap_rows_for_cik": 8,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1800373",
+    "dei_name": "MICHAEL GILLESPIE & ASSOCIATES, PLLC",
+    "firm_id": "6104",
+    "firm_id_in_form_ap": false,
+    "fiscal_period_match": false,
+    "form_ap_names": [],
+    "form_ap_rows_cik_and_firm": 0,
+    "form_ap_rows_for_cik": 5,
+    "name_normalised_equal": false
+   },
+   {
+    "cik": "1802450",
+    "dei_name": "Deloitte & Touche LLP",
+    "firm_id": "34",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Deloitte &  Touche LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 5,
+    "form_ap_rows_for_cik": 12,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1814215",
+    "dei_name": "WithumSmith+Brown, PC",
+    "firm_id": "100",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "WithumSmith+Brown, PC"
+    ],
+    "form_ap_rows_cik_and_firm": 12,
+    "form_ap_rows_for_cik": 12,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1816554",
+    "dei_name": "Boladale Lawal & CO",
+    "firm_id": "6993",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Boladale Lawal & Co ( Chartered Accountants)"
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 6,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1820190",
+    "dei_name": "BPM LLP",
+    "firm_id": "207",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "BPM CPA LLP",
+     "BPM LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 3,
+    "form_ap_rows_for_cik": 10,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1823635",
+    "dei_name": "J&S Associate PLT",
+    "firm_id": "6743",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "J&S ASSOCIATE",
+     "J&S Associate",
+     "J&S Associate PLT"
+    ],
+    "form_ap_rows_cik_and_firm": 3,
+    "form_ap_rows_for_cik": 6,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1847345",
+    "dei_name": "Turner, Stone & Company L.L.P",
+    "firm_id": "76",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Turner, Stone & Company, L.L.P."
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 7,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1854270",
+    "dei_name": "KPMG LLP",
+    "firm_id": "185",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "KPMG LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 4,
+    "form_ap_rows_for_cik": 8,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1857086",
+    "dei_name": "Haynie",
+    "firm_id": "457",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Haynie",
+     "Haynie & Company"
+    ],
+    "form_ap_rows_cik_and_firm": 3,
+    "form_ap_rows_for_cik": 9,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1879403",
+    "dei_name": "CBIZ CPAs P.C.",
+    "firm_id": "199",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "CBIZ CPAs P.C.",
+     "Mayer Hoffman McCann CPAs",
+     "Mayer Hoffman McCann P.C."
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 6,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1889106",
+    "dei_name": "INBERGO CPA LLP",
+    "firm_id": "7312",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "INBERGO CPA LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 6,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1948864",
+    "dei_name": "UHY LLP",
+    "firm_id": "1195",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "UHY LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 2,
+    "form_ap_rows_for_cik": 4,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1960262",
+    "dei_name": "Stephano Slack LLC",
+    "firm_id": "3523",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Stephano Slack LLC"
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 4,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "1997296",
+    "dei_name": "KPMG LLP",
+    "firm_id": "185",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "KPMG LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 4,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "2010982",
+    "dei_name": "RAJ GUPTA & CO.",
+    "firm_id": "7002",
+    "firm_id_in_form_ap": false,
+    "fiscal_period_match": false,
+    "form_ap_names": [],
+    "form_ap_rows_cik_and_firm": 0,
+    "form_ap_rows_for_cik": 2,
+    "name_normalised_equal": false
+   },
+   {
+    "cik": "2026767",
+    "dei_name": "MaloneBailey, LLP",
+    "firm_id": "206",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "MaloneBailey, LLP"
+    ],
+    "form_ap_rows_cik_and_firm": 5,
+    "form_ap_rows_for_cik": 5,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "2067627",
+    "dei_name": "KPMG Accountants N.V.",
+    "firm_id": "1012",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "KPMG Accountants N.V."
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 3,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "2070542",
+    "dei_name": "Carr, Riggs & Ingram, L.L.C.",
+    "firm_id": "213",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "Carr, Riggs & Ingram LLC"
+    ],
+    "form_ap_rows_cik_and_firm": 1,
+    "form_ap_rows_for_cik": 1,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "2074973",
+    "dei_name": "WithumSmith+Brown, PC",
+    "firm_id": "100",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "WithumSmith+Brown, PC"
+    ],
+    "form_ap_rows_cik_and_firm": 3,
+    "form_ap_rows_for_cik": 3,
+    "name_normalised_equal": true
+   },
+   {
+    "cik": "2079546",
+    "dei_name": "Victor Mokuolu, CPA PLLC",
+    "firm_id": "6771",
+    "firm_id_in_form_ap": true,
+    "fiscal_period_match": true,
+    "form_ap_names": [
+     "VICTOR MOKUOLU CPA PLLC"
+    ],
+    "form_ap_rows_cik_and_firm": 2,
+    "form_ap_rows_for_cik": 2,
+    "name_normalised_equal": true
+   }
+  ]
+ },
+ "pcaob_form_ap": {
+  "amended_or_superseded_rows": 5653,
+  "audit_report_type": [
+   [
+    "Issuer, other than Employee Benefit Plan or Investment Company",
+    91765
+   ],
+   [
+    "Investment Company",
+    56294
+   ],
+   [
+    "Employee Benefit Plan",
+    10115
+   ]
+  ],
+  "by_filing_year": {
+   "2017": 14216,
+   "2018": 15680,
+   "2019": 15215,
+   "2020": 15229,
+   "2021": 18229,
+   "2022": 16245,
+   "2023": 17440,
+   "2024": 16016,
+   "2025": 15220,
+   "2026": 14684
+  },
+  "columns": 62,
+  "csv_member": [
+   "FirmFilings.csv"
+  ],
+  "distinct_firm_countries": 55,
+  "distinct_firm_ids": 748,
+  "distinct_issuer_ciks": 34832,
+  "filed_last_30_days": 754,
+  "filing_dates": [
+   "2017-02-01",
+   "2026-12-19"
+  ],
+  "firm_country_top": [
+   [
+    "United States",
+    142892
+   ],
+   [
+    "Canada",
+    3810
+   ],
+   [
+    "China",
+    1695
+   ],
+   [
+    "Israel",
+    1691
+   ],
+   [
+    "Singapore",
+    1009
+   ],
+   [
+    "United Kingdom",
+    933
+   ],
+   [
+    "Brazil",
+    500
+   ],
+   [
+    "India",
+    451
+   ],
+   [
+    "Hong Kong",
+    413
+   ],
+   [
+    "Nigeria",
+    384
+   ]
+  ],
+  "latest_filing_rows": 152521,
+  "other_participant_firm_ids_also_lead_filers": 276,
+  "other_participant_firm_ids_distinct": 539,
+  "personal_data_columns": [
+   "Engagement Partner Last Name",
+   "Engagement Partner First Name",
+   "Engagement Partner Middle Name",
+   "Secondary Engagement Partner Last Name",
+   "Secondary Engagement Partner First Name",
+   "Secondary Engagement Partner Middle Name",
+   "Signed Last Name",
+   "Signed First Name",
+   "Signed Phone Number",
+   "Signed Email Address"
+  ],
+  "rows": 158174,
+  "rows_issuer_cik_none": 939,
+  "rows_with_engagement_partner_name": 158174,
+  "rows_with_signer_email": 158174,
+  "with_engagement_partner_id": 158174,
+  "with_fiscal_period_end": 158174,
+  "with_number_of_participants": 22932,
+  "with_other_firms_divided": 341,
+  "with_other_firms_not_divided_info": 14159,
+  "zip_bytes": 13429218
+ },
+ "pcaob_inspection_pdf_sample": {
+  "fetched": 15,
+  "n": 15,
+  "part_ia_audits_agree_with_csv": 12,
+  "part_ia_audits_compared": 12,
+  "rate_agrees_with_csv": 9,
+  "rate_compared": 9,
+  "recent_with_pdf_rate": 9,
+  "records": [
+   {
+    "csv_part_ia_audits": "2",
+    "csv_rate": "100%",
+    "csv_reviewed": "2",
+    "issuer_letters": 2,
+    "mentions_part_ia": 9,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 741286,
+    "pdf_part_ia_audits": "2",
+    "pdf_rate": "100%",
+    "rate_agrees_with_csv": true,
+    "registration_id": "468",
+    "release_no": "104-2024-172",
+    "report_date": "2024-10-24",
+    "text_chars": 23066,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "1",
+    "csv_rate": "50%",
+    "csv_reviewed": "2",
+    "issuer_letters": 1,
+    "mentions_part_ia": 8,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 531636,
+    "pdf_part_ia_audits": "1",
+    "pdf_rate": null,
+    "rate_agrees_with_csv": null,
+    "registration_id": "5828",
+    "release_no": "104-2022-091",
+    "report_date": "2022-03-10",
+    "text_chars": 16995,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "0",
+    "csv_rate": "0%",
+    "csv_reviewed": "3",
+    "issuer_letters": 0,
+    "mentions_part_ia": 4,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 719482,
+    "pdf_part_ia_audits": "0",
+    "pdf_rate": "0%",
+    "rate_agrees_with_csv": true,
+    "registration_id": "1026",
+    "release_no": "104-2024-098",
+    "report_date": "2024-06-12",
+    "text_chars": 14553,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "5",
+    "csv_rate": "83%",
+    "csv_reviewed": "6",
+    "issuer_letters": 6,
+    "mentions_part_ia": 11,
+    "mentions_part_ii": 7,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 2300710,
+    "pdf_part_ia_audits": "5",
+    "pdf_rate": null,
+    "rate_agrees_with_csv": null,
+    "registration_id": "6117",
+    "release_no": "104-2022-097A",
+    "report_date": "2022-03-24",
+    "text_chars": 26678,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "4",
+    "csv_rate": "100%",
+    "csv_reviewed": "4",
+    "issuer_letters": 4,
+    "mentions_part_ia": 9,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 3515014,
+    "pdf_part_ia_audits": "4",
+    "pdf_rate": "100%",
+    "rate_agrees_with_csv": true,
+    "registration_id": "1186",
+    "release_no": "104-2023-049",
+    "report_date": "2023-03-28",
+    "text_chars": 33467,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "0",
+    "csv_rate": "0%",
+    "csv_reviewed": "1",
+    "issuer_letters": 0,
+    "mentions_part_ia": 4,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 1553915,
+    "pdf_part_ia_audits": "0",
+    "pdf_rate": "0%",
+    "rate_agrees_with_csv": true,
+    "registration_id": "80",
+    "release_no": "104-2023-149",
+    "report_date": "2023-08-24",
+    "text_chars": 12234,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "0",
+    "csv_rate": "0%",
+    "csv_reviewed": "2",
+    "issuer_letters": 0,
+    "mentions_part_ia": 4,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 697243,
+    "pdf_part_ia_audits": "0",
+    "pdf_rate": "0%",
+    "rate_agrees_with_csv": true,
+    "registration_id": "3501",
+    "release_no": "104-2024-119",
+    "report_date": "2024-07-25",
+    "text_chars": 13310,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "0",
+    "csv_rate": "0%",
+    "csv_reviewed": "2",
+    "issuer_letters": 0,
+    "mentions_part_ia": 4,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 1752630,
+    "pdf_part_ia_audits": "0",
+    "pdf_rate": "0%",
+    "rate_agrees_with_csv": true,
+    "registration_id": "215",
+    "release_no": "104-2023-053",
+    "report_date": "2023-04-20",
+    "text_chars": 12213,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "2",
+    "csv_rate": "67%",
+    "csv_reviewed": "3",
+    "issuer_letters": 2,
+    "mentions_part_ia": 8,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 704139,
+    "pdf_part_ia_audits": "2",
+    "pdf_rate": null,
+    "rate_agrees_with_csv": null,
+    "registration_id": "1141",
+    "release_no": "104-2022-237",
+    "report_date": "2022-10-06",
+    "text_chars": 22689,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "1",
+    "csv_rate": "33%",
+    "csv_reviewed": "3",
+    "issuer_letters": 1,
+    "mentions_part_ia": 9,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 711114,
+    "pdf_part_ia_audits": "1",
+    "pdf_rate": "33%",
+    "rate_agrees_with_csv": true,
+    "registration_id": "1173",
+    "release_no": "104-2024-127",
+    "report_date": "2024-08-22",
+    "text_chars": 20110,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "1",
+    "csv_rate": "100%",
+    "csv_reviewed": "1",
+    "issuer_letters": 1,
+    "mentions_part_ia": 11,
+    "mentions_part_ii": 7,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 862841,
+    "pdf_part_ia_audits": "1",
+    "pdf_rate": "100%",
+    "rate_agrees_with_csv": true,
+    "registration_id": "549",
+    "release_no": "104-2023-115A",
+    "report_date": "2023-06-26",
+    "text_chars": 22070,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "3",
+    "csv_rate": "100%",
+    "csv_reviewed": "3",
+    "issuer_letters": 3,
+    "mentions_part_ia": 9,
+    "mentions_part_ii": 6,
+    "part_ia_audits_agree_with_csv": true,
+    "pdf_bytes": 552821,
+    "pdf_part_ia_audits": "3",
+    "pdf_rate": "100%",
+    "rate_agrees_with_csv": true,
+    "registration_id": "5968",
+    "release_no": "104-2024-170",
+    "report_date": "2024-10-24",
+    "text_chars": 27395,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "1",
+    "csv_rate": "100%",
+    "csv_reviewed": "1",
+    "issuer_letters": 0,
+    "mentions_part_ia": 0,
+    "mentions_part_ii": 0,
+    "part_ia_audits_agree_with_csv": null,
+    "pdf_bytes": 1088684,
+    "pdf_part_ia_audits": null,
+    "pdf_rate": null,
+    "rate_agrees_with_csv": null,
+    "registration_id": "788",
+    "release_no": "104-2005-159",
+    "report_date": "2005-12-15",
+    "text_chars": 11818,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "0",
+    "csv_rate": "0%",
+    "csv_reviewed": "6",
+    "issuer_letters": 0,
+    "mentions_part_ia": 0,
+    "mentions_part_ii": 0,
+    "part_ia_audits_agree_with_csv": null,
+    "pdf_bytes": 145211,
+    "pdf_part_ia_audits": null,
+    "pdf_rate": null,
+    "rate_agrees_with_csv": null,
+    "registration_id": "688",
+    "release_no": "104-2008-054",
+    "report_date": "2008-04-24",
+    "text_chars": 9015,
+    "type": "Triennially Inspected"
+   },
+   {
+    "csv_part_ia_audits": "2",
+    "csv_rate": "67%",
+    "csv_reviewed": "3",
+    "issuer_letters": 2,
+    "mentions_part_ia": 4,
+    "mentions_part_ii": 0,
+    "part_ia_audits_agree_with_csv": null,
+    "pdf_bytes": 275199,
+    "pdf_part_ia_audits": null,
+    "pdf_rate": null,
+    "rate_agrees_with_csv": null,
+    "registration_id": "128",
+    "release_no": "104-2014-193",
+    "report_date": "2014-07-31",
+    "text_chars": 18592,
+    "type": "Triennially Inspected"
+   }
+  ],
+  "text_chars_median": 18592,
+  "with_release_no": 15,
+  "with_text": 15
+ },
+ "pcaob_inspections": {
+  "by_report_year": {
+   "2004": 4,
+   "2005": 172,
+   "2006": 206,
+   "2007": 170,
+   "2008": 259,
+   "2009": 214,
+   "2010": 220,
+   "2011": 344,
+   "2012": 257,
+   "2013": 257,
+   "2014": 258,
+   "2015": 218,
+   "2016": 215,
+   "2017": 190,
+   "2018": 153,
+   "2019": 104,
+   "2020": 46,
+   "2021": 164,
+   "2022": 281,
+   "2023": 208,
+   "2024": 158,
+   "2025": 177,
+   "2026": 98
+  },
+  "country_top": [
+   [
+    "United States",
+    3223
+   ],
+   [
+    "Canada",
+    227
+   ],
+   [
+    "India",
+    69
+   ],
+   [
+    "Israel",
+    60
+   ],
+   [
+    "Australia",
+    51
+   ],
+   [
+    "Mexico",
+    45
+   ],
+   [
+    "United Kingdom",
+    42
+   ],
+   [
+    "Brazil",
+    41
+   ]
+  ],
+  "distinct_registration_ids": 1260,
+  "inspection_type": [
+   [
+    "Triennially Inspected",
+    4133
+   ],
+   [
+    "Annually Inspected",
+    240
+   ]
+  ],
+  "part_ia_audit_areas_top": [
+   [
+    "Revenue",
+    3981
+   ],
+   [
+    "Inventory",
+    1149
+   ],
+   [
+    "Accounts Receivable",
+    714
+   ],
+   [
+    "Long-Lived Assets",
+    578
+   ],
+   [
+    "Business Combinations",
+    543
+   ],
+   [
+    "Allowance for Loan Losses",
+    501
+   ],
+   [
+    "Revenue and Related Accounts",
+    457
+   ],
+   [
+    "Business Combination",
+    452
+   ]
+  ],
+  "part_ia_description_chars": {
+   "median": 441.0,
+   "total": 6998577
+  },
+  "part_ia_rate_0pct": 1962,
+  "part_ia_rate_100pct": 942,
+  "part_ia_reports": 670,
+  "part_ia_rows": 14182,
+  "part_ia_standards_top": [
+   [
+    "AS 2201",
+    4080
+   ],
+   [
+    "AS 2301",
+    2880
+   ],
+   [
+    "AS 1105",
+    2116
+   ],
+   [
+    "AS 2315",
+    1283
+   ],
+   [
+    "AS 2501",
+    1128
+   ]
+  ],
+  "part_ib_rows": 3086,
+  "registration_ids_also_in_form_ap": 623,
+  "report_dates": [
+   "2004-08-26",
+   "2026-10-22"
+  ],
+  "reports": 4373,
+  "with_numeric_part_ia_rate": 4321,
+  "with_pdf_url": 4373,
+  "with_qc_criticisms_public": 458
+ },
+ "pcaob_rasr_status": {
+  "http_status": 403,
+  "url": "https://rasr.pcaobus.org/Search/Search.aspx"
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 130,
+  "made_this_run": 20,
+  "source_bodies": 149
+ },
+ "round": "2026-12-20",
+ "sec_dei": {
+  "errors": [],
+  "filing_dates": [
+   "2005-04-15",
+   "2026-11-19"
+  ],
+  "firm_id_numeric": 43,
+  "forms": [
+   [
+    "10-K",
+    45
+   ]
+  ],
+  "inline_xbrl": 43,
+  "issuers_in_8k_401_sample": 102,
+  "sampled": 50,
+  "with_annual_report": 45,
+  "with_auditor_firm_id": 43,
+  "with_auditor_location": 43,
+  "with_auditor_name": 43
+ },
+ "tenk_vs_8k_change": {
+  "compared": 41,
+  "records": [
+   {
+    "cik": "34285",
+    "eightk_filed": "2026-10-15",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-31",
+    "tenk_firm_id": "820"
+   },
+   {
+    "cik": "314227",
+    "eightk_filed": "2026-12-08",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-31",
+    "tenk_firm_id": "89"
+   },
+   {
+    "cik": "719413",
+    "eightk_filed": "2026-12-16",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-02-17",
+    "tenk_firm_id": "243"
+   },
+   {
+    "cik": "759944",
+    "eightk_filed": "2026-10-30",
+    "equals_former": false,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-02-12",
+    "tenk_firm_id": "34"
+   },
+   {
+    "cik": "866439",
+    "eightk_filed": "2026-09-17",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-04-14",
+    "tenk_firm_id": "6993"
+   },
+   {
+    "cik": "880984",
+    "eightk_filed": "2026-11-13",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-05",
+    "tenk_firm_id": "199"
+   },
+   {
+    "cik": "884269",
+    "eightk_filed": "2026-09-16",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-11",
+    "tenk_firm_id": "270"
+   },
+   {
+    "cik": "928953",
+    "eightk_filed": "2026-11-13",
+    "equals_former": false,
+    "equals_new": true,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-10-07",
+    "tenk_firm_id": "2738"
+   },
+   {
+    "cik": "1104038",
+    "eightk_filed": "2026-10-08",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-31",
+    "tenk_firm_id": "206"
+   },
+   {
+    "cik": "1157075",
+    "eightk_filed": "2026-10-16",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-07-29",
+    "tenk_firm_id": "199"
+   },
+   {
+    "cik": "1162194",
+    "eightk_filed": "2026-12-10",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-16",
+    "tenk_firm_id": "238"
+   },
+   {
+    "cik": "1358190",
+    "eightk_filed": "2026-09-18",
+    "equals_former": false,
+    "equals_new": true,
+    "tenk_after_8k": true,
+    "tenk_filed": "2026-11-19",
+    "tenk_firm_id": "3487"
+   },
+   {
+    "cik": "1392694",
+    "eightk_filed": "2026-09-16",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-04-15",
+    "tenk_firm_id": "5854"
+   },
+   {
+    "cik": "1506929",
+    "eightk_filed": "2026-10-09",
+    "equals_former": false,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-09-14",
+    "tenk_firm_id": "6743"
+   },
+   {
+    "cik": "1530185",
+    "eightk_filed": "2026-10-15",
+    "equals_former": true,
+    "equals_new": true,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-04-15",
+    "tenk_firm_id": "2807"
+   },
+   {
+    "cik": "1559998",
+    "eightk_filed": "2026-09-16",
+    "equals_former": false,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2024-04-30",
+    "tenk_firm_id": "688"
+   },
+   {
+    "cik": "1563568",
+    "eightk_filed": "2026-09-10",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-04-13",
+    "tenk_firm_id": "6968"
+   },
+   {
+    "cik": "1624985",
+    "eightk_filed": "2026-10-13",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-24",
+    "tenk_firm_id": "7057"
+   },
+   {
+    "cik": "1643154",
+    "eightk_filed": "2026-11-12",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-27",
+    "tenk_firm_id": "127"
+   },
+   {
+    "cik": "1728328",
+    "eightk_filed": "2026-11-20",
+    "equals_former": false,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-09-09",
+    "tenk_firm_id": "199"
+   },
+   {
+    "cik": "1757499",
+    "eightk_filed": "2026-10-22",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-31",
+    "tenk_firm_id": "686"
+   },
+   {
+    "cik": "1787297",
+    "eightk_filed": "2026-11-30",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-03",
+    "tenk_firm_id": "185"
+   },
+   {
+    "cik": "1800373",
+    "eightk_filed": "2026-09-29",
+    "equals_former": false,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-07-01",
+    "tenk_firm_id": "6104"
+   },
+   {
+    "cik": "1802450",
+    "eightk_filed": "2026-11-17",
+    "equals_former": false,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2025-04-16",
+    "tenk_firm_id": "34"
+   },
+   {
+    "cik": "1814215",
+    "eightk_filed": "2026-12-11",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-31",
+    "tenk_firm_id": "100"
+   },
+   {
+    "cik": "1816554",
+    "eightk_filed": "2026-12-16",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2025-07-18",
+    "tenk_firm_id": "6993"
+   },
+   {
+    "cik": "1820190",
+    "eightk_filed": "2026-11-17",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-04-10",
+    "tenk_firm_id": "207"
+   },
+   {
+    "cik": "1847345",
+    "eightk_filed": "2026-09-29",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-30",
+    "tenk_firm_id": "76"
+   },
+   {
+    "cik": "1854270",
+    "eightk_filed": "2026-11-20",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-27",
+    "tenk_firm_id": "185"
+   },
+   {
+    "cik": "1857086",
+    "eightk_filed": "2026-11-20",
+    "equals_former": false,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-04-15",
+    "tenk_firm_id": "457"
+   },
+   {
+    "cik": "1879403",
+    "eightk_filed": "2026-09-18",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-06-04",
+    "tenk_firm_id": "199"
+   },
+   {
+    "cik": "1889106",
+    "eightk_filed": "2026-10-28",
+    "equals_former": false,
+    "equals_new": true,
+    "tenk_after_8k": true,
+    "tenk_filed": "2026-11-10",
+    "tenk_firm_id": "7312"
+   },
+   {
+    "cik": "1948864",
+    "eightk_filed": "2026-09-17",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-16",
+    "tenk_firm_id": "1195"
+   },
+   {
+    "cik": "1960262",
+    "eightk_filed": "2026-10-06",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-16",
+    "tenk_firm_id": "3523"
+   },
+   {
+    "cik": "1997296",
+    "eightk_filed": "2026-11-30",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-25",
+    "tenk_firm_id": "185"
+   },
+   {
+    "cik": "2010982",
+    "eightk_filed": "2026-12-08",
+    "equals_former": false,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-18",
+    "tenk_firm_id": "7002"
+   },
+   {
+    "cik": "2026767",
+    "eightk_filed": "2026-12-16",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-25",
+    "tenk_firm_id": "206"
+   },
+   {
+    "cik": "2067627",
+    "eightk_filed": "2026-10-16",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-06-16",
+    "tenk_firm_id": "1012"
+   },
+   {
+    "cik": "2070542",
+    "eightk_filed": "2026-11-17",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-31",
+    "tenk_firm_id": "213"
+   },
+   {
+    "cik": "2074973",
+    "eightk_filed": "2026-11-06",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-03-26",
+    "tenk_firm_id": "100"
+   },
+   {
+    "cik": "2079546",
+    "eightk_filed": "2026-12-03",
+    "equals_former": true,
+    "equals_new": false,
+    "tenk_after_8k": false,
+    "tenk_filed": "2026-09-28",
+    "tenk_firm_id": "6771"
+   }
+  ],
+  "tenk_after_8k": 2,
+  "tenk_after_8k_equals_new": 2,
+  "tenk_before_8k": 39,
+  "tenk_before_8k_equals_former": 30
+ },
+ "terms": {
+  "cpab": {
+   "bytes": 134747,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You may access and use the information contained on the CPAB website for information purposes only.": true,
+    "You may not use or rely on the information for business purposes.": true
+   },
+   "url": "https://www.cpab-ccrc.ca/terms"
+  },
+  "frc": {
+   "bytes": 52027,
+   "http_status": 200,
+   "keyword_sentences": [
+    "You are not otherwise permitted (except where we have given you express permission [1] to do so or you are permitted to do so by law) to adapt, modify, copy, reproduce, republish, disassemble, decompile, reverse engineer, create derivative works from, download, post, broadcast or transmit in any other way any of the Information on the Websites.",
+    "Requests for permission, complaints or queries In the event that you would like to request permission to reproduce FRC published content or if you have any complaints or queries concerning our Websites, please contact us by email at [email protected] or by post at the Financial Reporting Council Limited, 13th Floor, 1 Harbour Exchange Square, London E14 9GE."
+   ],
+   "quotes": {},
+   "url": "https://www.frc.org.uk/about-us/policies-and-procedures/disclaimer-and-copyright/"
+  },
+  "pcaob": {
+   "bytes": 114404,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "(e) make no modifications to the PCAOB Public Materials;": true,
+    "Sell, resell or otherwise exploit for any commercial purposes, the use of or access to a Website or any portion thereof without the prior written consent of the PCAOB;": true,
+    "Subject to third-party copyright noted on the Websites, the PCAOB therefore allows, and will not assert copyright infringement claims based solely on, the use, publication, display or distribution of all or any portion of such PCAOB Public Materials.": true,
+    "Use any data mining, bots, spiders, automated tools or similar data gathering and extraction methods, directly or indirectly, on a Website or to collect any information from a Website or any other user of a Website;": true,
+    "You may use the PCAOB Public Materials from the Websites explicitly made available by the PCAOB for public use, provided that you (a) keep intact all copyright and other proprietary notices;": true
+   },
+   "url": "https://pcaobus.org/privacypolicy"
+  },
+  "pcaob_auditorsearch": {
+   "bytes": 58376,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Download the entire data set (updated daily) from AuditorSearch.": true
+   },
+   "url": "https://pcaobus.org/resources/auditorsearch"
+  },
+  "sec": {
+   "bytes": 92716,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.": true
+   },
+   "url": "https://www.sec.gov/about/privacy-information"
+  },
+  "uk_register_about": {
+   "bytes": 14454,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "If you experience any issues with the site then please contact the site administrators at ICAEW .": true,
+    "Register of Statutory Auditors © 2026, All Rights Reserved": true
+   },
+   "url": "https://www.auditregister.org.uk/about"
+  }
+ },
+ "uk_register": {
+  "by_rsb": [
+   [
+    "ICAEW",
+    1965
+   ],
+   [
+    "ACCA",
+    955
+   ],
+   [
+    "CAI",
+    483
+   ],
+   [
+    "ICAS",
+    73
+   ]
+  ],
+  "distinct_detail_ids": 3443,
+  "rows": 3476,
+  "trading_name_rows": 372,
+  "updated": "Friday 18 December 2026"
+ }
+}

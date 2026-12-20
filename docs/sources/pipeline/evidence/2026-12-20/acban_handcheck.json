@@ -1,0 +1,51 @@
+{
+ "round": "2026-12-20",
+ "dataset": "air-carrier-safety-bans",
+ "method": "Read by hand from acban_measure.json (rows of join_eu_icao_wikidata, join_eu_uk_carriers, join_uk_name_wikidata, join_eu_aoc_tco). A match is 'correct' when the counterpart is the same air carrier: same State and the same legal or trading name once legal-form words are set aside, or a documented legal/trading-name pair. No external source was consulted beyond the measured rows.",
+ "joins": {
+  "eu_icao_designator_to_wikidata_p230": {
+   "matched": "73/84 EU carriers with a three-letter ICAO designator",
+   "same_state": 68,
+   "checked": 68,
+   "correct": 58,
+   "unverifiable_no_english_label": ["IRC", "FIE", "TWC", "DBP", "AAW", "OYA", "SBI", "MNS (Q140299022)", "IRA"],
+   "uncertain": [{"icao": "GAK", "eu": "GLOBAL AIR TRANSPORT", "wikidata": "Global Aviation and Services Group (Libya)", "note": "same State, different name; the UK list names 'Global Aviation and Services' for Libya"}],
+   "notes": [
+    "TYA: EU 'JOINT-STOCK COMPANY NORDSTAR AIRLINES' = Wikidata 'Taimyr Air Company' (Russia); counted correct (legal-name / trading-name pair).",
+    "Designators are reused: 10 of the 68 same-State matches hit two Wikidata items. 6 also hit a dissolved carrier in another State (SOR Air Stord, Norway; AMW Air Midwest, US; BHA Hawkair, Canada; SHA SAHSA, Honduras; KAR Karair, Finland; UTA Union de Transports Aeriens, France), 2 an active carrier in another State (NAS Nakanihon Air Service, Japan; MNS Manunggal Air Service, Indonesia) and 2 a predecessor in the same State (SHU SAT Airlines; ATC Air Tanzania Corporation). The join must filter by State of the operator and Wikidata P576 (dissolved)."
+   ],
+   "other_state_only": [
+    {"icao": "AAG", "verdict": "correct item present without a country (Armenian Airlines, Q117810704)"},
+    {"icao": "NAI", "verdict": "correct item present without a country (Novair)"},
+    {"icao": "SHS", "verdict": "correct item present without a country (Shirak Avia)"},
+    {"icao": "TEJ", "verdict": "wrong: only TAESA Lineas Aereas (Mexico, dissolved); designator reassigned to Aerojet, Angola"},
+    {"icao": "UVT", "verdict": "wrong: Auvia Air (Indonesia); Wikidata records UVT Aero (Russia) under BUG, a conflict with the EU annex to report upstream"}
+   ],
+   "unmatched": 11
+  },
+  "eu_to_uk_carrier_name_within_state": {
+   "matched": "73 UK entries (of 134 named) to EU carriers (of 147)",
+   "checked": 73,
+   "correct": 71,
+   "unconfirmed": [
+    {"uk": "Aircompany Armenia", "eu": "ARMENIA AIRWAYS", "note": "the UK lists 'Armenia Airways' separately, so the UK treats them as two entries"},
+    {"uk": "Utair Limited", "eu": "UTAIR AVIATION, JOINT-STOCK COMPANY", "note": "the UK lists 'Utair Aviation' separately"}
+   ],
+   "notes": ["'Tarco Air' (UK) = 'TARCO AVIATION CO. LTD.' (EU, ICAO TQQ, Wikidata 'Tarco Aviation'): counted correct.", "UK 'Iran Air, with the exception of their Fokker 100 and B747 aircraft which are banned' = EU Annex B IRAN AIR (FS100, IRA): same carrier and the same restriction on both lists."]
+  },
+  "uk_name_to_wikidata_label_within_country": {
+   "matched": 61,
+   "checked": 61,
+   "correct": 55,
+   "wrong": [{"uk": "Congo Airways", "wikidata": "Air Congo (RDC)"}],
+   "ambiguous_two_items": ["Aircompany Armenia", "Armenia Airways", "Air Manas", "Nova Airways"],
+   "unconfirmed": ["Utair Limited"],
+   "notes": ["Counted correct where Wikidata's label is the UK name without legal-form words in the same country (e.g. 'Joint Stock Company Ural Airlines' = 'Ural Airlines', SVR; 'Guicango' = 'Air Guicango', NCL; 'Simrik Air' = 'Simrik Airlines', RMK). 'Joint Stock Company Uvt Aero' resolves to UVT Aero with designator BUG, whereas the EU annex gives UVT."]
+  },
+  "eu_aoc_to_easa_tco_aoc_within_state": {
+   "matched": "0/146 EU carriers with an AOC number",
+   "verdict": "expected: a carrier on the EU list does not hold a Part-TCO authorisation. The one TCO holder in a State under an EU all-carrier entry is TAAG-LINHAS AEREAS DE ANGOLA (AGO-0001), which is the named exception in the EU Angola entry ('with the exception of TAAG Angola Airlines and Heli Malongo') and on the UK list (permitted). Checked 1, correct 1.",
+   "tco_name_key_hits_on_eu_names": {"checked": 2, "correct": 0, "note": "JET-A, LLC and UNITED AIRLINES, INC (USA) collide with EU name keys after legal-form words are removed; both false."}
+  }
+ }
+}

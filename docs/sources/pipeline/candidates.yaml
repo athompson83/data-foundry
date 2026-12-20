@@ -3,7 +3,7 @@
 # applied to the evidence in the linked research record; they are not
 # measurements.
 version: 1
-updated: 2026-12-19
+updated: 2026-12-20
 candidates:
   - key: fda-recalls
     name: FDA Recall Intelligence (food, drug, device enforcement reports)
@@ -29,7 +29,7 @@ candidates:
         docs/sources/openfda-enforcement-rights-record-20260926.md,
         docs/decisions/ADR-0015-first-paid-dataset-fda-recalls-on-d1.md
       ]
-    next_action: Weekly reconciliation to source totals; first paid request.
+    next_action: "Weekly reconciliation to source totals; first paid request. Capture check 2026-12-20: the LIVE store holds every openFDA enforcement record with a usable recall number (food 29,679 = 29,681 minus 'N/A' and ''; drug 18,205 = 18,207 minus 'N/A' and ''; device 40,768 = 40,769 minus ''), report dates 2012-06-20 to 2026-12-09, via the rolling cursor from 2012-06-01. Each record is archived verbatim as JSON in R2 (recalls/openfda/<category>/<date>/run-...ndjson). D1 keeps no columns for address_1, address_2, initial_firm_notification and product_type (R2 only). Gap found and fixed in PR #119 (2026-12-20): R2 held each record verbatim but not the response meta; each archived page now carries the response's last_updated and window total as R2 custom metadata (source_last_updated, source_total), the reconciliation evidence for that page (the disclaimer and licence are fixed text in the ADR-0015 rights record). The 3 placeholder-number records are archived as evidence but never served. Next: deploy the Worker after merge and confirm a new bundle's metadata; decide whether to serve the four R2-only fields."
 
   - key: cpsc-recalls
     name: CPSC consumer-product recalls in the recall API
@@ -340,27 +340,7 @@ candidates:
         the sec.gov filing URL; never the narrative text or exhibits; never the names of individuals.
       - 1.03 event and 4.01 change_date stay unserved until a fix reaches at least 18/20 on a new held-out hand
         check.
-    next_action: >-
-      Measured 2026-12-19: efts.sec.gov with its items filter lists 87 Item 1.05 filings (all filed 2023-12-18
-      to 2026-12-08, so the 100-per-item target cannot be met for 1.05), 161 Item 1.03 filings since 2025-01-01
-      and 289 Item 4.01 filings since 2026-06-01. sec8k_assess.py (stdlib, replayed from the preserved inputs)
-      read all 87 Item 1.05 filings and the 120 most recent filings for each of 1.03 and 4.01. Sections were
-      located in 87/87, 117/120 and 119/120. Held-out hand check, 20 filings per item: 1.05 discovery date 17/20,
-      materiality 17/20, ransomware 20/20, data affected 17/20, operations disrupted 20/20, law enforcement 19/20.
-      1.03 court 18/20, chapter 20/20, case number 19/20, petition date 16/20, event 10/20 (follow-up 8-Ks on
-      sales, plans and DIP financing recite the petition). 4.01 change 18/20, former auditor 17/20, new auditor
-      18/20, going concern 20/20, adverse/disclaimer 20/20, disagreements and reportable events 17/20 and 16/20
-      (the successor-consultation clause is read as a statement), change date 12/20. Rights record
-      docs/sources/sec-8k-events-rights-record-20261219.md (GREEN; the SEC terms were re-read and quoted
-      verbatim). Next: add sec-8k-events to tooling/snapshots/plans.json (efts items listing plus primary
-      documents for 1.05, 1.03 and 4.01, raw HTML in R2). Prototype the extractor as a package with golden tests
-      from sec8k_handcheck.json. Fix the 1.03 event taxonomy (petition, sale or 363 order, plan or disclosure
-      statement, confirmation, effective date, conversion, dismissal, receivership, assignment), the 4.01 change
-      date, the scoping of the consultation clause, the split "I tem" heading and the line-break whitespace in
-      phrase patterns. Then re-check 20 held-out filings per item. Before PROTOTYPED the candidate also needs a
-      dataset: none lists it yet. Proposed: corporate material-event disclosures, adding a non-US issuer
-      disclosure feed or the PCAOB Form AP auditor register (join on firm ID) as a second member. sec-api.io is
-      an incumbent for 5.02 and 4.01.
+    next_action: "Measured 2026-12-19: efts.sec.gov with its items filter lists 87 Item 1.05 filings (all filed 2023-12-18 to 2026-12-08, so the 100-per-item target cannot be met for 1.05), 161 Item 1.03 filings since 2025-01-01 and 289 Item 4.01 filings since 2026-06-01. sec8k_assess.py (stdlib, replayed from the preserved inputs) read all 87 Item 1.05 filings and the 120 most recent filings for each of 1.03 and 4.01. Sections were located in 87/87, 117/120 and 119/120. Held-out hand check, 20 filings per item: 1.05 discovery date 17/20, materiality 17/20, ransomware 20/20, data affected 17/20, operations disrupted 20/20, law enforcement 19/20. 1.03 court 18/20, chapter 20/20, case number 19/20, petition date 16/20, event 10/20 (follow-up 8-Ks on sales, plans and DIP financing recite the petition). 4.01 change 18/20, former auditor 17/20, new auditor 18/20, going concern 20/20, adverse/disclaimer 20/20, disagreements and reportable events 17/20 and 16/20 (the successor-consultation clause is read as a statement), change date 12/20. Rights record docs/sources/sec-8k-events-rights-record-20261219.md (GREEN; the SEC terms were re-read and quoted verbatim). Next: add sec-8k-events to tooling/snapshots/plans.json (efts items listing plus primary documents for 1.05, 1.03 and 4.01, raw HTML in R2). Prototype the extractor as a package with golden tests from sec8k_handcheck.json. Fix the 1.03 event taxonomy (petition, sale or 363 order, plan or disclosure statement, confirmation, effective date, conversion, dismissal, receivership, assignment), the 4.01 change date, the scoping of the consultation clause, the split \"I tem\" heading and the line-break whitespace in phrase patterns. Then re-check 20 held-out filings per item. Before PROTOTYPED the candidate also needs a dataset: none lists it yet. Proposed: corporate material-event disclosures, adding a non-US issuer disclosure feed or the PCAOB Form AP auditor register (join on firm ID) as a second member. sec-api.io is an incumbent for 5.02 and 4.01. Measured 2026-12-20 (audfirm_measure.py): resolving the Item 4.01 auditor names in sec8k_assess.json to PCAOB firm IDs, 94/100 former auditor names resolve to one firm ID and 83 of them are confirmed by a Form AP row for the same CIK; new auditors 67/94. 30/39 issuers whose last 10-K predates the 8-K tag the resolved former auditor in dei:AuditorFirmId. This candidate is now the free-text member of the audit-firm-registry dataset. Next (unchanged otherwise): add sec-8k-events to tooling/snapshots/plans.json, prototype the extractor with golden tests from sec8k_handcheck.json, fix the 1.03 event taxonomy and the 4.01 change date, and emit the resolved PCAOB firm ID alongside the 4.01 former/new auditor."
 
   - key: vulnerability-intelligence
     name: NVD CVE + CISA KEV normalization
@@ -15185,7 +15165,7 @@ candidates:
     conditions:
       - "The EPA disclaimer says commercial use of documents may be protected by copyright; it forbids nothing expressly. Publish the listing facts and values, not the assessment documents."
       - "State the date of the last significant revision of each assessment."
-    next_action: "Measured 2026-11-29: 572 rows in one HTML table of 540,509 bytes; 560 with a CAS number (7 say Various, 5 None); 370 with an oral reference dose, 90 with an inhalation reference concentration, 97 with a tumor site; 80 archived; newest revision 2024-08-19. The weight-of-evidence descriptor is on the chemical page, which was not read. Next: read the chemical pages for the cancer descriptor and slope factors."
+    next_action: "Re-measured 2026-12-20: the A-to-Z list still has 572 rows, 560 with a check-digit-valid CAS number, 370 with a chronic RfD, 90 with a chronic RfC and 97 with a tumor site, 80 archived, last significant revisions 1987-01-31 to 2024-08-19 (only 8 since 2020). The bulk/advanced-search export the pipeline wanted exists: /AdvancedSearch/rfd_toxicity_values (412 rows, 372 CAS numbers, point of departure 403, uncertainty factor 405, confidence and principal study 398), /AdvancedSearch/rfc_toxicity_values (114 rows, 93 CAS numbers), /AdvancedSearch/woe_toxicity_values (157 rows, 92 slope factors, 146 unit risks, 156 extrapolation methods) and /AdvancedSearch/chemical_revision_history_details (3,243 revisions, 1987-03-01 to 2023-09-25), each with an Export to Excel control. Per-chemical landing pages carry the current value with its own 'Last Updated' date (inorganic arsenic: RfD 6e-05 mg/kg-day, updated 01/13/2025) and link the Toxicological Review and Summary PDFs. Next: acquire the four Advanced Search tables as the value feed, keyed to (CAS, value type, duration), and join them to the ATSDR MRL table and the EPA RSL compilation as the chemical-toxicity-reference-values dataset."
   - key: carc-oehha-prop65-list
     name: "California Proposition 65 list of chemicals known to cause cancer or reproductive toxicity"
     category: chemical-safety
@@ -20471,7 +20451,7 @@ candidates:
     structuring: event-extraction
     format: free-text
     publisher: US Food and Drug Administration
-    stage: SCREENED
+    stage: RIGHTS_DETERMINED
     rights: GREEN
     sources:
       - https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications
@@ -20486,14 +20466,34 @@ candidates:
     terms:
       - url: https://www.fda.gov/about-fda/about-website/website-policies
         quote: They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.
+      - url: https://www.fda.gov/about-fda/about-website/website-policies
+        quote: Credit to the U.S. Food and Drug Administration as the source is appreciated but not required.
+      - url: https://www.fda.gov/about-fda/about-website/website-policies
+        quote: If a person, nonetheless, decides to copy content or images, FDA strongly recommends that the copied item lists the date that the material was copied and provides a link back to its source on the FDA website.
+      - url: https://www.fda.gov/about-fda/about-website/website-policies
+        quote: Providing consumers or health professionals with advice that is not fully up to date can lead to serious public health consequences.
     conditions:
-      - Not for clinical decisions; link the FDA page for each communication.
+      - Not for clinical decisions and not medical advice; point to current FDA-approved labeling (Drugs@FDA or DailyMed) and link the FDA page for each communication.
+      - Show the communication date, the date last fetched and the FDA URL on every record; mark a communication as superseded when a later one updates it.
+      - "Cite 'Source: U.S. Food and Drug Administration, Drug Safety Communications. Structured by Data Foundry. Not affiliated with or endorsed by FDA.' Do not use the FDA logo or artwork; do not republish page text, PDFs or images."
+      - Serve generic_names, safety_issue and action_type only after their fixes reach at least 18/20 on a new held-out hand check (measured 14/20, 15/20 and 15/20 on 2026-12-20).
     evidence:
-      - docs/sources/pipeline/research-2026-12-13.md
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/dsc-fda-drug-safety-communications-rights-record-20261220.md
+      - docs/sources/pipeline/evidence/2026-12-20/dsc_fetch.py
+      - docs/sources/pipeline/evidence/2026-12-20/dsc_fetch.json
+      - docs/sources/pipeline/evidence/2026-12-20/dsc_assess.py
+      - docs/sources/pipeline/evidence/2026-12-20/dsc_assess.json
+      - docs/sources/pipeline/evidence/2026-12-20/dsc_terms.py
+      - docs/sources/pipeline/evidence/2026-12-20/dsc_terms.json
+      - docs/sources/pipeline/evidence/2026-12-20/dsc_handcheck.json
+      - docs/sources/pipeline/evidence/2026-12-20/samples.json
+      - docs/sources/pipeline/evidence/2026-12-20/inputs.json
+      - docs/sources/pipeline/evidence/2026-12-20/replay.sh
       - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.py
       - docs/sources/pipeline/evidence/2026-12-13/dsc_measure.json
       - docs/sources/pipeline/evidence/2026-12-13/dsc_handcheck.json
-    next_action: "Measured 2026-12-13: the live index table lists 44 communications dated 2020-01-14 to 2026-11-09 (2020 10, 2021 8, 2022 5, 2023 3, 2024 4, 2025 7, 2026 7); earlier ones are only linked as 'archived versions of Drug Safety Communications published before 2020' on web.archive.org (not fetched). All 44 pages answered (page text median 12,540 characters, 590,367 in all); 22 state case counts. Title rules give an action for 36/44 (label change or new warning 29, boxed warning added 5, warning removed 3, boxed warning removed 2, withdrawal 2, REMS 3, restriction 2); 27 titles name the drug in parentheses. No page cites an EMA or MHRA URL. 4 of the 5 'boxed warning added' titles have a current openFDA label whose boxed warning names the issue (4/4 checked; the benzodiazepine class DSC was not looked up). Next: recover the pre-2020 communications from FDA's own archive pages rather than the Wayback Machine, and extract drug, issue, action and date into the event taxonomy."
+    next_action: "Rights determined GREEN 2026-12-20 (docs/sources/dsc-fda-drug-safety-communications-rights-record-20261220.md). Census of all 44 listed communications (2020-01-14 to 2026-11-09), inputs archived at data-foundry-raw-artifacts/research/pipeline/2026-12-20/inputs.tar.gz (612,307 bytes, SHA-256 a0155fdcdacc48dc3d4800a6942d73eb04af5a837c14335ff5f5b99adf392556) and replayed byte-identically. Hit rates over 44: date 1.000 (agrees with the listing 44/44), drug name or class 0.977, safety issue 0.955, action type other than other 0.886, application numbers 0.159. Hand check of 20 held-out pages: date 20/20, removal 20/20, application numbers 20/20, brand 16/20, class 16/20, safety issue 15/20, action type 15/20, generic 14/20. Next: add the listing and pages to tooling/snapshots/plans.json (raw HTML to R2), prototype the extractor as a package with golden tests from dsc_handcheck.json, and fix the misses (generic names in running text and outer names before 'Injection', 'continuing to evaluate' and 'limited to' in the action rules, REMS removal ranked above an incidental Boxed Warning mention, 'Drug Facts label currently warns' read as a label change, class phrases in the body such as 'a class of medicines called'), then re-check 20 new held-out pages. Pre-2020 communications: web.archive.org closed the connection and FDA's archive-it copy answered 'Rate limit reached'; retry the FDA archive politely another day rather than crawling it."
   - key: dsc-uk-mhra-drug-safety-update
     name: "MHRA Drug Safety Update articles on GOV.UK (one article per safety communication: medicine or class, risk, advice and regulatory action, therapeutic area, publication date)"
     category: health
@@ -22121,6 +22121,1497 @@ candidates:
       - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json
     next_action: "Parked 2026-12-19 (unreachable): the discodata SQL endpoint answered HTTP 503, and a probe earlier the same day returned a page titled 'Temporary disruption to European Environment Agency online services'; the EEA legal notice (read, quoted) permits commercial reuse with acknowledgement. Reopen when discodata answers: measure rows, years and the type-approval number field, and look for an EU type-approval register that names the EPA/CARB-style family identifier (none is expected, so EU records would join only on make, commercial name and year as candidates)."
 
+  - key: mwage-us-dol-whd-state-minimum-wage
+    name: US DOL Wage and Hour Division state minimum wage pages (current state laws, 1968-2024 state history tables, tipped employee table)
+    category: labour
+    structuring: normalization
+    format: free-text
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.dol.gov/agencies/whd/minimum-wage/state
+      - https://www.dol.gov/agencies/whd/state/minimum-wage/history
+      - https://www.dol.gov/agencies/whd/state/minimum-wage/tipped
+    scores:
+      agent_demand: 5
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_handcheck.json
+    terms:
+      - url: https://www.dol.gov/general/aboutdol/copyright
+        quote: Materials created by the federal government are generally part of the public domain and may be used, reproduced and distributed without permission. (re-read 2026-12-20, HTTP 200)
+    next_action: "Measured 2026-12-20: the state page carries 53 'Basic Minimum Rate (per hour)' prose statements (regional rates and indexation in prose, e.g. Oregon $15.55 standard / $16.80 Portland Metro / $14.55 non-urban); the history page has 6 tables, 55 jurisdiction rows x 39 year columns 1968-2024 (2,145 cells, 1,878 with a rate, 469 with footnote markers or multiple rates) and no effective dates; the tipped table has 65 rows (58 with a cash wage). DOL year columns mix conventions (federal row = 1 January value; Oregon = rate set during the year, but 2017 shows 9.75 where BOLI's 1 July 2017 rate is 10.25). Next: parse every state statement into jurisdiction, worker class (standard, regional, tipped cash wage, tip credit, small employer) and rate; take effective dates from the state publishers, not from DOL year columns."
+  - key: mwage-govuk-nmw-rates
+    name: GOV.UK National Minimum Wage and National Living Wage rates (GOV.UK content API, current, forthcoming and previous rates by age band and apprentice)
+    category: labour
+    structuring: normalization
+    format: free-text
+    publisher: UK Government (GOV.UK; Department for Business and Trade policy)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.gov.uk/api/content/national-minimum-wage-rates
+      - https://www.gov.uk/national-minimum-wage-rates
+    scores:
+      agent_demand: 5
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_handcheck.json
+    terms:
+      - url: https://www.gov.uk/help/terms-conditions
+        quote: Most content on GOV.UK is subject to Crown copyright protection and is published under the Open Government Licence (re-read 2026-12-20, HTTP 200)
+      - url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+        quote: exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application (re-read 2026-12-20)
+    next_action: "Measured 2026-12-20: content API JSON (schema answer, content_id 37c3fad5-c0bf-46f7-92a8-ca8642128253, updated_at 2026-11-18) holds 4 HTML tables with 41 hourly rate cells for 9 periods (April 2019 to April 2027, including the forthcoming April 2027 rates) and 8 worker classes (25/23/21 and over, 21 to 24, 21 to 22, 18 to 20, under 18, apprentice), plus prose eligibility rules for the apprentice rate and the age-band history. Next: poll updated_at daily, type period start/end dates (1 April) and age bands, and add the apprentice eligibility rule as a structured condition. Earlier rates (1999-2019) need the Low Pay Commission or legislation.gov.uk statutory instruments as an added member."
+  - key: mwage-esdc-canada-historical-minimum-wage
+    name: Employment and Social Development Canada historical minimum wage rates in Canada (open.canada.ca CSV, federal and 13 provinces/territories, 1965 to forthcoming)
+    category: labour
+    structuring: normalization
+    format: structured
+    publisher: Employment and Social Development Canada
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://open.canada.ca/data/dataset/390ee890-59bb-4f34-a37c-9732781ef8a0
+      - https://open.canada.ca/data/dataset/390ee890-59bb-4f34-a37c-9732781ef8a0/resource/2ddfbfd4-8347-467d-b6d5-797c5421f4fb/download/wages_general-2.csv
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_handcheck.json
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. (re-read 2026-12-20)
+    conditions:
+      - Attribute Employment and Social Development Canada and link the Open Government Licence - Canada.
+      - Do not suggest endorsement by the Government of Canada.
+    next_action: "Measured 2026-12-20: 597 rows (jurisdiction, effective_date, wage, note) for Federal and 13 provinces/territories, 1965-01-01 to 2027-04-01 (1 forthcoming row), 86 rows with a free-text note (up to 232 characters; pre-1972 notes carry sex and zone variants), licence ca-ogl-lgo, metadata_modified 2026-10-04. The Canada.ca minwage-salairemin service page (current, forthcoming, young-worker and occupation rates) renders its table client-side (0 data rows in static HTML), and the f4fa0a40 open.canada.ca package for it has no resource. Next: parse the notes into worker class and zone, and find a static source for young-worker and occupation-specific rates (provincial members)."
+  - key: mwage-nova-scotia-minimum-wage
+    name: Nova Scotia minimum wage history by class, zone, age and experience (data.novascotia.ca Socrata, 1965 to present)
+    category: labour
+    structuring: normalization
+    format: structured
+    publisher: Nova Scotia Department of Labour, Skills and Immigration
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.novascotia.ca/resource/nwgz-2j48.json
+      - https://data.novascotia.ca/api/views/nwgz-2j48.json
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_handcheck.json
+    terms:
+      - url: https://novascotia.ca/opendata/licence.asp
+        quote: The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below. (re-read 2026-12-20)
+    conditions:
+      - Attribute the Province of Nova Scotia and link the Nova Scotia Open Government Licence.
+    next_action: "Measured 2026-12-20: 159 rows, effective 1965-02-20 to 2026-10-01, typed gender, age, experience level and 6 provincial zone values; licence Nova Scotia Open Government Licence; the CSV export URL listed on open.canada.ca now returns HTTP 410 (use the SODA JSON endpoint). Next: use it as the provincial reference for ESDC's Nova Scotia rows and as the template for other provincial open-data members (Ontario, BC, Quebec pages are reachable as free text)."
+  - key: mwage-oregon-boli-schedule
+    name: Oregon Bureau of Labor and Industries minimum wage schedule (standard, Portland metro and nonurban rates by effective date, CPI indexation rule)
+    category: labour
+    structuring: obligation-timeline
+    format: free-text
+    publisher: Oregon Bureau of Labor and Industries
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.oregon.gov/boli/workers/Pages/minimum-wage-schedule.aspx
+      - https://www.oregon.gov/boli/workers/pages/minimum-wage.aspx
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_handcheck.json
+    terms:
+      - url: https://www.oregon.gov/pages/terms-and-conditions.aspx
+        quote: Most information collected by state government is assumed to be open to the public unless specifically exempted. (re-read 2026-12-20; the terms are silent on reuse of page content)
+    conditions:
+      - Publish only the statutory rates, dates and indexation rule (facts), with a link to the BOLI page; do not copy page prose or posters.
+    next_action: "Measured 2026-12-20: 12 dated rows from 2016-01-01 to 2026-07-01 with three regional rates each, plus a 1 July 2027 row stated as a rule (CPI-U March-to-March, rounded to 5 cents; Portland metro +$1.25, nonurban -$1.00). The main page states 'Tip credits are illegal in Oregon', which answers the tipped-worker question (no separate tipped rate). Next: model the 2027 rule as an indexation fact with no rate until BOLI publishes it (by 30 April 2027), and add the other state labour departments that publish dated schedules."
+  - key: mwage-eurostat-earn-mw-cur
+    name: Eurostat earn_mw_cur monthly minimum wages (EUR, PPS and national currency, half-yearly 1999-S1 to 2026-S2, 39 countries)
+    category: labour
+    structuring: normalization
+    format: structured
+    publisher: Eurostat (European Commission)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_cur?format=JSON&lang=EN
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_handcheck.json
+    terms:
+      - url: https://ec.europa.eu/eurostat/web/main/help/copyright-notice
+        quote: Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged. (re-read 2026-12-20)
+    conditions:
+      - Acknowledge Eurostat as the source.
+    next_action: "Measured 2026-12-20: JSON-stat, 4,573 values (currency x 39 geos x 56 half-years, 1,564 in national currency), updated 2026-07-31; UK stops at 2020-S2; US included; 1,653 'm' and 56 'e' status flags. Values are monthly equivalents on 1 January and 1 July, not dated rates, so Eurostat corroborates national members rather than answering 'from what date'. Next: add the Eurostat earn_mw_cur metadata (national conversion conventions, e.g. 14 payments) and poll after each January and July release."
+  - key: mwage-ilostat-minimum-wage
+    name: ILOSTAT monthly minimum wage by currency (EAR_INEE_CUR_NB_A, 175 countries, 1980-2026)
+    category: labour
+    structuring: normalization
+    format: structured
+    publisher: International Labour Organization (ILOSTAT)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://rplumber.ilo.org/data/indicator/?id=EAR_INEE_CUR_NB_A&format=.csv
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_handcheck.json
+    terms:
+      - url: https://rplumber.ilo.org/metadata/toc/indicator/?lang=en&format=.csv
+        quote: Data refer to the minimum monthly earnings of all employees as of December 31st of each year. Minimum wages are not reported for countries for which collective bargaining is in place for minimum wages. (indicator description; the terms page https://ilostat.ilo.org/about/terms-of-use/ answered HTTP 403 on 2026-12-20, so no licence text was read)
+    conditions:
+      - Free, keyless API with no login; terms unread (HTTP 403), so treat as AMBER, attribute ILOSTAT, and re-read the terms before RIGHTS_DETERMINED.
+    next_action: "Measured 2026-12-20: 11,338 rows (3,964 in local currency) for 175 ref areas, 1980-2026, last update 19/12/2026; 3,509 of the local-currency rows cite an administrative source ('ADM - Minimum Wage Act', 'ADM - Labour legislation'); every row carries coded indicator notes. Gives the widest country coverage (Africa, Asia, Latin America) where no national member is screened yet. Next: read the ILOSTAT terms from another route and decode the note codes (I19, T30) into worker-class and currency notes."
+  - key: mwage-oecd-minimum-wages
+    name: OECD minimum wages at current prices in national currency (DSD_EARNINGS@MW_CURP; hourly, daily, weekly, monthly and annual, 37 countries, 1960-2025)
+    category: labour
+    structuring: normalization
+    format: structured
+    publisher: OECD (Directorate for Employment, Labour and Social Affairs)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_EARNINGS@MW_CURP,1.0/all?format=csvfilewithlabels
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_handcheck.json
+    terms:
+      - url: https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.SAE/DSD_EARNINGS@MW_CURP/1.0
+        quote: Minimum wages at current prices in national currency units (NCU) (dataflow name; https://www.oecd.org/en/about/terms-conditions.html answered HTTP 403 on 2026-12-20 as it did on 2026-09-27, so no licence text was read)
+    conditions:
+      - Free, keyless SDMX API; terms unread (HTTP 403), so treat as AMBER and attribute the OECD; re-read the terms before RIGHTS_DETERMINED.
+    next_action: "Measured 2026-12-20: 4,042 rows for 37 countries, 1960-2025, pay periods annual 1,625 / monthly 1,189 / hourly 775 / daily 244 / weekly 209. Values are calendar-year averages (UK 2025 hourly 12.02 = 0.25 x 11.44 + 0.75 x 12.21), so OECD corroborates but cannot date a rate. Next: read the OECD terms from another route; use OECD only as a cross-check column."
+  - key: mwage-colorado-state-minimum-wage
+    name: Colorado state minimum wage rate by year (data.colorado.gov cz77-cmtz, 1968-2026)
+    category: labour
+    structuring: normalization
+    format: structured
+    publisher: Business Intelligence Center of Colorado (republishing FRED series STTMINWGCO)
+    stage: PARKED
+    rights: GREEN
+    sources:
+      - https://data.colorado.gov/resource/cz77-cmtz.json
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 1
+      freshness: 2
+      low_onboarding_cost: 5
+      poor_existing_access: 1
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+    terms:
+      - url: https://data.colorado.gov/api/views/cz77-cmtz.json
+        quote: '"license" : { "name" : "Public Domain" } with custom field "Data Source": "https://fred.stlouisfed.org/series/STTMINWGCO" (read 2026-12-20)'
+    next_action: "Parked 2026-12-20: 59 yearly rows 1968-2026, Public Domain, but the metadata names FRED (STTMINWGCO, which republishes DOL) as the data source, so it is not independent of the DOL member (33/39 overlapping years equal). Use the Colorado Department of Labor and Employment's own minimum wage orders (COMPS Order) instead."
+  - key: mwage-au-fair-work-ombudsman
+    name: Australia Fair Work Ombudsman minimum wages pages (national minimum wage, award minimum rates, junior and apprentice rates)
+    category: labour
+    structuring: normalization
+    format: free-text
+    publisher: Fair Work Ombudsman (Australia)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.fairwork.gov.au/pay-and-wages/minimum-wages
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+    next_action: "Parked 2026-12-20: the page answered HTTP 403 to the declared User-Agent in the script (and robots.txt in a manual probe); the Fair Work Commission annual wage review page (fwc.gov.au) also answered 403. Not worked around. Retry from Worker egress; the FWC annual wage review decisions (PDF) and the modern awards pay guides would supply the national minimum wage and junior/apprentice classes."
+  - key: acban-eu-air-safety-list
+    name: "EU Air Safety List (European Commission DG MOVE: Excel of Annex A full bans and Annex B operational restrictions, plus the English PDF of the annex)"
+    category: aviation
+    structuring: identifier-extraction
+    format: structured
+    publisher: European Commission (DG Mobility and Transport)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://transport.ec.europa.eu/transport-themes/eu-air-safety-list_en
+      - https://transport.ec.europa.eu/document/download/67b75752-d144-4366-9f4a-c04157840211_en?filename=air-safety-list.xlsx
+      - https://transport.ec.europa.eu/document/download/3195fabb-7575-4db9-85b9-ec5a77b481aa_en?filename=air-safety-list.pdf
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/acban_handcheck.json
+    terms:
+      - url: https://commission.europa.eu/legal-notice_en
+        quote: Unless otherwise indicated (e.g. in individual copyright notices), content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence
+      - url: https://commission.europa.eu/legal-notice_en
+        quote: This means that reuse is allowed, provided appropriate credit is given and changes are indicated.
+    conditions:
+      - Credit the European Commission (CC BY 4.0) and indicate changes.
+      - "Carry the Commission's disclaimer: only the annex to the latest Implementing Regulation amending Regulation (EC) No 474/2006, as published in the Official Journal, is authentic."
+      - The Excel drops leading zeros from numeric AOC numbers (FLY BAGHDAD 7 vs 007 in the PDF; 4 carriers); take AOC numbers from the PDF or the Official Journal text.
+    next_action: "Measured 2026-12-20: the page dates the list 10 December 2026 (49 updates since 2006, 145 airlines banned, 16 States). The Excel lists 145 Annex A carriers and 2 Annex B carriers (IRAN AIR: Fokker 100 and B747 banned; AIR KORYO: all fleet except TU-204 P-632 and P-633), 17 State entries (16 'all air carriers' plus a named-carrier entry for Russia, 22 carriers), carriers from 21 States; 84 carry a three-letter ICAO designator and 63 'Unknown' or blank. All 84 designators appear in the 12-page English PDF. Next: snapshot the Excel and PDF on every regulation (2-3 a year), take AOC numbers from the PDF, and key carriers by State of the operator + ICAO designator, falling back to State + AOC number."
+  - key: acban-eu-oj-amending-regulations
+    name: Official Journal implementing regulations amending Regulation (EC) No 474/2006 (the EU Air Safety List), via the Publications Office CELLAR SPARQL endpoint and content negotiation
+    category: aviation
+    structuring: event-extraction
+    format: free-text
+    publisher: Publications Office of the European Union (Official Journal, CELLAR)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://publications.europa.eu/webapi/rdf/sparql
+      - https://publications.europa.eu/resource/celex/32026R2791
+      - https://publications.europa.eu/resource/celex/32006R0474
+    scores:
+      agent_demand: 3
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/acban_handcheck.json
+    terms:
+      - url: https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright
+        quote: The editorial content of this website, which is owned by the EU, is licensed under the Creative Commons Attribution 4.0 International licence
+      - url: https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright
+        quote: This means that you can reuse it provided you acknowledge the source and indicate any changes you have made.
+    conditions:
+      - Acknowledge the Official Journal of the European Union as the source and indicate changes.
+      - The EUR-Lex legal notice could not be read (eur-lex.europa.eu answered HTTP 202 with an empty body, a bot challenge, which was not worked around); confirm the EUR-Lex reuse notice before RIGHTS_DETERMINED. CELLAR is the Publications Office's documented machine interface, not a route around that challenge.
+      - "Send Accept: text/html, application/xhtml+xml and Accept-Language: eng; without the language header CELLAR returns RDF or HTTP 400/404."
+    next_action: "Measured 2026-12-20: CELLAR SPARQL lists 49 acts amending 32006R0474, 2006-06-20 to 2026-12-10 (2 or 3 a year), matching the Commission's '49 updates'. All 50 acts (with the base regulation) returned English XHTML: 2,825,522 characters, median 56,411 per act. The latest, Implementing Regulation (EU) 2026/2791 of 10 December 2026 (OJ L 14.12.2026), has 79 numbered recitals explaining each listing, delisting and consultation, and its annex carries all 84 ICAO designators in the Excel. 147/147 current carriers' names appear in at least one act; the first act naming them spans 2006 (8) to 2026 (27). Next: parse each act's recitals into per-State and per-carrier events (listed, delisted, restriction changed, consultation) with the act's CELEX and date, which gives the date of listing that the Excel lacks."
+  - key: acban-uk-air-safety-list
+    name: "UK Air Safety List (Department for Transport guidance page, GOV.UK content API): States and named airlines banned, permitted exceptions and aircraft restrictions"
+    category: aviation
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Department for Transport (GOV.UK)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.gov.uk/api/content/guidance/uk-air-safety-list
+      - https://www.gov.uk/guidance/uk-air-safety-list
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/acban_handcheck.json
+    terms:
+      - url: https://www.gov.uk/help/terms-conditions
+        quote: You can reproduce content published on GOV.UK under the OGL as long as you follow the licence’s conditions.
+    conditions:
+      - Attribute the Department for Transport under the Open Government Licence v3.0.
+      - The UK list names airlines without ICAO designators or AOC numbers; identifiers attached by us (from the EU annex or Wikidata) must be labelled as linked, not as published by the UK.
+    next_action: "Measured 2026-12-20: 23 State sections (prose plus bullet lists), 18 of them banning all airlines certified by that State (including Russia and Kyrgyzstan, which the EU does not ban wholesale), 130 named banned airlines and 4 permitted or exempt (TAAG and Heli-Malongo in Angola, Iran Air, Air Koryo); 2 entries carry restriction text (Iran Air Fokker 100 and B747; Air Koryo TU-204 P-632/P-633). No ICAO or AOC identifiers. Change history: 6 entries, first published 2023-03-13, last 2025-10-31 (Comoros removed); Tanzania added 2025-08-06, Pakistan removed 2025-07-16. Next: poll the content API's public_updated_at daily and diff the State sections into listing events dated by the change-history note."
+  - key: acban-easa-tco-authorisations
+    name: "EASA list of authorised Third Country Operators (Part-TCO status report PDF: State, AOC operator, doing-business-as, AOC number, EASA TCO code)"
+    category: aviation
+    structuring: normalization
+    format: structured
+    publisher: European Union Aviation Safety Agency (EASA)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.easa.europa.eu/download/tco-lists/TCO%20Status%20Report.pdf
+      - https://www.easa.europa.eu/en/domains/air-operations/tco-third-country-operators
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 3
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/acban_handcheck.json
+    terms:
+      - url: https://www.easa.europa.eu/en/copyright-disclaimer
+        quote: Reproduction is authorised, provided the source is acknowledged, save where otherwise stated.
+    conditions:
+      - Acknowledge EASA as the source.
+      - The report is a generated table PDF (SAP Business Objects); parse it with a layout-preserving text extractor and re-check row counts against the EASA TCO code sequence.
+    next_action: "Measured 2026-12-20: the report (last updated 01/12/2026 07:00:50, 45 pages) lists 752 authorised operators with distinct EASA TCO codes from 89 States (United States 186, United Kingdom 73, Turkiye 55, Canada 32, China 29). Each code embeds the State's ISO 3166 alpha-3 (e.g. AGO-0001). No ICAO designators. 0/146 EU-listed carriers' AOC numbers appear in the same State (expected); the one TCO holder in a State under an EU all-carrier entry is TAAG (AGO-0001), the named EU exception. Next: snapshot the report daily (it carries a timestamp), diff added and withdrawn authorisations, and link to the ban list on State + AOC number."
+  - key: acban-wikidata-airline-icao
+    name: "Wikidata items with an ICAO airline designator (P230): item, designator, country (P17), dissolution date (P576), via the SPARQL endpoint (CC0)"
+    category: aviation
+    structuring: normalization
+    format: structured
+    publisher: Wikidata (Wikimedia Foundation community)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://query.wikidata.org/sparql
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/acban_handcheck.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License
+    conditions:
+      - "Designators are reused over time: filter by country and by P576 (dissolved) before linking; never link on the designator alone."
+      - The query service rate-limited the scout to 1 request per minute (HTTP 429) during an outage on 2026-12-20; cache the result and use the weekly dumps for bulk refresh.
+    next_action: "Measured 2026-12-20: 3,174 distinct P230 values on 3,633 items (3,141 well-formed three-letter codes; 413 values on more than one item; 1,833 items with a dissolution date). It is a linking member, not a ban source: it gives the UK list ICAO designators (55/61 UK name matches confirmed) and the EU list Wikidata items. Next: pull P230 with P17, P576, P229 (IATA) and official name from the weekly dump, and report the UVT/BUG conflict (UVT Aero) upstream."
+  - key: acban-faa-iasa-results
+    name: "FAA International Aviation Safety Assessment (IASA) results: Category 1 or Category 2 rating of each State's civil aviation authority"
+    category: aviation
+    structuring: normalization
+    format: structured
+    publisher: Federal Aviation Administration
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.faa.gov/about/initiatives/iasa/results
+      - https://www.faa.gov/about/initiatives/iasa
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 1
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.json
+    next_action: "Parked 2026-12-20: www.faa.gov answers HTTP 403 (Akamai 'Access Denied') to the scout for the IASA results page, the IASA page and the home page, so the State-level overlap of FAA Category 2 with the EU and UK lists could not be measured. A US Government work, so GREEN once readable. Next: retry from Worker egress; if it reads, parse the results table (State, category, date) and join on State of the operator."
+  - key: acban-icao-doc8585-designators
+    name: ICAO Doc 8585 Designators for Aircraft Operating Agencies (the register of ICAO airline designators) and the ICAO API Data Service
+    category: aviation
+    structuring: normalization
+    format: structured
+    publisher: International Civil Aviation Organization (ICAO)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://store.icao.int/en/catalogsearch/result/?q=8585
+      - https://dataservices.icao.int/default.aspx
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 2
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.json
+    next_action: "RED 2026-12-20: the authoritative designator register is sold (ICAO store: 'Designators for Aircraft Operating Agencies, Aeronautical Authorities and Services (Doc 8585/218)', USD 350.00), the ICAO API Data Service asks for an API key, and the iSTARS API page answered HTTP 403. Not used; designators come from the EU annex and Wikidata instead. Reopen only with a licence."
+  - key: audfirm-pcaob-form-ap
+    name: "PCAOB Form AP engagement filings (AuditorSearch bulk download FirmFilings.zip: firm ID, issuer CIK, fiscal period, other participating firms)"
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: Public Company Accounting Oversight Board (PCAOB)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://assets.pcaobus.org/firm-filings/FirmFilings.zip
+      - https://pcaobus.org/resources/auditorsearch
+      - https://pcaobus.org/privacypolicy
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_handcheck.json
+    terms:
+      - url: https://pcaobus.org/privacypolicy
+        quote: Subject to third-party copyright noted on the Websites, the PCAOB therefore allows, and will not assert copyright infringement claims based solely on, the use, publication, display or distribution of all or any portion of such PCAOB Public Materials.
+      - url: https://pcaobus.org/privacypolicy
+        quote: Sell, resell or otherwise exploit for any commercial purposes, the use of or access to a Website or any portion thereof without the prior written consent of the PCAOB;
+      - url: https://pcaobus.org/privacypolicy
+        quote: Use any data mining, bots, spiders, automated tools or similar data gathering and extraction methods, directly or indirectly, on a Website or to collect any information from a Website or any other user of a Website;
+    conditions:
+      - Provisional AMBER. The Terms of Use allow use, publication and distribution of PCAOB Public Materials made available for public use, but the same page forbids commercial exploitation of 'the use of or access to a Website or any portion thereof' without written consent and forbids automated data gathering. The rights record must settle whether the bulk file is a Public Material outside those clauses before RIGHTS_DETERMINED. If it cannot, ask the PCAOB for written consent and treat the source as RED until then.
+      - Acquire only the published bulk file, one download a day (the page says 'updated daily'); never crawl AuditorSearch, its search API or rasr.pcaobus.org.
+      - "Attribute 'Source: Public Company Accounting Oversight Board, www.pcaobus.org'; keep notices; do not present derived facts as unmodified PCAOB material; no PCAOB endorsement."
+      - "Personal data: Form AP names the engagement partner, any secondary partner and the signer (with phone and e-mail) in all 158,174 rows. Never store or serve these names, phones or e-mails; keep only the firm, issuer, fiscal period, report date, issuing city and other-firm participation. The engagement partner ID is a personal identifier and is also excluded until a separate personal-data decision allows it."
+    next_action: "Measured 2026-12-20: FirmFilings.zip (13,429,218 bytes, last modified 2026-12-20 05:10 GMT) holds one 95 MB CSV with 62 columns and 158,174 Form AP rows (152,521 latest, 5,653 superseded by amendment), filed 2017-02-01 to 2026-12-19 (754 in the last 30 days). 748 firm IDs in 55 countries, 34,832 issuer CIKs; 91,765 issuer, 56,294 investment company and 10,115 benefit plan reports. Every row has a fiscal period end. Other-firm participation: 14,159 rows list participants by firm ID and percentage range, 341 divided audits; 539 participant firm IDs, 276 of them also lead auditors. Join: 41/43 SEC 10-K dei:AuditorFirmId values have a Form AP row with the same CIK, firm ID and fiscal period end; the 2 misses are a 10-K cover typo (6104 for 6108) and a firm with no Form AP yet. Next: settle the terms conflict in a rights record (or ask the PCAOB), then a daily bulk snapshot to R2 with the person columns dropped at ingest."
+  - key: audfirm-pcaob-inspection-reports
+    name: PCAOB firm inspection reports (public-portion PDFs plus the firm-level, Part I.A and Part I.B data sets)
+    category: finance
+    structuring: event-extraction
+    format: free-text
+    publisher: Public Company Accounting Oversight Board (PCAOB)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://pcaobus.org/oversight/inspections/firm-inspection-reports
+      - https://pcaobus.org/docs/default-source/generated-reports/inspection-reports-csv.csv?download=true
+      - https://pcaobus.org/docs/default-source/generated-reports/part-i-a-flat-file-(csv).csv?download=true
+      - https://pcaobus.org/docs/default-source/generated-reports/part-i-b-flat-file-(csv).csv?download=true
+      - https://assets.pcaobus.org/pcaob-dev/docs/default-source/inspections/reports/documents/104-2026-114-enrome--singapore.pdf
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_handcheck.json
+    terms:
+      - url: https://pcaobus.org/privacypolicy
+        quote: Subject to third-party copyright noted on the Websites, the PCAOB therefore allows, and will not assert copyright infringement claims based solely on, the use, publication, display or distribution of all or any portion of such PCAOB Public Materials.
+      - url: https://pcaobus.org/privacypolicy
+        quote: Sell, resell or otherwise exploit for any commercial purposes, the use of or access to a Website or any portion thereof without the prior written consent of the PCAOB;
+    conditions:
+      - "Provisional AMBER on the same PCAOB Terms of Use as audfirm-pcaob-form-ap: inspection reports are named among the PCAOB Public Materials ('reports'), but the commercial-exploitation and automated-tools clauses must be reconciled in the rights record (or by written consent) before RIGHTS_DETERMINED."
+      - Attribute the PCAOB and cite the release number and report URL for every fact. Serve extracted counts, rates, audit areas and standards with a short evidence span, not the report text in bulk.
+      - Fetch the three data sets once a quarter (they are updated quarterly) and each new report PDF once.
+      - Issuers in Part I.A are anonymised (Issuer A, B, ...); never try to re-identify them.
+    next_action: "Measured 2026-12-20: the firm-level data set lists 4,373 reports (1,260 registration IDs, 2004-08-26 to 2026-10-22; 98 so far in 2026), each with a PDF URL; 4,321 carry a numeric Part I.A deficiency rate (942 at 100%, 1,962 at 0%), and 458 include public quality control criticisms. The Part I.A flat file has 14,182 deficiency rows from 670 reports (audit area, standard, paragraph, risk) with 6,998,577 characters of description (median 441); Part I.B has 3,086 rows. 623 of the 748 Form AP firm IDs have at least one report. In a seeded sample of 15 PDFs (12 from 2022 on, 3 before 2015), all 15 gave text (median 18,592 characters) and a release number; the first Part I.A count equals the CSV in 12/12 and the printed Part I.A percentage equals the CSV rate in 9/9. Next: snapshot the three data sets quarterly, archive each PDF to R2, and parse Part II and remediation text with a column-aware parser."
+  - key: audfirm-pcaob-rasr-firm-search
+    name: PCAOB RASR registered firm search (registration status, Form 2 annual reports, firm summary pages)
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: Public Company Accounting Oversight Board (PCAOB)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://rasr.pcaobus.org/Search/Search.aspx
+      - https://pcaobus.org/oversight/registration/registered-firms
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.json
+    next_action: 'Parked 2026-12-20: rasr.pcaobus.org/Search/Search.aspx answers HTTP 403 with a Cloudflare "Just a moment..." JavaScript challenge, which the scout does not bypass. The pcaobus.org Registered Firms page only points to RASR and has no download. Registration status is inferred meanwhile from Form AP filing activity and inspection reports. Reopen if the PCAOB publishes a registered-firms bulk file, or with written permission.'
+  - key: audfirm-sec-10k-dei-auditor
+    name: SEC EDGAR annual report cover facts for the auditor (inline XBRL dei:AuditorName, dei:AuditorFirmId, dei:AuditorLocation in 10-K, 20-F and 40-F)
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: US Securities and Exchange Commission (EDGAR; filings by registrants)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.sec.gov/submissions/CIK0001563568.json
+      - https://www.sec.gov/Archives/edgar/data/1563568/000143774926012170/adom20251231_10k.htm
+      - https://www.sec.gov/about/privacy-information
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 3
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_handcheck.json
+    terms:
+      - url: https://www.sec.gov/about/privacy-information
+        quote: Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.
+    conditions:
+      - Declared User-Agent with contact, one request at a time, at most 10 requests a second; no SEC seal or EDGAR marks; cite the filing URL.
+      - The cover tags are typed by the filer and can be wrong (one of 43 sampled carried a firm ID that Form AP contradicts); serve the Form AP firm ID where the two disagree and keep both with provenance.
+    next_action: 'Measured 2026-12-20: the companyconcept and frames APIs answer 404 for dei/AuditorFirmId (text cover facts are not in the XBRL JSON APIs), so the tags are read from the primary document. Seeded sample of 50 of the 102 issuers in the round 43 Item 4.01 sample: 45 have a 10-K (filed 2005-04-15 to 2026-11-19), 43 are inline XBRL and all 43 tag AuditorName, AuditorFirmId (numeric) and AuditorLocation. 41/43 firm IDs match Form AP on CIK, firm ID and fiscal period. Next: read the tags for every 10-K, 20-F and 40-F since 2021 via the EDGAR daily index (or the Financial Statement and Notes txt files), and keep a per-filing history so "since when" comes from consecutive filings.'
+  - key: audfirm-uk-audit-register
+    name: "UK Register of Statutory Auditors (auditregister.org.uk): audit firms registered by ICAEW, ACCA, ICAS and CAI"
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: UK Recognised Supervisory Bodies (ICAEW, ACCA, ICAS, Chartered Accountants Ireland), site run by ICAEW
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.auditregister.org.uk/firm?pageNumber=0&pageSize=4000&orderBy=ASC
+      - https://www.auditregister.org.uk/firm/firmdetails/3954218
+      - https://www.auditregister.org.uk/about
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_handcheck.json
+    terms:
+      - url: https://www.auditregister.org.uk/about
+        quote: If you experience any issues with the site then please contact the site administrators at ICAEW .
+    conditions:
+      - "The only notice is '© 2026, All Rights Reserved' with no reuse clause: free public pages with silent terms (AMBER under ADR-0018). Attribute the register and its RSBs."
+      - "Firm level only: firm name, registration number, RSB, legal form and main-office town. The detail pages list statutory auditors, directors, owners and a primary contact by name; never store or serve them."
+      - One listing request a day (the full list returns in one page) and detail pages only for firms that join to a PCAOB firm.
+    next_action: "Measured 2026-12-20: one listing request returns all 3,476 rows (3,443 firm detail IDs, 372 trading-name rows; ICAEW 1,965, ACCA 955, CAI 483, ICAS 73), updated Friday 18 December 2026. Detail pages give Reg No, main office, RSB and legal form. Join: 13/20 PCAOB firm IDs located in the UK match a register firm by name; a register entry in the Form AP city exists for 11 of them, and the hand-check confirms 11/13 (KPMG AUDIT PLC matches only Jersey and Isle of Man firms; Lovewell Blake is uncertain). Next: daily listing snapshot, detail pages for joined firms, and a reviewed name-plus-city link to the PCAOB firm ID."
+  - key: audfirm-cpab-participating-firms
+    name: CPAB participating audit firms list (Canadian Public Accountability Board)
+    category: finance
+    structuring: normalization
+    format: structured
+    publisher: Canadian Public Accountability Board (CPAB)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://www.cpab-ccrc.ca/registration/participating-audit-firms
+      - https://www.cpab-ccrc.ca/terms
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 5
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.json
+    terms:
+      - url: https://www.cpab-ccrc.ca/terms
+        quote: You may not use or rely on the information for business purposes.
+    next_action: 'Parked 2026-12-20: the terms say "You may access and use the information contained on the CPAB website for information purposes only." and "You may not use or rely on the information for business purposes." (RED). Measured: one page lists 217 participating firms (Canada 95, United States 49, Australia 16, Israel 9) with reporting-issuer count, offices and registration date; 116 of 199 distinct normalised names equal a PCAOB firm name. Reopen only with written permission from CPAB.'
+  - key: toxrv-atsdr-mrl-table
+    name: ATSDR Minimal Risk Levels table (route, duration, MRL value and units, uncertainty factor, endpoint, draft/final status, profile cover date, CAS number)
+    category: environment-health
+    structuring: normalization
+    format: structured
+    publisher: US Agency for Toxic Substances and Disease Registry
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://wwwn.cdc.gov/TSP/MRLS/mrlsListing.aspx
+      - https://www.atsdr.cdc.gov/mrls/pdfs/ATSDR-MRLs-October-2026-H.pdf
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 4
+    terms:
+      - url: https://www.cdc.gov/other/agencymaterials.html
+        quote: Most of the information on the CDC and ATSDR websites is not subject to copyright, is in the public domain, and may be freely used or reproduced without obtaining copyright permission.
+    conditions:
+      - 'CDC public-domain content requires attribution to the developing agency (for example "Source: ATSDR") and a disclaimer that use does not imply endorsement by CDC, ATSDR, HHS or the US Government; the page says a federal site may mix public domain and copyright-protected material, so serve only ATSDR-authored fields and no images.'
+      - "21 of the 475 rows are marked Draft: MRLs in draft toxicological profiles are provisional and must be served with that status and the profile cover date, never as final values."
+      - One row (CAS 60348-60-9) carries a class MRL for lower-brominated PBDEs under a single congener CAS number; class and group rows must be marked as classes before any value is published against one substance (hand check, evidence/2026-12-20/toxrv_handcheck.json).
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_handcheck.json
+    next_action: 'Measured 2026-12-20: the October 2026 listing (373,196 bytes) holds 475 MRLs for 204 CAS numbers, all check-digit valid - oral 302, inhalation 171, radiation 2; intermediate 206, acute 145, chronic 124 (122 written "Chr.", 1 "Chr", 1 "Chronic"); 454 Final, 21 Draft; every row has an uncertainty factor (100 x185, 30 x89, 300 x67, 1000 x51) and an endpoint (Neurol. 107, Hepatic 83, Resp. 80); units mg/kg/day 245, ppm 111, ug/kg/day 46, mg/m3 38; profile cover dates 06/1995 to 10/2026, 179 since 2020. The October 2026 PDF (504,354 bytes, 27,330 characters) restates the same 204 CAS numbers. Next: archive the listing and the PDF in R2 on each edition, normalise ppm/ppb inhalation MRLs to mg/m3 per substance, and write the ADR-0013 rights record with the attribution and endorsement text.'
+  - key: toxrv-epa-rsl-toxicity-values
+    name: EPA Regional Screening Level summary table (oral slope factor, inhalation unit risk, oral reference dose and inhalation reference concentration with the source code of the assessing body)
+    category: environment-health
+    structuring: normalization
+    format: structured
+    publisher: US Environmental Protection Agency (Superfund regional screening levels)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.epa.gov/risk/regional-screening-levels-rsls-generic-tables
+      - https://semspub.epa.gov/src/document/HQ/405270
+      - https://www.epa.gov/web-policies-and-procedures/epa-disclaimers
+    scores:
+      agent_demand: 5
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://www.epa.gov/web-policies-and-procedures/epa-disclaimers
+        quote: Commercial use of the documents available from the EPA websites may be protected under the U.S. and Foreign Copyright Laws.
+    conditions:
+      - "The EPA disclaimer forbids nothing expressly but warns that commercial use of EPA documents may be protected by copyright: publish the toxicity values and their source codes, not the screening-level documents."
+      - "This is a compilation, not an assessment: every value must keep its source code (I = IRIS, P = PPRTV, A = ATSDR, T = ATSDR draft, C = Cal EPA, X = PPRTV screening, H = HEAST, D = OW, O = OPP, W = TEF applied, E = RPF applied) and the table vintage, and must never overwrite the assessing body's own current value - measured 2026-12-20, 3 of 307 RfDo values keyed to IRIS already disagree with the current IRIS value."
+      - The table is dated November 2024 and the RSL calculators are offline ("All EPA Superfund calculators are currently offline for technical reasons"), so it is a dated compilation layer, not a fresh feed.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_handcheck.json
+    next_action: "Measured 2026-12-20: the generic-tables page loads its downloads from https://www3.epa.gov/semsjson/HQ_MasterCollection_11.json (27,755 documents, 36 of them RSL tables, all dated 11/13/2024). The Summary table xlsx (semspub HQ/405270, 183,268 bytes, 893 rows) gives 857 rows with a check-digit-valid CAS number (851 distinct): 695 RfDo (keys I 326, P 121, X 87, O 48, H 29, A 29, C 15), 245 RfCi, 248 oral slope factors and 186 inhalation unit risks, each with its source key. The Subchronic Toxicity Values xlsx (HQ/405304, 642 rows, 611 with a valid CAS) adds subchronic RfDo/RfCi. Next: archive both workbooks per vintage in R2, load values with their source code and vintage as a compilation layer behind the assessing bodies, and watch the collection JSON for the next edition."
+  - key: toxrv-epa-iris-summary-documents
+    name: EPA IRIS Summary documents (per-assessment PDFs with the RfD/RfC derivation, principal study, uncertainty factors and confidence prose)
+    category: environment-health
+    structuring: normalization
+    format: free-text
+    publisher: US Environmental Protection Agency (IRIS)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://iris.epa.gov/static/pdfs/0278_summary.pdf
+      - https://iris.epa.gov/ChemicalLanding/&substance_nmbr=278
+      - https://www.epa.gov/web-policies-and-procedures/epa-disclaimers
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 2
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    terms:
+      - url: https://www.epa.gov/web-policies-and-procedures/epa-disclaimers
+        quote: Commercial use of the documents available from the EPA websites may be protected under the U.S. and Foreign Copyright Laws.
+    conditions:
+      - "The disclaimer warns that commercial use of EPA documents may be protected by copyright: extract the facts (value, critical effect, uncertainty factors, principal study citation, confidence) and cite the document URL; do not republish the PDFs."
+      - "A summary document is the evidence artifact for the value: keep the raw PDF in R2 and quote the derivation only as the source of a published fact."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.json
+    next_action: "Measured 2026-12-20: the per-assessment PDFs are at iris.epa.gov/static/pdfs/<4-digit substance number>_summary.pdf, and the substance number comes from the A-to-Z list links. A seeded sample of 12 assessments with a chronic oral RfD all fetched (1,856,089 bytes; median 16,921 characters of extracted text): 12/12 print their CAS number, 12/12 have a Reference Dose section and a critical-effect phrase, 12/12 mention uncertainty factors (3 to 25 mentions), 10/12 name a principal study and 9/12 state confidence in the study, data or RfD; 9/12 print the list RfD value in the exponent form the extractor looks for, so value extraction must parse the document table, not a string match. Next: fetch all 572 summary documents politely, extract the derivation fields, and check each against the Advanced Search value tables before publishing a fact."
+  - key: toxrv-who-jecfa-evaluations
+    name: WHO/FAO JECFA evaluations database (ADI, TDI, PTWI and health-based guidance values per chemical, with evaluation years and derivation prose)
+    category: environment-health
+    structuring: normalization
+    format: free-text
+    publisher: Joint FAO/WHO Expert Committee on Food Additives
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://apps.who.int/food-additives-contaminants-jecfa-database/Search.aspx
+      - https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1863
+      - https://www.who.int/about/policies/publishing/copyright
+    scores:
+      agent_demand: 4
+      rights_clarity: 1
+      acquisition_ease: 3
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    terms:
+      - url: https://www.who.int/about/policies/publishing/copyright
+        quote: "The CC BY-NC-SA 3.0 IGO licence allows users to freely copy, reproduce, reprint, distribute, translate and adapt the work for non-commercial purposes, provided WHO is acknowledged as the source using the following suggested citation: [Title]."
+      - url: https://www.who.int/about/policies/publishing/copyright
+        quote: The use of WHO materials that are not available under the CC BY-NC-SA 3.0 IGO licence is subject to permission being granted by WHO.
+    conditions:
+      - "RED for a paid machine-data product: WHO materials are issued under CC BY-NC-SA 3.0 IGO (non-commercial) and anything outside that licence needs WHO permission. The database's own \"Privacy Legal Notice\" link (apps.who.int/food-additives-contaminants-jecfa-database/Home/About) is the WHO privacy policy and says nothing about reuse."
+      - Technically open and measured, so it can be reopened immediately if WHO grants written permission for commercial redistribution.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_handcheck.json
+    next_action: "Measured 2026-12-20 (no login, no CAPTCHA): the open API answers /api/SearchChemical/ByPartialName/<name or CAS>, /api/FilterData/Get/FunctionalClass (71 classes in 4 groups) and /api/ChemicalData/GetLatest, but every list endpoint returns only the first 10-11 rows, so it is a per-CAS lookup, not an enumerable list; the per-chemical page /Home/Chemical/<id> is server-rendered prose with the CAS number, functional class and evaluation years. 9 of 45 CAS numbers looked up had a JECFA record, and all 9 pages print the CAS number (hand check 9/9 the same substance). Do not acquire until WHO permission for commercial reuse is on file; ask WHO for a licence and reopen then."
+  - key: toxrv-health-canada-trv
+    name: Health Canada toxicological reference values for federal contaminated sites (TRV document, version 4.0)
+    category: environment-health
+    structuring: normalization
+    format: free-text
+    publisher: Health Canada
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://publications.gc.ca/collections/collection_2025/sc-hc/H129-108-2025-eng.pdf
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 4
+    conditions:
+      - 'Not acquired: publications.gc.ca served an 18,500-byte "Information archived on the Web / Information archivee dans le Web" interstitial instead of the PDF on 2026-12-20, so nothing has been read and no terms were found. Not a 403, a login or a CAPTCHA.'
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.json
+    next_action: 'Parked 2026-12-20: the TRV PDF address answers with the Government of Canada archived-web interstitial, which carries a "Continue to publication" link to the same URL, so a plain GET never reaches the document. Retry from Worker egress or find the current canada.ca landing page for Federal Contaminated Site Risk Assessment in Canada: Toxicological Reference Values, then read the Government of Canada terms before screening.'
+  - key: rdrepo-re3data
+    name: re3data.org Registry of Research Data Repositories (full list API and per-repository XML, CC0)
+    category: research
+    structuring: normalization
+    format: structured
+    publisher: re3data.org (Karlsruhe Institute of Technology and Purdue University Libraries)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.re3data.org/api/v1/repositories
+      - https://www.re3data.org/api/v1/repository/r3d100010134
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_handcheck.json
+    terms:
+      - url: https://www.re3data.org/about
+        quote: re3data shares all of its metadata as open data without restriction using Creative Commons Zero
+    conditions:
+      - CC0 metadata (GREEN). Keep the re3data DOI (10.17616/R3...) and r3d id on every record and attribute re3data as the source.
+      - The per-repository XML is one request per repository (3,553); fetch it slowly and incrementally by lastUpdate, never in parallel.
+    next_action: 'Screened 2026-12-20: the list API returns 3,553 repositories, every one with an r3d id and a 10.17616 DOI. In a seeded sample of 80 XML records: 80 with URL, institution country, access type and a description (median 408 characters), 78 a data-licence type, 75 subjects (DFG scheme) and content types, 58 an institution ROR id, 39 a PID system other than none, 35 an API endpoint, 17 a FAIRsharing DOI, 6 a certificate; lastUpdate 2021-08 to 2026-11. Of 17 CoreTrustSeal-certified repositories whose assessments cite their r3d id, none lists CoreTrustSeal as a certificate (all "other"). Next: harvest all 3,553 XML records incrementally, map DFG subjects, licences, PID systems and ROR ids into the taxonomy, and take certification from CoreTrustSeal rather than from re3data.'
+  - key: rdrepo-datacite-repositories
+    name: DataCite REST API repository accounts and providers (re3data DOI, certificate, URL, provider ROR id)
+    category: research
+    structuring: normalization
+    format: structured
+    publisher: DataCite e.V.
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://api.datacite.org/repositories
+      - https://api.datacite.org/providers
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 5
+      low_onboarding_cost: 5
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_handcheck.json
+    terms:
+      - url: https://support.datacite.org/docs/datacite-data-file-use-policy
+        quote: To the extent possible under law, DataCite e.V. has waived all copyright and related or neighboring rights to DataCite Data File. The DataCite Data File includes all DOIs and deposited metadata in our database.
+      - url: https://datacite.org/terms-and-conditions/
+        quote: reproduce, duplicate, copy or otherwise exploit material on this website for a commercial purpose
+    conditions:
+      - Free open API with no key (FREE_PUBLIC_ACCESS). The CC0 waiver names DOIs and deposited metadata; repository and provider account records are not named, so AMBER under ADR-0018 until DataCite confirms they are in the Data File. The website terms (commercial-copying prohibition) cover datacite.org pages, not the API; do not copy website material.
+      - Use only repository-level fields (name, URL, re3data DOI, certificate, type, provider ROR id). Do not copy contact details.
+    next_action: "Screened 2026-12-20: 4,669 repository accounts (3,856 repository, 756 periodical, 40 IGSN catalogue, 17 RAiD; 4,333 active; updated to 2026-12-20) and 1,881 providers (1,097 with a ROR id). 281 accounts carry a re3data DOI (276 distinct) and all 276 resolve to the re3data list; 0 carry an OpenDOAR id; certificates CoreTrustSeal 36, RatSWD 32, DINI 14, WDS 7. For 54 DOI-matched accounts with a parsed re3data record, 31 have a ROR id on both sides and 26 agree. Next: ask DataCite whether repository and provider records fall under the Data File CC0 waiver; then pull the 5 pages nightly."
+  - key: rdrepo-coretrustseal-certificates
+    name: CoreTrustSeal certified repositories list and published certification assessments (DataverseNL, CC-BY-4.0 PDFs)
+    category: research
+    structuring: identifier-extraction
+    format: free-text
+    publisher: CoreTrustSeal Standards and Certification Board
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://amt.coretrustseal.org/certificates/
+      - https://backend.amt.coretrustseal.org/graphql
+      - https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/MMHQXX
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 3
+      structuring_value: 5
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_handcheck.json
+    conditions:
+      - "The certificate list is free and public with no login, and no reuse statement was found on www.coretrustseal.org: AMBER under ADR-0018 (FREE_PUBLIC_ACCESS). Read the list with the same single public query the certificates page makes; never call the account, user or review queries of that API."
+      - The assessment documents are DataverseNL datasets; 24 of 25 sampled carry CC-BY-4.0 (1 unread). Attribute CoreTrustSeal and the repository, and keep the assessment DOI on each fact.
+      - DataverseNL answered 3 of 50 sampled requests with an Anubis proof-of-work page; it is recorded, not solved. Fetch slowly and retry later.
+      - Reviewer comment blocks are anonymous; do not extract personal names or contact details from the assessments.
+    next_action: "Screened 2026-12-20: the public list returns 304 certificates for 239 repositories, all with a website and a DataverseNL assessment DOI (10.34894); 176 are shown as current (140 valid until today or later; valid-until 2021-08 to 2029-12; US 30, DE 21, GB 14, NL 14). In a seeded sample of 25 current assessments, 22 PDFs were read as text (median 88,096 characters, 1.94 M in total), all 22 with at least 10 of the 16 requirement headings, 19 mentioning re3data and 17 citing the repository r3d id, which resolves 17/17 in re3data (hand check 17/17). Website hosts match a DataCite repository URL for 60/176 current certificates (hand check 49/60). Next: read all 304 assessments and extract repository type, designated community, licences, PID system and the cited r3d id per requirement."
+  - key: rdrepo-fairsharing
+    name: FAIRsharing databases and repositories registry API
+    category: research
+    structuring: normalization
+    format: structured
+    publisher: FAIRsharing (University of Oxford)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://api.fairsharing.org/fairsharing_records/
+    scores:
+      agent_demand: 3
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.json
+    next_action: "Parked 2026-12-20 (RED: gated): the records API answers HTTP 302 to /users/sign_in, so it needs an account. FAIRsharing DOIs (10.25504/FAIRsharing.*) are still reachable as identifiers: 17 of 80 sampled re3data records cite one. Reopen only with a documented free-account reuse position."
+  - key: rdrepo-sherpa-opendoar
+    name: Jisc Sherpa OpenDOAR directory of open access repositories (web and v2 API)
+    category: research
+    structuring: normalization
+    format: structured
+    publisher: Jisc
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://v2.sherpa.ac.uk/opendoar/
+      - https://v2.sherpa.ac.uk/cgi/retrieve
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 2
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.json
+    next_action: 'Parked 2026-12-20 (RED: gated): both the OpenDOAR web pages and the v2 retrieve API answer HTTP 403 with a Cloudflare challenge page ("Jisc - Error 403") to the declared scout User-Agent; not worked around. DataCite carries 0 OpenDOAR ids, so there is no declared bridge either. Retry from Worker egress with a registered API key once the reuse terms are read.'
+  - key: rdrepo-roar
+    name: Registry of Open Access Repositories (ROAR, University of Southampton)
+    category: research
+    structuring: normalization
+    format: structured
+    publisher: University of Southampton (School of Electronics and Computer Science)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - http://roar.eprints.org/
+    scores:
+      agent_demand: 1
+      rights_clarity: 1
+      acquisition_ease: 2
+      structuring_value: 2
+      freshness: 1
+      low_onboarding_cost: 2
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.json
+    next_action: "Parked 2026-12-20: the home page answers HTTP 200 but carries a notice that a storage controller failure stopped the harvesting service; it registers publication repositories, not data repositories, and no reuse terms were read. Not worth reopening while re3data and DataCite cover the entity."
+  - key: rdrepo-wikidata-repositories
+    name: Wikidata items for research data repositories (re3data, FAIRsharing and OpenDOAR identifier properties, CC0)
+    category: research
+    structuring: normalization
+    format: structured
+    publisher: Wikidata
+    stage: PARKED
+    rights: GREEN
+    sources:
+      - https://www.wikidata.org/w/api.php
+    scores:
+      agent_demand: 2
+      rights_clarity: 5
+      acquisition_ease: 2
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 2
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.json
+    terms:
+      - url: https://www.wikidata.org/wiki/Wikidata:Copyright
+        quote: All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License
+    conditions:
+      - CC0 structured data (GREEN; quote as recorded in the registry's existing Wikidata candidates). Use the JSON dumps, not query.wikidata.org/sparql.
+    next_action: "Parked 2026-12-20: the Wikidata API answered HTTP 429 (\"You are making too many requests\") to the scout's first property search from the shared egress, so nothing was measured. Retry from Worker egress and count items carrying the re3data repository ID property before adding it as a crosswalk member."
+  - key: widen2-es-aesan-food-alerts
+    name: Spain AESAN alertas alimentarias (food alerts for the general population, allergy/intolerance warnings and food-supplement alerts; brand, product, lot, best-before or use-by date, barcode, SCIRI reference, origin, hazard text)
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://www.aesan.gob.es/alertas/buscador-alertas?itemsPage=2000
+      - https://www.aesan.gob.es/alertas/alertas-alimentarias
+      - https://www.aesan.gob.es/sitemap.xml
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_handcheck.json
+    terms:
+      - url: https://www.aesan.gob.es/aviso-legal
+        quote: "La información disponible en este sitio web, salvo indicación expresa en contrario, es susceptible de reutilización; quedando autorizada su reproducción total o parcial, modificación, distribución y comunicación, para usos comerciales y no comerciales, con sujeción a las siguientes condiciones:"
+      - url: https://www.aesan.gob.es/aviso-legal
+        quote: Queda prohibida en cualquier circunstancia la desnaturalización del contenido de la información. El usuario queda obligado a citar la fuente de los documentos objeto de la reutilización. El usuario queda obligado a mencionar la fecha de la última actualización de los documentos objeto de la reutilización.
+    conditions:
+      - "AESAN aviso legal: cite AESAN as the source and the alert date (date of last update) on every record, and do not distort the content: serve parsed fields beside the verbatim Spanish text and mark any translation as ours."
+      - Do not cache or republish product images attached to alerts (supplied by the operators; AGENTS.md rule 9); link to the alert page.
+      - "Ampliación (update) pages extend an earlier alert under the same SCIRI reference: keep them as versions of one alert, never as separate events."
+      - The site holds only alerts from 2025-01-02 onward (194 pages); older alert paths answer 404, so the history before 2025 is not available from this source.
+    next_action: "Measured 2026-12-20: 194 alert pages listed by the buscador (itemsPage=2000) and the sitemap, 2025-01-02 to 2026-12-18 (2025 83, 2026 111; alerts in 39 weeks of 2026), all 194 fetched; general population 99, allergy/intolerance 77, food supplements 17; 39 updates; every page carries an ES SCIRI reference (147 distinct); 174 name a brand, 161 a lot, 140 a best-before or use-by label, 16 a check-digit-valid barcode (21 distinct GTINs); no EU identification marks or RGSEAA numbers; 611,690 characters of text. Joins: GTIN to RappelConso 1/16 (Cellier des Dauphins 2025, 1/1 correct); brand token to RappelConso 23/32 alerts the same event on hand check. Next: archive each alert page in R2 weekly, write the extractor (brand, product, lot, date, barcode, SCIRI ref, origin, hazard class) with golden tests from widen2_handcheck.json, and ask AESAN whether alerts before 2025 are published anywhere."
+  - key: widen2-dk-fvst-food-recalls
+    name: Denmark Fødevarestyrelsen tilbagekaldte fødevarer (recalled food, feed and food-contact products; product, EAN barcode, lot, best-before, recalling firm, reason)
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Fødevarestyrelsen (Danish Veterinary and Food Administration)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://www.foedevarestyrelsen.dk/handlers/DynamicRss.ashx?id=8c2cdc12-6a58-43d1-8b4e-97aa96dedd0c
+      - https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter
+      - https://www.foedevarestyrelsen.dk/sitemap.xml
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_handcheck.json
+    terms:
+      - url: https://www.foedevarestyrelsen.dk/om-os/data-design-og-web
+        quote: Der er særlige regler for at bruge styrelsens logoer, mærker og design.
+    conditions:
+      - "No reuse statement was found for page text (the data, design and web page covers privacy, cookies, accessibility and logo rules only): free public pages with silent terms, AMBER under ADR-0018. Do not use the agency's logos or marks; attribute Fødevarestyrelsen and link each notice."
+      - Do not cache or republish the product images in notices (AGENTS.md rule 9).
+      - Notices name the recalling business with its address; some recalling businesses may be sole traders, so serve the firm only as part of the notice and review names before pages become indexable.
+      - Texts are Danish; serve them as published with the language tag and mark any translation as ours.
+    next_action: "Measured 2026-12-20: the recall RSS returns 512 notices 2021-06-03 to 2026-12-18 (2021 68, 2022 96, 2023 98, 2024 76, 2025 97, 2026 77); the sitemap lists 532 notice pages (2021-2026); a notice in 34 weeks of 2026, median 2 a week. 174 notices since 2025-01-01 read (172 answered): 92 carry a check-digit-valid EAN (160 distinct GTINs), 34 a lot or batch label, 115 a best-before or use-by label, 156 a recalling firm; no EU identification marks; 251,147 characters. Joins: EAN to RappelConso 1/92 (Frosty Pocket glycerol 2026, 12/12 pairs correct); EAN to openFDA 0/92; brand token to RappelConso 1/5 correct. Next: read the 2021-2024 notices, archive pages in R2, ask the agency for a reuse statement, and add a brand-in-prose rule (the Mitjans duck pâté recall names the brand only in prose)."
+  - key: widen2-be-afsca-product-recalls
+    name: "Belgium AFSCA/FAVV product recalls (favv-afsca.be rappels de produits: brand, lot, best-before, sale period, distributor, problem)"
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Agence fédérale pour la Sécurité de la Chaîne alimentaire (AFSCA/FAVV)
+    stage: PARKED
+    rights: RED
+    sources:
+      - https://favv-afsca.be/fr/produits
+      - https://favv-afsca.be/fr/conditions-dutilisation
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 4
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.json
+    terms:
+      - url: https://favv-afsca.be/fr/conditions-dutilisation
+        quote: Seul le droit de reproduire des informations à des fins non commerciales est autorisé, moyennant mention de la source et date des informations réutilisées.
+      - url: https://favv-afsca.be/fr/conditions-dutilisation
+        quote: Toute réutilisation du matériel multimédia (photos, images, sons, vidéos, etc.), y compris celui présent dans les documents téléchargeables (brochures, etc.), est soumise à une approbation préalable.
+    next_action: "PARKED 2026-12-20 (RED): the terms of use allow reproduction for non-commercial purposes only. The pages are reachable (listing /fr/produits paged, 9 recall links on page 1; a sample notice gives brand, lot, DDM, sale period and distributor, and names a contact person). Reopen only with written permission from AFSCA for commercial reuse."
+  - key: widen2-it-salute-food-recalls
+    name: "Italy Ministero della Salute richiami di prodotti alimentari da parte degli operatori (operator food recall notices: brand, lot, expiry, producer, plant approval mark, reason)"
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Ministero della Salute (Italy)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.salute.gov.it/new/it/tema/richiami-prodotti-alimentari-da-parte-degli-operatori/
+      - https://www.dati.salute.gov.it/
+    scores:
+      agent_demand: 4
+      rights_clarity: 2
+      acquisition_ease: 1
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 2
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.json
+    next_action: "PARKED 2026-12-20: every salute.gov.it URL tried (the recalls theme page, the legacy notices page and robots.txt) answers a Gcore 'Browser Validation Page' that needs cookies and JavaScript; it was not bypassed, so the notices and site terms were not read. The open-data portal dati.salute.gov.it lists 216 URLs in its sitemap (read with curl; Python's TLS handshake to it fails from this egress) and none is a recall dataset; the old dataset path answers 404, and the national CKAN (dati.gov.it) finds 0 packages for 'richiami alimentari'. The portal does publish the register of Italian approved food establishments (stabilimenti-italiani-gli-alimenti-di-origine-animale), useful later to resolve IT approval marks. Re-test from Worker egress."
+  - key: widen2-se-slv-food-recalls
+    name: Sweden Livsmedelsverket återkallanden (current food recalls published by the agency)
+    category: product-safety
+    structuring: identifier-extraction
+    format: free-text
+    publisher: Livsmedelsverket (Swedish Food Agency)
+    stage: PARKED
+    rights: AMBER
+    sources:
+      - https://www.livsmedelsverket.se/rss/rss-aterkallanden/
+      - https://www.livsmedelsverket.se/om-oss/press/aterkallanden
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 2
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/widen2_measure.json
+    terms:
+      - url: https://www.livsmedelsverket.se/om-oss/om-webbplatsen/far-man-anvanda-text-bild/
+        quote: Materialet får inte förvanskas eller användas i sådana sammanhang att det kan missuppfattas, misstolkas eller vilseleda.
+      - url: https://www.livsmedelsverket.se/om-oss/om-webbplatsen/far-man-anvanda-text-bild/
+        quote: Livsmedelsverkets webbplats innehåller material som vi gärna vill sprida.
+    conditions:
+      - Attribute Livsmedelsverket, quote unedited, do not distort, and keep the text updated; photographs outside the agency's media library may not be reused.
+    next_action: "PARKED 2026-12-20: the page lists only current recalls ('Här listar vi aktuella återkallanden'); the recall RSS holds 1 item (2026-12-16, RIFY and NK Ost white cheese, Salmonella) and the sitemap 1 notice page, so there is no history and little volume (Swedish recalls are mostly announced by the companies). Reopen if the agency publishes an archive; otherwise poll the RSS daily and archive each item."
+  - key: ets-eu-union-registry
+    name: "EU Union Registry public data (EUTL): daily operators and operators-yearly-activity extracts (installation and aircraft operator id, permit id, activity, verified emissions, free allocation, surrenders) and the annual compliance workbooks"
+    category: climate
+    structuring: normalization
+    format: structured
+    publisher: European Commission (DG CLIMA, Union Registry)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://union-registry-data.ec.europa.eu/api/data-download
+      - https://dlsclimabi.blob.core.windows.net/public-data/eutlpublic_prod/extracts/_all_extracts/operator/operators_daily.csv.gz
+      - https://dlsclimabi.blob.core.windows.net/public-data/eutlpublic_prod/extracts/_all_extracts/operators_yearly_activity/operators_yearly_activity_daily.csv.gz
+      - https://climate.ec.europa.eu/document/download/f7de3320-ca3d-43d1-afd4-bf0b5d3d355f_en?filename=compliance_2025_code_en.xlsx
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://commission.europa.eu/legal-notice_en
+        quote: content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence . This means that reuse is allowed, provided appropriate credit is given and changes are indicated.
+    conditions:
+      - "Attribute 'Source: European Union Registry (EUTL), European Commission' with CC BY 4.0 and indicate changes; confirm that the union-registry-data.ec.europa.eu and climate.ec.europa.eu downloads fall under the europa.eu legal notice before RIGHTS_DETERMINED (the quote was read on commission.europa.eu)."
+      - Do not publish ACCOUNT_IDENTIFIER_IN_REG, account holder names or addresses where the holder is a natural person (some aircraft operator accounts are held by individuals); publish installation, permit, activity, emissions, allocation, surrender and compliance facts.
+      - Treat the daily extracts as snapshots (SNAPSHOT_DATE); keep each day's raw gz in R2.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/ets_handcheck.json
+    next_action: "Measured 2026-12-20: the data-download index lists 15 files. operators_daily.csv.gz (snapshot 2026-12-20): 25,247 installation/aircraft-operator accounts in 32 registries (DE 4,527, IT 2,537, ES 2,492, FR 2,205, GB 1,842), 1,728 aircraft operators, 41 activity codes; every row has a permit identifier, 6,296 an E-PRTR id, 5,905 an account holder LEI. operators_yearly_activity: 656,422 installation-years 2005-2030; for 2025, 12,524 verified-emissions values totalling 1,162,033,652 t, 7,435 with free allocation, 3,277 with surrendered < verified. Compliance 2025 workbook: 15,305 rows (A 13,291, C 474, B 303, excluded since 2021 1,085). climate.ec.europa.eu answered HTTP 429 to a second same-day download. Join: 545/779 UK ETS installation permits equal a GB/XI EUTL permit identifier (hand check 20/20). Next: snapshot the two daily extracts in R2, normalise compliance codes, link EPER_IDENTIFICATION to the EEA Industrial Reporting (E-PRTR successor) and LEI to GLEIF, and confirm the reuse notice on the registry site."
+  - key: ets-uk-registry-public-reports
+    name: UK ETS Registry public reports (compliance report of recorded emissions and surrender status per installation and aircraft operator, 2021-2026; operator holding account allocations per year)
+    category: climate
+    structuring: normalization
+    format: structured
+    publisher: UK ETS Authority (UK Emissions Trading Registry, administered by the Environment Agency)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports/section5/UK_ETS_Compliance_Report_Emissions_&_Surrenders_2026.xlsx
+      - https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports/section1/uk_ets_Standard_Report_OHA_Participants_Allocations_2025_20261220010000000.xlsx
+      - https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports.html
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 5
+      poor_existing_access: 4
+    terms:
+      - url: https://view-emissions-trading-registry.service.gov.uk/
+        quote: All content is available under the Open Government Licence v3.0 , except where otherwise stated
+    conditions:
+      - Attribute under OGL v3.0 ('Contains public sector information licensed under the Open Government Licence v3.0').
+      - Do not publish the UKA sales contact e-mail and phone columns of the allocation reports (1 of 784 rows filled on 2026-12-20); count them only.
+      - Static surrender status B can include an operator compliant in the current year with an earlier deficit (registry's own note); publish the code with that caveat, not as 'non-compliant'.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/ets_handcheck.json
+    next_action: "Measured 2026-12-20: the compliance report (published 2026-06-22) has 1,415 accounts (779 installations, 636 aircraft operators; EA 1,174, OPRED 85, SEPA 83, NRW 61, DAERA 12) with recorded emissions 2021-2025 (1,057 with a 2025 value, 79,716,174 t) and static surrender status per year (2025: A 1,233, B 35, C 3, excluded 40, blank 88); 694 installation permits match UK-[EWSN]-IN-n. The 2025 OHA allocation report lists 784 installations with 24,800,897 allowances entitled (415 with an allocation > 0); all 779 compliance-report installation ids are in it. The report files are regenerated daily (filenames carry 20261220). Join: 545/779 installation permits equal an EUTL GB/XI permit identifier (hand check 20/20, 2020 EUTL and 2021 UK emissions at similar levels). Next: snapshot the section 1, 2, 3 and 5 reports daily in R2 and link the aircraft operator monitoring-plan ids to the EUTL aircraft operator permits."
+  - key: ets-uk-ea-climate-civil-penalties
+    name: "Environment Agency climate change civil penalties (UK ETS, EU ETS, ESOS, CCA, F-Gas): participant, free-text description of the non-compliance, penalty value and publication date"
+    category: climate
+    structuring: event-extraction
+    format: free-text
+    publisher: Environment Agency
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ckan.publishing.service.gov.uk/api/action/package_show?id=climate-change-civil-penalties
+      - https://environment.data.gov.uk/api/file/download?fileDataSetId=31a5a890-a42d-40e7-a88e-52d0b0d21ef9&fileName=Civil%20Penalties%20Publication%20July%202026.zip
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    terms:
+      - url: https://ckan.publishing.service.gov.uk/api/action/package_show?id=climate-change-civil-penalties
+        quote: There are no public access constraints to this data. Use of this data is subject to the licence identified.
+      - url: https://ckan.publishing.service.gov.uk/api/action/package_show?id=climate-change-civil-penalties
+        quote: "Attribution statement: © Environment Agency copyright and/or database right 2017. All rights reserved."
+    conditions:
+      - "The package metadata names the Open Government Licence while its attribution statement says 'All rights reserved': resolve the conflict (EA data licensing page or the Defra data services team) before RIGHTS_DETERMINED; until then AMBER."
+      - The EA publishes each penalty for a minimum of 12 months; archive every quarterly zip in R2 so penalties are not lost when they drop off.
+      - Link a penalty to a registry account only after review (participant name only, no permit or installation id in the text).
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/ets_handcheck.json
+    next_action: "Measured 2026-12-20: the package (quarterly, modified 2026-09-24) holds two zips (February 2026, July 2026), each one xlsx with sheets per scheme. 272 distinct penalties (ESOS 161, UK ETS aviation 90, UK ETS installations 11, EU ETS installations 10), published 2025-07-01 to 2026-08-01, GBP 12,353,105.96 in total; 37,567 characters of non-compliance text (median 119), 100 mention surrender and 244 a scheme year; 0 cite a permit or installation id. Join to the UK ETS registry by normalised participant name: 71/101 UK ETS penalties; of 68 surrender-failure penalties with a scheme year, 50 have registry status B or C for that year; hand check 8/10 corroborated, 2 name-only. Next: parse scheme year, regime, article and penalty type from the text, resolve the licence conflict, and add the older zips if the EA archive keeps them."
+  - key: ets-us-epa-ghgrp-envirofacts
+    name: US EPA Greenhouse Gas Reporting Program facility data via Envirofacts (facility id, FRS id, location, NAICS, subparts, parent company, emissions by sector and gas per year)
+    category: climate
+    structuring: normalization
+    format: structured
+    publisher: US Environmental Protection Agency
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data.epa.gov/efservice/pub_dim_facility/year/=/2023/COUNT/JSON
+      - https://data.epa.gov/efservice/pub_dim_facility/year/=/2023/state/=/CA/pub_facts_sector_ghg_emission/JSON
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 2
+      low_onboarding_cost: 4
+      poor_existing_access: 2
+    terms:
+      - url: https://www.usa.gov/government-copyright
+        quote: Government work is something created by a U.S. government officer or employee as part of their official duties.
+    conditions:
+      - "Show the reporting year on every fact: Envirofacts held no 2024 rows on 2026-12-20, so 2023 is the newest year."
+      - Do not imply EPA endorsement.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/ets_handcheck.json
+    next_action: "Measured 2026-12-20: pub_dim_facility holds 6,873 facilities for 2010, 11,160 for 2022, 11,281 for 2023 and 0 for 2024. California 2023: 638 facilities (593 with an FRS id, 0 with comments), 634 with sector/gas emissions totalling 449,608,617 t CO2e. The facility record has no state-programme id, so the CARB link is by ZIP and name: 251/634 matched, 173 within 10% on CO2e, hand check 18/20. Next: pull every year 2010-2023 via the efservice joins, add the supplier (subpart MM, NN) tables so supplier emissions compare with CARB, and watch for 2024 data."
+  - key: ets-carb-mrr-emissions
+    name: California Air Resources Board Mandatory Reporting Regulation annual GHG data summary (ARB ID, facility or entity, total and covered emissions, verification statement, verifier, NAICS, sector), 2008-2025
+    category: climate
+    structuring: normalization
+    format: structured
+    publisher: California Air Resources Board
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://ww2.arb.ca.gov/mrr-data
+      - https://ww2.arb.ca.gov/sites/default/files/classic/cc/reporting/ghg-rep/reported-data/2023-ghgemissions-2026-11-04.xlsx
+      - https://ww2.arb.ca.gov/sites/default/files/classic/cc/reporting/ghg-rep/reported-data/2024-ghg-emissions--2026-11-04.xlsx
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://ww2.arb.ca.gov/privacy-conditions-use
+        quote: In order to use any information on this website not owned or created by the CARB, you must seek permission directly from the owning (or holding) sources.
+    conditions:
+      - "The conditions-of-use page is silent on reuse of CARB's own data (the quote covers third-party content only): AMBER under ADR-0018; cite CARB and the workbook release date."
+      - Publish 'covered emissions' as CARB's estimate of the Cap-and-Trade obligation, not as the compliance obligation itself; flag AEL (assigned emissions level) rows.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/ets_handcheck.json
+    next_action: "Measured 2026-12-20: the page links 18 facility workbooks (2008-2025; 2022-2025 revised 2026-11-04). 2023: 839 ARB IDs, verification Positive 476, N/A 349, Qualified Positive 13, Adverse 1; 386 with covered emissions (272,255,625 t covered). 2024: 823 ARB IDs, 356 with covered emissions (256,484,398 t). No EPA GHGRP facility id in the workbook: the GHGRP link is by ZIP and name (251/634 GHGRP CA facilities, hand check 18/20; misses are different reporting obligations of one company). Next: read the 2025 workbook and the Cap-and-Trade compliance reports (which list ARB IDs) as the compliance-status layer."
+  - key: ets-au-cer-safeguard-baselines-emissions
+    name: Australian Clean Energy Regulator Safeguard Mechanism baselines and emissions table (facility, responsible emitter, state, ANZSIC, baseline, covered emissions, ACCUs and SMCs surrendered or issued, net position, gases, notes), 2024-25
+    category: climate
+    structuring: normalization
+    format: structured
+    publisher: Clean Energy Regulator (Australia)
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://cer.gov.au/markets/reports-and-data/safeguard-data/2024-25-baselines-and-emissions-data
+      - https://cer.gov.au/document/baselines-and-emissions-table-2024-25
+    scores:
+      agent_demand: 4
+      rights_clarity: 5
+      acquisition_ease: 5
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 5
+      poor_existing_access: 4
+    terms:
+      - url: https://cer.gov.au/about-us/our-policies/copyright
+        quote: You can use most of the content on our website under the Creative Commons Attribution 4.0 international license unless it's marked otherwise.
+    conditions:
+      - Attribute 'Licensed from the Clean Energy Regulator, Commonwealth of Australia under a Creative Commons Attribution 4.0 licence' (or 'Based on ...' when changed).
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/ets_handcheck.json
+    next_action: "Measured 2026-12-20: the 2024-25 table (CSV and xlsx) has 228 facilities of 177 responsible emitters (WA 81, QLD 70, NSW 34), covered emissions 133,851,313 t against baselines of 128,074,843 t; 149 covered above baseline, 123 surrendered ACCUs, 55 were issued SMCs, 11 have a positive net position; 59 carry a notes sentence (median 100 characters). The safeguard data page links year pages back to 2016-17. No identifier is shared with the other members (no ABN in the table). Next: read every year table, join responsible emitters to the NPI/NGER ABN by reviewed name, and keep the explanation letters linked by facility."
+  - key: ets-au-cer-safeguard-explanation-letters
+    name: Clean Energy Regulator section 72C explanation letters (prose letters from Safeguard facilities that surrendered ACCUs above 30% of baseline, explaining why), 2024-25
+    category: climate
+    structuring: event-extraction
+    format: free-text
+    publisher: Clean Energy Regulator (Australia)
+    stage: SCREENED
+    rights: AMBER
+    sources:
+      - https://cer.gov.au/markets/reports-and-data/safeguard-data/2024-25-baselines-and-emissions-data
+      - https://cer.gov.au/document/2024-25-30-explanation-letter-bengalla-operations
+    scores:
+      agent_demand: 3
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 5
+    terms:
+      - url: https://cer.gov.au/about-us/our-policies/copyright
+        quote: You can use most of the content on our website under the Creative Commons Attribution 4.0 international license unless it's marked otherwise.
+    conditions:
+      - "The letters are written by the responsible emitters and published by the CER: AMBER until the CER confirms its CC BY 4.0 covers them; until then extract facts (reason category, figures, dates) and link the CER PDF rather than republishing the letter text."
+      - Do not publish signatory names, phone numbers or e-mail addresses printed in the letters.
+      - 4 of 23 letters are image-only PDFs and need OCR.
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/ets_handcheck.json
+    next_action: "Measured 2026-12-20: the 2024-25 page links 23 letters; all 23 fetched as PDF, 19 with text operands (median 2,595 characters by a stdlib operand count), 4 image-only. 22/23 letter slugs match a table facility automatically and the last (Carborough Downs) by hand: 23/23. Next: extract reason, exceedance and ACCU figures from the text, OCR the four image-only letters, and read the 2023-24 letters."
+  - key: ets-ca-eccc-ghgrp-facility
+    name: Environment and Climate Change Canada GHGRP facility greenhouse gas data 2004-present (GHGRP id, NPRI id, facility, NAICS, company and business number, gases by year)
+    category: climate
+    structuring: normalization
+    format: structured
+    publisher: Environment and Climate Change Canada
+    stage: SCREENED
+    rights: GREEN
+    sources:
+      - https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fmonitor%2Fgreenhouse-gas-reporting-program-ghgrp-facility-greenhouse-gas-ghg-data%2FPDGES-GHGRP-GHGEmissionsGES-2004-Present.xlsx
+      - https://open.canada.ca/data/en/dataset/a8ba14b7-7f23-462a-bdbb-83b0ef629823
+    scores:
+      agent_demand: 3
+      rights_clarity: 5
+      acquisition_ease: 4
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    terms:
+      - url: https://open.canada.ca/en/open-government-licence-canada
+        quote: The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes
+    conditions:
+      - "Drop the nine Public Contact columns (name, position, phone, e-mail, address): OGL-Canada does not license personal information."
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+    next_action: "Measured 2026-12-20: 20,685 facility-years 2004-2024 (1,879 in 2024), 2,843 GHGRP ids, 82 columns; in 2024, 1,431 carry an NPRI id and 1,876 a business number; nine public-contact columns are personal data (1,232 e-mails in 2024, counted only). Not a dataset member yet: no Canadian ETS-compliance member was measured. Next: screen the federal OBPS and Quebec SPEDE compliance publications and link by NPRI id to the existing NPRI candidates."
+  - key: ets-rggi-coats
+    name: RGGI CO2 Allowance Tracking System (COATS) public compliance and allowance reports (ORIS-keyed power plants)
+    category: climate
+    structuring: normalization
+    format: structured
+    publisher: RGGI, Inc.
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://rggi-coats.org/eats/rggi/index.cfm
+    scores:
+      agent_demand: 3
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+    next_action: "Parked 2026-12-20: rggi-coats.org answered HTTP 403 to the index and the summary-report page; not worked around and no terms read. Retry from Worker egress; if reachable, its facility id is the ORIS code and joins to EIA/eGRID plant codes."
+  - key: ets-swiss-emissions-registry
+    name: Swiss Emissions Trading Registry (FOEN/BAFU) installation and compliance publications
+    category: climate
+    structuring: normalization
+    format: structured
+    publisher: Swiss Federal Office for the Environment (FOEN/BAFU)
+    stage: PARKED
+    rights: UNKNOWN
+    sources:
+      - https://www.emissionsregistry.admin.ch/
+    scores:
+      agent_demand: 2
+      rights_clarity: 1
+      acquisition_ease: 1
+      structuring_value: 3
+      freshness: 3
+      low_onboarding_cost: 3
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+    next_action: "Parked 2026-12-20: the public registry pages link only auction dates and an FAQ (no installation or compliance list), and the BAFU page found for the registry carries no ETS data download. Find the FOEN installation emissions publication (Swiss ETS is linked to the EU ETS) before measuring."
 datasets:
   - key: home-product-recalls-global
     name: Global home-equipment and consumer-product recall register (multi-agency, model/GTIN-linked)
@@ -23092,7 +24583,7 @@ datasets:
     category: product-safety
     entity: recall_notice (one agency notice for a food, drug, device or health product) with affected products (lot, GTIN/UPC, NDC, establishment) and the recalling firm
     stage: SCREENED
-    description: 'One record per national agency notice, widening the LIVE fda-recalls feed (US FDA food, drug and device enforcement reports) with Health Canada and CFIA, the UK Food Standards Agency, FSANZ and the food slice of France''s RappelConso (DGCCRF, 14,249 notices since 2021, with GTINs and EU health marks). USDA FSIS meat, poultry and egg recalls are not a member: the FSIS site answers 403 to the scout (2026-12-19). Free text is parsed deterministically into allergens, pathogens, hazards, classes, check-digit-valid GTINs, lots and dates, under one hazard and class taxonomy. A check-digit-valid GTIN links a notice to the affected product and never merges two recall events. Name and product matches only propose a reviewed link.'
+    description: "One record per national agency notice, widening the LIVE fda-recalls feed (US FDA food, drug and device enforcement reports) with Health Canada and CFIA, the UK Food Standards Agency, FSANZ and the food slice of France's RappelConso (DGCCRF, 14,249 notices since 2021, with GTINs and EU health marks). USDA FSIS meat, poultry and egg recalls are not a member: the FSIS site answers 403 to the scout (2026-12-19). Free text is parsed deterministically into allergens, pathogens, hazards, classes, check-digit-valid GTINs, lots and dates, under one hazard and class taxonomy. A check-digit-valid GTIN links a notice to the affected product and never merges two recall events. Name and product matches only propose a reviewed link. Spain's AESAN food alerts (194 since 2025, GREEN reuse notice) and Denmark's Fødevarestyrelsen recall notices (512 since 2021-06, EAN barcodes on about half) join as free-text members, linked to RappelConso by check-digit-valid GTIN and by reviewed brand pairs; Italy (browser challenge), Belgium (non-commercial terms) and Sweden (current notices only) are parked."
     sources:
       - fda-recalls
       - fda-company-announcements
@@ -23107,123 +24598,204 @@ datasets:
       - widen-hc-public-advisories
       - widen-nz-medsafe-recall-actions
       - fr-rappelconso-v2
+      - widen2-es-aesan-food-alerts
+      - widen2-dk-fvst-food-recalls
     join_keys:
       - key: manufacturer name and product name in the same year (Medsafe device recall action to an openFDA device recall record; review only)
         between:
           - widen-nz-medsafe-recall-actions
           - fda-openfda-device-recalls
-        measured: '7/20 seeded Medsafe device recall actions of 2026 have an openFDA device recall of the same product by the same manufacturer in 2026 (4 with initiation dates within three weeks); 1 further candidate was a different product, 8 manufacturers had openFDA recalls but none of the product among the 25 read, and 4 had none (evidence/2026-11-29/widen_handcheck.json)'
+        measured: 7/20 seeded Medsafe device recall actions of 2026 have an openFDA device recall of the same product by the same manufacturer in 2026 (4 with initiation dates within three weeks); 1 further candidate was a different product, 8 manufacturers had openFDA recalls but none of the product among the 25 read, and 4 had none (evidence/2026-11-29/widen_handcheck.json)
         mode: candidate
-        reviewed: { correct: 7, checked: 20 }
+        reviewed:
+          correct: 7
+          checked: 20
       - key: cited Health Canada notice URL on an advisory page (advisory to a CFIA food recall notice; both are rows of the same Health Canada index, so not an independent link)
         between:
           - widen-hc-public-advisories
           - ca-recalls-food-health-open-data
-        measured: '1/20 read advisory pages links to a CFIA notice of the index (advisory 74162 on caffeinated energy drinks cites CFIA notice 73848); 5 notice links on 3 of the 20 pages resolve in the index, the other 4 to further advisories; 17 pages link to no other notice (evidence/2026-11-28/widen_handcheck.json)'
+        measured: 1/20 read advisory pages links to a CFIA notice of the index (advisory 74162 on caffeinated energy drinks cites CFIA notice 73848); 5 notice links on 3 of the 20 pages resolve in the index, the other 4 to further advisories; 17 pages link to no other notice (evidence/2026-11-28/widen_handcheck.json)
         mode: declared
-        reviewed: { correct: 1, checked: 1 }
+        reviewed:
+          correct: 1
+          checked: 1
       - key: Health Canada index NID shared between the cannabis rows and the food and health rows (same file and publisher, not an independent link)
         between:
           - widen-hc-cannabis-recalls
           - ca-recalls-food-health-open-data
-        measured: '0/104 cannabis and controlled-substance rows share a NID with any other row of the index: they are further notices of the same register, not second copies, and no notice-to-notice link was found (evidence/2026-11-25/widen_measure.json)'
+        measured: "0/104 cannabis and controlled-substance rows share a NID with any other row of the index: they are further notices of the same register, not second copies, and no notice-to-notice link was found (evidence/2026-11-25/widen_measure.json)"
         mode: candidate
       - key: FDA recall number (openFDA device recall product_res_number vs device enforcement recall_number; same publisher, not an independent link)
         between:
           - fda-openfda-device-recalls
           - fda-recalls
-        measured: '40/40 seeded device recall records posted 2026-07-09 to 2026-11-05 are found in the device enforcement endpoint by recall number, all 40 with the same event number and firm; 20/20 read pairs carry the same product description (evidence/2026-11-23/widen_handcheck.json)'
+        measured: 40/40 seeded device recall records posted 2026-07-09 to 2026-11-05 are found in the device enforcement endpoint by recall number, all 40 with the same event number and firm; 20/20 read pairs carry the same product description (evidence/2026-11-23/widen_handcheck.json)
         mode: declared
-        reviewed: { correct: 20, checked: 20 }
+        reviewed:
+          correct: 20
+          checked: 20
       - key: agency cited in the CFS Source of Information field, then product, hazard and date compared by hand (Hong Kong CFS alert vs FDA enforcement report)
         between:
           - hk-cfs-food-alerts-datagovhk
           - fda-recalls
-        measured: '1/1 CFS alert citing the FDA (2025_581, Gerber teething sticks) resolves to FDA enforcement reports F-0578-2025 and F-0579-2025; 54 CFS alerts parsed (evidence/2026-11-15/widen_handcheck.json)'
+        measured: 1/1 CFS alert citing the FDA (2025_581, Gerber teething sticks) resolves to FDA enforcement reports F-0578-2025 and F-0579-2025; 54 CFS alerts parsed (evidence/2026-11-15/widen_handcheck.json)
         mode: candidate
-        reviewed: { correct: 1, checked: 1 }
+        reviewed:
+          correct: 1
+          checked: 1
       - key: agency cited in the CFS Source of Information field, then product, hazard and date compared by hand (Hong Kong CFS alert vs UK FSA alert)
         between:
           - hk-cfs-food-alerts-datagovhk
           - uk-fsa-food-alerts
-        measured: '1/1 CFS alert citing the FSA (2025_587, hollow chocolate egg, metal) resolves to FSA-PRIN-18-2025 (evidence/2026-11-15/widen_handcheck.json)'
+        measured: 1/1 CFS alert citing the FSA (2025_587, hollow chocolate egg, metal) resolves to FSA-PRIN-18-2025 (evidence/2026-11-15/widen_handcheck.json)
         mode: candidate
-        reviewed: { correct: 1, checked: 1 }
+        reviewed:
+          correct: 1
+          checked: 1
       - key: agency cited in the CFS Source of Information field, then product, hazard and date compared by hand (Hong Kong CFS alert vs Health Canada and CFIA notice)
         between:
           - hk-cfs-food-alerts-datagovhk
           - ca-recalls-food-health-open-data
-        measured: '1/1 CFS alert citing Canadian authorities (2025_581) resolves to Health Canada index NID 76890 (CFIA, 2025-01-31) (evidence/2026-11-15/widen_handcheck.json)'
+        measured: 1/1 CFS alert citing Canadian authorities (2025_581) resolves to Health Canada index NID 76890 (CFIA, 2025-01-31) (evidence/2026-11-15/widen_handcheck.json)
         mode: candidate
-        reviewed: { correct: 1, checked: 1 }
+        reviewed:
+          correct: 1
+          checked: 1
       - key: recalling firm name + product tokens, dates within 30 days (Ireland FSAI alert vs UK FSA alert)
         between:
           - fsai-food-alerts
           - uk-fsa-food-alerts
-        measured: '11/26 candidate pairs (distinctive title token, dates within 30 days) are the same recall event on hand check, covering 6 distinct events; the other 15 share only a generic word such as cheese or frozen (evidence/2026-10-24/fsai-recalls/handcheck.json)'
+        measured: 11/26 candidate pairs (distinctive title token, dates within 30 days) are the same recall event on hand check, covering 6 distinct events; the other 15 share only a generic word such as cheese or frozen (evidence/2026-10-24/fsai-recalls/handcheck.json)
         mode: candidate
-        reviewed: { correct: 11, checked: 26 }
+        reviewed:
+          correct: 11
+          checked: 26
       - key: recalling firm name + product tokens, enforcement date within -30 to +150 days of the announcement (FDA company announcement vs openFDA enforcement report)
         between:
           - fda-company-announcements
           - fda-recalls
-        measured: '126/258 company announcements dated 2026-01-01 or later match an openFDA enforcement report by firm, product token and date window; the other 149 were not separated into a missing enforcement report and a missing shared product token. All 12 randomly chosen matches agree on firm, product and date (evidence/2026-10-19/fda-announcements/handcheck.json); this is a read of the agreeing fields, not an independent check'
+        measured: 126/258 company announcements dated 2026-01-01 or later match an openFDA enforcement report by firm, product token and date window; the other 149 were not separated into a missing enforcement report and a missing shared product token. All 12 randomly chosen matches agree on firm, product and date (evidence/2026-10-19/fda-announcements/handcheck.json); this is a read of the agreeing fields, not an independent check
         mode: candidate
-        reviewed: { correct: 12, checked: 12 }
+        reviewed:
+          correct: 12
+          checked: 12
       - key: GTIN/UPC (check-digit-valid, Health Canada notice detail page vs FDA code_info)
         between:
           - ca-recalls-food-health-open-data
           - fda-recalls
-        measured: '5/29 Health Canada notices fetched (9 hand-correct plus 20 random recent CFIA) carry a UPC that appears in an FDA record; 4/6 of the hand-correct notices with a UPC matched'
+        measured: 5/29 Health Canada notices fetched (9 hand-correct plus 20 random recent CFIA) carry a UPC that appears in an FDA record; 4/6 of the hand-correct notices with a UPC matched
         mode: declared
       - key: recalling firm name + product tokens, reviewed for same hazard and date
         between:
           - ca-recalls-food-health-open-data
           - fda-recalls
-        measured: '9/80 distinct Health Canada notices with a candidate pair were the same recall event on hand check (4,000 FDA rows, 2,364 HC notices since 2023-12)'
+        measured: 9/80 distinct Health Canada notices with a candidate pair were the same recall event on hand check (4,000 FDA rows, 2,364 HC notices since 2023-12)
         mode: candidate
-        reviewed: { correct: 9, checked: 80 }
+        reviewed:
+          correct: 9
+          checked: 80
       - key: recalling firm name + product tokens, dates within 120 days
         between:
           - uk-fsa-food-alerts
           - fda-recalls
-        measured: '0/7 distinct FSA notices with a candidate pair were the same recall event on hand check; no FDA number or GTIN in any of 1,359 FSA items'
+        measured: 0/7 distinct FSA notices with a candidate pair were the same recall event on hand check; no FDA number or GTIN in any of 1,359 FSA items
         mode: candidate
-        reviewed: { correct: 0, checked: 7 }
+        reviewed:
+          correct: 0
+          checked: 7
       - key: recalling firm name + product tokens, FDA recall initiation within -120 to +120 days of the weekly list (MHRA Field Safety Notice entry vs openFDA device enforcement report)
         between:
           - widen-uk-mhra-drug-device-alerts
           - fda-recalls
-        measured: '154/277 FSN entries in the 27 MHRA weekly lists of 2026-01 to 2026-06 have a candidate openFDA device enforcement report (11,399 device rows since 2023); 12/20 random pairs are the same recall event on hand check (same manufacturer, device and model, FSN and FDA initiation dates aligned), 4 uncertain (same model, no MHRA hazard text), 4 wrong (evidence/2026-11-16/widen_handcheck.json)'
+        measured: 154/277 FSN entries in the 27 MHRA weekly lists of 2026-01 to 2026-06 have a candidate openFDA device enforcement report (11,399 device rows since 2023); 12/20 random pairs are the same recall event on hand check (same manufacturer, device and model, FSN and FDA initiation dates aligned), 4 uncertain (same model, no MHRA hazard text), 4 wrong (evidence/2026-11-16/widen_handcheck.json)
         mode: candidate
-        reviewed: { correct: 12, checked: 20 }
+        reviewed:
+          correct: 12
+          checked: 20
       - key: recalling firm name + product tokens, FDA recall initiation within -365 to +180 days (MHRA medicines recall or device safety alert vs openFDA drug or device enforcement report)
         between:
           - widen-uk-mhra-drug-device-alerts
           - fda-recalls
-        measured: '6/197 MHRA alerts since 2024 (166 medicines, 31 device/NatPSA) have a candidate pair against 3,412 drug and 11,399 device rows since 2023; 1/6 is the same recall event (EL(25)A/28 Kimmtrak potency recall, batch series 3D009AA expiry 31/03/2026, matches D-0614-2025); 0/153 check-digit-valid MHRA GTINs from 86 alerts appear in openFDA code_info or product text; no alert cites an FDA or Health Canada notice (evidence/2026-11-16/widen_handcheck.json)'
+        measured: 6/197 MHRA alerts since 2024 (166 medicines, 31 device/NatPSA) have a candidate pair against 3,412 drug and 11,399 device rows since 2023; 1/6 is the same recall event (EL(25)A/28 Kimmtrak potency recall, batch series 3D009AA expiry 31/03/2026, matches D-0614-2025); 0/153 check-digit-valid MHRA GTINs from 86 alerts appear in openFDA code_info or product text; no alert cites an FDA or Health Canada notice (evidence/2026-11-16/widen_handcheck.json)
         mode: candidate
-        reviewed: { correct: 1, checked: 6 }
+        reviewed:
+          correct: 1
+          checked: 6
       - key: GTIN-14 with a valid GS1 check digit (RappelConso identification_produits vs openFDA food enforcement code_info and product_description); links a notice to the product, never merges recall events
         between:
           - fr-rappelconso-v2
           - fda-recalls
-        measured: '13/9,379 RappelConso food notices with a valid GTIN share one with an openFDA food enforcement report (29,681 rows, 13,121 distinct valid GTINs): 20 shared GTINs, 20 FDA recall numbers, two events (Strauss/Elite confectionery Salmonella 2022: 11 notices, 19 FDA numbers; Vergani pandoro PTFE fragments 2026: 2 notices, H-0540-2026); all-zero codes excluded. 21/21 pairs are the same product with the same hazard on hand check (evidence/2026-12-19/widen_handcheck.json)'
+        measured: "13/9,379 RappelConso food notices with a valid GTIN share one with an openFDA food enforcement report (29,681 rows, 13,121 distinct valid GTINs): 20 shared GTINs, 20 FDA recall numbers, two events (Strauss/Elite confectionery Salmonella 2022: 11 notices, 19 FDA numbers; Vergani pandoro PTFE fragments 2026: 2 notices, H-0540-2026); all-zero codes excluded. 21/21 pairs are the same product with the same hazard on hand check (evidence/2026-12-19/widen_handcheck.json)"
         mode: declared
-        reviewed: { correct: 21, checked: 21 }
+        reviewed:
+          correct: 21
+          checked: 21
       - key: RappelConso brand token (5+ letters, rare on both sides) in the FSA alert title, product names or reporting business, alert within 45 days of the notice (France DGCCRF notice vs UK FSA alert; review only)
         between:
           - fr-rappelconso-v2
           - uk-fsa-food-alerts
-        measured: '113/14,249 RappelConso food notices pair with 39 FSA base alerts (1,395 alerts), 50 alert x brand units; 16/39 alerts are the same recall event on hand check (15 distinct events, e.g. Ferrero Kinder Salmonella 2022, Monts & Terroirs Morbier STEC 2023, Al''Fez tahini 2024, Nestle Alfamino 2026), 1 uncertain, 22 share only a common word such as ocean, coeur or party (evidence/2026-12-19/widen_handcheck.json)'
+        measured: 113/14,249 RappelConso food notices pair with 39 FSA base alerts (1,395 alerts), 50 alert x brand units; 16/39 alerts are the same recall event on hand check (15 distinct events, e.g. Ferrero Kinder Salmonella 2022, Monts & Terroirs Morbier STEC 2023, Al'Fez tahini 2024, Nestle Alfamino 2026), 1 uncertain, 22 share only a common word such as ocean, coeur or party (evidence/2026-12-19/widen_handcheck.json)
         mode: candidate
-        reviewed: { correct: 16, checked: 39 }
+        reviewed:
+          correct: 16
+          checked: 39
+      - key: GTIN-13/EAN with a valid GS1 check digit (Fødevarestyrelsen notice EAN or stregkode vs RappelConso identification_produits); links a notice to the product, never merges recall events
+        between:
+          - widen2-dk-fvst-food-recalls
+          - fr-rappelconso-v2
+        measured: "1/92 Danish notices with a valid EAN (174 notices read, 2025-01-01 to 2026-12-18; 160 distinct GTINs) shares 4 GTINs with 3 RappelConso food notices (14,249 notices, 10,621 GTINs): FROSTY POCKET slush drinks, glycerol E422 above the limit, Denmark 2026-09-23, France 2026-09-18 and 2026-09-25; 12/12 pairs the same product and hazard on hand check (evidence/2026-12-20/widen2_handcheck.json)"
+        mode: declared
+        reviewed:
+          correct: 12
+          checked: 12
+      - key: GTIN-13/EAN with a valid GS1 check digit (AESAN alert codigo de barras vs RappelConso identification_produits); links an alert to the product, never merges recall events
+        between:
+          - widen2-es-aesan-food-alerts
+          - fr-rappelconso-v2
+        measured: 1/16 AESAN alerts with a valid barcode (194 alerts 2025-01-02 to 2026-12-18; 21 distinct GTINs) shares GTIN 03179071000978 with RappelConso 2025-05-0128 (Cellier des Dauphins Côtes du Rhône, glass in bottles; Spain 2025-05-30, France 2025-05-19); 1/1 the same product and hazard on hand check (evidence/2026-12-20/widen2_handcheck.json)
+        mode: declared
+        reviewed:
+          correct: 1
+          checked: 1
+      - key: GTIN-13/EAN with a valid GS1 check digit (Fødevarestyrelsen and AESAN notices vs openFDA food enforcement code_info and product_description)
+        between:
+          - widen2-dk-fvst-food-recalls
+          - fda-recalls
+        measured: 0/92 Danish notices and 0/16 AESAN alerts with a valid barcode share one with the openFDA food enforcement reports (29,681 rows, 13,121 distinct valid GTINs) (evidence/2026-12-20/widen2_measure.json)
+        mode: declared
+      - key: AESAN brand token (5+ letters, rare on both sides) in the RappelConso brand, notice within 45 days (Spain AESAN alert vs France DGCCRF notice; review only)
+        between:
+          - widen2-es-aesan-food-alerts
+          - fr-rappelconso-v2
+        measured: 32/194 AESAN alerts pair with a RappelConso food notice (66 alert x notice units); 23/32 alerts are the same recall event on hand check (e.g. Jean Perrin Morbier STEC 2025, Tony's Chocolonely stones 2025, Valldan and Can Duran fuet Salmonella, Danone and Babybio infant formula cereulide 2026, Hakubaku soba mustard 2026), 1 uncertain (Knorr soups, foreign bodies, different products), 8 share only a common word such as collection, nutrition, sensation or medina (evidence/2026-12-20/widen2_handcheck.json)
+        mode: candidate
+        reviewed:
+          correct: 23
+          checked: 32
+      - key: AESAN brand token (5+ letters, rare on both sides) in the FSA alert title, product names or reporting business, alert within 45 days (Spain AESAN alert vs UK FSA alert; review only)
+        between:
+          - widen2-es-aesan-food-alerts
+          - uk-fsa-food-alerts
+        measured: 3/194 AESAN alerts pair with an FSA alert (1,395 alerts); 1/3 is the same recall event on hand check (Tony's Chocolonely stone fragments, AESAN 2025-04-04 and FSA-PRIN-17-2025); Milka (different product and importer) and a Japanese-word pair are wrong (evidence/2026-12-20/widen2_handcheck.json)
+        mode: candidate
+        reviewed:
+          correct: 1
+          checked: 3
+      - key: Fødevarestyrelsen brand label, product name or recalling firm token (5+ letters, rare on both sides) in the RappelConso brand, notice within 45 days (Denmark notice vs France DGCCRF notice; review only)
+        between:
+          - widen2-dk-fvst-food-recalls
+          - fr-rappelconso-v2
+        measured: 5/174 Danish notices pair with a RappelConso food notice; 1/5 is the same recall event on hand check (Yörükoglu Narli Cevizli Sucuk, Ponceau 4R/E124 above the limit, Denmark 2025-06-11, RappelConso 2025-06-0148); 4 share only words such as royal, premier or limousine. 0/1 Danish-FSA pairs correct (evidence/2026-12-20/widen2_handcheck.json)
+        mode: candidate
+        reviewed:
+          correct: 1
+          checked: 5
     taxonomy:
-      - 'agency: FDA | HC-CFIA | HC | FSA | FSANZ | FSAI | CFS-HK | MHRA | DGCCRF; jurisdiction: US | CA | UK | AU-NZ | IE | HK | FR'
-      - 'product_class: food | drug | device | natural-health-product | veterinary | biologic'
-      - 'hazard: undeclared-allergen | pathogen | foreign-material | chemical-contaminant | labelling | cgmp-deviation | mislabelled | other'
-      - 'severity: FDA Class I-III | CFIA Class 1-3 | Health Canada Type I-III | MHRA Class 1-3 recall (Class 4 is a defect notice, not a recall), kept verbatim and mapped to I | II | III'
-      - 'allergen and pathogen: FSA allergen and pathogenRisk values verbatim, others extracted from the reason text'
+      - "agency: FDA | HC-CFIA | HC | FSA | FSANZ | FSAI | CFS-HK | MHRA | DGCCRF; jurisdiction: US | CA | UK | AU-NZ | IE | HK | FR"
+      - "product_class: food | drug | device | natural-health-product | veterinary | biologic"
+      - "hazard: undeclared-allergen | pathogen | foreign-material | chemical-contaminant | labelling | cgmp-deviation | mislabelled | other"
+      - "severity: FDA Class I-III | CFIA Class 1-3 | Health Canada Type I-III | MHRA Class 1-3 recall (Class 4 is a defect notice, not a recall), kept verbatim and mapped to I | II | III"
+      - "allergen and pathogen: FSA allergen and pathogenRisk values verbatim, others extracted from the reason text"
     agent_questions:
       - Is this UPC, lot or NDC under a recall in the US, Canada, the UK or Australia, and what is the hazard and class?
       - Was this US food recall also issued in Canada, and by whom and when?
@@ -23244,8 +24816,7 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-19/widen_measure.py
       - docs/sources/pipeline/evidence/2026-12-19/widen_measure.json
       - docs/sources/pipeline/evidence/2026-12-19/widen_handcheck.json
-    next_action: 'Extend the Health Canada rights record to the food/health slice and detail pages; build a notice-detail extractor for UPC, lot and best-before; write the ADR-0013 record for the RappelConso food slice and archive its export; require a shared hazard class in the RappelConso-FSA candidate rule; link the UK FSA API record, not its alertURL (HTTP 410 since the FSA site move). PARKED members (FSIS 403 again on 2026-12-19, RASFF key) re-screened from Worker egress.'
-
+    next_action: Extend the Health Canada rights record to the food/health slice and detail pages; build a notice-detail extractor for UPC, lot and best-before; write the ADR-0013 record for the RappelConso food slice and archive its export; require a shared hazard class in the RappelConso-FSA candidate rule; link the UK FSA API record, not its alertURL (HTTP 410 since the FSA site move). PARKED members (FSIS 403 again on 2026-12-19, RASFF key) re-screened from Worker egress.
   - key: public-procurement-notices
     name: Public tender and contract-award notices (CA, UK, EU), CPV/UNSPSC classified, supplier-registry linked
     category: procurement
@@ -30533,3 +32104,475 @@ datasets:
       - docs/sources/pipeline/evidence/2026-12-19/vemis_measure.json
       - docs/sources/pipeline/evidence/2026-12-19/vemis_handcheck.json
     next_action: "Test group and engine family names are printed by both agencies and link automatically at the certificate-family level; models covered are compared, not merged. Parse all 1,169 MY2019-2027 ZEV order PDFs and find the non-ZEV order PDF paths; load the EPA archives (1979-2013 LD, 1982-2016 HD) and the test results certification region; join CARB OFCI to EPA nonroad CI. Re-try fueleconomy.gov (emissions.csv efid) and EEA discodata (type-approval numbers) when they answer; look for Canada (ECCC) and EU type-approval registers as further members."
+
+  - key: minimum-wage-rates
+    name: "Minimum wage rates: statutory minimum wages by jurisdiction and worker class from US DOL, GOV.UK, ESDC Canada, Nova Scotia, Oregon BOLI, Eurostat, ILOSTAT and OECD"
+    category: labour
+    entity: "one statutory minimum wage rate in force for a jurisdiction and worker class: jurisdiction (country, state/province, region or city; ISO 3166-1/-2 code), rate and currency, unit (hourly, daily, weekly, monthly), worker class (adult, youth age band, tipped cash wage, apprentice, training, experience), effective date and end date, legal citation, indexation rule, and the publisher that states it"
+    stage: SCREENED
+    description: "One record per rate in force, keyed to jurisdiction + worker class + effective date. National and state publishers carry the dated rates in prose or CSV: DOL WHD (53 state statements, a 1968-2024 history of 55 jurisdictions and a 65-row tipped table, no effective dates), GOV.UK (41 hourly rates for 8 age/apprentice classes from April 2019 to the forthcoming April 2027), ESDC (597 Canadian rates 1965 to 2027-04-01), Nova Scotia (159 typed rows) and Oregon BOLI (12 dated three-region rows plus the CPI rule). Eurostat (39 countries, half-yearly from 1999), ILOSTAT (175 countries, 1980-2026) and OECD (37 countries, calendar-year averages 1960-2025) corroborate. Measured 2026-12-20: ESDC and Nova Scotia agree on 63/63 dated rates; DOL and BOLI on 3/3 current Oregon rates and 8/9 years; GOV.UK reproduces OECD's UK averages 6/6; Eurostat and ILOSTAT agree on 742/780 country-years; OECD and Eurostat on 133/141. No register identifier names a rate, so every join is a reviewed candidate on jurisdiction + date + rate."
+    sources:
+      - mwage-us-dol-whd-state-minimum-wage
+      - mwage-govuk-nmw-rates
+      - mwage-esdc-canada-historical-minimum-wage
+      - mwage-nova-scotia-minimum-wage
+      - mwage-oregon-boli-schedule
+      - mwage-eurostat-earn-mw-cur
+      - mwage-ilostat-minimum-wage
+      - mwage-oecd-minimum-wages
+    join_keys:
+      - key: ESDC jurisdiction Nova Scotia + effective_date + hourly rate = Nova Scotia effective_date + minimum_wage_rate (candidate; shared attributes, no rate identifier)
+        between:
+          - mwage-esdc-canada-historical-minimum-wage
+          - mwage-nova-scotia-minimum-wage
+        measured: 63/63 ESDC Nova Scotia rates (1965-02-20 to 2026-10-01) have a Nova Scotia row with the same date and rate (32/32 since 2000). Hand check 6/6 the same rate and class; pre-1972 ESDC sex and zone variants sit in free-text notes that Nova Scotia types.
+        mode: candidate
+        reviewed:
+          correct: 6
+          checked: 6
+      - key: DOL Oregon state statement and history year column = Oregon BOLI schedule rate (candidate; US state + region + rate, DOL gives no effective date)
+        between:
+          - mwage-us-dol-whd-state-minimum-wage
+          - mwage-oregon-boli-schedule
+        measured: 3/3 current DOL Oregon rates equal BOLI's 1 July 2026 row ($15.55 standard, $16.80 Portland metro, $14.55 nonurban); 8/9 DOL history years 2016-2024 equal BOLI's standard rate in force on 31 December (2017 differs, DOL 9.75 vs BOLI 10.25 from 2017-07-01). Hand check 3/4 correct, 1 DOL discrepancy.
+        mode: candidate
+        reviewed:
+          correct: 3
+          checked: 4
+      - key: GOV.UK National Living Wage by April period = OECD GBR hourly calendar-year average (candidate; country + year + derived rate)
+        between:
+          - mwage-govuk-nmw-rates
+          - mwage-oecd-minimum-wages
+        measured: 6/6 OECD UK hourly values 2020-2025 equal round(0.25 x NLW from April of the previous year + 0.75 x NLW from April of the year, 2) from GOV.UK (e.g. 2025 12.02 from £11.44 and £12.21). Hand check 3/3 correct.
+        mode: candidate
+        reviewed:
+          correct: 3
+          checked: 3
+      - key: DOL Federal (FLSA) year column = OECD USA hourly (candidate; country + year + rate)
+        between:
+          - mwage-us-dol-whd-state-minimum-wage
+          - mwage-oecd-minimum-wages
+        measured: 30/36 years equal; the 6 others (1991, 1996, 1997, 2007, 2008, 2009) are mid-year federal increases that OECD averages over the year (2009 6.86) while DOL shows the 1 January value (6.55). Hand check 1/2 equal, 1 a convention difference.
+        mode: candidate
+        reviewed:
+          correct: 1
+          checked: 2
+      - key: Eurostat geo (ISO 3166-1 alpha-2, EL/UK) + year + monthly national-currency value = ILOSTAT ref_area (ISO alpha-3) + year + monthly local-currency value (candidate)
+        between:
+          - mwage-eurostat-earn-mw-cur
+          - mwage-ilostat-minimum-wage
+        measured: 742/780 country-years in 31 countries (1999-2026) equal Eurostat's 1 January or 1 July value (90/90 for 2024-2026); all 38 differences are pre-euro years of LV, SK, MT, SI and LT. Hand check 3/4 the same rate, 1 a currency-conversion difference.
+        mode: candidate
+        reviewed:
+          correct: 3
+          checked: 4
+      - key: OECD monthly EUR (country + year) = Eurostat national-currency value when 1 January and 1 July values are equal (candidate)
+        between:
+          - mwage-oecd-minimum-wages
+          - mwage-eurostat-earn-mw-cur
+        measured: 133/141 euro-area country-years since 2015 in 15 countries are equal. Hand check 2/3 the same rate; DE 2015 is the same EUR 8.50 hourly rate under a different hours convention.
+        mode: candidate
+        reviewed:
+          correct: 2
+          checked: 3
+    taxonomy:
+      - "jurisdiction level: country (ISO 3166-1) | state/province (ISO 3166-2) | region/zone within a state (e.g. Oregon Portland metro, standard, nonurban) | city/county ordinance | federal sector (Canada federal jurisdiction)"
+      - "worker class: adult/general | age band (under 18, 18-20, 21-22, 21+, 23+, 25+) | apprentice | tipped (cash wage, maximum tip credit, tip-credit prohibited) | inexperienced/training | small employer | sector or occupation order | historical sex-differentiated rate"
+      - "unit: hourly | daily | weekly | monthly (and payments per year, e.g. 14) | annual; currency ISO 4217"
+      - "validity: effective date, end date (day before the next rate), forthcoming yes/no, announced-but-unquantified (indexation rule only)"
+      - "indexation rule: fixed statutory schedule | CPI indexation (index, reference months, rounding) | annual review body (Low Pay Commission, Fair Work Commission) | none"
+      - "publisher role: issuing jurisdiction (statutory) | national compiler (DOL, ESDC) | international statistical compiler (Eurostat, ILOSTAT, OECD; period values or averages, not dated rates)"
+    agent_questions:
+      - "What is the minimum wage for a tipped worker in Oregon on 2027-01-01, and from what date does the next rate apply? (measured: $15.55 standard / $16.80 Portland metro / $14.55 nonurban from 2026-07-01, tip credits illegal; next change 2027-07-01 by CPI rule, amount not yet published)"
+      - "What will the UK National Living Wage and the 18-20 and apprentice rates be from April 2027? (measured: £13.21, £11.27, £8.31 on GOV.UK)"
+      - "What was the Nova Scotia minimum wage on 2026-01-01, and when did it change? (measured: $16.50 from 2025-10-01, $16.75 from 2026-04-01, $17.00 from 2026-10-01; ESDC and Nova Scotia agree)"
+      - "Which EU countries changed their minimum wage mid-year in 2026, and by how much? (measured: Eurostat S1 vs S2, e.g. France 1,823 to 1,867 EUR per month)"
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/mwage_handcheck.json
+    next_action: "Coverage is strong for national rates and thin for sub-national dated rates: only Oregon (BOLI) and Nova Scotia are measured below the national level, DOL gives US state rates without effective dates, and Australia (Fair Work Ombudsman and Commission) answered HTTP 403. The confirmed-join graph has two components (US/UK/international and Canada). Next: add the other state labour departments with dated schedules (California DIR, Washington L&I, New York DOL, the Canadian provinces) and city ordinances, parse DOL's tipped table into cash wage and tip credit, add legislation.gov.uk statutory instruments for UK legal citations and pre-2019 rates, connect ESDC to ILOSTAT or OECD for Canada, and read the ILO and OECD terms from another route before RIGHTS_DETERMINED."
+
+  - key: air-carrier-safety-bans
+    name: "Air carrier safety bans: EU Air Safety List, its Official Journal regulations, the UK Air Safety List and EASA Part-TCO authorisations, linked to the carrier by ICAO airline designator"
+    category: aviation
+    entity: "one air carrier (or a State's whole oversight system) banned, restricted or authorised for safety reasons: carrier name, ICAO three-letter designator, AOC number, State of the operator, list (EU Annex A full ban, EU Annex B restriction, EU State-wide entry, UK ban, UK permitted exception, EASA TCO authorisation), restriction text (aircraft types and registrations), date of listing and legal citation"
+    stage: SCREENED
+    description: "One record per carrier per list, plus one per State-wide entry. The Commission's Excel of 10 December 2026 lists 145 Annex A carriers and 2 Annex B carriers with AOC number and ICAO designator (84 known, 63 Unknown), under 16 all-carrier State entries and a named-carrier Russia entry. The 50 Official Journal acts since 2006 (CELLAR, 2.8 million characters of prose) give the legal citation and the recitals explaining each listing. The UK list (GOV.UK prose, 23 State sections, 130 named banned airlines) carries no identifiers. EASA lists 752 authorised third-country operators. Wikidata P230 supplies designators for linking. Measured 2026-12-20: 73/84 EU designators resolve to a Wikidata item (68 in the same State); 73 UK entries match EU carriers by name within State (71 confirmed); the 16 EU all-carrier States are all-carrier on the UK list too, which adds Russia and Kyrgyzstan; no EU-listed carrier holds an EASA TCO authorisation. FAA IASA (HTTP 403) and ICAO Doc 8585 (paid) are parked."
+    sources:
+      - acban-eu-air-safety-list
+      - acban-eu-oj-amending-regulations
+      - acban-uk-air-safety-list
+      - acban-easa-tco-authorisations
+      - acban-wikidata-airline-icao
+    join_keys:
+      - key: EU annex ICAO airline designator = Wikidata P230 ICAO airline designator, kept only when the Wikidata item's country is the State of the operator and it has no dissolution date (declared; identifies the carrier)
+        between:
+          - acban-eu-air-safety-list
+          - acban-wikidata-airline-icao
+        measured: "73/84 EU carriers with a three-letter designator resolve to a Wikidata P230 value; 68 to an item in the same State. Hand check of the 68: 58 confirmed the same carrier, 9 items have no English label, 1 uncertain (GAK). Of the 5 other-State hits, 3 are the right carrier without a country and 2 are wrong (TEJ, a dissolved Mexican carrier; UVT, an Indonesian carrier, while Wikidata gives UVT Aero the code BUG). 10 designators hit two items, 6 of them a dissolved carrier elsewhere."
+        mode: declared
+      - key: Official Journal annex ICAO airline designator = Commission Excel ICAO airline designator (declared; the same carrier entry)
+        between:
+          - acban-eu-oj-amending-regulations
+          - acban-eu-air-safety-list
+        measured: 84/84 Excel designators appear in the annex of Implementing Regulation (EU) 2026/2791 (10 December 2026), and 84/84 in the Commission's English PDF.
+        mode: declared
+      - key: carrier legal name within the same State of the operator, legal-form words removed (EU annex vs UK list)
+        between:
+          - acban-eu-air-safety-list
+          - acban-uk-air-safety-list
+        measured: 73/134 UK named entries match one of 147 EU carriers in the same State (72 banned on both; Iran Air restricted on both). Hand check 71/73 the same carrier; 2 unconfirmed (UK 'Aircompany Armenia' and 'Utair Limited', which the UK lists beside 'Armenia Airways' and 'Utair Aviation').
+        mode: candidate
+        reviewed:
+          correct: 71
+          checked: 73
+      - key: State of the operator under an all-carrier entry, State names normalised (EU annex vs UK list)
+        between:
+          - acban-eu-air-safety-list
+          - acban-uk-air-safety-list
+        measured: 16/16 EU all-carrier States are all-carrier on the UK list; the UK adds Russia and Kyrgyzstan (the EU names 22 Russian carriers and none from Kyrgyzstan). 22 States have an entry on both lists; Algeria (Air Express Algeria, EU only) and Kyrgyzstan (UK only) differ. Hand check 16/16 the same State.
+        mode: candidate
+        reviewed:
+          correct: 16
+          checked: 16
+      - key: UK airline name within State = Wikidata item label within country, legal-form words removed (attaches ICAO designators to the UK list)
+        between:
+          - acban-uk-air-safety-list
+          - acban-wikidata-airline-icao
+        measured: 61/134 UK named entries match a Wikidata P230 item label in the same country. Hand check 55/61 the same carrier; 1 wrong (Congo Airways to Air Congo), 4 with two candidate items, 1 unconfirmed.
+        mode: candidate
+        reviewed:
+          correct: 55
+          checked: 61
+      - key: AOC number within the same State of the operator (EU annex vs EASA TCO report) (declared; the certificate identifies the carrier)
+        between:
+          - acban-eu-air-safety-list
+          - acban-easa-tco-authorisations
+        measured: 0/146 EU carriers with an AOC number appear among 752 EASA TCO authorisations in the same State, as expected for banned carriers.
+        mode: declared
+      - key: EU all-carrier State entry exception text = EASA TCO holder in that State (review of carrier name)
+        between:
+          - acban-eu-air-safety-list
+          - acban-easa-tco-authorisations
+        measured: 1/1 EASA TCO holders in a State under an EU all-carrier entry (TAAG-LINHAS AEREAS DE ANGOLA, AGO-0001) is the carrier the EU Angola entry excepts ('with the exception of TAAG Angola Airlines and Heli Malongo'). Hand check 1/1.
+        mode: candidate
+        reviewed:
+          correct: 1
+          checked: 1
+    taxonomy:
+      - "list: EU Annex A full ban | EU Annex B operational restriction | EU State-wide entry (all carriers of a State) | UK ban | UK permitted exception | EASA Part-TCO authorised | FAA IASA Category 1 / Category 2 (parked)"
+      - "scope: named carrier | all carriers certified by a State (oversight system) | named carriers of a State (Russia)"
+      - "restriction: aircraft type restricted, registration marks (and serial numbers), State of registry; or 'all fleet except' a listed set"
+      - "identifier quality: ICAO designator known / Unknown; AOC number known / Unknown; AOC leading zeros lost in the Excel"
+      - "event (from Official Journal recitals and GOV.UK change history): listed, delisted, restriction changed, consultation opened; with CELEX number and date"
+    agent_questions:
+      - "Is carrier ICAO KMF (Kam Air, Afghanistan) allowed to fly into the EU or the UK? (measured: banned on both, EU Annex A AOC 001, UK Afghanistan entry)"
+      - "Which aircraft of Iran Air or Air Koryo may still operate into the EU, and does the UK agree? (measured: same restriction text on both lists)"
+      - "Which States' entire carrier fleets are banned from the EU but not the UK, or the other way round? (measured: 16 on both; Russia and Kyrgyzstan UK-only)"
+      - "When and why was this carrier first listed, and under which regulation? (measured: 50 acts with recitals; the first act naming each current carrier spans 2006 to 2026)"
+      - "Does this operator hold an EASA third-country operator authorisation? (measured: 752 authorised; none of the 147 EU-listed carriers)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/acban_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/acban_handcheck.json
+    next_action: Parse every Official Journal act's recitals into dated listing events (the Excel has no dates), take AOC numbers from the PDF, attach Wikidata designators to UK entries after review, snapshot the EASA TCO report daily, and retry FAA IASA from Worker egress so the State-level comparison with FAA Category 2 can be measured. Confirm the EUR-Lex reuse notice before RIGHTS_DETERMINED.
+
+  - key: audit-firm-registry
+    name: "Audit firm registry: PCAOB-registered audit firms and their issuer engagements (Form AP, inspection reports, SEC 10-K auditor cover facts, 8-K auditor changes, UK statutory audit register), linked by PCAOB firm ID and SEC CIK"
+    category: finance
+    entity: "one registered public-company audit firm and its issuer audit engagements: PCAOB firm ID, firm names, country and issuing city, engagements by issuer CIK and fiscal period with other participating firms, inspection reports (Part I.A deficiency rate, audit areas, standards), auditor changes from 8-K Item 4.01, and the firm's UK statutory audit registration where one exists"
+    stage: SCREENED
+    description: "One record per audit firm keyed by its PCAOB firm ID, with one engagement row per issuer CIK and fiscal period. Form AP (PCAOB bulk file, updated daily) carries 158,174 engagement filings by 748 firms for 34,832 issuers since 2017-02-01, with other participating firms. PCAOB inspection data sets list 4,373 reports for 1,260 firms (2004 to 2026-10-22) with 14,182 Part I.A deficiency rows; the report PDFs add the narrative. SEC 10-K inline XBRL cover tags give the auditor's name, firm ID and location for each annual report, and 8-K Item 4.01 (sec-8k-events) gives auditor changes. Measured 2026-12-20: 41/43 sampled 10-K firm IDs match Form AP on CIK, firm ID and fiscal period. 94/100 former auditor names in 8-K 4.01 filings resolve to one firm ID, 83 of them confirmed by a Form AP row for the same CIK. 13/20 UK-located PCAOB firms match a UK register firm by name (11/13 confirmed by city). Engagement partner and signer names in Form AP are excluded. The PCAOB members are provisional AMBER: their Terms of Use permit distribution of public materials but forbid commercial exploitation of the website and automated gathering, which the rights record must reconcile."
+    sources:
+      - audfirm-pcaob-form-ap
+      - audfirm-pcaob-inspection-reports
+      - audfirm-sec-10k-dei-auditor
+      - sec-8k-events
+      - audfirm-uk-audit-register
+    join_keys:
+      - key: SEC 10-K dei:AuditorFirmId with the filing's SEC CIK = Form AP PCAOB firm ID with Issuer CIK (declared; PCAOB firm ID identifies the firm, SEC CIK the issuer)
+        between:
+          - audfirm-sec-10k-dei-auditor
+          - audfirm-pcaob-form-ap
+        measured: 41/43 inline-XBRL 10-Ks (seeded 50 of 102 issuers in the round 43 Item 4.01 sample) have a Form AP row with the same CIK, the same firm ID and a fiscal period end equal to the 10-K report date. The 2 misses are a 10-K cover typo (6104; Form AP files the same audit under 6108) and firm 7002, which has no Form AP yet.
+        mode: declared
+      - key: Form AP PCAOB firm ID = inspection data set Registration ID (declared; same PCAOB firm ID)
+        between:
+          - audfirm-pcaob-form-ap
+          - audfirm-pcaob-inspection-reports
+        measured: 623/748 Form AP firm IDs have at least one inspection report (1,260 registration IDs inspected since 2004, many no longer filing).
+        mode: declared
+      - key: 8-K Item 4.01 former/new auditor name -> PCAOB firm ID via Form AP and inspection firm names, disambiguated by the issuer CIK's Form AP rows (candidate)
+        between:
+          - sec-8k-events
+          - audfirm-pcaob-form-ap
+        measured: '94/100 former auditor names in the 120 Item 4.01 filings of sec8k_assess.json resolve to one firm ID (95 match at least one; 21 are network names shared by several firm IDs), and 83 of the 94 are confirmed by a Form AP row for the same issuer CIK. New auditors resolve 67/94 (14 already confirmed by Form AP; most new engagements have no Form AP yet). Unmatched names are extraction errors (for example "Transaction, Haynie & Company") or renamed firms. Hand check of 20 resolved names: 12 correct, 6 unconfirmed new engagements, 2 uncertain, 0 wrong.'
+        mode: candidate
+        reviewed:
+          correct: 12
+          checked: 20
+      - key: Form AP UK firm name plus issuing city = UK register firm name and main-office town (candidate)
+        between:
+          - audfirm-pcaob-form-ap
+          - audfirm-uk-audit-register
+        measured: 13/20 PCAOB firm IDs located in the United Kingdom (10 lead auditors, 10 more named only as other participants) match a register firm by normalised name; network names match 2 to 7 register entries (Ireland, Jersey, Guernsey, Isle of Man), and a register entry in the Form AP city exists for 11. Hand check 11/13 correct, 1 wrong (KPMG AUDIT PLC), 1 uncertain. The 7 misses are renamed firms (Mazars LLP, Moore Stephens, Saffery Champness, Nexia Smith & Williamson, MacIntyre Hudson, Cooper Parry) and PricewaterhouseCoopers AS LLP.
+        mode: candidate
+        reviewed:
+          correct: 11
+          checked: 13
+      - key: 8-K Item 4.01 former auditor (resolved to a firm ID by name) = the issuer's last 10-K dei:AuditorFirmId filed before the 8-K (candidate)
+        between:
+          - sec-8k-events
+          - audfirm-sec-10k-dei-auditor
+        measured: 30/39 issuers whose last 10-K predates the 8-K name the former auditor's firm ID on that 10-K; both 10-Ks filed after the 8-K name the new auditor (2/2). Misses are unresolved or wrong 8-K names, one 10-K firm ID typo and 10-Ks older than an intervening change.
+        mode: candidate
+    taxonomy:
+      - "firm: PCAOB firm ID, names over time, country, issuing cities, global network, CPAB and UK register cross-registration"
+      - "engagement: issuer CIK, audit report type (issuer, investment company, employee benefit plan), fiscal period end, audit report date, issuing office, other participating firms with percentage or range"
+      - "auditor change (8-K 4.01): dismissed, resigned, declined, engaged; former and new firm ID; disagreements and reportable events flags"
+      - "inspection: report date, release number, inspection type (annual, triennial), Part I.A audits and rate, audit area, auditing standard, Part I.B, public quality control criticism"
+    agent_questions:
+      - Who audits issuer CIK X, since which fiscal period, and from which office?
+      - Is the auditor of CIK X a PCAOB-registered firm, and what did its latest PCAOB inspection report find (Part I.A deficiency rate, audit areas)?
+      - "This 8-K says the company dismissed firm A and engaged firm B: what are their PCAOB firm IDs and inspection histories?"
+      - Which other audit firms took part in the audit of CIK X, and with what share?
+      - Which issuers did PCAOB firm ID N audit in fiscal 2025?
+    scores:
+      agent_demand: 4
+      rights_clarity: 3
+      acquisition_ease: 5
+      structuring_value: 4
+      freshness: 5
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/audfirm_handcheck.json
+    next_action: "Screened 2026-12-20. First settle the PCAOB rights in a rights record: the Terms of Use permit distribution of Public Materials but forbid commercial exploitation of the website without written consent and forbid automated gathering. If that cannot be reconciled, ask the PCAOB for written consent; until then the dataset has only the SEC and UK register members. Then: a daily Form AP snapshot with the person columns dropped at ingest; quarterly inspection data sets plus PDFs to R2; the dei auditor tags for every annual report since 2021; and the 8-K 4.01 resolver (name to firm ID, disambiguated by Form AP for the same CIK, with review for unconfirmed matches). Keep the reviewed UK register link. CPAB (RED, business use forbidden) and RASR (Cloudflare challenge) stay parked."
+
+  - key: chemical-toxicity-reference-values
+    name: "Chemical toxicity reference values: EPA IRIS, ATSDR minimal risk levels and the EPA screening-level compilation"
+    category: environment-health
+    entity: "one health-based toxicity reference value for a chemical, identified by its CAS registry number and value type: oral reference dose (RfD), inhalation reference concentration (RfC), oral slope factor, inhalation unit risk or ATSDR minimal risk level (acute, intermediate, chronic); the value and units, the critical effect or endpoint, the point of departure and uncertainty factors, the assessing body, the assessment date and status, and the source document"
+    stage: SCREENED
+    description: One record per (chemical, value type, assessing body, duration). EPA IRIS publishes the assessment list and the Advanced Search value tables (point of departure, uncertainty and modifying factors, confidence, principal study) with per-assessment Summary PDFs as the free-text evidence; ATSDR publishes the Minimal Risk Levels table (route, duration, value, uncertainty factor, endpoint, draft or final, profile cover date); the EPA Regional Screening Level summary table compiles values from both plus PPRTV, HEAST, Cal EPA and OPP, each with a source code. The CAS registry number names the same substance in every member, so it links automatically at the substance level; class and group rows and synonymous trade names are marked, and a compiled value never overwrites the assessing body's own current value.
+    sources:
+      - carc-epa-iris-assessments
+      - toxrv-epa-iris-summary-documents
+      - toxrv-atsdr-mrl-table
+      - toxrv-epa-rsl-toxicity-values
+    join_keys:
+      - key: CAS registry number of an EPA IRIS assessment present in the ATSDR MRL table
+        between:
+          - carc-epa-iris-assessments
+          - toxrv-atsdr-mrl-table
+        measured: 142/204 ATSDR MRL CAS numbers carry an IRIS toxicity value (IRIS has 451 CAS numbers with a value); 51 chemicals have both a chronic oral IRIS RfD and a chronic oral ATSDR MRL, 21 of them identical, 22 with IRIS stricter and 8 with ATSDR stricter (median ratio 1.0); hand check 19/20 the same substance, 1 a class row (evidence/2026-12-20/toxrv_handcheck.json)
+        mode: declared
+      - key: CAS registry number of an EPA IRIS assessment present in the EPA RSL summary table
+        between:
+          - carc-epa-iris-assessments
+          - toxrv-epa-rsl-toxicity-values
+        measured: 445/451 IRIS CAS numbers with a value are in the 851 of the RSL summary table; of the 325 RfDo values the RSL keys to IRIS, 307 could be compared and 304 agree (arsenic 7440-38-2, RDX 121-82-4 and cyanide 57-12-5 differ); of the RfCi values keyed to IRIS, 82/83 agree; hand check 20/20 the same substance (evidence/2026-12-20/toxrv_handcheck.json)
+        mode: declared
+      - key: CAS registry number of an ATSDR minimal risk level present in the EPA RSL summary table
+        between:
+          - toxrv-atsdr-mrl-table
+          - toxrv-epa-rsl-toxicity-values
+        measured: "148/163 chemicals with an oral MRL in mg/kg/day are in the RSL summary table; of the 30 RfDo values the RSL keys to ATSDR (A or T), 24 could be compared and 23 equal the ATSDR MRL (lindane 58-89-9 differs: the RSL uses 8e-07 against ATSDR's acute oral MRL of 0.003)"
+        mode: declared
+      - key: CAS registry number printed in the EPA IRIS Summary document for that assessment
+        between:
+          - carc-epa-iris-assessments
+          - toxrv-epa-iris-summary-documents
+        measured: 12/12 sampled IRIS Summary PDFs print the CAS number of their assessment; 12/12 carry the Reference Dose section, the critical effect and the uncertainty factors behind the table value and 10/12 name the principal study
+        mode: declared
+    taxonomy:
+      - "value type: oral reference dose (RfD) | inhalation reference concentration (RfC) | oral slope factor | inhalation unit risk | minimal risk level | tolerable or acceptable daily intake"
+      - "duration: acute | intermediate | subchronic | chronic"
+      - "route: oral | inhalation | dermal | radiation"
+      - "assessing body: EPA IRIS | EPA PPRTV | EPA HEAST | EPA OPP | EPA OW | ATSDR | Cal EPA | other"
+      - "status: final | draft or provisional | archived | superseded"
+      - "effect basis: cancer | noncancer"
+    agent_questions:
+      - "What is the chronic oral RfD for CAS 7440-38-2 from EPA IRIS and from ATSDR, and how do they differ? (measured: IRIS 6e-05 mg/kg-day, uncertainty factor 3, ischemic heart disease and type 2 diabetes, updated 01/13/2025; ATSDR chronic oral MRL 3e-04 mg/kg/day, uncertainty factor 3, dermal endpoint, cover date 08/2007)"
+      - "Which toxicity value does the EPA screening-level table use for this chemical, and whose assessment is it? (measured: 695 RfDo values with a source code - IRIS 326, PPRTV 121, PPRTV screening 87, OPP 48, HEAST 29, ATSDR 29, Cal EPA 15)"
+      - "What uncertainty factor and critical effect support this reference dose? (measured: 405 of 412 IRIS RfD rows carry an uncertainty factor and 403 a point of departure; every one of the 475 ATSDR MRLs carries an uncertainty factor and an endpoint)"
+      - "Is the compiled value still the assessing body's current value? (measured: 3 of 307 RSL RfDo values keyed to IRIS, and 1 of 83 RfCi values, disagree with the current IRIS value)"
+      - "Is this ATSDR value final or provisional, and from which profile edition? (measured: 454 final and 21 draft rows, cover dates 06/1995 to 10/2026)"
+      - "What cancer slope factor or inhalation unit risk does IRIS give, and by what extrapolation method? (measured: 92 slope factors and 146 unit risks over 157 weight-of-evidence rows, 156 with an extrapolation method)"
+    scores:
+      agent_demand: 5
+      rights_clarity: 3
+      acquisition_ease: 4
+      structuring_value: 5
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 4
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/toxrv_handcheck.json
+    next_action: "Screened 2026-12-20 with four members (three publishers' value sets: IRIS, ATSDR and the EPA compilation). Next: archive the IRIS Advanced Search tables, the ATSDR listing and PDF and the RSL workbooks in R2 and add them to tooling/snapshots/plans.json; extract the 572 IRIS Summary documents; normalise ppm and ppb inhalation MRLs to mg/m3; mark class and group rows (PBDEs) so no class value is published against one congener; and keep every value keyed to (CAS, value type, body, duration) with its assessment date, so a compilation can never overwrite a current assessment. Rights: EPA and ATSDR members stay AMBER until the ADR-0013 records are written; JECFA is RED (CC BY-NC-SA 3.0 IGO) and Health Canada is parked behind an archived-web interstitial."
+
+  - key: research-data-repositories
+    name: "Research data repositories: re3data registry records, DataCite repository accounts and CoreTrustSeal certifications, linked by re3data DOI and r3d id"
+    category: research
+    entity: "one research data repository: name, re3data id and DOI, FAIRsharing DOI, DataCite account, host institution ROR id and country, subjects, content types, data access and licence types, PID systems, APIs, CoreTrustSeal certification (validity and assessment DOI)"
+    stage: SCREENED
+    description: "One record per repository, keyed to its re3data id and DOI. re3data lists 3,553 repositories under CC0 with subjects, licences, access, PID systems, APIs and host-institution ROR ids. DataCite lists 4,669 repository accounts; 276 cite a re3data DOI and all 276 resolve. CoreTrustSeal lists 304 certificates (176 current) whose CC-BY-4.0 assessment PDFs are free text (median 88,096 characters) and cite the repository's r3d id in 17 of 22 read; all 17 resolve. Measured 2026-12-20: re3data records none of those 17 as CoreTrustSeal-certified, so certification must come from CoreTrustSeal. FAIRsharing needs a login, OpenDOAR answers a Cloudflare 403 and Wikidata rate-limited the scout."
+    sources:
+      - rdrepo-re3data
+      - rdrepo-datacite-repositories
+      - rdrepo-coretrustseal-certificates
+    join_keys:
+      - key: DataCite repository re3data DOI = re3data repository DOI (10.17616/R3...; declared, the account cites its registry record)
+        between:
+          - rdrepo-datacite-repositories
+          - rdrepo-re3data
+        measured: 276/276 distinct re3data DOIs cited by 281 DataCite repository accounts resolve to the 3,553-entry re3data list; 176 also have the same normalised name. Hand check 15/15 of seeded name-differing pairs link the declared repository (2 at operator level, 1 to a predecessor record).
+        mode: declared
+      - key: CoreTrustSeal assessment cites re3data repository id (r3d1NNNNNNNN or 10.17616 DOI) = re3data repository id (declared; the assessment cites its registry record)
+        between:
+          - rdrepo-coretrustseal-certificates
+          - rdrepo-re3data
+        measured: 17/22 assessments read as text (seeded 25 of 176 current certificates) cite an r3d id, and 17/17 resolve in the re3data list; 13 have the same website host on both sides. Hand check 17/17 the same repository (4 host differences are renames or operator hosts).
+        mode: declared
+      - key: DataCite provider ROR id = re3data institution ROR id (declared; same host institution, for DOI-matched repositories)
+        between:
+          - rdrepo-datacite-repositories
+          - rdrepo-re3data
+        measured: 26/31 DOI-matched repositories with a ROR id on both sides agree (54 pairs with a parsed re3data record).
+        mode: declared
+      - key: CoreTrustSeal repository website host = DataCite repository URL host (candidate; a shared host only proposes a link)
+        between:
+          - rdrepo-coretrustseal-certificates
+          - rdrepo-datacite-repositories
+        measured: 60/176 current certificates share a website host with a DataCite repository account; 19 of those accounts already list CoreTrustSeal. Hand check 49/60 the same repository; 11 are shared hosts with several accounts, parents or tenants.
+        mode: candidate
+        reviewed:
+          correct: 49
+          checked: 60
+    taxonomy:
+      - "subject: DFG subject classification as published by re3data (e.g. 2 Life Sciences > 21 Biology), mapped to a top-level discipline"
+      - "access and licence: data access open | restricted | embargoed | closed; data licence family CC | CC0 | Public Domain | ODC | OGL | Copyrights | other"
+      - "persistent identifiers: DOI | hdl | ARK | URN | PURL | IGSN | none"
+      - "certification: CoreTrustSeal (valid until, assessment DOI) | RatSWD | DINI | WDS | DSA | CLARIN | other | none"
+      - "repository type: institutional | disciplinary | multidisciplinary | project-related | governmental | other (DataCite); content types per re3data"
+      - "machine access: REST | OAI-PMH | SWORD | FTP | SPARQL | OpenDAP | NetCDF | none"
+      - "host institution: ROR id and ISO country"
+    agent_questions:
+      - "Which CoreTrustSeal-certified, open-access repositories in Europe take life-science data under a CC licence and mint DOIs? (measured proxy: 18 of 135 parsed re3data records meet open + CC + DOI + European institution + life-science subject; certification taken from the 176 current CoreTrustSeal certificates)"
+      - "Is repository X CoreTrustSeal-certified, until when, and where is its assessment? (measured: 304 certificates with valid-until and assessment DOI)"
+      - "What is repository X's re3data record, DataCite account and host-institution ROR id? (measured: 276 DataCite accounts resolve by re3data DOI; 26/31 ROR ids agree)"
+      - "Does repository X offer an API or OAI-PMH endpoint and which PID system does it use? (measured: 35/80 sampled re3data records list an API, 39/80 a PID system)"
+    scores:
+      agent_demand: 4
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 3
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/rdrepo_handcheck.json
+    next_action: Harvest all 3,553 re3data XML records incrementally, pull the DataCite repository and provider pages nightly, and read all 304 CoreTrustSeal assessments to extract the cited r3d id and the licence, PID and designated-community answers. Ask DataCite whether repository account records fall under the Data File CC0 waiver before RIGHTS_DETERMINED. Retry Wikidata (re3data repository ID property) and OpenDOAR from Worker egress; FAIRsharing stays parked behind its login.
+
+  - key: emissions-trading-installations
+    name: "Emissions trading installations: EU Union Registry, UK ETS Registry and Environment Agency penalties, US EPA GHGRP and CARB MRR, and the Australian Safeguard Mechanism, linked by permit identifier where declared"
+    category: climate
+    entity: "one installation or aircraft operator covered by a greenhouse-gas emissions trading or reporting scheme, with its annual compliance facts: registry and installation id, permit id, operator, activity, location, verified emissions per year, free allocation, surrenders, compliance status, and enforcement or explanation text"
+    stage: SCREENED
+    description: One record per installation (or aircraft operator) per scheme, with annual facts. The EU Union Registry daily extracts cover 25,247 accounts in 32 registries with 2005-2030 yearly rows (12,524 verified 2025 values, 1.16 Gt) and a 2025 compliance code for 15,305. The UK ETS Registry reports 779 installations and 636 aircraft operators with 2021-2025 emissions and surrender status; 545/779 UK installation permits are the same permit as a pre-2021 EU ETS GB installation, so one installation's history runs 2005-2025 across both registries. The Environment Agency publishes 101 UK ETS civil penalties as text. In the US, EPA GHGRP (newest year 2023) and CARB MRR (2008-2025) describe the same California facilities without a shared id (251 linked by ZIP and name, review needed). Australia's Safeguard table covers 228 facilities with baselines and surrenders, and 23 letters explain surrenders above 30%.
+    sources:
+      - ets-eu-union-registry
+      - ets-uk-registry-public-reports
+      - ets-uk-ea-climate-civil-penalties
+      - ets-us-epa-ghgrp-envirofacts
+      - ets-carb-mrr-emissions
+      - ets-au-cer-safeguard-baselines-emissions
+      - ets-au-cer-safeguard-explanation-letters
+    join_keys:
+      - key: UK ETS Registry Permit ID = EU Union Registry PERMIT_IDENTIFIER for GB/XI installations (ETS permit identifier issued by the UK regulator; declared, identifies the installation's greenhouse gas permit)
+        between:
+          - ets-uk-registry-public-reports
+          - ets-eu-union-registry
+        measured: 545/779 UK ETS installation permits (2026-06 compliance report) equal a GB or XI permit identifier among 1,845 in the EUTL operators extract of 2026-12-20, each to exactly one EUTL account; 532 of them have a 2020 EUTL verified-emissions value; 540 share an installation-name word; UK installation ids never equal EUTL ids (0/779). Hand check 20/20 the same installation (same name, EUTL emissions end 2020 and UK emissions start 2021 at a similar level).
+        mode: declared
+      - key: EA civil penalty participant name = UK ETS Registry account holder name (normalised; candidate)
+        between:
+          - ets-uk-ea-climate-civil-penalties
+          - ets-uk-registry-public-reports
+        measured: 71/101 UK ETS penalties match an account holder by normalised name (68 to one account); of 68 surrender-failure penalties with a scheme year, 50 have registry status B or C for that year. Hand check 8/10 corroborated by status, 2 name-only.
+        mode: candidate
+        reviewed:
+          correct: 8
+          checked: 10
+      - key: EPA GHGRP facility name tokens and ZIP = CARB MRR facility name and ZIP (candidate; no shared identifier)
+        between:
+          - ets-us-epa-ghgrp-envirofacts
+          - ets-carb-mrr-emissions
+        measured: 251/634 GHGRP California 2023 facilities match a CARB 2023 row in the same ZIP with at least half of the name words shared (241 ARB IDs); 173 agree on CO2e within 10%, 44 have no direct emissions in the GHGRP sector table. Hand check 18/20 the same facility; the 2 misses are different reporting obligations of one company (SF6 transmission vs electricity importer, transmission vs distribution).
+        mode: candidate
+        reviewed:
+          correct: 18
+          checked: 20
+      - key: CER explanation letter facility name (URL slug) = CER Safeguard table facility name (candidate, same publisher)
+        between:
+          - ets-au-cer-safeguard-explanation-letters
+          - ets-au-cer-safeguard-baselines-emissions
+        measured: 22/23 letters match a 2024-25 table facility by slug, the 23rd (Carborough Downs Coal Mine) by hand. Hand check 23/23.
+        mode: candidate
+        reviewed:
+          correct: 23
+          checked: 23
+    taxonomy:
+      - "scheme: EU ETS | UK ETS | Swiss ETS | California Cap-and-Trade (MRR) | RGGI | Australia Safeguard Mechanism | reporting only (US GHGRP, Canada GHGRP)"
+      - "activity: Annex I activity code (EU 1-10 and 20-47, e.g. 20 combustion of fuels, 29 cement clinker, 10 aircraft operator), UK regulated activity, NAICS or ANZSIC sector mapped to one top-level sector list (power, refining, cement and lime, iron and steel, chemicals, aviation, maritime, oil and gas, mining, waste, other combustion)"
+      - "compliance: compliant (A) | surrendered less than emissions (B) | emissions not entered by deadline (C) | excluded | not applicable; Safeguard net position and >30% ACCU surrender"
+      - "verification: positive | qualified positive | adverse | not verified | assigned emissions level"
+      - "enforcement: civil penalty type (failure to surrender, late report, ultra-small emitter threshold, other) with scheme year and value"
+    agent_questions:
+      - "What were the verified emissions and free allocation of installation X in 2025, and is it compliant? (measured: EUTL 2025 verified emissions for 12,524 accounts, compliance codes for 15,305; UK registry status for 1,415 accounts)"
+      - "What is the full 2005-2025 emissions history of a UK installation across the EU ETS and the UK ETS? (measured: 545/779 UK permits continue an EUTL GB permit)"
+      - "Was this UK ETS participant penalised, for what, and how much? (measured: 101 UK ETS penalties in text, 71 matched to a registry account by name)"
+      - "Does this California facility also report to the US GHGRP, and do the numbers agree? (measured: 251/634 linked for review, 173 within 10%)"
+      - "Which Australian Safeguard facilities exceeded their baseline in 2024-25 and why did they surrender more than 30% ACCUs? (measured: 149 above baseline, 23 explanation letters)"
+    scores:
+      agent_demand: 5
+      rights_clarity: 4
+      acquisition_ease: 4
+      structuring_value: 4
+      freshness: 4
+      low_onboarding_cost: 4
+      poor_existing_access: 3
+    evidence:
+      - docs/sources/pipeline/research-2026-12-20.md
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.py
+      - docs/sources/pipeline/evidence/2026-12-20/ets_measure.json
+      - docs/sources/pipeline/evidence/2026-12-20/ets_handcheck.json
+    next_action: Snapshot the EUTL daily extracts and the UK registry reports in R2; build the EUTL-UK permit link (declared) into one installation history 2005-2025; parse the EA penalty text and the CER letters; review the GHGRP-CARB name links and add the GHGRP supplier tables. Retry RGGI COATS from Worker egress, find the Swiss FOEN installation publication, and screen Quebec SPEDE, Canada OBPS, Korea ETS and the EEA ETS data viewer. Confirm the EU registry reuse notice and resolve the EA licence conflict before RIGHTS_DETERMINED.

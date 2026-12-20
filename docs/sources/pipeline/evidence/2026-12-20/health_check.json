@@ -1,0 +1,129 @@
+{
+ "run_date": "2026-12-20",
+ "fda_ours": {
+  "categories": [
+   {
+    "category": "device",
+    "recalls": 40768,
+    "latest_report": "2026-12-09"
+   },
+   {
+    "category": "drug",
+    "recalls": 18205,
+    "latest_report": "2026-12-09"
+   },
+   {
+    "category": "food",
+    "recalls": 29679,
+    "latest_report": "2026-12-09"
+   }
+  ],
+  "last_successful_sync": "2026-12-20T12:17:55.615Z",
+  "source_sync": {
+   "food": {
+    "last_successful_sync": "2026-12-20T12:17:51.379Z",
+    "status": "SUCCEEDED"
+   },
+   "drug": {
+    "last_successful_sync": "2026-12-20T12:17:52.904Z",
+    "status": "SUCCEEDED"
+   },
+   "device": {
+    "last_successful_sync": "2026-12-20T12:17:55.615Z",
+    "status": "SUCCEEDED"
+   }
+  }
+ },
+ "openfda": {
+  "food": {
+   "last_updated": "2026-12-09",
+   "total": 29681,
+   "newest_report_date": "20261209"
+  },
+  "drug": {
+   "last_updated": "2026-12-09",
+   "total": 18207,
+   "newest_report_date": "20261209"
+  },
+  "device": {
+   "last_updated": "2026-12-09",
+   "total": 40769,
+   "newest_report_date": "20261209"
+  }
+ },
+ "product_ours": {
+  "agencies": [
+   {
+    "agency": "CPSC",
+    "notices": 10144,
+    "latest": "2026-12-17",
+    "no_longer_listed": 0
+   },
+   {
+    "agency": "HC",
+    "notices": 5268,
+    "latest": "2026-12-18",
+    "no_longer_listed": 1
+   }
+  ],
+  "last_successful_sync": {
+   "CPSC": "2026-12-20T12:17:57.918Z",
+   "HC": "2026-12-20T12:18:00.880Z"
+  },
+  "declared_cross_agency_links": 362,
+  "source_sync": {
+   "CPSC": {
+    "status": "SUCCEEDED",
+    "window_from": "2026-11-20"
+   },
+   "HC": {
+    "status": "SUCCEEDED",
+    "window_from": "full"
+   }
+  }
+ },
+ "cpsc_source": {
+  "rows": 10144,
+  "distinct_recall_ids": 10144,
+  "newest_recall_date": "2026-12-17",
+  "oldest_recall_date": "1973-06-08",
+  "recalls_since_2026_12_01": 39
+ },
+ "hc_source": {
+  "rows": 34562,
+  "by_organization": {
+   "TC": 10047,
+   "Medical devices": 8767,
+   "CFIA": 5376,
+   "Consumer product safety": 5267,
+   "Drugs and health products": 1958,
+   "Communications and Public Affairs Branch": 1814,
+   "Marketed health products": 1164,
+   "Controlled substances and cannabis": 107,
+   "HC": 62
+  },
+  "field_names": [
+   "Archived",
+   "Category",
+   "Issue",
+   "Last updated",
+   "NID",
+   "Organization",
+   "Product",
+   "Recall class",
+   "Title",
+   "URL",
+   "What you should do"
+  ],
+  "newest_last_updated_any_organization": "2026-12-18",
+  "consumer_product_rows": 5267,
+  "consumer_product_newest_last_updated": "2026-12-18"
+ },
+ "hc_source_cdn_copy_plain_url": {
+  "rows": 34555,
+  "newest_last_updated_any_organization": "2026-12-18",
+  "consumer_product_rows": 5267,
+  "consumer_product_newest_last_updated": "2026-12-18"
+ },
+ "requests": 8
+}

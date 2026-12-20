@@ -1,0 +1,1141 @@
+{
+ "as_of": "2026-12-20",
+ "canada_service_page": {
+  "bytes": 2556,
+  "note": "table rendered client-side; static HTML has headers only",
+  "table_data_rows": 0
+ },
+ "colorado": {
+  "data_source": "https://fred.stlouisfed.org/series/STTMINWGCO",
+  "license": {
+   "name": "Public Domain"
+  },
+  "publisher": "Business Intelligence Center of CO",
+  "rows": 59,
+  "years": [
+   "1968",
+   "2026"
+  ]
+ },
+ "dataset": "minimum-wage-rates",
+ "dol_history": {
+  "cells": 2145,
+  "cells_no_state_minimum": 263,
+  "cells_with_a_rate": 1878,
+  "cells_with_footnote_or_multiple_rates": 469,
+  "footnote_paragraphs": 9,
+  "jurisdiction_rows": 55,
+  "tables": 6,
+  "year_columns": 39,
+  "year_range": [
+   "1968",
+   "2024"
+  ]
+ },
+ "dol_state_page": {
+  "basic_minimum_rate_statements": 53,
+  "bytes": 130461,
+  "dollar_amounts": 76,
+  "mentions_effective_or_adjusted": 15,
+  "oregon_statement": "Oregon Basic Minimum Rate (per hour): $15.55 (standard state rate); $16.80 (Portland Metro Area); $14.55 (Non-Urban counties)"
+ },
+ "dol_tipped": {
+  "federal": [
+   "FEDERAL: Fair Labor Standards Act (FLSA)",
+   "$7.25",
+   "$5.12",
+   "$2.13",
+   "More than $30"
+  ],
+  "header": [
+   "Jurisdiction",
+   "Basic Combined Cash & Tip Minimum Wage Rate",
+   "Maximum Tip Credit Against Minimum Wage",
+   "Minimum Cash Wage 1",
+   "Definition of Tipped Employee by Minimum Tips received (monthly unless otherwise specified)"
+  ],
+  "oregon": [
+   "Oregon The Oregon minimum wage varies by region.",
+   "",
+   "",
+   "$15.55 (standard statewide); $16.80 (Portland metro); $14.55 (nonurban counties)",
+   ""
+  ],
+  "page_mentions_effective_date": [],
+  "rows": 65,
+  "rows_with_cash_wage": 58
+ },
+ "esdc": {
+  "columns": [
+   "jurisdiction",
+   "effective_date",
+   "wage",
+   "note"
+  ],
+  "effective_date_range": [
+   "1965-01-01",
+   "2027-04-01"
+  ],
+  "forthcoming_rows_after_today": 1,
+  "frequency": "as_needed",
+  "jurisdictions": [
+   [
+    "Quebec",
+    65
+   ],
+   [
+    "Nova Scotia",
+    63
+   ],
+   [
+    "Prince Edward Island",
+    60
+   ],
+   [
+    "Manitoba",
+    58
+   ],
+   [
+    "New Brunswick",
+    52
+   ],
+   [
+    "Newfoundland and Labrador",
+    50
+   ],
+   [
+    "Ontario",
+    48
+   ],
+   [
+    "Saskatchewan",
+    44
+   ],
+   [
+    "Yukon",
+    41
+   ],
+   [
+    "British Columbia",
+    36
+   ],
+   [
+    "Alberta",
+    34
+   ],
+   [
+    "Northwest Territories",
+    19
+   ],
+   [
+    "Federal",
+    17
+   ],
+   [
+    "Nunavut",
+    10
+   ]
+  ],
+  "license_id": "ca-ogl-lgo",
+  "metadata_modified": "2026-10-04T03:26:35.003609",
+  "note_chars_max": 232,
+  "rows": 597,
+  "rows_with_note": 86,
+  "rows_without_rate": 1
+ },
+ "eurostat": {
+  "dimensions": {
+   "currency": 3,
+   "freq": 1,
+   "geo": 39,
+   "time": 56
+  },
+  "geos": [
+   "BE",
+   "BG",
+   "CZ",
+   "DK",
+   "DE",
+   "EE",
+   "IE",
+   "EL",
+   "ES",
+   "FR",
+   "HR",
+   "IT",
+   "CY",
+   "LV",
+   "LT",
+   "LU",
+   "HU",
+   "MT",
+   "NL",
+   "AT",
+   "PL",
+   "PT",
+   "RO",
+   "SI",
+   "SK",
+   "FI",
+   "SE",
+   "IS",
+   "NO",
+   "CH",
+   "UK",
+   "ME",
+   "MD",
+   "MK",
+   "AL",
+   "RS",
+   "TR",
+   "UA",
+   "US"
+  ],
+  "nac_values": 1564,
+  "status_flags": [
+   [
+    "m",
+    1653
+   ],
+   [
+    "e",
+    56
+   ]
+  ],
+  "time_range": [
+   "1999-S1",
+   "2026-S2"
+  ],
+  "uk_last_period": "2020-S2",
+  "updated": "2026-07-31T11:00:00+0200",
+  "values": 4573
+ },
+ "fetched": {
+  "canada_service_general": {
+   "bytes": 2556,
+   "sha256": "35f62266dbad531286aa9eb83ddbf05d6d4a7e6b6a99957a63a970b9e94a6e52",
+   "url": "https://minwage-salairemin.service.canada.ca/en/general.html"
+  },
+  "co_rows": {
+   "bytes": 4553,
+   "sha256": "5b79c53ed43654fd9a6cfaefc0a9bd39d3ec1db8907f05c4675557d6d8bd49fd",
+   "url": "https://data.colorado.gov/resource/cz77-cmtz.json?$limit=5000"
+  },
+  "co_view": {
+   "bytes": 8637,
+   "sha256": "c6ff6e43dff2d5bc90b4317c254d53c6b526f9bbbe8c9d6619f392cda751d834",
+   "url": "https://data.colorado.gov/api/views/cz77-cmtz.json"
+  },
+  "dol_history": {
+   "bytes": 124637,
+   "sha256": "d298d7cbc5bc0d9b5b686cda71f6ac7ff3fef1ff8bbc995d3f3ae178812e91dc",
+   "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/history"
+  },
+  "dol_state": {
+   "bytes": 130478,
+   "sha256": "2a6fce5717cfcc5d4de73b1ce90538dd1746d51f4ebe7332e0f330ac7f340181",
+   "url": "https://www.dol.gov/agencies/whd/minimum-wage/state"
+  },
+  "dol_tipped": {
+   "bytes": 91104,
+   "sha256": "c7e3592f76442fe6e5906fd07a66a30ccbad15c4a2b788c492be6421c7fd7d45",
+   "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped"
+  },
+  "esdc_csv": {
+   "bytes": 25415,
+   "sha256": "f3fc04080b17bae68bf9a356b3352d520b015005c05099bfd153eb07d68c4c97",
+   "url": "https://open.canada.ca/data/dataset/390ee890-59bb-4f34-a37c-9732781ef8a0/resource/2ddfbfd4-8347-467d-b6d5-797c5421f4fb/download/wages_general-2.csv"
+  },
+  "esdc_pkg": {
+   "bytes": 7349,
+   "sha256": "b2571fbdc26f77d7f78cc86323092a2c457e3ac0dc04b5b71e4ae80ca11ea8dc",
+   "url": "https://open.canada.ca/data/api/3/action/package_show?id=390ee890-59bb-4f34-a37c-9732781ef8a0"
+  },
+  "eurostat_earn_mw_cur": {
+   "bytes": 74924,
+   "sha256": "31b688420f2a7a4baef52506d6f2072c6f399d87c62f0a92603cfefd779474ef",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_cur?format=JSON&lang=EN"
+  },
+  "govuk_nmw": {
+   "bytes": 39109,
+   "sha256": "b53bc03d611269e3a00f81e78d5aa9ba6ffa98403130b4ddb22f151d2f693b98",
+   "url": "https://www.gov.uk/api/content/national-minimum-wage-rates"
+  },
+  "ilo_cur": {
+   "bytes": 844695,
+   "sha256": "6b19de39a12a3553ddef71968a1df74302e9e94321668f21134bf358a42df655",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAR_INEE_CUR_NB_A&format=.csv"
+  },
+  "ilo_source_dic": {
+   "bytes": 187507,
+   "sha256": "c6973eea69677f3975b78c6c9897b40959a10864727196d82c1fde8044d5d0d4",
+   "url": "https://rplumber.ilo.org/metadata/dic/?var=source&lang=en&format=.csv"
+  },
+  "ilo_toc": {
+   "bytes": 2732403,
+   "sha256": "33ee804c93ae4275903a18bf4b3d0a380d1bd380638877f75e5b90c9963a43d7",
+   "url": "https://rplumber.ilo.org/metadata/toc/indicator/?lang=en&format=.csv"
+  },
+  "ns_rows": {
+   "bytes": 27899,
+   "sha256": "a6b8b89c14304e649a38c3370d4d429579e8f4af0b3a2c898d6920a8bbc91cd2",
+   "url": "https://data.novascotia.ca/resource/nwgz-2j48.json?$limit=5000"
+  },
+  "ns_view": {
+   "bytes": 12454,
+   "sha256": "e029772cd329958f586064255cdd62329ccf5342dec0562bd5a82c751bcbf44f",
+   "url": "https://data.novascotia.ca/api/views/nwgz-2j48.json"
+  },
+  "oecd_mw_curp": {
+   "bytes": 1124677,
+   "sha256": "ce26ef291de081e6663d62afca9e6285e073e986d563651073ee61040f9d9df7",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_EARNINGS@MW_CURP,1.0/all?format=csvfilewithlabels"
+  },
+  "oregon_page": {
+   "bytes": 95007,
+   "sha256": "e149768bcbcf4d6a669f67c391b6aa3113b4855b7d0028a0aeee83e4d3547c2d",
+   "url": "https://www.oregon.gov/boli/workers/pages/minimum-wage.aspx"
+  },
+  "oregon_schedule": {
+   "bytes": 85454,
+   "sha256": "0b72fa5c551e6fc21fa90fff549fd2d5fd81f2df1322e32c2897bf4933db238a",
+   "url": "https://www.oregon.gov/boli/workers/Pages/minimum-wage-schedule.aspx"
+  },
+  "t_dol": {
+   "bytes": 67865,
+   "sha256": "1916573bc69bd7c1a579dc8af3ade23ebf07f4683bc28ef8c512d75644af5838",
+   "url": "https://www.dol.gov/general/aboutdol/copyright"
+  },
+  "t_estat": {
+   "bytes": 173661,
+   "sha256": "0f9f34b5c9490b9e4f84aa0fd816d48cba52429c2f0bbdd819986579697aa6ae",
+   "url": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice"
+  },
+  "t_govuk": {
+   "bytes": 80624,
+   "sha256": "f10ef15c88314326ab6a15c342e731e27283da362b54861a7749712037b870d1",
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "t_ogl": {
+   "bytes": 10450,
+   "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5",
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "t_oglc": {
+   "bytes": 23088,
+   "sha256": "256d78a52c0670fbab5bd9ae9085d10b10917670bd2f28d0cdb1b0a7bb223925",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "t_ogns": {
+   "bytes": 10706,
+   "sha256": "5d8aa5cebe09c12cd560fd39b1ce96967445245cabab73929cd3b4d1577930bb",
+   "url": "https://novascotia.ca/opendata/licence.asp"
+  },
+  "t_or": {
+   "bytes": 108554,
+   "sha256": "0f5705cbfc61cfa80d093ac9c18311149dd8c3ec5f326df3fd733b562a462a1e",
+   "url": "https://www.oregon.gov/pages/terms-and-conditions.aspx"
+  }
+ },
+ "govuk": {
+  "body_chars": 2334,
+  "content_id": "37c3fad5-c0bf-46f7-92a8-ca8642128253",
+  "eligibility_prose_sentences": 8,
+  "headline_rate_by_april": {
+   "2019": 8.21,
+   "2020": 8.72,
+   "2021": 8.91,
+   "2022": 9.5,
+   "2023": 10.42,
+   "2024": 11.44,
+   "2025": 12.21,
+   "2026": 12.71,
+   "2027": 13.21
+  },
+  "periods": [
+   "April 2019 to March 2020",
+   "April 2020 to March 2021",
+   "April 2021 to March 2022",
+   "April 2022 to March 2023",
+   "April 2023 to March 2024",
+   "April 2024 to March 2025",
+   "April 2025 to March 2026",
+   "April 2026",
+   "April 2027"
+  ],
+  "public_updated_at": "2024-10-30T11:07:08+00:00",
+  "rate_cells": 41,
+  "schema_name": "answer",
+  "tables": 4,
+  "updated_at": "2026-11-18T08:33:13+00:00",
+  "worker_classes": [
+   "18 to 20",
+   "21 and over",
+   "21 to 22",
+   "21 to 24",
+   "23 and over",
+   "25 and over",
+   "Apprentice",
+   "Under 18"
+  ]
+ },
+ "ilostat": {
+  "description": "Data refer to the minimum monthly earnings of all employees as of December 31st of each year. Minimum wages are not reported for countries for which collective bargaining is in place for minimum wages. In cases where a national minimum wage is not mandated, the minimum wage in place in the capital or major city is used. In some cases, an average of multiple regional minimum wages is used. In count",
+  "indicator_label": "Monthly minimum wage by currency",
+  "last_update": "19/12/2026 08:07:46",
+  "lcu_rows": 3964,
+  "ref_areas": 175,
+  "rows": 11338,
+  "rows_with_indicator_note": 3964,
+  "source_types": [
+   [
+    "ADM",
+    3509
+   ],
+   [
+    "ILO",
+    262
+   ],
+   [
+    "OE",
+    102
+   ],
+   [
+    "Other",
+    54
+   ],
+   [
+    "ADM-LIR",
+    30
+   ],
+   [
+    "ADM-CA",
+    6
+   ],
+   [
+    "ES",
+    1
+   ]
+  ],
+  "year_range": [
+   "1980",
+   "2026"
+  ]
+ },
+ "joins": {
+  "colorado_vs_dol_not_independent": {
+   "matched": 33,
+   "total": 39
+  },
+  "dol_federal_vs_oecd_usa": {
+   "matched": 30,
+   "mismatches": [
+    {
+     "dol": 3.8,
+     "match": false,
+     "oecd": 4.14,
+     "year": "1991"
+    },
+    {
+     "dol": 4.25,
+     "match": false,
+     "oecd": 4.38,
+     "year": "1996"
+    },
+    {
+     "dol": 4.75,
+     "match": false,
+     "oecd": 4.88,
+     "year": "1997"
+    },
+    {
+     "dol": 5.15,
+     "match": false,
+     "oecd": 5.46,
+     "year": "2007"
+    },
+    {
+     "dol": 5.85,
+     "match": false,
+     "oecd": 6.16,
+     "year": "2008"
+    },
+    {
+     "dol": 6.55,
+     "match": false,
+     "oecd": 6.86,
+     "year": "2009"
+    }
+   ],
+   "total": 36
+  },
+  "dol_vs_oregon_boli": {
+   "current_three_regions": {
+    "boli_2026_07_01": [
+     15.55,
+     16.8,
+     14.55
+    ],
+    "dol_state_page": [
+     15.55,
+     16.8,
+     14.55
+    ],
+    "matched": 3,
+    "total": 3
+   },
+   "history": {
+    "matched": 8,
+    "matched_jan1": 1,
+    "rows": [
+     {
+      "boli_effective": "2016-07-01",
+      "boli_standard_in_force_dec31": 9.75,
+      "boli_standard_in_force_jan1": 9.25,
+      "dol": 9.75,
+      "match": true,
+      "match_jan1": false,
+      "year": "2016"
+     },
+     {
+      "boli_effective": "2017-07-01",
+      "boli_standard_in_force_dec31": 10.25,
+      "boli_standard_in_force_jan1": 9.75,
+      "dol": 9.75,
+      "match": false,
+      "match_jan1": true,
+      "year": "2017"
+     },
+     {
+      "boli_effective": "2018-07-01",
+      "boli_standard_in_force_dec31": 10.75,
+      "boli_standard_in_force_jan1": 10.25,
+      "dol": 10.75,
+      "match": true,
+      "match_jan1": false,
+      "year": "2018"
+     },
+     {
+      "boli_effective": "2019-07-01",
+      "boli_standard_in_force_dec31": 11.25,
+      "boli_standard_in_force_jan1": 10.75,
+      "dol": 11.25,
+      "match": true,
+      "match_jan1": false,
+      "year": "2019"
+     },
+     {
+      "boli_effective": "2020-07-01",
+      "boli_standard_in_force_dec31": 12.0,
+      "boli_standard_in_force_jan1": 11.25,
+      "dol": 12.0,
+      "match": true,
+      "match_jan1": false,
+      "year": "2020"
+     },
+     {
+      "boli_effective": "2021-07-01",
+      "boli_standard_in_force_dec31": 12.75,
+      "boli_standard_in_force_jan1": 12.0,
+      "dol": 12.75,
+      "match": true,
+      "match_jan1": false,
+      "year": "2021"
+     },
+     {
+      "boli_effective": "2022-07-01",
+      "boli_standard_in_force_dec31": 13.5,
+      "boli_standard_in_force_jan1": 12.75,
+      "dol": 13.5,
+      "match": true,
+      "match_jan1": false,
+      "year": "2022"
+     },
+     {
+      "boli_effective": "2023-07-01",
+      "boli_standard_in_force_dec31": 14.2,
+      "boli_standard_in_force_jan1": 13.5,
+      "dol": 14.2,
+      "match": true,
+      "match_jan1": false,
+      "year": "2023"
+     },
+     {
+      "boli_effective": "2024-07-01",
+      "boli_standard_in_force_dec31": 14.7,
+      "boli_standard_in_force_jan1": 14.2,
+      "dol": 14.7,
+      "match": true,
+      "match_jan1": false,
+      "year": "2024"
+     }
+    ],
+    "total": 9
+   }
+  },
+  "esdc_vs_nova_scotia": {
+   "date_found": 63,
+   "matched": 63,
+   "since_2000": {
+    "matched": 32,
+    "total": 32
+   },
+   "total": 63,
+   "unmatched": []
+  },
+  "eurostat_vs_ilostat": {
+   "countries": 31,
+   "country_years": 780,
+   "eq_S1": 534,
+   "eq_S2": 742,
+   "eq_either": 742,
+   "mismatch_before_2005": 26,
+   "mismatch_by_geo": [
+    [
+     "LV",
+     13
+    ],
+    [
+     "SK",
+     10
+    ],
+    [
+     "MT",
+     6
+    ],
+    [
+     "SI",
+     6
+    ],
+    [
+     "LT",
+     3
+    ]
+   ],
+   "mismatch_sample": [
+    {
+     "eq_S1": false,
+     "eq_S2": false,
+     "eurostat_S1": 125,
+     "eurostat_S2": 125,
+     "geo": "LT",
+     "ilo": 104.0,
+     "year": "1999"
+    },
+    {
+     "eq_S1": false,
+     "eq_S2": false,
+     "eurostat_S1": 125,
+     "eurostat_S2": 125,
+     "geo": "LT",
+     "ilo": 113.0,
+     "year": "2000"
+    },
+    {
+     "eq_S1": false,
+     "eq_S2": false,
+     "eurostat_S1": 125,
+     "eurostat_S2": 125,
+     "geo": "LT",
+     "ilo": 127.0,
+     "year": "2001"
+    },
+    {
+     "eq_S1": false,
+     "eq_S2": false,
+     "eurostat_S1": 71,
+     "eurostat_S2": 71,
+     "geo": "LV",
+     "ilo": 80.0,
+     "year": "1999"
+    },
+    {
+     "eq_S1": false,
+     "eq_S2": false,
+     "eurostat_S1": 71,
+     "eurostat_S2": 71,
+     "geo": "LV",
+     "ilo": 88.0,
+     "year": "2000"
+    },
+    {
+     "eq_S1": false,
+     "eq_S2": false,
+     "eurostat_S1": 71,
+     "eurostat_S2": 85,
+     "geo": "LV",
+     "ilo": 111.0,
+     "year": "2001"
+    },
+    {
+     "eq_S1": false,
+     "eq_S2": false,
+     "eurostat_S1": 85,
+     "eurostat_S2": 85,
+     "geo": "LV",
+     "ilo": 100.0,
+     "year": "2002"
+    },
+    {
+     "eq_S1": false,
+     "eq_S2": false,
+     "eurostat_S1": 100,
+     "eurostat_S2": 100,
+     "geo": "LV",
+     "ilo": 108.0,
+     "year": "2003"
+    }
+   ],
+   "recent_2024_2026": {
+    "eq_either": 90,
+    "total": 90
+   },
+   "rule": "ILO monthly LCU (country ISO3, year Y) equal (|diff| <= max(0.5, 0.05%)) to Eurostat NAC Y-S1 or Y-S2",
+   "year_range": [
+    "1999",
+    "2026"
+   ]
+  },
+  "govuk_vs_oecd_gbr": {
+   "matched": 6,
+   "rows": [
+    {
+     "govuk_derived": 8.59,
+     "match": true,
+     "oecd": 8.59,
+     "year": 2020
+    },
+    {
+     "govuk_derived": 8.86,
+     "match": true,
+     "oecd": 8.86,
+     "year": 2021
+    },
+    {
+     "govuk_derived": 9.35,
+     "match": true,
+     "oecd": 9.35,
+     "year": 2022
+    },
+    {
+     "govuk_derived": 10.19,
+     "match": true,
+     "oecd": 10.19,
+     "year": 2023
+    },
+    {
+     "govuk_derived": 11.19,
+     "match": true,
+     "oecd": 11.19,
+     "year": 2024
+    },
+    {
+     "govuk_derived": 12.02,
+     "match": true,
+     "oecd": 12.02,
+     "year": 2025
+    }
+   ],
+   "rule": "OECD GBR hourly (Y) == round(0.25*NLW(April Y-1)+0.75*NLW(April Y), 2)",
+   "total": 6
+  },
+  "oecd_vs_eurostat_euro_area": {
+   "countries": 15,
+   "matched": 133,
+   "mismatch_sample": [
+    {
+     "eurostat": 1626,
+     "geo": "BE",
+     "match": false,
+     "oecd": 1636.6,
+     "year": "2021"
+    },
+    {
+     "eurostat": 1955,
+     "geo": "BE",
+     "match": false,
+     "oecd": 1958.3,
+     "year": "2023"
+    },
+    {
+     "eurostat": 1444,
+     "geo": "DE",
+     "match": false,
+     "oecd": 1440.0,
+     "year": "2015"
+    },
+    {
+     "eurostat": 1444,
+     "geo": "DE",
+     "match": false,
+     "oecd": 1440.0,
+     "year": "2016"
+    },
+    {
+     "eurostat": 1555,
+     "geo": "FR",
+     "match": false,
+     "oecd": 1563.22,
+     "year": "2021"
+    },
+    {
+     "eurostat": 1767,
+     "geo": "FR",
+     "match": false,
+     "oecd": 1772.73,
+     "year": "2024"
+    },
+    {
+     "eurostat": 1999,
+     "geo": "LU",
+     "match": false,
+     "oecd": 2019.0,
+     "year": "2018"
+    },
+    {
+     "eurostat": 2202,
+     "geo": "LU",
+     "match": false,
+     "oecd": 2216.0,
+     "year": "2021"
+    }
+   ],
+   "rule": "OECD monthly EUR (Y) equal to Eurostat NAC when Y-S1 == Y-S2 (no mid-year change), 2015 on",
+   "total": 141
+  }
+ },
+ "nova_scotia": {
+  "classes": [
+   [
+    [
+     "All",
+     "All",
+     "Experienced"
+    ],
+    25
+   ],
+   [
+    [
+     "All",
+     "All",
+     "Inexperienced"
+    ],
+    25
+   ],
+   [
+    [
+     "All",
+     "18+ years of age",
+     "Experienced"
+    ],
+    15
+   ],
+   [
+    [
+     "All",
+     "Underage",
+     "Inexperienced"
+    ],
+    15
+   ],
+   [
+    [
+     "All",
+     "All",
+     "Not Applicable"
+    ],
+    11
+   ],
+   [
+    [
+     "Men",
+     "17+ years of age",
+     null
+    ],
+    9
+   ],
+   [
+    [
+     "Women",
+     "17+ years of age",
+     null
+    ],
+    9
+   ],
+   [
+    [
+     "Men",
+     "Underage",
+     "Inexperienced"
+    ],
+    9
+   ]
+  ],
+  "department": "Labour, Skills and Immigration",
+  "effective_date_range": [
+   "1965-02-20",
+   "2026-10-01"
+  ],
+  "license": {
+   "name": "Nova Scotia Open Government Licence",
+   "termsLink": "http://novascotia.ca/opendata/licence.asp"
+  },
+  "rows": 159,
+  "rows_updated_at": 1790854349,
+  "zones": 6
+ },
+ "oecd": {
+  "measures": [
+   [
+    "Statutory minimum wages",
+    4042
+   ]
+  ],
+  "pay_periods": [
+   [
+    "Annual",
+    1625
+   ],
+   [
+    "Monthly",
+    1189
+   ],
+   [
+    "Hourly",
+    775
+   ],
+   [
+    "Daily",
+    244
+   ],
+   [
+    "Weekly",
+    209
+   ]
+  ],
+  "ref_areas": 37,
+  "rows": 4042,
+  "rows_without_period": 3,
+  "year_range": [
+   "1960",
+   "2025"
+  ]
+ },
+ "oregon_boli": {
+  "indexation_prose": true,
+  "main_page_states_tip_credit_illegal": true,
+  "rows": 12,
+  "table": [
+   {
+    "effective": "2016-01-01",
+    "nonurban": 9.25,
+    "portland_metro": 9.25,
+    "raw": [
+     "$9.25",
+     "$9.25",
+     "$9.25"
+    ],
+    "standard": 9.25
+   },
+   {
+    "effective": "2016-07-01",
+    "nonurban": 9.5,
+    "portland_metro": 9.75,
+    "raw": [
+     "$9.75",
+     "$9.75",
+     "$9.50"
+    ],
+    "standard": 9.75
+   },
+   {
+    "effective": "2017-07-01",
+    "nonurban": 10.0,
+    "portland_metro": 11.25,
+    "raw": [
+     "$10.25",
+     "$11.25",
+     "$10.00"
+    ],
+    "standard": 10.25
+   },
+   {
+    "effective": "2018-07-01",
+    "nonurban": 10.5,
+    "portland_metro": 12.0,
+    "raw": [
+     "$10.75",
+     "$12.00",
+     "$10.50"
+    ],
+    "standard": 10.75
+   },
+   {
+    "effective": "2019-07-01",
+    "nonurban": 11.0,
+    "portland_metro": 12.5,
+    "raw": [
+     "$11.25",
+     "$12.50",
+     "$11.00"
+    ],
+    "standard": 11.25
+   },
+   {
+    "effective": "2020-07-01",
+    "nonurban": 11.5,
+    "portland_metro": 13.25,
+    "raw": [
+     "$12.00",
+     "$13.25",
+     "$11.50"
+    ],
+    "standard": 12.0
+   },
+   {
+    "effective": "2021-07-01",
+    "nonurban": 12.0,
+    "portland_metro": 14.0,
+    "raw": [
+     "$12.75",
+     "$14.00",
+     "$12.00"
+    ],
+    "standard": 12.75
+   },
+   {
+    "effective": "2022-07-01",
+    "nonurban": 12.5,
+    "portland_metro": 14.75,
+    "raw": [
+     "$13.50",
+     "$14.75",
+     "$12.50"
+    ],
+    "standard": 13.5
+   },
+   {
+    "effective": "2023-07-01",
+    "nonurban": 13.2,
+    "portland_metro": 15.45,
+    "raw": [
+     "$14.20",
+     "$15.45",
+     "$13.20"
+    ],
+    "standard": 14.2
+   },
+   {
+    "effective": "2024-07-01",
+    "nonurban": 13.7,
+    "portland_metro": 15.95,
+    "raw": [
+     "$14.70",
+     "$15.95",
+     "$13.70"
+    ],
+    "standard": 14.7
+   },
+   {
+    "effective": "2025-07-01",
+    "nonurban": 14.05,
+    "portland_metro": 16.3,
+    "raw": [
+     "$15.05",
+     "$16.30",
+     "$14.05"
+    ],
+    "standard": 15.05
+   },
+   {
+    "effective": "2026-07-01",
+    "nonurban": 14.55,
+    "portland_metro": 16.8,
+    "raw": [
+     "$15.55",
+     "$16.80",
+     "$14.55"
+    ],
+    "standard": 15.55
+   }
+  ]
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 25,
+  "made_this_run": 5,
+  "source_bodies": 25
+ },
+ "round": "2026-12-20",
+ "status_checks": {
+  "fairwork_commission_annual_wage_reviews": 403,
+  "fairwork_ombudsman_minimum_wages": 403,
+  "ilostat_terms": 403,
+  "nova_scotia_csv_export": 410,
+  "oecd_terms": 403
+ },
+ "terms": {
+  "dol": {
+   "bytes": 67865,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Materials created by the federal government are generally part of the public domain and may be used, reproduced and distributed without permission.": true
+   },
+   "url": "https://www.dol.gov/general/aboutdol/copyright"
+  },
+  "eurostat": {
+   "bytes": 173661,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged.": true
+   },
+   "url": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice"
+  },
+  "govuk": {
+   "bytes": 80624,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Most content on GOV.UK is subject to Crown copyright protection and is published under the Open Government Licence": true
+   },
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "ogl_canada": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "ogl_nova_scotia": {
+   "bytes": 10706,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below.": true
+   },
+   "url": "https://novascotia.ca/opendata/licence.asp"
+  },
+  "ogl_uk": {
+   "bytes": 10450,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application": true
+   },
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "oregon": {
+   "bytes": 108554,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Most information collected by state government is assumed to be open to the public unless specifically exempted.": true
+   },
+   "url": "https://www.oregon.gov/pages/terms-and-conditions.aspx"
+  }
+ }
+}

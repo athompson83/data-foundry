@@ -1,0 +1,174 @@
+{
+ "round": "2026-12-20",
+ "dataset": "minimum-wage-rates",
+ "method": "Each candidate match from mwage_measure.json was read back against both source bodies (the GOV.UK content API body text, the OECD SDMX CSV row, the ESDC CSV row with its note, the Nova Scotia Socrata row with its class columns, the Eurostat JSON-stat cell, the ILOSTAT CSV row, the DOL history table cell and the Oregon BOLI schedule row). A match is 'correct' when both sides state the same statutory rate for the same jurisdiction, worker class and period, after the publisher's stated convention (OECD calendar-year average, ILO value as of year end, Eurostat value on 1 January / 1 July).",
+ "joins": {
+  "govuk_vs_oecd_gbr": {
+   "checked": 3,
+   "correct": 3,
+   "items": [
+    {
+     "year": 2025,
+     "govuk": "April 2024 to March 2025 £11.44; April 2025 to March 2026 £12.21 (21 and over)",
+     "oecd": "GBR H 2025 12.02",
+     "verdict": "correct: 0.25*11.44 + 0.75*12.21 = 12.0175 -> 12.02, the OECD calendar-year average of the National Living Wage"
+    },
+    {
+     "year": 2021,
+     "govuk": "April 2020 to March 2021 £8.72 (25 and over); April 2021 to March 2022 £8.91 (23 and over)",
+     "oecd": "GBR H 2021 8.86",
+     "verdict": "correct: 8.8625 -> 8.86; OECD follows the NLW across the age-band change from 25+ to 23+"
+    },
+    {
+     "year": 2023,
+     "govuk": "April 2022 to March 2023 £9.50; April 2023 to March 2024 £10.42",
+     "oecd": "GBR H 2023 10.19",
+     "verdict": "correct: 10.19"
+    }
+   ],
+   "note": "The match is derived, not a direct equality: OECD publishes no effective date, so OECD alone cannot answer 'from what date'. GOV.UK supplies the dated rates and the youth/apprentice classes OECD does not carry."
+  },
+  "esdc_vs_nova_scotia": {
+   "checked": 6,
+   "correct": 6,
+   "items": [
+    {
+     "esdc": "Nova Scotia,2026-10-01,$17.00",
+     "ns": "2026-10-01 17.00 All/All/Not Applicable",
+     "verdict": "correct, same general rate"
+    },
+    {
+     "esdc": "Nova Scotia,2026-04-01,$16.75",
+     "ns": "2026-04-01 16.75 All/All/Not Applicable",
+     "verdict": "correct"
+    },
+    {
+     "esdc": "Nova Scotia,2019-04-01,$11.55",
+     "ns": "2019-04-01 11.55 Experienced (inexperienced 11.05 also listed)",
+     "verdict": "correct: ESDC carries the experienced (general) rate only; NS adds the inexperienced class"
+    },
+    {
+     "esdc": "Nova Scotia,1965-02-20,$0.80, note 'Women. In Halifax, Dartmouth, New Glasgow and Sydney. $0.70 in Truro, Amherst and Yarmouth. $0.60 elsewhere.'",
+     "ns": "1965-02-20 0.80 Women, 17+, In Halifax, Dartmouth, New Glasgow and Sydney",
+     "verdict": "correct: same class and zone; the ESDC zone and sex detail is only in free-text notes, NS types it"
+    },
+    {
+     "esdc": "Nova Scotia,1965-02-20,$1.05 (Men, Halifax zone in note)",
+     "ns": "1965-02-20 1.05 Men, 17+, Halifax zone",
+     "verdict": "correct"
+    },
+    {
+     "esdc": "Nova Scotia,1966-06-01,$1.10 (Men, Halifax zone in note)",
+     "ns": "1966-06-01 1.10 Men, 17+, Halifax zone",
+     "verdict": "correct"
+    }
+   ],
+   "note": "The script accepts any NS class with the same date and rate; the 6 checked all pair the same class. Pre-1972 rows need the ESDC note parsed into sex and zone before an automatic class alignment."
+  },
+  "eurostat_vs_ilostat": {
+   "checked": 4,
+   "correct": 3,
+   "items": [
+    {
+     "pair": "DE 2026",
+     "eurostat": "2026-S1 2343, 2026-S2 2343 EUR",
+     "ilo": "DEU 2026 2343 (source 'ADM - Minimum Wage Act')",
+     "verdict": "correct"
+    },
+    {
+     "pair": "FR 2026",
+     "eurostat": "2026-S1 1823, 2026-S2 1867",
+     "ilo": "FRA 2026 1867",
+     "verdict": "correct: ILO reports the latest rate of the year, equal to Eurostat's July value after a mid-year SMIC rise"
+    },
+    {
+     "pair": "PL 2026",
+     "eurostat": "2026-S1 4806, 2026-S2 4806 PLN",
+     "ilo": "POL 2026 4806",
+     "verdict": "correct"
+    },
+    {
+     "pair": "LT 1999",
+     "eurostat": "1999-S1 125, S2 125 (NAC)",
+     "ilo": "LTU 1999 104",
+     "verdict": "not the same figure: pre-euro national-currency convention differs (Eurostat restates NAC for later euro adopters); a currency/period mismatch, not a rate disagreement to publish"
+    }
+   ],
+   "note": "742/780 country-years agree. All 38 disagreements are pre-euro years of later euro adopters (LV 1999-2012: 13, SK 1999-2008: 10, MT 1999-2004: 6, SI 1999-2005: 6, LT 1999-2001: 3), where Eurostat and ILO convert the old national currency differently. 90/90 agree for 2024-2026."
+  },
+  "dol_vs_oregon_boli": {
+   "checked": 4,
+   "correct": 3,
+   "items": [
+    {
+     "pair": "current",
+     "dol": "Oregon Basic Minimum Rate (per hour): $15.55 (standard state rate); $16.80 (Portland Metro Area); $14.55 (Non-Urban counties)",
+     "boli": "July 1, 2026 $15.55 $16.80 $14.55",
+     "verdict": "correct (3 regional rates)"
+    },
+    {
+     "pair": "2024",
+     "dol": "Oregon 2024 14.70",
+     "boli": "July 1, 2024 standard $14.70",
+     "verdict": "correct"
+    },
+    {
+     "pair": "2020",
+     "dol": "Oregon 2020 12.00",
+     "boli": "July 1, 2020 standard $12.00",
+     "verdict": "correct"
+    },
+    {
+     "pair": "2017",
+     "dol": "Oregon 2017 9.75",
+     "boli": "July 1, 2017 standard $10.25 (9.75 was in force 2016-07-01 to 2017-06-30)",
+     "verdict": "disagree: DOL's year column is not consistently the end-of-year rate (its federal row shows 1 January values); BOLI's dated schedule must win"
+    }
+   ],
+   "note": "DOL history has no effective dates, so DOL values are claims about a year, not a date. 8/9 Oregon years equal BOLI's rate in force at 31 December; 1/9 equal the 1 January rate."
+  },
+  "dol_federal_vs_oecd_usa": {
+   "checked": 2,
+   "correct": 1,
+   "items": [
+    {
+     "year": 2015,
+     "dol": "Federal (FLSA) 2015 7.25",
+     "oecd": "USA H 2015 7.25",
+     "verdict": "correct"
+    },
+    {
+     "year": 2009,
+     "dol": "Federal 2009 6.55",
+     "oecd": "USA H 2009 6.86",
+     "verdict": "different convention: 6.55 until 2009-07-24 then 7.25; OECD averages the year (about 6.86), DOL shows the 1 January value"
+    }
+   ]
+  },
+  "oecd_vs_eurostat_euro_area": {
+   "checked": 3,
+   "correct": 2,
+   "items": [
+    {
+     "pair": "PT 2025",
+     "eurostat": "2025-S1 1015, 2025-S2 1015 EUR",
+     "oecd": "PRT M 2025 1015 EUR",
+     "verdict": "correct"
+    },
+    {
+     "pair": "ES 2025",
+     "eurostat": "2025-S1 1381, 2025-S2 1381 EUR (14 payments expressed per 12 months)",
+     "oecd": "ESP M 2025 1381.33 EUR",
+     "verdict": "correct: same 12-month equivalent of the 14-payment SMI, Eurostat rounded to the euro"
+    },
+    {
+     "pair": "DE 2015",
+     "eurostat": "2015-S1 1444, 2015-S2 1444",
+     "oecd": "DEU M 2015 1440.0",
+     "verdict": "same EUR 8.50 hourly rate, different hours-per-month convention; not equal as published"
+    }
+   ],
+   "note": "133/141 euro-area country-years (2015 on, no mid-year change visible in Eurostat) agree. The 8 others (BE, DE, FR, LU) were not each checked; the expected causes are a change after 1 July that Eurostat's half-yearly values do not show (OECD averages the year) or a different hours convention (DE 2015-2016, checked)."
+  }
+ }
+}

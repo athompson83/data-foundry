@@ -1,0 +1,434 @@
+{
+ "method": "Held-out deterministic sample: the 44 communications of dsc_assess.json are sorted by (date, url) and positions floor(i*44/20) (i=0..19) are read by hand against the page after the extractor was frozen. The other 24 pages were the development set used to write and tune the rules (two of them, positions 1 and 7, were viewed before the extractor existed); they are not counted. A field is correct when the extracted value equals what the page states, including an empty or null value where the page states nothing; an empty or null value where the page states one counts as wrong. drug names are correct when every extracted name is a drug named on the page and the communication's subject drugs are present; drug_class when the class or therapeutic descriptor is the one the page gives; safety_issue when the phrase (or fallback sentence) names the communication's safety issue; action_type when the primary type is an action this communication takes and is its headline action under the taxonomy; application_numbers when every cited NDA/BLA (body text, Drugs@FDA ApplNo links, label PDF names) is returned and nothing else (the 4 non-empty values were checked against the linked label or Drugs@FDA number: canagliflozin 204042, Ocaliva 207999, Veozah 216578, clozapine 019758).",
+ "checked_communications": 20,
+ "per_field": {
+  "communication_date": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 20,
+   "non_null_correct": 20
+  },
+  "generic_names": {
+   "correct": 14,
+   "checked": 20,
+   "non_null": 14,
+   "non_null_correct": 14
+  },
+  "brand_names": {
+   "correct": 16,
+   "checked": 20,
+   "non_null": 13,
+   "non_null_correct": 13
+  },
+  "drug_class": {
+   "correct": 16,
+   "checked": 20,
+   "non_null": 14,
+   "non_null_correct": 14
+  },
+  "safety_issue": {
+   "correct": 15,
+   "checked": 20,
+   "non_null": 18,
+   "non_null_correct": 15
+  },
+  "action_type": {
+   "correct": 15,
+   "checked": 20,
+   "non_null": 15,
+   "non_null_correct": 13
+  },
+  "removal": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 4,
+   "non_null_correct": 4
+  },
+  "application_numbers": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 4,
+   "non_null_correct": 4
+  }
+ },
+ "communications": [
+  {
+   "position": 0,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/safety-clinical-trial-shows-possible-increased-risk-cancer-weight-loss-medicine-belviq-belviq-xr",
+   "date": "2020-01-14",
+   "title": "Safety clinical trial shows possible increased risk of cancer with weight-loss medicine Belviq, Belviq XR (lorcaserin)",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": false,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "action_type": "page says FDA is 'continuing to evaluate' the trial results (under_evaluation); the evaluation rule lacks 'continuing to evaluate' -> other"
+   }
+  },
+  {
+   "position": 2,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-withdrawal-weight-loss-drug-belviq-belviq-xr-lorcaserin-market",
+   "date": "2020-02-13",
+   "title": "FDA requests the withdrawal of the weight-loss drug Belviq, Belviq XR (lorcaserin) from the market",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 4,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-cautions-against-use-hydroxychloroquine-or-chloroquine-covid-19-outside-hospital-setting-or",
+   "date": "2020-04-24",
+   "title": "FDA cautions against use of hydroxychloroquine or chloroquine for COVID-19 outside of the hospital setting or a clinical trial due to risk of heart rhythm problems",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": false,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "action_type": "use 'should be limited to clinical trial settings or ... hospitalized patients' is a restriction; 'limited to' is not in the restriction rule -> other"
+   }
+  },
+  {
+   "position": 6,
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin",
+   "date": "2020-08-26",
+   "title": "FDA removes Boxed Warning about risk of leg and foot amputations for the diabetes medicine canagliflozin (Invokana, Invokamet, Invokamet XR)",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 8,
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-problems-high-doses-allergy-medicine-diphenhydramine-benadryl",
+   "date": "2020-09-24",
+   "title": "FDA warns about serious problems with high doses of the allergy medicine diphenhydramine (Benadryl)",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": false,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "safety_issue": "'serious problems' (title wording) does not name the issue: serious heart problems, seizures, coma or death at high doses"
+   }
+  },
+  {
+   "position": 11,
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-abuse-and-misuse-nasal-decongestant-propylhexedrine-causes-serious-harm",
+   "date": "2021-03-25",
+   "title": "FDA warns that abuse and misuse of the nasal decongestant propylhexedrine causes serious harm",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": false,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "brand_names": "page states 'only marketed under the brand name Benzedrex'; the title has no parenthesis and no 'What is' heading names it"
+   }
+  },
+  {
+   "position": 13,
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/due-risk-serious-liver-injury-fda-restricts-use-ocaliva-obeticholic-acid-primary-biliary-cholangitis",
+   "date": "2021-05-26",
+   "title": "Due to risk of serious liver injury, FDA restricts use of Ocaliva (obeticholic acid) in primary biliary cholangitis (PBC) patients with advanced cirrhosis",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": false,
+    "safety_issue": false,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "drug_class": "page calls Ocaliva a 'liver disease medicine'; title has no descriptor -> null",
+    "safety_issue": "title 'Due to risk of serious liver injury, FDA restricts ...' is not matched (phrase ends at a comma), fallback sentence says only 'can cause serious harm'"
+   }
+  },
+  {
+   "position": 15,
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy",
+   "date": "2021-07-20",
+   "title": "FDA requests removal of strongest warning against using cholesterol-lowering statins during pregnancy; still advises most pregnant patients should stop taking statins",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 17,
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-getting-alcohol-based-hand-sanitizer-eyes-can-cause-serious-injury",
+   "date": "2021-11-02",
+   "title": "FDA warns that getting alcohol-based hand sanitizer in the eyes can cause serious injury",
+   "correct": {
+    "communication_date": true,
+    "generic_names": false,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": false,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "generic_names": "page names the active ingredient (ethanol, 'specific kinds of alcohol') for alcohol-based hand sanitizers; extractor returns none",
+    "action_type": "FDA states it is 'not making any changes to the Drug Facts label' and continues to monitor; the label rule matched 'Drug Facts label ... currently warns' -> label_change (should be other)"
+   }
+  },
+  {
+   "position": 19,
+   "url": "https://www.fda.gov/drugs/development-approval-process-drugs/fda-investigating-possible-increased-risk-death-lymphoma-medicine-ukoniq-umbralisib",
+   "date": "2022-02-03",
+   "title": "FDA investigating possible increased risk of death with lymphoma medicine Ukoniq (umbralisib)",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 22,
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-possible-increased-risk-death-and-serious-side-effects-cancer-drug-copiktra",
+   "date": "2022-06-30",
+   "title": "FDA warns about possible increased risk of death and serious side effects with cancer drug Copiktra (duvelisib)",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": false,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "action_type": "'continuing to evaluate the safety of Copiktra' is under_evaluation; returned other"
+   }
+  },
+  {
+   "position": 24,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions",
+   "date": "2023-05-11",
+   "title": "FDA updating warnings to improve safe use of prescription stimulants used to treat ADHD and other conditions",
+   "correct": {
+    "communication_date": true,
+    "generic_names": false,
+    "brand_names": false,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "generic_names": "page lists example stimulants (amphetamine/dextroamphetamine, methylphenidate, dextroamphetamine ...) in running text, not a table; none extracted",
+    "brand_names": "same examples give Adderall, Concerta, Dexedrine ...; none extracted"
+   }
+  },
+  {
+   "position": 26,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/update-fdas-ongoing-evaluation-reports-suicidal-thoughts-or-actions-patients-taking-certain-type",
+   "date": "2024-01-11",
+   "title": "Update on FDA’s ongoing evaluation of reports of suicidal thoughts or actions in patients taking a certain type of medicines approved for type 2 diabetes and obesity",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": false,
+    "safety_issue": false,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "drug_class": "page says 'a class of medicines called glucagon-like peptide-1 receptor agonists (GLP-1 RAs)'; class is read only from the title and a 'What is' heading, and this page has neither -> null",
+    "safety_issue": "suicidal thoughts or actions; title has no matched phrase and the page has no question headings -> null"
+   }
+  },
+  {
+   "position": 28,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due",
+   "date": "2024-09-12",
+   "title": "FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant) for hot flashes due to menopause",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": false,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "drug_class": "page states 'drug class called neurokinin 3 (NK3) receptor antagonists' -> null"
+   }
+  },
+  {
+   "position": 30,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-about-rare-serious-allergic-reaction-called-anaphylaxis-multiple-sclerosis",
+   "date": "2025-01-22",
+   "title": "FDA adds Boxed Warning about a rare but serious allergic reaction called anaphylaxis with the multiple sclerosis medicine glatiramer acetate (Copaxone, Glatopa)",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 33,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended",
+   "date": "2025-06-30",
+   "title": "FDA requires expanded labeling about weight loss risk in patients younger than 6 years taking extended-release stimulants for ADHD",
+   "correct": {
+    "communication_date": true,
+    "generic_names": false,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "generic_names": "page names amphetamine and methylphenidate formulations in running text; none extracted"
+   }
+  },
+  {
+   "position": 35,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine",
+   "date": "2025-08-27",
+   "title": "FDA removes risk evaluation and mitigation strategy (REMS) program for the antipsychotic drug Clozapine",
+   "correct": {
+    "communication_date": true,
+    "generic_names": false,
+    "brand_names": false,
+    "drug_class": true,
+    "safety_issue": false,
+    "action_type": false,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "generic_names": "clozapine is in the title without a parenthesis -> none",
+    "brand_names": "Clozaril, Versacloz stated in the body -> none",
+    "safety_issue": "fallback sentence describes the REMS removal, not the issue (severe neutropenia)",
+    "action_type": "primary should be rems_change (removed REMS); the Boxed Warning rule fired first on 'including in a Boxed Warning' (rems_change is in action_labels)"
+   }
+  },
+  {
+   "position": 37,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp",
+   "date": "2026-01-13",
+   "title": "FDA Requests Removal of Suicidal Behavior and Ideation Warning from Glucagon-Like Peptide-1 Receptor Agonist (GLP-1 RA) Medications",
+   "correct": {
+    "communication_date": true,
+    "generic_names": false,
+    "brand_names": false,
+    "drug_class": true,
+    "safety_issue": false,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "generic_names": "page names Saxenda (liraglutide), Wegovy (semaglutide), Zepbound (tirzepatide) in the doing section; none extracted",
+    "brand_names": "same",
+    "safety_issue": "'Removal of Suicidal Behavior and Ideation Warning' is not matched -> null"
+   }
+  },
+  {
+   "position": 39,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti",
+   "date": "2026-03-31",
+   "title": "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis",
+   "correct": {
+    "communication_date": true,
+    "generic_names": true,
+    "brand_names": true,
+    "drug_class": true,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 41,
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-labeling-ferric-carboxymaltose-injection-injectafer-describe-risk-low",
+   "date": "2026-09-01",
+   "title": "FDA Adds Boxed Warning to Labeling for Ferric Carboxymaltose Injection (Injectafer) to Describe Risk of Low Phosphate Levels",
+   "correct": {
+    "communication_date": true,
+    "generic_names": false,
+    "brand_names": true,
+    "drug_class": false,
+    "safety_issue": true,
+    "action_type": true,
+    "removal": true,
+    "application_numbers": true
+   },
+   "errors": {
+    "generic_names": "'Ferric Carboxymaltose Injection (Injectafer)': 'injection' is a stop word so the outer name is dropped -> none",
+    "drug_class": "page calls it 'a prescription iron replacement medicine' -> null"
+   }
+  }
+ ]
+}

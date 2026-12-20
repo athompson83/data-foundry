@@ -1,0 +1,3805 @@
+{
+ "belgium_afsca": {
+  "listing_error": null,
+  "pager_links": [
+   "?page=2",
+   "?page=3",
+   "?page=4"
+  ],
+  "recall_links_on_first_listing_page": 9,
+  "sample_fields_present": {
+   "best_before": true,
+   "brand": true,
+   "ean": false,
+   "lot": true,
+   "named_contact_person": true
+  }
+ },
+ "denmark_fvst": {
+  "detail_pages_fetched_since": "2025-01-01",
+  "detail_pages_ok": 174,
+  "detail_pages_requested": 174,
+  "distinct_labelled_gtin14": 161,
+  "free_text_characters": 254293,
+  "hazard_mentions": {
+   "allergen": 28,
+   "e_coli_stec": 2,
+   "foreign_body": 24,
+   "listeria": 8,
+   "salmonella": 12,
+   "toxin_or_contaminant": 7
+  },
+  "median_notices_per_week_2026": 2,
+  "rss_by_year": {
+   "2021": 68,
+   "2022": 96,
+   "2023": 98,
+   "2024": 76,
+   "2025": 97,
+   "2026": 77
+  },
+  "rss_distinct_links": 512,
+  "rss_items": 512,
+  "rss_newest": "2026-12-18",
+  "rss_oldest": "2021-06-03",
+  "sample": [
+   {
+    "date": "2026-12-18",
+    "gtins": [
+     "05021991941726"
+    ],
+    "health_marks": [],
+    "link": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-kamille-the",
+    "lots": [
+     "L14 135"
+    ],
+    "recalling_firm": "Nature Source",
+    "title": "Tilbagekald - For højt indhold af pyrrolizidin alkaloider i kamille the"
+   },
+   {
+    "date": "2026-12-18",
+    "gtins": [],
+    "health_marks": [],
+    "link": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/plastfragmenter-i-oksekoedsprodukter",
+    "lots": [],
+    "recalling_firm": "Danish Crown A/S",
+    "title": "Tilbagekald - risiko for plastfragmenter i oksekødsprodukter"
+   },
+   {
+    "date": "2026-12-17",
+    "gtins": [],
+    "health_marks": [],
+    "link": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/giftige-froe-i-andepate",
+    "lots": [
+     "480126133, 480126162, 450526338, 490626100, 480126162, 440526159"
+    ],
+    "recalling_firm": "LA DEHESA ApS",
+    "title": "Tilbagekald - Risiko for forekomst af giftige frø"
+   }
+  ],
+  "sitemap_by_year": {
+   "2021": 71,
+   "2022": 100,
+   "2023": 103,
+   "2024": 81,
+   "2025": 100,
+   "2026": 77
+  },
+  "sitemap_recall_detail_pages": 532,
+  "weeks_of_2026_with_a_notice": 34,
+  "with_any_valid_gtin_in_text": 94,
+  "with_best_before_label": 117,
+  "with_brand_label": 10,
+  "with_eu_identification_mark": 0,
+  "with_labelled_gtin": 94,
+  "with_lot": 34,
+  "with_product_name_label": 4,
+  "with_recalling_firm": 156
+ },
+ "fda_recalls_capture": {
+  "categories": {
+   "device": {
+    "openfda_last_updated": "2026-12-09",
+    "openfda_subobject_keys": [],
+    "openfda_total": 40769,
+    "record_fields": [
+     "address_1",
+     "address_2",
+     "center_classification_date",
+     "city",
+     "classification",
+     "code_info",
+     "country",
+     "distribution_pattern",
+     "event_id",
+     "initial_firm_notification",
+     "more_code_info",
+     "openfda",
+     "postal_code",
+     "product_description",
+     "product_quantity",
+     "product_type",
+     "reason_for_recall",
+     "recall_initiation_date",
+     "recall_number",
+     "recalling_firm",
+     "report_date",
+     "state",
+     "status",
+     "voluntary_mandated"
+    ]
+   },
+   "drug": {
+    "openfda_last_updated": "2026-12-09",
+    "openfda_subobject_keys": [],
+    "openfda_total": 18207,
+    "record_fields": [
+     "address_1",
+     "address_2",
+     "center_classification_date",
+     "city",
+     "classification",
+     "code_info",
+     "country",
+     "distribution_pattern",
+     "event_id",
+     "initial_firm_notification",
+     "openfda",
+     "postal_code",
+     "product_description",
+     "product_quantity",
+     "product_type",
+     "reason_for_recall",
+     "recall_initiation_date",
+     "recall_number",
+     "recalling_firm",
+     "report_date",
+     "state",
+     "status",
+     "termination_date",
+     "voluntary_mandated"
+    ]
+   },
+   "food": {
+    "openfda_last_updated": "2026-12-09",
+    "openfda_subobject_keys": [],
+    "openfda_total": 29681,
+    "record_fields": [
+     "address_1",
+     "address_2",
+     "center_classification_date",
+     "city",
+     "classification",
+     "code_info",
+     "country",
+     "distribution_pattern",
+     "event_id",
+     "initial_firm_notification",
+     "more_code_info",
+     "openfda",
+     "postal_code",
+     "product_description",
+     "product_quantity",
+     "product_type",
+     "reason_for_recall",
+     "recall_initiation_date",
+     "recall_number",
+     "recalling_firm",
+     "report_date",
+     "state",
+     "status",
+     "termination_date",
+     "voluntary_mandated"
+    ]
+   }
+  },
+  "code_facts": {
+   "fetch_url_template": "https://api.fda.gov/${category}/enforcement.json?search=report_date:[${ymd(from)}+TO+${ymd(to)}]&sort=report_date:asc&limit=${PAGE}&skip=${skip}",
+   "history_start_constant": "2012-06-01",
+   "r2_key_pattern": "recalls/openfda/${category}/${now.slice(0, 10)}/run-${runId}-${from}-${to}-${skip}.ndjson",
+   "r2_put_in_sync": true,
+   "raw_record_is_full_json": true,
+   "unchanged_records_keep_first_bundle_comment": true
+  },
+  "d1_recall_columns": [
+   "category",
+   "changed_at",
+   "classification",
+   "classified_on",
+   "event_id",
+   "firm_city",
+   "firm_country",
+   "firm_name",
+   "firm_postal_code",
+   "firm_state",
+   "first_seen_at",
+   "initiated_on",
+   "international",
+   "last_seen_at",
+   "nationwide_us",
+   "parser_version",
+   "product_description",
+   "quantity_total",
+   "quantity_unit",
+   "raw_ref",
+   "raw_sha256",
+   "reason_for_recall",
+   "recall_number",
+   "reported_on",
+   "source_url",
+   "status",
+   "structured",
+   "terminated_on",
+   "voluntary"
+  ],
+  "field_coverage": {
+   "address_1": "raw JSON in R2 only",
+   "address_2": "raw JSON in R2 only",
+   "center_classification_date": "column classified_on",
+   "city": "column firm_city",
+   "classification": "column classification",
+   "code_info": "derived: structured codes + recall_key gtin/lot/ndc/serial/model/expiration",
+   "country": "column firm_country",
+   "distribution_pattern": "derived: nationwide_us, international + recall_key state/country",
+   "event_id": "column event_id",
+   "initial_firm_notification": "raw JSON in R2 only",
+   "more_code_info": "derived: structured codes (parseCodes input)",
+   "openfda": "derived: package_ndc/product_ndc into structured NDC codes; other keys raw JSON in R2 only",
+   "postal_code": "column firm_postal_code",
+   "product_description": "column product_description",
+   "product_quantity": "derived: quantity_total, quantity_unit",
+   "product_type": "raw JSON in R2 only",
+   "reason_for_recall": "column reason_for_recall",
+   "recall_initiation_date": "column initiated_on",
+   "recall_number": "column recall_number",
+   "recalling_firm": "column firm_name",
+   "report_date": "column reported_on",
+   "state": "column firm_state",
+   "status": "column status",
+   "termination_date": "column terminated_on",
+   "voluntary_mandated": "column voluntary"
+  },
+  "food_bulk": {
+   "distinct_recall_numbers": 29681,
+   "duplicate_rows": 0,
+   "irregular_but_usable_numbers": 45,
+   "last_updated": "2026-12-16",
+   "not_usable_by_isUsableRecallNumber": [
+    "N/A",
+    ""
+   ],
+   "report_date_range": [
+    "20120620",
+    "20261209"
+   ],
+   "rows": 29681
+  },
+  "live_last_successful_sync": "2026-12-20T12:17:55.615Z",
+  "live_rolling_windows": {
+   "device": {
+    "finished_at": "2026-12-20T12:17:55.615Z",
+    "started_at": "2026-12-20T12:17:53.973Z",
+    "status": "SUCCEEDED",
+    "window_from": "2021-04-15",
+    "window_to": "2021-08-12"
+   },
+   "drug": {
+    "finished_at": "2026-12-20T12:17:52.904Z",
+    "started_at": "2026-12-20T12:17:51.923Z",
+    "status": "SUCCEEDED",
+    "window_from": "2021-04-15",
+    "window_to": "2021-08-12"
+   },
+   "food": {
+    "finished_at": "2026-12-20T12:17:51.379Z",
+    "started_at": "2026-12-20T12:17:50.971Z",
+    "status": "SUCCEEDED",
+    "window_from": "2020-12-16",
+    "window_to": "2021-04-14"
+   }
+  },
+  "live_stats": {
+   "device": {
+    "latest_report": "2026-12-09",
+    "recalls": 40768
+   },
+   "drug": {
+    "latest_report": "2026-12-09",
+    "recalls": 18205
+   },
+   "food": {
+    "latest_report": "2026-12-09",
+    "recalls": 29679
+   }
+  },
+  "unusable_number_rows_by_api": {
+   "device": {
+    "N/A": "HTTP 404",
+    "missing": "HTTP 404",
+    "most_repeated_recall_numbers": [
+     {
+      "count": 1,
+      "term": ""
+     },
+     {
+      "count": 1,
+      "term": "Z-0001-2013"
+     },
+     {
+      "count": 1,
+      "term": "Z-0001-2014"
+     },
+     {
+      "count": 1,
+      "term": "Z-0001-2015"
+     },
+     {
+      "count": 1,
+      "term": "Z-0001-2016"
+     }
+    ]
+   },
+   "drug": {
+    "N/A": 1,
+    "missing": "HTTP 404",
+    "most_repeated_recall_numbers": [
+     {
+      "count": 1,
+      "term": ""
+     },
+     {
+      "count": 1,
+      "term": "D-0001-2015"
+     },
+     {
+      "count": 1,
+      "term": "D-0001-2016"
+     },
+     {
+      "count": 1,
+      "term": "D-0001-2017"
+     },
+     {
+      "count": 1,
+      "term": "D-0001-2018"
+     }
+    ]
+   }
+  }
+ },
+ "fetched": {
+  "aroqon_recalls_stats.json": {
+   "bytes": 1505,
+   "sha256": "d9488a171a4d1df40c113d7fa724fc6b99f210bd56e8949fb451153353356f38",
+   "url": "https://api.data.aroqon.com/v1/recalls/stats"
+  },
+  "be_conditions.html": {
+   "bytes": 37913,
+   "sha256": "1417fbd50ce1355aa4ad8d27b7b720f66fe4ec5b3d1ca5e5f9a42143e1e15b68",
+   "url": "https://favv-afsca.be/fr/conditions-dutilisation"
+  },
+  "be_produits.html": {
+   "bytes": 67596,
+   "sha256": "65b2f30d0ae8f1d4d05e5d7f61189cdd441de8f8086b2cfb7d4293ae7d308dbe",
+   "url": "https://favv-afsca.be/fr/produits"
+  },
+  "be_sample.html": {
+   "bytes": 39354,
+   "sha256": "1d6096e7f77ccc4e1d8730a42d7cc0832682cccd40d92fda765988fb2e48db71",
+   "url": "https://favv-afsca.be/fr/produits/rappel-de-messancydis-0"
+  },
+  "dk_2025_apr_for_hoejt_indhold_af_gluten_i_glutenfri_proteinbar.html": {
+   "bytes": 65905,
+   "sha256": "993ae2bbb686fd7e8ea4e57e3216f92afd059e8b9c02636e885e55e783ee9834",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/apr/for-hoejt-indhold-af-gluten-i-glutenfri-proteinbar"
+  },
+  "dk_2025_apr_manglende_advarselsmaerkning_paa_honning.html": {
+   "bytes": 65710,
+   "sha256": "f61cba7fd36dd850331e2e2bc6c50ecc1c945378c58507f2e059d3f0da6a4d96",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/apr/manglende-advarselsmaerkning-paa-honning"
+  },
+  "dk_2025_apr_risiko_for_gaering_i_juice_shots.html": {
+   "bytes": 65618,
+   "sha256": "183946c47e5a99cd6dc9b5bd13688f5a2578c6735dacdb4df07cd6a9d8f853d9",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/apr/risiko-for-gaering-i-juice-shots"
+  },
+  "dk_2025_apr_sten_i_chokolade.html": {
+   "bytes": 64699,
+   "sha256": "640906780204d65b6e5499f94dd84da842f2572f5d5c6c2cd4648d395f24398b",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/apr/sten-i-chokolade"
+  },
+  "dk_2025_apr_tilbagekald_af_salat_bowl_klassisk.html": {
+   "bytes": 65206,
+   "sha256": "01041d1f93352c5263ab22f8bb9c39c77563085a4173b0c56d9dafc17e7b2384",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/apr/tilbagekald-af-salat-bowl-klassisk"
+  },
+  "dk_2025_apr_udeklareret_sulfit_i_palmesukker.html": {
+   "bytes": 66302,
+   "sha256": "63475291c271b594a87bb68bf2f4299a3c609cacb276213e5614d10660ec9160",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/apr/udeklareret-sulfit-i-palmesukker"
+  },
+  "dk_2025_aug_mistanke_om_listeria_i_oste_fra_frankrig.html": {
+   "bytes": 67038,
+   "sha256": "865695fbc00bbe1736b3a69dec81fc15287e4e4181656db70969d7d61d255bd5",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/aug/mistanke-om-listeria-i-oste-fra-frankrig"
+  },
+  "dk_2025_aug_skimmel_i_burgerboller.html": {
+   "bytes": 65529,
+   "sha256": "32eb49e7c65bdc6303151308b87f21382d48e44e91c312858a891e1a830aacaf",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/aug/skimmel-i-burgerboller"
+  },
+  "dk_2025_aug_tilbagekald_af_glutenfri_produkter_hanegal.html": {
+   "bytes": 66527,
+   "sha256": "597ba45fae274b064136ec6ec297358486529f7cfaf36f2c2f12d11da1325b01",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/aug/tilbagekald-af-glutenfri-produkter-hanegal"
+  },
+  "dk_2025_aug_udeklareret_maelk_i_dhal.html": {
+   "bytes": 66004,
+   "sha256": "f4cf83be0fc9de2f822ad01c09cbe026d8f38ea6ab8e81272e83a7d24686173d",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/aug/udeklareret-maelk-i-dhal"
+  },
+  "dk_2025_aug_udeklareret_soja_fisk_og_skaldyr_i_bouillonterninger.html": {
+   "bytes": 66641,
+   "sha256": "2edded89a204071505eafc06132fb528081fe3df4b7b3c8f4d6137ab17bc897d",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/aug/udeklareret-soja-fisk-og-skaldyr-i-bouillonterninger"
+  },
+  "dk_2025_dec_cereulid_i_modermaelkserstatning.html": {
+   "bytes": 69720,
+   "sha256": "5290f93d296d22056463707656f4da1fa5f8c33f24acf84d995ac843c1c82d6c",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/cereulid-i-modermaelkserstatning"
+  },
+  "dk_2025_dec_for_hoejt_indhold_af_oxamyl_i_coop_jordbaer.html": {
+   "bytes": 64982,
+   "sha256": "b67d35d06a901c3e797c4dbb01ebc713dff677dc7d7fff838473fee07ceca8f8",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/for-hoejt-indhold-af-oxamyl-i-coop-jordbaer"
+  },
+  "dk_2025_dec_pesticidrester_i_hele_koriander.html": {
+   "bytes": 66339,
+   "sha256": "77b84b4aaeb7fefe2a630d53ac592b0a1802a0a5de1d2836ca6d82c4eeeeab63",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/pesticidrester-i-hele-koriander"
+  },
+  "dk_2025_dec_tilbagekald_for_hoejt_indhold_moah_i_belgiske_vafler.html": {
+   "bytes": 65360,
+   "sha256": "74dcf7556a4d72dfaccdd1bd4251f97158739560a7969fcaeb3d1b1ad0d0fc17",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/tilbagekald-for-hoejt-indhold-moah-i-belgiske-vafler"
+  },
+  "dk_2025_dec_tilbagekald_forhoejet_indhold_af_jern_i_kosttilskud_til_voksne.html": {
+   "bytes": 67267,
+   "sha256": "9f770ca719aee089a0929072be5e25dfab2eb20aad79757f98b606480032b88d",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/tilbagekald-forhoejet-indhold-af-jern-i-kosttilskud-til-voksne"
+  },
+  "dk_2025_dec_tilbagekald_forhoejt_indhold_af_jern_i_kosttilskud_til_voksne.html": {
+   "bytes": 66004,
+   "sha256": "2d52aa6ed6c1943b8766c39da442b7b9ae0da51bc79cc6fc07ce3480cdbc6b57",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/tilbagekald-forhoejt-indhold-af-jern-i-kosttilskud-til-voksne"
+  },
+  "dk_2025_dec_tilbagekald_risiko_for_skadedyrskontaminering_af_kartofler.html": {
+   "bytes": 66523,
+   "sha256": "0961db4647814e1ddfc68a2acba91d0ca10dc2ed142724bb86929ad5cc1a3345",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/dec/tilbagekald-risiko-for-skadedyrskontaminering-af-kartofler"
+  },
+  "dk_2025_feb_gaering_i_burgerdressing.html": {
+   "bytes": 65669,
+   "sha256": "7ad5a69710addbd7d6678453740735ff846035d7fbf8ed82f30b432e9b9441fb",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/feb/gaering-i-burgerdressing"
+  },
+  "dk_2025_feb_mangelfuld_tilberedningsanvisning_paa_toerrede_hvide_boenner.html": {
+   "bytes": 67370,
+   "sha256": "ceaf88d4ead2b7d7565c9169d000ab922cef5475cc5933581ed058e1dc7a019a",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/feb/mangelfuld-tilberedningsanvisning-paa-toerrede-hvide-boenner"
+  },
+  "dk_2025_feb_risiko_for_mug_i_oekologiske_smoothies_til_boern.html": {
+   "bytes": 65808,
+   "sha256": "513573b014aacd66df99ab62aceff5f902a93109b977b7ee4b1a2e6e79f58876",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/feb/risiko-for-mug-i-oekologiske-smoothies-til-boern"
+  },
+  "dk_2025_feb_tilbagekald_af_maaltidsglas_semper.html": {
+   "bytes": 66611,
+   "sha256": "0dbad17335b60eed67760b1e17e11f484775f710c52c8b6c1770c7b60188ba50",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/feb/tilbagekald-af-maaltidsglas-semper"
+  },
+  "dk_2025_feb_udeklareret_maelk_fisk_og_byg_i_pastasalat_med_kylling.html": {
+   "bytes": 65671,
+   "sha256": "5c850a6371ac773d9821fe1ef83c23ce3827567dc229df98f4c95c2be399dace",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/feb/udeklareret-maelk-fisk-og-byg-i-pastasalat-med-kylling"
+  },
+  "dk_2025_jan_glasskaar_i_groen_te.html": {
+   "bytes": 65777,
+   "sha256": "aa5425c9596533871b57c582f96fff8fc72abae6a59e68a5f40098b3cb5b7dfe",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jan/glasskaar-i-groen-te"
+  },
+  "dk_2025_jan_pesticidrester_i_groenne_oliven_med_ansjos.html": {
+   "bytes": 66100,
+   "sha256": "39a4a6d08d78039d7fed4a41b594a62cd9d069d8d4a25ea7320127dea632a786",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jan/pesticidrester-i-groenne-oliven-med-ansjos"
+  },
+  "dk_2025_jan_salmonella_i_medister.html": {
+   "bytes": 64051,
+   "sha256": "1a7bf84a1a94296f2f3e123c1cf3df8acb0b21ac49a94f511e9048e7b7340ffb",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jan/salmonella-i-medister"
+  },
+  "dk_2025_jan_tilbagekald_af_hampete.html": {
+   "bytes": 67041,
+   "sha256": "648b65086a53746cdd00249e5023c3de61e3da8d11986583bad817980f439ba7",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jan/tilbagekald-af-hampete"
+  },
+  "dk_2025_jan_tilbagekald_af_kogehane.html": {
+   "bytes": 66241,
+   "sha256": "895cffd1e760b9c1e4eff5d304289fd8ba8ec5694f0d2bf88a6d8a22f144a383",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jan/tilbagekald-af-kogehane"
+  },
+  "dk_2025_jan_tilbagekald_af_morbier_raamaelk_aop.html": {
+   "bytes": 66919,
+   "sha256": "3cbcbec3c41cec7bad7ec22b1a21cd2e6ea06d65615eaf0eb7cab1a63475f5a4",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jan/tilbagekald-af-morbier-raamaelk-aop"
+  },
+  "dk_2025_jan_tilbagekald_af_skyr.html": {
+   "bytes": 64237,
+   "sha256": "6fca6e5f00a350619ffbe9d64bb192915bcabc7745fd96a610eb08da434d1f26",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jan/tilbagekald-af-skyr"
+  },
+  "dk_2025_jan_tilbagekald_af_spidkommen.html": {
+   "bytes": 66283,
+   "sha256": "a5a2323384d8e004847ab83a211e4ba94a1505760bce1fd9ae8381ff49e70a91",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jan/tilbagekald-af-spidkommen"
+  },
+  "dk_2025_jan_udeklareret_gluten_maelk_og_noedder_i_corny_0_added_sugar.html": {
+   "bytes": 67062,
+   "sha256": "9d9732f5330180b91afd352cc039c060f949efceaa121e7c585b77118b98b512",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jan/udeklareret-gluten-maelk-og-noedder-i-corny-0-added-sugar"
+  },
+  "dk_2025_jul_for_hoejt_indhold_af_3_mcpd_estre_og_glycidyl_estre_i_fyldte_asiatiske_smaakager.html": {
+   "bytes": 67802,
+   "sha256": "5e4cd7c2a676cca2fbde68eb90416d72e4262de1958252666414ff55fdf13e40",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/for-hoejt-indhold-af-3-mcpd-estre-og-glycidyl-estre-i-fyldte-asiatiske-smaakager"
+  },
+  "dk_2025_jul_for_hoejt_indhold_af_pesticid_i_krydderiblanding.html": {
+   "bytes": 65650,
+   "sha256": "3c848b9c5dd7b7a505d5327b00caf5960a8fb4fe9a226a3341264c7d51fadf1c",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/for-hoejt-indhold-af-pesticid-i-krydderiblanding"
+  },
+  "dk_2025_jul_kvaelningsfare_ved_jelly_slik_produkter.html": {
+   "bytes": 65703,
+   "sha256": "f68f9b779395e60919c9ed3743dd70dd762d8140fc0695fd98b7dc1e8503249a",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/kvaelningsfare-ved-jelly-slik-produkter"
+  },
+  "dk_2025_jul_listeria_i_roeget_hellefisk.html": {
+   "bytes": 64249,
+   "sha256": "cac3b760ee8f28089d4cf86db19764f49d8335e88fa833f5212f65418b3988ba",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/listeria-i-roeget-hellefisk"
+  },
+  "dk_2025_jul_mineralsk_olie_i_kartoffel_kroketter.html": {
+   "bytes": 67981,
+   "sha256": "1e5e2342b9379cc93ab07787f3abfcba654ad9ae88ebd73a1f4a964d7bb9b012",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/mineralsk-olie-i-kartoffel-kroketter"
+  },
+  "dk_2025_jul_moshmoah_i_bugles_chips.html": {
+   "bytes": 64135,
+   "sha256": "42afa25669c6b453d6d76c844c79330bce3f96c4c6e6450cc36e85a00eb639fb",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/moshmoah-i-bugles-chips"
+  },
+  "dk_2025_jul_mug_i_oekologiske_tortillas.html": {
+   "bytes": 64758,
+   "sha256": "e39a9f58ebc4b9377125d1eb1c8245fd166287a8b4c93ab799a2a38c94c40b71",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/mug-i-oekologiske-tortillas"
+  },
+  "dk_2025_jul_plastik_i_hakket_oksekoed.html": {
+   "bytes": 63754,
+   "sha256": "4dec8742cd8ada8c6a7ad2076ff44e0086a9cb00c7f537a8301371419d770712",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/plastik-i-hakket-oksekoed"
+  },
+  "dk_2025_jul_skimmel_i_proteindrik.html": {
+   "bytes": 65038,
+   "sha256": "cc1eba01e3b15a9dd2b377f0d4d3edc86f5d3d24f1a36744e3d969bc2125c64f",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/skimmel-i-proteindrik"
+  },
+  "dk_2025_jul_tilbagekald_chokopaalaeg.html": {
+   "bytes": 66306,
+   "sha256": "022a1c5df37d9cf7542679c6553ab58783d339b35242a0be374eaedd16e2fdb9",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/tilbagekald-chokopaalaeg"
+  },
+  "dk_2025_jul_udeklareret_indhold_af_sulfit_i_energybar.html": {
+   "bytes": 66171,
+   "sha256": "990b449b3ea7764936e15bf85d9789c36db4836fc614053ee399cff41a9ad3f5",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jul/udeklareret-indhold-af-sulfit-i-energybar"
+  },
+  "dk_2025_jun_for_hoejt_indhold_af_farvestof_i_tyrkisk_slik_narli_cevizli_sucuk.html": {
+   "bytes": 66720,
+   "sha256": "0e4c81ed429d3f454179f5bce27d206eae646f5c39d862f6ddebe1a1d411a024",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/for-hoejt-indhold-af-farvestof-i-tyrkisk-slik-narli-cevizli-sucuk"
+  },
+  "dk_2025_jun_for_hoejt_indhold_af_pesticid_i_lychees_paa_daase.html": {
+   "bytes": 65526,
+   "sha256": "e0321a940f4a4f84bf4eac5d4b7b99a32ba92fb29d58bdce5e64e3bec842c3a1",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/for-hoejt-indhold-af-pesticid-i-lychees-paa-daase"
+  },
+  "dk_2025_jun_for_hoejt_indhold_af_tropanalkaloider_i_melblanding.html": {
+   "bytes": 65529,
+   "sha256": "78ed938dec0bf8c3dd60a3906b7707295c6ed7dd8b55e37994bee2cb1a90d75b",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/for-hoejt-indhold-af-tropanalkaloider-i-melblanding"
+  },
+  "dk_2025_jun_hvidloegspresser_afgiver_metalsplinter.html": {
+   "bytes": 67934,
+   "sha256": "8416bca0db8048d36e08fb200655cd0fbbceb5bac9ba150a1a71c5fc68a6d2c9",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/hvidloegspresser-afgiver-metalsplinter"
+  },
+  "dk_2025_jun_listeria_i_fiskefrikadeller.html": {
+   "bytes": 64219,
+   "sha256": "e4e4eaf66ffd725fe3a4976b652018ee1dbac2e4605af5a2e864d55eaad768f3",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/listeria-i-fiskefrikadeller"
+  },
+  "dk_2025_jun_metal_i_ravost.html": {
+   "bytes": 63797,
+   "sha256": "1deb6c46efc06bc699f3b5b6b34698e670d948f0d2f58f14e35e783edaa26467",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/metal-i-ravost"
+  },
+  "dk_2025_jun_ochratoxin_a_i_rosiner.html": {
+   "bytes": 65238,
+   "sha256": "5e5b9dddf2ea031a07bd747308bd79ae48d043c1863f2c1e7cdf4ca07d4358b5",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/ochratoxin-a-i-rosiner"
+  },
+  "dk_2025_jun_salmonella_i_kyllingeoverlaar_uden_ben.html": {
+   "bytes": 64550,
+   "sha256": "0bdcc5b853afd2f3e33fe3402512ce12c7014d8704b113a148de8328b6a5b8bb",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/salmonella-i-kyllingeoverlaar-uden-ben"
+  },
+  "dk_2025_jun_skadedyr_hos_produktionsvirksomhed.html": {
+   "bytes": 65031,
+   "sha256": "9a645b9bd439df558427477053a9a88d04951e21f35ffc77c4320a905195b2bb",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/skadedyr-hos-produktionsvirksomhed"
+  },
+  "dk_2025_jun_tilbagekald_af_kiks.html": {
+   "bytes": 65911,
+   "sha256": "6747dea26dc26615cab0a5f39046d0c4c08c600d0b9b19d3cdf4bef54d40431a",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/tilbagekald-af-kiks"
+  },
+  "dk_2025_jun_udeklareret_aeg_i_pastaret.html": {
+   "bytes": 67122,
+   "sha256": "2e683d448c7403cea58c2c7efd537dc0c392873202f43d5e0b2ea37999ae64b3",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/udeklareret-aeg-i-pastaret"
+  },
+  "dk_2025_jun_udeklareret_sulfit_i_vin_og_likoer.html": {
+   "bytes": 65933,
+   "sha256": "7e6cfc9fa2f6a0e00a658311859e081c450c56b84c431d662614334af1d436f9",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/udeklareret-sulfit-i-vin-og-likoer"
+  },
+  "dk_2025_jun_uhensigtsmaessig_vejledning_i_indtagelse_af_kokosvand_fra_kokosnoedder.html": {
+   "bytes": 67370,
+   "sha256": "0369747550bd818a3e8db70acbfc2d80175ce436685e0b77ea1a3d5d089d2586",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/jun/uhensigtsmaessig-vejledning-i-indtagelse-af-kokosvand-fra-kokosnoedder"
+  },
+  "dk_2025_maj_appelsinsodavand_uegnet_som_foedevare.html": {
+   "bytes": 64276,
+   "sha256": "71dc25c1195be77ff368d4cd2fb37292fa2e66904e5d3165a3943de751d0308b",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/appelsinsodavand-uegnet-som-foedevare"
+  },
+  "dk_2025_maj_benzoesyre_i_laeskedrik.html": {
+   "bytes": 63648,
+   "sha256": "62f98e0626a5ab80efdd0078f169faff602b34dbb9e0002fa4bd64c9210489aa",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/benzoesyre-i-laeskedrik"
+  },
+  "dk_2025_maj_for_hoejt_indhold_af_melamin_i_boernekopper.html": {
+   "bytes": 64833,
+   "sha256": "247da1385759bbd5a85d571e6bdc003c8b6874f280d212020e9af0eee112dbf3",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/for-hoejt-indhold-af-melamin-i-boernekopper"
+  },
+  "dk_2025_maj_fremmedlegeme_i_solsikkefroe.html": {
+   "bytes": 65396,
+   "sha256": "6394c50e0608e4ce86e2ac74eb0357a479798edb13a90847c0f635be84b2f810",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/fremmedlegeme-i-solsikkefroe"
+  },
+  "dk_2025_maj_metalstykker_i_ispinde.html": {
+   "bytes": 65430,
+   "sha256": "053c3a41ceaae9f767d417e41089ba81c3f5c1fdfe3517ea1e23a3018dbb7b06",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/metalstykker-i-ispinde"
+  },
+  "dk_2025_maj_salmonella_i_oksehovedhud_til_hunde.html": {
+   "bytes": 65717,
+   "sha256": "80bfc7419497bc103a0ee20be3b9f51508e85f6667a377679e8998207b465653",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/salmonella-i-oksehovedhud-til-hunde"
+  },
+  "dk_2025_maj_skimmel_i_aeblemost.html": {
+   "bytes": 63823,
+   "sha256": "1344fbca2b7886d29cf8fb6c0e3eb50f73e740276de8cc36bd0e1b9a23b7e3a9",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/skimmel-i-aeblemost"
+  },
+  "dk_2025_maj_tilbagekald_af_oekologisk_majsmel.html": {
+   "bytes": 64922,
+   "sha256": "626aa201af68f1bcc25c7285e083b85a0bb7f0adca9571afab478e367798f022",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/tilbagekald-af-oekologisk-majsmel"
+  },
+  "dk_2025_maj_udeklareret_hvede_i_dubai_chokolade.html": {
+   "bytes": 66716,
+   "sha256": "4f92bbaa3b24f2c4e34e0d23f5ef2cf5b00d20e708b93c1e52a818cd0164850c",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/udeklareret-hvede-i-dubai-chokolade"
+  },
+  "dk_2025_maj_udeklareret_hvede_i_oesterssauce.html": {
+   "bytes": 63997,
+   "sha256": "4e61bd9d8165b33d241fd46386d629f49e1a0d30d8a2b5e5177a836a402deced",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/maj/udeklareret-hvede-i-oesterssauce"
+  },
+  "dk_2025_mar_boerstehaar_i_sandwichbroed.html": {
+   "bytes": 64732,
+   "sha256": "fe1f438a879cce862fb1d287bea7216dd0d291fcaf432bf2579ffd3135efcbe5",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/mar/boerstehaar-i-sandwichbroed"
+  },
+  "dk_2025_mar_fejlmaerkning_af_laktoseholdig_oekologisk_creme_fraiche.html": {
+   "bytes": 66487,
+   "sha256": "149d28d6a6992e14efe46133fffaf7315620d23dc2c5c6c949f6490ea78683e2",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/mar/fejlmaerkning-af-laktoseholdig-oekologisk-creme-fraiche"
+  },
+  "dk_2025_mar_pakker_med_kartofler_i_floede_svulmer_op.html": {
+   "bytes": 64931,
+   "sha256": "57f8efba9992eaca565aaff0a757eefa7097cf9518230fcd72702ca0625191de",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/mar/pakker-med-kartofler-i-floede-svulmer-op"
+  },
+  "dk_2025_mar_salmonella_i_flaeskesvaer.html": {
+   "bytes": 65526,
+   "sha256": "2af8c3d804398719edc08ce422034df17ff400341d077c759ab2c11dd2b748d1",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/mar/salmonella-i-flaeskesvaer"
+  },
+  "dk_2025_mar_stegepander_med_udskillelse_af_jern_og_mangan.html": {
+   "bytes": 66657,
+   "sha256": "27fe300550f3464e0092471d052cf6c8513cd1de8d1cb5811b65a8d7f04d2903",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/mar/stegepander-med-udskillelse-af-jern-og-mangan"
+  },
+  "dk_2025_mar_tilbagekald_af_hvid_birkes.html": {
+   "bytes": 66184,
+   "sha256": "ea1737e8604a0538dd7d48af866b678d55e10995da50eac6a544c85b08e55a42",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/mar/tilbagekald-af-hvid-birkes"
+  },
+  "dk_2025_mar_tilbagekald_af_nelikker.html": {
+   "bytes": 65779,
+   "sha256": "bfb3c6d3b0fd99d1a8462fd02d11920ef04adbc8eba4cec36e29dcc4f06943b9",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/mar/tilbagekald-af-nelikker"
+  },
+  "dk_2025_nov_glas_fragmenter_i_roedvin.html": {
+   "bytes": 66079,
+   "sha256": "7c789940894d0362cf320aa008a6609f6930f9b11c3bceb106dd311a5e93aa2d",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/nov/glas-fragmenter-i-roedvin"
+  },
+  "dk_2025_nov_listeria_i_hakket_groenkaal.html": {
+   "bytes": 64229,
+   "sha256": "372ce2bfe75b4ec78ca8f3b7d87cb55c8ac19a416bf9677fc028921c6f89c0f7",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/nov/listeria-i-hakket-groenkaal"
+  },
+  "dk_2025_nov_plastikstykker_i_vaniljekranse.html": {
+   "bytes": 65259,
+   "sha256": "68be6c63d6e1413332839cebaac032157903156d3d16157c304c4d8c1fd90980",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/nov/plastikstykker-i-vaniljekranse"
+  },
+  "dk_2025_nov_tilbagekald_honning_med_manglende_obligatoriske_advarselsmaerkning_om_at_honning_ikke_boer_gives_til_boern_under_1_aar.html": {
+   "bytes": 66759,
+   "sha256": "c85134afabf18529abd84be6f2595e7b228e9246708b4c9e83423a58b92a57d3",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/nov/tilbagekald-honning-med-manglende-obligatoriske-advarselsmaerkning-om-at-honning-ikke-boer-gives-til-boern-under-1-aar"
+  },
+  "dk_2025_nov_tilbagekald_metal_og_gummi_i_pulversauce.html": {
+   "bytes": 65966,
+   "sha256": "716342bcd72f1dc2cb18328cd43c7ac358cea5411d8fe228804a7e328266a17b",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/nov/tilbagekald-metal-og-gummi-i-pulversauce"
+  },
+  "dk_2025_nov_tilbagekald_moel_i_broedblandinger.html": {
+   "bytes": 65265,
+   "sha256": "184a280f64a61edb3751316645799b99c4fb099b7b7fd4c893ccd388509b5d32",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/nov/tilbagekald-moel-i-broedblandinger"
+  },
+  "dk_2025_nov_tilbagekald_mug_paa_glutenfri_havregrynskugler.html": {
+   "bytes": 67243,
+   "sha256": "d947496a53e2c198126c646f4a85217cfcdbd9c493d7705031eea3cc81e2bac8",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/nov/tilbagekald-mug-paa-glutenfri-havregrynskugler"
+  },
+  "dk_2025_nov_tilbagekald_mug_paa_havregrynskugler.html": {
+   "bytes": 66983,
+   "sha256": "b62e1a9b1fffc5b29954655e6a4578647173db8040d14d19f9841f091316b621",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/nov/tilbagekald-mug-paa-havregrynskugler"
+  },
+  "dk_2025_okt_tilbagekald_af_paprikagryde.html": {
+   "bytes": 65596,
+   "sha256": "22b400db17117b3ec2bfd01f780a7ffad4735bdcd972b65677536b4d7954f4b1",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/okt/tilbagekald-af-paprikagryde"
+  },
+  "dk_2025_okt_tilbagekald_for_hoejt_indhold_af_benzoesyre_i_juice.html": {
+   "bytes": 65183,
+   "sha256": "581c1ef6e15978423fbfa1e0e1f6166397b01e6e37fa9ac1ca289abbb460d907",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/okt/tilbagekald-for-hoejt-indhold-af-benzoesyre-i-juice"
+  },
+  "dk_2025_okt_tilbagekald_mug_paa_ost.html": {
+   "bytes": 65934,
+   "sha256": "508cb3ea2cdf7109cb23a593facca0b3f93e9a302b645bb9dd1851d59bb1f8aa",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/okt/tilbagekald-mug-paa-ost"
+  },
+  "dk_2025_sep_listeria_i_fiskefrikadeller.html": {
+   "bytes": 69457,
+   "sha256": "e2131598ea8652951950fcb0a9457189ccc1e6870dfd8ce6f11ab6484e4a73cd",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/listeria-i-fiskefrikadeller"
+  },
+  "dk_2025_sep_salmonella_i_tyggeben_til_hunde.html": {
+   "bytes": 64352,
+   "sha256": "7450319e520544ee4b80032dcb6dbff7d04c3343c41e0fd9eba341bb2ffcca21",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/salmonella-i-tyggeben-til-hunde"
+  },
+  "dk_2025_sep_tilbagekald_1.html": {
+   "bytes": 65459,
+   "sha256": "115026cfd8fee7db41fa40810e8309ff8d359d8b9dfcf69f391ec9b6356af7d6",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/tilbagekald-1"
+  },
+  "dk_2025_sep_tilbagekald_af_fyldt_kalkben.html": {
+   "bytes": 65269,
+   "sha256": "b159acc1c38e8a3b0c11f7e4035cd12918a6b2a6113f91f9775349457ed79541",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/tilbagekald-af-fyldt-kalkben"
+  },
+  "dk_2025_sep_tilbagekald_af_plantebaserede_produkter.html": {
+   "bytes": 66655,
+   "sha256": "ab79dd9123a0b113914908cf3c56582823ca4c84c65f3fc0b2d60548623d88be",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/tilbagekald-af-plantebaserede-produkter"
+  },
+  "dk_2025_sep_tilbagekald_ecoli_i_dubai_chocolade.html": {
+   "bytes": 66081,
+   "sha256": "73d2bcd17900347aae861c55cddb9b1a2bf46407a60f268ceae408c8ddf9a644",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/tilbagekald-ecoli-i-dubai-chocolade"
+  },
+  "dk_2025_sep_tilbagekald_forhoejet_jernindhold_i_kosttilskud.html": {
+   "bytes": 65662,
+   "sha256": "e84a82b49b7952b6cdf06a8242b484ac667d93552d57c292c787b268f18d208c",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/tilbagekald-forhoejet-jernindhold-i-kosttilskud"
+  },
+  "dk_2025_sep_tilbagekald_listeria_i_wrap.html": {
+   "bytes": 65531,
+   "sha256": "d03e2911a3fde5e3d816a5cedfc5da7aad315c543c7e094a741f0b841badeecb",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/tilbagekald-listeria-i-wrap"
+  },
+  "dk_2025_sep_tilbagekald_risiko_for_kontaminering_fra_skadedyr_i_sandwich.html": {
+   "bytes": 65211,
+   "sha256": "4a11b57d9148cc5bf08bfa591ca89fbde66530ed1704b7615a01c74fd5631082",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/tilbagekald-risiko-for-kontaminering-fra-skadedyr-i-sandwich"
+  },
+  "dk_2025_sep_tilbagekald_udeklareret_aeg_i_nougat_mix.html": {
+   "bytes": 64561,
+   "sha256": "e91aaa58168e3b4ed22967b25077b3b50ac9291538a31f1961864b62901f5aed",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/tilbagekald-udeklareret-aeg-i-nougat-mix"
+  },
+  "dk_2025_sep_tilbagetraekning_af_danske_linser_oeko.html": {
+   "bytes": 65252,
+   "sha256": "6b832bf551841bfb1579e55d60d0dad751f067a7db7d2bca1e5804397d6178a1",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/tilbagetraekning-af-danske-linser-oeko"
+  },
+  "dk_2025_sep_udeklareret_sulfit_i_palmesukker.html": {
+   "bytes": 65700,
+   "sha256": "ac2de1e7297704bd2190bc88cb23017c1543ca43ccf4f7d771ba28cd6739daaf",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2025/sep/udeklareret-sulfit-i-palmesukker"
+  },
+  "dk_2026_apr_afgivelse_af_nikkel_fra_spaghetti_ske.html": {
+   "bytes": 65265,
+   "sha256": "8e71dfcc3f8aa7edc289f1707a1ef78c0fe831945f3ef5223562f3981527a825",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/apr/afgivelse-af-nikkel-fra-spaghetti-ske"
+  },
+  "dk_2026_apr_glycidylestre_i_koka_kopnudler.html": {
+   "bytes": 65254,
+   "sha256": "8421193d822329ebd12097e23ac95264c67985def6305a8e12a478f1eb58da51",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/apr/glycidylestre-i-koka-kopnudler"
+  },
+  "dk_2026_apr_glycidylestre_i_ostekiks.html": {
+   "bytes": 64388,
+   "sha256": "5e5d2fa20e1203794fe382698929d9b6293ac53022516037a4a35a9a6ed0a5d1",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/apr/glycidylestre-i-ostekiks"
+  },
+  "dk_2026_apr_tilbagekald_af_frosne_jordbaer.html": {
+   "bytes": 65851,
+   "sha256": "6be9434417a2c92ee87c47155139ca8fddd6b1f1a1e9fb79a8ef27bb3c20ad57",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/apr/tilbagekald-af-frosne-jordbaer"
+  },
+  "dk_2026_apr_tilbagekald_af_rosiner.html": {
+   "bytes": 66062,
+   "sha256": "acabd2495bc65037ee4f660f11ef6948d7da0353b1a096714bd79942e74ba109",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/apr/tilbagekald-af-rosiner"
+  },
+  "dk_2026_apr_tilbagekald_af_saltede_kiks.html": {
+   "bytes": 65680,
+   "sha256": "6f2888365df3d0248d170ce59634e8b63aa1d86fe52e4be5d2119f274bed9828",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/apr/tilbagekald-af-saltede-kiks"
+  },
+  "dk_2026_apr_tilbagekald_fejlpakkede_poelser.html": {
+   "bytes": 66229,
+   "sha256": "9b135674b4d3d76aa3871ac32f295f4845cf1d53219ae69bf86d8ea02ae8167a",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/apr/tilbagekald-fejlpakkede-poelser"
+  },
+  "dk_2026_aug_tilbagekald_glasstykker_i_oel.html": {
+   "bytes": 65230,
+   "sha256": "b2aaad8193730222890584ed280280c70b8d0b372a8c51529c00fb730bb5a128",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/aug/tilbagekald-glasstykker-i-oel"
+  },
+  "dk_2026_aug_tilbagekald_moel_i_mandler.html": {
+   "bytes": 65108,
+   "sha256": "6ceb84e362f0dfa4836b58b226811ae7314df01aed5b278f361d5b9b6c8696cd",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/aug/tilbagekald-moel-i-mandler"
+  },
+  "dk_2026_aug_tilbagekald_risiko_for_insekter_i_toerret_dild.html": {
+   "bytes": 64256,
+   "sha256": "d6052680ebcccf7407f224d49c75a46228b54de18904f5b02a5f4f30bd1f938e",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/aug/tilbagekald-risiko-for-insekter-i-toerret-dild"
+  },
+  "dk_2026_dec_biller_i_groedris.html": {
+   "bytes": 64591,
+   "sha256": "9eb9fed92278f82526ab4ef24c54dc3d199456f4aa4761a38260737d2e0e52ca",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/biller-i-groedris"
+  },
+  "dk_2026_dec_giftige_froe_i_andepate.html": {
+   "bytes": 66538,
+   "sha256": "548710fccf8fbc62c404626327a18cee5081498009b9945778deb5749c6d79fe",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/giftige-froe-i-andepate"
+  },
+  "dk_2026_dec_plastfragmenter_i_oksekoedsprodukter.html": {
+   "bytes": 65624,
+   "sha256": "b9ad466bb993bd3b5fb268c753d1543e506a0b51428f082db1eee3489193e152",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/plastfragmenter-i-oksekoedsprodukter"
+  },
+  "dk_2026_dec_tilbagekald_kamille_the.html": {
+   "bytes": 65189,
+   "sha256": "cacc6151afb57c1d750f7e2341527a0944b6ff62e4a897aac2c962808b8fa232",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-kamille-the"
+  },
+  "dk_2026_dec_tilbagekald_risiko_for_mykotoksiner_i_frikadellemix.html": {
+   "bytes": 65353,
+   "sha256": "44ab6c0f2f073a04427e921eb069886017e579a5b59590e3ab18c615585a6193",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-mykotoksiner-i-frikadellemix"
+  },
+  "dk_2026_dec_tilbagekald_risiko_for_rengoerningsrester_i_rugbroed.html": {
+   "bytes": 65352,
+   "sha256": "3e07b9c50b0237e3dcb19957431238fbf0088f75398946f82d76a75cec963429",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-rengoerningsrester-i-rugbroed"
+  },
+  "dk_2026_dec_tilbagekald_risiko_for_salmonella_i_peking_and.html": {
+   "bytes": 66797,
+   "sha256": "0a3d1521fcf88e9b998ebce111f0f7f132e8895ee270d80435c8805cdc402bbb",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-salmonella-i-peking-and"
+  },
+  "dk_2026_feb_anthraquinon_i_mate_te.html": {
+   "bytes": 64577,
+   "sha256": "143a0dedf6f74ec6036833da4ba164dbd7866039fb8c864bd22a5d0d0a2cbee8",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/feb/anthraquinon-i-mate-te"
+  },
+  "dk_2026_feb_tilbagekald_af_cornsnack.html": {
+   "bytes": 64790,
+   "sha256": "381092b48ac8621d3f95837def78ecc4cf62d7286900173e77475f874033d207",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/feb/tilbagekald-af-cornsnack"
+  },
+  "dk_2026_feb_tilbagekald_bacillus_cereus_i_nudler.html": {
+   "bytes": 66426,
+   "sha256": "f3e126cd8632a532b67ecd71d0c35e9a28ac6b5006adeb267bbfeebd34fd132f",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/feb/tilbagekald-bacillus-cereus-i-nudler"
+  },
+  "dk_2026_feb_tilbagekald_udeklareret_sennep_i_krydderiblanding.html": {
+   "bytes": 65264,
+   "sha256": "233fe00f87ef6c865ce2b7238da070b201f12b00a0bd9c431b25813574be003b",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/feb/tilbagekald-udeklareret-sennep-i-krydderiblanding"
+  },
+  "dk_2026_jan_tilbagekald_af_spisepinde.html": {
+   "bytes": 67076,
+   "sha256": "9e5ae6ce196423e24201f43350753bfc790552c9a74ee3b6fc28ef47ffa1dd3b",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jan/tilbagekald-af-spisepinde"
+  },
+  "dk_2026_jan_tilbagekald_chlorpyrifos_i_toerret_dildfroe.html": {
+   "bytes": 65808,
+   "sha256": "5aa67ef07d098efac852e2541bfd3ca7b2b1bb767d675bfedca5793212b3348d",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jan/tilbagekald-chlorpyrifos-i-toerret-dildfroe"
+  },
+  "dk_2026_jan_tilbagekald_danthron_i_urtete.html": {
+   "bytes": 64633,
+   "sha256": "0d34799185c0437ee668c2dad6df49ac93a59a6fc06108166a8b0f3e2ae6f1cf",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jan/tilbagekald-danthron-i-urtete"
+  },
+  "dk_2026_jan_tilbagekald_forhoejet_aluminium_i_drikkedunk.html": {
+   "bytes": 66489,
+   "sha256": "be5665bd3f00f1226bf2128162562ea178354ac23d9ba5e83990e6523490cc12",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jan/tilbagekald-forhoejet-aluminium-i-drikkedunk"
+  },
+  "dk_2026_jan_tilbagekald_opium_alkoloider_i_birkes.html": {
+   "bytes": 66903,
+   "sha256": "be36ee70dce5344c07b20527790e76870581214edb22ef8b8a1756839bf67d8f",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jan/tilbagekald-opium-alkoloider-i-birkes"
+  },
+  "dk_2026_jan_tilbagekald_pesticidrester_i_kidneyboenner.html": {
+   "bytes": 67325,
+   "sha256": "465032cf7b3ffd3eb84de4677a8914814042570c214dd8eb9858d0baa8453138",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jan/tilbagekald-pesticidrester-i-kidneyboenner"
+  },
+  "dk_2026_jan_tilbagekald_risiko_for_tungmetaller_i_glas.html": {
+   "bytes": 65940,
+   "sha256": "9a8a135f7dcddfc02ba1ecd770d71a17eb1bcb36c24e445956ef4601626cb314",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jan/tilbagekald-risiko-for-tungmetaller-i-glas"
+  },
+  "dk_2026_jul_norovirus_i_baermix.html": {
+   "bytes": 65821,
+   "sha256": "9be3740233d1feb5032568f511e27d3f9e2669268fa9c0df7ff9616c1e66ba56",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jul/norovirus-i-baermix"
+  },
+  "dk_2026_jul_sten_i_kikaerter.html": {
+   "bytes": 64817,
+   "sha256": "7614fc7fb67d9223d9a003d99d9b9796a21b5e04d68e8a716a7aad3f627cb50d",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jul/sten-i-kikaerter"
+  },
+  "dk_2026_jul_tilbagekald_af_biksemad_2.html": {
+   "bytes": 65278,
+   "sha256": "c617885ebab2d184bf9c729e639c3408513eda8b055cc46fbd8d75a2cdffa5d3",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jul/tilbagekald-af-biksemad-2"
+  },
+  "dk_2026_jul_tilbagekald_af_flere_varianter_af_biksemad.html": {
+   "bytes": 66198,
+   "sha256": "e926d8f5d5da53e8063de21574b0bb357aa69980d962e0d14e85ac8c62cfc183",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jul/tilbagekald-af-flere-varianter-af-biksemad"
+  },
+  "dk_2026_jul_tilbagekald_af_oksekoedskebab.html": {
+   "bytes": 66604,
+   "sha256": "abe6943048a5863e5bab6de80c5ab35a0fc1269610dd0a881d35ea7ca18ab1b4",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jul/tilbagekald-af-oksekoedskebab"
+  },
+  "dk_2026_jul_tilbagekald_blaa_plast_i_kebab.html": {
+   "bytes": 65274,
+   "sha256": "3267c2c812ba6a230e5075327447f28188344d55bb007d7b0213b82e1dd5f9c5",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jul/tilbagekald-blaa-plast-i-kebab"
+  },
+  "dk_2026_jul_tilbagekald_forhoejet_indhold_af_aluminium_i_matcha_te.html": {
+   "bytes": 65034,
+   "sha256": "8033c8d43fb8aab621822c790f43acc7fa052d795c9551cfb918a6483a91d04f",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jul/tilbagekald-forhoejet-indhold-af-aluminium-i-matcha-te"
+  },
+  "dk_2026_jul_tilbagekald_metalstykker_i_kyllingepoelser.html": {
+   "bytes": 64545,
+   "sha256": "03828c9e9af4df16af33fa59f593342da54ab2216d92d459fcd44383631f5fa5",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jul/tilbagekald-metalstykker-i-kyllingepoelser"
+  },
+  "dk_2026_jul_tilbagekald_udeklareret_maelk_i_frankfurter_med_hvidloeg.html": {
+   "bytes": 66751,
+   "sha256": "d2c7a02ef42162ff1ead5ea71467f99cc2fd848b5bd1d6a884db4170c3e05909",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jul/tilbagekald-udeklareret-maelk-i-frankfurter-med-hvidloeg"
+  },
+  "dk_2026_jun_norovirus_i_frosne_jordbaer.html": {
+   "bytes": 64983,
+   "sha256": "9e4a74a56f272e4e951438bbeca7f9e8abd08e532be9a8aaedb71c4c36955291",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jun/norovirus-i-frosne-jordbaer"
+  },
+  "dk_2026_jun_salmonella_i_raa_leverpostej.html": {
+   "bytes": 65154,
+   "sha256": "fd48446d02b422a3bbd89957aa85a52c53c8bc3c13975213ad55fb381fb9db4c",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jun/salmonella-i-raa-leverpostej"
+  },
+  "dk_2026_jun_salmonella_i_spareribs.html": {
+   "bytes": 65955,
+   "sha256": "278094a713ba012ab45db0afee67f7a5045aa5fe6ac8e6c3d20d163adee0ac18",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jun/salmonella-i-spareribs"
+  },
+  "dk_2026_jun_tilbagekald_af_biksemad.html": {
+   "bytes": 66783,
+   "sha256": "8467d31246aeefcb174c89f59c079d42dce7beea7cac7a28136ba87f3fdc3e15",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jun/tilbagekald-af-biksemad"
+  },
+  "dk_2026_jun_tilbagekald_oekologiske_skiveskaarne_champignon.html": {
+   "bytes": 65342,
+   "sha256": "68a88456a2448f0f0913da09457ba792543ec7e429a198071630eacf09aa048d",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jun/tilbagekald-oekologiske-skiveskaarne-champignon"
+  },
+  "dk_2026_jun_tilbagekald_udeklareret_aeg_i_proteinbarer.html": {
+   "bytes": 66929,
+   "sha256": "f579eafad8d19e89c2156c804bce5733e67206793ac5bdfafd897c7db47abb3f",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/jun/tilbagekald-udeklareret-aeg-i-proteinbarer"
+  },
+  "dk_2026_maj_manglende_allergenmaerkning_buldak_ramen_nudler.html": {
+   "bytes": 65975,
+   "sha256": "3f63634d626c6b409235b25708f91528b492b044b0ba01334e3bc4a914c27bc2",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/maj/manglende-allergenmaerkning-buldak-ramen-nudler"
+  },
+  "dk_2026_maj_tilbagekald_af_engelsk_bagvaerk_crumpets.html": {
+   "bytes": 64566,
+   "sha256": "194500d2287e677c593a553a348b70f1f265aafaae00927aedb241feac56ff0f",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/maj/tilbagekald-af-engelsk-bagvaerk-crumpets"
+  },
+  "dk_2026_maj_tilbagekald_af_irma_aioli.html": {
+   "bytes": 64963,
+   "sha256": "0d014b5adc6940b5a8e5e6327ac7199a3c0ea5390d9274fabdcb25ba786369b8",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/maj/tilbagekald-af-irma-aioli"
+  },
+  "dk_2026_maj_tilbagekald_chlorpyrifos_i_hele_peppercorn.html": {
+   "bytes": 65697,
+   "sha256": "cc163bef1308d97b477db03faac5fd9b951d0d8c4d574d50539af1d3623a336d",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/maj/tilbagekald-chlorpyrifos-i-hele-peppercorn"
+  },
+  "dk_2026_maj_tilbagekald_metalstykker_i_is.html": {
+   "bytes": 65045,
+   "sha256": "a7547d04132e040ae8cda3b36c415664f1f59e4ef1a5479e5f59fd3cd8a94cec",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/maj/tilbagekald-metalstykker-i-is"
+  },
+  "dk_2026_mar_risiko_for_salmonella_i_aeg.html": {
+   "bytes": 66631,
+   "sha256": "a449afbfbe7026bcfb5d7819faef71af0eb155081ba5944fa491f701e10972b7",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/mar/risiko-for-salmonella-i-aeg"
+  },
+  "dk_2026_mar_tilbagekald_haarde_plastikstykker_i_chokolade.html": {
+   "bytes": 65836,
+   "sha256": "d497ee41e94c0c6bb56044d565694add8c6ea318092134170f22d352babcac2a",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/mar/tilbagekald-haarde-plastikstykker-i-chokolade"
+  },
+  "dk_2026_mar_tilbagekald_risiko_for_hypokalaemi_hos_katte_efter_indtagelse_af_fuldfoder.html": {
+   "bytes": 67232,
+   "sha256": "0bdf3ca89b4c2251a85036277fdefdc628731fce965bcaa3ac05fc2fc27d3e78",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/mar/tilbagekald-risiko-for-hypokalaemi-hos-katte-efter-indtagelse-af-fuldfoder"
+  },
+  "dk_2026_mar_tilbagekald_risiko_for_salmonella_i_moerbrad.html": {
+   "bytes": 66380,
+   "sha256": "9ba6e19851321f0dfe9212d4757e7bdc0337b261b4d2ac4668afcb04c83c9abe",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/mar/tilbagekald-risiko-for-salmonella-i-moerbrad"
+  },
+  "dk_2026_mar_tilbagekald_udeklareret_fisk_paa_indbagte_rejer.html": {
+   "bytes": 67698,
+   "sha256": "e755ccbbf83705aaf2c578a129d35259b234049590f2fd1eacfc878475f514a6",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/mar/tilbagekald-udeklareret-fisk-paa-indbagte-rejer"
+  },
+  "dk_2026_nov_tilbagekald_aebleskiver_og_smaakager.html": {
+   "bytes": 65639,
+   "sha256": "89c2465824d0e85ab4f21b6090f83cc9e4d909fad99ec64b6da5f3193f11acee",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-aebleskiver-og-smaakager"
+  },
+  "dk_2026_nov_tilbagekald_af_ispinde.html": {
+   "bytes": 66275,
+   "sha256": "4354289e0338b3034096b09a77e20ab407a4be12af5f887954be6d30dc6a1570",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-ispinde"
+  },
+  "dk_2026_nov_tilbagekald_bagel_og_pizzadej.html": {
+   "bytes": 67347,
+   "sha256": "bcb297b3f774a9289b9d6443958f6a141041e1cc12a824d016625c6add51a68a",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-bagel-og-pizzadej"
+  },
+  "dk_2026_nov_tilbagekald_chlorpyrifos_i_peanut_butter.html": {
+   "bytes": 67555,
+   "sha256": "040b3d2a157563aa7cd140b711747969a2c3c175f2edb5dd13a3c06196f714b9",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-chlorpyrifos-i-peanut-butter"
+  },
+  "dk_2026_nov_tilbagekald_fund_af_biller_i_fine_aerter.html": {
+   "bytes": 66076,
+   "sha256": "e4ebc69842e6cd25ccb5c01f0740f726faed911978cd2d8ca870d17badaedeea",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-fund-af-biller-i-fine-aerter"
+  },
+  "dk_2026_nov_tilbagekald_kikaerter.html": {
+   "bytes": 64122,
+   "sha256": "895424ce9a1d1c8c04ba7219125f9b27918215a2acc44f3a152e6696c6ac8632",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-kikaerter"
+  },
+  "dk_2026_nov_tilbagekald_risiko_for_metal_i_mueslibarer.html": {
+   "bytes": 66073,
+   "sha256": "63fda97723fc3f9948f5b102c93674d7ff63859e00a9f8f2332c0368f6c500d8",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-risiko-for-metal-i-mueslibarer"
+  },
+  "dk_2026_nov_tilbagekald_risiko_for_mykotoksiner_i_mel.html": {
+   "bytes": 65859,
+   "sha256": "b8fc06cbef55cea40a5eb30a6c2d2aad25ebcd160572fed97f2e9a5ab8386cf5",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-risiko-for-mykotoksiner-i-mel"
+  },
+  "dk_2026_nov_tilbagekald_salmonella_i_chicken_gyros.html": {
+   "bytes": 65601,
+   "sha256": "d121bbb209d77f3e7fe85d0ffa7c55f0349a9c1ae94cbfb5c14d843b37fd8841",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-salmonella-i-chicken-gyros"
+  },
+  "dk_2026_nov_tilbagekald_smaakager_coronet.html": {
+   "bytes": 68005,
+   "sha256": "6cfab5839dd94047414c482f0feb02129d373a45387a2bf876655373aee7a26e",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-smaakager-coronet"
+  },
+  "dk_2026_nov_tilbagekald_spind_fra_moel_i_knaekkede_byggryn.html": {
+   "bytes": 65309,
+   "sha256": "1ce93f92edcb321485d4afbc68264141c4a8f62eeb40541c0cddf0d237b8fb7f",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-spind-fra-moel-i-knaekkede-byggryn"
+  },
+  "dk_2026_nov_tilbageklad_troeffelkugler_med_udeklareret_pistacienoed.html": {
+   "bytes": 66705,
+   "sha256": "0c9b1bd4f35176aea1cfd71c89b8a424e2217a0a00f313283f7dd778c37bf8be",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbageklad-troeffelkugler-med-udeklareret-pistacienoed"
+  },
+  "dk_2026_okt_fremmedlegeme_i_tuber_med_makrelkraes.html": {
+   "bytes": 66412,
+   "sha256": "cb2febad02f0623eca5539e78ad4e406d24a97bd59c0f362cd7a0473e4521977",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/fremmedlegeme-i-tuber-med-makrelkraes"
+  },
+  "dk_2026_okt_listeria_i_roeget_oerred.html": {
+   "bytes": 65572,
+   "sha256": "6dba5b82a801e9f890fb7b4b3f71cc8284d9566e1f4d05f3ce205c538f31d96e",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/listeria-i-roeget-oerred"
+  },
+  "dk_2026_okt_tilbagekald_for_hoejt_indhold_af_cadmium_i_hakket_chili.html": {
+   "bytes": 64691,
+   "sha256": "562b53aada4f1a57dd311e01f3a6c97aecc6388a0fbaacd18a7be4b50ba0041f",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-for-hoejt-indhold-af-cadmium-i-hakket-chili"
+  },
+  "dk_2026_okt_tilbagekald_glasfragmenter_i_protein_budding.html": {
+   "bytes": 64560,
+   "sha256": "c82f52ed398e90e3d62dcb1a289f25a3f8bd63548d2bb19da464d2027b0adaea",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-glasfragmenter-i-protein-budding"
+  },
+  "dk_2026_okt_tilbagekald_ikke_deklareret_aspartam_i_energidrik.html": {
+   "bytes": 65434,
+   "sha256": "cfc3c60a307b0dd99ebac2f7d1fc35ff6ecbe59d1811a926d867a944cc4043cd",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-ikke-deklareret-aspartam-i-energidrik"
+  },
+  "dk_2026_okt_tilbagekald_risiko_for_skadedyrskontaminering_af_broedprodukter.html": {
+   "bytes": 64880,
+   "sha256": "60e69d61fd7fb6d1eed66013a70a9b00cc88aa0ae49b3d755e96d32501e65f34",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-risiko-for-skadedyrskontaminering-af-broedprodukter"
+  },
+  "dk_2026_okt_udeklareret_aeg_i_ispinde.html": {
+   "bytes": 65997,
+   "sha256": "a0836d580105b57ffc6925fbf8335ca0a995f0369537cc277e822fd961994be6",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/udeklareret-aeg-i-ispinde"
+  },
+  "dk_2026_sep_indhold_af_glycerol_e422_i_laeskedrik.html": {
+   "bytes": 66569,
+   "sha256": "e5a9026f8a0ce94d3ac8fb2f9c88515435a17eab8a88dea7e6cddcf3ccd62ac5",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/sep/indhold-af-glycerol-e422-i-laeskedrik"
+  },
+  "dk_2026_sep_tilbagekald_baehncke_karry_ketchup.html": {
+   "bytes": 65564,
+   "sha256": "66c61e301a2f07485ebcd798725abb8d1d72b4beda7b6741e3a03f15b29c5ed1",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/sep/tilbagekald-baehncke-karry-ketchup"
+  },
+  "dk_2026_sep_tilbagekald_metalstykke_i_salami.html": {
+   "bytes": 64051,
+   "sha256": "8a7455c6a2232068412fb887c9cc04a8078127ae395941f3878a7ec7d1adeeaa",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/sep/tilbagekald-metalstykke-i-salami"
+  },
+  "dk_2026_sep_tilbagekald_spegepoelser_og_paalaegsprodukter_med_manglende_maerkning_af_allergener.html": {
+   "bytes": 70490,
+   "sha256": "f3d1e19141d011cee8b0683a857382b61f8f296f714078af8a48ddcf0ba438eb",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/sep/tilbagekald-spegepoelser-og-paalaegsprodukter-med-manglende-maerkning-af-allergener"
+  },
+  "dk_2026_tilbagekald_af_ispinde_tilbagekald_af_chokolade_julemaend.html": {
+   "bytes": 64475,
+   "sha256": "03cc551b354cca7a1a8dd707c67dbf5a6cd151726de26c26349ada33e1b5ee55",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/tilbagekald-af-ispinde/tilbagekald-af-chokolade-julemaend"
+  },
+  "dk_data_design_web.html": {
+   "bytes": 63680,
+   "sha256": "e5b54e584b6316d403a00867832d6a35efb8e62c804ab450989ead723d40a752",
+   "url": "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web"
+  },
+  "dk_https_www_foedevarestyrelsen_dk_nyheder_pressemeddelelser_2025_jan_foedevarestyrelsen_advarer_mod_kosttilskud_der_kan_give_skader_paa_organer_og_nervesystem.html": {
+   "bytes": 66609,
+   "sha256": "c73e87c1680962035d36f477870487361ced09fc8f53b0e8875ae8f932c8b8f3",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/pressemeddelelser/2025/jan/foedevarestyrelsen-advarer-mod-kosttilskud-der-kan-give-skader-paa-organer-og-nervesystem"
+  },
+  "dk_logo.html": {
+   "bytes": 65420,
+   "sha256": "9a8591043456da3005e9d76a783a13500523144c671d5a69346e5576e02ec25f",
+   "url": "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web/logo-og-designguide"
+  },
+  "dk_rss.xml": {
+   "bytes": 300108,
+   "sha256": "cb2fa339e5bee2100d1d5d1228d92b8c1e3684ed298e2805246a168e61d4f956",
+   "url": "https://www.foedevarestyrelsen.dk/handlers/DynamicRss.ashx?id=8c2cdc12-6a58-43d1-8b4e-97aa96dedd0c"
+  },
+  "dk_sitemap.xml": {
+   "bytes": 1198983,
+   "sha256": "a2016c6ef718014b7fd68169b45f93aebd2642e318774a2f2f170d9d8c4709ea",
+   "url": "https://www.foedevarestyrelsen.dk/sitemap.xml"
+  },
+  "es_alert_2024_94.html": {
+   "bytes": 123674,
+   "sha256": "8d9f9340c2dc06ca95638d87e041f0217e8b7eac6d23189e3cf68cc7fcc1b439",
+   "url": "https://www.aesan.gob.es/alertas/2024_94"
+  },
+  "es_alert_2025_01.html": {
+   "bytes": 123680,
+   "sha256": "b0b48ef5532b3b85cf3a217c3f8bc5ab58238ce022f75016e72322e523d29d90",
+   "url": "https://www.aesan.gob.es/alertas/2025_01"
+  },
+  "es_alert_2025_02.html": {
+   "bytes": 123476,
+   "sha256": "d253c64ad3a2eb65733b663466f717dd413607b0effacb08b3f75db7de258c29",
+   "url": "https://www.aesan.gob.es/alertas/2025_02"
+  },
+  "es_alert_2025_03.html": {
+   "bytes": 124046,
+   "sha256": "5b9e8fcbfd6bb34d4d654d77a3d56eb10cf6c32dbac4735a18f708fbf4981744",
+   "url": "https://www.aesan.gob.es/alertas/2025_03"
+  },
+  "es_alert_2025_04.html": {
+   "bytes": 124201,
+   "sha256": "9200f20e8edaa5373c64f576b629d83006bf58d6f9c37b06e81f2946dde3958e",
+   "url": "https://www.aesan.gob.es/alertas/2025_04"
+  },
+  "es_alert_2025_05.html": {
+   "bytes": 124914,
+   "sha256": "17dd73d3cdb83f84d2e720da0dc1cc9185285c251d6ae4a6095e5753f7dbc89d",
+   "url": "https://www.aesan.gob.es/alertas/2025_05"
+  },
+  "es_alert_2025_06.html": {
+   "bytes": 123391,
+   "sha256": "45508899ca6c3b4f6f1a04696e92fe9b4e719ab131b1bb5068d70f265934c64a",
+   "url": "https://www.aesan.gob.es/alertas/2025_06"
+  },
+  "es_alert_2025_07.html": {
+   "bytes": 125429,
+   "sha256": "f71e4da6533e029afbc693033f6038c92757c7c7aeac238efb8157c58920b41a",
+   "url": "https://www.aesan.gob.es/alertas/2025_07"
+  },
+  "es_alert_2025_08.html": {
+   "bytes": 123049,
+   "sha256": "8a0b4c2046b322dafb591dd7fa67492fceb050d53675394d422d0c3a47ad5b47",
+   "url": "https://www.aesan.gob.es/alertas/2025_08"
+  },
+  "es_alert_2025_09.html": {
+   "bytes": 123902,
+   "sha256": "755490de1caa484ae6961435645dd2ef6ba5e050a4b3f3dcec5a3c139f61672d",
+   "url": "https://www.aesan.gob.es/alertas/2025_09"
+  },
+  "es_alert_2025_10.html": {
+   "bytes": 123405,
+   "sha256": "f7a8a02930e56806ab3b07d3516c7bf2ec6d7f75f6d80d02dbcd1836f6f28971",
+   "url": "https://www.aesan.gob.es/alertas/2025_10"
+  },
+  "es_alert_2025_11.html": {
+   "bytes": 124969,
+   "sha256": "262f575149b4e0e49178d58ab7c1fe2b6893fb1f92a202ab0a8a860331be992c",
+   "url": "https://www.aesan.gob.es/alertas/2025_11"
+  },
+  "es_alert_2025_12.html": {
+   "bytes": 125540,
+   "sha256": "b9ad0ee4631b83ff865c8fce9146c1144e17b1f187bcfc7c9358606c2b8b347a",
+   "url": "https://www.aesan.gob.es/alertas/2025_12"
+  },
+  "es_alert_2025_13.html": {
+   "bytes": 123096,
+   "sha256": "4fd36fc3df059ebf2a2489bca034f90c1d8dd4c7f94265db08b3e24a4ec174e1",
+   "url": "https://www.aesan.gob.es/alertas/2025_13"
+  },
+  "es_alert_2025_13_Amp.html": {
+   "bytes": 124908,
+   "sha256": "7a63e6a1dc5a5630df626e9045c856ce569ef03f78b76311476700b7c2c58873",
+   "url": "https://www.aesan.gob.es/alertas/2025_13_Amp"
+  },
+  "es_alert_2025_14.html": {
+   "bytes": 124223,
+   "sha256": "66e8c5157a8c7d3e87d8edb119c684ea831bb821fbad069615818b984ab78b6b",
+   "url": "https://www.aesan.gob.es/alertas/2025_14"
+  },
+  "es_alert_2025_14_Amp.html": {
+   "bytes": 125793,
+   "sha256": "59fce310ff933c4d29b2545780713cc75f23d2fb2c1a83796f22156a1edef077",
+   "url": "https://www.aesan.gob.es/alertas/2025_14_Amp"
+  },
+  "es_alert_2025_15.html": {
+   "bytes": 122385,
+   "sha256": "56b6ce5a3c75c9e37caab0f1b782aca7657bff17e28bd8934dbba592c5e84700",
+   "url": "https://www.aesan.gob.es/alertas/2025_15"
+  },
+  "es_alert_2025_16.html": {
+   "bytes": 122368,
+   "sha256": "0a94ee46599a6cf76a131a7f8c95ec04e25fbfd018bae166935c124705bed7f2",
+   "url": "https://www.aesan.gob.es/alertas/2025_16"
+  },
+  "es_alert_2025_17.html": {
+   "bytes": 125037,
+   "sha256": "155119212f7648ad5dd075e02d977c1c2381f4d1eafdd2029cf6b2a2de521ccd",
+   "url": "https://www.aesan.gob.es/alertas/2025_17"
+  },
+  "es_alert_2025_18.html": {
+   "bytes": 123449,
+   "sha256": "048ca9bc501c7f166ceb0fa796ce3333b18aecea88edb4deacf9a8f6a229407d",
+   "url": "https://www.aesan.gob.es/alertas/2025_18"
+  },
+  "es_alert_2025_19.html": {
+   "bytes": 122657,
+   "sha256": "5aa311387410677860df147ca3eedb0400df1130c0e4f62edb55366e1b30bc47",
+   "url": "https://www.aesan.gob.es/alertas/2025_19"
+  },
+  "es_alert_2025_20.html": {
+   "bytes": 123696,
+   "sha256": "6ad4d0fdd653bd69fd148b22167a4750a1b29c2df6116f4e8bc277fe32fde579",
+   "url": "https://www.aesan.gob.es/alertas/2025_20"
+  },
+  "es_alert_2025_21.html": {
+   "bytes": 126636,
+   "sha256": "1bee351d37f93bb7288db733d0483cca425ec4b107b271b816468abfbd8f1e6c",
+   "url": "https://www.aesan.gob.es/alertas/2025_21"
+  },
+  "es_alert_2025_22.html": {
+   "bytes": 124032,
+   "sha256": "125f31695875a60e32c5abfaadc665d946ae282bd44f4266fe51d96ac4c67cd1",
+   "url": "https://www.aesan.gob.es/alertas/2025_22"
+  },
+  "es_alert_2025_23.html": {
+   "bytes": 122327,
+   "sha256": "b3c7d0c29d35dbec74e19cf01cb81cef511e9f6a39004f79d2ef427f5b5ff05c",
+   "url": "https://www.aesan.gob.es/alertas/2025_23"
+  },
+  "es_alert_2025_24.html": {
+   "bytes": 123910,
+   "sha256": "332ab3eb17eaab451417fcbc0004abc4ea68d0f068bb9838a7030262adaeae83",
+   "url": "https://www.aesan.gob.es/alertas/2025_24"
+  },
+  "es_alert_2025_25.html": {
+   "bytes": 125262,
+   "sha256": "8f819cfbb0c6f001fdda5b335ef3c05527fa551d9ba3b21a864531cbeb9e89b9",
+   "url": "https://www.aesan.gob.es/alertas/2025_25"
+  },
+  "es_alert_2025_26.html": {
+   "bytes": 122658,
+   "sha256": "9bd9c94d9577e3c67942b8049b0f202f25ffe033be00ec895dddd9622fdcf690",
+   "url": "https://www.aesan.gob.es/alertas/2025_26"
+  },
+  "es_alert_2025_27.html": {
+   "bytes": 123131,
+   "sha256": "0b82ce8b8a4dfde48b5640044f4d7266e9921ba626d935a83bbd2f76fbdc6e43",
+   "url": "https://www.aesan.gob.es/alertas/2025_27"
+  },
+  "es_alert_2025_28.html": {
+   "bytes": 122725,
+   "sha256": "2ede9dc9c38aeceb366342557d6a6b38d57ae00156f6cf14239e08a0b42265cb",
+   "url": "https://www.aesan.gob.es/alertas/2025_28"
+  },
+  "es_alert_2025_29.html": {
+   "bytes": 122846,
+   "sha256": "072022b30a352ba8cbb615e4912af0f19f197df3d2fcf37f2361768db45f00a4",
+   "url": "https://www.aesan.gob.es/alertas/2025_29"
+  },
+  "es_alert_2025_29_Amp.html": {
+   "bytes": 124002,
+   "sha256": "ad695fbaad3f85f1f8eef7ea8addc8ab18231e656c20bb36aaf5a6595c5bf66a",
+   "url": "https://www.aesan.gob.es/alertas/2025_29_Amp"
+  },
+  "es_alert_2025_30.html": {
+   "bytes": 127942,
+   "sha256": "2dc3b686ae95a4853bc436a2b2abef8ab8d51362836b20131d2106dea9dab459",
+   "url": "https://www.aesan.gob.es/alertas/2025_30"
+  },
+  "es_alert_2025_31.html": {
+   "bytes": 125707,
+   "sha256": "e3c8bd1c98c3c1b6f2b398cf610033b2780027280b1b1a7b67b2fba1d5dd0070",
+   "url": "https://www.aesan.gob.es/alertas/2025_31"
+  },
+  "es_alert_2025_32.html": {
+   "bytes": 123151,
+   "sha256": "e4c1efbafb116d610cc86eb02ae97d0a37985f7c4490fc35db22a527d20828c0",
+   "url": "https://www.aesan.gob.es/alertas/2025_32"
+  },
+  "es_alert_2025_33.html": {
+   "bytes": 124008,
+   "sha256": "bb8eca27904aafcdd06d1b0d853f2deb4b5bfc229501cca26c196ed4eac51837",
+   "url": "https://www.aesan.gob.es/alertas/2025_33"
+  },
+  "es_alert_2025_34.html": {
+   "bytes": 123778,
+   "sha256": "77a146c715904a02d3e99c9beb20a0d7d080ff79dfc617c5ee5f5d5fcfbf956b",
+   "url": "https://www.aesan.gob.es/alertas/2025_34"
+  },
+  "es_alert_2025_35.html": {
+   "bytes": 125771,
+   "sha256": "6b7fca0155da52496fa88014c7991eb1877ac1080b068bddfe6d8e3ddc26ba5a",
+   "url": "https://www.aesan.gob.es/alertas/2025_35"
+  },
+  "es_alert_2025_36.html": {
+   "bytes": 124631,
+   "sha256": "6c46c7d570407b25b9beaad9c49ee17fa39682894a2e6c54e819335d657dbdbc",
+   "url": "https://www.aesan.gob.es/alertas/2025_36"
+  },
+  "es_alert_2025_37.html": {
+   "bytes": 123940,
+   "sha256": "ec6e0b21bd8743bef767673e66135526252c73d86e9b72b8dfb570c513a87e55",
+   "url": "https://www.aesan.gob.es/alertas/2025_37"
+  },
+  "es_alert_2025_38.html": {
+   "bytes": 123907,
+   "sha256": "f689b2f1bcba17d8bdb8c5aa6da4d76db9856141775e16480c79a3f5eba317f3",
+   "url": "https://www.aesan.gob.es/alertas/2025_38"
+  },
+  "es_alert_2025_39.html": {
+   "bytes": 123912,
+   "sha256": "e20e96a12189ece1dcf75691368b462f561db9291c15105fc64544949e33ed38",
+   "url": "https://www.aesan.gob.es/alertas/2025_39"
+  },
+  "es_alert_2025_40.html": {
+   "bytes": 122688,
+   "sha256": "88f0defc6e07e6301f92a9782d3dce22c4ae4a3d37190d57e260adc760dc442a",
+   "url": "https://www.aesan.gob.es/alertas/2025_40"
+  },
+  "es_alert_2025_41.html": {
+   "bytes": 125986,
+   "sha256": "0621c03bd920cfaadd8a5993c66ca717bab3e630f8ee741d563ceb9744b34d9e",
+   "url": "https://www.aesan.gob.es/alertas/2025_41"
+  },
+  "es_alert_2025_42.html": {
+   "bytes": 125250,
+   "sha256": "8d5093bdadc907b68b5c98a182f4cad5330804d4a8b23745d2869d3f152381fe",
+   "url": "https://www.aesan.gob.es/alertas/2025_42"
+  },
+  "es_alert_2025_43.html": {
+   "bytes": 123710,
+   "sha256": "be18744b0ca012ae717c9a57ad97c8188b7c0c2d9adffb101a706b76d5ad2823",
+   "url": "https://www.aesan.gob.es/alertas/2025_43"
+  },
+  "es_alert_2025_43_Amp.html": {
+   "bytes": 124689,
+   "sha256": "9d998ff25e8a8a4dad6b9fa5a0b0807ee2d279c08c528a1d435b2e8e3c314077",
+   "url": "https://www.aesan.gob.es/alertas/2025_43_Amp"
+  },
+  "es_alert_2025_44.html": {
+   "bytes": 123070,
+   "sha256": "cd311e2566ace243dfc83f9f45f44f8e7b709450de6f3a0ecc08c2d956c5ebab",
+   "url": "https://www.aesan.gob.es/alertas/2025_44"
+  },
+  "es_alert_2025_45.html": {
+   "bytes": 122283,
+   "sha256": "1f923c6cc48947d4dc5b5541d9f222656e69a5186cd96ab0f24c64e1ebc19816",
+   "url": "https://www.aesan.gob.es/alertas/2025_45"
+  },
+  "es_alert_2025_46.html": {
+   "bytes": 123844,
+   "sha256": "a1cea60d1539f278a880f5c5b94402a491c64f34f037103615aa2940a2ffca1e",
+   "url": "https://www.aesan.gob.es/alertas/2025_46"
+  },
+  "es_alert_2025_47.html": {
+   "bytes": 122712,
+   "sha256": "304beec366bdbd38c1fdaf4423a6623645dcfe14c024aab5f8d42c150025342b",
+   "url": "https://www.aesan.gob.es/alertas/2025_47"
+  },
+  "es_alert_2025_48.html": {
+   "bytes": 124016,
+   "sha256": "5274b08324bd3f32ff6e2a0e324d14095cb61529ea23b1cce757a6a3da1e8608",
+   "url": "https://www.aesan.gob.es/alertas/2025_48"
+  },
+  "es_alert_2025_48_amp.html": {
+   "bytes": 124868,
+   "sha256": "b56fb67c462b774f5daf4ae283ed822b3a3beb8160f8fdb3853d124312a35278",
+   "url": "https://www.aesan.gob.es/alertas/2025_48_amp"
+  },
+  "es_alert_2025_49.html": {
+   "bytes": 122902,
+   "sha256": "fafef06e1d65c7ecca5bffa77ca30ed48f96a6b6ce8a723cb64515d39ea7eda6",
+   "url": "https://www.aesan.gob.es/alertas/2025_49"
+  },
+  "es_alert_2025_50.html": {
+   "bytes": 124831,
+   "sha256": "e13b5c84a26e8122e50595cff33b7790ebb46e39d28025e94265eda8bdf2eac8",
+   "url": "https://www.aesan.gob.es/alertas/2025_50"
+  },
+  "es_alert_2025_51.html": {
+   "bytes": 123552,
+   "sha256": "84432dba2112e9522e82db6c2cb51a9b102c009dd43693868b7aa236542f8db1",
+   "url": "https://www.aesan.gob.es/alertas/2025_51"
+  },
+  "es_alert_2025_52.html": {
+   "bytes": 121991,
+   "sha256": "0d0e0fe8904f9d04ee597e229a97368f2c5e3d040f7365a452a92a7fd89a3acb",
+   "url": "https://www.aesan.gob.es/alertas/2025_52"
+  },
+  "es_alert_2025_53.html": {
+   "bytes": 124213,
+   "sha256": "7828d08b10b6f2105a3c821cbf03a125433cb338ec77bc8b0410f6029d8041b7",
+   "url": "https://www.aesan.gob.es/alertas/2025_53"
+  },
+  "es_alert_2025_53_Amp.html": {
+   "bytes": 128378,
+   "sha256": "22ac077bd4c8c830be97295736160a0e394f5f6087cb8384c33ec004ac566826",
+   "url": "https://www.aesan.gob.es/alertas/2025_53_Amp"
+  },
+  "es_alert_2025_54.html": {
+   "bytes": 124969,
+   "sha256": "f7a8a14a9fb38d01c1e00b982bb7cfe3e1e0929ab07a54f6917fe5d5478bc133",
+   "url": "https://www.aesan.gob.es/alertas/2025_54"
+  },
+  "es_alert_2025_54_amp.html": {
+   "bytes": 126724,
+   "sha256": "7d1928ac9548265894c7cd3f7146eb60125cadee4e7087b604789b9b8ecdc779",
+   "url": "https://www.aesan.gob.es/alertas/2025_54_amp"
+  },
+  "es_alert_2025_54_amp2.html": {
+   "bytes": 127014,
+   "sha256": "c2dbea8273b9427bd903aca1ffc8cea64f8f294dca691d68b4e32e6a78cb767e",
+   "url": "https://www.aesan.gob.es/alertas/2025_54_amp2"
+  },
+  "es_alert_2025_54_amp3.html": {
+   "bytes": 127975,
+   "sha256": "f64fc249760706c37f612e54fec2257b8b8cafc7aae091d5e634b56f262b530d",
+   "url": "https://www.aesan.gob.es/alertas/2025_54_amp3"
+  },
+  "es_alert_2025_54_amp4.html": {
+   "bytes": 127938,
+   "sha256": "c3130d3b2fad69010a1f83cda872dc8ef056a1ac417fa360b47b969335057865",
+   "url": "https://www.aesan.gob.es/alertas/2025_54_amp4"
+  },
+  "es_alert_2025_55.html": {
+   "bytes": 123507,
+   "sha256": "7531adb74fae3de889f5c996961356d541cba6e8a62822c12ba3e40ba0add234",
+   "url": "https://www.aesan.gob.es/alertas/2025_55"
+  },
+  "es_alert_2025_55_Amp.html": {
+   "bytes": 127523,
+   "sha256": "0463501bb7f59baf33588ad9d194bca7da34e2671c0a26cc39422ea3efa8826b",
+   "url": "https://www.aesan.gob.es/alertas/2025_55_Amp"
+  },
+  "es_alert_2025_56.html": {
+   "bytes": 126594,
+   "sha256": "bf2c13ab0020936d92ee17eda92e41c345d22a9efbaf5c8dd5b287642777a151",
+   "url": "https://www.aesan.gob.es/alertas/2025_56"
+  },
+  "es_alert_2025_56_Correc.html": {
+   "bytes": 127254,
+   "sha256": "0edc2e05e08e2663b8d7dbce1e54132038a0b8f2fafe40760252b54c06504c97",
+   "url": "https://www.aesan.gob.es/alertas/2025_56_Correc"
+  },
+  "es_alert_2025_57.html": {
+   "bytes": 124594,
+   "sha256": "4cb82e85bec9667dd6ff86f43e1ea633548b7b7936dcc55a2f0511f12a153271",
+   "url": "https://www.aesan.gob.es/alertas/2025_57"
+  },
+  "es_alert_2025_58.html": {
+   "bytes": 124457,
+   "sha256": "3fc1755c9dea45eccd1d1ba4884a989b7b7a7ef11d7ddf2736196ce461121242",
+   "url": "https://www.aesan.gob.es/alertas/2025_58"
+  },
+  "es_alert_2025_58_Amp.html": {
+   "bytes": 125998,
+   "sha256": "b40bd40e0f32172c9b4583fc7df90c9833700ead2f4211d6d62965a528d2fa7d",
+   "url": "https://www.aesan.gob.es/alertas/2025_58_Amp"
+  },
+  "es_alert_2025_59.html": {
+   "bytes": 122502,
+   "sha256": "7bbda47b09f925678264902e78bcfffbcc832e9c80883c76d3c01a4bf6fbadea",
+   "url": "https://www.aesan.gob.es/alertas/2025_59"
+  },
+  "es_alert_2025_60.html": {
+   "bytes": 122270,
+   "sha256": "a6b6a4a6838270a5e95b1cc442786c1d1c1dff4b9438cd527382621cb27ccdfe",
+   "url": "https://www.aesan.gob.es/alertas/2025_60"
+  },
+  "es_alert_2025_60_amp.html": {
+   "bytes": 123185,
+   "sha256": "eb3cd4d4b00824e31b989613d0de1782e7074de06f573a7ff1581a90610a5b84",
+   "url": "https://www.aesan.gob.es/alertas/2025_60_amp"
+  },
+  "es_alert_2025_61.html": {
+   "bytes": 124106,
+   "sha256": "30eea983aedfc775ae398c428e869d2791cd2cded7dc6368a7aac0700d8dffe6",
+   "url": "https://www.aesan.gob.es/alertas/2025_61"
+  },
+  "es_alert_2025_62.html": {
+   "bytes": 122359,
+   "sha256": "1af4881c51ea59f57ffdc017c76ad34c61dea365c5086cb684f730367fb0c243",
+   "url": "https://www.aesan.gob.es/alertas/2025_62"
+  },
+  "es_alert_2025_63.html": {
+   "bytes": 126841,
+   "sha256": "b1bef6a13539b89e71f0362fb55ad96bf02b9ab95ad64471f20791c3a4e9eb70",
+   "url": "https://www.aesan.gob.es/alertas/2025_63"
+  },
+  "es_alert_2025_64.html": {
+   "bytes": 122910,
+   "sha256": "3428f4dc53e9adc91f265db9d3e213816fc0d6f0a2f7b0dd09aa7fc28419d950",
+   "url": "https://www.aesan.gob.es/alertas/2025_64"
+  },
+  "es_alert_2025_64_amp.html": {
+   "bytes": 122715,
+   "sha256": "0bf4650d0a6c82200a95c258940357fc1dcc990e3b594f256df1365d318c7801",
+   "url": "https://www.aesan.gob.es/alertas/2025_64_amp"
+  },
+  "es_alert_2025_65.html": {
+   "bytes": 124618,
+   "sha256": "110f376b095856836cdb08fb9d3c4bc5449ea5ec138d4c7bbeb5a843acf266f5",
+   "url": "https://www.aesan.gob.es/alertas/2025_65"
+  },
+  "es_alert_2025_65_amp.html": {
+   "bytes": 124754,
+   "sha256": "7d00b9c0b2af6ca7f3bf2f86a8268af1ad3ce8cf7ad806108efb2f061458b3dc",
+   "url": "https://www.aesan.gob.es/alertas/2025_65_amp"
+  },
+  "es_alert_2025_66.html": {
+   "bytes": 125372,
+   "sha256": "543c163c428e019b87ad9ba153d4111dbfd5d3d69aad9c0867357e7cc654a4f6",
+   "url": "https://www.aesan.gob.es/alertas/2025_66"
+  },
+  "es_alert_2025_67.html": {
+   "bytes": 124544,
+   "sha256": "70908ecf57b2774be04eed50e506e3c614f4a2c10ba2e3d43c8bbec2060e5c15",
+   "url": "https://www.aesan.gob.es/alertas/2025_67"
+  },
+  "es_alert_2026_01.html": {
+   "bytes": 122508,
+   "sha256": "63657d03098bc691c20117a5bbb8fde614cf8f109dcb1a0c34cb641e5b24c99a",
+   "url": "https://www.aesan.gob.es/alertas/2026_01"
+  },
+  "es_alert_2026_02.html": {
+   "bytes": 123671,
+   "sha256": "943fc9812c074908dbc1aa6293e7250bb0b1721aaed6a2793dd94c7358613028",
+   "url": "https://www.aesan.gob.es/alertas/2026_02"
+  },
+  "es_alert_2026_03.html": {
+   "bytes": 123274,
+   "sha256": "2604b58d7ed20b540efa92ab80156574ea5a4168e748f1a18557e9b16a151646",
+   "url": "https://www.aesan.gob.es/alertas/2026_03"
+  },
+  "es_alert_2026_04.html": {
+   "bytes": 122617,
+   "sha256": "fc4a408e11a64b6dfc2249c86216e5fefd2e4d366a4b2deee793b9d4e08a18e3",
+   "url": "https://www.aesan.gob.es/alertas/2026_04"
+  },
+  "es_alert_2026_04_amp.html": {
+   "bytes": 127711,
+   "sha256": "779673cc42de8c34bb19df7269d0b311386167d6a1a33882df7afbe53e648a9f",
+   "url": "https://www.aesan.gob.es/alertas/2026_04_amp"
+  },
+  "es_alert_2026_05.html": {
+   "bytes": 123089,
+   "sha256": "cdb98860fee3cf79f936004c5b65e85386b02b48c8006059f9f4b2c4cb189138",
+   "url": "https://www.aesan.gob.es/alertas/2026_05"
+  },
+  "es_alert_2026_06.html": {
+   "bytes": 122616,
+   "sha256": "02f535147f9d7bcc516c6257b9a0ee742722d156960be5dc3648cd023bdc6c87",
+   "url": "https://www.aesan.gob.es/alertas/2026_06"
+  },
+  "es_alert_2026_07.html": {
+   "bytes": 126084,
+   "sha256": "64520439c9ffacc6752d9ce3141beb5b779f48bbabc09f4fbc2fd4bb1f32424f",
+   "url": "https://www.aesan.gob.es/alertas/2026_07"
+  },
+  "es_alert_2026_08.html": {
+   "bytes": 123955,
+   "sha256": "1e038a041e3042d2875296d555471edcdcce7b0adb805d7ba859e0b72eb837db",
+   "url": "https://www.aesan.gob.es/alertas/2026_08"
+  },
+  "es_alert_2026_088.html": {
+   "bytes": 131372,
+   "sha256": "50ff2d68953e6d0d36ff76d15ef33b299658e33e51bea30445d752f08c65e9f1",
+   "url": "https://www.aesan.gob.es/alertas/2026_088"
+  },
+  "es_alert_2026_09.html": {
+   "bytes": 123436,
+   "sha256": "028d0f82fae95061daac311e95de636b02e9235f79c0413e2ff9b54a120d3eff",
+   "url": "https://www.aesan.gob.es/alertas/2026_09"
+  },
+  "es_alert_2026_10.html": {
+   "bytes": 124651,
+   "sha256": "7951320469e4d2b739b5d8da29b4db8a079a75bb0a24c60cdf44386078343438",
+   "url": "https://www.aesan.gob.es/alertas/2026_10"
+  },
+  "es_alert_2026_11.html": {
+   "bytes": 124644,
+   "sha256": "955acbf80b36b402fd8440350bf5065183d053a05faf675cb3632f9780fe0a4a",
+   "url": "https://www.aesan.gob.es/alertas/2026_11"
+  },
+  "es_alert_2026_12.html": {
+   "bytes": 122345,
+   "sha256": "ef821dfe1c4c1f371558f9d71e0dbb1b25fc80c14be460e3559f6296d1ff4f22",
+   "url": "https://www.aesan.gob.es/alertas/2026_12"
+  },
+  "es_alert_2026_13.html": {
+   "bytes": 123099,
+   "sha256": "2ec3fbc1d030d51c5f8d650f962951956bf053f73c12f73dae015047205a933e",
+   "url": "https://www.aesan.gob.es/alertas/2026_13"
+  },
+  "es_alert_2026_14.html": {
+   "bytes": 124061,
+   "sha256": "6e0c45e746f549c2326e57193565423d52f2d39cda693f6cf1731cfb8a367c60",
+   "url": "https://www.aesan.gob.es/alertas/2026_14"
+  },
+  "es_alert_2026_14_amp.html": {
+   "bytes": 124331,
+   "sha256": "8afaedb8a128d4b125502368c30d1a3021b98d48c0f9f8d336b70785cc7eb657",
+   "url": "https://www.aesan.gob.es/alertas/2026_14_amp"
+  },
+  "es_alert_2026_15.html": {
+   "bytes": 125194,
+   "sha256": "1cee6d4acc032f816a0b1901c7e4e484e9efbdb20ed7cc91c7c47ee54b6c15d4",
+   "url": "https://www.aesan.gob.es/alertas/2026_15"
+  },
+  "es_alert_2026_16.html": {
+   "bytes": 124604,
+   "sha256": "f9e5c7110bc60c2caeeb708ef8ea2e5f7a1d87bcf39e2a4b56f953c4fdd48c2a",
+   "url": "https://www.aesan.gob.es/alertas/2026_16"
+  },
+  "es_alert_2026_17.html": {
+   "bytes": 124648,
+   "sha256": "cc92de7f65d9826a0cabc2f36de15ace307c2ea80ca90be66d24d5e5699d6fff",
+   "url": "https://www.aesan.gob.es/alertas/2026_17"
+  },
+  "es_alert_2026_18.html": {
+   "bytes": 122767,
+   "sha256": "81bc9a61186c72a6b0babe68bf7dbcf788494bbcd5bdb24cfdc9ae868706a0a2",
+   "url": "https://www.aesan.gob.es/alertas/2026_18"
+  },
+  "es_alert_2026_19.html": {
+   "bytes": 124214,
+   "sha256": "f49ac4152f558dd51ed5b12d7c8d3421562d9f2fe522bbf29be8bd2f4d04fe9f",
+   "url": "https://www.aesan.gob.es/alertas/2026_19"
+  },
+  "es_alert_2026_20.html": {
+   "bytes": 123052,
+   "sha256": "dc337514cdb5257ef96460c3a217dd2d6501986d69155286d413bdb3c3a9a926",
+   "url": "https://www.aesan.gob.es/alertas/2026_20"
+  },
+  "es_alert_2026_21.html": {
+   "bytes": 122794,
+   "sha256": "623b1cbc229ac35b6c9d9c33ee382194b562bbb7cd23d47cbf8bc7db499030a1",
+   "url": "https://www.aesan.gob.es/alertas/2026_21"
+  },
+  "es_alert_2026_22.html": {
+   "bytes": 123082,
+   "sha256": "37d203e63d8e05266e1bbef300b1670d1608c90306947c3e8fa0a6f66fab3672",
+   "url": "https://www.aesan.gob.es/alertas/2026_22"
+  },
+  "es_alert_2026_23.html": {
+   "bytes": 125426,
+   "sha256": "e6fe00332714e371105bef02e87cfba514fc870de661de86be8de0d6bab234f2",
+   "url": "https://www.aesan.gob.es/alertas/2026_23"
+  },
+  "es_alert_2026_24.html": {
+   "bytes": 123146,
+   "sha256": "174cee20f46631eddaf157a632a36990567588ea167d3e2d7798a81ed7244764",
+   "url": "https://www.aesan.gob.es/alertas/2026_24"
+  },
+  "es_alert_2026_25.html": {
+   "bytes": 122978,
+   "sha256": "c88e76011bd051ed1dbe261914bdb035a712def96efaa6063cb7f81f5afb3104",
+   "url": "https://www.aesan.gob.es/alertas/2026_25"
+  },
+  "es_alert_2026_26.html": {
+   "bytes": 124261,
+   "sha256": "ba0c70cc0439202bfe947c3c92aac01d3f6272c9725af60bf55173781fbb654b",
+   "url": "https://www.aesan.gob.es/alertas/2026_26"
+  },
+  "es_alert_2026_26_amp.html": {
+   "bytes": 124587,
+   "sha256": "fb3f1c1374da174f64f187214ac2d25db91c2215be402ac29ae7cf3637403328",
+   "url": "https://www.aesan.gob.es/alertas/2026_26_amp"
+  },
+  "es_alert_2026_27.html": {
+   "bytes": 123900,
+   "sha256": "4c2bdd7f01a371ae997473218d63eae9bdbb2cb43dbe184a3c9638db805ae134",
+   "url": "https://www.aesan.gob.es/alertas/2026_27"
+  },
+  "es_alert_2026_28.html": {
+   "bytes": 125528,
+   "sha256": "c80591f219acd30e325d52babc8e0ff754c3d62be687a0e16c337c243d6416d3",
+   "url": "https://www.aesan.gob.es/alertas/2026_28"
+  },
+  "es_alert_2026_29.html": {
+   "bytes": 123155,
+   "sha256": "08d85ce31941a2f42a34e070714bcf6c47f8a13eed4938485f422b7baad5246b",
+   "url": "https://www.aesan.gob.es/alertas/2026_29"
+  },
+  "es_alert_2026_30.html": {
+   "bytes": 125473,
+   "sha256": "73f3a7190544bd9661b8e1d578a17970549a66c5b2f398d0ef463c851f321a5e",
+   "url": "https://www.aesan.gob.es/alertas/2026_30"
+  },
+  "es_alert_2026_31.html": {
+   "bytes": 123901,
+   "sha256": "a7fcda80d379be2cf5643a062767665091237e82019bb4d3c00a76ac7583733b",
+   "url": "https://www.aesan.gob.es/alertas/2026_31"
+  },
+  "es_alert_2026_32.html": {
+   "bytes": 124111,
+   "sha256": "25751a6651a4dd7bb52a0f773f0bcbe7d405a52b4693b01ff93d43331242e3e8",
+   "url": "https://www.aesan.gob.es/alertas/2026_32"
+  },
+  "es_alert_2026_33.html": {
+   "bytes": 123195,
+   "sha256": "0cb166bfd244dde39f94090caa6793d634c2c2f4d591e916dd8592a34addf045",
+   "url": "https://www.aesan.gob.es/alertas/2026_33"
+  },
+  "es_alert_2026_33_ampliacion.html": {
+   "bytes": 125356,
+   "sha256": "e0fe09b4ecc217f4df8b7fb0c4cd89bf2103f42e4e4793efe325ee02e69cdcbb",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion"
+  },
+  "es_alert_2026_33_ampliacion_2.html": {
+   "bytes": 129665,
+   "sha256": "d4d3f584e2c43e041808cfd08a636b2ba371a98214f5e09f521c2b13c80ed437",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_2"
+  },
+  "es_alert_2026_33_ampliacion_3.html": {
+   "bytes": 129869,
+   "sha256": "ac183f62ec160d5f8603e0d29390a0d5d5f79038c97e0fe577846e6061e71b8c",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_3"
+  },
+  "es_alert_2026_33_ampliacion_4.html": {
+   "bytes": 130219,
+   "sha256": "31ad2bc99dec624666688409be1c6c07cd4f8ab0cdf98911bffbd866ccca3fdd",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_4"
+  },
+  "es_alert_2026_33_ampliacion_5.html": {
+   "bytes": 135729,
+   "sha256": "fea251c76f7c38d250a3b26534feb3e9652701c23e65815d1a40602103e09308",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_5"
+  },
+  "es_alert_2026_33_ampliacion_6.html": {
+   "bytes": 136322,
+   "sha256": "d0978d3cdadcf7f2a35f823c03b90ad6751478e56a2680802cd52ccd44d4c08e",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_6"
+  },
+  "es_alert_2026_33_ampliacion_7.html": {
+   "bytes": 136826,
+   "sha256": "77e3771ec397ce50a199434a98c17093f2d40bcb138a9fe03f3a2b1e70c154bc",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_7"
+  },
+  "es_alert_2026_34.html": {
+   "bytes": 122231,
+   "sha256": "327056f37450e37689991a6c0bf18251a138f5f5105260fa612947192d95507c",
+   "url": "https://www.aesan.gob.es/alertas/2026_34"
+  },
+  "es_alert_2026_35.html": {
+   "bytes": 123557,
+   "sha256": "d9fce1ac44167925029e15277e5fbff84830569311fa315b7421d72f5e1a510f",
+   "url": "https://www.aesan.gob.es/alertas/2026_35"
+  },
+  "es_alert_2026_36.html": {
+   "bytes": 124481,
+   "sha256": "0bb2614a26137f0d209f76f9820d7cb553912f76e930999158a7d4882cc3ef3d",
+   "url": "https://www.aesan.gob.es/alertas/2026_36"
+  },
+  "es_alert_2026_37.html": {
+   "bytes": 124215,
+   "sha256": "7a1c2bb9c842ec35535067aad7bd15109d3bfc866ac53af458348b45fbae59be",
+   "url": "https://www.aesan.gob.es/alertas/2026_37"
+  },
+  "es_alert_2026_38.html": {
+   "bytes": 123238,
+   "sha256": "f38a66123b7637bb26afe0c6520520b77b42f8e91c305d1e9d45d16a0459df82",
+   "url": "https://www.aesan.gob.es/alertas/2026_38"
+  },
+  "es_alert_2026_38_Ampliacion.html": {
+   "bytes": 124947,
+   "sha256": "c0cace5f3c36959a0ec9da3cd9a195895f92cafda6ce9efb97a832bb4c5fd86f",
+   "url": "https://www.aesan.gob.es/alertas/2026_38_Ampliacion"
+  },
+  "es_alert_2026_38_Ampliacion_2.html": {
+   "bytes": 128197,
+   "sha256": "7e18255d0277ac694d87bb612b23f36e2d7259590f8f581df98512b76369f8f2",
+   "url": "https://www.aesan.gob.es/alertas/2026_38_Ampliacion_2"
+  },
+  "es_alert_2026_38_Ampliacion_3.html": {
+   "bytes": 133610,
+   "sha256": "493a69269c27428c11740bcf422d324281915b6b4ad81fd7e923b48b83fac60b",
+   "url": "https://www.aesan.gob.es/alertas/2026_38_Ampliacion_3"
+  },
+  "es_alert_2026_39.html": {
+   "bytes": 122778,
+   "sha256": "71a97936c028d5b142f7353b0b13d83b36ee959f293e54cfed008f395d3fcde6",
+   "url": "https://www.aesan.gob.es/alertas/2026_39"
+  },
+  "es_alert_2026_40.html": {
+   "bytes": 122821,
+   "sha256": "0f07b247ab135eb7051114a913ea61ef1be246a0dbbf0096df80969c8a1b22ab",
+   "url": "https://www.aesan.gob.es/alertas/2026_40"
+  },
+  "es_alert_2026_41.html": {
+   "bytes": 124572,
+   "sha256": "93ba75fbaa523beec7f12ede1e9891947553f5a397751bb32266e5fe8556b69b",
+   "url": "https://www.aesan.gob.es/alertas/2026_41"
+  },
+  "es_alert_2026_42.html": {
+   "bytes": 125260,
+   "sha256": "4ca49dcb70d94a56c5f13c9947a5dc3a581281bc08f87cb21aae6af0996c886d",
+   "url": "https://www.aesan.gob.es/alertas/2026_42"
+  },
+  "es_alert_2026_43.html": {
+   "bytes": 123315,
+   "sha256": "87d5489b70b7f4246ba95b87fbdf3cfa46dfd26b433ba982106c51fd3ef554a1",
+   "url": "https://www.aesan.gob.es/alertas/2026_43"
+  },
+  "es_alert_2026_44.html": {
+   "bytes": 125751,
+   "sha256": "143ef800dc1cdca4e0111ea83751cff01a5e75599de7e12617f94912447cc1d9",
+   "url": "https://www.aesan.gob.es/alertas/2026_44"
+  },
+  "es_alert_2026_45.html": {
+   "bytes": 124212,
+   "sha256": "83b4dffb4afaf72f1233713548b81a55a3a91d0175271a9b36d3caeb55a90bb6",
+   "url": "https://www.aesan.gob.es/alertas/2026_45"
+  },
+  "es_alert_2026_46.html": {
+   "bytes": 124388,
+   "sha256": "216776591fa70aa8761dc8034f668bc1b62f8abba738351e43df16c3661660c0",
+   "url": "https://www.aesan.gob.es/alertas/2026_46"
+  },
+  "es_alert_2026_46_Ampliacion.html": {
+   "bytes": 125129,
+   "sha256": "12f0031f3228e181984f8d3d1545e5410ef38dc641e3e4c45ea4e5e616da0bd5",
+   "url": "https://www.aesan.gob.es/alertas/2026_46_Ampliacion"
+  },
+  "es_alert_2026_47.html": {
+   "bytes": 122167,
+   "sha256": "abeb7f7f125768067d1f1c0f269367993245dc3e9daa7ecb87a8cfebda474dd5",
+   "url": "https://www.aesan.gob.es/alertas/2026_47"
+  },
+  "es_alert_2026_48.html": {
+   "bytes": 123191,
+   "sha256": "e8ea8d1919e3a9aa2759ea48a27e4228d50f89996ef463e2ce4b106d697e4e67",
+   "url": "https://www.aesan.gob.es/alertas/2026_48"
+  },
+  "es_alert_2026_49.html": {
+   "bytes": 124392,
+   "sha256": "6fceba10de9874d6ad28a7f91913e5f596f962b3c9c281559cc3c3299396fbaf",
+   "url": "https://www.aesan.gob.es/alertas/2026_49"
+  },
+  "es_alert_2026_49_Ampliacion_1.html": {
+   "bytes": 125668,
+   "sha256": "aa460416c7d06ddb78307d0d558148e33c28688ba5f5b11cbebcb342684c4b77",
+   "url": "https://www.aesan.gob.es/alertas/2026_49_Ampliacion_1"
+  },
+  "es_alert_2026_50.html": {
+   "bytes": 123530,
+   "sha256": "7ff412cae39a0d31d6b2ac7bcfb45b8b6dae6c50881593896e4e4730df7b9c3a",
+   "url": "https://www.aesan.gob.es/alertas/2026_50"
+  },
+  "es_alert_2026_51.html": {
+   "bytes": 122418,
+   "sha256": "9bfc646a72e4463da3a51444a2bf6dabbdf692d44607f4ad9f9c7d0558ea193c",
+   "url": "https://www.aesan.gob.es/alertas/2026_51"
+  },
+  "es_alert_2026_52.html": {
+   "bytes": 124340,
+   "sha256": "804e2c249a221f80630ff8d87d39066772e6c208a2f6bb499895b3888fb8081e",
+   "url": "https://www.aesan.gob.es/alertas/2026_52"
+  },
+  "es_alert_2026_52_Ampliacion_1.html": {
+   "bytes": 124893,
+   "sha256": "6f97d3a558cbb45bbf949a065855025222c7649e81529b5fd6e0fa79c34113a0",
+   "url": "https://www.aesan.gob.es/alertas/2026_52_Ampliacion_1"
+  },
+  "es_alert_2026_53.html": {
+   "bytes": 124327,
+   "sha256": "54a2a62669f0b94060125437bb7563c488a696c8a9ccd22445828789f52289a2",
+   "url": "https://www.aesan.gob.es/alertas/2026_53"
+  },
+  "es_alert_2026_54.html": {
+   "bytes": 124869,
+   "sha256": "a61c7e8681499436b496fac55e3e88da2d9af62cc2ac9c374b22be3cd4cf0f1d",
+   "url": "https://www.aesan.gob.es/alertas/2026_54"
+  },
+  "es_alert_2026_55.html": {
+   "bytes": 123670,
+   "sha256": "bc9be0a18ac6e3bbfcaf9ddb7a74a9d900a45374682a361a1c55ea012df467c2",
+   "url": "https://www.aesan.gob.es/alertas/2026_55"
+  },
+  "es_alert_2026_55_ampliacion_1.html": {
+   "bytes": 124478,
+   "sha256": "6e5468d5e98fa94cd3e52423aef5dbd68e6a2a92ea23ef6b90e69c8c2ba3f1a6",
+   "url": "https://www.aesan.gob.es/alertas/2026_55_ampliacion_1"
+  },
+  "es_alert_2026_56.html": {
+   "bytes": 124368,
+   "sha256": "600b88379796920d77121bdeb22db0d83c56c2a3d142d965021daf1966d87f24",
+   "url": "https://www.aesan.gob.es/alertas/2026_56"
+  },
+  "es_alert_2026_57.html": {
+   "bytes": 123779,
+   "sha256": "228cb58ac30ee212c62ec1f281029208358524aacb5a8ac719ff511d0c33ae90",
+   "url": "https://www.aesan.gob.es/alertas/2026_57"
+  },
+  "es_alert_2026_59.html": {
+   "bytes": 126204,
+   "sha256": "e4e22fd67dfe5da3f1f5bb0b07277e7e221ee3cf47bf840c780d04017f4d9c43",
+   "url": "https://www.aesan.gob.es/alertas/2026_59"
+  },
+  "es_alert_2026_61.html": {
+   "bytes": 126334,
+   "sha256": "092b68e637f00dfdc1352dd3b6b3ef091468948046f0e3550d14fd44b2dd9db5",
+   "url": "https://www.aesan.gob.es/alertas/2026_61"
+  },
+  "es_alert_2026_62.html": {
+   "bytes": 125583,
+   "sha256": "b33fa25f7035db3bff41e4f03be62e27b32e597ae8515c44fb2927da35fc72f7",
+   "url": "https://www.aesan.gob.es/alertas/2026_62"
+  },
+  "es_alert_2026_63.html": {
+   "bytes": 126119,
+   "sha256": "368f2d93ce235fa59a7c8f8bf25553071fe38be534f7195b8105538bedded74b",
+   "url": "https://www.aesan.gob.es/alertas/2026_63"
+  },
+  "es_alert_2026_65.html": {
+   "bytes": 127894,
+   "sha256": "093eff044e7711c2124b86077e08a7701a7d3f1f91ad5c936823d40623b9391a",
+   "url": "https://www.aesan.gob.es/alertas/2026_65"
+  },
+  "es_alert_2026_65_rev.html": {
+   "bytes": 131465,
+   "sha256": "1dd36fe3116eb644808a8c6e8aa7a97dfd83cf4e71fcd8f9054f7427ae51b5bd",
+   "url": "https://www.aesan.gob.es/alertas/2026_65_rev"
+  },
+  "es_alert_2026_66.html": {
+   "bytes": 123482,
+   "sha256": "6064d6d04d8b6f0ad7b7e058437cea8426fcd286739048d0798b59084072a079",
+   "url": "https://www.aesan.gob.es/alertas/2026_66"
+  },
+  "es_alert_2026_67.html": {
+   "bytes": 123988,
+   "sha256": "6b2494cc5c6734ac57a038eb84d43be6f839b8ada07abc23fa8dec4a6334bd01",
+   "url": "https://www.aesan.gob.es/alertas/2026_67"
+  },
+  "es_alert_2026_68.html": {
+   "bytes": 125181,
+   "sha256": "330db9a94fcb9446b3f6838af6bd0bb012f6444e4236a64fff7e19c7414416e8",
+   "url": "https://www.aesan.gob.es/alertas/2026_68"
+  },
+  "es_alert_2026_69.html": {
+   "bytes": 125338,
+   "sha256": "13a91248998f5d42b7b800bc0de9bb8f2655298e88358bdb601704c40e34ee24",
+   "url": "https://www.aesan.gob.es/alertas/2026_69"
+  },
+  "es_alert_2026_70.html": {
+   "bytes": 122809,
+   "sha256": "2834f08b33abee4d80e61dd4f0262a4445a6575ad398bfa5bcc5bba19c49b278",
+   "url": "https://www.aesan.gob.es/alertas/2026_70"
+  },
+  "es_alert_2026_71.html": {
+   "bytes": 123663,
+   "sha256": "1255f3d9b824e44d9daf507ba4478f5613565f2679e9112b8823d9e9752f6ae2",
+   "url": "https://www.aesan.gob.es/alertas/2026_71"
+  },
+  "es_alert_2026_72.html": {
+   "bytes": 124634,
+   "sha256": "0cc27952cbc24440fecb381a3141602f46a3293e1f5f8938c6ea1334d3790462",
+   "url": "https://www.aesan.gob.es/alertas/2026_72"
+  },
+  "es_alert_2026_73.html": {
+   "bytes": 122816,
+   "sha256": "dfa172f53a5b88314d0c0b42833336cd4612835488d6ea4afb166501deb19fcc",
+   "url": "https://www.aesan.gob.es/alertas/2026_73"
+  },
+  "es_alert_2026_74.html": {
+   "bytes": 124134,
+   "sha256": "ca616a96ba1bbaa07ae0e1d9d1e43b45fd1e5c10fa2d22a0ff97e8d2cc8890eb",
+   "url": "https://www.aesan.gob.es/alertas/2026_74"
+  },
+  "es_alert_2026_75.html": {
+   "bytes": 124218,
+   "sha256": "de498b09ec6916e879828637fc9250a4e5fc1bc9f6860f598d4742f0a8d00683",
+   "url": "https://www.aesan.gob.es/alertas/2026_75"
+  },
+  "es_alert_2026_76.html": {
+   "bytes": 122681,
+   "sha256": "4e8a2741f1ec02e0de603277395ce3f341805760fdeeee7de454fcd88fc89f17",
+   "url": "https://www.aesan.gob.es/alertas/2026_76"
+  },
+  "es_alert_2026_77.html": {
+   "bytes": 127500,
+   "sha256": "2432adce9948676f7b25b5192fcd6c3d447057a56a15203d1a06a62425ac4d75",
+   "url": "https://www.aesan.gob.es/alertas/2026_77"
+  },
+  "es_alert_2026_78.html": {
+   "bytes": 123265,
+   "sha256": "a71d90efe6225cee0605d917b2dfdeb1c28e6557f1bdb24866fb755a714a9836",
+   "url": "https://www.aesan.gob.es/alertas/2026_78"
+  },
+  "es_alert_2026_79.html": {
+   "bytes": 123867,
+   "sha256": "0c3ae9624cfae8b4b605da41d42b11b59c96705e8c8f0ae1922d3ffb4686365a",
+   "url": "https://www.aesan.gob.es/alertas/2026_79"
+  },
+  "es_alert_2026_80.html": {
+   "bytes": 126318,
+   "sha256": "a17e139b447f8f6e33f7dabce70a195091fd1384f850059165fe21ec9a53db8a",
+   "url": "https://www.aesan.gob.es/alertas/2026_80"
+  },
+  "es_alert_2026_81.html": {
+   "bytes": 125739,
+   "sha256": "aebada14f5c00b2d3f772bd711451db22085d14db0642498b1f8b91e30bb83eb",
+   "url": "https://www.aesan.gob.es/alertas/2026_81"
+  },
+  "es_alert_2026_83.html": {
+   "bytes": 122191,
+   "sha256": "7ce0d9cfaa1b9a10aa17fb134a25312143ee7fdc7ca907c47296280074a26145",
+   "url": "https://www.aesan.gob.es/alertas/2026_83"
+  },
+  "es_alert_2026_84.html": {
+   "bytes": 130639,
+   "sha256": "76fc541a99503cb2ee79524b162b391ac06f9dacf3db5dc01ff33973d5be701a",
+   "url": "https://www.aesan.gob.es/alertas/2026_84"
+  },
+  "es_alert_2026_86.html": {
+   "bytes": 125079,
+   "sha256": "159b6e9fcd310fb5412213f359a8b0e8795b502a9a95d4a7c54222dab41378aa",
+   "url": "https://www.aesan.gob.es/alertas/2026_86"
+  },
+  "es_alert_2026_87.html": {
+   "bytes": 124592,
+   "sha256": "680af7854c4b96f2cb579e65ff1845df5bf1cce7319d1c8dfa8c6d5e486548ff",
+   "url": "https://www.aesan.gob.es/alertas/2026_87"
+  },
+  "es_alert_2026_87_ampliacion.html": {
+   "bytes": 126408,
+   "sha256": "66d34365a93d726ca3849bd7ed55da8d9190c38617b207860fc859f69773764e",
+   "url": "https://www.aesan.gob.es/alertas/2026_87_ampliacion"
+  },
+  "es_alert_2026_88.html": {
+   "bytes": 140777,
+   "sha256": "29e48230181951e7d596bebf46c19038fb56fa7e04579acdb1abb573c968e0d6",
+   "url": "https://www.aesan.gob.es/alertas/2026_88"
+  },
+  "es_alert_2026_89.html": {
+   "bytes": 124565,
+   "sha256": "e6004f5eb6958c204f1b9b54e8adc43b0ed08a7654f139c8096ed8408b65cd2b",
+   "url": "https://www.aesan.gob.es/alertas/2026_89"
+  },
+  "es_alert_2026_90.html": {
+   "bytes": 130771,
+   "sha256": "dc371c0fd4ac60bcfcd4c043d031544102702cc563d21af634c8fda4f36bd664",
+   "url": "https://www.aesan.gob.es/alertas/2026_90"
+  },
+  "es_alert_2026_91.html": {
+   "bytes": 123786,
+   "sha256": "f26bdfdc98546d955e3263cb473063205d73b3e7098a42cecc27587b043c9364",
+   "url": "https://www.aesan.gob.es/alertas/2026_91"
+  },
+  "es_alert_2026_94.html": {
+   "bytes": 127039,
+   "sha256": "be52e17831c83f7f6de7ee629bc443bc9388407f60f4782ada5286c3b0dc713e",
+   "url": "https://www.aesan.gob.es/alertas/2026_94"
+  },
+  "es_alert_2026_94_amp.html": {
+   "bytes": 128642,
+   "sha256": "3ed96512130562331ab56309593fad93a9e7e4035a1062860c2976912dad00a5",
+   "url": "https://www.aesan.gob.es/alertas/2026_94_amp"
+  },
+  "es_alert_2026_Ampliacion_45.html": {
+   "bytes": 124594,
+   "sha256": "8c485b9f03c23aa834a6a280055f0469e69fd71dba00aeb1d1b331ada8798ef6",
+   "url": "https://www.aesan.gob.es/alertas/2026_Ampliacion_45"
+  },
+  "es_alert_2026_Ampliacion_45_2.html": {
+   "bytes": 124905,
+   "sha256": "2448e69c6760a06bfb91b11fa2ebfa062d56937af789b65308d6d2a3c463ea78",
+   "url": "https://www.aesan.gob.es/alertas/2026_Ampliacion_45_2"
+  },
+  "es_aviso_legal.html": {
+   "bytes": 120027,
+   "sha256": "75b93c218f79edb9a211e3f83ea43a0182649fa4a512c90f990e72fb8605f694",
+   "url": "https://www.aesan.gob.es/aviso-legal"
+  },
+  "es_buscador_all.html": {
+   "bytes": 279962,
+   "sha256": "dd5378abaf8aea9f558f253122625012a8f9796fdf487e9fa660c75ef5feab87",
+   "url": "https://www.aesan.gob.es/alertas/buscador-alertas?itemsPage=2000"
+  },
+  "es_sitemap.xml": {
+   "bytes": 405793,
+   "sha256": "a2e5f6a20e12f3a44cb1e151318a9ba0945ae29c1798a263815f7bc160050a27",
+   "url": "https://www.aesan.gob.es/sitemap.xml"
+  },
+  "fda_food_enf.zip": {
+   "bytes": 5975407,
+   "sha256": "fdeacda63dfb26be82a7487e08419b63aa1054b2aba9c384923e313a3c54aa21",
+   "url": "https://download.open.fda.gov/food/enforcement/food-enforcement-0001-of-0001.json.zip"
+  },
+  "fr_rc_food.json": {
+   "bytes": 36741534,
+   "sha256": "7234d85124887ee773b9f25382f0cbb23141cbadfbcd0ca8d9615d0cba3853d2",
+   "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/json?where=categorie_produit%3D%22alimentation%22"
+  },
+  "fsa_alerts.json": {
+   "bytes": 2695337,
+   "sha256": "70b190f3d03cf15ad20401051baf7b5073b4c2a2d9809e486dd0c6da8b38ef29",
+   "url": "https://data.food.gov.uk/food-alerts/id?_limit=5000"
+  },
+  "it_datigovit_ckan.json": {
+   "bytes": 224,
+   "sha256": "301e54d7be2d10db5be35db5e4425ac89da16015a5ee74f560af3b68437bb6a0",
+   "url": "https://www.dati.gov.it/opendata/api/3/action/package_search?q=richiami%20alimentari&rows=5"
+  },
+  "it_iodl2.html": {
+   "bytes": 67168,
+   "sha256": "f4c994468a8e35ce676d7fed9e3edab7be929af4d46e31408da8d60295eeee0b",
+   "url": "https://www.dati.gov.it/iodl/2.0/"
+  },
+  "it_salute_recalls_legacy.html": {
+   "bytes": 12805,
+   "sha256": "e0845cff196a7b42ab514deef4a4e31ae788cd03de151344dcfcd4ee0c501eb1",
+   "url": "https://www.salute.gov.it/portale/news/p3_2_1_3.jsp?lingua=italiano&menu=notizie&p=avvisi"
+  },
+  "it_salute_recalls_theme.html": {
+   "bytes": 12803,
+   "sha256": "cae1edeae2fb40d96992507ed36e0150de69daad83a66739c351e061aa182ab2",
+   "url": "https://www.salute.gov.it/new/it/tema/richiami-prodotti-alimentari-da-parte-degli-operatori/"
+  },
+  "it_salute_robots.txt": {
+   "bytes": 12804,
+   "sha256": "08acb41f0b9374c03767e7cdc69fd28908a1a23ab86e673372d30d756576ee77",
+   "url": "https://www.salute.gov.it/robots.txt"
+  },
+  "openfda_device_count_recall_number.json": {
+   "bytes": 733,
+   "sha256": "6f46b03344917673b32489cc6b634334ec8ead3036a9eb8ed19d08736499cc41",
+   "url": "https://api.fda.gov/device/enforcement.json?count=recall_number.exact&limit=5"
+  },
+  "openfda_device_limit1.json": {
+   "bytes": 2601,
+   "sha256": "2a075bac73ce153a54196fb595fe442eadb5470d3f80e4f4f8f741de236b8914",
+   "url": "https://api.fda.gov/device/enforcement.json?limit=1"
+  },
+  "openfda_drug_NA.json": {
+   "bytes": 3290,
+   "sha256": "0aba4caae176df837c37dd221c79e660af8f88994126f07a14cb1e73d49b512f",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number.exact:\"N/A\"&limit=5"
+  },
+  "openfda_drug_count_recall_number.json": {
+   "bytes": 733,
+   "sha256": "bc02ed966849caf5e84640cfe79ef1cbeea603c5c2424e78b108e158d9e90535",
+   "url": "https://api.fda.gov/drug/enforcement.json?count=recall_number.exact&limit=5"
+  },
+  "openfda_drug_limit1.json": {
+   "bytes": 1840,
+   "sha256": "3160ab61edf5737621baba907aa2383fb68ba2ad5c54b034fb63df9c4c6ae859",
+   "url": "https://api.fda.gov/drug/enforcement.json?limit=1"
+  },
+  "openfda_food_limit1.json": {
+   "bytes": 1698,
+   "sha256": "32173250e130b45c4285cf259c8a5cb15eb4c1de9c25869beeee456d5cfde1c3",
+   "url": "https://api.fda.gov/food/enforcement.json?limit=1"
+  },
+  "se_list.html": {
+   "bytes": 548512,
+   "sha256": "086f24bb75e2a43d23ee824b4d15846ee01adfb5bc4b52a7f061319cf39aaf3c",
+   "url": "https://www.livsmedelsverket.se/om-oss/press/aterkallanden"
+  },
+  "se_rss.xml": {
+   "bytes": 859,
+   "sha256": "5b69ebdb398c3cdea53c2d6ee80bf2a44fb37d304fd0a78223e117009612d32a",
+   "url": "https://www.livsmedelsverket.se/rss/rss-aterkallanden/"
+  },
+  "se_sitemap.xml": {
+   "bytes": 793128,
+   "sha256": "8bea83170d7e4f866739929997af1c65c87f300e8276e3990127621d4325a247",
+   "url": "https://www.livsmedelsverket.se/MogulSeoManagerSitemap"
+  },
+  "se_terms.html": {
+   "bytes": 552948,
+   "sha256": "32453346d55ab82ab601270dad619d1c7dab1f3370f6167dd5f33b83420049f1",
+   "url": "https://www.livsmedelsverket.se/om-oss/om-webbplatsen/far-man-anvanda-text-bild/"
+  }
+ },
+ "italy": {
+  "dati_gov_it_ckan_richiami_alimentari_count": 0,
+  "dati_salute_sitemap": {
+   "error": "URLError"
+  },
+  "https://www.salute.gov.it/new/it/tema/richiami-prodotti-alimentari-da-parte-degli-operatori/": {
+   "bytes": 12803,
+   "error": null,
+   "gcore_browser_validation_page": true,
+   "text_head": "Gcore Please enable cookies This website uses a security service to protect itself from online attacks. The service requires full cookie support to view the website. Enable cookies on your browser and try again. Please e"
+  },
+  "https://www.salute.gov.it/portale/news/p3_2_1_3.jsp?lingua=italiano&menu=notizie&p=avvisi": {
+   "bytes": 12805,
+   "error": null,
+   "gcore_browser_validation_page": true,
+   "text_head": "Gcore Please enable cookies This website uses a security service to protect itself from online attacks. The service requires full cookie support to view the website. Enable cookies on your browser and try again. Please e"
+  },
+  "https://www.salute.gov.it/robots.txt": {
+   "bytes": 12804,
+   "error": null,
+   "gcore_browser_validation_page": true,
+   "text_head": "Gcore Please enable cookies This website uses a security service to protect itself from online attacks. The service requires full cookie support to view the website. Enable cookies on your browser and try again. Please e"
+  }
+ },
+ "join_brand": {
+  "denmark_fvst": {
+   "rappelconso": {
+    "notices_in_a_pair": 5,
+    "pairs": [
+     {
+      "date": "2025-07-06",
+      "dk_notice": "2025/jul/moshmoah-i-bugles-chips",
+      "rc_brand": "le lion un fromage royal",
+      "rc_date": "2025-08-12",
+      "rc_notice": "2025-08-0170",
+      "rc_product": "fromage",
+      "rc_reason": "suspicion de contamination à listeria monocytogenes",
+      "shared_tokens": [
+       "royal"
+      ],
+      "title": "Mineralske olier (MOSH og MOAH) i Bugles chips"
+     },
+     {
+      "date": "2025-06-11",
+      "dk_notice": "2025/jun/for-hoejt-indhold-af-farvestof-i-tyrkisk-slik-narli-cevizli-sucuk",
+      "rc_brand": "öz yörükoglu",
+      "rc_date": "2025-06-24",
+      "rc_notice": "2025-06-0148",
+      "rc_product": "narli cevizli sucuk, 300g",
+      "rc_reason": "additif autorisé ponceau 4r, e124 - dépassement du seuil réglementaire",
+      "shared_tokens": [
+       "yorukoglu"
+      ],
+      "title": "For højt indhold af farvestof i tyrkisk slik (Narli Cevizli Sucuk)"
+     },
+     {
+      "date": "2025-05-27",
+      "dk_notice": "2025/maj/metalstykker-i-ispinde",
+      "rc_brand": "premier plateau et la boissière",
+      "rc_date": "2025-05-06",
+      "rc_notice": "2025-05-0019",
+      "rc_product": "saucisse de montbéliard cuite",
+      "rc_reason": "présence de listéria",
+      "shared_tokens": [
+       "premier"
+      ],
+      "title": "Metalstykker i ispinde"
+     },
+     {
+      "date": "2025-05-27",
+      "dk_notice": "2025/maj/metalstykker-i-ispinde",
+      "rc_brand": "premier plateau",
+      "rc_date": "2025-05-07",
+      "rc_notice": "2025-05-0030",
+      "rc_product": "saucisse de montbéliard cuite",
+      "rc_reason": "présence de listéria",
+      "shared_tokens": [
+       "premier"
+      ],
+      "title": "Metalstykker i ispinde"
+     },
+     {
+      "date": "2026-10-30",
+      "dk_notice": "2026/okt/tilbagekald-ikke-deklareret-aspartam-i-energidrik",
+      "rc_brand": "royal orient",
+      "rc_date": "2026-09-30",
+      "rc_notice": "2026-09-0270",
+      "rc_product": "pousses de bambous en tranches/pousses de bambou en bandes",
+      "rc_reason": "boites contenant du bisphénol a en quantité supérieure à la réglementation, susceptible de",
+      "shared_tokens": [
+       "royal"
+      ],
+      "title": "Tilbagekald -  manglende mærkning af sødestoffet på energidrik"
+     },
+     {
+      "date": "2026-09-11",
+      "dk_notice": "2026/sep/tilbagekald-spegepoelser-og-paalaegsprodukter-med-manglende-maerkning-af-allergener",
+      "rc_brand": "limousine",
+      "rc_date": "2026-09-28",
+      "rc_notice": "2026-09-0245",
+      "rc_product": "carcasse de viande de boeuf",
+      "rc_reason": "myosite eosinophilique (atteinte inflammatoire musculaire)",
+      "shared_tokens": [
+       "limousine"
+      ],
+      "title": "Tilbagekald: Spegepølser og pålægsprodukter med manglende mærkning af allergener"
+     }
+    ]
+   },
+   "rows_with_brand_token": 124,
+   "rule": "brand token (5+ letters, not in a stop list) rare on the new side (<=5 notices) and on the counterpart (<=40 RappelConso brands / <=5 FSA alerts) appears in the RappelConso brand, or in the FSA title, product names or reporting business; dates within 45 days",
+   "uk_fsa": {
+    "notices_in_a_pair": 1,
+    "pairs": [
+     {
+      "date": "2025-07-06",
+      "dk_notice": "2025/jul/moshmoah-i-bugles-chips",
+      "fsa_alert": "FSA-AA-36-2025",
+      "fsa_created": "2025-07-18",
+      "fsa_title": "Sarah Gray’s recalls various Raspberry and Prosecco Jam and Strawberry and Champagne Jam because of undeclared",
+      "shared_tokens": [
+       "royal"
+      ],
+      "title": "Mineralske olier (MOSH og MOAH) i Bugles chips"
+     }
+    ]
+   }
+  },
+  "spain_aesan": {
+   "rappelconso": {
+    "notices_in_a_pair": 32,
+    "pairs": [
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-01-24",
+      "rc_notice": "2025-01-0153",
+      "rc_product": "morbier aop lait cru 30% mg 45 jours jean perrin",
+      "rc_reason": "non conformité microbiologique",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-01-24",
+      "rc_notice": "2025-01-0157",
+      "rc_product": "morbier 45 jours",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-01-24",
+      "rc_notice": "2025-01-0158",
+      "rc_product": "morbier 45 jours",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-01-31",
+      "rc_notice": "2025-01-0175",
+      "rc_product": "morbier 45 jours",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-01-28",
+      "rc_notice": "2025-01-0200",
+      "rc_product": "morbier 45 jours",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-02-19",
+      "rc_notice": "2025-02-0150",
+      "rc_product": "raclette au lait cru",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-02-19",
+      "rc_notice": "2025-02-0151",
+      "rc_product": "raclette au lait cru",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-02-19",
+      "rc_notice": "2025-02-0152",
+      "rc_product": "tomme au lait cru",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-02-19",
+      "rc_notice": "2025-02-0153",
+      "rc_product": "tomme au lait cru",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-02-19",
+      "rc_notice": "2025-02-0154",
+      "rc_product": "morbier 45jours",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-02-19",
+      "rc_notice": "2025-02-0155",
+      "rc_product": "raclette au lait cru",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-02-19",
+      "rc_notice": "2025-02-0156",
+      "rc_product": "morbier 45 jours",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-02-20",
+      "rc_notice": "2025-02-0176",
+      "rc_product": "tomme aux fleurs du pays de la vouivre au lait cru 3kg",
+      "rc_reason": "suspicion de non conformite microbiologique.",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-01-31",
+      "es_alert": "/alertas/2025_05",
+      "rc_brand": "jean perrin",
+      "rc_date": "2025-02-21",
+      "rc_notice": "2025-02-0189",
+      "rc_product": "raclette au lait cru",
+      "rc_reason": "retrait - rappel préventif suite enquête cas shu",
+      "shared_tokens": [
+       "perrin"
+      ],
+      "title": "Alerta por posible presencia de Escherichia coli productor de toxina Shiga (STEC) en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-03-14",
+      "es_alert": "/alertas/2025_12",
+      "rc_brand": "calnort",
+      "rc_date": "2025-03-31",
+      "rc_notice": "2025-03-0182",
+      "rc_product": "bouillons et soupes déshydratés",
+      "rc_reason": "présence de céleri non déclaré dans les bouillons et soupes déshydratés",
+      "shared_tokens": [
+       "calnort"
+      ],
+      "title": "Advertencia para personas con alergia al apio: presencia de apio no incluido en etiquetado en caldos y sopas d"
+     },
+     {
+      "date": "2025-04-04",
+      "es_alert": "/alertas/2025_16",
+      "rc_brand": "tony's chocolonely",
+      "rc_date": "2025-04-10",
+      "rc_notice": "2025-04-0066",
+      "rc_product": "tony's chocolonely almond sea salt 180g",
+      "rc_reason": "présence potentielle de fragments de pierre dans le produit et le lot concerné.",
+      "shared_tokens": [
+       "chocolonely"
+      ],
+      "title": "Alerta por presencia de fragmentos de piedras en chocolates procedentes de Bélgica (Ref. ES2025/181)"
+     },
+     {
+      "date": "2025-04-16",
+      "es_alert": "/alertas/2025_21",
+      "rc_brand": "biotechusa",
+      "rc_date": "2025-04-17",
+      "rc_notice": "2025-04-0120",
+      "rc_product": "barres protéinées",
+      "rc_reason": "allergène non déclaré",
+      "shared_tokens": [
+       "biotechusa"
+      ],
+      "title": "Advertencia por presencia de gluten en barritas de proteínas procedentes de Hungría (Ref. ES2025/206)"
+     },
+     {
+      "date": "2025-05-23",
+      "es_alert": "/alertas/2025_24",
+      "rc_brand": "nautilus collection",
+      "rc_date": "2025-04-09",
+      "rc_notice": "2025-04-0072",
+      "rc_product": "sachet de truite fumée 120 gr",
+      "rc_reason": "présence de listeria monocytogenes dans le produit.",
+      "shared_tokens": [
+       "collection"
+      ],
+      "title": "Advertencia para personas con alergia a la soja: presencia de trazas de soja en picos integrales procedentes d"
+     },
+     {
+      "date": "2025-05-30",
+      "es_alert": "/alertas/2025_26",
+      "rc_brand": "cellier des dauphins",
+      "rc_date": "2025-05-19",
+      "rc_notice": "2025-05-0128",
+      "rc_product": "cellier des dauphins prestige - aop côtes du rhône rouge 2023",
+      "rc_reason": "présence potentielle de bris de verre dû à un défaut de fabrication de la bouteille",
+      "shared_tokens": [
+       "cellier"
+      ],
+      "title": "Alerta por posible presencia de fragmentos de vidrio en el interior de botellas de vino procedentes de Francia"
+     },
+     {
+      "date": "2025-06-20",
+      "es_alert": "/alertas/2025_29",
+      "rc_brand": "valldan",
+      "rc_date": "2025-06-24",
+      "rc_notice": "2025-06-0167",
+      "rc_product": "fuet",
+      "rc_reason": "détection de salmonella spp sur du fuet tranché.",
+      "shared_tokens": [
+       "valldan"
+      ],
+      "title": "Alerta por presencia de Salmonella en Fuet loncheado procedente de España. (Ref. ES2025/340)"
+     },
+     {
+      "date": "2025-06-23",
+      "es_alert": "/alertas/2025_29_Amp",
+      "rc_brand": "valldan",
+      "rc_date": "2025-06-24",
+      "rc_notice": "2025-06-0167",
+      "rc_product": "fuet",
+      "rc_reason": "détection de salmonella spp sur du fuet tranché.",
+      "shared_tokens": [
+       "valldan"
+      ],
+      "title": "Ampliación de información sobre la alerta por presencia de Salmonella en Fuet loncheado procedente de España. "
+     },
+     {
+      "date": "2025-07-03",
+      "es_alert": "/alertas/2025_32",
+      "rc_brand": "scitec nutrition",
+      "rc_date": "2025-07-03",
+      "rc_notice": "2025-07-0016",
+      "rc_product": "hca chitosan - revex hc - stim free burner - thermo-x",
+      "rc_reason": "la publication au journal officiel de la république française du 17 avril 2025 d'un arrêté",
+      "shared_tokens": [
+       "nutrition"
+      ],
+      "title": "Alerta por presencia de cantidad elevada de vitamina D en complemento alimenticio procedente de España (Ref.ES"
+     },
+     {
+      "date": "2025-07-03",
+      "es_alert": "/alertas/2025_32",
+      "rc_brand": "natural nutrition",
+      "rc_date": "2025-07-04",
+      "rc_notice": "2025-07-0035",
+      "rc_product": "garcinia cambogia",
+      "rc_reason": "arrêté ministériel interdisant la commercialisation",
+      "shared_tokens": [
+       "nutrition"
+      ],
+      "title": "Alerta por presencia de cantidad elevada de vitamina D en complemento alimenticio procedente de España (Ref.ES"
+     },
+     {
+      "date": "2025-07-08",
+      "es_alert": "/alertas/2025_34",
+      "rc_brand": "ph mang tomas",
+      "rc_date": "2025-07-08",
+      "rc_notice": "2025-07-0058",
+      "rc_product": "all purpose sauce hot | all purpose sauce regular",
+      "rc_reason": "présence d’allergène soja non déclaré dans les sauces.",
+      "shared_tokens": [
+       "tomas"
+      ],
+      "title": "Advertencia para personas con alergia a la soja: presencia de soja no declarada en salsas procedentes de Filip"
+     },
+     {
+      "date": "2025-08-01",
+      "es_alert": "/alertas/2025_39",
+      "rc_brand": "can duran",
+      "rc_date": "2025-07-28",
+      "rc_notice": "2025-07-0285",
+      "rc_product": "fuet extra 170g",
+      "rc_reason": "détection de salmonelle",
+      "shared_tokens": [
+       "duran"
+      ],
+      "title": "Alerta por presencia de Salmonella en fuet procedente de España. (Ref. ES2025/452)"
+     },
+     {
+      "date": "2025-08-15",
+      "es_alert": "/alertas/2025_43_Amp",
+      "rc_brand": "mariotte",
+      "rc_date": "2025-08-12",
+      "rc_notice": "2025-08-0154",
+      "rc_product": "brie 1kg",
+      "rc_reason": "suspicion de contamination à listeria monocytogenes",
+      "shared_tokens": [
+       "mariotte"
+      ],
+      "title": "Ampliación de información sobre la alerta por presencia de Listeria monocytogenes en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-08-15",
+      "es_alert": "/alertas/2025_43_Amp",
+      "rc_brand": "mariotte",
+      "rc_date": "2025-08-12",
+      "rc_notice": "2025-08-0167",
+      "rc_product": "camembert 250g",
+      "rc_reason": "suspicion de contamination à listeria monocytogenes",
+      "shared_tokens": [
+       "mariotte"
+      ],
+      "title": "Ampliación de información sobre la alerta por presencia de Listeria monocytogenes en quesos procedentes de Fra"
+     },
+     {
+      "date": "2025-10-03",
+      "es_alert": "/alertas/2025_45",
+      "rc_brand": "bioporc",
+      "rc_date": "2025-10-01",
+      "rc_notice": "2025-09-0304",
+      "rc_product": "confit de foie de volaille au porto",
+      "rc_reason": "risque de présence de corps étrangers",
+      "shared_tokens": [
+       "bioporc"
+      ],
+      "title": "Alerta por presencia de fragmentos metálicos en confit de hígado de ave al oporto procedente de Francia. (Ref."
+     },
+     {
+      "date": "2025-10-03",
+      "es_alert": "/alertas/2025_45",
+      "rc_brand": "bioporc",
+      "rc_date": "2025-10-01",
+      "rc_notice": "2025-09-0305",
+      "rc_product": "terrine de campagne",
+      "rc_reason": "risque de présence de corps étrangers",
+      "shared_tokens": [
+       "bioporc"
+      ],
+      "title": "Alerta por presencia de fragmentos metálicos en confit de hígado de ave al oporto procedente de Francia. (Ref."
+     },
+     {
+      "date": "2025-10-03",
+      "es_alert": "/alertas/2025_45",
+      "rc_brand": "bioporc",
+      "rc_date": "2025-09-30",
+      "rc_notice": "2025-09-0309",
+      "rc_product": "terrine au piment d'espelette",
+      "rc_reason": "risque de présence de corps étrangers",
+      "shared_tokens": [
+       "bioporc"
+      ],
+      "title": "Alerta por presencia de fragmentos metálicos en confit de hígado de ave al oporto procedente de Francia. (Ref."
+     },
+     {
+      "date": "2025-10-03",
+      "es_alert": "/alertas/2025_45",
+      "rc_brand": "bioporc",
+      "rc_date": "2025-10-01",
+      "rc_notice": "2025-09-0313",
+      "rc_product": "boudins noirs aux oignons",
+      "rc_reason": "risque de présence de corps étrangers",
+      "shared_tokens": [
+       "bioporc"
+      ],
+      "title": "Alerta por presencia de fragmentos metálicos en confit de hígado de ave al oporto procedente de Francia. (Ref."
+     },
+     {
+      "date": "2025-10-03",
+      "es_alert": "/alertas/2025_45",
+      "rc_brand": "bioporc",
+      "rc_date": "2025-10-01",
+      "rc_notice": "2025-09-0317",
+      "rc_product": "andouillettes",
+      "rc_reason": "risque de présence de corps étrangers",
+      "shared_tokens": [
+       "bioporc"
+      ],
+      "title": "Alerta por presencia de fragmentos metálicos en confit de hígado de ave al oporto procedente de Francia. (Ref."
+     },
+     {
+      "date": "2025-10-03",
+      "es_alert": "/alertas/2025_45",
+      "rc_brand": "bioporc",
+      "rc_date": "2025-10-01",
+      "rc_notice": "2025-09-0318",
+      "rc_product": "boudins blancs nature",
+      "rc_reason": "risque de présence de corps étrangers",
+      "shared_tokens": [
+       "bioporc"
+      ],
+      "title": "Alerta por presencia de fragmentos metálicos en confit de hígado de ave al oporto procedente de Francia. (Ref."
+     },
+     {
+      "date": "2025-10-18",
+      "es_alert": "/alertas/2025_47",
+      "rc_brand": "dubois boulay",
+      "rc_date": "2025-10-17",
+      "rc_notice": "2025-10-0160",
+      "rc_product": "chavignol aop dubois boulay",
+      "rc_reason": "suspicion de presence de e.coli stec o103",
+      "shared_tokens": [
+       "boulay",
+       "dubois"
+      ],
+      "title": "Alerta por presencia de Escherichia coli productor de toxina Shiga (STEC) en queso procedente de Francia. (Ref"
+     },
+     {
+      "date": "2025-10-27",
+      "es_alert": "/alertas/2025_52",
+      "rc_brand": "lotus",
+      "rc_date": "2025-10-01",
+      "rc_notice": "2025-10-0001",
+      "rc_product": "sucre de palme",
+      "rc_reason": "absence de mention de la présence de sulfites sur l'étiquette, et présence de sulfites en ",
+      "shared_tokens": [
+       "lotus"
+      ],
+      "title": "Alerta por presencia de plásticos en gofre procedente de Bélgica (Ref. ES2025/622)"
+     },
+     {
+      "date": "2025-10-27",
+      "es_alert": "/alertas/2025_52",
+      "rc_brand": "lotus",
+      "rc_date": "2025-11-17",
+      "rc_notice": "2025-10-0308",
+      "rc_product": "gaufres de liège lotus",
+      "rc_reason": "présence possible de morceaux de plastiques",
+      "shared_tokens": [
+       "lotus"
+      ],
+      "title": "Alerta por presencia de plásticos en gofre procedente de Bélgica (Ref. ES2025/622)"
+     },
+     {
+      "date": "2025-11-26",
+      "es_alert": "/alertas/2025_59",
+      "rc_brand": "knorr",
+      "rc_date": "2025-11-08",
+      "rc_notice": "2025-11-0059",
+      "rc_product": "knorr soupe paysanne aux légumes cuisinée au lard",
+      "rc_reason": "potentielle présence de corps étrangers, due à une anomalie de production à l'usine.",
+      "shared_tokens": [
+       "knorr"
+      ],
+      "title": "Alerta por presencia de piezas de metal y caucho en sopa deshidratada procedente de Rumanía. (Ref. ES2025/650)"
+     },
+     {
+      "date": "2025-12-17",
+      "es_alert": "/alertas/2025_65_amp",
+      "rc_brand": "médina halal",
+      "rc_date": "2025-11-21",
+      "rc_notice": "2025-11-0188",
+      "rc_product": "saucisson sec en rondelle - médina halal",
+      "rc_reason": "présence de salmonella",
+      "shared_tokens": [
+       "medina"
+      ],
+      "title": "Ampliación de información sobre la alerta por presencia de soja en maíz crudo para palomitas procedente de Arg"
+     },
+     {
+      "date": "2025-12-17",
+      "es_alert": "/alertas/2025_65_amp",
+      "rc_brand": "medina",
+      "rc_date": "2025-12-29",
+      "rc_notice": "2025-12-0196",
+      "rc_product": "corizo de volaille à cuire",
+      "rc_reason": "présence de salmonella",
+      "shared_tokens": [
+       "medina"
+      ],
+      "title": "Ampliación de información sobre la alerta por presencia de soja en maíz crudo para palomitas procedente de Arg"
+     },
+     {
+      "date": "2026-02-06",
+      "es_alert": "/alertas/2026_04_amp",
+      "rc_brand": "bledina",
+      "rc_date": "2026-02-05",
+      "rc_notice": "2026-01-0142",
+      "rc_product": "bledilait 1er âge 0-6 mois 400g",
+      "rc_reason": "par application du principe de précaution, nous procédons au rappel de lots de laits infan",
+      "shared_tokens": [
+       "bledina"
+      ],
+      "title": "Ampliación de información sobre la alerta por posible presencia de cereulida en fórmulas infantiles procedente"
+     },
+     {
+      "date": "2026-02-06",
+      "es_alert": "/alertas/2026_04_amp",
+      "rc_brand": "bledina",
+      "rc_date": "2026-02-05",
+      "rc_notice": "2026-02-0078",
+      "rc_product": "bledilait 1er age 0-6 mois  900g",
+      "rc_reason": "par application du principe de précaution, nous procédons au rappel de lots de laits infan",
+      "shared_tokens": [
+       "bledina"
+      ],
+      "title": "Ampliación de información sobre la alerta por posible presencia de cereulida en fórmulas infantiles procedente"
+     },
+     {
+      "date": "2026-02-06",
+      "es_alert": "/alertas/2026_04_amp",
+      "rc_brand": "bledina",
+      "rc_date": "2026-02-05",
+      "rc_notice": "2026-02-0082",
+      "rc_product": "bledilait 1er age 0-6mois 1,2 kg",
+      "rc_reason": "par application du principe de précaution, nous procédons au rappel de lots de laits infan",
+      "shared_tokens": [
+       "bledina"
+      ],
+      "title": "Ampliación de información sobre la alerta por posible presencia de cereulida en fórmulas infantiles procedente"
+     },
+     {
+      "date": "2026-02-06",
+      "es_alert": "/alertas/2026_04_amp",
+      "rc_brand": "bledina",
+      "rc_date": "2026-02-05",
+      "rc_notice": "2026-02-0084",
+      "rc_product": "bledilait ar 0-12mois 800g",
+      "rc_reason": "par application du principe de précaution, nous procédons au rappel de lots de laits infan",
+      "shared_tokens": [
+       "bledina"
+      ],
+      "title": "Ampliación de información sobre la alerta por posible presencia de cereulida en fórmulas infantiles procedente"
+     },
+     {
+      "date": "2026-02-06",
+      "es_alert": "/alertas/2026_04_amp",
+      "rc_brand": "bledina",
+      "rc_date": "2026-02-05",
+      "rc_notice": "2026-02-0093",
+      "rc_product": "bledilait 1er age 0-6 mois 800g",
+      "rc_reason": "par application du principe de précaution, nous procédons au rappel de lots de laits infan",
+      "shared_tokens": [
+       "bledina"
+      ],
+      "title": "Ampliación de información sobre la alerta por posible presencia de cereulida en fórmulas infantiles procedente"
+     },
+     {
+      "date": "2026-02-04",
+      "es_alert": "/alertas/2026_05",
+      "rc_brand": "babybio",
+      "rc_date": "2026-01-26",
+      "rc_notice": "2026-01-0153",
+      "rc_product": "optima 1 400g",
+      "rc_reason": "en raison de nouvelles recommandations des autorités concernant la présence potentielle de",
+      "shared_tokens": [
+       "babybio"
+      ],
+      "title": "Alerta por posible presencia de cereulida en fórmulas infantiles procedentes de Francia (Ref. ES2026/053)"
+     },
+     {
+      "date": "2026-02-04",
+      "es_alert": "/alertas/2026_05",
+      "rc_brand": "babybio",
+      "rc_date": "2026-02-02",
+      "rc_notice": "2026-02-0004",
+      "rc_product": "optima 1",
+      "rc_reason": "en raison de l'abaissement par les autorités du seuil autorisé de céréulide, nous procédon",
+      "shared_tokens": [
+       "babybio"
+      ],
+      "title": "Alerta por posible presencia de cereulida en fórmulas infantiles procedentes de Francia (Ref. ES2026/053)"
+     },
+     {
+      "date": "2026-02-04",
+      "es_alert": "/alertas/2026_05",
+      "rc_brand": "babybio",
+      "rc_date": "2026-02-02",
+      "rc_notice": "2026-02-0005",
+      "rc_product": "caprea 1",
+      "rc_reason": "en raison de l'abaissement par les autorités du seuil de céréulide, nous procédons au rapp",
+      "shared_tokens": [
+       "babybio"
+      ],
+      "title": "Alerta por posible presencia de cereulida en fórmulas infantiles procedentes de Francia (Ref. ES2026/053)"
+     },
+     {
+      "date": "2026-02-13",
+      "es_alert": "/alertas/2026_08",
+      "rc_brand": "boy bawang",
+      "rc_date": "2026-02-13",
+      "rc_notice": "2026-02-0162",
+      "rc_product": "boy-b bg90g bbf",
+      "rc_reason": "présence d’allergène non déclaré (gluten) dans des snacks à base de maïs.",
+      "shared_tokens": [
+       "bawang"
+      ],
+      "title": "Advertencia para personas con alergia al trigo: Presencia de trigo en snacks de maíz procedentes de Filipinas "
+     },
+     {
+      "date": "2026-02-13",
+      "es_alert": "/alertas/2026_08",
+      "rc_brand": "boy bawang",
+      "rc_date": "2026-02-13",
+      "rc_notice": "2026-02-0164",
+      "rc_product": "snack de maïs lechon manok 100g boy bawang",
+      "rc_reason": "risque allergène : présence de blé non mentionnée sur l’étiquette",
+      "shared_tokens": [
+       "bawang"
+      ],
+      "title": "Advertencia para personas con alergia al trigo: Presencia de trigo en snacks de maíz procedentes de Filipinas "
+     },
+     {
+      "date": "2026-02-14",
+      "es_alert": "/alertas/2026_09",
+      "rc_brand": "qlove japanese style",
+      "rc_date": "2026-03-05",
+      "rc_notice": "2026-03-0053",
+      "rc_product": "dubaï mochi arôme pistache, kunafa flavor",
+      "rc_reason": "'absence d'indication de la présence de gluten sur des mochi - dubai mochi pistaches, marq",
+      "shared_tokens": [
+       "japanese",
+       "qlove",
+       "style"
+      ],
+      "title": "Advertencia por presencia de gluten: presencia de gluten en mochis procedentes de Taiwan. (Ref. ES2026/027)"
+     },
+     {
+      "date": "2026-02-22",
+      "es_alert": "/alertas/2026_12",
+      "rc_brand": "sanrio",
+      "rc_date": "2026-03-04",
+      "rc_notice": "2026-03-0019",
+      "rc_product": "hello kitty apfel koniac gelee",
+      "rc_reason": "risque de suffocation",
+      "shared_tokens": [
+       "sanrio"
+      ],
+      "title": "Alerta por riesgo de asfixia en gominolas procedentes de Japón a través de Países Bajos (Ref ES2026/087)"
+     },
+     {
+      "date": "2026-06-15",
+      "es_alert": "/alertas/2026_47",
+      "rc_brand": "apnababa",
+      "rc_date": "2026-06-29",
+      "rc_notice": "2026-06-0240",
+      "rc_product": "graine de lin",
+      "rc_reason": "teneur en acide cyanhydrique supérieur à la teneur maximale autorisée pour des graines de ",
+      "shared_tokens": [
+       "apnababa"
+      ],
+      "title": "Alerta por presencia de ácido cianhídrico en semillas de lino procedentes de La India (Ref. ES2026/349)"
+     },
+     {
+      "date": "2026-06-23",
+      "es_alert": "/alertas/2026_51",
+      "rc_brand": "can duran",
+      "rc_date": "2026-06-19",
+      "rc_notice": "2026-06-0138",
+      "rc_product": "fuet extra 170g",
+      "rc_reason": "détection de salmonelle",
+      "shared_tokens": [
+       "duran"
+      ],
+      "title": "Alerta por presencia de Salmonella en fuet procedente de España. (Ref.ES2026/369)"
+     },
+     {
+      "date": "2026-06-23",
+      "es_alert": "/alertas/2026_52",
+      "rc_brand": "nico jamones",
+      "rc_date": "2026-06-17",
+      "rc_notice": "2026-06-0146",
+      "rc_product": "chorizo iberique",
+      "rc_reason": "presence de listeria monocytogenes",
+      "shared_tokens": [
+       "jamones"
+      ],
+      "title": "Advertencia para personas con intolerancia a la lactosa: Lactosa no declarada en etiquetado de producto cárnic"
+     },
+     {
+      "date": "2026-06-23",
+      "es_alert": "/alertas/2026_52",
+      "rc_brand": "nico jamones",
+      "rc_date": "2026-06-29",
+      "rc_notice": "2026-06-0235",
+      "rc_product": "chorizo iberique",
+      "rc_reason": "résultats d'analyses non conformes",
+      "shared_tokens": [
+       "jamones"
+      ],
+      "title": "Advertencia para personas con intolerancia a la lactosa: Lactosa no declarada en etiquetado de producto cárnic"
+     },
+     {
+      "date": "2026-06-26",
+      "es_alert": "/alertas/2026_52_Ampliacion_1",
+      "rc_brand": "nico jamones",
+      "rc_date": "2026-06-17",
+      "rc_notice": "2026-06-0146",
+      "rc_product": "chorizo iberique",
+      "rc_reason": "presence de listeria monocytogenes",
+      "shared_tokens": [
+       "jamones"
+      ],
+      "title": "Ampliación de información sobre la alerta por presencia de lactosa no declarada en etiquetado de producto cárn"
+     },
+     {
+      "date": "2026-06-26",
+      "es_alert": "/alertas/2026_52_Ampliacion_1",
+      "rc_brand": "nico jamones",
+      "rc_date": "2026-06-29",
+      "rc_notice": "2026-06-0235",
+      "rc_product": "chorizo iberique",
+      "rc_reason": "résultats d'analyses non conformes",
+      "shared_tokens": [
+       "jamones"
+      ],
+      "title": "Ampliación de información sobre la alerta por presencia de lactosa no declarada en etiquetado de producto cárn"
+     },
+     {
+      "date": "2026-08-04",
+      "es_alert": "/alertas/2026_57",
+      "rc_brand": "cap océan",
+      "rc_date": "2026-08-19",
+      "rc_notice": "2026-08-0117",
+      "rc_product": "rillettes de thon - rillettes de saumon",
+      "rc_reason": "rupture de la chaine du froid",
+      "shared_tokens": [
+       "ocean"
+      ],
+      "title": "Alerta por presencia de Salmonella spp. en langostinos pelados cocidos procedentes de Honduras. (Ref. ES2026/4"
+     },
+     {
+      "date": "2026-08-07",
+      "es_alert": "/alertas/2026_61",
+      "rc_brand": "bonne maman",
+      "rc_date": "2026-08-03",
+      "rc_notice": "2026-08-0004",
+      "rc_product": "confitures de fraises en mini pots verre de 30 g",
+      "rc_reason": "risque potentiel de bris de verre de petite taille dans la confiture",
+      "shared_tokens": [
+       "bonne",
+       "maman"
+      ],
+      "title": "Alerta por posible presencia de cuerpos extraños (fragmentos de vidrio) en confituras y en miel procedentes de"
+     },
+     {
+      "date": "2026-09-25",
+      "es_alert": "/alertas/2026_68",
+      "rc_brand": "carrefour sensation",
+      "rc_date": "2026-08-11",
+      "rc_notice": "2026-08-0061",
+      "rc_product": "dipster saveur crème oignon",
+      "rc_reason": "mise en évidence d’un rancissement précoce en raison d’une oxydation de l’huile de friture",
+      "shared_tokens": [
+       "sensation"
+      ],
+      "title": "<br/>Advertencia para personas con alergia al cacahuete: Presencia de cacahuete no declarado en uno de los cam"
+     },
+     {
+      "date": "2026-09-25",
+      "es_alert": "/alertas/2026_68",
+      "rc_brand": "carrefour sensation",
+      "rc_date": "2026-10-09",
+      "rc_notice": "2026-10-0059",
+      "rc_product": "mini saucissons secs  au parmesan",
+      "rc_reason": "présence de salmonelle",
+      "shared_tokens": [
+       "sensation"
+      ],
+      "title": "<br/>Advertencia para personas con alergia al cacahuete: Presencia de cacahuete no declarado en uno de los cam"
+     },
+     {
+      "date": "2026-10-27",
+      "es_alert": "/alertas/2026_76",
+      "rc_brand": "arla protein",
+      "rc_date": "2026-10-30",
+      "rc_notice": "2026-10-0288",
+      "rc_product": "arla protein pudding chocolat 200g",
+      "rc_reason": "risque potentiel de présence de fragments de bris de verre.",
+      "shared_tokens": [
+       "protein"
+      ],
+      "title": "Alerta por posible presencia de fragmentos de cristal en pudding procedente de Dinamarca. (Ref. ES2026/647)<br"
+     },
+     {
+      "date": "2026-11-25",
+      "es_alert": "/alertas/2026_88",
+      "rc_brand": "medina",
+      "rc_date": "2026-10-19",
+      "rc_notice": "2026-10-0183",
+      "rc_product": "saucisse de volaille brasse, crue, halal",
+      "rc_reason": "présence de salmonelle",
+      "shared_tokens": [
+       "medina"
+      ],
+      "title": "Alerta por posible presencia de fragmentos de vidrio en frutos secos procedentes de España. (Ref. ES2026/712)<"
+     },
+     {
+      "date": "2026-11-27",
+      "es_alert": "/alertas/2026_89",
+      "rc_brand": "hakubaku",
+      "rc_date": "2026-11-27",
+      "rc_notice": "2026-11-0198",
+      "rc_product": "soba nouilles sechees au sarrasin bio 270 g",
+      "rc_reason": "mise en évidence de la présence de moutarde non mentionné sur l’étiquetage",
+      "shared_tokens": [
+       "hakubaku"
+      ],
+      "title": "Advertencia para personas con alergia a la mostaza: presencia de mostaza en noodles procedentes de Australia ("
+     },
+     {
+      "date": "2026-11-27",
+      "es_alert": "/alertas/2026_89",
+      "rc_brand": "hakubaku",
+      "rc_date": "2026-11-27",
+      "rc_notice": "2026-11-0216",
+      "rc_product": "soba nouilles sechees au sarrasin bio 270 g",
+      "rc_reason": "mise en évidence de la présence de moutarde non mentionné sur l’étiquetage",
+      "shared_tokens": [
+       "hakubaku"
+      ],
+      "title": "Advertencia para personas con alergia a la mostaza: presencia de mostaza en noodles procedentes de Australia ("
+     },
+     {
+      "date": "2026-11-27",
+      "es_alert": "/alertas/2026_89",
+      "rc_brand": "hakubaku",
+      "rc_date": "2026-12-02",
+      "rc_notice": "2026-12-0002",
+      "rc_product": "soba biologiques 270g",
+      "rc_reason": "présence de moutarde non signalée sur l'emballage",
+      "shared_tokens": [
+       "hakubaku"
+      ],
+      "title": "Advertencia para personas con alergia a la mostaza: presencia de mostaza en noodles procedentes de Australia ("
+     }
+    ]
+   },
+   "rows_with_brand_token": 157,
+   "rule": "brand token (5+ letters, not in a stop list) rare on the new side (<=5 notices) and on the counterpart (<=40 RappelConso brands / <=5 FSA alerts) appears in the RappelConso brand, or in the FSA title, product names or reporting business; dates within 45 days",
+   "uk_fsa": {
+    "notices_in_a_pair": 3,
+    "pairs": [
+     {
+      "date": "2025-04-04",
+      "es_alert": "/alertas/2025_16",
+      "fsa_alert": "FSA-PRIN-17-2025",
+      "fsa_created": "2025-04-02",
+      "fsa_title": "Tony’s Chocolonely recalls two chocolate bar products because of possible presence of small stones",
+      "shared_tokens": [
+       "chocolonely"
+      ],
+      "title": "Alerta por presencia de fragmentos de piedras en chocolates procedentes de Bélgica (Ref. ES2025/181)"
+     },
+     {
+      "date": "2025-04-04",
+      "es_alert": "/alertas/2025_16",
+      "fsa_alert": "FSA-PRIN-18-2025",
+      "fsa_created": "2025-04-04",
+      "fsa_title": "Tony’s Chocolonely recalls two Large Hollow Easter Eggs because they may contain pieces of metal ",
+      "shared_tokens": [
+       "chocolonely"
+      ],
+      "title": "Alerta por presencia de fragmentos de piedras en chocolates procedentes de Bélgica (Ref. ES2025/181)"
+     },
+     {
+      "date": "2025-12-03",
+      "es_alert": "/alertas/2025_63",
+      "fsa_alert": "FSA-AA-68-2025",
+      "fsa_created": "2025-10-30",
+      "fsa_title": "TJ Morris Ltd recalls Milka Hazelnut, Milka Whole Nut and Milka Oreo Brownie chocolate bars because allergens ",
+      "shared_tokens": [
+       "milka"
+      ],
+      "title": "Advertencia para personas con alergia y/o intolerancia a los componentes de la leche, a la soja, a las avellan"
+     },
+     {
+      "date": "2026-02-14",
+      "es_alert": "/alertas/2026_09",
+      "fsa_alert": "FSA-PRIN-06-2026",
+      "fsa_created": "2026-02-06",
+      "fsa_title": "Tanpopo Japanese Food recalls Surimi & Avocado Roll and Chicken Katsu Roll because of incorrect use-by dates",
+      "shared_tokens": [
+       "japanese"
+      ],
+      "title": "Advertencia por presencia de gluten: presencia de gluten en mochis procedentes de Taiwan. (Ref. ES2026/027)"
+     }
+    ]
+   }
+  }
+ },
+ "join_gtin": {
+  "denmark_fvst": {
+   "distinct_gtin14": 164,
+   "notices_with_valid_gtin": 94,
+   "openfda_food": {
+    "distinct_shared_gtins": 0,
+    "fda_distinct_gtin14": 13121,
+    "fda_rows": 29681,
+    "notices_with_a_gtin_in_fda": 0,
+    "pairs": []
+   },
+   "rappelconso": {
+    "distinct_shared_gtins": 4,
+    "notices_with_a_gtin_in_rc": 1,
+    "pairs": [
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200750",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-18",
+      "rc_notice": "2026-09-0153",
+      "rc_product": "frosty pocket",
+      "rc_reason": "mise en évidence d'une concentration en glycérol supérieure aux seuils réglementaires / non-conformi",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200750",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-25",
+      "rc_notice": "2026-09-0163",
+      "rc_product": "granité frosty pocket 160g",
+      "rc_reason": "teneurs en glycérol (e422) dépassant les limites autorisées.",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200750",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-18",
+      "rc_notice": "2026-09-0164",
+      "rc_product": "granites",
+      "rc_reason": "dépassement limites autorisées glycérol (422)",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200767",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-18",
+      "rc_notice": "2026-09-0153",
+      "rc_product": "frosty pocket",
+      "rc_reason": "mise en évidence d'une concentration en glycérol supérieure aux seuils réglementaires / non-conformi",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200767",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-25",
+      "rc_notice": "2026-09-0163",
+      "rc_product": "granité frosty pocket 160g",
+      "rc_reason": "teneurs en glycérol (e422) dépassant les limites autorisées.",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200767",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-18",
+      "rc_notice": "2026-09-0164",
+      "rc_product": "granites",
+      "rc_reason": "dépassement limites autorisées glycérol (422)",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200774",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-18",
+      "rc_notice": "2026-09-0153",
+      "rc_product": "frosty pocket",
+      "rc_reason": "mise en évidence d'une concentration en glycérol supérieure aux seuils réglementaires / non-conformi",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200774",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-25",
+      "rc_notice": "2026-09-0163",
+      "rc_product": "granité frosty pocket 160g",
+      "rc_reason": "teneurs en glycérol (e422) dépassant les limites autorisées.",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200774",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-18",
+      "rc_notice": "2026-09-0164",
+      "rc_product": "granites",
+      "rc_reason": "dépassement limites autorisées glycérol (422)",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200781",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-18",
+      "rc_notice": "2026-09-0153",
+      "rc_product": "frosty pocket",
+      "rc_reason": "mise en évidence d'une concentration en glycérol supérieure aux seuils réglementaires / non-conformi",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200781",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-25",
+      "rc_notice": "2026-09-0163",
+      "rc_product": "granité frosty pocket 160g",
+      "rc_reason": "teneurs en glycérol (e422) dépassant les limites autorisées.",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     },
+     {
+      "date": "2026-09-23",
+      "dk_notice": "2026/sep/indhold-af-glycerol-e422-i-laeskedrik",
+      "gtin14": "08435660200781",
+      "rc_brand": "frosty",
+      "rc_date": "2026-09-18",
+      "rc_notice": "2026-09-0164",
+      "rc_product": "granites",
+      "rc_reason": "dépassement limites autorisées glycérol (422)",
+      "title": "Tilbagekald: For højt indhold af glycerol (E422) i læskedrik"
+     }
+    ],
+    "rc_distinct_gtin14": 10621,
+    "rc_food_notices": 14249,
+    "rc_notices_matched": 3
+   }
+  },
+  "denmark_vs_spain_shared_gtins": [],
+  "spain_aesan": {
+   "distinct_gtin14": 21,
+   "notices_with_valid_gtin": 16,
+   "openfda_food": {
+    "distinct_shared_gtins": 0,
+    "fda_distinct_gtin14": 13121,
+    "fda_rows": 29681,
+    "notices_with_a_gtin_in_fda": 0,
+    "pairs": []
+   },
+   "rappelconso": {
+    "distinct_shared_gtins": 1,
+    "notices_with_a_gtin_in_rc": 1,
+    "pairs": [
+     {
+      "date": "2025-05-30",
+      "es_alert": "/alertas/2025_26",
+      "gtin14": "03179071000978",
+      "rc_brand": "cellier des dauphins",
+      "rc_date": "2025-05-19",
+      "rc_notice": "2025-05-0128",
+      "rc_product": "cellier des dauphins prestige - aop côtes du rhône rouge 2023",
+      "rc_reason": "présence potentielle de bris de verre dû à un défaut de fabrication de la bouteille",
+      "title": "Alerta por posible presencia de fragmentos de vidrio en el interior de botellas de vino procedentes de Francia"
+     }
+    ],
+    "rc_distinct_gtin14": 10621,
+    "rc_food_notices": 14249,
+    "rc_notices_matched": 1
+   }
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 397,
+  "made_this_run": 7,
+  "source_bodies": 397
+ },
+ "run_date": "2026-12-20",
+ "spain_aesan": {
+  "alerts_listed": 194,
+  "by_type": {
+   "allergy or intolerance": 77,
+   "food supplements": 17,
+   "general population": 99,
+   "notifications": 1
+  },
+  "by_year": {
+   "2025": 83,
+   "2026": 111
+  },
+  "distinct_gtin14_anywhere": 21,
+  "distinct_paths": 194,
+  "distinct_sciri_refs": 147,
+  "free_text_characters": 611690,
+  "hazard_mentions": {
+   "allergen": 77,
+   "e_coli_stec": 5,
+   "foreign_body": 12,
+   "listeria": 24,
+   "salmonella": 32,
+   "toxin_or_contaminant": 7
+  },
+  "listing_url": "https://www.aesan.gob.es/alertas/buscador-alertas?itemsPage=2000",
+  "newest": "2026-12-18",
+  "older_alert_path_status": {
+   "https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/alertas_alimentarias/listado_alertas.htm": 200,
+   "https://www.aesan.gob.es/alertas/2023_01": 404,
+   "https://www.aesan.gob.es/alertas/2024_93": 404
+  },
+  "oldest": "2025-01-02",
+  "origin_countries_in_title": {
+   "Alemania": 11,
+   "Argentina": 3,
+   "Brasil": 2,
+   "Bélgica": 5,
+   "China": 6,
+   "Colombia": 2,
+   "España": 92,
+   "Estados Unidos": 3,
+   "Francia": 11,
+   "Indonesia": 5,
+   "Italia": 8,
+   "Países Bajos": 6
+  },
+  "pages_fetched_ok": 194,
+  "sample": [
+   {
+    "brands": [
+     "Casa Pià",
+     "Copima",
+     "El Corte Inglés",
+     "Especies Teixidor",
+     "Gurmalia"
+    ],
+    "date": "2026-12-18",
+    "gtins_anywhere": [],
+    "health_marks": [],
+    "lots": [
+     "52926A, 52926B, 54326 y 54326A",
+     "L 251201, L 260651, L 262451, L 263851",
+     "L 261151, L 261351, L 262251, L 262551",
+     "L 262051 y L 264651",
+     "L 262451 y L 262851",
+     "L 262451 y L 263151",
+     "L 263401, L-261901, L-264601 -L 261851, L-262951, L-263551, L-264651",
+     "L 264851",
+     "L262151 y L-264651"
+    ],
+    "path": "/alertas/2026_94_amp",
+    "sciri_ref": [
+     "ES2026/747"
+    ],
+    "title": "Ampliación de información sobre la alerta por presencia de semillas de Abrus precatorius, altamente tóxicas, en pimienta rosa y mezcla de pimientas procedentes de Brasil (Ref. ES2026/747)"
+   },
+   {
+    "brands": [
+     "Casa Pià",
+     "Copima",
+     "Especies Teixidor",
+     "Gurmalia"
+    ],
+    "date": "2026-12-18",
+    "gtins_anywhere": [],
+    "health_marks": [],
+    "lots": [
+     "L 251201, L 260651, L 262451, L 263851",
+     "L 261151, L 261351, L 262251, L 262551",
+     "L 262051 y L 264651",
+     "L 262451 y L 262851",
+     "L 262451 y L 263151",
+     "L 263401, L-261901, L-264601 -L 261851, L-262951, L-263551, L-264651",
+     "L 264851",
+     "L262151 y L-264651"
+    ],
+    "path": "/alertas/2026_94",
+    "sciri_ref": [
+     "ES2026/747"
+    ],
+    "title": "Alerta por presencia de semillas de Abrus precatorius, altamente tóxicas, en pimienta rosa y mezcla de pimientas procedentes de Brasil (Ref. ES2026/747)"
+   },
+   {
+    "brands": [],
+    "date": "2026-12-18",
+    "gtins_anywhere": [
+     "08436611291827"
+    ],
+    "health_marks": [],
+    "lots": [
+     "todos los lotes que están en el mercado hasta L26349 incluido"
+    ],
+    "path": "/alertas/2026_91",
+    "sciri_ref": [
+     "ES2026/747"
+    ],
+    "title": "Alerta por sospecha de semillas de Abrus precatorius, altamente tóxicas, en pollo 5 pimientas procedente de España  (Ref. ES2026/747)."
+   }
+  ],
+  "sitemap_alert_pages": 194,
+  "updates_ampliacion": 39,
+  "weeks_of_2026_with_an_alert": 39,
+  "with_any_valid_gtin_in_text": 16,
+  "with_brand": 174,
+  "with_date_label": 140,
+  "with_eu_identification_mark": 0,
+  "with_labelled_gtin": 16,
+  "with_lot": 161,
+  "with_product_name": 168,
+  "with_rasff_style_ref": 0,
+  "with_rgseaa_number": 0,
+  "with_sciri_ref": 194
+ },
+ "sweden_slv": {
+  "list_page_statement": true,
+  "rss_items": 1,
+  "rss_pubdates": [
+   "Wed, 16 Dec 2026 19:34:06 Z"
+  ],
+  "sitemap_recall_pages": [
+   "https://www.livsmedelsverket.se/om-oss/press/aterkallanden/rify-och-nk-ost-vitostar-aterkallas---risk-for-salmonella/",
+   "https://www.livsmedelsverket.se/om-oss/press/aterkallanden/"
+  ],
+  "sitemap_urls": 3787
+ },
+ "terms_check": [
+  {
+   "bytes": 120027,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "El usuario queda obligado a citar la fuente de los documentos objeto de la reutilización.": true,
+    "El usuario queda obligado a mencionar la fecha de la última actualización de los documentos objeto de la reutilización.": true,
+    "La información disponible en este sitio web, salvo indicación expresa en contrario, es susceptible de reutilización; quedando autorizada su reproducción total o parcial, modificación, distribución y comunicación, para usos comerciales y no comerciales, con sujeción a las siguientes condiciones:": true,
+    "Queda prohibida en cualquier circunstancia la desnaturalización del contenido de la información.": true
+   },
+   "url": "https://www.aesan.gob.es/aviso-legal"
+  },
+  {
+   "bytes": 37913,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Seul le droit de reproduire des informations à des fins non commerciales est autorisé, moyennant mention de la source et date des informations réutilisées.": true,
+    "Toute réutilisation du matériel multimédia (photos, images, sons, vidéos, etc.), y compris celui présent dans les documents téléchargeables (brochures, etc.), est soumise à une approbation préalable.": true
+   },
+   "url": "https://favv-afsca.be/fr/conditions-dutilisation"
+  },
+  {
+   "bytes": 63680,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Der er særlige regler for at bruge styrelsens logoer, mærker og design.": true
+   },
+   "url": "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web"
+  },
+  {
+   "bytes": 65420,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Din brug må ikke være i strid med reglerne om vildledning."
+   ],
+   "quotes": {},
+   "url": "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web/logo-og-designguide"
+  },
+  {
+   "bytes": 552948,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Det ska framgå att informationen kommer från Livsmedelsverket.": true,
+    "Livsmedelsverkets webbplats innehåller material som vi gärna vill sprida.": true,
+    "Materialet får inte förvanskas eller användas i sådana sammanhang att det kan missuppfattas, misstolkas eller vilseleda.": true
+   },
+   "url": "https://www.livsmedelsverket.se/om-oss/om-webbplatsen/far-man-anvanda-text-bild/"
+  },
+  {
+   "bytes": 67168,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Con la nuova licenza, infatti, si è inteso eliminare tutte le clausole che potessero ostacolare il riutilizzo dei dati pubblici, anche per finalità commerciali."
+   ],
+   "quotes": {},
+   "url": "https://www.dati.gov.it/iodl/2.0/"
+  }
+ ]
+}

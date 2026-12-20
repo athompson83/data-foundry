@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-20",
+ "dataset": "research-data-repositories",
+ "J1_datacite_re3data_doi": {
+  "mode": "declared",
+  "checked": 15,
+  "correct": 15,
+  "method": "15 seeded (seed 7) of the 104 DOI-matched pairs whose normalised names differ, read by hand",
+  "note": "13 are the same repository under a different name or language (e.g. cornell.ciser = CCSS Data & Reproduction Repository; gdcc.ntu = DR-NTU (Data); sml.tdar = tDAR); 2 are institution-level DataCite accounts that declare their repository (crui.unibo -> AMS Acta; cornell.library -> eCommons); dans.archive points at the predecessor record EASY. The declared DOI is right in all 15; level differs in 2."
+ },
+ "J2_cts_assessment_cites_r3d_id": {
+  "mode": "declared",
+  "checked": 17,
+  "correct": 17,
+  "pairs": [
+   {
+    "cts_id": "287",
+    "cts_repository": "EO Space Data Preservation Archive",
+    "r3d_id": "r3d100014564",
+    "r3d_name": "ESA Space Data Preservation Archive",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "269",
+    "cts_repository": "UNC Dataverse",
+    "r3d_id": "r3d100000005",
+    "r3d_name": "UNC Dataverse",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "206",
+    "cts_repository": "Worldwide Protein Data Bank",
+    "r3d_id": "r3d100011104",
+    "r3d_name": "Worldwide Protein Data Bank",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "231",
+    "cts_repository": "World Data Service for Paleoclimatology",
+    "r3d_id": "r3d100010311",
+    "r3d_name": "NOAA National Centers for Environmental Information -  Paleoclimatology Data",
+    "host_equal": false,
+    "verdict": "same repository",
+    "note": "same: NOAA World Data Service for Paleoclimatology is the NCEI Paleoclimatology data service; the CTS website is the old ncdc.noaa.gov host"
+   },
+   {
+    "cts_id": "274",
+    "cts_repository": "NAKALA",
+    "r3d_id": "r3d100012102",
+    "r3d_name": "NAKALA",
+    "host_equal": false,
+    "verdict": "same repository",
+    "note": "same: NAKALA, operated by Huma-Num (CTS lists the operator host huma-num.fr, re3data the service host nakala.fr)"
+   },
+   {
+    "cts_id": "207",
+    "cts_repository": "Regionaal Archief Zutphen (part of Gemeente Zutphen)",
+    "r3d_id": "r3d100013336",
+    "r3d_name": "Regionaal Archief Zutphen (part of Gemeente Zutphen)",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "189",
+    "cts_repository": "CLARIND-UDS",
+    "r3d_id": "r3d100010384",
+    "r3d_name": "CLARIND-UdS: Language Resources Repository at UdS",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "276",
+    "cts_repository": "E-depot of Erfgoed Leiden en Omstreken",
+    "r3d_id": "r3d100014669",
+    "r3d_name": "E-depot of Erfgoed Leiden en Omstreken (part of Gemeente Leiden)",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "286",
+    "cts_repository": "DASSI",
+    "r3d_id": "r3d100014374",
+    "r3d_name": "Data Archive for Social Sciences in Italy",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "172",
+    "cts_repository": "Yareta",
+    "r3d_id": "r3d100013423",
+    "r3d_name": "Yareta",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "270",
+    "cts_repository": "FDAT",
+    "r3d_id": "r3d100012296",
+    "r3d_name": "Research Data Repository FDAT",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "210",
+    "cts_repository": "Data@UNIMI",
+    "r3d_id": "r3d100012994",
+    "r3d_name": "Dataverse UNIMI",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "192",
+    "cts_repository": "PURR",
+    "r3d_id": "r3d100010951",
+    "r3d_name": "Purdue University Research Repository",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "176",
+    "cts_repository": "RESIF seismological Data Repository",
+    "r3d_id": "r3d100012222",
+    "r3d_name": "EPOS-FRANCE Seismological Data Center",
+    "host_equal": false,
+    "verdict": "same repository",
+    "note": "same: RESIF seismological data centre, renamed EPOS-France Seismological Data Center (host moved to epos-france.fr)"
+   },
+   {
+    "cts_id": "253",
+    "cts_repository": "Astromaterials Data System (Astromat)",
+    "r3d_id": "r3d100013429",
+    "r3d_name": "Astromaterials Data System",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   },
+   {
+    "cts_id": "272",
+    "cts_repository": "Australian Ocean Data Network",
+    "r3d_id": "r3d100010914",
+    "r3d_name": "Australian Ocean Data Network Portal",
+    "host_equal": false,
+    "verdict": "same repository",
+    "note": "same: Australian Ocean Data Network; CTS lists the IMOS host, re3data the AODN portal"
+   },
+   {
+    "cts_id": "197",
+    "cts_repository": "TextGrid Repository",
+    "r3d_id": "r3d100011365",
+    "r3d_name": "TextGrid Repository",
+    "host_equal": true,
+    "verdict": "same repository",
+    "note": "same name and website host"
+   }
+  ]
+ },
+ "J3_cts_website_host_datacite_url_host": {
+  "mode": "candidate",
+  "checked": 60,
+  "correct": 49,
+  "wrong_or_ambiguous": {
+   "138": "FORS website host carries 4 DataCite accounts (DARIS replication repository, guides, papers, SELECTS); not one repository",
+   "181": "GESIS website host carries 5+ DataCite accounts; ambiguous",
+   "198": "Arca Dados vs 'Repositorio 1 da Fiocruz': host shared, identity not confirmed",
+   "209": "University of Victoria Dataverse is a collection inside Borealis; the DataCite account is Borealis",
+   "217": "Eurac Research host matches blog and publication accounts, not the certified data repository",
+   "222": "HAL host matches the EHRI Publication Repository account, not HAL",
+   "223": "DANS Data Station Archaeology vs the umbrella DANS Data Stations account (parent, not the same certified unit)",
+   "228": "SND CARE vs Swedish National Data Service and an SND services account: parent/ambiguous",
+   "232": "LaRS host matches four SWISSUbase tenant accounts; ambiguous",
+   "236": "RODBUK host matches only the Jagiellonian University tenant account (part of the repository)",
+   "257": "TIB Digital Long-Term Archive vs the TIB Hannover DOI account; not the same service"
+  },
+  "note": "All 60 host matches among the 176 current CTS certificates were read by hand. 49 are the same repository (including renames such as CCSS/CISER and operator accounts such as VLIZ, IFREMER, Ocean Networks Canada); 11 are a shared host with several accounts, a parent or a tenant."
+ }
+}

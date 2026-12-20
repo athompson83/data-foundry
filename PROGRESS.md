@@ -1,6 +1,30 @@
 # Progress
 
-## Current session — 2026-12-19: daily dataset scout (round 43)
+## Current session — 2026-12-20: daily dataset scout (round 44)
+
+- **Step 0.** PR #119 was green and Codex-clean on `eac8b54`; `main` had nothing new. `tropical-cyclones` is still the only plan without an archive (it waits for this PR's multi-part upload fix to reach `main`), so no archive workflow was dispatched.
+- **Health.** No regression.
+  - FDA synced 2026-12-20 12:17Z. Newest report is 2026-12-09, equal to openFDA; the 2/2/1 gap is exactly the records without a usable recall number.
+  - CPSC: 10,144 = 10,144, newest 2026-12-17, complete back to 1973.
+  - Health Canada: newest 2026-12-18 on both sides, 5,268 held = 5,267 listed + 1 no longer listed. Declared cross-agency links: 362.
+- **Capture gap fixed.** The LIVE FDA sync archived every record verbatim but not the openFDA response envelope. Each R2 page now carries `source_last_updated` and `source_total` (`apps/recalls-worker/src/sync.ts`, regression test in `worker.test.ts`). It reaches production with the next Worker deploy after merge. The Health Canada organisation-filter gap is unchanged and still needs its own PR.
+- **Stage advance.** `dsc-fda-drug-safety-communications` SCREENED → EVIDENCED → RIGHTS_DETERMINED (GREEN, `docs/sources/dsc-fda-drug-safety-communications-rights-record-20261220.md`).
+  - All 44 communications in FDA's index (2020-01-14 to 2026-11-09). Hand check of 20 held-out pages: date, removal and application numbers 20/20; brand and class 16/20; generic, safety issue and action type 14 to 15/20, held back until 18/20.
+  - Inputs in R2 (`research/pipeline/2026-12-20/inputs.tar.gz`, 612,307 bytes, SHA-256 `a0155fdc…`), read back, and the replay matched byte for byte.
+- **Added 6 data types at SCREENED:**
+  - `minimum-wage-rates`: DOL state tables and GOV.UK (free text), ESDC Canada, Nova Scotia, Oregon BOLI, Eurostat, ILOSTAT and OECD. Joins are rate-and-date candidates, hand-checked (for example Eurostat to ILOSTAT 742/780). The Canadian members are not yet connected to the rest.
+  - `air-carrier-safety-bans`: EU Air Safety List and its Official Journal acts (free text), UK Air Safety List (free text), EASA third-country operators, Wikidata ICAO codes. The ICAO airline designator joins are declared (EU to Wikidata 73/84). FAA IASA answered 403; ICAO Doc 8585 is paid (RED).
+  - `audit-firm-registry`: PCAOB Form AP (158,174 rows), PCAOB inspection reports (free text), SEC 10-K auditor tags, `sec-8k-events` and the UK audit register. SEC firm ID + CIK = Form AP is declared, 41/43. PCAOB terms both allow distribution of public materials and forbid commercial exploitation and data mining of the site, so they are provisional AMBER until a rights record reconciles them. CPAB is RED.
+  - `chemical-toxicity-reference-values`: EPA IRIS (tables and free-text summaries), ATSDR MRLs and EPA RSL tables, declared on CAS number (IRIS to ATSDR 142/204). WHO JECFA is RED (non-commercial licence).
+  - `research-data-repositories`: re3data (CC0), DataCite repositories and CoreTrustSeal certificates (free text). re3data DOIs cited by DataCite resolve 276/276. FAIRsharing (login) and OpenDOAR (challenge) are RED.
+  - `emissions-trading-installations`: EU Union Registry, UK ETS registry, Environment Agency penalty notices (free text), EPA GHGRP, CARB, Australia's Safeguard Mechanism tables and explanation letters (free text). The UK permit identifier = EU permit identifier is declared, 545/779 (20/20 hand-checked).
+  - 50 new candidates: 33 SCREENED, 17 PARKED (7 RED, 7 unreachable or unknown, 3 other). 3 existing candidates were re-measured.
+- **Widening.** Spain AESAN (GREEN) and Denmark Fødevarestyrelsen (AMBER), both free text, were added to `food-and-health-recalls-global`. They join RappelConso by declared GTIN (Denmark 1/92, 12/12 pairs; Spain 1/16) and by reviewed brand candidates (Spain 23/32). Italy's Ministry of Health served a browser challenge, Belgium AFSCA is RED (non-commercial only), and Sweden lists only current recalls.
+- **Test change.** Four authority identifiers were added to the declared-identifier list: ICAO airline designator, AOC number, PCAOB firm ID and ETS permit identifier.
+- **Registry:** 995 candidates, 179 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 9,675 passed. The recalls Worker gives 267 passed, and `tsc` is clean. `pnpm collector:policy:check` and `pnpm ingestion:check` pass. See `docs/sources/pipeline/research-2026-12-20.md`.
+
+## Previous session — 2026-12-19: daily dataset scout (round 43)
 
 - **Step 0.** PR #119 was green and Codex-clean on `10c5ff1`. No round was recorded from 2026-12-14 to 2026-12-18. `main` had two new commits (Health Canada no-longer-listed notices, the `automation_runs` containment record); the merge was clean. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`, so no archive workflow was dispatched.
 - **Health.** No regression.

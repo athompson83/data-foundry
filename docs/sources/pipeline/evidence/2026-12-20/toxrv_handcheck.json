@@ -1,0 +1,84 @@
+{
+ "round": "2026-12-20",
+ "dataset": "chemical-toxicity-reference-values",
+ "method": "Three checks. (1) Join correctness: 20 CAS-number matches between EPA IRIS and the ATSDR MRL table and 20 between EPA IRIS and the EPA Regional Screening Level summary table, drawn with random.Random(20261220) in toxrv_measure.py (handcheck_pairs), read by hand - a match is correct when both rows are reference values for the same substance. CAS is a declared identifier of the substance, so a match links two values for one chemical; it never makes two values the same value (they are different value types, bodies and dates). (2) Every JECFA page fetched was checked for the CAS number printed on it. (3) The brief's target question was answered for CAS 7440-38-2 by reading each member's own record.",
+ "iris_x_atsdr": {
+  "checked": 20,
+  "correct": 19,
+  "group_level": 1,
+  "pairs": [
+   {"cas": "100-42-5", "iris": "Styrene", "atsdr": "STYRENE", "same_substance": true},
+   {"cas": "107-02-8", "iris": "Acrolein", "atsdr": "ACROLEIN", "same_substance": true},
+   {"cas": "117-81-7", "iris": "Di (2-ethylhexyl)phthalate (DEHP)", "atsdr": "DI(2-ETHYLHEXYL)PHTHALATE (DEHP)", "same_substance": true},
+   {"cas": "118-96-7", "iris": "2,4,6-Trinitrotoluene (TNT)", "atsdr": "2,4,6-TRINITROTOLUENE", "same_substance": true},
+   {"cas": "121-75-5", "iris": "Malathion", "atsdr": "MALATHION", "same_substance": true, "values": "IRIS chronic RfD 0.02 = ATSDR chronic oral MRL 0.02 mg/kg/day"},
+   {"cas": "124-48-1", "iris": "Dibromochloromethane", "atsdr": "DIBROMOCHLOROMETHANE", "same_substance": true, "values": "IRIS chronic RfD 0.02 vs ATSDR chronic oral MRL 0.09 mg/kg/day (ATSDR less strict)"},
+   {"cas": "14797-65-0", "iris": "Nitrite", "atsdr": "NITRITE", "same_substance": true, "values": "both 0.1 mg/kg/day"},
+   {"cas": "1912-24-9", "iris": "Atrazine", "atsdr": "ATRAZINE", "same_substance": true, "note": "ATSDR has acute and intermediate oral MRLs only, no chronic"},
+   {"cas": "2385-85-5", "iris": "Mirex", "atsdr": "MIREX", "same_substance": true, "values": "IRIS 0.0002 vs ATSDR chronic 0.0003 mg/kg/day"},
+   {"cas": "298-04-4", "iris": "Disulfoton", "atsdr": "DISULFOTON", "same_substance": true, "values": "IRIS 4e-05 vs ATSDR chronic 6e-05 mg/kg/day"},
+   {"cas": "591-78-6", "iris": "2-Hexanone", "atsdr": "2-HEXANONE", "same_substance": true, "values": "IRIS 0.005 vs ATSDR chronic 0.05 mg/kg/day (a factor of 10)"},
+   {"cas": "60348-60-9", "iris": "2,2',4,4',5-Pentabromodiphenyl ether (BDE-99)", "atsdr": "POLYBROMINATED DIPHENYL ETHERS (PBDES), LOWER BROMINATED", "same_substance": "group", "reason": "The ATSDR row prints BDE-99's CAS number but its MRL is for the lower-brominated PBDE group, not for BDE-99 alone. The link is right at the substance level and wrong at the value level, so a class row must be marked as a class before publication."},
+   {"cas": "7439-96-5", "iris": "Manganese", "atsdr": "MANGANESE, RESPIRABLE", "same_substance": true, "reason": "Same element; the ATSDR entry is the respirable-fraction inhalation MRL, which is a route and form qualifier on the value, not a different substance."},
+   {"cas": "7782-49-2", "iris": "Selenium and Compounds", "atsdr": "SELENIUM", "same_substance": true, "values": "both 0.005 mg/kg/day"},
+   {"cas": "79-06-1", "iris": "Acrylamide", "atsdr": "ACRYLAMIDE", "same_substance": true, "values": "IRIS 0.002 vs ATSDR chronic 0.001 mg/kg/day"},
+   {"cas": "79-34-5", "iris": "1,1,2,2-Tetrachloroethane", "atsdr": "1,1,2,2-TETRACHLOROETHANE", "same_substance": true},
+   {"cas": "83-32-9", "iris": "Acenaphthene", "atsdr": "ACENAPHTHENE", "same_substance": true},
+   {"cas": "91-57-6", "iris": "2-Methylnaphthalene", "atsdr": "2-METHYLNAPHTHALENE", "same_substance": true, "values": "IRIS 0.004 vs ATSDR chronic 0.06 mg/kg/day"},
+   {"cas": "96-18-4", "iris": "1,2,3-Trichloropropane", "atsdr": "1,2,3-TRICHLOROPROPANE", "same_substance": true},
+   {"cas": "98-95-3", "iris": "Nitrobenzene", "atsdr": "NITROBENZENE", "same_substance": true}
+  ]
+ },
+ "iris_x_rsl": {
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {"cas": "10453-86-8", "iris": "Resmethrin", "rsl": "Resmethrin", "same_substance": true, "values": "0.03 = 0.03, RSL key I"},
+   {"cas": "105-67-9", "iris": "2,4-Dimethylphenol", "rsl": "Dimethylphenol, 2,4-", "same_substance": true, "values": "0.02 = 0.02, key I"},
+   {"cas": "107-21-1", "iris": "Ethylene glycol", "rsl": "Ethylene Glycol", "same_substance": true, "values": "IRIS RfD 2.0; the RSL uses 0.8 with key A (ATSDR), so the RSL knowingly does not use the IRIS value"},
+   {"cas": "12122-67-7", "iris": "Zineb", "rsl": "Zineb", "same_substance": true, "values": "0.05 = 0.05, key I"},
+   {"cas": "1330-20-7", "iris": "Xylenes", "rsl": "Xylenes", "same_substance": true, "values": "0.2 = 0.2, key I"},
+   {"cas": "139-40-2", "iris": "Propazine", "rsl": "Propazine", "same_substance": true, "values": "0.02 = 0.02, key I"},
+   {"cas": "1445-75-6", "iris": "Diisopropyl methylphosphonate (DIMP)", "rsl": "Diisopropyl Methylphosphonate", "same_substance": true, "values": "0.08 = 0.08, key I"},
+   {"cas": "150-50-5", "iris": "Merphos", "rsl": "Merphos", "same_substance": true, "values": "3e-05 = 3e-05, key I"},
+   {"cas": "15299-99-7", "iris": "Napropamide", "rsl": "Napropamide", "same_substance": true, "values": "IRIS 0.1; RSL 0.12 with key O (Office of Pesticide Programs), a different assessing body"},
+   {"cas": "1746-01-6", "iris": "2,3,7,8-Tetrachlorodibenzo-p-dioxin", "rsl": "~TCDD, 2,3,7,8-", "same_substance": true, "values": "7e-10 = 7e-10, key I"},
+   {"cas": "2008-41-5", "iris": "Butylate", "rsl": "Butylate", "same_substance": true, "values": "0.05 = 0.05, key I"},
+   {"cas": "22224-92-6", "iris": "Fenamiphos", "rsl": "Fenamiphos", "same_substance": true, "values": "0.00025 = 0.00025, key I"},
+   {"cas": "51-28-5", "iris": "2,4-Dinitrophenol", "rsl": "Dinitrophenol, 2,4-", "same_substance": true, "values": "0.002 = 0.002, key I"},
+   {"cas": "51218-45-2", "iris": "Metolachlor", "rsl": "Metolachlor", "same_substance": true, "values": "0.15 = 0.15, key I"},
+   {"cas": "51630-58-1", "iris": "Pydrin", "rsl": "Fenvalerate", "same_substance": true, "reason": "Pydrin is a trade name of fenvalerate; the CAS number is the same substance and the value is identical (0.025, key I). A name-only match would have failed here, which is why the join is on the CAS number."},
+   {"cas": "57837-19-1", "iris": "Metalaxyl", "rsl": "Metalaxyl", "same_substance": true, "values": "0.06 = 0.06, key I"},
+   {"cas": "62-38-4", "iris": "Phenylmercuric acetate", "rsl": "~Phenylmercuric Acetate", "same_substance": true, "values": "8e-05 = 8e-05, key I"},
+   {"cas": "75-09-2", "iris": "Dichloromethane", "rsl": "Methylene Chloride", "same_substance": true, "reason": "Synonymous names, same CAS number; value 0.006 = 0.006, key I"},
+   {"cas": "75-65-0", "iris": "tert-Butyl Alcohol (tBA)", "rsl": "Butyl Alcohol, t-", "same_substance": true, "values": "0.4 = 0.4, key I"},
+   {"cas": "7782-41-4", "iris": "Fluorine (soluble fluoride)", "rsl": "Fluorine (Soluble Fluoride)", "same_substance": true, "values": "0.06 = 0.06, key I"}
+  ]
+ },
+ "iris_atsdr_x_jecfa": {
+  "checked": 9,
+  "correct": 9,
+  "note": "Every JECFA chemical page reached by a CAS lookup prints that CAS number under 'CAS number', and its name agrees with the IRIS or ATSDR name. Arsenic and mercury are element-level pages that cover several species (inorganic arsenic, DMA), so the JECFA value is attached at the level the page states, not to one species.",
+  "pairs": [
+   {"cas": "100-42-5", "jecfa_id": 1944, "names": "STYRENE / Styrene", "cas_printed": true, "same_substance": true},
+   {"cas": "107-06-2", "jecfa_id": 2588, "names": "1,2-DICHLOROETHANE", "cas_printed": true, "same_substance": true},
+   {"cas": "107-13-1", "jecfa_id": 1703, "names": "ACRYLONITRILE", "cas_printed": true, "same_substance": true},
+   {"cas": "108-88-3", "jecfa_id": 2275, "names": "TOLUENE / Toluene", "cas_printed": true, "same_substance": true},
+   {"cas": "71-43-2", "jecfa_id": 170, "names": "BENZENE / Benzene", "cas_printed": true, "same_substance": true},
+   {"cas": "7439-97-6", "jecfa_id": 1806, "names": "MERCURY", "cas_printed": true, "same_substance": true},
+   {"cas": "7440-38-2", "jecfa_id": 1863, "names": "ARSENIC / Arsenic, Inorganic", "cas_printed": true, "same_substance": true},
+   {"cas": "75-01-4", "jecfa_id": 2918, "names": "VINYL CHLORIDE / Vinyl chloride", "cas_printed": true, "same_substance": true},
+   {"cas": "79-01-6", "jecfa_id": 4044, "names": "TRICHLOROETHYLENE / Trichloroethylene", "cas_printed": true, "same_substance": true}
+  ]
+ },
+ "target_question": {
+  "question": "What is the chronic oral RfD for CAS 7440-38-2 from EPA IRIS and ATSDR, and how do they differ?",
+  "answer_read_by_hand": [
+   "EPA IRIS (iris.epa.gov/ChemicalLanding/&substance_nmbr=278 and /AdvancedSearch/rfd_toxicity_values): chronic oral RfD 6 x 10-5 mg/kg-day, composite uncertainty factor 3, critical effect 'Ischemic heart disease and type 2 diabetes', confidence Medium/High, RfD last updated 01/13/2025. Oral slope factor 3.2 x 10+1 per mg/kg-day.",
+   "ATSDR (October 2026 MRL table): chronic oral MRL 0.0003 mg/kg/day, uncertainty factor 3, endpoint Dermal, profile cover date 08/2007 (Final); acute oral MRL 0.005 mg/kg/day, uncertainty factor 10, endpoint Gastro. The same row appears in the October 2026 MRL PDF ('Oral Acute 0.005 mg/kg/day 10 Gastro. Final 08/07 7440-38-2').",
+   "EPA RSL summary table (November 2024): RfDo 3 x 10-4 mg/kg-day with source key I (IRIS) and SFO 1.5 per mg/kg-day with key I."
+  ],
+  "difference": "ATSDR's chronic oral MRL (3e-4, dermal effects, 2007) is five times higher than the current IRIS RfD (6e-5, cardiovascular and endocrine effects, revised January 2025); the two bodies used the same uncertainty factor of 3 but different critical effects and study bases. The RSL table still carries the pre-2025 IRIS value (3e-4) and the pre-2025 slope factor (1.5 against IRIS's 32), although it labels the value 'I'.",
+  "consequence_for_the_dataset": "A compiled table's source code is a claim about provenance, not proof of the current value: each value must keep the assessing body AND the assessment date of the document it came from, and a compilation (RSL) must never overwrite the assessing body's own current value. Measured: 3 of 307 RSL RfDo values keyed to IRIS disagree with the current IRIS value, and 1 of 83 keyed RfCi values."
+ }
+}

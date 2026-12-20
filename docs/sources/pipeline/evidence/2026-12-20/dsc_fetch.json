@@ -1,0 +1,549 @@
+{
+ "archive_links_on_index": [
+  "https://web.archive.org/web/20260114214202/https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications"
+ ],
+ "by_year": {
+  "2020": 10,
+  "2021": 8,
+  "2022": 5,
+  "2023": 3,
+  "2024": 4,
+  "2025": 7,
+  "2026": 7
+ },
+ "bytes_total": 2473121,
+ "date_range": [
+  "2020-01-14",
+  "2026-11-09"
+ ],
+ "fetch_failures": [],
+ "fetched": {
+  "dsc_index.html": {
+   "bytes": 59336,
+   "sha256": "507809c044336d35272825456b72fb2e42ab339e71b24f8b1ceb130cbfb2ec5f",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications"
+  },
+  "dsc_page_0306e16bf271.html": {
+   "bytes": 43620,
+   "sha256": "6faed6f1bd66711f755f7a8c6915b552847b870cdf9655d52b97debc222702ea",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin"
+  },
+  "dsc_page_0469f9a405ee.html": {
+   "bytes": 66163,
+   "sha256": "9b427be23d4d1e4a48aa3fd926de4e0a1be18fc08a02e23e06d321a0874d1534",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug"
+  },
+  "dsc_page_24045acd98ea.html": {
+   "bytes": 36069,
+   "sha256": "bcf434a435d1c6a6f77d9d8b1713ae8a3da3e08d8314aa1f1646ea2f4685fc59",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/safety-clinical-trial-shows-possible-increased-risk-cancer-weight-loss-medicine-belviq-belviq-xr"
+  },
+  "dsc_page_2cfeeda4c46b.html": {
+   "bytes": 65640,
+   "sha256": "f6d2429e34f2d866af8f22339a068cd4845bf2da739f0a2c90b0e79bfdf0efa4",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-getting-alcohol-based-hand-sanitizer-eyes-can-cause-serious-injury"
+  },
+  "dsc_page_2d80ff10912b.html": {
+   "bytes": 48040,
+   "sha256": "638b532f9719db2dc644040ca1ac1110122e3d8db053a335aaf7d6ad8f2edf7f",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine"
+  },
+  "dsc_page_4556af4d4acf.html": {
+   "bytes": 41720,
+   "sha256": "1ac75371edb59c9fc419c75e79a2ed7857e79f29f6a2c63c29bb28979f5b0d4a",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-warning-about-vitamin-b6-deficiency-and-associated-seizures-drug-products-containing"
+  },
+  "dsc_page_460e0ce20e01.html": {
+   "bytes": 65989,
+   "sha256": "544fee63bb622f43eecac4fd2e0b081bdb4cc75f571ea27d02e09b6bc61d8411",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-thyroid-monitoring-babies-and-young-children-who-receive-injections-iodine-containing"
+  },
+  "dsc_page_4611480660d2.html": {
+   "bytes": 59316,
+   "sha256": "a9f907c92ceafe131647fd0371658d2afa93ea7e9e583bffec7a59e6b9acb66e",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+  },
+  "dsc_page_48671505b5a7.html": {
+   "bytes": 43634,
+   "sha256": "0e996865185076a6b87d4d1e79d6cdba8129720979c7387c584fb1d7f0cf99e6",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/update-fdas-ongoing-evaluation-reports-suicidal-thoughts-or-actions-patients-taking-certain-type"
+  },
+  "dsc_page_5491dff805e8.html": {
+   "bytes": 40865,
+   "sha256": "c99f4d5832b70967feb57630835dab366ab6545416e5eec2e2232219571621bb",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-labeling-ferric-carboxymaltose-injection-injectafer-describe-risk-low"
+  },
+  "dsc_page_554912869e98.html": {
+   "bytes": 60017,
+   "sha256": "22a5f65dc929f86523d423a3bbe75f8db9c7c4d29ead0daf5e6c3610e14597a4",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+  },
+  "dsc_page_5884e08b6a92.html": {
+   "bytes": 48227,
+   "sha256": "26410180f9337700125244651641cb635cbc77d614ea0d0a38cedf67c9d79163",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab"
+  },
+  "dsc_page_6369fad84298.html": {
+   "bytes": 46571,
+   "sha256": "c216cb98b8a275ce83ae3a4da85ba882bfc97f6ea42ba1eb8eb956a7fab68d4e",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+  },
+  "dsc_page_66275de10682.html": {
+   "bytes": 44334,
+   "sha256": "b2fd8e056dc3acd55b5256ab1ae703977b8605b54b90679d237614b1814e9fca",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat"
+  },
+  "dsc_page_68d2db4ee5d6.html": {
+   "bytes": 41491,
+   "sha256": "9601a53e56690cb41547ee389d675e9df17699b195b8591c71e34c6d69172da8",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti"
+  },
+  "dsc_page_6b2910689328.html": {
+   "bytes": 78448,
+   "sha256": "d3c7487649aee6a64a4acaf0a166e49717794e24caa2c19e56f923cd575971c0",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term"
+  },
+  "dsc_page_6df4b4ab3cf4.html": {
+   "bytes": 58273,
+   "sha256": "3f0b9c801696ca225c43beab442f3a277a2034f9153e3f78aa05e260ad3b0151",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-possible-increased-risk-death-and-serious-side-effects-cancer-drug-copiktra"
+  },
+  "dsc_page_748424a12138.html": {
+   "bytes": 65136,
+   "sha256": "0cd22f30097b8f5a9aac51b21e2b41b6dffd8cfa6c950aeb6a263114b624dcd2",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-about-rare-serious-allergic-reaction-called-anaphylaxis-multiple-sclerosis"
+  },
+  "dsc_page_79a00be07e08.html": {
+   "bytes": 71241,
+   "sha256": "c9acc483a8e521c90dfaaa285a593d377c9f4de6a54b437017f6bbd7c9c93807",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-dental-problems-buprenorphine-medicines-dissolved-mouth-treat-opioid-use-disorder"
+  },
+  "dsc_page_7a11da110b3a.html": {
+   "bytes": 71608,
+   "sha256": "82124400a0bbc4a4e4203f098f239fdef3e2d3e06b6e41d5c8fae653d5b583af",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-warnings-about-increased-risk-serious-heart-related-events-cancer-blood-clots-and-death"
+  },
+  "dsc_page_87ed63e81bfb.html": {
+   "bytes": 48448,
+   "sha256": "daa724e2ddcb854551648c5350b2f65fc99ed1402d5a1c01707be48531a56d30",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/studies-show-increased-risk-heart-rhythm-problems-seizure-and-mental-health-medicine-lamotrigine"
+  },
+  "dsc_page_8c46376ce77f.html": {
+   "bytes": 68827,
+   "sha256": "9f4a39a7b01a4d0dcb9572d35fb217a5ac440752a72ebab2e97a4d014d2b04af",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
+  },
+  "dsc_page_8d99a7d14633.html": {
+   "bytes": 60947,
+   "sha256": "5cdbcb31c86f87da6c1d1c1db8e5beb475e632abe666ad7a32d6187098d595c6",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-warning-about-rare-severe-itching-after-stopping-long-term-use-oral-allergy-medicines"
+  },
+  "dsc_page_9062d89162b1.html": {
+   "bytes": 78068,
+   "sha256": "13596a9550e2b643dcaa2296cb9b3a57f2e653e0ed5001d249953f0dbc1fcce4",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+  },
+  "dsc_page_920c18890fcf.html": {
+   "bytes": 82143,
+   "sha256": "10975021e2632ed8e4e7bd4a15e0b376debeb0520f744aeb71b353c4ade9267b",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updates-prescribing-information-all-opioid-pain-medicines-provide-additional-guidance-safe-use"
+  },
+  "dsc_page_95eecddc0878.html": {
+   "bytes": 63653,
+   "sha256": "be7b177ca6745d62aeb2847f292775ff3599c9dcfbf516d8f4edd22b9f97b7ce",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/due-risk-serious-liver-injury-fda-restricts-use-ocaliva-obeticholic-acid-primary-biliary-cholangitis"
+  },
+  "dsc_page_9a1b51be15f3.html": {
+   "bytes": 53083,
+   "sha256": "3f195b4ba5056004bad0abdc0569712b492fe4a4bfde45a80b779ffa41e95b98",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended"
+  },
+  "dsc_page_a78f8d4c0391.html": {
+   "bytes": 46569,
+   "sha256": "d33cca050672d12c500489962523328482b5fa6568057b493c29258c50b869b5",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
+  },
+  "dsc_page_aa004d31c81e.html": {
+   "bytes": 43963,
+   "sha256": "5dced2439edbdffab57d8cec80733c6dac9eb3101fd94c524221348f62a80f64",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-approval-lymphoma-medicine-ukoniq-umbralisib-withdrawn-due-safety-concerns"
+  },
+  "dsc_page_ae2658b61e9a.html": {
+   "bytes": 55178,
+   "sha256": "de15e0bfe96b3318a659d68bc06b1191b74b5a74c826b4f8b213520d32c31ab8",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due"
+  },
+  "dsc_page_b2038ac675b7.html": {
+   "bytes": 73279,
+   "sha256": "5a1cf9b908b0417d71275bc92ae6e9add5b44265408471c12bf26523c8d82abe",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic"
+  },
+  "dsc_page_b6e75f7bb02d.html": {
+   "bytes": 50964,
+   "sha256": "c90cf03fb0bd52daba57795e20c27728d93ac01f306f04e2dfce29043c2cd329",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-cautions-against-use-hydroxychloroquine-or-chloroquine-covid-19-outside-hospital-setting-or"
+  },
+  "dsc_page_b85d05dc11b1.html": {
+   "bytes": 62201,
+   "sha256": "600609bb5f1e8729052fd4b7bdf9781c2d71993d08cfe710201c5428aa013be8",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-warns-rare-serious-drug-reaction-antiseizure-medicines-levetiracetam-keppra-keppra-xr-elepsia-xr"
+  },
+  "dsc_page_bab442877a08.html": {
+   "bytes": 44150,
+   "sha256": "509fda2067ef0e828dadb00b981392cdccccc5302ab55dfa7be55ba829787e15",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-problems-high-doses-allergy-medicine-diphenhydramine-benadryl"
+  },
+  "dsc_page_bb67f6309837.html": {
+   "bytes": 43777,
+   "sha256": "71686d64c232346a23f0b9d74ec007db5ce2383c820e2817e04ade1e4c0dd10e",
+   "url": "https://www.fda.gov/drugs/development-approval-process-drugs/fda-investigating-possible-increased-risk-death-lymphoma-medicine-ukoniq-umbralisib"
+  },
+  "dsc_page_c947c04fbc0f.html": {
+   "bytes": 57422,
+   "sha256": "ec208fd9f7dfe5cbc129bbb8f4d2e977fcacdbc77e289dec8f8b853f7d60ee5f",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-serious-risk-heat-related-complications-antinausea-patch-transderm-scop"
+  },
+  "dsc_page_c94993bc72e1.html": {
+   "bytes": 63289,
+   "sha256": "65d82200907ede170f09c3cabfbaa8d82da021fe6d9ed84aff0fc2fa45332881",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease"
+  },
+  "dsc_page_cb3ca0dde6ad.html": {
+   "bytes": 41630,
+   "sha256": "e7b2670f3f60333fe07884c304ca0c7c1879b1da214f651275dee7e69248b421",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-additional-information-labeling-kybella-deoxycholic-acid-injection-warning-adverse"
+  },
+  "dsc_page_cc6f564e26cb.html": {
+   "bytes": 69631,
+   "sha256": "1b111372690c08e248c32048d739d38416eee776102d8a0cb382d6c3ef1fbb90",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-abuse-and-misuse-nasal-decongestant-propylhexedrine-causes-serious-harm"
+  },
+  "dsc_page_e86359e5a091.html": {
+   "bytes": 62749,
+   "sha256": "9f276858956369e531003743490dd93683f3a18f925694e0f196442321cc9622",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-vapors-alcohol-based-hand-sanitizers-can-have-side-effects"
+  },
+  "dsc_page_f0076f0330a7.html": {
+   "bytes": 42132,
+   "sha256": "a10592a5a3eb42634fc8c9a8a5c37510cfeff73270274d7c01d97f326cca7625",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-labeling-changes-over-counter-otc-weight-loss-drug-alli-orlistat-warn-risk-kidney"
+  },
+  "dsc_page_f1a0d0cac560.html": {
+   "bytes": 44608,
+   "sha256": "cea22e6ded5c1896486d36e9a30b57a98e659d62dd1be3d9bbfb81525990d308",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp"
+  },
+  "dsc_page_f1f3d4555517.html": {
+   "bytes": 44212,
+   "sha256": "1e58e24c5d8ea93385ab30642173bebfd76951b6d7150220d6a3959fffd0e883",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-withdrawal-weight-loss-drug-belviq-belviq-xr-lorcaserin-market"
+  },
+  "dsc_page_f4e7ec4a5cad.html": {
+   "bytes": 75796,
+   "sha256": "84958fbf52295c11916d01ef36e6daeb825c03f4f122c54862b13868e37b3814",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions"
+  },
+  "dsc_sitemap.xml": {
+   "bytes": 5749,
+   "sha256": "ed9388ae28b30005efbac539905f35badadea943ca1294102a1828bfbad30919",
+   "url": "https://www.fda.gov/sitemap.xml"
+  },
+  "dsc_sitemap_1.xml": {
+   "bytes": 286250,
+   "sha256": "26e7d82ef1263e793212079e0921cda5517c6c2796764fe0952388c93e19c202",
+   "url": "https://www.fda.gov/sitemap.xml?page=1"
+  },
+  "dsc_sitemap_10.xml": {
+   "bytes": 288209,
+   "sha256": "4726b1b9d202625db5c05c560963872e644f234386958568ea3c852d13216860",
+   "url": "https://www.fda.gov/sitemap.xml?page=10"
+  },
+  "dsc_sitemap_11.xml": {
+   "bytes": 288267,
+   "sha256": "bf8fe79da01b159796ff43a36d85125f860e63fb5c47d5f4f0a8698bef37ff53",
+   "url": "https://www.fda.gov/sitemap.xml?page=11"
+  },
+  "dsc_sitemap_12.xml": {
+   "bytes": 288267,
+   "sha256": "cf8f6a7c02427a23db930f58c59fa19683f80a4806f9fe45414fa2e41ca6d8dc",
+   "url": "https://www.fda.gov/sitemap.xml?page=12"
+  },
+  "dsc_sitemap_13.xml": {
+   "bytes": 288273,
+   "sha256": "2579b667b7a94cb1db47454980319cf0336ad828c87e7c210c6e3b90eb23de4f",
+   "url": "https://www.fda.gov/sitemap.xml?page=13"
+  },
+  "dsc_sitemap_14.xml": {
+   "bytes": 288265,
+   "sha256": "23eab3acad7f62980fd482223aaf774230701f6d4a216c18f193dea2d895035b",
+   "url": "https://www.fda.gov/sitemap.xml?page=14"
+  },
+  "dsc_sitemap_15.xml": {
+   "bytes": 288271,
+   "sha256": "883d89d139dd192740ac1c8a7a4b9b6aad0fb75cadd5a38abdabe9bf4454712e",
+   "url": "https://www.fda.gov/sitemap.xml?page=15"
+  },
+  "dsc_sitemap_16.xml": {
+   "bytes": 288271,
+   "sha256": "ff881be527b1e567e51c0d270235c64b7e0fd190ba87b0037f4b530d9577bd1c",
+   "url": "https://www.fda.gov/sitemap.xml?page=16"
+  },
+  "dsc_sitemap_17.xml": {
+   "bytes": 288272,
+   "sha256": "362d4d08a63be831fe79ac0684665fca6331d8f8f6b0e989cca40007bf98ddde",
+   "url": "https://www.fda.gov/sitemap.xml?page=17"
+  },
+  "dsc_sitemap_18.xml": {
+   "bytes": 288271,
+   "sha256": "c7d537903549a8b1511dd604a898397820ef3c8ad85edcb75123de29e5782867",
+   "url": "https://www.fda.gov/sitemap.xml?page=18"
+  },
+  "dsc_sitemap_19.xml": {
+   "bytes": 288270,
+   "sha256": "566d19572f764aab4e1120ad8ff7e9e235fc5d69597b5a925de4b0b4bdada79f",
+   "url": "https://www.fda.gov/sitemap.xml?page=19"
+  },
+  "dsc_sitemap_2.xml": {
+   "bytes": 286273,
+   "sha256": "18d67dbcea25df63363954e18c98b8c282ae3a054cdb3c406707ba86c62bb12d",
+   "url": "https://www.fda.gov/sitemap.xml?page=2"
+  },
+  "dsc_sitemap_20.xml": {
+   "bytes": 288272,
+   "sha256": "179857e01484a99777b4886bd5e01d98bc3b234dccf4cfd5495f754827dc781f",
+   "url": "https://www.fda.gov/sitemap.xml?page=20"
+  },
+  "dsc_sitemap_21.xml": {
+   "bytes": 288272,
+   "sha256": "8443e973d34462844fc6b2bfe4ed4209d61a183de225952ceef68a2d9d8a29e4",
+   "url": "https://www.fda.gov/sitemap.xml?page=21"
+  },
+  "dsc_sitemap_22.xml": {
+   "bytes": 288273,
+   "sha256": "9f805377d7b72bf782494d5e207bfe0816b59cdb44219890938a86775570acc4",
+   "url": "https://www.fda.gov/sitemap.xml?page=22"
+  },
+  "dsc_sitemap_23.xml": {
+   "bytes": 288238,
+   "sha256": "6f527c31c61a39dc5ad8ed61e4052be1c5097a0e685703a4e802187bf703a62f",
+   "url": "https://www.fda.gov/sitemap.xml?page=23"
+  },
+  "dsc_sitemap_24.xml": {
+   "bytes": 288268,
+   "sha256": "67bfa13508703cc0f2f54d69e588d8cece813514dc613cbc125530dfe8130f7d",
+   "url": "https://www.fda.gov/sitemap.xml?page=24"
+  },
+  "dsc_sitemap_25.xml": {
+   "bytes": 288267,
+   "sha256": "330132f693d1da0830f6b66b4a9914fa8bdb210f0446262912eacd6da98d5771",
+   "url": "https://www.fda.gov/sitemap.xml?page=25"
+  },
+  "dsc_sitemap_26.xml": {
+   "bytes": 288267,
+   "sha256": "5206e825052ba15f02a4b668b7656c4f3020f92979dcfdc7c320855a81fd5e3c",
+   "url": "https://www.fda.gov/sitemap.xml?page=26"
+  },
+  "dsc_sitemap_27.xml": {
+   "bytes": 346663,
+   "sha256": "7687670d19f0a7a21bf43ad715c12fcdea5e4fc094af5a85e19a30f801a5a1b9",
+   "url": "https://www.fda.gov/sitemap.xml?page=27"
+  },
+  "dsc_sitemap_28.xml": {
+   "bytes": 440443,
+   "sha256": "2d198965be9f63d360afcecdec5e5b07d7a6e46521f3c670583c1fd219e41a80",
+   "url": "https://www.fda.gov/sitemap.xml?page=28"
+  },
+  "dsc_sitemap_29.xml": {
+   "bytes": 428313,
+   "sha256": "a47eda8dc5bf25f1557ca228f2c8275694cc2340dfef1d993f58827bc0b0cb31",
+   "url": "https://www.fda.gov/sitemap.xml?page=29"
+  },
+  "dsc_sitemap_3.xml": {
+   "bytes": 286273,
+   "sha256": "82c26e6b743d021b239f34e86f88f5511e326d374689506a1b385d5c13c33fa3",
+   "url": "https://www.fda.gov/sitemap.xml?page=3"
+  },
+  "dsc_sitemap_30.xml": {
+   "bytes": 438340,
+   "sha256": "d48cdbffce18deefbd3150566657e41405ab0a50d8ca6ad68ac1743840bf9ffb",
+   "url": "https://www.fda.gov/sitemap.xml?page=30"
+  },
+  "dsc_sitemap_31.xml": {
+   "bytes": 439096,
+   "sha256": "bec2edbde9b62978f3ffa00c2a3f2f6e7de6a1444f237462fcfd9bdb3a5be7f0",
+   "url": "https://www.fda.gov/sitemap.xml?page=31"
+  },
+  "dsc_sitemap_32.xml": {
+   "bytes": 458308,
+   "sha256": "dc52277880c9cb5bb1794bd00594a085ead4e9ee2d2a333ac8d75cb7c0fa47c6",
+   "url": "https://www.fda.gov/sitemap.xml?page=32"
+  },
+  "dsc_sitemap_33.xml": {
+   "bytes": 454823,
+   "sha256": "b34ea38e353e20c959d4234ee891eb5da63f4ec023ab20dc930e8f4c27d196f3",
+   "url": "https://www.fda.gov/sitemap.xml?page=33"
+  },
+  "dsc_sitemap_34.xml": {
+   "bytes": 462055,
+   "sha256": "b72c0f7f581093ec3fda03553e5057b886eb315988b88c7f030412154919d4d5",
+   "url": "https://www.fda.gov/sitemap.xml?page=34"
+  },
+  "dsc_sitemap_35.xml": {
+   "bytes": 457908,
+   "sha256": "47c030f4acc13b778709d6f935906fc6aa80c74918e37afd1dd7db490babc1ba",
+   "url": "https://www.fda.gov/sitemap.xml?page=35"
+  },
+  "dsc_sitemap_36.xml": {
+   "bytes": 483145,
+   "sha256": "7e6f28783de5c815040ca771dbef4a3fbac0d7f1eb50380bbe14560f2c2a7f5f",
+   "url": "https://www.fda.gov/sitemap.xml?page=36"
+  },
+  "dsc_sitemap_37.xml": {
+   "bytes": 498446,
+   "sha256": "5ee187dd99ee4accae14f943b2c7573259c8a21cd8a3edf41aecaee4e6e662fd",
+   "url": "https://www.fda.gov/sitemap.xml?page=37"
+  },
+  "dsc_sitemap_38.xml": {
+   "bytes": 455900,
+   "sha256": "d608461c6f131027438985fff900f8c9162d455562ac54990b892b33816a8831",
+   "url": "https://www.fda.gov/sitemap.xml?page=38"
+  },
+  "dsc_sitemap_39.xml": {
+   "bytes": 516206,
+   "sha256": "77a6ff15a56b0d79dfdd5a14d9e91ab81b83fd2b72ea964890ea0745f36b0d74",
+   "url": "https://www.fda.gov/sitemap.xml?page=39"
+  },
+  "dsc_sitemap_4.xml": {
+   "bytes": 286273,
+   "sha256": "0066376229f5bfd71a647e3b9c7309d702b8b911a2d92b283224da063f8402aa",
+   "url": "https://www.fda.gov/sitemap.xml?page=4"
+  },
+  "dsc_sitemap_40.xml": {
+   "bytes": 487073,
+   "sha256": "71563526a19421578e2f7e4b9654ffd94935f9cfea17bb42e17197c3e2035a0c",
+   "url": "https://www.fda.gov/sitemap.xml?page=40"
+  },
+  "dsc_sitemap_41.xml": {
+   "bytes": 451032,
+   "sha256": "27d453b53eee9c9a68ab4efb8bbac39d67d3f226776dd5d820ced515ecadcada",
+   "url": "https://www.fda.gov/sitemap.xml?page=41"
+  },
+  "dsc_sitemap_42.xml": {
+   "bytes": 483908,
+   "sha256": "1588d53461bdd490e34fe7959abd66ea8b12f78b65218f99d6562d88bf759cdc",
+   "url": "https://www.fda.gov/sitemap.xml?page=42"
+  },
+  "dsc_sitemap_43.xml": {
+   "bytes": 485385,
+   "sha256": "df4e79fa5327968385f3178101b80420d12128d9e93bff9e7fe50235d530631c",
+   "url": "https://www.fda.gov/sitemap.xml?page=43"
+  },
+  "dsc_sitemap_44.xml": {
+   "bytes": 483854,
+   "sha256": "6bf9c3360f3b1a1085c8012b713f2da0f55535f233c582eccdcfb38a9d2f7539",
+   "url": "https://www.fda.gov/sitemap.xml?page=44"
+  },
+  "dsc_sitemap_45.xml": {
+   "bytes": 44737,
+   "sha256": "5199c0e1663015b1e35c89ee4ad89dff964d0669bdd61a50cb27d96eb012e436",
+   "url": "https://www.fda.gov/sitemap.xml?page=45"
+  },
+  "dsc_sitemap_5.xml": {
+   "bytes": 286739,
+   "sha256": "c8be10da4612fc661575a723dd7f9b12ceab5bdfde710d4a651f3bd23bb30764",
+   "url": "https://www.fda.gov/sitemap.xml?page=5"
+  },
+  "dsc_sitemap_6.xml": {
+   "bytes": 288273,
+   "sha256": "9af85fbbe1ebdc64e4f307d4acfee2f0a1d31d31bac5e968ae5adb4adcc2504d",
+   "url": "https://www.fda.gov/sitemap.xml?page=6"
+  },
+  "dsc_sitemap_7.xml": {
+   "bytes": 288273,
+   "sha256": "6007665adb3552664b937e7cd2688e81332257f93e9aebe721a5ec82950e37a3",
+   "url": "https://www.fda.gov/sitemap.xml?page=7"
+  },
+  "dsc_sitemap_8.xml": {
+   "bytes": 288270,
+   "sha256": "cff49824ecad7c292fd3979352d1b78927fedab65489f0107e80fb3ba7cf215d",
+   "url": "https://www.fda.gov/sitemap.xml?page=8"
+  },
+  "dsc_sitemap_9.xml": {
+   "bytes": 287964,
+   "sha256": "f9f12596062685aaee68929edb420f299e216bbc41ffacbf19b096b8cf2199ae",
+   "url": "https://www.fda.gov/sitemap.xml?page=9"
+  }
+ },
+ "index_hosts_and_paths": {
+  "https://www.fda.gov/drugs/development-approval-process-drugs": 1,
+  "https://www.fda.gov/drugs/drug-safety-and-availability": 16,
+  "https://www.fda.gov/drugs/drug-safety-communications": 27
+ },
+ "index_rows": 44,
+ "listing": "https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications",
+ "pages_fetched": 44,
+ "requests": {
+  "bodies_reused_from_same_day_cache": 91,
+  "made_this_run": 0,
+  "source_bodies": 91
+ },
+ "sitemap": {
+  "drug_safety_communications_section_urls": 77,
+  "index_urls_not_in_sitemap": [],
+  "pages": 45,
+  "section_urls_listed_on_index": 27,
+  "section_urls_not_on_index": [
+   "https://www.fda.gov/drugs/drug-safety-communications/actualizacion-sobre-la-evaluacion-en-curso-de-la-fda-de-los-informes-de-pensamientos-o-acciones",
+   "https://www.fda.gov/drugs/drug-safety-communications/chuyuanquanguanqiefdachehuiduilinbaliuyaowuukoniqebulisai-wupalisi-umbrlisib-depizhun",
+   "https://www.fda.gov/drugs/drug-safety-communications/comunicaciones-de-la-fda-sobre-la-seguridad-de-los-medicamentos-en-espanol",
+   "https://www.fda.gov/drugs/drug-safety-communications/comunicado-de-la-fda-sobre-la-seguridad-de-medicamentos-la-fda-investiga-el-riesgo-de-hipocalcemia",
+   "https://www.fda.gov/drugs/drug-safety-communications/debido-al-riesgo-de-lesion-hepatica-grave-la-fda-restringe-el-uso-de-ocaliva-acido-obeticolico-en",
+   "https://www.fda.gov/drugs/drug-safety-communications/el-ensayo-clinico-de-seguridad-demuestra-un-posible-aumento-del-riesgo-de-cancer-con-el-medicamento",
+   "https://www.fda.gov/drugs/drug-safety-communications/estudios-muestran-un-mayor-riesgo-de-sufrir-problemas-en-la-frecuencia-cardiaca-con-el-medicamento",
+   "https://www.fda.gov/drugs/drug-safety-communications/fda-gengxinjinggaoyitigaoyongyuzhiliaoduodongzheng-adhd",
+   "https://www.fda.gov/drugs/drug-safety-communications/fda-gengxinlesuoyouapianleizhitongyaodechufangxinxiyitigongewaideanquanshiyongzhinan",
+   "https://www.fda.gov/drugs/drug-safety-communications/fda-initiates-lysosomal-diseases-pre-consortium-critical-path-institute",
+   "https://www.fda.gov/drugs/drug-safety-communications/fda-jinggaoaizhengyaowu-copiktraduvelisib",
+   "https://www.fda.gov/drugs/drug-safety-communications/fda-works-protect-consumers-potentially-harmful-otc-skin-lightening-products",
+   "https://www.fda.gov/drugs/drug-safety-communications/fda-yaopinanquantongxun-fda-yaoqiuduiyuzhiliaomouxiemanxingyanzhengde-jak",
+   "https://www.fda.gov/drugs/drug-safety-communications/fda-zhenduiduofaxingyinghuazhengyaowu-glatiramer-acetateshangpinmingkeshusong",
+   "https://www.fda.gov/drugs/drug-safety-communications/fda-zhenduigengnianqirechaohongzhiliaoyaowu-veozah-fezolinetant",
+   "https://www.fda.gov/drugs/drug-safety-communications/fda-zhengdiaochalinbaliuyaowuukoniq-ebulisaikenengzengjiadesiwangfengxian",
+   "https://www.fda.gov/drugs/drug-safety-communications/fdajianyiduijieshouzhushedianhuazaoyingjijinxingyixuechengxiangdeyingyouerjinxingjiazhuangxianjiance",
+   "https://www.fda.gov/drugs/drug-safety-communications/fdajinggaolanyonghewuyongbichongxuejibingjijierjianhuiduirentizaochengyanzhongshanghai",
+   "https://www.fda.gov/drugs/drug-safety-communications/fdajinggaoshiyongdingbingnuofeiyaowuzhiliaoyapianleiyaowuchengyinhuishiyaowurongjiezaikouzhongdeyinf",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-administracion-de-alimentos-y-medicamentos-de-ee-uu-fda-por-sus-siglas-en-ingles-solicita-la",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-actualiza-la-informacion-sobre-la-prescripcion-de-todos-los-analgesicos-opioides-para-ofrecer",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-actualiza-las-advertencias-para-mejorar-el-uso-seguro-de-los-estimulantes-recetados",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-advierte-acerca-de-problemas-graves-con-altas-dosis-del-medicamento-para-las-alergias-llamado",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-advierte-de-una-reaccion-rara-pero-grave-los-medicamentos-anticonvulsivos-levetiracetam",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-advierte-en-contra-del-uso-de-la-hidroxicloroquina-o-la-cloroquina-para-el-tratamiento-del",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-advierte-que-el-abuso-y-el-uso-indebido-del-descongestionante-nasal-propilhexedrina-causan",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-advierte-que-el-contacto-del-desinfectante-de-manos-base-de-alcohol-con-los-ojos-puede-causar",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-advierte-sobre-problemas-dentales-con-los-medicamentos-de-buprenorfina-de-disolucion-oral",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-advierte-sobre-un-posible-aumento-del-riesgo-de-muerte-y-efectos-secundarios-graves-con-el",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-agrega-un-recuadro-de-advertencia-sobre-una-reaccion-alergica-poco-frecuente-pero-grave",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-agrega-una-advertencia-sobre-la-rara-aparicion-de-lesiones-hepaticas-graves-con-el-uso-de",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-exige-la-inclusion-de-advertencias-sobre-un-riesgo-mayor-de-sufrir-efectos-cardiovasculares",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-exige-un-recuadro-de-advertencia-acerca-de-los-efectos-secundarios-graves-para-la-salud",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-exige-un-recuadro-de-advertencia-actualizado-para-mejorar-el-uso-seguro-de-los-medicamentos",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-ha-anadido-un-recuadro-de-advertencia-por-el-aumento-del-riesgo-de-hipocalcemia-grave-en",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-investiga-un-posible-aumento-del-riesgo-de-muerte-con-el-uso-del-medicamento-ukoniq",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-recomienda-el-monitoreo-de-la-tiroides-en-bebes-y-ninos-pequenos-los-que-se-inyectan-medios",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-refuerza-la-advertencia-de-que-el-estrenimiento-no-tratado-causado-por-el-medicamento-para",
+   "https://www.fda.gov/drugs/drug-safety-communications/la-fda-retira-la-aprobacion-del-medicamento-para-linfoma-ukoniq-umbralisib-debido-preocupaciones-de",
+   "https://www.fda.gov/drugs/drug-safety-communications/los-resultados-iniciales-de-un-ensayo-de-seguridad-revela-un-mayor-riesgo-de-padecer-problemas",
+   "https://www.fda.gov/drugs/drug-safety-communications/meiguoshipinheyaowuguanlijuyaowuanquantongxun",
+   "https://www.fda.gov/drugs/drug-safety-communications/meiguoshipinyaopinjianduguanlijujinggaohanjiujingxishouyejinruyanjingkenenghuidaozhiyanzhongshanghai",
+   "https://www.fda.gov/drugs/drug-safety-communications/meiguoshipinyaopinjianduguanlijuyaopinanquantongxun",
+   "https://www.fda.gov/drugs/drug-safety-communications/meiguoshipinyaopinjianduguanlijuyaoqiuquxiaozairenshenqibuyaoshiyongjiangdanguchundetatingleiyaowude",
+   "https://www.fda.gov/drugs/drug-safety-communications/meiguoshipinyaowuguanlijuduifuyongpizhunyongyu2xingtangniaobinghefeipangzhengdemouzhongyaowudehuanzh",
+   "https://www.fda.gov/drugs/drug-safety-communications/meiguoshipinyaowuguanlijuzengjialefuyongguzhishusongzhengyaowuproliadinuosaimaidewanqimanxingshenbin",
+   "https://www.fda.gov/drugs/drug-safety-communications/se-observan-lesiones-hepaticas-graves-en-pacientes-sin-cirrosis-que-toman-ocaliva-acido-obeticolico",
+   "https://www.fda.gov/drugs/drug-safety-communications/yanjiubiaominghuanyouxinzangjibingdebinghuanzaifuyongdianxianhexinlijibingyaowulamosanqinlibitonghou",
+   "https://www.fda.gov/drugs/drug-safety-communications/yaowuanquantongxun",
+   "https://www.fda.gov/drugs/drug-safety-communications/zaiweihuanyouganyinghuadehuanzhezhongshiyong"
+  ],
+  "urls": 88184
+ }
+}

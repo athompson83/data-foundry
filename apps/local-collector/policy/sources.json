@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "88f84431c47d84d23bf979dd405565a198175cd360083980669950d79b082b73",
+  "registry_sha256": "6f14b47a9d68ac06133f28811534d986ac91337f6affd252dbe9840a7b3b163e",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -197,7 +197,9 @@
         "widen-hc-cannabis-recalls",
         "widen-hc-public-advisories",
         "widen-nz-medsafe-recall-actions",
-        "fr-rappelconso-v2"
+        "fr-rappelconso-v2",
+        "widen2-es-aesan-food-alerts",
+        "widen2-dk-fvst-food-recalls"
       ]
     },
     "public-procurement-notices": {
@@ -1759,6 +1761,74 @@
         "vemis-carb-ldv-eo-summary",
         "vemis-carb-ldv-zev-eo-pdfs",
         "vemis-carb-hd-offroad-eo-summary"
+      ]
+    },
+    "minimum-wage-rates": {
+      "name": "Minimum wage rates: statutory minimum wages by jurisdiction and worker class from US DOL, GOV.UK, ESDC Canada, Nova Scotia, Oregon BOLI, Eurostat, ILOSTAT and OECD",
+      "stage": "SCREENED",
+      "sources": [
+        "mwage-us-dol-whd-state-minimum-wage",
+        "mwage-govuk-nmw-rates",
+        "mwage-esdc-canada-historical-minimum-wage",
+        "mwage-nova-scotia-minimum-wage",
+        "mwage-oregon-boli-schedule",
+        "mwage-eurostat-earn-mw-cur",
+        "mwage-ilostat-minimum-wage",
+        "mwage-oecd-minimum-wages"
+      ]
+    },
+    "air-carrier-safety-bans": {
+      "name": "Air carrier safety bans: EU Air Safety List, its Official Journal regulations, the UK Air Safety List and EASA Part-TCO authorisations, linked to the carrier by ICAO airline designator",
+      "stage": "SCREENED",
+      "sources": [
+        "acban-eu-air-safety-list",
+        "acban-eu-oj-amending-regulations",
+        "acban-uk-air-safety-list",
+        "acban-easa-tco-authorisations",
+        "acban-wikidata-airline-icao"
+      ]
+    },
+    "audit-firm-registry": {
+      "name": "Audit firm registry: PCAOB-registered audit firms and their issuer engagements (Form AP, inspection reports, SEC 10-K auditor cover facts, 8-K auditor changes, UK statutory audit register), linked by PCAOB firm ID and SEC CIK",
+      "stage": "SCREENED",
+      "sources": [
+        "audfirm-pcaob-form-ap",
+        "audfirm-pcaob-inspection-reports",
+        "audfirm-sec-10k-dei-auditor",
+        "sec-8k-events",
+        "audfirm-uk-audit-register"
+      ]
+    },
+    "chemical-toxicity-reference-values": {
+      "name": "Chemical toxicity reference values: EPA IRIS, ATSDR minimal risk levels and the EPA screening-level compilation",
+      "stage": "SCREENED",
+      "sources": [
+        "carc-epa-iris-assessments",
+        "toxrv-epa-iris-summary-documents",
+        "toxrv-atsdr-mrl-table",
+        "toxrv-epa-rsl-toxicity-values"
+      ]
+    },
+    "research-data-repositories": {
+      "name": "Research data repositories: re3data registry records, DataCite repository accounts and CoreTrustSeal certifications, linked by re3data DOI and r3d id",
+      "stage": "SCREENED",
+      "sources": [
+        "rdrepo-re3data",
+        "rdrepo-datacite-repositories",
+        "rdrepo-coretrustseal-certificates"
+      ]
+    },
+    "emissions-trading-installations": {
+      "name": "Emissions trading installations: EU Union Registry, UK ETS Registry and Environment Agency penalties, US EPA GHGRP and CARB MRR, and the Australian Safeguard Mechanism, linked by permit identifier where declared",
+      "stage": "SCREENED",
+      "sources": [
+        "ets-eu-union-registry",
+        "ets-uk-registry-public-reports",
+        "ets-uk-ea-climate-civil-penalties",
+        "ets-us-epa-ghgrp-envirofacts",
+        "ets-carb-mrr-emissions",
+        "ets-au-cer-safeguard-baselines-emissions",
+        "ets-au-cer-safeguard-explanation-letters"
       ]
     }
   },
@@ -13274,14 +13344,13 @@
     "dsc-fda-drug-safety-communications": {
       "name": "FDA Drug Safety Communications (one web page per communication: drug, safety issue, FDA action such as a boxed warning, label change, REMS change or withdrawal, and date)",
       "rights": "GREEN",
-      "stage": "SCREENED",
+      "stage": "RIGHTS_DETERMINED",
       "format": "free-text",
       "publisher": "US Food and Drug Administration",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "no ADR-0013 rights record in the registry evidence",
-        "stage SCREENED is before PROTOTYPED"
+        "stage RIGHTS_DETERMINED is before PROTOTYPED"
       ]
     },
     "dsc-uk-mhra-drug-safety-update": {
@@ -14022,6 +14091,656 @@
       "tasks": [],
       "blocked_because": [
         "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "mwage-us-dol-whd-state-minimum-wage": {
+      "name": "US DOL Wage and Hour Division state minimum wage pages (current state laws, 1968-2024 state history tables, tipped employee table)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "U.S. Department of Labor, Wage and Hour Division",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mwage-govuk-nmw-rates": {
+      "name": "GOV.UK National Minimum Wage and National Living Wage rates (GOV.UK content API, current, forthcoming and previous rates by age band and apprentice)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "UK Government (GOV.UK; Department for Business and Trade policy)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mwage-esdc-canada-historical-minimum-wage": {
+      "name": "Employment and Social Development Canada historical minimum wage rates in Canada (open.canada.ca CSV, federal and 13 provinces/territories, 1965 to forthcoming)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Employment and Social Development Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mwage-nova-scotia-minimum-wage": {
+      "name": "Nova Scotia minimum wage history by class, zone, age and experience (data.novascotia.ca Socrata, 1965 to present)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Nova Scotia Department of Labour, Skills and Immigration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mwage-oregon-boli-schedule": {
+      "name": "Oregon Bureau of Labor and Industries minimum wage schedule (standard, Portland metro and nonurban rates by effective date, CPI indexation rule)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Oregon Bureau of Labor and Industries",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mwage-eurostat-earn-mw-cur": {
+      "name": "Eurostat earn_mw_cur monthly minimum wages (EUR, PPS and national currency, half-yearly 1999-S1 to 2026-S2, 39 countries)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Eurostat (European Commission)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mwage-ilostat-minimum-wage": {
+      "name": "ILOSTAT monthly minimum wage by currency (EAR_INEE_CUR_NB_A, 175 countries, 1980-2026)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "International Labour Organization (ILOSTAT)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mwage-oecd-minimum-wages": {
+      "name": "OECD minimum wages at current prices in national currency (DSD_EARNINGS@MW_CURP; hourly, daily, weekly, monthly and annual, 37 countries, 1960-2025)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "OECD (Directorate for Employment, Labour and Social Affairs)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "mwage-colorado-state-minimum-wage": {
+      "name": "Colorado state minimum wage rate by year (data.colorado.gov cz77-cmtz, 1968-2026)",
+      "rights": "GREEN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Business Intelligence Center of Colorado (republishing FRED series STTMINWGCO)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "mwage-au-fair-work-ombudsman": {
+      "name": "Australia Fair Work Ombudsman minimum wages pages (national minimum wage, award minimum rates, junior and apprentice rates)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Fair Work Ombudsman (Australia)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "acban-eu-air-safety-list": {
+      "name": "EU Air Safety List (European Commission DG MOVE: Excel of Annex A full bans and Annex B operational restrictions, plus the English PDF of the annex)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Commission (DG Mobility and Transport)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "acban-eu-oj-amending-regulations": {
+      "name": "Official Journal implementing regulations amending Regulation (EC) No 474/2006 (the EU Air Safety List), via the Publications Office CELLAR SPARQL endpoint and content negotiation",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Publications Office of the European Union (Official Journal, CELLAR)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "acban-uk-air-safety-list": {
+      "name": "UK Air Safety List (Department for Transport guidance page, GOV.UK content API): States and named airlines banned, permitted exceptions and aircraft restrictions",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Department for Transport (GOV.UK)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "acban-easa-tco-authorisations": {
+      "name": "EASA list of authorised Third Country Operators (Part-TCO status report PDF: State, AOC operator, doing-business-as, AOC number, EASA TCO code)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "acban-wikidata-airline-icao": {
+      "name": "Wikidata items with an ICAO airline designator (P230): item, designator, country (P17), dissolution date (P576), via the SPARQL endpoint (CC0)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Wikidata (Wikimedia Foundation community)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "acban-faa-iasa-results": {
+      "name": "FAA International Aviation Safety Assessment (IASA) results: Category 1 or Category 2 rating of each State's civil aviation authority",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Federal Aviation Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "acban-icao-doc8585-designators": {
+      "name": "ICAO Doc 8585 Designators for Aircraft Operating Agencies (the register of ICAO airline designators) and the ICAO API Data Service",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "International Civil Aviation Organization (ICAO)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "audfirm-pcaob-form-ap": {
+      "name": "PCAOB Form AP engagement filings (AuditorSearch bulk download FirmFilings.zip: firm ID, issuer CIK, fiscal period, other participating firms)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Public Company Accounting Oversight Board (PCAOB)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "audfirm-pcaob-inspection-reports": {
+      "name": "PCAOB firm inspection reports (public-portion PDFs plus the firm-level, Part I.A and Part I.B data sets)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Public Company Accounting Oversight Board (PCAOB)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "audfirm-pcaob-rasr-firm-search": {
+      "name": "PCAOB RASR registered firm search (registration status, Form 2 annual reports, firm summary pages)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Public Company Accounting Oversight Board (PCAOB)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "audfirm-sec-10k-dei-auditor": {
+      "name": "SEC EDGAR annual report cover facts for the auditor (inline XBRL dei:AuditorName, dei:AuditorFirmId, dei:AuditorLocation in 10-K, 20-F and 40-F)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Securities and Exchange Commission (EDGAR; filings by registrants)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "audfirm-uk-audit-register": {
+      "name": "UK Register of Statutory Auditors (auditregister.org.uk): audit firms registered by ICAEW, ACCA, ICAS and CAI",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "UK Recognised Supervisory Bodies (ICAEW, ACCA, ICAS, Chartered Accountants Ireland), site run by ICAEW",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "audfirm-cpab-participating-firms": {
+      "name": "CPAB participating audit firms list (Canadian Public Accountability Board)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Canadian Public Accountability Board (CPAB)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "toxrv-atsdr-mrl-table": {
+      "name": "ATSDR Minimal Risk Levels table (route, duration, MRL value and units, uncertainty factor, endpoint, draft/final status, profile cover date, CAS number)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Agency for Toxic Substances and Disease Registry",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "toxrv-epa-rsl-toxicity-values": {
+      "name": "EPA Regional Screening Level summary table (oral slope factor, inhalation unit risk, oral reference dose and inhalation reference concentration with the source code of the assessing body)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Environmental Protection Agency (Superfund regional screening levels)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "toxrv-epa-iris-summary-documents": {
+      "name": "EPA IRIS Summary documents (per-assessment PDFs with the RfD/RfC derivation, principal study, uncertainty factors and confidence prose)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Environmental Protection Agency (IRIS)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "toxrv-who-jecfa-evaluations": {
+      "name": "WHO/FAO JECFA evaluations database (ADI, TDI, PTWI and health-based guidance values per chemical, with evaluation years and derivation prose)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Joint FAO/WHO Expert Committee on Food Additives",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "toxrv-health-canada-trv": {
+      "name": "Health Canada toxicological reference values for federal contaminated sites (TRV document, version 4.0)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Health Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "rdrepo-re3data": {
+      "name": "re3data.org Registry of Research Data Repositories (full list API and per-repository XML, CC0)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "re3data.org (Karlsruhe Institute of Technology and Purdue University Libraries)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rdrepo-datacite-repositories": {
+      "name": "DataCite REST API repository accounts and providers (re3data DOI, certificate, URL, provider ROR id)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "DataCite e.V.",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rdrepo-coretrustseal-certificates": {
+      "name": "CoreTrustSeal certified repositories list and published certification assessments (DataverseNL, CC-BY-4.0 PDFs)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "CoreTrustSeal Standards and Certification Board",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rdrepo-fairsharing": {
+      "name": "FAIRsharing databases and repositories registry API",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "FAIRsharing (University of Oxford)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "rdrepo-sherpa-opendoar": {
+      "name": "Jisc Sherpa OpenDOAR directory of open access repositories (web and v2 API)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Jisc",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "rdrepo-roar": {
+      "name": "Registry of Open Access Repositories (ROAR, University of Southampton)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "University of Southampton (School of Electronics and Computer Science)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "rdrepo-wikidata-repositories": {
+      "name": "Wikidata items for research data repositories (re3data, FAIRsharing and OpenDOAR identifier properties, CC0)",
+      "rights": "GREEN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Wikidata",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen2-es-aesan-food-alerts": {
+      "name": "Spain AESAN alertas alimentarias (food alerts for the general population, allergy/intolerance warnings and food-supplement alerts; brand, product, lot, best-before or use-by date, barcode, SCIRI reference, origin, hazard text)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "widen2-dk-fvst-food-recalls": {
+      "name": "Denmark Fødevarestyrelsen tilbagekaldte fødevarer (recalled food, feed and food-contact products; product, EAN barcode, lot, best-before, recalling firm, reason)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Fødevarestyrelsen (Danish Veterinary and Food Administration)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "widen2-be-afsca-product-recalls": {
+      "name": "Belgium AFSCA/FAVV product recalls (favv-afsca.be rappels de produits: brand, lot, best-before, sale period, distributor, problem)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Agence fédérale pour la Sécurité de la Chaîne alimentaire (AFSCA/FAVV)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen2-it-salute-food-recalls": {
+      "name": "Italy Ministero della Salute richiami di prodotti alimentari da parte degli operatori (operator food recall notices: brand, lot, expiry, producer, plant approval mark, reason)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Ministero della Salute (Italy)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen2-se-slv-food-recalls": {
+      "name": "Sweden Livsmedelsverket återkallanden (current food recalls published by the agency)",
+      "rights": "AMBER",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Livsmedelsverket (Swedish Food Agency)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "ets-eu-union-registry": {
+      "name": "EU Union Registry public data (EUTL): daily operators and operators-yearly-activity extracts (installation and aircraft operator id, permit id, activity, verified emissions, free allocation, surrenders) and the annual compliance workbooks",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Commission (DG CLIMA, Union Registry)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ets-uk-registry-public-reports": {
+      "name": "UK ETS Registry public reports (compliance report of recorded emissions and surrender status per installation and aircraft operator, 2021-2026; operator holding account allocations per year)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "UK ETS Authority (UK Emissions Trading Registry, administered by the Environment Agency)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ets-uk-ea-climate-civil-penalties": {
+      "name": "Environment Agency climate change civil penalties (UK ETS, EU ETS, ESOS, CCA, F-Gas): participant, free-text description of the non-compliance, penalty value and publication date",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Environment Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ets-us-epa-ghgrp-envirofacts": {
+      "name": "US EPA Greenhouse Gas Reporting Program facility data via Envirofacts (facility id, FRS id, location, NAICS, subparts, parent company, emissions by sector and gas per year)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Environmental Protection Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ets-carb-mrr-emissions": {
+      "name": "California Air Resources Board Mandatory Reporting Regulation annual GHG data summary (ARB ID, facility or entity, total and covered emissions, verification statement, verifier, NAICS, sector), 2008-2025",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "California Air Resources Board",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ets-au-cer-safeguard-baselines-emissions": {
+      "name": "Australian Clean Energy Regulator Safeguard Mechanism baselines and emissions table (facility, responsible emitter, state, ANZSIC, baseline, covered emissions, ACCUs and SMCs surrendered or issued, net position, gases, notes), 2024-25",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Clean Energy Regulator (Australia)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ets-au-cer-safeguard-explanation-letters": {
+      "name": "Clean Energy Regulator section 72C explanation letters (prose letters from Safeguard facilities that surrendered ACCUs above 30% of baseline, explaining why), 2024-25",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Clean Energy Regulator (Australia)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ets-ca-eccc-ghgrp-facility": {
+      "name": "Environment and Climate Change Canada GHGRP facility greenhouse gas data 2004-present (GHGRP id, NPRI id, facility, NAICS, company and business number, gases by year)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Environment and Climate Change Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ets-rggi-coats": {
+      "name": "RGGI CO2 Allowance Tracking System (COATS) public compliance and allowance reports (ORIS-keyed power plants)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "RGGI, Inc.",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "ets-swiss-emissions-registry": {
+      "name": "Swiss Emissions Trading Registry (FOEN/BAFU) installation and compliance publications",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Swiss Federal Office for the Environment (FOEN/BAFU)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
         "stage PARKED is before PROTOTYPED"
       ]
     }

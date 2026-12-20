@@ -1,0 +1,1495 @@
+{
+ "communications": [
+  {
+   "action_labels": [],
+   "action_type": "other",
+   "application_numbers": [],
+   "body_chars": 3061,
+   "brand_names": [
+    "Belviq",
+    "Belviq XR"
+   ],
+   "communication_date": "2020-01-14",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": false,
+   "drug_class": "weight-loss medicines",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "lorcaserin"
+   ],
+   "index_date": "2020-01-14",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "cancer",
+   "safety_issue_source": "title",
+   "title": "Safety clinical trial shows possible increased risk of cancer with weight-loss medicine Belviq, Belviq XR (lorcaserin)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/safety-clinical-trial-shows-possible-increased-risk-cancer-weight-loss-medicine-belviq-belviq-xr"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 16588,
+   "brand_names": [
+    "Clozaril"
+   ],
+   "communication_date": "2020-01-28",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "schizophrenia medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "clozapine"
+   ],
+   "index_date": "2020-01-28",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "untreated constipation",
+   "safety_issue_source": "title",
+   "title": "FDA strengthens warning that untreated constipation caused by schizophrenia medicine clozapine (Clozaril) can lead to serious bowel problems",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+  },
+  {
+   "action_labels": [
+    "withdrawal_or_market_removal",
+    "under_evaluation"
+   ],
+   "action_type": "withdrawal_or_market_removal",
+   "application_numbers": [],
+   "body_chars": 6221,
+   "brand_names": [
+    "Belviq",
+    "Belviq XR"
+   ],
+   "communication_date": "2020-02-13",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "weight-loss medicines",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "lorcaserin"
+   ],
+   "index_date": "2020-02-13",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "The U.S. Food and Drug Administration (FDA) has requested that the manufacturer of Belviq, Belviq XR (lorcaserin) voluntarily withdraw the weight-loss drug from the U.S. market because a safety clinical trial shows an increased occurrence of cancer.",
+   "safety_issue_source": "concern_section",
+   "title": "FDA requests the withdrawal of the weight-loss drug Belviq, Belviq XR (lorcaserin) from the market",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-withdrawal-weight-loss-drug-belviq-belviq-xr-lorcaserin-market"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "restriction",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [],
+   "body_chars": 20406,
+   "brand_names": [
+    "Singulair"
+   ],
+   "communication_date": "2020-03-04",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "allergy medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "montelukast"
+   ],
+   "index_date": "2020-03-04",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "serious mental health side effects",
+   "safety_issue_source": "title",
+   "title": "FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair); advises restricting use for allergic rhinitis",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug"
+  },
+  {
+   "action_labels": [],
+   "action_type": "other",
+   "application_numbers": [],
+   "body_chars": 9018,
+   "brand_names": [],
+   "communication_date": "2020-04-24",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [
+    "hydroxychloroquine",
+    "chloroquine"
+   ],
+   "index_date": "2020-04-24",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "heart rhythm problems",
+   "safety_issue_source": "title",
+   "title": "FDA cautions against use of hydroxychloroquine or chloroquine for COVID-19 outside of the hospital setting or a clinical trial due to risk of heart rhythm problems",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-cautions-against-use-hydroxychloroquine-or-chloroquine-covid-19-outside-hospital-setting-or"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 17937,
+   "brand_names": [],
+   "communication_date": "2020-07-23",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "opioids",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "naloxone"
+   ],
+   "index_date": "2020-07-23",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "To reduce the risk of death from opioid overdose, the U.S. Food and Drug Administration (FDA) is making the following recommendations about the opioid reversal medicine, naloxone: For all patients who are prescribed opioid pain relievers, health care professionals should discuss the availability of ",
+   "safety_issue_source": "concern_section",
+   "title": "FDA recommends health care professionals discuss naloxone with all patients when prescribing opioid pain relievers or medicines to treat opioid use disorder",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [
+    "ApplNo 204042"
+   ],
+   "body_chars": 3720,
+   "brand_names": [
+    "Invokana",
+    "Invokamet",
+    "Invokamet XR"
+   ],
+   "communication_date": "2020-08-26",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": false,
+   "drug_class": "diabetes medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "canagliflozin"
+   ],
+   "index_date": "2020-08-26",
+   "label_links": [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/204042s034lbl.pdf"
+   ],
+   "removal": true,
+   "safety_issue": "leg and foot amputations",
+   "safety_issue_source": "title",
+   "title": "FDA removes Boxed Warning about risk of leg and foot amputations for the diabetes medicine canagliflozin (Invokana, Invokamet, Invokamet XR)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [],
+   "body_chars": 26320,
+   "brand_names": [
+    "Xanax",
+    "Xanax XR",
+    "Librax",
+    "Librium",
+    "Limbitrol",
+    "Limbitrol DS",
+    "Onfi",
+    "Klonopin",
+    "Gen-Xene",
+    "Tranxene",
+    "Diastat",
+    "Diastat Acudial",
+    "Valium",
+    "Valtoco",
+    "Ativan",
+    "Nayzilam",
+    "Seizalam",
+    "Doral",
+    "Restoril",
+    "Halcion"
+   ],
+   "communication_date": "2020-09-23",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "benzodiazepines",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "alprazolam",
+    "chlordiazepoxide hcl/clidinium bromide",
+    "chlordiazepoxide hci",
+    "chlordiazepoxide hci/amitriptyline hcl",
+    "clobazam",
+    "clonazepam",
+    "clorazepate",
+    "diazepam",
+    "estazolam",
+    "flurazepam",
+    "lorazepam",
+    "oxazepam",
+    "quazepam",
+    "temazepam",
+    "triazolam"
+   ],
+   "index_date": "2020-09-23",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "To address the serious risks of abuse, addiction, physical dependence, and withdrawal reactions, the U.S. Food and Drug Administration (FDA) is requiring the Boxed Warning be updated for all benzodiazepine medicines.",
+   "safety_issue_source": "concern_section",
+   "title": "FDA requiring Boxed Warning updated to improve safe use of benzodiazepine drug class",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+  },
+  {
+   "action_labels": [
+    "under_evaluation"
+   ],
+   "action_type": "under_evaluation",
+   "application_numbers": [],
+   "body_chars": 3836,
+   "brand_names": [
+    "Benadryl"
+   ],
+   "communication_date": "2020-09-24",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": false,
+   "drug_class": "allergy medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "diphenhydramine"
+   ],
+   "index_date": "2020-09-24",
+   "label_links": [
+    "dailymed setid 702f9786-7ce9-43e4-921d-e1db09612127"
+   ],
+   "removal": false,
+   "safety_issue": "serious problems",
+   "safety_issue_source": "title",
+   "title": "FDA warns about serious problems with high doses of the allergy medicine diphenhydramine (Benadryl)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-problems-high-doses-allergy-medicine-diphenhydramine-benadryl"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 21493,
+   "brand_names": [
+    "Aggrenox",
+    "Durlaza",
+    "Equagesic",
+    "Excedrin Migraine",
+    "Fiorinal",
+    "Fiorinal with codeine",
+    "Lanorinal",
+    "Norgesic",
+    "Percodan",
+    "Synalgos-DC",
+    "Yosprala",
+    "Vazalore",
+    "Celebrex",
+    "Consensi",
+    "Elyxyb",
+    "Cambia",
+    "Cataflam",
+    "Dyloject",
+    "Flector",
+    "Licart",
+    "Pennsaid",
+    "Solaraze",
+    "Voltaren",
+    "Voltaren-XR",
+    "Zipsor",
+    "Zorvolex",
+    "Arthrotec",
+    "Nalfon",
+    "Advil",
+    "Advil Dual Action",
+    "Caldolor",
+    "Ibu-Tab",
+    "Ibuprohm",
+    "Midol",
+    "Motrin IB",
+    "Motrin Migraine Pain",
+    "Profen",
+    "Tab-Profen",
+    "Duexis",
+    "Reprexain",
+    "Sine-Aid IB",
+    "Vicoprofen",
+    "Indocin",
+    "Indocin SR",
+    "Tivorbex",
+    "Sprix",
+    "Ponstel",
+    "Anjeso",
+    "Mobic",
+    "Qmizz ODT",
+    "Vivlodex",
+    "Aleve",
+    "Aleve-24",
+    "Anaprox",
+    "Anaprox DS",
+    "EC-Naprosyn",
+    "Naprelan",
+    "Naprosyn",
+    "Treximet",
+    "Vimovo",
+    "Daypro",
+    "Daypro Alta",
+    "Feldene"
+   ],
+   "communication_date": "2020-10-15",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "NSAIDs",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "aspirin",
+    "celecoxib",
+    "diclofenac",
+    "diflunisal",
+    "etodolac",
+    "fenoprofen",
+    "flurbiprofen",
+    "ibuprofen",
+    "indomethacin",
+    "ketoprofen",
+    "ketorolac",
+    "meclofenamate",
+    "mefenamic acid",
+    "meloxicam",
+    "nabumetone",
+    "naproxen",
+    "oxaprozin",
+    "piroxicam",
+    "sulindac",
+    "tolmetin",
+    "choline magnesium trisalicylate",
+    "salsalate"
+   ],
+   "index_date": "2020-10-15",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "The U.S. Food and Drug Administration (FDA) is warning that use of nonsteroidal anti-inflammatory drugs (NSAIDs) around 20 weeks or later in pregnancy may cause rare but serious kidney problems in an unborn baby.",
+   "safety_issue_source": "concern_section",
+   "title": "FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic"
+  },
+  {
+   "action_labels": [
+    "under_evaluation"
+   ],
+   "action_type": "under_evaluation",
+   "application_numbers": [],
+   "body_chars": 4877,
+   "brand_names": [
+    "Xeljanz",
+    "Xeljanz XR"
+   ],
+   "communication_date": "2021-02-04",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": false,
+   "drug_class": "ulcerative colitis medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "tofacitinib"
+   ],
+   "index_date": "2021-02-04",
+   "label_links": [
+    "dailymed setid 68e3d6b2-7838-4d2d-a417-09d919b43e13"
+   ],
+   "removal": false,
+   "safety_issue": "serious heart-related problems and cancer",
+   "safety_issue_source": "title",
+   "title": "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+  },
+  {
+   "action_labels": [],
+   "action_type": "other",
+   "application_numbers": [],
+   "body_chars": 19594,
+   "brand_names": [],
+   "communication_date": "2021-03-25",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "nasal decongestants",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "propylhexedrine"
+   ],
+   "index_date": "2021-03-25",
+   "label_links": [
+    "dailymed setid 03a8ef3c-a808-6208-e054-00144ff8d46c"
+   ],
+   "removal": false,
+   "safety_issue": "abuse and misuse of the nasal decongestant propylhexedrine causes serious harm",
+   "safety_issue_source": "title",
+   "title": "FDA warns that abuse and misuse of the nasal decongestant propylhexedrine causes serious harm",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-abuse-and-misuse-nasal-decongestant-propylhexedrine-causes-serious-harm"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 5729,
+   "brand_names": [
+    "Lamictal",
+    "Carbatrol",
+    "Carnexiv",
+    "Equetro",
+    "Tegretol",
+    "Tegretol XR",
+    "Xcopri",
+    "Aptiom",
+    "Cerebyx",
+    "Sesquient",
+    "Vimpat",
+    "Oxtellar XR",
+    "Trileptal",
+    "Dilantin-125",
+    "Banzel",
+    "Qsymia",
+    "Qudexy XR",
+    "Topamax",
+    "Trokendi XR",
+    "Zonegran"
+   ],
+   "communication_date": "2021-03-31",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": false,
+   "drug_class": "mental health medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "lamotrigine",
+    "carbamazepine",
+    "cenobamate",
+    "eslicarbazepine",
+    "fosphenytoin",
+    "lacosamide",
+    "oxcarbazepine",
+    "phenytoin",
+    "rufinamide",
+    "topiramate",
+    "zonisamide"
+   ],
+   "index_date": "2021-03-31",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "heart rhythm problems",
+   "safety_issue_source": "title",
+   "title": "Studies show increased risk of heart rhythm problems with seizure and mental health medicine lamotrigine (Lamictal) in patients with heart disease",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/studies-show-increased-risk-heart-rhythm-problems-seizure-and-mental-health-medicine-lamotrigine"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "restriction",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [
+    "ApplNo 207999"
+   ],
+   "body_chars": 13448,
+   "brand_names": [
+    "Ocaliva"
+   ],
+   "communication_date": "2021-05-26",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [
+    "obeticholic acid"
+   ],
+   "index_date": "2021-05-26",
+   "label_links": [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/207999s003lbl.pdf"
+   ],
+   "removal": false,
+   "safety_issue": "The U.S. Food and Drug Administration (FDA) is restricting the use of the liver disease medicine Ocaliva (obeticholic acid) in patients having primary biliary cholangitis (PBC) with advanced cirrhosis of the liver because it can cause serious harm.",
+   "safety_issue_source": "concern_section",
+   "title": "Due to risk of serious liver injury, FDA restricts use of Ocaliva (obeticholic acid) in primary biliary cholangitis (PBC) patients with advanced cirrhosis",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/due-risk-serious-liver-injury-fda-restricts-use-ocaliva-obeticholic-acid-primary-biliary-cholangitis"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 13182,
+   "brand_names": [],
+   "communication_date": "2021-06-16",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "hand sanitizers",
+   "drug_class_source": "vocabulary",
+   "generic_names": [],
+   "index_date": "2021-06-16",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "vapors",
+   "safety_issue_source": "title",
+   "title": "FDA warns that vapors from alcohol-based hand sanitizers can have side effects",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-vapors-alcohol-based-hand-sanitizers-can-have-side-effects"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 19216,
+   "brand_names": [
+    "Lipitor",
+    "Caduet",
+    "Lescol XL",
+    "Altoprev",
+    "Livalo",
+    "Zypitamag",
+    "Pravachol",
+    "Crestor",
+    "Ezallor Sprinkle",
+    "Roszet",
+    "Zocor",
+    "Flolipid",
+    "Vytorin"
+   ],
+   "communication_date": "2021-07-20",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "statins",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "atorvastatin",
+    "atorvastatin and amlodipine",
+    "fluvastatin",
+    "lovastatin",
+    "pitavastatin",
+    "pravastatin",
+    "rosuvastatin",
+    "rosuvastatin and ezetimibe",
+    "simvastatin",
+    "simvastatin and ezetimibe"
+   ],
+   "index_date": "2021-07-20",
+   "label_links": [],
+   "removal": true,
+   "safety_issue": "using cholesterol-lowering statins during pregnancy",
+   "safety_issue_source": "title",
+   "title": "FDA requests removal of strongest warning against using cholesterol-lowering statins during pregnancy; still advises most pregnant patients should stop taking statins",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [
+    "ApplNo 203214",
+    "ApplNo 207924",
+    "ApplNo 208246",
+    "ApplNo 211675"
+   ],
+   "body_chars": 19411,
+   "brand_names": [
+    "Xeljanz",
+    "Xeljanz XR",
+    "Olumiant",
+    "Rinvoq"
+   ],
+   "communication_date": "2021-09-01",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "JAK inhibitors",
+   "drug_class_source": "vocabulary",
+   "generic_names": [],
+   "index_date": "2021-09-01",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "serious heart-related events, cancer, blood clots, and death",
+   "safety_issue_source": "title",
+   "title": "FDA requires warnings about increased risk of serious heart-related events, cancer, blood clots, and death for JAK inhibitors that treat certain chronic inflammatory conditions",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-warnings-about-increased-risk-serious-heart-related-events-cancer-blood-clots-and-death"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 14807,
+   "brand_names": [],
+   "communication_date": "2021-11-02",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "hand sanitizers",
+   "drug_class_source": "vocabulary",
+   "generic_names": [],
+   "index_date": "2021-11-02",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "getting alcohol-based hand sanitizer in the eyes can cause serious injury",
+   "safety_issue_source": "title",
+   "title": "FDA warns that getting alcohol-based hand sanitizer in the eyes can cause serious injury",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-getting-alcohol-based-hand-sanitizer-eyes-can-cause-serious-injury"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 19968,
+   "brand_names": [],
+   "communication_date": "2022-01-12",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "opioids",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "buprenorphine"
+   ],
+   "index_date": "2022-01-12",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "dental problems",
+   "safety_issue_source": "title",
+   "title": "FDA warns about dental problems with buprenorphine medicines dissolved in the mouth to treat opioid use disorder and pain",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-dental-problems-buprenorphine-medicines-dissolved-mouth-treat-opioid-use-disorder"
+  },
+  {
+   "action_labels": [
+    "under_evaluation"
+   ],
+   "action_type": "under_evaluation",
+   "application_numbers": [],
+   "body_chars": 4763,
+   "brand_names": [
+    "Ukoniq"
+   ],
+   "communication_date": "2022-02-03",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": false,
+   "drug_class": "lymphoma medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "umbralisib"
+   ],
+   "index_date": "2022-02-03",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "death",
+   "safety_issue_source": "title",
+   "title": "FDA investigating possible increased risk of death with lymphoma medicine Ukoniq (umbralisib)",
+   "url": "https://www.fda.gov/drugs/development-approval-process-drugs/fda-investigating-possible-increased-risk-death-lymphoma-medicine-ukoniq-umbralisib"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 15717,
+   "brand_names": [
+    "Visipaque 270",
+    "Omnipaque 140",
+    "Isovue-200",
+    "370 Isovue-M 200",
+    "Ultravist 300",
+    "Conray",
+    "Conray 43",
+    "Optiray 300"
+   ],
+   "communication_date": "2022-03-30",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "iodinated contrast media",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "iodixanol",
+    "iohexol",
+    "iopamidol",
+    "iopromide",
+    "iothalamate meglumine",
+    "ioversol"
+   ],
+   "index_date": "2022-03-30",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "Based on our recent review of published studies, the U.S. Food and Drug Administration (FDA) is recommending that newborns and children through 3 years old have follow-up thyroid monitoring within 3 weeks after receiving injections of contrast media containing iodine, also called “contrast dye,” for",
+   "safety_issue_source": "concern_section",
+   "title": "FDA recommends thyroid monitoring in babies and young children who receive injections of iodine-containing contrast media for medical imaging",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-thyroid-monitoring-babies-and-young-children-who-receive-injections-iodine-containing"
+  },
+  {
+   "action_labels": [
+    "withdrawal_or_market_removal",
+    "under_evaluation"
+   ],
+   "action_type": "withdrawal_or_market_removal",
+   "application_numbers": [],
+   "body_chars": 3042,
+   "brand_names": [
+    "Ukoniq"
+   ],
+   "communication_date": "2022-06-01",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": false,
+   "drug_class": "lymphoma medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "umbralisib"
+   ],
+   "index_date": "2022-06-01",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "safety concerns",
+   "safety_issue_source": "title",
+   "title": "FDA approval of lymphoma medicine Ukoniq (umbralisib) is withdrawn due to safety concerns",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-approval-lymphoma-medicine-ukoniq-umbralisib-withdrawn-due-safety-concerns"
+  },
+  {
+   "action_labels": [],
+   "action_type": "other",
+   "application_numbers": [],
+   "body_chars": 10164,
+   "brand_names": [
+    "Copiktra"
+   ],
+   "communication_date": "2022-06-30",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "cancer medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "duvelisib"
+   ],
+   "index_date": "2022-06-30",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "death and serious side effects",
+   "safety_issue_source": "title",
+   "title": "FDA warns about possible increased risk of death and serious side effects with cancer drug Copiktra (duvelisib)",
+   "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-possible-increased-risk-death-and-serious-side-effects-cancer-drug-copiktra"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [],
+   "body_chars": 32939,
+   "brand_names": [],
+   "communication_date": "2023-04-13",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "opioids",
+   "drug_class_source": "vocabulary",
+   "generic_names": [],
+   "index_date": "2023-04-13",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "As part of its ongoing efforts to address the nation’s opioid crisis, the U.S. Food and Drug Administration (FDA) is making several updates to the prescribing information of opioid pain medicines to provide additional guidance on the use of these powerful medicines.",
+   "safety_issue_source": "concern_section",
+   "title": "FDA updates prescribing information for all opioid pain medicines to provide additional guidance for safe use",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updates-prescribing-information-all-opioid-pain-medicines-provide-additional-guidance-safe-use"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [],
+   "body_chars": 29293,
+   "brand_names": [],
+   "communication_date": "2023-05-11",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "prescription stimulants",
+   "drug_class_source": "vocabulary",
+   "generic_names": [],
+   "index_date": "2023-05-11",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "To address continuing concerns of misuse, abuse, addiction, and overdose of prescription stimulants, the U.S. Food and Drug Administration (FDA) is requiring updates to the Boxed Warning and other information to ensure the prescribing information is made consistent across the entire class of these m",
+   "safety_issue_source": "concern_section",
+   "title": "FDA updating warnings to improve safe use of prescription stimulants used to treat ADHD and other conditions",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 16417,
+   "brand_names": [
+    "Keppra",
+    "Keppra XR",
+    "Elepsia XR",
+    "Spritam",
+    "Onfi",
+    "Sympazan"
+   ],
+   "communication_date": "2023-11-28",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "antiseizure medicines",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "levetiracetam",
+    "clobazam"
+   ],
+   "index_date": "2023-11-28",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "The U.S. Food and Drug Administration (FDA) is warning that the antiseizure medicines levetiracetam (Keppra, Keppra XR, Elepsia XR, Spritam) and clobazam (Onfi, Sympazan), can cause a rare but serious reaction that can be life-threatening if not diagnosed and treated quickly.",
+   "safety_issue_source": "concern_section",
+   "title": "FDA warns of rare but serious drug reaction to the antiseizure medicines levetiracetam (Keppra, Keppra XR, Elepsia XR, Spritam) and clobazam (Onfi, Sympazan)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-warns-rare-serious-drug-reaction-antiseizure-medicines-levetiracetam-keppra-keppra-xr-elepsia-xr"
+  },
+  {
+   "action_labels": [
+    "under_evaluation"
+   ],
+   "action_type": "under_evaluation",
+   "application_numbers": [],
+   "body_chars": 6055,
+   "brand_names": [
+    "Byetta",
+    "Victoza",
+    "Trulicity",
+    "Saxenda",
+    "Adlyxin",
+    "Xultophy",
+    "Soliqua",
+    "Bydureon BCise",
+    "Ozempic",
+    "Rybelsus",
+    "Wegovy",
+    "Mounjaro",
+    "Zepbound"
+   ],
+   "communication_date": "2024-01-11",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": false,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [
+    "exenatide",
+    "liraglutide",
+    "dulaglutide",
+    "lixisenatide",
+    "liraglutide + insulin degludec",
+    "lixisenatide + insulin glargine",
+    "semaglutide",
+    "tirzepatide"
+   ],
+   "index_date": "2024-01-11",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": null,
+   "safety_issue_source": null,
+   "title": "Update on FDA’s ongoing evaluation of reports of suicidal thoughts or actions in patients taking a certain type of medicines approved for type 2 diabetes and obesity",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/update-fdas-ongoing-evaluation-reports-suicidal-thoughts-or-actions-patients-taking-certain-type"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "rems_change",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [],
+   "body_chars": 19409,
+   "brand_names": [
+    "Prolia"
+   ],
+   "communication_date": "2024-01-19",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "osteoporosis medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "denosumab"
+   ],
+   "index_date": "2024-01-19",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "severe hypocalcemia",
+   "safety_issue_source": "title",
+   "title": "FDA adds Boxed Warning for increased risk of severe hypocalcemia in patients with advanced chronic kidney disease taking osteoporosis medicine Prolia (denosumab)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication",
+    "under_evaluation"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [
+    "ApplNo 216578"
+   ],
+   "body_chars": 13139,
+   "brand_names": [
+    "Veozah"
+   ],
+   "communication_date": "2024-09-12",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [
+    "fezolinetant"
+   ],
+   "index_date": "2024-09-12",
+   "label_links": [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/216578s000lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/216578s003lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/216578s004lbl.pdf"
+   ],
+   "removal": false,
+   "safety_issue": "rare occurrence of serious liver injury",
+   "safety_issue_source": "title",
+   "title": "FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant) for hot flashes due to menopause",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due"
+  },
+  {
+   "action_labels": [
+    "restriction",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "restriction",
+   "application_numbers": [
+    "ApplNo 207999"
+   ],
+   "body_chars": 7660,
+   "brand_names": [
+    "Ocaliva"
+   ],
+   "communication_date": "2024-12-12",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": false,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [
+    "obeticholic acid"
+   ],
+   "index_date": "2024-12-12",
+   "label_links": [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/207999s007lbl.pdf",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/207999s008lbl.pdf"
+   ],
+   "removal": false,
+   "safety_issue": "liver injury",
+   "safety_issue_source": "title",
+   "title": "Serious liver injury being observed in patients without cirrhosis taking Ocaliva (obeticholic acid) to treat primary biliary cholangitis",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [],
+   "body_chars": 17314,
+   "brand_names": [
+    "Copaxone",
+    "Glatopa"
+   ],
+   "communication_date": "2025-01-22",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "multiple sclerosis medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "glatiramer acetate"
+   ],
+   "index_date": "2025-01-22",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "a rare but serious allergic reaction called anaphylaxis",
+   "safety_issue_source": "title",
+   "title": "FDA adds Boxed Warning about a rare but serious allergic reaction called anaphylaxis with the multiple sclerosis medicine glatiramer acetate (Copaxone, Glatopa)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-about-rare-serious-allergic-reaction-called-anaphylaxis-multiple-sclerosis"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 14179,
+   "brand_names": [
+    "Zyrtec",
+    "Xyzal"
+   ],
+   "communication_date": "2025-05-16",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "oral allergy medicines",
+   "drug_class_source": "title_descriptor",
+   "generic_names": [
+    "levocetirizine",
+    "cetirizine"
+   ],
+   "index_date": "2025-05-16",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "severe itching",
+   "safety_issue_source": "title",
+   "title": "FDA requires warning about rare but severe itching after stopping long-term use of oral allergy medicines cetirizine or levocetirizine (Zyrtec, Xyzal, and other trade names)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-warning-about-rare-severe-itching-after-stopping-long-term-use-oral-allergy-medicines"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [
+    "ApplNo 017874"
+   ],
+   "body_chars": 14487,
+   "brand_names": [
+    "Transderm Scōp"
+   ],
+   "communication_date": "2025-06-18",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [
+    "scopolamine"
+   ],
+   "index_date": "2025-06-18",
+   "label_links": [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/017874s053lbl.pdf"
+   ],
+   "removal": false,
+   "safety_issue": "heat-related complications",
+   "safety_issue_source": "title",
+   "title": "FDA adds warning about serious risk of heat-related complications with antinausea patch Transderm Scōp (scopolamine transdermal system)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-serious-risk-heat-related-complications-antinausea-patch-transderm-scop"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 11884,
+   "brand_names": [],
+   "communication_date": "2025-06-30",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "prescription stimulants",
+   "drug_class_source": "vocabulary",
+   "generic_names": [],
+   "index_date": "2025-06-30",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "weight loss risk",
+   "safety_issue_source": "title",
+   "title": "FDA requires expanded labeling about weight loss risk in patients younger than 6 years taking extended-release stimulants for ADHD",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended"
+  },
+  {
+   "action_labels": [
+    "restriction",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "restriction",
+   "application_numbers": [],
+   "body_chars": 33998,
+   "brand_names": [],
+   "communication_date": "2025-07-31",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "opioids",
+   "drug_class_source": "vocabulary",
+   "generic_names": [],
+   "index_date": "2025-07-31",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "In May 2025, the U.S. Food and Drug Administration (FDA) convened a joint meeting of the Drug Safety and Risk Management Advisory Committee and the Anesthetic and Analgesic Drug Products Advisory Committee to discuss two recently completed observational studies examining the risks of misuse, abuse, ",
+   "safety_issue_source": "concern_section",
+   "title": "FDA is requiring opioid pain medicine manufacturers to update prescribing information regarding long-term use",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "rems_change",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [
+    "ApplNo 019758"
+   ],
+   "body_chars": 11062,
+   "brand_names": [],
+   "communication_date": "2025-08-27",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "antipsychotics",
+   "drug_class_source": "vocabulary",
+   "generic_names": [],
+   "index_date": "2025-08-27",
+   "label_links": [
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019758s107lbl.pdf"
+   ],
+   "removal": true,
+   "safety_issue": "The U.S. Food and Drug Administration (FDA) removed the risk evaluation and mitigation strategy (REMS) for clozapine (currently marketed as Clozaril, Versacloz, and generics), effective June 13, 2025.",
+   "safety_issue_source": "concern_section",
+   "title": "FDA removes risk evaluation and mitigation strategy (REMS) program for the antipsychotic drug Clozapine",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 10319,
+   "brand_names": [
+    "Leqembi"
+   ],
+   "communication_date": "2025-08-28",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [
+    "lecanemab"
+   ],
+   "index_date": "2025-08-28",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "The U.S. Food and Drug Administration (FDA) is recommending an additional, earlier magnetic resonance imaging (MRI) monitoring prior to the 3 rd infusion for patients with Alzheimer’s disease taking Leqembi (lecanemab).",
+   "safety_issue_source": "concern_section",
+   "title": "FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer’s disease taking Leqembi (lecanemab)",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 7782,
+   "brand_names": [],
+   "communication_date": "2026-01-13",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "GLP-1 receptor agonists",
+   "drug_class_source": "vocabulary",
+   "generic_names": [],
+   "index_date": "2026-01-13",
+   "label_links": [],
+   "removal": true,
+   "safety_issue": null,
+   "safety_issue_source": null,
+   "title": "FDA Requests Removal of Suicidal Behavior and Ideation Warning from Glucagon-Like Peptide-1 Receptor Agonist (GLP-1 RA) Medications",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 7186,
+   "brand_names": [],
+   "communication_date": "2026-03-20",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [],
+   "index_date": "2026-03-20",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "Vitamin B6 Deficiency and Associated Seizures",
+   "safety_issue_source": "title",
+   "title": "FDA Is Requiring Warning about Vitamin B6 Deficiency and Associated Seizures for Drug Products Containing Carbidopa/Levodopa",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-warning-about-vitamin-b6-deficiency-and-associated-seizures-drug-products-containing"
+  },
+  {
+   "action_labels": [],
+   "action_type": "other",
+   "application_numbers": [],
+   "body_chars": 5498,
+   "brand_names": [
+    "Tavneos"
+   ],
+   "communication_date": "2026-03-31",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [
+    "avacopan"
+   ],
+   "index_date": "2026-03-31",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "Serious Liver Injury",
+   "safety_issue_source": "title",
+   "title": "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 7112,
+   "brand_names": [],
+   "communication_date": "2026-06-10",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "weight-loss medicines",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "alli",
+    "orlistat"
+   ],
+   "index_date": "2026-06-10",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "Kidney Stones and Kidney Injury",
+   "safety_issue_source": "title",
+   "title": "FDA Approves Labeling Changes for Over-the-Counter (OTC) Weight Loss Drug alli (Orlistat) to Warn of Risk of Kidney Stones and Kidney Injury",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-labeling-changes-over-counter-otc-weight-loss-drug-alli-orlistat-warn-risk-kidney"
+  },
+  {
+   "action_labels": [
+    "boxed_warning_added_or_updated",
+    "label_change_or_contraindication"
+   ],
+   "action_type": "boxed_warning_added_or_updated",
+   "application_numbers": [],
+   "body_chars": 6230,
+   "brand_names": [
+    "Injectafer"
+   ],
+   "communication_date": "2026-09-01",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [],
+   "index_date": "2026-09-01",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "Low Phosphate Levels",
+   "safety_issue_source": "title",
+   "title": "FDA Adds Boxed Warning to Labeling for Ferric Carboxymaltose Injection (Injectafer) to Describe Risk of Low Phosphate Levels",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-labeling-ferric-carboxymaltose-injection-injectafer-describe-risk-low"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 5985,
+   "brand_names": [
+    "Kybella"
+   ],
+   "communication_date": "2026-09-15",
+   "concern_section_found": false,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": null,
+   "drug_class_source": null,
+   "generic_names": [
+    "deoxycholic acid"
+   ],
+   "index_date": "2026-09-15",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "Adverse Reactions",
+   "safety_issue_source": "title",
+   "title": "FDA Approves Additional Information in Labeling for Kybella (Deoxycholic Acid) Injection Warning of Adverse Reactions Associated with Unapproved Use",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-additional-information-labeling-kybella-deoxycholic-acid-injection-warning-adverse"
+  },
+  {
+   "action_labels": [
+    "label_change_or_contraindication"
+   ],
+   "action_type": "label_change_or_contraindication",
+   "application_numbers": [],
+   "body_chars": 9774,
+   "brand_names": [
+    "Byetta",
+    "Victoza",
+    "Trulicity",
+    "Saxenda",
+    "Xultophy",
+    "Soliqua",
+    "Ozempic",
+    "Rybelsus",
+    "Wegovy",
+    "Mounjaro",
+    "Zepbound",
+    "Foundayo"
+   ],
+   "communication_date": "2026-11-09",
+   "concern_section_found": true,
+   "date_matches_index": true,
+   "doing_section_found": true,
+   "drug_class": "GLP-1 receptor agonists",
+   "drug_class_source": "vocabulary",
+   "generic_names": [
+    "exenatide",
+    "liraglutide",
+    "dulaglutide",
+    "liraglutide + insulin degludec",
+    "lixisenatide + insulin glargine",
+    "semaglutide",
+    "tirzepatide",
+    "orforglipron"
+   ],
+   "index_date": "2026-11-09",
+   "label_links": [],
+   "removal": false,
+   "safety_issue": "Rare But Serious Eye Condition",
+   "safety_issue_source": "title",
+   "title": "FDA Requires Safety Labeling Changes for Glucagon-Like Peptide-1 Receptor Agonists (GLP-1 RAs) Due to Potential Increased Risk of Rare But Serious Eye Condition",
+   "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
+  }
+ ],
+ "method": "dsc-fda-drug-safety-communications, round 44 (2026-12-20): deterministic extraction of typed fields from every FDA",
+ "summary": {
+  "action_type": {
+   "boxed_warning_added_or_updated": 10,
+   "label_change_or_contraindication": 21,
+   "other": 5,
+   "restriction": 2,
+   "under_evaluation": 4,
+   "withdrawal_or_market_removal": 2
+  },
+  "body_chars_total": 580240,
+  "by_year": {
+   "2020": 10,
+   "2021": 8,
+   "2022": 5,
+   "2023": 3,
+   "2024": 4,
+   "2025": 7,
+   "2026": 7
+  },
+  "communications": 44,
+  "date_range": [
+   "2020-01-14",
+   "2026-11-09"
+  ],
+  "distinct_application_numbers": 9,
+  "drug_class_source": {
+   "None": 11,
+   "title_descriptor": 12,
+   "vocabulary": 21
+  },
+  "hit_rate": {
+   "action_type_not_other": 0.886,
+   "any_drug_name": 0.795,
+   "application_numbers": 0.159,
+   "brand_names": 0.682,
+   "communication_date": 1.0,
+   "concern_section_found": 0.636,
+   "date_matches_index": 1.0,
+   "doing_section_found": 0.795,
+   "drug_class": 0.75,
+   "drug_name_or_class": 0.977,
+   "generic_names": 0.75,
+   "label_links": 0.205,
+   "safety_issue": 0.955
+  },
+  "hits": {
+   "action_type_not_other": 39,
+   "any_drug_name": 35,
+   "application_numbers": 7,
+   "brand_names": 30,
+   "communication_date": 44,
+   "concern_section_found": 28,
+   "date_matches_index": 44,
+   "doing_section_found": 35,
+   "drug_class": 33,
+   "drug_name_or_class": 43,
+   "generic_names": 33,
+   "label_links": 9,
+   "safety_issue": 42
+  },
+  "removal_by_action_type": {
+   "boxed_warning_added_or_updated": 1,
+   "label_change_or_contraindication": 3
+  },
+  "safety_issue_source": {
+   "None": 2,
+   "concern_section": 12,
+   "title": 30
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "all_quotes_verbatim": true,
+ "fetched": {
+  "dsc_fda_website_policies.html": {
+   "bytes": 45467,
+   "sha256": "65c0c1d33b675e3485948e11f7630d60711886a94affabf72c530f2ebd834dd3",
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  }
+ },
+ "pages": {
+  "dsc_fda_website_policies.html": {
+   "bytes": 45467,
+   "http_status": 200,
+   "keyword_sentences": [
+    "back to top Linking to or Copying Information on the FDA Website Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted.",
+    "They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.",
+    "If a person, nonetheless, decides to copy content or images, FDA strongly recommends that the copied item lists the date that the material was copied and provides a link back to its source on the FDA website."
+   ],
+   "quotes": {
+    "Credit to the U.S. Food and Drug Administration as the source is appreciated but not required.": true,
+    "If a person, nonetheless, decides to copy content or images, FDA strongly recommends that the copied item lists the date that the material was copied and provides a link back to its source on the FDA website.": true,
+    "People are also free to link to any URL on FDA's site.": true,
+    "Providing consumers or health professionals with advice that is not fully up to date can lead to serious public health consequences.": true,
+    "Reference in any referred (linked) website to commercial products, services, manufacturers, or companies does not constitute an endorsement by the U.S. government, the Department of Health and Human Services, or FDA.": true,
+    "They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.": true,
+    "Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted.": true
+   },
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 0,
+  "made_this_run": 1,
+  "source_bodies": 1
+ }
+}
