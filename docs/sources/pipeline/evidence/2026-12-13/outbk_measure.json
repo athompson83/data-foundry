@@ -1,0 +1,1685 @@
+{
+ "africa_cdc": {
+  "examples": [
+   "https://africacdc.org/download/africa-cdc-epidemic-intelligence-weekly-report-april-2026/",
+   "https://africacdc.org/download/africa-cdc-epidemic-intelligence-weekly-report-august-2025/",
+   "https://africacdc.org/download/africa-cdc-epidemic-intelligence-weekly-report-august-2026/"
+  ],
+  "footer_terms_links_on_listing": [],
+  "listing_reports_on_first_page": 18,
+  "sample_month_page": "https://africacdc.org/download/africa-cdc-epidemic-intelligence-weekly-report-november-2026/",
+  "sample_pdf": {
+   "bytes": 5190278,
+   "producer_line": "Skia/PDF m156",
+   "text_chars_from_pdftotext": 0,
+   "url": "https://africacdc.org/download/africa-cdc-epidemic-intelligence-weekly-report-november-2026/?wpdmdl=24036&ind=1796648266489&refresh=b713f92d&filename=Epidemic-Intelligence_Weekly_Report_22_November_2026.pdf"
+  },
+  "terms_status": {
+   "https://africacdc.org/terms-of-use/": 404
+  }
+ },
+ "cdc_han": {
+  "date_from_distribution_line": 44,
+  "date_from_heading": 4,
+  "diseases": {
+   "avian influenza": 2,
+   "botulism": 1,
+   "carbapenemase": 1,
+   "chikungunya": 1,
+   "covid-19": 2,
+   "dengue": 2,
+   "ebola": 4,
+   "fungal meningitis": 2,
+   "hantavirus": 2,
+   "malaria": 2,
+   "marburg": 3,
+   "measles": 5,
+   "meningococcal disease": 2,
+   "mpox": 4,
+   "oropouche": 1,
+   "parvovirus b19": 1,
+   "rabies": 1,
+   "rsv": 3,
+   "screwworm": 1,
+   "shigella": 1,
+   "vibrio": 1
+  },
+  "extraction_hits_all": {
+   "case_count": 37,
+   "cdc_han_mention": 49,
+   "country": 49,
+   "death_count": 15,
+   "ecdc_mention": 2,
+   "iso_date": 3,
+   "pathogen_or_disease": 41,
+   "who_don_mention": 4,
+   "who_don_url": 4,
+   "written_date": 49
+  },
+  "extraction_hits_sample20": {
+   "case_count": 16,
+   "cdc_han_mention": 20,
+   "country": 20,
+   "death_count": 6,
+   "ecdc_mention": 1,
+   "iso_date": 3,
+   "pathogen_or_disease": 19,
+   "who_don_mention": 1,
+   "who_don_url": 1,
+   "written_date": 20
+  },
+  "first": "2023-02-01",
+  "html_with_who_don_link": 6,
+  "kind": {
+   "(none)": 4,
+   "Health Advisory": 37,
+   "Health Alert": 2,
+   "Health Update": 6
+  },
+  "last": "2026-12-04",
+  "missing_numbers_in_range": [
+   "00490"
+  ],
+  "notices": 49,
+  "number_range": [
+   "00485",
+   "00534"
+  ],
+  "older_notices_note": "Notices before han00485 (2023) are not in the www.cdc.gov sitemap; earlier issues live on archive.cdc.gov and emergency.cdc.gov (not fetched).",
+  "per_year": {
+   "2023": 18,
+   "2024": 16,
+   "2025": 6,
+   "2026": 9
+  },
+  "sample_nums": [
+   "00504",
+   "00508",
+   "00534",
+   "00519",
+   "00516",
+   "00523",
+   "00515",
+   "00529",
+   "00493",
+   "00486",
+   "00533",
+   "00499",
+   "00506",
+   "00526",
+   "00488",
+   "00485",
+   "00520",
+   "00492",
+   "00509",
+   "00524"
+  ],
+  "sample_seed": 20261213,
+  "sitemap": "https://www.cdc.gov/han/wcms-auto-sitemap.xml",
+  "sitemap_han_urls": 53,
+  "text_length": {
+   "chars": 729859,
+   "max": 22396,
+   "median": 14614,
+   "min": 8011,
+   "n": 49
+  },
+  "texts_citing_who_don_url": 4,
+  "texts_mentioning_ecdc": 2,
+  "texts_mentioning_who_or_don": 12,
+  "with_cdchan_id_in_text": 44,
+  "with_disease_in_title_or_summary": 39,
+  "with_non_us_country": 21
+ },
+ "cdc_nors": {
+  "by_primary_mode": {
+   "Animal contact": 655,
+   "Environmental contamination other than food/water": 132,
+   "Food": 24729,
+   "Indeterminate/unknown": 5677,
+   "Person-to-person": 32414,
+   "Water": 3106
+  },
+  "by_year_last5": {
+   "2019": 4199,
+   "2020": 1642,
+   "2021": 2018,
+   "2022": 2945,
+   "2023": 3842
+  },
+  "columns": [
+   "year",
+   "month",
+   "state",
+   "primary_mode",
+   "etiology",
+   "serotype_or_genotype",
+   "etiology_status",
+   "setting",
+   "illnesses",
+   "hospitalizations",
+   "info_on_hospitalizations",
+   "deaths",
+   "info_on_deaths",
+   "food_vehicle",
+   "food_contaminated_ingredient",
+   "ifsac_category",
+   "water_exposure",
+   "water_type",
+   "animal_type"
+  ],
+  "dataset": "https://data.cdc.gov/d/5xkq-dg7x",
+  "finest_date_field": "year and month",
+  "has_event_identifier_or_han_number": false,
+  "license": "Public Domain U.S. Government",
+  "name": "NORS",
+  "rows": 66713,
+  "rows_updated_at": "2024-12-20",
+  "sum_deaths": "2491",
+  "sum_hospitalizations": "48007",
+  "sum_illnesses": "2218318",
+  "top_etiology": {
+   "(none)": 16338,
+   "Campylobacter jejuni": 604,
+   "Clostridium perfringens": 926,
+   "Escherichia coli, Shiga toxin-producing": 1219,
+   "Legionella pneumophila": 763,
+   "Norovirus": 9668,
+   "Norovirus Genogroup I": 4108,
+   "Norovirus Genogroup II": 9178,
+   "Norovirus unknown": 8769,
+   "Salmonella enterica": 4124,
+   "Shigella sonnei": 1172,
+   "Staphylococcus aureus": 626
+  },
+  "year_range": [
+   "1971",
+   "2023"
+  ]
+ },
+ "cdc_terms": {
+  "bytes": 84067,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Saving Lives, Protecting People Search Submit Using CDC.gov Use of Agency Materials Print Minus Related Pages Most of the information on the CDC and ATSDR websites is not subject to copyright, is in the public domain, and may be freely used or reproduced without obtaining copyright permission.",
+   "A federal government website may have a mix of public domain and copyright-protected materials.",
+   "The following requirements must be followed to utilize CDC’s public domain content: 1) Attribution to the agency that developed the material must be provided in your use of the materials.",
+   "PHIL Image Reuse Terms and Conditions Most images found in the Public Health Image Library (PHIL) are in the public domain and are therefore free of copyright restrictions.",
+   "Under each photo, inside the data table, the “Copyright Restrictions” section indicates whether the image is in the public domain or protected by copyright.",
+   "If the image is in the public domain, it is available for personal, professional, and educational use in electronic or print media, with appropriate attribution."
+  ],
+  "quotes": {
+   "Most of the information on the CDC and ATSDR websites is not subject to copyright, is in the public domain, and may be freely used or reproduced without obtaining copyright permission.": true
+  },
+  "url": "https://www.cdc.gov/other/agencymaterials.html"
+ },
+ "ecdc_cdtr": {
+  "cdtr_first_week_end": "2012-02-10",
+  "cdtr_landing_pages": 735,
+  "cdtr_last_week_end": "2026-10-16",
+  "cdtr_per_year": {
+   "2012": 37,
+   "2013": 48,
+   "2014": 44,
+   "2015": 47,
+   "2016": 50,
+   "2017": 47,
+   "2018": 48,
+   "2019": 48,
+   "2020": 49,
+   "2021": 43,
+   "2022": 45,
+   "2023": 50,
+   "2024": 51,
+   "2025": 51,
+   "2026": 41
+  },
+  "cdtr_with_parsed_week": 699,
+  "epi_update_rss_items": 10,
+  "epi_update_rss_titles": [
+   "Ebola disease: Multi-country outbreak 2026",
+   "Chikungunya virus disease worldwide overview",
+   "Dengue worldwide overview",
+   "Epidemiological update – 11 August 2026: Imported case of Andes hantavirus in the EU/EEA",
+   "Andes hantavirus outbreak in cruise ship",
+   "Epidemiological update: Spread of multidrug-resistant and extensively-drug resistant Shigella in Europe",
+   "Mpox worldwide overview",
+   "Epidemiological update: Shigellosis and other gastrointestinal infections in travellers returning from Cabo Verde",
+   "Early estimates of seasonal influenza vaccine effectiveness against influenza requiring medical attention at primary care level in Europe, week 41 - 49, 2025",
+   "Two cases of Middle East respiratory syndrome (MERS) in travellers returning to France from the Arabian Peninsula"
+  ],
+  "epidemiological_update_urls": 306,
+  "epidemiological_update_urls_2023_on": 6,
+  "landing_pages_read": [
+   {
+    "diseases": [
+     "avian influenza",
+     "chikungunya",
+     "covid-19",
+     "ebola",
+     "mers",
+     "mpox",
+     "shigella",
+     "yellow fever"
+    ],
+    "pdf": "/sites/default/files/documents/communicable-disease-threats-report-week-6-2025.pdf",
+    "topics": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 1-7 February and includes updates on Mpox, Shigella sonnei, chikungunya, SARS-CoV-2, Ebola, yellow fever, avian influenza, Middle East respiratory syndrome coronavirus (MERS-CoV) and an overview of respiratory virus epidemiology in the EU/EEA.",
+    "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-1-7-february-2025-week-6",
+    "week_end": "2025-02-07"
+   },
+   {
+    "diseases": [
+     "avian influenza",
+     "covid-19",
+     "marburg",
+     "mpox"
+    ],
+    "pdf": "/sites/default/files/documents/2024-WCP-0064%20Final.pdf",
+    "topics": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 14-20 December 2024 and includes updates on Cyclone Chido, Mpox due to monkeypox virus clade I and II, SARS-CoV-2 variant classification, Overview of respiratory virus epidemiology in the EU/EEA, Marburg virus disease and Avian influenza A(H5N1).",
+    "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-14-20-december-2024-week-51",
+    "week_end": "2024-12-20"
+   },
+   {
+    "diseases": [
+     "avian influenza",
+     "chikungunya",
+     "dengue",
+     "ebola",
+     "marburg",
+     "mpox"
+    ],
+    "pdf": "/sites/default/files/documents/Communicable-disease-threats-report-week-5-2025.pdf",
+    "topics": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 24-31 January 2025, and includes updates on influenza A(H5N1), chikungunya, dengue, mpox, Marburg virus disease, suspected viral haemorrhagic fever in the Democratic Republic of Congo, and Ebola.",
+    "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-24-31-january-2025-week-5",
+    "week_end": "2025-01-31"
+   },
+   {
+    "diseases": [
+     "avian influenza",
+     "covid-19",
+     "marburg",
+     "mers",
+     "mpox",
+     "polio"
+    ],
+    "pdf": "/sites/default/files/documents/communicable-disease-threats-report-3-march-2023.pdf",
+    "topics": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 27 February - 5 March 2023 and includes updates on COVID-19, group A streptococcal infection, influenza and influenza A(H5N1) , Middle East respiratory syndrome coronavirus (MERS-CoV), Mpox, poliomyelitis, Marburg virus disease and the Earthquakes in Türkiye, Syria.",
+    "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-27-february-5-march-2023-week-9",
+    "week_end": "2023-03-03"
+   },
+   {
+    "diseases": [
+     "avian influenza",
+     "covid-19",
+     "mpox"
+    ],
+    "pdf": "/sites/default/files/documents/Communicable-disease-threats-report-week-49-2024.pdf",
+    "topics": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 30 November - 6 December2024 and includes updates on increases in respiratory infections due to Mycoplasma pnemoniae in the EU/EEA, SARS-CoV-2 variant classification, Influenza A(H5N1), Avian influenza, Middle East respiratory syndrome, an unknown disease in the Democratic Republic of the Congo, mpox, suspected viral hemorrhagic fever in Sierra Leone, and overview of respiratory virus epidemiology in the EU/EEA.",
+    "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-30-november-6-december-2024-week-49",
+    "week_end": "2024-12-06"
+   },
+   {
+    "diseases": [
+     "avian influenza",
+     "chikungunya",
+     "ebola",
+     "measles"
+    ],
+    "pdf": "/sites/default/files/documents/communicable-disease-threats-report-week-7-2025.pdf",
+    "topics": "This issue of the ECDC Communicable Disease Threats Report (CDTR) covers the period 8-14 February and includes updates on STI cases, chikungunya, Ebola, measles, avian influenza A (H9N2, H5N1), swine influenza A(H1N2), influenza (H10N3) and an overview of respiratory virus epidemiology in the EU/EEA.",
+    "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-8-14-february-2025-week-7",
+    "week_end": "2025-02-14"
+   }
+  ],
+  "landing_pdf_name_patterns": [
+   "Communicable-disease-threats-report-week-N-N.pdf",
+   "N-WCP-N%NFinal.pdf",
+   "communicable-disease-threats-report-N-march-N.pdf",
+   "communicable-disease-threats-report-week-N-N.pdf"
+  ],
+  "not_reached": "CDTR PDFs (body text): HTTP 429 from www.ecdc.europa.eu; no extraction rates measured.",
+  "sitemap": "https://www.ecdc.europa.eu/sitemap.xml",
+  "sitemap_urls": 11868
+ },
+ "ecdc_terms": {
+  "bytes": 76968,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Unless otherwise stated, information and documents made publicly available on ECDC web pages and for which ECDC owns the copyright are licenced in accordance with the CC BY 4.0 licence (hereinafter: “licenced material”).",
+   "Therefore, for documents where the copyright lies with a third party, permission for reproduction must be obtained from the relevant copyright holder.",
+   "Third party data in ECDC databases The data published on the ECDC Web Pages have been provided to ECDC by the public health authorities, scientific institutes or health care providers in the relevant reporting countries and/or by WHO."
+  ],
+  "quotes": {
+   "Unless otherwise stated, information and documents made publicly available on ECDC web pages and for which ECDC owns the copyright are licenced in accordance with the CC BY 4.0 licence": true
+  },
+  "url": "https://www.ecdc.europa.eu/en/copyright"
+ },
+ "fetched": {
+  "africacdc_22nov2026.pdf": {
+   "bytes": 5190278,
+   "sha256": "c8dc4c54ef3876a85bb26ee2eef0bbf5336df5108f1ed9bc69c4ed0283a3526b",
+   "url": "https://africacdc.org/download/africa-cdc-epidemic-intelligence-weekly-report-november-2026/?wpdmdl=24036&ind=1796648266489&refresh=b713f92d&filename=Epidemic-Intelligence_Weekly_Report_22_November_2026.pdf"
+  },
+  "africacdc_listing.html": {
+   "bytes": 179843,
+   "sha256": "13d235479f3e96166612193a6da883d973777b2f2e693c9c0adedbc96b867bef",
+   "url": "https://africacdc.org/resources/?wpv_aux_current_post_id=217&wpv_view_count=549&wpv-resource-type=ebs-weekly-reports"
+  },
+  "cdc_agencymaterials.html": {
+   "bytes": 84067,
+   "sha256": "ce4947eeeef60392ec42e43ee160d0ca628d9296717cdc3539820c95a4020f23",
+   "url": "https://www.cdc.gov/other/agencymaterials.html"
+  },
+  "cdtr_cable-disease-threats-report-27-february-5-march-2023-week-9.html": {
+   "bytes": 100070,
+   "sha256": "f6467cbd11637c29e3bad099493fc43eecb9f90b6a880cf0a26f62dc7786f829",
+   "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-27-february-5-march-2023-week-9"
+  },
+  "cdtr_communicable-disease-threats-report-1-7-february-2025-week-6.html": {
+   "bytes": 99897,
+   "sha256": "f7156733f85367532bbdd5221be9144d5ae40d0b3eb3c5ae0de962217c67a212",
+   "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-1-7-february-2025-week-6"
+  },
+  "cdtr_e-disease-threats-report-30-november-6-december-2024-week-49.html": {
+   "bytes": 92113,
+   "sha256": "4111d363c12ace1630337219c3e0a09454156e35f3e1b93d9dd9ec00ea98ef13",
+   "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-30-november-6-december-2024-week-49"
+  },
+  "cdtr_municable-disease-threats-report-14-20-december-2024-week-51.html": {
+   "bytes": 100010,
+   "sha256": "f257a0fb2a3ebe85db86d1c69ec5592f812881bb43a21236ffa7c1702402a0e2",
+   "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-14-20-december-2024-week-51"
+  },
+  "cdtr_ommunicable-disease-threats-report-24-31-january-2025-week-5.html": {
+   "bytes": 99434,
+   "sha256": "dc23bde49773b9a878f4f7d4d6d13de4f8a1fbebf6361bf235dabaf58b55fd9e",
+   "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-24-31-january-2025-week-5"
+  },
+  "cdtr_ommunicable-disease-threats-report-8-14-february-2025-week-7.html": {
+   "bytes": 99985,
+   "sha256": "0850d76b6d10d4f09a2488f68034dd75d8a55f07859e067d9433890c71aac184",
+   "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-8-14-february-2025-week-7"
+  },
+  "ecdc_copyright.html": {
+   "bytes": 76968,
+   "sha256": "b6a637e2a7e91bf680062fd87308a388fd73d6601d2bab1df6db5f27c9dfe296",
+   "url": "https://www.ecdc.europa.eu/en/copyright"
+  },
+  "ecdc_epi_update_rss.xml": {
+   "bytes": 7218,
+   "sha256": "c13ec743edf25c63bae58dee27de0813e7920175c63119ba736f8b5eb8e9bac5",
+   "url": "https://www.ecdc.europa.eu/en/taxonomy/term/1310/feed"
+  },
+  "ecdc_sitemap.xml": {
+   "bytes": 1078,
+   "sha256": "205a1982558e287beafe4207efac048f3fcce7365a9dd69303641ace53de8b11",
+   "url": "https://www.ecdc.europa.eu/sitemap.xml"
+  },
+  "ecdc_sitemap_1.xml": {
+   "bytes": 737607,
+   "sha256": "b282c5494afe7ad6cc025a08716f8b7b8ca3d87cd3197ee515eb30123d3d7fcd",
+   "url": "https://www.ecdc.europa.eu/sitemap.xml?page=1"
+  },
+  "ecdc_sitemap_2.xml": {
+   "bytes": 750799,
+   "sha256": "cf6aeab908897243aa391fa2306b574ea1a0a3dc2f0762ab33891c97400377d0",
+   "url": "https://www.ecdc.europa.eu/sitemap.xml?page=2"
+  },
+  "ecdc_sitemap_3.xml": {
+   "bytes": 708947,
+   "sha256": "e887adda25e126125115c27a2096be86c8feaad165b69db347b8aae6b16ca73e",
+   "url": "https://www.ecdc.europa.eu/sitemap.xml?page=3"
+  },
+  "ecdc_sitemap_4.xml": {
+   "bytes": 743295,
+   "sha256": "ea4106e4e938a9bb0a7ab280c3c47868b91f058b432e10319e4935132811b257",
+   "url": "https://www.ecdc.europa.eu/sitemap.xml?page=4"
+  },
+  "ecdc_sitemap_5.xml": {
+   "bytes": 747309,
+   "sha256": "bf88929ea217afb1fdad049e5e0dd2d4f2b5946fdc18305ba1c4a22370baba30",
+   "url": "https://www.ecdc.europa.eu/sitemap.xml?page=5"
+  },
+  "ecdc_sitemap_6.xml": {
+   "bytes": 670851,
+   "sha256": "786b4bd5ca078dc086bbe37dc9b3a4e63a76fdb4aab4b6e83eef6ff36857fe91",
+   "url": "https://www.ecdc.europa.eu/sitemap.xml?page=6"
+  },
+  "govuk_terms.html": {
+   "bytes": 80624,
+   "sha256": "7b63cf0471fbb6bdfb2ae680557eedcb43c8f08f0c3f0e23967bb515343cac88",
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "han_00485.html": {
+   "bytes": 90367,
+   "sha256": "a3881847489e833ae64105935493e6a3781608b9eaa9f01c71d983e63ce67860",
+   "url": "https://www.cdc.gov/han/2023/han00485.html"
+  },
+  "han_00486.html": {
+   "bytes": 100391,
+   "sha256": "11589b7610ce72b5e4b4ee03fdb4c6453104027fd6e74d89c076e6c21ad594be",
+   "url": "https://www.cdc.gov/han/2023/han00486.html"
+  },
+  "han_00487.html": {
+   "bytes": 99204,
+   "sha256": "7a33a6a0dfa0bd43892f6472efa7a09aa85ed0d8551f2e6aaa82731da9c4473f",
+   "url": "https://www.cdc.gov/han/2023/han00487.html"
+  },
+  "han_00488.html": {
+   "bytes": 91725,
+   "sha256": "131b9e14cf287a00ebba2681762f3171c6b5946e99d77fb249fc42de644c1f56",
+   "url": "https://www.cdc.gov/han/2023/han00488.html"
+  },
+  "han_00489.html": {
+   "bytes": 102485,
+   "sha256": "0f2cfaa06afd5720b01a0f34db38bf23f0725aae17918231a709510014ae2cf6",
+   "url": "https://www.cdc.gov/han/2023/han00489.html"
+  },
+  "han_00491.html": {
+   "bytes": 94359,
+   "sha256": "81e29fa772b4633585308438a93b59b9b9db82ad0017ff51bc83f8930561878e",
+   "url": "https://www.cdc.gov/han/2023/han00491.html"
+  },
+  "han_00492.html": {
+   "bytes": 96752,
+   "sha256": "c0d4ae828e4ea89f5b51cf33a051177eeedc9f185411382896d727ea881862ff",
+   "url": "https://www.cdc.gov/han/2023/han00492.html"
+  },
+  "han_00493.html": {
+   "bytes": 92274,
+   "sha256": "d6390f60fc93047e104c3482d837d210641e7f6ad856b422697713db3f697ae2",
+   "url": "https://www.cdc.gov/han/2023/han00493.html"
+  },
+  "han_00494.html": {
+   "bytes": 101752,
+   "sha256": "ba8c28a1c4d430abd7dff1cd7d4e3c111ed2366330b8cea6f5a2cf4e5c03111d",
+   "url": "https://www.cdc.gov/han/2023/han00494.html"
+  },
+  "han_00495.html": {
+   "bytes": 95983,
+   "sha256": "9a3896f705dabd848bd5fd00a20aa9c2f902f6139cd8a12154450b6b5aa5114c",
+   "url": "https://www.cdc.gov/han/2023/han00495.html"
+  },
+  "han_00496.html": {
+   "bytes": 103215,
+   "sha256": "1fa2851c97760044694e46b1d1ea789da920fb57409601c7281d2e9ba3cd4afe",
+   "url": "https://www.cdc.gov/han/2023/han00496.html"
+  },
+  "han_00497.html": {
+   "bytes": 100631,
+   "sha256": "262d854adf643753bf0b4aabcd2d3b5a90e2828cd1ed3ede359c1e76a44d492e",
+   "url": "https://www.cdc.gov/han/2023/han00497.html"
+  },
+  "han_00498.html": {
+   "bytes": 102076,
+   "sha256": "ed3c86930b49183a9d6244221b0dd4dc1b8346f68eaa10f98f38a45481fd0334",
+   "url": "https://www.cdc.gov/han/2023/han00498.html"
+  },
+  "han_00499.html": {
+   "bytes": 99414,
+   "sha256": "498cc25d4a13c57ae0e203451a4ca5bddbe6d83b0c98b54b60b3fd2b1816061c",
+   "url": "https://www.cdc.gov/han/2023/han00499.html"
+  },
+  "han_00500.html": {
+   "bytes": 98693,
+   "sha256": "13e5d0b7fb9c06b955c25ffc8308b286309486dab7293b160c1b0af0965e27fd",
+   "url": "https://www.cdc.gov/han/2023/han00500.html"
+  },
+  "han_00501.html": {
+   "bytes": 98787,
+   "sha256": "8b3bb13898c4108d863f83cca37044538c5c6c8898edf0bf4ce2079fde7e58cd",
+   "url": "https://www.cdc.gov/han/2023/han00501.html"
+  },
+  "han_00502.html": {
+   "bytes": 97214,
+   "sha256": "b8c16bfe13271f97ffb4e4ccc299132c5f838f3241940858494ea53a74a0c267",
+   "url": "https://www.cdc.gov/han/2023/han00502.html"
+  },
+  "han_00503.html": {
+   "bytes": 107588,
+   "sha256": "5c456e71b8a1261219b406a16e8043d0076e00d7fae40437c26c62a933582ee3",
+   "url": "https://www.cdc.gov/han/2023/han00503.html"
+  },
+  "han_00504.html": {
+   "bytes": 96727,
+   "sha256": "09c4050bfd5d89145f370b3d3c03882338d0db4fe75718517fb96b6350ddccf1",
+   "url": "https://www.cdc.gov/han/2024/han00504.html"
+  },
+  "han_00505.html": {
+   "bytes": 93646,
+   "sha256": "87e7028eb93a0a26450fb24602e0fb8ead3034b2af069bd5a10e654dfe3306f4",
+   "url": "https://www.cdc.gov/han/2024/han00505.html"
+  },
+  "han_00506.html": {
+   "bytes": 99355,
+   "sha256": "93a54a283fb4bf19ce90782d13439511180a78b692c198bc6164daf342559257",
+   "url": "https://www.cdc.gov/han/2024/han00506.html"
+  },
+  "han_00507.html": {
+   "bytes": 95268,
+   "sha256": "634bf7aab444f55e3dbc13f5e24e07334af49604fa0c72a76e7a4255940e5c22",
+   "url": "https://www.cdc.gov/han/2024/han00507.html"
+  },
+  "han_00508.html": {
+   "bytes": 98619,
+   "sha256": "005e7e3b107780fe570786d03542865d05b7cc6a0158fdd45dabf9ee73b7a1ef",
+   "url": "https://www.cdc.gov/han/2024/han00508.html"
+  },
+  "han_00509.html": {
+   "bytes": 95324,
+   "sha256": "cbc6974db493a12efbbfcdc05a2b0c204b8c2be47e2716d7f44a030243d1c958",
+   "url": "https://www.cdc.gov/han/2024/han00509.html"
+  },
+  "han_00510.html": {
+   "bytes": 114216,
+   "sha256": "bbc091e91b807ecd63c00ab5b26a59d5ac07229d0d5005766a59248ae5a9cc68",
+   "url": "https://www.cdc.gov/han/2024/han00510.html"
+  },
+  "han_00511.html": {
+   "bytes": 104166,
+   "sha256": "f767e95cbaee5c61b3723f1dd62a3c139c1558ee384cc3ae16e3d03be5b75a74",
+   "url": "https://www.cdc.gov/han/2024/han00511.html"
+  },
+  "han_00512.html": {
+   "bytes": 96517,
+   "sha256": "e476335e4e443a93f3c6a2eea512758db3afbbc3bc7b0fcf98546358a9da92a1",
+   "url": "https://www.cdc.gov/han/2024/han00512.html"
+  },
+  "han_00513.html": {
+   "bytes": 101721,
+   "sha256": "83d7f37f25736e2827e927575e60c2e2505876c325143ad37baee114ca641eab",
+   "url": "https://www.cdc.gov/han/2024/han00513.html"
+  },
+  "han_00514.html": {
+   "bytes": 99930,
+   "sha256": "facfe5846a5b59cd9d1501263b700473a65a07cc0478163ec438fe61a11acc4f",
+   "url": "https://www.cdc.gov/han/2024/han00514.html"
+  },
+  "han_00515.html": {
+   "bytes": 104539,
+   "sha256": "103acd6543665dccd8b2c4c7c54e4d4f3e5dcfbc4ae5f3560b08268c40013845",
+   "url": "https://www.cdc.gov/han/2024/han00515.html"
+  },
+  "han_00516.html": {
+   "bytes": 104059,
+   "sha256": "7c2d7d7da51866945686acc80edac069870ecccff3aced532ca7674b9967bf1e",
+   "url": "https://www.cdc.gov/han/2024/han00516.html"
+  },
+  "han_00517.html": {
+   "bytes": 106059,
+   "sha256": "0f6e6ed3bcbc4afcd3f178c841ad5b9a4dab7167ccf875b0b0976b009d607736",
+   "url": "https://www.cdc.gov/han/2024/han00517.html"
+  },
+  "han_00518.html": {
+   "bytes": 105729,
+   "sha256": "7c1da5e7064bba57d513e2ac6e57bd4588c23e638026d5e34f75d59bc45b4d88",
+   "url": "https://www.cdc.gov/han/2024/han00518.html"
+  },
+  "han_00519.html": {
+   "bytes": 110749,
+   "sha256": "f980ac0e40794586bdba7ecbc2240d5e5018e2d903416323a6cac3ff73e8179b",
+   "url": "https://www.cdc.gov/han/2024/han00519.html"
+  },
+  "han_00520.html": {
+   "bytes": 58492,
+   "sha256": "888df49e389d2971447178d735d1e3614f5e3dc7349d78b9e672be82baf3733e",
+   "url": "https://www.cdc.gov/han/php/notices/han00520.html"
+  },
+  "han_00521.html": {
+   "bytes": 69812,
+   "sha256": "2a2809b0f339fc09411ea675af6078c0d363e25d9f15fd0d6f1a807963675884",
+   "url": "https://www.cdc.gov/han/php/notices/han00521.html"
+  },
+  "han_00522.html": {
+   "bytes": 62993,
+   "sha256": "a285eedfd7beee9bce0e9453fbefdbc84bec29fe850796c4e5bb73211572d748",
+   "url": "https://www.cdc.gov/han/php/notices/han00522.html"
+  },
+  "han_00523.html": {
+   "bytes": 68314,
+   "sha256": "0464fc733be36afd421616e92f45d49b33e2a63d4b9961e73076b4f46d8a0113",
+   "url": "https://www.cdc.gov/han/php/notices/han00523.html"
+  },
+  "han_00524.html": {
+   "bytes": 72408,
+   "sha256": "34e954f640751664a2dd79bb5e91c110c9aada8d563b43bf036d46b9d2409a08",
+   "url": "https://www.cdc.gov/han/php/notices/han00524.html"
+  },
+  "han_00525.html": {
+   "bytes": 72682,
+   "sha256": "d6cb75e65f3b4ae282e29d49ade3c682aa7cb2414bb29f839e60130757e4849b",
+   "url": "https://www.cdc.gov/han/php/notices/han00525.html"
+  },
+  "han_00526.html": {
+   "bytes": 78115,
+   "sha256": "7d58aa10d83119ea9fa885f7298c1421bf8ce4bee273451ad78e3fff7cfd123a",
+   "url": "https://www.cdc.gov/han/php/notices/han00526.html"
+  },
+  "han_00527.html": {
+   "bytes": 76125,
+   "sha256": "1b70a1306640019dc53a9500af017968be759833878480209e70bb061607badc",
+   "url": "https://www.cdc.gov/han/php/notices/han00527.html"
+  },
+  "han_00528.html": {
+   "bytes": 56545,
+   "sha256": "d5b76a716f77e66c4c48ff6720b7227aaee7e8e3ce621f330585833d81b84656",
+   "url": "https://www.cdc.gov/han/php/notices/han00528.html"
+  },
+  "han_00529.html": {
+   "bytes": 52596,
+   "sha256": "42cd181bd4b8a290097ce9e83809dc68587ad7a681cdc44621743cd34d71560f",
+   "url": "https://www.cdc.gov/han/php/notices/han00529.html"
+  },
+  "han_00530.html": {
+   "bytes": 73989,
+   "sha256": "8be3a13790b36ec7ba697ede8bf37bdda6eeddd7d7762f2f3fd6d3d4d05e642c",
+   "url": "https://www.cdc.gov/han/php/notices/han00530.html"
+  },
+  "han_00531.html": {
+   "bytes": 54758,
+   "sha256": "194f028994eca27a72ad014abf0764f6f18686f1e75d5875a48de29fc42b68dd",
+   "url": "https://www.cdc.gov/han/php/notices/han00531.html"
+  },
+  "han_00532.html": {
+   "bytes": 60093,
+   "sha256": "155812c1b6eeb50bddabffe1d456f78ac1e3fe6fdcdb788a4dda8d30d43b99ae",
+   "url": "https://www.cdc.gov/han/php/notices/han00532.html"
+  },
+  "han_00533.html": {
+   "bytes": 66715,
+   "sha256": "92a5015fe777aae3d9ead77a66adb28f81f86f2059feebeeb9620168f5460385",
+   "url": "https://www.cdc.gov/han/php/notices/han00533.html"
+  },
+  "han_00534.html": {
+   "bytes": 71351,
+   "sha256": "0841ffd1f8652fae75c1537883c66ec13d49726da95852b10c0eff32613a3e24",
+   "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+  },
+  "han_sitemap.xml": {
+   "bytes": 12131,
+   "sha256": "f7e2d94f4f1ac104e262262c6bfb5b4da1bdf2a90f100f95037ecf459d5d0d5d",
+   "url": "https://www.cdc.gov/han/wcms-auto-sitemap.xml"
+  },
+  "nors_agg.json": {
+   "bytes": 85,
+   "sha256": "50f9abae72b7a47c5ea16679ac33de37b4b12d2fb5f265283ed697f53d93ae1f",
+   "url": "https://data.cdc.gov/resource/5xkq-dg7x.json?%24select=count%28%2A%29+as+n%2C+min%28year%29+as+y0%2C+max%28year%29+as+y1%2C+sum%28illnesses%29+as+ill%2C+sum%28deaths%29+as+dead%2C+sum%28hospitalizations%29+as+hosp"
+  },
+  "nors_etiology.json": {
+   "bytes": 548,
+   "sha256": "dca09d9195f8bedf1f29076d550c33698b911ac02033b1716c0bfd3294d2e9fd",
+   "url": "https://data.cdc.gov/resource/5xkq-dg7x.json?%24select=etiology%2C+count%28%2A%29+as+n&%24group=etiology&%24order=n+desc&%24limit=12"
+  },
+  "nors_meta.json": {
+   "bytes": 39828,
+   "sha256": "6e14fd7c49c5747710861b75420f9b52faa1e4128d1b77f789ef6990cb502d04",
+   "url": "https://data.cdc.gov/api/views/5xkq-dg7x.json"
+  },
+  "nors_mode.json": {
+   "bytes": 302,
+   "sha256": "5da18ef5bf9d8cad3b9c074942944360426ba13a679f28a32744344b27683fa6",
+   "url": "https://data.cdc.gov/resource/5xkq-dg7x.json?%24select=primary_mode%2C+count%28%2A%29+as+n&%24group=primary_mode&%24order=n+desc"
+  },
+  "nors_rows.json": {
+   "bytes": 7650,
+   "sha256": "416d8692ce9226b6a659d1bb3e74c5a34fd30c3540541800fe7fbbda1446fe77",
+   "url": "https://data.cdc.gov/resource/5xkq-dg7x.json?%24limit=25&%24order=year+desc"
+  },
+  "nors_year.json": {
+   "bytes": 1431,
+   "sha256": "280d66d97a0e2195799acecadc188b15f38d7b03c6846f67cdfdc1b04c093d76",
+   "url": "https://data.cdc.gov/resource/5xkq-dg7x.json?%24select=year%2C+count%28%2A%29+as+n&%24group=year&%24order=year"
+  },
+  "paho_alerts.html": {
+   "bytes": 96833,
+   "sha256": "20a221925a39b9592a1da476ca37b8754721fb06ca18432c34aba590eb387469",
+   "url": "https://www.paho.org/en/epidemiological-alerts-and-updates"
+  },
+  "paho_terms.html": {
+   "bytes": 53282,
+   "sha256": "3829ae76710ed23d527f924007023332e6c62724bb0421c2ab32f1cfa39734a5",
+   "url": "https://www.paho.org/en/terms-and-conditions-use-site"
+  },
+  "paho_yf_alert.pdf": {
+   "bytes": 1320129,
+   "sha256": "509e96f10d7439a72de5a4c4599c13a1691efee8e7ab6367bfffce1faafaa0d1",
+   "url": "https://www.paho.org/sites/default/files/2026/12/10dec2026pheyellowfeveralertfinalen0.pdf"
+  },
+  "ukhsa_a-third-of-birthing-women-vaccinated-in-the-first-month-of-rsv-offer.json": {
+   "bytes": 15283,
+   "sha256": "8aae185600c4190f8f72c244e0c933255cdfe34302d4d0bec5ac4c5916b61c4a",
+   "url": "https://www.gov.uk/api/content/government/news/a-third-of-birthing-women-vaccinated-in-the-first-month-of-rsv-offer"
+  },
+  "ukhsa_ai-sleep-data-could-provide-one-week-early-warning-of-flu-and-covid-19.json": {
+   "bytes": 15610,
+   "sha256": "52e8235d1ead9cce21d43635fdaab6322ebf892e5e8879643325621c99a0159e",
+   "url": "https://www.gov.uk/api/content/government/news/ai-sleep-data-could-provide-one-week-early-warning-of-flu-and-covid-19"
+  },
+  "ukhsa_all-children-aged-1-to-9-in-london-to-be-offered-a-dose-of-polio-vaccine.json": {
+   "bytes": 15103,
+   "sha256": "6a3a1bd59d8dbc2c913e10e927e478fd69531518530067a4603c15db82ce16d3",
+   "url": "https://www.gov.uk/api/content/government/news/all-children-aged-1-to-9-in-london-to-be-offered-a-dose-of-polio-vaccine"
+  },
+  "ukhsa_all_news.json": {
+   "bytes": 109944,
+   "sha256": "76541404c5aa16b9de21e34d6f8bad1b93ac4c4eade004f63bb4efcd31e5348c",
+   "url": "https://www.gov.uk/api/search.json?filter_organisations=uk-health-security-agency&filter_content_store_document_type=news_story&count=500&order=-public_timestamp&fields=title%2Clink%2Cpublic_timestamp%2Cdescription"
+  },
+  "ukhsa_antibiotics-and-menb-vaccination-to-be-offered-to-young-people-in-dorset.json": {
+   "bytes": 18439,
+   "sha256": "122c1beb6e1f876d670f2fdedd2cbf05a8a8e8e507216dab0a0c04112c7d7776",
+   "url": "https://www.gov.uk/api/content/government/news/antibiotics-and-menb-vaccination-to-be-offered-to-young-people-in-dorset"
+  },
+  "ukhsa_cases-of-invasive-meningococcal-disease-confirmed-in-kent.json": {
+   "bytes": 45447,
+   "sha256": "52798410ecced33f335ebd4b0026816167a4cdb3ca72cfbb973b95a0e8bb767f",
+   "url": "https://www.gov.uk/api/content/government/news/cases-of-invasive-meningococcal-disease-confirmed-in-kent"
+  },
+  "ukhsa_cases-of-salmonella-and-campylobacter-highest-in-a-decade.json": {
+   "bytes": 19332,
+   "sha256": "c4a80db3d268800f351c38c0c7330843c5d9030bff32ea4dbaa515614fc7354f",
+   "url": "https://www.gov.uk/api/content/government/news/cases-of-salmonella-and-campylobacter-highest-in-a-decade"
+  },
+  "ukhsa_changes-to-covid-19-testing-in-england-from-1-april.json": {
+   "bytes": 13383,
+   "sha256": "99f9fef37d6fed3e874e877159a06a9e758e917eb8aebb52da2a537dec0dfedf",
+   "url": "https://www.gov.uk/api/content/government/news/changes-to-covid-19-testing-in-england-from-1-april"
+  },
+  "ukhsa_cluster-of-meningitis-cases-in-south-east-london.json": {
+   "bytes": 16359,
+   "sha256": "bfe556b92f88e99c22d11163660dad9256e5ce29cb65c76d68d25db92bded960",
+   "url": "https://www.gov.uk/api/content/government/news/cluster-of-meningitis-cases-in-south-east-london"
+  },
+  "ukhsa_covid-19-daily-dashboard-amended-to-include-reinfections.json": {
+   "bytes": 10738,
+   "sha256": "d946a9d4ee1127d0cffc12ea5bc5907f2e72cf3fffb0bd5d8dff9ec8ca52a456",
+   "url": "https://www.gov.uk/api/content/government/news/covid-19-daily-dashboard-amended-to-include-reinfections"
+  },
+  "ukhsa_covid-19-variants-identified-in-the-uk-latest-update.json": {
+   "bytes": 123718,
+   "sha256": "bd6a1ed1631e05082ee31a8b537672965147362ab6e8176cb05ae4a477b16197",
+   "url": "https://www.gov.uk/api/content/government/news/covid-19-variants-identified-in-the-uk-latest-update"
+  },
+  "ukhsa_ebola-outbreak-uk-public-health-rapid-support-team-deploys-to-drc.json": {
+   "bytes": 23991,
+   "sha256": "6c80bd941d259d7e923b4914f0130ce4ea1139fb88d972a716aaf4099b4569f1",
+   "url": "https://www.gov.uk/api/content/government/news/ebola-outbreak-uk-public-health-rapid-support-team-deploys-to-drc"
+  },
+  "ukhsa_extra-covid-19-support-deployed-to-parts-of-the-east-of-england.json": {
+   "bytes": 11091,
+   "sha256": "d400dd2634cb17862aac071ae0a04ede9e3ca8bb87ff0843b91c9b96020adbe4",
+   "url": "https://www.gov.uk/api/content/government/news/extra-covid-19-support-deployed-to-parts-of-the-east-of-england"
+  },
+  "ukhsa_flu-and-covid-19-surveillance-report-published.json": {
+   "bytes": 688004,
+   "sha256": "f76d0a0e0f6f11925df2b6f105ca96014f826f04f7a6f0f9651a19c2c6957f19",
+   "url": "https://www.gov.uk/api/content/government/news/flu-and-covid-19-surveillance-report-published"
+  },
+  "ukhsa_flu-and-covid-19-surveillance-reports-bulletin-2025.json": {
+   "bytes": 140220,
+   "sha256": "a47a92a27ab7b686ee54fb48b721da6986fcf2a46b82551ac025eabc0eb0ba92",
+   "url": "https://www.gov.uk/api/content/government/news/flu-and-covid-19-surveillance-reports-bulletin-2025"
+  },
+  "ukhsa_how-to-apply-for-ukhsa-mpox-and-sexual-health-fund.json": {
+   "bytes": 10018,
+   "sha256": "29709ad72092952c85ae9c9880534828c14e96da93e307c83fdf933b2cb6ea90",
+   "url": "https://www.gov.uk/api/content/government/news/how-to-apply-for-ukhsa-mpox-and-sexual-health-fund"
+  },
+  "ukhsa_human-case-of-avian-flu-detected-in-england.json": {
+   "bytes": 13563,
+   "sha256": "c14d51f4c346ebf328d935c47959162943119a889b7a2594f829bee11063656b",
+   "url": "https://www.gov.uk/api/content/government/news/human-case-of-avian-flu-detected-in-england"
+  },
+  "ukhsa_imported-dengue-cases-reach-record-high.json": {
+   "bytes": 16401,
+   "sha256": "7cbd3d75be22390589c6b9dc4b0ac2de8d1a968a287f19f4a664192c8bcd59ea",
+   "url": "https://www.gov.uk/api/content/government/news/imported-dengue-cases-reach-record-high"
+  },
+  "ukhsa_increase-in-drug-resistant-shigella-cases-among-gay-and-bisexual-men.json": {
+   "bytes": 13984,
+   "sha256": "a4f1fc523ddc667e22e86c88bf4d86c4f71a0e81e4b42838b76d113d0b6ae63c",
+   "url": "https://www.gov.uk/api/content/government/news/increase-in-drug-resistant-shigella-cases-among-gay-and-bisexual-men"
+  },
+  "ukhsa_jcvi-provides-interim-advice-on-an-autumn-covid-19-booster-programme.json": {
+   "bytes": 11951,
+   "sha256": "e95ca55e8eeccec7112a3a5d14050e97afb600b6b26d2f2cc9db2f84bee665d8",
+   "url": "https://www.gov.uk/api/content/government/news/jcvi-provides-interim-advice-on-an-autumn-covid-19-booster-programme"
+  },
+  "ukhsa_latest-data-shows-measles-cases-remain-high.json": {
+   "bytes": 17518,
+   "sha256": "c931dd3d1424d4b42221620772573435b637cf64f0370f97a2d121ad91f7e444",
+   "url": "https://www.gov.uk/api/content/government/news/latest-data-shows-measles-cases-remain-high"
+  },
+  "ukhsa_latest-measles-figures-published-as-two-deaths-confirmed-in-2026.json": {
+   "bytes": 14840,
+   "sha256": "a64a3f728b974cb233442f449f54ff263ae9d7b74a61cf2794f576ee023e1783",
+   "url": "https://www.gov.uk/api/content/government/news/latest-measles-figures-published-as-two-deaths-confirmed-in-2026"
+  },
+  "ukhsa_latest-measles-statistics-published.json": {
+   "bytes": 51178,
+   "sha256": "996ef9538e3791032a38dc0030959e7cc3d39596b6508e06ebf576f5166f55cc",
+   "url": "https://www.gov.uk/api/content/government/news/latest-measles-statistics-published"
+  },
+  "ukhsa_measles-outbreaks-continue-with-risk-of-holidays-causing-surge.json": {
+   "bytes": 19399,
+   "sha256": "300b9378bbf78b97c9ef7fe19c0e1290b19095b763d3da0222e7f36cff802d09",
+   "url": "https://www.gov.uk/api/content/government/news/measles-outbreaks-continue-with-risk-of-holidays-causing-surge"
+  },
+  "ukhsa_monkeypox-case-definition-updated-to-include-new-symptoms.json": {
+   "bytes": 9606,
+   "sha256": "82a5925f8adcbe13ea5255b2efae5fbd9a22b5a52064e47f1d468831c7ef21ea",
+   "url": "https://www.gov.uk/api/content/government/news/monkeypox-case-definition-updated-to-include-new-symptoms"
+  },
+  "ukhsa_monkeypox-cases-confirmed-in-england-latest-updates.json": {
+   "bytes": 96789,
+   "sha256": "5bfad1f8dafd9313c8b22782ecc044a8e44244336824d141b0c8e4a572468ea5",
+   "url": "https://www.gov.uk/api/content/government/news/monkeypox-cases-confirmed-in-england-latest-updates"
+  },
+  "ukhsa_muslim-leaders-and-ukhsa-urge-communities-to-get-winter-vaccines.json": {
+   "bytes": 14003,
+   "sha256": "dc82347ad254377e8a3413cdcd9a6979f2574ed1ebca14cc4fa7ddff54774475",
+   "url": "https://www.gov.uk/api/content/government/news/muslim-leaders-and-ukhsa-urge-communities-to-get-winter-vaccines"
+  },
+  "ukhsa_new-guidance-sets-out-how-to-live-safely-with-covid-19.json": {
+   "bytes": 16076,
+   "sha256": "c273bcd3364a93d35be33d51a670bbd180b01ef5836ceaa31c9756338f1f4831",
+   "url": "https://www.gov.uk/api/content/government/news/new-guidance-sets-out-how-to-live-safely-with-covid-19"
+  },
+  "ukhsa_new-research-reinforces-the-efficacy-of-covid-19-vaccines.json": {
+   "bytes": 11497,
+   "sha256": "97a1d18db1e91d8a8681f00bcdbbb2556e9188edaca1711c4d64ccdaa3e26229",
+   "url": "https://www.gov.uk/api/content/government/news/new-research-reinforces-the-efficacy-of-covid-19-vaccines"
+  },
+  "ukhsa_new-ukhsa-laboratory-will-define-future-pandemic-response-with-pioneering-covid-.json": {
+   "bytes": 12749,
+   "sha256": "427cbdd57d59761c8a75187ea90c1910e732196b8e536e7c5633a7c7803e1695",
+   "url": "https://www.gov.uk/api/content/government/news/new-ukhsa-laboratory-will-define-future-pandemic-response-with-pioneering-covid-19-vaccines-and-variants-research"
+  },
+  "ukhsa_newborn-icu-admissions-drop-50-in-first-full-year-of-rsv-maternal-vaccine-progra.json": {
+   "bytes": 17832,
+   "sha256": "2535bdcda21bb3157231ddb8d647baaec5b4cc31311b7667d55537ce086bd4ac",
+   "url": "https://www.gov.uk/api/content/government/news/newborn-icu-admissions-drop-50-in-first-full-year-of-rsv-maternal-vaccine-programme"
+  },
+  "ukhsa_precautionary-medical-evacuation-following-a-potential-healthcare-related-exposu.json": {
+   "bytes": 10961,
+   "sha256": "6ce3fc05fc9c99d9c0bf1e1b9ce90d4a81ada04b6290ce52bfff5a729eeba964",
+   "url": "https://www.gov.uk/api/content/government/news/precautionary-medical-evacuation-following-a-potential-healthcare-related-exposure-to-ebola"
+  },
+  "ukhsa_public-health-agencies-issue-monkeypox-guidance-to-control-transmission.json": {
+   "bytes": 18468,
+   "sha256": "5fb2887f4101793ec09d418c1af8913e624270c29c48e8044c09130c41687f5e",
+   "url": "https://www.gov.uk/api/content/government/news/public-health-agencies-issue-monkeypox-guidance-to-control-transmission"
+  },
+  "ukhsa_public-reminded-to-stay-safe-as-covid-19-england-restrictions-lift.json": {
+   "bytes": 12903,
+   "sha256": "336803b580b3e78e45867d809ecd345f64e9121129c81adf47f06830d903afa2",
+   "url": "https://www.gov.uk/api/content/government/news/public-reminded-to-stay-safe-as-covid-19-england-restrictions-lift"
+  },
+  "ukhsa_rabies-case-confirmed-following-contact-with-animal-abroad.json": {
+   "bytes": 14624,
+   "sha256": "9b8245230c2aeb9405bbb4b6fb79239a6ce2aa652c3b9036448bd93af0057118",
+   "url": "https://www.gov.uk/api/content/government/news/rabies-case-confirmed-following-contact-with-animal-abroad"
+  },
+  "ukhsa_recent-increase-in-group-b-meningococcal-disease-among-teenagers-and-young-adult.json": {
+   "bytes": 11964,
+   "sha256": "be2443074bb63944f5140aa2b2a63c68092fb8a4cff7204357b748a9ed7110cf",
+   "url": "https://www.gov.uk/api/content/government/news/recent-increase-in-group-b-meningococcal-disease-among-teenagers-and-young-adults"
+  },
+  "ukhsa_rise-in-chikungunya-cases-in-uk-travellers-returning-from-abroad.json": {
+   "bytes": 19832,
+   "sha256": "448c4476283375c33ddedc7af088a6c05ac09a466c3a11444e39362e12c23d21",
+   "url": "https://www.gov.uk/api/content/government/news/rise-in-chikungunya-cases-in-uk-travellers-returning-from-abroad"
+  },
+  "ukhsa_rise-in-hiv-diagnoses-steepest-among-heterosexual-men-and-women.json": {
+   "bytes": 15526,
+   "sha256": "836a74bc3223e5d5d067c33cab0c0511e8420a68b6a1a092aeab1e765c9c0797",
+   "url": "https://www.gov.uk/api/content/government/news/rise-in-hiv-diagnoses-steepest-among-heterosexual-men-and-women"
+  },
+  "ukhsa_rosalind-franklin-laboratory-processes-5-million-pcr-tests.json": {
+   "bytes": 10800,
+   "sha256": "c15b06c0414ffc7cada9331dde309a9a7eaf95dac36af9c1579830dd4bbe5245",
+   "url": "https://www.gov.uk/api/content/government/news/rosalind-franklin-laboratory-processes-5-million-pcr-tests"
+  },
+  "ukhsa_rsv-maternal-vaccine-cuts-baby-hospital-admissions-by-up-to-85.json": {
+   "bytes": 14660,
+   "sha256": "e7a7170dbe16e6a1a950179db56463cd75b75ebec5a5abdf96dc9adfe71f8fb4",
+   "url": "https://www.gov.uk/api/content/government/news/rsv-maternal-vaccine-cuts-baby-hospital-admissions-by-up-to-85"
+  },
+  "ukhsa_rsv-vaccine-could-reduce-antibiotic-prescribing.json": {
+   "bytes": 21626,
+   "sha256": "33a63ff75217a7836cf084b81cb6fbe4ff33007c72191e08082be4fa22ec9bc7",
+   "url": "https://www.gov.uk/api/content/government/news/rsv-vaccine-could-reduce-antibiotic-prescribing"
+  },
+  "ukhsa_rsv-vaccine-prevents-hospitalisation-in-older-people-and-newborns.json": {
+   "bytes": 17757,
+   "sha256": "79c0ba3ae2f65b68d64f6929edccde80c6156127fa41b43a2af55cc8b4879211",
+   "url": "https://www.gov.uk/api/content/government/news/rsv-vaccine-prevents-hospitalisation-in-older-people-and-newborns"
+  },
+  "ukhsa_search.json": {
+   "bytes": 77543,
+   "sha256": "edf17c4025854321585331d0f83d9ddc9db65e647acace7a5fff5880f8e38d2a",
+   "url": "https://www.gov.uk/api/search.json?filter_organisations=uk-health-security-agency&filter_content_store_document_type=news_story&q=outbreak+cases&count=200&order=-public_timestamp&fields=title%2Clink%2Cpublic_timestamp%2Cdescription"
+  },
+  "ukhsa_search_total.json": {
+   "bytes": 337,
+   "sha256": "03f8afc8a00b4895e2edc58ff47e732d002b2dcf27357a450089f387686601ea",
+   "url": "https://www.gov.uk/api/search.json?filter_organisations=uk-health-security-agency&filter_content_store_document_type=news_story&count=1&fields=public_timestamp&order=public_timestamp"
+  },
+  "ukhsa_speak-up-and-help-beat-coronavirus-covid-19.json": {
+   "bytes": 14494,
+   "sha256": "e113797fa02041aed3f2b149ea40281892b57d0d897802a65246de0915b45de8",
+   "url": "https://www.gov.uk/api/content/government/news/speak-up-and-help-beat-coronavirus-covid-19"
+  },
+  "ukhsa_students-told-to-get-up-to-date-with-vaccinations-ahead-of-freshers-week.json": {
+   "bytes": 16350,
+   "sha256": "a68d1eb64abfc39c3d08c21d5875086e05f76e916760443ec2168f9a0623aede",
+   "url": "https://www.gov.uk/api/content/government/news/students-told-to-get-up-to-date-with-vaccinations-ahead-of-freshers-week"
+  },
+  "ukhsa_students-urged-to-take-a-rapid-covid-19-test-before-end-of-half-term.json": {
+   "bytes": 13794,
+   "sha256": "5f0d6fc92b1ed9ded07e159abc6b39dcee5a31f8610ea1bf7e322d311b95da16",
+   "url": "https://www.gov.uk/api/content/government/news/students-urged-to-take-a-rapid-covid-19-test-before-end-of-half-term"
+  },
+  "ukhsa_travellers-reminded-to-protect-themselves-against-mosquito-bites.json": {
+   "bytes": 16110,
+   "sha256": "c00fbeb1de63d71cbde23b518950201068bbd36b9b5991b305ef3d38831c293f",
+   "url": "https://www.gov.uk/api/content/government/news/travellers-reminded-to-protect-themselves-against-mosquito-bites"
+  },
+  "ukhsa_travellers-reminded-to-take-precautions-to-avoid-infections-abroad-this-summer.json": {
+   "bytes": 15571,
+   "sha256": "d80d0bbca7a909c271fc652cbe3cc84af9043b0daa97e0019aa95653d0e50cd7",
+   "url": "https://www.gov.uk/api/content/government/news/travellers-reminded-to-take-precautions-to-avoid-infections-abroad-this-summer"
+  },
+  "ukhsa_uk-bolsters-support-to-tackle-mpox-and-marburg-in-central-africa.json": {
+   "bytes": 26194,
+   "sha256": "673628ef94763f0d0508296e486102dd83268c300e815b622add6b8ca2062fa1",
+   "url": "https://www.gov.uk/api/content/government/news/uk-bolsters-support-to-tackle-mpox-and-marburg-in-central-africa"
+  },
+  "ukhsa_uk-monkeypox-case-numbers-continue-to-decline.json": {
+   "bytes": 11388,
+   "sha256": "8c3c7554c7a55390ddf4e5450803c4c28658e1b4c0ae794bf40ea332e50f922e",
+   "url": "https://www.gov.uk/api/content/government/news/uk-monkeypox-case-numbers-continue-to-decline"
+  },
+  "ukhsa_uk-public-health-rapid-support-team-deploys-in-response-to-the-ebola-outbreak.json": {
+   "bytes": 18706,
+   "sha256": "1b4596d621b254538283513c84f549c2f6b8afd47dcd5469ccaa713eb2ea31b3",
+   "url": "https://www.gov.uk/api/content/government/news/uk-public-health-rapid-support-team-deploys-in-response-to-the-ebola-outbreak"
+  },
+  "ukhsa_uk-public-health-rapid-support-team-deploys-to-nigeria.json": {
+   "bytes": 18243,
+   "sha256": "7061e3317c884b08ce7beca9feaea2eb119d16d62a7000b1aed4857d3c41cf94",
+   "url": "https://www.gov.uk/api/content/government/news/uk-public-health-rapid-support-team-deploys-to-nigeria"
+  },
+  "ukhsa_ukhsa-and-ons-release-latest-winter-covid-19-infection-study-data.json": {
+   "bytes": 35844,
+   "sha256": "4007eac96409264198edab4c8b9767f808a30cf5131d59c3b372c68fc0e95ede",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-and-ons-release-latest-winter-covid-19-infection-study-data"
+  },
+  "ukhsa_ukhsa-and-university-of-oxford-scientists-uncover-genetic-changes-in-the-bacteri.json": {
+   "bytes": 21150,
+   "sha256": "3d84fa684f3faf889a5947608475a1a9626714595eb7a78c565f1090a812170f",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-and-university-of-oxford-scientists-uncover-genetic-changes-in-the-bacteria-causing-severe-kent-meningococcal-disease-outbreak"
+  },
+  "ukhsa_ukhsa-detects-first-case-of-clade-ib-mpox.json": {
+   "bytes": 41599,
+   "sha256": "52ade3de2463749f63e2301a7b935cedf8beb83f75526a210e5ce88e6e24f849",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-detects-first-case-of-clade-ib-mpox"
+  },
+  "ukhsa_ukhsa-issues-self-isolation-guidance-for-people-with-monkeypox-infection.json": {
+   "bytes": 13169,
+   "sha256": "a1d3cba96fd898876e2c616edff512aa519e0ee8a058e7eb053409b6ad649a08",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-issues-self-isolation-guidance-for-people-with-monkeypox-infection"
+  },
+  "ukhsa_ukhsa-issues-warning-over-botulism.json": {
+   "bytes": 18777,
+   "sha256": "e56ff9c1975b81804f7d255e6f2eca7e5fa285e8b6f2411c77875497767ae34a",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-issues-warning-over-botulism"
+  },
+  "ukhsa_ukhsa-launches-study-to-better-understand-covid-19-vaccine-response.json": {
+   "bytes": 13556,
+   "sha256": "6d14f0bd38a30f2eca0f5fc33ab606062aa6c96fd4d246ecc40853acb474c1e4",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-launches-study-to-better-understand-covid-19-vaccine-response"
+  },
+  "ukhsa_ukhsa-monitoring-ebola-outbreak-in-east-africa.json": {
+   "bytes": 10584,
+   "sha256": "1c2a72b947df8d702c47ea0452eb8b6cea88dc3122ce26b9a0689452a32609fd",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-monitoring-ebola-outbreak-in-east-africa"
+  },
+  "ukhsa_ukhsa-publishes-new-recommendations-for-covid-19-infection-prevention-and-contro.json": {
+   "bytes": 15076,
+   "sha256": "8afe8d065d626fa88356d15c1bdee209006346c7b0474d31419a871ac9ba315a",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-publishes-new-recommendations-for-covid-19-infection-prevention-and-control"
+  },
+  "ukhsa_ukhsa-therapeutic-technical-briefing-published.json": {
+   "bytes": 8986,
+   "sha256": "91de667703f08ca03920895fe728ee43fb734304b26269042828c03b54f92c83",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-therapeutic-technical-briefing-published"
+  },
+  "ukhsa_ukhsa-update-on-avian-influenza.json": {
+   "bytes": 18577,
+   "sha256": "6ece92ba168333dbf93ddceb7e41ff92b584b691158c45683f34782f6fdf16f7",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-update-on-avian-influenza"
+  },
+  "ukhsa_ukhsa-update-on-the-hantavirus-cruise-ship-outbreak.json": {
+   "bytes": 59165,
+   "sha256": "829dea65b4cf37dfa12dff3d0c6b5b9811132e59209976409ab1d257d228894a",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-update-on-the-hantavirus-cruise-ship-outbreak"
+  },
+  "ukhsa_ukhsa-urges-travellers-to-take-steps-to-avoid-infection-abroad.json": {
+   "bytes": 16377,
+   "sha256": "203736a2bc90e2a8210d3c32155fe7ee7465c5e9e6654f6ed1681f8da966b531",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-urges-travellers-to-take-steps-to-avoid-infection-abroad"
+  },
+  "ukhsa_ukhsa-urges-vaccination-against-respiratory-viruses-ahead-of-winter.json": {
+   "bytes": 13672,
+   "sha256": "956a849f4f36f5a1ad0824e513323e04c96adaa399c91892a59b7c099a0b4df3",
+   "url": "https://www.gov.uk/api/content/government/news/ukhsa-urges-vaccination-against-respiratory-viruses-ahead-of-winter"
+  },
+  "ukhsa_update-to-infection-prevention-control-guidance-to-include-seasonal-respiratory-.json": {
+   "bytes": 12728,
+   "sha256": "696868aa216d463f6004bdf9920951b94265bae790b73ad4165afb5b79223e17",
+   "url": "https://www.gov.uk/api/content/government/news/update-to-infection-prevention-control-guidance-to-include-seasonal-respiratory-infections"
+  },
+  "ukhsa_vaccine-schedule-change-helps-protect-babies-earlier-against-meningitis-b.json": {
+   "bytes": 18070,
+   "sha256": "c6579bebe0015feb5c0bc82e486c63d8e48cb67b141c0ddd9263347f7ffadc31",
+   "url": "https://www.gov.uk/api/content/government/news/vaccine-schedule-change-helps-protect-babies-earlier-against-meningitis-b"
+  },
+  "ukhsa_vaccine-taskforce-to-merge-with-uk-health-security-agency-and-ols.json": {
+   "bytes": 31162,
+   "sha256": "4a63384ea42d236bf7a87bc7062c3b42dbbd53a05d57faa946f5060fd8ad4535",
+   "url": "https://www.gov.uk/api/content/government/news/vaccine-taskforce-to-merge-with-uk-health-security-agency-and-ols"
+  },
+  "ukhsa_who-declares-mpox-outbreak-a-public-health-emergency-of-international-concern.json": {
+   "bytes": 13059,
+   "sha256": "9eb3981b406eeff6ca4870d24f7e540245254ab2e6334977f6cb1740a0a63b3b",
+   "url": "https://www.gov.uk/api/content/government/news/who-declares-mpox-outbreak-a-public-health-emergency-of-international-concern"
+  },
+  "ukhsa_whole-genome-sequencing-service-launched-to-tackle-hepatitis-c.json": {
+   "bytes": 15909,
+   "sha256": "8d311d67ca47a30fa15f785ccb5e1a8942d7c01e2b679a8c0022ee969f3202b4",
+   "url": "https://www.gov.uk/api/content/government/news/whole-genome-sequencing-service-launched-to-tackle-hepatitis-c"
+  },
+  "who_copyright_notice.html": {
+   "bytes": 178385,
+   "sha256": "6ecd05fa57a7521772115952acbc1c846671a2b016bf4d12051f95113496de26",
+   "url": "https://www.who.int/about/policies/copyright-notice"
+  },
+  "who_don_0.json": {
+   "bytes": 2527909,
+   "sha256": "efd259623c612f730f22e327353dda514f7aa56893041589bdbfdd6c25d18141",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=0"
+  },
+  "who_don_100.json": {
+   "bytes": 2361065,
+   "sha256": "a6d1aa311e1ac95b2ba12e35d9ce3ef7858c6bb07227f5e882b1f2e477a6abd8",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=100"
+  },
+  "who_don_1000.json": {
+   "bytes": 617804,
+   "sha256": "a012bc90b202927a326bf0a56d929d2c8f2fba83aa8ba8eb83dc41ae0f4e2205",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1000"
+  },
+  "who_don_1100.json": {
+   "bytes": 497440,
+   "sha256": "9605ed44d3a95e9b32a7bb0c5b82547574bf35b766bee3592582693b23832faf",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1100"
+  },
+  "who_don_1200.json": {
+   "bytes": 366935,
+   "sha256": "c9c917fadfd5105695b1b70de4683ced65091be95f47779695f0b893bc6c8ddd",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1200"
+  },
+  "who_don_1300.json": {
+   "bytes": 262282,
+   "sha256": "2d3301130e273cba8c0261b2bdba440cb7a5d0e386d37f523f4ad25ae992b1a5",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1300"
+  },
+  "who_don_1400.json": {
+   "bytes": 354743,
+   "sha256": "b3112fb63c28f3ec6654eb65d1e8342745471065d9530ac22d0f2466efdbee87",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1400"
+  },
+  "who_don_1500.json": {
+   "bytes": 1180657,
+   "sha256": "9945dabb756a9ef5b6d057f331e280468ac592cdfee5299491d2a235032ed74d",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1500"
+  },
+  "who_don_1600.json": {
+   "bytes": 394456,
+   "sha256": "4e116c2e3e5a7fce97c986c52ebe822ee5a84691851b277d63808b56bc28cff8",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1600"
+  },
+  "who_don_1700.json": {
+   "bytes": 200801,
+   "sha256": "02019346c9130b9c713447ccecfdcc231a61423fc56b1145e8076d067c2e1b59",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1700"
+  },
+  "who_don_1800.json": {
+   "bytes": 188933,
+   "sha256": "8ed1e34b55a5b72a0bf715824257716810c3e13d20d4200e6ec51c6ea48e7108",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1800"
+  },
+  "who_don_1900.json": {
+   "bytes": 227416,
+   "sha256": "dccc4e1fcb57705f641665c9ef96c13e07a0e28753c9f4031d2f3addadf07b14",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=1900"
+  },
+  "who_don_200.json": {
+   "bytes": 1559304,
+   "sha256": "2d409a54ba81c45673a0d9c10036cc73f41eca48518d76169911679c633a4c0b",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=200"
+  },
+  "who_don_2000.json": {
+   "bytes": 220837,
+   "sha256": "97b9667ca9261c2f2d056cf0c699fde8097c1653c15e128d6797dc9d4be834a5",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2000"
+  },
+  "who_don_2100.json": {
+   "bytes": 233145,
+   "sha256": "53f7724d3b0a3457f1e14eca25236bac7c52bdad0d5eae93d60228cc9b2db18e",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2100"
+  },
+  "who_don_2200.json": {
+   "bytes": 280073,
+   "sha256": "cf60ae3420a7edc023355d8fac017c411a575234e31de150b0601caa87bf7ccc",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2200"
+  },
+  "who_don_2300.json": {
+   "bytes": 368709,
+   "sha256": "b09484ec891a4982465e2afdd8752849af0c11491a13daac39bcde96bdfdd290",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2300"
+  },
+  "who_don_2400.json": {
+   "bytes": 437578,
+   "sha256": "f4d599c15bb6dfbb1a90597ea5eba332d793348637677f8feafd33a636718cdb",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2400"
+  },
+  "who_don_2500.json": {
+   "bytes": 170303,
+   "sha256": "15a27f8e0fb3cc42c1aee25d13dee4df4c4988c60c4d9b09fc6ab91cc4c57836",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2500"
+  },
+  "who_don_2600.json": {
+   "bytes": 193393,
+   "sha256": "cdffcc257a0e884aafb6b1d763dea8f36d6d1407de3d0f7f9604a2a6ccf7ff71",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2600"
+  },
+  "who_don_2700.json": {
+   "bytes": 181230,
+   "sha256": "c428206cc3816db922967ff99698d92a26ac5f1a8077f7e71a60fd07f567d7b3",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2700"
+  },
+  "who_don_2800.json": {
+   "bytes": 206854,
+   "sha256": "bfa10213d82d3a61996e42876192e97366dc9d954ebc790f3e767916e5e07eab",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2800"
+  },
+  "who_don_2900.json": {
+   "bytes": 203433,
+   "sha256": "74892a1f92b843a6075fb1b0d018a3491140f0192a1597f231cede34b8922d9e",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=2900"
+  },
+  "who_don_300.json": {
+   "bytes": 874545,
+   "sha256": "77891b508f80bfc4cb95d4389b927bf9401f6466abbca599cb0e393df07c44fc",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=300"
+  },
+  "who_don_3000.json": {
+   "bytes": 193293,
+   "sha256": "229b79e73be3ec17096a6cbdbd5197aaccd76d24bf3130719988df249806c34d",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=3000"
+  },
+  "who_don_3100.json": {
+   "bytes": 169188,
+   "sha256": "b5c7a5b3d2bfed6d33f11f7e87b89ae3026d17bc6e2b9a0f17b347862b0a1f7b",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=3100"
+  },
+  "who_don_3200.json": {
+   "bytes": 19937,
+   "sha256": "4f7d90622f1202ec546ce5473a8973ebb09705976996c8ab6011968f5f6608e9",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=3200"
+  },
+  "who_don_3300.json": {
+   "bytes": 89,
+   "sha256": "a8aef056eee7225cc9f6abfd9a563db2f533bd00828d1080ba38f9376db6280e",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=3300"
+  },
+  "who_don_400.json": {
+   "bytes": 964919,
+   "sha256": "876b9e904a444185ab1c86c11c8e09f05265376c21af2a8b49f123fd57fa4cdd",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=400"
+  },
+  "who_don_500.json": {
+   "bytes": 882887,
+   "sha256": "a5f5cb2a88ad054d1ac58879e4fa9d0aa0c981553d5d6d22ae4494a5b0e20020",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=500"
+  },
+  "who_don_600.json": {
+   "bytes": 667271,
+   "sha256": "cc3b5cc421937ba19da055588532f90c237b98e09118dfbc304938e8b40f156f",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=600"
+  },
+  "who_don_700.json": {
+   "bytes": 581717,
+   "sha256": "79be7b51272d826761ecc545470bf2bc413ece71b0c2bf2f846ddf8ced6aa4d7",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=700"
+  },
+  "who_don_800.json": {
+   "bytes": 523824,
+   "sha256": "50a254095930a49714601f5b81a60a9299c22844a32944c1bfb1787cda45a93d",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=800"
+  },
+  "who_don_900.json": {
+   "bytes": 528100,
+   "sha256": "63aaac0ec8ca0ae03115a8cab74ae7f95d4de979a2253fcc6623f04decc144aa",
+   "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&%24orderby=PublicationDateAndTime+desc&%24top=100&%24skip=900"
+  }
+ },
+ "govuk_terms": {
+  "bytes": 80624,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Using GOV.UK content Most content on GOV.UK is subject to Crown copyright protection and is published under the Open Government Licence ( OGL ), which also sets out which content is exempt."
+  ],
+  "quotes": {
+   "Most content on GOV.UK is subject to Crown copyright protection and is published under the Open Government Licence ( OGL ), which also sets out which content is exempt.": true
+  },
+  "url": "https://www.gov.uk/help/terms-conditions"
+ },
+ "join_han_ukhsa": {
+  "han_with_a_pair": 10,
+  "han_with_disease": 39,
+  "handcheck": "outbk_handcheck.json (verdicts from reading both texts)",
+  "pair_list": [
+   {
+    "days_apart": 7,
+    "han": "00503",
+    "han_countries": [],
+    "han_date": "2023-12-14",
+    "han_title": "Urgent Need to Increase Immunization Coverage for Influenza, COVID-19, and RSV and Use of Authorized/Approved Therapeutics in the Setting of Increased Respiratory Disease Activity During the 2023 – 2024 Winter Season",
+    "shared_country": [],
+    "shared_disease": [
+     "covid-19"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": false,
+    "ukhsa_first_published": "2023-12-21",
+    "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-and-ons-release-latest-winter-covid-19-infection-study-data",
+    "ukhsa_title": "UKHSA and ONS release latest Winter COVID-19 Infection Study Data"
+   },
+   {
+    "days_apart": 8,
+    "han": "00513",
+    "han_countries": [
+     "Burundi",
+     "Congo",
+     "Democratic Republic of the Congo",
+     "Rwanda",
+     "Uganda"
+    ],
+    "han_date": "2024-08-07",
+    "han_title": "Mpox Caused by Human-to-Human Transmission of Monkeypox Virus in the Democratic Republic of the Congo with Spread to Neighboring Countries",
+    "shared_country": [
+     "Democratic Republic of the Congo"
+    ],
+    "shared_disease": [
+     "mpox"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2024-08-15",
+    "ukhsa_link": "https://www.gov.uk/government/news/who-declares-mpox-outbreak-a-public-health-emergency-of-international-concern",
+    "ukhsa_title": "WHO declares mpox outbreak a public health emergency of international concern"
+   },
+   {
+    "days_apart": 37,
+    "han": "00516",
+    "han_countries": [
+     "Democratic Republic of the Congo"
+    ],
+    "han_date": "2024-09-23",
+    "han_title": "Prevention Strategies for Mpox, including Vaccinating People at Risk via Sexual Exposure, for U.S. Travelers Visiting Countries with Clade I Mpox Outbreaks",
+    "shared_country": [],
+    "shared_disease": [
+     "mpox"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2024-10-30",
+    "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-detects-first-case-of-clade-ib-mpox",
+    "ukhsa_title": "New mpox strain identified in England"
+   },
+   {
+    "days_apart": 23,
+    "han": "00516",
+    "han_countries": [
+     "Democratic Republic of the Congo"
+    ],
+    "han_date": "2024-09-23",
+    "han_title": "Prevention Strategies for Mpox, including Vaccinating People at Risk via Sexual Exposure, for U.S. Travelers Visiting Countries with Clade I Mpox Outbreaks",
+    "shared_country": [],
+    "shared_disease": [
+     "mpox"
+    ],
+    "ukhsa_cites_cdc": true,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2024-10-16",
+    "ukhsa_link": "https://www.gov.uk/government/news/uk-bolsters-support-to-tackle-mpox-and-marburg-in-central-africa",
+    "ukhsa_title": "UK bolsters support to tackle mpox and Marburg in central Africa"
+   },
+   {
+    "days_apart": -39,
+    "han": "00516",
+    "han_countries": [
+     "Democratic Republic of the Congo"
+    ],
+    "han_date": "2024-09-23",
+    "han_title": "Prevention Strategies for Mpox, including Vaccinating People at Risk via Sexual Exposure, for U.S. Travelers Visiting Countries with Clade I Mpox Outbreaks",
+    "shared_country": [
+     "Democratic Republic of the Congo"
+    ],
+    "shared_disease": [
+     "mpox"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2024-08-15",
+    "ukhsa_link": "https://www.gov.uk/government/news/who-declares-mpox-outbreak-a-public-health-emergency-of-international-concern",
+    "ukhsa_title": "WHO declares mpox outbreak a public health emergency of international concern"
+   },
+   {
+    "days_apart": 13,
+    "han": "00517",
+    "han_countries": [
+     "Rwanda"
+    ],
+    "han_date": "2024-10-03",
+    "han_title": "First Marburg Virus Disease Outbreak in the Republic of Rwanda",
+    "shared_country": [
+     "Rwanda"
+    ],
+    "shared_disease": [
+     "marburg"
+    ],
+    "ukhsa_cites_cdc": true,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2024-10-16",
+    "ukhsa_link": "https://www.gov.uk/government/news/uk-bolsters-support-to-tackle-mpox-and-marburg-in-central-africa",
+    "ukhsa_title": "UK bolsters support to tackle mpox and Marburg in central Africa"
+   },
+   {
+    "days_apart": -19,
+    "han": "00519",
+    "han_countries": [],
+    "han_date": "2024-11-18",
+    "han_title": "First Case of Clade I Monkeypox Diagnosed in the United States",
+    "shared_country": [],
+    "shared_disease": [
+     "mpox"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2024-10-30",
+    "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-detects-first-case-of-clade-ib-mpox",
+    "ukhsa_title": "New mpox strain identified in England"
+   },
+   {
+    "days_apart": -33,
+    "han": "00519",
+    "han_countries": [],
+    "han_date": "2024-11-18",
+    "han_title": "First Case of Clade I Monkeypox Diagnosed in the United States",
+    "shared_country": [],
+    "shared_disease": [
+     "mpox"
+    ],
+    "ukhsa_cites_cdc": true,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2024-10-16",
+    "ukhsa_link": "https://www.gov.uk/government/news/uk-bolsters-support-to-tackle-mpox-and-marburg-in-central-africa",
+    "ukhsa_title": "UK bolsters support to tackle mpox and Marburg in central Africa"
+   },
+   {
+    "days_apart": 11,
+    "han": "00520",
+    "han_countries": [],
+    "han_date": "2025-01-16",
+    "han_title": "Accelerated Subtyping of Influenza A in Hospitalized Patients",
+    "shared_country": [],
+    "shared_disease": [
+     "avian influenza"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": false,
+    "ukhsa_first_published": "2025-01-27",
+    "ukhsa_link": "https://www.gov.uk/government/news/human-case-of-avian-flu-detected-in-england",
+    "ukhsa_title": "Human case of avian flu detected in England"
+   },
+   {
+    "days_apart": 9,
+    "han": "00523",
+    "han_countries": [],
+    "han_date": "2025-03-18",
+    "han_title": "Ongoing Risk of Dengue Virus Infections and Updated Testing Recommendations in the United States",
+    "shared_country": [],
+    "shared_disease": [
+     "dengue"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2025-03-27",
+    "ukhsa_link": "https://www.gov.uk/government/news/imported-dengue-cases-reach-record-high",
+    "ukhsa_title": "Imported dengue cases reach record high"
+   },
+   {
+    "days_apart": -3,
+    "han": "00528",
+    "han_countries": [],
+    "han_date": "2026-05-09",
+    "han_title": "2026 Multi-country Hantavirus Cluster Linked to Cruise Ship",
+    "shared_country": [],
+    "shared_disease": [
+     "hantavirus"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2026-05-06",
+    "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-update-on-the-hantavirus-cruise-ship-outbreak",
+    "ukhsa_title": "UKHSA update on the hantavirus cruise ship outbreak"
+   },
+   {
+    "days_apart": -12,
+    "han": "00529",
+    "han_countries": [],
+    "han_date": "2026-05-18",
+    "han_title": "2026 Hantavirus Outbreak: Testing for Potential Infection",
+    "shared_country": [],
+    "shared_disease": [
+     "hantavirus"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2026-05-06",
+    "ukhsa_link": "https://www.gov.uk/government/news/ukhsa-update-on-the-hantavirus-cruise-ship-outbreak",
+    "ukhsa_title": "UKHSA update on the hantavirus cruise ship outbreak"
+   },
+   {
+    "days_apart": 28,
+    "han": "00530",
+    "han_countries": [
+     "Democratic Republic of the Congo",
+     "Uganda"
+    ],
+    "han_date": "2026-05-19",
+    "han_title": "Ebola Disease Outbreak in the Democratic Republic of the Congo and Uganda",
+    "shared_country": [],
+    "shared_disease": [
+     "ebola"
+    ],
+    "ukhsa_cites_cdc": false,
+    "ukhsa_cites_who": true,
+    "ukhsa_first_published": "2026-06-16",
+    "ukhsa_link": "https://www.gov.uk/government/news/uk-public-health-rapid-support-team-deploys-in-response-to-the-ebola-outbreak",
+    "ukhsa_title": "UK Public Health Rapid Support Team deploys in response to the Ebola outbreak"
+   }
+  ],
+  "paired_ukhsa_citing_cdc": 1,
+  "paired_ukhsa_citing_who": 6,
+  "pairs": 13,
+  "pairs_with_shared_non_us_uk_country": 3,
+  "rule": "HAN notice naming a disease -> UKHSA news story first published within +-45 days whose title or description names the same disease (candidate)",
+  "ukhsa_news_stories_listed": 212,
+  "ukhsa_stories_naming_a_han_disease": 64,
+  "ukhsa_with_a_pair": 8
+ },
+ "paho": {
+  "documents_on_first_page": 17,
+  "first_page_docs": [
+   "/en/documents/epidemiological-alert-collection-and-consumption-wild-mushrooms-americas-region-17",
+   "/en/documents/epidemiological-alert-dermatophilosis-dermatophilus-congolensis-9-july-2026",
+   "/en/documents/epidemiological-alert-diphtheria-americas-region-11-june-2026",
+   "/en/documents/epidemiological-alert-ebola-disease-due-bundibugyo-virus-democratic-republic-congo-and",
+   "/en/documents/epidemiological-alert-emergence-multiple-carbapenemase-producing-enterobacterales-latin",
+   "/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026"
+  ],
+  "listing": "https://www.paho.org/en/epidemiological-alerts-and-updates",
+  "sample_pdf_extraction_hits": {
+   "case_count": 1,
+   "cdc_han_mention": 0,
+   "country": 1,
+   "death_count": 1,
+   "ecdc_mention": 0,
+   "iso_date": 0,
+   "pathogen_or_disease": 1,
+   "who_don_mention": 0,
+   "who_don_url": 0,
+   "written_date": 1
+  },
+  "sample_pdf_licence_line": "© Pan American Health Organization, 2026. Some rights reserved. This work is available under license CC BY-NC-SA 3.0 IGO."
+ },
+ "paho_terms": {
+  "bytes": 53282,
+  "http_status": 200,
+  "keyword_sentences": [],
+  "quotes": {},
+  "url": "https://www.paho.org/en/terms-and-conditions-use-site"
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 249,
+  "made_this_run": 1,
+  "source_bodies": 184
+ },
+ "run_date": "2026-12-13",
+ "ukhsa": {
+  "diseases": {
+   "chikungunya": 2,
+   "covid-19": 16,
+   "dengue": 3,
+   "e. coli": 2,
+   "ebola": 4,
+   "hepatitis": 3,
+   "malaria": 2,
+   "measles": 6,
+   "meningococcal disease": 5,
+   "mpox": 8,
+   "rsv": 5,
+   "salmonella": 5
+  },
+  "news_stories_total": 212,
+  "oldest_news_story": "2017-04-04",
+  "query_outbreak_cases_total": 149,
+  "query_results_read": 149,
+  "sample20_extraction_hits": {
+   "case_count": 13,
+   "cdc_han_mention": 0,
+   "country": 14,
+   "death_count": 1,
+   "ecdc_mention": 0,
+   "iso_date": 0,
+   "pathogen_or_disease": 20,
+   "who_don_mention": 0,
+   "who_don_url": 0,
+   "written_date": 7
+  },
+  "sample20_text_length": {
+   "chars": 668198,
+   "max": 515488,
+   "median": 5194,
+   "min": 1454,
+   "n": 20
+  },
+  "sample20_titles": [
+   "Cases of Salmonella and Campylobacter highest in a decade",
+   "UKHSA and ONS release latest Winter COVID-19 Infection Study Data",
+   "Extra COVID-19 support deployed to parts of the East of England",
+   "Newborn ICU admissions drop 50% in first full year of RSV maternal vaccine programme",
+   "Whole genome sequencing service launched to tackle hepatitis C",
+   "UKHSA update on the hantavirus cruise ship outbreak",
+   "Cases of invasive meningococcal disease notified in Kent",
+   "Cluster of meningitis cases in South East London",
+   "Flu and COVID-19 surveillance reports published up to week 52 2024",
+   "All children aged 1 to 9 in London to be offered a dose of polio vaccine",
+   "Human case of avian flu detected in England",
+   "Students told to get up to date with vaccinations ahead of Freshers' Week",
+   "UKHSA update on avian influenza",
+   "UK Public Health Rapid Support Team deploys to Nigeria",
+   "Students urged to take a rapid COVID-19 test before end of half term",
+   "Rise in chikungunya cases in UK travellers returning from abroad",
+   "Vaccine schedule change helps protect babies earlier against meningitis B",
+   "Increase in drug-resistant Shigella cases among gay and bisexual men",
+   "Monkeypox case definition updated to include new symptoms",
+   "COVID-19 daily dashboard amended to include reinfections"
+  ],
+  "search": "GOV.UK search API, organisation uk-health-security-agency, document type news_story",
+  "with_named_disease": 70
+ },
+ "who_don": {
+  "api": "https://www.who.int/api/news/diseaseoutbreaknews",
+  "field_fill": {
+   "Advice": 937,
+   "Assessment": 777,
+   "Epidemiology": 244,
+   "FurtherInformation": 463,
+   "Overview": 3211,
+   "Response": 755,
+   "Summary": 619
+  },
+  "first": "2004-01-05",
+  "items": 3211,
+  "last": "2026-12-04",
+  "sample20_extraction_hits": {
+   "case_count": 17,
+   "cdc_han_mention": 0,
+   "country": 14,
+   "death_count": 11,
+   "ecdc_mention": 0,
+   "iso_date": 0,
+   "pathogen_or_disease": 18,
+   "who_don_mention": 3,
+   "who_don_url": 3,
+   "written_date": 12
+  },
+  "since_2025": 81,
+  "text_length": {
+   "chars": 12669445,
+   "max": 49445,
+   "median": 2281,
+   "min": 85,
+   "n": 3211
+  },
+  "with_don_id": 1217
+ },
+ "who_terms": {
+  "bytes": 178385,
+  "http_status": 200,
+  "keyword_sentences": [
+   "Extracts of the information in the web site may be reviewed, reproduced or translated for research or private study but not for sale or for use in conjunction with commercial purposes.",
+   "Reproduction or translation of substantial portions of the web site, or any use other than for educational or other non-commercial purposes, require explicit, prior authorization in writing."
+  ],
+  "quotes": {
+   "Extracts of the information in the web site may be reviewed, reproduced or translated for research or private study but not for sale or for use in conjunction with commercial purposes.": true
+  },
+  "url": "https://www.who.int/about/policies/copyright-notice"
+ }
+}

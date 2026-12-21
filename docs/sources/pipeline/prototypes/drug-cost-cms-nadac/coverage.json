@@ -1,0 +1,261 @@
+{
+  "key": "drug-cost-cms-nadac",
+  "parser_version": "drug-price-structuring@1",
+  "package": "packages/drug-price-structuring",
+  "golden_tests": [
+    "packages/drug-price-structuring/test/nadac.test.ts"
+  ],
+  "runner": "tooling/prototypes/drug-cost-cms-nadac.ts",
+  "command": "pnpm exec tsx tooling/prototypes/drug-cost-cms-nadac.ts <extracted>/drug-cost-cms-nadac [coverage-fields.json] --sample=30 (the 2026 table URL is the snapshot source; the archive holds all fourteen yearly tables 2013 to 2026 and First Time NADAC Rates; snapshot restored from the archive below; fourteen yearly tables nadac-2013.csv to nadac-2026.csv, 17,498,032 weekly rows, and nadac-first-time-rates.csv, 1,432 rows; about 3 min 20 s, streaming)",
+  "snapshot": {
+    "source": "https://data.medicaid.gov/api/1/datastore/query/fbb83258-11c7-47f5-8b18-5f8e79f7e704/0",
+    "retrieved": "2026-11-29",
+    "records": 17498032,
+    "archives": [
+      {
+        "bucket": "data-foundry-raw-artifacts",
+        "key": "research/pipeline/snapshots/drug-cost-cms-nadac/2026-11-29/snapshot.tar.gz",
+        "bytes": 260804933,
+        "sha256": "e17a81781dbae4586a5df2ed5589a7ce152d9317eec964bb00b89782c8821670"
+      }
+    ]
+  },
+  "errors": 0,
+  "fields": {
+    "ndc": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "ndc.package_5_4_2": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "description": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "description_trimmed_or_respaced": {
+      "hits": 1,
+      "of": 17498032
+    },
+    "nadac_per_unit": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "nadac_per_unit_above_zero": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "nadac_per_unit_verbatim": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "pricing_unit": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "effective_date": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "as_of_date": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "effective_on_or_before_as_of": {
+      "hits": 17492312,
+      "of": 17498032
+    },
+    "pharmacy_type": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "otc": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "otc_true": {
+      "hits": 1949464,
+      "of": 17498032
+    },
+    "explanation_codes": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "explanation_codes_multiple": {
+      "hits": 3941220,
+      "of": 17498032
+    },
+    "explanation_code_1.0_normalised": {
+      "hits": 9,
+      "of": 17498032
+    },
+    "rate_class": {
+      "hits": 17498032,
+      "of": 17498032
+    },
+    "corresponding_generic_nadac_per_unit": {
+      "hits": 693826,
+      "of": 17498032
+    },
+    "corresponding_generic_effective_date": {
+      "hits": 693826,
+      "of": 17498032
+    },
+    "corresponding_generic_effective_date_with_midnight_time": {
+      "hits": 80598,
+      "of": 17498032
+    },
+    "corresponding_generic_on_brand": {
+      "hits": 693826,
+      "of": 17498032
+    },
+    "pricing_unit=EA": {
+      "hits": 14581646,
+      "of": 17498032
+    },
+    "pricing_unit=GM": {
+      "hits": 1016898,
+      "of": 17498032
+    },
+    "pricing_unit=ML": {
+      "hits": 1899488,
+      "of": 17498032
+    },
+    "rate_class=G": {
+      "hits": 15826231,
+      "of": 17498032
+    },
+    "rate_class=B": {
+      "hits": 1607649,
+      "of": 17498032
+    },
+    "rate_class=B-ANDA": {
+      "hits": 61049,
+      "of": 17498032
+    },
+    "rate_class=B-BIO": {
+      "hits": 3103,
+      "of": 17498032
+    },
+    "explanation_code=1": {
+      "hits": 15278424,
+      "of": 17498032
+    },
+    "explanation_code=2": {
+      "hits": 697133,
+      "of": 17498032
+    },
+    "explanation_code=3": {
+      "hits": 76884,
+      "of": 17498032
+    },
+    "explanation_code=4": {
+      "hits": 1445591,
+      "of": 17498032
+    },
+    "explanation_code=5": {
+      "hits": 3100513,
+      "of": 17498032
+    },
+    "explanation_code=6": {
+      "hits": 1158872,
+      "of": 17498032
+    },
+    "duplicate_ndc_as_of_within_year": {
+      "hits": 0,
+      "of": 17498032
+    },
+    "first_time.drug_product": {
+      "hits": 1432,
+      "of": 1432
+    },
+    "first_time.brief_indication": {
+      "hits": 1432,
+      "of": 1432
+    },
+    "first_time.drug_class": {
+      "hits": 1432,
+      "of": 1432
+    },
+    "first_time.package_size": {
+      "hits": 1260,
+      "of": 1432
+    },
+    "first_time.billing_unit": {
+      "hits": 1432,
+      "of": 1432
+    },
+    "first_time.nadac_rate": {
+      "hits": 1432,
+      "of": 1432
+    },
+    "first_time.active_ndcs": {
+      "hits": 1432,
+      "of": 1432
+    },
+    "first_time.primary_reason": {
+      "hits": 1432,
+      "of": 1432
+    },
+    "first_time.primary_reason_case_folded": {
+      "hits": 1,
+      "of": 1432
+    },
+    "first_time.as_of_date": {
+      "hits": 1432,
+      "of": 1432
+    },
+    "first_time.classification": {
+      "hits": 1432,
+      "of": 1432
+    },
+    "first_time.classification_truncated_generi": {
+      "hits": 1,
+      "of": 1432
+    },
+    "first_time.primary_reason=New Drug/New Generic": {
+      "hits": 367,
+      "of": 1432
+    },
+    "first_time.primary_reason=New on COD File": {
+      "hits": 98,
+      "of": 1432
+    },
+    "first_time.primary_reason=First Time Enough Qualifying Observations": {
+      "hits": 953,
+      "of": 1432
+    },
+    "first_time.primary_reason=New Strength or Dose Form": {
+      "hits": 9,
+      "of": 1432
+    },
+    "first_time.primary_reason=New or Changed Package Size": {
+      "hits": 3,
+      "of": 1432
+    },
+    "first_time.primary_reason=Rx to OTC": {
+      "hits": 2,
+      "of": 1432
+    },
+    "first_time.drug_class=Legend": {
+      "hits": 1238,
+      "of": 1432
+    },
+    "first_time.drug_class=OTC": {
+      "hits": 192,
+      "of": 1432
+    },
+    "first_time.drug_class=Multiple": {
+      "hits": 2,
+      "of": 1432
+    }
+  },
+  "precision": {
+    "row": {
+      "correct": 30,
+      "checked": 30,
+      "method": "30 weekly rows drawn with mulberry32 seed 20261206 over all 17,498,032 rows in file order (runner --sample=30); each structured record compared field by field (13 fields) with the raw CSV row re-read independently by Python's csv module at the same file and row. Items in handcheck.json."
+    }
+  }
+}

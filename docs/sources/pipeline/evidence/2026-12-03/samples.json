@@ -1,0 +1,50 @@
+{
+ "fda-device-510k-pma-clearances": {
+  "population": "all 176,747 openFDA 510(k) and De Novo records in the 2026-11-27 export (archived 2026-11-29), of which 34,843 are Summary clearances decided 2015-01-01 or later",
+  "sample": "30 Summary clearances decided 2015-01-01 or later, drawn with random.seed(20261203) by scripts/k510_assess.py; their summary PDFs fetched by scripts/k510_pdf_fetch.py, archived in the round's R2 object and read by scripts/k510_pdf_measure.py",
+  "sample_size": 30,
+  "scripts": [
+   "scripts/k510_assess.py",
+   "scripts/k510_pdf_fetch.py",
+   "scripts/k510_pdf_measure.py"
+  ],
+  "results": [
+   "results/k510_assess.txt",
+   "results/k510_pdf_measure.json"
+  ],
+  "identifiers": {
+   "k_number": [
+    "K141237",
+    "K151456",
+    "K151681",
+    "K152273",
+    "K162127",
+    "K162800",
+    "K171909",
+    "K172351",
+    "K172410",
+    "K180056",
+    "K181467",
+    "K182184",
+    "K182190",
+    "K202966",
+    "K203150",
+    "K212496",
+    "K212696",
+    "K212769",
+    "K223415",
+    "K232162",
+    "K232200",
+    "K240743",
+    "K240966",
+    "K242324",
+    "K242390",
+    "K242394",
+    "K243239",
+    "K250122",
+    "K260852",
+    "K261869"
+   ]
+  }
+ }
+}

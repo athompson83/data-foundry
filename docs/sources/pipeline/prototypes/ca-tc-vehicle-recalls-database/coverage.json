@@ -1,0 +1,117 @@
+{
+  "key": "ca-tc-vehicle-recalls-database",
+  "parser_version": "vehicle-recall-structuring@1",
+  "package": "packages/vehicle-recall-structuring",
+  "golden_tests": [
+    "packages/vehicle-recall-structuring/test/vrdb.test.ts"
+  ],
+  "runner": "tooling/prototypes/ca-tc-vehicle-recalls-database.ts",
+  "command": "pnpm exec tsx tooling/prototypes/ca-tc-vehicle-recalls-database.ts ca-tc-vehicle-recalls-database/vrdb_full_monthly.csv [vrdb_60days_daily.csv] [coverage-fields.json] [--sample=30] (snapshot restored from the archive below; vrdb_full_monthly.csv 204,757,551 bytes, SHA-256 f213e8bb3cbd3695bcd641ea277d9f568a455595883c773321ee8639c9b64b22; 147,678 rows grouped into 18,071 recalls)",
+  "snapshot": {
+    "source": "https://opendatatc.tc.canada.ca/vrdb_full_monthly.csv",
+    "retrieved": "2026-12-01",
+    "records": 147678,
+    "archives": [
+      {
+        "bucket": "data-foundry-raw-artifacts",
+        "key": "research/pipeline/snapshots/ca-tc-vehicle-recalls-database/2026-12-01/snapshot.tar.gz",
+        "bytes": 8784652,
+        "sha256": "540f9d41b5be510273ab993ed89774866091e7b6193857795a97eb00f4f54748"
+      }
+    ]
+  },
+  "errors": 0,
+  "fields": {
+    "recall_number": {
+      "hits": 18071,
+      "of": 18071
+    },
+    "recall_date": {
+      "hits": 18071,
+      "of": 18071
+    },
+    "manufacturer_recall_number": {
+      "hits": 13276,
+      "of": 18071
+    },
+    "units_affected": {
+      "hits": 18069,
+      "of": 18071
+    },
+    "units_affected_above_zero": {
+      "hits": 17989,
+      "of": 18071
+    },
+    "categories": {
+      "hits": 18071,
+      "of": 18071
+    },
+    "multiple_categories": {
+      "hits": 1358,
+      "of": 18071
+    },
+    "system_type": {
+      "hits": 16796,
+      "of": 18071
+    },
+    "notification_type": {
+      "hits": 16903,
+      "of": 18071
+    },
+    "makes": {
+      "hits": 18071,
+      "of": 18071
+    },
+    "multiple_makes": {
+      "hits": 2706,
+      "of": 18071
+    },
+    "models": {
+      "hits": 18071,
+      "of": 18071
+    },
+    "model_year": {
+      "hits": 18053,
+      "of": 18071
+    },
+    "comment_en": {
+      "hits": 18071,
+      "of": 18071
+    },
+    "comment_fr": {
+      "hits": 17220,
+      "of": 18071
+    },
+    "comment.description": {
+      "hits": 13317,
+      "of": 18071
+    },
+    "comment.issue": {
+      "hits": 4864,
+      "of": 18071
+    },
+    "comment.safety_risk": {
+      "hits": 4864,
+      "of": 18071
+    },
+    "comment.labelled_issue_and_risk": {
+      "hits": 4864,
+      "of": 18071
+    },
+    "comment.remedy": {
+      "hits": 16022,
+      "of": 18071
+    },
+    "comment.remedy_note": {
+      "hits": 744,
+      "of": 18071
+    }
+  },
+  "precision": {
+    "comment.remedy": {
+      "correct": 30,
+      "checked": 30,
+      "method": "30 recalls drawn with mulberry32 seed 20261201 from the 16,022 with a remedy (runner --sample=30); each remedy read against its comment: correct when it is the whole remedy text after the Correction / Corrective Action(s) label and nothing else. Items in handcheck.json."
+    }
+  }
+}

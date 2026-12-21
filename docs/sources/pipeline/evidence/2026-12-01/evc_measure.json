@@ -1,0 +1,1902 @@
+{
+ "afdc": {
+  "by_access_code": {
+   "private": 6388,
+   "public": 101039
+  },
+  "by_country": {
+   "CA": 15297,
+   "US": 92130
+  },
+  "by_status_code": {
+   "E": 105292,
+   "P": 367,
+   "T": 1768
+  },
+  "columns": 76,
+  "distinct_ids": 107427,
+  "ev_pricing_with_a_digit": 4448,
+  "ev_pricing_with_free_word": 11113,
+  "evse_ports_dc_fast": 94039,
+  "evse_ports_level2": 253116,
+  "free_text": {
+   "access_days_time": {
+    "characters": 2046439,
+    "filled": 97172,
+    "median_characters": 14
+   },
+   "ev_other_info": {
+    "characters": 200,
+    "filled": 10,
+    "median_characters": 14
+   },
+   "ev_pricing": {
+    "characters": 156340,
+    "filled": 15513,
+    "median_characters": 4
+   },
+   "ev_pricing_french": {
+    "characters": 26327,
+    "filled": 1941,
+    "median_characters": 7
+   },
+   "intersection_directions": {
+    "characters": 951194,
+    "filled": 28872,
+    "median_characters": 24
+   }
+  },
+  "networks": 115,
+  "networks_top": [
+   [
+    "ChargePoint Network",
+    54072
+   ],
+   [
+    "Non-Networked",
+    10686
+   ],
+   [
+    "Blink Network",
+    6174
+   ],
+   [
+    "Tesla Destination",
+    4962
+   ],
+   [
+    "FLO",
+    4820
+   ],
+   [
+    "Tesla",
+    3659
+   ],
+   [
+    "Circuit électrique",
+    3192
+   ],
+   [
+    "EV Connect",
+    1649
+   ]
+  ],
+  "newest_date_last_confirmed": "2026-12-01",
+  "newest_updated_at": "2026-12-01",
+  "rows": 107427,
+  "station_phone_filled_counted_only": 100877,
+  "updated_since_2026_11_01": 82067
+ },
+ "afdc_old_host_developer_nrel_gov": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
+ "bnetza": {
+  "bezahlsysteme_filled": 107184,
+  "by_kind": {
+   "Normalladeeinrichtung": 86717,
+   "Schnellladeeinrichtung": 32331
+  },
+  "by_status": {
+   "In Betrieb": 119019,
+   "In Wartung": 29
+  },
+  "charging_points": 214453,
+  "columns": 47,
+  "csv_url": "https://data.bundesnetzagentur.de/Bundesnetzagentur/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenregister_BNetzA_2026-11-12.csv",
+  "distinct_evse_ids": 72084,
+  "distinct_ids": 119048,
+  "encoding": "cp1252",
+  "evse_ids": 73946,
+  "free_text": {
+   "adresszusatz": {
+    "characters": 445258,
+    "filled": 22245,
+    "median_characters": 16
+   },
+   "informationen_zum_parkraum": {
+    "characters": 1177183,
+    "filled": 63241,
+    "median_characters": 18
+   },
+   "oeffnungszeiten_tageszeiten": {
+    "characters": 4089321,
+    "filled": 46266,
+    "median_characters": 89
+   },
+   "standortbezeichnung": {
+    "characters": 876783,
+    "filled": 36044,
+    "median_characters": 22
+   }
+  },
+  "newest_commissioning_date_not_after_run": "2026-11-12",
+  "operators": 11897,
+  "rows": 119048,
+  "states": 16,
+  "update_line": "Letzte Aktualisierung vom: 12.11.2026"
+ },
+ "bnetza_handcheck_sample": [
+  {
+   "bnetza_address": "Nürtingerstraße 63",
+   "bnetza_id": "1030173",
+   "bnetza_operator": "ecowerk e-charge GmbH",
+   "bnetza_postcode": "72074",
+   "bnetza_town": "Tübingen",
+   "distance_m": 0,
+   "ocm_address": "Nürtingerstraße 63",
+   "ocm_id": 182175,
+   "ocm_postcode": "72074",
+   "ocm_title": "Nürtingerstraße 63",
+   "ocm_town": "Tübingen"
+  },
+  {
+   "bnetza_address": "Auf der Hüls 171",
+   "bnetza_id": "1005914",
+   "bnetza_operator": "STAWAG - Stadt- und Städteregionswerke Aachen AG",
+   "bnetza_postcode": "52068",
+   "bnetza_town": "Aachen",
+   "distance_m": 0,
+   "ocm_address": "Auf der Hüls 171",
+   "ocm_id": 186191,
+   "ocm_postcode": "52068",
+   "ocm_title": "Auf der Hüls 171",
+   "ocm_town": "Aachen"
+  },
+  {
+   "bnetza_address": "Eberhardstr. 20",
+   "bnetza_id": "1010337",
+   "bnetza_operator": "Albwerk Elektro- und Kommunikationstechnik GmbH",
+   "bnetza_postcode": "73033",
+   "bnetza_town": "Göppingen",
+   "distance_m": 0,
+   "ocm_address": "Eberhardstraße 20",
+   "ocm_id": 178342,
+   "ocm_postcode": "73033",
+   "ocm_title": "Eberhardstraße 20",
+   "ocm_town": "Göppingen "
+  },
+  {
+   "bnetza_address": "Bahnhofplatz 2",
+   "bnetza_id": "1104263",
+   "bnetza_operator": "Sparkasse Miesbach-Tegernsee AdÖR",
+   "bnetza_postcode": "83714",
+   "bnetza_town": "Miesbach",
+   "distance_m": 0,
+   "ocm_address": "Bahnhofplatz 2",
+   "ocm_id": 185076,
+   "ocm_postcode": "83714",
+   "ocm_title": "Bahnhofplatz 2",
+   "ocm_town": "Miesbach"
+  },
+  {
+   "bnetza_address": "Bahnhofstraße 79-81",
+   "bnetza_id": "1167770",
+   "bnetza_operator": "EnBW mobility+ AG und Co.KG ",
+   "bnetza_postcode": "69151",
+   "bnetza_town": "Neckargemünd",
+   "distance_m": 2,
+   "ocm_address": "Bahnhofstraße 79-81",
+   "ocm_id": 179639,
+   "ocm_postcode": "69151",
+   "ocm_title": "Bahnhofstraße 79-81",
+   "ocm_town": "Neckargemünd"
+  },
+  {
+   "bnetza_address": "Issumer Tor 36",
+   "bnetza_id": "1072006",
+   "bnetza_operator": "Stadtwerke Geldern GmbH",
+   "bnetza_postcode": "47608",
+   "bnetza_town": "Geldern",
+   "distance_m": 0,
+   "ocm_address": "Issumer Tor 36",
+   "ocm_id": 183107,
+   "ocm_postcode": "47608",
+   "ocm_title": "Issumer Tor 36",
+   "ocm_town": "Geldern"
+  },
+  {
+   "bnetza_address": "Aschaffenburger Straße 999z",
+   "bnetza_id": "1055925",
+   "bnetza_operator": "MAINGAU Energie GmbH",
+   "bnetza_postcode": "63500",
+   "bnetza_town": "Seligenstadt",
+   "distance_m": 0,
+   "ocm_address": "Aschaffenburger Straße 999z",
+   "ocm_id": 180619,
+   "ocm_postcode": "63500",
+   "ocm_title": "Aschaffenburger Straße 999z",
+   "ocm_town": "Seligenstadt"
+  },
+  {
+   "bnetza_address": "Bahnhofstraße 13",
+   "bnetza_id": "1109536",
+   "bnetza_operator": "Gemeinde Altenbeken",
+   "bnetza_postcode": "33184",
+   "bnetza_town": "Altenbeken",
+   "distance_m": 0,
+   "ocm_address": "Bahnhofstraße 13",
+   "ocm_id": 177688,
+   "ocm_postcode": "33184",
+   "ocm_title": "Bahnhofstraße 13",
+   "ocm_town": "Altenbeken"
+  },
+  {
+   "bnetza_address": "Rüsselsheimer Str. 25",
+   "bnetza_id": "1137349",
+   "bnetza_operator": "Mainova AG",
+   "bnetza_postcode": "65451",
+   "bnetza_town": "Kelsterbach",
+   "distance_m": 2,
+   "ocm_address": "Rüsselsheimer Straße 23",
+   "ocm_id": 182701,
+   "ocm_postcode": "65451",
+   "ocm_title": "Rüsselsheimer Straße 23",
+   "ocm_town": "Kelsterbach"
+  },
+  {
+   "bnetza_address": "Rathausplatz 1",
+   "bnetza_id": "1006150",
+   "bnetza_operator": "N-ERGIE Aktiengesellschaft",
+   "bnetza_postcode": "91224",
+   "bnetza_town": "Pommelsbrunn",
+   "distance_m": 0,
+   "ocm_address": "Rathausplatz 1",
+   "ocm_id": 177375,
+   "ocm_postcode": "91224",
+   "ocm_title": "Rathausplatz 1",
+   "ocm_town": "Pommelsbrunn"
+  },
+  {
+   "bnetza_address": "Hauptstr. 78",
+   "bnetza_id": "1025512",
+   "bnetza_operator": "EnBW mobility+ AG und Co.KG ",
+   "bnetza_postcode": "76479",
+   "bnetza_town": "Steinmauern",
+   "distance_m": 0,
+   "ocm_address": "Hauptstr. 78",
+   "ocm_id": 178772,
+   "ocm_postcode": "76479",
+   "ocm_title": "Hauptstr. 78",
+   "ocm_town": "Steinmauern"
+  },
+  {
+   "bnetza_address": "Ramskamp 100",
+   "bnetza_id": "1106329",
+   "bnetza_operator": "E.ON Drive Germany GmbH",
+   "bnetza_postcode": "25337",
+   "bnetza_town": "Elmshorn",
+   "distance_m": 0,
+   "ocm_address": "Ramskamp 100",
+   "ocm_id": 178106,
+   "ocm_postcode": "25337",
+   "ocm_title": "Ramskamp 100",
+   "ocm_town": "Elmshorn"
+  },
+  {
+   "bnetza_address": "Wilfried-Ries-Straße 22",
+   "bnetza_id": "1030598",
+   "bnetza_operator": "ESWE Versorgungs AG",
+   "bnetza_postcode": "65195",
+   "bnetza_town": "Wiesbaden",
+   "distance_m": 0,
+   "ocm_address": "Wilfried-Ries-Straße 22",
+   "ocm_id": 184840,
+   "ocm_postcode": "65195",
+   "ocm_title": "Wilfried-Ries-Straße 22",
+   "ocm_town": "Wiesbaden"
+  },
+  {
+   "bnetza_address": "Hirschberger Str. 3",
+   "bnetza_id": "1017912",
+   "bnetza_operator": "Berliner Stadtwerke KommunalPartner GmbH",
+   "bnetza_postcode": "10317",
+   "bnetza_town": "Berlin",
+   "distance_m": 4,
+   "ocm_address": "Hirschberger Straße",
+   "ocm_id": 183218,
+   "ocm_postcode": "10317",
+   "ocm_title": "Hirschberger Straße",
+   "ocm_town": null
+  },
+  {
+   "bnetza_address": "St.-Michael-Str. 0",
+   "bnetza_id": "1074226",
+   "bnetza_operator": "InAS - Infrastruktur Amberg-Sulzbach GmbH",
+   "bnetza_postcode": "92284",
+   "bnetza_town": "Poppenricht",
+   "distance_m": 0,
+   "ocm_address": "St.-Michael-Str.",
+   "ocm_id": 185268,
+   "ocm_postcode": "92284",
+   "ocm_title": "St.-Michael-Str.",
+   "ocm_town": "Poppenricht"
+  },
+  {
+   "bnetza_address": "Waldenbucher Str. 34",
+   "bnetza_id": "1001736",
+   "bnetza_operator": "deer GmbH",
+   "bnetza_postcode": "71065",
+   "bnetza_town": "Sindelfingen",
+   "distance_m": 0,
+   "ocm_address": "Waldenbucher Str. 34",
+   "ocm_id": 185680,
+   "ocm_postcode": "71065",
+   "ocm_title": "Waldenbucher Str. 34",
+   "ocm_town": "Sindelfingen"
+  },
+  {
+   "bnetza_address": "Frankfurter Str 226",
+   "bnetza_id": "1075110",
+   "bnetza_operator": "Marktplatz energie//effizient UG",
+   "bnetza_postcode": "38122",
+   "bnetza_town": "Braunschweig",
+   "distance_m": 0,
+   "ocm_address": "Frankfurter Str 226",
+   "ocm_id": 180640,
+   "ocm_postcode": "38122",
+   "ocm_title": "Frankfurter Str 226",
+   "ocm_town": "Braunschweig"
+  },
+  {
+   "bnetza_address": "Georg-August-Zinn-Str. 100",
+   "bnetza_id": "1020717",
+   "bnetza_operator": "Entega Plus GmbH",
+   "bnetza_postcode": "64823",
+   "bnetza_town": "Groß-Umstadt",
+   "distance_m": 0,
+   "ocm_address": "Georg-August-Zinn-Str. 100 (Park & Ride Parkplatz)",
+   "ocm_id": 180335,
+   "ocm_postcode": "64823",
+   "ocm_title": "Georg-August-Zinn-Str. 100 (Park & Ride Parkplatz)",
+   "ocm_town": "Groß-Umstadt"
+  },
+  {
+   "bnetza_address": "Bahndamm 1",
+   "bnetza_id": "1074840",
+   "bnetza_operator": "Stadtwerke Ilmenau GmbH",
+   "bnetza_postcode": "98693",
+   "bnetza_town": "Ilmenau",
+   "distance_m": 0,
+   "ocm_address": "Hauptbahnhof",
+   "ocm_id": 184369,
+   "ocm_postcode": "98693",
+   "ocm_title": "Hauptbahnhof",
+   "ocm_town": "Ilmenau"
+  },
+  {
+   "bnetza_address": "Bert-Brecht-Str. 1",
+   "bnetza_id": "1000993",
+   "bnetza_operator": "Stadtwerke Aschaffenburg",
+   "bnetza_postcode": "63741",
+   "bnetza_town": "Aschaffenburg",
+   "distance_m": 0,
+   "ocm_address": "Bert-Brecht-Str. 1",
+   "ocm_id": 184248,
+   "ocm_postcode": "63741",
+   "ocm_title": "Bert-Brecht-Str. 1",
+   "ocm_town": "Aschaffenburg"
+  }
+ ],
+ "fetched": {
+  "afdc_elec_all.csv": {
+   "bytes": 37101600,
+   "sha256": "c1bf92ae3ee24a38ade500740c0ddfa2a72e174585c328ef9692f764c5fadc41",
+   "url": "https://developer.nlr.gov/api/alt-fuel-stations/v1.csv?api_key=DEMO_KEY&fuel_type=ELEC&country=all&limit=all"
+  },
+  "bnetza_ladesaeulenkarte.html": {
+   "bytes": 66152,
+   "sha256": "ade563d7c789dedd8654bb2fc9309660a771d9ddf3bfb579226b97c04d592fb1",
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html"
+  },
+  "bnetza_register.csv": {
+   "bytes": 57980040,
+   "sha256": "865b2cc1059edfc5d1cb5a5cc5d9d56bf768ee99d0721cd16bfa72ce0f44224d",
+   "url": "https://data.bundesnetzagentur.de/Bundesnetzagentur/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenregister_BNetzA_2026-11-12.csv"
+  },
+  "ocm_CA_110892.json": {
+   "bytes": 2236,
+   "sha256": "ecacd128f9405ab2f9d3bff9dd98ebf0228523f6d985d10914905f202dea918f",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-110892.json"
+  },
+  "ocm_CA_111327.json": {
+   "bytes": 1201,
+   "sha256": "1369644e615de249ecd8d107b382296eb8c366988fbb419e5de00b345c21a893",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-111327.json"
+  },
+  "ocm_CA_111389.json": {
+   "bytes": 1110,
+   "sha256": "3a733b139113b3da32a39045bfc3a3b73a39be2f2723339890794876b3bc4797",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-111389.json"
+  },
+  "ocm_CA_111596.json": {
+   "bytes": 1241,
+   "sha256": "b89d7f2e16a24a889fe7af7d7fcf33cca98f9fcc77a08a0abb4f50f11fb89745",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-111596.json"
+  },
+  "ocm_CA_111708.json": {
+   "bytes": 1225,
+   "sha256": "d23a130ce5da585836cb076364283ac30e6772c977479dc12da42b45c310a2db",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-111708.json"
+  },
+  "ocm_CA_111984.json": {
+   "bytes": 1161,
+   "sha256": "bc0e21c8d95a558d73010797f99e59c494fa8c3d1787bf03ad0c71e359fa4df8",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-111984.json"
+  },
+  "ocm_CA_112077.json": {
+   "bytes": 1055,
+   "sha256": "c6548bab0bc331f69754b0b8c7a33a2fdf108f01a773e251b72821564f39cf5f",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-112077.json"
+  },
+  "ocm_CA_112161.json": {
+   "bytes": 1198,
+   "sha256": "18e7f58d762267c3208ec16ba1433040a0e64b7d070a4295569b866ce04e6768",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-112161.json"
+  },
+  "ocm_CA_116057.json": {
+   "bytes": 1227,
+   "sha256": "f00df718b79c696573ba906f35a431048596eaf070669530e04c3c530eb4aed8",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-116057.json"
+  },
+  "ocm_CA_143752.json": {
+   "bytes": 1227,
+   "sha256": "ebfd29bb4ec101e223dd4f708462d4f82c4e153eb1050adc5137d3655299b630",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-143752.json"
+  },
+  "ocm_CA_144167.json": {
+   "bytes": 1242,
+   "sha256": "ef15485bf59f6b95a33c8e8738734afb07ca97017b3fcc78bd268b932839ec6f",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-144167.json"
+  },
+  "ocm_CA_144395.json": {
+   "bytes": 1233,
+   "sha256": "4368b7a7ca93f616639beec1fbd2391b24b2cf506d5d176ad6b33506afc867e8",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-144395.json"
+  },
+  "ocm_CA_144701.json": {
+   "bytes": 1212,
+   "sha256": "4a534cedccede40f732da9bf593e93997cae674dbd9884c1930673b762d45341",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-144701.json"
+  },
+  "ocm_CA_144978.json": {
+   "bytes": 1478,
+   "sha256": "cb10a999f839b9adfa489634da85897aed9c10a0ac6d8ff096963c2d848434b6",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-144978.json"
+  },
+  "ocm_CA_145559.json": {
+   "bytes": 1237,
+   "sha256": "23873d4405537b04b1be2eeee239218cbc7c8f5266bd2102f440ada4791b2aa2",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-145559.json"
+  },
+  "ocm_CA_145816.json": {
+   "bytes": 1239,
+   "sha256": "d69d203d6a46d8c16a0996db781355781c5ffd80bafbc6e719a2fec45da16140",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-145816.json"
+  },
+  "ocm_CA_160120.json": {
+   "bytes": 1486,
+   "sha256": "a47bf0d4f2ae01a87b3838a8dbfaf07d6ce2aa1c5c41318e8ef3bc78a9b59a64",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-160120.json"
+  },
+  "ocm_CA_160277.json": {
+   "bytes": 1513,
+   "sha256": "55fdbf5d2df6e5b17f485ef7787d24f347ff6bc12e5baf646933809db8ed76d0",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-160277.json"
+  },
+  "ocm_CA_160780.json": {
+   "bytes": 1231,
+   "sha256": "045da9336c57820d1281c7cb2c39f18ea816eae8c7946222e5e6ee267e1b8c20",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/CA/OCM-160780.json"
+  },
+  "ocm_DE_176546.json": {
+   "bytes": 1317,
+   "sha256": "ba654574f2c0bcb17ccbfe94065703c90fb2e61f6756395a0eff2601436f5c15",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-176546.json"
+  },
+  "ocm_DE_176597.json": {
+   "bytes": 1328,
+   "sha256": "d7e5b8cc487f6331c528c110079333334d2ce7fb91710651addeab28fdd5fc21",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-176597.json"
+  },
+  "ocm_DE_177375.json": {
+   "bytes": 1329,
+   "sha256": "5ff0ebab17f57ce0cfa2a0baf16a700ac2ff57355eee199dd02d90beea5ba0c6",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-177375.json"
+  },
+  "ocm_DE_177471.json": {
+   "bytes": 1337,
+   "sha256": "3e8a6e45cff92fffbd3b202e11b1d67c40720df7417389ce43a531da492d6742",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-177471.json"
+  },
+  "ocm_DE_177688.json": {
+   "bytes": 1309,
+   "sha256": "724bdad2fc4ac2ff4825c493447d330540fcf55754ee75adbf0e44055d946328",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-177688.json"
+  },
+  "ocm_DE_177985.json": {
+   "bytes": 1305,
+   "sha256": "15a6610c97152ce483acc6ab247d550a4d64c7849e254ef95298620490a0c1bc",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-177985.json"
+  },
+  "ocm_DE_178106.json": {
+   "bytes": 2202,
+   "sha256": "fe492696349aa4859314d65f85390c81e82a821750cb3a6808aa76c794da9579",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-178106.json"
+  },
+  "ocm_DE_178165.json": {
+   "bytes": 1356,
+   "sha256": "c575f2e3f1ac3af4ac03d536f8c952517aabbee89d4bec11499c5642183e22a9",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-178165.json"
+  },
+  "ocm_DE_178195.json": {
+   "bytes": 1316,
+   "sha256": "320a3fcbe9719a86706c610a66a98e2e2b4e2c2717e7d646507a2b59b6d5b435",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-178195.json"
+  },
+  "ocm_DE_178235.json": {
+   "bytes": 1348,
+   "sha256": "0df6703f2e7ac1d039fe8c0a78b734714c44fd1574548fc8a8c90f19315b4fc0",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-178235.json"
+  },
+  "ocm_DE_178342.json": {
+   "bytes": 1741,
+   "sha256": "8d80e4246723bfe9ec58cc9cb99bd348cd443c49e36d09d9f19565af007b8aef",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-178342.json"
+  },
+  "ocm_DE_178459.json": {
+   "bytes": 1298,
+   "sha256": "bb2a5dfc2df7147bde31ba325eb0b112165dac8e7b850d2b0210e2c8d3aff120",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-178459.json"
+  },
+  "ocm_DE_178668.json": {
+   "bytes": 1386,
+   "sha256": "a5cdb58bab6e17808de600aaed51d6eb4da15abf593a7307e0d445ba0788bbc8",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-178668.json"
+  },
+  "ocm_DE_178772.json": {
+   "bytes": 1323,
+   "sha256": "d535785969f3deed9ef6a59534d978d5522eb3e3a373ee1c31e7d72185dde182",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-178772.json"
+  },
+  "ocm_DE_179416.json": {
+   "bytes": 1709,
+   "sha256": "4f2d9fa16678659c94f1b0d11850d4cf553911619e5b8da079ba28dc2d56b0ce",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-179416.json"
+  },
+  "ocm_DE_179435.json": {
+   "bytes": 1314,
+   "sha256": "32ea423a8e9e4ec8d7a4d38f070ee84586f4835e7d20e052f247f35f93643bba",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-179435.json"
+  },
+  "ocm_DE_179639.json": {
+   "bytes": 1342,
+   "sha256": "581a9860eca0edb03536f5b587bee880287242b6449ea26aa838131acb04a02b",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-179639.json"
+  },
+  "ocm_DE_180335.json": {
+   "bytes": 1402,
+   "sha256": "552942afd9ee009082822942e1717cc71685768d430f4c720a303c426baeba36",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-180335.json"
+  },
+  "ocm_DE_180525.json": {
+   "bytes": 1356,
+   "sha256": "935887d3f4d4eda7b8f2c69db53f2c25cd59a24dbca436f34c79715a0435afc4",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-180525.json"
+  },
+  "ocm_DE_180619.json": {
+   "bytes": 1735,
+   "sha256": "1633311afad21d3087b1cda2173eb169d1b7019ccd7f8f06925a7ceb177206e3",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-180619.json"
+  },
+  "ocm_DE_180640.json": {
+   "bytes": 1320,
+   "sha256": "e0cbb3235a1ed990132cc542d3852af16355f76545366a05d7e18e5af116b305",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-180640.json"
+  },
+  "ocm_DE_180851.json": {
+   "bytes": 2184,
+   "sha256": "fcf3976a70ba270cefcc83f05e9c1f35b3fd03cec6d05509974cd5056f9dee5f",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-180851.json"
+  },
+  "ocm_DE_180959.json": {
+   "bytes": 1295,
+   "sha256": "431482b04c5a77308604fc462976734c6461136c54d6e607e55b664339a8b360",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-180959.json"
+  },
+  "ocm_DE_180966.json": {
+   "bytes": 1330,
+   "sha256": "8cc6201797a41cdd684ea5b8ecfa1b48dee1aa6adad06d9fb664bdecb9b89c75",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-180966.json"
+  },
+  "ocm_DE_180991.json": {
+   "bytes": 1732,
+   "sha256": "841ed7245eac63a86d3f2312817570561a145125bdb27da3dca03b08b76c62f8",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-180991.json"
+  },
+  "ocm_DE_181343.json": {
+   "bytes": 1341,
+   "sha256": "9a66686f64b4aafa47b4ea529d080cfa5eff98f9e6c9f804de5a14e9655f3f6f",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-181343.json"
+  },
+  "ocm_DE_181770.json": {
+   "bytes": 1335,
+   "sha256": "501a9f4c7208af263ab6e28f746e192da9c3f5dae386a8f5673ad23e0c567459",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-181770.json"
+  },
+  "ocm_DE_181796.json": {
+   "bytes": 1321,
+   "sha256": "f8eedb176bf829e99b38c7e9a95e3a46c6a517629d5d9d653336bb25c3e7a899",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-181796.json"
+  },
+  "ocm_DE_181913.json": {
+   "bytes": 1305,
+   "sha256": "9f2b83ff16f0703d22343e2c07f7d1cdb5db894e86464cbc6d5bd89f5c7a2e87",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-181913.json"
+  },
+  "ocm_DE_182175.json": {
+   "bytes": 1314,
+   "sha256": "a5de28fb4a87853a64b0d8b293c7782ced2b401dda8a6e59b8346ec7b8a23eef",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-182175.json"
+  },
+  "ocm_DE_182234.json": {
+   "bytes": 1298,
+   "sha256": "08fef56d0761cabed67d226c22f0a693c4c972db656f9a23b45bc94706f13e3b",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-182234.json"
+  },
+  "ocm_DE_182468.json": {
+   "bytes": 1325,
+   "sha256": "a53f5a7a465cca549c1ff1c9c6d927aa43c962c7eb5a6534c56610cb51718e3b",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-182468.json"
+  },
+  "ocm_DE_182633.json": {
+   "bytes": 1316,
+   "sha256": "3415adf8e956cdfb1fbefaa153a8c7aeab6555652688bf84b9a18a32f49f8ba1",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-182633.json"
+  },
+  "ocm_DE_182645.json": {
+   "bytes": 1316,
+   "sha256": "3f129794277fc63d2bf717a285864d5d7d4855802e1611a36114544b5676899d",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-182645.json"
+  },
+  "ocm_DE_182701.json": {
+   "bytes": 1351,
+   "sha256": "bfdaef44928855769230c53d35feecf539b58e90a4dfc7c77eec606407d7a7ee",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-182701.json"
+  },
+  "ocm_DE_182750.json": {
+   "bytes": 1299,
+   "sha256": "dcb926f57561a36b5983cac941f0c97289a4e20c652b3a7ed6abb34d9946eeb1",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-182750.json"
+  },
+  "ocm_DE_183074.json": {
+   "bytes": 1319,
+   "sha256": "8b06d4a7773ac908512abaaba17ae6811a4fe8df254525c75ea174df154a4203",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-183074.json"
+  },
+  "ocm_DE_183107.json": {
+   "bytes": 1707,
+   "sha256": "af0a4a38f8ef42633878518f9dca9fe0c300ff53ef4231f7e161a1d06bb8575d",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-183107.json"
+  },
+  "ocm_DE_183218.json": {
+   "bytes": 3872,
+   "sha256": "0708c4bd8e360147e1097eeab02b48bd746cacc83d3f4dc4fc771196e047a2ea",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-183218.json"
+  },
+  "ocm_DE_183376.json": {
+   "bytes": 2122,
+   "sha256": "8fcd07197ef87e353c133dea2081ad099cdaf4e06dc4287854ee1477740c8201",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-183376.json"
+  },
+  "ocm_DE_183719.json": {
+   "bytes": 1307,
+   "sha256": "59d51eb654a7f1af5bcafbf3c18173d65e953733782ec7069dd1b71a63e208ac",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-183719.json"
+  },
+  "ocm_DE_184016.json": {
+   "bytes": 1339,
+   "sha256": "32c06274dfabf97949f011dd65c92ae3c48606d6dcc8ae670f75980923f79e09",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-184016.json"
+  },
+  "ocm_DE_184024.json": {
+   "bytes": 1335,
+   "sha256": "b37647c66b2cdee3168f3b2e3ec13c4e4ace9818897ecd0b903dfb574fc33513",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-184024.json"
+  },
+  "ocm_DE_184248.json": {
+   "bytes": 1539,
+   "sha256": "74a22a3341517da6d11481303aa9f8e3312626a6bb332a853c59d17ef4ac60da",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-184248.json"
+  },
+  "ocm_DE_184369.json": {
+   "bytes": 1720,
+   "sha256": "a2b84c399353f9ad7e431bd62edb476a75c9c73fe02d894572ce9cbeae62c7c8",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-184369.json"
+  },
+  "ocm_DE_184544.json": {
+   "bytes": 1335,
+   "sha256": "3b69efee429f3d981706fdacea5fcb6d249fc94d1bfd3fc3deb02ff699e47441",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-184544.json"
+  },
+  "ocm_DE_184781.json": {
+   "bytes": 1739,
+   "sha256": "3b17bdb57347e9a2e628f0927e4556e69ca6b5f706573290d6dbc5a4bb869ad6",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-184781.json"
+  },
+  "ocm_DE_184840.json": {
+   "bytes": 1323,
+   "sha256": "a8e9cfce31cb053b5cff1d13d633136ba8cbec115f5e26bcf3631b2893b75e60",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-184840.json"
+  },
+  "ocm_DE_185076.json": {
+   "bytes": 1306,
+   "sha256": "8eb6ab5823c0e27ff19a80b308b7fffb942a23cb7bc8dbd1096c471a0e8b0388",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-185076.json"
+  },
+  "ocm_DE_185143.json": {
+   "bytes": 1302,
+   "sha256": "bee0c103cd8e741987c0a2d4db18bd903937fcc1d3476b2060942bfad4f7ccc9",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-185143.json"
+  },
+  "ocm_DE_185198.json": {
+   "bytes": 1326,
+   "sha256": "068ad2260ca7fcb9d184213971c0b57afa06c418dfa36dd0a6f8732ce3a30c35",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-185198.json"
+  },
+  "ocm_DE_185231.json": {
+   "bytes": 2106,
+   "sha256": "209ee32ca4424e2b3edf6a5483fb853c839136c8b3a60935fd425a3e0c22c34e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-185231.json"
+  },
+  "ocm_DE_185261.json": {
+   "bytes": 1738,
+   "sha256": "2ee1097cbeccddf3674d9ba1174bf0c4b6e522575e92ce11273323699aa5b80e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-185261.json"
+  },
+  "ocm_DE_185268.json": {
+   "bytes": 1310,
+   "sha256": "10d85406acfb6920c5f3e7acb1cd5201f1d52746516eae150ab5689cd4c59c0a",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-185268.json"
+  },
+  "ocm_DE_185659.json": {
+   "bytes": 1334,
+   "sha256": "d598255217827dbc0d139a34e4ca538e7974961f301c57d9d730bec943bb8754",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-185659.json"
+  },
+  "ocm_DE_185680.json": {
+   "bytes": 2130,
+   "sha256": "837caf305a80aea2505c91c4f32e8bce240a5fcfdb3256e83817706c1461dea4",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-185680.json"
+  },
+  "ocm_DE_185938.json": {
+   "bytes": 1316,
+   "sha256": "a3de6646571dac7b5844087e1d2e89843e84581b3c8122432363b3ca49f52d29",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-185938.json"
+  },
+  "ocm_DE_186191.json": {
+   "bytes": 1707,
+   "sha256": "225a27c507479a5006dd9c00e6ce58680d3a1685ea70339397ec873749eb5f4e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-186191.json"
+  },
+  "ocm_DE_186624.json": {
+   "bytes": 1338,
+   "sha256": "866951044e6d8846fdf2d49ab78c56b6d1dd28c27244eed3921ff3ba81932ff4",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/DE/OCM-186624.json"
+  },
+  "ocm_US_102716.json": {
+   "bytes": 1141,
+   "sha256": "2a620f5e2987b86cda8473882b8fc95d5c363d620bde634b10723b91fc692487",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-102716.json"
+  },
+  "ocm_US_110556.json": {
+   "bytes": 1219,
+   "sha256": "3de388ae8e4c22fc035949445921d12b2645853fd3b5f9720d2a65e561bd53e4",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-110556.json"
+  },
+  "ocm_US_110599.json": {
+   "bytes": 1592,
+   "sha256": "b15f8d7264f13183b8b92f4570e2bf1b7a5335000af97d2bc482fb82fc9512ac",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-110599.json"
+  },
+  "ocm_US_111226.json": {
+   "bytes": 1181,
+   "sha256": "f8344dbf458850d0af9315c25ff18c30603b01161bbfdf67511703ecc64f433e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-111226.json"
+  },
+  "ocm_US_113045.json": {
+   "bytes": 1558,
+   "sha256": "977521288475ecf9ad626523aa1f66108b81f76c40d9c7770b8b22819fc8a4ed",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-113045.json"
+  },
+  "ocm_US_113164.json": {
+   "bytes": 1239,
+   "sha256": "ac1f23541ed573ab64101ecd021698e7081d2dca61c9a6a87a25d6ae07cf949a",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-113164.json"
+  },
+  "ocm_US_119539.json": {
+   "bytes": 1153,
+   "sha256": "c2f4fc01353e44e4c6b635aa3dbe3a25b2ce50b7f5e7b6c8b30f855a90af451a",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-119539.json"
+  },
+  "ocm_US_119640.json": {
+   "bytes": 1286,
+   "sha256": "ff77eddcfd28b1e8e4f7114badd5da350253b90c57c499e6d879a101a0beb501",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-119640.json"
+  },
+  "ocm_US_119788.json": {
+   "bytes": 1069,
+   "sha256": "97886a09f863a7eb43ea37a017576762f597779ee5648829ddc42946b450675e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-119788.json"
+  },
+  "ocm_US_119909.json": {
+   "bytes": 1260,
+   "sha256": "b068c718338751c9f713b1a23f1e502168b8701421e0c8398a92c18782329a86",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-119909.json"
+  },
+  "ocm_US_120577.json": {
+   "bytes": 1099,
+   "sha256": "2441bf6a8dbd96d1f8f6dc6aac0ba7a17d2fc5034f196396355d53704659501d",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-120577.json"
+  },
+  "ocm_US_120582.json": {
+   "bytes": 1267,
+   "sha256": "8a84e209cb90ff4d96660aac8a36ed5cf60509fb2dcaac0f2c9830f4a91f5544",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-120582.json"
+  },
+  "ocm_US_120650.json": {
+   "bytes": 1103,
+   "sha256": "7268a8363d364795dfeefa20810067d5fa8c4900689f4c9bebb3dc3c35e1f763",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-120650.json"
+  },
+  "ocm_US_120751.json": {
+   "bytes": 1099,
+   "sha256": "85fb0a63b63a265f58e8dd5356b8e73245e34ccdea9efaa43acc58c00ecc9bd0",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-120751.json"
+  },
+  "ocm_US_120836.json": {
+   "bytes": 1103,
+   "sha256": "166ef0ac7506ab56e41541b6ec2155c2b3eaf884782d151667f346ebd0426cff",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-120836.json"
+  },
+  "ocm_US_121176.json": {
+   "bytes": 1098,
+   "sha256": "3c86febf04412c453a0b004cb7ac0f50804b84725b8d44647701728d3eed739f",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-121176.json"
+  },
+  "ocm_US_121753.json": {
+   "bytes": 1106,
+   "sha256": "a0828c17646aa29a894cf9c2a9eb859845e67f1cc1e1ee2f0e76f61f87ec355c",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-121753.json"
+  },
+  "ocm_US_121912.json": {
+   "bytes": 1106,
+   "sha256": "9b8dab52377a60e58bcdce6e9800194c1c028e413733e9d33950921c7158d47b",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-121912.json"
+  },
+  "ocm_US_121995.json": {
+   "bytes": 1253,
+   "sha256": "f084d822869a507d1d8f2d74fb579c379e01c5e0587a48e01790f4743a5ab164",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-121995.json"
+  },
+  "ocm_US_122020.json": {
+   "bytes": 1112,
+   "sha256": "b8120db8d1649c953c8c8c3ac1c4ee3f190c0f8781094409d2466806dfd16b47",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-122020.json"
+  },
+  "ocm_US_122265.json": {
+   "bytes": 1613,
+   "sha256": "f0d3482d87b87a5d6e8e23ed711ef22cfd821d9a1ba15d401f88b7f5b665ad9c",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-122265.json"
+  },
+  "ocm_US_122292.json": {
+   "bytes": 1273,
+   "sha256": "167f0f0719a450cc835d8ccabb9ee285d8cad8bc810984fc313853ef982acbef",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-122292.json"
+  },
+  "ocm_US_122400.json": {
+   "bytes": 1196,
+   "sha256": "8b65c0bda780e9e46a635be71173dc1bf1ac764548dea3bee1884777d0f6b738",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-122400.json"
+  },
+  "ocm_US_122533.json": {
+   "bytes": 1236,
+   "sha256": "ac34bdc2c222f4b53e4f54374b9ebc3fe33ce6b412f13197afbb146574853fae",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-122533.json"
+  },
+  "ocm_US_122655.json": {
+   "bytes": 1351,
+   "sha256": "6e8d8aff56e7f3725a0564542b0b51ac0df50a9ec82d69def23f9f0ee9b91e11",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-122655.json"
+  },
+  "ocm_US_122720.json": {
+   "bytes": 1205,
+   "sha256": "33215bae48714f72c413a8ab809ecb999775def54463bf3ab23f9ce63250cde2",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-122720.json"
+  },
+  "ocm_US_122763.json": {
+   "bytes": 1224,
+   "sha256": "3f43910ee6a57eaaba2b392e1e627e6a0c3d339f7663e7409c19659ccf839721",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-122763.json"
+  },
+  "ocm_US_123110.json": {
+   "bytes": 1166,
+   "sha256": "ea5d0bcce5b3d52cc858268814bff7b803a12ef707c68b81d012942ded959e75",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-123110.json"
+  },
+  "ocm_US_123200.json": {
+   "bytes": 1146,
+   "sha256": "ce27e4c3c940cc1e54c180cc56b0d515a891c24d15b66e78e3f23f91f038ebf9",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-123200.json"
+  },
+  "ocm_US_123290.json": {
+   "bytes": 1099,
+   "sha256": "f3c3a639a4c66bdf71723471e3dedaf9eae745af0736a861ef3d402b7d600d42",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-123290.json"
+  },
+  "ocm_US_123542.json": {
+   "bytes": 1352,
+   "sha256": "d49ed46361f98da9436d6b90d67683abe2fe697e1d8767343a8149c4c19b1cf5",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-123542.json"
+  },
+  "ocm_US_123768.json": {
+   "bytes": 1176,
+   "sha256": "c2afdb7b082aa174751f8bb034d7298b1338c46b7ada56cea3f377609deb91a7",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-123768.json"
+  },
+  "ocm_US_123852.json": {
+   "bytes": 1108,
+   "sha256": "56cee84b2f86fc576190abe11d9f3b4cb29f51759af20d85f32b546ddaaef2aa",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-123852.json"
+  },
+  "ocm_US_123888.json": {
+   "bytes": 1108,
+   "sha256": "dade74c1671b75e2c02fda6e57b677d8fb3b605192e3fec1c8cbb98203452279",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-123888.json"
+  },
+  "ocm_US_123941.json": {
+   "bytes": 1340,
+   "sha256": "47a6ca940c744c80182a4f4b863a9f6856655ccc7e99c058cac0220cfaeb7d4b",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-123941.json"
+  },
+  "ocm_US_123996.json": {
+   "bytes": 1311,
+   "sha256": "d76d56c50b03b30f9f7d0dcea4fd129fd5bae0c2fb9d64a2ad5e3ad788a442bb",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-123996.json"
+  },
+  "ocm_US_124496.json": {
+   "bytes": 1550,
+   "sha256": "16350cf77023e34b8608eba3d182b67093952aeb3e7ff03fe4808a866987d0cb",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-124496.json"
+  },
+  "ocm_US_124649.json": {
+   "bytes": 1103,
+   "sha256": "747804ac940cdc14f006016b1c989aa811e71c38083331181dc4dfd94ef22ec9",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-124649.json"
+  },
+  "ocm_US_124709.json": {
+   "bytes": 1114,
+   "sha256": "7116335605b01916a727203f22402cfbbdaeb0fdc5823dc8b70bc6ae90cfde6b",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-124709.json"
+  },
+  "ocm_US_124719.json": {
+   "bytes": 1207,
+   "sha256": "4dd02a1dcf5c8431a726844f4df08979754ce785a2bf643a70bf5ff196ee9e7c",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-124719.json"
+  },
+  "ocm_US_131130.json": {
+   "bytes": 1254,
+   "sha256": "6d17af27271031a8e7a5b2d106be324c77a721b5f9a26206d98046e479b801d1",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-131130.json"
+  },
+  "ocm_US_138203.json": {
+   "bytes": 1274,
+   "sha256": "b78c437a6d58825d726e2ee922f0ebc0e9103be53349b6f8828b6ac8010788bd",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-138203.json"
+  },
+  "ocm_US_138404.json": {
+   "bytes": 1128,
+   "sha256": "505a33adb58ab0fc5516578de4c3f7e363c7896d2ccb7fbe7f283f95059abec8",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-138404.json"
+  },
+  "ocm_US_138727.json": {
+   "bytes": 1118,
+   "sha256": "8fa190733bcdddcd4602dbd996496a868e256e5ae3bc029fa9ec1826f70321b4",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-138727.json"
+  },
+  "ocm_US_138766.json": {
+   "bytes": 1151,
+   "sha256": "05060d70f358db95c3f49a77dcc7fe049715350d53fce5f2f95a730cb8ec3ab2",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-138766.json"
+  },
+  "ocm_US_138770.json": {
+   "bytes": 1126,
+   "sha256": "b1bb07aca042b9871d4c28b65270edf2a34ce39a53972013ff3aca0c9ae55863",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-138770.json"
+  },
+  "ocm_US_138991.json": {
+   "bytes": 1127,
+   "sha256": "919dab6224c43b9a96e686acec637f0fd242b1888088a3e1f04e1ee67eeae5f1",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-138991.json"
+  },
+  "ocm_US_139047.json": {
+   "bytes": 1138,
+   "sha256": "316e80fe2c4e3ad9f4bceb31df47c70e9974bf355256e5a67764f42b4afdcac3",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-139047.json"
+  },
+  "ocm_US_139199.json": {
+   "bytes": 1135,
+   "sha256": "5d87a17075b8fc198a12d9cbb4cf0c4723cddfc839544515459891a1c8d81c7e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-139199.json"
+  },
+  "ocm_US_139422.json": {
+   "bytes": 1138,
+   "sha256": "c33d6615a4540727a3d370ec40cb121e7719d358a99dca780febf4ab7e8a36fa",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-139422.json"
+  },
+  "ocm_US_139564.json": {
+   "bytes": 1151,
+   "sha256": "c1c11a59f1297cf3dc850835557915bb68e6de052fb2561ebb7021a2f2c88f38",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-139564.json"
+  },
+  "ocm_US_139591.json": {
+   "bytes": 1257,
+   "sha256": "f9571624eab5ab865279247cee3a0a0d63df999edd7e173511ea1e1d5a1d36c4",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-139591.json"
+  },
+  "ocm_US_139856.json": {
+   "bytes": 1223,
+   "sha256": "3ac38cf8ad4d961bfdb93549c8c9bb2a0d2a1250a89d2895b033e926aca3d7ef",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-139856.json"
+  },
+  "ocm_US_140112.json": {
+   "bytes": 1406,
+   "sha256": "ff7b6228ad9011b12dfb37ca6fc7709229bfb73f480b5755b1d8fb4bafc920ba",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-140112.json"
+  },
+  "ocm_US_140360.json": {
+   "bytes": 1171,
+   "sha256": "a97e493c04d44e0361e6ee9afd6d2190b5c6c23bc7522b397ac59c3ed7a816d2",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-140360.json"
+  },
+  "ocm_US_140412.json": {
+   "bytes": 1406,
+   "sha256": "3f40c98144da7d508981712a479c3b346cdafd7efa25c88eb15939c4d7b964b8",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-140412.json"
+  },
+  "ocm_US_140483.json": {
+   "bytes": 1238,
+   "sha256": "2443b26ce8e9535effc186dccc5941251ec37018d051f3ef889f09e3ea6db562",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-140483.json"
+  },
+  "ocm_US_140514.json": {
+   "bytes": 1154,
+   "sha256": "74836a79174f9a2fecb3d849397c7e9169735c629d113df7704852daf428c72d",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-140514.json"
+  },
+  "ocm_US_140768.json": {
+   "bytes": 1137,
+   "sha256": "243fbc5928f04ae626838bebd3c16a26e5f9c058c78b62f4f1d8bfc71929caa9",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-140768.json"
+  },
+  "ocm_US_14124.json": {
+   "bytes": 1330,
+   "sha256": "052195924039ee4254c2019f2367454778d3039aea4d562c98a718f0e6e0a862",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-14124.json"
+  },
+  "ocm_US_141320.json": {
+   "bytes": 1385,
+   "sha256": "d85b889fc51b5b1aeb551938d3872e1fa1af07304775dfadf4a771849deeb05c",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-141320.json"
+  },
+  "ocm_US_141464.json": {
+   "bytes": 1257,
+   "sha256": "9b3e09b19b16b9c84b8c38d4712b1d8d95dfdfea5251e6e305a8c1b37a480081",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-141464.json"
+  },
+  "ocm_US_141615.json": {
+   "bytes": 1228,
+   "sha256": "8dbdd41cf2b732d5119036acbc56067f89deedac10492704ce82d83c9ab65e08",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-141615.json"
+  },
+  "ocm_US_141630.json": {
+   "bytes": 1412,
+   "sha256": "b88d9f5a2844f0ca394536aec5e85a7f6bcfff903237a8b75a4a99fa19b03f29",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-141630.json"
+  },
+  "ocm_US_141769.json": {
+   "bytes": 2360,
+   "sha256": "a1717189af7e6bdf3bf77b81cc32aaa56ce551428c9086948c84938d0d32ab98",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-141769.json"
+  },
+  "ocm_US_142175.json": {
+   "bytes": 2065,
+   "sha256": "9fa562ca28b0c5582dafb98809800c7b4515c003d94e1fa57ccc97038cf1f226",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-142175.json"
+  },
+  "ocm_US_142277.json": {
+   "bytes": 1148,
+   "sha256": "05eb0aa6eab4a1c44e5bd7cb21103b334f23716afa89326162d8fdb5cbc414d4",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-142277.json"
+  },
+  "ocm_US_142444.json": {
+   "bytes": 1213,
+   "sha256": "35b84334e1879a41db52e6bf0e31f66136f1602fa9f9b2ba3818a5c21d439fdb",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-142444.json"
+  },
+  "ocm_US_142747.json": {
+   "bytes": 1129,
+   "sha256": "3a9345bac69a9f27fa322694e6bf3fe684d6b18c11246cb4f4a1e88893dc84ae",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-142747.json"
+  },
+  "ocm_US_143062.json": {
+   "bytes": 1131,
+   "sha256": "f361b1cdc7420b5666eaaa1feebe7e4376b99321ca82b3d4e0506b45fc5733ef",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-143062.json"
+  },
+  "ocm_US_143238.json": {
+   "bytes": 1413,
+   "sha256": "024ec61f766013fb711b0f5ba1132e08e5a83e9554b9a68d72e07b1a9ed3f48e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-143238.json"
+  },
+  "ocm_US_143258.json": {
+   "bytes": 1150,
+   "sha256": "a53386bda2f66918d93b807815cd46e79a1d0fcd90f4d1931d4da3b73e66e998",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-143258.json"
+  },
+  "ocm_US_143456.json": {
+   "bytes": 1271,
+   "sha256": "dc312512af51eb1e2f1eb106b70e922830771d4c8f847173d15ea55e3bc85e9a",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-143456.json"
+  },
+  "ocm_US_14412.json": {
+   "bytes": 1271,
+   "sha256": "e976f0e7032556bab627f85f5660410cf79a6d343a55d3120b99a4f802c9144f",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-14412.json"
+  },
+  "ocm_US_15731.json": {
+   "bytes": 1228,
+   "sha256": "f6ffbcea8af92031b66cee7b141b6786e5aa2cdddbd871984a529ab753acbf18",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-15731.json"
+  },
+  "ocm_US_158311.json": {
+   "bytes": 1405,
+   "sha256": "2b0be640dd6e117f6af1ec29cd5746729f9bd621d43db92993bfb057ad2f2263",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-158311.json"
+  },
+  "ocm_US_158446.json": {
+   "bytes": 1692,
+   "sha256": "1849685653a7df4b5cec87b756a2c7ccf6b0bb126b4624d58ae8de21dbcd0624",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-158446.json"
+  },
+  "ocm_US_158525.json": {
+   "bytes": 1227,
+   "sha256": "b70d649c0ed1697d25765b5c8856c860643eaa42760e2e6ef51f6690da5cf7a3",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-158525.json"
+  },
+  "ocm_US_158899.json": {
+   "bytes": 1222,
+   "sha256": "6dac5a2e64405f5d80eef506aed1372c6a5a5adef27285da3ed7fe0be4ec8f7d",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-158899.json"
+  },
+  "ocm_US_159088.json": {
+   "bytes": 2127,
+   "sha256": "e36b725d9e0f341b41bb48c17802617a6c955eb5bd1228a67924c70e48bac78b",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-159088.json"
+  },
+  "ocm_US_159258.json": {
+   "bytes": 1378,
+   "sha256": "9bc8d0ca336bf5222167dde435a79a93b5a0339d00896c6df65fa0b2d14e22e7",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-159258.json"
+  },
+  "ocm_US_159281.json": {
+   "bytes": 1129,
+   "sha256": "121ba3e4755ede02487b82be5ec549c00cd633153e984a748998119d3df653e7",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-159281.json"
+  },
+  "ocm_US_159483.json": {
+   "bytes": 1129,
+   "sha256": "51ba62ba4e1e60ec9b192664fce7928bed66b2ea1490774a858add888f27bd47",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-159483.json"
+  },
+  "ocm_US_159663.json": {
+   "bytes": 1220,
+   "sha256": "bb0d24af79d94ecccd426c8806bdee75eaa73a66b8c8e7ef40fd9b64297c3d8a",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-159663.json"
+  },
+  "ocm_US_159833.json": {
+   "bytes": 1213,
+   "sha256": "80c473df57dc193eda7960773d347e4002a2b00c1188a8d6e2be1e35ad0107ca",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-159833.json"
+  },
+  "ocm_US_160067.json": {
+   "bytes": 1219,
+   "sha256": "8c4b7d75a2c9f43138018cf89fc8c1be9db27e2dfff314d684aefa6132997ffc",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-160067.json"
+  },
+  "ocm_US_160133.json": {
+   "bytes": 1124,
+   "sha256": "7e890265bb9fd190e22c5c6203c1cdebcdabb6e913871567c7fb5870a1e07c60",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-160133.json"
+  },
+  "ocm_US_160164.json": {
+   "bytes": 1264,
+   "sha256": "b4a2d454d2080f3df4f66ccd6e2a2f40d7a8475e010c17167f020b2d85ead676",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-160164.json"
+  },
+  "ocm_US_160262.json": {
+   "bytes": 1177,
+   "sha256": "baae5c995563e986f83f97462f11d37a72ad21a7a9ac305b08dbce3c7a987d7b",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-160262.json"
+  },
+  "ocm_US_28603.json": {
+   "bytes": 1218,
+   "sha256": "bf351a1f7918ebbffc3f3e24f642f925ef2f99969d7bb3142b297b9dec04a309",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-28603.json"
+  },
+  "ocm_US_28745.json": {
+   "bytes": 1483,
+   "sha256": "b6466691050ebcb39120bb17ff91857c5ee95c75fabeb0acc29fad89e4ab5338",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-28745.json"
+  },
+  "ocm_US_29202.json": {
+   "bytes": 1251,
+   "sha256": "697987867196a6a88c499779a1127f89ad0a867ac03f3d618f9f95d512d71cae",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-29202.json"
+  },
+  "ocm_US_29448.json": {
+   "bytes": 1339,
+   "sha256": "28ce1e57e0fc0504ad2ac7f77233f90be78825de1779ea852b4e05fdecbb2e45",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-29448.json"
+  },
+  "ocm_US_41410.json": {
+   "bytes": 1095,
+   "sha256": "f4ea0e0d7fca46fa3bcdab92e1955babc205a62b1da9bbb27410ba82670569e9",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-41410.json"
+  },
+  "ocm_US_44578.json": {
+   "bytes": 1339,
+   "sha256": "0ae461a58f914f5070551af35889990784f1644722a31c96d6ffcb2bb50b8e25",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-44578.json"
+  },
+  "ocm_US_47397.json": {
+   "bytes": 1091,
+   "sha256": "890c8efc1101aa091a359573465a28167e78010c0ec891bed3d212bc461854ec",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-47397.json"
+  },
+  "ocm_US_48906.json": {
+   "bytes": 1191,
+   "sha256": "e3916918866cb5c33ff7f0b6dc4fa8aae506141850a1cca02ec83f68a74a41ff",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-48906.json"
+  },
+  "ocm_US_50451.json": {
+   "bytes": 1210,
+   "sha256": "d636448cce4b0a5b52ac1c663c478d30132a7af59dc169e221e22bd98e80a185",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-50451.json"
+  },
+  "ocm_US_54916.json": {
+   "bytes": 1093,
+   "sha256": "9ee43fb5c39e57645d756f0f78c453f032e5cf0db38e6e5b8da3e5e00e6494c9",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-54916.json"
+  },
+  "ocm_US_54947.json": {
+   "bytes": 1062,
+   "sha256": "65bb34cb598c20ba3290afd16a47383a39480b45271e175babe2d7b0313bf1df",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-54947.json"
+  },
+  "ocm_US_57230.json": {
+   "bytes": 1092,
+   "sha256": "2d403eeada1fb33e911f952ed5decd173a603cea5a8cc67dc78b80f811e4f844",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-57230.json"
+  },
+  "ocm_US_62244.json": {
+   "bytes": 1100,
+   "sha256": "386653b486cc947efe3af3d6cdb570b93f3807d547fad363d74ddd7e466da860",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-62244.json"
+  },
+  "ocm_US_62304.json": {
+   "bytes": 1168,
+   "sha256": "99d79b1d2a28e1b6e43ff62a9bde8af6dca57e860bdb1fd5d64a4ec6aca39c73",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-62304.json"
+  },
+  "ocm_US_64714.json": {
+   "bytes": 1111,
+   "sha256": "58398c275f50d42e476d8bf7f44497c13c3e0054b4977a1f5a66a58e546821ca",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-64714.json"
+  },
+  "ocm_US_66977.json": {
+   "bytes": 1058,
+   "sha256": "84764057e875018beeb75b912cb15b75094406d14a638bf786db5edc605c7d47",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-66977.json"
+  },
+  "ocm_US_68902.json": {
+   "bytes": 1064,
+   "sha256": "3ea089bacb1b1342c8d6d62f32881916a1bc6967789ec7005f63ef8f23e7833e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-68902.json"
+  },
+  "ocm_US_68928.json": {
+   "bytes": 1304,
+   "sha256": "93f091af211361433b5bf6f5c0f2957c9178cfe2a7046980d5adc30f46b27a7e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-68928.json"
+  },
+  "ocm_US_74576.json": {
+   "bytes": 1194,
+   "sha256": "dc92833f53fa5d584d325e51c425ffa940c388e5aec8787db7732da13cb012e1",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-74576.json"
+  },
+  "ocm_US_89599.json": {
+   "bytes": 1095,
+   "sha256": "df15f25291c966586ac6df51d5483e369d907eec38ee9dd83a513ffd62fc0f47",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-89599.json"
+  },
+  "ocm_US_89734.json": {
+   "bytes": 1162,
+   "sha256": "2fd528afc5e858a86310a4ab107aadf77cf5fc57022d460bc99b65ec85ead48d",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-89734.json"
+  },
+  "ocm_US_91489.json": {
+   "bytes": 1110,
+   "sha256": "4772f2b6042890f280cd44fc78627d6eee4e966e5350ab0b9785024d1f51472d",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-91489.json"
+  },
+  "ocm_US_94371.json": {
+   "bytes": 1555,
+   "sha256": "a5ee0fb4d6895b6354b0f39f5688925a34436d4a987b6d89046062ca4e6edbc7",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-94371.json"
+  },
+  "ocm_US_94401.json": {
+   "bytes": 1107,
+   "sha256": "31ab7bc435e3f45b027b88c9b0e22f79922c7f1ab87befe741b9c982084f0d57",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-94401.json"
+  },
+  "ocm_US_94407.json": {
+   "bytes": 1106,
+   "sha256": "4d608bfc2b6d8499653c074a749f912f68e2ce1dcfe0e4ae8747340166f0f68e",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-94407.json"
+  },
+  "ocm_US_96766.json": {
+   "bytes": 1101,
+   "sha256": "1ee5e55d6805d886cca366d30ea4b09f39f73f916ce9a1561c3b4481dc2b2f2a",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/US/OCM-96766.json"
+  },
+  "ocm_poi_2021.json.gz": {
+   "bytes": 30334160,
+   "sha256": "8df79547b78920a36d25d16ecc2ab85328f1f4498b9107a79a4378dd0eee8ea6",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-data/master/poi.json.gz"
+  },
+  "ocm_referencedata.json": {
+   "bytes": 563770,
+   "sha256": "71c7ea6f70e8f360ff13cc64ada578d07c05af0bf9e92b5efeda591ff695f7e8",
+   "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/main/data/referencedata.json"
+  },
+  "terms_afdc.html": {
+   "bytes": 66650,
+   "sha256": "1128610a49d242ec94ecd91e68ef6eae7d9103ad00f25e15b31215064e41c6c1",
+   "url": "https://afdc.energy.gov/data_download"
+  },
+  "terms_bnetza.html": {
+   "bytes": 66152,
+   "sha256": "ade563d7c789dedd8654bb2fc9309660a771d9ddf3bfb579226b97c04d592fb1",
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html"
+  },
+  "terms_ocm.html": {
+   "bytes": 20727,
+   "sha256": "3f5232c46d53cadf8965fea570ee4df29a91cc030abcb424c83ae21f78027281",
+   "url": "https://openchargemap.org/about/terms"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "afdc_address": "677 Skowhegan Rd",
+   "afdc_city": "Fairfield",
+   "afdc_id": "99536",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "ME",
+   "afdc_station_name": "Kennebec Valley Community College",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "677 Skowhegan Rd",
+   "ocm_id": 111226,
+   "ocm_title": "Kennebec Valley Community College",
+   "ocm_town": "Fairfield"
+  },
+  {
+   "afdc_address": "1901 N Main St",
+   "afdc_city": "Keene Valley",
+   "afdc_id": "153287",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "NY",
+   "afdc_station_name": "McDonough's Valley Hardware",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "1901 N Main St",
+   "ocm_id": 160262,
+   "ocm_title": "McDonough's Valley Hardware",
+   "ocm_town": "Keene Valley"
+  },
+  {
+   "afdc_address": "935 N 1000 W",
+   "afdc_city": "Tremonton",
+   "afdc_id": "155298",
+   "afdc_network": "ChargePoint Network",
+   "afdc_state": "UT",
+   "afdc_station_name": "SCO BEAR RIVER H 1",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "935 N 1000 W",
+   "ocm_id": 159833,
+   "ocm_title": "SCO BEAR RIVER H 1",
+   "ocm_town": "Tremonton"
+  },
+  {
+   "afdc_address": "140 boul. Industriel",
+   "afdc_city": "Rouyn-Noranda",
+   "afdc_id": "83312",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "QC",
+   "afdc_station_name": "Guillevin International",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "140 boul. Industriel",
+   "ocm_id": 145559,
+   "ocm_title": "Guillevin International",
+   "ocm_town": "Rouyn-Noranda"
+  },
+  {
+   "afdc_address": "1350 W Main St",
+   "afdc_city": "Lander",
+   "afdc_id": "82172",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "WY",
+   "afdc_station_name": "Breadboard - Lander",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "1350 W Main St",
+   "ocm_id": 89734,
+   "ocm_title": "Breadboard - Lander",
+   "ocm_town": "Lander"
+  },
+  {
+   "afdc_address": "11800 W Capitol Dr",
+   "afdc_city": "Wauwatosa",
+   "afdc_id": "145566",
+   "afdc_network": "ChargePoint Network",
+   "afdc_state": "WI",
+   "afdc_station_name": "HARLEY-DAVIDSON PDC CT4020 SO",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "11800 W Capitol Dr",
+   "ocm_id": 143456,
+   "ocm_title": "HARLEY-DAVIDSON PDC CT4020 SO",
+   "ocm_town": "Wauwatosa"
+  },
+  {
+   "afdc_address": "1007 Knox Ave",
+   "afdc_city": "San Jose",
+   "afdc_id": "71882",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "CA",
+   "afdc_station_name": "Caltrans - District 4",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "1007 Knox Ave",
+   "ocm_id": 123768,
+   "ocm_title": "Caltrans - District 4",
+   "ocm_town": "San Jose"
+  },
+  {
+   "afdc_address": "240 Harrisville Main St",
+   "afdc_city": "Burrillville",
+   "afdc_id": "104506",
+   "afdc_network": "ChargePoint Network",
+   "afdc_state": "RI",
+   "afdc_station_name": "TWNBURRILLVILLE CLOCK TOWER ST1",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "240 Harrisville Main St",
+   "ocm_id": 113164,
+   "ocm_title": "TWNBURRILLVILLE CLOCK TOWER ST1",
+   "ocm_town": "Burrillville"
+  },
+  {
+   "afdc_address": "2388 Cambie St",
+   "afdc_city": "Vancouver",
+   "afdc_id": "84503",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "BC",
+   "afdc_station_name": "Home Depot",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "2388 Cambie St",
+   "ocm_id": 111984,
+   "ocm_title": "Home Depot",
+   "ocm_town": "Vancouver"
+  },
+  {
+   "afdc_address": "65 W 12th Ave",
+   "afdc_city": "Denver",
+   "afdc_id": "50065",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "CO",
+   "afdc_station_name": "City of Denver - Cultural Center Complex Garage",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "65 W 12th Ave",
+   "ocm_id": 124719,
+   "ocm_title": "City of Denver - Cultural Center Complex Garage",
+   "ocm_town": "Denver"
+  },
+  {
+   "afdc_address": "7787 Arundel Mills Blvd",
+   "afdc_city": "Hanover",
+   "afdc_id": "104687",
+   "afdc_network": "ChargePoint Network",
+   "afdc_state": "MD",
+   "afdc_station_name": "THE HOTEL AT AP STATION 3",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "7787 Arundel Mills Blvd",
+   "ocm_id": 141615,
+   "ocm_title": "THE HOTEL AT AP STATION 3",
+   "ocm_town": "Hanover"
+  },
+  {
+   "afdc_address": "265 Route 132 O",
+   "afdc_city": "St-Andre",
+   "afdc_id": "84461",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "QC",
+   "afdc_station_name": "Tête d'Allumette Microbrasserie",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "265 Route 132 O",
+   "ocm_id": 111708,
+   "ocm_title": "Tête d'Allumette Microbrasserie",
+   "ocm_town": "St-Andre"
+  },
+  {
+   "afdc_address": "1212 Suncrest Dr",
+   "afdc_city": "Gray",
+   "afdc_id": "138583",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "TN",
+   "afdc_station_name": "Hands On!",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "1212 Suncrest Dr",
+   "ocm_id": 140514,
+   "ocm_title": "Hands On!",
+   "ocm_town": "Gray"
+  },
+  {
+   "afdc_address": "1400 McFarland Parkway",
+   "afdc_city": "Alpharetta",
+   "afdc_id": "149110",
+   "afdc_network": "Blink Network",
+   "afdc_state": "GA",
+   "afdc_station_name": "Halcyon Parking Deck",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "1400 McFarland Parkway",
+   "ocm_id": 139856,
+   "ocm_title": "Halcyon Parking Deck",
+   "ocm_town": "Alpharetta"
+  },
+  {
+   "afdc_address": "5095 avenue du Tour-du-Lac",
+   "afdc_city": "Lac-a-la-Tortue",
+   "afdc_id": "84443",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "QC",
+   "afdc_station_name": "Camping Rouillard",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "5095 Av du Tour-du-Lac",
+   "ocm_id": 111596,
+   "ocm_title": "Camping Rouillard",
+   "ocm_town": "Lac-a-la-Tortue"
+  },
+  {
+   "afdc_address": "1345 Hwy 1",
+   "afdc_city": "Lytton",
+   "afdc_id": "150703",
+   "afdc_network": "Tesla Destination",
+   "afdc_state": "BC",
+   "afdc_station_name": "Kumsheen Rafting Resort - Tesla Destination",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "1345 Hwy 1",
+   "ocm_id": 145816,
+   "ocm_title": "Kumsheen Rafting Resort - Tesla Destination",
+   "ocm_town": "Lytton"
+  },
+  {
+   "afdc_address": "115 Kelsey Trail",
+   "afdc_city": "Swan River",
+   "afdc_id": "83170",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "MB",
+   "afdc_station_name": "Super 8",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "115 Kelsey Trail",
+   "ocm_id": 112161,
+   "ocm_title": "Super 8",
+   "ocm_town": "Swan River"
+  },
+  {
+   "afdc_address": "King St & Federal St.",
+   "afdc_city": "Troy",
+   "afdc_id": "154336",
+   "afdc_network": "ChargePoint Network",
+   "afdc_state": "NY",
+   "afdc_station_name": "5TH AVE RIVER STREET 4",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "King St & Federal St.",
+   "ocm_id": 160067,
+   "ocm_title": "5TH AVE RIVER STREET 4",
+   "ocm_town": "Troy"
+  },
+  {
+   "afdc_address": "1665 Whitney Ave",
+   "afdc_city": "Hamden",
+   "afdc_id": "79640",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "CT",
+   "afdc_station_name": "Town of Hamden - Spring Glen Municipal Parking Lot",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "1665 Whitney Ave",
+   "ocm_id": 74576,
+   "ocm_title": "Town of Hamden - Spring Glen Municipal Parking Lot",
+   "ocm_town": "Hamden"
+  },
+  {
+   "afdc_address": "1111 Linton Blvd",
+   "afdc_city": "Delray Beach",
+   "afdc_id": "51965",
+   "afdc_network": "Non-Networked",
+   "afdc_state": "FL",
+   "afdc_station_name": "Grieco Chevrolet - Delray Beach",
+   "afdc_status": "E",
+   "distance_km": 0.0,
+   "ocm_address": "1111 Linton Blvd",
+   "ocm_id": 119640,
+   "ocm_title": "Grieco Chevrolet - Delray Beach",
+   "ocm_town": "Delray Beach"
+  }
+ ],
+ "join_afdc_station_id": {
+  "current_afdc_provider_pois_read": 134,
+  "resolving_to_a_current_afdc_station": 26,
+  "title_equals_station_name_after_normalising": 26,
+  "town_equals_city_after_normalising": 26,
+  "unresolved": {
+   "afdc_id_range_now": [
+    1517,
+    474878
+   ],
+   "an_afdc_station_in_the_same_0_001_degree_cell": 36,
+   "count": 97,
+   "ocm_last_status_update_year": {
+    "2019": 35,
+    "2020": 34,
+    "2022": 1,
+    "2023": 5,
+    "2024": 8,
+    "2025": 14
+   },
+   "ocm_status": {
+    "None": 48,
+    "Operational": 42,
+    "Planned For Future Date": 2,
+    "Temporarily Unavailable": 5
+   }
+  },
+  "with_reference": 123,
+  "within_100_m": 26,
+  "within_1_km": 26
+ },
+ "join_bnetza_coordinates_candidate": {
+  "nearest_register_row_within_50_m": 54,
+  "ocm_bnetza_pois": 59,
+  "within_50_m_same_postcode": 52
+ },
+ "join_bnetza_reference": {
+  "current_bnetza_provider_pois_read": 59,
+  "reference_length_distribution": {
+   "0": 2,
+   "3": 1,
+   "4": 24,
+   "5": 24,
+   "7": 1,
+   "9": 1,
+   "10": 2,
+   "11": 1,
+   "14": 1,
+   "15": 1,
+   "16": 1
+  },
+  "register_id_length_distribution": {
+   "7": 119048
+  },
+  "resolving_to_a_current_ladeeinrichtungs_id": 0,
+  "with_reference": 57
+ },
+ "ocm_current_export_sample": {
+  "afdc_found": 134,
+  "afdc_not_in_export": 66,
+  "afdc_sampled": 200,
+  "bnetza_found": 59,
+  "bnetza_not_in_export": 1,
+  "bnetza_sampled": 60,
+  "found_provider_unchanged": 180,
+  "free_text": {
+   "access_comments": {
+    "characters": 3918,
+    "filled": 127,
+    "median_characters": 14
+   },
+   "general_comments": {
+    "characters": 134,
+    "filled": 4,
+    "median_characters": 41
+   },
+   "usage_cost": {
+    "characters": 13,
+    "filled": 2,
+    "median_characters": 9
+   }
+  },
+  "method": "seeded sample (20261201) of 2021-snapshot POI ids of providers 2 (afdc.energy.gov, 200) and 29 (Bundesnetzagentur, 60), read from ocm-export data/<ISO>/OCM-<id>.json",
+  "newest_date_last_status_update_in_sample": "2026-02-22",
+  "status_updated_2026": 2,
+  "with_user_comments_counted_only": 7
+ },
+ "ocm_referencedata": {
+  "data_providers": 49,
+  "operators": 968,
+  "providers_of_interest": {
+   "1": {
+    "date_last_imported": null,
+    "is_open_data_licensed": true,
+    "is_restricted_edit": false,
+    "licence": "Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "title": "Open Charge Map Contributors"
+   },
+   "18": {
+    "date_last_imported": "2023-12-07T08:14:38.417Z",
+    "is_open_data_licensed": true,
+    "is_restricted_edit": false,
+    "licence": "Contains public sector information licensed under the Open Government Licence v2.0.",
+    "title": "UK National Charge Point Registry"
+   },
+   "2": {
+    "date_last_imported": "2025-11-11T14:19:55.627Z",
+    "is_open_data_licensed": true,
+    "is_restricted_edit": false,
+    "licence": "This data is provided by the National Renewable Energy Laboratory (\"NREL\"), which is operated by the Alliance for Sustainable Energy, LLC (\"Alliance\"), for the ",
+    "title": "afdc.energy.gov"
+   },
+   "29": {
+    "date_last_imported": "2021-07-12T02:21:34.507Z",
+    "is_open_data_licensed": true,
+    "is_restricted_edit": false,
+    "licence": "Provided by Bundesnetzagentur.de under the CC-BY 4.0 license",
+    "title": "Bundesnetzagentur.de"
+   }
+  }
+ },
+ "ocm_snapshot_2021": {
+  "afdc_pois_with_reference": 28688,
+  "afdc_provider_pois": 28688,
+  "afdc_references_resolving_to_a_current_afdc_id": 8289,
+  "bnetza_provider_pois": 11007,
+  "by_provider_top": [
+   [
+    "Open Charge Map Contributors",
+    65565
+   ],
+   [
+    "afdc.energy.gov",
+    28688
+   ],
+   [
+    "Bundesnetzagentur.de",
+    11007
+   ],
+   [
+    "Oplaadpalen.nl",
+    9503
+   ],
+   [
+    "data.gouv.fr",
+    5999
+   ],
+   [
+    "UK National Charge Point Registry",
+    5392
+   ],
+   [
+    "CarStations.com",
+    2858
+   ],
+   [
+    "NOBIL",
+    1838
+   ]
+  ],
+  "newest_date_created": "2021-08-13",
+  "pois": 133026
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 201,
+  "made_this_run": 68,
+  "source_bodies": 201
+ },
+ "run_date": "2026-12-01",
+ "terms": {
+  "afdc_data_download": {
+   "bytes": 66650,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Department of Energy (\"DOE\"), and may be used for any purpose whatsoever.",
+    "The names DOE/NLR/Alliance shall not be used in any representation, advertising, publicity or other manner whatsoever to endorse or promote any entity that adopts or uses the Data."
+   ],
+   "quotes": {
+    "These data and software code (\"Data\") are provided by the National Laboratory of the Rockies (\"NLR\"), which is operated by the Alliance for Energy Innovation, LLC (\"Alliance\"), for the U.S. Department of Energy (\"DOE\"), and may be used for any purpose whatsoever.": true
+   },
+   "url": "https://afdc.energy.gov/data_download"
+  },
+  "bundesnetzagentur": {
+   "bytes": 66152,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Hinweis zur Datennutzung Die auf der Ladesäulenkarte und in der Liste veröffentlichten Registerdaten stehen der Öffentlichkeit zur freien Verfügung und Verwendung: Die Daten können kostenfrei heruntergeladen und gespeichert werden.",
+    "Die Daten sind durch eine Creative Commons Namensnennung 4.0 International Lizenz lizenziert.",
+    "Daten, die unter der Lizenz CC BY 4.0 stehen, dürfen unter einer Namensnennung geteilt, vervielfältigt und bearbeitet werden.",
+    "Als Namensnennung für Daten dieser Internetseite ist Bundesnetzagentur.de zu verwenden."
+   ],
+   "quotes": {
+    "Als Namensnennung für Daten dieser Internetseite ist Bundesnetzagentur.de zu verwenden.": true,
+    "Die Daten sind durch eine Creative Commons Namensnennung 4.0 International Lizenz lizenziert.": true
+   },
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/Ladesaeulenkarte/start.html"
+  },
+  "open_charge_map": {
+   "bytes": 20727,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Services and Data Licensing Use of the services and data hosted by us is subject to the following terms (updated 01/04/2022): Data supplied by openchargemap.org is derived from a wide variety of public sources and contributions.",
+    "Data contributed to us by our users which we then redistribute is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) .",
+    "You agree that we may substitute this license at any point (where applicable) for an alternative Open Data license ( http://opendatacommons.org/licenses/ ) if required by the Open Charge Map project.",
+    "Data imported from 3rd party Data Providers is copyright the original Data Provider in each case and is not provided under the same terms as the user-contributed data detailed above.",
+    "Where possible we will attempt to only import data which has a formal and compatible Open Data license.",
+    "Use of our API or data in an application or service requires that the appropriate Data Provider attribution (including license terms) be provided in a way which is visible the end user."
+   ],
+   "quotes": {
+    "Data contributed to us by our users which we then redistribute is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0)": true,
+    "Data imported from 3rd party Data Providers is copyright the original Data Provider in each case and is not provided under the same terms as the user-contributed data detailed above.": true
+   },
+   "url": "https://openchargemap.org/about/terms"
+  }
+ }
+}

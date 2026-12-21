@@ -1,0 +1,3266 @@
+{
+ "fdic_api": {
+  "distinct_cert": 3585,
+  "in_2025": 2,
+  "in_2026": 4,
+  "index_created": "2026-11-24T15:16:13Z",
+  "newest": "2026-07-17",
+  "oldest": "1934-04-19",
+  "restype": [
+   [
+    "FAILURE",
+    3524
+   ],
+   [
+    "ASSISTANCE",
+    593
+   ]
+  ],
+  "restype1": [
+   [
+    "PA",
+    2107
+   ],
+   [
+    "A/A",
+    579
+   ],
+   [
+    "PO",
+    573
+   ],
+   [
+    "IDT",
+    386
+   ],
+   [
+    "P&A",
+    251
+   ],
+   [
+    "PI",
+    143
+   ],
+   [
+    "MGR",
+    37
+   ],
+   [
+    "ABT",
+    16
+   ],
+   [
+    "OBAM",
+    13
+   ],
+   [
+    "DINB",
+    9
+   ],
+   [
+    "REP",
+    3
+   ]
+  ],
+  "rows": 4117,
+  "rows_with_cert": 3629,
+  "since_2000": 594,
+  "total_meta": 4117,
+  "with_acquirer": 4117,
+  "with_cost": 3480
+ },
+ "fdic_csv": {
+  "certs_in_api": 576,
+  "distinct_certs": 579,
+  "header": [
+   "Bank Name",
+   "City",
+   "State",
+   "Cert",
+   "Acquiring Institution",
+   "Closing Date",
+   "Fund"
+  ],
+  "rows": 579
+ },
+ "fdic_free_text_sample": {
+  "bank_page_chars": 271322,
+  "closed_by": [
+   [
+    "Office of the Comptroller of the Currency",
+    4
+   ],
+   [
+    "Kansas Office of the State Bank Commissioner",
+    3
+   ],
+   [
+    null,
+    3
+   ],
+   [
+    "California Department of Financial Protection and Innovation",
+    2
+   ],
+   [
+    "Pennsylvania Department of Banking and Securities",
+    2
+   ],
+   [
+    "Illinois Department of Financial and Professional Regulation",
+    2
+   ],
+   [
+    "Georgia Department of Banking and Finance",
+    1
+   ],
+   [
+    "Iowa Division of Banking",
+    1
+   ],
+   [
+    "California Department of Financial Protection and Innovation on Friday",
+    1
+   ],
+   [
+    "Florida Office of Financial Regulation",
+    1
+   ],
+   [
+    "West Virginia Division of Financial Institutions",
+    1
+   ],
+   [
+    "Nebraska Department of Banking and Finance",
+    1
+   ]
+  ],
+  "oldest_sampled_closing": "28-Feb-14",
+  "press_release_chars": 71666,
+  "press_release_names_bank": 24,
+  "press_releases_read": 24,
+  "regex_hits": {
+   "acquirer_agreement": 8,
+   "branch_count": 23,
+   "closed_by_chartering_authority": 21,
+   "dif_cost_estimate": 11,
+   "payout_or_no_acquirer": 0,
+   "total_assets": 12,
+   "total_deposits": 12
+  },
+  "sampled_newest_failures": 60,
+  "with_bank_page": 60,
+  "with_press_release_link": 24
+ },
+ "fdic_free_text_sample_rows": [
+  {
+   "bank": "United Fidelity Bank, fsb",
+   "cert": 29566,
+   "closing": "27-Nov-26",
+   "page": "/bank-failures/failed-bank-list/united-fidelity-bank-fsb",
+   "press_release": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+  },
+  {
+   "bank": "Nano Banc",
+   "cert": 58590,
+   "closing": "25-Sep-26",
+   "page": "/bank-failures/failed-bank-list/nano-banc",
+   "press_release": "https://www.fdic.gov/news/press-releases/2026/sunwest-bank-assumes-all-deposits-and-certain-assets-nano-banc-irvine"
+  },
+  {
+   "bank": "Tioga-Franklin Savings Bank",
+   "cert": 33802,
+   "closing": "21-Aug-26",
+   "page": "/bank-failures/failed-bank-list/tioga-franklin-savings-bank",
+   "press_release": "https://www.fdic.gov/news/press-releases/2026/second-federal-savings-and-loan-association-philadelphia-assumes-all"
+  },
+  {
+   "bank": "Small Business Bank",
+   "cert": 25744,
+   "closing": "17-Jul-26",
+   "page": "/bank-failures/failed-bank-list/small-business-bank",
+   "press_release": "https://www.fdic.gov/news/press-releases/2026/farmers-state-bank-oakley-kansas-assumes-all-deposits-small-business-bank"
+  },
+  {
+   "bank": "Kentland Federal Savings and Loan Association",
+   "cert": 28722,
+   "closing": "10-Jul-26",
+   "page": "/bank-failures/failed-bank-list/kentland-federal-savings-and-loan-association",
+   "press_release": "https://www.fdic.gov/news/press-releases/2026/kentland-bank-assumes-all-deposits-kentland-federal-savings-and-loan"
+  },
+  {
+   "bank": "Community Bank and Trust - West Georgia",
+   "cert": 25796,
+   "closing": "1-May-26",
+   "page": "/bank-failures/failed-bank-list/community-bank-and-trust-west-georgia",
+   "press_release": "https://www.fdic.gov/news/press-releases/2026/anchor-bank-assumes-insured-deposits-community-bank-and-trust-west-georgia"
+  },
+  {
+   "bank": "Metropolitan Capital Bank & Trust",
+   "cert": 57488,
+   "closing": "30-Jan-26",
+   "page": "/bank-failures/failed-bank-list/metropolitan-capital-bank-trust",
+   "press_release": "https://www.fdic.gov/news/press-releases/2026/first-independence-bank-detroit-michigan-assumes-all-deposits-metropolitan"
+  },
+  {
+   "bank": "The Santa Anna National Bank",
+   "cert": 5520,
+   "closing": "27-Jun-25",
+   "page": "/bank-failures/failed-bank-list/santa-anna-national-bank",
+   "press_release": "https://www.fdic.gov/news/press-releases/2025/coleman-county-state-bank-coleman-tx-acquires-insured-deposits-santa-anna"
+  },
+  {
+   "bank": "Pulaski Savings Bank",
+   "cert": 28611,
+   "closing": "17-Jan-25",
+   "page": "/bank-failures/failed-bank-list/pulaski-savings-bank",
+   "press_release": "https://www.fdic.gov/news/press-releases/2025/millennium-bank-des-plaines-ill-assumes-all-deposits-pulaski-savings-bank"
+  },
+  {
+   "bank": "The First National Bank of Lindsay",
+   "cert": 4134,
+   "closing": "18-Oct-24",
+   "page": "/bank-failures/failed-bank-list/first-national-bank-lindsay",
+   "press_release": "https://www.fdic.gov/news/press-releases/2024/first-bank-trust-co-duncan-ok-acquires-insured-deposits-first-national"
+  },
+  {
+   "bank": "Republic First Bank dba Republic Bank",
+   "cert": 27332,
+   "closing": "26-Apr-24",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/republicbank.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2024/fulton-bank-na-lancaster-pennsylvania-assumes-substantially-all-deposits"
+  },
+  {
+   "bank": "Citizens Bank",
+   "cert": 8758,
+   "closing": "3-Nov-23",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/citizensbank.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2023/pr23091.html"
+  },
+  {
+   "bank": "Heartland Tri-State Bank",
+   "cert": 25851,
+   "closing": "28-Jul-23",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/heartlandtristate.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2023/pr23058.html"
+  },
+  {
+   "bank": "First Republic Bank",
+   "cert": 59017,
+   "closing": "1-May-23",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/first-republic.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2023/pr23034.html"
+  },
+  {
+   "bank": "Signature Bank",
+   "cert": 57053,
+   "closing": "12-Mar-23",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/signature-ny.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2023/pr23021.html"
+  },
+  {
+   "bank": "Silicon Valley Bank",
+   "cert": 24735,
+   "closing": "10-Mar-23",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/silicon-valley.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2023/pr23019.html"
+  },
+  {
+   "bank": "Almena State Bank",
+   "cert": 15426,
+   "closing": "23-Oct-20",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/almenastate.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2020/pr20119.html"
+  },
+  {
+   "bank": "First City Bank of Florida",
+   "cert": 16748,
+   "closing": "16-Oct-20",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/firstcitybank.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2020/pr20112.html"
+  },
+  {
+   "bank": "The First State Bank",
+   "cert": 14361,
+   "closing": "3-Apr-20",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/fsb-wv.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2020/pr20046.html"
+  },
+  {
+   "bank": "Ericson State Bank",
+   "cert": 18265,
+   "closing": "14-Feb-20",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/ericsonstate.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2020/pr20011.html"
+  },
+  {
+   "bank": "City National Bank of New Jersey",
+   "cert": 21111,
+   "closing": "1-Nov-19",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/citynatl.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2019/pr19101.html"
+  },
+  {
+   "bank": "Resolute Bank",
+   "cert": 58317,
+   "closing": "25-Oct-19",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/resolute.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2019/pr19097.html"
+  },
+  {
+   "bank": "Louisa Community Bank",
+   "cert": 58112,
+   "closing": "25-Oct-19",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/louisacomm.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2019/pr19096.html"
+  },
+  {
+   "bank": "The Enloe State Bank",
+   "cert": 10716,
+   "closing": "31-May-19",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/enloe.html",
+   "press_release": "https://www.fdic.gov/news/press-releases/2019/pr19046.html"
+  },
+  {
+   "bank": "Washington Federal Bank for Savings",
+   "cert": 30570,
+   "closing": "15-Dec-17",
+   "page": "/resources/resolutions/bank-failures/failed-bank-list/wafedbank.html",
+   "press_release": null
+  }
+ ],
+ "fdic_list_pages": {
+  "certs_in_api": 576,
+  "certs_with_page": 579,
+  "legacy_pages": 569,
+  "listing_pages": 24,
+  "new_style_pages": 10,
+  "page_links": 579
+ },
+ "fdic_oig": {
+  "failed_bank_review": 12,
+  "in_depth_review": 14,
+  "listing_pages": 13,
+  "material_loss_review": 98,
+  "newest": "2026-11-02",
+  "oldest": "2009-02-18",
+  "reports": 124,
+  "with_date": 106,
+  "with_report_number": 106
+ },
+ "fdic_oig_join": {
+  "reports": 124,
+  "title_names_city": 117,
+  "with_candidate": 111,
+  "with_one_candidate": 111
+ },
+ "fdic_oig_pairs": [
+  {
+   "candidates": 1,
+   "fdic_cert": 25796,
+   "fdic_citystate": "LAGRANGE, GA",
+   "fdic_faildate": "2026-05-01",
+   "fdic_name": "COMMUNITY BANK AND TRUST - WEST GEORGIA",
+   "oig_date": "November 2, 2026",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-community-bank-trust-west-georgia",
+   "oig_report_number": "EVAL-27-01",
+   "oig_title": "Material Loss Review of Community Bank & Trust - West Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 28611,
+   "fdic_citystate": "CHICAGO, IL",
+   "fdic_faildate": "2025-01-17",
+   "fdic_name": "PULASKI SAVINGS BANK",
+   "oig_date": "March 2, 2026",
+   "oig_href": "/reports-publications/bank-failures/depth-review-pulaski-savings-bank",
+   "oig_report_number": "EVAL-26-01",
+   "oig_title": "In-Depth Review of Pulaski Savings Bank"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 28611,
+   "fdic_citystate": "CHICAGO, IL",
+   "fdic_faildate": "2025-01-17",
+   "fdic_name": "PULASKI SAVINGS BANK",
+   "oig_date": "June 2, 2025",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-pulaski-savings-bank-chicago-il",
+   "oig_report_number": "REV-25-02",
+   "oig_title": "Failed Bank Review – Pulaski Savings Bank, Chicago, IL"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 8758,
+   "fdic_citystate": "SAC CITY, IA",
+   "fdic_faildate": "2023-11-03",
+   "fdic_name": "CITIZENS BANK",
+   "oig_date": "March 22, 2024",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-citizens-bank",
+   "oig_report_number": "AEC Memorandum No. 24-01",
+   "oig_title": "Failed Bank Review - Citizens Bank"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 59017,
+   "fdic_citystate": "SAN FRANCISCO, CA",
+   "fdic_faildate": "2023-05-01",
+   "fdic_name": "FIRST REPUBLIC BANK",
+   "oig_date": "November 28, 2023",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-republic-bank",
+   "oig_report_number": "EVAL-24-03",
+   "oig_title": "Material Loss Review of First Republic Bank"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57053,
+   "fdic_citystate": "NEW YORK, NY",
+   "fdic_faildate": "2023-03-12",
+   "fdic_name": "SIGNATURE BANK",
+   "oig_date": "October 23, 2023",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-signature-bank-new-york",
+   "oig_report_number": "EVAL-24-02",
+   "oig_title": "Material Loss Review of Signature Bank of New York"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 15426,
+   "fdic_citystate": "ALMENA, KS",
+   "fdic_faildate": "2020-10-23",
+   "fdic_name": "ALMENA STATE BANK",
+   "oig_date": "March 26, 2021",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-almena-state-bank-almena-kansas",
+   "oig_report_number": "FBR-21-003",
+   "oig_title": "Failed Bank Review, Almena State Bank, Almena, Kansas"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 16748,
+   "fdic_citystate": "FORT WALTON BEACH, FL",
+   "fdic_faildate": "2020-10-16",
+   "fdic_name": "FIRST CITY BANK OF FLORIDA",
+   "oig_date": "March 15, 2021",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-first-city-bank-florida-fort-walton-beach",
+   "oig_report_number": "FBR-21-002",
+   "oig_title": "Failed Bank Review, First City Bank of Florida, Fort Walton Beach, Florida"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 14361,
+   "fdic_citystate": "BARBOURSVILLE, WV",
+   "fdic_faildate": "2020-04-03",
+   "fdic_name": "THE FIRST STATE BANK",
+   "oig_date": "November 24, 2020",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-first-state-bank-barboursville-west-virginia",
+   "oig_report_number": "FBR-21-001",
+   "oig_title": "Failed Bank Review, The First State Bank, Barboursville, West Virginia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 10716,
+   "fdic_citystate": "COOPER, TX",
+   "fdic_faildate": "2019-05-31",
+   "fdic_name": "ENLOE STATE BANK",
+   "oig_date": "September 30, 2020",
+   "oig_href": "/reports-publications/bank-failures/depth-review-enloe-state-bank-cooper-texas",
+   "oig_report_number": "EVAL-20-007",
+   "oig_title": "In-Depth Review of Enloe State Bank, Cooper, Texas"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 18265,
+   "fdic_citystate": "ERICSON, NE",
+   "fdic_faildate": "2020-02-14",
+   "fdic_name": "ERICSON STATE BANK",
+   "oig_date": "August 17, 2020",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-ericson-state-bank-ericson-nebraska",
+   "oig_report_number": "FBR-20-002",
+   "oig_title": "Failed Bank Review, Ericson State Bank, Ericson, Nebraska"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 58112,
+   "fdic_citystate": "LOUISA, KY",
+   "fdic_faildate": "2019-10-25",
+   "fdic_name": "LOUISA COMMUNITY BANK",
+   "oig_date": "April 14, 2020",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-louisa-community-bank-louisa-kentucky",
+   "oig_report_number": "FBR-20-001",
+   "oig_title": "Failed Bank Review, Louisa Community Bank, Louisa, Kentucky"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 10716,
+   "fdic_citystate": "COOPER, TX",
+   "fdic_faildate": "2019-05-31",
+   "fdic_name": "ENLOE STATE BANK",
+   "oig_date": "September 23, 2019",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-enloe-state-bank-cooper-texas",
+   "oig_report_number": "FBR-19-001",
+   "oig_title": "Failed Bank Review, The Enloe State Bank, Cooper, Texas"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 35495,
+   "fdic_citystate": "COTTONWOOD HEIGHTS, UT",
+   "fdic_faildate": "2017-03-03",
+   "fdic_name": "PROFICIO BANK",
+   "oig_date": "February 14, 2018",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-proficio-bank-cottonwood-heights-utah",
+   "oig_report_number": "FBR-18-001",
+   "oig_title": "Failed Bank Review, Proficio Bank | Cottonwood Heights, Utah"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 17719,
+   "fdic_citystate": "ARGONIA, KS",
+   "fdic_faildate": "2017-10-13",
+   "fdic_name": "THE FARMERS AND MERCHANTS STATE BANK OF ARGONIA",
+   "oig_date": "February 14, 2018",
+   "oig_href": "/reports-publications/bank-failures/failed-bank-review-farmers-and-merchants-state-bank-argonia",
+   "oig_report_number": "FBR-18-002",
+   "oig_title": "Failed Bank Review, Farmers and Merchants State Bank of Argonia | Argonia, Kansas"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 58302,
+   "fdic_citystate": "NEW ORLEANS, LA",
+   "fdic_faildate": "2017-04-28",
+   "fdic_name": "FIRST NBC BANK",
+   "oig_date": "November 3, 2017",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-nbc-bank-new-orleans-louisiana",
+   "oig_report_number": "AUD-18-002",
+   "oig_title": "Material Loss Review of First NBC Bank, New Orleans, Louisiana"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 19328,
+   "fdic_citystate": "CHICAGO, IL",
+   "fdic_faildate": "2017-01-27",
+   "fdic_name": "SEAWAY BANK AND TRUST COMPANY",
+   "oig_date": "August 15, 2017",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-seaway-bank-and-trust-company-chicago",
+   "oig_report_number": "AUD-17-005",
+   "oig_title": "Material Loss Review of Seaway Bank and Trust Company, Chicago, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 32102,
+   "fdic_citystate": "SAN JUAN, PR",
+   "fdic_faildate": "2015-02-27",
+   "fdic_name": "DORAL BANK",
+   "oig_date": "September 3, 2015",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-doral-bank-san-juan-puerto-rico",
+   "oig_report_number": "AUD-15-007",
+   "oig_title": "Material Loss Review of Doral Bank, San Juan, Puerto Rico"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 10450,
+   "fdic_citystate": "MOLINE, IL",
+   "fdic_faildate": "2014-06-20",
+   "fdic_name": "VALLEY BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-valley-bank-moline-illinois",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Valley Bank,  Moline, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 58531,
+   "fdic_citystate": "HORSHAM, PA",
+   "fdic_faildate": "2014-02-28",
+   "fdic_name": "VANTAGE POINT BANK",
+   "oig_date": "March 30, 2015",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-vantage-point-bank-horsham-pennsylvania",
+   "oig_report_number": "AUD-15-003",
+   "oig_title": "In-Depth Review of the Failure of Vantage Point Bank, Horsham, Pennsylvania"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 17967,
+   "fdic_citystate": "EL RENO, OK",
+   "fdic_faildate": "2014-01-24",
+   "fdic_name": "THE  BANK OF UNION",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-bank-union-el-reno-oklahoma",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of The Bank of Union,  El Reno, Oklahoma"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 35296,
+   "fdic_citystate": "FRANKLIN, TN",
+   "fdic_faildate": "2012-01-27",
+   "fdic_name": "TENNESSEE COMMERCE BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-tennessee-commerce-bank-franklin-tennessee",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Tennessee Commerce Bank,  Franklin, Tennessee"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 19252,
+   "fdic_citystate": "STOCKBRIDGE, GA",
+   "fdic_faildate": "2012-01-20",
+   "fdic_name": "THE FIRST STATE BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-state-bank-stockbridge-georgia",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of The First State Bank,  Stockbridge, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 2994,
+   "fdic_citystate": "GREELEY, CO",
+   "fdic_faildate": "2011-07-22",
+   "fdic_name": "BANK OF CHOICE",
+   "oig_date": "February 17, 2012",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-bank-choice-greeley-colorado",
+   "oig_report_number": "AUD-12-007",
+   "oig_title": "Material Loss Review of Bank of Choice, Greeley, Colorado"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34522,
+   "fdic_citystate": "CASTLE ROCK, CO",
+   "fdic_faildate": "2011-07-08",
+   "fdic_name": "COLORADO CAPITAL BANK",
+   "oig_date": "February 17, 2012",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-colorado-capital-bank-castle-rock-colorado",
+   "oig_report_number": "AUD-12-006",
+   "oig_title": "Material Loss Review of Colorado Capital Bank, Castle Rock, Colorado"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57213,
+   "fdic_citystate": "MACON, GA",
+   "fdic_faildate": "2011-05-20",
+   "fdic_name": "ATLANTIC SOUTHERN BANK",
+   "oig_date": "December 16, 2011",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-atlantic-southern-bank-macon-georgia",
+   "oig_report_number": "AUD-12-003",
+   "oig_title": "Material Loss Review of Atlantic Southern Bank, Macon, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57646,
+   "fdic_citystate": "LOUISVILLE, CO",
+   "fdic_faildate": "2011-01-28",
+   "fdic_name": "FIRSTIER BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-firstier-bank-louisville-colorado",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of FirsTier Bank,  Louisville,  Colorado"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 26563,
+   "fdic_citystate": "ENGLEWOOD, FL",
+   "fdic_faildate": "2010-06-25",
+   "fdic_name": "PENINSULA BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-peninsula-bank-englewood-florida",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Peninsula Bank,  Englewood,  Florida"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 58072,
+   "fdic_citystate": "PORT CHESTER, NY",
+   "fdic_faildate": "2010-07-09",
+   "fdic_name": "USA BANK",
+   "oig_date": "July 11, 2011",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-usa-bank-port-chester-new-york",
+   "oig_report_number": "AUD-11-011",
+   "oig_title": "In-Depth Review of the Failure of USA Bank, Port Chester, New York"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 32955,
+   "fdic_citystate": "SEATTLE, WA",
+   "fdic_faildate": "2010-06-11",
+   "fdic_name": "WASHINGTON FIRST INTERNATIONAL BANK",
+   "oig_date": "June 20, 2011",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-washington-first-international-bank-seattle",
+   "oig_report_number": "AUD-11-010",
+   "oig_title": "In-Depth Review of the Failure of Washington First International Bank, Seattle, Washington"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 22173,
+   "fdic_citystate": "OVERLAND PARK, KS",
+   "fdic_faildate": "2010-10-22",
+   "fdic_name": "HILLCREST BANK",
+   "oig_date": "May 12, 2011",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-hillcrest-bank-overland-park-kansas",
+   "oig_report_number": "AUD-11-008",
+   "oig_title": "Material Loss Review of Hillcrest Bank, Overland Park, Kansas"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34016,
+   "fdic_citystate": "JEFFERSON CITY, MO",
+   "fdic_faildate": "2010-10-15",
+   "fdic_name": "PREMIER BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-premier-bank-jefferson-city-missouri",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Premier Bank,  Jefferson City, Missouri"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 15640,
+   "fdic_citystate": "CHICAGO, IL",
+   "fdic_faildate": "2010-08-20",
+   "fdic_name": "SHOREBANK",
+   "oig_date": "February 25, 2011",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-shorebank-chicago-illinois",
+   "oig_report_number": "MLR-11-012",
+   "oig_title": "Material Loss Review of ShoreBank, Chicago, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 24957,
+   "fdic_citystate": "FORT DEPOSIT, AL",
+   "fdic_faildate": "2010-03-19",
+   "fdic_name": "FIRST LOWNDES BANK",
+   "oig_date": "February 14, 2011",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-first-lowndes-bank-fort-deposit-alabama",
+   "oig_report_number": "IDR-11-006",
+   "oig_title": "In-Depth Review of the Failure of First Lowndes Bank, Fort Deposit, Alabama"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 27559,
+   "fdic_citystate": "JASPER, GA",
+   "fdic_faildate": "2010-07-23",
+   "fdic_name": "CRESCENT BANK AND TRUST COMPANY",
+   "oig_date": "January 28, 2011",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-crescent-bank-and-trust-company-jasper",
+   "oig_report_number": "MLR-11-011",
+   "oig_title": "Material Loss Review of Crescent Bank and Trust Company, Jasper, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 27096,
+   "fdic_citystate": "NEW YORK, NY",
+   "fdic_faildate": "2010-03-12",
+   "fdic_name": "THE PARK AVENUE BANK",
+   "oig_date": "January 23, 2011",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-park-avenue-bank-new-york-new-york",
+   "oig_report_number": "IDR-11-004",
+   "oig_title": "In-Depth Review of the Failure of The Park Avenue Bank, New York, New York"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 58429,
+   "fdic_citystate": "NAPERVILLE, IL",
+   "fdic_faildate": "2010-04-23",
+   "fdic_name": "WHEATLAND BANK",
+   "oig_date": "January 21, 2011",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-wheatland-bank-naperville-illinois",
+   "oig_report_number": "IDR-11-005",
+   "oig_title": "In-Depth Review of the Failure of Wheatland Bank, Naperville, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 30005,
+   "fdic_citystate": "PORT HURON, MI",
+   "fdic_faildate": "2010-04-30",
+   "fdic_name": "CF BANCORP",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-cf-bancorp-port-huron-michigan",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of CF Bancorp,  Port Huron,  Michigan"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 27150,
+   "fdic_citystate": "SAN JUAN, PR",
+   "fdic_faildate": "2010-04-30",
+   "fdic_name": "EUROBANK",
+   "oig_date": "December 2, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-eurobank-san-juan-puerto-rico",
+   "oig_report_number": "MLR-11-008",
+   "oig_title": "Material Loss Review of Eurobank, San Juan, Puerto Rico"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 22710,
+   "fdic_citystate": "EVERETT, WA",
+   "fdic_faildate": "2010-04-30",
+   "fdic_name": "FRONTIER BANK",
+   "oig_date": "December 2, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-frontier-bank-everett-washington",
+   "oig_report_number": "MLR-11-006",
+   "oig_title": "Material Loss Review of Frontier Bank, Everett, Washington"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 31027,
+   "fdic_citystate": "MAYAGUEZ, PR",
+   "fdic_faildate": "2010-04-30",
+   "fdic_name": "WESTERNBANK PUERTO RICO",
+   "oig_date": "December 2, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-westernbank-puerto-rico-mayaguez-puerto",
+   "oig_report_number": "MLR-11-007",
+   "oig_title": "Material Loss Review of Westernbank Puerto Rico, Mayaguez, Puerto Rico"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 32185,
+   "fdic_citystate": "HATO REY, PR",
+   "fdic_faildate": "2010-04-30",
+   "fdic_name": "R-G PREMIER BANK OF PUERTO RICO",
+   "oig_date": "December 2, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-r-g-premier-bank-puerto-rico-hato-rey",
+   "oig_report_number": "MLR-11-009",
+   "oig_title": "Material Loss Review of R-G Premier Bank of Puerto Rico, Hato Rey, Puerto Rico"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34430,
+   "fdic_citystate": "OGDEN, UT",
+   "fdic_faildate": "2010-03-05",
+   "fdic_name": "CENTENNIAL BANK",
+   "oig_date": "November 23, 2010",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-centennial-bank-ogden-utah",
+   "oig_report_number": "IDR-11-003",
+   "oig_title": "In-Depth Review of the Failure of Centennial Bank, Ogden, Utah"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 22853,
+   "fdic_citystate": "CHICAGO, IL",
+   "fdic_faildate": "2010-04-23",
+   "fdic_name": "BROADWAY BANK",
+   "oig_date": "November 12, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-broadway-bank-chicago-illinois",
+   "oig_report_number": "MLR-11-004",
+   "oig_title": "Material Loss Review of Broadway Bank, Chicago, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 21521,
+   "fdic_citystate": "LYNNWOOD, WA",
+   "fdic_faildate": "2010-04-16",
+   "fdic_name": "CITY BANK",
+   "oig_date": "November 12, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-city-bank-lynnwood-washington",
+   "oig_report_number": "MLR-11-003",
+   "oig_title": "Material Loss Review of City Bank, Lynnwood, Washington"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 10054,
+   "fdic_citystate": "HIAWASSEE, GA",
+   "fdic_faildate": "2010-03-19",
+   "fdic_name": "BANK OF HIAWASSEE",
+   "oig_date": "November 2, 2010",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-bank-hiawassee-hiawassee-georgia",
+   "oig_report_number": "IDR-11-002",
+   "oig_title": "In-Depth Review of the Failure of the Bank of Hiawassee, Hiawassee, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 29952,
+   "fdic_citystate": "ORLAND PARK, IL",
+   "fdic_faildate": "2010-02-19",
+   "fdic_name": "GEORGE WASHINGTON SAVINGS BANK",
+   "oig_date": "October 14, 2010",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-george-washington-savings-bank-orland-park",
+   "oig_report_number": "IDR-11-001",
+   "oig_title": "In-Depth Review of the Failure of George Washington Savings Bank, Orland Park, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 33989,
+   "fdic_citystate": "ELLIJAY, GA",
+   "fdic_faildate": "2010-03-19",
+   "fdic_name": "APPALACHIAN COMMUNITY BANK",
+   "oig_date": "October 1, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-appalachian-community-bank-ellijay-georgia",
+   "oig_report_number": "MLR-11-001",
+   "oig_title": "Material Loss Review of Appalachian Community Bank, Ellijay, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 33535,
+   "fdic_citystate": "DRAPER, UT",
+   "fdic_faildate": "2010-03-19",
+   "fdic_name": "ADVANTA BANK CORP.",
+   "oig_date": "October 1, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-advanta-bank-corp-draper-utah",
+   "oig_report_number": "MLR-11-002",
+   "oig_title": "Material Loss Review of Advanta Bank Corp., Draper, Utah"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 5702,
+   "fdic_citystate": "CORNELIA, GA",
+   "fdic_faildate": "2010-01-29",
+   "fdic_name": "COMMUNITY BANK & TRUST",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-community-bank-trust-cornelia-georgia",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Community Bank & Trust,  Cornelia, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 23011,
+   "fdic_citystate": "LOS ANGELES, CA",
+   "fdic_faildate": "2010-01-29",
+   "fdic_name": "FIRST REGIONAL BANK",
+   "oig_date": "September 1, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-regional-bank-los-angeles-california",
+   "oig_report_number": "MLR-10-047",
+   "oig_title": "Material Loss Review of First Regional Bank, Los Angeles, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 22469,
+   "fdic_citystate": "THE DALLES, OR",
+   "fdic_faildate": "2010-01-22",
+   "fdic_name": "COLUMBIA RIVER BANK",
+   "oig_date": "September 1, 2010",
+   "oig_href": "/reports-publications/bank-failures/depth-review-failure-columbia-river-bank-dalles-oregon",
+   "oig_report_number": "IDR-10-001",
+   "oig_title": "In-Depth Review of the Failure of Columbia River Bank, The Dalles, Oregon"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 5672,
+   "fdic_citystate": "IMMOKALEE, FL",
+   "fdic_faildate": "2010-01-29",
+   "fdic_name": "FLORIDA COMMUNITY BANK",
+   "oig_date": "August 30, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-florida-community-bank-immokalee-florida",
+   "oig_report_number": "MLR-10-044",
+   "oig_title": "Material Loss Review of Florida Community Bank, Immokalee, Florida"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 22977,
+   "fdic_citystate": "BELLINGHAM, WA",
+   "fdic_faildate": "2010-01-08",
+   "fdic_name": "HORIZON BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-horizon-bank-bellingham-washington",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Horizon Bank,  Bellingham, Washington"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 1006,
+   "fdic_citystate": "NEW BALTIMORE, MI",
+   "fdic_faildate": "2009-12-18",
+   "fdic_name": "CITIZENS STATE BANK",
+   "oig_date": "July 20, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-citizens-state-bank-new-baltimore-michigan",
+   "oig_report_number": "MLR-10-042",
+   "oig_title": "Material Loss Review of Citizens State Bank, New Baltimore, Michigan"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 32469,
+   "fdic_citystate": "SAN FRANCISCO, CA",
+   "fdic_faildate": "2009-11-06",
+   "fdic_name": "UNITED COMMERCIAL BANK",
+   "oig_date": "July 20, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-united-commercial-bank-san-francisco",
+   "oig_report_number": "MLR-10-043",
+   "oig_title": "Material Loss Review of United Commercial Bank, San Francisco, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 58315,
+   "fdic_citystate": "ATLANTA, GA",
+   "fdic_faildate": "2009-12-18",
+   "fdic_name": "ROCKBRIDGE COMMERCIAL BANK",
+   "oig_date": "July 20, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-rockbridge-commercial-bank-atlanta-georgia",
+   "oig_report_number": "MLR-10-041",
+   "oig_title": "Material Loss Review of RockBridge Commercial Bank, Atlanta, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 26348,
+   "fdic_citystate": "LA JOLLA, CA",
+   "fdic_faildate": "2009-12-18",
+   "fdic_name": "IMPERIAL CAPITAL BANK",
+   "oig_date": "July 19, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-imperial-capital-bank-la-jolla-california",
+   "oig_report_number": "MLR-10-040",
+   "oig_title": "Material Loss Review of Imperial Capital Bank, La Jolla, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 10440,
+   "fdic_citystate": "AURORA, IL",
+   "fdic_faildate": "2009-12-04",
+   "fdic_name": "BENCHMARK BANK",
+   "oig_date": "June 15, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-benchmark-bank-aurora-illinois",
+   "oig_report_number": "MLR-10-038",
+   "oig_title": "Material Loss Review of Benchmark Bank, Aurora, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34663,
+   "fdic_citystate": "ATLANTA, GA",
+   "fdic_faildate": "2009-12-04",
+   "fdic_name": "THE BUCKHEAD COMMUNITY BANK",
+   "oig_date": "June 15, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-buckhead-community-bank-atlanta-georgia",
+   "oig_report_number": "MLR-10-039",
+   "oig_title": "Material Loss Review of The Buckhead Community Bank, Atlanta, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 35074,
+   "fdic_citystate": "OAKDALE, MN",
+   "fdic_faildate": "2009-11-06",
+   "fdic_name": "PROSPERAN BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-prosperan-bank-oakdale-minnesota",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Prosperan Bank,  Oakdale, Minnesota"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 22286,
+   "fdic_citystate": "SPARTA, GA",
+   "fdic_faildate": "2009-11-06",
+   "fdic_name": "UNITED SECURITY BANK",
+   "oig_date": "May 20, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-united-security-bank-sparta-georgia",
+   "oig_report_number": "MLR-10-035",
+   "oig_title": "Material Loss Review of United Security Bank, Sparta, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 18776,
+   "fdic_citystate": "HOUSTON, TX",
+   "fdic_faildate": "2009-10-30",
+   "fdic_name": "NORTH HOUSTON BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-north-houston-bank-houston-texas-and",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of North Houston Bank, Houston, Texas,  and Madisonville State Bank,  Madisonville, Texas"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57794,
+   "fdic_citystate": "LAWRENCEVILLE, GA",
+   "fdic_faildate": "2009-10-23",
+   "fdic_name": "AMERICAN UNITED BANK",
+   "oig_date": "May 6, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-american-united-bank-lawrenceville-georgia",
+   "oig_report_number": "MLR-10-034",
+   "oig_title": "Material Loss Review of American United Bank, Lawrenceville, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 58336,
+   "fdic_citystate": "NAPLES, FL",
+   "fdic_faildate": "2009-10-23",
+   "fdic_name": "HILLCREST BANK FLORIDA",
+   "oig_date": "May 6, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-hillcrest-bank-florida-naples-florida",
+   "oig_report_number": "MLR-10-033",
+   "oig_title": "Material Loss Review of Hillcrest Bank Florida, Naples, Florida"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 35038,
+   "fdic_citystate": "WESTMONT, IL",
+   "fdic_faildate": "2009-10-23",
+   "fdic_name": "FIRST DUPAGE BANK",
+   "oig_date": "May 3, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-dupage-bank-westmont-illinois",
+   "oig_report_number": "MLR-10-032",
+   "oig_title": "Material Loss Review of First DuPage Bank, Westmont, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 9609,
+   "fdic_citystate": "MONTGOMERY, AL",
+   "fdic_faildate": "2009-08-14",
+   "fdic_name": "COLONIAL BANK",
+   "oig_date": "April 23, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-colonial-bank-montgomery-alabama",
+   "oig_report_number": "MLR-10-031",
+   "oig_title": "Material Loss Review of Colonial Bank, Montgomery, Alabama"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57151,
+   "fdic_citystate": "ATLANTA, GA",
+   "fdic_faildate": "2009-09-25",
+   "fdic_name": "GEORGIAN BANK",
+   "oig_date": "April 9, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-georgian-bank-atlanta-georgia",
+   "oig_report_number": "MLR-10-030",
+   "oig_title": "Material Loss Review of Georgian Bank, Atlanta, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 22868,
+   "fdic_citystate": "LACEY, WA",
+   "fdic_faildate": "2009-09-11",
+   "fdic_name": "VENTURE BANK",
+   "oig_date": "April 9, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-venture-bank-lacey-washington",
+   "oig_report_number": "MLR-10-029",
+   "oig_title": "Material Loss Review of Venture Bank, Lacey, Washington"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 27197,
+   "fdic_citystate": "VENTURA, CA",
+   "fdic_faildate": "2009-08-28",
+   "fdic_name": "AFFINITY BANK",
+   "oig_date": "March 25, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-affinity-bank-ventura-california",
+   "oig_report_number": "MLR-10-025",
+   "oig_title": "Material Loss Review of Affinity Bank, Ventura, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34875,
+   "fdic_citystate": "FLAGSTAFF, AZ",
+   "fdic_faildate": "2009-09-04",
+   "fdic_name": "FIRST STATE BANK",
+   "oig_date": "March 25, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-state-bank-flagstaff-arizona",
+   "oig_report_number": "MLR-10-027",
+   "oig_title": "Material Loss Review of First State Bank, Flagstaff, Arizona"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 20203,
+   "fdic_citystate": "OAK FOREST, IL",
+   "fdic_faildate": "2009-09-04",
+   "fdic_name": "INBANK",
+   "oig_date": "March 25, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-inbank-oak-forest-ilinois",
+   "oig_report_number": "MLR-10-028",
+   "oig_title": "Material Loss Review of InBank, Oak Forest, Ilinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 1909,
+   "fdic_citystate": "FOREST LAKE, MN",
+   "fdic_faildate": "2009-08-28",
+   "fdic_name": "MAINSTREET BANK",
+   "oig_date": "March 25, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-mainstreet-bank-forest-lake-minnesota",
+   "oig_report_number": "MLR-10-026",
+   "oig_title": "Material Loss Review of Mainstreet Bank, Forest Lake, Minnesota"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 27364,
+   "fdic_citystate": "SARASOTA, FL",
+   "fdic_faildate": "2009-08-07",
+   "fdic_name": "FIRST STATE BANK",
+   "oig_date": "March 10, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-state-bank-sarasota-florida",
+   "oig_report_number": "MLR-10-024",
+   "oig_title": "Material Loss Review of First State Bank, Sarasota, Florida"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57604,
+   "fdic_citystate": "JUPITER, FL",
+   "fdic_faildate": "2009-07-31",
+   "fdic_name": "INTEGRITY BANK",
+   "oig_date": "February 26, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-integrity-bank-jupiter-florida",
+   "oig_report_number": "MLR-10-022",
+   "oig_title": "Material Loss Review of Integrity Bank, Jupiter, Florida"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 18659,
+   "fdic_citystate": "HARVEY, IL",
+   "fdic_faildate": "2009-07-31",
+   "fdic_name": "MUTUAL BANK",
+   "oig_date": "February 26, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-mutual-bank-harvey-illinois",
+   "oig_report_number": "MLR-10-021",
+   "oig_title": "Material Loss Review of Mutual Bank, Harvey, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34594,
+   "fdic_citystate": "WINDER, GA",
+   "fdic_faildate": "2009-07-17",
+   "fdic_name": "FIRST PIEDMONT BANK",
+   "oig_date": "February 12, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-piedmont-bank-winder-georgia",
+   "oig_report_number": "MLR-10-017",
+   "oig_title": "Material Loss Review of First Piedmont Bank, Winder, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 18390,
+   "fdic_citystate": "WORTH, IL",
+   "fdic_faildate": "2009-07-02",
+   "fdic_name": "FOUNDERS BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-founders-bank-worth-illinois-and-rock-river",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Founders Bank, Worth,  Illinois and Rock River Bank, Oregon, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34341,
+   "fdic_citystate": "TEMECULA, CA",
+   "fdic_faildate": "2009-07-17",
+   "fdic_name": "TEMECULA VALLEY BANK",
+   "oig_date": "February 12, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-temecula-valley-bank-temecula-california",
+   "oig_report_number": "MLR-10-018",
+   "oig_title": "Material Loss Review of Temecula Valley Bank, Temecula, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57667,
+   "fdic_citystate": "DALLAS, TX",
+   "fdic_faildate": "2009-07-02",
+   "fdic_name": "MILLENNIUM STATE BANK OF TEXAS",
+   "oig_date": "January 22, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-millennium-state-bank-texas-dallas-texas",
+   "oig_report_number": "MLR-10-016",
+   "oig_title": "Material Loss Review of Millennium State Bank of Texas, Dallas, Texas"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 22754,
+   "fdic_citystate": "THERMOPOLIS, WY",
+   "fdic_faildate": "2009-07-10",
+   "fdic_name": "BANK OF WYOMING",
+   "oig_date": "January 21, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-bank-wyoming-thermopolis-wyoming",
+   "oig_report_number": "MLR-10-014",
+   "oig_title": "Material Loss Review of the Bank of Wyoming, Thermopolis, Wyoming"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57332,
+   "fdic_citystate": "LOS ANGELES, CA",
+   "fdic_faildate": "2009-06-26",
+   "fdic_name": "MIRAE BANK",
+   "oig_date": "January 21, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-mirae-bank-los-angeles-california",
+   "oig_report_number": "MLR-10-015",
+   "oig_title": "Material Loss Review of Mirae Bank, Los Angeles, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 27837,
+   "fdic_citystate": "WILMINGTON, NC",
+   "fdic_faildate": "2009-06-19",
+   "fdic_name": "COOPERATIVE BANK",
+   "oig_date": "January 6, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-cooperative-bank-wilmington-north-carolina",
+   "oig_report_number": "MLR-10-013",
+   "oig_title": "Material Loss Review of Cooperative Bank, Wilmington, North Carolina"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 35251,
+   "fdic_citystate": "FAYETTEVILLE, GA",
+   "fdic_faildate": "2009-06-19",
+   "fdic_name": "SOUTHERN COMMUNITY BANK",
+   "oig_date": "January 6, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-southern-community-bank-fayetteville",
+   "oig_report_number": "MLR-10-012",
+   "oig_title": "Material Loss Review of Southern Community Bank, Fayetteville, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57893,
+   "fdic_citystate": "IRVINE, CA",
+   "fdic_faildate": "2009-06-26",
+   "fdic_name": "METROPACIFIC BANK",
+   "oig_date": "January 6, 2010",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-metropacific-bank-irvine-california",
+   "oig_report_number": "MLR-10-011",
+   "oig_title": "Material Loss Review of MetroPacific Bank, Irvine, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 17309,
+   "fdic_citystate": "LINCOLNWOOD, IL",
+   "fdic_faildate": "2009-06-05",
+   "fdic_name": "BANK OF LINCOLNWOOD",
+   "oig_date": "December 16, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-bank-lincolnwood-lincolnwood-illinois",
+   "oig_report_number": "MLR-10-010",
+   "oig_title": "Material Loss Review of Bank of Lincolnwood, Lincolnwood, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 35461,
+   "fdic_citystate": "LAYTON, UT",
+   "fdic_faildate": "2009-05-01",
+   "fdic_name": "AMERICA WEST BANK",
+   "oig_date": "December 4, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-america-west-bank-layton-utah",
+   "oig_report_number": "MLR-10-009",
+   "oig_title": "Material Loss Review of America West Bank, Layton, Utah"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 33824,
+   "fdic_citystate": "ELKO, NV",
+   "fdic_faildate": "2009-04-17",
+   "fdic_name": "GREAT BASIN BANK OF NEVADA",
+   "oig_date": "December 4, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-great-basin-bank-nevada-elko-nevada",
+   "oig_report_number": "MLR-10-008",
+   "oig_title": "Material Loss Review of Great Basin Bank of Nevada, Elko, Nevada"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 35175,
+   "fdic_citystate": "CHAMPAIGN, IL",
+   "fdic_faildate": "2009-05-22",
+   "fdic_name": "STRATEGIC CAPITAL BANK",
+   "oig_date": "December 4, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-strategic-capital-bank-champaign-illinois",
+   "oig_report_number": "MLR-10-007",
+   "oig_title": "Material Loss Review of Strategic Capital Bank, Champaign, Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57943,
+   "fdic_citystate": "KENNESAW, GA",
+   "fdic_faildate": "2009-04-24",
+   "fdic_name": "AMERICAN SOUTHERN BANK",
+   "oig_date": "December 2, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-american-southern-bank-kennesaw-georgia",
+   "oig_report_number": "MLR-10-006",
+   "oig_title": "Material Loss Review of American Southern Bank, Kennesaw, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34843,
+   "fdic_citystate": "BREMERTON, WA",
+   "fdic_faildate": "2009-05-08",
+   "fdic_name": "WESTSOUND BANK",
+   "oig_date": "December 2, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-westsound-bank-bremerton-washington",
+   "oig_report_number": "MLR-10-005",
+   "oig_title": "Material Loss Review of Westsound Bank, Bremerton, Washington"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 32069,
+   "fdic_citystate": "CALABASAS, CA",
+   "fdic_faildate": "2009-04-24",
+   "fdic_name": "FIRST BANK OF BEVERLY HILLS",
+   "oig_date": "November 5, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-bank-beverly-hills-calabasas",
+   "oig_report_number": "MLR-10-004",
+   "oig_title": "Material Loss Review of First Bank of Beverly Hills, Calabasas, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34639,
+   "fdic_citystate": "WILMINGTON, NC",
+   "fdic_faildate": "2009-04-10",
+   "fdic_name": "CAPE FEAR BANK",
+   "oig_date": "October 23, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-cape-fear-bank-wilmington-north-carolina",
+   "oig_report_number": "MLR-10-002",
+   "oig_title": "Material Loss Review of Cape Fear Bank, Wilmington, North Carolina"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34881,
+   "fdic_citystate": "GREELEY, CO",
+   "fdic_faildate": "2009-04-10",
+   "fdic_name": "NEW FRONTIER BANK",
+   "oig_date": "October 23, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-new-frontier-bank-greeley-colorado",
+   "oig_report_number": "MLR-10-003",
+   "oig_title": "Material Loss Review of New Frontier Bank, Greeley, Colorado"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 18243,
+   "fdic_citystate": "STOCKBRIDGE, GA",
+   "fdic_faildate": "2009-03-20",
+   "fdic_name": "FIRSTCITY BANK",
+   "oig_date": "October 1, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-firstcity-bank-stockbridge-georgia",
+   "oig_report_number": "MLR-10-001",
+   "oig_title": "Material Loss Review of FirstCity Bank, Stockbridge, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57558,
+   "fdic_citystate": "COMMERCE, GA",
+   "fdic_faildate": "2009-03-06",
+   "fdic_name": "FREEDOM BANK OF GEORGIA",
+   "oig_date": "September 18, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-freedom-bank-georgia-commerce-georgia",
+   "oig_report_number": "09-028",
+   "oig_title": "Material Loss Review of Freedom Bank of Georgia, Commerce, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 20078,
+   "fdic_citystate": "GLENWOOD, IL",
+   "fdic_faildate": "2009-02-27",
+   "fdic_name": "HERITAGE COMMUNITY BANK",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-heritage-community-bank-glenwood-illinois",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Heritage Community Bank, Glenwood,  Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34820,
+   "fdic_citystate": "HENDERSON, NV",
+   "fdic_faildate": "2009-02-27",
+   "fdic_name": "SECURITY SAVINGS BANK",
+   "oig_date": "September 18, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-security-savings-bank-henderson-nevada",
+   "oig_report_number": "09-029",
+   "oig_title": "Material Loss Review of Security Savings Bank, Henderson, Nevada"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 16500,
+   "fdic_citystate": "PITTSFIELD, IL",
+   "fdic_faildate": "2009-02-13",
+   "fdic_name": "CORN BELT BANK AND TRUST COMPANY",
+   "oig_date": null,
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-corn-belt-bank-and-trust-company-pittsfield",
+   "oig_report_number": null,
+   "oig_title": "Material Loss Review of Corn Belt Bank and Trust Company, Pittsfield,  Illinois"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 5431,
+   "fdic_citystate": "LOUP CITY, NE",
+   "fdic_faildate": "2009-02-13",
+   "fdic_name": "SHERMAN COUNTY BANK",
+   "oig_date": "September 4, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-sherman-county-bank-loup-city-nebraska",
+   "oig_report_number": "09-026",
+   "oig_title": "Material Loss Review of Sherman County Bank, Loup City, Nebraska"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 23124,
+   "fdic_citystate": "CULVER CITY, CA",
+   "fdic_faildate": "2009-02-06",
+   "fdic_name": "ALLIANCE BANK",
+   "oig_date": "September 1, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-alliance-bank-culver-city-california",
+   "oig_report_number": "09-022",
+   "oig_title": "Material Loss Review of Alliance Bank, Culver City, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 35399,
+   "fdic_citystate": "SILVERTON, OR",
+   "fdic_faildate": "2009-02-20",
+   "fdic_name": "SILVER FALLS BANK",
+   "oig_date": "September 1, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-silver-falls-bank-silverton-oregon",
+   "oig_report_number": "09-023",
+   "oig_title": "Material Loss Review of Silver Falls Bank, Silverton, Oregon"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 33025,
+   "fdic_citystate": "REDLANDS, CA",
+   "fdic_faildate": "2009-01-23",
+   "fdic_name": "1ST CENTENNIAL BANK",
+   "oig_date": "August 11, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-1st-centennial-bank-redlands-california",
+   "oig_report_number": "09-019",
+   "oig_title": "Material Loss Review of 1st Centennial Bank, Redlands, California"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 35379,
+   "fdic_citystate": "DULUTH, GA",
+   "fdic_faildate": "2008-12-12",
+   "fdic_name": "HAVEN TRUST BANK",
+   "oig_date": "August 5, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-haven-trust-bank-duluth-georgia",
+   "oig_report_number": "09-017",
+   "oig_title": "Material Loss Review of Haven Trust Bank, Duluth, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34959,
+   "fdic_citystate": "VANCOUVER, WA",
+   "fdic_faildate": "2009-01-16",
+   "fdic_name": "BANK OF CLARK COUNTY",
+   "oig_date": "August 4, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-bank-clark-county-vancouver-washington",
+   "oig_report_number": "09-018",
+   "oig_title": "Material Loss Review of the Bank of Clark County, Vancouver, Washington"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 16490,
+   "fdic_citystate": "LOGANVILLE, GA",
+   "fdic_faildate": "2008-11-21",
+   "fdic_name": "THE COMMUNITY BANK",
+   "oig_date": "August 3, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-community-bank-loganville-georgia",
+   "oig_report_number": "09-016",
+   "oig_title": "Material Loss Review of The Community Bank, Loganville, Georgia"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57930,
+   "fdic_citystate": "BRADENTON, FL",
+   "fdic_faildate": "2008-10-31",
+   "fdic_name": "FREEDOM BANK",
+   "oig_date": "May 8, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-freedom-bank-bradenton-florida",
+   "oig_report_number": "09-011",
+   "oig_title": "Material Loss Review of Freedom Bank, Bradenton, Florida"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57654,
+   "fdic_citystate": "NORTHVILLE, MI",
+   "fdic_faildate": "2008-10-10",
+   "fdic_name": "MAIN STREET BANK",
+   "oig_date": "April 15, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-main-street-bank-northville-michigan",
+   "oig_report_number": "EVAL-09-005",
+   "oig_title": "Material Loss Review of Main Street Bank, Northville, Michigan"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 34194,
+   "fdic_citystate": "HENDERSON, NV",
+   "fdic_faildate": "2008-09-05",
+   "fdic_name": "SILVER STATE BANK",
+   "oig_date": "March 30, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-silver-state-bank-henderson-nevada",
+   "oig_report_number": "09-008",
+   "oig_title": "Material Loss Review of Silver State Bank, Henderson, Nevada"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 22728,
+   "fdic_citystate": "TOPEKA, KS",
+   "fdic_faildate": "2008-08-22",
+   "fdic_name": "THE COLUMBIAN BANK AND TRUST COMPANY",
+   "oig_date": "March 11, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-columbian-bank-and-trust-company-topeka",
+   "oig_report_number": "09-005",
+   "oig_title": "Material Loss Review of The Columbian Bank and Trust Company, Topeka, Kansas"
+  },
+  {
+   "candidates": 1,
+   "fdic_cert": 57523,
+   "fdic_citystate": "BRADENTON, FL",
+   "fdic_faildate": "2008-08-01",
+   "fdic_name": "FIRST PRIORITY BANK",
+   "oig_date": "February 18, 2009",
+   "oig_href": "/reports-publications/bank-failures/material-loss-review-first-priority-bank-bradenton-florida",
+   "oig_report_number": "09-003",
+   "oig_title": "Material Loss Review of First Priority Bank, Bradenton, Florida"
+  }
+ ],
+ "fdic_oig_unmatched_titles": [
+  "Failed Bank Review – Tioga-Franklin Savings Bank, Philadelphia, PA",
+  "Failed Bank Review – Metropolitan Capital Bank &  Trust, Chicago, IL",
+  "Material Loss Review of Republic First Bank",
+  "Material Loss Review of Capitol City Bank & Trust Company Atlanta  Georgia",
+  "In-Depth Review of the Failure of The Gordon Bank, Georgia",
+  "In-Depth Review of the Failure of EvergreenBank, Seattle,  Washington",
+  "Material Loss Review of First Coweta Bank, Newnan, Georgia",
+  "Material Loss Review of the Six Bank Subsidiaries of Security Bank Corporation, Macon, Georgia",
+  "Material Loss Review of MagnetBank, Salt Lake City, Utah",
+  "Material Loss Review of Franklin Bank, S.S.B., Houston, Texas",
+  "Material Loss Review of Security Pacific Bank, Los Angeles, California",
+  "Material Loss Review of Alpha Bank and Trust, Georgia",
+  "Material Loss Review of Integrity Bank Alpharetta, Georgia"
+ ],
+ "fetched": {
+  "fdic_bank_allendale.html": {
+   "bytes": 72936,
+   "sha256": "fe20ce8cdb9a7f19ecad5704ad786e2c76378374217097f68975d93dc9bd1936",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/allendale.html"
+  },
+  "fdic_bank_alliedbank.html": {
+   "bytes": 72404,
+   "sha256": "2ca2754f39b0ea8a9ced922a93229e0c47ce0d1beabe543e5cae950efcb35b51",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/alliedbank.html"
+  },
+  "fdic_bank_almenastate.html": {
+   "bytes": 72059,
+   "sha256": "13e0fc652059eda0722723dcc50f20f5ab078adb6ce20dc291281c2025d0cd5e",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/almenastate.html"
+  },
+  "fdic_bank_aztecamerica.html": {
+   "bytes": 70198,
+   "sha256": "cfca2cae587a575be6825ed64f34bf5ffa24fa71c26061c10c2511274e8a7807",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/aztecamerica.html"
+  },
+  "fdic_bank_bankofgeorgia.html": {
+   "bytes": 72410,
+   "sha256": "3e5e4327675678262ea4a921e3b6677041ae11bfad918cba9e6d8848782f8830",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/bankofgeorgia.html"
+  },
+  "fdic_bank_capitolcity.html": {
+   "bytes": 73175,
+   "sha256": "83a2882bb57e8d3d755bb8befd68be2b4c667cb447432c62e9125de7a5dabc2a",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/capitolcity.html"
+  },
+  "fdic_bank_citizensbank.html": {
+   "bytes": 83061,
+   "sha256": "47bfb925d36087af67e0f9608bb6399602fd36ef773196906e456e4f1a69adaf",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/citizensbank.html"
+  },
+  "fdic_bank_citynatl.html": {
+   "bytes": 87006,
+   "sha256": "628465eaa8966d5e01aa4f3233cb3b5390481dad96abdbc86544e183b52864d9",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/citynatl.html"
+  },
+  "fdic_bank_columbiasavings.html": {
+   "bytes": 70025,
+   "sha256": "db69a38f8aa09af55e7c6798adf817bcd9eb5b3a47aafc1e86f3abb5e3b3bd2b",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/columbiasavings.html"
+  },
+  "fdic_bank_community-bank-and-trust-west-georgia.html": {
+   "bytes": 86778,
+   "sha256": "9c1122c880b509610d854fe6e01f893d508751dd78dd9707e2b06202f680ad89",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/community-bank-and-trust-west-georgia"
+  },
+  "fdic_bank_doral.html": {
+   "bytes": 82095,
+   "sha256": "5b0178340ffbd5117ae13bf72e5b802510d067f2b82e9fd7ac8c4793817da1ef",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/doral.html"
+  },
+  "fdic_bank_eastside.html": {
+   "bytes": 69988,
+   "sha256": "1309beb0346a697539848c4a4cb2a9be04ee705662909f808f3b5ee6053d551d",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/eastside.html"
+  },
+  "fdic_bank_edgebrook.html": {
+   "bytes": 72670,
+   "sha256": "951136d85c3b3587183981039a508cab452d52788cd917bcf046645560236a92",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/edgebrook.html"
+  },
+  "fdic_bank_elpaseo.html": {
+   "bytes": 70608,
+   "sha256": "2fa864c4afe65b361acf44bfdf91752cd41873de4fcce629eb259e56db1f57f1",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/elpaseo.html"
+  },
+  "fdic_bank_enloe.html": {
+   "bytes": 72801,
+   "sha256": "1e3c767cdeb2bb92cb221710cc7de2a76a675a4b17b34d1a7b455f814a46a8d1",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/enloe.html"
+  },
+  "fdic_bank_ericsonstate.html": {
+   "bytes": 72005,
+   "sha256": "92d18fe2e6df19da030b17099a961eb7da5a66cdc4a14b625af4dc85f80833fd",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/ericsonstate.html"
+  },
+  "fdic_bank_fayettecounty.html": {
+   "bytes": 72540,
+   "sha256": "d2dfc6f5ebddd50919bab795564e9e6ec21fa4c56ffd5da669f35fabe3d51f50",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/fayettecounty.html"
+  },
+  "fdic_bank_first-national-bank-lindsay.html": {
+   "bytes": 85756,
+   "sha256": "aaf7849f435b85c0d253a35e446754e5cca8ad69c4d2b4e56fa3687a079de558",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/first-national-bank-lindsay"
+  },
+  "fdic_bank_first-republic.html": {
+   "bytes": 83173,
+   "sha256": "0d70f7363fcbd2625094c586c2173b11181bab668eeb6046bbda9b824b556dbe",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/first-republic.html"
+  },
+  "fdic_bank_firstcitybank.html": {
+   "bytes": 73195,
+   "sha256": "87b5803cb34d23fc65040ca78296ff0723e1db1e4f21873de9d4ada33c2ec8b9",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/firstcitybank.html"
+  },
+  "fdic_bank_firstcornerstone.html": {
+   "bytes": 72839,
+   "sha256": "557eb3e0a4c015e9edf52b63f2e3e8da41ab9c59233951e575e744a8b7263fa1",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/firstcornerstone.html"
+  },
+  "fdic_bank_firstnbc.html": {
+   "bytes": 80270,
+   "sha256": "8e6a23781a70c2abc6593bb8b3e47e7549367035feae41c01ebe7d9233d18275",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/firstnbc.html"
+  },
+  "fdic_bank_fmstatebank.html": {
+   "bytes": 72646,
+   "sha256": "5bda71bf5f6971270b3d6e4259b59c1659e9f900a3f5fdc78b88de0709522012",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/fmstatebank.html"
+  },
+  "fdic_bank_fnbcrestview.html": {
+   "bytes": 73126,
+   "sha256": "43c7c2e91aa38ff1900d3650386549f429f0b7d602a760e67ec73e52a192fb95",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/fnbcrestview.html"
+  },
+  "fdic_bank_freedomstate.html": {
+   "bytes": 72974,
+   "sha256": "48af9cedd2be99db254ebc625f237b6102fd55ac753379ca0398400e58a5af2a",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/freedomstate.html"
+  },
+  "fdic_bank_fsb-wv.html": {
+   "bytes": 72674,
+   "sha256": "eb31f20e8ce7775a2642c8d3485fce8d820b1cb95c16dbd70ab83d71a1362018",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/fsb-wv.html"
+  },
+  "fdic_bank_greenchoice.html": {
+   "bytes": 70395,
+   "sha256": "fff73bcce6afb72234a7ed99fa0db65b56216fbc4f110c4d5544a5f172e7059a",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/greenchoice.html"
+  },
+  "fdic_bank_guaranty.html": {
+   "bytes": 72968,
+   "sha256": "203efe904d6ab06b12d85c6def1c40435660301c7368bde2fb406e9631c5be18",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/guaranty.html"
+  },
+  "fdic_bank_harvestcomm.html": {
+   "bytes": 72781,
+   "sha256": "132503cf6ec6cc7339e861eae0ae656d5f36d088a4884f7863566f3e852f5007",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/harvestcomm.html"
+  },
+  "fdic_bank_heartlandtristate.html": {
+   "bytes": 85496,
+   "sha256": "cb1e798e5650cd0d3ee8fd30fc67ae573626d71c86f7655aa8bdac68073773c9",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/heartlandtristate.html"
+  },
+  "fdic_bank_highlandcomm.html": {
+   "bytes": 73159,
+   "sha256": "6f07b98deb7880511cf9e4560c854f34dd02e97e256bfb4df636f02b3a230f0d",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/highlandcomm.html"
+  },
+  "fdic_bank_hometownnatl.html": {
+   "bytes": 72462,
+   "sha256": "04605aa58c04e5713e9db4cac782dedb7c76cfdb79c96a2c09c955a87a34a594",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/hometownnatl.html"
+  },
+  "fdic_bank_kentland-federal-savings-and-loan-association.html": {
+   "bytes": 83164,
+   "sha256": "74d5e7a68a9bab4fc9a917ed047fcd2ae326a37a9b96edf6db9b3fa0ba8f9396",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/kentland-federal-savings-and-loan-association"
+  },
+  "fdic_bank_louisacomm.html": {
+   "bytes": 72665,
+   "sha256": "d7025a0c1408cdfe06c7c3ee85e4f0973de9f1283c6a64c41cff1151cc34be18",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/louisacomm.html"
+  },
+  "fdic_bank_metropolitan-capital-bank-trust.html": {
+   "bytes": 84790,
+   "sha256": "189a56ff0d8d4bb163d5d8c16921a8236b2b74ef88cbbc027630b7b0787c92eb",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/metropolitan-capital-bank-trust"
+  },
+  "fdic_bank_millenniumbank.html": {
+   "bytes": 72727,
+   "sha256": "94a48bfd252809ca753313b7b9afd0f52a7b2a2bac0484dff0de62ddce5c5632",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/millenniumbank.html"
+  },
+  "fdic_bank_nano-banc.html": {
+   "bytes": 83171,
+   "sha256": "8fb6f9a51d4d5ef8f75e2505e1b4cba3c3c1eca5fefa3dbce4af7a29b94a006c",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/nano-banc"
+  },
+  "fdic_bank_nbrs.html": {
+   "bytes": 72723,
+   "sha256": "4fa1c2f2c3983b1f1531e36002d7d289013c76efcdf3d78aedae8cd0a9b326f6",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/nbrs.html"
+  },
+  "fdic_bank_nmsbank.html": {
+   "bytes": 72775,
+   "sha256": "6eca8e84fbefd7effd65042504374c1d93b0540c6012e8aca3d99bf16cda26f2",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/nmsbank.html"
+  },
+  "fdic_bank_northernstar.html": {
+   "bytes": 72692,
+   "sha256": "6be91cb5fbf994fe2549ccda834be2d4661ea4d5670b420501f68d6655833c07",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/northernstar.html"
+  },
+  "fdic_bank_nrbc.html": {
+   "bytes": 72206,
+   "sha256": "02d9fcd339ac0836171b2ee4d03bf54d916f57175794acf7123d0430764db1a9",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/nrbc.html"
+  },
+  "fdic_bank_premier-co.html": {
+   "bytes": 72422,
+   "sha256": "87943b8abf97a9de8847a9f5848c15710f9b75ae912a744370022b9b7a434058",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/premier-co.html"
+  },
+  "fdic_bank_proficio.html": {
+   "bytes": 75447,
+   "sha256": "2b4ae90776ba631bd853324f6203af41d92fb7d78d2771064bdc2d56b862c572",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/proficio.html"
+  },
+  "fdic_bank_pulaski-savings-bank.html": {
+   "bytes": 82762,
+   "sha256": "808792d37d9b3878492dc4be009e0979e2e1f9de7ffc14abc4a49604e1b90ed6",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/pulaski-savings-bank"
+  },
+  "fdic_bank_republicbank.html": {
+   "bytes": 84159,
+   "sha256": "7fc4f606a9cc64a2836900b41f1f0eb921eba8dc175f4951d4505fed52fd291c",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/republicbank.html"
+  },
+  "fdic_bank_resolute.html": {
+   "bytes": 72794,
+   "sha256": "bab35400b061abb9a92ff48ef1dd922f15b11f449dd579bc36f4a333bd0e52cd",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/resolute.html"
+  },
+  "fdic_bank_santa-anna-national-bank.html": {
+   "bytes": 85811,
+   "sha256": "e950699fc378d31457a07bdb04bf46fa6f29d2124630ba952fdce5c951f36285",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/santa-anna-national-bank"
+  },
+  "fdic_bank_seaway.html": {
+   "bytes": 71994,
+   "sha256": "079cdcd69894345552f3d2f2c1bcf6cac5b0d6922833f7dcfda7a324174d116e",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/seaway.html"
+  },
+  "fdic_bank_signature-ny.html": {
+   "bytes": 85785,
+   "sha256": "3a5db74ae5d74af1d78ef57543dcac3c692c382787e5a031d76dc86465544fd5",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/signature-ny.html"
+  },
+  "fdic_bank_silicon-valley.html": {
+   "bytes": 86718,
+   "sha256": "5629630fb1eb3c12593f735f934b7608013c73f6aff1255f322ba1dae1e831b6",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/silicon-valley.html"
+  },
+  "fdic_bank_slaviefederal.html": {
+   "bytes": 70199,
+   "sha256": "34a4acd5e43dac00d0ad85a17515ee124de0b732305e6943be837b6e748f81de",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/slaviefederal.html"
+  },
+  "fdic_bank_small-business-bank.html": {
+   "bytes": 84366,
+   "sha256": "0014999d7dfd82ea740365363ee083837395cbce64711030feb7cab05e3940ef",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/small-business-bank"
+  },
+  "fdic_bank_tioga-franklin-savings-bank.html": {
+   "bytes": 83294,
+   "sha256": "657764d531c3adaba2f58a59ba9493209f1b11118efff2cf7c30731f3e9c116a",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/tioga-franklin-savings-bank"
+  },
+  "fdic_bank_trustco.html": {
+   "bytes": 72488,
+   "sha256": "9e8073936e29afbddce9f59c33380384c5355aab0b251f00bf33163e0a40d766",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/trustco.html"
+  },
+  "fdic_bank_united-fidelity-bank-fsb.html": {
+   "bytes": 82726,
+   "sha256": "3771a1c420f6039521e5ceb9bbdb24e34e36efbea100479b5689fd555a625fa7",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"
+  },
+  "fdic_bank_valleybankfl.html": {
+   "bytes": 72453,
+   "sha256": "1d4c0820a003bde3643e590208eaa7d138a3fb1fb4525e51b8e5380b72709b5c",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/valleybankfl.html"
+  },
+  "fdic_bank_valleybankil.html": {
+   "bytes": 72400,
+   "sha256": "e3f02cf9c6eefcf51996ab517b42a2ad0c5019660087c10ee6506d214b128356",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/valleybankil.html"
+  },
+  "fdic_bank_vantagebank.html": {
+   "bytes": 72580,
+   "sha256": "10f116c79452b2ef25eca84e612f7e722f7d968dcec3750e9900286fd02f5e0a",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/vantagebank.html"
+  },
+  "fdic_bank_wafedbank.html": {
+   "bytes": 77967,
+   "sha256": "28d5c332d132a024f39a257d874f59d6f1caa6853b8dbc6f98f5ee0c2ddb5d78",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/wafedbank.html"
+  },
+  "fdic_bank_woodburybank.html": {
+   "bytes": 72343,
+   "sha256": "a199f37018800cd9bd8ece5e941a60541e96442976d9f6c2767269d78f4de315",
+   "url": "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/woodburybank.html"
+  },
+  "fdic_banklist.csv": {
+   "bytes": 46400,
+   "sha256": "61166c936ac1a07631ec3241e845ddc27f7cf300aad2796659a257275fea915e",
+   "url": "https://www.fdic.gov/bank-failures/download-data.csv"
+  },
+  "fdic_failures.json": {
+   "bytes": 2433201,
+   "sha256": "642a32d8fcd044e10b0ae9377f08c0e19fe300227a4e4d667e62c027866e33d4",
+   "url": "https://api.fdic.gov/banks/failures?limit=10000&sort_by=FAILDATE&sort_order=DESC"
+  },
+  "fdic_fbl_page0.html": {
+   "bytes": 117495,
+   "sha256": "0f4f2e76d17302db423f651e6acc360973d635c56a6b1b37eca1595b0cbf157c",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=0"
+  },
+  "fdic_fbl_page1.html": {
+   "bytes": 117823,
+   "sha256": "1d258291373c7d8d9d730488330482b00e2357f75496875adee60142a52da624",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=1"
+  },
+  "fdic_fbl_page10.html": {
+   "bytes": 118216,
+   "sha256": "cbcf90f9a815c5b6fdc62b772068349c5826a068c89d910e1528d0f6a1d5de8f",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=10"
+  },
+  "fdic_fbl_page11.html": {
+   "bytes": 118103,
+   "sha256": "7d3b118ffbe667d57298eea72c572612d12beec65ea9814442ac8eb9503e912c",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=11"
+  },
+  "fdic_fbl_page12.html": {
+   "bytes": 118064,
+   "sha256": "f3d308d6b40419512ef991fcc902b9c1efb2786abcf640bd3eb8f896e37c0651",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=12"
+  },
+  "fdic_fbl_page13.html": {
+   "bytes": 118050,
+   "sha256": "154167e9d9ba277c833f3d21af15edb6366d2e08288d12a41fd57f104aec88e9",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=13"
+  },
+  "fdic_fbl_page14.html": {
+   "bytes": 118142,
+   "sha256": "075ea913abd8083ff16ef4bac64d4b5f33345b20355864f47c871fa40f0704c7",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=14"
+  },
+  "fdic_fbl_page15.html": {
+   "bytes": 118255,
+   "sha256": "43171ed0f9f3b477d731ff6fcef51ef6ce48ca636be1cdbf61d1ecda8e94accf",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=15"
+  },
+  "fdic_fbl_page16.html": {
+   "bytes": 118104,
+   "sha256": "0408c3015d83f0ccd9101e4923ccc8af5c5b681eaf344fdbb0b7edc327fdbae7",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=16"
+  },
+  "fdic_fbl_page17.html": {
+   "bytes": 118095,
+   "sha256": "d6af4ea2ba37bac835ce6f40c4f135081fdd4c62c08ac15079df1b3292227b1e",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=17"
+  },
+  "fdic_fbl_page18.html": {
+   "bytes": 118243,
+   "sha256": "3f7ba2203f901642027460b8fb07610fc084724a2737551f8ed569ad159487f2",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=18"
+  },
+  "fdic_fbl_page19.html": {
+   "bytes": 118030,
+   "sha256": "274b9d508ca8a43a75b6d65e1ed3801ba038188fcee38a8c65c4073a33c1de06",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=19"
+  },
+  "fdic_fbl_page2.html": {
+   "bytes": 118284,
+   "sha256": "24a700741abebb050942867b757980e1a9e019a13825da4c26211733e729c7e7",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=2"
+  },
+  "fdic_fbl_page20.html": {
+   "bytes": 118056,
+   "sha256": "a6401cc79b6d5b340efee83687a106c9ad1033a5bc23942d99cb8577ea8ce3c5",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=20"
+  },
+  "fdic_fbl_page21.html": {
+   "bytes": 118194,
+   "sha256": "3f5ab860b61e3068e3ca6c75dbcda3d4bb60570ba651a76f6046501506b2e304",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=21"
+  },
+  "fdic_fbl_page22.html": {
+   "bytes": 117643,
+   "sha256": "5a357872da9db5614e445b740a4cd86eee7d58ea2360c7962ed0a150dc009bf6",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=22"
+  },
+  "fdic_fbl_page23.html": {
+   "bytes": 82253,
+   "sha256": "7a0a9eda10648035ab80e6c5a56469d1b2cadef9b1d33cb9363bc5408327b71b",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=23"
+  },
+  "fdic_fbl_page24.html": {
+   "bytes": 72897,
+   "sha256": "2c2122d0b7a1fbc35736643b5f0f27737d4c9767804c500139cdf91b5885868a",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=24"
+  },
+  "fdic_fbl_page3.html": {
+   "bytes": 118184,
+   "sha256": "fc85bc0b34a3af53e3e3364ef172504d60d5e4797bdaed2b43a66f522a45b300",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=3"
+  },
+  "fdic_fbl_page4.html": {
+   "bytes": 118202,
+   "sha256": "1d11744d01e679737b6f93e9a5f11538d1119d3731c6ef318fbbd075f98b04b7",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=4"
+  },
+  "fdic_fbl_page5.html": {
+   "bytes": 118187,
+   "sha256": "23d02b4e917355d8ac800d92aa8c4605f6c1eb0904f24690bbf4c901594e4259",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=5"
+  },
+  "fdic_fbl_page6.html": {
+   "bytes": 118159,
+   "sha256": "56f7b685002ec8f659d1babc5a60bfca6b5d8b2da49cff76465cfb82edd18e37",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=6"
+  },
+  "fdic_fbl_page7.html": {
+   "bytes": 118289,
+   "sha256": "867ed37b3af8955f8e4fccd1a51c6cd64416968234332bd9dbf77436bcb31316",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=7"
+  },
+  "fdic_fbl_page8.html": {
+   "bytes": 118232,
+   "sha256": "b6ce30c2655e9b5223a6517b7a7f42c20a00af19cdb8f738583050466786f9a2",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=8"
+  },
+  "fdic_fbl_page9.html": {
+   "bytes": 118225,
+   "sha256": "a9722e546012c1ddf39d0f68241a1057e405ef91b792649a3ec0bdfd9da6467f",
+   "url": "https://www.fdic.gov/bank-failures/failed-bank-list?page=9"
+  },
+  "fdic_oig_information_quality.html": {
+   "bytes": 33046,
+   "sha256": "487b9e0106ea32319abac1f8c7427398b33fc9d709aa3cb662b9265376b8b334",
+   "url": "https://www.fdicoig.gov/information-quality"
+  },
+  "fdic_pr_anchor-bank-assumes-insured-deposits-community-bank-and-trust-west-georgia.html": {
+   "bytes": 67769,
+   "sha256": "919b80dc000447d3a44a97a88a27d0da255a3fd69822a9340c44ee3cfebba3df",
+   "url": "https://www.fdic.gov/news/press-releases/2026/anchor-bank-assumes-insured-deposits-community-bank-and-trust-west-georgia"
+  },
+  "fdic_pr_coleman-county-state-bank-coleman-tx-acquires-insured-deposits-santa-anna.html": {
+   "bytes": 68385,
+   "sha256": "1fabf7f5ceadc3f5e8b65fe03edc411d4b69a28a746cac4d5576941ae90e8664",
+   "url": "https://www.fdic.gov/news/press-releases/2025/coleman-county-state-bank-coleman-tx-acquires-insured-deposits-santa-anna"
+  },
+  "fdic_pr_farmers-state-bank-oakley-kansas-assumes-all-deposits-small-business-bank.html": {
+   "bytes": 66711,
+   "sha256": "d768e733950fd3e69dbd818b6975f742b106aa9a18352115b52e52bf4449b930",
+   "url": "https://www.fdic.gov/news/press-releases/2026/farmers-state-bank-oakley-kansas-assumes-all-deposits-small-business-bank"
+  },
+  "fdic_pr_first-bank-trust-co-duncan-ok-acquires-insured-deposits-first-national.html": {
+   "bytes": 68234,
+   "sha256": "26b7ce5a143ee38d2b1f01680660154481919d8a9d89da45a3585ef7bbe13cfb",
+   "url": "https://www.fdic.gov/news/press-releases/2024/first-bank-trust-co-duncan-ok-acquires-insured-deposits-first-national"
+  },
+  "fdic_pr_first-citizens-bank-trust-company-raleigh-north-carolina-assumes.html": {
+   "bytes": 67338,
+   "sha256": "667def146a407feb0bee6bd9a0061055bcc08e1dfb71cb0f0715144f140bedcb",
+   "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+  },
+  "fdic_pr_first-independence-bank-detroit-michigan-assumes-all-deposits-metropolitan.html": {
+   "bytes": 67158,
+   "sha256": "c8448416702a1a546754647bc452d59de43130168c280472702b0d892edbd366",
+   "url": "https://www.fdic.gov/news/press-releases/2026/first-independence-bank-detroit-michigan-assumes-all-deposits-metropolitan"
+  },
+  "fdic_pr_fulton-bank-na-lancaster-pennsylvania-assumes-substantially-all-deposits.html": {
+   "bytes": 66866,
+   "sha256": "44718612104ea898619b8ac148096df9f6e4768c206618de57918d2355c7dd2b",
+   "url": "https://www.fdic.gov/news/press-releases/2024/fulton-bank-na-lancaster-pennsylvania-assumes-substantially-all-deposits"
+  },
+  "fdic_pr_kentland-bank-assumes-all-deposits-kentland-federal-savings-and-loan.html": {
+   "bytes": 67005,
+   "sha256": "9bad00395cfb7f73e0feb8731b0cc9ca4cfcf91121e0b51d454dc145b59ada60",
+   "url": "https://www.fdic.gov/news/press-releases/2026/kentland-bank-assumes-all-deposits-kentland-federal-savings-and-loan"
+  },
+  "fdic_pr_millennium-bank-des-plaines-ill-assumes-all-deposits-pulaski-savings-bank.html": {
+   "bytes": 66874,
+   "sha256": "d5a991d4f3e537c80226234409a3af18d0127731e26e6530e2c5cd0accd55bd1",
+   "url": "https://www.fdic.gov/news/press-releases/2025/millennium-bank-des-plaines-ill-assumes-all-deposits-pulaski-savings-bank"
+  },
+  "fdic_pr_pr19046.html.html": {
+   "bytes": 68231,
+   "sha256": "8814891e07f207e0ae71f363be43d22028f24778f46f010b225994cdd4113ccf",
+   "url": "https://www.fdic.gov/news/press-releases/2019/pr19046.html"
+  },
+  "fdic_pr_pr19096.html.html": {
+   "bytes": 68167,
+   "sha256": "df2c163afe6be547027a8af0019e4abba01a10ab2c83773d6028f28a5441dbf8",
+   "url": "https://www.fdic.gov/news/press-releases/2019/pr19096.html"
+  },
+  "fdic_pr_pr19097.html.html": {
+   "bytes": 68016,
+   "sha256": "4b88393883cb428485eb16cfb588d0439f5652425e30c2db6c25f1d42dc0855c",
+   "url": "https://www.fdic.gov/news/press-releases/2019/pr19097.html"
+  },
+  "fdic_pr_pr19101.html.html": {
+   "bytes": 68307,
+   "sha256": "86ddedc684039e6f99c73066f75c09089e006bbc89de501e4258c4397e3ebf95",
+   "url": "https://www.fdic.gov/news/press-releases/2019/pr19101.html"
+  },
+  "fdic_pr_pr20011.html.html": {
+   "bytes": 66705,
+   "sha256": "cebe7e72b8cbb03523458c4e4ff5e7a0a4f53204351bff33da19e06ba727601e",
+   "url": "https://www.fdic.gov/news/press-releases/2020/pr20011.html"
+  },
+  "fdic_pr_pr20046.html.html": {
+   "bytes": 67548,
+   "sha256": "e7a9a9c866c142e6493d2d090a81e6f360264b9733c175b94d71786bdac3b0f6",
+   "url": "https://www.fdic.gov/news/press-releases/2020/pr20046.html"
+  },
+  "fdic_pr_pr20112.html.html": {
+   "bytes": 67270,
+   "sha256": "3be6cdb156bc485e44d047b86c68e217bff3f841f7d085a97bc3adcd65b9e676",
+   "url": "https://www.fdic.gov/news/press-releases/2020/pr20112.html"
+  },
+  "fdic_pr_pr20119.html.html": {
+   "bytes": 67648,
+   "sha256": "5da682014a3fabb64a9e956cb24ce6bba78c3023f409138fedc9b10b359c7037",
+   "url": "https://www.fdic.gov/news/press-releases/2020/pr20119.html"
+  },
+  "fdic_pr_pr23019.html.html": {
+   "bytes": 67061,
+   "sha256": "97146f88174e214eea4f322d8d7fe759decacbe99de9654b2a9f202eaf0995e5",
+   "url": "https://www.fdic.gov/news/press-releases/2023/pr23019.html"
+  },
+  "fdic_pr_pr23021.html.html": {
+   "bytes": 66895,
+   "sha256": "8c334c20aba996bd2f1421f22039021abbeb7f38f1aa8b87ee443362cfd08b03",
+   "url": "https://www.fdic.gov/news/press-releases/2023/pr23021.html"
+  },
+  "fdic_pr_pr23034.html.html": {
+   "bytes": 67074,
+   "sha256": "1303142e61cc42044eee6776d0c88a6cf0b760efbaa114528284cf52fcf126c2",
+   "url": "https://www.fdic.gov/news/press-releases/2023/pr23034.html"
+  },
+  "fdic_pr_pr23058.html.html": {
+   "bytes": 67419,
+   "sha256": "6873dfc3835c8d8fedc261326e38b0d8f4ce7d4917a90ca899d4db66f83ff202",
+   "url": "https://www.fdic.gov/news/press-releases/2023/pr23058.html"
+  },
+  "fdic_pr_pr23091.html.html": {
+   "bytes": 66623,
+   "sha256": "605c579138d9639ae3570211c49a2adc4761118a2a9267f20d2b37577e9fb313",
+   "url": "https://www.fdic.gov/news/press-releases/2023/pr23091.html"
+  },
+  "fdic_pr_second-federal-savings-and-loan-association-philadelphia-assumes-all.html": {
+   "bytes": 66902,
+   "sha256": "6b08af19f0a05e5a4958324ab50d44181263410dd18fcdeaca80ac8716043da8",
+   "url": "https://www.fdic.gov/news/press-releases/2026/second-federal-savings-and-loan-association-philadelphia-assumes-all"
+  },
+  "fdic_pr_sunwest-bank-assumes-all-deposits-and-certain-assets-nano-banc-irvine.html": {
+   "bytes": 66799,
+   "sha256": "9a972bf90c19d3d37b30a7fd8dc7cf0020fd283bc1acfef66ba6f9c1de7e3bd0",
+   "url": "https://www.fdic.gov/news/press-releases/2026/sunwest-bank-assumes-all-deposits-and-certain-assets-nano-banc-irvine"
+  },
+  "fdic_website_policies.html": {
+   "bytes": 96517,
+   "sha256": "779b808d35d88726e6567c9761c5e0cfb69d2a2801081f4952ca45cb8435c1e6",
+   "url": "https://www.fdic.gov/about/website-policies"
+  },
+  "ncua_1st-choice-credit-union-conserved.html": {
+   "bytes": 60383,
+   "sha256": "b3e4b648350998e26e5da31127e69b6362e9edb4b9eedb96e7f84543ac376ebf",
+   "url": "https://ncua.gov/newsroom/press-release/2024/1st-choice-credit-union-conserved"
+  },
+  "ncua_1st-choice-credit-union-merges-hope-federal-credit-union.html": {
+   "bytes": 61118,
+   "sha256": "61406febf5b5018098adb62e780aa0ede1cb795ba08dc687e11d03e60a0a32d6",
+   "url": "https://ncua.gov/newsroom/press-release/2025/1st-choice-credit-union-merges-hope-federal-credit-union"
+  },
+  "ncua_african-diaspora-federal-credit-union-closes.html": {
+   "bytes": 59830,
+   "sha256": "d998d24cab28827f5c1e0d9b9e6586591223484af80ec6bfcd3acbab34a51477",
+   "url": "https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes"
+  },
+  "ncua_aldersgate-federal-credit-union-closes.html": {
+   "bytes": 59636,
+   "sha256": "d81598e9794d1bba2bb5dec61eb4ef52be4cf56dccb6ae035bbec455167f52b7",
+   "url": "https://ncua.gov/newsroom/press-release/2025/aldersgate-federal-credit-union-closes"
+  },
+  "ncua_aldersgate-federal-credit-union-conserved.html": {
+   "bytes": 60521,
+   "sha256": "4d6d4068a6b513f441d11d0329c4a9f9400b90a4cc47710a44cb4cd0c513cdf1",
+   "url": "https://ncua.gov/newsroom/press-release/2025/aldersgate-federal-credit-union-conserved"
+  },
+  "ncua_alliance-credit-union-florida-conserved.html": {
+   "bytes": 60531,
+   "sha256": "542735917b6f88ec40f886c1c4ad3e35495f90b1988147805d7d93f2af93d5b7",
+   "url": "https://ncua.gov/newsroom/press-release/2024/alliance-credit-union-florida-conserved"
+  },
+  "ncua_beverly-hills-city-employees-federal-credit-union-conserved.html": {
+   "bytes": 61149,
+   "sha256": "0a6b3fb45a03f9f342a5f91bad8fb8e21f83c91c69ff983feb26bcdbd67031c5",
+   "url": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-conserved"
+  },
+  "ncua_beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union.html": {
+   "bytes": 61276,
+   "sha256": "7f7d5fc7544c62c023c0ecfe90858148a2d0e7e35a89ac52949a9609c08fd14d",
+   "url": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+  },
+  "ncua_butler-heritage-federal-credit-union-closes-cincinnati-ohio-police-federal-credit-union-assumes.html": {
+   "bytes": 62853,
+   "sha256": "75c1efd6ef7168b43b27fc1b380631bd8ad9236f087619b54577db25ce3a5636",
+   "url": "https://ncua.gov/newsroom/press-release/2025/butler-heritage-federal-credit-union-closes-cincinnati-ohio-police-federal-credit-union-assumes"
+  },
+  "ncua_butler-heritage-federal-credit-union-conserved.html": {
+   "bytes": 60308,
+   "sha256": "1030103e7ab72117d2531b91cbf5d43aafc97853609a059772737e6ada82e002",
+   "url": "https://ncua.gov/newsroom/press-release/2025/butler-heritage-federal-credit-union-conserved"
+  },
+  "ncua_c-b-s-employees-federal-credit-union-closes-university-assumes-shares-loans.html": {
+   "bytes": 60750,
+   "sha256": "c25e9dabea735ff4e9ed2d7b2e031985fba510dd9363c307e3fffc9800a7725a",
+   "url": "https://ncua.gov/newsroom/press-release/2019/c-b-s-employees-federal-credit-union-closes-university-assumes-shares-loans"
+  },
+  "ncua_c-o-federal-credit-union-closes.html": {
+   "bytes": 59676,
+   "sha256": "2a280cb400ff692f0cebab89895fa46e9faa5350b77f08cf0388113ccf9ece3d",
+   "url": "https://ncua.gov/newsroom/press-release/2021/c-o-federal-credit-union-closes"
+  },
+  "ncua_c-o-federal-credit-union-conserved.html": {
+   "bytes": 60424,
+   "sha256": "46d6ad3da147aef8dd266f2defcbd5b49df02cb705509db85dbc7959d003b685",
+   "url": "https://ncua.gov/newsroom/press-release/2021/c-o-federal-credit-union-conserved"
+  },
+  "ncua_call_2026_06.zip": {
+   "bytes": 8141577,
+   "sha256": "9b67a6cf2ccc550a99db007fab157c23df4a66896c19c8cb71d15d9609d04cc3",
+   "url": "https://ncua.gov/files/publications/analysis/call-report-data-2026-06.zip"
+  },
+  "ncua_copper-glass-closes-omega-federal-credit-union-assumes-loans-assets-shares.html": {
+   "bytes": 62251,
+   "sha256": "991d77d9381a6cd72faf82fd9520d8831c32bc1b7943891881432629593c50f4",
+   "url": "https://ncua.gov/newsroom/press-release/2026/copper-glass-closes-omega-federal-credit-union-assumes-loans-assets-shares"
+  },
+  "ncua_copper-glass-federal-credit-union-conserved.html": {
+   "bytes": 61100,
+   "sha256": "738a87d2731794b14b2072ed965624c26169d48340010b3e065d3c19240cfa85",
+   "url": "https://ncua.gov/newsroom/press-release/2025/copper-glass-federal-credit-union-conserved"
+  },
+  "ncua_defense-logistics-closes-penfed-assumes-loans-assets-shares.html": {
+   "bytes": 59856,
+   "sha256": "9d6e89fae581f2e2bfa44c11d50dc37a25a7fbf9a7b8a4a07d7e4e79ff7b86e7",
+   "url": "https://ncua.gov/newsroom/press-release/2021/defense-logistics-closes-penfed-assumes-loans-assets-shares"
+  },
+  "ncua_edinburg-teachers-credit-union-conserved.html": {
+   "bytes": 60689,
+   "sha256": "d37fa36292fa87e84fdd9ef628ea7cec2f33af7093211b286fe39eba3cc66693",
+   "url": "https://ncua.gov/newsroom/press-release/2021/edinburg-teachers-credit-union-conserved"
+  },
+  "ncua_empire-financial-federal-credit-union-closes-jovia-federal-credit-union-assumes-loans-assets-and.html": {
+   "bytes": 62313,
+   "sha256": "bc2fb7427ec6f9479beb1580631cdbe2faa949095bf6b5d74b714024128fadd6",
+   "url": "https://ncua.gov/newsroom/press-release/2022/empire-financial-federal-credit-union-closes-jovia-federal-credit-union-assumes-loans-assets-and"
+  },
+  "ncua_ibew-local-union-712-closes-west-penn-pp-assumes-loans-assets-shares.html": {
+   "bytes": 59863,
+   "sha256": "61c99f7cb192414550f771609d47825d34cc3a6672fcf515d073ed83e72134d3",
+   "url": "https://ncua.gov/newsroom/press-release/2020/ibew-local-union-712-closes-west-penn-pp-assumes-loans-assets-shares"
+  },
+  "ncua_indianapolis-newspaper-federal-credit-union-closes-most-shares-assumed-elements-financial.html": {
+   "bytes": 62492,
+   "sha256": "a9719080dfab0f61db9250ef9aa1ee00fdf1ef56e64fd9372f2975f83af725ef",
+   "url": "https://ncua.gov/newsroom/press-release/2021/indianapolis-newspaper-federal-credit-union-closes-most-shares-assumed-elements-financial"
+  },
+  "ncua_indianapolis-newspaper-federal-credit-union-conserved.html": {
+   "bytes": 60952,
+   "sha256": "302e50d36a62da3c701b7fb1217923c5a7c1aba77b66443123f2fe665a017cd8",
+   "url": "https://ncua.gov/newsroom/press-release/2021/indianapolis-newspaper-federal-credit-union-conserved"
+  },
+  "ncua_inter-american-federal-credit-union-closes.html": {
+   "bytes": 59621,
+   "sha256": "9f904a7dc6b07f2b3d99ede1d758b1291de9364a32866320fe7487c064b97e51",
+   "url": "https://ncua.gov/newsroom/press-release/2023/inter-american-federal-credit-union-closes"
+  },
+  "ncua_jackson-area-federal-credit-union-closes-five-star-credit-union-assumes-members-and-shares.html": {
+   "bytes": 61904,
+   "sha256": "cfdc3818837885c125d3aa843d0aded3f7e2ed9953c1efea69ff38e8c1f42a5b",
+   "url": "https://ncua.gov/newsroom/press-release/2026/jackson-area-federal-credit-union-closes-five-star-credit-union-assumes-members-and-shares"
+  },
+  "ncua_jackson-area-federal-credit-union-conserved.html": {
+   "bytes": 60712,
+   "sha256": "87e5b3423ef3c6303ed41f7248beb1a17367d68700c4c259842cf8a65bb755af",
+   "url": "https://ncua.gov/newsroom/press-release/2026/jackson-area-federal-credit-union-conserved"
+  },
+  "ncua_members-first-maryland-federal-credit-union-closes-aberdeen-proving-ground-federal-credit-union.html": {
+   "bytes": 61873,
+   "sha256": "7e752110cac345d01491ac9ac5bd42bbe3648488c182f7cedfbd9c62a52c5b83",
+   "url": "https://ncua.gov/newsroom/press-release/2025/members-first-maryland-federal-credit-union-closes-aberdeen-proving-ground-federal-credit-union"
+  },
+  "ncua_mid-east-tennessee-community-credit-union-conserved.html": {
+   "bytes": 60194,
+   "sha256": "57f792c0822c19e81d2419d8c145f51108f415a6412b35ff97cf1fd10b9bf99b",
+   "url": "https://ncua.gov/newsroom/press-release/2019/mid-east-tennessee-community-credit-union-conserved"
+  },
+  "ncua_mingo-county-education-federal-credit-union-closes.html": {
+   "bytes": 59998,
+   "sha256": "31d8e6ebd8df70a2c8b67267172d9cc5a7a24609097d171466531b865bf75b15",
+   "url": "https://ncua.gov/newsroom/press-release/2022/mingo-county-education-federal-credit-union-closes"
+  },
+  "ncua_mingo-county-education-federal-credit-union-conserved.html": {
+   "bytes": 60449,
+   "sha256": "8679739872e1d94b7c600aea87be2425a3b8e9fb80916bb95a00ae8ec86f889f",
+   "url": "https://ncua.gov/newsroom/press-release/2022/mingo-county-education-federal-credit-union-conserved"
+  },
+  "ncua_municipal-credit-union-conserved.html": {
+   "bytes": 59207,
+   "sha256": "4f68f09040353101a00be6e65348691eb6c36baf4931cd3b085f460e8b94c879",
+   "url": "https://ncua.gov/newsroom/press-release/2019/municipal-credit-union-conserved"
+  },
+  "ncua_ncua-places-empire-financial-federal-credit-union-conservatorship.html": {
+   "bytes": 61144,
+   "sha256": "822e4e58ad5e770570626c3f9ee3f51553c95da1d5a0b217b5098773d89ee59a",
+   "url": "https://ncua.gov/newsroom/press-release/2021/ncua-places-empire-financial-federal-credit-union-conservatorship"
+  },
+  "ncua_ncua-places-pomona-postal-federal-credit-union-conservatorship.html": {
+   "bytes": 60532,
+   "sha256": "2b757f45d48695fccc571178270e2e61553d8923c90ada42009411ac279e5243",
+   "url": "https://ncua.gov/newsroom/press-release/2021/ncua-places-pomona-postal-federal-credit-union-conservatorship"
+  },
+  "ncua_paducah-teachers-federal-credit-union-closes-c-plant-federal-credit-union-assumes-most-shares.html": {
+   "bytes": 61500,
+   "sha256": "70f028b01489978651702e407b2cf5f02a3d5c63c5cc8db1541893807d36cc94",
+   "url": "https://ncua.gov/newsroom/press-release/2022/paducah-teachers-federal-credit-union-closes-c-plant-federal-credit-union-assumes-most-shares"
+  },
+  "ncua_people-trust-community-federal-credit-union-closes.html": {
+   "bytes": 61230,
+   "sha256": "3a6c478c9cb3c07720c522b98bad554da069a23daab025acca8ff6497d9ab8b6",
+   "url": "https://ncua.gov/newsroom/press-release/2026/people-trust-community-federal-credit-union-closes"
+  },
+  "ncua_people-trust-community-federal-credit-union-conserved.html": {
+   "bytes": 60185,
+   "sha256": "7c2e53e0b34f38c66aeae33ade8686f001e53cb8302218f8953f3509e3b3ef0c",
+   "url": "https://ncua.gov/newsroom/press-release/2026/people-trust-community-federal-credit-union-conserved"
+  },
+  "ncua_pomona-postal-federal-credit-union-merges-credit-union-southern-california.html": {
+   "bytes": 61419,
+   "sha256": "3ed53334938128540d119fdc8bdd544ba9f5be424df84be8aba69baafad0206b",
+   "url": "https://ncua.gov/newsroom/press-release/2022/pomona-postal-federal-credit-union-merges-credit-union-southern-california"
+  },
+  "ncua_portsmouth-schools-federal-credit-union-closes-bayport-credit-union-assumes-loans-assets-and-shares.html": {
+   "bytes": 61066,
+   "sha256": "1890388cc5143b94b3beebb292b34c598b8b4cf0da4bd2a15c2f652cfda5a5b1",
+   "url": "https://ncua.gov/newsroom/press-release/2021/portsmouth-schools-federal-credit-union-closes-bayport-credit-union-assumes-loans-assets-and-shares"
+  },
+  "ncua_pr_p0.html": {
+   "bytes": 84906,
+   "sha256": "c9e06508580ce68da9f2e6beff44a3ec221fbc39af43007bfded9009468cd979",
+   "url": "https://ncua.gov/news/press-releases?page=0&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p1.html": {
+   "bytes": 83893,
+   "sha256": "9a076090a826ba6aa0fd522e12fcee71c772139058915ab017891c42aac8d717",
+   "url": "https://ncua.gov/news/press-releases?page=1&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p10.html": {
+   "bytes": 84711,
+   "sha256": "ebceba9ab60e31ee8e15ee9c707ce27b86f7360d457712ca4c20706336fc0269",
+   "url": "https://ncua.gov/news/press-releases?page=10&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p11.html": {
+   "bytes": 84277,
+   "sha256": "3f12d9199ed8a299479ac88a963150290ec3425ccb1c17aeaf481b9758493df3",
+   "url": "https://ncua.gov/news/press-releases?page=11&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p12.html": {
+   "bytes": 83126,
+   "sha256": "0c466c9fdc349144cd637565d148e67fa3cb7dd77f834b4c36e912ebb4bc61d7",
+   "url": "https://ncua.gov/news/press-releases?page=12&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p13.html": {
+   "bytes": 84138,
+   "sha256": "eca96b3b39b017fa379241036822ebe5c561cabb9d42d1be3eff0080accc16ed",
+   "url": "https://ncua.gov/news/press-releases?page=13&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p14.html": {
+   "bytes": 83171,
+   "sha256": "b207b42a343511f920ba2ed608ec093ad714ab6ff3a30f7e034c64559af7f94c",
+   "url": "https://ncua.gov/news/press-releases?page=14&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p2.html": {
+   "bytes": 84454,
+   "sha256": "ce7520f4bef56ec5c4692ceff46d96186505dfb04c7139f4723444f3e4f90098",
+   "url": "https://ncua.gov/news/press-releases?page=2&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p3.html": {
+   "bytes": 85365,
+   "sha256": "067595cc0cb64fcf0896752be63fa8592259f20e501d9b8e8e36049cdadbe9fd",
+   "url": "https://ncua.gov/news/press-releases?page=3&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p4.html": {
+   "bytes": 85082,
+   "sha256": "d53d91db9d38d557401556a1df40adb901c07a5981dc88dcd0589d2d16ccb5a9",
+   "url": "https://ncua.gov/news/press-releases?page=4&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p5.html": {
+   "bytes": 84323,
+   "sha256": "e0153dbf894855adcebe6fcd16207d141f84d4686e6a043ef467b046a9927ecf",
+   "url": "https://ncua.gov/news/press-releases?page=5&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p6.html": {
+   "bytes": 84435,
+   "sha256": "53ca0b33778356b884f2e75edb71bd02c600fa34d61fc24699412f5823646406",
+   "url": "https://ncua.gov/news/press-releases?page=6&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p7.html": {
+   "bytes": 84437,
+   "sha256": "a276a189075b92bd66c772bb93a7864236aef0b5e1c9a3ad851f2975432cb9da",
+   "url": "https://ncua.gov/news/press-releases?page=7&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p8.html": {
+   "bytes": 84249,
+   "sha256": "7230c24bab1c015e76315ef8eee26f9a9984e33f174c9fb1b5c40cf45683c0ba",
+   "url": "https://ncua.gov/news/press-releases?page=8&sort=date&dir=desc&sq="
+  },
+  "ncua_pr_p9.html": {
+   "bytes": 84540,
+   "sha256": "a9e32cadf791527d5c00bf13b42806ec365fe28a32109e3649b8ecaf50144974",
+   "url": "https://ncua.gov/news/press-releases?page=9&sort=date&dir=desc&sq="
+  },
+  "ncua_privacy.html": {
+   "bytes": 53429,
+   "sha256": "7572954b36d53471cef12f98e4e853f21adaba7204e3d971687e8a8f8cda4ff0",
+   "url": "https://ncua.gov/privacy"
+  },
+  "ncua_richmond-city-employees-federal-credit-union-conserved.html": {
+   "bytes": 60464,
+   "sha256": "796101803be37e695a21778cfebcc8d91e062e256621b6e8c3e233397fe9bf69",
+   "url": "https://ncua.gov/newsroom/press-release/2022/richmond-city-employees-federal-credit-union-conserved"
+  },
+  "ncua_richmond-city-employees-federal-credit-union-merges-kemba-credit-union.html": {
+   "bytes": 61203,
+   "sha256": "c3b76753328e10f18703cf411663cb4164f9190ca0a123e7776d874740122878",
+   "url": "https://ncua.gov/newsroom/press-release/2023/richmond-city-employees-federal-credit-union-merges-kemba-credit-union"
+  },
+  "ncua_soul-community-federal-credit-union-closes.html": {
+   "bytes": 60792,
+   "sha256": "a51c1804e903c1d8d07f624036d275403955ea5f98ed337ef8c7319c66485d26",
+   "url": "https://ncua.gov/newsroom/press-release/2025/soul-community-federal-credit-union-closes"
+  },
+  "ncua_southern-pine-credit-union-conserved.html": {
+   "bytes": 60318,
+   "sha256": "7b86193c12d822d3b1ff09b422521c83b30bc8d06fdb772366421c5798608b32",
+   "url": "https://ncua.gov/newsroom/press-release/2020/southern-pine-credit-union-conserved"
+  },
+  "ncua_toalston-federal-credit-union-closes.html": {
+   "bytes": 59648,
+   "sha256": "ffbf62ca3b65d4785db45633a3ab0884d6b75d15a89d7fbd338f022a0244020d",
+   "url": "https://ncua.gov/newsroom/press-release/2022/toalston-federal-credit-union-closes"
+  },
+  "ncua_toalston-federal-credit-union-conserved.html": {
+   "bytes": 60003,
+   "sha256": "91d1dff19b0540809485575cbcb59b1f9308760c5bd7983b575e577c34ca7066",
+   "url": "https://ncua.gov/newsroom/press-release/2022/toalston-federal-credit-union-conserved"
+  },
+  "ncua_ukrainian-future-credit-union-merges-selfreliance-ukrainian-american-federal-credit-union.html": {
+   "bytes": 61297,
+   "sha256": "93df9b6d00a2bbe9372d75939d2a0fdd65cd3df9daba1d852a5f3c5dc11c6d4f",
+   "url": "https://ncua.gov/newsroom/press-release/2018/ukrainian-future-credit-union-merges-selfreliance-ukrainian-american-federal-credit-union"
+  },
+  "ncua_unilever-federal-credit-union-closes.html": {
+   "bytes": 60101,
+   "sha256": "56fac8dd223e8b44cba99f6af07446cfd4161b4788c1b7e8e87209894c0c7680",
+   "url": "https://ncua.gov/newsroom/press-release/2025/unilever-federal-credit-union-closes"
+  },
+  "ncua_valwood-park-federal-credit-union-conserved.html": {
+   "bytes": 60190,
+   "sha256": "b3cde5886069fcaf02ff0fc6d84afd31b94646cefc1b75363b7d7fbe5947d884",
+   "url": "https://ncua.gov/newsroom/press-release/2023/valwood-park-federal-credit-union-conserved"
+  },
+  "ncua_wedevelopment-federal-credit-union-conserved.html": {
+   "bytes": 60415,
+   "sha256": "ec09da5e3eff69f06ae640eb39e41463594c666a0ef8571aefd3dd01d4f31d5a",
+   "url": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-conserved"
+  },
+  "ncua_wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union.html": {
+   "bytes": 60740,
+   "sha256": "1396b2185281d05ba9262c7fd9b00199c8aa6f04b5919dd729d6aa41b085a92d",
+   "url": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+  },
+  "ncua_yonkers-postal-employees-credit-union-conserved.html": {
+   "bytes": 60249,
+   "sha256": "695441f89d616f10938556a8f00e42fe3239be15d63b11888ddcf4708ae53847",
+   "url": "https://ncua.gov/newsroom/press-release/2023/yonkers-postal-employees-credit-union-conserved"
+  },
+  "oig_bf_p0.html": {
+   "bytes": 72429,
+   "sha256": "74c3f9cc222ffa23ee5dc88c6fd9ee10bb17d119bd506094aa988550ba9a5bf9",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=0"
+  },
+  "oig_bf_p1.html": {
+   "bytes": 71488,
+   "sha256": "ce495a71c0d42b6965dba1c72afa00b8a131f6783bb37e09638126b9247f3df4",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=1"
+  },
+  "oig_bf_p10.html": {
+   "bytes": 73324,
+   "sha256": "59e4c4a42e46067d18aecf9d2337d5792d663d18defb535ed7c23219b8f4c974",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=10"
+  },
+  "oig_bf_p11.html": {
+   "bytes": 73541,
+   "sha256": "9a3dfce15339a26cb362cc286597e54ef9f932348b9b31bdbe47f42d92092d18",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=11"
+  },
+  "oig_bf_p12.html": {
+   "bytes": 57507,
+   "sha256": "fea6cfd1edc2d36baf4438cacb6902c1b2af77e7b92ebaa1bb0c654f4cf2e091",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=12"
+  },
+  "oig_bf_p13.html": {
+   "bytes": 41861,
+   "sha256": "bb3d64ab10e8b7898d7e8ab27c431c22352fb9f46375b83a811740806e5524d5",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=13"
+  },
+  "oig_bf_p2.html": {
+   "bytes": 73910,
+   "sha256": "99a473b9d2a276afaffa2220a084219a79e3f2bbb87fda6dba616de03086cb04",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=2"
+  },
+  "oig_bf_p3.html": {
+   "bytes": 73206,
+   "sha256": "f735a5483a5dd2ffa27bcff78449958b0e3be96fd66ebc9ced36845096e1fc7a",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=3"
+  },
+  "oig_bf_p4.html": {
+   "bytes": 72398,
+   "sha256": "8839548dd2d0b484d27a2c2f349d4fb07cb72d6967c3bedb688faba6ee9609ea",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=4"
+  },
+  "oig_bf_p5.html": {
+   "bytes": 71920,
+   "sha256": "d3c05110a0cf109919807869d8900306d07e50bd5ec54e475cee7aa4cf2248c1",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=5"
+  },
+  "oig_bf_p6.html": {
+   "bytes": 70944,
+   "sha256": "f9f28a65c8feb1b2795c035fa33333156702ea993dffd21df5ddad0b42cd99f0",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=6"
+  },
+  "oig_bf_p7.html": {
+   "bytes": 73200,
+   "sha256": "b2ee5d6a1e49b8b5900e3a1f340bfedc8d189d3f431e81805bff3acdcb8777d0",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=7"
+  },
+  "oig_bf_p8.html": {
+   "bytes": 71483,
+   "sha256": "2c78ac7ee76d951525ffd35b08ab95e5e852a871727981d56e12945cdf0c8649",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=8"
+  },
+  "oig_bf_p9.html": {
+   "bytes": 73094,
+   "sha256": "50f273d2ed3fc55aba6ec01622122719fc6d16098dc794cd5b2a3fa2fe6acace",
+   "url": "https://www.fdicoig.gov/reports-publications/bank-failures?page=9"
+  },
+  "wd_p11175.json": {
+   "bytes": 44002,
+   "sha256": "712c94f5bccc9c8c2d6a2659b87c33e31fc0481a93ae79f0dc8af64e9c6f437d",
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fitem%20%3Fcert%20%3FitemLabel%20%3Fdissolved%20WHERE%20%7B%20%3Fitem%20wdt%3AP11175%20%3Fcert%20.%0A%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP576%20%3Fdissolved%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%7D%20%7D"
+  },
+  "wikidata_copyright.html": {
+   "bytes": 103718,
+   "sha256": "1d6c7d84a68c92dca49158fa0f0d54df186cd3c50e35b83d505b5a4c8136f1ec",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  }
+ },
+ "ncua_event_rows": [
+  {
+   "call_report_candidates": 1,
+   "call_report_city": "Saint Ann",
+   "call_report_cu_number": "24975",
+   "call_report_state": "MO",
+   "city": "Saint Ann",
+   "cu_named": "African Diaspora Federal Credit Union",
+   "date": "August 6, 2026",
+   "state": "Missouri",
+   "url": "/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": null,
+   "cu_named": "Beverly Hills City Employees Federal Credit Union",
+   "date": "June 2, 2026",
+   "state": null,
+   "url": "/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+  },
+  {
+   "call_report_candidates": 1,
+   "call_report_city": "Jackson",
+   "call_report_cu_number": "8445",
+   "call_report_state": "MS",
+   "city": "Jackson",
+   "cu_named": "Jackson Area Federal Credit Union",
+   "date": "September 30, 2026",
+   "state": "Mississippi",
+   "url": "/newsroom/press-release/2026/jackson-area-federal-credit-union-closes-five-star-credit-union-assumes-members-and-shares"
+  },
+  {
+   "call_report_candidates": 1,
+   "call_report_city": "Jackson",
+   "call_report_cu_number": "8445",
+   "call_report_state": "MS",
+   "city": "Jackson",
+   "cu_named": "Jackson Area Federal Credit Union",
+   "date": "May 6, 2026",
+   "state": "Mississippi",
+   "url": "/newsroom/press-release/2026/jackson-area-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "North Little Rock",
+   "cu_named": "People Trust Community Federal Credit Union",
+   "date": "April 30, 2026",
+   "state": "Arkansas",
+   "url": "/newsroom/press-release/2026/people-trust-community-federal-credit-union-closes"
+  },
+  {
+   "call_report_candidates": 1,
+   "call_report_city": "Kansas City",
+   "call_report_cu_number": "24937",
+   "call_report_state": "MO",
+   "city": "Kansas City",
+   "cu_named": "WeDevelopment Federal Credit Union",
+   "date": "July 10, 2026",
+   "state": "Missouri",
+   "url": "/newsroom/press-release/2026/wedevelopment-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Jackson County",
+   "cu_named": "WeDevelopment Federal Credit Union",
+   "date": "September 1, 2026",
+   "state": "Missouri",
+   "url": "/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Atlanta",
+   "cu_named": "1st Choice Credit Union",
+   "date": "Oct. 2, 2025",
+   "state": "Ga",
+   "url": "/newsroom/press-release/2025/1st-choice-credit-union-merges-hope-federal-credit-union"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Glassport",
+   "cu_named": "Copper & Glass Federal Credit Union",
+   "date": "November 18, 2025",
+   "state": "Pennsylvania",
+   "url": "/newsroom/press-release/2025/copper-glass-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Baltimore",
+   "cu_named": "Members First of Maryland Federal Credit Union",
+   "date": "August 29, 2025",
+   "state": "Maryland",
+   "url": "/newsroom/press-release/2025/members-first-maryland-federal-credit-union-closes-aberdeen-proving-ground-federal-credit-union"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Beverly Hills",
+   "cu_named": "Beverly Hills City Employees Federal Credit Union",
+   "date": "January 22, 2026",
+   "state": "California",
+   "url": "/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Glassport",
+   "cu_named": "OMEGA Federal Credit Union",
+   "date": "April 1, 2026",
+   "state": "Pennsylvania",
+   "url": "/newsroom/press-release/2026/copper-glass-closes-omega-federal-credit-union-assumes-loans-assets-shares"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "North Little Rock",
+   "cu_named": "People Trust Community Federal Credit Union",
+   "date": "January 16, 2026",
+   "state": "Arkansas",
+   "url": "/newsroom/press-release/2026/people-trust-community-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Gainesville",
+   "cu_named": "Alliance Credit Union",
+   "date": "Nov. 8, 2024",
+   "state": "Florida",
+   "url": "/newsroom/press-release/2024/alliance-credit-union-florida-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": null,
+   "cu_named": "Aldersgate Federal Credit Union",
+   "date": "July 1, 2025",
+   "state": null,
+   "url": "/newsroom/press-release/2025/aldersgate-federal-credit-union-closes"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Marion",
+   "cu_named": "Aldersgate Federal Credit Union",
+   "date": "June 18, 2025",
+   "state": "Illinois",
+   "url": "/newsroom/press-release/2025/aldersgate-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Middletown",
+   "cu_named": "Butler Heritage Federal Credit Union",
+   "date": "June 30, 2025",
+   "state": "Ohio",
+   "url": "/newsroom/press-release/2025/butler-heritage-federal-credit-union-closes-cincinnati-ohio-police-federal-credit-union-assumes"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Middletown",
+   "cu_named": "Butler Heritage Federal Credit Union",
+   "date": "Jan. 10, 2025",
+   "state": "Ohio",
+   "url": "/newsroom/press-release/2025/butler-heritage-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Austell",
+   "cu_named": "Soul Community Federal Credit Union",
+   "date": "June 20, 2025",
+   "state": "Georgia",
+   "url": "/newsroom/press-release/2025/soul-community-federal-credit-union-closes"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": null,
+   "cu_named": "Unilever Federal Credit Union",
+   "date": "April 30, 2025",
+   "state": null,
+   "url": "/newsroom/press-release/2025/unilever-federal-credit-union-closes"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Atlanta",
+   "cu_named": "1st Choice Credit Union",
+   "date": "June 14, 2024",
+   "state": "Georgia",
+   "url": "/newsroom/press-release/2024/1st-choice-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Brooklyn",
+   "cu_named": "Inter-American Federal Credit Union",
+   "date": "March 8, 2023",
+   "state": "New York",
+   "url": "/newsroom/press-release/2023/inter-american-federal-credit-union-closes"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Richmond",
+   "cu_named": "Richmond City Employees Federal Credit Union",
+   "date": "April 3, 2023",
+   "state": "Indiana",
+   "url": "/newsroom/press-release/2023/richmond-city-employees-federal-credit-union-merges-kemba-credit-union"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Yonkers",
+   "cu_named": "Yonkers Postal Employees Credit Union",
+   "date": "July 28, 2023",
+   "state": "New York",
+   "url": "/newsroom/press-release/2023/yonkers-postal-employees-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Mingo County",
+   "cu_named": "Mingo County Education Federal Credit Union",
+   "date": "Nov. 15, 2022",
+   "state": "West Virginia",
+   "url": "/newsroom/press-release/2022/mingo-county-education-federal-credit-union-closes"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Williamson",
+   "cu_named": "Mingo County Education Federal Credit Union",
+   "date": "Oct. 7, 2022",
+   "state": "West Virginia",
+   "url": "/newsroom/press-release/2022/mingo-county-education-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Paducah",
+   "cu_named": "Paducah Teachers Federal Credit Union",
+   "date": "Sept. 30, 2022",
+   "state": "Kentucky",
+   "url": "/newsroom/press-release/2022/paducah-teachers-federal-credit-union-closes-c-plant-federal-credit-union-assumes-most-shares"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Richmond",
+   "cu_named": "Richmond City Employees Federal Credit Union",
+   "date": "Dec. 12, 2022",
+   "state": "Indiana",
+   "url": "/newsroom/press-release/2022/richmond-city-employees-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Logan",
+   "cu_named": "O.F. Toalston Federal Credit Union",
+   "date": "Nov. 15, 2022",
+   "state": "Boone",
+   "url": "/newsroom/press-release/2022/toalston-federal-credit-union-closes"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Logan",
+   "cu_named": "O.F. Toalston Federal Credit Union",
+   "date": "Oct. 7, 2022",
+   "state": "West Virginia",
+   "url": "/newsroom/press-release/2022/toalston-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 1,
+   "call_report_city": "Carrollton",
+   "call_report_cu_number": "21788",
+   "call_report_state": "TX",
+   "city": "Carrollton",
+   "cu_named": "Valwood Park Federal Credit Union",
+   "date": "Jan. 20, 2023",
+   "state": "Texas",
+   "url": "/newsroom/press-release/2023/valwood-park-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Charleston",
+   "cu_named": "C O Federal Credit Union",
+   "date": "September 17, 2021",
+   "state": "South Carolina",
+   "url": "/newsroom/press-release/2021/c-o-federal-credit-union-closes"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Pomona",
+   "cu_named": "NCUA Places Pomona Postal Federal Credit Union",
+   "date": "Nov. 5, 2021",
+   "state": "California",
+   "url": "/newsroom/press-release/2021/ncua-places-pomona-postal-federal-credit-union-conservatorship"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Portsmouth",
+   "cu_named": "Portsmouth Schools Federal Credit Union",
+   "date": "December 30, 2021",
+   "state": "Virginia",
+   "url": "/newsroom/press-release/2021/portsmouth-schools-federal-credit-union-closes-bayport-credit-union-assumes-loans-assets-and-shares"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": null,
+   "cu_named": "Empire Financial Federal Credit Union",
+   "date": "March 4, 2022",
+   "state": null,
+   "url": "/newsroom/press-release/2022/empire-financial-federal-credit-union-closes-jovia-federal-credit-union-assumes-loans-assets-and"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": null,
+   "cu_named": "Pomona Postal Federal Credit Union",
+   "date": "Jan. 3, 2022",
+   "state": null,
+   "url": "/newsroom/press-release/2022/pomona-postal-federal-credit-union-merges-credit-union-southern-california"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Dover",
+   "cu_named": "The National Credit Union",
+   "date": "July 1, 2021",
+   "state": "New Jersey",
+   "url": "/newsroom/press-release/2021/defense-logistics-closes-penfed-assumes-loans-assets-shares"
+  },
+  {
+   "call_report_candidates": 1,
+   "call_report_city": "Edinburg",
+   "call_report_cu_number": "66366",
+   "call_report_state": "TX",
+   "city": "Edinburg",
+   "cu_named": "Edinburg Teachers Credit Union",
+   "date": "March 26, 2021",
+   "state": "Texas",
+   "url": "/newsroom/press-release/2021/edinburg-teachers-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Indianapolis",
+   "cu_named": "Newspaper Federal Credit Union",
+   "date": "March 31, 2021",
+   "state": "Indiana",
+   "url": "/newsroom/press-release/2021/indianapolis-newspaper-federal-credit-union-closes-most-shares-assumed-elements-financial"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Jackson",
+   "cu_named": "NCUA Places Empire Financial Federal Credit Union",
+   "date": "May 24, 2021",
+   "state": "New Jersey",
+   "url": "/newsroom/press-release/2021/ncua-places-empire-financial-federal-credit-union-conservatorship"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Charleston",
+   "cu_named": "C O Federal Credit Union",
+   "date": "Jan. 5, 2021",
+   "state": "South Carolina",
+   "url": "/newsroom/press-release/2021/c-o-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Indianapolis",
+   "cu_named": "Newspaper Federal Credit Union",
+   "date": "Jan. 14, 2021",
+   "state": "Indiana",
+   "url": "/newsroom/press-release/2021/indianapolis-newspaper-federal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Beaver",
+   "cu_named": "The National Credit Union",
+   "date": "May 29, 2020",
+   "state": "Pennsylvania",
+   "url": "/newsroom/press-release/2020/ibew-local-union-712-closes-west-penn-pp-assumes-loans-assets-shares"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Valdosta",
+   "cu_named": "Southern Pine Credit Union",
+   "date": "June 11, 2020",
+   "state": "Georgia",
+   "url": "/newsroom/press-release/2020/southern-pine-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Studio City",
+   "cu_named": "C B S Employees Federal Credit Union",
+   "date": "March 29, 2019",
+   "state": "California",
+   "url": "/newsroom/press-release/2019/c-b-s-employees-federal-credit-union-closes-university-assumes-shares-loans"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "Decatur",
+   "cu_named": "Mid East Tennessee Community Credit Union",
+   "date": "April 23, 2019",
+   "state": "Tennessee",
+   "url": "/newsroom/press-release/2019/mid-east-tennessee-community-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": null,
+   "cu_named": "Municipal Credit Union",
+   "date": "May 17, 2019",
+   "state": null,
+   "url": "/newsroom/press-release/2019/municipal-credit-union-conserved"
+  },
+  {
+   "call_report_candidates": 0,
+   "call_report_city": null,
+   "call_report_cu_number": null,
+   "call_report_state": null,
+   "city": "West Bloomfield. Prior to the merger",
+   "cu_named": "Ukrainian Future Credit Union",
+   "date": "Aug. 17, 2018",
+   "state": "Selfreliance Ukrainian",
+   "url": "/newsroom/press-release/2018/ukrainian-future-credit-union-merges-selfreliance-ukrainian-american-federal-credit-union"
+  }
+ ],
+ "ncua_events": {
+  "chars": 110576,
+  "foicu_cycle": "6/30/2026 0:00:00",
+  "foicu_rows": 4299,
+  "in_june_2026_call_report_by_name_and_city": 6,
+  "names_a_credit_union": 48,
+  "read": 48,
+  "regex_hits": {
+   "assets_amount": 34,
+   "assuming_credit_union": 3,
+   "city_state": 42,
+   "conservatorship": 29,
+   "insolvent_or_reason": 30,
+   "liquidated_or_closed": 20,
+   "members_count": 47
+  },
+  "unique_name_match": 6
+ },
+ "ncua_listing": {
+  "failure_event_slugs": 48,
+  "kind": {
+   "conservatorship": 22,
+   "liquidation/closure": 20,
+   "merger": 6
+  },
+  "listing_pages": 14,
+  "press_releases": 792,
+  "years": {
+   "2018": 22,
+   "2019": 116,
+   "2020": 157,
+   "2021": 111,
+   "2022": 78,
+   "2023": 75,
+   "2024": 67,
+   "2025": 75,
+   "2026": 91
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 194,
+  "made_this_run": 0,
+  "source_bodies": 194
+ },
+ "run_date": "2026-12-05",
+ "terms": {
+  "fdic_oig_information_quality": {
+   "chars": 348,
+   "found": {
+    "considered public information and may be distributed": "Information Quality The FDIC OIG maintains this website as a public service. Unless specified, the information presented on this site is considered public information and may be distributed. The information is only intended to be general summary information to the public. It is not intended to take the place of either written laws or regulations."
+   },
+   "url": "https://www.fdicoig.gov/information-quality"
+  },
+  "fdic_website_policies": {
+   "chars": 21908,
+   "found": {
+    "Access to or use of the FDIC website constitutes consent": "General Disclaimer Access to or use of the FDIC website constitutes consent to the following terms. The FDIC has taken reasonable measures to ensure that the information and data presented on this website is accurate and current. However, the FDIC makes no express or i",
+    "copyright": " transmission received from a linked site. The inclusion of a link does not imply endorsement by FDIC of the site, its content, advertisers or sponsors. External sites may contain information that is copyrighted with restrictions on reuse. Permission to use copyrighted materials must be obtained from the original source and cannot be obtained from the FDIC. This government computer system employs software security programs to monitor network traf",
+    "makes no express or implied warranty": "website constitutes consent to the following terms. The FDIC has taken reasonable measures to ensure that the information and data presented on this website is accurate and current. However, the FDIC makes no express or implied warranty regarding such information or data, and hereby expressly disclaims all legal liability and responsibility to persons or entities who use or access this site and its content, based on their reliance on any informat"
+   },
+   "url": "https://www.fdic.gov/about/website-policies"
+  },
+  "ncua_privacy": {
+   "chars": 3111,
+   "found": {
+    "Website Privacy Policy": "ing Agreements Exemptions to the Privacy Act NCUA Privacy Record Request Process Other Resources Privacy Act Statements Privacy Complaint Process Privacy Impact Assessments Systems of Records Notices Website Privacy Policy Privacy Our Mission Our mission is to preserve and enhance privacy protections for all individuals whose personal information is handled by the NCUA, and to promote transparency of agency’s operations involving personal informa",
+    "copyright": null,
+    "public domain": null
+   },
+   "url": "https://ncua.gov/privacy"
+  },
+  "wikidata_copyright": {
+   "chars": 994,
+   "found": {
+    "Creative Commons CC0 License": "e Wikiversity Wikivoyage Wiktionary Wikidata item Appearance move to sidebar hide From Wikidata All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License ; text in the other namespaces is available under the Creative Commons Attribution-ShareAlike License ; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy . Retrieved from \" h"
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Copyright"
+  }
+ },
+ "wikidata": {
+  "cert_resolves_to_fdic_failure": 8,
+  "dissolved_year_equals_fail_year": 3,
+  "items": 126,
+  "matched_with_wikidata_dissolved_date": 3,
+  "numeric_cert": 126,
+  "with_dissolved_date": 16
+ },
+ "wikidata_matches": [
+  {
+   "cert": 7213,
+   "fdic_acquirer": "0",
+   "fdic_citystate": "LAS VEGAS, NV",
+   "fdic_faildate": "2008-11-23",
+   "fdic_name": "CITIBANK, NATIONAL ASSOCIATION",
+   "qid": "Q219508",
+   "wikidata_dissolved": "",
+   "wikidata_label": "Citigroup"
+  },
+  {
+   "cert": 25178,
+   "fdic_acquirer": "0",
+   "fdic_citystate": "SAN FRANCISCO, CA",
+   "fdic_faildate": "2009-01-16",
+   "fdic_name": "BANK OF AMERICA CALIFORNIA N.A.",
+   "qid": "Q487907",
+   "wikidata_dissolved": "",
+   "wikidata_label": "Bank of America"
+  },
+  {
+   "cert": 24735,
+   "fdic_acquirer": "FIRST-CITIZENS BANK & TRUST COMPANY",
+   "fdic_citystate": "SANTA CLARA, CA",
+   "fdic_faildate": "2023-03-10",
+   "fdic_name": "SILICON VALLEY BANK",
+   "qid": "Q17112054",
+   "wikidata_dissolved": "",
+   "wikidata_label": "Silicon Valley Bank"
+  },
+  {
+   "cert": 57053,
+   "fdic_acquirer": "FLAGSTAR BANK, N.A.",
+   "fdic_citystate": "NEW YORK, NY",
+   "fdic_faildate": "2023-03-12",
+   "fdic_name": "SIGNATURE BANK",
+   "qid": "Q24204571",
+   "wikidata_dissolved": "2023-03-12",
+   "wikidata_label": "Signature Bank"
+  },
+  {
+   "cert": 59017,
+   "fdic_acquirer": "JPMORGAN CHASE BANK, N.A.",
+   "fdic_citystate": "SAN FRANCISCO, CA",
+   "fdic_faildate": "2023-05-01",
+   "fdic_name": "FIRST REPUBLIC BANK",
+   "qid": "Q5453752",
+   "wikidata_dissolved": "2023-05-01",
+   "wikidata_label": "First Republic Bank"
+  },
+  {
+   "cert": 23473,
+   "fdic_acquirer": "COMMERCIAL BANK, N.A.",
+   "fdic_citystate": "OKLAHOMA CITY, OK",
+   "fdic_faildate": "1987-10-16",
+   "fdic_name": "COMMERCIAL BANK, N.A.",
+   "qid": "Q20708488",
+   "wikidata_dissolved": "",
+   "wikidata_label": "First Fidelity Bank"
+  },
+  {
+   "cert": 25851,
+   "fdic_acquirer": "DREAM FIRST BANK,NATIONAL ASSOCIATION",
+   "fdic_citystate": "ELKHART, KS",
+   "fdic_faildate": "2023-07-28",
+   "fdic_name": "HEARTLAND TRI-STATE BANK",
+   "qid": "Q129597619",
+   "wikidata_dissolved": "2023-07-28",
+   "wikidata_label": "Heartland Tri-State Bank"
+  },
+  {
+   "cert": 29341,
+   "fdic_acquirer": "GREAT WESTERN BANK",
+   "fdic_citystate": "LINCOLN, NE",
+   "fdic_faildate": "2010-06-04",
+   "fdic_name": "TIERONE BANK",
+   "qid": "Q136656600",
+   "wikidata_dissolved": "",
+   "wikidata_label": "TierOne Bank"
+  }
+ ]
+}

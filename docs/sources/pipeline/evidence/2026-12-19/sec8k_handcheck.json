@@ -1,0 +1,2189 @@
+{
+ "method": "Held-out deterministic sample: for each item the filings of sec8k_assess.json are sorted by accession and positions floor(i*n/20)+2 (i=0..19) are read by hand against the Item section (and the rest of the document where the extractor fell back to it). A field is correct when the extracted value equals the filing’s statement, including a null or false where the filing states nothing; a null where the filing states a value counts as wrong. The extractor was frozen before this sample was read. During development 7 other Item 1.05 filings (positions floor(i*87/20), i=0..6) were read and used to tune the 1.05 patterns; they are not counted here.",
+ "items": {
+  "1.05": {
+   "checked_filings": 20,
+   "per_field": {
+    "discovery_date": {
+     "correct": 17,
+     "checked": 20,
+     "non_null_correct": 15,
+     "non_null": 18
+    },
+    "materiality": {
+     "correct": 17,
+     "checked": 20,
+     "non_null_correct": 16,
+     "non_null": 18
+    },
+    "ransomware": {
+     "correct": 20,
+     "checked": 20,
+     "non_null_correct": 5,
+     "non_null": 5
+    },
+    "data_affected": {
+     "correct": 17,
+     "checked": 20,
+     "non_null_correct": 14,
+     "non_null": 14
+    },
+    "operations_disrupted": {
+     "correct": 20,
+     "checked": 20,
+     "non_null_correct": 11,
+     "non_null": 11
+    },
+    "law_enforcement": {
+     "correct": 19,
+     "checked": 20,
+     "non_null_correct": 13,
+     "non_null": 13
+    }
+   },
+   "filings": [
+    {
+     "adsh": "0000105770-26-000077",
+     "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/wst-20260507.htm",
+     "form": "8-K/A",
+     "file_date": "2026-05-20",
+     "fields": {
+      "discovery_date": {
+       "value": "2026-05-07",
+       "correct": false,
+       "reading": "extracted the 2026-05-07 materiality determination; the intrusion was first detected on May 4, 2026"
+      },
+      "materiality": {
+       "value": "not_material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": true,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0000719733-24-000047",
+     "url": "https://www.sec.gov/Archives/edgar/data/719733/000071973324000047/ktcc-20240506.htm",
+     "form": "8-K/A",
+     "file_date": "2024-08-06",
+     "fields": {
+      "discovery_date": {
+       "value": "2024-05-06",
+       "correct": true
+      },
+      "materiality": {
+       "value": null,
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0000732717-24-000046",
+     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm",
+     "form": "8-K",
+     "file_date": "2024-07-12",
+     "fields": {
+      "discovery_date": {
+       "value": "2024-04-19",
+       "correct": true
+      },
+      "materiality": {
+       "value": "not_material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": false,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0000950170-23-073848",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472787/000095017023073848/faf-20231220.htm",
+     "form": "8-K/A",
+     "file_date": "2023-12-29",
+     "fields": {
+      "discovery_date": {
+       "value": null,
+       "correct": true
+      },
+      "materiality": {
+       "value": "undetermined",
+       "correct": true
+      },
+      "ransomware": {
+       "value": true,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0000950170-24-038881",
+     "url": "https://www.sec.gov/Archives/edgar/data/1057060/000095017024038881/hzo-20240310.htm",
+     "form": "8-K/A",
+     "file_date": "2024-04-01",
+     "fields": {
+      "discovery_date": {
+       "value": "2024-03-10",
+       "correct": true
+      },
+      "materiality": {
+       "value": "undetermined",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001043509-24-000060",
+     "url": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000060/sah-20240705.htm",
+     "form": "8-K",
+     "file_date": "2024-07-05",
+     "fields": {
+      "discovery_date": {
+       "value": "2024-06-19",
+       "correct": true
+      },
+      "materiality": {
+       "value": "material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": false,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001104659-24-028288",
+     "url": "https://www.sec.gov/Archives/edgar/data/1140859/000110465924028288/tm247267d1_8k.htm",
+     "form": "8-K",
+     "file_date": "2024-02-27",
+     "fields": {
+      "discovery_date": {
+       "value": "2024-02-21",
+       "correct": true
+      },
+      "materiality": {
+       "value": "undetermined",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": false,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": false,
+       "correct": false,
+       "reading": "section says \"with the assistance of law enforcement\"; the phrase is split by a line break in the HTML and the regex wants a literal space"
+      }
+     }
+    },
+    {
+     "adsh": "0001104659-26-109813",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926109813/asth-20260922x8k.htm",
+     "form": "8-K",
+     "file_date": "2026-09-23",
+     "fields": {
+      "discovery_date": {
+       "value": "2026-09-22",
+       "correct": false,
+       "reading": "2026-09-22 is the date the incident was determined material; discovery is stated only as \"recently\""
+      },
+      "materiality": {
+       "value": "not_material",
+       "correct": false,
+       "reading": "filing states \"the Company has determined that the incident is material\"; extractor returned not_material"
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": false,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001140361-26-027441",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593538/000114036126027441/ef20077249_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-07-02",
+     "fields": {
+      "discovery_date": {
+       "value": "2026-06-08",
+       "correct": true
+      },
+      "materiality": {
+       "value": "not_material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": true,
+       "correct": true
+      },
+      "data_affected": {
+       "value": false,
+       "correct": false,
+       "reading": "borrower names, dates of birth and Social Security numbers held by a law firm were accessed (\"Company-related data\"); regex missed"
+      },
+      "operations_disrupted": {
+       "value": false,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-24-062997",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312524062997/d808756d8ka.htm",
+     "form": "8-K/A",
+     "file_date": "2024-03-08",
+     "fields": {
+      "discovery_date": {
+       "value": "2023-11",
+       "correct": true
+      },
+      "materiality": {
+       "value": "undetermined",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": false,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-24-147625",
+     "url": "https://www.sec.gov/Archives/edgar/data/790816/000119312524147625/d774339d8ka.htm",
+     "form": "8-K/A",
+     "file_date": "2024-05-28",
+     "fields": {
+      "discovery_date": {
+       "value": "2024-05-01",
+       "correct": true
+      },
+      "materiality": {
+       "value": "not_material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": true,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-26-149607",
+     "url": "https://www.sec.gov/Archives/edgar/data/310764/000119312526149607/d112875d8ka.htm",
+     "form": "8-K/A",
+     "file_date": "2026-04-09",
+     "fields": {
+      "discovery_date": {
+       "value": "2026-03-23",
+       "correct": false,
+       "reading": "extracted 2026-03-23, the date of a furnished 7.01 report; the incident was identified on March 11, 2026"
+      },
+      "materiality": {
+       "value": "material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": false,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-26-325324",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526325324/ck0001641601-20260619.htm",
+     "form": "8-K/A",
+     "file_date": "2026-07-30",
+     "fields": {
+      "discovery_date": {
+       "value": null,
+       "correct": true
+      },
+      "materiality": {
+       "value": "undetermined",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": false,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001388658-26-000055",
+     "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/irtc-20260610.htm",
+     "form": "8-K",
+     "file_date": "2026-06-15",
+     "fields": {
+      "discovery_date": {
+       "value": "2026-06-08",
+       "correct": true
+      },
+      "materiality": {
+       "value": "not_material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": false,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001437749-26-009193",
+     "url": "https://www.sec.gov/Archives/edgar/data/732026/000143774926009193/trt20260320_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-03-20",
+     "fields": {
+      "discovery_date": {
+       "value": "2026-03-11",
+       "correct": true
+      },
+      "materiality": {
+       "value": "undetermined",
+       "correct": true
+      },
+      "ransomware": {
+       "value": true,
+       "correct": true
+      },
+      "data_affected": {
+       "value": false,
+       "correct": false,
+       "reading": "\"unauthorized disclosure of certain Company data\"; regex missed"
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001562151-24-000032",
+     "url": "https://www.sec.gov/Archives/edgar/data/1562151/000156215124000032/cwgl-20240725.htm",
+     "form": "8-K",
+     "file_date": "2024-07-25",
+     "fields": {
+      "discovery_date": {
+       "value": "2024-06-30",
+       "correct": true
+      },
+      "materiality": {
+       "value": "material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001628280-26-011152",
+     "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/ufpt-20260219.htm",
+     "form": "8-K",
+     "file_date": "2026-02-24",
+     "fields": {
+      "discovery_date": {
+       "value": "2026-02-14",
+       "correct": true
+      },
+      "materiality": {
+       "value": "not_material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001654954-24-002505",
+     "url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495424002505/fhlbny_8k.htm",
+     "form": "8-K",
+     "file_date": "2024-03-01",
+     "fields": {
+      "discovery_date": {
+       "value": "2024-02-21",
+       "correct": true
+      },
+      "materiality": {
+       "value": "not_material",
+       "correct": true
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": false,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": false,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001677703-25-000067",
+     "url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/cndt-20250409.htm",
+     "form": "8-K",
+     "file_date": "2025-04-14",
+     "fields": {
+      "discovery_date": {
+       "value": "2025-01-13",
+       "correct": true
+      },
+      "materiality": {
+       "value": "not_material",
+       "correct": false,
+       "reading": "operations not materially affected but \"material non-recurring expenses\" accrued; not_material understates"
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": true,
+       "correct": true
+      },
+      "operations_disrupted": {
+       "value": true,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001834584-25-000196",
+     "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/cpng-20251215.htm",
+     "form": "8-K",
+     "file_date": "2025-12-16",
+     "fields": {
+      "discovery_date": {
+       "value": "2025-11-18",
+       "correct": true
+      },
+      "materiality": {
+       "value": null,
+       "correct": false,
+       "reading": "\"cannot reasonably estimate any amount of losses\" (undetermined); extractor returned null"
+      },
+      "ransomware": {
+       "value": false,
+       "correct": true
+      },
+      "data_affected": {
+       "value": false,
+       "correct": false,
+       "reading": "name, phone, address and email of up to 33 million customer accounts obtained; regex missed \"data was potentially accessed\""
+      },
+      "operations_disrupted": {
+       "value": false,
+       "correct": true
+      },
+      "law_enforcement": {
+       "value": true,
+       "correct": true
+      }
+     }
+    }
+   ]
+  },
+  "1.03": {
+   "checked_filings": 20,
+   "per_field": {
+    "event": {
+     "correct": 10,
+     "checked": 20,
+     "non_null_correct": 10,
+     "non_null": 19
+    },
+    "court": {
+     "correct": 18,
+     "checked": 20,
+     "non_null_correct": 17,
+     "non_null": 17
+    },
+    "chapter": {
+     "correct": 20,
+     "checked": 20,
+     "non_null_correct": 18,
+     "non_null": 18
+    },
+    "case_number": {
+     "correct": 19,
+     "checked": 20,
+     "non_null_correct": 11,
+     "non_null": 11
+    },
+    "petition_date": {
+     "correct": 16,
+     "checked": 20,
+     "non_null_correct": 16,
+     "non_null": 18
+    }
+   },
+   "filings": [
+    {
+     "adsh": "0000950103-25-011031",
+     "url": "https://www.sec.gov/Archives/edgar/data/1498710/000095010325011031/dp233724_8k.htm",
+     "form": "8-K",
+     "file_date": "2025-08-29",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": true
+      },
+      "court": {
+       "value": null,
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": null,
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2025-08-29",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001104659-25-052703",
+     "url": "https://www.sec.gov/Archives/edgar/data/1830210/000110465925052703/tm2515920d1_8k.htm",
+     "form": "8-K",
+     "file_date": "2025-05-27",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": false,
+       "reading": "8-K reports completion of an asset sale in chapter 11 (Item 2.01 incorporated); extractor returned petition"
+      },
+      "court": {
+       "value": "District of Delaware",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "25-10539",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2025-03-20",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001104659-25-108692",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761510/000110465925108692/tilt-20251103x8ka.htm",
+     "form": "8-K/A",
+     "file_date": "2025-11-10",
+     "fields": {
+      "event": {
+       "value": "receivership",
+       "correct": false,
+       "reading": "CCAA initial order (a filing), not a receivership; a monitor was appointed"
+      },
+      "court": {
+       "value": "Supreme Court of British Columbia",
+       "correct": true
+      },
+      "chapter": {
+       "value": "CCAA",
+       "correct": true
+      },
+      "case_number": {
+       "value": null,
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2025-11-07",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001104659-26-013411",
+     "url": "https://www.sec.gov/Archives/edgar/data/846475/000110465926013411/zyxi-20260207x8k.htm",
+     "form": "8-K",
+     "file_date": "2026-02-11",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": false,
+       "reading": "update on an amended plan and disclosure statement; extractor returned petition because the section recites the petition"
+      },
+      "court": {
+       "value": "Southern District of Texas",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "25-90810",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2025-12-15",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001104659-26-044909",
+     "url": "https://www.sec.gov/Archives/edgar/data/1058623/000110465926044909/tm2611967d1_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-04-17",
+     "fields": {
+      "event": {
+       "value": "confirmation",
+       "correct": true
+      },
+      "court": {
+       "value": "Southern District of Texas",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "26-90346",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-03-04",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001104659-26-086692",
+     "url": "https://www.sec.gov/Archives/edgar/data/1254699/000110465926086692/tm2621257d1_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-07-24",
+     "fields": {
+      "event": {
+       "value": "confirmation",
+       "correct": true
+      },
+      "court": {
+       "value": "Southern District of Texas",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "26-90447 (ARP)",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-04-16",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001104659-26-139112",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926139112/tm2632303d1_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-12-18",
+     "fields": {
+      "event": {
+       "value": "confirmation",
+       "correct": true
+      },
+      "court": {
+       "value": "District of Delaware",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "26-11360 (TMH)",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-08-27",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001171843-26-007671",
+     "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007671/f8k_112426.htm",
+     "form": "8-K",
+     "file_date": "2026-11-24",
+     "fields": {
+      "event": {
+       "value": "conversion",
+       "correct": false,
+       "reading": "petition filing; returned conversion because an RSA termination clause mentions conversion to chapter 7"
+      },
+      "court": {
+       "value": "Southern District of Texas",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": null,
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-11-24",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-25-153145",
+     "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312525153145/d755867d8k.htm",
+     "form": "8-K",
+     "file_date": "2025-07-01",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": true
+      },
+      "court": {
+       "value": "Southern District of Texas",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": null,
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2025-06-30",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-25-332152",
+     "url": "https://www.sec.gov/Archives/edgar/data/1539029/000119312525332152/d63805d8k.htm",
+     "form": "8-K",
+     "file_date": "2025-12-29",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": false,
+       "reading": "bidding procedures and sale update, not the petition"
+      },
+      "court": {
+       "value": null,
+       "correct": false,
+       "reading": "\"United States Court for the District of Delaware\" (no \"Bankruptcy\") was missed"
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "25-12109",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2025-11-25",
+       "correct": false,
+       "reading": "returned 2025-11-25, the date of the earlier 8-K; the petition date is not stated separately"
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-26-309012",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526309012/d125683d8k.htm",
+     "form": "8-K",
+     "file_date": "2026-07-20",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": false,
+       "reading": "bidding procedures order and sale update; returned petition"
+      },
+      "court": {
+       "value": "District of Delaware",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "26-10989",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-06-23",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-26-428048",
+     "url": "https://www.sec.gov/Archives/edgar/data/1821806/000119312526428048/lesl-20261020.htm",
+     "form": "8-K",
+     "file_date": "2026-10-22",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": false,
+       "reading": "disclosure statement and plan filed; returned petition"
+      },
+      "court": {
+       "value": "Southern District of Texas",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "26-90795 (ARP)",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-09-30",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001213900-26-025721",
+     "url": "https://www.sec.gov/Archives/edgar/data/1532286/000121390026025721/ea0280259-8k_nineenergy.htm",
+     "form": "8-K",
+     "file_date": "2026-03-10",
+     "fields": {
+      "event": {
+       "value": "confirmation",
+       "correct": true
+      },
+      "court": {
+       "value": "Southern District of Texas",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": null,
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-02-02",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001279569-25-000595",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783875/000127956925000595/form8k.htm",
+     "form": "8-K",
+     "file_date": "2025-06-10",
+     "fields": {
+      "event": {
+       "value": "assignment",
+       "correct": true
+      },
+      "court": {
+       "value": "District of British Columbia",
+       "correct": true
+      },
+      "chapter": {
+       "value": null,
+       "correct": true
+      },
+      "case_number": {
+       "value": "11-3233771",
+       "correct": true
+      },
+      "petition_date": {
+       "value": null,
+       "correct": false,
+       "reading": "assignment under the Canadian Bankruptcy and Insolvency Act made on June 9, 2025; extractor returned null"
+      }
+     }
+    },
+    {
+     "adsh": "0001477932-25-004389",
+     "url": "https://www.sec.gov/Archives/edgar/data/1906133/000147793225004389/icct_8k.htm",
+     "form": "8-K",
+     "file_date": "2025-06-03",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": true
+      },
+      "court": {
+       "value": "Middle District of Florida",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "6:25-bk-03390-GER",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2025-06-02",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001493152-26-023162",
+     "url": "https://www.sec.gov/Archives/edgar/data/1817511/000149315226023162/form8-k.htm",
+     "form": "8-K",
+     "file_date": "2026-05-14",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": true
+      },
+      "court": {
+       "value": "Southern District of Texas",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": null,
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-05-12",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001628280-26-041369",
+     "url": "https://www.sec.gov/Archives/edgar/data/1808220/000162828026041369/goco-20260605.htm",
+     "form": "8-K",
+     "file_date": "2026-06-08",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": true
+      },
+      "court": {
+       "value": "District of Delaware",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": null,
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-06-07",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001641172-25-025820",
+     "url": "https://www.sec.gov/Archives/edgar/data/1413909/000164117225025820/form8-k.htm",
+     "form": "8-K",
+     "file_date": "2025-08-28",
+     "fields": {
+      "event": {
+       "value": null,
+       "correct": false,
+       "reading": "state-court receivership; section not found because the heading is split as \"I tem 1.03\""
+      },
+      "court": {
+       "value": null,
+       "correct": false,
+       "reading": "Nevada 1st Judicial District named; missed (section not found)"
+      },
+      "chapter": {
+       "value": null,
+       "correct": true
+      },
+      "case_number": {
+       "value": null,
+       "correct": false,
+       "reading": "\"Case Number 25 OC 00061 1B\"; missed"
+      },
+      "petition_date": {
+       "value": null,
+       "correct": false,
+       "reading": "receiver appointed July 9, 2025; missed"
+      }
+     }
+    },
+    {
+     "adsh": "0001753926-26-001173",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347242/000175392626001173/g085807_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-07-15",
+     "fields": {
+      "event": {
+       "value": "petition",
+       "correct": false,
+       "reading": "sale order under section 363; returned petition"
+      },
+      "court": {
+       "value": "Western District of Pennsylvania",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": "26-20879",
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2026-03-30",
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001842356-25-000090",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842356/000184235625000090/pet-20250720.htm",
+     "form": "8-K",
+     "file_date": "2025-07-21",
+     "fields": {
+      "event": {
+       "value": "receivership",
+       "correct": false,
+       "reading": "petition filing; returned receivership because the body fallback matched the item title \"Bankruptcy or Receivership\""
+      },
+      "court": {
+       "value": "District of Delaware",
+       "correct": true
+      },
+      "chapter": {
+       "value": "11",
+       "correct": true
+      },
+      "case_number": {
+       "value": null,
+       "correct": true
+      },
+      "petition_date": {
+       "value": "2025-07-20",
+       "correct": false,
+       "reading": "returned 2025-07-20 (start of plan solicitation); the filing date of the cases is July 21, 2025"
+      }
+     }
+    }
+   ]
+  },
+  "4.01": {
+   "checked_filings": 20,
+   "per_field": {
+    "change": {
+     "correct": 18,
+     "checked": 20,
+     "non_null_correct": 18,
+     "non_null": 20
+    },
+    "change_date": {
+     "correct": 12,
+     "checked": 20,
+     "non_null_correct": 10,
+     "non_null": 11
+    },
+    "former_auditor": {
+     "correct": 17,
+     "checked": 20,
+     "non_null_correct": 15,
+     "non_null": 17
+    },
+    "new_auditor": {
+     "correct": 18,
+     "checked": 20,
+     "non_null_correct": 15,
+     "non_null": 17
+    },
+    "adverse_or_disclaimer": {
+     "correct": 20,
+     "checked": 20,
+     "non_null_correct": 0,
+     "non_null": 0
+    },
+    "going_concern": {
+     "correct": 20,
+     "checked": 20,
+     "non_null_correct": 13,
+     "non_null": 13
+    },
+    "disagreements": {
+     "correct": 17,
+     "checked": 20,
+     "non_null_correct": 0,
+     "non_null": 3
+    },
+    "reportable_events": {
+     "correct": 16,
+     "checked": 20,
+     "non_null_correct": 6,
+     "non_null": 6
+    }
+   },
+   "filings": [
+    {
+     "adsh": "0001062993-26-006335",
+     "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm",
+     "form": "8-K",
+     "file_date": "2026-11-30",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": null,
+       "correct": false,
+       "reading": "dismissal on November 24, 2026 is stated; extractor returned null"
+      },
+      "former_auditor": {
+       "value": "KPMG LLP",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "EisnerAmper LLP",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001104659-26-136595",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/tm2631774d1_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-12-11",
+     "fields": {
+      "change": {
+       "value": "resigned",
+       "correct": true
+      },
+      "change_date": {
+       "value": "2026-12-08",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "Macias Gini & O’Connell LLP",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "Pronghorn Resources, LLC",
+       "correct": false,
+       "reading": "returned Pronghorn Resources, LLC, an acquired company; no successor auditor is named"
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-26-409052",
+     "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526409052/bntc-20260929.htm",
+     "form": "8-K",
+     "file_date": "2026-09-30",
+     "fields": {
+      "change": {
+       "value": "engaged_only",
+       "correct": true
+      },
+      "change_date": {
+       "value": null,
+       "correct": true
+      },
+      "former_auditor": {
+       "value": null,
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "Ernst & Young LLP",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": null,
+       "correct": true
+      },
+      "going_concern": {
+       "value": null,
+       "correct": true
+      },
+      "disagreements": {
+       "value": null,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": null,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-26-468852",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728328/000119312526468852/d163854d8k.htm",
+     "form": "8-K",
+     "file_date": "2026-11-20",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": null,
+       "correct": false,
+       "reading": "dismissal on November 17, 2026 stated; null"
+      },
+      "former_auditor": {
+       "value": "Independent Registered Public Accounting Firms CBIZ CBIZ CPAs",
+       "correct": false,
+       "reading": "firm is CBIZ CPAs P.C.; returned the heading text glued to the name"
+      },
+      "new_auditor": {
+       "value": "Deloitte & Touche LLP",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001193125-26-494638",
+     "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526494638/buru-20261210.htm",
+     "form": "8-K",
+     "file_date": "2026-12-11",
+     "fields": {
+      "change": {
+       "value": "declined",
+       "correct": true
+      },
+      "change_date": {
+       "value": "2026-12-10",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "WithumSmith+Brown, PC",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": null,
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001213900-26-120969",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802450/000121390026120969/ea0312452-8k_msp.htm",
+     "form": "8-K",
+     "file_date": "2026-11-17",
+     "fields": {
+      "change": {
+       "value": "resigned",
+       "correct": true
+      },
+      "change_date": {
+       "value": "2026-11-13",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "Baker Tilly US, LLP",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": null,
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": null,
+       "correct": true
+      },
+      "going_concern": {
+       "value": null,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": null,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001213900-26-130533",
+     "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/ea0315908-8k_modular.htm",
+     "form": "8-K",
+     "file_date": "2026-12-17",
+     "fields": {
+      "change": {
+       "value": "resigned",
+       "correct": true
+      },
+      "change_date": {
+       "value": "2026-12-16",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "Farber Hass Hurley LLP",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "WithumSmith+Brown, PC",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001437749-26-032036",
+     "url": "https://www.sec.gov/Archives/edgar/data/1757715/000143774926032036/ater20261002_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-10-05",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": null,
+       "correct": false,
+       "reading": "dismissal approved October 2, 2026; null"
+      },
+      "former_auditor": {
+       "value": "UHY LLP",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "Haskell & White LLP",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001437749-26-040042",
+     "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/hl20261215_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-12-16",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": "2026-12-10",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "BDO USA, P.C.",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "Deloitte & Touche LLP",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": null,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001477932-26-007363",
+     "url": "https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/sobr_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-12-02",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": false,
+       "reading": "the firm resigned (\"Haynie’s resignation was not a dismissal\"); returned dismissed"
+      },
+      "change_date": {
+       "value": "2026-11-25",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "Haynie",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": null,
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001493152-26-043135",
+     "url": "https://www.sec.gov/Archives/edgar/data/1948864/000149315226043135/form8-k.htm",
+     "form": "8-K",
+     "file_date": "2026-09-17",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": "2026-09-17",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "UHY LLP",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "Carr, Riggs & Ingram, L.L.C.",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": false,
+       "reading": "only the successor-consultation clause mentions reportable events; should be null, returned false"
+      }
+     }
+    },
+    {
+     "adsh": "0001493152-26-044908",
+     "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226044908/form8-k.htm",
+     "form": "8-K",
+     "file_date": "2026-09-29",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": "2026-09-24",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "Turner Stone & Company",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "CBIZ CPAs P.C.",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001493152-26-047004",
+     "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226047004/form8-k.htm",
+     "form": "8-K",
+     "file_date": "2026-10-14",
+     "fields": {
+      "change": {
+       "value": "resigned",
+       "correct": true
+      },
+      "change_date": {
+       "value": null,
+       "correct": false,
+       "reading": "predecessor resignation effective August 12, 2026 stated; null"
+      },
+      "former_auditor": {
+       "value": null,
+       "correct": false,
+       "reading": "predecessor Fruci & Associates II, PLLC named (\"succeeding Fruci\"); null"
+      },
+      "new_auditor": {
+       "value": "Adeptus Partners, LLC",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": null,
+       "correct": true
+      },
+      "going_concern": {
+       "value": null,
+       "correct": true
+      },
+      "disagreements": {
+       "value": null,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": null,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001493152-26-050532",
+     "url": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226050532/form8-k.htm",
+     "form": "8-K",
+     "file_date": "2026-11-06",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": "2026-10-21",
+       "correct": false,
+       "reading": "returned 2026-10-21, the date of the earlier 8-K; the dismissal takes effect after the 10-Q"
+      },
+      "former_auditor": {
+       "value": "Forvis Mazars, LLP",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "Bush & Associates CPA LLC",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": null,
+       "correct": true
+      },
+      "going_concern": {
+       "value": null,
+       "correct": true
+      },
+      "disagreements": {
+       "value": true,
+       "correct": false,
+       "reading": "mention is the successor-consultation clause; should be null, returned true"
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": false,
+       "reading": "consultation clause only; should be null, returned false"
+      }
+     }
+    },
+    {
+     "adsh": "0001493152-26-055151",
+     "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/form8-k.htm",
+     "form": "8-K",
+     "file_date": "2026-12-03",
+     "fields": {
+      "change": {
+       "value": "resigned",
+       "correct": true
+      },
+      "change_date": {
+       "value": null,
+       "correct": false,
+       "reading": "predecessor resignation effective August 12, 2026; null"
+      },
+      "former_auditor": {
+       "value": "Suri & Co., Chartered Accountants",
+       "correct": false,
+       "reading": "predecessor is Fruci & Associates II, PLLC; returned the new auditor Suri & Co."
+      },
+      "new_auditor": {
+       "value": "Adeptus Partners, LLC",
+       "correct": false,
+       "reading": "new auditor is Suri & Co.; returned Adeptus Partners, whose engagement was not completed"
+      },
+      "adverse_or_disclaimer": {
+       "value": null,
+       "correct": true
+      },
+      "going_concern": {
+       "value": null,
+       "correct": true
+      },
+      "disagreements": {
+       "value": true,
+       "correct": false,
+       "reading": "consultation clause only; returned true"
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": false,
+       "reading": "consultation clause only; returned false"
+      }
+     }
+    },
+    {
+     "adsh": "0001520138-26-000444",
+     "url": "https://www.sec.gov/Archives/edgar/data/1883835/000152013826000444/esgh-20260521.htm",
+     "form": "8-K",
+     "file_date": "2026-10-29",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": false,
+       "reading": "TQ resigned (\"not a dismissal\"); returned dismissed"
+      },
+      "change_date": {
+       "value": "2026-10-26",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "TQ International, PLLC",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "Shah Teelani & Associates",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001640334-26-001562",
+     "url": "https://www.sec.gov/Archives/edgar/data/1794942/000164033426001562/stark_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-09-16",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": null,
+       "correct": false,
+       "reading": "discharge on September 10, 2026 stated; null"
+      },
+      "former_auditor": {
+       "value": "Boladale Lawal & Co.",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "CBIZ CPAs",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001683168-26-007802",
+     "url": "https://www.sec.gov/Archives/edgar/data/1624985/000168316826007802/supa_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-10-13",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": "2026-10-07",
+       "correct": true
+      },
+      "former_auditor": {
+       "value": "Lao Professionals",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "Simon & Edward, LLP",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001731122-26-001287",
+     "url": "https://www.sec.gov/Archives/edgar/data/1701756/000173112226001287/e7972_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-09-25",
+     "fields": {
+      "change": {
+       "value": "dismissed",
+       "correct": true
+      },
+      "change_date": {
+       "value": null,
+       "correct": false,
+       "reading": "dismissal approved September 22, 2026; null"
+      },
+      "former_auditor": {
+       "value": "Kreit & Chiu CPA LLP",
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "CT International LLP",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": false,
+       "correct": true
+      },
+      "going_concern": {
+       "value": true,
+       "correct": true
+      },
+      "disagreements": {
+       "value": false,
+       "correct": true
+      },
+      "reportable_events": {
+       "value": true,
+       "correct": true
+      }
+     }
+    },
+    {
+     "adsh": "0001903596-26-000374",
+     "url": "https://www.sec.gov/Archives/edgar/data/1497130/000190359626000374/vnth_8k.htm",
+     "form": "8-K",
+     "file_date": "2026-10-22",
+     "fields": {
+      "change": {
+       "value": "engaged_only",
+       "correct": true
+      },
+      "change_date": {
+       "value": null,
+       "correct": true
+      },
+      "former_auditor": {
+       "value": null,
+       "correct": true
+      },
+      "new_auditor": {
+       "value": "AOGB CPA Limited",
+       "correct": true
+      },
+      "adverse_or_disclaimer": {
+       "value": null,
+       "correct": true
+      },
+      "going_concern": {
+       "value": null,
+       "correct": true
+      },
+      "disagreements": {
+       "value": true,
+       "correct": false,
+       "reading": "consultation clause with the new auditor only; returned true"
+      },
+      "reportable_events": {
+       "value": false,
+       "correct": false,
+       "reading": "consultation clause only; returned false"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

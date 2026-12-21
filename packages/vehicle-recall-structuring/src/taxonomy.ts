@@ -1,0 +1,72 @@
+import type { ProductClass } from './types.js';
+
+/** VRDB category (English) to its French label as published and the product class. Unlisted is a parse error. */
+export const CATEGORIES: Readonly<Record<string, { readonly fr: string; readonly product_class: ProductClass }>> = {
+  'A.T.V.': { fr: 'Véhicule tout terrain', product_class: 'vehicle' },
+  'Booster Seat': { fr: "Siège d'appoint", product_class: 'child-restraint' },
+  Bus: { fr: 'Autobus', product_class: 'vehicle' },
+  Car: { fr: 'Voiture', product_class: 'vehicle' },
+  'Chassis Cab': { fr: 'Châssis-cabine', product_class: 'vehicle' },
+  'Child Car Seat': { fr: "Siège d'auto pour enfant", product_class: 'child-restraint' },
+  'Competition Vehicle': { fr: 'Véhicule de compétition', product_class: 'vehicle' },
+  Equipment: { fr: 'Matériel', product_class: 'equipment' },
+  'Heavy Trailer': { fr: 'Remorque lourde', product_class: 'vehicle' },
+  'Light Trailer': { fr: 'Remorque légère', product_class: 'vehicle' },
+  'Light Truck & Van': { fr: 'Camionnette et fourgonnette', product_class: 'vehicle' },
+  'Low Speed Motorcycle': { fr: 'Motocyclette à vitesse limitée', product_class: 'vehicle' },
+  'Low Speed Vehicle': { fr: 'Véhicule à basse vitesse', product_class: 'vehicle' },
+  'Minibike/ Moped /Scooter': { fr: 'Cyclomoteur / Pétrolette / Scooter', product_class: 'vehicle' },
+  Minivan: { fr: 'Minifourgonnette', product_class: 'vehicle' },
+  'Motor Tricycle': { fr: 'Tricycle à moteur', product_class: 'vehicle' },
+  Motorcycle: { fr: 'Motocyclette', product_class: 'vehicle' },
+  Motorhome: { fr: 'Autocaravane', product_class: 'vehicle' },
+  'RV Chassis': { fr: 'Châssis de véhicule récréatif', product_class: 'vehicle' },
+  'RV Trailer': { fr: 'Caravane', product_class: 'vehicle' },
+  'Restricted-Use Vehicle': { fr: 'Véhicule à usage restreint', product_class: 'vehicle' },
+  SUV: { fr: 'Véhicule utilitaire-sport', product_class: 'vehicle' },
+  'School Bus': { fr: 'Autobus scolaire', product_class: 'vehicle' },
+  Snowmobile: { fr: 'Motoneige', product_class: 'vehicle' },
+  'Snowmobile Cutter': { fr: 'Traîneau de motoneige', product_class: 'vehicle' },
+  'Three Wheeled Vehicle': { fr: 'Véhicule à trois roues', product_class: 'vehicle' },
+  Tire: { fr: 'Pneu', product_class: 'tire' },
+  'Truck - Med. & H.D.': { fr: 'Camion - usage moyen et usage intensif', product_class: 'vehicle' },
+};
+
+/** VRDB system type (English) to its French label as published. */
+export const SYSTEM_TYPES: Readonly<Record<string, string>> = {
+  Accessories: 'Accessoires',
+  Airbag: 'Coussin gonflable',
+  Brakes: 'Freins',
+  Electrical: 'Circuit électrique',
+  Emissions: 'Émissions',
+  Engine: 'Moteur',
+  Fabrics: 'Tissus',
+  'Fuel System': "Système d'alimentation en carburant",
+  'Heater And Defroster': 'Chaufferette et dégivreur',
+  'High Voltage': 'Haute tension',
+  Label: 'Étiquette',
+  'Lights And Instruments': 'Feux et instruments',
+  'Not Entered': 'Non Saisie',
+  Other: 'Autres',
+  Powertrain: 'Groupe motopropulseur',
+  'Seats And Restraints': 'Sièges et dispositifs de retenue',
+  Steering: 'Direction',
+  Structure: 'Structure',
+  Suspension: 'Suspension',
+  Tires: 'Pneus',
+  'Visual System': 'Système visuel',
+  Wheels: 'Roues',
+};
+
+/** VRDB notification type (English) to its French label as published. */
+export const NOTIFICATION_TYPES: Readonly<Record<string, string>> = {
+  'Compliance Mfr': 'Conformité - fabricant',
+  'Compliance TC': 'Conformité - TC',
+  Inconsequential: 'Sans conséquences',
+  'Not Entered': 'Non Saisie',
+  'Recalls Audit': 'Rappels - audit',
+  'Safety Mfr': 'Sécurité - fabricant',
+  'Safety TC': 'Sécurité - TC',
+  'Service Campaign Mfr': "Campagne d'entretien du fabricant",
+  Superseded: 'Remplacé',
+};

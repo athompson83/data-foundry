@@ -48,14 +48,20 @@ export function addDays(date: string, days: number): string {
   return value.toISOString().slice(0, 10);
 }
 
-async function fetchPage(category: RecallCategory, from: string, to: string, skip: number): Promise<{ results: OpenFdaEnforcementRecord[] }> {
+/** The openFDA response envelope facts kept with each archived page (the records themselves are kept verbatim). */
+interface PageMeta {
+  readonly lastUpdated: string;
+  readonly total: string;
+}
+
+async function fetchPage(category: RecallCategory, from: string, to: string, skip: number): Promise<{ results: OpenFdaEnforcementRecord[]; meta: PageMeta }> {
   const url = `https://api.fda.gov/${category}/enforcement.json?search=report_date:[${ymd(from)}+TO+${ymd(to)}]&sort=report_date:asc&limit=${PAGE}&skip=${skip}`;
   for (let attempt = 0; attempt < 4; attempt += 1) {
     const response = await fetch(url, { headers: { 'user-agent': USER_AGENT, accept: 'application/json' } });
-    if (response.status === 404) return { results: [] };
+    if (response.status === 404) return { results: [], meta: { lastUpdated: '', total: '0' } };
     if (response.ok) {
-      const parsed = (await response.json()) as { results?: OpenFdaEnforcementRecord[] };
-      return { results: parsed.results ?? [] };
+      const parsed = (await response.json()) as { results?: OpenFdaEnforcementRecord[]; meta?: { last_updated?: string; results?: { total?: number } } };
+      return { results: parsed.results ?? [], meta: { lastUpdated: parsed.meta?.last_updated ?? '', total: String(parsed.meta?.results?.total ?? '') } };
     }
     if (response.status !== 429 && response.status < 500) throw new Error(`openFDA ${category} ${response.status}`);
     await new Promise((resolve) => setTimeout(resolve, 1000 * 2 ** attempt));
@@ -127,7 +133,9 @@ export async function syncWindow(env: SyncEnv, category: RecallCategory, from: s
         const bundle = ndjsonBundle([...toWrite.map((item) => item.raw), ...unpublishable]);
         await env.RAW_ARTIFACTS.put(key, bundle.body, {
           httpMetadata: { contentType: 'application/x-ndjson' },
-          customMetadata: { source: 'openfda-enforcement', retrieved_at: now, window: `${from}..${to}`, skip: String(skip) },
+          // The response envelope (dataset last_updated and the window's total) is the reconciliation evidence for
+          // this page; the disclaimer and licence are fixed text recorded in ADR-0015's rights record.
+          customMetadata: { source: 'openfda-enforcement', retrieved_at: now, window: `${from}..${to}`, skip: String(skip), source_last_updated: page.meta.lastUpdated, source_total: page.meta.total },
         });
         artifactKeys.push(key);
         const writes = toWrite.map((prepared, index) => {

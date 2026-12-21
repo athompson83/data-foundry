@@ -1,0 +1,666 @@
+{
+ "checked_on": "2026-12-01",
+ "method": "Primary: 20 EASA type certificate citations (an FAA or TCCA type certificate number printed in an imported EASA TCDS PDF) that resolve to the type certificate column of the Canadian Civil Aircraft Register, drawn by tcds_measure.py (seed 20261201). The EASA product was read against the makes and models of the CCAR aircraft carrying that number. Secondary: the 13 TCCA TCDS citations that resolve to TCCA Standard 421.40 (a RED source, read only as a check).",
+ "checked": 20,
+ "same_type": 20,
+ "by_authority": {
+  "tcca": 15,
+  "faa": 5
+ },
+ "note": "20 of 20 name the same aircraft type. Two EASA certificates (EASA.IM.A.023 Challenger 600 and EASA.IM.A.673 Regional Jet) both cite A-131, because the CL-600 family is split across TCCA A-131 and A-276; the link is at type-certificate level, not EASA-certificate level. Bare numbers of the A-plus-digits shape occur in both FAA and TCCA schemes (FAA A759 is the Aeronca 7AC in CCAR), so the join stays a review candidate.",
+ "pairs": [
+  {
+   "ccar_aircraft_with_this_number": 26,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "429"
+     ],
+     26
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-107",
+   "easa_code": "EASA.IM.R.506",
+   "easa_product": "Bell 429",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 84,
+   "ccar_make_model_top": [
+    [
+     [
+      "Diamond",
+      "DA40"
+     ],
+     65
+    ],
+    [
+     [
+      "Diamond",
+      "DA 40 NG"
+     ],
+     17
+    ],
+    [
+     [
+      "Diamond",
+      "DA 40 F"
+     ],
+     2
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-224",
+   "easa_code": "EASA.IM.A.022",
+   "easa_product": "Diamond DA 40",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 4,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "430"
+     ],
+     2
+    ],
+    [
+     [
+      "Bell",
+      "222B"
+     ],
+     1
+    ],
+    [
+     [
+      "Bell",
+      "230"
+     ],
+     1
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-88",
+   "easa_code": "EASA.IM.R.114",
+   "easa_product": "Bell 222/230/430",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 61,
+   "ccar_make_model_top": [
+    [
+     [
+      "Airbus",
+      "BD-500-1A11"
+     ],
+     57
+    ],
+    [
+     [
+      "C SERIES AIRCRAFT LIMITED PART",
+      "BD-500-1A11 A220-300"
+     ],
+     2
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-500-1A10  A220-100"
+     ],
+     2
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-236",
+   "easa_code": "EASA.IM.A.570",
+   "easa_product": "BD-500",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 57,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bombardier",
+      "BD-100-1A10"
+     ],
+     22
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-100-1A10 (CL30)"
+     ],
+     19
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-100-1A10 (CL35)"
+     ],
+     16
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-234",
+   "easa_code": "EASA.IM.A.080",
+   "easa_product": "Bombardier BD100-1A10",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 5,
+   "ccar_make_model_top": [
+    [
+     [
+      "Short Brothers",
+      "SC-7 SKYVAN SERIES 3"
+     ],
+     5
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-94",
+   "easa_code": "EASA.IM.A.666",
+   "easa_product": "SC-7",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 225,
+   "ccar_make_model_top": [
+    [
+     [
+      "Cessna",
+      "U206G"
+     ],
+     77
+    ],
+    [
+     [
+      "Cessna",
+      "U206F"
+     ],
+     41
+    ],
+    [
+     [
+      "Cessna",
+      "TU206G"
+     ],
+     35
+    ],
+    [
+     [
+      "Cessna",
+      "U206A"
+     ],
+     8
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "A4CE",
+   "easa_code": "EASA.IM.A.053",
+   "easa_product": "Cessna 206 Series (Stationair)",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 54,
+   "ccar_make_model_top": [
+    [
+     [
+      "Canadair",
+      "CL-215-6B11 (Series CL-215T)"
+     ],
+     14
+    ],
+    [
+     [
+      "Canadair",
+      "CL215 1A10"
+     ],
+     14
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-215-6B11 (Series CL-415)"
+     ],
+     13
+    ],
+    [
+     [
+      "Canadair",
+      "CL-215-6B11 (Series CL-415)"
+     ],
+     13
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-86",
+   "easa_code": "EASA.IM.A.643",
+   "easa_product": "Models CL-215",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 169,
+   "ccar_make_model_top": [
+    [
+     [
+      "Cessna",
+      "208B"
+     ],
+     97
+    ],
+    [
+     [
+      "Cessna",
+      "208"
+     ],
+     72
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "A37CE",
+   "easa_code": "EASA.IM.A.226",
+   "easa_product": "Cessna 208 (Caravan)",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 25,
+   "ccar_make_model_top": [
+    [
+     [
+      "Enstrom",
+      "F-28C"
+     ],
+     6
+    ],
+    [
+     [
+      "Enstrom",
+      "280C"
+     ],
+     5
+    ],
+    [
+     [
+      "Enstrom",
+      "F-28A"
+     ],
+     5
+    ],
+    [
+     [
+      "Enstrom",
+      "280FX"
+     ],
+     4
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "H1CE",
+   "easa_code": "EASA.IM.R.122",
+   "easa_product": "Enstrom Helicopter Corporation - Enstrom F-28 / 480",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 55,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bombardier",
+      "BD-700-1A10"
+     ],
+     30
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-700-1A11"
+     ],
+     14
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-700-2A12"
+     ],
+     11
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-177",
+   "easa_code": "EASA.IM.A.009",
+   "easa_product": "Bombardier Global BD-700",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 614,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "206B"
+     ],
+     335
+    ],
+    [
+     [
+      "Bell",
+      "407"
+     ],
+     110
+    ],
+    [
+     [
+      "Bell",
+      "206L"
+     ],
+     67
+    ],
+    [
+     [
+      "Bell",
+      "206L-1"
+     ],
+     49
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-92",
+   "easa_code": "EASA.IM.R.512",
+   "easa_product": "Bell 206/407 Series",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 133,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bombardier",
+      "CL-600-2B16 (Series 604)"
+     ],
+     52
+    ],
+    [
+     [
+      "Canadair",
+      "CL-600-2B19 (Series 100)"
+     ],
+     22
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-600-2D24 (Series 900)"
+     ],
+     21
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-600-2B16"
+     ],
+     10
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-131",
+   "easa_code": "EASA.IM.A.673",
+   "easa_product": "CL-600 Regional Jet Series",
+   "verdict": "same type",
+   "note": "The CCAR aircraft under A-131 are CL-600 Challenger 604 and CL-600-2B19 (CRJ) aircraft; the EASA TCDS cites A-131 for CL-600 models it covers, so the cited certificate is the same type family."
+  },
+  {
+   "ccar_aircraft_with_this_number": 124,
+   "ccar_make_model_top": [
+    [
+     [
+      "Beech",
+      "200"
+     ],
+     60
+    ],
+    [
+     [
+      "Beech",
+      "B200"
+     ],
+     60
+    ],
+    [
+     [
+      "Beech",
+      "B200C"
+     ],
+     2
+    ],
+    [
+     [
+      "Beech",
+      "200C"
+     ],
+     2
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "A24CE",
+   "easa_code": "EASA.IM.A.277",
+   "easa_product": "Beechcraft King Air Models B200, B200C, B200GT, B200CGT, B300 and B300C",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 133,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bombardier",
+      "CL-600-2B16 (Series 604)"
+     ],
+     52
+    ],
+    [
+     [
+      "Canadair",
+      "CL-600-2B19 (Series 100)"
+     ],
+     22
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-600-2D24 (Series 900)"
+     ],
+     21
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-600-2B16"
+     ],
+     10
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-131",
+   "easa_code": "EASA.IM.A.023",
+   "easa_product": "CL-600 Challenger 600 Series",
+   "verdict": "same type",
+   "note": "The CCAR aircraft under A-131 are CL-600 Challenger 604 and CL-600-2B19 (CRJ) aircraft; the EASA TCDS cites A-131 for CL-600 models it covers, so the cited certificate is the same type family."
+  },
+  {
+   "ccar_aircraft_with_this_number": 303,
+   "ccar_make_model_top": [
+    [
+     [
+      "Dehavilland",
+      "DHC-8-402"
+     ],
+     144
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-8-102"
+     ],
+     51
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-8-314"
+     ],
+     31
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-8-311"
+     ],
+     23
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-142",
+   "easa_code": "EASA.IM.A.191",
+   "easa_product": "Bombardier DHC-8",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 26,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "505"
+     ],
+     26
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-112",
+   "easa_code": "EASA.IM.R.520",
+   "easa_product": "Bell 505",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 112,
+   "ccar_make_model_top": [
+    [
+     [
+      "Dehavilland",
+      "DHC-6 SERIES 300"
+     ],
+     74
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-6 SERIES 200"
+     ],
+     12
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-6 SERIES 100"
+     ],
+     11
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-6 SERIES 400"
+     ],
+     9
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-82",
+   "easa_code": "EASA.IM.A.575",
+   "easa_product": "DHC-6 Series 400",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 4,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "427"
+     ],
+     4
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-103",
+   "easa_code": "EASA.IM.R.116",
+   "easa_product": "Bell 427",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  },
+  {
+   "ccar_aircraft_with_this_number": 22,
+   "ccar_make_model_top": [
+    [
+     [
+      "Boeing",
+      "737-2S2C"
+     ],
+     2
+    ],
+    [
+     [
+      "Boeing",
+      "737-2B6C"
+     ],
+     2
+    ],
+    [
+     [
+      "Boeing",
+      "737-275C"
+     ],
+     2
+    ],
+    [
+     [
+      "Boeing",
+      "737-2M2"
+     ],
+     1
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "A16WE",
+   "easa_code": "EASA.IM.A.120",
+   "easa_product": "Boeing 737",
+   "verdict": "same type",
+   "note": "The CCAR aircraft that name this number are the make and models of the EASA product."
+  }
+ ],
+ "tcca_std_42140_check": {
+  "checked": 13,
+  "citation_resolves_to_the_named_type": 13,
+  "same_type_certificate": 11,
+  "note": "All 13 resolve to TCCA rows listing the type the EASA TCDS says the number covers; 2 are cross-references between the A-131 and A-276 CL-600 certificates."
+ }
+}

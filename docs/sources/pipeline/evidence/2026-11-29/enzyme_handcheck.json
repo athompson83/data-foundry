@@ -1,0 +1,132 @@
+{
+ "checked_on": "2026-11-29",
+ "method": "20 EC-to-GO mappings to an active ENZYME entry, drawn by enzyme_measure.py (seed 20261129); the ENZYME accepted name was read against the GO term name.",
+ "checked": 20,
+ "ec_number_resolves": 20,
+ "same_catalytic_activity": 20,
+ "same_name_apart_from_the_word_activity": 13,
+ "different_or_more_specific_name": 7,
+ "note": "All 20 GO terms name the activity of the cited enzyme. 7 use another name or add detail: glycerate dehydrogenase / hydroxypyruvate reductase (NADH) (the same reaction read in the other direction), methionyl aminopeptidase / initiator methionyl aminopeptidase, dual-specificity kinase / protein serine/threonine/tyrosine kinase, myosin ATPase / microfilament motor activity, and three that add a cofactor or stereo-descriptor.",
+ "pairs": [
+  {
+   "ec_number": "1.1.1.29",
+   "enzyme_name": "glycerate dehydrogenase.",
+   "go_id": "GO:0008465",
+   "go_term_name": "hydroxypyruvate reductase (NADH) activity"
+  },
+  {
+   "ec_number": "3.5.1.96",
+   "enzyme_name": "succinylglutamate desuccinylase.",
+   "go_id": "GO:0009017",
+   "go_term_name": "succinylglutamate desuccinylase activity"
+  },
+  {
+   "ec_number": "2.7.1.36",
+   "enzyme_name": "mevalonate kinase.",
+   "go_id": "GO:0004496",
+   "go_term_name": "mevalonate kinase activity"
+  },
+  {
+   "ec_number": "1.7.2.6",
+   "enzyme_name": "hydroxylamine dehydrogenase.",
+   "go_id": "GO:0140305",
+   "go_term_name": "hydroxylamine dehydrogenase activity"
+  },
+  {
+   "ec_number": "1.1.99.4",
+   "enzyme_name": "dehydrogluconate dehydrogenase.",
+   "go_id": "GO:0047843",
+   "go_term_name": "dehydrogluconate dehydrogenase activity"
+  },
+  {
+   "ec_number": "3.4.11.18",
+   "enzyme_name": "methionyl aminopeptidase.",
+   "go_id": "GO:0004239",
+   "go_term_name": "initiator methionyl aminopeptidase activity"
+  },
+  {
+   "ec_number": "2.7.12.1",
+   "enzyme_name": "dual-specificity kinase.",
+   "go_id": "GO:0004712",
+   "go_term_name": "protein serine/threonine/tyrosine kinase activity"
+  },
+  {
+   "ec_number": "1.8.1.12",
+   "enzyme_name": "trypanothione-disulfide reductase.",
+   "go_id": "GO:0015042",
+   "go_term_name": "trypanothione-disulfide reductase (NADPH) activity"
+  },
+  {
+   "ec_number": "2.1.3.2",
+   "enzyme_name": "aspartate carbamoyltransferase.",
+   "go_id": "GO:0004070",
+   "go_term_name": "aspartate carbamoyltransferase activity"
+  },
+  {
+   "ec_number": "1.1.1.337",
+   "enzyme_name": "L-2-hydroxycarboxylate dehydrogenase (NAD(+)).",
+   "go_id": "GO:0102443",
+   "go_term_name": "L-2-hydroxycarboxylate dehydrogenase (NAD+) activity"
+  },
+  {
+   "ec_number": "1.14.14.111",
+   "enzyme_name": "9beta-pimara-7,15-diene oxidase.",
+   "go_id": "GO:0036209",
+   "go_term_name": "9beta-pimara-7,15-diene oxidase activity"
+  },
+  {
+   "ec_number": "4.2.2.20",
+   "enzyme_name": "chondroitin-sulfate-ABC endolyase.",
+   "go_id": "GO:0034000",
+   "go_term_name": "chondroitin-sulfate-ABC endolyase activity"
+  },
+  {
+   "ec_number": "1.5.1.21",
+   "enzyme_name": "1-piperideine-2-carboxylate/1-pyrroline-2-carboxylate reductase (NADPH).",
+   "go_id": "GO:0047125",
+   "go_term_name": "delta1-piperideine-2-carboxylate reductase activity"
+  },
+  {
+   "ec_number": "1.13.11.31",
+   "enzyme_name": "arachidonate 12-lipoxygenase.",
+   "go_id": "GO:0004052",
+   "go_term_name": "arachidonate 12(S)-lipoxygenase activity"
+  },
+  {
+   "ec_number": "2.4.1.203",
+   "enzyme_name": "trans-zeatin O-beta-D-glucosyltransferase.",
+   "go_id": "GO:0050403",
+   "go_term_name": "trans-zeatin O-beta-D-glucosyltransferase activity"
+  },
+  {
+   "ec_number": "3.2.1.162",
+   "enzyme_name": "lambda-carrageenase.",
+   "go_id": "GO:0033957",
+   "go_term_name": "lambda-carrageenase activity"
+  },
+  {
+   "ec_number": "5.6.1.8",
+   "enzyme_name": "myosin ATPase.",
+   "go_id": "GO:0000146",
+   "go_term_name": "microfilament motor activity"
+  },
+  {
+   "ec_number": "5.3.1.8",
+   "enzyme_name": "mannose-6-phosphate isomerase.",
+   "go_id": "GO:0004476",
+   "go_term_name": "mannose-6-phosphate isomerase activity"
+  },
+  {
+   "ec_number": "1.14.14.81",
+   "enzyme_name": "flavonoid 3',5'-hydroxylase.",
+   "go_id": "GO:0033772",
+   "go_term_name": "flavonoid 3',5'-hydroxylase activity"
+  },
+  {
+   "ec_number": "3.5.1.99",
+   "enzyme_name": "fatty acid amide hydrolase.",
+   "go_id": "GO:0017064",
+   "go_term_name": "fatty acid amide hydrolase activity"
+  }
+ ]
+}

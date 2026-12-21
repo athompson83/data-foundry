@@ -1,0 +1,33 @@
+{
+ "archive": {
+  "bucket": "data-foundry-raw-artifacts",
+  "key": "research/pipeline/snapshots/ca-tc-vehicle-recalls-database/2026-12-01/snapshot.tar.gz",
+  "bytes": 8784652,
+  "sha256": "540f9d41b5be510273ab993ed89774866091e7b6193857795a97eb00f4f54748"
+ },
+ "note": "Transport Canada Vehicle Recalls Database full file, its Open Government Portal package metadata and the Open Government Licence - Canada page, as fetched on 2026-12-01 by the Archive source snapshot workflow (run 46662561518, from main at dcd0096). The workflow read the object back from R2 and matched its SHA-256. The publisher replaced the monthly file after the 2026-11-29 archive (204,132,096 -> 204,757,551 bytes), so this round re-archived it. The scout session has no R2 credentials: it downloaded the same three URLs on 2026-12-01 and each file's SHA-256 equals the one in the workflow log, so the committed result was produced from the same bytes. The widening and health scripts of this round (widen_measure.py, health_check.py) fetch live and are recorded with their bodies' SHA-256 in their JSON output; they are not part of this replay.",
+ "replay": [
+  [
+   "scripts/tc_vrdb_assess.py",
+   "results/tc_vrdb_assess.txt"
+  ]
+ ],
+ "acquisition_only": [],
+ "files": [
+  {
+   "path": "ca-tc-vehicle-recalls-database/vrdb_full_monthly.csv",
+   "bytes": 204757551,
+   "sha256": "f213e8bb3cbd3695bcd641ea277d9f568a455595883c773321ee8639c9b64b22"
+  },
+  {
+   "path": "ca-tc-vehicle-recalls-database/vrdb.package.json",
+   "bytes": 10837,
+   "sha256": "ff1c013944f32a93ff121ae42fd906e86e069240369a40c657c7341fa9caccb4"
+  },
+  {
+   "path": "ca-tc-vehicle-recalls-database/open-government-licence-canada.html",
+   "bytes": 23088,
+   "sha256": "e62c3211e4bdc94fa4b6ca6bf541749c18b468c994ccae55e32603fafe7204cd"
+  }
+ ]
+}

@@ -1,0 +1,2142 @@
+{
+ "carb_cihd_summary": {
+  "ofci_engine_family_rows": 12911,
+  "onhd_distinct_eo": 1585,
+  "onhd_engine_family_rows": 1585,
+  "onhd_engine_models_see_attachment": 584,
+  "onhd_regulation": [
+   [
+    "Pre-Omnibus Compliant",
+    1419
+   ],
+   [
+    "Omnibus Low NOx Compliant",
+    78
+   ],
+   [
+    "Omnibus Legacy Exemption",
+    60
+   ],
+   [
+    "Omnibus High Horsepower Exemption",
+    12
+   ],
+   [
+    "",
+    11
+   ],
+   [
+    "Alternative Pathway",
+    5
+   ]
+  ],
+  "onhd_years": {
+   "2009": 144,
+   "2010": 78,
+   "2011": 133,
+   "2012": 117,
+   "2013": 88,
+   "2014": 88,
+   "2015": 124,
+   "2016": 101,
+   "2017": 102,
+   "2018": 63,
+   "2019": 74,
+   "2020": 66,
+   "2021": 82,
+   "2022": 80,
+   "2023": 69,
+   "2024": 63,
+   "2025": 45,
+   "2026": 56,
+   "2027": 12
+  },
+  "revised_line": "Revised: December 07, 2026"
+ },
+ "carb_eo_pdfs": {
+  "emergency_regulation_paragraph": 5,
+  "eo_number_printed": 30,
+  "errors": {},
+  "executed_date_found": 30,
+  "fetched": 30,
+  "join_pdf_test_group_to_epa_ld": {
+   "pdfs_matched": 18,
+   "pdfs_matched_same_model_year": 18,
+   "pdfs_with_tg": 30,
+   "test_groups_matched": 18
+  },
+  "labelled_equals_summary": 25,
+  "labelled_fails_regex": [
+   "LIRC00000001",
+   "RNSXV0000D4A",
+   "MPRXVOO.OEVT",
+   "SREV00000L48",
+   "SCLB00000005",
+   "MTKXVOO.OAZA",
+   "MHYXV00.OK31",
+   "LCPCOOO.OSRA",
+   "MHYXVOO.OR41"
+  ],
+  "labelled_test_group_found": 30,
+  "layouts": {
+   "2025+ field labels": 6,
+   "table": 24
+  },
+  "model_year_printed": 30,
+  "ocr_corrected_differs": 5,
+  "ocr_corrected_differs_then_equals_summary": 4,
+  "ocr_corrected_differs_then_in_epa_same_year": 4,
+  "pdfs_with_model_rows": 24,
+  "pdftotext": true,
+  "pool_zev_pdf_my2019_2027": 1169,
+  "rows": [
+   {
+    "bytes": 2806855,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-374-0035",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Tesla Motors Model S Long Range",
+     "Tesla Motors Model S Long Range Plus",
+     "Tesla Motors Model S Performance (19\" Wheels)",
+     "Tesla Motors Model S Performance (21\" Wheels)"
+    ],
+    "epa_certificates": [
+     "MTSLV00.0L2S-004-R01"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "epa_match": [
+     "MTSLV00.0L2S"
+    ],
+    "epa_match_same_year": [
+     "MTSLV00.0L2S"
+    ],
+    "error": null,
+    "executed_date": "September 2020",
+    "head": " Executive Order: A-374-0035 ~ CALIFORNIA New Zero-Emission Vehicles in the Passenger Car, TESLA INC. Light-Duty Truck, and Medium Duty Vehicle Classifications Al R RESO URC~S BOA RO Page 1 of2 Pursuant to the authority vested in California",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "MTSLV00.0L2S",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "MTSLV00.0L2S",
+    "pages": 2,
+    "summary_test_group": "MTSLV00.0L2S",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "MTSLV00.0L2S"
+    ],
+    "text_chars": 6080,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-374-35__sdt--20200922.pdf",
+    "vehicle_model_rows": 3,
+    "words_vehicle_models": true,
+    "year": "2021"
+   },
+   {
+    "bytes": 209480,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-508-0002",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Hai Phong manufacturing plant  VF 8 Eco",
+     "Hai Phong manufacturing plant  VF 8 Plus",
+     "Hai Phong manufacturing plant  VF 9 Eco",
+     "Hai Phong manufacturing plant  VF 9 Plus"
+    ],
+    "epa_certificates": [
+     "PVTPT00.0C89-002"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "epa_match": [
+     "PVTPT00.0C89"
+    ],
+    "epa_match_same_year": [
+     "PVTPT00.0C89"
+    ],
+    "error": null,
+    "executed_date": "April 2023",
+    "head": " Executive Order: A-508-0002 VINFAST TRADING AND New Zero-Emission Vehicles in the Passenger Car, PRODUCTION JOINT Light-Duty Truck, and Medium Duty Vehicle STOCK COMPANY Classifications Page 1 of 2 Pursuant to the authority vested in Calif",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "PVTPT00.0C89",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "PVTPT00.0C89",
+    "pages": 2,
+    "summary_test_group": "PVTPT00.0C89",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "PVTPT00.0C89"
+    ],
+    "text_chars": 5565,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2023/pc-ldt-mdv_ldt_a-508-2__sdt--20230411.pdf",
+    "vehicle_model_rows": 2,
+    "words_vehicle_models": true,
+    "year": "2023"
+   },
+   {
+    "bytes": 177211,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-496-0003",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Automobili Pininfarina Battista"
+    ],
+    "epa_certificates": [
+     "SAPFV00.0PF0-001"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "epa_match": [
+     "SAPFV00.0PF0"
+    ],
+    "epa_match_same_year": [
+     "SAPFV00.0PF0"
+    ],
+    "error": null,
+    "executed_date": "August 2025",
+    "head": " Executive Order: A-496-0003 AUTOMOBILI New Zero-Emission Vehicles in the Passenger Car, PININFARINA Light-Duty Truck, and Medium Duty Vehicle AMERICAS INC. Classifications Page 1 of 2 Pursuant to the authority vested in California Air Reso",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "SAPFV00.0PF0",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "SAPFV00.0PF0",
+    "pages": 2,
+    "summary_test_group": "SAPFV00.0PF0",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "SAPFV00.0PF0"
+    ],
+    "text_chars": 5525,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/automobili pininfarina_pc_a-496-0003_sapfv00.0pf0.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2025"
+   },
+   {
+    "bytes": 1642241,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-348-0023",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "this   3 day of July 2019.",
+    "head": " Executive Order: A-348-0023 New Zero-Emission Vehicles in the Passenger Car, CALIFORNIA AAIR RESOURCES BOARD CLUB CAR, LLC Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested in California",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "LIRC00000001",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "LIRC00000001",
+    "pages": 2,
+    "summary_test_group": "LIRC00000001",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "LIRC00000001"
+    ],
+    "text_chars": 5871,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2020/pc-ldt-mdv_pc_a-348-23__sdt--20190703.pdf",
+    "vehicle_model_rows": 2,
+    "words_vehicle_models": true,
+    "year": "2020"
+   },
+   {
+    "bytes": 268709,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": true,
+    "eo": "A-514-0004-1",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Oshkosh On-Road Heavy-Duty Postal Delivery EV"
+    ],
+    "epa_certificates": [
+     "SOSHD00.0NGZ-002"
+    ],
+    "epa_exhaust_standard": [
+     ""
+    ],
+    "epa_match": [
+     "SOSHD00.0NGZ"
+    ],
+    "epa_match_same_year": [
+     "SOSHD00.0NGZ"
+    ],
+    "error": null,
+    "executed_date": "October 2025",
+    "head": " Executive Order: A-514-0004-1 New Zero-Emission Vehicles in the Passenger Car, OSHKOSH Light-Duty Truck, and Medium Duty Vehicle CORPORATION Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by ",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "SOSHD00.0NGZ",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "SOSHD00.0NGZ",
+    "pages": 2,
+    "summary_test_group": "SOSHD00.0NGZ",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "SOSHD00.0NGZ"
+    ],
+    "text_chars": 6296,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/oshkosh_mdv_a-514-0004-1_soshd00.0ngz.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2025"
+   },
+   {
+    "bytes": 886081,
+    "ccr_sections_cited": [
+     "1961.3",
+     "1961.4",
+     "1962.3",
+     "1962.4",
+     "1962.5",
+     "1962.6",
+     "1962.8",
+     "1963",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": true,
+    "eo": "A-014-1275-1",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "LEXUS ES 350e(19inch Wheels)",
+     "LEXUS ES 350e(21inch Wheels)",
+     "LEXUS RZ 350e FWD (18 inch Wheels)",
+     "LEXUS RZ 350e FWD (20 inch Wheels)"
+    ],
+    "epa_certificates": [
+     "TTYXV00.0D11-026-R01"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0"
+    ],
+    "epa_match": [
+     "TTYXV00.0D11"
+    ],
+    "epa_match_same_year": [
+     "TTYXV00.0D11"
+    ],
+    "error": null,
+    "executed_date": "January 2026",
+    "head": " Executive Order: A-014-1275-1 New ZEV in the PC, LDT, MDV and TOYOTA MOTOR CORPORATION MDPV Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health and Safety Code (HSC), Division 26, Part 5, Chapter 2; and",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "TTYXV00.0D11",
+    "layout": "2025+ field labels",
+    "model_year_in_text": true,
+    "ocr_corrected": "TTYXV00.0D11",
+    "pages": 2,
+    "summary_test_group": "TTYXV00.0D11",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "TTYXV00.0D11"
+    ],
+    "text_chars": 6801,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2026/toyota_pc_a-014-1275-1_ttyxv00.0d11.pdf",
+    "vehicle_model_rows": 0,
+    "words_vehicle_models": true,
+    "year": "2026"
+   },
+   {
+    "bytes": 222662,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-015-0963",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "NISSAN ARIYA ENGAGE+/EVOLVE+ e-4ORCE 87kWh",
+     "NISSAN ARIYA EVOLVE+ e-4ORCE 87kWh",
+     "NISSAN ARIYA PLATINUM+ e-4ORCE 87kWh",
+     "NISSAN ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels",
+     "NISSAN ARIYA PLATINUM+ e-4ORCE 87kWh 20in. Wheels"
+    ],
+    "epa_certificates": [
+     "RNSXV0000D4A-022"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "epa_match": [
+     "RNSXV0000D4A"
+    ],
+    "epa_match_same_year": [
+     "RNSXV0000D4A"
+    ],
+    "error": null,
+    "executed_date": "July 2023",
+    "head": " Executive Order: A-015-0963 New Zero-Emission Vehicles in the Passenger Car, NISSAN MOTOR Light-Duty Truck, and Medium Duty Vehicle COMPANY, LTD. Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Boar",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "RNSXV0000D4A",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "RNSXV0000D4A",
+    "pages": 2,
+    "summary_test_group": "RNSXV0000D4A",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "RNSXV0000D4A"
+    ],
+    "text_chars": 5977,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2024/pc-ldt-mdv_pc_a-15-963__sdt--20230724.pdf",
+    "vehicle_model_rows": 3,
+    "words_vehicle_models": true,
+    "year": "2024"
+   },
+   {
+    "bytes": 554396,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-019-0287-1",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "March 2021",
+    "head": " Executive Order: A-019-0287-1 DR. ING H.C.F. New Zero-Emission Vehicles in the Passenger Car, PORSCHE CALIFORNIA AIR RESOURCES BOARD AKTIENGESELLSCHAF Light-Duty Truck, and Medium Duty Vehide Classifications Page 1 of 2 Pursuant to the aut",
+    "labelled_equals_summary": false,
+    "labelled_test_group": "MPRXVOO.OEVT",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "MPRXV00.0EVT",
+    "pages": 2,
+    "summary_test_group": "MPRXV00.0EVT",
+    "summary_tg_in_text": false,
+    "test_groups_in_text": [
+     "MPRXVOO.OEVT"
+    ],
+    "text_chars": 7878,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-19-287-1__sdt--20210311.pdf",
+    "vehicle_model_rows": 7,
+    "words_vehicle_models": true,
+    "year": "2021"
+   },
+   {
+    "bytes": 243158,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-374-0080",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Tesla Motors Cybertruck AWD"
+    ],
+    "epa_certificates": [
+     "STSLD00.0L2C-008"
+    ],
+    "epa_exhaust_standard": [
+     "HDV1 (Federal HD chassis Class 2b GVW 8501-10000), ZEV, ILEV"
+    ],
+    "epa_match": [
+     "STSLD00.0L2C"
+    ],
+    "epa_match_same_year": [
+     "STSLD00.0L2C"
+    ],
+    "error": null,
+    "executed_date": "November 2024",
+    "head": " Executive Order: A-374-0080 New Zero-Emission Vehicles in the Passenger Car, TESLA, INC. Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health and",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "STSLD00.0L2C",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "STSLD00.0L2C",
+    "pages": 2,
+    "summary_test_group": "STSLD00.0L2C",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "STSLD00.0L2C"
+    ],
+    "text_chars": 5486,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/tesla_mdv_a-374-0080_stsld00.0l2c.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2025"
+   },
+   {
+    "bytes": 220867,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-480-0003",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Rivian EDV 500",
+     "Rivian EDV 700"
+    ],
+    "epa_certificates": [
+     "PRIVD00.0V92-001"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV"
+    ],
+    "epa_match": [
+     "PRIVD00.0V92"
+    ],
+    "epa_match_same_year": [
+     "PRIVD00.0V92"
+    ],
+    "error": null,
+    "executed_date": "December 2022",
+    "head": " Executive Order: A-480-0003 New Zero-Emission Vehicles in the Passenger Car, RIVIAN AUTOMOTIVE Light-Duty Truck, and Medium Duty Vehicle LLC Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by ",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "PRIVD00.0V92",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "PRIVD00.0V92",
+    "pages": 2,
+    "summary_test_group": "PRIVD00.0V92",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "PRIVD00.0V92"
+    ],
+    "text_chars": 5617,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2023/pc-ldt-mdv_mdv_a-480-3__sdt--20221216.pdf",
+    "vehicle_model_rows": 2,
+    "words_vehicle_models": true,
+    "year": "2023"
+   },
+   {
+    "bytes": 245893,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-455-0003",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "July 2021",
+    "head": " Executive Order: A-455-0003 New Zero-Emission Vehicles in the Passenger Car, TROPOS Light-Duty Truck, and Medium Duty Vehicle TECHNOLOGIES, INC. Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "MTRO000.0ABL",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "MTRO000.0ABL",
+    "pages": 2,
+    "summary_test_group": "MTRO000.0ABL",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "MTRO000.0ABL"
+    ],
+    "text_chars": 5479,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_ldt_a-455-3__sdt--20210728.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2021"
+   },
+   {
+    "bytes": 105726,
+    "ccr_sections_cited": [
+     "1961.3",
+     "1961.4",
+     "1962.3",
+     "1962.4",
+     "1962.5",
+     "1962.6",
+     "1962.8",
+     "1963",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": true,
+    "eo": "A-481-0014",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Lucid USA Inc. Gravity GT w/20F21R wheels (2R)",
+     "Lucid USA Inc. Gravity GT w/20F21R wheels (3R)",
+     "Lucid USA Inc. Gravity GT w/21F22R wheels (2R)",
+     "Lucid USA Inc. Gravity GT w/21F22R wheels (3R)",
+     "Lucid USA Inc. Gravity GT w/22F23R wheels (2R)",
+     "Lucid USA Inc. Gravity GT w/22F23R wheels (3R)"
+    ],
+    "epa_certificates": [
+     "VLMUJ00.0GL2-001"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 4 Bin 0, ZEV, ILEV"
+    ],
+    "epa_match": [
+     "VLMUJ00.0GL2"
+    ],
+    "epa_match_same_year": [
+     "VLMUJ00.0GL2"
+    ],
+    "error": null,
+    "executed_date": "April 2026",
+    "head": " Executive Order: A-481-0014 New ZEV in the PC, LDT, MDV and LUCID USA, INC. MDPV Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health and Safety Code (HSC), Division 26, Part 5, Chapter 2; and pursuant t",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "VLMUJ00.0GL2",
+    "layout": "2025+ field labels",
+    "model_year_in_text": true,
+    "ocr_corrected": "VLMUJ00.0GL2",
+    "pages": 2,
+    "summary_test_group": "VLMUJ00.0GL2",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "VLMUJ00.0GL2"
+    ],
+    "text_chars": 7377,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2027/lucid_pc-ldt_a-481-0014_vlmuj00.0gl2.pdf",
+    "vehicle_model_rows": 0,
+    "words_vehicle_models": true,
+    "year": "2027"
+   },
+   {
+    "bytes": 197567,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-544-0001",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "September 2025",
+    "head": " Executive Order: A-544-0001 New Zero-Emission Vehicles in the Passenger Car, ROAM ELECTRIC Light-Duty Truck, and Medium Duty Vehicle VEHICLES, LLC Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Boa",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "SREV00000L48",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "SREV00000L48",
+    "pages": 2,
+    "summary_test_group": "SREV00000L48",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "SREV00000L48"
+    ],
+    "text_chars": 6706,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/roam_ldt_a-544-0001_srev00000l48.pdf",
+    "vehicle_model_rows": 9,
+    "words_vehicle_models": true,
+    "year": "2025"
+   },
+   {
+    "bytes": 130527,
+    "ccr_sections_cited": [
+     "1961.3",
+     "1961.4",
+     "1962.3",
+     "1962.4",
+     "1962.5",
+     "1962.6",
+     "1962.8",
+     "1963",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-009-1707",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Dodge Charger Daytona R/T AWD 245/55ZR18",
+     "Dodge Charger Daytona R/T AWD 255/45R20",
+     "Dodge Charger Daytona R/T AWD 275/40R20",
+     "Dodge Charger Daytona R/T AWD 305/35ZR20",
+     "Dodge Charger Daytona Scat Pack AWD 305/35ZR20",
+     "Dodge Charger Daytona Scat Pack AWD 325/35ZR20 Rear"
+    ],
+    "epa_certificates": [
+     "TCRXV00.0512-001"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV"
+    ],
+    "epa_match": [
+     "TCRXV00.0512"
+    ],
+    "epa_match_same_year": [
+     "TCRXV00.0512"
+    ],
+    "error": null,
+    "executed_date": "August 2025",
+    "head": " Executive Order: A-009-1707 New ZEV in the PC, LDT, MDV and FCA US LLC. MDPV Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health and Safety Code (HSC), Division 26, Part 5, Chapter 2; and pursuant to th",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "TCRXV00.0512",
+    "layout": "2025+ field labels",
+    "model_year_in_text": true,
+    "ocr_corrected": "TCRXV00.0512",
+    "pages": 2,
+    "summary_test_group": "TCRXV00.0512",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "TCRXV00.0512"
+    ],
+    "text_chars": 7140,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2026/fca_pc_a-009-1707_tcrxv00.0512.pdf",
+    "vehicle_model_rows": 0,
+    "words_vehicle_models": true,
+    "year": "2026"
+   },
+   {
+    "bytes": 261093,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-348-0042",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "August 2024",
+    "head": " Executive Order: A-348-0042 New Zero-Emission Vehicles in the Passenger Car, CLUB CAR, LLC Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health a",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "SCLB00000005",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "SCLB00000005",
+    "pages": 2,
+    "summary_test_group": "SCLB00000005",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "SCLB00000005"
+    ],
+    "text_chars": 5819,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/clubcar_pc_a-348-0042_sclb00000005.pdf",
+    "vehicle_model_rows": 3,
+    "words_vehicle_models": true,
+    "year": "2025"
+   },
+   {
+    "bytes": 2725552,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-016-0475",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "January 2021",
+    "head": " Executive Order: A-016-0475 ~ CALIFORNIA New Zero-Emission Vehicles in the Passenger Car, MAZDA MOTOR Light-Duty Truck, and Medium Duty Vehicle CORPORATION Classifications Al R RESO URC~S BOA RO Page 1 of2 Pursuant to the authority vested ",
+    "labelled_equals_summary": false,
+    "labelled_test_group": "MTKXVOO.OAZA",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "MTKXV00.0AZA",
+    "pages": 2,
+    "summary_test_group": "MTKXV00.0AZA",
+    "summary_tg_in_text": false,
+    "test_groups_in_text": [
+     "MTKXVOO.OAZA"
+    ],
+    "text_chars": 5583,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-16-475__sdt--20210107.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2021"
+   },
+   {
+    "bytes": 161338,
+    "ccr_sections_cited": [
+     "1962.5"
+    ],
+    "emergency_regulation_paragraph": true,
+    "eo": "A-374-0104",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "November 2026",
+    "head": " Executive Order: A-374-0104 New ZEV in the PC, LDT, MDV and TESLA, INC. MDPV Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health and Safety Code (HSC), Division 26, Part 5, Chapter 2; and pursuant to th",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "VTSLT00.0L3C",
+    "layout": "2025+ field labels",
+    "model_year_in_text": true,
+    "ocr_corrected": "VTSLT00.0L3C",
+    "pages": 2,
+    "summary_test_group": "VTSLT00.0L3C",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "VTSLT00.0L3C"
+    ],
+    "text_chars": 5327,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2027/tesla_mdv_a-374-0104_vtslt00.0l3c.pdf",
+    "vehicle_model_rows": 0,
+    "words_vehicle_models": true,
+    "year": "2027"
+   },
+   {
+    "bytes": 105778,
+    "ccr_sections_cited": [
+     "1961.3",
+     "1961.4",
+     "1962.3",
+     "1962.4",
+     "1962.5",
+     "1962.6",
+     "1962.8",
+     "1963",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": true,
+    "eo": "A-254-0721",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "HYUNDAI MOTOR COMPANY Ioniq 9 RWD"
+    ],
+    "epa_certificates": [
+     "VHYXT00.0402-009"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0"
+    ],
+    "epa_match": [
+     "VHYXT00.0402"
+    ],
+    "epa_match_same_year": [
+     "VHYXT00.0402"
+    ],
+    "error": null,
+    "executed_date": "March 2026",
+    "head": " Executive Order: A-254-0721 New ZEV in the PC, LDT, MDV and HYUNDAI MOTOR COMPANY MDPV Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health and Safety Code (HSC), Division 26, Part 5, Chapter 2; and purs",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "VHYXT00.0402",
+    "layout": "2025+ field labels",
+    "model_year_in_text": true,
+    "ocr_corrected": "VHYXT00.0402",
+    "pages": 2,
+    "summary_test_group": "VHYXT00.0402",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "VHYXT00.0402"
+    ],
+    "text_chars": 6310,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2027/hyundai_ldt_a-254-0721_vhyxt00.0402.pdf",
+    "vehicle_model_rows": 0,
+    "words_vehicle_models": true,
+    "year": "2027"
+   },
+   {
+    "bytes": 1924757,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-254-0449",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "this 25 day of May 2020.",
+    "head": " Executive Order: A-254-0449 New Zero-Emission Vehicles in the Passenger Car, HYUNDAI MOTOR CALIFORNIA AIR RESOURCES BOARD COMPANY Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested in Cal",
+    "labelled_equals_summary": false,
+    "labelled_test_group": "MHYXV00.OK31",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "MHYXV00.0K31",
+    "pages": 2,
+    "summary_test_group": "MHYXV00.0K31",
+    "summary_tg_in_text": false,
+    "test_groups_in_text": [
+     "MHYXV00.OK31"
+    ],
+    "text_chars": 5887,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-254-449__sdt--20200525.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2021"
+   },
+   {
+    "bytes": 246880,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-455-0004",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "July 2021",
+    "head": " Executive Order: A-455-0004 New Zero-Emission Vehicles in the Passenger Car, TROPOS Light-Duty Truck, and Medium Duty Vehicle TECHNOLOGIES, INC. Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "MTRO000.0XR1",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "MTRO000.0XR1",
+    "pages": 2,
+    "summary_test_group": "MTRO000.0XR1",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "MTRO000.0XR1"
+    ],
+    "text_chars": 5479,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_ldt_a-455-4__sdt--20210728.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2021"
+   },
+   {
+    "bytes": 1236465,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-346-0026",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "this / 37H      day of June 2019.",
+    "head": " Executive Order: A-346-0026 New Zero-Emission Vehicles in the Passenger Car, COLUMBIA VEHICLE CALIFORNIA AIR RESOURCES BOARD GROUP, INC Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested ",
+    "labelled_equals_summary": false,
+    "labelled_test_group": "LCPCOOO.OSRA",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "LCPCO00.0SRA",
+    "pages": 2,
+    "summary_test_group": "LCPC000.0SRA",
+    "summary_tg_in_text": false,
+    "test_groups_in_text": [
+     "LCPCOOO.OSRA"
+    ],
+    "text_chars": 6256,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2020/pc-ldt-mdv_ldt_a-346-26__sdt--20190613.pdf",
+    "vehicle_model_rows": 3,
+    "words_vehicle_models": true,
+    "year": "2020"
+   },
+   {
+    "bytes": 224491,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-374-0060-1",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Tesla Motors Cybertruck Beast"
+    ],
+    "epa_certificates": [
+     "RTSLD00.0L3C-001"
+    ],
+    "epa_exhaust_standard": [
+     "HDV1 (Federal HD chassis Class 2b GVW 8501-10000), ZEV, ILEV"
+    ],
+    "epa_match": [
+     "RTSLD00.0L3C"
+    ],
+    "epa_match_same_year": [
+     "RTSLD00.0L3C"
+    ],
+    "error": null,
+    "executed_date": "August 2024",
+    "head": " Executive Order: A-374-0060-1 New Zero-Emission Vehicles in the Passenger Car, TESLA, INC. Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health a",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "RTSLD00.0L3C",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "RTSLD00.0L3C",
+    "pages": 2,
+    "summary_test_group": "RTSLD00.0L3C",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "RTSLD00.0L3C"
+    ],
+    "text_chars": 5604,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2024/tesla_mdv_a-374-0060-1_rtsld00.0l3c.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2024"
+   },
+   {
+    "bytes": 243734,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-010-2373",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Ford MUSTANG MACH-E RWD"
+    ],
+    "epa_certificates": [
+     "NFMXV00.0B3R-069"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0"
+    ],
+    "epa_match": [
+     "NFMXV00.0B3R"
+    ],
+    "epa_match_same_year": [
+     "NFMXV00.0B3R"
+    ],
+    "error": null,
+    "executed_date": "October 2021",
+    "head": " Executive Order: A-010-2373 New Zero-Emission Vehicles in the Passenger Car, FORD MOTOR Light-Duty Truck, and Medium Duty Vehicle COMPANY Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Hea",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "NFMXV00.0B3R",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "NFMXV00.0B3R",
+    "pages": 2,
+    "summary_test_group": "NFMXV00.0B3R",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "NFMXV00.0B3R"
+    ],
+    "text_chars": 5484,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2022/pc-ldt-mdv_pc_a-10-2373__sdt--20211012.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2022"
+   },
+   {
+    "bytes": 821269,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-254-0454",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "June 2020",
+    "head": " Executive Order: A-254-0454 ~ New Zero-Emission Vehicles in the Passenger Car, HYUNDAI MOTOR r CALIFORNIA COMPANY Light-Duty Truck, and Medium Duty Vehicle Classifications A I R RESOURCES BOARD Page 1 of 2 Pursuant to the authority vested ",
+    "labelled_equals_summary": false,
+    "labelled_test_group": "MHYXVOO.OR41",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "MHYXV00.0R41",
+    "pages": 2,
+    "summary_test_group": "MHYXV00.0R41",
+    "summary_tg_in_text": false,
+    "test_groups_in_text": [
+     "MHYXVOO.OR41"
+    ],
+    "text_chars": 5962,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-254-454__sdt--20200629.pdf",
+    "vehicle_model_rows": 2,
+    "words_vehicle_models": true,
+    "year": "2021"
+   },
+   {
+    "bytes": 93377,
+    "ccr_sections_cited": [
+     "1961.3",
+     "1961.4",
+     "1963"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-480-0020",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Rivian R1S Dual Standard (20in)",
+     "Rivian R1S Dual Standard (22in)",
+     "Rivian R1T Dual Standard (20in)",
+     "Rivian R1T Dual Standard (22in)"
+    ],
+    "epa_certificates": [
+     "TRIVT00.01L2-003"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV"
+    ],
+    "epa_match": [
+     "TRIVT00.01L2"
+    ],
+    "epa_match_same_year": [
+     "TRIVT00.01L2"
+    ],
+    "error": null,
+    "executed_date": "May 2025",
+    "head": " Executive Order: A-480-0020 New ZEV in the PC, LDT, MDV and RIVIAN AUTOMOTIVE LLC MDPV Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health and Safety Code (HSC), Division 26, Part 5, Chapter 2; and purs",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "TRIVT00.01L2",
+    "layout": "2025+ field labels",
+    "model_year_in_text": true,
+    "ocr_corrected": "TRIVT00.01L2",
+    "pages": 2,
+    "summary_test_group": "TRIVT00.01L2",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "TRIVT00.01L2"
+    ],
+    "text_chars": 4614,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2026/rivian_mdpv_a-480-0020_trivt00.01l2.pdf",
+    "vehicle_model_rows": 0,
+    "words_vehicle_models": true,
+    "year": "2026"
+   },
+   {
+    "bytes": 224269,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-078-0085",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "MASERATI Grancabrio Folgore",
+     "MASERATI Granturismo Folgore"
+    ],
+    "epa_certificates": [
+     "RMAXV00.0189-007"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "epa_match": [
+     "RMAXV00.0189"
+    ],
+    "epa_match_same_year": [
+     "RMAXV00.0189"
+    ],
+    "error": null,
+    "executed_date": "March 2024",
+    "head": " Executive Order: A-078-0085 New Zero-Emission Vehicles in the Passenger Car, MASERATI S.P.A. Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "RMAXV00.0189",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "RMAXV00.0189",
+    "pages": 2,
+    "summary_test_group": "RMAXV00.0189",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "RMAXV00.0189"
+    ],
+    "text_chars": 5616,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2024/pc-ldt-mdv_pc_a-78-85__sdt--20240320.pdf",
+    "vehicle_model_rows": 2,
+    "words_vehicle_models": true,
+    "year": "2024"
+   },
+   {
+    "bytes": 252101,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-478-0001",
+    "eo_number_in_text": true,
+    "epa_carlines": [],
+    "epa_certificates": [],
+    "epa_exhaust_standard": [],
+    "epa_match": [],
+    "epa_match_same_year": [],
+    "error": null,
+    "executed_date": "July 2021",
+    "head": " Executive Order: A-478-0001 New Zero-Emission Vehicles in the Passenger Car, AYRO INC. Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Health and S",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "MAYR000.04VA",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "MAYR000.04VA",
+    "pages": 2,
+    "summary_test_group": "MAYR000.04VA",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "MAYR000.04VA"
+    ],
+    "text_chars": 5500,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-478-1__sdt--20210713.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2021"
+   },
+   {
+    "bytes": 237406,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-008-0628",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "BMW i4 eDrive35 Gran Coupe (18'' Wheels)",
+     "BMW i4 eDrive35 Gran Coupe (19'' Wheels)",
+     "BMW i4 eDrive40 Gran Coupe (18'' Wheels)",
+     "BMW i4 eDrive40 Gran Coupe (19'' Wheels)",
+     "BMW i5 eDrive40 Sedan (19'' Wheels)",
+     "BMW i5 eDrive40 Sedan (20'' Wheels)"
+    ],
+    "epa_certificates": [
+     "SBMXV00.0G2S-019"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV"
+    ],
+    "epa_match": [
+     "SBMXV00.0G2S"
+    ],
+    "epa_match_same_year": [
+     "SBMXV00.0G2S"
+    ],
+    "error": null,
+    "executed_date": "June 2024",
+    "head": " Executive Order: A-008-0628 New Zero-Emission Vehicles in the Passenger Car, BAYERISCHE Light-Duty Truck, and Medium Duty Vehicle MOTOREN WERKE AG Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Boa",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "SBMXV00.0G2S",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "SBMXV00.0G2S",
+    "pages": 2,
+    "summary_test_group": "SBMXV00.0G2S",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "SBMXV00.0G2S"
+    ],
+    "text_chars": 6746,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/bmw_pc_a-008-0628_sbmxv00.0g2s.pdf",
+    "vehicle_model_rows": 7,
+    "words_vehicle_models": true,
+    "year": "2025"
+   },
+   {
+    "bytes": 252504,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-003-0883",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Mercedes-Benz eSprinter (80)",
+     "Mercedes-Benz eSprinter (red/80)"
+    ],
+    "epa_certificates": [
+     "SMBXD00.0ED2-019"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 HD Class 2b Bin 0, ZEV, ILEV"
+    ],
+    "epa_match": [
+     "SMBXD00.0ED2"
+    ],
+    "epa_match_same_year": [
+     "SMBXD00.0ED2"
+    ],
+    "error": null,
+    "executed_date": "July 2024",
+    "head": " Executive Order: A-003-0883 New Zero-Emission Vehicles in the Passenger Car, MERCEDES-BENZ AG Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Healt",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "SMBXD00.0ED2",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "SMBXD00.0ED2",
+    "pages": 2,
+    "summary_test_group": "SMBXD00.0ED2",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "SMBXD00.0ED2"
+    ],
+    "text_chars": 5613,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/mercedes_mdv_a-003-0883_smbxd00.0ed2.pdf",
+    "vehicle_model_rows": 2,
+    "words_vehicle_models": true,
+    "year": "2025"
+   },
+   {
+    "bytes": 219784,
+    "ccr_sections_cited": [
+     "1956.8",
+     "1961.2",
+     "1961.3",
+     "1962.2",
+     "1965"
+    ],
+    "emergency_regulation_paragraph": false,
+    "eo": "A-003-0789",
+    "eo_number_in_text": true,
+    "epa_carlines": [
+     "Mercedes-Benz EQE 350+"
+    ],
+    "epa_certificates": [
+     "PMBXV00.0ED7-020"
+    ],
+    "epa_exhaust_standard": [
+     "Federal Tier 3 Bin 0, ZEV, ILEV"
+    ],
+    "epa_match": [
+     "PMBXV00.0ED7"
+    ],
+    "epa_match_same_year": [
+     "PMBXV00.0ED7"
+    ],
+    "error": null,
+    "executed_date": "October 2022",
+    "head": " Executive Order: A-003-0789 New Zero-Emission Vehicles in the Passenger Car, MERCEDES-BENZ AG Light-Duty Truck, and Medium Duty Vehicle Classifications Page 1 of 2 Pursuant to the authority vested in California Air Resources Board by Healt",
+    "labelled_equals_summary": true,
+    "labelled_test_group": "PMBXV00.0ED7",
+    "layout": "table",
+    "model_year_in_text": true,
+    "ocr_corrected": "PMBXV00.0ED7",
+    "pages": 2,
+    "summary_test_group": "PMBXV00.0ED7",
+    "summary_tg_in_text": true,
+    "test_groups_in_text": [
+     "PMBXV00.0ED7"
+    ],
+    "text_chars": 5486,
+    "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2023/pc-ldt-mdv_pc_a-3-789__sdt--20221024.pdf",
+    "vehicle_model_rows": 1,
+    "words_vehicle_models": true,
+    "year": "2023"
+   }
+  ],
+  "sampled": 30,
+  "summary_test_group_printed": 25,
+  "test_groups_printed_total": 30,
+  "text_chars_median": 5718.0,
+  "text_chars_total": 179084,
+  "unmatched_epa": [
+   [
+    "A-348-0023",
+    "2020",
+    "LIRC00000001"
+   ],
+   [
+    "A-019-0287-1",
+    "2021",
+    "MPRXVOO.OEVT"
+   ],
+   [
+    "A-455-0003",
+    "2021",
+    "MTRO000.0ABL"
+   ],
+   [
+    "A-544-0001",
+    "2025",
+    "SREV00000L48"
+   ],
+   [
+    "A-348-0042",
+    "2025",
+    "SCLB00000005"
+   ],
+   [
+    "A-016-0475",
+    "2021",
+    "MTKXVOO.OAZA"
+   ],
+   [
+    "A-374-0104",
+    "2027",
+    "VTSLT00.0L3C"
+   ],
+   [
+    "A-254-0449",
+    "2021",
+    "MHYXV00.OK31"
+   ],
+   [
+    "A-455-0004",
+    "2021",
+    "MTRO000.0XR1"
+   ],
+   [
+    "A-346-0026",
+    "2020",
+    "LCPCOOO.OSRA"
+   ],
+   [
+    "A-254-0454",
+    "2021",
+    "MHYXVOO.OR41"
+   ],
+   [
+    "A-478-0001",
+    "2021",
+    "MAYR000.04VA"
+   ]
+  ],
+  "vehicle_model_rows_total": 58,
+  "with_any_test_group": 30
+ },
+ "carb_ldv_summary": {
+  "ftp_category_top": [
+   [
+    "LEV3 SULEV30",
+    376
+   ],
+   [
+    "LEV3 ULEV70",
+    224
+   ],
+   [
+    "LEV4 SULEV30",
+    208
+   ],
+   [
+    "LEV3 ULEV50",
+    138
+   ],
+   [
+    "LEV4 ULEV70",
+    115
+   ],
+   [
+    "Alternative Pathway",
+    109
+   ],
+   [
+    "LEV3 ULEV125",
+    101
+   ],
+   [
+    "LEV4 ULEV50",
+    89
+   ],
+   [
+    "LEV4 ULEV125",
+    57
+   ],
+   [
+    "LEV3 SULEV170",
+    26
+   ]
+  ],
+  "manufacturers_non_zev": 92,
+  "non_zev_distinct_eo": 9124,
+  "non_zev_distinct_test_groups": 7859,
+  "non_zev_test_group_rows": 9124,
+  "revised_line": "Revised: December 14, 2026",
+  "sheets": [
+   "Test Groups - No ZEV",
+   "Test Groups - ZEV",
+   "FTP Cert Levels",
+   "SFTP Cert Levels",
+   "Evap Families",
+   "Evap Fuel Cert Levels",
+   "Evap Vehicle Cert Levels",
+   "Vehicle Models - No ZEV",
+   "Vehicle Models - ZEV"
+  ],
+  "signed_date_range": [
+   "2000-11-30",
+   "2026-12-08"
+  ],
+  "signed_since_2026_11_01": 52,
+  "vehicle_model_rows_non_zev": 22599,
+  "years_non_zev": {
+   "2001": 32,
+   "2002": 324,
+   "2003": 376,
+   "2004": 393,
+   "2005": 409,
+   "2006": 383,
+   "2007": 377,
+   "2008": 383,
+   "2009": 399,
+   "2010": 368,
+   "2014": 6,
+   "2015": 62,
+   "2016": 503,
+   "2017": 505,
+   "2018": 512,
+   "2019": 565,
+   "2020": 541,
+   "2021": 483,
+   "2022": 461,
+   "2023": 436,
+   "2024": 424,
+   "2025": 437,
+   "2026": 408,
+   "2027": 337
+  },
+  "zev_rows": 1315,
+  "zev_rows_with_pdf_url": 1315
+ },
+ "eea_co2cars": {
+  "bytes": null,
+  "error": "HTTP 503",
+  "json": false,
+  "maintenance_page": false,
+  "url": "https://discodata.eea.europa.eu/sql?query=SELECT%20TOP%205%20*%20FROM%20%5BCO2Emission%5D.%5Blatest%5D.%5Bco2cars%5D"
+ },
+ "epa_hd_engines": {
+  "date_issued_range": [
+   "2015-11-18",
+   "2026-07-24"
+  ],
+  "distinct_certificates": 708,
+  "distinct_engine_families": 708,
+  "fuel_types": [
+   [
+    "7-15 ppm ultra low sulfur diesel",
+    368
+   ],
+   [
+    "Compressed Natural Gas",
+    87
+   ],
+   [
+    "Gasoline",
+    84
+   ],
+   [
+    "Compressed Natural Gas, Liquefied Natural Gas",
+    62
+   ],
+   [
+    "Liquefied Petroleum Gas",
+    56
+   ],
+   [
+    "Gasoline, Liquefied Petroleum Gas",
+    21
+   ],
+   [
+    "Compressed Natural Gas, Gasoline",
+    16
+   ],
+   [
+    "Propane",
+    10
+   ]
+  ],
+  "model_years": {
+   "2015": 3,
+   "2016": 29,
+   "2017": 75,
+   "2018": 61,
+   "2019": 61,
+   "2020": 56,
+   "2021": 64,
+   "2022": 72,
+   "2023": 64,
+   "2024": 76,
+   "2025": 75,
+   "2026": 66,
+   "2027": 6
+  },
+  "rows": 7910
+ },
+ "epa_ld_models": {
+  "carlines": 5009,
+  "certificate_equals_testgroup_plus_suffix": 27501,
+  "columns": [
+   "Model Year",
+   "Manufacturer Name",
+   "Manufacturer Code",
+   "Certified Engine Family/Testgroup",
+   "Certified Evaporative Family",
+   "Division",
+   "Carline",
+   "Certificate Number",
+   "Exhaust Standard",
+   "Evap Standard"
+  ],
+  "distinct_certificate_numbers": 9593,
+  "distinct_test_groups": 7209,
+  "exhaust_standard_california_rows": 2925,
+  "exhaust_standard_federal_rows": 26851,
+  "exhaust_standard_top": [
+   [
+    "Federal Tier 2 Bin 5",
+    3319
+   ],
+   [
+    "Federal Tier 3 Bin 70",
+    3290
+   ],
+   [
+    "Federal Tier 3 Bin 125",
+    3178
+   ],
+   [
+    "Federal Tier 3 Bin 30",
+    2920
+   ],
+   [
+    "Federal Tier 3 HD Class 2b Bin 200",
+    1580
+   ],
+   [
+    "Federal Tier 3 Bin 50",
+    1457
+   ],
+   [
+    "Federal Tier 2 Bin 4",
+    1143
+   ],
+   [
+    "Federal Tier 3 HD Class 3 Bin 270",
+    1004
+   ],
+   [
+    "Federal Tier 2 Bin 8",
+    743
+   ],
+   [
+    "Federal Tier 3 HD Class 2b Bin 250",
+    722
+   ],
+   [
+    "Federal Tier 3 Bin 0, ZEV",
+    676
+   ],
+   [
+    "Federal Tier 3 Bin 0",
+    627
+   ]
+  ],
+  "manufacturers": 106,
+  "model_years": {
+   "2014": 2045,
+   "2015": 2036,
+   "2016": 2268,
+   "2017": 2382,
+   "2018": 2391,
+   "2019": 2258,
+   "2020": 2042,
+   "2021": 1844,
+   "2022": 1965,
+   "2023": 1903,
+   "2024": 1817,
+   "2025": 1911,
+   "2026": 1804,
+   "2027": 835
+  },
+  "rows": 27501,
+  "testgroup_regex_valid": 7145
+ },
+ "epa_page": {
+  "xlsx_links": 21,
+  "zip_links": 5
+ },
+ "fetched": {
+  "carb_cihd_eo_summary.xlsx": {
+   "bytes": 3904732,
+   "sha256": "76979012710bcf6cb7dbdcca738704d8f41f3e8a181761b7587572a61a62d117",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Summaries/CIHD_EO_Summary.xlsx"
+  },
+  "carb_eo_A-003-0789.pdf": {
+   "bytes": 219784,
+   "sha256": "e0378209bf030af89f5ac02544545710926fa22e333878d32464572dc3f062d2",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2023/pc-ldt-mdv_pc_a-3-789__sdt--20221024.pdf"
+  },
+  "carb_eo_A-003-0883.pdf": {
+   "bytes": 252504,
+   "sha256": "8bf031fe7a0c2f41f2453ad14325481454b0c491b210cb7964afb64acac31ee5",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/mercedes_mdv_a-003-0883_smbxd00.0ed2.pdf"
+  },
+  "carb_eo_A-008-0628.pdf": {
+   "bytes": 237406,
+   "sha256": "f76c817891d21b167758aa6afcb6394d80db1194c4fa8d14c5eaf89f5b232d61",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/bmw_pc_a-008-0628_sbmxv00.0g2s.pdf"
+  },
+  "carb_eo_A-009-1707.pdf": {
+   "bytes": 130527,
+   "sha256": "822d362bb05be57ae5a2000685510bdcf6484e5fb7435eb815c3b2bfcfb4efe7",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2026/fca_pc_a-009-1707_tcrxv00.0512.pdf"
+  },
+  "carb_eo_A-010-2373.pdf": {
+   "bytes": 243734,
+   "sha256": "789bd508a919c5b9e928b577a39740e4c6ea42ba6a00a8ef81f52985ecbd3a2d",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2022/pc-ldt-mdv_pc_a-10-2373__sdt--20211012.pdf"
+  },
+  "carb_eo_A-014-1275-1.pdf": {
+   "bytes": 886081,
+   "sha256": "712bfd2049f38da62b843e6604bb486c3e9871a3a779676c6e02b6f476bb8e2a",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2026/toyota_pc_a-014-1275-1_ttyxv00.0d11.pdf"
+  },
+  "carb_eo_A-015-0963.pdf": {
+   "bytes": 222662,
+   "sha256": "680742274fa3a556253d1a8f17ba6c34380bbeedc10fa2496f586afc6629559a",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2024/pc-ldt-mdv_pc_a-15-963__sdt--20230724.pdf"
+  },
+  "carb_eo_A-016-0475.pdf": {
+   "bytes": 2725552,
+   "sha256": "2f5dd916f2ce1565dc4d5d43e38f1a93ded9338b6cd30526fc4de4e04b9a37c6",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-16-475__sdt--20210107.pdf"
+  },
+  "carb_eo_A-019-0287-1.pdf": {
+   "bytes": 554396,
+   "sha256": "5b7d81d515c0339d66cd411875a0f2d9822bf12d868073f19944d39398f9b8c2",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-19-287-1__sdt--20210311.pdf"
+  },
+  "carb_eo_A-078-0085.pdf": {
+   "bytes": 224269,
+   "sha256": "388b5be5be40a0cfc1f0ef581357234bf34232455c68091c410aac856047d67b",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2024/pc-ldt-mdv_pc_a-78-85__sdt--20240320.pdf"
+  },
+  "carb_eo_A-254-0449.pdf": {
+   "bytes": 1924757,
+   "sha256": "b8068d7ba09e59891b8536bc9a9f6c3a1741a47e7cb242ac29ffa4816ca2d701",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-254-449__sdt--20200525.pdf"
+  },
+  "carb_eo_A-254-0454.pdf": {
+   "bytes": 821269,
+   "sha256": "9ae436721e069c0f85021c740118e179a5dead7384fdb38249f9d74101a4196b",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-254-454__sdt--20200629.pdf"
+  },
+  "carb_eo_A-254-0721.pdf": {
+   "bytes": 105778,
+   "sha256": "9b87cd1013296f0d34d24954376319fdf43d221af9edb08a10b7f98e2a330d1a",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2027/hyundai_ldt_a-254-0721_vhyxt00.0402.pdf"
+  },
+  "carb_eo_A-346-0026.pdf": {
+   "bytes": 1236465,
+   "sha256": "5bb0179c1e44defcd02d5f7213f3e4c1c6f2b55fdd8a77138e72f1e1cf11a1b0",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2020/pc-ldt-mdv_ldt_a-346-26__sdt--20190613.pdf"
+  },
+  "carb_eo_A-348-0023.pdf": {
+   "bytes": 1642241,
+   "sha256": "2f6082c2884739df7f5a6e1dc1d07dc6feef61e0e366010fb9d8891271382584",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2020/pc-ldt-mdv_pc_a-348-23__sdt--20190703.pdf"
+  },
+  "carb_eo_A-348-0042.pdf": {
+   "bytes": 261093,
+   "sha256": "032acf1f499ec65c3340a8ec34285871347a1cb08be256fde9a7408b523583f6",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/clubcar_pc_a-348-0042_sclb00000005.pdf"
+  },
+  "carb_eo_A-374-0035.pdf": {
+   "bytes": 2806855,
+   "sha256": "1f724f7b8a79c8eaca24b8b83421b3e229bb0baecd31554cd158d85925b98c2a",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-374-35__sdt--20200922.pdf"
+  },
+  "carb_eo_A-374-0060-1.pdf": {
+   "bytes": 224491,
+   "sha256": "444ab2ae458c01b0879608f7f7c2a2fc989e881eaa1f9af0f9cb71b0b6fdeb91",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2024/tesla_mdv_a-374-0060-1_rtsld00.0l3c.pdf"
+  },
+  "carb_eo_A-374-0080.pdf": {
+   "bytes": 243158,
+   "sha256": "61c175794965fd96b95833eff393f8b8024142373cd5905c0919ea2aa3a21a9d",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/tesla_mdv_a-374-0080_stsld00.0l2c.pdf"
+  },
+  "carb_eo_A-374-0104.pdf": {
+   "bytes": 161338,
+   "sha256": "6c41cc1626010c8c4f79c5a0fe291a615eaecfec50094419ab5b8639a16906fc",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2027/tesla_mdv_a-374-0104_vtslt00.0l3c.pdf"
+  },
+  "carb_eo_A-455-0003.pdf": {
+   "bytes": 245893,
+   "sha256": "580ab76668fdf226f16c4dde03e4cd12f2b462e0cf38d8f85d18c1031d0d8afd",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_ldt_a-455-3__sdt--20210728.pdf"
+  },
+  "carb_eo_A-455-0004.pdf": {
+   "bytes": 246880,
+   "sha256": "9278cd4028847ef27cfdef5c9715df972c19b38e4ecffdacde09a421845b5fbc",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_ldt_a-455-4__sdt--20210728.pdf"
+  },
+  "carb_eo_A-478-0001.pdf": {
+   "bytes": 252101,
+   "sha256": "20f668d4171896d914dc556267cd8be7de78ae5ec594a094921df95fa107714b",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2021/pc-ldt-mdv_pc_a-478-1__sdt--20210713.pdf"
+  },
+  "carb_eo_A-480-0003.pdf": {
+   "bytes": 220867,
+   "sha256": "536daf9a6a59bc4ede165a48e38bb858a116776bde5e27271f3c46c5c520a0eb",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2023/pc-ldt-mdv_mdv_a-480-3__sdt--20221216.pdf"
+  },
+  "carb_eo_A-480-0020.pdf": {
+   "bytes": 93377,
+   "sha256": "08c207364cc0cae891e721979006d9d06038e538640edd68a31fe5e373d26753",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2026/rivian_mdpv_a-480-0020_trivt00.01l2.pdf"
+  },
+  "carb_eo_A-481-0014.pdf": {
+   "bytes": 105726,
+   "sha256": "6b0cce150d10599907d075d4360e4fb0a8cd6398a01327b00bbf3d48af44fe4b",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2027/lucid_pc-ldt_a-481-0014_vlmuj00.0gl2.pdf"
+  },
+  "carb_eo_A-496-0003.pdf": {
+   "bytes": 177211,
+   "sha256": "769eaf8f376a930322b1240dd31e3b543a25f5a2e3365104268ef473ca0e9812",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/automobili%20pininfarina_pc_a-496-0003_sapfv00.0pf0.pdf"
+  },
+  "carb_eo_A-508-0002.pdf": {
+   "bytes": 209480,
+   "sha256": "022af02a39bfcd45b5b9be4408c8bc33cf784fb06a4abe9bbd62f0165c3626a3",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2023/pc-ldt-mdv_ldt_a-508-2__sdt--20230411.pdf"
+  },
+  "carb_eo_A-514-0004-1.pdf": {
+   "bytes": 268709,
+   "sha256": "493c73453d1a4b8c490889ad56f7f421130e215fbf05120be51ff9ee7977262c",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/oshkosh_mdv_a-514-0004-1_soshd00.0ngz.pdf"
+  },
+  "carb_eo_A-544-0001.pdf": {
+   "bytes": 197567,
+   "sha256": "ed7d3152d6969c74fb65ff6a8d18378ff74a87d945257e71870b80206b70a068",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/2025/roam_ldt_a-544-0001_srev00000l48.pdf"
+  },
+  "carb_ldv_eo_summary.xlsx": {
+   "bytes": 15382020,
+   "sha256": "e80e4fffc342ef5e596cbd7766cedc3ef2489e5cbc02321a8376af8c69de6b84",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Summaries/LDV_EO_Summary.xlsx"
+  },
+  "epa_hd_engines.xlsx": {
+   "bytes": 23943672,
+   "sha256": "76dbb12a8be4dd4a3869e8b7a329415a52fd2b6cc685875615458de6c0dba32c",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/heavy-duty-gas-and-diesel-engines-2015-present.xlsx"
+  },
+  "epa_ld_models.xlsx": {
+   "bytes": 1408474,
+   "sha256": "62b62da133daa914a3af0b403d0c73451d40301becc98c10714cb0ff6def957d",
+   "url": "https://www.epa.gov/system/files/documents/2026-03/light-duty-vehicle-models-2014-present.xlsx"
+  },
+  "epa_page.html": {
+   "bytes": 70711,
+   "sha256": "12a712b5374c12b9cdb945e659fc88588437a585a8878a2ea9d179fd8c5fb651",
+   "url": "https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification-data-vehicles-engines-and-equipment"
+  },
+  "terms_carb.html": {
+   "bytes": 84029,
+   "sha256": "1137d72b21b81217c8eae501763b11602ad82f099b3e9428a23ce9a4179d5500",
+   "url": "https://ww2.arb.ca.gov/privacy-conditions-use"
+  },
+  "terms_eea.html": {
+   "bytes": 742393,
+   "sha256": "84607627eb93589f668cb5c7e6a6df5270865d56cbb8620c38b4475ded8b1d2f",
+   "url": "https://www.eea.europa.eu/en/legal-notice"
+  },
+  "terms_epa_edg.html": {
+   "bytes": 10968,
+   "sha256": "deff40a15da6593a56f4c3bf4a975b1430c809635d382da95cb9dbd3da4ef052",
+   "url": "https://edg.epa.gov/EPA_Data_License.html"
+  }
+ },
+ "fueleconomy": {
+  "fe_emissions.zip": {
+   "error": "HTTP 503",
+   "url": "https://www.fueleconomy.gov/feg/epadata/emissions.csv.zip"
+  },
+  "fe_vehicles.zip": {
+   "error": "HTTP 503",
+   "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+  }
+ },
+ "join_carb_onhd_to_epa_hd": {
+  "by_year": {
+   "2015": "0/124",
+   "2016": "30/101",
+   "2017": "93/102",
+   "2018": "60/63",
+   "2019": "71/74",
+   "2020": "64/66",
+   "2021": "82/82",
+   "2022": "80/80",
+   "2023": "68/69",
+   "2024": "63/63",
+   "2025": "45/45",
+   "2026": "55/56",
+   "2027": "4/12"
+  },
+  "carb_after_epa": 635,
+  "carb_before_epa": 66,
+  "carb_engine_families_my2015_2027": 937,
+  "carb_signed_minus_epa_issued_days_median": 28.0,
+  "manufacturer_examples": [
+   [
+    "2017",
+    "ENCORE TEC LLC",
+    "HEL3E06.8BW6",
+    "A-436-0002",
+    "HEL3E06.8BW6-002"
+   ],
+   [
+    "2021",
+    "POWER SOLUTIONS INTERNATIONAL, INC.",
+    "MPSIE08.8LN1",
+    "A-415-0030",
+    "MPSIE08.8LN1-003"
+   ],
+   [
+    "2017",
+    "NAVISTAR, INC.",
+    "HNVXH05700SA",
+    "A-004-0451",
+    "HNVXH05700SA-002"
+   ],
+   [
+    "2018",
+    "CUMMINS INC.",
+    "JCEXH0540LAT",
+    "A-021-0686-2",
+    "JCEXH0540LAT-015"
+   ],
+   [
+    "2018",
+    "AGILITY POWERTRAIN SYSTEMS, LLC",
+    "JAGIE06.0584",
+    "A-452-0001",
+    "JAGIE06.0584-003"
+   ],
+   [
+    "2022",
+    "FORD MOTOR COMPANY",
+    "NFMXH06.7P5C",
+    "A-010-2344",
+    "NFMXH06.7P5C-004-R01"
+   ],
+   [
+    "2018",
+    "VOLVO GROUP TRUCKS TECHNOLOGY",
+    "JVPTH10.8G01",
+    "A-242-0114",
+    "JVPTH10.8G01-002"
+   ],
+   [
+    "2024",
+    "GENERAL MOTORS LLC.",
+    "RGMXE06.6002",
+    "A-006-2411",
+    "RGMXE06.6002-003"
+   ],
+   [
+    "2016",
+    "GREENKRAFT, INC.",
+    "GGKTE08.0GM8",
+    "A-398-0020",
+    "GGKTE08.0GM8-003"
+   ],
+   [
+    "2017",
+    "POWER SOLUTIONS INTERNATIONAL, INC.",
+    "HPSIE06.0CNG",
+    "A-415-0009",
+    "HPSIE06.0CNG-002"
+   ]
+  ],
+  "matched": 715,
+  "same_day": 9
+ },
+ "join_carb_summary_to_epa_ld": {
+  "non_zev": {
+   "by_year": {
+    "2014": "6/6",
+    "2015": "58/58",
+    "2016": "423/426",
+    "2017": "429/429",
+    "2018": "447/447",
+    "2019": "463/463",
+    "2020": "439/439",
+    "2021": "394/394",
+    "2022": "397/397",
+    "2023": "384/384",
+    "2024": "360/361",
+    "2025": "365/366",
+    "2026": "354/357",
+    "2027": "198/309"
+   },
+   "matched": 4717,
+   "matched_same_model_year": 4717,
+   "pairs": 4836
+  },
+  "zev": {
+   "by_year": {
+    "2014": "2/3",
+    "2015": "8/11",
+    "2016": "17/31",
+    "2017": "20/34",
+    "2018": "18/36",
+    "2019": "23/38",
+    "2020": "23/36",
+    "2021": "33/51",
+    "2022": "62/85",
+    "2023": "100/124",
+    "2024": "124/150",
+    "2025": "141/171",
+    "2026": "154/190",
+    "2027": "81/140"
+   },
+   "matched": 806,
+   "matched_same_model_year": 806,
+   "pairs": 1100
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 38,
+  "made_this_run": 4,
+  "source_bodies": 38
+ },
+ "run_date": "2026-12-19",
+ "terms": [
+  {
+   "bytes": 10968,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain and is not subject to domestic copyright protection under 17 U.S.C.": true
+   },
+   "url": "https://edg.epa.gov/EPA_Data_License.html"
+  },
+  {
+   "bytes": 84029,
+   "http_status": 200,
+   "keyword_sentences": [
+    "The contents of the CARBIS do not necessarily reflect the views and policies of CARB, nor does any mention of trade names or commercial products constitute endorsement or recommendation of use.",
+    "If the external website is a commercial site, the site owner is either an active partner in one of CARB's programs, or supplies information or products that support the principles of CARB.",
+    "Confidential and Copyright Information Pursuant to the Electronic Communications Privacy Act of 1986 (18 U.S.C.",
+    "CARB may also make use of copyrighted data (e.g., photographs) on our website which may require additional permissions prior to your use.",
+    "CalEPA CalRecycle DPR DTSC OEHHA SWRCB Copyright © 2026 State of California"
+   ],
+   "quotes": {
+    "CARB shall not be responsible for any errors or omission in the content of CARBIS and reserves the right to make changes without notice.": true,
+    "The contents of the CARBIS do not necessarily reflect the views and policies of CARB, nor does any mention of trade names or commercial products constitute endorsement or recommendation of use.": true
+   },
+   "url": "https://ww2.arb.ca.gov/privacy-conditions-use"
+  },
+  {
+   "http_status": 503,
+   "url": "https://www.fueleconomy.gov/feg/privacy.shtml"
+  },
+  {
+   "bytes": 742393,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Copyright notice Unless otherwise indicated, the European Environment Agency (EEA) is the owner of copyrights and database rights in this website and its contents, and EEA materials are published under the CC-BY license .",
+    "Information, documents and material available on this website and for which the EEA holds the rights of use are public and may be re-used without prior permission, free of charge, for commercial or non-commercial purposes, provided that the EEA is always acknowledged as the original source of the material and that the original meaning or message of the content is not distorted.",
+    "The re-use of the content on the EEA website covers the reproduction, adaptation and/or distribution, irrespective of the means and/or the format used.",
+    "The re-use of certain data may be subject to different conditions, and if so the item concerned is accompanied by a copyright mark or other mention of the specific conditions relating to it.",
+    "The EEA re-use policy follows: Directive 2003/98/EC of the European Parliament and the Council on the re-use of public sector information throughout the European Union.",
+    "Commission Decision of 12 December 2011 on re-use of Commission documents."
+   ],
+   "quotes": {
+    "Information, documents and material available on this website and for which the EEA holds the rights of use are public and may be re-used without prior permission, free of charge, for commercial or non-commercial purposes, provided that the EEA is always acknowledged as the original source of the material and that the original meaning or message of the content is not distorted.": true
+   },
+   "url": "https://www.eea.europa.eu/en/legal-notice"
+  }
+ ]
+}

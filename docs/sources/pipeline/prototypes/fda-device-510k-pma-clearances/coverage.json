@@ -1,0 +1,363 @@
+{
+  "key": "fda-device-510k-pma-clearances",
+  "parser_version": "device-clearance-structuring@1",
+  "package": "packages/device-clearance-structuring",
+  "golden_tests": [
+    "packages/device-clearance-structuring/test/openfda.test.ts",
+    "packages/device-clearance-structuring/test/summary-text.test.ts"
+  ],
+  "runner": "tooling/prototypes/fda-device-510k-pma-clearances.ts",
+  "command": "pnpm exec tsx tooling/prototypes/fda-device-510k-pma-clearances.ts <extracted>/fda-device-510k-pma-clearances docs/sources/pipeline/prototypes/fda-device-510k-pma-clearances/coverage.json --pdfs=<round-inputs>/fda-device-510k-pma-clearances/summary-pdfs --sample=30 --handcheck=docs/sources/pipeline/prototypes/fda-device-510k-pma-clearances/handcheck.json (snapshot restored from the archive below, manifest verified; 241,400 records: classification 7,105, 510(k)/De Novo 176,747, PMA 57,548; summary-text parser over the 30 summary PDFs of the 2026-12-03 round archive; about 35 s)",
+  "snapshot": {
+    "source": "https://api.fda.gov/download.json",
+    "retrieved": "2026-11-29",
+    "records": 241400,
+    "archives": [
+      {
+        "bucket": "data-foundry-raw-artifacts",
+        "key": "research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-11-29/snapshot.tar.gz",
+        "bytes": 275958353,
+        "sha256": "9e98ae7e0d8bdc9844956f8dd431c080b233123a06b264ff7b9e53ff80817f37"
+      },
+      {
+        "bucket": "data-foundry-raw-artifacts",
+        "key": "research/pipeline/snapshots/fda-device-510k-pma-clearances/2026-12-03/round-inputs.tar.gz",
+        "bytes": 307892569,
+        "sha256": "f5a20d4862d3a3f995dee73a4311e1f7978366f0abe60520e1fa852c0c53d62d"
+      }
+    ]
+  },
+  "errors": 0,
+  "fields": {
+    "classification.product_code": {
+      "hits": 7105,
+      "of": 7105
+    },
+    "classification.device_class": {
+      "hits": 7105,
+      "of": 7105
+    },
+    "classification.regulation_number": {
+      "hits": 6204,
+      "of": 7105
+    },
+    "classification.medical_specialty": {
+      "hits": 6204,
+      "of": 7105
+    },
+    "classification.review_panel": {
+      "hits": 6891,
+      "of": 7105
+    },
+    "classification.submission_type_id": {
+      "hits": 6891,
+      "of": 7105
+    },
+    "classification.implant_flag": {
+      "hits": 6891,
+      "of": 7105
+    },
+    "classification.implant": {
+      "hits": 704,
+      "of": 7105
+    },
+    "classification.life_sustaining": {
+      "hits": 226,
+      "of": 7105
+    },
+    "classification.definition": {
+      "hits": 2618,
+      "of": 7105
+    },
+    "k510.k_number": {
+      "hits": 176747,
+      "of": 176747
+    },
+    "k510.de_novo": {
+      "hits": 495,
+      "of": 176747
+    },
+    "k510.review_type": {
+      "hits": 176747,
+      "of": 176747
+    },
+    "k510.decision_normalized": {
+      "hits": 176747,
+      "of": 176747
+    },
+    "k510.decision_qualifier_published": {
+      "hits": 174816,
+      "of": 176747
+    },
+    "k510.decision_date": {
+      "hits": 176747,
+      "of": 176747
+    },
+    "k510.date_received": {
+      "hits": 176747,
+      "of": 176747
+    },
+    "k510.number_year_matches_received": {
+      "hits": 176692,
+      "of": 176747
+    },
+    "k510.product_code": {
+      "hits": 175302,
+      "of": 176747
+    },
+    "k510.product_code_resolves_to_classification": {
+      "hits": 175100,
+      "of": 176747
+    },
+    "k510.device_class": {
+      "hits": 175100,
+      "of": 176747
+    },
+    "k510.regulation_number": {
+      "hits": 171956,
+      "of": 176747
+    },
+    "k510.medical_specialty": {
+      "hits": 171956,
+      "of": 176747
+    },
+    "k510.review_panel": {
+      "hits": 175100,
+      "of": 176747
+    },
+    "k510.advisory_committee": {
+      "hits": 172047,
+      "of": 176747
+    },
+    "k510.review_advisory_committee": {
+      "hits": 176747,
+      "of": 176747
+    },
+    "k510.third_party_review": {
+      "hits": 3487,
+      "of": 176747
+    },
+    "k510.expedited_review": {
+      "hits": 28,
+      "of": 176747
+    },
+    "k510.summary": {
+      "hits": 94352,
+      "of": 176747
+    },
+    "k510.statement": {
+      "hits": 26000,
+      "of": 176747
+    },
+    "k510.summary_pdf_url": {
+      "hits": 70557,
+      "of": 176747
+    },
+    "k510.device_class_equals_openfda_enrichment": {
+      "hits": 175100,
+      "of": 175100
+    },
+    "k510.regulation_number_equals_openfda_enrichment": {
+      "hits": 171956,
+      "of": 171956
+    },
+    "pma.pma_number": {
+      "hits": 57548,
+      "of": 57548
+    },
+    "pma.supplement": {
+      "hits": 56064,
+      "of": 57548
+    },
+    "pma.supplement_type": {
+      "hits": 54179,
+      "of": 57548
+    },
+    "pma.supplement_reason": {
+      "hits": 53078,
+      "of": 57548
+    },
+    "pma.decision_family_known": {
+      "hits": 56773,
+      "of": 57548
+    },
+    "pma.decision_date": {
+      "hits": 57548,
+      "of": 57548
+    },
+    "pma.expedited_review": {
+      "hits": 158,
+      "of": 57548
+    },
+    "pma.advisory_committee": {
+      "hits": 57548,
+      "of": 57548
+    },
+    "pma.product_code": {
+      "hits": 56777,
+      "of": 57548
+    },
+    "pma.product_code_resolves_to_classification": {
+      "hits": 56752,
+      "of": 57548
+    },
+    "pma.device_class": {
+      "hits": 56752,
+      "of": 57548
+    },
+    "pma.regulation_number": {
+      "hits": 16487,
+      "of": 57548
+    },
+    "pma.trade_name": {
+      "hits": 57548,
+      "of": 57548
+    },
+    "pma.docket_number": {
+      "hits": 1788,
+      "of": 57548
+    },
+    "pma.fed_reg_notice_date": {
+      "hits": 1781,
+      "of": 57548
+    },
+    "pma.ao_statement": {
+      "hits": 50862,
+      "of": 57548
+    },
+    "pma.ao_categories": {
+      "hits": 41919,
+      "of": 57548
+    },
+    "pma.ao_indication": {
+      "hits": 2520,
+      "of": 57548
+    },
+    "pma.original_with_ao_indication": {
+      "hits": 864,
+      "of": 57548
+    },
+    "pma.ao_list_items": {
+      "hits": 939,
+      "of": 57548
+    },
+    "pma.ao_cited_pma_numbers": {
+      "hits": 315,
+      "of": 57548
+    },
+    "pma.ao_cited_k_numbers": {
+      "hits": 13,
+      "of": 57548
+    },
+    "pma.device_class_equals_openfda_enrichment": {
+      "hits": 56752,
+      "of": 56752
+    },
+    "pma.supplement_parent_has_original_record": {
+      "hits": 53598,
+      "of": 56064
+    },
+    "summary_pdf.text_extracted": {
+      "hits": 30,
+      "of": 30
+    },
+    "summary_pdf.own_number": {
+      "hits": 30,
+      "of": 30
+    },
+    "summary_pdf.letter_header": {
+      "hits": 30,
+      "of": 30
+    },
+    "summary_pdf.letter_product_codes": {
+      "hits": 30,
+      "of": 30
+    },
+    "summary_pdf.letter_product_code_equals_record": {
+      "hits": 28,
+      "of": 30
+    },
+    "summary_pdf.letter_regulation_number": {
+      "hits": 30,
+      "of": 30
+    },
+    "summary_pdf.record_product_code_found": {
+      "hits": 29,
+      "of": 30
+    },
+    "summary_pdf.indications_for_use": {
+      "hits": 29,
+      "of": 30
+    },
+    "summary_pdf.indications_from_form_3881": {
+      "hits": 23,
+      "of": 30
+    },
+    "summary_pdf.predicate_numbers": {
+      "hits": 28,
+      "of": 30
+    },
+    "summary_pdf.primary_predicate": {
+      "hits": 5,
+      "of": 30
+    },
+    "summary_pdf.reference_numbers": {
+      "hits": 9,
+      "of": 30
+    },
+    "summary_pdf.classification_regulation_numbers": {
+      "hits": 30,
+      "of": 30
+    },
+    "summary_pdf.predicate_numbers_resolve_to_archived_510k": {
+      "hits": 77,
+      "of": 78
+    },
+    "summary_pdf.predicate_numbers_decided_earlier": {
+      "hits": 77,
+      "of": 78
+    }
+  },
+  "precision": {
+    "k510_record_fields": {
+      "correct": 20,
+      "checked": 20,
+      "method": "The 20 random 510(k)/De Novo records of handcheck.json (mulberry32 seed 20261213, two thirds of --sample=30): review type, decision code and qualifier, dates and review days, product-code resolution to device class, regulation, specialty and panel, committees, flags, summary type and PDF URL compared field by field with the archived record and the archived classification row."
+    },
+    "pma_record_fields": {
+      "correct": 10,
+      "checked": 10,
+      "method": "The 10 random PMA records of handcheck.json (same seed, one third of --sample=30): record id, supplement sequence, type and reason, decision family, review days and device class compared with the archived record."
+    },
+    "ao_category_tags": {
+      "correct": 34,
+      "checked": 38,
+      "method": "Every change-category tag of 30 approval-order statements read by the scout: the 10 PMA records of the random sample (15 tags, all correct) and 20 more statements drawn with mulberry32 seed 20261214 (23 tags, 19 correct: 3 design and 1 distribution tags are extra). 5 of the 30 statements get no category although they describe a change; handcheck.json."
+    },
+    "summary_letter_header": {
+      "correct": 30,
+      "checked": 30,
+      "method": "Product codes, regulation number and class of the decision-letter header of all 30 summary PDFs of the 2026-12-03 round archive, read against the PDF text."
+    },
+    "summary_indications_for_use": {
+      "correct": 27,
+      "checked": 29,
+      "method": "The 29 summary PDFs that carry an Indications for Use statement (K242390 holds only the decision letter and correctly yields none): 27 complete, 2 partial (K151681 reads only the first page of a two-page form; K223415 stops before a drug table). Read against the PDF text."
+    },
+    "summary_predicate_numbers": {
+      "correct": 77,
+      "checked": 78,
+      "method": "All 78 predicate K-numbers read from the 30 summary PDFs, checked against each summary's predicate section: 77 correct (K242394 also took K190866, a separately cleared console software mentioned in prose). No printed predicate number was missed; K152273 names pre-amendment predicates without numbers."
+    },
+    "summary_reference_numbers": {
+      "correct": 18,
+      "checked": 19,
+      "method": "All 19 reference-device numbers read from the 30 summary PDFs: 18 correct (K260852 K213693 is cited under \"Reference standard\")."
+    },
+    "summary_primary_predicate": {
+      "correct": 5,
+      "checked": 5,
+      "method": "All 5 primary predicates read (K162127, K162800, K171909, K180056, K203150), checked against the summary text."
+    }
+  }
+}

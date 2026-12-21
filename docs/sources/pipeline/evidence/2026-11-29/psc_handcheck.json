@@ -1,0 +1,153 @@
+{
+ "checked_on": "2026-11-29",
+ "method": "20 four-character codes of the USAspending PSC tree found in the GSA PSC Manual, drawn by psc_measure.py (seed 20261129); the USAspending description was read against the manual's name for the code.",
+ "checked": 20,
+ "code_resolves": 20,
+ "same_category": 20,
+ "name_identical": 17,
+ "name_abbreviated_in_the_manual_row_read": 3,
+ "manual_row_has_an_end_date": 6,
+ "note": "All 20 name the same product or service. For 2930, 8120 and 3432 the last manual row carries an older, abbreviated name and an end date; another row of the same code carries the current name (the script found an equal name for all 3,408 codes). 6 of the 20 codes are ended in the manual and still in the USAspending tree, which keeps codes used on past awards. End dates are spreadsheet serial numbers (40816 is 2011-09-30).",
+ "pairs": [
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "Aircraft Arresting Barriers.",
+   "manual_name": "AIRCRAFT LANDING EQUIPMENT",
+   "psc_code": "1710",
+   "usaspending_description": "AIRCRAFT LANDING EQUIPMENT"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "SOCIAL- RECREATIONAL",
+   "psc_code": "G003",
+   "usaspending_description": "SOCIAL- RECREATIONAL"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "PHOTO/MAP/PRINT/PUBLICATION- ARTS/GRAPHICS",
+   "psc_code": "T001",
+   "usaspending_description": "PHOTO/MAP/PRINT/PUBLICATION- ARTS/GRAPHICS"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "TRANSPORTATION R&D SERVICES; WATER TRANSPORTATION; EXPENSES FOR R&D FACILITIES AND MAJOR EQUIPMENT",
+   "psc_code": "AS35",
+   "usaspending_description": "TRANSPORTATION R&D SERVICES; WATER TRANSPORTATION; EXPENSES FOR R&D FACILITIES AND MAJOR EQUIPMENT"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "SOUPS AND BOUILLONS",
+   "psc_code": "8935",
+   "usaspending_description": "SOUPS AND BOUILLONS"
+  },
+  {
+   "manual_end_date": "40816.0",
+   "manual_includes_first_120_characters": "Cooling Pans; Radiators; Water Pumps; Water Hose Assemblies; Engine Coolant Filters; Components for all Engines except A",
+   "manual_name": "ENGINE COOLING SYS COMPS - NONAIR",
+   "psc_code": "2930",
+   "usaspending_description": "ENGINE COOLING SYSTEM COMPONENTS, NONAIRCRAFT"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "PURCHASE OF OTHER INDUSTRIAL BUILDINGS",
+   "psc_code": "E1EZ",
+   "usaspending_description": "PURCHASE OF OTHER INDUSTRIAL BUILDINGS"
+  },
+  {
+   "manual_end_date": "44133.0",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "R&D- OTHER TRANSPORTATION: PASSENGER SAFETY AND SECURITY (COMMERCIALIZED)",
+   "psc_code": "AT47",
+   "usaspending_description": "R&D- OTHER TRANSPORTATION: PASSENGER SAFETY AND SECURITY (COMMERCIALIZED)"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "LEASE/RENTAL OF AIRPORT TERMINALS",
+   "psc_code": "X1BE",
+   "usaspending_description": "LEASE/RENTAL OF AIRPORT TERMINALS"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "CONSTRUCTION OF OTHER UTILITIES",
+   "psc_code": "Y1NZ",
+   "usaspending_description": "CONSTRUCTION OF OTHER UTILITIES"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "REPAIR OR ALTERATION OF WATER SUPPLY FACILITIES",
+   "psc_code": "Z2NE",
+   "usaspending_description": "REPAIR OR ALTERATION OF WATER SUPPLY FACILITIES"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "Snuff; Cigarettes; Cigars.",
+   "manual_name": "TOBACCO PRODUCTS",
+   "psc_code": "8975",
+   "usaspending_description": "TOBACCO PRODUCTS"
+  },
+  {
+   "manual_end_date": "44133.0",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "R&D- DEFENSE SYSTEM: ELECTRONICS/COMMUNICATION EQUIPMENT (ADVANCED DEVELOPMENT)",
+   "psc_code": "AC63",
+   "usaspending_description": "R&D- DEFENSE SYSTEM: ELECTRONICS/COMMUNICATION EQUIPMENT (ADVANCED DEVELOPMENT)"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "Pulmonary medicine",
+   "manual_name": "MEDICAL- PULMONARY",
+   "psc_code": "Q521",
+   "usaspending_description": "MEDICAL- PULMONARY"
+  },
+  {
+   "manual_end_date": "40816.0",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "CRUISERS",
+   "psc_code": "1902",
+   "usaspending_description": "CRUISERS"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "Automatic Nonpowered Valves; Gate, Globe, Angle, Check, and Relief Valves; Cocks.",
+   "manual_name": "VALVES, NONPOWERED",
+   "psc_code": "4820",
+   "usaspending_description": "VALVES, NONPOWERED"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "Includes: Commercial Testing and Laboratory Services",
+   "manual_name": "INSPECTION- SUBSISTENCE",
+   "psc_code": "H389",
+   "usaspending_description": "INSPECTION- SUBSISTENCE"
+  },
+  {
+   "manual_end_date": "40816.0",
+   "manual_includes_first_120_characters": "filled gas cylinders and items related to gaseous and liquefied gaseous dispensing systems, both mobile and installed. A",
+   "manual_name": "GAS CYLINDERS",
+   "psc_code": "8120",
+   "usaspending_description": "COMMERCIAL AND INDUSTRIAL GAS CYLINDERS"
+  },
+  {
+   "manual_end_date": "40816.0",
+   "manual_includes_first_120_characters": "Electric Resistance Brazing Machines; Band Saw Brazers; Stored Energy Resistance Welding Machines.",
+   "manual_name": "ELECTRIC RESISTANCE WELDING EQ",
+   "psc_code": "3432",
+   "usaspending_description": "ELECTRIC RESISTANCE WELDING EQUIPMENT"
+  },
+  {
+   "manual_end_date": "",
+   "manual_includes_first_120_characters": "",
+   "manual_name": "NATURAL RESOURCES & ENVIRONMENT R&D SVCS; POLLUTION CONTROL & ABATEMENT; R&D FACILITIES & MAJ EQUIP",
+   "psc_code": "AH45",
+   "usaspending_description": "NATURAL RESOURCES & ENVIRONMENT R&D SVCS; POLLUTION CONTROL & ABATEMENT; R&D FACILITIES & MAJ EQUIP"
+  }
+ ]
+}

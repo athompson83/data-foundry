@@ -1,0 +1,563 @@
+{
+ "source": "https://data.medicaid.gov/api/1/datastore/query/<dataset id>/0/download?format=csv (CMS NADAC yearly tables 2013 to 2026 and First Time NADAC Rates)",
+ "snapshot": "research/pipeline/snapshots/drug-cost-cms-nadac/2026-11-29/snapshot.tar.gz (260,804,933 bytes, sha256 e17a81781dbae4586a5df2ed5589a7ce152d9317eec964bb00b89782c8821670)",
+ "note": "Rows copied verbatim (all fields, column order) from the archived CSVs; file_row is the 1-based data row (header excluded). Drug product and price data only; no personal data.",
+ "weekly": {
+  "g_ea_code1_2013": {
+   "file": "nadac-2013.csv",
+   "file_row": 1,
+   "values": [
+    "CAMILA TABLET",
+    "00555071558",
+    "0.62977",
+    "11/21/2013",
+    "EA",
+    "C/I",
+    "N",
+    "1",
+    "G",
+    "",
+    "",
+    "11/28/2013"
+   ]
+  },
+  "otc_gm_1_5_2013": {
+   "file": "nadac-2013.csv",
+   "file_row": 4,
+   "values": [
+    "CLOTRIMAZOLE 1% CREAM",
+    "00904782231",
+    "0.06213",
+    "11/21/2013",
+    "GM",
+    "C/I",
+    "Y",
+    "1, 5",
+    "G",
+    "",
+    "",
+    "11/28/2013"
+   ]
+  },
+  "g_ml_4_5_6_2013": {
+   "file": "nadac-2013.csv",
+   "file_row": 83,
+   "values": [
+    "MORPHINE 5 MG/ML VIAL",
+    "00641607325",
+    "1.01000",
+    "10/24/2013",
+    "ML",
+    "C/I",
+    "N",
+    "4, 5, 6",
+    "G",
+    "",
+    "",
+    "11/28/2013"
+   ]
+  },
+  "b_generic_midnight_2013": {
+   "file": "nadac-2013.csv",
+   "file_row": 112,
+   "values": [
+    "EXCEDRIN EXTRA STRENGTH GELCAP",
+    "00067627020",
+    "0.10391",
+    "11/21/2013",
+    "EA",
+    "C/I",
+    "Y",
+    "1, 6",
+    "B",
+    "0.04523",
+    "11/21/2013 12:00:00 AM",
+    "11/28/2013"
+   ]
+  },
+  "b_anda_with_generic": {
+   "file": "nadac-2013.csv",
+   "file_row": 673,
+   "values": [
+    "VICODIN ES 7.5-300 MG TABLET",
+    "00074304353",
+    "1.47060",
+    "11/21/2013",
+    "EA",
+    "C/I",
+    "N",
+    "1, 6",
+    "B-ANDA",
+    "1.36895",
+    "11/21/2013 12:00:00 AM",
+    "11/28/2013"
+   ]
+  },
+  "code_4_6_b": {
+   "file": "nadac-2013.csv",
+   "file_row": 857,
+   "values": [
+    "K-TAB ER 10 MEQ TABLET",
+    "00074780413",
+    "0.54194",
+    "09/19/2013",
+    "EA",
+    "C/I",
+    "N",
+    "4, 6",
+    "B",
+    "",
+    "",
+    "11/28/2013"
+   ]
+  },
+  "code_3_5_6": {
+   "file": "nadac-2013.csv",
+   "file_row": 3397,
+   "values": [
+    "GAVISCON LIQUID",
+    "00135009441",
+    "0.01650",
+    "11/01/2013",
+    "ML",
+    "C/I",
+    "Y",
+    "3, 5, 6",
+    "B",
+    "0.01048",
+    "11/21/2013 12:00:00 AM",
+    "11/28/2013"
+   ]
+  },
+  "b_generic_plain_date_2014": {
+   "file": "nadac-2014.csv",
+   "file_row": 116,
+   "values": [
+    "CARDIZEM CD 120 MG CAPSULE",
+    "64455079549",
+    "7.18162",
+    "12/03/2013",
+    "EA",
+    "C/I",
+    "N",
+    "4",
+    "B",
+    "0.35538",
+    "12/18/2013",
+    "01/01/2014"
+   ]
+  },
+  "double_space_description": {
+   "file": "nadac-2015.csv",
+   "file_row": 813726,
+   "values": [
+    "BUTALBITAL-ACETAMINOPHEN 50-325 MG  TAB",
+    "00603254021",
+    "1.22310",
+    "08/19/2015",
+    "EA",
+    "C/I",
+    "N",
+    "1",
+    "G",
+    "",
+    "",
+    "09/02/2015"
+   ]
+  },
+  "code_2_2016": {
+   "file": "nadac-2016.csv",
+   "file_row": 4,
+   "values": [
+    "EPZICOM TABLET",
+    "49702020613",
+    "37.94544",
+    "11/18/2015",
+    "EA",
+    "C/I",
+    "N",
+    "2",
+    "B",
+    "",
+    "",
+    "01/06/2016"
+   ]
+  },
+  "code_1.0_2017": {
+   "file": "nadac-2017.csv",
+   "file_row": 1020037,
+   "values": [
+    "EPCLUSA 400 MG-100 MG TABLET",
+    "61958220101",
+    "867.98362",
+    "09/07/2017",
+    "EA",
+    "C/I",
+    "N",
+    "1.0",
+    "B",
+    "",
+    "",
+    "10/18/2017"
+   ]
+  },
+  "code_2_5_6": {
+   "file": "nadac-2018.csv",
+   "file_row": 466,
+   "values": [
+    "SYSTANE 0.3-0.4% EYE DROPS",
+    "00065042930",
+    "0.47329",
+    "11/22/2017",
+    "ML",
+    "C/I",
+    "Y",
+    "2, 5, 6",
+    "B",
+    "",
+    "",
+    "01/03/2018"
+   ]
+  },
+  "code_3_2019": {
+   "file": "nadac-2019.csv",
+   "file_row": 701,
+   "values": [
+    "KOMBIGLYZE XR 5-1,000 MG TAB",
+    "00310614530",
+    "13.45044",
+    "01/01/2019",
+    "EA",
+    "C/I",
+    "N",
+    "3",
+    "B",
+    "",
+    "",
+    "01/02/2019"
+   ]
+  },
+  "b_anda_without_generic": {
+   "file": "nadac-2020.csv",
+   "file_row": 225,
+   "values": [
+    "THEO-24 ER 300 MG CAPSULE",
+    "52244030010",
+    "3.85108",
+    "11/20/2019",
+    "EA",
+    "C/I",
+    "N",
+    "4, 6",
+    "B-ANDA",
+    "",
+    "",
+    "01/01/2020"
+   ]
+  },
+  "b_no_generic_ml": {
+   "file": "nadac-2021.csv",
+   "file_row": 54,
+   "values": [
+    "INVEGA TRINZA 410 MG/1.315 ML",
+    "50458060701",
+    "3090.11950",
+    "09/23/2020",
+    "ML",
+    "C/I",
+    "N",
+    "4, 5",
+    "B",
+    "",
+    "",
+    "01/06/2021"
+   ]
+  },
+  "b_bio_first": {
+   "file": "nadac-2022.csv",
+   "file_row": 195403,
+   "values": [
+    "SEMGLEE (YFGN) 100 UNIT/ML PEN",
+    "49502025175",
+    "25.86415",
+    "02/23/2022",
+    "ML",
+    "C/I",
+    "N",
+    "1, 5",
+    "B-BIO",
+    "",
+    "",
+    "02/23/2022"
+   ]
+  },
+  "high_price_2025": {
+   "file": "nadac-2025.csv",
+   "file_row": 15140,
+   "values": [
+    "KESIMPTA 20 MG/0.4 ML PEN",
+    "00078100768",
+    "21122.43409",
+    "12/18/2024",
+    "ML",
+    "C/I",
+    "N",
+    "1, 5",
+    "B",
+    "",
+    "",
+    "01/01/2025"
+   ]
+  },
+  "b_bio_2026": {
+   "file": "nadac-2026.csv",
+   "file_row": 6987,
+   "values": [
+    "CYLTEZO(CF) PEN 40 MG/0.8 ML",
+    "00597037597",
+    "3200.16786",
+    "12/17/2025",
+    "EA",
+    "C/I",
+    "N",
+    "1, 5",
+    "B-BIO",
+    "",
+    "",
+    "01/07/2026"
+   ]
+  },
+  "newest_as_of_2026": {
+   "file": "nadac-2026.csv",
+   "file_row": 1388947,
+   "values": [
+    "12HR NASAL DECONGEST ER 120 MG",
+    "24385005452",
+    "0.29470",
+    "11/18/2026",
+    "EA",
+    "C/I",
+    "Y",
+    "1",
+    "G",
+    "",
+    "",
+    "11/25/2026"
+   ]
+  },
+  "newest_b_generic_2026": {
+   "file": "nadac-2026.csv",
+   "file_row": 1388980,
+   "values": [
+    "ABILIFY 10 MG TABLET",
+    "59148000813",
+    "18.61552",
+    "11/18/2026",
+    "EA",
+    "C/I",
+    "N",
+    "1",
+    "B",
+    "0.12366",
+    "11/18/2026",
+    "11/25/2026"
+   ]
+  },
+  "effective_old_2026": {
+   "file": "nadac-2026.csv",
+   "file_row": 1389038,
+   "values": [
+    "ABSORICA LD 16 MG CAPSULE",
+    "10631000331",
+    "38.41060",
+    "12/17/2025",
+    "EA",
+    "C/I",
+    "N",
+    "4",
+    "B",
+    "",
+    "",
+    "11/25/2026"
+   ]
+  }
+ },
+ "first_time": {
+  "ft_first_row_brand": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 1,
+   "values": [
+    "DAYVIGO 5 MG TABLET",
+    "INSOMNIA",
+    "Legend",
+    "30",
+    "EA",
+    "8.7826",
+    "1",
+    "New Drug/New Generic",
+    "09/25/2020",
+    "Brand"
+   ]
+  },
+  "ft_new_on_cod": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 2,
+   "values": [
+    "NEXLETOL 180 MG TABLET",
+    "HYPERCHOLESTEROLEMIA",
+    "Legend",
+    "30",
+    "EA",
+    "10.53491",
+    "1",
+    "New on COD File",
+    "09/25/2020",
+    "Brand"
+   ]
+  },
+  "ft_strength_form": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 11,
+   "values": [
+    "AJOVY 225 MG/1.5 ML AUTOINJECT",
+    "MIGRAINE",
+    "Legend",
+    "1.5",
+    "ML",
+    "389.00333",
+    "1",
+    "New Strength or Dose Form",
+    "08/19/2020",
+    "Brand"
+   ]
+  },
+  "ft_gm_decimal_package": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 21,
+   "values": [
+    "ZINC OXIDE 25% OINTMENT",
+    "SKIN PROTECTANT",
+    "OTC",
+    "28.4",
+    "GM",
+    "0.04018",
+    "1",
+    "New Strength or Dose Form",
+    "08/19/2020",
+    "Generic"
+   ]
+  },
+  "ft_new_On_cod_case": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 42,
+   "values": [
+    "DAYVIGO 10 MG TABLET",
+    "INSOMNIA",
+    "Legend",
+    "30",
+    "EA",
+    "8.74883",
+    "1",
+    "New On COD File",
+    "11/18/2020",
+    "Brand"
+   ]
+  },
+  "ft_package_size_changed": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 64,
+   "values": [
+    "MUCINEX NIGHTSHIFT COLD-FLU LQ",
+    "SYMPTOMATIC RELIEF OF COMMON COLD AND FLU",
+    "OTC",
+    "180",
+    "ML",
+    "0.05128",
+    "1",
+    "New or Changed Package Size",
+    "02/17/2021",
+    "Brand"
+   ]
+  },
+  "ft_rx_to_otc": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 108,
+   "values": [
+    "OLOPATADINE HCL 0.2% EYE DROP",
+    "OPHTHALMIC ANTIHISTAMINE",
+    "OTC",
+    "2.5",
+    "ML",
+    "4.53287",
+    "3",
+    "Rx to OTC",
+    "06/23/2021",
+    "Generic"
+   ]
+  },
+  "ft_package_multiple": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 114,
+   "values": [
+    "APREPITANT 80 MG CAPSULE",
+    "ANTIEMETIC/ANTIVERTIGO AGENT",
+    "Legend",
+    "Multiple",
+    "EA",
+    "130.01571",
+    "7",
+    "First Time Enough Qualifying Observations",
+    "07/21/2021",
+    "Generic"
+   ]
+  },
+  "ft_trailing_space_indication": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 119,
+   "values": [
+    "DROXIA 200 MG CAPSULE",
+    "SICKLE CELL ANEMIA ",
+    "Legend",
+    "60",
+    "EA",
+    "0.72486",
+    "1",
+    "First Time Enough Qualifying Observations",
+    "08/18/2021",
+    "Brand"
+   ]
+  },
+  "ft_generi_truncated": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 284,
+   "values": [
+    "VILAZODONE HCL 40 MG TABLET",
+    "SSRI AND 5HT1A PARTIAL AGONIST ANTIDEPRESSANTS",
+    "Legend",
+    "30",
+    "EA",
+    "1.97514",
+    "3",
+    "New Drug/New Generic",
+    "08/17/2022",
+    "Generi"
+   ]
+  },
+  "ft_drug_class_multiple": {
+   "file": "nadac-first-time-rates.csv",
+   "file_row": 1088,
+   "values": [
+    "SPRITAM 250 MG TABLET",
+    "ANTICONVULSANTS",
+    "Multiple",
+    "60",
+    "EA",
+    "10.39256",
+    "2",
+    "First Time Enough Qualifying Observations",
+    "03/19/2025",
+    "Brand"
+   ]
+  }
+ }
+}

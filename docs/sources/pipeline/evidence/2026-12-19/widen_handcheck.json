@@ -1,0 +1,615 @@
+{
+ "run_date": "2026-12-19",
+ "reviewer": "scout worker widen (read both records of every pair in widen_measure.json)",
+ "gtin_join_rappelconso_food_to_openfda_food_enforcement": {
+  "pairs_checked": 21,
+  "same_product": 21,
+  "same_recall_event": 21,
+  "events": [
+   {
+    "event": "Strauss/Elite Confectionery (Israel) Salmonella recall, 2022",
+    "rc_notices": [
+     "2022-05-0001",
+     "2022-05-0002",
+     "2022-05-0007",
+     "2022-05-0010",
+     "2022-05-0016",
+     "2022-05-0020",
+     "2022-05-0023",
+     "2022-05-0024",
+     "2022-05-0025",
+     "2022-05-0028",
+     "2022-05-0029"
+    ],
+    "fda_recall_numbers": [
+     "F-1179-2022",
+     "F-1180-2022",
+     "F-1190-2022",
+     "F-1198-2022",
+     "F-1199-2022",
+     "F-1212-2022",
+     "F-1213-2022",
+     "F-1217-2022",
+     "F-1218-2022",
+     "F-1222-2022",
+     "F-1227-2022",
+     "F-1228-2022",
+     "F-1234-2022",
+     "F-1246-2022",
+     "F-1247-2022",
+     "F-1248-2022",
+     "F-1251-2022",
+     "F-1253-2022",
+     "F-1254-2022"
+    ],
+    "reason": "same UPC printed by both; FDA firm ELITE CONFECTIONERY LTD, initiation 2022-04-28, 'Potential contamination with Salmonella'; RappelConso 2022-05-05 'suspicion de salmonelle'"
+   },
+   {
+    "event": "Vergani pandoro PTFE fragments from baking moulds, 2026",
+    "rc_notices": [
+     "2026-01-0031",
+     "2026-01-0063"
+    ],
+    "fda_recall_numbers": [
+     "H-0540-2026"
+    ],
+    "reason": "GTIN 8002114019833 on both; RappelConso 2026-01-06/14 PTFE mould coating residues; FDA (Italianway Import) initiation 2026-02-10 Teflon fragments from flaking cooking molds"
+   }
+  ],
+  "verdict": "all pairs same product and same hazard; the join stays declared at product level only (a GTIN never merges recall events)"
+ },
+ "brand_join_rappelconso_food_to_uk_fsa_alerts": {
+  "units_checked": 50,
+  "unit_verdicts": {
+   "wrong": 24,
+   "correct": 24,
+   "uncertain": 2
+  },
+  "fsa_alerts_checked": 39,
+  "fsa_alert_verdicts": {
+   "wrong": 22,
+   "correct": 16,
+   "uncertain": 1
+  },
+  "distinct_recall_events_confirmed": 15,
+  "note": "FSA-PRIN-22-2022 and FSA-PRIN-25-2022(-update-2) are the same Ferrero Kinder event, so 16 correct alerts are 15 distinct events",
+  "units": [
+   {
+    "fsa_alert": "FSA-AA-03-2024",
+    "rc_brand": "coeur de jardin",
+    "rc_notices": [
+     "2024-01-0248",
+     "2024-01-0249",
+     "2024-01-0251"
+    ],
+    "verdict": "wrong",
+    "reason": "shared word 'coeur': Duc De Coeur tartlets (soya labelling) vs Coeur de Jardin vegetables (pesticide residues)"
+   },
+   {
+    "fsa_alert": "FSA-AA-20-2024",
+    "rc_brand": "leslie corporation",
+    "rc_notices": [
+     "2024-06-0044"
+    ],
+    "verdict": "correct",
+    "reason": "Leslie Clover Chips: FSA undeclared gluten 2024-06-07; RappelConso 2024-06-06 non-authorised additives and undeclared gluten allergen"
+   },
+   {
+    "fsa_alert": "FSA-AA-31-2026",
+    "rc_brand": "supermarche match",
+    "rc_notices": [
+     "2026-05-0136"
+    ],
+    "verdict": "wrong",
+    "reason": "Krispy Kreme 'Match Day' doughnuts (nuts) vs Supermarché Match tuna (histamine)"
+   },
+   {
+    "fsa_alert": "FSA-AA-35-2025",
+    "rc_brand": "double creme",
+    "rc_notices": [
+     "2025-08-0169"
+    ],
+    "verdict": "wrong",
+    "reason": "Woodstock crème crowns (hazelnut) vs double-crème cheese (Listeria)"
+   },
+   {
+    "fsa_alert": "FSA-AA-36-2022",
+    "rc_brand": "sans marque (vendu au rayon stand avec service)",
+    "rc_notices": [
+     "2022-06-0241",
+     "2022-07-0109"
+    ],
+    "verdict": "wrong",
+    "reason": "'service' token: Hovis food-service pancakes vs counter-served meat"
+   },
+   {
+    "fsa_alert": "FSA-AA-36-2025",
+    "rc_brand": "le lion un fromage royal",
+    "rc_notices": [
+     "2025-08-0170"
+    ],
+    "verdict": "wrong",
+    "reason": "'royal' token: jam (undeclared allergen) vs cheese (Listeria)"
+   },
+   {
+    "fsa_alert": "FSA-AA-37-2026",
+    "rc_brand": "1001 delights",
+    "rc_notices": [
+     "2026-07-0124"
+    ],
+    "verdict": "correct",
+    "reason": "1001 Delights Dubai style pistachio ice cream, undeclared cashew on both sides, one day apart"
+   },
+   {
+    "fsa_alert": "FSA-AA-38-2025",
+    "rc_brand": "destan",
+    "rc_notices": [
+     "2025-07-0244"
+    ],
+    "verdict": "correct",
+    "reason": "Destan pistachio cream (Dubai style), undeclared milk on both sides, four days apart"
+   },
+   {
+    "fsa_alert": "FSA-AA-38-2025",
+    "rc_brand": "double creme",
+    "rc_notices": [
+     "2025-08-0169"
+    ],
+    "verdict": "wrong",
+    "reason": "'creme' token only: pistachio crème vs double-crème cheese"
+   },
+   {
+    "fsa_alert": "FSA-AA-40-2024",
+    "rc_brand": "croqu'provence",
+    "rc_notices": [
+     "2024-08-0260",
+     "2024-08-0332",
+     "2024-08-0339"
+    ],
+    "verdict": "wrong",
+    "reason": "'provence' token: herbs (mustard) vs maize snacks (foreign bodies)"
+   },
+   {
+    "fsa_alert": "FSA-AA-54-2024",
+    "rc_brand": "grillo party",
+    "rc_notices": [
+     "2024-10-0365"
+    ],
+    "verdict": "wrong",
+    "reason": "'party' token: bao buns vs chipolatas"
+   },
+   {
+    "fsa_alert": "FSA-AA-55-2021",
+    "rc_brand": "beher",
+    "rc_notices": [
+     "2021-08-0602",
+     "2021-08-0632",
+     "2021-09-0007"
+    ],
+    "verdict": "correct",
+    "reason": "Beher lomo (cured loin), undeclared milk on both sides, 2021-08-30 to 2021-09-01"
+   },
+   {
+    "fsa_alert": "FSA-AA-56-2023",
+    "rc_brand": "sar'ocean",
+    "rc_notices": [
+     "2023-11-0202"
+    ],
+    "verdict": "wrong",
+    "reason": "'ocean' token: Lidl prawns (sulphites) vs salt-cod fritters (Listeria)"
+   },
+   {
+    "fsa_alert": "FSA-AA-60-2023",
+    "rc_brand": "mondelez",
+    "rc_notices": [
+     "2024-01-0190"
+    ],
+    "verdict": "wrong",
+    "reason": "same group, different product and hazard: jelly snakes (gluten) vs Toblerone (plastic)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-02-2026",
+    "rc_brand": "alfamino hmo",
+    "rc_notices": [
+     "2026-01-0039"
+    ],
+    "verdict": "correct",
+    "reason": "Nestlé infant formula recall incl. SMA Alfamino (cereulide; FSA 2026-01-05) vs RappelConso Alfamino 2026-01-07 (supplier ingredient)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-06-2024",
+    "rc_brand": "mcennedy",
+    "rc_notices": [
+     "2024-02-0171"
+    ],
+    "verdict": "correct",
+    "reason": "Lidl McEnnedy American cookies, metal foreign bodies on both sides"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-06-2026",
+    "rc_brand": "qlove japanese style",
+    "rc_notices": [
+     "2026-03-0053"
+    ],
+    "verdict": "wrong",
+    "reason": "'japanese' token: sushi rolls (use-by) vs mochi (gluten)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-07-2025",
+    "rc_brand": "alpenfest",
+    "rc_notices": [
+     "2025-02-0023"
+    ],
+    "verdict": "correct",
+    "reason": "Lidl AlpenFest chocolate-covered pretzels, burning sensation on both sides"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-13-2026",
+    "rc_brand": "sans marque (vrac étale poissonnerie) et l'estran à pénestin (uvc sachet 1,5 kg)",
+    "rc_notices": [
+     "2026-04-0317"
+    ],
+    "verdict": "wrong",
+    "reason": "'sachet' token: porridge (mouse contamination) vs mussels (DSP toxins)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-17-2025",
+    "rc_brand": "tony's chocolonely",
+    "rc_notices": [
+     "2025-04-0066"
+    ],
+    "verdict": "correct",
+    "reason": "Tony's Chocolonely Dark Almond Sea Salt, stone fragments on both sides"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-18-2025",
+    "rc_brand": "tony's chocolonely",
+    "rc_notices": [
+     "2025-04-0066"
+    ],
+    "verdict": "wrong",
+    "reason": "same firm, different recall: hollow Easter eggs (metal) vs almond sea salt bar (stones)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-21-2022",
+    "rc_brand": "bio village",
+    "rc_notices": [
+     "2022-04-0247"
+    ],
+    "verdict": "wrong",
+    "reason": "'village' token: halwa (Salmonella) vs Brazil nuts (aflatoxin)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2021",
+    "rc_brand": "cereal bio",
+    "rc_notices": [
+     "2021-04-0163"
+    ],
+    "verdict": "wrong",
+    "reason": "'cereal' token: Morrisons cereal (plastic) vs biscuits (ethylene oxide)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2022",
+    "rc_brand": "kinder",
+    "rc_notices": [
+     "2022-04-0062",
+     "2022-04-0063",
+     "2022-04-0064",
+     "2022-04-0065",
+     "2022-04-0066",
+     "2022-04-0070",
+     "2022-04-0072",
+     "2022-04-0097",
+     "2022-04-0098",
+     "2022-04-0099",
+     "2022-04-0100",
+     "2022-04-0101",
+     "2022-04-0102",
+     "2022-04-0105",
+     "2022-04-0139"
+    ],
+    "verdict": "correct",
+    "reason": "Ferrero Kinder Salmonella recall April 2022 on both sides"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2022",
+    "rc_brand": "kinder schoko-bons",
+    "rc_notices": [
+     "2022-04-0067",
+     "2022-04-0103"
+    ],
+    "verdict": "correct",
+    "reason": "same Ferrero Kinder event"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2022",
+    "rc_brand": "kinder schoko-bons white",
+    "rc_notices": [
+     "2022-04-0069",
+     "2022-04-0104"
+    ],
+    "verdict": "correct",
+    "reason": "same Ferrero Kinder event"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2022",
+    "rc_brand": "kinder surprise",
+    "rc_notices": [
+     "2022-04-0068",
+     "2022-04-0106"
+    ],
+    "verdict": "correct",
+    "reason": "same Ferrero Kinder event"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-23-2026",
+    "rc_brand": "fromage blanc de chevre",
+    "rc_notices": [
+     "2026-05-0200"
+    ],
+    "verdict": "wrong",
+    "reason": "'fromage' token: baby fromage frais (mould) vs goat cheese (Listeria)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-25-2022",
+    "rc_brand": "kinder",
+    "rc_notices": [
+     "2022-04-0062",
+     "2022-04-0063",
+     "2022-04-0064",
+     "2022-04-0065",
+     "2022-04-0066",
+     "2022-04-0070",
+     "2022-04-0072",
+     "2022-04-0097",
+     "2022-04-0098",
+     "2022-04-0099",
+     "2022-04-0100",
+     "2022-04-0101",
+     "2022-04-0102",
+     "2022-04-0105",
+     "2022-04-0139"
+    ],
+    "verdict": "correct",
+    "reason": "FSA-PRIN-25-2022-update-2 is an update of the same Ferrero Kinder event"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-25-2022",
+    "rc_brand": "kinder schoko-bons",
+    "rc_notices": [
+     "2022-04-0067",
+     "2022-04-0103"
+    ],
+    "verdict": "correct",
+    "reason": "same Ferrero Kinder event"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-25-2022",
+    "rc_brand": "kinder schoko-bons white",
+    "rc_notices": [
+     "2022-04-0069",
+     "2022-04-0104"
+    ],
+    "verdict": "correct",
+    "reason": "same Ferrero Kinder event"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-25-2022",
+    "rc_brand": "kinder surprise",
+    "rc_notices": [
+     "2022-04-0068",
+     "2022-04-0106"
+    ],
+    "verdict": "correct",
+    "reason": "same Ferrero Kinder event"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-28-2023",
+    "rc_brand": "pierre schmidt",
+    "rc_notices": [
+     "2023-07-0201",
+     "2023-07-0202"
+    ],
+    "verdict": "wrong",
+    "reason": "'pierre' token: St Pierre pains au chocolat vs Pierre Schmidt sausages (both mould, different firms)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-29-2024",
+    "rc_brand": "monsieur muesli",
+    "rc_notices": [
+     "2024-07-0030",
+     "2024-07-0096",
+     "2024-07-0097",
+     "2024-07-0099"
+    ],
+    "verdict": "wrong",
+    "reason": "'monsieur' token: wraps (Listeria) vs muesli (lactose)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-30-2022",
+    "rc_brand": "elite / strauss",
+    "rc_notices": [
+     "2022-04-0248",
+     "2022-05-0001",
+     "2022-05-0002",
+     "2022-05-0003",
+     "2022-05-0004",
+     "2022-05-0005",
+     "2022-05-0006",
+     "2022-05-0007",
+     "2022-05-0008",
+     "2022-05-0009",
+     "2022-05-0010",
+     "2022-05-0011",
+     "2022-05-0012",
+     "2022-05-0013",
+     "2022-05-0014",
+     "2022-05-0015",
+     "2022-05-0016",
+     "2022-05-0017",
+     "2022-05-0018",
+     "2022-05-0019",
+     "2022-05-0020",
+     "2022-05-0023",
+     "2022-05-0024",
+     "2022-05-0025",
+     "2022-05-0026",
+     "2022-05-0028",
+     "2022-05-0029"
+    ],
+    "verdict": "correct",
+    "reason": "Strauss Israel Elite confectionery, Salmonella, FSA 2022-04-29 vs RappelConso 2022-05-05"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-32-2022",
+    "rc_brand": "bergerie lou ye tu (produit vendu à la découpe et à la pièce)",
+    "rc_notices": [
+     "2022-04-0012"
+    ],
+    "verdict": "wrong",
+    "reason": "'piece' token: chicken sandwiches vs farm cheese (both Salmonella, different firms)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-34-2024",
+    "rc_brand": "alfez",
+    "rc_notices": [
+     "2024-07-0058",
+     "2024-07-0089"
+    ],
+    "verdict": "correct",
+    "reason": "Al'Fez natural tahini, Salmonella on both sides"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-35-2024",
+    "rc_brand": "buram",
+    "rc_notices": [
+     "2024-07-0091"
+    ],
+    "verdict": "correct",
+    "reason": "Buram nuts in syrup, wood-like foreign bodies on both sides"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-36-2021",
+    "rc_brand": "peche ocean",
+    "rc_notices": [
+     "2021-05-0113"
+    ],
+    "verdict": "wrong",
+    "reason": "'ocean' token: cat food vs mackerel (ethylene oxide)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-43-2021",
+    "rc_brand": "cahill's",
+    "rc_notices": [
+     "2021-06-0223",
+     "2021-07-1002"
+    ],
+    "verdict": "correct",
+    "reason": "Cahill's Irish Porter Cheddar, Listeria on both sides"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-43-2021",
+    "rc_brand": "sysco",
+    "rc_notices": [
+     "2021-07-0943"
+    ],
+    "verdict": "wrong",
+    "reason": "'sysco' in the FSA product list does not name Cahill's; RappelConso Sysco croque monsieur (ethylene oxide)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-49-2023",
+    "rc_brand": "maison monts et terroirs",
+    "rc_notices": [
+     "2023-12-0050",
+     "2023-12-0099",
+     "2023-12-0106",
+     "2023-12-0112"
+    ],
+    "verdict": "correct",
+    "reason": "Monts & Terroirs Morbier STEC, December 2023 (health mark FR 39.558.002 CE on the RappelConso side)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-49-2023",
+    "rc_brand": "monts et terroirs",
+    "rc_notices": [
+     "2023-12-0049",
+     "2023-12-0086",
+     "2023-12-0087",
+     "2023-12-0088",
+     "2023-12-0089",
+     "2023-12-0104",
+     "2023-12-0107",
+     "2023-12-0130",
+     "2023-12-0131"
+    ],
+    "verdict": "correct",
+    "reason": "same Monts & Terroirs Morbier STEC event"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-49-2023",
+    "rc_brand": "monts et terroirs - sélection crémier",
+    "rc_notices": [
+     "2023-12-0092"
+    ],
+    "verdict": "correct",
+    "reason": "same producer and hazard (FR 39.558.002 CE, STEC)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-49-2023",
+    "rc_brand": "saveurs de terroirs",
+    "rc_notices": [
+     "2023-12-0117"
+    ],
+    "verdict": "uncertain",
+    "reason": "Morbier STEC in a cheese platter packed under FR 31.582.001 CE; the Morbier's maker is not named"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-50-2026",
+    "rc_brand": "signature du poissonnier",
+    "rc_notices": [
+     "2026-10-0072"
+    ],
+    "verdict": "wrong",
+    "reason": "'signature' token: SuperValu Signature salmon vs French shrimp (both Listeria, different firms)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-51-2025",
+    "rc_brand": "herbes et plantes",
+    "rc_notices": [
+     "2025-12-0064",
+     "2025-12-0067"
+    ],
+    "verdict": "wrong",
+    "reason": "'herbes' token: Dunnes herbs (plastic) vs horsetail powder (pesticides)"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-52-2022",
+    "rc_brand": "pasco",
+    "rc_notices": [
+     "2022-09-0232"
+    ],
+    "verdict": "uncertain",
+    "reason": "same brand and a seal/shelf-life defect a week apart, but FSA names cooking sauces and RappelConso a garlic purée"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-53-2024",
+    "rc_brand": "daily monop",
+    "rc_notices": [
+     "2024-11-0133",
+     "2024-11-0202"
+    ],
+    "verdict": "wrong",
+    "reason": "'daily' token: ZOE Daily 30+ vs Monop' Daily sandwiches"
+   },
+   {
+    "fsa_alert": "FSA-PRIN-64-2022",
+    "rc_brand": "yarden",
+    "rc_notices": [
+     "2022-11-0215"
+    ],
+    "verdict": "correct",
+    "reason": "Yarden tahini salad, Salmonella on both sides"
+   }
+  ]
+ }
+}

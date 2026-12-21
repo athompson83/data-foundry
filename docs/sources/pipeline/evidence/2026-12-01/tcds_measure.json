@@ -1,0 +1,1669 @@
+{
+ "ccar": {
+  "aircraft": 34918,
+  "distinct_type_certificates": 506,
+  "newest_modified_date": "2026/11/30",
+  "with_type_certificate": 22051
+ },
+ "easa_im_aircraft_rotorcraft_tcds": {
+  "certificates": 110,
+  "citing_a_tcca_type_certificate": 17,
+  "citing_an_faa_type_certificate": 47,
+  "citing_neither": 51,
+  "faa_examples": {
+   "EASA.IM.A.020": [
+    "T00008WI"
+   ],
+   "EASA.IM.A.032": [
+    "TE6CH"
+   ],
+   "EASA.IM.A.051": [
+    "P12EA"
+   ],
+   "EASA.IM.A.070": [
+    "A12EA"
+   ],
+   "EASA.IM.A.077": [
+    "E14EA",
+    "E8CE",
+    "P33EA",
+    "P42GL"
+   ],
+   "EASA.IM.A.120": [
+    "A16WE"
+   ],
+   "EASA.IM.A.226": [
+    "A37CE",
+    "E4EA",
+    "P9NE"
+   ],
+   "EASA.IM.A.234": [
+    "P4EA"
+   ],
+   "EASA.IM.A.615": [
+    "A00018CH"
+   ],
+   "EASA.IM.R.122": [
+    "H1CE"
+   ]
+  },
+  "faa_numbers_cited_distinct": 71,
+  "failed": [],
+  "pdfs_read": 110,
+  "text_characters": 10570405
+ },
+ "easa_list": {
+  "by_category": {
+   "aircraft-cs-25-cs-22-cs-23-cs-vla-cs-lsa": 307,
+   "airship": 1,
+   "airship-cs-30-cs-31ha": 6,
+   "balloon-cs-31gbhbtgb": 29,
+   "engine-cs-e": 141,
+   "propeller-cs-p": 90,
+   "rotorcraft-cs-29-cs-27-cs-vlr": 49
+  },
+  "code_well_formed": 621,
+  "distinct_codes": 619,
+  "duplicated_codes": [
+   "EASA.IM.A.115",
+   "EASA.A.239",
+   "EASA.A.030",
+   "EASA.IM.E.078"
+  ],
+  "easa_issued_certificates": 416,
+  "imported_im_certificates": 207,
+  "newest_noise_tcds_date": "2026-11-19",
+  "pages": 13,
+  "rows": 623,
+  "tcds_pdf_bytes_total": 260068150,
+  "with_noise_tcds_date": 310,
+  "with_tcds_pdf": 593
+ },
+ "faa_drs_api_key_flow": {
+  "A verification email has been sent": true,
+  "Approve Revoked DRS API Key Renewal Request": true,
+  "Justification for API Key Request": true,
+  "Request / Renew API Key": true
+ },
+ "faa_probes": {
+  "drs_api_data_pull_tcds": {
+   "http_status": 403,
+   "url": "https://drs.faa.gov/api/drs/data-pull/TCDS"
+  },
+  "drs_api_root": {
+   "http_status": 403,
+   "url": "https://drs.faa.gov/api/drs"
+  },
+  "drs_web_app_shell": {
+   "http_status": 200,
+   "url": "https://drs.faa.gov/browse/TCDS/doctypeDetails"
+  },
+  "faa_gov_tcds_page": {
+   "http_status": 403,
+   "url": "https://www.faa.gov/aircraft/air_cert/design_approvals/tcds"
+  },
+  "registry_releasable_aircraft_zip": {
+   "http_status": 403,
+   "url": "https://registry.faa.gov/database/ReleasableAircraft.zip"
+  }
+ },
+ "fetched": {
+  "tcds_ccar_ccarcsdb.zip": {
+   "bytes": 4511981,
+   "sha256": "7d191779094fe45091425c3afaaa923bb43a5b1075b52a3537566b3c0ffea3b9",
+   "url": "https://wwwapps.tc.gc.ca/Saf-Sec-Sur/2/CCARCS-RIACC/download/ccarcsdb.zip"
+  },
+  "tcds_drs_chunk_apikey.js": {
+   "bytes": 23427,
+   "sha256": "b9c41b574afe86cd5ad87c7b11f4a221f453d2499bde5f186db5562269fb63bf",
+   "url": "https://drs.faa.gov/chunk-UYYWBZ3H.js"
+  },
+  "tcds_drs_chunk_approval.js": {
+   "bytes": 8285,
+   "sha256": "88af4333b472692f62245c951caf5a9800098aecb91bb86b82c8b06e16018498",
+   "url": "https://drs.faa.gov/chunk-F34WLPAL.js"
+  },
+  "tcds_easa_list_p0.html": {
+   "bytes": 774453,
+   "sha256": "90f8ef86d47388d087de35d722998d260bc48bce7c01042e06e9aaa36075b505",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=0"
+  },
+  "tcds_easa_list_p1.html": {
+   "bytes": 774534,
+   "sha256": "5f94b87e5c7fdf1079a2cd9ddff1c58bc9d861484e30990b8fa52e733af1e411",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=1"
+  },
+  "tcds_easa_list_p10.html": {
+   "bytes": 769488,
+   "sha256": "ed4ad5eaa0398ef6e392c8b193cfa5fba006d928d350ed6a564a7e22f23c2614",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=10"
+  },
+  "tcds_easa_list_p11.html": {
+   "bytes": 763546,
+   "sha256": "13166acc9702a13ea04efd3b0eb1a39fc9117412b022c42286f6f4aa6f07d4c8",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=11"
+  },
+  "tcds_easa_list_p12.html": {
+   "bytes": 698235,
+   "sha256": "de0b3ae5d4ba5696cbaf28610e6e7fa14af8d06104ccef515d734549fa1bc302",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=12"
+  },
+  "tcds_easa_list_p2.html": {
+   "bytes": 776718,
+   "sha256": "f4c1f19ad0fd88f1950bcbf560dfe093131e45af9dac7091c710a1d5c9e006b9",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=2"
+  },
+  "tcds_easa_list_p3.html": {
+   "bytes": 773379,
+   "sha256": "d152a17bcb6f4a09324c87ccc27554074b514c899d77799bb0702f5170597e06",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=3"
+  },
+  "tcds_easa_list_p4.html": {
+   "bytes": 775466,
+   "sha256": "c8e9457147f51a0e1ad937bc77686cf6cb0a3302bf7b0e45a689381207c70908",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=4"
+  },
+  "tcds_easa_list_p5.html": {
+   "bytes": 773880,
+   "sha256": "8fa404f72759e3ca3e8bd9113b6e54d27740e301a9332c629ffebee7fa36520a",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=5"
+  },
+  "tcds_easa_list_p6.html": {
+   "bytes": 774003,
+   "sha256": "88b5eefeb58d4a18af14262188bce76fd05d8c478d77caf76955617ed26726dd",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=6"
+  },
+  "tcds_easa_list_p7.html": {
+   "bytes": 773245,
+   "sha256": "908b3db9810fd4353f95bb43504935da573936469b43ebb5c14e076e7118e05c",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=7"
+  },
+  "tcds_easa_list_p8.html": {
+   "bytes": 772183,
+   "sha256": "6393ad874132793916408fc35bc9d15b3a90a0ffabc9065f3c4cd7fa20e44eca",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=8"
+  },
+  "tcds_easa_list_p9.html": {
+   "bytes": 770832,
+   "sha256": "d88a9121cddaf18fcfb5b7868fcca541c274fb727bda08fbac7af1cd0a74017e",
+   "url": "https://www.easa.europa.eu/en/document-library/type-certificates?page=9"
+  },
+  "tcds_easa_pdf_100253.pdf": {
+   "bytes": 607710,
+   "sha256": "e3aaba48286444b8ff72242958fc1aead98f5806c0cf7c432a9f7df3eddc0236",
+   "url": "https://www.easa.europa.eu/en/downloads/100253/en"
+  },
+  "tcds_easa_pdf_100267.pdf": {
+   "bytes": 924341,
+   "sha256": "18b82f71e04b828bbc745d617229c1a80a8bad730784790542ae99a3281d3d38",
+   "url": "https://www.easa.europa.eu/en/downloads/100267/en"
+  },
+  "tcds_easa_pdf_102235.pdf": {
+   "bytes": 670744,
+   "sha256": "649d7c160c4fafddb1ccc91cd31ff0c0ef635d52e97aed844bb8beddc86b24e5",
+   "url": "https://www.easa.europa.eu/en/downloads/102235/en"
+  },
+  "tcds_easa_pdf_104086.pdf": {
+   "bytes": 661919,
+   "sha256": "ae7f72549897f363142baefe073255d9aca765ec078b7c0aad972d6e321ff45f",
+   "url": "https://www.easa.europa.eu/en/downloads/104086/en"
+  },
+  "tcds_easa_pdf_108274.pdf": {
+   "bytes": 623254,
+   "sha256": "e8305c0202d6d7df37aee419df9cab7acb1bb1e10832f6828a2575acc6e7b4a6",
+   "url": "https://www.easa.europa.eu/en/downloads/108274/en"
+  },
+  "tcds_easa_pdf_108276.pdf": {
+   "bytes": 1385570,
+   "sha256": "64860e850c0c7b27b3ab1da93c0833ea81732664ae819a48011e301f0c1e03c2",
+   "url": "https://www.easa.europa.eu/en/downloads/108276/en"
+  },
+  "tcds_easa_pdf_111186.pdf": {
+   "bytes": 560584,
+   "sha256": "98c9056e474eb3b34b51a8cc56bb7732a88e2af3e767827924314701018797bf",
+   "url": "https://www.easa.europa.eu/en/downloads/111186/en"
+  },
+  "tcds_easa_pdf_120904.pdf": {
+   "bytes": 346636,
+   "sha256": "3bf19876e29ba23f32bd41cd1d57794e95c6a2e6ba8e46d3ae2abbee26797299",
+   "url": "https://www.easa.europa.eu/en/downloads/120904/en"
+  },
+  "tcds_easa_pdf_127185.pdf": {
+   "bytes": 1041542,
+   "sha256": "3c94f2f148ec1823cc00efc22908f45b16e5e5a56d3705f1106b2d5addfd7f2d",
+   "url": "https://www.easa.europa.eu/en/downloads/127185/en"
+  },
+  "tcds_easa_pdf_127201.pdf": {
+   "bytes": 279281,
+   "sha256": "18d58ed23109b8e6acf87751ee4e23a6a5cbcdb35bd66c1a6a305d079982fc2c",
+   "url": "https://www.easa.europa.eu/en/downloads/127201/en"
+  },
+  "tcds_easa_pdf_129064.pdf": {
+   "bytes": 285114,
+   "sha256": "3f9e09f5ecf687b86b17d52eb91cea6b977bea3bbb80af061db1ca0bc7c3bfe8",
+   "url": "https://www.easa.europa.eu/en/downloads/129064/en"
+  },
+  "tcds_easa_pdf_138173.pdf": {
+   "bytes": 334814,
+   "sha256": "b7e0d5b5a4a3e6a8a68a0b572485b70a40b06f0d6d93e37567ec9049304d5cab",
+   "url": "https://www.easa.europa.eu/en/downloads/138173/en"
+  },
+  "tcds_easa_pdf_138274.pdf": {
+   "bytes": 866303,
+   "sha256": "271f2d378ea590bfe85e48ed129a0519f094495ce2f474d9424280a04e06dbd9",
+   "url": "https://www.easa.europa.eu/en/downloads/138274/en"
+  },
+  "tcds_easa_pdf_139481.pdf": {
+   "bytes": 297935,
+   "sha256": "db0ee53234d5e3735129beab2fb5b165b8a5215265700078d844890e0c5b83b3",
+   "url": "https://www.easa.europa.eu/en/downloads/139481/en"
+  },
+  "tcds_easa_pdf_139554.pdf": {
+   "bytes": 387192,
+   "sha256": "3860efe728767312715f942959ef0cf16e640eb860bbcfd64518fb391ee7d9c6",
+   "url": "https://www.easa.europa.eu/en/downloads/139554/en"
+  },
+  "tcds_easa_pdf_143925.pdf": {
+   "bytes": 317553,
+   "sha256": "523407d0bf663e54a03df1e244ef4aadd5e08c721140403e8feb87df86300022",
+   "url": "https://www.easa.europa.eu/en/downloads/143925/en"
+  },
+  "tcds_easa_pdf_144110.pdf": {
+   "bytes": 671670,
+   "sha256": "b4cc3c523db32a2aba69b0834fa449c98ebe3020ad545340d85125dbb4e30905",
+   "url": "https://www.easa.europa.eu/en/downloads/144110/en"
+  },
+  "tcds_easa_pdf_17106.pdf": {
+   "bytes": 931779,
+   "sha256": "674341fafabc8364ccdcd7aa116d12e3fb456153fb2cf5b8b05513e8903416f2",
+   "url": "https://www.easa.europa.eu/en/downloads/17106/en"
+  },
+  "tcds_easa_pdf_17202.pdf": {
+   "bytes": 336163,
+   "sha256": "4b2e8e58629e524ee41d8b0e5bacbe1b438db771245d3203e91782155a4d4151",
+   "url": "https://www.easa.europa.eu/en/downloads/17202/en"
+  },
+  "tcds_easa_pdf_18034.pdf": {
+   "bytes": 378546,
+   "sha256": "044ac8951b8abafb32b83fcb4e25e3920ef60b688a610ba070666ea6bc0655d9",
+   "url": "https://www.easa.europa.eu/en/downloads/18034/en"
+  },
+  "tcds_easa_pdf_18262.pdf": {
+   "bytes": 769365,
+   "sha256": "a1505281c62f9313a920641f5d4a181750d578a06b4ab8b39b8ad4f9892334b2",
+   "url": "https://www.easa.europa.eu/en/downloads/18262/en"
+  },
+  "tcds_easa_pdf_18679.pdf": {
+   "bytes": 664796,
+   "sha256": "68fa56ab27268a04181a4539dab888b3fec7701f36c8cb92927dfa1b76738edf",
+   "url": "https://www.easa.europa.eu/en/downloads/18679/en"
+  },
+  "tcds_easa_pdf_20300.pdf": {
+   "bytes": 971566,
+   "sha256": "1a147b9ee6bee06a6f7acd2871cb59d6f990b0642e9f6cd828d04b49bc97be91",
+   "url": "https://www.easa.europa.eu/en/downloads/20300/en"
+  },
+  "tcds_easa_pdf_20671.pdf": {
+   "bytes": 830200,
+   "sha256": "09d57b75c258d55cbd83a7d119509b99327ef50b786f183d8674b1ad65cc7f3e",
+   "url": "https://www.easa.europa.eu/en/downloads/20671/en"
+  },
+  "tcds_easa_pdf_20876.pdf": {
+   "bytes": 226795,
+   "sha256": "dc6ab82805b2b8fd3bf27b26f8d65e4e1e9e76d28e467fd6cefbbe14c88460fd",
+   "url": "https://www.easa.europa.eu/en/downloads/20876/en"
+  },
+  "tcds_easa_pdf_20964.pdf": {
+   "bytes": 1086152,
+   "sha256": "ee72e24467e24954c038c2c0dbfda46130ac7213f6e8959f4c901c77be123957",
+   "url": "https://www.easa.europa.eu/en/downloads/20964/en"
+  },
+  "tcds_easa_pdf_21107.pdf": {
+   "bytes": 222083,
+   "sha256": "a9279f77e8b09d5dd08a9bc05f534b32b2f90e2a16bc29af3891a5508b23c1cd",
+   "url": "https://www.easa.europa.eu/en/downloads/21107/en"
+  },
+  "tcds_easa_pdf_22488.pdf": {
+   "bytes": 233206,
+   "sha256": "861e945c47c33d86854977c73e09ed4b69fbfbd7ddbb7cdf4ca662219eb6311d",
+   "url": "https://www.easa.europa.eu/en/downloads/22488/en"
+  },
+  "tcds_easa_pdf_22747.pdf": {
+   "bytes": 490024,
+   "sha256": "e5be3f67e007f80096421535e4e0595aa0f1211f0ddf9e41b4895efa638b2b83",
+   "url": "https://www.easa.europa.eu/en/downloads/22747/en"
+  },
+  "tcds_easa_pdf_23419.pdf": {
+   "bytes": 516001,
+   "sha256": "617fccd7e39e7a2f5bc064f607ab13573bd6f84145df7dbadc9cd7ddaaf77c83",
+   "url": "https://www.easa.europa.eu/en/downloads/23419/en"
+  },
+  "tcds_easa_pdf_24242.pdf": {
+   "bytes": 517249,
+   "sha256": "24bae613e45c18994d014957fdd9a5944d3230285f94f51e1f88bc57a37bb738",
+   "url": "https://www.easa.europa.eu/en/downloads/24242/en"
+  },
+  "tcds_easa_pdf_43927.pdf": {
+   "bytes": 243346,
+   "sha256": "ccd08ac2aa4e884054db64eb3d6e09a0dfc57d77a9de108e2178bf7321c1e0fd",
+   "url": "https://www.easa.europa.eu/en/downloads/43927/en"
+  },
+  "tcds_easa_pdf_44254.pdf": {
+   "bytes": 2370359,
+   "sha256": "e2aeaed8a7512a9ffc521647514f62f07f5f15cbee61d6e048f7bb9894ff2fe9",
+   "url": "https://www.easa.europa.eu/en/downloads/44254/en"
+  },
+  "tcds_easa_pdf_44256.pdf": {
+   "bytes": 263392,
+   "sha256": "dca66731a6b9c111f1274522b574e6b27d6f655813acea86adb31b82a4e29218",
+   "url": "https://www.easa.europa.eu/en/downloads/44256/en"
+  },
+  "tcds_easa_pdf_44663.pdf": {
+   "bytes": 288201,
+   "sha256": "ff335b21240afd3150629be79bdd7d2176041e45826f57e3804473b6683a28f5",
+   "url": "https://www.easa.europa.eu/en/downloads/44663/en"
+  },
+  "tcds_easa_pdf_47929.pdf": {
+   "bytes": 931227,
+   "sha256": "21305610cc4ad05bde867e1f79dc1cd7513ffbac7ece321db892ea4ec4074362",
+   "url": "https://www.easa.europa.eu/en/downloads/47929/en"
+  },
+  "tcds_easa_pdf_7070.pdf": {
+   "bytes": 935309,
+   "sha256": "b5c0a6e7213add7f620d92ed0ebb48dc79b172f9ef2f1aa5416dd3219642b2f6",
+   "url": "https://www.easa.europa.eu/en/downloads/7070/en"
+  },
+  "tcds_easa_pdf_7096.pdf": {
+   "bytes": 815211,
+   "sha256": "4584b422488642a0e85eba4a1189f71e6950cacc54f0778ae72dfae771c60ec5",
+   "url": "https://www.easa.europa.eu/en/downloads/7096/en"
+  },
+  "tcds_easa_pdf_7106.pdf": {
+   "bytes": 627630,
+   "sha256": "4589d12e501ee76338f9b874c5e23ea5fc910551a6ea5dae0efc467c8927b450",
+   "url": "https://www.easa.europa.eu/en/downloads/7106/en"
+  },
+  "tcds_easa_pdf_7108.pdf": {
+   "bytes": 738189,
+   "sha256": "fb271a68a86058a71f334d08fdab2c43adaa68c2988d82caa4141108a10a2866",
+   "url": "https://www.easa.europa.eu/en/downloads/7108/en"
+  },
+  "tcds_easa_pdf_7148.pdf": {
+   "bytes": 355844,
+   "sha256": "0bc91a917dea51d5069e4e100b877ec28d539a412100480a0fd0e30ff48ebad1",
+   "url": "https://www.easa.europa.eu/en/downloads/7148/en"
+  },
+  "tcds_easa_pdf_7182.pdf": {
+   "bytes": 365769,
+   "sha256": "ede54efee0c738ea5631e6fa9fb5660daf712203d0a4e6003f3f35dd79173ddc",
+   "url": "https://www.easa.europa.eu/en/downloads/7182/en"
+  },
+  "tcds_easa_pdf_7184.pdf": {
+   "bytes": 319095,
+   "sha256": "6f278d7f6fd8bb535715607388e838e1b508706937caef2c285515f915ea826a",
+   "url": "https://www.easa.europa.eu/en/downloads/7184/en"
+  },
+  "tcds_easa_pdf_7186.pdf": {
+   "bytes": 535885,
+   "sha256": "948e79eaff7626283013b99bf346d2797c59682c05392f9b5eed7917b76d1245",
+   "url": "https://www.easa.europa.eu/en/downloads/7186/en"
+  },
+  "tcds_easa_pdf_7188.pdf": {
+   "bytes": 135073,
+   "sha256": "780f21cde915341c8bca87c46e382d8dfa495d96d569bc34252990ec27c2b6e8",
+   "url": "https://www.easa.europa.eu/en/downloads/7188/en"
+  },
+  "tcds_easa_pdf_7200.pdf": {
+   "bytes": 312847,
+   "sha256": "b9f1567fa04b099dc7217fd3b29747f43886009bed4c584082067c4c51c46590",
+   "url": "https://www.easa.europa.eu/en/downloads/7200/en"
+  },
+  "tcds_easa_pdf_7202.pdf": {
+   "bytes": 566932,
+   "sha256": "6bed91d49ce6832c76d872ba0c5fe0d379f7e904e7154b796a9f709bea9bc601",
+   "url": "https://www.easa.europa.eu/en/downloads/7202/en"
+  },
+  "tcds_easa_pdf_7204.pdf": {
+   "bytes": 565830,
+   "sha256": "28013b372cf28269372d711aaf05f5dd5b4c5693379f9e543d97020f18b35905",
+   "url": "https://www.easa.europa.eu/en/downloads/7204/en"
+  },
+  "tcds_easa_pdf_7208.pdf": {
+   "bytes": 443487,
+   "sha256": "fe73bced940644d2f101fbb7ca0a49b374efae64e7689970234fae9335da44d4",
+   "url": "https://www.easa.europa.eu/en/downloads/7208/en"
+  },
+  "tcds_easa_pdf_7212.pdf": {
+   "bytes": 360933,
+   "sha256": "5114e8a27baa39fc4f3a3a9530f82701be390d0009e34bed228c9436b48a95e1",
+   "url": "https://www.easa.europa.eu/en/downloads/7212/en"
+  },
+  "tcds_easa_pdf_7222.pdf": {
+   "bytes": 107621,
+   "sha256": "0e93f55b9024cc116bf7ce674f5063fa1e933ae98e3aeb9e139f580baa6a4fe8",
+   "url": "https://www.easa.europa.eu/en/downloads/7222/en"
+  },
+  "tcds_easa_pdf_7226.pdf": {
+   "bytes": 314551,
+   "sha256": "c738a4fd18e468e11e2b56601a773d4e4d8bcd08ef2a978ecc86ee51fc299950",
+   "url": "https://www.easa.europa.eu/en/downloads/7226/en"
+  },
+  "tcds_easa_pdf_7228.pdf": {
+   "bytes": 326917,
+   "sha256": "2452ecca1d67c1b5dd9e8d5e214a71db07af113753b1624a376d24aff7c866e8",
+   "url": "https://www.easa.europa.eu/en/downloads/7228/en"
+  },
+  "tcds_easa_pdf_7230.pdf": {
+   "bytes": 851935,
+   "sha256": "d42c6cfb902a3d49baf9aefb7baac243d8aaeb46a7f2e83fc661c49571191144",
+   "url": "https://www.easa.europa.eu/en/downloads/7230/en"
+  },
+  "tcds_easa_pdf_7232.pdf": {
+   "bytes": 233302,
+   "sha256": "9e2d66ddf7a6ad7e176a7b5025eb324f654d6771e7a5a822235b90fb99018120",
+   "url": "https://www.easa.europa.eu/en/downloads/7232/en"
+  },
+  "tcds_easa_pdf_7238.pdf": {
+   "bytes": 363961,
+   "sha256": "3547ba1ab3fbda499abea1d45fa5966aad186293cddfaf96b8eb71961436c68b",
+   "url": "https://www.easa.europa.eu/en/downloads/7238/en"
+  },
+  "tcds_easa_pdf_7240.pdf": {
+   "bytes": 480605,
+   "sha256": "5e6d3a9802d6a6d6688e68e0221a85ab4386992ea2cac1b186541cbc073fa02b",
+   "url": "https://www.easa.europa.eu/en/downloads/7240/en"
+  },
+  "tcds_easa_pdf_7242.pdf": {
+   "bytes": 824647,
+   "sha256": "92e42f9fa979bb486a4cd2bd2d6bbad0a68920e851cddd730bc9a865f000ca57",
+   "url": "https://www.easa.europa.eu/en/downloads/7242/en"
+  },
+  "tcds_easa_pdf_7244.pdf": {
+   "bytes": 738739,
+   "sha256": "a2c8fcdc55214623d33de8d65eb653726cc237d2b8d8cb7bc466e955808a48bd",
+   "url": "https://www.easa.europa.eu/en/downloads/7244/en"
+  },
+  "tcds_easa_pdf_7246.pdf": {
+   "bytes": 921211,
+   "sha256": "ff310c070f12801378a4c270cda20d914ed870157091932a0763325ecc0fef60",
+   "url": "https://www.easa.europa.eu/en/downloads/7246/en"
+  },
+  "tcds_easa_pdf_7250.pdf": {
+   "bytes": 1196412,
+   "sha256": "b20146cf95d7217c6710fba9787878ac93358d1b8539688cd58f280c948969f0",
+   "url": "https://www.easa.europa.eu/en/downloads/7250/en"
+  },
+  "tcds_easa_pdf_7257.pdf": {
+   "bytes": 456059,
+   "sha256": "5708a5df1dd8a6ab2c8988b15cb3c5b8587c8738ae2a601c6a8910429bab9f09",
+   "url": "https://www.easa.europa.eu/en/downloads/7257/en"
+  },
+  "tcds_easa_pdf_7268.pdf": {
+   "bytes": 448925,
+   "sha256": "ad6e6b1143e8d3b9c2dcdbc65c2f63f25a45de927523ba1234390df6d94bf4f7",
+   "url": "https://www.easa.europa.eu/en/downloads/7268/en"
+  },
+  "tcds_easa_pdf_7272.pdf": {
+   "bytes": 779559,
+   "sha256": "56e130e23b88e5821e3372e3cb218ebf059a0632a202dddf1585cf39f77d1219",
+   "url": "https://www.easa.europa.eu/en/downloads/7272/en"
+  },
+  "tcds_easa_pdf_7274.pdf": {
+   "bytes": 352650,
+   "sha256": "140552aaf0f02b4d1b401a172a2399f2924e24ae3ae69f588774a23f1abbdab1",
+   "url": "https://www.easa.europa.eu/en/downloads/7274/en"
+  },
+  "tcds_easa_pdf_7278.pdf": {
+   "bytes": 932393,
+   "sha256": "c24f23cdde7c61739b6a5b60165a3fc5d7d08c05bd0393d346df0b6efeb8c9e7",
+   "url": "https://www.easa.europa.eu/en/downloads/7278/en"
+  },
+  "tcds_easa_pdf_7280.pdf": {
+   "bytes": 614109,
+   "sha256": "8e819b9b7a8e13bf0ea3123c907a3c5565686959f14e29eaa183558c20ea7edd",
+   "url": "https://www.easa.europa.eu/en/downloads/7280/en"
+  },
+  "tcds_easa_pdf_7282.pdf": {
+   "bytes": 280590,
+   "sha256": "5b94a48c6915c110087e529de3466cc7149a9bfa75165b5e250f37bcf1e2e214",
+   "url": "https://www.easa.europa.eu/en/downloads/7282/en"
+  },
+  "tcds_easa_pdf_7286.pdf": {
+   "bytes": 437712,
+   "sha256": "cf1d91a948fd91c5667a0bdcdbe1a3e141cd9be11585f2179cce468e712ce057",
+   "url": "https://www.easa.europa.eu/en/downloads/7286/en"
+  },
+  "tcds_easa_pdf_7297.pdf": {
+   "bytes": 2043602,
+   "sha256": "c817f0822cbbd1da64ba0901d3a87ce584a6514ba20a6780355f9803e35aa5b9",
+   "url": "https://www.easa.europa.eu/en/downloads/7297/en"
+  },
+  "tcds_easa_pdf_7302.pdf": {
+   "bytes": 796456,
+   "sha256": "50a3cb30b6daea51ed65f963c63b6fff76191bf0cbbedb703841b1307da91203",
+   "url": "https://www.easa.europa.eu/en/downloads/7302/en"
+  },
+  "tcds_easa_pdf_7304.pdf": {
+   "bytes": 673255,
+   "sha256": "7422eddd16ab77ef8ef56aa6379e8bd2c8a1853c7af5f93bb430c2dad1b2db21",
+   "url": "https://www.easa.europa.eu/en/downloads/7304/en"
+  },
+  "tcds_easa_pdf_7335.pdf": {
+   "bytes": 175838,
+   "sha256": "14ceb39b028e8fef6d0af8415fbad5bf491d4bb6914e9ebefd12a3f9faaf0ac6",
+   "url": "https://www.easa.europa.eu/en/downloads/7335/en"
+  },
+  "tcds_easa_pdf_7346.pdf": {
+   "bytes": 509829,
+   "sha256": "6a09b81102ef18e415d7c5313b61df51d400fb4ced6536f3209d8c0a6717e54a",
+   "url": "https://www.easa.europa.eu/en/downloads/7346/en"
+  },
+  "tcds_easa_pdf_7354.pdf": {
+   "bytes": 166769,
+   "sha256": "881ae5f2bb82f226da31eb9359f6b8a0fc267a1a1f9b6f980d85897889b100f5",
+   "url": "https://www.easa.europa.eu/en/downloads/7354/en"
+  },
+  "tcds_easa_pdf_7356.pdf": {
+   "bytes": 2062377,
+   "sha256": "acde0ab102659c6f8ebe90e74e36c87fef776a4e7bcbea7e2a80affb1bf615b1",
+   "url": "https://www.easa.europa.eu/en/downloads/7356/en"
+  },
+  "tcds_easa_pdf_7362.pdf": {
+   "bytes": 684042,
+   "sha256": "ff0818fa8a11778c5a2aba3a96cd0559c1530ee83a32207220851df12f3c914b",
+   "url": "https://www.easa.europa.eu/en/downloads/7362/en"
+  },
+  "tcds_easa_pdf_7364.pdf": {
+   "bytes": 274651,
+   "sha256": "9d59d400184bfb4aa1013a8d389f9621fa7ad45f7bbd95bff0d7cd99dc4c5ea4",
+   "url": "https://www.easa.europa.eu/en/downloads/7364/en"
+  },
+  "tcds_easa_pdf_7368.pdf": {
+   "bytes": 744465,
+   "sha256": "5303bd296427fd62ffd2f536a03ddffc9e09368e13890125712153f1f7cfdc11",
+   "url": "https://www.easa.europa.eu/en/downloads/7368/en"
+  },
+  "tcds_easa_pdf_7370.pdf": {
+   "bytes": 729649,
+   "sha256": "b72ed3c5c99edf541b38fc6aa9e4d3af661bb413aaafe1cb5c60d6f87f3a954d",
+   "url": "https://www.easa.europa.eu/en/downloads/7370/en"
+  },
+  "tcds_easa_pdf_7378.pdf": {
+   "bytes": 699609,
+   "sha256": "bfacfe1b8d8a806bffbee654cbba2270910adaccf078381c01731530bb2201ad",
+   "url": "https://www.easa.europa.eu/en/downloads/7378/en"
+  },
+  "tcds_easa_pdf_7382.pdf": {
+   "bytes": 1003270,
+   "sha256": "7a2f784e37fcbf6dc11a2f5a1a691befb01afd0f9ba3876bce354f92b9f9119b",
+   "url": "https://www.easa.europa.eu/en/downloads/7382/en"
+  },
+  "tcds_easa_pdf_7384.pdf": {
+   "bytes": 886870,
+   "sha256": "45e502417e6a30f8450e4f75a6d4341e19d857650db88861ce5d2edd8d4fbdce",
+   "url": "https://www.easa.europa.eu/en/downloads/7384/en"
+  },
+  "tcds_easa_pdf_7415.pdf": {
+   "bytes": 157375,
+   "sha256": "b2496940227967bfe54aa5fbac8fbf9d08fae6426c1695f61706886c1ec9db33",
+   "url": "https://www.easa.europa.eu/en/downloads/7415/en"
+  },
+  "tcds_easa_pdf_7419.pdf": {
+   "bytes": 292293,
+   "sha256": "406d71f89c7558521899ee14b6c29751a3bee5d6cb33f08dccd6c341652e7b50",
+   "url": "https://www.easa.europa.eu/en/downloads/7419/en"
+  },
+  "tcds_easa_pdf_7421.pdf": {
+   "bytes": 322654,
+   "sha256": "25701c385e0f974a0d924a1690cea6c85c37854673532e0fa425c32ab895fb01",
+   "url": "https://www.easa.europa.eu/en/downloads/7421/en"
+  },
+  "tcds_easa_pdf_7423.pdf": {
+   "bytes": 173539,
+   "sha256": "659b33b955eb7e86df1e57b69110e5858a37167c4fec88a5e9b377a1b4b20030",
+   "url": "https://www.easa.europa.eu/en/downloads/7423/en"
+  },
+  "tcds_easa_pdf_7440.pdf": {
+   "bytes": 559224,
+   "sha256": "9293a6673da2023c901c76bf6fe59a4deec0fdd33d98c8ab0992ca6ef4e7d54b",
+   "url": "https://www.easa.europa.eu/en/downloads/7440/en"
+  },
+  "tcds_easa_pdf_7444.pdf": {
+   "bytes": 629201,
+   "sha256": "033dce2e4062d94717709a7da5babe01c983a91ef923fa09590b714584e01c7e",
+   "url": "https://www.easa.europa.eu/en/downloads/7444/en"
+  },
+  "tcds_easa_pdf_7454.pdf": {
+   "bytes": 1234283,
+   "sha256": "b16e625354f9f7f1a963411e60daf46d8f99d8a76f3e0ed510c9223d5818cdcb",
+   "url": "https://www.easa.europa.eu/en/downloads/7454/en"
+  },
+  "tcds_easa_pdf_7459.pdf": {
+   "bytes": 436182,
+   "sha256": "53965090e88775c9a3afb25413905d1dec7c514ab99127e0766a4aed1b6c1c22",
+   "url": "https://www.easa.europa.eu/en/downloads/7459/en"
+  },
+  "tcds_easa_pdf_7461.pdf": {
+   "bytes": 943304,
+   "sha256": "4a8cf8cec4ee7609fbc53399776594db8ea46eae5bfd61c933ca60ccd706d8af",
+   "url": "https://www.easa.europa.eu/en/downloads/7461/en"
+  },
+  "tcds_easa_pdf_7463.pdf": {
+   "bytes": 28579,
+   "sha256": "6eb10e99c0e20cf87d2fc5395fb052748b0c307265430aff2a86031038d91052",
+   "url": "https://www.easa.europa.eu/en/downloads/7463/en"
+  },
+  "tcds_easa_pdf_7479.pdf": {
+   "bytes": 351554,
+   "sha256": "ba8cd8d96aa493c0548a3342abd13af19848850ff5df04f96efada2d096ff0bf",
+   "url": "https://www.easa.europa.eu/en/downloads/7479/en"
+  },
+  "tcds_easa_pdf_7485.pdf": {
+   "bytes": 272787,
+   "sha256": "4ab5153a0e947929a6407d5fec9ceb06a3cdd119dd6f251b6e6e2f8be50a1066",
+   "url": "https://www.easa.europa.eu/en/downloads/7485/en"
+  },
+  "tcds_easa_pdf_7490.pdf": {
+   "bytes": 699128,
+   "sha256": "ef026aa56c9158c17e188a805be8a54b6fb85f2ba37b768814e0b7d8ec7bfd43",
+   "url": "https://www.easa.europa.eu/en/downloads/7490/en"
+  },
+  "tcds_easa_pdf_7500.pdf": {
+   "bytes": 363643,
+   "sha256": "6a13a864bd47bdf822dd0efabe12c857014e456e3ddd75d77b94912e3902e2f6",
+   "url": "https://www.easa.europa.eu/en/downloads/7500/en"
+  },
+  "tcds_easa_pdf_7508.pdf": {
+   "bytes": 664339,
+   "sha256": "0aa904838d96b56d76c22b32663aecb82683652e2ec0359bbfcb4bb88c529f57",
+   "url": "https://www.easa.europa.eu/en/downloads/7508/en"
+  },
+  "tcds_easa_pdf_7512.pdf": {
+   "bytes": 515222,
+   "sha256": "fd956109569e1e94b082307a414c9ad98184536bd696d87af367496f06cb0948",
+   "url": "https://www.easa.europa.eu/en/downloads/7512/en"
+  },
+  "tcds_easa_pdf_7521.pdf": {
+   "bytes": 698579,
+   "sha256": "48e197da38d148ab311bdad4a953e4186994fcd9bb786b5d8f9be3d7567ad605",
+   "url": "https://www.easa.europa.eu/en/downloads/7521/en"
+  },
+  "tcds_easa_pdf_7525.pdf": {
+   "bytes": 880446,
+   "sha256": "366e7e1eff1173f3a3b0883d667a278f28221070f794787b7c77bac38ae610f6",
+   "url": "https://www.easa.europa.eu/en/downloads/7525/en"
+  },
+  "tcds_easa_pdf_7909.pdf": {
+   "bytes": 994004,
+   "sha256": "d75d7df2404a152654efca1168f6abb3278c8031e2327877978dd0a3b5ebcb62",
+   "url": "https://www.easa.europa.eu/en/downloads/7909/en"
+  },
+  "tcds_easa_pdf_7913.pdf": {
+   "bytes": 380872,
+   "sha256": "6510e0105699209eb3a7278d55a2b761c67a599421bd41163aa47e1545b8f201",
+   "url": "https://www.easa.europa.eu/en/downloads/7913/en"
+  },
+  "tcds_easa_pdf_7923.pdf": {
+   "bytes": 331080,
+   "sha256": "a31ccc20f92dfb6de2bb06fc0c1f7f3a2524665e3401b697b4ad271de8911cc3",
+   "url": "https://www.easa.europa.eu/en/downloads/7923/en"
+  },
+  "tcds_easa_pdf_7929.pdf": {
+   "bytes": 1011225,
+   "sha256": "e9391120a63724c4ab7000bfcfcf605650a1f027298f0ed8f9b9530c92c030f0",
+   "url": "https://www.easa.europa.eu/en/downloads/7929/en"
+  },
+  "tcds_easa_pdf_7931.pdf": {
+   "bytes": 645006,
+   "sha256": "c0a84e4dad2b31787d6ec34d6026fef4ca9027f5f83b74cff280b4998a1714c6",
+   "url": "https://www.easa.europa.eu/en/downloads/7931/en"
+  },
+  "tcds_easa_pdf_7953.pdf": {
+   "bytes": 257072,
+   "sha256": "1fd09a27e36ebde5da2775ce26cf17e418641a4cff1cc37e453cd449129e02ad",
+   "url": "https://www.easa.europa.eu/en/downloads/7953/en"
+  },
+  "tcds_easa_pdf_7957.pdf": {
+   "bytes": 295654,
+   "sha256": "c245bf04f89950597d4a351c724eec375efa7c37839425ed3c84967932ab3510",
+   "url": "https://www.easa.europa.eu/en/downloads/7957/en"
+  },
+  "tcds_easa_pdf_99906.pdf": {
+   "bytes": 1115108,
+   "sha256": "7b479a6689df639f5ff7f29beac63f03e3b0ce49e8528dd7745969a2f17aada6",
+   "url": "https://www.easa.europa.eu/en/downloads/99906/en"
+  },
+  "tcds_tcca_std_42140.html": {
+   "bytes": 164336,
+   "sha256": "7103a7a2c7b5f93eb29f824fe6a12f30afa0e5c84127a481102ef9eb7194e9cd",
+   "url": "https://tc.canada.ca/en/aviation/licensing-pilots-personnel/flight-crew-licences-permits-ratings/aircraft-type-designation/standard-42140-aircraft-type-designators-individual-type-ratings-transport-canada-tcca"
+  },
+  "tcds_terms_easa.html": {
+   "bytes": 594461,
+   "sha256": "413742ed6695d0db60adf86388436b1aece17433a8b7add870fa4dc024e1e8ec",
+   "url": "https://www.easa.europa.eu/en/copyright-disclaimer"
+  },
+  "tcds_terms_tc_canada.html": {
+   "bytes": 35421,
+   "sha256": "06daadf5f7892b83a644a3318cce264ca1311717348d7468b16fcb87ebba779d",
+   "url": "https://www.canada.ca/en/transparency/terms.html"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "ccar_aircraft_with_this_number": 26,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "429"
+     ],
+     26
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-107",
+   "easa_code": "EASA.IM.R.506",
+   "easa_product": "Bell 429"
+  },
+  {
+   "ccar_aircraft_with_this_number": 84,
+   "ccar_make_model_top": [
+    [
+     [
+      "Diamond",
+      "DA40"
+     ],
+     65
+    ],
+    [
+     [
+      "Diamond",
+      "DA 40 NG"
+     ],
+     17
+    ],
+    [
+     [
+      "Diamond",
+      "DA 40 F"
+     ],
+     2
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-224",
+   "easa_code": "EASA.IM.A.022",
+   "easa_product": "Diamond DA 40"
+  },
+  {
+   "ccar_aircraft_with_this_number": 4,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "430"
+     ],
+     2
+    ],
+    [
+     [
+      "Bell",
+      "222B"
+     ],
+     1
+    ],
+    [
+     [
+      "Bell",
+      "230"
+     ],
+     1
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-88",
+   "easa_code": "EASA.IM.R.114",
+   "easa_product": "Bell 222/230/430"
+  },
+  {
+   "ccar_aircraft_with_this_number": 61,
+   "ccar_make_model_top": [
+    [
+     [
+      "Airbus",
+      "BD-500-1A11"
+     ],
+     57
+    ],
+    [
+     [
+      "C SERIES AIRCRAFT LIMITED PART",
+      "BD-500-1A11 A220-300"
+     ],
+     2
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-500-1A10  A220-100"
+     ],
+     2
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-236",
+   "easa_code": "EASA.IM.A.570",
+   "easa_product": "BD-500"
+  },
+  {
+   "ccar_aircraft_with_this_number": 57,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bombardier",
+      "BD-100-1A10"
+     ],
+     22
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-100-1A10 (CL30)"
+     ],
+     19
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-100-1A10 (CL35)"
+     ],
+     16
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-234",
+   "easa_code": "EASA.IM.A.080",
+   "easa_product": "Bombardier BD100-1A10"
+  },
+  {
+   "ccar_aircraft_with_this_number": 5,
+   "ccar_make_model_top": [
+    [
+     [
+      "Short Brothers",
+      "SC-7 SKYVAN SERIES 3"
+     ],
+     5
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-94",
+   "easa_code": "EASA.IM.A.666",
+   "easa_product": "SC-7"
+  },
+  {
+   "ccar_aircraft_with_this_number": 225,
+   "ccar_make_model_top": [
+    [
+     [
+      "Cessna",
+      "U206G"
+     ],
+     77
+    ],
+    [
+     [
+      "Cessna",
+      "U206F"
+     ],
+     41
+    ],
+    [
+     [
+      "Cessna",
+      "TU206G"
+     ],
+     35
+    ],
+    [
+     [
+      "Cessna",
+      "U206A"
+     ],
+     8
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "A4CE",
+   "easa_code": "EASA.IM.A.053",
+   "easa_product": "Cessna 206 Series (Stationair)"
+  },
+  {
+   "ccar_aircraft_with_this_number": 54,
+   "ccar_make_model_top": [
+    [
+     [
+      "Canadair",
+      "CL-215-6B11 (Series CL-215T)"
+     ],
+     14
+    ],
+    [
+     [
+      "Canadair",
+      "CL215 1A10"
+     ],
+     14
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-215-6B11 (Series CL-415)"
+     ],
+     13
+    ],
+    [
+     [
+      "Canadair",
+      "CL-215-6B11 (Series CL-415)"
+     ],
+     13
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-86",
+   "easa_code": "EASA.IM.A.643",
+   "easa_product": "Models CL-215"
+  },
+  {
+   "ccar_aircraft_with_this_number": 169,
+   "ccar_make_model_top": [
+    [
+     [
+      "Cessna",
+      "208B"
+     ],
+     97
+    ],
+    [
+     [
+      "Cessna",
+      "208"
+     ],
+     72
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "A37CE",
+   "easa_code": "EASA.IM.A.226",
+   "easa_product": "Cessna 208 (Caravan)"
+  },
+  {
+   "ccar_aircraft_with_this_number": 25,
+   "ccar_make_model_top": [
+    [
+     [
+      "Enstrom",
+      "F-28C"
+     ],
+     6
+    ],
+    [
+     [
+      "Enstrom",
+      "280C"
+     ],
+     5
+    ],
+    [
+     [
+      "Enstrom",
+      "F-28A"
+     ],
+     5
+    ],
+    [
+     [
+      "Enstrom",
+      "280FX"
+     ],
+     4
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "H1CE",
+   "easa_code": "EASA.IM.R.122",
+   "easa_product": "Enstrom Helicopter Corporation - Enstrom F-28 / 480"
+  },
+  {
+   "ccar_aircraft_with_this_number": 55,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bombardier",
+      "BD-700-1A10"
+     ],
+     30
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-700-1A11"
+     ],
+     14
+    ],
+    [
+     [
+      "Bombardier",
+      "BD-700-2A12"
+     ],
+     11
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-177",
+   "easa_code": "EASA.IM.A.009",
+   "easa_product": "Bombardier Global BD-700"
+  },
+  {
+   "ccar_aircraft_with_this_number": 614,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "206B"
+     ],
+     335
+    ],
+    [
+     [
+      "Bell",
+      "407"
+     ],
+     110
+    ],
+    [
+     [
+      "Bell",
+      "206L"
+     ],
+     67
+    ],
+    [
+     [
+      "Bell",
+      "206L-1"
+     ],
+     49
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-92",
+   "easa_code": "EASA.IM.R.512",
+   "easa_product": "Bell 206/407 Series"
+  },
+  {
+   "ccar_aircraft_with_this_number": 133,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bombardier",
+      "CL-600-2B16 (Series 604)"
+     ],
+     52
+    ],
+    [
+     [
+      "Canadair",
+      "CL-600-2B19 (Series 100)"
+     ],
+     22
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-600-2D24 (Series 900)"
+     ],
+     21
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-600-2B16"
+     ],
+     10
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-131",
+   "easa_code": "EASA.IM.A.673",
+   "easa_product": "CL-600 Regional Jet Series"
+  },
+  {
+   "ccar_aircraft_with_this_number": 124,
+   "ccar_make_model_top": [
+    [
+     [
+      "Beech",
+      "200"
+     ],
+     60
+    ],
+    [
+     [
+      "Beech",
+      "B200"
+     ],
+     60
+    ],
+    [
+     [
+      "Beech",
+      "B200C"
+     ],
+     2
+    ],
+    [
+     [
+      "Beech",
+      "200C"
+     ],
+     2
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "A24CE",
+   "easa_code": "EASA.IM.A.277",
+   "easa_product": "Beechcraft King Air Models B200, B200C, B200GT, B200CGT, B300 and B300C"
+  },
+  {
+   "ccar_aircraft_with_this_number": 133,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bombardier",
+      "CL-600-2B16 (Series 604)"
+     ],
+     52
+    ],
+    [
+     [
+      "Canadair",
+      "CL-600-2B19 (Series 100)"
+     ],
+     22
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-600-2D24 (Series 900)"
+     ],
+     21
+    ],
+    [
+     [
+      "Bombardier",
+      "CL-600-2B16"
+     ],
+     10
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-131",
+   "easa_code": "EASA.IM.A.023",
+   "easa_product": "CL-600 Challenger 600 Series"
+  },
+  {
+   "ccar_aircraft_with_this_number": 303,
+   "ccar_make_model_top": [
+    [
+     [
+      "Dehavilland",
+      "DHC-8-402"
+     ],
+     144
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-8-102"
+     ],
+     51
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-8-314"
+     ],
+     31
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-8-311"
+     ],
+     23
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-142",
+   "easa_code": "EASA.IM.A.191",
+   "easa_product": "Bombardier DHC-8"
+  },
+  {
+   "ccar_aircraft_with_this_number": 26,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "505"
+     ],
+     26
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-112",
+   "easa_code": "EASA.IM.R.520",
+   "easa_product": "Bell 505"
+  },
+  {
+   "ccar_aircraft_with_this_number": 112,
+   "ccar_make_model_top": [
+    [
+     [
+      "Dehavilland",
+      "DHC-6 SERIES 300"
+     ],
+     74
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-6 SERIES 200"
+     ],
+     12
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-6 SERIES 100"
+     ],
+     11
+    ],
+    [
+     [
+      "Dehavilland",
+      "DHC-6 SERIES 400"
+     ],
+     9
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "A-82",
+   "easa_code": "EASA.IM.A.575",
+   "easa_product": "DHC-6 Series 400"
+  },
+  {
+   "ccar_aircraft_with_this_number": 4,
+   "ccar_make_model_top": [
+    [
+     [
+      "Bell",
+      "427"
+     ],
+     4
+    ]
+   ],
+   "cited_authority": "tcca",
+   "cited_number": "H-103",
+   "easa_code": "EASA.IM.R.116",
+   "easa_product": "Bell 427"
+  },
+  {
+   "ccar_aircraft_with_this_number": 22,
+   "ccar_make_model_top": [
+    [
+     [
+      "Boeing",
+      "737-2S2C"
+     ],
+     2
+    ],
+    [
+     [
+      "Boeing",
+      "737-2B6C"
+     ],
+     2
+    ],
+    [
+     [
+      "Boeing",
+      "737-275C"
+     ],
+     2
+    ],
+    [
+     [
+      "Boeing",
+      "737-2M2"
+     ],
+     1
+    ]
+   ],
+   "cited_authority": "faa",
+   "cited_number": "A16WE",
+   "easa_code": "EASA.IM.A.120",
+   "easa_product": "Boeing 737"
+  }
+ ],
+ "join_easa_cited_tc_number_to_ccar": {
+  "ccar_aircraft_reached": 2250,
+  "citations": 103,
+  "citations_resolving": 24,
+  "easa_certificates_with_a_resolving_citation": 22,
+  "faa_citations": 84,
+  "faa_resolving": 5,
+  "number_shapes_shared_by_faa_and_tcca": "A plus digits occurs in both schemes (FAA A759 Aeronca 7AC, TCCA A142 DHC-8), so a bare number is a candidate, never declared",
+  "tcca_citations": 19,
+  "tcca_resolving": 19
+ },
+ "join_easa_cited_tcca_tcds_to_tcca_table": {
+  "certificates_with_a_resolving_citation": 11,
+  "citations": 19,
+  "citations_resolving": 13,
+  "easa_certificates_citing": 17,
+  "not_found": [
+   [
+    "EASA.IM.A.575",
+    "A-82"
+   ],
+   [
+    "EASA.IM.A.643",
+    "A-86"
+   ],
+   [
+    "EASA.IM.A.629",
+    "A-273"
+   ],
+   [
+    "EASA.IM.A.223",
+    "A-191"
+   ],
+   [
+    "EASA.IM.A.022",
+    "A-224"
+   ],
+   [
+    "EASA.IM.A.666",
+    "A-94"
+   ]
+  ]
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 129,
+  "made_this_run": 5,
+  "source_bodies": 128
+ },
+ "run_date": "2026-12-01",
+ "tcca_std_42140": {
+  "by_category": {
+   "Aeroplane-High Performance": 104,
+   "Aeroplane-Two Crew": 161,
+   "Airship": 8,
+   "Gyroplane - Two seats or more": 24,
+   "Helicopter": 101,
+   "n/a": 1
+  },
+  "date_modified": "2026-03-11",
+  "distinct_tcds_numbers": 89,
+  "rows": 399,
+  "tcds_column_na": 219,
+  "with_a_tcca_tcds_number": 125
+ },
+ "tcca_table_citation_check": [
+  {
+   "easa_code": "EASA.IM.A.570",
+   "easa_product": "BD-500",
+   "tcca_rows": [
+    {
+     "designator": "BD500",
+     "manufacturer": "Airbus Canada Limited Partnership Footnote †??",
+     "models": "BD-500-1A10(A220-100 formerly CS100), BD-500-1A11(A220-300 formerly CS300)",
+     "tcds": "A-236"
+    }
+   ],
+   "tcca_tcds_cited": "A-236"
+  },
+  {
+   "easa_code": "EASA.IM.R.506",
+   "easa_product": "Bell 429",
+   "tcca_rows": [
+    {
+     "designator": "B429",
+     "manufacturer": "Bell Textron Canada Ltd. Footnote *?",
+     "models": "Bell 429",
+     "tcds": "H-107"
+    }
+   ],
+   "tcca_tcds_cited": "H-107"
+  },
+  {
+   "easa_code": "EASA.IM.R.512",
+   "easa_product": "Bell 206/407 Series",
+   "tcca_rows": [
+    {
+     "designator": "BH04",
+     "manufacturer": "Bell Textron Canada Ltd. Footnote *?",
+     "models": "Bell 204/205/210/212S Eagle Single (all models)",
+     "tcds": "H-92"
+    },
+    {
+     "designator": "BH06",
+     "manufacturer": "Bell Textron Canada Ltd. Footnote *?",
+     "models": "Bell 206 (all models)",
+     "tcds": "H-92"
+    },
+    {
+     "designator": "BH407",
+     "manufacturer": "Bell Textron Canada Ltd. Footnote *?",
+     "models": "Bell B407",
+     "tcds": "H-92"
+    }
+   ],
+   "tcca_tcds_cited": "H-92"
+  },
+  {
+   "easa_code": "EASA.IM.R.114",
+   "easa_product": "Bell 222/230/430",
+   "tcca_rows": [
+    {
+     "designator": "BH22",
+     "manufacturer": "Bell Textron Canada Ltd. Footnote *?",
+     "models": "Bell 222/222B/222U",
+     "tcds": "H-88"
+    },
+    {
+     "designator": "BH23",
+     "manufacturer": "Bell Textron Canada Ltd. Footnote *?",
+     "models": "Bell 230",
+     "tcds": "H-88"
+    },
+    {
+     "designator": "BH430",
+     "manufacturer": "Bell Textron Canada Ltd. Footnote *?",
+     "models": "Bell B430",
+     "tcds": "H-88"
+    }
+   ],
+   "tcca_tcds_cited": "H-88"
+  },
+  {
+   "easa_code": "EASA.IM.R.520",
+   "easa_product": "Bell 505",
+   "tcca_rows": [
+    {
+     "designator": "BH505",
+     "manufacturer": "Bell Textron Canada Ltd. Footnote *?",
+     "models": "Bell 505",
+     "tcds": "H-112"
+    }
+   ],
+   "tcca_tcds_cited": "H-112"
+  },
+  {
+   "easa_code": "EASA.IM.R.116",
+   "easa_product": "Bell 427",
+   "tcca_rows": [
+    {
+     "designator": "BH427",
+     "manufacturer": "Bell Textron Canada Ltd. Footnote *?",
+     "models": "Bell B427",
+     "tcds": "H-103"
+    }
+   ],
+   "tcca_tcds_cited": "H-103"
+  },
+  {
+   "easa_code": "EASA.IM.A.023",
+   "easa_product": "CL-600 Challenger 600 Series",
+   "tcca_rows": [
+    {
+     "designator": "CL60",
+     "manufacturer": "Bombardier (Canadair Ltd)",
+     "models": "Challenger CL-600-1A11 (600) CL-600-2A12 (601 Variant) CL-600-2B16 (601-3A & 601-3R Variant)",
+     "tcds": "A-131"
+    },
+    {
+     "designator": "CL64",
+     "manufacturer": "Bombardier (Canadair Ltd)",
+     "models": "Challenger CL600-2B16 (604 variant) (Marketing names: 605, 650)",
+     "tcds": "A-131"
+    }
+   ],
+   "tcca_tcds_cited": "A-131"
+  },
+  {
+   "easa_code": "EASA.IM.A.673",
+   "easa_product": "CL-600 Regional Jet Series",
+   "tcca_rows": [
+    {
+     "designator": "CL60",
+     "manufacturer": "Bombardier (Canadair Ltd)",
+     "models": "Challenger CL-600-1A11 (600) CL-600-2A12 (601 Variant) CL-600-2B16 (601-3A & 601-3R Variant)",
+     "tcds": "A-131"
+    },
+    {
+     "designator": "CL64",
+     "manufacturer": "Bombardier (Canadair Ltd)",
+     "models": "Challenger CL600-2B16 (604 variant) (Marketing names: 605, 650)",
+     "tcds": "A-131"
+    }
+   ],
+   "tcca_tcds_cited": "A-131"
+  },
+  {
+   "easa_code": "EASA.IM.A.023",
+   "easa_product": "CL-600 Challenger 600 Series",
+   "tcca_rows": [
+    {
+     "designator": "CL65",
+     "manufacturer": "MHI RJ Aviation ULC Footnote ??",
+     "models": "CL-600-2B19 (Regional Jet Series 100 & 440) CL-600-2C10 (Regional Jet Series 700, 701, 702) CL-600-2C11 (Regional Jet Series 550) CL-600-2D15 (Regional Jet Series 705) CL-600-2D24 (Regional Jet Series 900) CL-600-2E25 (Regional Jet Series 1000)",
+     "tcds": "A-276"
+    }
+   ],
+   "tcca_tcds_cited": "A-276"
+  },
+  {
+   "easa_code": "EASA.IM.A.009",
+   "easa_product": "Bombardier Global BD-700",
+   "tcca_rows": [
+    {
+     "designator": "BD700",
+     "manufacturer": "Bombardier (Canadair Ltd)",
+     "models": "BD-700-1A10 (marketing names: Global Express, Global Express XRS / Global 6000 / Global 6500) BD-700-1A11 (marketing names: Global 5000, Global 5500)",
+     "tcds": "A-177"
+    },
+    {
+     "designator": "G7500",
+     "manufacturer": "Bombardier (Canadair Ltd)",
+     "models": "BD-700-2A12 (Global 7500 - previously known as Global 7000)",
+     "tcds": "A-177"
+    }
+   ],
+   "tcca_tcds_cited": "A-177"
+  },
+  {
+   "easa_code": "EASA.IM.A.191",
+   "easa_product": "Bombardier DHC-8",
+   "tcca_rows": [
+    {
+     "designator": "DH8",
+     "manufacturer": "DeHavilland Aircraft of Canada LTD",
+     "models": "Dash 8 (Series 100/200/300/400)",
+     "tcds": "A-142"
+    }
+   ],
+   "tcca_tcds_cited": "A-142"
+  },
+  {
+   "easa_code": "EASA.IM.A.080",
+   "easa_product": "Bombardier BD100-1A10",
+   "tcca_rows": [
+    {
+     "designator": "CL30",
+     "manufacturer": "Bombardier (Canadair Ltd)",
+     "models": "BD-100-1A10 models: Challenger 300/350 (ICAO designator CL35)",
+     "tcds": "A-234"
+    }
+   ],
+   "tcca_tcds_cited": "A-234"
+  },
+  {
+   "easa_code": "EASA.IM.A.673",
+   "easa_product": "CL-600 Regional Jet Series",
+   "tcca_rows": [
+    {
+     "designator": "CL65",
+     "manufacturer": "MHI RJ Aviation ULC Footnote ??",
+     "models": "CL-600-2B19 (Regional Jet Series 100 & 440) CL-600-2C10 (Regional Jet Series 700, 701, 702) CL-600-2C11 (Regional Jet Series 550) CL-600-2D15 (Regional Jet Series 705) CL-600-2D24 (Regional Jet Series 900) CL-600-2E25 (Regional Jet Series 1000)",
+     "tcds": "A-276"
+    }
+   ],
+   "tcca_tcds_cited": "A-276"
+  }
+ ],
+ "terms": {
+  "easa": {
+   "bytes": 594461,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Overview FAQ Knowledge Base Contact us Aviation Safety Reporting You are here Home Copyright, Disclaimer and Confidentiality Copyright, Disclaimer and Confidentiality Related Content Copyright Copyright European Union Aviation Safety Agency , 2003 - 2026.",
+    "Reproduction is authorised, provided the source is acknowledged, save where otherwise stated.",
+    "Where prior permission must be obtained for the reproduction or use of textual and multimedia information (sound, images, software, etc.), such permission shall cancel the abovementioned general permission and indicate clearly any restrictions on use."
+   ],
+   "quotes": {
+    "Reproduction is authorised, provided the source is acknowledged, save where otherwise stated.": true
+   },
+   "url": "https://www.easa.europa.eu/en/copyright-disclaimer"
+  },
+  "tcca": {
+   "bytes": 35421,
+   "http_status": 200,
+   "keyword_sentences": [
+    "To obtain permission to reproduce any content owned by the Government of Canada available on this site for commercial purposes, please contact the institution responsible for that content by referring to the institutions list available on the Government of Canada contacts page.",
+    "Some of the content on this site may be subject to the copyright of another party.",
+    "Where information has been produced or copyright is not held by the Government of Canada, the materials are protected under the Copyright Act , and international agreements.",
+    "Details concerning copyright ownership are indicated on the relevant page(s).",
+    "Trademark notice The official symbols of the Government of Canada, including the Canada wordmark, the Arms of Canada, and the flag symbol may not be reproduced, whether for commercial or non-commercial purposes, without prior written authorization .",
+    "Copyright Information posted by the Government of Canada is subject to the Copyright Act ."
+   ],
+   "quotes": {
+    "To obtain permission to reproduce any content owned by the Government of Canada available on this site for commercial purposes, please contact the institution responsible for that content": true
+   },
+   "url": "https://www.canada.ca/en/transparency/terms.html"
+  }
+ }
+}

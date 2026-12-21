@@ -1,0 +1,2460 @@
+{
+ "atsdr_mrl_pdf": {
+  "arsenic_line": "Oral Acute 0.005 mg/kg/day 10 Gastro. Final 08/07 7440-38-2",
+  "bytes": 504354,
+  "cas_numbers_in_text": 204,
+  "text_chars": 27330,
+  "url": "https://www.atsdr.cdc.gov/mrls/pdfs/ATSDR-MRLs-October-2026-H.pdf"
+ },
+ "atsdr_mrl_table": {
+  "by_duration": [
+   [
+    "Int.",
+    206
+   ],
+   [
+    "Acute",
+    145
+   ],
+   [
+    "Chr.",
+    122
+   ],
+   [
+    "Chr",
+    1
+   ],
+   [
+    "Chronic",
+    1
+   ]
+  ],
+  "by_route": [
+   [
+    "Oral",
+    302
+   ],
+   [
+    "Inh",
+    171
+   ],
+   [
+    "Rad",
+    2
+   ]
+  ],
+  "by_status": [
+   [
+    "Final",
+    454
+   ],
+   [
+    "Draft",
+    21
+   ]
+  ],
+  "bytes": 373196,
+  "cover_dates": [
+   "06/1995",
+   "10/2026"
+  ],
+  "cover_years": {
+   "1995": 15,
+   "1997": 28,
+   "1998": 12,
+   "1999": 5,
+   "2000": 10,
+   "2001": 3,
+   "2002": 1,
+   "2003": 19,
+   "2004": 10,
+   "2005": 14,
+   "2006": 10,
+   "2007": 9,
+   "2008": 22,
+   "2010": 16,
+   "2012": 34,
+   "2013": 6,
+   "2014": 4,
+   "2015": 6,
+   "2016": 11,
+   "2017": 32,
+   "2018": 14,
+   "2019": 15,
+   "2020": 27,
+   "2021": 17,
+   "2022": 37,
+   "2023": 14,
+   "2024": 43,
+   "2025": 29,
+   "2026": 12
+  },
+  "distinct_valid_cas": 204,
+  "edition": "October 2026",
+  "mrl_rows": 475,
+  "since_2020": 179,
+  "table_rows": 914,
+  "top_endpoints": [
+   [
+    "Neurol.",
+    107
+   ],
+   [
+    "Hepatic",
+    83
+   ],
+   [
+    "Resp.",
+    80
+   ],
+   [
+    "Develop.",
+    45
+   ],
+   [
+    "Hemato.",
+    39
+   ],
+   [
+    "Renal",
+    30
+   ],
+   [
+    "Gastro.",
+    21
+   ],
+   [
+    "Immuno.",
+    18
+   ]
+  ],
+  "uncertainty_factors": [
+   [
+    "100",
+    185
+   ],
+   [
+    "30",
+    89
+   ],
+   [
+    "300",
+    67
+   ],
+   [
+    "1000",
+    51
+   ],
+   [
+    "10",
+    21
+   ],
+   [
+    "90",
+    20
+   ],
+   [
+    "3",
+    17
+   ],
+   [
+    "9",
+    6
+   ]
+  ],
+  "units": [
+   [
+    "mg/kg/day",
+    245
+   ],
+   [
+    "ppm",
+    111
+   ],
+   [
+    "ug/kg/day",
+    46
+   ],
+   [
+    "mg/m3",
+    38
+   ],
+   [
+    null,
+    18
+   ],
+   [
+    "ppb",
+    12
+   ],
+   [
+    "ug/m3",
+    5
+   ]
+  ],
+  "url": "https://wwwn.cdc.gov/TSP/MRLS/mrlsListing.aspx",
+  "with_endpoint": 475,
+  "with_uncertainty_factor": 475
+ },
+ "atsdr_oral_by_cas": {
+  "chemicals": 163,
+  "with_acute": 87,
+  "with_chronic": 74,
+  "with_intermediate": 129
+ },
+ "dataset": "chemical-toxicity-reference-values",
+ "fetched": {
+  "atsdr_mrl": {
+   "bytes": 373292,
+   "sha256": "ef4c9a8fb66f2f5774e7e71187a4b2d072bcc66948b73dd4f8f31ed8e06f693e",
+   "url": "https://wwwn.cdc.gov/TSP/MRLS/mrlsListing.aspx"
+  },
+  "atsdr_mrl_pdf": {
+   "bytes": 504354,
+   "sha256": "a1ddac7a917f8db6eb7f6fa4e6c637bc26c6c21872ed6943152dfc3144ef1820",
+   "url": "https://www.atsdr.cdc.gov/mrls/pdfs/ATSDR-MRLs-October-2026-H.pdf"
+  },
+  "hc_trv_2025": {
+   "bytes": 18500,
+   "sha256": "c13a730dc59910cc6bd3a6c049d116ec436746f4c0e3c63615cd0fd495cdaa33",
+   "url": "https://publications.gc.ca/collections/collection_2025/sc-hc/H129-108-2025-eng.pdf"
+  },
+  "iris_adv_chemical_details": {
+   "bytes": 446029,
+   "sha256": "173f7ff15d65d3bbcffd6b1d39cc6136032a6aa89de27afdc8318abdd152d093",
+   "url": "https://iris.epa.gov/AdvancedSearch/chemical_details"
+  },
+  "iris_adv_chemical_revision_history_details": {
+   "bytes": 2393357,
+   "sha256": "c730f217e9a110a0ea0020c715913623b06983ea93a7b8f2ea81827f174841c2",
+   "url": "https://iris.epa.gov/AdvancedSearch/chemical_revision_history_details"
+  },
+  "iris_adv_rfc_toxicity_values": {
+   "bytes": 147448,
+   "sha256": "b120af58d5ddb63b2dc94fc1da184f8a975f4a781a5e7ddd099da33b686da6ef",
+   "url": "https://iris.epa.gov/AdvancedSearch/rfc_toxicity_values"
+  },
+  "iris_adv_rfd_toxicity_values": {
+   "bytes": 409017,
+   "sha256": "bcc935dcb4057c224f05b468211087bfca85489e7e31ae830f390f19dbb5ed58",
+   "url": "https://iris.epa.gov/AdvancedSearch/rfd_toxicity_values"
+  },
+  "iris_adv_woe_toxicity_values": {
+   "bytes": 230153,
+   "sha256": "449af332be9b9bca914ce8ebda66496a7f2d84160cda711f88cbadf0b5c464b9",
+   "url": "https://iris.epa.gov/AdvancedSearch/woe_toxicity_values"
+  },
+  "iris_atoz": {
+   "bytes": 540509,
+   "sha256": "f4f82141e21e99d13c1422daab10aa99d86971054ade3dba8e313e4c871c3622",
+   "url": "https://iris.epa.gov/AtoZ/?list_type=alpha"
+  },
+  "iris_land_278": {
+   "bytes": 61928,
+   "sha256": "1ff283c7171ee39a5a51639b9b3cd2cc232c99acdb0162c3e02afda1de8feb37",
+   "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=278"
+  },
+  "iris_summary_0056": {
+   "bytes": 86916,
+   "sha256": "6a42329969aa9245e9e2a5d293124322e36a9e6f8c44e8273588e2af2456dda7",
+   "url": "https://iris.epa.gov/static/pdfs/0056_summary.pdf"
+  },
+  "iris_summary_0060": {
+   "bytes": 210956,
+   "sha256": "053789d8008c27144dc94a801f8832d09a88cc2551d56c4cd662c5c0b47bb692",
+   "url": "https://iris.epa.gov/static/pdfs/0060_summary.pdf"
+  },
+  "iris_summary_0143": {
+   "bytes": 86295,
+   "sha256": "13fe76211eb78c9543773119cdbcdb8c4f1b286535f598d060ef549bef15353f",
+   "url": "https://iris.epa.gov/static/pdfs/0143_summary.pdf"
+  },
+  "iris_summary_0188": {
+   "bytes": 96650,
+   "sha256": "241fbc9ed33b1d80860930ff23fda0026999db688159573a1b9cf59ff5a2ce2f",
+   "url": "https://iris.epa.gov/static/pdfs/0188_summary.pdf"
+  },
+  "iris_summary_0190": {
+   "bytes": 581626,
+   "sha256": "ba9df2a975e8536df6789d5515771370f077a3d1d43a407608497a12907dd7f9",
+   "url": "https://iris.epa.gov/static/pdfs/0190_summary.pdf"
+  },
+  "iris_summary_0225": {
+   "bytes": 133497,
+   "sha256": "324e88507d90de91df1a5472643763f18563ea683fb08b4112284f51d5be1dfe",
+   "url": "https://iris.epa.gov/static/pdfs/0225_summary.pdf"
+  },
+  "iris_summary_0243": {
+   "bytes": 120210,
+   "sha256": "065cf5f07e7b8bafc8ea883ed6eae875ff5c0e73ef9a7e9767c994308f7b1a04",
+   "url": "https://iris.epa.gov/static/pdfs/0243_summary.pdf"
+  },
+  "iris_summary_0340": {
+   "bytes": 88040,
+   "sha256": "dfe6fe868e1fd5d9e092306eb5e3b231ca428e9cece960d6d13d6ca39f5e89be",
+   "url": "https://iris.epa.gov/static/pdfs/0340_summary.pdf"
+  },
+  "iris_summary_0357": {
+   "bytes": 135947,
+   "sha256": "372db8d456d095e8a116a0b4ec9438338a536a46fcc4ae4fac849e3ce30039cf",
+   "url": "https://iris.epa.gov/static/pdfs/0357_summary.pdf"
+  },
+  "iris_summary_0363": {
+   "bytes": 108797,
+   "sha256": "3c07ba19159e9940e63e9dd05c59af996165209880b2696992de427f2670da3e",
+   "url": "https://iris.epa.gov/static/pdfs/0363_summary.pdf"
+  },
+  "iris_summary_0407": {
+   "bytes": 94696,
+   "sha256": "4a223ea539df55e59d2b01888dcac22dded30acfeb3d83faf4288c5c9e5c4d75",
+   "url": "https://iris.epa.gov/static/pdfs/0407_summary.pdf"
+  },
+  "iris_summary_0408": {
+   "bytes": 112459,
+   "sha256": "2fcbae4b50deb9cfc20adbfc2906d149e0e496dbef9640a862911f63cade6beb",
+   "url": "https://iris.epa.gov/static/pdfs/0408_summary.pdf"
+  },
+  "jecfa_cas_100-42-5": {
+   "bytes": 109,
+   "sha256": "5b8c7d21300c895c754131277dda911bdda8d4ae0aebf4105f8f950bf228b853",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/100-42-5"
+  },
+  "jecfa_cas_107-02-8": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/107-02-8"
+  },
+  "jecfa_cas_107-06-2": {
+   "bytes": 134,
+   "sha256": "5b059c2627179c5404fa664cf8c28f60eae63b64e2e42368f720c5347f448472",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/107-06-2"
+  },
+  "jecfa_cas_107-13-1": {
+   "bytes": 115,
+   "sha256": "9c40938b1fdaede0d8ffa2351f788fa726120765082d7001281af72cd766d130",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/107-13-1"
+  },
+  "jecfa_cas_107-21-1": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/107-21-1"
+  },
+  "jecfa_cas_108-88-3": {
+   "bytes": 120,
+   "sha256": "fb74f309defa7f97171b6d897815076e95246d90a5fb3769f20f8aeb2b0fff83",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/108-88-3"
+  },
+  "jecfa_cas_108-90-7": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/108-90-7"
+  },
+  "jecfa_cas_117-81-7": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/117-81-7"
+  },
+  "jecfa_cas_118-74-1": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/118-74-1"
+  },
+  "jecfa_cas_118-96-7": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/118-96-7"
+  },
+  "jecfa_cas_120-83-2": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/120-83-2"
+  },
+  "jecfa_cas_121-14-2": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/121-14-2"
+  },
+  "jecfa_cas_121-75-5": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/121-75-5"
+  },
+  "jecfa_cas_123-91-1": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/123-91-1"
+  },
+  "jecfa_cas_1330-20-7": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/1330-20-7"
+  },
+  "jecfa_cas_143-33-9": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/143-33-9"
+  },
+  "jecfa_cas_143-50-0": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/143-50-0"
+  },
+  "jecfa_cas_1445-75-6": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/1445-75-6"
+  },
+  "jecfa_cas_14797-55-8": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/14797-55-8"
+  },
+  "jecfa_cas_1912-24-9": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/1912-24-9"
+  },
+  "jecfa_cas_319-84-6": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/319-84-6"
+  },
+  "jecfa_cas_58-89-9": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/58-89-9"
+  },
+  "jecfa_cas_591-78-6": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/591-78-6"
+  },
+  "jecfa_cas_60-57-1": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/60-57-1"
+  },
+  "jecfa_cas_67-72-1": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/67-72-1"
+  },
+  "jecfa_cas_68085-85-8": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/68085-85-8"
+  },
+  "jecfa_cas_71-43-2": {
+   "bytes": 121,
+   "sha256": "70987788a99d5e04b28544ce134e64ac7c6d63db2de324087bd2e0be0945338d",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/71-43-2"
+  },
+  "jecfa_cas_7439-97-6": {
+   "bytes": 109,
+   "sha256": "716f28f7281cdfafbf5d62a91fc6669475e77ac1c39c4210f30556e09c540332",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/7439-97-6"
+  },
+  "jecfa_cas_7439-98-7": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/7439-98-7"
+  },
+  "jecfa_cas_7440-38-2": {
+   "bytes": 109,
+   "sha256": "bf5b9057a0f3e5a1fa666ad8416b81a00b45e3b76a67e0af66cb90d6d91dbb95",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/7440-38-2"
+  },
+  "jecfa_cas_7487-94-7": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/7487-94-7"
+  },
+  "jecfa_cas_75-01-4": {
+   "bytes": 116,
+   "sha256": "a2c82845fe3cc178e0ad2665a37c21914aa26c767e333d46da5b17cd302d4112",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/75-01-4"
+  },
+  "jecfa_cas_75-25-2": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/75-25-2"
+  },
+  "jecfa_cas_76-44-8": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/76-44-8"
+  },
+  "jecfa_cas_77-47-4": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/77-47-4"
+  },
+  "jecfa_cas_7723-14-0": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/7723-14-0"
+  },
+  "jecfa_cas_7758-19-2": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/7758-19-2"
+  },
+  "jecfa_cas_78-48-8": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/78-48-8"
+  },
+  "jecfa_cas_79-01-6": {
+   "bytes": 133,
+   "sha256": "fe1a1fc6cf2eb226d0176255306f50db103a0c1eb901fe1e0199855dedf13f89",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/79-01-6"
+  },
+  "jecfa_cas_79-34-5": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/79-34-5"
+  },
+  "jecfa_cas_84-66-2": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/84-66-2"
+  },
+  "jecfa_cas_84-74-2": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/84-74-2"
+  },
+  "jecfa_cas_87-68-3": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/87-68-3"
+  },
+  "jecfa_cas_95-57-8": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/95-57-8"
+  },
+  "jecfa_cas_99-65-0": {
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/SearchChemical/ByPartialName/99-65-0"
+  },
+  "jecfa_chem_170": {
+   "bytes": 32511,
+   "sha256": "090044b590fb1bd654195b2b769d81c5cea28af99e520313c9ea6764e5b7cf07",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/170"
+  },
+  "jecfa_chem_1703": {
+   "bytes": 32621,
+   "sha256": "3517f1e6e2cecfb2cc248f09509b9e35514db358eaa4eb2df516acfb583a538b",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1703"
+  },
+  "jecfa_chem_1806": {
+   "bytes": 37953,
+   "sha256": "d6aba0e56e45129fd0702bd0156ac27af534bbe8eb0d624a190bc8fb32b755c0",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1806"
+  },
+  "jecfa_chem_1863": {
+   "bytes": 44815,
+   "sha256": "ab9fd5838f0766bdf87f5050fc73bd292c18253bdb3f9d4f927678cac01760fb",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1863"
+  },
+  "jecfa_chem_1944": {
+   "bytes": 34511,
+   "sha256": "d2eaa0803d9a07fc8e295641e25f7d65f6b888932ad697ae913223f059f3265b",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1944"
+  },
+  "jecfa_chem_2275": {
+   "bytes": 33699,
+   "sha256": "85a204468de963a8d6a017c30259773de4743439408215a2d93ac9ca11f18720",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/2275"
+  },
+  "jecfa_chem_2588": {
+   "bytes": 33221,
+   "sha256": "493f851ce257c059cc643b0e67132df11fa5498c67377e980e318203193be89e",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/2588"
+  },
+  "jecfa_chem_2918": {
+   "bytes": 33265,
+   "sha256": "a293e8b9955fd01eb8356057e096bf4ba8f47fb4e156e2ee797667b710a27815",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/2918"
+  },
+  "jecfa_chem_4044": {
+   "bytes": 33885,
+   "sha256": "e85d17caf1dad09c7f69c9be5d7480b9c409c5659b9415b2cc78d4beff080464",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/4044"
+  },
+  "jecfa_functional_classes": {
+   "bytes": 4541,
+   "sha256": "4e6381185b50615c7c0ac06f7474c2f7a02f92a90829e557eb8e93c838c55a2c",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/FilterData/Get/FunctionalClass"
+  },
+  "jecfa_latest": {
+   "bytes": 1512,
+   "sha256": "b3ad43ddd46288c5d2bb569d1ef3cd9a63e6b51a73f306e8b7331850c88977f3",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/api/ChemicalData/GetLatest"
+  },
+  "rsl_collection": {
+   "bytes": 12675272,
+   "sha256": "234b6d6fdc0f5c50b497e535d7fcf4c2cc0dee96132254d85f1fc02184685224",
+   "url": "https://www3.epa.gov/semsjson/HQ_MasterCollection_11.json"
+  },
+  "rsl_page": {
+   "bytes": 89847,
+   "sha256": "03ac58344a27efcbfe5872841ce16876e9722bceab8711cc6a72879489dc4953",
+   "url": "https://www.epa.gov/risk/regional-screening-levels-rsls-generic-tables"
+  },
+  "rsl_subchronic_xls": {
+   "bytes": 68431,
+   "sha256": "c9ac0f141e13be25772c6bffc9bc9f9a2388d44c3da87e94a224415f005cda8c",
+   "url": "https://semspub.epa.gov/src/document/HQ/405304"
+  },
+  "rsl_summary_xls": {
+   "bytes": 183268,
+   "sha256": "0160dc81b4f55d738a354a74de92488f149946ebfa7c6a6c64592f45348043d7",
+   "url": "https://semspub.epa.gov/src/document/HQ/405270"
+  },
+  "terms_cdc": {
+   "bytes": 84067,
+   "sha256": "a739f909f94854345557e3a92767848ba3ab07e77629dad34cc36b8181b9977b",
+   "url": "https://www.cdc.gov/other/agencymaterials.html"
+  },
+  "terms_epa": {
+   "bytes": 62565,
+   "sha256": "02702c4dcadc46a1e16171fe217bc75cf39a9559d0b478666fbe8f5bbd1a74dc",
+   "url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers"
+  },
+  "terms_jecfa": {
+   "bytes": 31290,
+   "sha256": "96c091a0b3c891c2a1a69e4d31d03b057b1f58f6a75b36a5a298297709ea36f2",
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/About"
+  },
+  "terms_who": {
+   "bytes": 200571,
+   "sha256": "64c69051569ffcefe9f6aff9fc629f1064225a79fbe209217f01a4dd2c0f3e48",
+   "url": "https://www.who.int/about/policies/publishing/copyright"
+  }
+ },
+ "handcheck_pairs": {
+  "iris_x_atsdr": [
+   {
+    "atsdr": "STYRENE",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "100-42-5",
+    "iris": "Styrene",
+    "iris_rfd": 0.2
+   },
+   {
+    "atsdr": "ACROLEIN",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "107-02-8",
+    "iris": "Acrolein",
+    "iris_rfd": 0.0005
+   },
+   {
+    "atsdr": "DI(2-ETHYLHEXYL)PHTHALATE (DEHP)",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "117-81-7",
+    "iris": "Di (2-ethylhexyl)phthalate (DEHP)",
+    "iris_rfd": 0.02
+   },
+   {
+    "atsdr": "2,4,6-TRINITROTOLUENE",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "118-96-7",
+    "iris": "2,4,6-Trinitrotoluene (TNT)",
+    "iris_rfd": 0.0005
+   },
+   {
+    "atsdr": "MALATHION",
+    "atsdr_chronic_oral_mrl": 0.02,
+    "cas": "121-75-5",
+    "iris": "Malathion",
+    "iris_rfd": 0.02
+   },
+   {
+    "atsdr": "DIBROMOCHLOROMETHANE",
+    "atsdr_chronic_oral_mrl": 0.09,
+    "cas": "124-48-1",
+    "iris": "Dibromochloromethane",
+    "iris_rfd": 0.02
+   },
+   {
+    "atsdr": "NITRITE",
+    "atsdr_chronic_oral_mrl": 0.1,
+    "cas": "14797-65-0",
+    "iris": "Nitrite",
+    "iris_rfd": 0.1
+   },
+   {
+    "atsdr": "ATRAZINE",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "1912-24-9",
+    "iris": "Atrazine",
+    "iris_rfd": 0.035
+   },
+   {
+    "atsdr": "MIREX",
+    "atsdr_chronic_oral_mrl": 0.0003,
+    "cas": "2385-85-5",
+    "iris": "Mirex",
+    "iris_rfd": 0.0002
+   },
+   {
+    "atsdr": "DISULFOTON",
+    "atsdr_chronic_oral_mrl": 5.9999999999999995e-05,
+    "cas": "298-04-4",
+    "iris": "Disulfoton",
+    "iris_rfd": 4e-05
+   },
+   {
+    "atsdr": "2-HEXANONE",
+    "atsdr_chronic_oral_mrl": 0.05,
+    "cas": "591-78-6",
+    "iris": "2-Hexanone",
+    "iris_rfd": 0.005
+   },
+   {
+    "atsdr": "POLYBROMINATED DIPHENYL ETHERS (PBDES), LOWER BROMINATED",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "60348-60-9",
+    "iris": "2,2',4,4',5-Pentabromodiphenyl ether (BDE-99)",
+    "iris_rfd": 0.0001
+   },
+   {
+    "atsdr": "MANGANESE, RESPIRABLE",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "7439-96-5",
+    "iris": "Manganese",
+    "iris_rfd": 0.14
+   },
+   {
+    "atsdr": "SELENIUM",
+    "atsdr_chronic_oral_mrl": 0.005,
+    "cas": "7782-49-2",
+    "iris": "Selenium and Compounds",
+    "iris_rfd": 0.005
+   },
+   {
+    "atsdr": "ACRYLAMIDE",
+    "atsdr_chronic_oral_mrl": 0.001,
+    "cas": "79-06-1",
+    "iris": "Acrylamide",
+    "iris_rfd": 0.002
+   },
+   {
+    "atsdr": "1,1,2,2-TETRACHLOROETHANE",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "79-34-5",
+    "iris": "1,1,2,2-Tetrachloroethane",
+    "iris_rfd": 0.02
+   },
+   {
+    "atsdr": "ACENAPHTHENE",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "83-32-9",
+    "iris": "Acenaphthene",
+    "iris_rfd": 0.06
+   },
+   {
+    "atsdr": "2-METHYLNAPHTHALENE",
+    "atsdr_chronic_oral_mrl": 0.06,
+    "cas": "91-57-6",
+    "iris": "2-Methylnaphthalene",
+    "iris_rfd": 0.004
+   },
+   {
+    "atsdr": "1,2,3-TRICHLOROPROPANE",
+    "atsdr_chronic_oral_mrl": 0.01,
+    "cas": "96-18-4",
+    "iris": "1,2,3-Trichloropropane",
+    "iris_rfd": 0.004
+   },
+   {
+    "atsdr": "NITROBENZENE",
+    "atsdr_chronic_oral_mrl": null,
+    "cas": "98-95-3",
+    "iris": "Nitrobenzene",
+    "iris_rfd": 0.002
+   }
+  ],
+  "iris_x_rsl": [
+   {
+    "cas": "10453-86-8",
+    "iris": "Resmethrin",
+    "iris_rfd": 0.03,
+    "rsl": "Resmethrin",
+    "rsl_rfdo": 0.03,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "105-67-9",
+    "iris": "2,4-Dimethylphenol",
+    "iris_rfd": 0.02,
+    "rsl": "Dimethylphenol, 2,4-",
+    "rsl_rfdo": 0.02,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "107-21-1",
+    "iris": "Ethylene glycol",
+    "iris_rfd": 2.0,
+    "rsl": "Ethylene Glycol",
+    "rsl_rfdo": 0.8,
+    "rsl_rfdo_key": "A"
+   },
+   {
+    "cas": "12122-67-7",
+    "iris": "Zineb",
+    "iris_rfd": 0.05,
+    "rsl": "Zineb",
+    "rsl_rfdo": 0.05,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "1330-20-7",
+    "iris": "Xylenes",
+    "iris_rfd": 0.2,
+    "rsl": "Xylenes",
+    "rsl_rfdo": 0.2,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "139-40-2",
+    "iris": "Propazine",
+    "iris_rfd": 0.02,
+    "rsl": "Propazine",
+    "rsl_rfdo": 0.02,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "1445-75-6",
+    "iris": "Diisopropyl methylphosphonate (DIMP)",
+    "iris_rfd": 0.08,
+    "rsl": "Diisopropyl Methylphosphonate",
+    "rsl_rfdo": 0.08,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "150-50-5",
+    "iris": "Merphos",
+    "iris_rfd": 3e-05,
+    "rsl": "Merphos",
+    "rsl_rfdo": 3e-05,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "15299-99-7",
+    "iris": "Napropamide",
+    "iris_rfd": 0.1,
+    "rsl": "Napropamide",
+    "rsl_rfdo": 0.12,
+    "rsl_rfdo_key": "O"
+   },
+   {
+    "cas": "1746-01-6",
+    "iris": "2,3,7,8-Tetrachlorodibenzo-p-dioxin",
+    "iris_rfd": 7e-10,
+    "rsl": "~TCDD, 2,3,7,8-",
+    "rsl_rfdo": 7e-10,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "2008-41-5",
+    "iris": "Butylate",
+    "iris_rfd": 0.05,
+    "rsl": "Butylate",
+    "rsl_rfdo": 0.05,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "22224-92-6",
+    "iris": "Fenamiphos",
+    "iris_rfd": 0.00025,
+    "rsl": "Fenamiphos",
+    "rsl_rfdo": 0.00025,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "51-28-5",
+    "iris": "2,4-Dinitrophenol",
+    "iris_rfd": 0.002,
+    "rsl": "Dinitrophenol, 2,4-",
+    "rsl_rfdo": 0.002,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "51218-45-2",
+    "iris": "Metolachlor",
+    "iris_rfd": 0.15,
+    "rsl": "Metolachlor",
+    "rsl_rfdo": 0.15,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "51630-58-1",
+    "iris": "Pydrin",
+    "iris_rfd": 0.025,
+    "rsl": "Fenvalerate",
+    "rsl_rfdo": 0.025,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "57837-19-1",
+    "iris": "Metalaxyl",
+    "iris_rfd": 0.06,
+    "rsl": "Metalaxyl",
+    "rsl_rfdo": 0.06,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "62-38-4",
+    "iris": "Phenylmercuric acetate",
+    "iris_rfd": 8e-05,
+    "rsl": "~Phenylmercuric Acetate",
+    "rsl_rfdo": 8e-05,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "75-09-2",
+    "iris": "Dichloromethane",
+    "iris_rfd": 0.006,
+    "rsl": "Methylene Chloride",
+    "rsl_rfdo": 0.006,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "75-65-0",
+    "iris": "tert-Butyl Alcohol (tBA)",
+    "iris_rfd": 0.4,
+    "rsl": "Butyl Alcohol, t-",
+    "rsl_rfdo": 0.4,
+    "rsl_rfdo_key": "I"
+   },
+   {
+    "cas": "7782-41-4",
+    "iris": "Fluorine (soluble fluoride)",
+    "iris_rfd": 0.06,
+    "rsl": "Fluorine (Soluble Fluoride)",
+    "rsl_rfdo": 0.06,
+    "rsl_rfdo_key": "I"
+   }
+  ],
+  "jecfa_hits": [
+   {
+    "atsdr": "STYRENE",
+    "cas": "100-42-5",
+    "cas_printed": true,
+    "iris": "Styrene",
+    "jecfa_id": 1944
+   },
+   {
+    "atsdr": "1,2-DICHLOROETHANE",
+    "cas": "107-06-2",
+    "cas_printed": true,
+    "iris": null,
+    "jecfa_id": 2588
+   },
+   {
+    "atsdr": "ACRYLONITRILE",
+    "cas": "107-13-1",
+    "cas_printed": true,
+    "iris": null,
+    "jecfa_id": 1703
+   },
+   {
+    "atsdr": "TOLUENE",
+    "cas": "108-88-3",
+    "cas_printed": true,
+    "iris": "Toluene",
+    "jecfa_id": 2275
+   },
+   {
+    "atsdr": "BENZENE",
+    "cas": "71-43-2",
+    "cas_printed": true,
+    "iris": "Benzene",
+    "jecfa_id": 170
+   },
+   {
+    "atsdr": "MERCURY",
+    "cas": "7439-97-6",
+    "cas_printed": true,
+    "iris": null,
+    "jecfa_id": 1806
+   },
+   {
+    "atsdr": "ARSENIC",
+    "cas": "7440-38-2",
+    "cas_printed": true,
+    "iris": "Arsenic, Inorganic",
+    "jecfa_id": 1863
+   },
+   {
+    "atsdr": "VINYL CHLORIDE",
+    "cas": "75-01-4",
+    "cas_printed": true,
+    "iris": "Vinyl chloride",
+    "jecfa_id": 2918
+   },
+   {
+    "atsdr": "TRICHLOROETHYLENE",
+    "cas": "79-01-6",
+    "cas_printed": true,
+    "iris": "Trichloroethylene",
+    "jecfa_id": 4044
+   }
+  ]
+ },
+ "health_canada_trv": {
+  "bytes": 18500,
+  "error": null,
+  "interstitial_text": "Information archivée dans le Web | Information Archived on the Web / Government of Canada Information archivée dans le Web / Information Archived on the Web Publications du gouvernement du Canada Cont",
+  "served": "html interstitial",
+  "url": "https://publications.gc.ca/collections/collection_2025/sc-hc/H129-108-2025-eng.pdf"
+ },
+ "iris_atoz": {
+  "archived": 80,
+  "cas_check_digit_valid": 560,
+  "columns": [
+   "Row",
+   "Chemical Name",
+   "CASRN",
+   "Last Significant Revision",
+   "Literature Screening Review",
+   "Critical Effect Systems",
+   "RfD Value (Chronic)",
+   "RfD Value (Subchronic)",
+   "RfC Value (Chronic)",
+   "RfC Value (Subchronic)",
+   "Tumor Site",
+   "Pesticide",
+   "Archive"
+  ],
+  "distinct_valid_cas": 560,
+  "revised_since_2020": 8,
+  "revision_dates": [
+   "19870131",
+   "20240819"
+  ],
+  "revisions_by_decade": {
+   "1980s": 243,
+   "1990s": 226,
+   "2000s": 55,
+   "2010s": 35,
+   "2020s": 8
+  },
+  "rows": 572,
+  "url": "https://iris.epa.gov/AtoZ/?list_type=alpha",
+  "with_cas": 572,
+  "with_chronic_rfc": 90,
+  "with_chronic_rfd": 370,
+  "with_subchronic_rfc": 5,
+  "with_subchronic_rfd": 7,
+  "with_tumor_site": 97
+ },
+ "iris_chemical_landing_sample": {
+  "bytes": 61898,
+  "cas_in_heading": true,
+  "has_summary_pdf": true,
+  "has_toxicological_review_pdf": true,
+  "note_chars": 1541,
+  "rfd_last_updated": "01/13/2025",
+  "text_chars": 8006,
+  "url": "https://iris.epa.gov/ChemicalLanding/&substance_nmbr=278"
+ },
+ "iris_revision_history": {
+  "distinct_valid_cas": 562,
+  "revision_dates": [
+   "19870301",
+   "20230925"
+  ],
+  "revisions_since_2024": 0,
+  "rows": 3243
+ },
+ "iris_rfc_table": {
+  "columns": [
+   "ROW",
+   "CHEMICAL NAME",
+   "CASRN",
+   "PRINCIPAL CRITICAL EFFECT SYSTEM",
+   "PRINCIPAL CRITICAL DESCRIPTION",
+   "PRINCIPAL STUDY",
+   "STUDY CITATION",
+   "EXPERIMENTAL DOSE TYPE",
+   "POD VALUE",
+   "RFC VALUE",
+   "UNCERTAINTY FACTOR",
+   "MODIFYING FACTOR",
+   "STUDY CONFIDENCE",
+   "DATA CONFIDENCE",
+   "OVERALL CONFIDENCE",
+   "DOSE TYPE",
+   "DURATION"
+  ],
+  "critical_effect_text_chars": 5049,
+  "distinct_valid_cas": 93,
+  "duration": [
+   [
+    "Chronic",
+    102
+   ],
+   [
+    "None",
+    7
+   ],
+   [
+    "Subchronic",
+    5
+   ]
+  ],
+  "overall_confidence": [
+   [
+    "Medium",
+    64
+   ],
+   [
+    "Low/Medium",
+    21
+   ],
+   [
+    "Low",
+    16
+   ],
+   [
+    "Medium/High",
+    7
+   ],
+   [
+    "High",
+    6
+   ]
+  ],
+  "rows": 114,
+  "top_systems": [
+   [
+    "Respiratory",
+    25
+   ],
+   [
+    "Nervous",
+    25
+   ],
+   [
+    "Hepatic",
+    13
+   ],
+   [
+    "Nervous, Respiratory",
+    12
+   ],
+   [
+    "Other",
+    6
+   ],
+   [
+    "Reproductive",
+    5
+   ],
+   [
+    "Developmental",
+    5
+   ],
+   [
+    "Hematologic",
+    4
+   ]
+  ],
+  "uncertainty_factors": [
+   [
+    "300",
+    34
+   ],
+   [
+    "100",
+    30
+   ],
+   [
+    "1000",
+    17
+   ],
+   [
+    "30",
+    13
+   ],
+   [
+    "3000",
+    12
+   ],
+   [
+    "10",
+    5
+   ],
+   [
+    "None",
+    3
+   ]
+  ],
+  "url": "https://iris.epa.gov/AdvancedSearch/rfc_toxicity_values",
+  "with_modifying_factor_above_1": 1,
+  "with_pod": 111,
+  "with_principal_study_citation": 110,
+  "with_uncertainty_factor": 111,
+  "with_value": 114
+ },
+ "iris_rfd_table": {
+  "columns": [
+   "ROW",
+   "CHEMICAL NAME",
+   "CASRN",
+   "PRINCIPAL CRITICAL EFFECT SYSTEM",
+   "PRINCIPAL CRITICAL DESCRIPTION",
+   "PRINCIPAL STUDY",
+   "STUDY CITATION",
+   "EXPERIMENTAL DOSE TYPE",
+   "POD VALUE",
+   "RFD VALUE",
+   "UNCERTAINTY FACTOR",
+   "MODIFYING FACTOR",
+   "STUDY CONFIDENCE",
+   "DATA CONFIDENCE",
+   "OVERALL CONFIDENCE",
+   "DOSE TYPE",
+   "DURATION"
+  ],
+  "critical_effect_text_chars": 19263,
+  "distinct_valid_cas": 372,
+  "duration": [
+   [
+    "Chronic",
+    390
+   ],
+   [
+    "Subchronic",
+    20
+   ],
+   [
+    "None",
+    2
+   ]
+  ],
+  "overall_confidence": [
+   [
+    "Medium",
+    159
+   ],
+   [
+    "Low",
+    116
+   ],
+   [
+    "High",
+    100
+   ],
+   [
+    "Low/Medium",
+    15
+   ],
+   [
+    "Medium/High",
+    11
+   ],
+   [
+    "None",
+    5
+   ],
+   [
+    "Medium-Low",
+    4
+   ],
+   [
+    "Medium-High",
+    2
+   ]
+  ],
+  "rows": 412,
+  "top_systems": [
+   [
+    "Hepatic",
+    64
+   ],
+   [
+    "Other",
+    57
+   ],
+   [
+    "Nervous",
+    39
+   ],
+   [
+    "Urinary",
+    31
+   ],
+   [
+    "Developmental",
+    22
+   ],
+   [
+    "Hematologic",
+    22
+   ],
+   [
+    "Reproductive",
+    19
+   ],
+   [
+    "Hepatic, Urinary",
+    11
+   ]
+  ],
+  "uncertainty_factors": [
+   [
+    "100",
+    160
+   ],
+   [
+    "1000",
+    113
+   ],
+   [
+    "300",
+    48
+   ],
+   [
+    "3000",
+    39
+   ],
+   [
+    "30",
+    15
+   ],
+   [
+    "10",
+    11
+   ],
+   [
+    "None",
+    7
+   ],
+   [
+    "10000",
+    6
+   ]
+  ],
+  "url": "https://iris.epa.gov/AdvancedSearch/rfd_toxicity_values",
+  "with_modifying_factor_above_1": 7,
+  "with_pod": 403,
+  "with_principal_study_citation": 398,
+  "with_uncertainty_factor": 405,
+  "with_value": 412
+ },
+ "iris_summary_documents": {
+  "bytes_total": 1856089,
+  "documents": [
+   {
+    "bytes": 86916,
+    "cas": "110-00-9",
+    "cas_printed": true,
+    "chemical": "Furan",
+    "confidence_phrase": true,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "01/31/1987",
+     "02/26/1986",
+     "08/07/1985",
+     "10/28/2003"
+    ],
+    "rfd_value_printed": true,
+    "text_chars": 8872,
+    "uncertainty_factor_mentioned": 4,
+    "url": "https://iris.epa.gov/static/pdfs/0056_summary.pdf"
+   },
+   {
+    "bytes": 210956,
+    "cas": "Various",
+    "cas_printed": true,
+    "chemical": "Hydrogen Cyanide and Cyanide Salts",
+    "confidence_phrase": true,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "01/31/1987",
+     "09/01/1994",
+     "09/28/2010"
+    ],
+    "rfd_value_printed": false,
+    "text_chars": 62557,
+    "uncertainty_factor_mentioned": 25,
+    "url": "https://iris.epa.gov/static/pdfs/0060_summary.pdf"
+   },
+   {
+    "bytes": 86295,
+    "cas": "1897-45-6",
+    "cas_printed": true,
+    "chemical": "Chlorothalonil",
+    "confidence_phrase": true,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "03/31/1987",
+     "04/08/1986"
+    ],
+    "rfd_value_printed": false,
+    "text_chars": 7974,
+    "uncertainty_factor_mentioned": 3,
+    "url": "https://iris.epa.gov/static/pdfs/0143_summary.pdf"
+   },
+   {
+    "bytes": 96650,
+    "cas": "51630-58-1",
+    "cas_printed": true,
+    "chemical": "Pydrin",
+    "confidence_phrase": true,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "03/18/1987",
+     "03/31/1987",
+     "09/16/1986",
+     "10/28/2003"
+    ],
+    "rfd_value_printed": false,
+    "text_chars": 14330,
+    "uncertainty_factor_mentioned": 5,
+    "url": "https://iris.epa.gov/static/pdfs/0188_summary.pdf"
+   },
+   {
+    "bytes": 581626,
+    "cas": "74051-80-2",
+    "cas_printed": true,
+    "chemical": "Sethoxydim",
+    "confidence_phrase": false,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "03/31/1987",
+     "06/15/1989",
+     "07/01/1989",
+     "09/02/1986"
+    ],
+    "rfd_value_printed": true,
+    "text_chars": 9763,
+    "uncertainty_factor_mentioned": 3,
+    "url": "https://iris.epa.gov/static/pdfs/0190_summary.pdf"
+   },
+   {
+    "bytes": 133497,
+    "cas": "60-57-1",
+    "cas_printed": true,
+    "chemical": "Dieldrin",
+    "confidence_phrase": false,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "03/05/1987",
+     "04/16/1987",
+     "09/07/1988",
+     "10/28/2003"
+    ],
+    "rfd_value_printed": true,
+    "text_chars": 29710,
+    "uncertainty_factor_mentioned": 3,
+    "url": "https://iris.epa.gov/static/pdfs/0225_summary.pdf"
+   },
+   {
+    "bytes": 120210,
+    "cas": "76-44-8",
+    "cas_printed": true,
+    "chemical": "Heptachlor",
+    "confidence_phrase": true,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "02/26/1986",
+     "04/01/1987",
+     "04/16/1987",
+     "05/20/1985"
+    ],
+    "rfd_value_printed": true,
+    "text_chars": 21321,
+    "uncertainty_factor_mentioned": 4,
+    "url": "https://iris.epa.gov/static/pdfs/0243_summary.pdf"
+   },
+   {
+    "bytes": 88040,
+    "cas": "24307-26-4",
+    "cas_printed": true,
+    "chemical": "Mepiquat chloride",
+    "confidence_phrase": false,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "02/25/1988",
+     "08/22/1988",
+     "12/03/2002"
+    ],
+    "rfd_value_printed": true,
+    "text_chars": 9035,
+    "uncertainty_factor_mentioned": 3,
+    "url": "https://iris.epa.gov/static/pdfs/0340_summary.pdf"
+   },
+   {
+    "bytes": 135947,
+    "cas": "105-60-2",
+    "cas_printed": true,
+    "chemical": "Caprolactam",
+    "confidence_phrase": true,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": false,
+    "revision_dates_in_text": [
+     "03/24/1988",
+     "08/03/1994",
+     "09/01/1994",
+     "09/07/1988"
+    ],
+    "rfd_value_printed": true,
+    "text_chars": 37989,
+    "uncertainty_factor_mentioned": 4,
+    "url": "https://iris.epa.gov/static/pdfs/0357_summary.pdf"
+   },
+   {
+    "bytes": 108797,
+    "cas": "72-20-8",
+    "cas_printed": true,
+    "chemical": "Endrin",
+    "confidence_phrase": true,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "03/23/1988",
+     "04/20/1988",
+     "05/20/1985",
+     "08/13/1987"
+    ],
+    "rfd_value_printed": true,
+    "text_chars": 20741,
+    "uncertainty_factor_mentioned": 3,
+    "url": "https://iris.epa.gov/static/pdfs/0363_summary.pdf"
+   },
+   {
+    "bytes": 94696,
+    "cas": "108-60-1",
+    "cas_printed": true,
+    "chemical": "Bis(2-chloro-1-methylethyl) ether",
+    "confidence_phrase": true,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": true,
+    "revision_dates_in_text": [
+     "07/20/1989",
+     "08/13/1987",
+     "10/01/1989",
+     "12/03/2002"
+    ],
+    "rfd_value_printed": true,
+    "text_chars": 8731,
+    "uncertainty_factor_mentioned": 4,
+    "url": "https://iris.epa.gov/static/pdfs/0407_summary.pdf"
+   },
+   {
+    "bytes": 112459,
+    "cas": "95-50-1",
+    "cas_printed": true,
+    "chemical": "1,2-Dichlorobenzene",
+    "confidence_phrase": true,
+    "critical_effect_phrase": true,
+    "has_rfd_section": true,
+    "principal_study_phrase": false,
+    "revision_dates_in_text": [
+     "02/16/1989",
+     "04/20/1988",
+     "06/24/1985",
+     "07/08/1985"
+    ],
+    "rfd_value_printed": true,
+    "text_chars": 19512,
+    "uncertainty_factor_mentioned": 4,
+    "url": "https://iris.epa.gov/static/pdfs/0408_summary.pdf"
+   }
+  ],
+  "fetched": 12,
+  "pattern": "https://iris.epa.gov/static/pdfs/<substance number>_summary.pdf",
+  "sampled": 12,
+  "text_chars_median": 16921.0,
+  "with_cas_printed": 12,
+  "with_confidence_phrase": 9,
+  "with_critical_effect_phrase": 12,
+  "with_principal_study_phrase": 10,
+  "with_rfd_section": 12,
+  "with_table_rfd_value_printed": 9,
+  "with_uncertainty_factor_text": 12
+ },
+ "iris_values_by_cas": {
+  "chronic_rfc": 91,
+  "chronic_rfd": 371,
+  "inhalation_unit_risk": 93,
+  "oral_slope_factor": 83,
+  "union": 451
+ },
+ "iris_woe_table": {
+  "by_route": [
+   [
+    "Oral",
+    91
+   ],
+   [
+    "Inhalation",
+    66
+   ]
+  ],
+  "columns": [
+   "ROW",
+   "CHEMICAL NAME",
+   "CAS REG DISPLAY",
+   "CA ROUTE",
+   "TUMOR SITE",
+   "PT DESC",
+   "PRECURSOR TUMOR",
+   "PT STUDY SUBJECT",
+   "STUDY ROUTE CODE",
+   "STUDY ROUTE QUALIFIER",
+   "STUDY CITATION DESC",
+   "SLOPEFACTOR VALUE",
+   "SF MUTAGENIC MODE OF ACTION",
+   "UNIT RISK VALUE",
+   "UR MUTAGENIC MODE OF ACTION",
+   "UR EXTRAP METHOD",
+   "PT FOOTNOTE",
+   "E4 VALUE",
+   "E5 VALUE",
+   "E6 VALUE"
+  ],
+  "distinct_valid_cas": 96,
+  "footnote_chars": 10058,
+  "rows": 157,
+  "url": "https://iris.epa.gov/AdvancedSearch/woe_toxicity_values",
+  "with_extrapolation_method": 156,
+  "with_footnote_text": 18,
+  "with_slope_factor": 92,
+  "with_unit_risk": 146
+ },
+ "jecfa_api": {
+  "class_groups": [
+   "Flavouring Agent",
+   "Food Additives",
+   "Food Contaminant",
+   "Veterinary Drug"
+  ],
+  "functional_classes": 71,
+  "home": "https://apps.who.int/food-additives-contaminants-jecfa-database/Search.aspx",
+  "latest_endpoint_rows": 7,
+  "latest_with_adi": 7,
+  "note": "the list endpoints return only a short head of the list (10-11 rows), so JECFA is used as a per-CAS lookup, not an enumerable list"
+ },
+ "jecfa_lookup": {
+  "comment_chars_median": 715,
+  "detail_cas_printed": 9,
+  "detail_pages_fetched": 9,
+  "evaluation_years_seen": {
+   "1978": 1,
+   "1979": 1,
+   "1981": 1,
+   "1983": 1,
+   "1984": 3,
+   "1988": 1,
+   "1992": 1,
+   "2011": 2,
+   "2025": 1
+  },
+  "lookup_errors": 0,
+  "pages": [
+   {
+    "cas": "100-42-5",
+    "cas_printed": true,
+    "comment_chars": 1455,
+    "evaluation_years": [
+     "1984"
+    ],
+    "has_adi_or_tdi": false,
+    "id": 1944,
+    "text_chars": 1759,
+    "uncertainty_factor_mentioned": false,
+    "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1944"
+   },
+   {
+    "cas": "107-06-2",
+    "cas_printed": true,
+    "comment_chars": 571,
+    "evaluation_years": [
+     "1992"
+    ],
+    "has_adi_or_tdi": true,
+    "id": 2588,
+    "text_chars": 913,
+    "uncertainty_factor_mentioned": false,
+    "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/2588"
+   },
+   {
+    "cas": "107-13-1",
+    "cas_printed": true,
+    "comment_chars": 715,
+    "evaluation_years": [
+     "1984"
+    ],
+    "has_adi_or_tdi": false,
+    "id": 1703,
+    "text_chars": 1025,
+    "uncertainty_factor_mentioned": false,
+    "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1703"
+   },
+   {
+    "cas": "108-88-3",
+    "cas_printed": true,
+    "comment_chars": 593,
+    "evaluation_years": [
+     "1981"
+    ],
+    "has_adi_or_tdi": true,
+    "id": 2275,
+    "text_chars": 990,
+    "uncertainty_factor_mentioned": false,
+    "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/2275"
+   },
+   {
+    "cas": "71-43-2",
+    "cas_printed": true,
+    "comment_chars": 267,
+    "evaluation_years": [
+     "1979"
+    ],
+    "has_adi_or_tdi": true,
+    "id": 170,
+    "text_chars": 596,
+    "uncertainty_factor_mentioned": false,
+    "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/170"
+   },
+   {
+    "cas": "7439-97-6",
+    "cas_printed": true,
+    "comment_chars": 2745,
+    "evaluation_years": [
+     "1978",
+     "2011"
+    ],
+    "has_adi_or_tdi": true,
+    "id": 1806,
+    "text_chars": 3540,
+    "uncertainty_factor_mentioned": true,
+    "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1806"
+   },
+   {
+    "cas": "7440-38-2",
+    "cas_printed": true,
+    "comment_chars": 2007,
+    "evaluation_years": [
+     "1988",
+     "2011",
+     "2025"
+    ],
+    "has_adi_or_tdi": true,
+    "id": 1863,
+    "text_chars": 7818,
+    "uncertainty_factor_mentioned": true,
+    "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1863"
+   },
+   {
+    "cas": "75-01-4",
+    "cas_printed": true,
+    "comment_chars": 1225,
+    "evaluation_years": [
+     "1984"
+    ],
+    "has_adi_or_tdi": false,
+    "id": 2918,
+    "text_chars": 1535,
+    "uncertainty_factor_mentioned": false,
+    "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/2918"
+   },
+   {
+    "cas": "79-01-6",
+    "cas_printed": true,
+    "comment_chars": 685,
+    "evaluation_years": [
+     "1983"
+    ],
+    "has_adi_or_tdi": true,
+    "id": 4044,
+    "text_chars": 1081,
+    "uncertainty_factor_mentioned": false,
+    "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/4044"
+   }
+  ],
+  "sampled_cas": 45,
+  "with_a_jecfa_record": 9,
+  "with_adi_tdi_or_hbgv": 6,
+  "with_uncertainty_factor_text": 2
+ },
+ "joins": {
+  "atsdr_iris_to_jecfa": {
+   "cas_confirmed_on_jecfa_page": 9,
+   "key": "CAS number",
+   "matched": 9,
+   "total_sampled": 45
+  },
+  "atsdr_to_rsl": {
+   "key": "CAS number",
+   "matched": 148,
+   "mrl_value_agreement": {
+    "agree": 23,
+    "compared": 24,
+    "differ": 1,
+    "examples_differing": [
+     {
+      "agree": false,
+      "analyte": "Hexachlorocyclohexane, Gamma- (Lindane)",
+      "atsdr_duration": "Acute",
+      "atsdr_mrl": 0.003,
+      "cas": "58-89-9",
+      "ratio": 3750.0000000000005,
+      "rsl_key": "A",
+      "rsl_rfdo": 8e-07
+     }
+    ]
+   },
+   "rsl_rfdo_rows_sourced_to_atsdr": 30,
+   "total_atsdr_oral": 163
+  },
+  "iris_to_atsdr": {
+   "atsdr_stricter": 8,
+   "chronic_oral_pairs": 51,
+   "chronic_oral_same_value": 21,
+   "examples": [
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 0.0003,
+     "atsdr_endpoint": "Hemato.",
+     "cas": "71-43-2",
+     "chemical": "Benzene",
+     "iris_effect_system": "Immune",
+     "iris_rfd": 0.004,
+     "ratio": 13.333333333333334
+    },
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 7e-05,
+     "atsdr_endpoint": "Hepatic",
+     "cas": "118-74-1",
+     "chemical": "Hexachlorobenzene",
+     "iris_effect_system": "Hepatic",
+     "iris_rfd": 0.0008,
+     "ratio": 11.42857142857143
+    },
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 0.008,
+     "atsdr_endpoint": "Hepatic",
+     "cas": "75-27-4",
+     "chemical": "Bromodichloromethane",
+     "iris_effect_system": "Urinary",
+     "iris_rfd": 0.02,
+     "ratio": 2.5
+    },
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 0.001,
+     "atsdr_endpoint": "Hemato.",
+     "cas": "121-14-2",
+     "chemical": "2,4-Dinitrotoluene",
+     "iris_effect_system": "Hematologic, Hepatic, Nervous",
+     "iris_rfd": 0.002,
+     "ratio": 2.0
+    },
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 0.001,
+     "atsdr_endpoint": "Neurol.",
+     "cas": "79-06-1",
+     "chemical": "Acrylamide",
+     "iris_effect_system": "Nervous",
+     "iris_rfd": 0.002,
+     "ratio": 2.0
+    },
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 0.1,
+     "atsdr_endpoint": "Neurol.",
+     "cas": "121-82-4",
+     "chemical": "Hexahydro-1,3,5-trinitro-1,3,5-triazine (RDX)",
+     "iris_effect_system": "Reproductive",
+     "iris_rfd": 0.0008,
+     "ratio": 0.008
+    },
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 0.0005,
+     "atsdr_endpoint": "Gastro.",
+     "cas": "78-48-8",
+     "chemical": "Merphos oxide",
+     "iris_effect_system": "Nervous, Other",
+     "iris_rfd": 3e-05,
+     "ratio": 0.06
+    },
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 0.06,
+     "atsdr_endpoint": "Resp.",
+     "cas": "91-57-6",
+     "chemical": "2-Methylnaphthalene",
+     "iris_effect_system": "Respiratory",
+     "iris_rfd": 0.004,
+     "ratio": 0.06666666666666667
+    },
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 1.0,
+     "atsdr_endpoint": "Gastro.",
+     "cas": "1071-83-6",
+     "chemical": "Glyphosate",
+     "iris_effect_system": "Developmental, Urinary",
+     "iris_rfd": 0.1,
+     "ratio": 0.1
+    },
+    {
+     "agree": false,
+     "atsdr_chronic_oral_mrl": 0.1,
+     "atsdr_endpoint": "Hepatic",
+     "cas": "120-82-1",
+     "chemical": "1,2,4-Trichlorobenzene",
+     "iris_effect_system": "Endocrine",
+     "iris_rfd": 0.01,
+     "ratio": 0.09999999999999999
+    }
+   ],
+   "iris_stricter": 22,
+   "key": "CAS number",
+   "matched": 142,
+   "ratio_median": 1.0,
+   "total_atsdr_cas": 204
+  },
+  "iris_to_rsl": {
+   "key": "CAS number",
+   "matched": 445,
+   "rfc_value_agreement": {
+    "agree": 82,
+    "compared": 83,
+    "differ": 1,
+    "examples_differing": [
+     {
+      "agree": false,
+      "analyte": "Trimethylbenzene, 1,2,4-",
+      "cas": "95-63-6",
+      "iris_rfc": 0.08,
+      "ratio": 1.3333333333333335,
+      "rsl_rfci": 0.06
+     }
+    ]
+   },
+   "rfd_value_agreement": {
+    "agree": 304,
+    "compared": 307,
+    "differ": 3,
+    "examples_differing": [
+     {
+      "agree": false,
+      "analyte": "Arsenic, Inorganic",
+      "cas": "7440-38-2",
+      "iris_rfd": 6e-05,
+      "ratio": 0.2,
+      "rsl_rfdo": 0.0003
+     },
+     {
+      "agree": false,
+      "analyte": "Hexahydro-1,3,5-trinitro-1,3,5-triazine (RDX)",
+      "cas": "121-82-4",
+      "iris_rfd": 0.0008,
+      "ratio": 0.2,
+      "rsl_rfdo": 0.004
+     },
+     {
+      "agree": false,
+      "analyte": "~Cyanide (CN-)",
+      "cas": "57-12-5",
+      "iris_rfd": 0.00063,
+      "ratio": 1.05,
+      "rsl_rfdo": 0.0006
+     }
+    ]
+   },
+   "rsl_rfdo_rows_sourced_to_iris": 325,
+   "total_iris": 451,
+   "total_rsl": 851
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 86,
+  "made_this_run": 0,
+  "source_bodies": 86
+ },
+ "rsl_collection": {
+  "dates": [
+   "11/13/2024"
+  ],
+  "documents_total": 27755,
+  "rsl_table_documents": 36,
+  "subchronic_xls": "Subchronic Toxicity Values November 2024 XLS  (1 pp, 66.83 KB)",
+  "summary_xls": "Summary RSL November 2024 HQ10 XLS  (11 pp, 178.97 KB)",
+  "url": "https://www3.epa.gov/semsjson/HQ_MasterCollection_11.json"
+ },
+ "rsl_page": {
+  "bytes": 89829,
+  "collection_json": "https://www3.epa.gov/semsjson/HQ_MasterCollection_11.json",
+  "note": "the generic-tables page lists the tables through a Superfund document collection JSON",
+  "url": "https://www.epa.gov/risk/regional-screening-levels-rsls-generic-tables"
+ },
+ "rsl_subchronic_table": {
+  "document_date": "11/13/2024",
+  "header": [
+   "Key:  RfDo = Oral reference dose; SRfDo = Subchronic Oral reference dose; RfCi = Inhalation reference concentration; SRfCi = Subchronic Inhalation reference concentration; HEAST = Health Effects Assessment Summary Tables; IRIS = Integrated Risk Information System; CALEPA = California Environmental Protection Agency; PPRTV = Provisional Peer-reviewed Toxicity Value; DWSHA = Drinking Water Standards and Health Advisory; ATSDR = Agency for Toxic Substances and Disease Registry; OPP = Office of Pesticide Programs; WHO/TEF = World Health Organization Toxicity Equivalency Factors; SCREEN = PPRTV Appendix Screening Value;",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "rows": 642,
+  "rows_with_a_valid_cas": 611,
+  "url": "https://semspub.epa.gov/src/document/HQ/405304"
+ },
+ "rsl_summary_table": {
+  "distinct_valid_cas": 851,
+  "document_date": "11/13/2024",
+  "iur_source_keys": [
+   [
+    "C",
+    89
+   ],
+   [
+    "I",
+    61
+   ],
+   [
+    "W",
+    12
+   ],
+   [
+    "P",
+    9
+   ],
+   [
+    "G",
+    7
+   ],
+   [
+    "E",
+    6
+   ],
+   [
+    "X",
+    2
+   ]
+  ],
+  "rfci_source_keys": [
+   [
+    "I",
+    88
+   ],
+   [
+    "C",
+    44
+   ],
+   [
+    "P",
+    43
+   ],
+   [
+    "X",
+    33
+   ],
+   [
+    "A",
+    13
+   ],
+   [
+    "W",
+    12
+   ],
+   [
+    "H",
+    5
+   ],
+   [
+    "G",
+    5
+   ],
+   [
+    "T",
+    2
+   ]
+  ],
+  "rfdo_source_keys": [
+   [
+    "I",
+    326
+   ],
+   [
+    "P",
+    121
+   ],
+   [
+    "X",
+    87
+   ],
+   [
+    "O",
+    48
+   ],
+   [
+    "H",
+    29
+   ],
+   [
+    "A",
+    29
+   ],
+   [
+    "C",
+    15
+   ],
+   [
+    "W",
+    12
+   ],
+   [
+    "G",
+    10
+   ],
+   [
+    "D",
+    9
+   ],
+   [
+    "N",
+    4
+   ],
+   [
+    "R",
+    3
+   ],
+   [
+    "T",
+    2
+   ]
+  ],
+  "rows_in_sheet": 893,
+  "rows_with_valid_cas": 857,
+  "rows_without_valid_cas": 22,
+  "sfo_source_keys": [
+   [
+    "I",
+    83
+   ],
+   [
+    "C",
+    69
+   ],
+   [
+    "P",
+    34
+   ],
+   [
+    "H",
+    13
+   ],
+   [
+    "W",
+    12
+   ],
+   [
+    "X",
+    10
+   ],
+   [
+    "O",
+    8
+   ],
+   [
+    "G",
+    7
+   ],
+   [
+    "D",
+    6
+   ],
+   [
+    "E",
+    6
+   ]
+  ],
+  "url": "https://semspub.epa.gov/src/document/HQ/405270",
+  "with_iur": 186,
+  "with_rfci": 245,
+  "with_rfdo": 695,
+  "with_sfo": 248
+ },
+ "run": "2026-12-20",
+ "target_question": [
+  {
+   "atsdr_oral_mrls": {
+    "Acute": {
+     "cover": "08/2007",
+     "endpoint": "Gastro.",
+     "status": "Final",
+     "uf": "10",
+     "value": 0.005
+    },
+    "Chr": {
+     "cover": "08/2007",
+     "endpoint": "Dermal",
+     "status": "Final",
+     "uf": "3",
+     "value": 0.0003
+    }
+   },
+   "cas": "7440-38-2",
+   "iris_chronic_rfc": null,
+   "iris_chronic_rfd": 6e-05,
+   "iris_oral_slope_factor": "3.2 x 10 1 per mg/kg-day",
+   "iris_rfd_effect": "Ischemic heart disease and type 2 diabetes (see Note)",
+   "iris_rfd_uf": "3",
+   "jecfa": {
+    "id": 1863,
+    "years": [
+     "1988",
+     "2011",
+     "2025"
+    ]
+   },
+   "rsl_rfdo": 0.0003,
+   "rsl_rfdo_key": "I",
+   "rsl_sfo": 1.5,
+   "rsl_sfo_key": "I"
+  },
+  {
+   "atsdr_oral_mrls": {
+    "Chr": {
+     "cover": "06/2019",
+     "endpoint": "Develop.",
+     "status": "Final",
+     "uf": "10",
+     "value": 0.0005
+    },
+    "Int": {
+     "cover": "06/2019",
+     "endpoint": "Develop.",
+     "status": "Final",
+     "uf": "10",
+     "value": 0.0005
+    }
+   },
+   "cas": "79-01-6",
+   "iris_chronic_rfc": 0.002,
+   "iris_chronic_rfd": 0.0005,
+   "iris_oral_slope_factor": "5.2 x 10 -2 per mg/kg-day",
+   "iris_rfd_effect": "(See Note)",
+   "iris_rfd_uf": "None",
+   "jecfa": {
+    "id": 4044,
+    "years": [
+     "1983"
+    ]
+   },
+   "rsl_rfdo": 0.0005,
+   "rsl_rfdo_key": "I",
+   "rsl_sfo": 0.046,
+   "rsl_sfo_key": "I"
+  },
+  {
+   "atsdr_oral_mrls": {
+    "Acute": {
+     "cover": "10/2024",
+     "endpoint": "Hemato.",
+     "status": "Draft",
+     "uf": "100",
+     "value": 0.0009
+    },
+    "Chr": {
+     "cover": "10/2024",
+     "endpoint": "Hemato.",
+     "status": "Draft",
+     "uf": "3",
+     "value": 0.0003
+    },
+    "Int": {
+     "cover": "10/2024",
+     "endpoint": "Hemato.",
+     "status": "Draft",
+     "uf": "100",
+     "value": 0.0009
+    }
+   },
+   "cas": "71-43-2",
+   "iris_chronic_rfc": 0.03,
+   "iris_chronic_rfd": 0.004,
+   "iris_oral_slope_factor": "1.5 x 10 -2 per mg/kg-day",
+   "iris_rfd_effect": "Decreased lymphocyte count",
+   "iris_rfd_uf": "300",
+   "jecfa": {
+    "id": 170,
+    "years": [
+     "1979"
+    ]
+   },
+   "rsl_rfdo": 0.004,
+   "rsl_rfdo_key": "I",
+   "rsl_sfo": 0.055,
+   "rsl_sfo_key": "I"
+  },
+  {
+   "atsdr_oral_mrls": {},
+   "cas": "7439-97-6",
+   "iris_chronic_rfc": 0.0003,
+   "iris_chronic_rfd": null,
+   "iris_oral_slope_factor": null,
+   "iris_rfd_effect": null,
+   "iris_rfd_uf": null,
+   "jecfa": {
+    "id": 1806,
+    "years": [
+     "1978",
+     "2011"
+    ]
+   },
+   "rsl_rfdo": null,
+   "rsl_rfdo_key": "",
+   "rsl_sfo": null,
+   "rsl_sfo_key": ""
+  },
+  {
+   "atsdr_oral_mrls": {
+    "Int": {
+     "cover": "04/2025",
+     "endpoint": "Gastro.",
+     "status": "Final",
+     "uf": "100",
+     "value": 0.002
+    }
+   },
+   "cas": "107-02-8",
+   "iris_chronic_rfc": 2e-05,
+   "iris_chronic_rfd": 0.0005,
+   "iris_oral_slope_factor": null,
+   "iris_rfd_effect": "Decreased survival",
+   "iris_rfd_uf": "100",
+   "jecfa": null,
+   "rsl_rfdo": 0.0005,
+   "rsl_rfdo_key": "I",
+   "rsl_sfo": null,
+   "rsl_sfo_key": ""
+  },
+  {
+   "atsdr_oral_mrls": {
+    "Chr": {
+     "cover": "01/2024",
+     "endpoint": "Hepatic",
+     "status": "Final",
+     "uf": "30",
+     "value": 0.003
+    }
+   },
+   "cas": "75-01-4",
+   "iris_chronic_rfc": 0.1,
+   "iris_chronic_rfd": 0.003,
+   "iris_oral_slope_factor": "1.4 per mg/kg-day",
+   "iris_rfd_effect": "Liver cell polymorphism",
+   "iris_rfd_uf": "30",
+   "jecfa": {
+    "id": 2918,
+    "years": [
+     "1984"
+    ]
+   },
+   "rsl_rfdo": 0.003,
+   "rsl_rfdo_key": "I",
+   "rsl_sfo": 0.72,
+   "rsl_sfo_key": "I"
+  }
+ ],
+ "terms": {
+  "cdc_atsdr": {
+   "bytes": 84067,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Saving Lives, Protecting People Search Submit Using CDC.gov Use of Agency Materials Print Minus Related Pages Most of the information on the CDC and ATSDR websites is not subject to copyright, is in the public domain, and may be freely used or reproduced without obtaining copyright permission.",
+    "A federal government website may have a mix of public domain and copyright-protected materials.",
+    "government work designation does not apply to works of state and local governments; works of state and local governments may be protected by copyright.",
+    "Third, copyright laws also differ internationally.",
+    "federal copyright laws may not protect U.S.",
+    "government works outside the United States, the work may still be protected under the copyright laws of other countries when used in these jurisdictions."
+   ],
+   "quotes": {
+    "Most of the information on the CDC and ATSDR websites is not subject to copyright, is in the public domain, and may be freely used or reproduced without obtaining copyright permission.": true
+   },
+   "url": "https://www.cdc.gov/other/agencymaterials.html"
+  },
+  "epa": {
+   "bytes": 62565,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Government retains a nonexclusive, royalty-free license to publish or reproduce these documents, or allow others to do so, for U.S.",
+    "Commercial use of the documents available from the EPA websites may be protected under the U.S.",
+    "Individual documents on the EPA website may have different copyright conditions, and that will be noted in those documents.",
+    "Unless otherwise specified, geospatial data produced by the EPA is by default in the public domain and is not subject to domestic copyright protection under 17 U.S.C.",
+    "Permission to reproduce copyrighted items not produced by the EPA must be secured from the copyright owner.",
+    "(Note that non-commercial links that are relevant to the topic or another comment are acceptable.) Copyrighted and other proprietary material should not be posted or shared in any form on EPA social media accounts unless permission to do so is clearly indicated."
+   ],
+   "quotes": {
+    "Commercial use of the documents available from the EPA websites may be protected under the U.S. and Foreign Copyright Laws.": true
+   },
+   "url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers"
+  },
+  "jecfa_legal_notice": {
+   "bytes": 31290,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/About"
+  },
+  "who": {
+   "bytes": 200571,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Permission will normally be required from the originating publisher to reproduce such materials.",
+    "Please refer to the copyright notice in the publication concerned for complete information.",
+    "Permissions and licensing Permission from WHO is not required for the use of WHO materials issued under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Intergovernmental Organization ( CC BY-NC-SA 3.0 IGO ) licence.",
+    "The CC BY-NC-SA 3.0 IGO licence allows users to freely copy, reproduce, reprint, distribute, translate and adapt the work for non-commercial purposes, provided WHO is acknowledged as the source using the following suggested citation: [Title].",
+    "The use of WHO materials that are not available under the CC BY-NC-SA 3.0 IGO licence is subject to permission being granted by WHO.",
+    "Translations and adaptations If you create an adaptation or a translation of a WHO publication available under the CC BY-NC-SA 3.0 IGO licence, the following disclaimer should be included, as applicable: For translations : “This translation was not created by the World Health Organization (WHO)."
+   ],
+   "quotes": {
+    "The CC BY-NC-SA 3.0 IGO licence allows users to freely copy, reproduce, reprint, distribute, translate and adapt the work for non-commercial purposes": true,
+    "The use of WHO materials that are not available under the CC BY-NC-SA 3.0 IGO licence is subject to permission being granted by WHO.": true
+   },
+   "url": "https://www.who.int/about/policies/publishing/copyright"
+  }
+ }
+}

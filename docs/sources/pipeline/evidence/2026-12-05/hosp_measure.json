@@ -1,0 +1,303 @@
+{
+ "cdph_facilities": {
+  "columns": 59,
+  "critical_access_hospital_flag": {
+   "": 497,
+   "Y": 37
+  },
+  "csv_url": "https://data.chhs.ca.gov/dataset/3b5b80e8-6b8d-4715-b3c0-2699af6e72e5/resource/f0ae5731-fef8-417f-839d-54a0ed3a126e/download/health_facility_locations.csv",
+  "data_date": {
+   "11/30/2026": 14878
+  },
+  "distinct_ccn": 10230,
+  "excluded_person_or_contact_columns": [
+   "FACADMIN",
+   "CONTACT_EMAIL",
+   "CONTACT_FAX",
+   "CONTACT_PHONE_NUMBER"
+  ],
+  "fac_type_top": {
+   "ADHC": 341,
+   "ASC": 962,
+   "CLHF": 291,
+   "COMTYC": 2641,
+   "ESRD/CDC": 619,
+   "FQHC": 178,
+   "GACH": 414,
+   "HHA": 4064,
+   "HOSPICE": 1939,
+   "ICFDDH": 578,
+   "ICFDDN": 368,
+   "SNF": 1188
+  },
+  "hospital_rows (GACH, AH, APH, CHSH)": 534,
+  "hospital_rows_with_ccn": 478,
+  "hospital_rows_with_hcai_id": 462,
+  "hospital_rows_with_npi": 469,
+  "package": {
+   "accrual_periodicity": "monthly",
+   "data_license": "Terms of Use",
+   "license_id": null,
+   "metadata_modified": "2026-11-30T22:37:01.491544",
+   "title": "Licensed and Certified Healthcare Facility Listing"
+  },
+  "rows": 14878,
+  "rows_with_ccn": 11008,
+  "trauma_ctr": {
+   "": 456,
+   "LEVEL I": 16,
+   "LEVEL II": 36,
+   "LEVEL III": 14,
+   "LEVEL IV": 12
+  }
+ },
+ "cms_hgi": {
+  "california_rows": 378,
+  "ccn_shape_ok": 5435,
+  "columns": [
+   "Facility ID",
+   "Facility Name",
+   "Address",
+   "City/Town",
+   "State",
+   "ZIP Code",
+   "County/Parish",
+   "Telephone Number",
+   "Hospital Type",
+   "Hospital Ownership",
+   "Emergency Services",
+   "Meets criteria for birthing friendly designation",
+   "Hospital overall rating",
+   "Hospital overall rating footnote",
+   "MORT Group Measure Count",
+   "Count of Facility MORT Measures",
+   "Count of MORT Measures Better",
+   "Count of MORT Measures No Different",
+   "Count of MORT Measures Worse",
+   "MORT Group Footnote",
+   "Safety Group Measure Count",
+   "Count of Facility Safety Measures",
+   "Count of Safety Measures Better",
+   "Count of Safety Measures No Different",
+   "Count of Safety Measures Worse",
+   "Safety Group Footnote",
+   "READM Group Measure Count",
+   "Count of Facility READM Measures",
+   "Count of READM Measures Better",
+   "Count of READM Measures No Different",
+   "Count of READM Measures Worse",
+   "READM Group Footnote",
+   "Pt Exp Group Measure Count",
+   "Count of Facility Pt Exp Measures",
+   "Pt Exp Group Footnote",
+   "TE Group Measure Count",
+   "Count of Facility TE Measures",
+   "TE Group Footnote"
+  ],
+  "csv_url": "https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv",
+  "distinct_ccn": 5435,
+  "emergency_services_yes": 4501,
+  "hospital_type": {
+   "Acute Care - Department of Defense": 32,
+   "Acute Care - Veterans Administration": 132,
+   "Acute Care Hospitals": 3094,
+   "Childrens": 94,
+   "Critical Access Hospitals": 1386,
+   "Dedicated Cancer Care": 11,
+   "Long-term": 5,
+   "Psychiatric": 632,
+   "Rural Emergency Hospital": 49
+  },
+  "metastore": {
+   "issued": "2025-01-08",
+   "modified": "2026-10-26",
+   "released": "2026-11-12",
+   "title": "Hospital General Information"
+  },
+  "ownership_top": {
+   "Government - Hospital District or Authority": 512,
+   "Government - Local": 391,
+   "Proprietary": 1064,
+   "Voluntary non-profit - Church": 261,
+   "Voluntary non-profit - Other": 350,
+   "Voluntary non-profit - Private": 2341
+  },
+  "rows": 5435,
+  "states": 56,
+  "with_star_rating": 3166
+ },
+ "cms_qcor_2567": {
+  "california_rows": 26731,
+  "ccn_in_hgi": 5017,
+  "columns": [
+   "CCN",
+   "Facility Name",
+   "Hospital Subtype",
+   "Street Address",
+   "City",
+   "State/Territory",
+   "ZIP",
+   "CMS Region",
+   "Survey Event ID",
+   "Survey Date",
+   "Survey Type",
+   "Deficiency Tag",
+   "Deficiency Description",
+   "Deficiency Tag Type",
+   "Statement of Deficiency Text (Part 1)",
+   "Statement of Deficiency Text (Part 2)",
+   "Statement of Deficiency Text (Part 3)",
+   "Statement of Deficiency Text (Part 4)"
+  ],
+  "distinct_ccn": 6952,
+  "distinct_survey_events": 79467,
+  "hospital_subtype": {
+   "Children's Hospitals": 2387,
+   "Critical Access Hospitals": 56226,
+   "Long Term": 15319,
+   "Medicaid Only Children's Psychiatric": 72,
+   "Medicaid Only Psychiatric Hospitals": 2,
+   "Psychiatric": 41809,
+   "Rehab": 5094,
+   "Rural Emergency Hospitals": 328,
+   "Short Term": 156520,
+   "Transplant Hospitals": 6634
+  },
+  "newest_survey": "2026-09-14",
+  "oldest_survey": "2010-01-04",
+  "regex_rows": {
+   "emergency_department": 40342,
+   "fall": 11173,
+   "immediate_jeopardy": 7883,
+   "infection_control": 21066,
+   "medication": 34329,
+   "patient_numbered": 69159,
+   "record_review_or_interview": 199841,
+   "restraint_or_seclusion": 17824,
+   "suicide_or_ligature": 11501,
+   "transfer": 28853
+  },
+  "rows": 284391,
+  "rows_by_year_recent": {
+   "2020": 10499,
+   "2021": 12465,
+   "2022": 13431,
+   "2023": 13635,
+   "2024": 15678,
+   "2025": 15077,
+   "2026": 8335
+  },
+  "rows_with_text": 284280,
+  "sheet_xml_bytes": 1210085150,
+  "states": 55,
+  "survey_type_top": {
+   "Complaint": 138966,
+   "Complaint, Special": 3282,
+   "Complaint, Special, Standard": 145,
+   "Complaint, Standard": 5996,
+   "N/A": 7,
+   "Special": 760,
+   "Special, Standard": 1005,
+   "Standard": 134228
+  },
+  "tag_prefix": {
+   "A": 175885,
+   "B": 5380,
+   "C": 30057,
+   "E": 5189,
+   "F": 1,
+   "K": 61209,
+   "O": 228,
+   "X": 6442
+  },
+  "tag_type": {
+   "Condition": 20046,
+   "Element": 2939,
+   "Memo": 70287,
+   "N/A": 79,
+   "Requirement": 1,
+   "Standard": 191039
+  },
+  "text_characters": 875564717,
+  "url": "https://qcor.cms.gov/downloadHospital2567"
+ },
+ "fetched": {
+  "ca_fac_loc.csv": {
+   "bytes": 7424889,
+   "sha256": "b9f0d471428181584e446f78f8bf5158f46e9c823b762546358fbe37bf9c41de",
+   "url": "https://data.chhs.ca.gov/dataset/3b5b80e8-6b8d-4715-b3c0-2699af6e72e5/resource/f0ae5731-fef8-417f-839d-54a0ed3a126e/download/health_facility_locations.csv"
+  },
+  "chhs_pkg.json": {
+   "bytes": 19725,
+   "sha256": "20e2f5fdc04be9ba3e787f3e87f0a1fda252a6447ec80cac5b2b35497d1946df",
+   "url": "https://data.chhs.ca.gov/api/3/action/package_show?id=healthcare-facility-locations"
+  },
+  "cms_hgi.csv": {
+   "bytes": 1461350,
+   "sha256": "ff2a82a7149975fb86348e7f901aa3bcd9f3701e8b0ecd0ab34702df193ff559",
+   "url": "https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv"
+  },
+  "cms_hgi_meta.json": {
+   "bytes": 1271,
+   "sha256": "2d0794a0fb6dd2b0cef0db0c9bc0337b83464e097e84b44b425b1b02d63afa0e",
+   "url": "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u"
+  },
+  "hosp2567.xlsx": {
+   "bytes": 249541914,
+   "sha256": "dfa43a9c9898a2c11dea30c663a7028573b27768733179ee874de8340574acb0",
+   "url": "https://qcor.cms.gov/downloadHospital2567"
+  },
+  "qcor_home.html": {
+   "bytes": 21320,
+   "sha256": "6cca707ce4d5ed4b1efdcb5324d6fbdcf2d55cca30241c29c30fe380404b11b9",
+   "url": "https://qcor.cms.gov/main.jsp"
+  },
+  "usa_gov_copyright.html": {
+   "bytes": 40560,
+   "sha256": "450ce10fdf3ed29662e509be3bce0bc0c6888a5f03c28f64f73e7b0738c068ac",
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "join_cdph_to_hgi": {
+  "ccns_on_more_than_one_cdph_row": 71,
+  "cdph_hospital_ccn_distinct": 393,
+  "hgi_california_ccn": 378,
+  "hgi_california_ccn_cited_by_cdph": 350,
+  "resolved": 350
+ },
+ "join_cdph_to_qcor": {
+  "cdph_hospital_ccn_distinct": 393,
+  "qcor_california_ccn": 458,
+  "qcor_california_ccn_cited_by_any_cdph_row": 396,
+  "qcor_california_ccn_cited_by_cdph_hospital": 379,
+  "resolved": 379
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 5,
+  "made_this_run": 3,
+  "source_bodies": 7
+ },
+ "run_date": "2026-12-05",
+ "terms": {
+  "chhs_terms_status_from_this_egress": 403,
+  "qcor_home": {
+   "bytes": 21320,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Statement of Deficiency Text reports are now available for certain provider types.": true
+   },
+   "url": "https://qcor.cms.gov/main.jsp"
+  },
+  "usa_gov": {
+   "bytes": 40560,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true,
+    "The U.S. government work designation does not apply to works of state and local governments.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ }
+}

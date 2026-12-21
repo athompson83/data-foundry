@@ -1,0 +1,6354 @@
+{
+ "dataset": "telephone-numbering-allocations",
+ "fetched": {
+  "arcep_majnum.csv": {
+   "bytes": 1154019,
+   "sha256": "69bb1db12143e0fa8a9c8257a650c9f7412d17bc43ba5506be856bf96c30edee",
+   "url": "https://extranet.arcep.fr/uploads/MAJNUM.csv"
+  },
+  "arcep_mentions_legales.html": {
+   "bytes": 46303,
+   "sha256": "97a46c50c84db1b0bcbd7605766a0fa61bbe9a3eb0310757876c3d507a1096eb",
+   "url": "https://www.arcep.fr/mentions-legales.html"
+  },
+  "cnac_all.zip": {
+   "bytes": 344601,
+   "sha256": "c46cd64ae8cef7410316a16a749a3629c3ed82f2e16e577cb99e0fe747b6e3f8",
+   "url": "https://www.cnac.ca/data/COCodeStatus_ALL.zip"
+  },
+  "cnac_co_code_status.html": {
+   "bytes": 47570,
+   "sha256": "4d8c8ee0afaff71023a7ea6c94e7d601e37a66b4428abf67e7d5792b8a703459",
+   "url": "https://www.cnac.ca/co_codes/co_code_status.htm"
+  },
+  "cnac_terms.pdf": {
+   "bytes": 102782,
+   "sha256": "2c53bcd6f23e161ea79b250ef941c447aa53c15c0d469463df35e6499d84399d",
+   "url": "https://www.cnac.ca/CNAC_Website_Terms_of_Use.pdf"
+  },
+  "datagouv_search.json": {
+   "bytes": 94,
+   "sha256": "cf3cfbb4149ff499db15f5d171b48368a8670c5dad2cf5e330eb3f59d1285020",
+   "url": "https://www.data.gouv.fr/api/1/datasets/?q=MAJNUM"
+  },
+  "itu_as.doc": {
+   "bytes": 26112,
+   "sha256": "8fbbbf6b7017e785e3f9896f62863d1adf9b4f5e4d1770ec64c17d4a0752e8fb",
+   "url": "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000040001MSWE.doc"
+  },
+  "itu_gu.doc": {
+   "bytes": 20480,
+   "sha256": "8a460bf1a44f16279fa8a655d594f5eb53449d9cfcbacb6478386f5a89f457ba",
+   "url": "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000590001MSWE.doc"
+  },
+  "itu_nnp_index.html": {
+   "bytes": 82113,
+   "sha256": "05530f6732a732009d981c936e0a338943faa3737908ec414750c6295cc176ce",
+   "url": "https://www.itu.int/oth/T0202.aspx?parent=T0202"
+  },
+  "itu_nz.docx": {
+   "bytes": 66145,
+   "sha256": "f3c6223bf5c5b95390ccb0cc66b1db8ea16865b64ddb9c47cc19af08c20d42d4",
+   "url": "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000990003MSWE.docx"
+  },
+  "itu_terms.html": {
+   "bytes": 97236,
+   "sha256": "f9cb7c6893d16602f8a3ffbbbde70a6787684e8d9c337aa1287085a4df2d6a6c",
+   "url": "https://www.itu.int/en/about/Pages/terms-of-use.aspx"
+  },
+  "itu_vi.doc": {
+   "bytes": 21504,
+   "sha256": "92e502853d9a88f95fa4bf635881358c2804d3399e466b6422d59f2849266069",
+   "url": "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000DF0001MSWE.doc"
+  },
+  "nad_cat10.csv": {
+   "bytes": 6757,
+   "sha256": "9317b75920975a5d572b35a1a974ece986f7a1f4122057fbc81219f0939ff5a1",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=10"
+  },
+  "nad_cat12.csv": {
+   "bytes": 3412,
+   "sha256": "539b849f88fbfb920482cca848582b67aced562ce590cfb5f860942954b132e2",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=12"
+  },
+  "nad_cat13.csv": {
+   "bytes": 2307,
+   "sha256": "e0671b7b82d5e73f9d1552fa2285cee8491d7fc4277ad3f42123345671bfc1db",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=13"
+  },
+  "nad_cat15.csv": {
+   "bytes": 109181,
+   "sha256": "6fd9fd145166c467860ae6068ea289d56a8232b63407b64ffa1bac37d34b3005",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=15"
+  },
+  "nad_cat16.csv": {
+   "bytes": 43810,
+   "sha256": "2848038c9a3c3cb1b0988b041408e543fbea9a2fee00d7a0c90cbcd90fadbe07",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=16"
+  },
+  "nad_cat17.csv": {
+   "bytes": 74933,
+   "sha256": "b2f27280935512508d501b8ede08cd264ba2c87dd0f83594ac7b16d36efc2e62",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=17"
+  },
+  "nad_cat18.csv": {
+   "bytes": 70802,
+   "sha256": "93b0d4d1186804290a13a2cd4b48ae6b41a04c40a5bcbbe14322e8d311488f8d",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=18"
+  },
+  "nad_cat19.csv": {
+   "bytes": 70454,
+   "sha256": "bdd876d1b4132f8b3e99393713f2d508a07dec9fffef45675cab31024df3548c",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=19"
+  },
+  "nad_cat21.csv": {
+   "bytes": 4972,
+   "sha256": "3f7b78c1b0de8c2454339ddeb3aa89b5e36c629b5867a990859419dd189eb2dd",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=21"
+  },
+  "nad_cat22.csv": {
+   "bytes": 4212,
+   "sha256": "d93f41f84a648ccc6c67971793c25c400f3b109e1b86e4488f27f25677534bf0",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=22"
+  },
+  "nad_cat3.csv": {
+   "bytes": 2024,
+   "sha256": "36e73d290c4d4234a85dc28634ad65fed691b998dfa162a770c8e4db7fb58dfa",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=3"
+  },
+  "nad_cat4.csv": {
+   "bytes": 8234,
+   "sha256": "b3c45e55d0fc1bbcd207db5199e5d9cb7b5042a1bcf35ea097e52815ac11176b",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=4"
+  },
+  "nad_cat6.csv": {
+   "bytes": 5285,
+   "sha256": "bb7a662c13146171b925567691b726e23c1893a13fd9969706315be027a48e90",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=6"
+  },
+  "nad_cat7.csv": {
+   "bytes": 26814,
+   "sha256": "a2c90e5c525139a0d4a18e2cd6d1aba9de81c9d4a71e84be4eae7015146410ec",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=7"
+  },
+  "nad_cat8.csv": {
+   "bytes": 26494,
+   "sha256": "b1abb1e02d5a0e82c4ebb3e94710623d5f56e0fa04662c61596cf48d26cd04b4",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=8"
+  },
+  "nad_cat9.csv": {
+   "bytes": 3091,
+   "sha256": "5649c43e4d8686db2f0284474b618f2be9d625854e7cad81ac8a3622e7e96489",
+   "url": "https://www.nad.org.nz/number-register/export?ServiceCategoryID=9"
+  },
+  "nad_number_register.html": {
+   "bytes": 16969,
+   "sha256": "7d7863e097b528b89f5566c1141fe7a2592f92ff15bb8d07df73170870de30fa",
+   "url": "https://www.nad.org.nz/number-register"
+  },
+  "nad_terms.html": {
+   "bytes": 11207,
+   "sha256": "3b84a314b2af305f430bd5e1e1cc01fd210963e1d79da30b765f395315ea5532",
+   "url": "https://www.nad.org.nz/terms-and-conditions"
+  },
+  "nanpa_all.zip": {
+   "bytes": 2203465,
+   "sha256": "12578f3378c5cde277950fc79513b1d413f1dc8e956fc33fb6af2523d86f5826",
+   "url": "https://reports.nanpa.com/public/CoCodeAssignment_Utilized_AllStates_Public.zip"
+  },
+  "nanpa_cocodes_assign.html": {
+   "bytes": 50608,
+   "sha256": "b570c960f5ad897252c38d3f39e28bb197d1b91f9669d8f5970ec09d4121e9bd",
+   "url": "https://www.nanpa.com/reports/co-code-reports/cocodes_assign"
+  },
+  "nanpa_npa_report.csv": {
+   "bytes": 117289,
+   "sha256": "331b55eca9ad16a3016ea00cd64814ba89fc1ce01616f5774e05698df0a04ae1",
+   "url": "https://reports.nanpa.com/public/npa_report.csv"
+  },
+  "nanpa_planning_letters.html": {
+   "bytes": 132127,
+   "sha256": "03c415b4b9efa1cd388fefd2acd603d9272fe112d293c16aa780242a9f8a5cc6",
+   "url": "https://www.nanpa.com/npa-relief/planning-letters"
+  },
+  "nanpa_privacy.html": {
+   "bytes": 56757,
+   "sha256": "705956e532f30e5daafffe5b93e500fe43053899251c5f8b52fa332c1bf69736",
+   "url": "https://www.nanpa.com/privacy_policy"
+  },
+  "pl_PL-543.pdf": {
+   "bytes": 1562117,
+   "sha256": "73cf2328182eb85bc1fb1eb9dfb939c7598e40740a3d4518b927e5f4cff0d718",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-543.pdf"
+  },
+  "pl_PL-544.pdf": {
+   "bytes": 936561,
+   "sha256": "d39c93b4e1de220111e6699fd8c304ea04d3254b447e16c3760b8fc1cc272974",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-544.pdf"
+  },
+  "pl_PL-545.pdf": {
+   "bytes": 1514796,
+   "sha256": "330057089d61f92353df05e7e06c241fc2c87441408f8ec9eca9c35dcffb8ea1",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-545.pdf"
+  },
+  "pl_PL-546.pdf": {
+   "bytes": 1392421,
+   "sha256": "f35951a6dd8476028b862cf3aa0dc689cad5bc9ad0eeef81a97eb7eac87b68de",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-546.pdf"
+  },
+  "pl_PL-547.pdf": {
+   "bytes": 1295387,
+   "sha256": "b7402405fcd84041afc02e8394131bf7361dcb9fa4211b9b16b196003104a4bc",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-547.pdf"
+  },
+  "pl_PL-548.pdf": {
+   "bytes": 209778,
+   "sha256": "7f45968c0414dc1e643812f8294d59aa0e34a4e78110cdadef5e3d48818c49b7",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-548.pdf"
+  },
+  "pl_PL-549.pdf": {
+   "bytes": 1208489,
+   "sha256": "452b7aa3c464d3e1f3f614425f0d65e07fa3c60db658788c2a9a487186a77d5a",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-549.pdf"
+  },
+  "pl_PL-550.pdf": {
+   "bytes": 925894,
+   "sha256": "283ec88b4e79f8f8e37730dee63c1fd230cf5d1acda0959bc5f646e803128c63",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-550.pdf"
+  },
+  "pl_PL-551.pdf": {
+   "bytes": 1323867,
+   "sha256": "ad920ac9812ca27787e60882287c34af16d85cd550581cde191093596ba20d8c",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-551.pdf"
+  },
+  "pl_PL-552.pdf": {
+   "bytes": 1386401,
+   "sha256": "ffd6b6646bddad5a718905dfec5e365b7b3bd9035b3f6f567dda1edc7d432007",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-552.pdf"
+  },
+  "pl_PL-553.pdf": {
+   "bytes": 1213285,
+   "sha256": "0caed1831548796ade3cee7689efe37a30e6be09ca4dc52dcc92449225b08de3",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-553.pdf"
+  },
+  "pl_PL-554.pdf": {
+   "bytes": 260615,
+   "sha256": "277f06509e58366e1d91549cbc4a936e0d85082cb728c55a0560de713c580bd3",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-554.pdf"
+  },
+  "pl_PL-555.pdf": {
+   "bytes": 1612708,
+   "sha256": "241c32d0a0fceadfbaac24c735aaedb68f6a103bb9c15c3c77ee8578dbd84b9f",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-555.pdf"
+  },
+  "pl_PL-556.pdf": {
+   "bytes": 1008940,
+   "sha256": "a13076e53e5ae2c936b9ccf799912d7559ab3b014b1603972721d979927317ca",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-556.pdf"
+  },
+  "pl_PL-557.pdf": {
+   "bytes": 1316632,
+   "sha256": "7fc1dbd103fa76e0ea7813bc474b1a609c75e7e42a10ad81622a6e2b06f2e741",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-557.pdf"
+  },
+  "pl_PL-558.pdf": {
+   "bytes": 237200,
+   "sha256": "6a567b17f2246a864e9911227ff185fee2e28b31beda06f90f38193cbd8eebb5",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-558.pdf"
+  },
+  "pl_PL-559.pdf": {
+   "bytes": 1597799,
+   "sha256": "7c0b9b5e0058321598bdd233d848360dbc163917eca6b9e14948ce28d1d84d0e",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-559.pdf"
+  },
+  "pl_PL-560.pdf": {
+   "bytes": 2801802,
+   "sha256": "e3bc5c3ba2e15182d3262030a7bd8862be1202148a5b08cf6aae3edb25ae60c0",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-560.pdf"
+  },
+  "pl_PL-561.pdf": {
+   "bytes": 924960,
+   "sha256": "ec6a83a922cb208e2a9fc2967ebcee1d9772ea26a8da622f02784b465cd60be0",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-561.pdf"
+  },
+  "pl_PL-562.pdf": {
+   "bytes": 1365289,
+   "sha256": "d0356283de22420eadae4860419147dbaaa42419698a0e84bdf1ca17feed8066",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-562.pdf"
+  },
+  "pl_PL-563.pdf": {
+   "bytes": 1486448,
+   "sha256": "9e3a18ed7216ca4e29d5683a8c8a701f6461402f272971032725c5483a98998e",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-563.pdf"
+  },
+  "pl_PL-564.pdf": {
+   "bytes": 243688,
+   "sha256": "213f7561dd445fe5e92c97d726412f4c7abe046973176e944fdbe6dc45d6f4f4",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-564.pdf"
+  },
+  "pl_PL-565.pdf": {
+   "bytes": 1447808,
+   "sha256": "077bd32a5e6a31aca3770d10d04cad2f61088acb4b444beb945b20fd0abe5c6a",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-565.pdf"
+  },
+  "pl_PL-566.pdf": {
+   "bytes": 239230,
+   "sha256": "30e84a461deeb107f3d0683d22b4f81b285761bc5bc5b8d3242a2c9f1f12e82b",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-566.pdf"
+  },
+  "pl_PL-567.pdf": {
+   "bytes": 1224919,
+   "sha256": "a06cffc9ac89b6718987359fbd60ae644fa82298cc33ada6bdde99c933b4b9a8",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-567.pdf"
+  },
+  "pl_PL-568.pdf": {
+   "bytes": 1410341,
+   "sha256": "5bfe9a940673eecd25770eff09a2fd5fbed4b03f0fb19ac674ebc5fc47b3187f",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-568.pdf"
+  },
+  "pl_PL-569.pdf": {
+   "bytes": 1438797,
+   "sha256": "933aa8d107f7254db92834e542adb29b28dbc96562c47fb502da39a48910e0de",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-569.pdf"
+  },
+  "pl_PL-570.pdf": {
+   "bytes": 1522143,
+   "sha256": "5aa4f54adc8a0ddbae3e80689498bff2e787f06fd6da74091184abedd7acbe7a",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-570.pdf"
+  },
+  "pl_PL-571.pdf": {
+   "bytes": 1283471,
+   "sha256": "7b8784062c9f6132cecd6e4019610006571b04c6c9a163247a2a3907d36ff7a5",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-571.pdf"
+  },
+  "pl_PL-572.pdf": {
+   "bytes": 695839,
+   "sha256": "83b7054925a5246c514a39e3c71b0ddf2a7a9ca147ab4179bbbcf93b054e09fe",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-572.pdf"
+  },
+  "pl_PL-573.pdf": {
+   "bytes": 1403213,
+   "sha256": "6b728e067937b11b503f2ee342ec7536ef2c0895ecc820ce7721ba83d9d79de9",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-573.pdf"
+  },
+  "pl_PL-574.pdf": {
+   "bytes": 1284013,
+   "sha256": "6f30ba46d8f5f7179a80901b026bc16fc468d38ca02da6e3da38a900e94e4477",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-574.pdf"
+  },
+  "pl_PL-575.pdf": {
+   "bytes": 1574587,
+   "sha256": "572369cf5b15c8f438d22d4b8b244d608260a5d30d599dca7f398027c722a99a",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-575.pdf"
+  },
+  "pl_PL-576.pdf": {
+   "bytes": 1393024,
+   "sha256": "b04271f1bd52f252283ec39eeb30e91a9c10abbb89fe23abd8fa73773d373a5c",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-576.pdf"
+  },
+  "pl_PL-577.pdf": {
+   "bytes": 1764779,
+   "sha256": "2e41adaccfc7bfaf0918c249c494b6878f01dab8ad85f94a23b5126d5ad29451",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-577.pdf"
+  },
+  "pl_PL-578.pdf": {
+   "bytes": 1805649,
+   "sha256": "eacc093c8f9d358cb3ff4f448611d0e232f643c8e646a42a089e2c33e391e35e",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-578.pdf"
+  },
+  "pl_PL-579.pdf": {
+   "bytes": 1361379,
+   "sha256": "a7da3c351cf9584d8a8cb3f20e22975b08a67d760eeb0fbda06d67d65ef9517a",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-579.pdf"
+  },
+  "pl_PL-580.pdf": {
+   "bytes": 244721,
+   "sha256": "cbe1bbe33c02cce076a5de0d17b2ed9ac3e4ca6561a73c34bd4d81c68acec695",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-580.pdf"
+  },
+  "pl_PL-581.pdf": {
+   "bytes": 1693934,
+   "sha256": "f1c12ba1d1f3f2a0df784d326338ee36bcf74bbadda3c2caca059de8ae476bda",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-581.pdf"
+  },
+  "pl_PL-582.pdf": {
+   "bytes": 1602985,
+   "sha256": "de2703d052476d4aa4667a4a1fa9a6c62a2079e03387a17440bade29e20d2a27",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-582.pdf"
+  },
+  "pl_PL-583.pdf": {
+   "bytes": 1292898,
+   "sha256": "e59764dfc9db8b9ff1a1f98d7d206e3356e22cc3a0295681aef9c95cbd5e3ef5",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-583.pdf"
+  },
+  "pl_PL-584.pdf": {
+   "bytes": 1622551,
+   "sha256": "7ac43e453cbffa30b18f8f4477b9f95049f6c3e436db782a20765487dadf6a10",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-584.pdf"
+  },
+  "pl_PL-585.pdf": {
+   "bytes": 237751,
+   "sha256": "366a5327bea1b01c153830a838e5ac19ecaaeca712831d294dc70cbc54f082e0",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-585.pdf"
+  },
+  "pl_PL-586.pdf": {
+   "bytes": 1938768,
+   "sha256": "7655f930118798145a793b841ddd52c148d382a28ae7d4b22de5685352b88a56",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-586.pdf"
+  },
+  "pl_PL-587.pdf": {
+   "bytes": 1965780,
+   "sha256": "fd717ed1afa74d5eb4baaa7b118ce6c000e69d81a8e337bf14845bbb07125c4c",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-587.pdf"
+  },
+  "pl_PL-588.pdf": {
+   "bytes": 1681885,
+   "sha256": "b227f2da539c513cbda0288bf60909bce497d21303b69965fce4804e82549beb",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-588.pdf"
+  },
+  "pl_PL-589.pdf": {
+   "bytes": 1431976,
+   "sha256": "bc71ef743a92c260af41dcb6408e6cd629f4a6ca985da087c428f4a9a481f956",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-589.pdf"
+  },
+  "pl_PL-590.pdf": {
+   "bytes": 1432866,
+   "sha256": "01cbd36a38a188a4764b0a1c773418b471a231bd8b7baf4ebd65da57c338e6d6",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-590.pdf"
+  },
+  "pl_PL-591.pdf": {
+   "bytes": 4542334,
+   "sha256": "2a10ede205b39b6445536109942fbf77ca33b905c78a94346726e6e4ddd5a1a7",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-591.pdf"
+  },
+  "pl_PL-592.pdf": {
+   "bytes": 1641319,
+   "sha256": "8a1abd562286580e66d8b50c840c43d5f7091767e515b219ef6e01cee8c1ece8",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-592.pdf"
+  },
+  "pl_PL-593.pdf": {
+   "bytes": 1963449,
+   "sha256": "c25f0fcf33dc8607a89e3915af0dd5f34d9669025eccdae55a01bd2eed2f7ae0",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-593.pdf"
+  },
+  "pl_PL-594.pdf": {
+   "bytes": 1570829,
+   "sha256": "3e3a0c1b3c1f766b6079783591440acb426f241f7cc5f09eb0678114cb572a88",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-594.pdf"
+  },
+  "pl_PL-595.pdf": {
+   "bytes": 2803577,
+   "sha256": "1fb2b99bb228ee4a852f53a4fdd4596fa5248a30c8bb0a82d9727993c3c73489",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-595.pdf"
+  },
+  "pl_PL-596.pdf": {
+   "bytes": 2273113,
+   "sha256": "ea7fa4ce3cc977237d8f28ef5f387e834b0253f3fa1c147cbf36635472f5c51d",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-596.pdf"
+  },
+  "pl_PL-597.pdf": {
+   "bytes": 1719835,
+   "sha256": "f5e98fad0edc88d3ef09ed84726ea55a5eab7e46718c3b22a9a5f5cb6f2f318f",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-597.pdf"
+  },
+  "pl_PL-598.pdf": {
+   "bytes": 1175272,
+   "sha256": "0b59fcca197ae775e66c70ad0356688b88a001cda82cbcc0c7f49fe9ad34a219",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-598.pdf"
+  },
+  "pl_PL-599.pdf": {
+   "bytes": 657754,
+   "sha256": "9732622f1f3ef097b02ab27d50bdeb9ceba9c8866dab7d0fc535613d0677c208",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-599.pdf"
+  },
+  "pl_PL-600.pdf": {
+   "bytes": 573286,
+   "sha256": "7d3e5b7f3c57beff62d3f51a8db4d8dbea66b7d0d2c0dfe78fa0a980e7ff3b7c",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-600.pdf"
+  },
+  "pl_PL-601.pdf": {
+   "bytes": 94637,
+   "sha256": "98e7f97a24f00a65c13ad480e09f1a0c8abce267ef76bede7c54adf1c5fd7392",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-601.pdf"
+  },
+  "pl_PL-602.pdf": {
+   "bytes": 61610,
+   "sha256": "5a47e0c89865a6041e15d1c0a8b1cacad09fc5631877bde835473990774104b1",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-602.pdf"
+  },
+  "pl_PL-603.pdf": {
+   "bytes": 6528955,
+   "sha256": "4439580d7082f69991c8fe5ba1445177692184076f0cd42e94c72ab0ad963218",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-603.pdf"
+  },
+  "pl_PL-604.pdf": {
+   "bytes": 777055,
+   "sha256": "3e42bb34b5489554a21f7802735666f1fbdb9abe95a82e7afcd3eec49891ca7f",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-604.pdf"
+  },
+  "pl_PL-605_2.pdf": {
+   "bytes": 1524318,
+   "sha256": "e4953f39b3ec0fad7e25c0de289ca86bb09403507e097a65fbf3ca806d83261a",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-605_2.pdf"
+  },
+  "pl_PL-606.pdf": {
+   "bytes": 586214,
+   "sha256": "614235dc1bb9d4a463c0723c9b0d00d9b9122ffc16377bd097ff86df7ce2e7a5",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-606.pdf"
+  },
+  "pl_PL-607.pdf": {
+   "bytes": 826213,
+   "sha256": "e8f836bf425731df98510943639e1842361154b351a777b9e774e9f4578467a6",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-607.pdf"
+  },
+  "pl_PL-608.pdf": {
+   "bytes": 6482363,
+   "sha256": "894d13fb4396a1b84b350e5e39251a22b32ab1e057debf9bef55cdbbc542999f",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-608.pdf"
+  },
+  "pl_PL-609.pdf": {
+   "bytes": 122387,
+   "sha256": "0e51663b3d42606231b4a5f3a683218978b7f240bb8d055650b3924be949febd",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-609.pdf"
+  },
+  "pl_PL-610.pdf": {
+   "bytes": 700749,
+   "sha256": "8e24786c30a79a6211d2e484f872a1ebd7cf43ef925015ef18704a7cae435546",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-610.pdf"
+  },
+  "pl_PL-611.pdf": {
+   "bytes": 22417,
+   "sha256": "d29e8d1570b081f66c7d97cdc5e4d182b384ef2374be6e7a059f1edd2a9f6221",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-611.pdf"
+  },
+  "pl_PL-612.pdf": {
+   "bytes": 710354,
+   "sha256": "657d21f404be02750c11db9ca4f6eb91c4e6e8cbaacc331576f3bc53bbeeca14",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-612.pdf"
+  },
+  "pl_PL-613.pdf": {
+   "bytes": 500895,
+   "sha256": "a2b16610c91dda097297e3f80050b23fc0eea53d1606c9bbb768a2f53e20cc03",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-613.pdf"
+  },
+  "pl_PL-614.pdf": {
+   "bytes": 13356609,
+   "sha256": "0196d5871d43e16640f171c50aaa29b2cbdbb53915c65665027fead971da1b0d",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-614.pdf"
+  },
+  "pl_PL-615.pdf": {
+   "bytes": 94858,
+   "sha256": "c83ca4c315fdc60726dcbfb6edff5e11a5c23df23b6fe651e08a1328647e6c56",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-615.pdf"
+  },
+  "pl_PL-616.pdf": {
+   "bytes": 738341,
+   "sha256": "94d5771bd14c64b14f8b2e17d51e2d39f727819cc7fd4717eefbc07a88d0ac3b",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-616.pdf"
+  },
+  "pl_PL-617.pdf": {
+   "bytes": 740361,
+   "sha256": "86c34f74011f4de393e9e29e938988ad8ba4adfb4be709f2851bc11253acf798",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-617.pdf"
+  },
+  "pl_PL-618.pdf": {
+   "bytes": 461286,
+   "sha256": "4b49848bb19af43c30d8f0aaf1cbf297643ba7b64c842d2dc82349a1cb9fe8a5",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-618.pdf"
+  },
+  "pl_PL-619.pdf": {
+   "bytes": 8232564,
+   "sha256": "55e3110ecdd294e3d7d61ddead65ab15a595762d5f4ee93fcc0eb4b4b6b46525",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-619.pdf"
+  },
+  "pl_PL-620.pdf": {
+   "bytes": 695254,
+   "sha256": "8c7ba098a7e91799c41026727a4142e4451c68905814dfe01b728c5a1ba63f68",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-620.pdf"
+  },
+  "pl_PL-621.pdf": {
+   "bytes": 561473,
+   "sha256": "335672b2b1afed0264c0bb3a22d0d036729e873bf08a85f254226dd10eb4fcf0",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-621.pdf"
+  },
+  "pl_PL-622.pdf": {
+   "bytes": 348882,
+   "sha256": "dd9a60f7bfcff5870d8374f18b0dbfc774cc3c1ff9409377558fa49b38feed2f",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-622.pdf"
+  },
+  "pl_PL-623.pdf": {
+   "bytes": 615743,
+   "sha256": "0535763f0479114d054d73e59fff502734eab5f4c163fcd0a0206eea681168f7",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-623.pdf"
+  },
+  "pl_PL-624.pdf": {
+   "bytes": 4557484,
+   "sha256": "4975a5e5f13ae8ec5f21c8358981e51b69932e020d52a98333e839d20c22e79e",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-624.pdf"
+  },
+  "pl_PL-625.pdf": {
+   "bytes": 900727,
+   "sha256": "93b964aa6c353580048af8657362a5f08d8aff32c4aaf91bb8dda486daa7f54e",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-625.pdf"
+  },
+  "pl_PL-626.pdf": {
+   "bytes": 928732,
+   "sha256": "68b05350203a8a3c60afc4aaa66a3fb62218ca37f59579a1f59a46ede209f5f8",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-626.pdf"
+  },
+  "pl_PL-627_2.pdf": {
+   "bytes": 993742,
+   "sha256": "46a10e3ae2a1e7da95569c44b0834733d23ede60666d439210fb4655928881f8",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-627_2.pdf"
+  },
+  "pl_PL-628_1.pdf": {
+   "bytes": 66486,
+   "sha256": "6232d93dc1cccf14099198c0c196af4df6127339f562c8c42afb63fc6ed69e5b",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-628_1.pdf"
+  },
+  "pl_PL-629.pdf": {
+   "bytes": 8215090,
+   "sha256": "4a40d7ebf9e704eb6d8e645626f33b1d8143ef2114baf2075fb5394fa8f53963",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-629.pdf"
+  },
+  "pl_PL-630.pdf": {
+   "bytes": 887617,
+   "sha256": "82021a38fbfc2373b96808730a8dd0733aa92e4a56a8f6b55a2e5b61b93536f0",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-630.pdf"
+  },
+  "pl_PL-631.pdf": {
+   "bytes": 57781,
+   "sha256": "a54b8fbffb07ad13ca33e8e59ac297a2f6c95f7baaa33d43dfb9b2d6b262b58c",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-631.pdf"
+  },
+  "pl_PL-632.pdf": {
+   "bytes": 1045652,
+   "sha256": "f44c051f4a3c665fecf6189b4236796b84ee208b282d750b91549caf730ddd76",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-632.pdf"
+  },
+  "pl_PL-633.pdf": {
+   "bytes": 42466,
+   "sha256": "28de0368272a88192b0435999ba064509a1ef61d5da896150cb9b7098b99d3c5",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-633.pdf"
+  },
+  "pl_PL-634_1.pdf": {
+   "bytes": 58054,
+   "sha256": "c756b1ab72d097f4ba64acea0fc3257528ae06774b559345423e7ca9196e1268",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-634_1.pdf"
+  },
+  "pl_PL-635.pdf": {
+   "bytes": 41941,
+   "sha256": "609ff6248d4c9f80e8e50e77acd0473d9be3d74d7c0f57008e9c76a2a8227b06",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-635.pdf"
+  },
+  "pl_PL-636_0.pdf": {
+   "bytes": 57967,
+   "sha256": "329b570eb5c4c88e11bc9f91ea9f9a1dc3029669def034a1c4fe559c0940e6cb",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-636_0.pdf"
+  },
+  "pl_PL-637.pdf": {
+   "bytes": 1057407,
+   "sha256": "9296bc4ec3b00ddaa6f2d8b7a059bd496eb257e52ba8839dfa1cb3e23d31edf4",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-637.pdf"
+  },
+  "pl_PL-638.pdf": {
+   "bytes": 41923,
+   "sha256": "bdab7f873fe7a5c2839fa9320bf2345c4cfa1138264f5f1694dba5a362ab025e",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-638.pdf"
+  },
+  "pl_PL-639.pdf": {
+   "bytes": 252137,
+   "sha256": "141e45beb659866ae28da57b93d43973ea475cae53d18d309d90469ed9f2109d",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-639.pdf"
+  },
+  "pl_PL-640.pdf": {
+   "bytes": 942277,
+   "sha256": "de74d897cfaaf296878c893a9cc04f656633c9e59ebcf2b2a0bc742ac12ac49e",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-640.pdf"
+  },
+  "pl_PL-641_1.pdf": {
+   "bytes": 855502,
+   "sha256": "4d1c21adb7f5e75c0eac0b464d989f09de2550212375df584f744fb71f9d89b2",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-641_1.pdf"
+  },
+  "pl_PL-642.pdf": {
+   "bytes": 58023,
+   "sha256": "d0cc09cecee153cba972eea13d897788daae3dfd72ec4e23154e6b4ea494c287",
+   "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-642.pdf"
+  }
+ },
+ "joins": {
+  "itu_nxx_nanpa_evidence_only": {
+   "assigned_in_nanpa": 14,
+   "codes": 14,
+   "items": [
+    {
+     "itu_locality": "Fagaitua",
+     "itu_operator": "ASTCA",
+     "nanpa": {
+      "company": "AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY",
+      "ocn": "3900",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-622"
+    },
+    {
+     "itu_locality": "Fagatogo",
+     "itu_operator": "ASTCA",
+     "nanpa": {
+      "company": "AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY",
+      "ocn": "3900",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-633"
+    },
+    {
+     "itu_locality": "Satala",
+     "itu_operator": "ASTCA",
+     "nanpa": {
+      "company": "AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY",
+      "ocn": "3900",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-644"
+    },
+    {
+     "itu_locality": "Ofu",
+     "itu_operator": "ASTCA",
+     "nanpa": {
+      "company": "AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY",
+      "ocn": "3900",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-655"
+    },
+    {
+     "itu_locality": "Tau",
+     "itu_operator": "ASTCA",
+     "nanpa": {
+      "company": "AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY",
+      "ocn": "3900",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-677"
+    },
+    {
+     "itu_locality": "Leone",
+     "itu_operator": "ASTCA",
+     "nanpa": {
+      "company": "AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY",
+      "ocn": "3900",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-688"
+    },
+    {
+     "itu_locality": "Olotela / Aolaan",
+     "itu_operator": "ASTCA",
+     "nanpa": {
+      "company": "AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY",
+      "ocn": "3900",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-691"
+    },
+    {
+     "itu_locality": "Tafuna",
+     "itu_operator": "ASTCA",
+     "nanpa": {
+      "company": "AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY",
+      "ocn": "3900",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-699"
+    },
+    {
+     "itu_locality": "Cellular",
+     "itu_operator": "ASTCA",
+     "nanpa": {
+      "company": "AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY",
+      "ocn": "909H",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-733"
+    },
+    {
+     "itu_locality": "PCS",
+     "itu_operator": "Blue Sky",
+     "nanpa": {
+      "company": "AST TELECOM, LLC",
+      "ocn": "1460",
+      "ratecenter": "AM SAMOA",
+      "use": "AS"
+     },
+     "npanxx": "684-258"
+    },
+    {
+     "itu_operator": "Virgin Islands Telephone Corporation",
+     "nanpa": {
+      "company": "VIRGIN ISLANDS TEL. CORP. DBA INNOVATIVE TELEPHONE",
+      "ocn": "3300",
+      "ratecenter": "CHNSTDSTCR",
+      "use": "AS"
+     },
+     "npanxx": "340-712"
+    },
+    {
+     "itu_operator": "Virgin Islands Telephone Corporation",
+     "nanpa": {
+      "company": "VIRGIN ISLANDS TEL. CORP. DBA INNOVATIVE TELEPHONE",
+      "ocn": "3300",
+      "ratecenter": "CHNSTDSTCR",
+      "use": "AS"
+     },
+     "npanxx": "340-713"
+    },
+    {
+     "itu_operator": "Virgin Islands Telephone Corporation",
+     "nanpa": {
+      "company": "VIRGIN ISLANDS TEL. CORP. DBA INNOVATIVE TELEPHONE",
+      "ocn": "3300",
+      "ratecenter": "CHTAMSTTHS",
+      "use": "AS"
+     },
+     "npanxx": "340-714"
+    },
+    {
+     "itu_operator": "Virgin Islands Telephone Corporation",
+     "nanpa": {
+      "company": "VIRGIN ISLANDS TEL. CORP. DBA INNOVATIVE TELEPHONE",
+      "ocn": "3300",
+      "ratecenter": "CHTAMSTTHS",
+      "use": "AS"
+     },
+     "npanxx": "340-715"
+    }
+   ]
+  },
+  "itu_nz_ndc_nad_evidence_only": {
+   "by_category": {
+    "02|consistent": 77,
+    "02|no NDC in ITU table": 29,
+    "02|type differs": 1,
+    "03|consistent": 1582,
+    "03|no NDC in ITU table": 100,
+    "04|consistent": 612,
+    "06|consistent": 956,
+    "06|no NDC in ITU table": 100,
+    "07|consistent": 907,
+    "07|no NDC in ITU table": 100,
+    "09|consistent": 1071
+   },
+   "items": [
+    {
+     "applicant": "General",
+     "consistent": true,
+     "itu_ndc": "20",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "00"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "20",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "01"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "20",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "02"
+    },
+    {
+     "applicant": "Voyager Internet",
+     "consistent": true,
+     "itu_ndc": "20",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "03"
+    },
+    {
+     "applicant": "Spark",
+     "consistent": true,
+     "itu_ndc": "20",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "04"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "20",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "05"
+    },
+    {
+     "applicant": "Voyager Internet",
+     "consistent": true,
+     "itu_ndc": "20",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "06"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "20",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "08"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "20",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "09"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "10"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "11"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "12"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "13"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "14"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "15"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "16"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "17"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "18"
+    },
+    {
+     "applicant": "One New Zealand",
+     "consistent": true,
+     "itu_ndc": "21",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "19"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "20"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "21"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "22"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "23"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "24"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "25"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "26"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "27"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "28"
+    },
+    {
+     "applicant": "Two Degrees Mobile",
+     "consistent": true,
+     "itu_ndc": "22",
+     "itu_usage": "Non-geographic service numbers Mobile service",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "29"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "30"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "31"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "32"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "33"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "34"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "35"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "36"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "37"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "38"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "39"
+    },
+    {
+     "applicant": "Spark",
+     "consistent": false,
+     "itu_ndc": "240",
+     "itu_usage": "Non-geographic service numbers Scott BaseAntarctica",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "40"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "41"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "42"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "43"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "44"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "45"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "46"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "47"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "48"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "49"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "50"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "51"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "52"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "53"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "54"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "55"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "56"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "57"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "58"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "02",
+     "nad_code": "59"
+    },
+    {
+     "applicant": "General",
+     "consistent": false,
+     "itu_ndc": null,
+     "itu_usage": "",
+     "lica": "",
+     "nad_category": "03",
+     "nad_code": "800"
+    }
+   ],
+   "itu_ndcs": 59,
+   "nad_blocks_checked": 5535
+  },
+  "nanpa_co_npa_database_same_publisher": {
+   "co_npas": 369,
+   "in_npa_db": 369,
+   "not_equal": [
+    {
+     "co_states": {
+      "NN": 35
+     },
+     "npa": "670",
+     "npa_db_location": "CNMI"
+    }
+   ],
+   "state_equal": 368
+  },
+  "nanpa_npa_database_cnac": {
+   "canadian_geographic_npas": 58,
+   "cnac_npas_not_in_nanpa_canadian_list": [],
+   "in_service": 55,
+   "in_service_matched": 55,
+   "items": [
+    {
+     "cnac_codes_with_company": 781,
+     "cnac_provinces": {
+      "": 1,
+      "MB": 780
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1947",
+     "nanpa_location": "MANITOBA",
+     "nanpa_overlay_complex": "204/431/584",
+     "nanpa_provinces": [
+      "MB"
+     ],
+     "npa": "204"
+    },
+    {
+     "cnac_codes_with_company": 778,
+     "cnac_provinces": {
+      "ON": 778
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "21-Oct-2006",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "226/382/519/548",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "226"
+    },
+    {
+     "cnac_codes_with_company": 747,
+     "cnac_provinces": {
+      "BC": 747
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jun-2013",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "nanpa_overlay_complex": "236/250/257/604/672/778",
+     "nanpa_provinces": [
+      "BC"
+     ],
+     "npa": "236"
+    },
+    {
+     "cnac_codes_with_company": 587,
+     "cnac_provinces": {
+      "ON": 587
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "19-Mar-2011",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "249/683/705",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "249"
+    },
+    {
+     "cnac_codes_with_company": 781,
+     "cnac_provinces": {
+      "": 1,
+      "BC": 780
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "19-Oct-1996",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "nanpa_overlay_complex": "236/250/257/672/778",
+     "nanpa_provinces": [
+      "BC"
+     ],
+     "npa": "250"
+    },
+    {
+     "cnac_codes_with_company": 23,
+     "cnac_provinces": {
+      "BC": 23
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "24-May-2025",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "nanpa_overlay_complex": "236/250/257/604/672/778",
+     "nanpa_provinces": [
+      "BC"
+     ],
+     "npa": "257"
+    },
+    {
+     "cnac_codes_with_company": 65,
+     "cnac_provinces": {
+      "QC": 65
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "22-Oct-2022",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "263/438/514",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "263"
+    },
+    {
+     "cnac_codes_with_company": 3,
+     "cnac_provinces": {
+      "QC": 3
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "N",
+     "nanpa_in_service_dt": "27-Feb-2027",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "273/367/418/581 ",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "273"
+    },
+    {
+     "cnac_codes_with_company": 772,
+     "cnac_provinces": {
+      "ON": 772
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "09-Jun-2001",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "289/365/742/905",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "289"
+    },
+    {
+     "cnac_codes_with_company": 777,
+     "cnac_provinces": {
+      "": 1,
+      "SK": 776
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1947",
+     "nanpa_location": "SASKATCHEWAN",
+     "nanpa_overlay_complex": "306/474/639",
+     "nanpa_provinces": [
+      "SK"
+     ],
+     "npa": "306"
+    },
+    {
+     "cnac_codes_with_company": 644,
+     "cnac_provinces": {
+      "ON": 641,
+      "QC": 3
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "17-May-2010",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "343/613/753",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "343"
+    },
+    {
+     "cnac_codes_with_company": 66,
+     "cnac_provinces": {
+      "QC": 66
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "22-Oct-2022",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "354/450/579",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "354"
+    },
+    {
+     "cnac_codes_with_company": 706,
+     "cnac_provinces": {
+      "ON": 706
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "25-Mar-2013",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "289/365/742/905",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "365"
+    },
+    {
+     "cnac_codes_with_company": 252,
+     "cnac_provinces": {
+      "QC": 252
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "24-Nov-2018",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "367/418/581",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "367"
+    },
+    {
+     "cnac_codes_with_company": 118,
+     "cnac_provinces": {
+      "AB": 118
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "23-Apr-2022",
+     "nanpa_location": "ALBERTA",
+     "nanpa_overlay_complex": "368/403/568/587/780/825",
+     "nanpa_provinces": [
+      "AB"
+     ],
+     "npa": "368"
+    },
+    {
+     "cnac_codes_with_company": 71,
+     "cnac_provinces": {
+      "ON": 71
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "17-Jun-2023",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "226/382/519/548",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "382"
+    },
+    {
+     "cnac_codes_with_company": 781,
+     "cnac_provinces": {
+      "": 1,
+      "AB": 780
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1947",
+     "nanpa_location": "ALBERTA",
+     "nanpa_overlay_complex": "368/403/568/587/780/825",
+     "nanpa_provinces": [
+      "AB"
+     ],
+     "npa": "403"
+    },
+    {
+     "cnac_codes_with_company": 779,
+     "cnac_provinces": {
+      "": 1,
+      "ON": 778
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1947",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "416/437/647",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "416"
+    },
+    {
+     "cnac_codes_with_company": 777,
+     "cnac_provinces": {
+      "": 1,
+      "QC": 776
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1947",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "367/418/581",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "418"
+    },
+    {
+     "cnac_codes_with_company": 22,
+     "cnac_provinces": {
+      "NB": 22
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "29-Apr-2023",
+     "nanpa_location": "NEW BRUNSWICK",
+     "nanpa_overlay_complex": "428/506",
+     "nanpa_provinces": [
+      "NB"
+     ],
+     "npa": "428"
+    },
+    {
+     "cnac_codes_with_company": 587,
+     "cnac_provinces": {
+      "MB": 587
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "03-Nov-2012",
+     "nanpa_location": "MANITOBA",
+     "nanpa_overlay_complex": "204/431/584",
+     "nanpa_provinces": [
+      "MB"
+     ],
+     "npa": "431"
+    },
+    {
+     "cnac_codes_with_company": 567,
+     "cnac_provinces": {
+      "ON": 567
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "25-Mar-2013",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "416/437/647",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "437"
+    },
+    {
+     "cnac_codes_with_company": 614,
+     "cnac_provinces": {
+      "QC": 614
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "04-Nov-2006",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "263/438/514",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "438"
+    },
+    {
+     "cnac_codes_with_company": 775,
+     "cnac_provinces": {
+      "": 1,
+      "QC": 774
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "13-Jun-1998",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "354/450/579",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "450"
+    },
+    {
+     "cnac_codes_with_company": 71,
+     "cnac_provinces": {
+      "QC": 71
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "22-Oct-2022",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "468/819/873",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "468"
+    },
+    {
+     "cnac_codes_with_company": 102,
+     "cnac_provinces": {
+      "SK": 102
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "02-Oct-2021",
+     "nanpa_location": "SASKATCHEWAN",
+     "nanpa_overlay_complex": "306/474/639",
+     "nanpa_provinces": [
+      "SK"
+     ],
+     "npa": "474"
+    },
+    {
+     "cnac_codes_with_company": 678,
+     "cnac_provinces": {
+      "": 1,
+      "NB": 677
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1955",
+     "nanpa_location": "NEW BRUNSWICK",
+     "nanpa_overlay_complex": "428/506",
+     "nanpa_provinces": [
+      "NB"
+     ],
+     "npa": "506"
+    },
+    {
+     "cnac_codes_with_company": 778,
+     "cnac_provinces": {
+      "": 2,
+      "QC": 776
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1947",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "263/438/514",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "514"
+    },
+    {
+     "cnac_codes_with_company": 779,
+     "cnac_provinces": {
+      "": 1,
+      "ON": 778
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1953",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "226/382/519/548",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "519"
+    },
+    {
+     "cnac_codes_with_company": 517,
+     "cnac_provinces": {
+      "ON": 517
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "04-Jun-2016",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "226/382/519/548",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "548"
+    },
+    {
+     "cnac_codes_with_company": 0,
+     "cnac_provinces": {},
+     "in_cnac_file": true,
+     "match": false,
+     "nanpa_in_service": "N",
+     "nanpa_in_service_dt": "10-Jun-2028",
+     "nanpa_location": "ALBERTA",
+     "nanpa_overlay_complex": "368/403/568/587/780/825",
+     "nanpa_provinces": [
+      "AB"
+     ],
+     "npa": "568"
+    },
+    {
+     "cnac_codes_with_company": 645,
+     "cnac_provinces": {
+      "QC": 645
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "21-Aug-2010",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "354/450/579",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "579"
+    },
+    {
+     "cnac_codes_with_company": 778,
+     "cnac_provinces": {
+      "QC": 778
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "19-Sep-2008",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "367/418/581",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "581"
+    },
+    {
+     "cnac_codes_with_company": 35,
+     "cnac_provinces": {
+      "MB": 35
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "29-Oct-2022",
+     "nanpa_location": "MANITOBA",
+     "nanpa_overlay_complex": "204/431/584",
+     "nanpa_provinces": [
+      "MB"
+     ],
+     "npa": "584"
+    },
+    {
+     "cnac_codes_with_company": 779,
+     "cnac_provinces": {
+      "AB": 779
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "19-Sep-2008",
+     "nanpa_location": "ALBERTA",
+     "nanpa_overlay_complex": "368/403/568/587/780/825",
+     "nanpa_provinces": [
+      "AB"
+     ],
+     "npa": "587"
+    },
+    {
+     "cnac_codes_with_company": 781,
+     "cnac_provinces": {
+      "": 2,
+      "BC": 779
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1947",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "nanpa_overlay_complex": "236/257/604/672/778",
+     "nanpa_provinces": [
+      "BC"
+     ],
+     "npa": "604"
+    },
+    {
+     "cnac_codes_with_company": 772,
+     "cnac_provinces": {
+      "": 1,
+      "ON": 770,
+      "QC": 1
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1947",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "343/613/753",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "613"
+    },
+    {
+     "cnac_codes_with_company": 776,
+     "cnac_provinces": {
+      "SK": 776
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "25-May-2013",
+     "nanpa_location": "SASKATCHEWAN",
+     "nanpa_overlay_complex": "306/474/639",
+     "nanpa_provinces": [
+      "SK"
+     ],
+     "npa": "639"
+    },
+    {
+     "cnac_codes_with_company": 778,
+     "cnac_provinces": {
+      "ON": 778
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "05-Mar-2001",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "416/437/647",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "647"
+    },
+    {
+     "cnac_codes_with_company": 330,
+     "cnac_provinces": {
+      "BC": 330
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jun-2013",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "nanpa_overlay_complex": "236/250/257/604/672/778",
+     "nanpa_provinces": [
+      "BC"
+     ],
+     "npa": "672"
+    },
+    {
+     "cnac_codes_with_company": 81,
+     "cnac_provinces": {
+      "ON": 81
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "18-Jun-2022",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "249/683/705",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "683"
+    },
+    {
+     "cnac_codes_with_company": 770,
+     "cnac_provinces": {
+      "": 1,
+      "ON": 769
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1957",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "249/683/705",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "705"
+    },
+    {
+     "cnac_codes_with_company": 631,
+     "cnac_provinces": {
+      "": 1,
+      "NL": 630
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1962",
+     "nanpa_location": "NEWFOUNDLAND AND LABRADOR",
+     "nanpa_overlay_complex": "709/879",
+     "nanpa_provinces": [
+      "NL"
+     ],
+     "npa": "709"
+    },
+    {
+     "cnac_codes_with_company": 149,
+     "cnac_provinces": {
+      "ON": 149
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "16-Oct-2021",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "289/365/742/905",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "742"
+    },
+    {
+     "cnac_codes_with_company": 114,
+     "cnac_provinces": {
+      "ON": 113,
+      "QC": 1
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "26-Mar-2022",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "343/613/753",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "753"
+    },
+    {
+     "cnac_codes_with_company": 779,
+     "cnac_provinces": {
+      "BC": 779
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "03-Nov-2001",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "nanpa_overlay_complex": "236/250/257/604/672/778",
+     "nanpa_provinces": [
+      "BC"
+     ],
+     "npa": "778"
+    },
+    {
+     "cnac_codes_with_company": 780,
+     "cnac_provinces": {
+      "": 1,
+      "AB": 779
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "18-May-1999",
+     "nanpa_location": "ALBERTA",
+     "nanpa_overlay_complex": "368/403/568/587/780/825",
+     "nanpa_provinces": [
+      "AB"
+     ],
+     "npa": "780"
+    },
+    {
+     "cnac_codes_with_company": 473,
+     "cnac_provinces": {
+      "NS": 419,
+      "PE": 54
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "30-Nov-2014",
+     "nanpa_location": "NOVA SCOTIA - PRINCE EDWARD ISLAND",
+     "nanpa_overlay_complex": "782/851/902",
+     "nanpa_provinces": [
+      "NS",
+      "PE"
+     ],
+     "npa": "782"
+    },
+    {
+     "cnac_codes_with_company": 299,
+     "cnac_provinces": {
+      "": 1,
+      "ON": 298
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1962",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "807"
+    },
+    {
+     "cnac_codes_with_company": 770,
+     "cnac_provinces": {
+      "": 1,
+      "QC": 769
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1957",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "468/819/873",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "819"
+    },
+    {
+     "cnac_codes_with_company": 771,
+     "cnac_provinces": {
+      "AB": 771
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "09-Apr-2016",
+     "nanpa_location": "ALBERTA",
+     "nanpa_overlay_complex": "368/403/568/587/780/825",
+     "nanpa_provinces": [
+      "AB"
+     ],
+     "npa": "825"
+    },
+    {
+     "cnac_codes_with_company": 0,
+     "cnac_provinces": {},
+     "in_cnac_file": true,
+     "match": false,
+     "nanpa_in_service": "N",
+     "nanpa_in_service_dt": "27-May-2028",
+     "nanpa_location": "NOVA SCOTIA - PRINCE EDWARD ISLAND",
+     "nanpa_overlay_complex": "782/851/902",
+     "nanpa_provinces": [
+      "NS",
+      "PE"
+     ],
+     "npa": "851"
+    },
+    {
+     "cnac_codes_with_company": 261,
+     "cnac_provinces": {
+      "NT": 113,
+      "NU": 86,
+      "YT": 62
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "21-Oct-1997",
+     "nanpa_location": "NORTHWEST TERRITORIES -YUKON - NUNAVUT",
+     "nanpa_overlay_complex": "",
+     "nanpa_provinces": [
+      "NT",
+      "NU",
+      "YT"
+     ],
+     "npa": "867"
+    },
+    {
+     "cnac_codes_with_company": 673,
+     "cnac_provinces": {
+      "QC": 673
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "15-Sep-2012",
+     "nanpa_location": "QUEBEC",
+     "nanpa_overlay_complex": "468/819/873 ",
+     "nanpa_provinces": [
+      "QC"
+     ],
+     "npa": "873"
+    },
+    {
+     "cnac_codes_with_company": 4,
+     "cnac_provinces": {
+      "NL": 4
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "17-Feb-2024",
+     "nanpa_location": "NEWFOUNDLAND AND LABRADOR",
+     "nanpa_overlay_complex": "709/879",
+     "nanpa_provinces": [
+      "NL"
+     ],
+     "npa": "879"
+    },
+    {
+     "cnac_codes_with_company": 782,
+     "cnac_provinces": {
+      "": 3,
+      "NS": 664,
+      "PE": 115
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "01-Jan-1947",
+     "nanpa_location": "NOVA SCOTIA - PRINCE EDWARD ISLAND",
+     "nanpa_overlay_complex": "782/851/902",
+     "nanpa_provinces": [
+      "NS",
+      "PE"
+     ],
+     "npa": "902"
+    },
+    {
+     "cnac_codes_with_company": 773,
+     "cnac_provinces": {
+      "": 1,
+      "ON": 772
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "04-Oct-1993",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "289/365/742/905",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "905"
+    },
+    {
+     "cnac_codes_with_company": 59,
+     "cnac_provinces": {
+      "ON": 59
+     },
+     "in_cnac_file": true,
+     "match": true,
+     "nanpa_in_service": "Y",
+     "nanpa_in_service_dt": "26-Apr-2025",
+     "nanpa_location": "ONTARIO",
+     "nanpa_overlay_complex": "416/437/647/942",
+     "nanpa_provinces": [
+      "ON"
+     ],
+     "npa": "942"
+    }
+   ],
+   "planned_in_cnac_file": "3/3"
+  },
+  "nanpa_npa_database_planning_letters": {
+   "citations": 1433,
+   "citations_in_listed_range": 343,
+   "resolved": 343,
+   "unresolved": []
+  },
+  "ocn_cnac_nanpa": {
+   "cnac_ocns": 129,
+   "nanpa_ocns": 2932,
+   "shared": 0,
+   "shared_ocns": []
+  },
+  "planning_letter_overlay_npa_cnac": {
+   "items": [
+    {
+     "cnac_provinces": [],
+     "letter": "PL-640",
+     "letter_provinces": [
+      "AB"
+     ],
+     "match": false,
+     "npa": "568",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "AB"
+     ],
+     "letter": "PL-640",
+     "letter_provinces": [
+      "AB"
+     ],
+     "match": true,
+     "npa": "368",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "AB"
+     ],
+     "letter": "PL-640",
+     "letter_provinces": [
+      "AB"
+     ],
+     "match": true,
+     "npa": "403",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "AB"
+     ],
+     "letter": "PL-640",
+     "letter_provinces": [
+      "AB"
+     ],
+     "match": true,
+     "npa": "587",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "AB"
+     ],
+     "letter": "PL-640",
+     "letter_provinces": [
+      "AB"
+     ],
+     "match": true,
+     "npa": "780",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "AB"
+     ],
+     "letter": "PL-640",
+     "letter_provinces": [
+      "AB"
+     ],
+     "match": true,
+     "npa": "825",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [],
+     "letter": "PL-639",
+     "letter_provinces": [
+      "NS",
+      "PE"
+     ],
+     "match": false,
+     "npa": "851",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "NS",
+      "PE"
+     ],
+     "letter": "PL-639",
+     "letter_provinces": [
+      "NS",
+      "PE"
+     ],
+     "match": true,
+     "npa": "782",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "NS",
+      "PE"
+     ],
+     "letter": "PL-639",
+     "letter_provinces": [
+      "NS",
+      "PE"
+     ],
+     "match": true,
+     "npa": "902",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-632",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "273",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-632",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "367",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "QC"
+     ],
+     "letter": "PL-632",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "418",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-632",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "581",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "NL"
+     ],
+     "letter": "PL-622",
+     "letter_provinces": [
+      "NL"
+     ],
+     "match": true,
+     "npa": "879",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "NL"
+     ],
+     "letter": "PL-622",
+     "letter_provinces": [
+      "NL"
+     ],
+     "match": true,
+     "npa": "709",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-613",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "942",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "ON"
+     ],
+     "letter": "PL-613",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "416",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-613",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "437",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-613",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "647",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "BC"
+     ],
+     "letter": "PL-612",
+     "letter_provinces": [
+      "BC"
+     ],
+     "match": true,
+     "npa": "257",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "BC"
+     ],
+     "letter": "PL-612",
+     "letter_provinces": [
+      "BC"
+     ],
+     "match": true,
+     "npa": "236",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "BC"
+     ],
+     "letter": "PL-612",
+     "letter_provinces": [
+      "BC"
+     ],
+     "match": true,
+     "npa": "250",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "BC"
+     ],
+     "letter": "PL-612",
+     "letter_provinces": [
+      "BC"
+     ],
+     "match": true,
+     "npa": "604",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "BC"
+     ],
+     "letter": "PL-612",
+     "letter_provinces": [
+      "BC"
+     ],
+     "match": true,
+     "npa": "672",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "BC"
+     ],
+     "letter": "PL-612",
+     "letter_provinces": [
+      "BC"
+     ],
+     "match": true,
+     "npa": "778",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "NB"
+     ],
+     "letter": "PL-600",
+     "letter_provinces": [
+      "NB"
+     ],
+     "match": true,
+     "npa": "428",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "NB"
+     ],
+     "letter": "PL-600",
+     "letter_provinces": [
+      "NB"
+     ],
+     "match": true,
+     "npa": "506",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "MB"
+     ],
+     "letter": "PL-592",
+     "letter_provinces": [
+      "MB"
+     ],
+     "match": true,
+     "npa": "584",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "MB"
+     ],
+     "letter": "PL-592",
+     "letter_provinces": [
+      "MB"
+     ],
+     "match": true,
+     "npa": "204",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "MB"
+     ],
+     "letter": "PL-592",
+     "letter_provinces": [
+      "MB"
+     ],
+     "match": true,
+     "npa": "431",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-590",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "354",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "QC"
+     ],
+     "letter": "PL-590",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "450",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-590",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "579",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-589",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "354",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "QC"
+     ],
+     "letter": "PL-589",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "450",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-589",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "579",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "MB"
+     ],
+     "letter": "PL-584",
+     "letter_provinces": [
+      "MB"
+     ],
+     "match": true,
+     "npa": "584",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "MB"
+     ],
+     "letter": "PL-584",
+     "letter_provinces": [
+      "MB"
+     ],
+     "match": true,
+     "npa": "204",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "MB"
+     ],
+     "letter": "PL-584",
+     "letter_provinces": [
+      "MB"
+     ],
+     "match": true,
+     "npa": "431",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-583",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "382",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-583",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "226",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "ON"
+     ],
+     "letter": "PL-583",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "519",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-583",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "548",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-575",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "468",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "QC"
+     ],
+     "letter": "PL-575",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "819",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-575",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "873",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-573",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "354",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "QC"
+     ],
+     "letter": "PL-573",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "450",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-573",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "579",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-572",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "263",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "QC"
+     ],
+     "letter": "PL-572",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "438",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "QC"
+     ],
+     "letter": "PL-572",
+     "letter_provinces": [
+      "QC"
+     ],
+     "match": true,
+     "npa": "514",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "ON",
+      "QC"
+     ],
+     "letter": "PL-571",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "753",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "ON",
+      "QC"
+     ],
+     "letter": "PL-571",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "343",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "ON",
+      "QC"
+     ],
+     "letter": "PL-571",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "613",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-570",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "683",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-570",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "249",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "ON"
+     ],
+     "letter": "PL-570",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "705",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-561",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "742",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-561",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "289",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "ON"
+     ],
+     "letter": "PL-561",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "365",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "ON"
+     ],
+     "letter": "PL-561",
+     "letter_provinces": [
+      "ON"
+     ],
+     "match": true,
+     "npa": "905",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "NB"
+     ],
+     "letter": "PL-553",
+     "letter_provinces": [
+      "NB"
+     ],
+     "match": true,
+     "npa": "428",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "NB"
+     ],
+     "letter": "PL-553",
+     "letter_provinces": [
+      "NB"
+     ],
+     "match": true,
+     "npa": "506",
+     "role": "overlaid"
+    },
+    {
+     "cnac_provinces": [
+      "NB"
+     ],
+     "letter": "PL-549",
+     "letter_provinces": [
+      "NB"
+     ],
+     "match": true,
+     "npa": "428",
+     "role": "new"
+    },
+    {
+     "cnac_provinces": [
+      "",
+      "NB"
+     ],
+     "letter": "PL-549",
+     "letter_provinces": [
+      "NB"
+     ],
+     "match": true,
+     "npa": "506",
+     "role": "overlaid"
+    }
+   ],
+   "matched": 64,
+   "new_matched": "18/20",
+   "npas": 66,
+   "overlaid_matched": "46/46"
+  },
+  "planning_letter_test_codes_cnac": {
+   "area_match": 3,
+   "carrier_token_overlap": 3,
+   "in_cnac": 15,
+   "in_cnac_with_company": 3,
+   "items": [
+    {
+     "area": "Edmonton",
+     "area_match": false,
+     "carrier": "TELUS",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "New NPA"
+     },
+     "letter": "PL-640",
+     "npanxx": "568-410"
+    },
+    {
+     "area": "Calgary",
+     "area_match": false,
+     "carrier": "TELUS",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "Moratorium on Assignment"
+     },
+     "letter": "PL-640",
+     "npanxx": "568-610"
+    },
+    {
+     "area": "Westlock",
+     "area_match": false,
+     "carrier": "TELUS",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "New NPA"
+     },
+     "letter": "PL-640",
+     "npanxx": "568-710"
+    },
+    {
+     "area": "Red Deer",
+     "area_match": false,
+     "carrier": "TELUS",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "Moratorium on Assignment"
+     },
+     "letter": "PL-640",
+     "npanxx": "568-810"
+    },
+    {
+     "area": "Calgary",
+     "area_match": false,
+     "carrier": "TELUS Mobility",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "New NPA"
+     },
+     "letter": "PL-640",
+     "npanxx": "568-777"
+    },
+    {
+     "area": "Fort McMurray",
+     "area_match": false,
+     "carrier": "TELUS Mobility",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "New NPA"
+     },
+     "letter": "PL-640",
+     "npanxx": "568-999"
+    },
+    {
+     "area": "Halifax",
+     "area_match": false,
+     "carrier": "Bell Canada",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "Moratorium on Assignment"
+     },
+     "letter": "PL-639",
+     "npanxx": "851-610"
+    },
+    {
+     "area": "Québec",
+     "area_match": true,
+     "carrier": "Bell Canada",
+     "carrier_token_overlap": true,
+     "cnac": {
+      "assigned": "2026-06-29",
+      "company": "Bell Canada",
+      "exchange": "Quebec",
+      "ocn": "8050",
+      "province": "QC",
+      "status": "New NPA Testing"
+     },
+     "letter": "PL-632",
+     "npanxx": "273-610"
+    },
+    {
+     "area": "Sainte-Marie-de-Beauce",
+     "area_match": true,
+     "carrier": "TELUS Communications",
+     "carrier_token_overlap": true,
+     "cnac": {
+      "assigned": "2026-06-17",
+      "company": "TELUS Quebec",
+      "exchange": "Sainte-Marie-de-Beauce",
+      "ocn": "8083",
+      "province": "QC",
+      "status": "New NPA Testing"
+     },
+     "letter": "PL-632",
+     "npanxx": "273-710"
+    },
+    {
+     "area": "Toronto",
+     "area_match": false,
+     "carrier": "Bell Canada",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "Moratorium on Assignment"
+     },
+     "letter": "PL-613",
+     "npanxx": "942-610"
+    },
+    {
+     "area": "Vancouver",
+     "area_match": true,
+     "carrier": "TELUS Mobility",
+     "carrier_token_overlap": true,
+     "cnac": {
+      "assigned": "2024-09-05",
+      "company": "TELUS Mobility",
+      "exchange": "Vancouver",
+      "ocn": "8301",
+      "province": "BC",
+      "status": "In Service"
+     },
+     "letter": "PL-612",
+     "npanxx": "257-999"
+    },
+    {
+     "area": "Kelowna",
+     "area_match": false,
+     "carrier": "TELUS Mobility",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "Available"
+     },
+     "letter": "PL-612",
+     "npanxx": "257-580"
+    },
+    {
+     "area": "Vancouver",
+     "area_match": false,
+     "carrier": "TELUS",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "Moratorium on Assignment"
+     },
+     "letter": "PL-612",
+     "npanxx": "257-610"
+    },
+    {
+     "area": "Victoria",
+     "area_match": false,
+     "carrier": "TELUS",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "Available"
+     },
+     "letter": "PL-612",
+     "npanxx": "257-710"
+    },
+    {
+     "area": "Kelowna",
+     "area_match": false,
+     "carrier": "TELUS",
+     "carrier_token_overlap": false,
+     "cnac": {
+      "assigned": "",
+      "company": "",
+      "exchange": "",
+      "ocn": "",
+      "province": "",
+      "status": "Moratorium on Assignment"
+     },
+     "letter": "PL-612",
+     "npanxx": "257-810"
+    }
+   ],
+   "test_codes": 15
+  },
+  "planning_letter_test_codes_nanpa_same_publisher": {
+   "carrier_token_overlap": 0,
+   "in_nanpa": 10,
+   "items": [
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-641",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "N",
+      "IN_SERVICE_DT": "21-Sep-2028",
+      "LOCATION": "NC"
+     },
+     "npanxx": "451-451",
+     "test_number": "451-451-1451"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-637",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "N",
+      "IN_SERVICE_DT": "06-Dec-2027",
+      "LOCATION": "GA"
+     },
+     "npanxx": "565-565",
+     "test_number": "565-565-1565"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-629",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "05-Sep-2025",
+      "LOCATION": "TN"
+     },
+     "npanxx": "729-729",
+     "test_number": "729-729-0729"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-627",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "30-Jan-2026",
+      "LOCATION": "MS"
+     },
+     "npanxx": "471-471",
+     "test_number": "471-471-0471"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-626",
+     "nanpa": {
+      "assigned": "10/09/2026",
+      "company": "ONVOY, LLC - AL",
+      "ocn": "604E",
+      "ratecenter": "OAKLAND",
+      "state": "AL",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "23-Feb-2026",
+      "LOCATION": "AL"
+     },
+     "npanxx": "483-483",
+     "test_number": "483-483-1483"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-625",
+     "nanpa": {
+      "assigned": "11/17/2026",
+      "company": "EXIANT COMMUNICATIONS LLC",
+      "ocn": "114J",
+      "ratecenter": "FT COLLINS",
+      "state": "CO",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "07-Jul-2025",
+      "LOCATION": "CO"
+     },
+     "npanxx": "748-748",
+     "test_number": "748-748-1748"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-624",
+     "nanpa": {
+      "assigned": "10/09/2026",
+      "company": "ONVOY, LLC - CA",
+      "ocn": "649C",
+      "ratecenter": "SPRINGVL",
+      "state": "CA",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "26-Mar-2025",
+      "LOCATION": "CA"
+     },
+     "npanxx": "357-357",
+     "test_number": "357-357-1357"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-623",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "23-Jan-2025",
+      "LOCATION": "TX"
+     },
+     "npanxx": "621-621",
+     "test_number": "621-621-1621"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-621",
+     "nanpa": {
+      "assigned": "10/09/2026",
+      "company": "ONVOY, LLC - CA",
+      "ocn": "649C",
+      "ratecenter": "HORNBROOK",
+      "state": "CA",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "31-Jan-2025",
+      "LOCATION": "CA"
+     },
+     "npanxx": "837-837",
+     "test_number": "837-837-1837"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-619",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "05-Sep-2025",
+      "LOCATION": "TN"
+     },
+     "npanxx": "729-729",
+     "test_number": "729-729-0729"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-618",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "07-Nov-2025",
+      "LOCATION": "MI"
+     },
+     "npanxx": "679-679",
+     "test_number": "679-679-0679"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-617",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "25-Sep-2025",
+      "LOCATION": "LA"
+     },
+     "npanxx": "457-457",
+     "test_number": "457-457-1457"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-616",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "30-Aug-2024",
+      "LOCATION": "MN"
+     },
+     "npanxx": "924-924",
+     "test_number": "924-924-1924"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-614",
+     "nanpa": {
+      "assigned": "03/03/2026",
+      "company": "EXIANT COMMUNICATIONS LLC",
+      "ocn": "114J",
+      "ratecenter": "LSAN DA 06",
+      "state": "CA",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "01-Nov-2024",
+      "LOCATION": "CA"
+     },
+     "npanxx": "738-738",
+     "test_number": "738-738-1738"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-610",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "01-Mar-2024",
+      "LOCATION": "OH"
+     },
+     "npanxx": "436-436",
+     "test_number": "436-436-1436"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-607",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "16-Nov-2023",
+      "LOCATION": "NY"
+     },
+     "npanxx": "624-624",
+     "test_number": "624-624-1624"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-606",
+     "nanpa": {
+      "assigned": "11/07/2024",
+      "company": "ONVOY SPECTRUM, LLC",
+      "ocn": "624H",
+      "ratecenter": "WILLIAMSTN",
+      "state": "SC",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "19-Aug-2024",
+      "LOCATION": "SC"
+     },
+     "npanxx": "821-821",
+     "test_number": "821-821-0821"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-605",
+     "nanpa": {
+      "assigned": "12/26/2025",
+      "company": "ONVOY, LLC - WI",
+      "ocn": "225C",
+      "ratecenter": "BELLEVILLE",
+      "state": "WI",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "15-Sep-2023",
+      "LOCATION": "WI"
+     },
+     "npanxx": "353-353",
+     "test_number": "353-353-1353"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-604",
+     "nanpa": {
+      "assigned": "08/08/2024",
+      "company": "ONVOY SPECTRUM, LLC",
+      "ocn": "624H",
+      "ratecenter": "WILMAR",
+      "state": "AR",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "20-Feb-2024",
+      "LOCATION": "AR"
+     },
+     "npanxx": "327-327",
+     "test_number": "327-327-1327"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-599",
+     "nanpa": {
+      "assigned": "10/09/2026",
+      "company": "ONVOY, LLC - CA",
+      "ocn": "649C",
+      "ratecenter": "LKBERRYESS",
+      "state": "CA",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "01-Feb-2023",
+      "LOCATION": "CA"
+     },
+     "npanxx": "369-369",
+     "test_number": "369-369-1369"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-598",
+     "nanpa": null,
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "26-Feb-2024",
+      "LOCATION": "FL"
+     },
+     "npanxx": "324-324",
+     "test_number": "324-324-0324"
+    },
+    {
+     "area": null,
+     "carrier": null,
+     "carrier_token_overlap": false,
+     "letter": "PL-551",
+     "nanpa": {
+      "assigned": "02/09/2023",
+      "company": "ONVOY, LLC - FL",
+      "ocn": "937C",
+      "ratecenter": "DFUNIAKSPG",
+      "state": "FL",
+      "use": "AS"
+     },
+     "npa_db": {
+      "IN_SERVICE": "Y",
+      "IN_SERVICE_DT": "22-Jun-2021",
+      "LOCATION": "FL"
+     },
+     "npanxx": "448-448",
+     "test_number": "448-448-1448"
+    }
+   ],
+   "test_codes": 22
+  }
+ },
+ "members": {
+  "tnum-cnac-co-code-status": {
+   "assigned_date_max": "2026-12-11",
+   "assigned_date_min": "1999-07-22",
+   "assigned_in_2026": 358,
+   "data_date": "2026-12-20",
+   "distinct_companies": 101,
+   "distinct_ocns": 129,
+   "file": "COCodeStatus_ALL.csv",
+   "header": [
+    "NPA",
+    "CO Code (NXX)",
+    "Status",
+    "Pooled",
+    "Exchange Area",
+    "Province",
+    "Company",
+    "OCN",
+    "Date Assigned",
+    "Remarks"
+   ],
+   "npas": 58,
+   "per_npa_csv_links_on_page": 58,
+   "province_counts": {
+    "": 23,
+    "AB": 3227,
+    "BC": 3438,
+    "MB": 1402,
+    "NB": 699,
+    "NL": 634,
+    "NS": 1083,
+    "NT": 113,
+    "NU": 86,
+    "ON": 9984,
+    "PE": 169,
+    "QC": 6267,
+    "SK": 1654,
+    "YT": 62
+   },
+   "remarks_top": [
+    [
+     "Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date",
+     2333
+    ],
+    [
+     "Home NPA",
+     200
+    ],
+    [
+     "Not available - existing Canadian NPA",
+     136
+    ],
+    [
+     "Plant Test Code",
+     115
+    ],
+    [
+     "Not available iaw Section 3.7 of CO Code Guidelines: Future Canadian Geographic NPA",
+     103
+    ],
+    [
+     "Public Information and Referral Services",
+     58
+    ],
+    [
+     "Non-Emergency Municipal Government Services",
+     58
+    ],
+    [
+     "Directory Assistance",
+     58
+    ]
+   ],
+   "rows": 46400,
+   "rows_with_company": 28841,
+   "rows_with_remarks": 3709,
+   "sample_rows": [
+    {
+     "assigned": "2004-08-03",
+     "company": "Zayo Canada Inc.",
+     "exchange": "Winnipeg",
+     "npa": "204",
+     "nxx": "201",
+     "ocn": "8304",
+     "pooled": "N",
+     "province": "MB",
+     "remarks": "",
+     "status": "In Service"
+    },
+    {
+     "assigned": "",
+     "company": "",
+     "exchange": "",
+     "npa": "416",
+     "nxx": "555",
+     "ocn": "",
+     "pooled": "N",
+     "province": "",
+     "remarks": "Universal Information",
+     "status": "For Special Use"
+    },
+    {
+     "assigned": "",
+     "company": "",
+     "exchange": "",
+     "npa": "568",
+     "nxx": "410",
+     "ocn": "",
+     "pooled": "N",
+     "province": "",
+     "remarks": "Code available for assignment 6 months before NPA Relief Date - Effective date must be on or after NPA Relief Date",
+     "status": "New NPA"
+    },
+    {
+     "assigned": "",
+     "company": "",
+     "exchange": "",
+     "npa": "403",
+     "nxx": "555",
+     "ocn": "",
+     "pooled": "N",
+     "province": "",
+     "remarks": "Universal Information",
+     "status": "For Special Use"
+    }
+   ],
+   "status_counts": {
+    "Assigned": 167,
+    "Available": 13819,
+    "Being Recovered": 4,
+    "For Special Use": 656,
+    "In Service": 28650,
+    "Moratorium on Assignment": 153,
+    "New NPA": 2333,
+    "New NPA Testing": 2,
+    "Not Available": 467,
+    "Plant Test": 115,
+    "Protected": 3,
+    "Recovered/Aging": 6,
+    "Stranded Code": 5,
+    "TBP Test Code": 18,
+    "Temporarily Unavailable": 2
+   },
+   "wireless_company_rows": 7057
+  },
+  "tnum-nad-nz-number-register": {
+   "applicants": {
+    "": 2,
+    "Blue Reach": 93,
+    "Compass Communications": 228,
+    "Confidential": 3,
+    "Devoli": 300,
+    "General": 1896,
+    "Lightwire": 263,
+    "NOW": 196,
+    "One New Zealand": 1122,
+    "Solarix Networks Limited": 51,
+    "Spark": 1350,
+    "Symbio Wholesale NZ Limited": 331,
+    "Telnet Telecommunication": 11,
+    "Two Degrees Mobile": 1048,
+    "Vetta Group": 62,
+    "Voxbone": 66,
+    "Voyager Internet": 140
+   },
+   "category_ids": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22
+   ],
+   "category_labels": {
+    "10": "080XYZ",
+    "12": "011XNT",
+    "13": "50XY",
+    "15": "03XY",
+    "16": "04XY",
+    "17": "06XY",
+    "18": "07XY",
+    "19": "09XY",
+    "21": "05XY",
+    "22": "050XY",
+    "3": "01XY",
+    "4": "1XYZ",
+    "6": "02XY",
+    "7": "070XYZ",
+    "8": "090XYZ",
+    "9": "08XY"
+   },
+   "columns": [
+    "servicecategory_code",
+    "code",
+    "applicant_name",
+    "status",
+    "applicationcategory",
+    "lica",
+    "localcallingarea",
+    "level",
+    "expirydate",
+    "date",
+    "category_id"
+   ],
+   "date_max": "2026-09-30",
+   "date_min": "2000-04-13",
+   "rows": 10271,
+   "rows_per_category": {
+    "3": 55,
+    "4": 325,
+    "6": 127,
+    "7": 1000,
+    "8": 1000,
+    "9": 100,
+    "10": 200,
+    "12": 73,
+    "13": 100,
+    "15": 1870,
+    "16": 1006,
+    "17": 1448,
+    "18": 1420,
+    "19": 1321,
+    "21": 126,
+    "22": 100
+   },
+   "rows_with_date": 4394,
+   "rows_with_lica": 4622,
+   "sample_rows": [
+    {
+     "applicant_name": "Spark",
+     "applicationcategory": "2",
+     "category_id": 3,
+     "code": "0",
+     "date": "",
+     "expirydate": "",
+     "level": "",
+     "lica": "",
+     "localcallingarea": "",
+     "servicecategory_code": "01",
+     "status": "assigned"
+    },
+    {
+     "applicant_name": "Spark",
+     "applicationcategory": "3",
+     "category_id": 3,
+     "code": "10",
+     "date": "",
+     "expirydate": "",
+     "level": "",
+     "lica": "",
+     "localcallingarea": "",
+     "servicecategory_code": "01",
+     "status": "assigned"
+    },
+    {
+     "applicant_name": "General",
+     "applicationcategory": "1",
+     "category_id": 3,
+     "code": "11",
+     "date": "2012-09-11",
+     "expirydate": "",
+     "level": "",
+     "lica": "",
+     "localcallingarea": "",
+     "servicecategory_code": "01",
+     "status": "assigned"
+    },
+    {
+     "applicant_name": "Spark",
+     "applicationcategory": "2",
+     "category_id": 3,
+     "code": "0",
+     "date": "",
+     "expirydate": "",
+     "level": "",
+     "lica": "",
+     "localcallingarea": "",
+     "servicecategory_code": "01",
+     "status": "assigned"
+    },
+    {
+     "applicant_name": "Spark",
+     "applicationcategory": "3",
+     "category_id": 3,
+     "code": "10",
+     "date": "",
+     "expirydate": "",
+     "level": "",
+     "lica": "",
+     "localcallingarea": "",
+     "servicecategory_code": "01",
+     "status": "assigned"
+    },
+    {
+     "applicant_name": "General",
+     "applicationcategory": "1",
+     "category_id": 3,
+     "code": "11",
+     "date": "2012-09-11",
+     "expirydate": "",
+     "level": "",
+     "lica": "",
+     "localcallingarea": "",
+     "servicecategory_code": "01",
+     "status": "assigned"
+    },
+    {
+     "applicant_name": "General",
+     "applicationcategory": "1",
+     "category_id": 3,
+     "code": "12",
+     "date": "2006-04-12",
+     "expirydate": "",
+     "level": "",
+     "lica": "",
+     "localcallingarea": "",
+     "servicecategory_code": "01",
+     "status": "assigned"
+    }
+   ],
+   "status_counts": {
+    "assigned": 5261,
+    "protected": 1852,
+    "reserved": 31,
+    "spare": 3109,
+    "unallocatable": 18
+   }
+  },
+  "tnum-nanpa-co-code-assignments": {
+   "assign_date_max": "2026-12-18",
+   "assign_date_min": "2001-01-02",
+   "assigned_in_2026": 2683,
+   "assigned_rows": 199117,
+   "assigned_with_assign_date": 85652,
+   "company_names_without_corporate_token": {
+    "count": 29,
+    "names": [
+     "A BEEP AWAY",
+     "BARR TELL USA",
+     "BRIGHTSPEED OF SOUTHERN ALABAMA",
+     "BRIGHTSPEED OF SOUTHERN TENNESSEE, LC",
+     "CELLPAGE OF MINDEN",
+     "CONSOLIDATED COMM OF NO. NEW ENGLAND-ME",
+     "CONSOLIDATED COMM OF NO. NEW ENGLAND-NH",
+     "CONSOLIDATED TELCOM",
+     "CONTINENTAL OF OHIO",
+     "COON RAPIDS MUNICIPAL UTILITY - IA",
+     "FIBERNET MONTICELLO",
+     "HOPI TELECOMMUNICATIONS INCORPORATED - AZ",
+     "INDEPENDENCE TELECOMMUNICATIONS UTILITY - IA",
+     "INVOXIO INCORPORATED",
+     "LIGHTPATH OF NEW ENGLAND",
+     "MANNING MUNICIPAL COMM AND TELVSN SYS UT - IA",
+     "METROPOLITAN TELECOMMUNICATIONS - NY",
+     "NEUTRAL TANDEM - PR",
+     "ONVOY, LLCV - MI",
+     "R AND G DISTRIBUTOR'S",
+     "RANGE TELECOMMUNICATIONS",
+     "REINBECK MUNICIPAL TELECOMMUNICATIONS UTILITY - IA",
+     "SERVPAC INCORPORATED - HI",
+     "SHELCOMM",
+     "SPENCER MUNICIPAL COMMUNICATION UTILITY",
+     "TELEBEEPER OF NEW MEXICO",
+     "UINTAH BASIN ELECTRONIC TELECOMMUNICATIONS",
+     "VEXUS",
+     "ZIPPYTECH INCORPORATED"
+    ]
+   },
+   "distinct_company_names_assigned": 2742,
+   "distinct_ocns_assigned": 2932,
+   "file": "CoCodeAssignment_Utilized_AllStates_Public.txt",
+   "file_timestamp_in_zip": "2026-12-21 01:19",
+   "header": [
+    "State",
+    "NPA-NXX",
+    "OCN",
+    "Company",
+    "RateCenter",
+    "EffectiveDate",
+    "Use",
+    "AssignDate",
+    "Initial/Growth",
+    "Pooled Code",
+    "In Service",
+    "File Updated 12/21/2026"
+   ],
+   "in_service_counts": {
+    "No": 7609,
+    "Yes": 198011
+   },
+   "npas": 378,
+   "page_note": "Note that these files represent information contained in the NANPA code assignment system, and do not include all of the information required for routing and billing. CO Codes Field Definitions Field Definition State Abbreviation Standard two character abbreviation. NPA-NXX Area Code and Prefix OCN Operating Company Number Company Name Full Company Name; Company Names are enclosed with quotes if t",
+   "pooled_counts": {
+    "": 6503,
+    "N": 55984,
+    "Y": 143133
+   },
+   "rows": 205620,
+   "rows_with_effective_date": 425,
+   "sample_rows": [
+    {
+     "assigned": "",
+     "company": "MULTIPLE OCN LISTING",
+     "effective": "",
+     "in_service": "No",
+     "initial_growth": "",
+     "npanxx": "212-555",
+     "ocn": "MULT",
+     "pooled": "",
+     "ratecenter": "DIR ASST",
+     "state": "NY",
+     "use": "UA"
+    },
+    {
+     "assigned": "",
+     "company": "VERIZON NEW YORK, INC.",
+     "effective": "",
+     "in_service": "Yes",
+     "initial_growth": "",
+     "npanxx": "212-736",
+     "ocn": "9104",
+     "pooled": "N",
+     "ratecenter": "NWYRCYZN01",
+     "state": "NY",
+     "use": "AS"
+    },
+    {
+     "assigned": "09/18/2014",
+     "company": "CELLCO PARTNERSHIP DBA VERIZON WIRELESS",
+     "effective": "",
+     "in_service": "Yes",
+     "initial_growth": "I",
+     "npanxx": "907-201",
+     "ocn": "6563",
+     "pooled": "Y",
+     "ratecenter": "ELMEDRFAFB",
+     "state": "AK",
+     "use": "AS"
+    },
+    {
+     "assigned": "",
+     "company": "AST TELECOM, LLC",
+     "effective": "",
+     "in_service": "Yes",
+     "initial_growth": "",
+     "npanxx": "684-258",
+     "ocn": "1460",
+     "pooled": "N",
+     "ratecenter": "AM SAMOA",
+     "state": "AS",
+     "use": "AS"
+    },
+    {
+     "assigned": "",
+     "company": "VIRGIN ISLANDS TEL. CORP. DBA INNOVATIVE TELEPHONE",
+     "effective": "",
+     "in_service": "Yes",
+     "initial_growth": "",
+     "npanxx": "340-712",
+     "ocn": "3300",
+     "pooled": "N",
+     "ratecenter": "CHNSTDSTCR",
+     "state": "VI",
+     "use": "AS"
+    }
+   ],
+   "states_and_territories": 56,
+   "top_companies": [
+    [
+     "T-MOBILE USA, INC.",
+     7650
+    ],
+    [
+     "NEW CINGULAR WIRELESS PCS, LLC - IL",
+     6919
+    ],
+    [
+     "SOUTHWESTERN BELL",
+     5906
+    ],
+    [
+     "QWEST CORPORATION",
+     5604
+    ],
+    [
+     "PAETEC ITEL, LLC",
+     5553
+    ],
+    [
+     "PACIFIC BELL",
+     4893
+    ],
+    [
+     "NEW CINGULAR WIRELESS PCS, LLC - GA",
+     4440
+    ],
+    [
+     "BELLSOUTH TELECOMM INC DBA SOUTHERN BELL TEL & TEL",
+     4171
+    ]
+   ],
+   "use_counts": {
+    "AS": 199117,
+    "UA": 6503
+   }
+  },
+  "tnum-nanpa-npa-database": {
+   "assigned": 494,
+   "columns": [
+    "NPA_ID",
+    "type_of_code",
+    "ASSIGNABLE",
+    "EXPLANATION",
+    "RESERVED",
+    "ASSIGNED",
+    "ASSIGNMENT_DT",
+    "USE",
+    "LOCATION",
+    "COUNTRY",
+    "IN_SERVICE",
+    "IN_SERVICE_DT",
+    "STATUS",
+    "PLANNING_LETTERS",
+    "NOTES",
+    "OVERLAY",
+    "OVERLAY_COMPLEX",
+    "PARENT_NPA_ID",
+    "SERVICE",
+    "TIME_ZONE",
+    "AREA_SERVED",
+    "MAP",
+    "IN_JEOPARDY",
+    "RELIEF_PLANNING_IN_PROGRESS",
+    "HOME_NPA_LOCAL_CALLS",
+    "HOME_NPA_TOLL_CALLS",
+    "FOREIGN_NPA_LOCAL_CALLS",
+    "FOREIGN_NPA_TOLL_CALLS",
+    "PERM_HNPA_LOCAL_CALLS",
+    "PERM_HNPA_TOLL_CALLS",
+    "PERM_HNPA_FOREIGN_LOCAL_CALLS",
+    "DIALING_PLAN_NOTES"
+   ],
+   "country_counts_in_service": {
+    "": 2,
+    "ANGUILLA": 1,
+    "ANTIGUA/BARBUDA": 1,
+    "BAHAMAS": 1,
+    "BARBADOS": 1,
+    "BERMUDA": 1,
+    "BRITISH VIRGIN ISLANDS": 1,
+    "CANADA": 58,
+    "CAYMAN ISLANDS": 1,
+    "DOMINICA": 1,
+    "DOMINICAN REPUBLIC": 3,
+    "GRENADA": 1,
+    "JAMAICA": 2,
+    "MONTSERRAT": 1,
+    "SINT MAARTEN": 1,
+    "ST. KITTS & NEVIS": 1,
+    "ST. VINCENT & GRENADINES": 1,
+    "ST.LUCIA": 1,
+    "TRINIDAD & TOBAGO": 1,
+    "TURKS & CAICOS ISLANDS": 1,
+    "US": 405
+   },
+   "file_date": "12/21/2026",
+   "in_service": 486,
+   "planned_not_in_service": [
+    "273",
+    "451",
+    "535",
+    "565",
+    "568",
+    "761",
+    "822",
+    "851"
+   ],
+   "rows": 800,
+   "rows_citing_planning_letters": 485,
+   "rows_with_notes": 39,
+   "rows_with_overlay_complex": 357,
+   "sample_rows": [
+    {
+     "COUNTRY": "US",
+     "IN_SERVICE_DT": "01-Jan-1947",
+     "LOCATION": "NY",
+     "NPA_ID": "212",
+     "OVERLAY_COMPLEX": "212/332/646/917",
+     "PLANNING_LETTERS": "489 314 175",
+     "SERVICE": "",
+     "USE": "G",
+     "type_of_code": "General Purpose Code"
+    },
+    {
+     "COUNTRY": "CANADA",
+     "IN_SERVICE_DT": "10-Jun-2028",
+     "LOCATION": "ALBERTA",
+     "NPA_ID": "568",
+     "OVERLAY_COMPLEX": "368/403/568/587/780/825",
+     "PLANNING_LETTERS": "PL-640",
+     "SERVICE": "",
+     "USE": "G",
+     "type_of_code": "General Purpose Code"
+    },
+    {
+     "COUNTRY": "",
+     "IN_SERVICE_DT": "",
+     "LOCATION": "",
+     "NPA_ID": "535",
+     "OVERLAY_COMPLEX": "",
+     "PLANNING_LETTERS": "642",
+     "SERVICE": "Non-Geographic Services",
+     "USE": "N",
+     "type_of_code": "General Purpose Code"
+    },
+    {
+     "COUNTRY": "US",
+     "IN_SERVICE_DT": "02-Oct-2004",
+     "LOCATION": "AS",
+     "NPA_ID": "684",
+     "OVERLAY_COMPLEX": "",
+     "PLANNING_LETTERS": "330",
+     "SERVICE": "",
+     "USE": "G",
+     "type_of_code": "General Purpose Code"
+    },
+    {
+     "COUNTRY": "US",
+     "IN_SERVICE_DT": "01-Jun-1997",
+     "LOCATION": "VI",
+     "NPA_ID": "340",
+     "OVERLAY_COMPLEX": "",
+     "PLANNING_LETTERS": "056",
+     "SERVICE": "",
+     "USE": "G",
+     "type_of_code": "General Purpose Code"
+    }
+   ],
+   "type_of_code_counts": {
+    "Easily Recognizable Code": 81,
+    "General Purpose Code": 719
+   },
+   "use_counts": {
+    "G": 460,
+    "N": 34
+   }
+  },
+  "tnum-nanpa-planning-letters": {
+   "chars_max": 66134,
+   "chars_total": 491718,
+   "date_range_listed": [
+    "07-14-2020",
+    "12-08-2026"
+   ],
+   "errors": [],
+   "fetched": 100,
+   "from_counts": {
+    "(no From line: NANPA)": 39,
+    "(no text layer)": 53,
+    "Canadian Numbering Administrator (CNA)": 8
+   },
+   "letters": [
+    {
+     "date": "12-08-2026",
+     "from": "(no From line: NANPA)",
+     "number": "PL-642",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 535 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-642.pdf"
+    },
+    {
+     "date": "11-10-2026",
+     "from": "(no From line: NANPA)",
+     "number": "PL-641",
+     "prose_test_numbers": [
+      "451-451-1451"
+     ],
+     "province": [],
+     "subject": "NPA 451 to Overlay NPA 828 (North Carolina)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-641_1.pdf"
+    },
+    {
+     "date": "09-30-2026",
+     "from": "Canadian Numbering Administrator (CNA)",
+     "number": "PL-640",
+     "prose_test_numbers": [],
+     "province": [
+      "AB"
+     ],
+     "subject": "NPA 568 to Overlay NPA 368/403/587/780/825 (Province of Alberta)",
+     "test_codes": [
+      {
+       "area": "Edmonton",
+       "carrier": "TELUS",
+       "npanxx": "568-410"
+      },
+      {
+       "area": "Calgary",
+       "carrier": "TELUS",
+       "npanxx": "568-610"
+      },
+      {
+       "area": "Westlock",
+       "carrier": "TELUS",
+       "npanxx": "568-710"
+      },
+      {
+       "area": "Red Deer",
+       "carrier": "TELUS",
+       "npanxx": "568-810"
+      },
+      {
+       "area": "Calgary",
+       "carrier": "TELUS Mobility",
+       "npanxx": "568-777"
+      },
+      {
+       "area": "Fort McMurray",
+       "carrier": "TELUS Mobility",
+       "npanxx": "568-999"
+      }
+     ],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-640.pdf"
+    },
+    {
+     "date": "09-30-2026",
+     "from": "Canadian Numbering Administrator (CNA)",
+     "number": "PL-639",
+     "prose_test_numbers": [],
+     "province": [
+      "NS",
+      "PE"
+     ],
+     "subject": "NPA 851 to Overlay NPA 782/902 (Nova Scotia and Prince Edward Island)",
+     "test_codes": [
+      {
+       "area": "Halifax",
+       "carrier": "Bell Canada",
+       "npanxx": "851-610"
+      }
+     ],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-639.pdf"
+    },
+    {
+     "date": "09-21-2026",
+     "from": "(no From line: NANPA)",
+     "number": "PL-638",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assigning from NPA 543 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-638.pdf"
+    },
+    {
+     "date": "09-04-2026",
+     "from": "(no From line: NANPA)",
+     "number": "PL-637",
+     "prose_test_numbers": [
+      "565-565-1565"
+     ],
+     "province": [],
+     "subject": "NPA 565 to Overlay NPA 912 (Georgia)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-637.pdf"
+    },
+    {
+     "date": "07-16-2026",
+     "from": "(no From line: NANPA)",
+     "number": "PL-636",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 543 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-636_0.pdf"
+    },
+    {
+     "date": "05-26-2026",
+     "from": "(no From line: NANPA)",
+     "number": "PL-635",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assigning from NPA 542 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-635.pdf"
+    },
+    {
+     "date": "03-16-2026",
+     "from": "(no From line: NANPA)",
+     "number": "PL-634",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 542 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-634_1.pdf"
+    },
+    {
+     "date": "10-28-2025",
+     "from": "(no From line: NANPA)",
+     "number": "PL-633",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assigning from NPA 538 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-633.pdf"
+    },
+    {
+     "date": "10-17-2025",
+     "from": "Canadian Numbering Administrator (CNA)",
+     "number": "PL-632",
+     "prose_test_numbers": [],
+     "province": [
+      "QC"
+     ],
+     "subject": "NPA 273 to Overlay NPA 367/418/581 (Eastern Québec)",
+     "test_codes": [
+      {
+       "area": "Québec",
+       "carrier": "Bell Canada",
+       "npanxx": "273-610"
+      },
+      {
+       "area": "Sainte-Marie-de-Beauce",
+       "carrier": "TELUS Communications",
+       "npanxx": "273-710"
+      }
+     ],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-632.pdf"
+    },
+    {
+     "date": "07-02-2025",
+     "from": "(no From line: NANPA)",
+     "number": "PL-631",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 538 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-631.pdf"
+    },
+    {
+     "date": "03-26-2025",
+     "from": "(no From line: NANPA)",
+     "number": "PL-630",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 465 to Overlay NPA 347/718/917/929 (New York)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-630.pdf"
+    },
+    {
+     "date": "11-06-2024",
+     "from": "(no From line: NANPA)",
+     "number": "PL-629",
+     "prose_test_numbers": [
+      "729-729-0729"
+     ],
+     "province": [],
+     "subject": "NPA 729 to Overlay 423 (Tennessee) – supersedes PL-619",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-629.pdf"
+    },
+    {
+     "date": "11-04-2024",
+     "from": "(no From line: NANPA)",
+     "number": "PL-628",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assigning from NPA 532 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-628_1.pdf"
+    },
+    {
+     "date": "08-19-2024",
+     "from": "(no From line: NANPA)",
+     "number": "PL-627",
+     "prose_test_numbers": [
+      "471-471-0471"
+     ],
+     "province": [],
+     "subject": "NPA 471 to Overlay NPA 662 (Mississippi)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-627_2.pdf"
+    },
+    {
+     "date": "05-07-2024",
+     "from": "(no From line: NANPA)",
+     "number": "PL-626",
+     "prose_test_numbers": [
+      "483-483-1483"
+     ],
+     "province": [],
+     "subject": "NPA 483 to Overlay NPA 334 (Alabama)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-626.pdf"
+    },
+    {
+     "date": "02-13-2024",
+     "from": "(no From line: NANPA)",
+     "number": "PL-625",
+     "prose_test_numbers": [
+      "748-748-1748"
+     ],
+     "province": [],
+     "subject": "NPA 748 to Overlay NPA 970 (Colorado)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-625.pdf"
+    },
+    {
+     "date": "02-06-2024",
+     "from": "(no From line: NANPA)",
+     "number": "PL-624",
+     "prose_test_numbers": [
+      "357-357-1357"
+     ],
+     "province": [],
+     "subject": "NPA 357 to Overlay NPA 559 (California)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-624.pdf"
+    },
+    {
+     "date": "12-06-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-623",
+     "prose_test_numbers": [
+      "621-621-1621"
+     ],
+     "province": [],
+     "subject": "NPA 621 to Overlay NPA 281/346/713/832 (Texas)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-623.pdf"
+    },
+    {
+     "date": "09-15-2023",
+     "from": "Canadian Numbering Administrator (CNA)",
+     "number": "PL-622",
+     "prose_test_numbers": [
+      "879-610-8378",
+      "879-630-8378"
+     ],
+     "province": [
+      "NL"
+     ],
+     "subject": "NPA 879 to Overlay NPA 709 (Newfoundland & Labrador, Canada) - supersedes PL-557",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-622.pdf"
+    },
+    {
+     "date": "08-08-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-621",
+     "prose_test_numbers": [
+      "837-837-1837"
+     ],
+     "province": [],
+     "subject": "NPA 837 to Overlay NPA 530 (California)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-621.pdf"
+    },
+    {
+     "date": "08-03-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-620",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 564 to Overlay NPA 206 (Washington)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-620.pdf"
+    },
+    {
+     "date": "07-24-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-619",
+     "prose_test_numbers": [
+      "729-729-0729"
+     ],
+     "province": [],
+     "subject": "NPA 729 to Overlay NPA 423 (Tennessee)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-619.pdf"
+    },
+    {
+     "date": "07-13-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-618",
+     "prose_test_numbers": [
+      "679-679-0679"
+     ],
+     "province": [],
+     "subject": "NPA 679 to Overlay NPA 313 (Michigan)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-618.pdf"
+    },
+    {
+     "date": "06-23-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-617",
+     "prose_test_numbers": [
+      "457-457-1457"
+     ],
+     "province": [],
+     "subject": "NPA 457 to Overlay NPA 318 (Louisiana)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-617.pdf"
+    },
+    {
+     "date": "06-12-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-616",
+     "prose_test_numbers": [
+      "924-924-1924"
+     ],
+     "province": [],
+     "subject": "NPA 924 to Overlay NPA 507 (Minnesota)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-616.pdf"
+    },
+    {
+     "date": "05-25-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-615",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 532 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-615.pdf"
+    },
+    {
+     "date": "05-16-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-614",
+     "prose_test_numbers": [
+      "738-738-1738"
+     ],
+     "province": [],
+     "subject": "NPA 738 to Overlay NPA 213/323 (California)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-614.pdf"
+    },
+    {
+     "date": "05-11-2023",
+     "from": "Canadian Numbering Administrator (CNA)",
+     "number": "PL-613",
+     "prose_test_numbers": [],
+     "province": [
+      "ON"
+     ],
+     "subject": "NPA 942 to Overlay NPA 416/437/647 (Toronto, Ontario)",
+     "test_codes": [
+      {
+       "area": "Toronto",
+       "carrier": "Bell Canada",
+       "npanxx": "942-610"
+      }
+     ],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-613.pdf"
+    },
+    {
+     "date": "05-11-2023",
+     "from": "Canadian Numbering Administrator (CNA)",
+     "number": "PL-612",
+     "prose_test_numbers": [],
+     "province": [
+      "BC"
+     ],
+     "subject": "NPA 257 to Overlay NPA 236/250/604/672/778 (British Columbia)",
+     "test_codes": [
+      {
+       "area": "Vancouver",
+       "carrier": "TELUS Mobility",
+       "npanxx": "257-999"
+      },
+      {
+       "area": "Kelowna",
+       "carrier": "TELUS Mobility",
+       "npanxx": "257-580"
+      },
+      {
+       "area": "Vancouver",
+       "carrier": "TELUS",
+       "npanxx": "257-610"
+      },
+      {
+       "area": "Victoria",
+       "carrier": "TELUS",
+       "npanxx": "257-710"
+      },
+      {
+       "area": "Kelowna",
+       "carrier": "TELUS",
+       "npanxx": "257-810"
+      }
+     ],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-612.pdf"
+    },
+    {
+     "date": "04-10-2023",
+     "from": "Canadian Numbering Administrator (CNA)",
+     "number": "PL-611",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 633 for Non-Geographic Services (Canada)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-611.pdf"
+    },
+    {
+     "date": "02-16-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-610",
+     "prose_test_numbers": [
+      "436-436-1436"
+     ],
+     "province": [],
+     "subject": "NPA 436 to Overlay NPA 440 (Ohio)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-610.pdf"
+    },
+    {
+     "date": "01-26-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-609",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "710 Numbering Plan Area (NPA) for the U.S. Government",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-609.pdf"
+    },
+    {
+     "date": "01-09-2023",
+     "from": "(no From line: NANPA)",
+     "number": "PL-608",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 686 to Overlay NPA 804 (Virginia)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-608.pdf"
+    },
+    {
+     "date": "12-06-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-607",
+     "prose_test_numbers": [
+      "624-624-1624"
+     ],
+     "province": [],
+     "subject": "NPA 624 to Overlay NPA 716 (New York)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-607.pdf"
+    },
+    {
+     "date": "11-28-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-606",
+     "prose_test_numbers": [
+      "821-821-0821"
+     ],
+     "province": [],
+     "subject": "NPA 821 to Overlay NPA 864 (South Carolina)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-606.pdf"
+    },
+    {
+     "date": "11-09-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-605",
+     "prose_test_numbers": [
+      "353-353-1353"
+     ],
+     "province": [],
+     "subject": "NPA 353 to Overlay NPA 608 (Wisconsin)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-605_2.pdf"
+    },
+    {
+     "date": "10-31-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-604",
+     "prose_test_numbers": [
+      "327-327-1327"
+     ],
+     "province": [],
+     "subject": "NPA 327 to Overlay NPA 870 (Arkansas) – supersedes PL-587",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-604.pdf"
+    },
+    {
+     "date": "09-27-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-603",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 227 to Overlay NPA 240/301 (Maryland)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-603.pdf"
+    },
+    {
+     "date": "09-16-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-602",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assigning from NPA 529 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-602.pdf"
+    },
+    {
+     "date": "08-29-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-601",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 529 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-601.pdf"
+    },
+    {
+     "date": "08-19-2022",
+     "from": "Canadian Numbering Administrator (CNA)",
+     "number": "PL-600",
+     "prose_test_numbers": [
+      "428-580-8378"
+     ],
+     "province": [
+      "NB"
+     ],
+     "subject": "NPA 428 to Overlay NPA 506 (New Brunswick, Canada) - supersedes PL-553",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-600.pdf"
+    },
+    {
+     "date": "08-01-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-599",
+     "prose_test_numbers": [
+      "369-369-1369"
+     ],
+     "province": [],
+     "subject": "NPA 369 to Overlay NPA 707 (California)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-599.pdf"
+    },
+    {
+     "date": "07-14-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-598",
+     "prose_test_numbers": [
+      "324-324-0324"
+     ],
+     "province": [],
+     "subject": "NPA 324 to Overlay NPA 904 (Florida)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-598.pdf"
+    },
+    {
+     "date": "06-21-2022",
+     "from": "(no text layer)",
+     "number": "PL-597",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 975 to Overlay NPA 816 (Missouri) – supersedes PL-568",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-597.pdf"
+    },
+    {
+     "date": "06-17-2022",
+     "from": "(no text layer)",
+     "number": "PL-596",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 235 to Overlay NPA 573 (Missouri)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-596.pdf"
+    },
+    {
+     "date": "06-15-2022",
+     "from": "(no text layer)",
+     "number": "PL-595",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 730 to Overlay NPA 618 (Illinois)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-595.pdf"
+    },
+    {
+     "date": "06-06-2022",
+     "from": "(no text layer)",
+     "number": "PL-594",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 350 to Overlay NPA 209 (California)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-594.pdf"
+    },
+    {
+     "date": "06-02-2022",
+     "from": "(no text layer)",
+     "number": "PL-593",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 274 to Overlay NPA 920 (Wisconsin) – supersedes PL-586",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-593.pdf"
+    },
+    {
+     "date": "05-31-2022",
+     "from": "(no text layer)",
+     "number": "PL-592",
+     "prose_test_numbers": [],
+     "province": [
+      "MB"
+     ],
+     "subject": "NPA 584 to Overlay NPA 204/431 (Manitoba) - amending PL-584",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-592.pdf"
+    },
+    {
+     "date": "05-11-2022",
+     "from": "(no From line: NANPA)",
+     "number": "PL-591",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 329 to Overlay NPA 845 (New York)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-591.pdf"
+    },
+    {
+     "date": "04-20-2022",
+     "from": "(no text layer)",
+     "number": "PL-590",
+     "prose_test_numbers": [],
+     "province": [
+      "QC"
+     ],
+     "subject": "NPA 354 to Overlay NPA 450/579 (area surrounding Montréal, Québec, Canada) - amending PL-589",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-590.pdf"
+    },
+    {
+     "date": "04-19-2022",
+     "from": "(no text layer)",
+     "number": "PL-589",
+     "prose_test_numbers": [],
+     "province": [
+      "QC"
+     ],
+     "subject": "NPA 354 to Overlay NPA 450/579 (area surrounding Montréal, Québec, Canada) - amending PL-573",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-589.pdf"
+    },
+    {
+     "date": "04-14-2022",
+     "from": "(no text layer)",
+     "number": "PL-588",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 645 to Overlay NPA 305/786 (Florida)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-588.pdf"
+    },
+    {
+     "date": "03-30-2022",
+     "from": "(no text layer)",
+     "number": "PL-587",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 327 to Overlay NPA 870 (Arkansas)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-587.pdf"
+    },
+    {
+     "date": "03-16-2022",
+     "from": "(no text layer)",
+     "number": "PL-586",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 274 to Overlay NPA 920 (Wisconsin)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-586.pdf"
+    },
+    {
+     "date": "03-02-2022",
+     "from": "(no text layer)",
+     "number": "PL-585",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assigning from NPA 528 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-585.pdf"
+    },
+    {
+     "date": "02-25-2022",
+     "from": "(no text layer)",
+     "number": "PL-584",
+     "prose_test_numbers": [],
+     "province": [
+      "MB"
+     ],
+     "subject": "NPA 584 to Overlay NPA 204/431 (Manitoba)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-584.pdf"
+    },
+    {
+     "date": "02-25-2022",
+     "from": "(no text layer)",
+     "number": "PL-583",
+     "prose_test_numbers": [],
+     "province": [
+      "ON"
+     ],
+     "subject": "NPA 382 to Overlay NPA 226/519/548 (southwestern Ontario)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-583.pdf"
+    },
+    {
+     "date": "02-18-2022",
+     "from": "(no text layer)",
+     "number": "PL-582",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 728 to Overlay NPA 561 (Florida)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-582.pdf"
+    },
+    {
+     "date": "02-17-2022",
+     "from": "(no text layer)",
+     "number": "PL-581",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 363 to Overlay NPA 516 (New York)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-581.pdf"
+    },
+    {
+     "date": "02-11-2022",
+     "from": "(no text layer)",
+     "number": "PL-580",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 528 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-580.pdf"
+    },
+    {
+     "date": "02-11-2022",
+     "from": "(no text layer)",
+     "number": "PL-579",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 283 to Overlay NPA 513 (Ohio)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-579.pdf"
+    },
+    {
+     "date": "01-13-2022",
+     "from": "(no text layer)",
+     "number": "PL-578",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 835 to Overlay NPA 484/610 (Pennsylvania)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-578.pdf"
+    },
+    {
+     "date": "01-10-2022",
+     "from": "(no text layer)",
+     "number": "PL-577",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 861 to Overlay NPA 309 (Illinois)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-577.pdf"
+    },
+    {
+     "date": "12-30-2021",
+     "from": "(no text layer)",
+     "number": "PL-576",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 480, 602 and 623 Boundary Elimination Overlay (Arizona)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-576.pdf"
+    },
+    {
+     "date": "12-02-2021",
+     "from": "(no text layer)",
+     "number": "PL-575",
+     "prose_test_numbers": [],
+     "province": [
+      "QC"
+     ],
+     "subject": "NPA 468 to Overlay NPA 819/873 (western Quebec)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-575.pdf"
+    },
+    {
+     "date": "11-17-2021",
+     "from": "(no text layer)",
+     "number": "PL-574",
+     "prose_test_numbers": [],
+     "province": [
+      "ON"
+     ],
+     "subject": "NPA 343/613 (eastern Ontario) – amending PL-571",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-574.pdf"
+    },
+    {
+     "date": "11-15-2021",
+     "from": "(no text layer)",
+     "number": "PL-573",
+     "prose_test_numbers": [],
+     "province": [
+      "QC"
+     ],
+     "subject": "NPA 354 to Overlay NPA 450/579 (area surrounding Montréal, Québec, Canada)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-573.pdf"
+    },
+    {
+     "date": "11-10-2021",
+     "from": "(no text layer)",
+     "number": "PL-572",
+     "prose_test_numbers": [],
+     "province": [
+      "QC"
+     ],
+     "subject": "NPA 263 to Overlay NPA 438/514 (Montreal, Quebec, Canada)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-572.pdf"
+    },
+    {
+     "date": "11-10-2021",
+     "from": "(no text layer)",
+     "number": "PL-571",
+     "prose_test_numbers": [],
+     "province": [
+      "ON"
+     ],
+     "subject": "NPA 753 to Overlay NPA 343/613 (eastern Ontario)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-571.pdf"
+    },
+    {
+     "date": "11-10-2021",
+     "from": "(no text layer)",
+     "number": "PL-570",
+     "prose_test_numbers": [],
+     "province": [
+      "ON"
+     ],
+     "subject": "NPA 683 to Overlay NPA 249/705 (central and northeastern Ontario)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-570.pdf"
+    },
+    {
+     "date": "11-09-2021",
+     "from": "(no text layer)",
+     "number": "PL-569",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 472 to Overlay NPA 910 (North Carolina) – supersedes PL-565",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-569.pdf"
+    },
+    {
+     "date": "10-28-2021",
+     "from": "(no text layer)",
+     "number": "PL-568",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 975 to Overlay NPA 816 (Missouri)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-568.pdf"
+    },
+    {
+     "date": "10-28-2021",
+     "from": "(no text layer)",
+     "number": "PL-567",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 557 to Overlay NPA 314 (Missouri)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-567.pdf"
+    },
+    {
+     "date": "09-29-2021",
+     "from": "(no text layer)",
+     "number": "PL-566",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assigning from NPA 527 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-566.pdf"
+    },
+    {
+     "date": "09-01-2021",
+     "from": "(no text layer)",
+     "number": "PL-565",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 472 to Overlay NPA 910 (North Carolina)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-565.pdf"
+    },
+    {
+     "date": "08-12-2021",
+     "from": "(no text layer)",
+     "number": "PL-564",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 527 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-564.pdf"
+    },
+    {
+     "date": "07-29-2021",
+     "from": "(no text layer)",
+     "number": "PL-563",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 983 to Overlay NPA 303/720 (Colorado)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-563.pdf"
+    },
+    {
+     "date": "07-16-2021",
+     "from": "(no text layer)",
+     "number": "PL-562",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 464 to Overlay NPA 708 (Illinois)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-562.pdf"
+    },
+    {
+     "date": "06-07-2021",
+     "from": "(no text layer)",
+     "number": "PL-561",
+     "prose_test_numbers": [],
+     "province": [
+      "ON"
+     ],
+     "subject": "NPA 742 to Overlay NPA 289/365/905 (Southern Ontario, Canada) – supersedes PL-550",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-561.pdf"
+    },
+    {
+     "date": "05-25-2021",
+     "from": "(no text layer)",
+     "number": "PL-560",
+     "prose_test_numbers": [],
+     "province": [
+      "AB"
+     ],
+     "subject": "NPA 368 to Overlay NPAs 403/587/780/825 (Alberta, Canada) Deferred – supersedes PL-531",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-560.pdf"
+    },
+    {
+     "date": "05-10-2021",
+     "from": "(no text layer)",
+     "number": "PL-559",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 943 to Overlay NPA 404/470/678/770 (Georgia) supersedes PL-555",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-559.pdf"
+    },
+    {
+     "date": "01-28-2021",
+     "from": "(no text layer)",
+     "number": "PL-558",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assigning from NPA 526 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-558.pdf"
+    },
+    {
+     "date": "01-20-2021",
+     "from": "(no text layer)",
+     "number": "PL-557",
+     "prose_test_numbers": [],
+     "province": [
+      "NL"
+     ],
+     "subject": "NPA 879 overlay on NPA 709 (Newfoundland & Labrador, Canada) Indefinitely Deferred – supersedes PL-503, PL-514 and PL-521.",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-557.pdf"
+    },
+    {
+     "date": "01-08-2021",
+     "from": "(no text layer)",
+     "number": "PL-556",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Transition to 10-digit dialing (for 988 as 3-digit access to National Suicide Prevention Lifeline) – supersedes PL-544",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-556.pdf"
+    },
+    {
+     "date": "12-23-2020",
+     "from": "(no text layer)",
+     "number": "PL-555",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of 943 to overlay 404/470/678/770 (Georgia)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-555.pdf"
+    },
+    {
+     "date": "12-16-2020",
+     "from": "(no text layer)",
+     "number": "PL-554",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Assignment of NPA 526 for Non-Geographic Services",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-554.pdf"
+    },
+    {
+     "date": "12-08-2020",
+     "from": "(no text layer)",
+     "number": "PL-553",
+     "prose_test_numbers": [],
+     "province": [
+      "NB"
+     ],
+     "subject": "NPA 428 to Overlay NPA 506 (New Brunswick, Canada) supersedes PL549",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-553.pdf"
+    },
+    {
+     "date": "12-04-2020",
+     "from": "(no text layer)",
+     "number": "PL-552",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 656 to Overlay 813 (Florida) supersedes PL541",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-552.pdf"
+    },
+    {
+     "date": "12-04-2020",
+     "from": "(no From line: NANPA)",
+     "number": "PL-551",
+     "prose_test_numbers": [
+      "448-448-1448"
+     ],
+     "province": [],
+     "subject": "NPA 448 to Overlay 850 (Florida) supersedes PL534",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-551.pdf"
+    },
+    {
+     "date": "12-01-2020",
+     "from": "(no text layer)",
+     "number": "PL-550",
+     "prose_test_numbers": [],
+     "province": [
+      "ON"
+     ],
+     "subject": "NPA 742 overlay on NPA 289/365/905 (Southern Ontario)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-550.pdf"
+    },
+    {
+     "date": "12-01-2020",
+     "from": "(no text layer)",
+     "number": "PL-549",
+     "prose_test_numbers": [],
+     "province": [
+      "NB"
+     ],
+     "subject": "NPA 428 to Overlay NPA 506 (New Brunswick, Canada)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-549.pdf"
+    },
+    {
+     "date": "10-29-2020",
+     "from": "(no text layer)",
+     "number": "PL-548",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NANPA Planning Letter 548, 800-855 number management",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-548.pdf"
+    },
+    {
+     "date": "10-22-2020",
+     "from": "(no text layer)",
+     "number": "PL-547",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 202 and 771 All-Services Ovelray (District of Columbia)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-547.pdf"
+    },
+    {
+     "date": "08-20-2020",
+     "from": "(no text layer)",
+     "number": "PL-546",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "757 and 948 All-Services Overlay (Virginia) – amending PL536",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-546.pdf"
+    },
+    {
+     "date": "08-18-2020",
+     "from": "(no text layer)",
+     "number": "PL-545",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 540 and 826 All-Services Overlay (Virginia)",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-545.pdf"
+    },
+    {
+     "date": "08-17-2020",
+     "from": "(no text layer)",
+     "number": "PL-544",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "Transition to 10-digit dialing (for 988 as 3-digit access to National Suicide Prevention Hotline",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-544.pdf"
+    },
+    {
+     "date": "07-14-2020",
+     "from": "(no text layer)",
+     "number": "PL-543",
+     "prose_test_numbers": [],
+     "province": [],
+     "subject": "NPA 582 to Overlay 814 (Pennsylvania) supersedes PL540",
+     "test_codes": [],
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-543.pdf"
+    }
+   ],
+   "letters_with_canadian_province": 24,
+   "letters_with_contact_list": 26,
+   "letters_with_prose_test_number": 24,
+   "letters_with_test_code_table": 5,
+   "letters_without_text_layer": [
+    "PL-597",
+    "PL-596",
+    "PL-595",
+    "PL-594",
+    "PL-593",
+    "PL-592",
+    "PL-590",
+    "PL-589",
+    "PL-588",
+    "PL-587",
+    "PL-586",
+    "PL-585",
+    "PL-584",
+    "PL-583",
+    "PL-582",
+    "PL-581",
+    "PL-580",
+    "PL-579",
+    "PL-578",
+    "PL-577",
+    "PL-576",
+    "PL-575",
+    "PL-574",
+    "PL-573",
+    "PL-572",
+    "PL-571",
+    "PL-570",
+    "PL-569",
+    "PL-568",
+    "PL-567",
+    "PL-566",
+    "PL-565",
+    "PL-564",
+    "PL-563",
+    "PL-562",
+    "PL-561",
+    "PL-560",
+    "PL-559",
+    "PL-558",
+    "PL-557",
+    "PL-556",
+    "PL-555",
+    "PL-554",
+    "PL-553",
+    "PL-552",
+    "PL-550",
+    "PL-549",
+    "PL-548",
+    "PL-547",
+    "PL-546",
+    "PL-545",
+    "PL-544",
+    "PL-543"
+   ],
+   "listed": 100,
+   "subject_kinds": {
+    "non-geographic": 18,
+    "other": 6,
+    "overlay": 76
+   },
+   "test_codes_total": 15
+  }
+ },
+ "parked": {
+  "tnum-acma-numbering": {
+   "result": "HTTP 403"
+  },
+  "tnum-arcep-majnum": {
+   "columns": [
+    "EZABPQM",
+    "Tranche_Debut",
+    "Tranche_Fin",
+    "Mnémo",
+    "Territoire",
+    "Date_Attribution"
+   ],
+   "data_gouv_fr_listing": "reached",
+   "date_max": "2026-12-15",
+   "date_min": "1999-02-05",
+   "first_digit_counts": {
+    "01": 2548,
+    "02": 3274,
+    "03": 3439,
+    "04": 3705,
+    "05": 2598,
+    "06": 1017,
+    "07": 1141,
+    "08": 1547,
+    "09": 1273,
+    "10": 29,
+    "11": 9,
+    "30": 33,
+    "31": 20,
+    "32": 43,
+    "34": 23,
+    "36": 42,
+    "39": 43
+   },
+   "operators": 431,
+   "rows": 20784,
+   "terms": {
+    "bytes": 46303,
+    "http_status": 200,
+    "keyword_sentences": [],
+    "quotes": {
+     "Les informations présentées sur ce site sont des données publiques qui ne peuvent être utilisées à des fins commerciales ou publicitaires.": true
+    },
+    "url": "https://www.arcep.fr/mentions-legales.html"
+   },
+   "territories": {
+    "Guadeloupe, St Martin et St Barthélemy": 241,
+    "Guyane": 164,
+    "La Réunion": 134,
+    "La Réunion - Océan indien": 140,
+    "Martinique": 185,
+    "Mayotte": 112,
+    "Métropole": 18010,
+    "National": 1789,
+    "Saint Pierre et Miquelon": 9
+   }
+  },
+  "tnum-itu-national-numbering-plans": {
+   "american_samoa_nxx_rows": [
+    [
+     "622",
+     "Fagaitua",
+     "ASTCA"
+    ],
+    [
+     "633",
+     "Fagatogo",
+     "ASTCA"
+    ],
+    [
+     "644",
+     "Satala",
+     "ASTCA"
+    ],
+    [
+     "655",
+     "Ofu",
+     "ASTCA"
+    ],
+    [
+     "677",
+     "Tau",
+     "ASTCA"
+    ],
+    [
+     "688",
+     "Leone",
+     "ASTCA"
+    ],
+    [
+     "691",
+     "Olotela / Aolaan",
+     "ASTCA"
+    ],
+    [
+     "699",
+     "Tafuna",
+     "ASTCA"
+    ],
+    [
+     "733",
+     "Cellular",
+     "ASTCA"
+    ],
+    [
+     "258",
+     "PCS",
+     "Blue Sky"
+    ]
+   ],
+   "guam_doc_names_a_contact_person": true,
+   "index_country_links": 239,
+   "nz_2025_plan_rows": 59,
+   "nz_rows": [
+    {
+     "info": "Gateway switch test numbers",
+     "max": "3",
+     "min": "3",
+     "ndc": "10",
+     "usage": ""
+    },
+    {
+     "info": "New Zealand direct service where provided",
+     "max": "14",
+     "min": "10",
+     "ndc": "11",
+     "usage": "Value-added services"
+    },
+    {
+     "info": "NZ direct service where provided",
+     "max": "8",
+     "min": "6",
+     "ndc": "12",
+     "usage": ""
+    },
+    {
+     "info": "Mobile service",
+     "max": "10",
+     "min": "9",
+     "ndc": "20",
+     "usage": "Non-geographic service numbers"
+    },
+    {
+     "info": "Mobile service",
+     "max": "10",
+     "min": "8",
+     "ndc": "21",
+     "usage": "Non-geographic service numbers"
+    },
+    {
+     "info": "Mobile service",
+     "max": "10",
+     "min": "9",
+     "ndc": "22",
+     "usage": "Non-geographic service numbers"
+    },
+    {
+     "info": "Scott BaseAntarctica",
+     "max": "8",
+     "min": "8",
+     "ndc": "240",
+     "usage": "Non-geographic service numbers"
+    },
+    {
+     "info": "Paging service and mobile service",
+     "max": "9",
+     "min": "8",
+     "ndc": "26",
+     "usage": "Non-geographic service numbers"
+    },
+    {
+     "info": "Mobile service",
+     "max": "10",
+     "min": "9",
+     "ndc": "27",
+     "usage": "Non-geographic service numbers"
+    },
+    {
+     "info": "Mobile service",
+     "max": "10",
+     "min": "9",
+     "ndc": "28",
+     "usage": "Non-geographic service numbers"
+    },
+    {
+     "info": "Mobile service",
+     "max": "10",
+     "min": "9",
+     "ndc": "29",
+     "usage": "Non-geographic service numbers"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "32",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "33",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "34",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "35",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "36",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "37",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "39",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "42",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "43",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "44",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "45",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "46",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "47",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "48",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "49",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "International 0508 as agreed",
+     "max": "9",
+     "min": "9",
+     "ndc": "508",
+     "usage": "Value-added services"
+    },
+    {
+     "info": "Directory assistance operator only",
+     "max": "4",
+     "min": "4",
+     "ndc": "60",
+     "usage": ""
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "62",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "63",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "65",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "66",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "67",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "68",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "69",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "Some Personal Number service codes are internationally dialable where arrangements are in place.",
+     "max": "9",
+     "min": "9",
+     "ndc": "70",
+     "usage": "Personal Number Service"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "72",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "73",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "74",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "75",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "77",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "78",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "79",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "International 0800 service where agreed",
+     "max": "9",
+     "min": "9",
+     "ndc": "800",
+     "usage": "Value-added services"
+    },
+    {
+     "info": "Where agreed",
+     "max": "10",
+     "min": "9",
+     "ndc": "809",
+     "usage": "Value-added services"
+    },
+    {
+     "info": "Enhanced voice services",
+     "max": "10",
+     "min": "5",
+     "ndc": "83",
+     "usage": "Value-added services"
+    },
+    {
+     "info": "Some Value-added services are internationally dialable where agreed.",
+     "max": "8",
+     "min": "5",
+     "ndc": "840",
+     "usage": "Value-added services"
+    },
+    {
+     "info": "International 0800 and calling card (HCD) service where agreed",
+     "max": "13",
+     "min": "8",
+     "ndc": "85",
+     "usage": "Value-added services"
+    },
+    {
+     "info": "Enhanced paging services, and NZ direct services where required",
+     "max": "9",
+     "min": "8",
+     "ndc": "86",
+     "usage": "Value-added services"
+    },
+    {
+     "info": "PSTN access to data services",
+     "max": "8",
+     "min": "4",
+     "ndc": "87",
+     "usage": "Value-added services"
+    },
+    {
+     "info": "Some Premium Rate service codes are internationally dialable where arrangements are in place.",
+     "max": "11",
+     "min": "9",
+     "ndc": "90",
+     "usage": "Premium-Rate services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "92",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "93",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "94",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "95",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "96",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "97",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "98",
+     "usage": "Geographic numbers for fixed services"
+    },
+    {
+     "info": "",
+     "max": "8",
+     "min": "8",
+     "ndc": "99",
+     "usage": "Geographic numbers for fixed services"
+    }
+   ],
+   "nz_usage_counts": {
+    "": 3,
+    "Geographic numbers for fixed services": 37,
+    "Non-geographic service numbers": 8,
+    "Personal Number Service": 1,
+    "Premium-Rate services": 1,
+    "Value-added services": 9
+   },
+   "terms": {
+    "bytes": 97236,
+    "http_status": 200,
+    "keyword_sentences": [],
+    "quotes": {
+     "ITU grants you permission to download, copy and use content for personal, educational, or non-commercial purposes provided that you acknowledge the source and maintain all copyright and other proprietary notices.": true,
+     "You may not modify, reproduce, distribute, sell, transmit, create derivative works or use the content for any commercial purpose without obtaining prior written permission from ITU.": true
+    },
+    "url": "https://www.itu.int/en/about/Pages/terms-of-use.aspx"
+   },
+   "usvi_nxx": [
+    "712",
+    "713",
+    "714",
+    "715"
+   ]
+  },
+  "tnum-ofcom-numbering-data": {
+   "status": 403
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 135,
+  "made_this_run": 2,
+  "source_bodies": 135
+ },
+ "round": "2026-12-21",
+ "terms": {
+  "cnac": {
+   "mentions_reproduction_or_licence": false,
+   "quote_present": true,
+   "url": "https://www.cnac.ca/CNAC_Website_Terms_of_Use.pdf",
+   "version_line": "(Version 1 – October 20, 2020)"
+  },
+  "nad": {
+   "footer_quote_present": true,
+   "mentions_reuse": false,
+   "page_is_privacy_statement": true,
+   "url": "https://www.nad.org.nz/terms-and-conditions"
+  },
+  "nanpa": {
+   "footer_links": [
+    "/about",
+    "/neutrality",
+    "/privacy_policy",
+    "/sitemap"
+   ],
+   "has_terms_link": false,
+   "privacy_policy_mentions_reuse": true
+  }
+ }
+}

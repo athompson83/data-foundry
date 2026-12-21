@@ -1,0 +1,75 @@
+NADAC yearly tables (archived 2026-11-29)
+year rows distinct_ndc weekly_as_of_dates effective_min effective_max newest_as_of
+2013 110391 22321 5 2013-02-21 2013-12-25 2013-12-25
+2014 1213307 25872 53 2013-02-21 2015-12-31 2014-12-31
+2015 1222702 26532 52 2013-12-18 2016-01-01 2015-12-30
+2016 1250949 26860 52 2015-01-01 2016-12-28 2016-12-28
+2017 1281151 28067 52 2015-12-23 2018-01-01 2017-12-27
+2018 1296863 27907 52 2016-12-21 2019-01-01 2018-12-26
+2019 1298197 28594 52 2018-01-01 2019-12-27 2019-12-25
+2020 1313469 27873 53 2019-01-01 2021-01-01 2020-12-30
+2021 1293586 27776 52 2020-01-01 2022-01-01 2021-12-29
+2022 1315703 28199 52 2021-01-01 2023-01-02 2022-12-28
+2023 1376395 29464 52 2021-12-15 2024-01-01 2023-12-27
+2024 1497925 32881 52 2022-11-23 2024-12-25 2024-12-25
+2025 1608416 33498 53 2024-01-01 2026-01-01 2025-12-31
+2026 1418978 33208 47 2025-01-01 2026-11-25 2026-11-25
+total_rows 17498032
+distinct_ndc_all_years 63102
+rows_rejected bad_ndc=0 bad_price=0 bad_date=0
+classification_for_rate_setting {"B": 1607649, "B-ANDA": 61049, "B-BIO": 3103, "G": 15826231}
+pricing_unit {"EA": 14581646, "GM": 1016898, "ML": 1899488}
+pharmacy_type_indicator {"C/I": 17498032}
+explanation_code {"1": 15278415, "1.0": 9, "2": 697133, "3": 76884, "4": 1445591, "5": 3100513, "6": 1158872}
+rows_with_corresponding_generic_price 693826
+ndc_priced_in_newest_weekly_file 30032 (as of 2026-11-25)
+first_time_rates rows 1432 columns 10
+first_time_rates brief_indication non_empty 1432 chars 45307
+first_time_rates primary_reason {"First Time Enough Qualifying Observations": 953, "New Drug/New Generic": 367, "New on COD File": 97, "New Strength or Dose Form": 9, "New or Changed Package Size": 3, "Rx to OTC": 2, "New On COD File": 1}
+metastore_2013 license https://www.usa.gov/government-works modified 2021-08-23T18:00:05+00:00 accessLevel public
+metastore_2014 license https://www.usa.gov/government-works modified 2021-08-23T17:58:02+00:00 accessLevel public
+metastore_2015 license https://www.usa.gov/government-works modified 2021-08-23T17:58:12+00:00 accessLevel public
+metastore_2016 license https://www.usa.gov/government-works modified 2021-08-23T17:58:05+00:00 accessLevel public
+metastore_2017 license https://www.usa.gov/government-works modified 2021-08-23T17:58:06+00:00 accessLevel public
+metastore_2018 license https://www.usa.gov/government-works modified 2021-08-23T17:58:04+00:00 accessLevel public
+metastore_2019 license https://www.usa.gov/government-works modified 2021-08-23T18:00:11+00:00 accessLevel public
+metastore_2020 license https://www.usa.gov/government-works modified 2021-08-23T17:59:01+00:00 accessLevel public
+metastore_2021 license https://www.usa.gov/government-works modified 2021-12-28T09:56:01+00:00 accessLevel public
+metastore_2022 license http://www.usa.gov/publicdomain/label/1.0/ modified 2023-01-18T16:47:01+00:00 accessLevel public
+metastore_2023 license http://www.usa.gov/publicdomain/label/1.0/ modified 2023-12-26T16:17:01+00:00 accessLevel public
+metastore_2024 license https://www.usa.gov/publicdomain/label/1.0/ modified 2024-12-23T21:05:00+00:00 accessLevel public
+metastore_2025 license https://www.usa.gov/publicdomain/label/1.0/ modified 2025-12-30T15:25:00+00:00 accessLevel public
+metastore_2026 license https://www.usa.gov/publicdomain/label/1.0/ modified 2026-11-20T14:26:02+00:00 accessLevel public
+label_page bytes 521 meta_refresh_to https://www.usa.gov/government-copyright
+sample (seed 20261205): ndc package_5_4_2 nadac_per_unit pricing_unit class otc effective as_of
+00054252625 00054-2526-25 0.09528 EA G N 2026-11-18 2026-11-25
+69097079212 69097-0792-12 0.13347 EA G N 2026-11-18 2026-11-25
+51079020601 51079-0206-01 0.05242 EA G N 2026-11-18 2026-11-25
+65862039010 65862-0390-10 0.12318 EA G N 2026-11-18 2026-11-25
+00078086742 00078-0867-42 346.94686 EA B N 2026-07-22 2026-11-25
+00074003828 00074-0038-28 43.80027 EA B N 2026-11-18 2026-11-25
+66758014858 66758-0148-58 18.4205 EA B N 2026-11-18 2026-11-25
+70954020120 70954-0201-20 0.11772 EA G N 2026-11-18 2026-11-25
+50268068115 50268-0681-15 0.31696 EA G N 2026-11-18 2026-11-25
+55111035460 55111-0354-60 0.1893 EA G N 2026-11-18 2026-11-25
+85742002323 85742-0023-23 0.67709 EA G N 2026-11-18 2026-11-25
+62332021430 62332-0214-30 0.2662 EA G N 2026-11-18 2026-11-25
+13668028401 13668-0284-01 0.20954 EA G N 2026-11-18 2026-11-25
+00536122858 00536-1228-58 0.01234 ML G Y 2026-11-18 2026-11-25
+60687070701 60687-0707-01 0.08148 EA G N 2026-11-18 2026-11-25
+70954053020 70954-0530-20 1.0736 EA G N 2026-11-18 2026-11-25
+62135082190 62135-0821-90 0.17525 EA G N 2026-11-18 2026-11-25
+67877093005 67877-0930-05 0.01482 EA G N 2026-11-18 2026-11-25
+68180040401 68180-0404-01 0.92731 EA G N 2026-11-18 2026-11-25
+00378451393 00378-4513-93 1.12214 EA G N 2026-11-18 2026-11-25
+65862052799 65862-0527-99 0.08057 EA G N 2026-11-18 2026-11-25
+68180072109 68180-0721-09 0.01433 EA G N 2026-11-18 2026-11-25
+29300046301 29300-0463-01 0.18553 EA G N 2026-11-18 2026-11-25
+00832035711 00832-0357-11 0.05605 EA G N 2026-11-18 2026-11-25
+62135068418 62135-0684-18 0.02372 EA G N 2026-11-18 2026-11-25
+00093172101 00093-1721-01 0.08994 EA G N 2026-11-18 2026-11-25
+50742011501 50742-0115-01 0.27993 EA G N 2026-10-21 2026-11-25
+53746052101 53746-0521-01 0.04551 EA G N 2026-11-18 2026-11-25
+50268059511 50268-0595-11 0.05799 EA G N 2026-11-18 2026-11-25
+82009008060 82009-0080-60 0.14391 EA G N 2026-11-18 2026-11-25
+sample_rows_fully_typed 30/30

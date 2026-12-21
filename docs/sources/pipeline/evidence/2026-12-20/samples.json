@@ -1,0 +1,239 @@
+{
+ "dsc-fda-drug-safety-communications": {
+  "population": "Every FDA Drug Safety Communication listed in the table at https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications on 2026-12-20: 44 communications dated 2020-01-14 to 2026-11-09 (earlier ones are linked only to a web.archive.org copy of the index, which was not reachable)",
+  "sample": "All 44 listed communications (a census): each page fetched by dsc_fetch.py and assessed by dsc_assess.py; 20 held-out pages (positions floor(i*44/20) by date) hand-checked against the page after the extractor was frozen (dsc_handcheck.json)",
+  "sample_size": 44,
+  "scripts": [
+   "dsc_fetch.py",
+   "dsc_assess.py",
+   "dsc_terms.py"
+  ],
+  "results": [
+   "dsc_assess.json"
+  ],
+  "identifiers": {
+   "communications": [
+    {
+     "date": "2020-01-14",
+     "title": "Safety clinical trial shows possible increased risk of cancer with weight-loss medicine Belviq, Belviq XR (lorcaserin)",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/safety-clinical-trial-shows-possible-increased-risk-cancer-weight-loss-medicine-belviq-belviq-xr"
+    },
+    {
+     "date": "2020-01-28",
+     "title": "FDA strengthens warning that untreated constipation caused by schizophrenia medicine clozapine (Clozaril) can lead to serious bowel problems",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can"
+    },
+    {
+     "date": "2020-02-13",
+     "title": "FDA requests the withdrawal of the weight-loss drug Belviq, Belviq XR (lorcaserin) from the market",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-withdrawal-weight-loss-drug-belviq-belviq-xr-lorcaserin-market"
+    },
+    {
+     "date": "2020-03-04",
+     "title": "FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair); advises restricting use for allergic rhinitis",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug"
+    },
+    {
+     "date": "2020-04-24",
+     "title": "FDA cautions against use of hydroxychloroquine or chloroquine for COVID-19 outside of the hospital setting or a clinical trial due to risk of heart rhythm problems",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-cautions-against-use-hydroxychloroquine-or-chloroquine-covid-19-outside-hospital-setting-or"
+    },
+    {
+     "date": "2020-07-23",
+     "title": "FDA recommends health care professionals discuss naloxone with all patients when prescribing opioid pain relievers or medicines to treat opioid use disorder",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+    },
+    {
+     "date": "2020-08-26",
+     "title": "FDA removes Boxed Warning about risk of leg and foot amputations for the diabetes medicine canagliflozin (Invokana, Invokamet, Invokamet XR)",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin"
+    },
+    {
+     "date": "2020-09-23",
+     "title": "FDA requiring Boxed Warning updated to improve safe use of benzodiazepine drug class",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+    },
+    {
+     "date": "2020-09-24",
+     "title": "FDA warns about serious problems with high doses of the allergy medicine diphenhydramine (Benadryl)",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-serious-problems-high-doses-allergy-medicine-diphenhydramine-benadryl"
+    },
+    {
+     "date": "2020-10-15",
+     "title": "FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic"
+    },
+    {
+     "date": "2021-02-04",
+     "title": "Initial safety trial results find increased risk of serious heart-related problems and cancer with arthritis and ulcerative colitis medicine Xeljanz, Xeljanz XR (tofacitinib)",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis"
+    },
+    {
+     "date": "2021-03-25",
+     "title": "FDA warns that abuse and misuse of the nasal decongestant propylhexedrine causes serious harm",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-abuse-and-misuse-nasal-decongestant-propylhexedrine-causes-serious-harm"
+    },
+    {
+     "date": "2021-03-31",
+     "title": "Studies show increased risk of heart rhythm problems with seizure and mental health medicine lamotrigine (Lamictal) in patients with heart disease",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/studies-show-increased-risk-heart-rhythm-problems-seizure-and-mental-health-medicine-lamotrigine"
+    },
+    {
+     "date": "2021-05-26",
+     "title": "Due to risk of serious liver injury, FDA restricts use of Ocaliva (obeticholic acid) in primary biliary cholangitis (PBC) patients with advanced cirrhosis",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/due-risk-serious-liver-injury-fda-restricts-use-ocaliva-obeticholic-acid-primary-biliary-cholangitis"
+    },
+    {
+     "date": "2021-06-16",
+     "title": "FDA warns that vapors from alcohol-based hand sanitizers can have side effects",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-vapors-alcohol-based-hand-sanitizers-can-have-side-effects"
+    },
+    {
+     "date": "2021-07-20",
+     "title": "FDA requests removal of strongest warning against using cholesterol-lowering statins during pregnancy; still advises most pregnant patients should stop taking statins",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
+    },
+    {
+     "date": "2021-09-01",
+     "title": "FDA requires warnings about increased risk of serious heart-related events, cancer, blood clots, and death for JAK inhibitors that treat certain chronic inflammatory conditions",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-warnings-about-increased-risk-serious-heart-related-events-cancer-blood-clots-and-death"
+    },
+    {
+     "date": "2021-11-02",
+     "title": "FDA warns that getting alcohol-based hand sanitizer in the eyes can cause serious injury",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-getting-alcohol-based-hand-sanitizer-eyes-can-cause-serious-injury"
+    },
+    {
+     "date": "2022-01-12",
+     "title": "FDA warns about dental problems with buprenorphine medicines dissolved in the mouth to treat opioid use disorder and pain",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-dental-problems-buprenorphine-medicines-dissolved-mouth-treat-opioid-use-disorder"
+    },
+    {
+     "date": "2022-02-03",
+     "title": "FDA investigating possible increased risk of death with lymphoma medicine Ukoniq (umbralisib)",
+     "url": "https://www.fda.gov/drugs/development-approval-process-drugs/fda-investigating-possible-increased-risk-death-lymphoma-medicine-ukoniq-umbralisib"
+    },
+    {
+     "date": "2022-03-30",
+     "title": "FDA recommends thyroid monitoring in babies and young children who receive injections of iodine-containing contrast media for medical imaging",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-thyroid-monitoring-babies-and-young-children-who-receive-injections-iodine-containing"
+    },
+    {
+     "date": "2022-06-01",
+     "title": "FDA approval of lymphoma medicine Ukoniq (umbralisib) is withdrawn due to safety concerns",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-approval-lymphoma-medicine-ukoniq-umbralisib-withdrawn-due-safety-concerns"
+    },
+    {
+     "date": "2022-06-30",
+     "title": "FDA warns about possible increased risk of death and serious side effects with cancer drug Copiktra (duvelisib)",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-possible-increased-risk-death-and-serious-side-effects-cancer-drug-copiktra"
+    },
+    {
+     "date": "2023-04-13",
+     "title": "FDA updates prescribing information for all opioid pain medicines to provide additional guidance for safe use",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updates-prescribing-information-all-opioid-pain-medicines-provide-additional-guidance-safe-use"
+    },
+    {
+     "date": "2023-05-11",
+     "title": "FDA updating warnings to improve safe use of prescription stimulants used to treat ADHD and other conditions",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions"
+    },
+    {
+     "date": "2023-11-28",
+     "title": "FDA warns of rare but serious drug reaction to the antiseizure medicines levetiracetam (Keppra, Keppra XR, Elepsia XR, Spritam) and clobazam (Onfi, Sympazan)",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-warns-rare-serious-drug-reaction-antiseizure-medicines-levetiracetam-keppra-keppra-xr-elepsia-xr"
+    },
+    {
+     "date": "2024-01-11",
+     "title": "Update on FDA’s ongoing evaluation of reports of suicidal thoughts or actions in patients taking a certain type of medicines approved for type 2 diabetes and obesity",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/update-fdas-ongoing-evaluation-reports-suicidal-thoughts-or-actions-patients-taking-certain-type"
+    },
+    {
+     "date": "2024-01-19",
+     "title": "FDA adds Boxed Warning for increased risk of severe hypocalcemia in patients with advanced chronic kidney disease taking osteoporosis medicine Prolia (denosumab)",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease"
+    },
+    {
+     "date": "2024-09-12",
+     "title": "FDA adds warning about rare occurrence of serious liver injury with use of Veozah (fezolinetant) for hot flashes due to menopause",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due"
+    },
+    {
+     "date": "2024-12-12",
+     "title": "Serious liver injury being observed in patients without cirrhosis taking Ocaliva (obeticholic acid) to treat primary biliary cholangitis",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat"
+    },
+    {
+     "date": "2025-01-22",
+     "title": "FDA adds Boxed Warning about a rare but serious allergic reaction called anaphylaxis with the multiple sclerosis medicine glatiramer acetate (Copaxone, Glatopa)",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-about-rare-serious-allergic-reaction-called-anaphylaxis-multiple-sclerosis"
+    },
+    {
+     "date": "2025-05-16",
+     "title": "FDA requires warning about rare but severe itching after stopping long-term use of oral allergy medicines cetirizine or levocetirizine (Zyrtec, Xyzal, and other trade names)",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-warning-about-rare-severe-itching-after-stopping-long-term-use-oral-allergy-medicines"
+    },
+    {
+     "date": "2025-06-18",
+     "title": "FDA adds warning about serious risk of heat-related complications with antinausea patch Transderm Scōp (scopolamine transdermal system)",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-serious-risk-heat-related-complications-antinausea-patch-transderm-scop"
+    },
+    {
+     "date": "2025-06-30",
+     "title": "FDA requires expanded labeling about weight loss risk in patients younger than 6 years taking extended-release stimulants for ADHD",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended"
+    },
+    {
+     "date": "2025-07-31",
+     "title": "FDA is requiring opioid pain medicine manufacturers to update prescribing information regarding long-term use",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term"
+    },
+    {
+     "date": "2025-08-27",
+     "title": "FDA removes risk evaluation and mitigation strategy (REMS) program for the antipsychotic drug Clozapine",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine"
+    },
+    {
+     "date": "2025-08-28",
+     "title": "FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer’s disease taking Leqembi (lecanemab)",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab"
+    },
+    {
+     "date": "2026-01-13",
+     "title": "FDA Requests Removal of Suicidal Behavior and Ideation Warning from Glucagon-Like Peptide-1 Receptor Agonist (GLP-1 RA) Medications",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp"
+    },
+    {
+     "date": "2026-03-20",
+     "title": "FDA Is Requiring Warning about Vitamin B6 Deficiency and Associated Seizures for Drug Products Containing Carbidopa/Levodopa",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-warning-about-vitamin-b6-deficiency-and-associated-seizures-drug-products-containing"
+    },
+    {
+     "date": "2026-03-31",
+     "title": "FDA Identifies Cases of Serious Liver Injury in Patients Taking Tavneos (avacopan) for Severe Active Anti-neutrophil Cytoplasmic Autoantibody (ANCA)-associated Vasculitis",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti"
+    },
+    {
+     "date": "2026-06-10",
+     "title": "FDA Approves Labeling Changes for Over-the-Counter (OTC) Weight Loss Drug alli (Orlistat) to Warn of Risk of Kidney Stones and Kidney Injury",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-labeling-changes-over-counter-otc-weight-loss-drug-alli-orlistat-warn-risk-kidney"
+    },
+    {
+     "date": "2026-09-01",
+     "title": "FDA Adds Boxed Warning to Labeling for Ferric Carboxymaltose Injection (Injectafer) to Describe Risk of Low Phosphate Levels",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-adds-boxed-warning-labeling-ferric-carboxymaltose-injection-injectafer-describe-risk-low"
+    },
+    {
+     "date": "2026-09-15",
+     "title": "FDA Approves Additional Information in Labeling for Kybella (Deoxycholic Acid) Injection Warning of Adverse Reactions Associated with Unapproved Use",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-approves-additional-information-labeling-kybella-deoxycholic-acid-injection-warning-adverse"
+    },
+    {
+     "date": "2026-11-09",
+     "title": "FDA Requires Safety Labeling Changes for Glucagon-Like Peptide-1 Receptor Agonists (GLP-1 RAs) Due to Potential Increased Risk of Rare But Serious Eye Condition",
+     "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
+    }
+   ]
+  }
+ }
+}

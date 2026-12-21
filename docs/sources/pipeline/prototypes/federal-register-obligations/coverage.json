@@ -1,0 +1,189 @@
+{
+  "key": "federal-register-obligations",
+  "parser_version": "regulatory-obligation-structuring@1",
+  "package": "packages/regulatory-obligation-structuring",
+  "golden_tests": [
+    "packages/regulatory-obligation-structuring/test/federal-register.test.ts"
+  ],
+  "runner": "tooling/prototypes/federal-register-obligations.ts",
+  "command": "pnpm exec tsx tooling/prototypes/federal-register-obligations.ts <extracted>/federal-register-obligations [coverage-fields.json] --sample=30 (snapshot restored from the archive below; 394 monthly documents-API files fr-rules-1994-01.json to fr-rules-2026-10.json, 7 of the 1994 months empty, 120,069 final rules; about 6 s)",
+  "snapshot": {
+    "source": "https://www.federalregister.gov/api/v1/documents.json",
+    "retrieved": "2026-11-29",
+    "records": 120069,
+    "archives": [
+      {
+        "bucket": "data-foundry-raw-artifacts",
+        "key": "research/pipeline/snapshots/federal-register-obligations/2026-11-29/snapshot.tar.gz",
+        "bytes": 38840968,
+        "sha256": "2bd19b542f404a82cc599da8c348a54f41b4ecab28a044f03dc547cc4dc17ce6"
+      }
+    ]
+  },
+  "errors": 0,
+  "fields": {
+    "document_number": {
+      "hits": 120069,
+      "of": 120069
+    },
+    "citation": {
+      "hits": 120030,
+      "of": 120069
+    },
+    "citation_verbatim": {
+      "hits": 120030,
+      "of": 120069
+    },
+    "agencies": {
+      "hits": 119951,
+      "of": 120069
+    },
+    "cfr_parts": {
+      "hits": 118298,
+      "of": 120069
+    },
+    "regulation_id_numbers": {
+      "hits": 62565,
+      "of": 120069
+    },
+    "docket_ids": {
+      "hits": 100418,
+      "of": 120069
+    },
+    "correction_of": {
+      "hits": 468,
+      "of": 120069
+    },
+    "dates_text": {
+      "hits": 116843,
+      "of": 120069
+    },
+    "abstract": {
+      "hits": 118532,
+      "of": 120069
+    },
+    "effective_on": {
+      "hits": 102543,
+      "of": 120069
+    },
+    "effective_date": {
+      "hits": 108812,
+      "of": 120069
+    },
+    "effective_date_and_effective_on": {
+      "hits": 100435,
+      "of": 120069
+    },
+    "effective_date_equals_effective_on": {
+      "hits": 99786,
+      "of": 120069
+    },
+    "effective_date_without_effective_on": {
+      "hits": 8377,
+      "of": 120069
+    },
+    "effective_until": {
+      "hits": 13091,
+      "of": 120069
+    },
+    "compliance_dates": {
+      "hits": 1506,
+      "of": 120069
+    },
+    "compliance_date_after_effective_date": {
+      "hits": 838,
+      "of": 120069
+    },
+    "compliance_date_elsewhere": {
+      "hits": 1413,
+      "of": 120069
+    },
+    "comment_deadline": {
+      "hits": 15075,
+      "of": 120069
+    },
+    "direct_final": {
+      "hits": 4973,
+      "of": 120069
+    },
+    "action": {
+      "hits": 1453,
+      "of": 120069
+    },
+    "action_amends_fr_citation": {
+      "hits": 965,
+      "of": 120069
+    },
+    "action_to_date": {
+      "hits": 894,
+      "of": 120069
+    },
+    "action_from_date": {
+      "hits": 324,
+      "of": 120069
+    },
+    "action_indefinite": {
+      "hits": 114,
+      "of": 120069
+    },
+    "dated_clauses": {
+      "hits": 114391,
+      "of": 120069
+    },
+    "unparsed_dates": {
+      "hits": 17,
+      "of": 120069
+    },
+    "action_amends_resolves_to_archived_rule_citation": {
+      "hits": 1314,
+      "of": 1459
+    }
+  },
+  "precision": {
+    "effective_date": {
+      "correct": 59,
+      "checked": 59,
+      "method": "29 random rules with a DATES text (mulberry32 seed 20261212) and 30 stratified rules of evidence/2026-12-12 (3 of which correctly have no own effective date), read against the archived DATES text; handcheck.json"
+    },
+    "effective_until": {
+      "correct": 60,
+      "checked": 60,
+      "method": "Both 30-rule samples: every temporary-rule end date read (6) and none invented (54), against the DATES text; handcheck.json"
+    },
+    "compliance_dates": {
+      "correct": 4,
+      "checked": 4,
+      "method": "Every rule with compliance dates in both samples (05-19659, E9-17078 from its abstract, 2012-13214, 2019-04652), each date read against the DATES text or abstract; handcheck.json"
+    },
+    "compliance_date_elsewhere": {
+      "correct": 7,
+      "checked": 7,
+      "method": "Every rule flagged in both samples (6 FAA SIAP or SUPPLEMENTARY INFORMATION references and 05-23614 'the same as in Release No. 33-8518'); handcheck.json"
+    },
+    "comment_deadline": {
+      "correct": 10,
+      "checked": 10,
+      "method": "Every comment, objection or petition deadline extracted in both samples, read against the DATES text; no deadline in either sample was missed; handcheck.json"
+    },
+    "action": {
+      "correct": 11,
+      "checked": 11,
+      "method": "Every delay, stay, lift, extension action flagged in both samples, read against title, DATES text and abstract; the one sentence-level false positive of the assessment (99-27660) is not flagged; handcheck.json"
+    },
+    "action.to_date": {
+      "correct": 9,
+      "checked": 9,
+      "method": "Every action with a new date in both samples, compared with the date the DATES text or abstract gives as the new effective or compliance date; handcheck.json"
+    },
+    "action.amends": {
+      "correct": 5,
+      "checked": 5,
+      "method": "Every FR citation an action amends in both samples (66 FR 48957, 76 FR 31874, 78 FR 73928, 80 FR 74354, 89 FR 104318) checked as the document whose date is changed; handcheck.json"
+    },
+    "dated_clause_roles": {
+      "correct": 35,
+      "checked": 36,
+      "method": "All 36 dated clauses of the DATES texts in the random 30-rule sample, role compared with the sentence; 1 incorporation-by-reference approval date labelled referenced_publication (04-18635); handcheck.json"
+    }
+  }
+}

@@ -1,0 +1,2767 @@
+{
+ "canada_ghgrp": {
+  "columns": 82,
+  "distinct_ghgrp_id": 2843,
+  "latest_with_business_number": 1876,
+  "latest_with_contact_email": 1232,
+  "latest_with_npri_id": 1431,
+  "personal_contact_columns": [
+   "Public Contact Name",
+   "Public Contact Position",
+   "Public Contact Telephone",
+   "Public Contact Extension",
+   "Public Contact Email",
+   "Public Contact Mailing Address",
+   "Public Contact City or District or Municipality",
+   "Public Contact Province or Territory",
+   "Public Contact Postal Code"
+  ],
+  "rows": 20685,
+  "rows_latest_year": 1879,
+  "years": [
+   "2004",
+   "2024"
+  ]
+ },
+ "carb_mrr_2023": {
+  "ael_yes": 1,
+  "distinct_arb_id": 839,
+  "released_note": "Previously released November 4, 2025. Revised November 4, 2026 to incorporate revised data.",
+  "rows": 839,
+  "sector_top": [
+   [
+    "Other Combustion Source",
+    277
+   ],
+   [
+    "In-State Electricity Generation",
+    170
+   ],
+   [
+    "Electricity Importer",
+    169
+   ],
+   [
+    "Supplier of Natural Gas, NGL, or LPG",
+    55
+   ],
+   [
+    "Oil and Gas Production",
+    50
+   ],
+   [
+    "Transportation Fuel Supplier",
+    47
+   ],
+   [
+    "Cogeneration",
+    24
+   ],
+   [
+    "Oil and Gas Production / Supplier of Natural Gas, NGL, or LPG",
+    11
+   ]
+  ],
+  "total_covered_emissions_t": 272255625,
+  "verification": [
+   [
+    "Positive",
+    476
+   ],
+   [
+    "N/A",
+    349
+   ],
+   [
+    "Qualified Positive",
+    13
+   ],
+   [
+    "Adverse",
+    1
+   ]
+  ],
+  "with_covered_emissions_gt0": 386,
+  "with_zip": 816
+ },
+ "carb_mrr_2024": {
+  "ael_yes": 1,
+  "distinct_arb_id": 823,
+  "released_note": "Released November 4, 2025. Revised November 4, 2026 to incorporate revised data.",
+  "rows": 823,
+  "sector_top": [
+   [
+    "Other Combustion Source",
+    272
+   ],
+   [
+    "In-State Electricity Generation",
+    169
+   ],
+   [
+    "Electricity Importer",
+    168
+   ],
+   [
+    "Supplier of Natural Gas, NGL, or LPG",
+    56
+   ],
+   [
+    "Oil and Gas Production",
+    47
+   ],
+   [
+    "Transportation Fuel Supplier",
+    45
+   ],
+   [
+    "Cogeneration",
+    22
+   ],
+   [
+    "Oil and Gas Production / Supplier of Natural Gas, NGL, or LPG",
+    9
+   ]
+  ],
+  "total_covered_emissions_t": 256484398,
+  "verification": [
+   [
+    "Positive",
+    454
+   ],
+   [
+    "N/A",
+    355
+   ],
+   [
+    "Qualified Positive",
+    14
+   ]
+  ],
+  "with_covered_emissions_gt0": 356,
+  "with_zip": 803
+ },
+ "carb_mrr_page": {
+  "workbooks": 18,
+  "years": [
+   "2008",
+   "2025"
+  ]
+ },
+ "cer_safeguard_pages": {
+  "year_pages": [
+   [
+    "",
+    "2016-17"
+   ],
+   [
+    "",
+    "2017-18"
+   ],
+   [
+    "",
+    "2018-19"
+   ],
+   [
+    "",
+    "2019-20"
+   ],
+   [
+    "",
+    "2020-21"
+   ],
+   [
+    "",
+    "2021-22"
+   ],
+   [
+    "2023-24",
+    ""
+   ],
+   [
+    "2024-25",
+    ""
+   ]
+  ]
+ },
+ "cer_section72c_letters_2024_25": {
+  "fetched": 23,
+  "linked": 23,
+  "matched_to_table_facility_by_name": 22,
+  "no_text_operands_image_only": 4,
+  "records": [
+   {
+    "bytes": 137434,
+    "facility_in_table": "Ashton Coal Mine (Underground)",
+    "font_refs": 2,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-ashton-coal-mine-underground",
+    "text_operand_chars": 5891
+   },
+   {
+    "bytes": 265050,
+    "facility_in_table": "Bengalla Operations",
+    "font_refs": 2,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-bengalla-operations",
+    "text_operand_chars": 3669
+   },
+   {
+    "bytes": 255007,
+    "facility_in_table": "Brockman 2 / Nammuldi Mines",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-brockman-2-nammuldi-mines",
+    "text_operand_chars": 2595
+   },
+   {
+    "bytes": 252761,
+    "facility_in_table": "Brockman 4 Mine",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-brockman-4-mine",
+    "text_operand_chars": 2570
+   },
+   {
+    "bytes": 64254,
+    "facility_in_table": "Byerwen Mine",
+    "font_refs": 0,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-byerwen-mine",
+    "text_operand_chars": 2014
+   },
+   {
+    "bytes": 575131,
+    "facility_in_table": null,
+    "font_refs": 0,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-carborough-downs-mine",
+    "text_operand_chars": 0
+   },
+   {
+    "bytes": 168021,
+    "facility_in_table": "Centurion Coal Mine",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-centurion-coal-mine",
+    "text_operand_chars": 1916
+   },
+   {
+    "bytes": 63993,
+    "facility_in_table": "Cook Colliery",
+    "font_refs": 0,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-cook-colliery",
+    "text_operand_chars": 1907
+   },
+   {
+    "bytes": 104119,
+    "facility_in_table": "DEN01",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-den01",
+    "text_operand_chars": 1417
+   },
+   {
+    "bytes": 318526,
+    "facility_in_table": "Fimiston Operations",
+    "font_refs": 4,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-fimiston-operations",
+    "text_operand_chars": 7460
+   },
+   {
+    "bytes": 325386,
+    "facility_in_table": "Goonyella Broadmeadow Mine",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-goonyella-broadmeadow-mine",
+    "text_operand_chars": 4560
+   },
+   {
+    "bytes": 196767,
+    "facility_in_table": "Gruyere Mine Site",
+    "font_refs": 3,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-gruyere-mine-site",
+    "text_operand_chars": 4963
+   },
+   {
+    "bytes": 249713,
+    "facility_in_table": "Hope Downs 1 Mine",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-hope-downs-1-mine",
+    "text_operand_chars": 2570
+   },
+   {
+    "bytes": 254355,
+    "facility_in_table": "Hope Downs 4 Mine",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-hope-downs-4-mine",
+    "text_operand_chars": 2570
+   },
+   {
+    "bytes": 536378,
+    "facility_in_table": "Kestrel Mine",
+    "font_refs": 0,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-kestrel-mine",
+    "text_operand_chars": 0
+   },
+   {
+    "bytes": 247295,
+    "facility_in_table": "Marandoo Mine",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-marandoo-mine",
+    "text_operand_chars": 2566
+   },
+   {
+    "bytes": 577788,
+    "facility_in_table": "Montara Operations",
+    "font_refs": 0,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-montara-operations",
+    "text_operand_chars": 0
+   },
+   {
+    "bytes": 143308,
+    "facility_in_table": "Narrabri Underground Mine",
+    "font_refs": 2,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-narrabri-underground-mine",
+    "text_operand_chars": 5459
+   },
+   {
+    "bytes": 552391,
+    "facility_in_table": "Olive Downs Complex",
+    "font_refs": 3,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-olive-downs-complex",
+    "text_operand_chars": 7113
+   },
+   {
+    "bytes": 393587,
+    "facility_in_table": "Telfer Gold Mine",
+    "font_refs": 4,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-telfer-gold-mine",
+    "text_operand_chars": 17009
+   },
+   {
+    "bytes": 387183,
+    "facility_in_table": "TT-Line - Victorian Operation",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-tt-line-victorian-operation",
+    "text_operand_chars": 2842
+   },
+   {
+    "bytes": 170983,
+    "facility_in_table": "Warkworth Mine",
+    "font_refs": 1,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-warkworth-mine",
+    "text_operand_chars": 1601
+   },
+   {
+    "bytes": 1012178,
+    "facility_in_table": "West Pilbara Iron Ore Project",
+    "font_refs": 0,
+    "is_pdf": true,
+    "path": "/document/2024-25-30-explanation-letter-west-pilbara-iron-ore-project",
+    "text_operand_chars": 0
+   }
+  ],
+  "text_operand_chars_median": 2595,
+  "unmatched": [
+   "/document/2024-25-30-explanation-letter-carborough-downs-mine"
+  ],
+  "with_text_operands": 19
+ },
+ "cer_table_2024_25": {
+  "baseline_total_t": 128074843,
+  "by_state": [
+   [
+    "WA",
+    81
+   ],
+   [
+    "QLD",
+    70
+   ],
+   [
+    "NSW",
+    34
+   ],
+   [
+    "VIC",
+    15
+   ],
+   [
+    "SA",
+    9
+   ],
+   [
+    "NT",
+    8
+   ],
+   [
+    "TAS",
+    6
+   ],
+   [
+    "National",
+    4
+   ],
+   [
+    "QLD; SA",
+    1
+   ]
+  ],
+  "columns": [
+   "Facility name",
+   "Responsible emitter",
+   "State/Territory of operation",
+   "ANZSIC",
+   "ERC",
+   "Baseline emissions number",
+   "Covered emissions",
+   "Borrowing adjustment amount",
+   "ACCUs issued",
+   "ACCUs deemed surrendered",
+   "ACCUs surrendered",
+   "SMCs surrendered",
+   "Net emissions number",
+   "Net position number",
+   "SMCs issued",
+   "Units relinquished",
+   "Cumulative MYMP net emissions number",
+   "Cumulative MYMP net position number",
+   "GHG Carbon dioxide",
+   "GHG Methane",
+   "GHG Nitrous oxide",
+   "GHG Other",
+   "Notes"
+  ],
+  "covered_above_baseline": 149,
+  "covered_emissions_total_t": 133851313,
+  "distinct_responsible_emitters": 177,
+  "net_position_gt0": 11,
+  "notes_chars_median": 100,
+  "rows": 228,
+  "with_accus_surrendered_gt0": 123,
+  "with_notes_text": 59,
+  "with_smcs_issued_gt0": 55
+ },
+ "dataset": "emissions-trading-installations",
+ "ea_civil_penalties": {
+  "by_sheet": [
+   [
+    "ESOS",
+    161
+   ],
+   [
+    "UK ETS Aviaton",
+    90
+   ],
+   [
+    "UK ETS Installations",
+    11
+   ],
+   [
+    "EU ETS Installations",
+    10
+   ]
+  ],
+  "distinct_penalties": 272,
+  "files": [
+   {
+    "file": "Civil Penalties Publication February 2026.xlsx",
+    "resource": "Civil Penalties Publication February 2026.zip",
+    "sheets": [
+     "Introduction",
+     "EU ETS Installations",
+     "EU ETS Aviation",
+     "ESOS",
+     "UK ETS Installations",
+     "UK ETS Aviaton",
+     "CCA",
+     "F-Gas"
+    ]
+   },
+   {
+    "file": "Civil Penalties Publication July 2026.xlsx",
+    "resource": "Civil Penalties Publication July 2026.zip",
+    "sheets": [
+     "Introduction",
+     "EU ETS Installations",
+     "ESOS",
+     "EU ETS Aviation",
+     "UK ETS Installations",
+     "UK ETS Aviaton",
+     "CCA",
+     "F-Gas",
+     "CHMM"
+    ]
+   }
+  ],
+  "frequency": "quarterly",
+  "licence_extra": "[\"Open Government Licence\"]",
+  "mentions_permit_or_installation_id": 0,
+  "mentions_scheme_year": 244,
+  "mentions_surrender": 100,
+  "metadata_modified": "2026-09-24T08:40:06.410086",
+  "penalty_value_total_gbp": 12353105.96,
+  "published_dates": [
+   "2025-07-01",
+   "2026-08-01"
+  ],
+  "rows_all_files": 381,
+  "text_chars_median": 119.0,
+  "text_chars_total": 37567
+ },
+ "eutl_compliance_2025": {
+  "columns": [
+   "REGISTRY_CODE",
+   "INSTALLATION_NAME",
+   "INSTALLATION_IDENTIFIER",
+   "PERMIT_IDENTIFIER",
+   "MAIN_ACTIVITY_TYPE_CODE",
+   "COMPLIANCE_CODE",
+   "CH_COMPLIANCE_CODE",
+   "COMPLIANCE_STATUS_LATEST_YEAR",
+   "TOTAL_VERIFIED_EMISSIONS",
+   "CH_TOTAL_VERIFIED_EMISSIONS",
+   "TOTAL_SURRENDERED_ALLOWANCES",
+   "YEAR_OF_FIRST_EMISSIONS",
+   "YEAR_OF_LAST_EMISSIONS",
+   "ACCOUNT_CLOSURE"
+  ],
+  "compliance_code": [
+   [
+    "A",
+    13291
+   ],
+   [
+    "EXCLUDED SINCE 2021",
+    1085
+   ],
+   [
+    "C",
+    474
+   ],
+   [
+    "B",
+    303
+   ],
+   [
+    "-",
+    144
+   ],
+   [
+    "NO COMPLIANCE CALCULATION",
+    8
+   ]
+  ],
+  "error": null,
+  "latest_year_2025": 13287,
+  "rows": 15305
+ },
+ "eutl_index": {
+  "entries": 15,
+  "names": [
+   "Accounts Daily",
+   "Compliance 2021",
+   "Compliance 2022",
+   "Compliance 2023",
+   "Compliance 2024",
+   "Compliance 2025",
+   "Operators Daily",
+   "Operators Yearly Activity Daily",
+   "Registry Holdings Daily",
+   "Transactions",
+   "Verified Emissions for 2021",
+   "Verified Emissions for 2022",
+   "Verified Emissions for 2023",
+   "Verified Emissions for 2024",
+   "Verified Emissions for 2025"
+  ]
+ },
+ "eutl_operators": {
+  "activity_codes": 41,
+  "aircraft_operators_activity_10": 1728,
+  "by_registry_top": [
+   [
+    "DE",
+    4527
+   ],
+   [
+    "IT",
+    2537
+   ],
+   [
+    "ES",
+    2492
+   ],
+   [
+    "FR",
+    2205
+   ],
+   [
+    "GB",
+    1842
+   ],
+   [
+    "NL",
+    1270
+   ],
+   [
+    "PL",
+    1158
+   ],
+   [
+    "GR",
+    1130
+   ]
+  ],
+  "distinct_installation_keys": 25247,
+  "registries": 32,
+  "rows": 25247,
+  "snapshot_dates": [
+   "2026-12-20"
+  ],
+  "still_emitting_last_year_2025_or_later": 694,
+  "with_account_holder_lei": 5905,
+  "with_company_registration_number": 24781,
+  "with_eprtr_identifier": 6296,
+  "with_permit_identifier": 25247,
+  "with_permit_revocation_date": 6166
+ },
+ "eutl_yearly_activity": {
+  "rows": 656422,
+  "rows_by_year_sample": {
+   "2005": 25247,
+   "2013": 25247,
+   "2021": 25247,
+   "2024": 25247,
+   "2025": 25247,
+   "2026": 25247,
+   "2030": 25247
+  },
+  "y2025_excluded_yes": 1990,
+  "y2025_rows": 25247,
+  "y2025_surrendered_lt_verified": 3277,
+  "y2025_verified_emissions_total_t": 1162033652,
+  "y2025_with_free_allocation_gt0": 7435,
+  "y2025_with_surrendered_gt0": 11459,
+  "y2025_with_verified_emissions": 12524,
+  "years": [
+   "2005",
+   "2030"
+  ]
+ },
+ "fetched": {
+  "ca_ghgrp_xlsx": {
+   "bytes": 7434392,
+   "sha256": "8cd61ae7cef5993c0a8f800454c2b094313607ae6ea153fd1bd76844e821dda8",
+   "url": "https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fmonitor%2Fgreenhouse-gas-reporting-program-ghgrp-facility-greenhouse-gas-ghg-data%2FPDGES-GHGRP-GHGEmissionsGES-2004-Present.xlsx"
+  },
+  "carb_mrr_2023": {
+   "bytes": 1017926,
+   "sha256": "aa27beb1a50bb159acf4a1971b53746656c3bf3d2f9cef23097507ebe16d4de5",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/cc/reporting/ghg-rep/reported-data/2023-ghgemissions-2026-11-04.xlsx"
+  },
+  "carb_mrr_2024": {
+   "bytes": 998796,
+   "sha256": "05d52635b9b14d22dfaf19877b207fde129e44fe9a354e80b6c34e38ec7faf37",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/classic/cc/reporting/ghg-rep/reported-data/2024-ghg-emissions--2026-11-04.xlsx"
+  },
+  "carb_mrr_page": {
+   "bytes": 62890,
+   "sha256": "8bf2a117668333a277b8a629846eb58b65862c1964bfddff9182f5a067bb3c97",
+   "url": "https://ww2.arb.ca.gov/mrr-data"
+  },
+  "cer_2024-25-30-explanation-letter-ashton-coal-mine-underground": {
+   "bytes": 137434,
+   "sha256": "6b068de8c1c2c105e6f4ca20919496441511244ab83dfff7f5aa1c3838b0cc97",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-ashton-coal-mine-underground"
+  },
+  "cer_2024-25-30-explanation-letter-bengalla-operations": {
+   "bytes": 265050,
+   "sha256": "9306c0b137324aa8e7ed049a9a8f98fb8291a83937afd0391a97e36caba963b4",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-bengalla-operations"
+  },
+  "cer_2024-25-30-explanation-letter-brockman-2-nammuldi-mines": {
+   "bytes": 255007,
+   "sha256": "b1a9677d37dacc036b8ba57f79ae1f492310de8468bafaedbd0f19a92089da1e",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-brockman-2-nammuldi-mines"
+  },
+  "cer_2024-25-30-explanation-letter-brockman-4-mine": {
+   "bytes": 252761,
+   "sha256": "847de45107ae86ec82e5c0ff7c0e6fa09ff91fa3335d53005663911938644f9c",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-brockman-4-mine"
+  },
+  "cer_2024-25-30-explanation-letter-byerwen-mine": {
+   "bytes": 64254,
+   "sha256": "fe3e94eb29d811b311bd5edcab73bdcabce9362676a4351bc50c461fc9ea8b7b",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-byerwen-mine"
+  },
+  "cer_2024-25-30-explanation-letter-carborough-downs-mine": {
+   "bytes": 575131,
+   "sha256": "95e90839a39dcd87f424d0d4a97637b98f33eafaee673bb3a9e626380960796c",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-carborough-downs-mine"
+  },
+  "cer_2024-25-30-explanation-letter-centurion-coal-mine": {
+   "bytes": 168021,
+   "sha256": "4dc35bb1780e364187aacaa2479d9aa5cf4196988df9c852d3c23ee2a110b056",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-centurion-coal-mine"
+  },
+  "cer_2024-25-30-explanation-letter-cook-colliery": {
+   "bytes": 63993,
+   "sha256": "9fd2e3d56cc2ffae97dbdf92a39b44f01b60481c964bbd5f97f46cfbc4a64186",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-cook-colliery"
+  },
+  "cer_2024-25-30-explanation-letter-den01": {
+   "bytes": 104119,
+   "sha256": "f087cec902dd2ca38644be16c7f1492453336a969307e7d9734ed083bac0b602",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-den01"
+  },
+  "cer_2024-25-30-explanation-letter-fimiston-operations": {
+   "bytes": 318526,
+   "sha256": "cd21b34753b95753ec999d4061be80e000b9d43603cb39f0b66f4b87bced3ae8",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-fimiston-operations"
+  },
+  "cer_2024-25-30-explanation-letter-goonyella-broadmeadow-mine": {
+   "bytes": 325386,
+   "sha256": "6f5a9ee9010c7f4a33ddd3e12549a244a82e70e0c4faeb64dae0407e284513cc",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-goonyella-broadmeadow-mine"
+  },
+  "cer_2024-25-30-explanation-letter-gruyere-mine-site": {
+   "bytes": 196767,
+   "sha256": "088f4762ba5ad94bb1d40f6dcffc2194aaff966494df4b6f621e038e54afa5bf",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-gruyere-mine-site"
+  },
+  "cer_2024-25-30-explanation-letter-hope-downs-1-mine": {
+   "bytes": 249713,
+   "sha256": "8b040fa6461b2becd10e57dd1ca779e8fdc5550d3ecca20a59b956ccc274ad0c",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-hope-downs-1-mine"
+  },
+  "cer_2024-25-30-explanation-letter-hope-downs-4-mine": {
+   "bytes": 254355,
+   "sha256": "8f8c5c0a1ef4fa2c4da0b8a27bd54e85c5edc9bfa50eb4efc70382ffed3a30f8",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-hope-downs-4-mine"
+  },
+  "cer_2024-25-30-explanation-letter-kestrel-mine": {
+   "bytes": 536378,
+   "sha256": "8a0f23a285b3a2aafd64f1944ea35913bd205e62cb6b86ac3ba47a8d2b00c4ac",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-kestrel-mine"
+  },
+  "cer_2024-25-30-explanation-letter-marandoo-mine": {
+   "bytes": 247295,
+   "sha256": "3acaa31dee7da652731c36b3dd9c10d0a14bb94ffa7219d1e189a13a4283d19a",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-marandoo-mine"
+  },
+  "cer_2024-25-30-explanation-letter-montara-operations": {
+   "bytes": 577788,
+   "sha256": "add4db0b86732f92e03d0381ccfe813c625c078f0496e8079341581fe076719a",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-montara-operations"
+  },
+  "cer_2024-25-30-explanation-letter-narrabri-underground-mine": {
+   "bytes": 143308,
+   "sha256": "a905a74c8fb61e3104ad1b02099b4137f0b4984a4852a7287e33447d1249141a",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-narrabri-underground-mine"
+  },
+  "cer_2024-25-30-explanation-letter-olive-downs-complex": {
+   "bytes": 552391,
+   "sha256": "8c7fb3a260144c8f750d6dff6e8e745d82faf50953d8a6cec9c7ff8df2e146a2",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-olive-downs-complex"
+  },
+  "cer_2024-25-30-explanation-letter-telfer-gold-mine": {
+   "bytes": 393587,
+   "sha256": "02a351de0b518fb73691a26640c071d74c73de6a492b85155d3f04a225752a23",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-telfer-gold-mine"
+  },
+  "cer_2024-25-30-explanation-letter-tt-line-victorian-operation": {
+   "bytes": 387183,
+   "sha256": "2bf51b2d4f86b1fdd2b3f166458482a444cdd0dfe355771c7accc2554ac7fee0",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-tt-line-victorian-operation"
+  },
+  "cer_2024-25-30-explanation-letter-warkworth-mine": {
+   "bytes": 170983,
+   "sha256": "453a483f0b7dfa2018700f625a92d9f4c5544a9f9b8cd96c65fe3fd1a667ffde",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-warkworth-mine"
+  },
+  "cer_2024-25-30-explanation-letter-west-pilbara-iron-ore-project": {
+   "bytes": 1012178,
+   "sha256": "f0a2bf1d3e46ac677f518985b1b7d5373a0ec527b957efd3473ffa2c4a50563f",
+   "url": "https://cer.gov.au/document/2024-25-30-explanation-letter-west-pilbara-iron-ore-project"
+  },
+  "cer_2024_25_page": {
+   "bytes": 707739,
+   "sha256": "88c7043d3bb9021c83fc5b4f7f1857c5da6c014640d85f6a17a00e1dd7c23c36",
+   "url": "https://cer.gov.au/markets/reports-and-data/safeguard-data/2024-25-baselines-and-emissions-data"
+  },
+  "cer_safeguard_data": {
+   "bytes": 169154,
+   "sha256": "9ae86fa1f0cd76d747c5792a85264f381de21ccc8f9e4f83b19db4fc3d3644f1",
+   "url": "https://cer.gov.au/markets/reports-and-data/safeguard-data"
+  },
+  "cer_table_2024_25": {
+   "bytes": 48243,
+   "sha256": "f5614b28ab73ecb7cc0983d780b3fb997170a26c3ab80f781ed37783d1b6df21",
+   "url": "https://cer.gov.au/document/baselines-and-emissions-table-2024-25"
+  },
+  "ch_registry_welcome": {
+   "bytes": 38714,
+   "sha256": "70a6296012e8914e30815523dc16a97d5e2a17ccc8fc17aa5308560f060631f3",
+   "url": "https://www.emissionsregistry.admin.ch/"
+  },
+  "ea_Civil_Penalties_Publication_February_2026_zip": {
+   "bytes": 36616,
+   "sha256": "5a41e97123ec31141ddfab090396c012d6bc65f98cf4ae13713d3d575aa78e3b",
+   "url": "https://environment.data.gov.uk/api/file/download?fileDataSetId=31a5a890-a42d-40e7-a88e-52d0b0d21ef9&fileName=Civil%20Penalties%20Publication%20February%202026.zip"
+  },
+  "ea_Civil_Penalties_Publication_July_2026_zip": {
+   "bytes": 41847,
+   "sha256": "74b5d595900d89a121609f2f79b426b0f5034c2aeb7e8ec5c59765b66a923c83",
+   "url": "https://environment.data.gov.uk/api/file/download?fileDataSetId=31a5a890-a42d-40e7-a88e-52d0b0d21ef9&fileName=Civil%20Penalties%20Publication%20July%202026.zip"
+  },
+  "ea_pkg": {
+   "bytes": 7251,
+   "sha256": "1311eaaa77118d223325c69b36313cf3d23ea42df17690601fd60e0155322c32",
+   "url": "https://ckan.publishing.service.gov.uk/api/action/package_show?id=climate-change-civil-penalties"
+  },
+  "eutl_compliance_2025": {
+   "bytes": 1415672,
+   "sha256": "2ab43fc5d8675d0c22c4f9688a6f8a246a11d30bc5ee058e7fb0bc79b2b1d2ed",
+   "url": "https://climate.ec.europa.eu/document/download/f7de3320-ca3d-43d1-afd4-bf0b5d3d355f_en?filename=compliance_2025_code_en.xlsx"
+  },
+  "eutl_index": {
+   "bytes": 3674,
+   "sha256": "410b7479838a4d8f3f97a0a9ffd3906baf768112b36da5615065926ac4a7e0ab",
+   "url": "https://union-registry-data.ec.europa.eu/api/data-download"
+  },
+  "eutl_operators": {
+   "bytes": 1974114,
+   "sha256": "f6454d16bfb9e9b53e4b5c01ff442a64f00b97ca06e7becfe91c772c2c324b88",
+   "url": "https://dlsclimabi.blob.core.windows.net/public-data/eutlpublic_prod/extracts/_all_extracts/operator/operators_daily.csv.gz"
+  },
+  "eutl_yearly": {
+   "bytes": 6144066,
+   "sha256": "a3d4c3b730b40c0ab1e9dbaac14d778125b07d23cc43d36ee03aa0ec86448489",
+   "url": "https://dlsclimabi.blob.core.windows.net/public-data/eutlpublic_prod/extracts/_all_extracts/operators_yearly_activity/operators_yearly_activity_daily.csv.gz"
+  },
+  "ghgrp_ca_2023": {
+   "bytes": 1581548,
+   "sha256": "f29718f0c47b7710d6038a6aaa19d49182ac823e1126891e57de87375794c240",
+   "url": "https://data.epa.gov/efservice/pub_dim_facility/year/=/2023/state/=/CA/pub_facts_sector_ghg_emission/JSON"
+  },
+  "ghgrp_ca_2023_dim": {
+   "bytes": 699753,
+   "sha256": "8b9629de7512d8307cdbb65dcdfa2826bd1f34311ee4bc70b4d5f3629398d956",
+   "url": "https://data.epa.gov/efservice/pub_dim_facility/year/=/2023/state/=/CA/JSON"
+  },
+  "ghgrp_count_2010": {
+   "bytes": 35,
+   "sha256": "229684b5b5a9e75286160fea4cfc76f1bda11373a6c7f2c862bcb6abcd4bd37a",
+   "url": "https://data.epa.gov/efservice/pub_dim_facility/year/=/2010/COUNT/JSON"
+  },
+  "ghgrp_count_2022": {
+   "bytes": 36,
+   "sha256": "3ca360b189796298a84c7cee8c23cc2efd08be958e220a390f09800c1045e491",
+   "url": "https://data.epa.gov/efservice/pub_dim_facility/year/=/2022/COUNT/JSON"
+  },
+  "ghgrp_count_2023": {
+   "bytes": 36,
+   "sha256": "05761b761a3b3c3371dc96379d1f113df8d4053d05c9c294528ed8aed10f45dd",
+   "url": "https://data.epa.gov/efservice/pub_dim_facility/year/=/2023/COUNT/JSON"
+  },
+  "ghgrp_count_2024": {
+   "bytes": 32,
+   "sha256": "54f6d494441408f2ccbd5c3bc9b1eba3071d56b8737d554a894dd5d9a83a4065",
+   "url": "https://data.epa.gov/efservice/pub_dim_facility/year/=/2024/COUNT/JSON"
+  },
+  "t_carb": {
+   "bytes": 83748,
+   "sha256": "f117fce38ca0941bd63a895d1ec3d5f141b8ccbba791d163ec29f99fe811e734",
+   "url": "https://ww2.arb.ca.gov/privacy-conditions-use"
+  },
+  "t_cer": {
+   "bytes": 153727,
+   "sha256": "e441dfff4c41f93f2160f2aa51a6cdb2e798b6976a1af5463df431c7343dcac7",
+   "url": "https://cer.gov.au/about-us/our-policies/copyright"
+  },
+  "t_ec": {
+   "bytes": 154881,
+   "sha256": "4ff1f93612469f86505b2d0489f16cc25f55396379369e9ba6f9b7a0ebef69b4",
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "t_oglc": {
+   "bytes": 23088,
+   "sha256": "256d78a52c0670fbab5bd9ae9085d10b10917670bd2f28d0cdb1b0a7bb223925",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "t_ukreg": {
+   "bytes": 20387,
+   "sha256": "11fb6cc350aa96d03d30fcb5b87f50ce978e558a660b594481160a6354941a81",
+   "url": "https://view-emissions-trading-registry.service.gov.uk/"
+  },
+  "t_usa": {
+   "bytes": 42242,
+   "sha256": "43d19fbcbe8f53308e4fcca65f0f4be8c78d090362c8c7448d6ef95cb27e56a0",
+   "url": "https://www.usa.gov/government-copyright"
+  },
+  "uk_compliance": {
+   "bytes": 220892,
+   "sha256": "21c8670a2642686b2cf50c9afbaa58e8e4dd481689e7a33d3313dce4cb602439",
+   "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports/section5/UK_ETS_Compliance_Report_Emissions_&_Surrenders_2026.xlsx"
+  },
+  "uk_oha_alloc_2025": {
+   "bytes": 65368,
+   "sha256": "89d611e4e65feacd47069d68164c08208c66c02aecd9c1a4c9c1c8178e0201de",
+   "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports/section1/uk_ets_Standard_Report_OHA_Participants_Allocations_2025_20261220010000000.xlsx"
+  },
+  "uk_section1": {
+   "bytes": 11911,
+   "sha256": "489521f63845c60987efb40aa6198eea96eeb0ee71af20bb98cc5317f1a40cba",
+   "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports/section1/section1.html"
+  },
+  "uk_section5": {
+   "bytes": 2570,
+   "sha256": "c47ce47fc7a1ce2551a64c54ab1c60c8b612a3e0651729b78cb45731139de1f2",
+   "url": "https://reports.view-emissions-trading-registry.service.gov.uk/ets-reports/section5/section5.html"
+  }
+ },
+ "ghgrp": {
+  "ca_2023_co2e_total_t": 449608617,
+  "ca_2023_facilities": 638,
+  "ca_2023_facilities_with_sector_emissions": 634,
+  "ca_2023_with_comments": 0,
+  "ca_2023_with_frs_id": 593,
+  "facilities_by_year": {
+   "2010": 6873,
+   "2022": 11160,
+   "2023": 11281,
+   "2024": 0
+  },
+  "fields": [
+   "address1",
+   "address2",
+   "bamm_approved",
+   "bamm_used_desc",
+   "cems_used",
+   "city",
+   "co2_captured",
+   "comments",
+   "county",
+   "county_fips",
+   "eggrt_facility_id",
+   "emission_classification_code",
+   "emitted_co2_supplied",
+   "facility_id",
+   "facility_name",
+   "facility_types",
+   "frs_id",
+   "latitude",
+   "longitude",
+   "naics_code",
+   "parent_company",
+   "process_stationary_cml",
+   "program_name",
+   "program_sys_id",
+   "reported_industry_types",
+   "reported_subparts",
+   "reporting_status",
+   "rr_monitoring_plan",
+   "rr_monitoring_plan_filename",
+   "rr_mrv_plan_url",
+   "state",
+   "state_name",
+   "submission_id",
+   "tribal_land_id",
+   "uu_rd_exempt",
+   "year",
+   "zip"
+  ],
+  "latest_year_with_rows": 2023
+ },
+ "join_ea_penalty_to_uk_registry": {
+  "matched_by_normalised_name": 71,
+  "matched_one_uk_account": 68,
+  "matches": [
+   {
+    "participant": "Imperium Centre Limited",
+    "scheme_year": "2021",
+    "sheet": "UK ETS Installations",
+    "text": "Failure to surrender sufficient allowances in the UK Registry to cover the 2021 reportable emissions by 30 April 2022 contrary to article 27 of the Order.",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "ARL 011 Limited (In Administration)",
+    "scheme_year": "2021",
+    "sheet": "UK ETS Installations",
+    "text": "Failure to surrender sufficient allowances in the UK Registry to cover the 2021 reportable emissions by 30 April 2022 contrary to article 27 of the Order.",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "C"
+    ]
+   },
+   {
+    "participant": "CHINA SOUTHERN AIRLINES COMPANY LIMITED",
+    "scheme_year": "2021",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2021 Scheme Year by the 30 April 2022 deadline, contrary to Article 34(1) of UK ETS Order.",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "DREAMJET (TRADING AS LA COMPAGNIE)",
+    "scheme_year": "2021",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2021 Scheme Year by the 30 April 2022 deadline, contrary to Article 34(1) of UK ETS Order.",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "Jet Stream Aviation LLC",
+    "scheme_year": "2021",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2021 Scheme Year by the 30 April 2022 deadline, contrary to Article 34(1) of UK ETS Order.",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "MYCO 61 LIMITED",
+    "scheme_year": "2021",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2021 Scheme Year by the 30 April 2022 deadline, contrary to Article 34(1) of UK ETS Order.",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "NETFLIX INC",
+    "scheme_year": "2021",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2021 Scheme Year by the 30 April 2022 deadline, contrary to Article 34(1) of UK ETS Order.",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     ""
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "WIND ROSE AVIATION COMPANY LLC",
+    "scheme_year": "2021",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2021 Scheme Year by the 30 April 2022 deadline, contrary to Article 34(1) of UK ETS Order.",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "Aeroitalia Societa' A Responsabilita' Limitata",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "ARTEMIS",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "AUBURN OAK NIGERIA LIMITED",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "Cargologicair Limited",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "CONOCOPHILLIPS COMPANY",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "DREAM AVIATION LTD",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "DSWA 1 LIMITED",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     ""
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "ELITE AERO IRELAND LIMITED (t/a SIX WEST)",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "EXCOLO AVIATION GROUP, LLC",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "FLYBE LIMITED",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "FOCUS.AERO APS",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     ""
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "HK BELLAWINGS JET LIMITED",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "MARITIME INVESTMENT AND SHIPPING COMPANY LIMITED",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "NETFLIX INC.",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "NYXAIR OU",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "S & K BERMUDA LTD",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "TUS AIRWAYS LTD",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "Zeman Flugtechnik und Logistik Munchen GmbH",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "AZERBAIJAN HAVA YOLLARI CJSC",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "BAA JET MANAGEMENT LIMITED",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "BLACK EAGLE HAVACILIK ANONİM ŞİRKETİ",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "CHARLIE AIRLINES LIMITED (DBA CYPRUS AIRWAYS)",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "FALCON WINGS",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "FMG AIR PTY LTD",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "GULLIVAIR LTD",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "IFM TRAVIATION GMBH",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "NOMADIC AVIATION GROUP LLC",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "OMNI AIR INTERNATIONAL, LLC",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "REGOURD AVIATION T/A AMELIA",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "EXCLUDED"
+    ]
+   },
+   {
+    "participant": "SONNIG INTERNATIONAL PRIVATE JET",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "SOUTHERN CROSS INTERNATIONAL B.V.",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "VIESSMANN AVIATION GMBH",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "VOLOTEA SL",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "FLEXJET, LLC",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "A"
+    ]
+   },
+   {
+    "participant": "AEROMANAGEMENT, INC.",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "AIR CARAIBES",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "BAA JET MANAGEMENT LIMITED",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "IFM TRAVIATION GMBH",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "AVIONCO CANADA LTD.",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "BUA DELAWARE INC",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "SUNAIR SA",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "VOLOTEA SL",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "BLUE ISLANDS LTD",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "SONNIG INTERNATIONAL PRIVATE JET",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "HK BELLAWINGS JET LIMITED",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "CHAIR AIRLINES AG",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "DAN AIR S.R.L.",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "NYXAIR OU",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "BLACK EAGLE HAVACILIK ANONİM ŞİRKETİ",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "UNION AVIATION A/S",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "NOMADIC AVIATION GROUP LLC",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "ALLIANCE FLIGHT SUPPORT",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "PLEXUS AVIATION",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "RWG (Repair & Overhauls) Limited",
+    "scheme_year": null,
+    "sheet": "UK ETS Installations",
+    "text": "Ultra-small emitters whose installation’s reportable emissions exceeded 2,499tCO2 in a relevant year",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 2,
+    "uk_status_next_year": [],
+    "uk_status_that_year": []
+   },
+   {
+    "participant": "Sky Limited",
+    "scheme_year": null,
+    "sheet": "UK ETS Installations",
+    "text": "Ultra-small emitters whose installation’s reportable emissions exceeded 2,499tCO2 in a relevant year",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [],
+    "uk_status_that_year": []
+   },
+   {
+    "participant": "Hanson Quarry Products Europe Ltd",
+    "scheme_year": null,
+    "sheet": "UK ETS Installations",
+    "text": "Ultra-small emitters whose installation’s reportable emissions exceeded 2,499tCO2 in a relevant year",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 2,
+    "uk_status_next_year": [],
+    "uk_status_that_year": []
+   },
+   {
+    "participant": "RWG (Repair & Overhauls) Limited",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Installations",
+    "text": "Failure to surrender sufficient allowances in the UK Registry to cover the 2023 reportable emissions by 30 April 2024 contrary to article 27 of the Order.",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 2,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "CANARY WHARF GROUP PLC",
+    "scheme_year": "2021",
+    "sheet": "UK ETS Installations",
+    "text": "Failure to surrender sufficient allowances in the UK Registry to cover the 2021 reportable emissions by 30 April 2022 contrary to article 27 of the Order.",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "VP Flexgen Limited (In Liquidation)",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Installations",
+    "text": "Failure to surrender sufficient allowances in the UK Registry to cover the 2022 reportable emissions by 30 April 2023 contrary to article 27 of the Order.",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "VP Flexgen Limited (In Liquidation)",
+    "scheme_year": "2024",
+    "sheet": "UK ETS Installations",
+    "text": "Failure to surrender sufficient allowances in the UK Registry to cover the 2024 reportable emissions by 30 April 2025 contrary to article 27 of the Order.",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "C"
+    ]
+   },
+   {
+    "participant": "CATREUS AOC LTD",
+    "scheme_year": "2022",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2022 Scheme Year by 30 April 2023 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   },
+   {
+    "participant": "DSWA 1 LIMITED",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "B"
+    ],
+    "uk_status_that_year": [
+     ""
+    ]
+   },
+   {
+    "participant": "CMA CGM AIR CARGO",
+    "scheme_year": "2023",
+    "sheet": "UK ETS Aviaton",
+    "text": "Failure to surrender sufficient allowances for the 2023 Scheme Year by 30 April 2024 contrary to Article 34(1) of The Greenhouse Gas Emissions Trading Scheme Or",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_accounts": 1,
+    "uk_status_next_year": [
+     "A"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ]
+   }
+  ],
+  "surrender_failures_with_registry_status_B_or_C_that_year": 50,
+  "surrender_failures_with_scheme_year": 68,
+  "uk_ets_penalties": 101
+ },
+ "join_ghgrp_to_carb": {
+  "distinct_arb_ids_matched": 241,
+  "ghgrp_ca_2023_facilities": 634,
+  "matched": 251,
+  "matched_emissions_within_10pct": 173,
+  "matched_ghgrp_sector_co2e_zero": 44,
+  "sample": [
+   {
+    "arb_id": "101744",
+    "carb_name": "Midway Peaking, LLC",
+    "carb_total_co2e": 12278,
+    "ghgrp_co2e": 12279,
+    "ghgrp_facility_id": 1000545,
+    "ghgrp_name": "Midway Peaking, LLC",
+    "jaccard": 1.0,
+    "ratio": 1.0,
+    "zip": "93622"
+   },
+   {
+    "arb_id": "100259",
+    "carb_name": "Eco Services - Dominguez",
+    "carb_total_co2e": 35835,
+    "ghgrp_co2e": 35808,
+    "ghgrp_facility_id": 1007539,
+    "ghgrp_name": "ECO SERVICES DOMINGUEZ",
+    "jaccard": 1.0,
+    "ratio": 0.999,
+    "zip": "90810"
+   },
+   {
+    "arb_id": "104917",
+    "carb_name": "Air Products West Coast Hydrogen LLC - Torrance ",
+    "carb_total_co2e": 886106,
+    "ghgrp_co2e": 881224,
+    "ghgrp_facility_id": 1014612,
+    "ghgrp_name": "Air Products West Coast Hydrogen LLC - Torrance",
+    "jaccard": 1.0,
+    "ratio": 0.994,
+    "zip": "90504"
+   },
+   {
+    "arb_id": "101355",
+    "carb_name": "E.F. Oxnard LLC",
+    "carb_total_co2e": 3026,
+    "ghgrp_co2e": 3043,
+    "ghgrp_facility_id": 1005565,
+    "ghgrp_name": "EF Oxnard LLC",
+    "jaccard": 0.5,
+    "ratio": 1.006,
+    "zip": "93030"
+   },
+   {
+    "arb_id": "104229",
+    "carb_name": "Idemitsu Apollo Corporation",
+    "carb_total_co2e": 1501011,
+    "ghgrp_co2e": 0,
+    "ghgrp_facility_id": 1012025,
+    "ghgrp_name": "IDEMITSU APOLLO CORP",
+    "jaccard": 1.0,
+    "ratio": 0.0,
+    "zip": "95811"
+   },
+   {
+    "arb_id": "100913",
+    "carb_name": "Phillips 66 Company - Los Angeles Refinery - Carson Plant",
+    "carb_total_co2e": 954863,
+    "ghgrp_co2e": 20245328,
+    "ghgrp_facility_id": 1001964,
+    "ghgrp_name": "Phillips 66 Los Angeles Refinery - Carson Plant",
+    "jaccard": 1.0,
+    "ratio": 21.202,
+    "zip": "90745"
+   },
+   {
+    "arb_id": "100207",
+    "carb_name": "Loma Linda University",
+    "carb_total_co2e": 49176,
+    "ghgrp_co2e": 49210,
+    "ghgrp_facility_id": 1001886,
+    "ghgrp_name": "Loma Linda University",
+    "jaccard": 1.0,
+    "ratio": 1.001,
+    "zip": "92354"
+   },
+   {
+    "arb_id": "104667",
+    "carb_name": "Pio Pico Energy Center",
+    "carb_total_co2e": 52926,
+    "ghgrp_co2e": 52926,
+    "ghgrp_facility_id": 1012414,
+    "ghgrp_name": "Pio Pico Energy Center",
+    "jaccard": 1.0,
+    "ratio": 1.0,
+    "zip": "92154"
+   },
+   {
+    "arb_id": "3038",
+    "carb_name": "Imperial Irrigation District (IID) - EPE",
+    "carb_total_co2e": 554910,
+    "ghgrp_co2e": 0,
+    "ghgrp_facility_id": 1010231,
+    "ghgrp_name": "Imperial Irrigation District (SF6)",
+    "jaccard": 0.5,
+    "ratio": 0.0,
+    "zip": "92251"
+   },
+   {
+    "arb_id": "104079",
+    "carb_name": "El Cajon Energy, LLC",
+    "carb_total_co2e": 4664,
+    "ghgrp_co2e": 0,
+    "ghgrp_facility_id": 1000560,
+    "ghgrp_name": "El Cajon Energy Center",
+    "jaccard": 0.75,
+    "ratio": 0.0,
+    "zip": "92020"
+   },
+   {
+    "arb_id": "101478",
+    "carb_name": "High Desert Power Project, LLC",
+    "carb_total_co2e": 1585390,
+    "ghgrp_co2e": 1585414,
+    "ghgrp_facility_id": 1000070,
+    "ghgrp_name": "High Desert Power Project",
+    "jaccard": 1.0,
+    "ratio": 1.0,
+    "zip": "92394"
+   },
+   {
+    "arb_id": "100383",
+    "carb_name": "Calpine - Goose Haven Energy Center, Peaker",
+    "carb_total_co2e": 8829,
+    "ghgrp_co2e": 0,
+    "ghgrp_facility_id": 1000082,
+    "ghgrp_name": "Goose Haven Energy Center",
+    "jaccard": 0.67,
+    "ratio": 0.0,
+    "zip": "94585"
+   },
+   {
+    "arb_id": "101017",
+    "carb_name": "Air Products & Chemicals, Inc., Martinez",
+    "carb_total_co2e": 34800,
+    "ghgrp_co2e": 34812,
+    "ghgrp_facility_id": 1002122,
+    "ghgrp_name": "AIR PRODUCTS & CHEMICALS, INC, Tesoro Martinez",
+    "jaccard": 0.8,
+    "ratio": 1.0,
+    "zip": "94553"
+   },
+   {
+    "arb_id": "101433",
+    "carb_name": "Algonquin Power Sanger, LLC",
+    "carb_total_co2e": 7899,
+    "ghgrp_co2e": 8237,
+    "ghgrp_facility_id": 1005044,
+    "ghgrp_name": "Algonquin Power Sanger, LLC",
+    "jaccard": 1.0,
+    "ratio": 1.043,
+    "zip": "93657"
+   },
+   {
+    "arb_id": "101364",
+    "carb_name": "Henrietta Peaker Plant",
+    "carb_total_co2e": 2048,
+    "ghgrp_co2e": 2048,
+    "ghgrp_facility_id": 1000283,
+    "ghgrp_name": "Henrietta Peaker Plant",
+    "jaccard": 1.0,
+    "ratio": 1.0,
+    "zip": "93245"
+   },
+   {
+    "arb_id": "100194",
+    "carb_name": "AES Huntington Beach, LLC",
+    "carb_total_co2e": 1237512,
+    "ghgrp_co2e": 1275616,
+    "ghgrp_facility_id": 1001447,
+    "ghgrp_name": "AES Huntington Beach",
+    "jaccard": 1.0,
+    "ratio": 1.031,
+    "zip": "92646"
+   },
+   {
+    "arb_id": "101343",
+    "carb_name": "Wildflower Energy, LP - Indigo Generation, LLC",
+    "carb_total_co2e": 15513,
+    "ghgrp_co2e": 15513,
+    "ghgrp_facility_id": 1000128,
+    "ghgrp_name": "Indigo Generation Facility",
+    "jaccard": 0.5,
+    "ratio": 1.0,
+    "zip": "92258"
+   },
+   {
+    "arb_id": "101029",
+    "carb_name": "CalPortland Company, Mojave Plant",
+    "carb_total_co2e": 991653,
+    "ghgrp_co2e": 991489,
+    "ghgrp_facility_id": 1006842,
+    "ghgrp_name": "CalPortland Company Mojave Plant",
+    "jaccard": 1.0,
+    "ratio": 1.0,
+    "zip": "93501"
+   },
+   {
+    "arb_id": "104082",
+    "carb_name": "Southern California Gas Co - Distribution",
+    "carb_total_co2e": 1626157,
+    "ghgrp_co2e": 5301,
+    "ghgrp_facility_id": 1012752,
+    "ghgrp_name": "Southern California Gas Co Transmission",
+    "jaccard": 0.6,
+    "ratio": 0.003,
+    "zip": "90013"
+   },
+   {
+    "arb_id": "104455",
+    "carb_name": "DTE Stockton, LLC",
+    "carb_total_co2e": 475836,
+    "ghgrp_co2e": 0,
+    "ghgrp_facility_id": 1007265,
+    "ghgrp_name": "DTE Stockton",
+    "jaccard": 1.0,
+    "ratio": 0.0,
+    "zip": "95203"
+   }
+  ],
+  "with_a_carb_row_in_same_zip": 531
+ },
+ "join_uk_permit_to_eutl": {
+  "eutl_gb_xi_permits": 1845,
+  "matched": 545,
+  "matched_names_share_a_token": 540,
+  "matched_with_one_eutl_row": 545,
+  "sample": [
+   {
+    "eutl_2020": 7213.0,
+    "eutl_installation": "BYK Additives Limited",
+    "eutl_installation_identifier": "246",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-11581",
+    "uk_2021": "6914",
+    "uk_first_year": "2021",
+    "uk_installation": "BYK Additives Limited"
+   },
+   {
+    "eutl_2020": 14793.0,
+    "eutl_installation": "Southampton Geothermal Heating Company",
+    "eutl_installation_identifier": "272",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-11598",
+    "uk_2021": "15720",
+    "uk_first_year": "2021",
+    "uk_installation": "Southampton Geothermal Heating Company"
+   },
+   {
+    "eutl_2020": 22961.0,
+    "eutl_installation": "Greenergy Biodiesel Processing Plant",
+    "eutl_installation_identifier": "758",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-13273",
+    "uk_2021": "23683",
+    "uk_first_year": "2021",
+    "uk_installation": "Greenergy Biodiesel Processing Plant"
+   },
+   {
+    "eutl_2020": 12065.0,
+    "eutl_installation": "Ford Dunton Technical Centre",
+    "eutl_installation_identifier": "703",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-13702",
+    "uk_2021": "14522",
+    "uk_first_year": "2021",
+    "uk_installation": "Ford Dunton Technical Centre"
+   },
+   {
+    "eutl_2020": 53243.0,
+    "eutl_installation": "Jacobs Douwe Egberts - UK Coffee",
+    "eutl_installation_identifier": "804",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-13303",
+    "uk_2021": "48198",
+    "uk_first_year": "2021",
+    "uk_installation": "Jacobs Douwe Egberts - UK Coffee"
+   },
+   {
+    "eutl_2020": 228008.0,
+    "eutl_installation": "Teesside Hydrogen Plant",
+    "eutl_installation_identifier": "201961",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-12594",
+    "uk_2021": "222339",
+    "uk_first_year": "2021",
+    "uk_installation": "Teesside Hydrogen Plant"
+   },
+   {
+    "eutl_2020": 7212.0,
+    "eutl_installation": "Warrington Power Station",
+    "eutl_installation_identifier": "210466",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-13560",
+    "uk_2021": "9786",
+    "uk_first_year": "2021",
+    "uk_installation": "Warrington Power Station"
+   },
+   {
+    "eutl_2020": 8882.0,
+    "eutl_installation": "Boulby Mine",
+    "eutl_installation_identifier": "84",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-11399",
+    "uk_2021": "9081",
+    "uk_first_year": "2021",
+    "uk_installation": "Boulby Mine"
+   },
+   {
+    "eutl_2020": 31076.0,
+    "eutl_installation": "ULEC Ashton Street Energy Centre",
+    "eutl_installation_identifier": "563",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-11850",
+    "uk_2021": "34623",
+    "uk_first_year": "2021",
+    "uk_installation": "ULEC Ashton Street Energy Centre"
+   },
+   {
+    "eutl_2020": 27420.0,
+    "eutl_installation": "Sofidel UK Limited",
+    "eutl_installation_identifier": "850",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-11409",
+    "uk_2021": "26636",
+    "uk_first_year": "2021",
+    "uk_installation": "Sofidel UK Limited"
+   },
+   {
+    "eutl_2020": 3006.0,
+    "eutl_installation": "Agecroft Asphalt",
+    "eutl_installation_identifier": "208464",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-13385",
+    "uk_2021": "2713",
+    "uk_first_year": "2021",
+    "uk_installation": "Agecroft Asphalt"
+   },
+   {
+    "eutl_2020": 15999.0,
+    "eutl_installation": "Broomfleet Works",
+    "eutl_installation_identifier": "205516",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-12651",
+    "uk_2021": "23908",
+    "uk_first_year": "2021",
+    "uk_installation": "Broomfleet Works"
+   },
+   {
+    "eutl_2020": 23328.0,
+    "eutl_installation": "Etex Building Performance Ltd- Ferrybridge",
+    "eutl_installation_identifier": "943",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-11924",
+    "uk_2021": "25346",
+    "uk_first_year": "2021",
+    "uk_installation": "ETEX Building Performance Limited – Ferrybridge"
+   },
+   {
+    "eutl_2020": 2210.0,
+    "eutl_installation": "Tullos Test Facility",
+    "eutl_installation_identifier": "209402",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-S-IN-13507",
+    "uk_2021": "2026",
+    "uk_first_year": "2021",
+    "uk_installation": "Tullos Test Facility"
+   },
+   {
+    "eutl_2020": 9689.0,
+    "eutl_installation": "Egger (UK) Limited",
+    "eutl_installation_identifier": "205861",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-12731",
+    "uk_2021": "15505",
+    "uk_first_year": "2021",
+    "uk_installation": "Egger (UK)  Limited"
+   },
+   {
+    "eutl_2020": 18567.0,
+    "eutl_installation": "Corby Tubeworks",
+    "eutl_installation_identifier": "204985",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-12604",
+    "uk_2021": "18848",
+    "uk_first_year": "2021",
+    "uk_installation": "Corby Tubeworks"
+   },
+   {
+    "eutl_2020": 26635.0,
+    "eutl_installation": "Prinovis Liverpool Ltd.",
+    "eutl_installation_identifier": "779",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-11883",
+    "uk_2021": "22922",
+    "uk_first_year": "2021",
+    "uk_installation": "Prinovis Liverpool"
+   },
+   {
+    "eutl_2020": 447678.0,
+    "eutl_installation": "Padeswood Works",
+    "eutl_installation_identifier": "673",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-W-IN-11397",
+    "uk_2021": "534888",
+    "uk_first_year": "2021",
+    "uk_installation": "Padeswood Works"
+   },
+   {
+    "eutl_2020": 39438.0,
+    "eutl_installation": "Solvay Interox Limited",
+    "eutl_installation_identifier": "1022",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-11532",
+    "uk_2021": "50542",
+    "uk_first_year": "2021",
+    "uk_installation": "Solvay Interox Limited"
+   },
+   {
+    "eutl_2020": 18500.0,
+    "eutl_installation": "Bardon Hill",
+    "eutl_installation_identifier": "206084",
+    "eutl_last_emissions_year": "2020",
+    "eutl_registry": "GB",
+    "permit": "UK-E-IN-12700",
+    "uk_2021": "17811",
+    "uk_first_year": "2021",
+    "uk_installation": "Bardon Hill"
+   }
+  ],
+  "uk_installation_id_equal_to_eutl_gb_installation_identifier": 0,
+  "uk_installation_permits": 779,
+  "uk_with_eutl_2020_verified_emissions": 532
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 54,
+  "made_this_run": 1,
+  "source_bodies": 54
+ },
+ "round": "2026-12-20",
+ "status": {
+  "rggi_coats_index": 403,
+  "swiss_registry_public_links": [
+   "/crweb/public/auction/dates.action",
+   "/crweb/public/faq.action"
+  ]
+ },
+ "terms": {
+  "carb": {
+   "bytes": 83748,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "In order to use any information on this website not owned or created by the CARB, you must seek permission directly from the owning (or holding) sources.": true
+   },
+   "url": "https://ww2.arb.ca.gov/privacy-conditions-use"
+  },
+  "cer": {
+   "bytes": 153727,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You can use most of the content on our website under the Creative Commons Attribution 4.0 international license unless it's marked otherwise.": true
+   },
+   "url": "https://cer.gov.au/about-us/our-policies/copyright"
+  },
+  "ea_package_notes": {
+   "access_constraints": "[\"There are no public access constraints to this data. Use of this data is subject to the licence identified.\", \"There are no public access constraints to this data. Use of this data is subject to the licence identified.\"]",
+   "attribution_in_notes": "Attribution statement: © Environment Agency copyright and/or database right 2017. All rights reserved.",
+   "licence": "[\"Open Government Licence\"]",
+   "url": "https://ckan.publishing.service.gov.uk/api/action/package_show?id=climate-change-civil-penalties"
+  },
+  "ec_legal_notice": {
+   "bytes": 154881,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence . This means that reuse is allowed, provided appropriate credit is given and changes are indicated.": true
+   },
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "ogl_canada": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "uk_registry": {
+   "bytes": 20387,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All content is available under the Open Government Licence v3.0 , except where otherwise stated": true
+   },
+   "url": "https://view-emissions-trading-registry.service.gov.uk/"
+  },
+  "usa_gov": {
+   "bytes": 42242,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "uk_compliance_report": {
+  "aircraft_operators_aoha": 636,
+  "by_regulator": [
+   [
+    "EA",
+    1174
+   ],
+   [
+    "OPRED",
+    85
+   ],
+   [
+    "SEPA",
+    83
+   ],
+   [
+    "NRW",
+    61
+   ],
+   [
+    "DAERA",
+    12
+   ]
+  ],
+  "columns": [
+   "Regulator",
+   "Account Holder Name",
+   "Account type",
+   "Account status",
+   "Operator ID",
+   "Permit ID or Monitoring plan ID",
+   "Installation name",
+   "First Year of Operation",
+   "Last Year of Operation",
+   "Recorded emissions 2021",
+   "Recorded emissions 2022",
+   "Recorded emissions 2023",
+   "Recorded emissions 2024",
+   "Recorded emissions 2025",
+   "Recorded emissions 2026",
+   "Cumulative emissions",
+   "Cumulative surrenders",
+   "Static surrender status 2021",
+   "Static surrender status 2022",
+   "Static surrender status 2023",
+   "Static surrender status 2024",
+   "Static surrender status 2025",
+   "NACE",
+   "NACE Description"
+  ],
+  "file": "/ets-reports/section5/UK_ETS_Compliance_Report_Emissions_&_Surrenders_2026.xlsx",
+  "installations_oha": 779,
+  "permit_pattern_UK_x_IN": 694,
+  "recorded_emissions_2025_total_t": 79716174,
+  "rows": 1415,
+  "surrender_status_2025": [
+   [
+    "A",
+    1233
+   ],
+   [
+    "",
+    88
+   ],
+   [
+    "EXCLUDED",
+    40
+   ],
+   [
+    "B",
+    35
+   ],
+   [
+    "NOT_APPLICABLE",
+    16
+   ],
+   [
+    "C",
+    3
+   ]
+  ],
+  "with_recorded_emissions_2025": 1057
+ },
+ "uk_oha_allocations_2025": {
+  "allocation_entitlement_2025_total": 24800897,
+  "columns": [
+   "Account Holder Name",
+   "Installation ID",
+   "Installation Name",
+   "Permit ID",
+   "Account Status",
+   "Regulated activity",
+   "First Year of Operation",
+   "Regulator",
+   "Allocation Entitlement_2025",
+   "Allocation Delivered_2025",
+   "Reported available to sell 1-99 UKAs",
+   "Reported available to sell 100-999 UKAs",
+   "Reported available to sell 1000+ UKAs",
+   "(sales contact e-mail and phone columns: counted only)"
+  ],
+  "file": "/ets-reports/section1/uk_ets_Standard_Report_OHA_Participants_Allocations_2025_20261220010000000.xlsx",
+  "installation_ids_in_compliance_report": 779,
+  "rows": 784,
+  "with_allocation_gt0": 415,
+  "with_sales_contact_email": 1
+ }
+}

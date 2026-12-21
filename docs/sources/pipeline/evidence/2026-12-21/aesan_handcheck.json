@@ -1,0 +1,592 @@
+{
+ "method": "Held-out deterministic sample: the 194 alerts of aesan_assess.json are sorted by (listing date, url) and positions floor(i*194/20) (i=0..19) are read by hand against the page after the extractor was frozen (aesan_assess.py SHA-256 recorded below). The other 174 pages were the development set used to write and tune the rules; the 20 held-out pages were not opened before the freeze (their titles were visible in the listing). A field is correct when the extracted value equals what the page states, including an empty value where the page states nothing; an empty value where the page states one counts as wrong. brands/products: every stated brand/product name returned and nothing else; lots: every stated lot or lot-scope statement returned; dates: every best-before/use-by date stated returned with the right type; gtins: every labelled barcode returned with a valid check digit; origin_countries: the 'procedente de' country; hazard_class: the class of the stated hazard; hazard_agents: the stated agents and nothing else; distribution: the named comunidades autónomas, or the national flag when the page says national distribution.",
+ "extractor": "docs/sources/pipeline/evidence/2026-12-21/aesan_assess.py",
+ "extractor_sha256": "911247d8a25a96b485ddc317395a36cb8cd3c0fb93d2f34fb7295c0aafc24778",
+ "checked_alerts": 20,
+ "per_field": {
+  "sciri_ref": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 20,
+   "non_null_correct": 20
+  },
+  "alert_date": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 20,
+   "non_null_correct": 20
+  },
+  "alert_type": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 20,
+   "non_null_correct": 20
+  },
+  "notice_kind": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 20,
+   "non_null_correct": 20
+  },
+  "brands": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 18,
+   "non_null_correct": 18
+  },
+  "products": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 20,
+   "non_null_correct": 20
+  },
+  "lots": {
+   "correct": 18,
+   "checked": 20,
+   "non_null": 16,
+   "non_null_correct": 15
+  },
+  "dates": {
+   "correct": 17,
+   "checked": 20,
+   "non_null": 13,
+   "non_null_correct": 12
+  },
+  "gtins": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 2,
+   "non_null_correct": 2
+  },
+  "origin_countries": {
+   "correct": 20,
+   "checked": 20,
+   "non_null": 20,
+   "non_null_correct": 20
+  },
+  "hazard_class": {
+   "correct": 19,
+   "checked": 20,
+   "non_null": 20,
+   "non_null_correct": 19
+  },
+  "hazard_agents": {
+   "correct": 18,
+   "checked": 20,
+   "non_null": 20,
+   "non_null_correct": 18
+  },
+  "distribution": {
+   "correct": 18,
+   "checked": 20,
+   "non_null": 11,
+   "non_null_correct": 10
+  }
+ },
+ "alerts": [
+  {
+   "position": 0,
+   "path": "pages/2024_94.html",
+   "url": "https://www.aesan.gob.es/alertas/2024_94",
+   "date": "2025-01-02",
+   "sciri_ref": "ES2025/002",
+   "title": "Alerta por presencia de Delta-9-tetrahidrocannabinol en aceite de semillas de cáñamo procedente de Estados Unidos (Ref. ES2025/002)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {},
+   "note": "distribution is e-commerce only ('a través de comercio electrónico'); no region stated, empty is correct"
+  },
+  {
+   "position": 9,
+   "path": "pages/2025_09.html",
+   "url": "https://www.aesan.gob.es/alertas/2025_09",
+   "date": "2025-02-21",
+   "sciri_ref": "ES2025/108",
+   "title": "Advertencia por presencia de gluten: Trazas de gluten en chocolatinas etiquetadas sin gluten procedentes de España (Ref ES2025/108)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": false,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": false
+   },
+   "errors": {
+    "dates": "lots are written as 'Lote: 2352 / 30/06/2025' lines under an empty 'Números de lote y fechas de consumo preferente:' label; the best-before dates are inside 'Lote:' values whose label does not name the date type, so no date is returned (4 stated)",
+    "distribution": "page says 'la distribución ha sido en todas las comunidades autónomas'; the national rule lacks 'todas las comunidades autónomas', so distribution_national is false and no region is returned"
+   }
+  },
+  {
+   "position": 19,
+   "path": "pages/2025_17.html",
+   "url": "https://www.aesan.gob.es/alertas/2025_17",
+   "date": "2025-04-08",
+   "sciri_ref": "ES2025/191",
+   "title": "Advertencia para personas con alergia al apio y/o a la mostaza: presencia de apio y mostaza no declarados en sandwich de bacon y huevo congelado procedente de España. (Ref. ES2025/191)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": false,
+    "dates": false,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": false,
+    "distribution": true
+   },
+   "errors": {
+    "lots": "the empty-value lot label takes at most 6 continuation lines; the 7th lot (5346, 30.11.2025) is dropped",
+    "dates": "same 6-line limit drops the 7th best-before date (2025-11-30)",
+    "hazard_agents": "'egg' is matched from the product name 'sandwich de bacon y huevo' in the title; the undeclared allergens are celery and mustard only"
+   }
+  },
+  {
+   "position": 29,
+   "path": "pages/2025_27.html",
+   "url": "https://www.aesan.gob.es/alertas/2025_27",
+   "date": "2025-06-06",
+   "sciri_ref": "ES2025/312",
+   "title": "Alerta por presencia de alcaloides tropánicos en harina sin gluten procedente de Italia (Ref. ES2025/312)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": false,
+    "hazard_agents": false,
+    "distribution": false
+   },
+   "errors": {
+    "hazard_class": "title 'harina sin gluten' triggers the allergen rule; the hazard is tropane alkaloids (chemical_or_toxin)",
+    "hazard_agents": "returns ['gluten'] instead of tropane alkaloids",
+    "distribution": "'Comunidad valenciana' (lower-case v) is not matched; the other 9 regions are correct"
+   }
+  },
+  {
+   "position": 38,
+   "path": "pages/2025_35.html",
+   "url": "https://www.aesan.gob.es/alertas/2025_35",
+   "date": "2025-07-09",
+   "sciri_ref": "ES2025/392",
+   "title": "Advertencia para personas con alergia o intolerancia al huevo y/o a los componentes de la leche: presencia de huevo y leche no incluidos en etiquetado en pasteles procedentes de China (Ref.ES2025/392)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {},
+   "note": "lots value is the verbatim 'todos en los que no figure el etiquetado...' scope statement, as the page states"
+  },
+  {
+   "position": 48,
+   "path": "pages/2025_44.html",
+   "url": "https://www.aesan.gob.es/alertas/2025_44",
+   "date": "2025-08-25",
+   "sciri_ref": "ES2025/507",
+   "title": "Alerta por posible presencia de partículas metálicas en galletas procedentes de España. (Ref. ES2025/507)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {},
+   "note": "GTIN 7622201639815 from 'Código de barras', check digit valid"
+  },
+  {
+   "position": 58,
+   "path": "pages/2025_54.html",
+   "url": "https://www.aesan.gob.es/alertas/2025_54",
+   "date": "2025-10-27",
+   "sciri_ref": "ES2025/627",
+   "title": "Advertencia para personas con intolerancia a los sulfitos: presencia de sulfitos en endulzante de origen natural procedente de Indonesia (Ref. ES2025/627)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 67,
+   "path": "pages/2025_58.html",
+   "url": "https://www.aesan.gob.es/alertas/2025_58",
+   "date": "2025-11-14",
+   "sciri_ref": "ES2025/664",
+   "title": "Advertencia para personas con alergia a las proteínas de la leche: presencia de proteínas de la leche en pastelitos rellenos de crema procedentes de España (Ref. ES2025/664)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 77,
+   "path": "pages/2025_63.html",
+   "url": "https://www.aesan.gob.es/alertas/2025_63",
+   "date": "2025-12-03",
+   "sciri_ref": "ES2025/699",
+   "title": "Advertencia para personas con alergia y/o intolerancia a los componentes de la leche, a la soja, a las avellanas y a otros frutos de cáscara, al huevo, al trigo y al gluten: Ausencia de etiquetado en castellano en calendario de adviento de chocolate procedente de España (Ref. ES2025/699)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {},
+   "note": "GTIN 7622202013584 from 'Código de barras', check digit valid"
+  },
+  {
+   "position": 87,
+   "path": "pages/2026_04.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_04",
+   "date": "2026-01-24",
+   "sciri_ref": "ES2026/043",
+   "title": "Alerta por posible presencia de cereulida en fórmula infantil procedente de Irlanda (Ref ES2026/043)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {},
+   "note": "no lot and no distribution sentence on the page; empty values are correct"
+  },
+  {
+   "position": 97,
+   "path": "pages/2026_13.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_13",
+   "date": "2026-02-23",
+   "sciri_ref": "ES2026/089",
+   "title": "Alerta por posible presencia de cuerpos extraños (astillas de madera) en queso rallado procedente de España (Ref. ES2026/089)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {},
+   "note": "three brands share one product name 'Queso rallado gouda' twice; products de-duplicated, correct"
+  },
+  {
+   "position": 106,
+   "path": "pages/2026_20.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_20",
+   "date": "2026-03-23",
+   "sciri_ref": "ES2026/147",
+   "title": "Alerta por presencia de sildenafilo en complemento alimenticio procedente de Tailandia. (Ref. ES2026/147)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {},
+   "note": "supplement: product 'Royal Honey' from the prose rule; no separate brand stated, empty brand is correct"
+  },
+  {
+   "position": 116,
+   "path": "pages/2026_29.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_29",
+   "date": "2026-04-10",
+   "sciri_ref": "ES2026/198",
+   "title": "Alerta por presencia de sildenafilo en complemento alimenticio procedente de Colombia. (Ref. ES2026/198)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {},
+   "note": "supplement: product 'Bichota' from the prose rule; no brand or lot stated"
+  },
+  {
+   "position": 126,
+   "path": "pages/2026_38.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_38",
+   "date": "2026-05-12",
+   "sciri_ref": "ES2026/271",
+   "title": "Alerta por presencia de Listeria monocytogenes en queso fresco de vaca procedente de España (Ref. ES2026/271)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": false,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {
+    "lots": "continuation lines '011056 , fecha de caducidad: 31/05/26' contain a colon, so they are read as labels and the empty 'Números de lote:' label gets no value; lots 011056 and 021046 are missed (their use-by dates are returned)"
+   }
+  },
+  {
+   "position": 135,
+   "path": "pages/2026_41.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_41",
+   "date": "2026-05-29",
+   "sciri_ref": "ES2026/312",
+   "title": "Advertencia para personas con alergia a la soja o a los cacahuetes: Presencia de soja y cacahuetes en barritas proteicas procedentes de Países Bajos (Ref. ES2026/312)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 145,
+   "path": "pages/2026_48.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_48",
+   "date": "2026-06-15",
+   "sciri_ref": "ES2026/350",
+   "title": "Alerta por presencia de Listeria monocytogenes en bloc de foie gras de pato procedente de Bulgaria (Ref. ES2026/350)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 155,
+   "path": "pages/2026_53.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_53",
+   "date": "2026-07-03",
+   "sciri_ref": "ES2026/406",
+   "title": "Alerta por presencia de Listeria monocytogenes en bacalao en aceite de girasol procedente de España (Ref. ES2026/406)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": false,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {
+    "dates": "use-by stated as 'caducidades comprendidas entre el 10 y el 30 de julio' without a year; the date rule needs a year, so nothing is returned"
+   }
+  },
+  {
+   "position": 164,
+   "path": "pages/2026_63.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_63",
+   "date": "2026-08-17",
+   "sciri_ref": "ES2026/478",
+   "title": "Advertencia para personas con a alergia a la mostaza: Presencia de mostaza no declarada en pasta alimenticia “cabello de ángel” procedente de Marruecos (Ref.ES2026/478)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 174,
+   "path": "pages/2026_73.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_73",
+   "date": "2026-10-23",
+   "sciri_ref": "ES2026/621",
+   "title": "Alerta por presencia de cuerpos extraños (fragmentos de vidrio) en Salsa Ricotta procedente de Italia. (Ref. ES2026/621)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {}
+  },
+  {
+   "position": 184,
+   "path": "pages/2026_84.html",
+   "url": "https://www.aesan.gob.es/alertas/2026_84",
+   "date": "2026-11-20",
+   "sciri_ref": "ES2026/710",
+   "title": "Advertencia para personas con alergia a la soja y/o el cachuete e intolerancia a los sulfitos: Presencia de soja, cacahuete y/o sulfitos en helados procedentes de España (Ref.ES2026/710)",
+   "correct": {
+    "sciri_ref": true,
+    "alert_date": true,
+    "alert_type": true,
+    "notice_kind": true,
+    "brands": true,
+    "products": true,
+    "lots": true,
+    "dates": true,
+    "gtins": true,
+    "origin_countries": true,
+    "hazard_class": true,
+    "hazard_agents": true,
+    "distribution": true
+   },
+   "errors": {},
+   "note": "lots values are verbatim 'todos en los que no figure ...' statements; milk not extracted because the title names soy, peanut and sulphites only (correct)"
+  }
+ ]
+}

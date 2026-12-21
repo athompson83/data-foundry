@@ -1,0 +1,639 @@
+{
+ "dataset": "environmental-impact-assessments",
+ "date": "2026-12-13",
+ "method": "Read each paired record (FR weekly-notice entry vs EPA e-NEPA export row; EPA EIS row vs CEAA 1992 screening row including its description and decision text) and judged same record/project or not.",
+ "eis_no_to_ceq_number": {
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "eis_no": "20040398",
+    "notice_date": "2004-09-03",
+    "fr_entry": {
+     "doc_type": "Final Supplement",
+     "agency": "EPA",
+     "state": "MS",
+     "title": "Eastern Gulf of Mexico Offshore Oil and Gas Extraction, Updated Information on Issuance of New National Pollutant Discharge Elimination System General Permit and the Ocean Discharge Criteria Evaluation, MS, AL and FL"
+    },
+    "epa_row": {
+     "document": "Final Supplement",
+     "lead_agency": "Environmental Protection Agency",
+     "state": "MS - AL",
+     "title": "Eastern Gulf of Mexico Offshore Oil and Gas Extraction  Updated Information Issuance of National Pollutant Discharge Elimination System General Permit and the Ocean Discharge Criteria Evaluation  MS  AL  and FL",
+     "fr_date": "2004-08-27"
+    },
+    "verdict": "same record",
+    "note": "EPA FR date 2004-08-27 vs notice 2004-09-03; the 2004-09-03 entry is in the amended-notice block; same Eastern Gulf of Mexico record, EPA state 'MS - AL'."
+   },
+   {
+    "eis_no": "20000292",
+    "notice_date": "2000-08-25",
+    "fr_entry": {
+     "doc_type": "FINAL EIS",
+     "agency": "GSA",
+     "state": "MA",
+     "title": "U.S. Courthouse Springfield, Construction, Hampden County, MA"
+    },
+    "epa_row": {
+     "document": "Final",
+     "lead_agency": "General Services Administration",
+     "state": "MA",
+     "title": "U. S. Courthouse Springfield  Construction  Hampden County  MA",
+     "fr_date": "2000-08-25"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20150088",
+    "notice_date": "2015-08-24",
+    "fr_entry": {
+     "doc_type": "Draft",
+     "agency": "USMC",
+     "state": "",
+     "title": null
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "United States Marine Corps",
+     "state": "Other",
+     "title": "Commonwealth of the Northern Mariana Islands (CJMT) Joint Military Training",
+     "fr_date": "2015-04-03"
+    },
+    "verdict": "same record",
+    "note": "FR entry is in the amended-notice block of 2015-08-24 (comment period extension); EPA FR date 2015-04-03 is the original filing; title, agency USMC and state Other agree; parser missed title and state (state 'Other')."
+   },
+   {
+    "eis_no": "20060402",
+    "notice_date": "2006-10-06",
+    "fr_entry": {
+     "doc_type": "Draft EIS",
+     "agency": "NOA",
+     "state": "CA",
+     "title": "Cordell Bank, Gulf of the Farallones and Monterey Bay National Marine Sanctuaries, Proposes a Series of Regulatory Changes, Offshore of Northern/Central, CA"
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "National Oceanic and Atmospheric Administration",
+     "state": "CA",
+     "title": "Cordell Bank  Gulf of the Farallones and Monterey Bay National Marine Sanctuaries  Proposes a Series of Regulatory Changes  Offshore of Northern/Central  CA",
+     "fr_date": "2006-10-06"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20150233",
+    "notice_date": "2015-08-24",
+    "fr_entry": {
+     "doc_type": "Final",
+     "agency": "FERC",
+     "state": "LA",
+     "title": "Lake Charles Liquefaction Project"
+    },
+    "epa_row": {
+     "document": "Final",
+     "lead_agency": "Federal Energy Regulatory Commission",
+     "state": "LA",
+     "title": "Lake Charles Liquefaction Project",
+     "fr_date": "2015-08-21"
+    },
+    "verdict": "same record",
+    "note": "Notice 2015-08-24 amended block; EPA FR date 2015-08-21; same Lake Charles Liquefaction Project."
+   },
+   {
+    "eis_no": "20040414",
+    "notice_date": "2004-09-03",
+    "fr_entry": {
+     "doc_type": "Draft EIS",
+     "agency": "BPA",
+     "state": "WA",
+     "title": "Salmon Creek Project, Water Flow Restoration and Streambed Rehabilitation, Providing Passage for Summer Steelhead and Spring Chinook, Funding, Okanogan County, WA"
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "Department of Energy",
+     "state": "WA",
+     "title": "Salmon Creek Project  Water Flow Restoration and Streambed Rehabilitation Providing Passage for Summer Steelhead and Spring  Chinook  Funding  Okanogan County  WA",
+     "fr_date": "2004-09-03"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20020424",
+    "notice_date": "2002-10-18",
+    "fr_entry": {
+     "doc_type": "Final Supplement",
+     "agency": "FRC",
+     "state": "WA",
+     "title": "Rocky Creek Hydroelectric Project, (FERC No. 10311-002) Construction and Operation of a 8.3 megawatt (Mw) Project, Application for License, Rocky Creek, Skagit County, WA"
+    },
+    "epa_row": {
+     "document": "Second Final Supplemental",
+     "lead_agency": "Federal Energy Regulatory Commission",
+     "state": "WA",
+     "title": "Rocky Creek Hydroelectric Project  (FERC No. 10311-002) Construction and Operation of a 8.3-megawatt (Mw) Project  Application for License  Rocky Creek  Skagit County  WA",
+     "fr_date": "2002-10-18"
+    },
+    "verdict": "same record",
+    "note": "FR says 'Final Supplement', EPA says 'Second Final Supplemental'; same Rocky Creek Hydroelectric Project (FERC No. 10311-002) record."
+   },
+   {
+    "eis_no": "20010367",
+    "notice_date": "2001-10-05",
+    "fr_entry": {
+     "doc_type": "Draft EIS",
+     "agency": "BIA",
+     "state": "CA",
+     "title": "Truckee River Water Quality Settlement Agreement-Federal Water Right Acquisition, Implementation, Truckee River, Placer County, CA and Washoe, Storey and Lyon Counties, NV"
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "Bureau of Indian Affairs",
+     "state": "CA",
+     "title": "Truckee River Water Quality Settlement Agreement - Federal Water Right Acquisition  Implementation  Truckee River  Placer County  CA and Washoe  Storey and Lyon Counties  NV",
+     "fr_date": "2001-10-05"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20040236",
+    "notice_date": "2004-06-04",
+    "fr_entry": {
+     "doc_type": "Draft EIS",
+     "agency": "NPS",
+     "state": "VA",
+     "title": "Petersburg National Battlefield General Management Plan, Implementation, Petersburg, VA"
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "National Park Service",
+     "state": "VA",
+     "title": "Petersburg National Battlefield General Management Plan  Implementation  Petersburg  VA",
+     "fr_date": "2004-05-28"
+    },
+    "verdict": "same record",
+    "note": "Notice 2004-06-04 lists it in the amended block; EPA FR date 2004-05-28; same Petersburg National Battlefield GMP."
+   },
+   {
+    "eis_no": "20040539",
+    "notice_date": "2004-11-26",
+    "fr_entry": {
+     "doc_type": "Final EIS",
+     "agency": "FHW",
+     "state": "TX",
+     "title": "Eastern Extension of the President George Bush Turnpike (PGBT) from TX-78 to I-30, New Controlled Access Tollway Construction at a New Location, Cities of Garland, Sachse, Rowlett and Dallas, Dallas County, TX"
+    },
+    "epa_row": {
+     "document": "Final",
+     "lead_agency": "Federal Highway Administration",
+     "state": "TX",
+     "title": "Eastern Extension of the President George Bush Turnpike (PGBT) from TX-78 to I-30  New Controlled Access Tollway Construction at a New Location  Cities of Garland  Sachse  Rowlett and Dallas   Dallas County  TX",
+     "fr_date": "2004-11-26"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20010427",
+    "notice_date": "2001-11-16",
+    "fr_entry": {
+     "doc_type": "Draft EIS",
+     "agency": "AFS",
+     "state": "MT",
+     "title": "Programmatic EIS--Kootena, Idaho Panhandle, and Lolo National Forests, Forest Plan Amendments for Access Management within the Selkirk and Cabinet-Yaak Grizzly Bear Recovery Zones, ID, WA, MT"
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "Forest Service",
+     "state": "MT",
+     "title": "PROGRAMMATIC - Kootenai  Idaho Panhandle  and Lolo National Forest Plan Amendments for Access Management within the Selkirk and Cabinet-Yaak Grizzly Bear Recovery Zones  ID  WA  MT",
+     "fr_date": "2001-11-16"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20200173",
+    "notice_date": "2020-08-28",
+    "fr_entry": {
+     "doc_type": "Final Supplement",
+     "agency": "GSA",
+     "state": "DC",
+     "title": "St. Elizabeth's Master Plan Amendment 2"
+    },
+    "epa_row": {
+     "document": "Final Supplement",
+     "lead_agency": "General Services Administration",
+     "state": "DC",
+     "title": "St. Elizabeth's Master Plan Amendment 2",
+     "fr_date": "2020-08-28"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20240240",
+    "notice_date": "2024-12-20",
+    "fr_entry": {
+     "doc_type": "Revised Draft",
+     "agency": "USACE",
+     "state": "NJ",
+     "title": "New Jersey Back Bays Coastal Storm Risk Management Supplemental Draft Integrated Feasibility Report and Environmental Impact Statement"
+    },
+    "epa_row": {
+     "document": "Revised Draft",
+     "lead_agency": "U.S. Army Corps of Engineers",
+     "state": "NJ",
+     "title": "New Jersey Back Bays Coastal Storm Risk Management Supplemental Draft Integrated Feasibility Report and Environmental Impact Statement",
+     "fr_date": "2024-12-20"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20000202",
+    "notice_date": "2000-06-30",
+    "fr_entry": {
+     "doc_type": "Final EIS",
+     "agency": "COE",
+     "state": "AZ",
+     "title": "Tres Rios Feasibility Study Project, Ecosystem Restoration, Located at the Salt, Gila and Agua Fria Rivers, City of Phoenix, Maricopa County, AZ"
+    },
+    "epa_row": {
+     "document": "Final",
+     "lead_agency": "U.S. Army Corps of Engineers",
+     "state": "AZ",
+     "title": "Tres Rios Feasibility Study Project  Ecosystem Restoration  Located at thte Salt  Gila and Agua Fria Rivers  City of Phoenix  Maricopa County  AZ",
+     "fr_date": "2000-06-30"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20190025",
+    "notice_date": "2019-03-15",
+    "fr_entry": {
+     "doc_type": "Draft",
+     "agency": "USFS",
+     "state": "NM",
+     "title": "South Sacramento Restoration Project"
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "Forest Service",
+     "state": "NM",
+     "title": "South Sacramento Restoration Project",
+     "fr_date": "2019-03-15"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20200172",
+    "notice_date": "2020-08-28",
+    "fr_entry": {
+     "doc_type": "Final",
+     "agency": "UDOT",
+     "state": "UT",
+     "title": null
+    },
+    "epa_row": {
+     "document": "Final",
+     "lead_agency": "Utah Department of Transportation",
+     "state": "UT",
+     "title": "Parley's Interchange; I-80/I-215 Eastside",
+     "fr_date": "2020-08-28"
+    },
+    "verdict": "same record",
+    "note": "Entry has no comment period ('Final, UDOT, UT, Parley's Interchange; I-80/I-215 Eastside'), so the title parser missed it; read by hand it equals the EPA title."
+   },
+   {
+    "eis_no": "20000196",
+    "notice_date": "2000-08-11",
+    "fr_entry": {
+     "doc_type": "Draft EIS",
+     "agency": "NPS",
+     "state": "MN",
+     "title": "Voyageurs National Park General Management, Visitor Use and Facilities Plans, Implementation, Koochiching and St. Louis Counties, MN"
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "National Park Service",
+     "state": "MN",
+     "title": "Voyageurs National Park General Management  Visitor Use and Facilities Plans  Implementation  Koochiching and St. Louis Counties  MN",
+     "fr_date": "2000-06-23"
+    },
+    "verdict": "same record",
+    "note": "Notice 2000-08-11 amended block; EPA FR date 2000-06-23; same Voyageurs NP GMP."
+   },
+   {
+    "eis_no": "20150232",
+    "notice_date": "2015-08-24",
+    "fr_entry": {
+     "doc_type": "Draft",
+     "agency": "APHIS",
+     "state": "",
+     "title": null
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "Animal and Plant Health Inspection Service",
+     "state": "PRO",
+     "title": "Carcass Management During A Mass Animal Health Emergency, Draft Programmatic EIS",
+     "fr_date": "2015-08-21"
+    },
+    "verdict": "same record",
+    "note": "State written 'PRO' (programmatic) in both; title 'Programmatic--Carcass Management During a Mass Animal Health Emergency' equals the EPA title."
+   },
+   {
+    "eis_no": "20020425",
+    "notice_date": "2002-10-18",
+    "fr_entry": {
+     "doc_type": "Final EIS",
+     "agency": "FHW",
+     "state": "NY",
+     "title": "County Road (Mill Hill Road and Glen Road) Improvements, From Howard Drive to State Route 9N including a New Bridge over the East Branch of the Ausable River, Funding and COE Section 404. Permit, Essex County, NY"
+    },
+    "epa_row": {
+     "document": "Final",
+     "lead_agency": "Federal Highway Administration",
+     "state": "NY",
+     "title": "County Road (Mill Hill Road and Glen Road) Improvements  Howard Drive to NY- 9N including a New Bridge over the East Branch of the Ausable River  Funding and US Army COE Section 404 Permit Issuance  Essex County  NY",
+     "fr_date": "2002-10-18"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   },
+   {
+    "eis_no": "20020018",
+    "notice_date": "2002-01-18",
+    "fr_entry": {
+     "doc_type": "DRAFT EIS",
+     "agency": "NOA",
+     "state": "WA",
+     "title": "US West Coast Fisheries for Highly Migratory Species Fishery Management Plan (FMP), Approval and Implementation, Ocean Waters off the States of Washington, Oregon and California a portion of the Exclusive Economic Zone (EEZ), WA, OR and CA"
+    },
+    "epa_row": {
+     "document": "Draft",
+     "lead_agency": "National Oceanic and Atmospheric Administration",
+     "state": "WA",
+     "title": "U. S. West Coast Fisheries for Highly Migratory Species Fishery Management Plan (FMP)  Approval and Implementation  Ocean Waters off the States of Washington  Oregon and California a portion of the Exclusive Economic Zone (EEZ)  WA  OR and CA",
+     "fr_date": "2002-01-18"
+    },
+    "verdict": "same record",
+    "note": "Title, document type, agency abbreviation and state agree with the EPA row."
+   }
+  ]
+ },
+ "epa_title_to_ceaa92_title": {
+  "checked": 20,
+  "correct": 8,
+  "correct_among_jaccard_ge_0_6": 8,
+  "checked_jaccard_ge_0_6": 10,
+  "pairs": [
+   {
+    "ceq_number": "20080067",
+    "epa_title": "Detroit River International Crossing Study  Propose Border Crossing System between the International Border Cities of Detroit  Michigan and Windsor  Ontario  Wa",
+    "epa_state": "MI",
+    "epa_fr_date": "2008-02-29",
+    "ceaa_project_id": "18170",
+    "ceaa_title": "Detroit River International Crossing",
+    "ceaa_province": "Ontario",
+    "jaccard": 1.0,
+    "verdict": "same project",
+    "note": "Same binational project: the US FHWA EIS for the Detroit River International Crossing (Detroit-Windsor) and the Canadian CEAA 1992 screening of the Canadian side (Windsor; DFO, Transport Canada, Windsor Port Authority). Two assessments of one project, linkable at project level."
+   },
+   {
+    "ceq_number": "20080488",
+    "epa_title": "Detroit River International Crossing Study  Propose Border Crossing System between the International Border Cities of Detroit  Michigan and Windsor  Ontario  Wa",
+    "epa_state": "MI",
+    "epa_fr_date": "2008-12-05",
+    "ceaa_project_id": "18170",
+    "ceaa_title": "Detroit River International Crossing",
+    "ceaa_province": "Ontario",
+    "jaccard": 1.0,
+    "verdict": "same project",
+    "note": "Same binational project: the US FHWA EIS for the Detroit River International Crossing (Detroit-Windsor) and the Canadian CEAA 1992 screening of the Canadian side (Windsor; DFO, Transport Canada, Windsor Port Authority). Two assessments of one project, linkable at project level."
+   },
+   {
+    "ceq_number": "20100126",
+    "epa_title": "Keystone XL Oil Pipeline Project  Presidential Permit for the Proposed Construction  Connection  Operation  and Maintenance of a Pipeline and Associated Facilit",
+    "epa_state": "Other",
+    "epa_fr_date": "2010-04-16",
+    "ceaa_project_id": "43013",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceaa_province": "Alberta",
+    "jaccard": 0.75,
+    "verdict": "same project",
+    "note": "Same cross-border project: US Department of State EIS for the Keystone XL presidential permit (and its 2013/2019 supplements for the revised route) and the CEAA 1992 screening of the Canadian segment (Hardisty AB to the border near Monchy SK). Two assessments of one project."
+   },
+   {
+    "ceq_number": "20110125",
+    "epa_title": "Keystone XL Oil Pipeline Project   Additional Information  Presidential Permit for the Proposed Construction  Connection  Operation  and Maintenance of a Pipeli",
+    "epa_state": "Other",
+    "epa_fr_date": "2011-04-22",
+    "ceaa_project_id": "43013",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceaa_province": "Alberta",
+    "jaccard": 0.75,
+    "verdict": "same project",
+    "note": "Same cross-border project: US Department of State EIS for the Keystone XL presidential permit (and its 2013/2019 supplements for the revised route) and the CEAA 1992 screening of the Canadian segment (Hardisty AB to the border near Monchy SK). Two assessments of one project."
+   },
+   {
+    "ceq_number": "20110290",
+    "epa_title": "Keystone XL Oil Pipeline Project   Additional Information  Presidential Permit for the Proposed Construction  Connection  Operation  and Maintenance of a Pipeli",
+    "epa_state": "Other",
+    "epa_fr_date": "2011-09-02",
+    "ceaa_project_id": "43013",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceaa_province": "Alberta",
+    "jaccard": 0.75,
+    "verdict": "same project",
+    "note": "Same cross-border project: US Department of State EIS for the Keystone XL presidential permit (and its 2013/2019 supplements for the revised route) and the CEAA 1992 screening of the Canadian segment (Hardisty AB to the border near Monchy SK). Two assessments of one project."
+   },
+   {
+    "ceq_number": "19910008",
+    "epa_title": "Bellingham International Airport Runway Extension  Construction and Operation  Airport Layout Plan  Approval and Funding  Whatcom County  WA",
+    "epa_state": "WA",
+    "epa_fr_date": "1991-01-18",
+    "ceaa_project_id": "32400",
+    "ceaa_title": "Kelowna International Airport Runway Extension",
+    "ceaa_province": "British Columbia",
+    "jaccard": 0.67,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "19910129",
+    "epa_title": "Bellingham International Airport Runway Extension  Construction and Operation  Airport Layout Plan  Approval and Funding  Whatcom County  WA",
+    "epa_state": "WA",
+    "epa_fr_date": "1991-05-03",
+    "ceaa_project_id": "32400",
+    "ceaa_title": "Kelowna International Airport Runway Extension",
+    "ceaa_province": "British Columbia",
+    "jaccard": 0.67,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "20130056",
+    "epa_title": "Keystone XL Project",
+    "epa_state": "Other",
+    "epa_fr_date": "2013-03-08",
+    "ceaa_project_id": "43013",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceaa_province": "Alberta",
+    "jaccard": 0.67,
+    "verdict": "same project",
+    "note": "Same cross-border project: US Department of State EIS for the Keystone XL presidential permit (and its 2013/2019 supplements for the revised route) and the CEAA 1992 screening of the Canadian segment (Hardisty AB to the border near Monchy SK). Two assessments of one project."
+   },
+   {
+    "ceq_number": "20190244",
+    "epa_title": "Keystone XL Project",
+    "epa_state": "MT - NE - SD",
+    "epa_fr_date": "2019-10-04",
+    "ceaa_project_id": "43013",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceaa_province": "Alberta",
+    "jaccard": 0.67,
+    "verdict": "same project",
+    "note": "Same cross-border project: US Department of State EIS for the Keystone XL presidential permit (and its 2013/2019 supplements for the revised route) and the CEAA 1992 screening of the Canadian segment (Hardisty AB to the border near Monchy SK). Two assessments of one project."
+   },
+   {
+    "ceq_number": "20190301",
+    "epa_title": "Keystone XL Project",
+    "epa_state": "MT - NE - SD",
+    "epa_fr_date": "2019-12-20",
+    "ceaa_project_id": "43013",
+    "ceaa_title": "Keystone XL Pipeline Project",
+    "ceaa_province": "Alberta",
+    "jaccard": 0.67,
+    "verdict": "same project",
+    "note": "Same cross-border project: US Department of State EIS for the Keystone XL presidential permit (and its 2013/2019 supplements for the revised route) and the CEAA 1992 screening of the Canadian segment (Hardisty AB to the border near Monchy SK). Two assessments of one project."
+   },
+   {
+    "ceq_number": "19870055",
+    "epa_title": "Upper Locust Creek Watershed  Protection and Flood Prevention  MO and IA.",
+    "epa_state": "Other",
+    "epa_fr_date": "1987-02-20",
+    "ceaa_project_id": "21181",
+    "ceaa_title": "Upper Kettle Creek Watershed Council",
+    "ceaa_province": "Ontario",
+    "jaccard": 0.5,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "19910179",
+    "epa_title": "International Wastewater Treatment Plant and Outfall Facilities  Construction  Operation and Maintenance  Construction Grants  CA and Mexico Published FR  01-23",
+    "epa_state": "Other",
+    "epa_fr_date": "1991-06-07",
+    "ceaa_project_id": "37709",
+    "ceaa_title": "Construction of a new outfall for the Morrisburg Wastewater Treatment Plant",
+    "ceaa_province": "Ontario",
+    "jaccard": 0.57,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "20050554",
+    "epa_title": "Red River Valley Water Supply Project  Development and Delivery of a Bulk Water Supply to meet Long-Term Water Needs of the Red River Valley  Implementation   N",
+    "epa_state": "ND",
+    "epa_fr_date": "2006-01-06",
+    "ceaa_project_id": "67133",
+    "ceaa_title": "River Realignment - Little Red Deer River - Water Valley",
+    "ceaa_province": "Alberta",
+    "jaccard": 0.5,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "19910129",
+    "epa_title": "Bellingham International Airport Runway Extension  Construction and Operation  Airport Layout Plan  Approval and Funding  Whatcom County  WA",
+    "epa_state": "WA",
+    "epa_fr_date": "1991-05-03",
+    "ceaa_project_id": "32699",
+    "ceaa_title": "Kamloops Airport Runway Extension",
+    "ceaa_province": "British Columbia",
+    "jaccard": 0.5,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "19900017",
+    "epa_title": "Livermore Falls Hydroelectric Project  Construction  Operation and Maintenance  License Section 404 and Section 10 Permits  Pemigewasset River  Grafton County  ",
+    "epa_state": "NH",
+    "epa_fr_date": "1990-01-26",
+    "ceaa_project_id": "31918",
+    "ceaa_title": "Umbata Falls Hydroelectric Project",
+    "ceaa_province": "Ontario",
+    "jaccard": 0.5,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "20140216",
+    "epa_title": "East Reservoir",
+    "epa_state": "MT",
+    "epa_fr_date": "2014-08-08",
+    "ceaa_project_id": "44380",
+    "ceaa_title": "East Courtenay Reservoir Twinning",
+    "ceaa_province": "British Columbia",
+    "jaccard": 0.5,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "19980006",
+    "epa_title": "International Wastewater Treatment Plant and Outfall Facilities  Construction  Operation and Maintenance  Construction Grants  CA and Mexico",
+    "epa_state": "Other",
+    "epa_fr_date": "1998-01-23",
+    "ceaa_project_id": "37709",
+    "ceaa_title": "Construction of a new outfall for the Morrisburg Wastewater Treatment Plant",
+    "ceaa_province": "Ontario",
+    "jaccard": 0.57,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "20140081",
+    "epa_title": "East Reservoir Project",
+    "epa_state": "MT",
+    "epa_fr_date": "2014-03-21",
+    "ceaa_project_id": "44380",
+    "ceaa_title": "East Courtenay Reservoir Twinning",
+    "ceaa_province": "British Columbia",
+    "jaccard": 0.5,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "19940043",
+    "epa_title": "International Wastewater Treatment Plant and Outfall Facilities  Construction  Operation and Maintenance  Construction Grants  CA and Mexico Published FR  01-23",
+    "epa_state": "Other",
+    "epa_fr_date": "1994-02-18",
+    "ceaa_project_id": "37709",
+    "ceaa_title": "Construction of a new outfall for the Morrisburg Wastewater Treatment Plant",
+    "ceaa_province": "Ontario",
+    "jaccard": 0.57,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   },
+   {
+    "ceq_number": "20040000",
+    "epa_title": "Fort Vancouver National Historic Site  General Management Plan and Development Concept Plans  Implementation  Oregon County  WA",
+    "epa_state": "WA",
+    "epa_fr_date": "2004-01-16",
+    "ceaa_project_id": "40761",
+    "ceaa_title": "Viewscape Maintenance at Fort Langley National Historic Site",
+    "ceaa_province": "British Columbia",
+    "jaccard": 0.5,
+    "verdict": "different project",
+    "note": "Different facility or place sharing generic words (airport runway extension, LNG, wastewater outfall, reservoir, hydroelectric, national historic site)."
+   }
+  ]
+ }
+}

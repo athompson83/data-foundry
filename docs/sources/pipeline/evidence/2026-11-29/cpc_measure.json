@@ -1,0 +1,335 @@
+{
+ "concordance": {
+  "cpc_group_in_the_cpc_title_list": 253487,
+  "distinct_cpc_groups": 253487,
+  "distinct_ipc_groups": 78319,
+  "ipc_values_not_shaped_like_a_group": 72614,
+  "pairs": 253487,
+  "pairs_where_cpc_symbol_equals_ipc_symbol": 76627,
+  "rows": 253487,
+  "values_not_shaped_like_a_group_top": [
+   [
+    "CPCONLY",
+    72614
+   ]
+  ]
+ },
+ "cpc_definitions": {
+  "archive_members": 24548,
+  "definition_xml_files": 654,
+  "image_members": 23894,
+  "sample_of_60_files": {
+   "definition_items": 4856,
+   "visible_characters": 2426374
+  }
+ },
+ "cpc_title_list": {
+  "by_section": {
+   "A": 29981,
+   "B": 56953,
+   "C": 38342,
+   "D": 5692,
+   "E": 9265,
+   "F": 28184,
+   "G": 38254,
+   "H": 32156,
+   "Y": 15487
+  },
+  "files": [
+   "cpc-section-A_20260801.txt",
+   "cpc-section-B_20260801.txt",
+   "cpc-section-C_20260801.txt",
+   "cpc-section-D_20260801.txt",
+   "cpc-section-E_20260801.txt",
+   "cpc-section-F_20260801.txt",
+   "cpc-section-G_20260801.txt",
+   "cpc-section-H_20260801.txt",
+   "cpc-section-Y_20260801.txt"
+  ],
+  "groups": 253487,
+  "main_groups": 9867,
+  "subclasses": 681,
+  "symbols": 254314,
+  "title_characters": 13727530,
+  "titles_with_a_reference_in_brackets": 32454
+ },
+ "fetched": {
+  "cpc_defs.zip": {
+   "bytes": 843733227,
+   "sha256": "957abb1c64eb9e119290568b2106503f0fc63d638a05088cfd87c8deaeea4f3b",
+   "url": "https://www.cooperativepatentclassification.org/sites/default/files/cpc/bulk/FullCPCDefinitionXML202608.zip"
+  },
+  "cpc_ipc_concordance.txt": {
+   "bytes": 6543537,
+   "sha256": "59197546f54ecd916f79d1dad81011e8655ed891bae3206a1188df9ab163762e",
+   "url": "https://www.cooperativepatentclassification.org/sites/default/files/cpc/concordances/cpc-ipc-concordance.txt"
+  },
+  "cpc_titles.zip": {
+   "bytes": 4680549,
+   "sha256": "cd3a64318110395804de7df411e8036211fc3379d93b1a7deb77975777541f92",
+   "url": "https://www.cooperativepatentclassification.org/sites/default/files/cpc/bulk/CPCTitleList202608.zip"
+  },
+  "ipc_scheme.zip": {
+   "bytes": 4908682,
+   "sha256": "22977dd19b2061d155b4d48558b495192418bafca8147ea15eea2e05019e4849",
+   "url": "https://www.wipo.int/ipc/itos4ipc/ITSupport_and_download_area/20260101/MasterFiles/ipc_scheme_20260101.zip"
+  },
+  "terms_cpc.html": {
+   "bytes": 28220,
+   "sha256": "0b0426a2a56e576738fd90021ffdc39109e2b5544d103b02bad5ed9e94a0c81c",
+   "url": "https://www.cooperativepatentclassification.org/about"
+  },
+  "terms_wipo.html": {
+   "bytes": 110532,
+   "sha256": "45599a256ffd0e3b44285aaf315b0487242798ccc290527986b70210c07bdc3f",
+   "url": "https://www.wipo.int/tools/en/disclaim.html"
+  },
+  "terms_wipo_ipc.html": {
+   "bytes": 6499,
+   "sha256": "f34cbb7fa2e63d953bf2b8ac998dbeaba313aa966a15f11fb969341577f18c38",
+   "url": "https://www.wipo.int/classifications/ipc/en/ITsupport/"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "cpc_group": "H03M13/451",
+   "cpc_title": "{using a set of candidate code words, e.g. ordered statistics decoding [OSD]}",
+   "ipc_group": "H03M13/45",
+   "ipc_title": "Soft decoding, i.e. using symbol reliability information takes precedence"
+  },
+  {
+   "cpc_group": "A23B2/205",
+   "cpc_title": "{with packages on a drum with horizontal axis (with packages moving on the spot while being transported A23B2/203)}",
+   "ipc_group": "A23B2/20",
+   "ipc_title": "by heating materials in packages which are progressively transported, continuously or stepwise, through the apparatus"
+  },
+  {
+   "cpc_group": "H01B13/002",
+   "cpc_title": "{for heat extraction}",
+   "ipc_group": "H01B13/00",
+   "ipc_title": "Apparatus or processes specially adapted for manufacturing conductors or cables"
+  },
+  {
+   "cpc_group": "A61B5/4337",
+   "cpc_title": "{of the vagina}",
+   "ipc_group": "A61B5/00",
+   "ipc_title": ""
+  },
+  {
+   "cpc_group": "B60P1/4421",
+   "cpc_title": "{the loading platform being carried in at least one vertical guide}",
+   "ipc_group": "B60P1/44",
+   "ipc_title": "having a loading platform thereon raising the load to the level of the load supporting or containing element"
+  },
+  {
+   "cpc_group": "H03M1/0658",
+   "cpc_title": "{by calculating a running average of a number of subsequent samples}",
+   "ipc_group": "H03M1/06",
+   "ipc_title": "Continuously compensating for, or preventing, undesired influence of physical parameters periodically"
+  },
+  {
+   "cpc_group": "B81C1/00825",
+   "cpc_title": "{Protect against mechanical threats, e.g. against shocks, or residues (B81C1/00261 take precedence)}",
+   "ipc_group": "B81C1/00",
+   "ipc_title": "Manufacture or treatment of devices or systems in or on a substrate takes precedence"
+  },
+  {
+   "cpc_group": "G02B6/29344",
+   "cpc_title": "{operating by modal interference or beating, i.e. of transverse modes, e.g. zero-gap directional coupler, MMI}",
+   "ipc_group": "G02B6/293",
+   "ipc_title": "with wavelength selective means"
+  },
+  {
+   "cpc_group": "B01D39/2041",
+   "cpc_title": "{the material being filamentary or fibrous}",
+   "ipc_group": "B01D39/20",
+   "ipc_title": "of inorganic material, e.g. asbestos paper or metallic filtering material of non-woven wires"
+  },
+  {
+   "cpc_group": "B29C2049/4294",
+   "cpc_title": "{Sealing means}",
+   "ipc_group": "B29C49/42",
+   "ipc_title": "Component parts, details or accessories Auxiliary operations"
+  },
+  {
+   "cpc_group": "A41D1/088",
+   "cpc_title": "{with crotch reinforcement}",
+   "ipc_group": "A41D1/08",
+   "ipc_title": "specially adapted for sporting purposes"
+  },
+  {
+   "cpc_group": "G01D5/34738",
+   "cpc_title": "{Axles; Driving or coupling means}",
+   "ipc_group": "G01D5/347",
+   "ipc_title": "using displacement encoding scales"
+  },
+  {
+   "cpc_group": "E05F15/6899",
+   "cpc_title": "{operated by rack bars and toothed wheels or other push-pull mechanisms}",
+   "ipc_group": "E05F15/689",
+   "ipc_title": "specially adapted for vehicle windows"
+  },
+  {
+   "cpc_group": "H01H2001/5888",
+   "cpc_title": "{Terminals of surface mounted devices [SMD]}",
+   "ipc_group": "H01H1/58",
+   "ipc_title": "Electric connections to or between contacts Terminals"
+  },
+  {
+   "cpc_group": "G11B25/063",
+   "cpc_title": "{using tape inside container}",
+   "ipc_group": "G11B25/06",
+   "ipc_title": "using web-form record carriers, e.g. tape"
+  },
+  {
+   "cpc_group": "B65H35/0066",
+   "cpc_title": "{this length being adjustable}",
+   "ipc_group": "B65H35/00",
+   "ipc_title": "Delivering articles from cutting or line-perforating machines Article or web delivery apparatus incorporating cutting or line-perforating devices, e.g. adhesive tape dispensers cutting or perforating "
+  },
+  {
+   "cpc_group": "F15B15/149",
+   "cpc_title": "{Fluid interconnections, e.g. fluid connectors, passages}",
+   "ipc_group": "F15B15/14",
+   "ipc_title": "of the straight-cylinder type"
+  },
+  {
+   "cpc_group": "B23K35/3053",
+   "cpc_title": "{Fe as the principal constituent}",
+   "ipc_group": "B23K35/30",
+   "ipc_title": "with the principal constituent melting at less than 1550°C"
+  },
+  {
+   "cpc_group": "E01H2001/0881",
+   "cpc_title": "{Details for pneumatically dislodging or removing not related to the mouth-piece}",
+   "ipc_group": "E01H1/08",
+   "ipc_title": "Pneumatically dislodging or taking-up undesirable matter suction cleaners in general Drying by heat only, or by streams of gas permanently-installed heating or blowing devices heating or drying for ro"
+  },
+  {
+   "cpc_group": "B29C2045/2722",
+   "cpc_title": "{Nozzles or runner channels provided with a pressure sensor}",
+   "ipc_group": "B29C45/27",
+   "ipc_title": "Sprue channels"
+  }
+ ],
+ "ipc_scheme": {
+  "by_kind": {
+   "1": 24098,
+   "2": 24154,
+   "3": 14339,
+   "4": 6184,
+   "5": 1986,
+   "6": 608,
+   "7": 136,
+   "8": 44,
+   "9": 3,
+   "c": 87,
+   "i": 394,
+   "m": 7426,
+   "n": 566,
+   "s": 4,
+   "u": 116
+  },
+  "edition": "20260101",
+  "entries": 80145,
+  "entries_with_a_title": 79185,
+  "group_entries": 79350
+ },
+ "join_ipc_group_symbol": {
+  "cpc_groups_in_title_list_without_a_concordance_row": 0,
+  "ipc_group_found_in_ipc_2026_01": 180873,
+  "ipc_groups_never_named_by_the_concordance": 1032,
+  "not_found": 72614,
+  "not_found_examples": [
+   [
+    "A01F2009/00",
+    "CPCONLY"
+   ],
+   [
+    "A01K2207/00",
+    "CPCONLY"
+   ],
+   [
+    "A01K2207/05",
+    "CPCONLY"
+   ],
+   [
+    "A01K2207/10",
+    "CPCONLY"
+   ],
+   [
+    "A01K2207/12",
+    "CPCONLY"
+   ],
+   [
+    "A01K2207/15",
+    "CPCONLY"
+   ],
+   [
+    "A01K2207/20",
+    "CPCONLY"
+   ],
+   [
+    "A01K2207/25",
+    "CPCONLY"
+   ],
+   [
+    "A01K2207/30",
+    "CPCONLY"
+   ],
+   [
+    "A01K2207/35",
+    "CPCONLY"
+   ],
+   [
+    "A01K2217/00",
+    "CPCONLY"
+   ],
+   [
+    "A01K2217/03",
+    "CPCONLY"
+   ]
+  ],
+  "pairs": 253487
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 4,
+  "made_this_run": 4,
+  "source_bodies": 7
+ },
+ "run_date": "2026-11-29",
+ "terms": {
+  "cpc": {
+   "bytes": 28220,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.cooperativepatentclassification.org/about"
+  },
+  "cpc_legal": {
+   "http_status": 404,
+   "url": "https://www.cooperativepatentclassification.org/legal-notice"
+  },
+  "wipo": {
+   "bytes": 110532,
+   "http_status": 200,
+   "keyword_sentences": [
+    "To support the implementation of the Open Access Policy, WIPO applies Creative Commons (CC) licenses.",
+    "CC licenses are a set of copyright tools and model agreements that facilitate open access to creative content.",
+    "Except for some content published under more restrictive terms, new WIPO online publications and other online content are issued under an Attribution 4.0 International CC license (CC BY 4.0) .",
+    "This allows anyone to reproduce, distribute, adapt, translate and publicly perform content published online under WIPO’s name, without explicit permission, provided that such use is accompanied by an acknowledgement that WIPO is the source, and clearly indicates if changes are made to the original content.",
+    "The user does not have the right to use any WIPO official emblem or logo and may not, implicitly or explicitly, imply any sponsorship or endorsement by WIPO without the express prior written permission of WIPO.",
+    "Please send a request to WIPO to obtain such permission."
+   ],
+   "quotes": {},
+   "url": "https://www.wipo.int/tools/en/disclaim.html"
+  },
+  "wipo_ipc": {
+   "bytes": 6499,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.wipo.int/classifications/ipc/en/ITsupport/"
+  }
+ }
+}

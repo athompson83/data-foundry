@@ -1,0 +1,442 @@
+{
+ "dataset": "animal-disease-outbreaks",
+ "join": "cited ADIS reference number (GIW wild-boar workbook 'No. ADIS' -> ADIS current-year outbreak reference)",
+ "seed": 20261205,
+ "method": "20 GIW wild-boar rows drawn with random.seed(20261205) from the 1,822 that resolve; each checked by hand against the ADIS current-year PDF (reporting period 01/01/2026-02/12/2026): same reference, disease block, municipality. One sampled municipality is written 'miasto Grudziądz' by GIW and 'Grudziądz' by ADIS; the script strips the 'miasto'/'gmina' prefix.",
+ "pairs": [
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-01935",
+    "national_ref": "1925",
+    "voivodeship": "pomorskie",
+    "municipality": "Nowa Wieś Lęborska",
+    "locality": "Redkowice",
+    "confirmed": "2026-11-17",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-01935",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00376",
+    "national_ref": "376",
+    "voivodeship": "świętokrzyskie",
+    "municipality": "Ćmielów",
+    "locality": "Czarna Glina ob. 58",
+    "confirmed": "2026-02-20",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00376",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-01070",
+    "national_ref": "1070",
+    "voivodeship": "podlaskie",
+    "municipality": "Grodzisk",
+    "locality": "Koryciny obw.290",
+    "confirmed": "2026-04-27",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-01070",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00465",
+    "national_ref": "465",
+    "voivodeship": "kujawsko-pomorskie",
+    "municipality": "Grudziądz",
+    "locality": "Turznice",
+    "confirmed": "2026-03-03",
+    "positive": "2",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00465",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-01952",
+    "national_ref": "1942",
+    "voivodeship": "zachodniopomorskie",
+    "municipality": "Dolice",
+    "locality": "Kolin",
+    "confirmed": "2026-11-25",
+    "positive": "1",
+    "description": "shot"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-01952",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-01944",
+    "national_ref": "1934",
+    "voivodeship": "podkarpackie",
+    "municipality": "Trzebownisko",
+    "locality": "Jasionka",
+    "confirmed": "2026-11-24",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-01944",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00492",
+    "national_ref": "492",
+    "voivodeship": "zachodniopomorskie",
+    "municipality": "Radowo Małe",
+    "locality": "Siedlice",
+    "confirmed": "2026-03-04",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00492",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00168",
+    "national_ref": "168",
+    "voivodeship": "zachodniopomorskie",
+    "municipality": "Radowo Małe",
+    "locality": "Dargomyśl (154)",
+    "confirmed": "2026-01-23",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00168",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": true,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions in the same line group"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-01155",
+    "national_ref": "1155",
+    "voivodeship": "kujawsko-pomorskie",
+    "municipality": "Dąbrowa Chełmińska",
+    "locality": "Reptowo",
+    "confirmed": "2026-05-06",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-01155",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-01008",
+    "national_ref": "1008",
+    "voivodeship": "zachodniopomorskie",
+    "municipality": "Widuchowa",
+    "locality": "Lubicz",
+    "confirmed": "2026-04-23",
+    "positive": "1",
+    "description": "shot"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-01008",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00735",
+    "national_ref": "735",
+    "voivodeship": "lubelskie",
+    "municipality": "Ludwin",
+    "locality": "Uciekajka",
+    "confirmed": "2026-03-25",
+    "positive": "2",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00735",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-01606",
+    "national_ref": "1601",
+    "voivodeship": "podkarpackie",
+    "municipality": "Błażowa",
+    "locality": "Nowy Borek",
+    "confirmed": "2026-08-13",
+    "positive": "3",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-01606",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-01771",
+    "national_ref": "1761",
+    "voivodeship": "kujawsko-pomorskie",
+    "municipality": "miasto Grudziądz",
+    "locality": "Grudziądz",
+    "confirmed": "2026-10-09",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-01771",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00796",
+    "national_ref": "796",
+    "voivodeship": "zachodniopomorskie",
+    "municipality": "Kalisz Pomorski",
+    "locality": "Smugi",
+    "confirmed": "2026-04-01",
+    "positive": "4",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00796",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00171",
+    "national_ref": "171",
+    "voivodeship": "zachodniopomorskie",
+    "municipality": "Radowo Małe",
+    "locality": "Dargomyśl (154)",
+    "confirmed": "2026-01-23",
+    "positive": "2",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00171",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": true,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions in the same line group"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00862",
+    "national_ref": "862",
+    "voivodeship": "podkarpackie",
+    "municipality": "Dubiecko",
+    "locality": "Hucisko Nienadowskie 145pk",
+    "confirmed": "2026-04-02",
+    "positive": "3",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00862",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00532",
+    "national_ref": "532",
+    "voivodeship": "zachodniopomorskie",
+    "municipality": "Dobra",
+    "locality": "Koscielnik",
+    "confirmed": "2026-03-06",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00532",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00414",
+    "national_ref": "414",
+    "voivodeship": "zachodniopomorskie",
+    "municipality": "Wolin",
+    "locality": "Dobropole",
+    "confirmed": "2026-02-26",
+    "positive": "1",
+    "description": "found dead"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00414",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-01807",
+    "national_ref": "1797",
+    "voivodeship": "pomorskie",
+    "municipality": "Główczyce",
+    "locality": "Przebędowo Słupskie",
+    "confirmed": "2026-10-20",
+    "positive": "1",
+    "description": "killed in traffic accident"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-01807",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  },
+  {
+   "giw": {
+    "adis_ref": "PL-ASF-2026-00469",
+    "national_ref": "469",
+    "voivodeship": "kujawsko-pomorskie",
+    "municipality": "Grudziądz",
+    "locality": "Grudziądz",
+    "confirmed": "2026-03-03",
+    "positive": "1",
+    "description": "killed in traffic accident"
+   },
+   "adis": {
+    "reference": "PL-ASF-2026-00469",
+    "block": "A.S.F. in wild boar",
+    "municipality_in_same_line_group": false,
+    "municipality_in_polish_wild_boar_section": true
+   },
+   "verdict": "same outbreak",
+   "note": "GIW prints the ADIS number on its own row; ADIS lists the reference under A.S.F. in wild boar for Poland and lists the GIW municipality among the Polish wild-boar administrative divisions (ADIS groups references and municipalities per block, not per outbreak)"
+  }
+ ],
+ "correct": 20,
+ "checked": 20,
+ "hpai_season_rows": [
+  {
+   "adis_ref": "PL-HPAI(P)-2026-00145",
+   "district": "nowomiejski",
+   "in_adis_current_year": true,
+   "locality": "Lipinki",
+   "municipality": "Biskupiec",
+   "national_no": "144",
+   "voivodeship": "warmińsko-mazurskie",
+   "verdict": "reference present in ADIS PL-HPAI(P) 2026 list"
+  },
+  {
+   "adis_ref": "PL-HPAI(P)-2026-00146",
+   "district": "kaliski",
+   "in_adis_current_year": true,
+   "locality": "Sobiesęki",
+   "municipality": "Brzeziny",
+   "national_no": "145",
+   "voivodeship": "wielkopolskie",
+   "verdict": "reference present in ADIS PL-HPAI(P) 2026 list"
+  },
+  {
+   "adis_ref": "PL-HPAI(P)-2026-00147",
+   "district": "ostrzeszowski",
+   "in_adis_current_year": true,
+   "locality": "Giżyce Akacyjki",
+   "municipality": "Grabów nad Prosną",
+   "national_no": "146",
+   "voivodeship": "wielkopolskie",
+   "verdict": "reference present in ADIS PL-HPAI(P) 2026 list"
+  }
+ ]
+}

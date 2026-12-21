@@ -1,0 +1,1153 @@
+{
+ "round": "2026-12-21",
+ "dataset": "drug-reimbursement-listings",
+ "checked_by": "scout worker rmb, reading both records in rmb_measure.json (and the cached source rows) after the script was frozen",
+ "method": "Declared joins: each sampled identifier was looked up in the counterpart register and the two records were read side by side (brand, company, ingredient, strength). Candidate joins: for each of 20 fixed molecule-strength targets the Ontario generic group, the England Part VIIIA row and the first reimbursed BDPM presentation were read; a pair is correct when ingredient, strength and oral dose form agree. A first version of the French matcher used substring matching and matched ESOMEPRAZOLE for OMEPRAZOLE; it was fixed to whole-word matching before these verdicts.",
+ "summary": {
+  "din_ontario_dpd": {
+   "matched": 40,
+   "total": 40,
+   "correct": 40,
+   "checked": 40,
+   "note": "35 brand-equal after normalisation, 3 same stem, 2 Co/ACT rebrand (02271443, 02386208)"
+  },
+  "ndc_medicaid_openfda": {
+   "matched": 35,
+   "total": 40,
+   "correct": 35,
+   "checked": 35
+  },
+  "ontario_england_ingredient_strength": {
+   "matched": 20,
+   "total": 20,
+   "correct": 19,
+   "checked": 20
+  },
+  "england_france_ingredient_strength": {
+   "matched": 20,
+   "total": 20,
+   "correct": 19,
+   "checked": 20
+  },
+  "ontario_france_ingredient_strength": {
+   "matched": 20,
+   "total": 20,
+   "correct": 20,
+   "checked": 20
+  }
+ },
+ "items": [
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "00402796",
+   "ontario": "Apo-Allopurinol Tablets (ALLOPURINOL 300mg)",
+   "dpd": "APO-ALLOPURINOL TABLETS / APOTEX INC (drug_code 4302)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "00768820",
+   "ontario": "Teva-Haloperidol (HALOPERIDOL 20mg)",
+   "dpd": "TEVA-HALOPERIDOL / TEVA CANADA LIMITED (drug_code 8477)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "00842664",
+   "ontario": "Ketoprofen-E (KETOPROFEN 100mg)",
+   "dpd": "KETOPROFEN-E / AA PHARMA INC (drug_code 10134)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "01926845",
+   "ontario": "Flagystatin (METRONIDAZOLE & NYSTATIN 500mg & 100000U/g)",
+   "dpd": "FLAGYSTATIN / SANOFI-AVENTIS CANADA INC (drug_code 12996)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "01964070",
+   "ontario": "PMS-Dexamethasone (DEXAMETHASONE 4mg)",
+   "dpd": "PMS-DEXAMETHASONE / PHARMASCIENCE INC (drug_code 23194)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "01999869",
+   "ontario": "Kenalog-40 (TRIAMCINOLONE ACETONIDE 200mg/5mL)",
+   "dpd": "KENALOG-40 INJECTION / BRISTOL-MYERS SQUIBB CANADA (drug_code 15481)",
+   "verdict": "same product",
+   "note": "same brand stem; DPD adds or drops a form word"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02212307",
+   "ontario": "Ceftin (CEFUROXIME AXETIL 125mg/5mL)",
+   "dpd": "CEFTIN / SANDOZ CANADA INCORPORATED (drug_code 43089)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02238048",
+   "ontario": "Apo-Valproic (VALPROIC ACID 250mg)",
+   "dpd": "APO-VALPROIC ACID / APOTEX INC (drug_code 61432)",
+   "verdict": "same product",
+   "note": "same brand stem; DPD adds or drops a form word"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02242118",
+   "ontario": "Exelon (RIVASTIGMINE 6mg)",
+   "dpd": "EXELON / KNIGHT THERAPEUTICS INC. (drug_code 65794)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02246624",
+   "ontario": "Coversyl (PERINDOPRIL ERBUMINE 8mg)",
+   "dpd": "COVERSYL / SERVIER CANADA INC (drug_code 70814)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02247946",
+   "ontario": "Teva-Ramipril Cap (RAMIPRIL 5mg)",
+   "dpd": "TEVA-RAMIPRIL / TEVA CANADA LIMITED (drug_code 72256)",
+   "verdict": "same product",
+   "note": "same brand stem; DPD adds or drops a form word"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02248088",
+   "ontario": "Cialis (TADALAFIL 10mg)",
+   "dpd": "CIALIS / ELI LILLY CANADA INC (drug_code 72410)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02248761",
+   "ontario": "Viracept (NELFINAVIR MESYLATE 625mg)",
+   "dpd": "VIRACEPT / PFIZER CANADA ULC (drug_code 73129)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02271443",
+   "ontario": "Co Lisinopril (LISINOPRIL 5mg)",
+   "dpd": "ACT LISINOPRIL / ACTAVIS PHARMA COMPANY (drug_code 75690)",
+   "verdict": "same product",
+   "note": "Ontario lists the former Cobalt brand 'Co', DPD the current Actavis 'ACT' brand; same company line and ingredient"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02283417",
+   "ontario": "Somatuline Autogel (LANREOTIDE ACETATE 120mg/Syr)",
+   "dpd": "SOMATULINE AUTOGEL / IPSEN BIOPHARMACEUTICALS CANADA INC (drug_code 76902)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02284391",
+   "ontario": "Sandoz Amlodipine (AMLODIPINE 10mg)",
+   "dpd": "SANDOZ AMLODIPINE / SANDOZ CANADA INCORPORATED (drug_code 76998)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02302373",
+   "ontario": "Sandoz Lisinopril HCT (LISINOPRIL & HYDROCHLOROTHIAZIDE 20mg & 12.5mg)",
+   "dpd": "SANDOZ LISINOPRIL HCT / SANDOZ CANADA INCORPORATED (drug_code 78770)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02309114",
+   "ontario": "PMS-Letrozole (LETROZOLE 2.5mg)",
+   "dpd": "PMS-LETROZOLE / PHARMASCIENCE INC (drug_code 79471)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02386208",
+   "ontario": "Co Bosentan (BOSENTAN MONOHYDRATE 125mg)",
+   "dpd": "ACT BOSENTAN / ACTAVIS PHARMA COMPANY (drug_code 87178)",
+   "verdict": "same product",
+   "note": "Ontario lists the former Cobalt brand 'Co', DPD the current Actavis 'ACT' brand; same company line and ingredient"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02400561",
+   "ontario": "Auro-Donepezil (DONEPEZIL HCL 5mg)",
+   "dpd": "AURO-DONEPEZIL / AURO PHARMA INC (drug_code 88536)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02403005",
+   "ontario": "Jamp-Levetiracetam (LEVETIRACETAM 250mg)",
+   "dpd": "JAMP-LEVETIRACETAM / JAMP PHARMA CORPORATION (drug_code 88784)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02406977",
+   "ontario": "Jamp-Zopiclone Tablets (ZOPICLONE 7.5mg)",
+   "dpd": "JAMP-ZOPICLONE TABLETS / JAMP PHARMA CORPORATION (drug_code 89163)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02431823",
+   "ontario": "Sandoz Topiramate Tablets (TOPIRAMATE 200mg)",
+   "dpd": "SANDOZ TOPIRAMATE TABLETS / SANDOZ CANADA INCORPORATED (drug_code 91630)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02435993",
+   "ontario": "Jamp-Pregabalin (PREGABALIN 75mg)",
+   "dpd": "JAMP-PREGABALIN / JAMP PHARMA CORPORATION (drug_code 92033)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02436906",
+   "ontario": "Auro-Clindamycin (CLINDAMYCIN HCL 150mg)",
+   "dpd": "AURO-CLINDAMYCIN / AURO PHARMA INC (drug_code 92122)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02442361",
+   "ontario": "Jamp-Montelukast (MONTELUKAST SODIUM 5mg)",
+   "dpd": "JAMP-MONTELUKAST / JAMP PHARMA CORPORATION (drug_code 92673)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02457539",
+   "ontario": "Jamp Dorzolamide-Timolol (DORZOLAMIDE HCL & TIMOLOL MALEATE 2% & 0.5%)",
+   "dpd": "JAMP DORZOLAMIDE-TIMOLOL / JAMP PHARMA CORPORATION (drug_code 94459)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02466120",
+   "ontario": "Clarithromycin (CLARITHROMYCIN 250mg)",
+   "dpd": "CLARITHROMYCIN / SANIS HEALTH INC (drug_code 95443)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02476770",
+   "ontario": "Mint-Perindopril (PERINDOPRIL ERBUMINE 4mg)",
+   "dpd": "MINT-PERINDOPRIL / MINT PHARMACEUTICALS INC (drug_code 96761)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02479745",
+   "ontario": "NRA-Celecoxib (CELECOXIB 200mg)",
+   "dpd": "NRA-CELECOXIB / NORA PHARMA INC (drug_code 97004)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02485907",
+   "ontario": "Mint-Entecavir (ENTECAVIR 0.5mg)",
+   "dpd": "MINT-ENTECAVIR / MINT PHARMACEUTICALS INC (drug_code 97614)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02492148",
+   "ontario": "Ertapenem for Injection (ERTAPENEM 1g/Vial)",
+   "dpd": "ERTAPENEM FOR INJECTION / AURO PHARMA INC (drug_code 98213)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02495473",
+   "ontario": "M-Celecoxib (CELECOXIB 200mg)",
+   "dpd": "M-CELECOXIB / MANTRA PHARMA INC (drug_code 98539)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02495902",
+   "ontario": "PMS-Calcitriol (CALCITRIOL 0.5mcg)",
+   "dpd": "PMS-CALCITRIOL / PHARMASCIENCE INC (drug_code 98580)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02499576",
+   "ontario": "NRA-Lacosamide (LACOSAMIDE 100mg)",
+   "dpd": "NRA-LACOSAMIDE / NORA PHARMA INC (drug_code 98930)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02502321",
+   "ontario": "Suboxone (BUPRENORPHINE & NALOXONE 4mg & 1mg)",
+   "dpd": "SUBOXONE / INDIVIOR UK LIMITED (drug_code 99190)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02526484",
+   "ontario": "PRZ-Olmesartan/HCTZ (OLMESARTAN MEDOXOMIL & HYDROCHLOROTHIAZIDE 40mg & 25mg)",
+   "dpd": "PRZ-OLMESARTAN/HCTZ / PHARMARIS CANADA INC (drug_code 101557)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02533340",
+   "ontario": "Taro-Lisdexamfetamine Chewable Tablets (LISDEXAMFETAMINE DIMESYLATE 10mg)",
+   "dpd": "TARO-LISDEXAMFETAMINE CHEWABLE TABLETS / TARO PHARMACEUTICALS INC (drug_code 102234)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02547473",
+   "ontario": "Apretude (CABOTEGRAVIR 200mg/mL)",
+   "dpd": "APRETUDE / VIIV HEALTHCARE ULC (drug_code 103643)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "DIN Ontario -> Health Canada DPD",
+   "din": "02561573",
+   "ontario": "Dorzolamide (DORZOLAMIDE HCL 2%)",
+   "dpd": "DORZOLAMIDE / STERI-MED PHARMA INC. (drug_code 106453)",
+   "verdict": "same product",
+   "note": "brand equal after normalisation"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "00904674880",
+   "medicaid": "BISACODYL LAXATIVE EC TAB / MAJOR PHARMACEUTICALS",
+   "openfda": "0904-6748-80 Bisacodyl (Bisacodyl)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "00904675060",
+   "medicaid": "DOK 100MG TAB / MAJOR PHARMACEUTICALS",
+   "openfda": "0904-6750-60 DOK (docusate sodium)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "00904675180",
+   "medicaid": "ASPIRIN LOW 81MG EC TABS / MAJOR PHARMACEUTICALS",
+   "openfda": "0904-6751-80 Aspirin Low Dose (Aspirin)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "00904675415",
+   "medicaid": "PSEUDOEPHEDRINE HCL 120MG TAB / MAJOR PHARMACEUTICALS",
+   "openfda": "0904-6754-15 SudoGest 12 Hour (Pseudoephedrine HCl)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "00904676520",
+   "medicaid": "CETIRIZINE HCL ALLERGY SYRUP / MAJOR PHARMACEUTICALS",
+   "openfda": "0904-6765-20 childrens cetirizine hydrochloride (Cetirizine HCl)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "31722016701",
+   "medicaid": "GABAPENTIN TABLETS / CAMBER PHARMACEUTICALS, INC.",
+   "openfda": "31722-167-01 GABAPENTIN (Gabapentin)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "31722016705",
+   "medicaid": "GABAPENTIN TABLETS / CAMBER PHARMACEUTICALS, INC.",
+   "openfda": "31722-167-05 GABAPENTIN (Gabapentin)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "31722016860",
+   "medicaid": "Duloxetine DR Caps / CAMBER PHARMACEUTICALS, INC.",
+   "openfda": "31722-168-60 Duloxetine (Duloxetine)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "31722016930",
+   "medicaid": "Duloxetine DR Caps / CAMBER PHARMACEUTICALS, INC.",
+   "openfda": "31722-169-30 Duloxetine (Duloxetine)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "31722017030",
+   "medicaid": "Duloxetine DR 60mg 30ct Caps / CAMBER PHARMACEUTICALS, INC.",
+   "openfda": "31722-170-30 Duloxetine (Duloxetine)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "60687060611",
+   "medicaid": "Diclofenac Sodium DR Tablet / AMERICAN HEALTH PACKAGING",
+   "openfda": null,
+   "verdict": "not in openFDA NDC directory (not checked further: repackager/relabeller rows from American Health Packaging and Viona)"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "60687060711",
+   "medicaid": "Desvenlafaxine ER Tablet 50mg / AMERICAN HEALTH PACKAGING",
+   "openfda": null,
+   "verdict": "not in openFDA NDC directory (not checked further: repackager/relabeller rows from American Health Packaging and Viona)"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "60687060721",
+   "medicaid": "Desvenlafaxinne ER Tablet 50mg / AMERICAN HEALTH PACKAGING",
+   "openfda": "60687-607-21 Desvenlafaxine (Desvenlafaxine)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "60687060801",
+   "medicaid": "Omeprazole 40mg / AMERICAN HEALTH PACKAGING",
+   "openfda": "60687-608-01 Omeprazole (Omeprazole)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "60687060811",
+   "medicaid": "Omeprazole 40mg / AMERICAN HEALTH PACKAGING",
+   "openfda": null,
+   "verdict": "not in openFDA NDC directory (not checked further: repackager/relabeller rows from American Health Packaging and Viona)"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68001049500",
+   "medicaid": "Acetaminophen ER 650mg / BLUEPOINT LABORATORIES",
+   "openfda": "68001-495-00 Acetaminophen (Acetaminophen)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68001049604",
+   "medicaid": "Venlafaxine ER 37.5mg / BLUEPOINT LABORATORIES",
+   "openfda": "68001-496-04 VENLAFAXINE HYDROCHLORIDE (venlafaxine)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68001049704",
+   "medicaid": "Venlafaxine HCL ER 75mg / BLUEPOINT LABORATORIES",
+   "openfda": "68001-497-04 VENLAFAXINE HYDROCHLORIDE (venlafaxine)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68001049804",
+   "medicaid": "Venlafaxine ER 150mg / BLUEPOINT LABORATORIES",
+   "openfda": "68001-498-04 VENLAFAXINE HYDROCHLORIDE (venlafaxine)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68001049904",
+   "medicaid": "Venlafaxine ER 225mg / BLUEPOINT LABORATORIES",
+   "openfda": "68001-499-04 VENLAFAXINE HYDROCHLORIDE (venlafaxine)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68001070726",
+   "medicaid": "Doxorubicin HCl Liposome Injection / BLUEPOINT LABORATORIES",
+   "openfda": "68001-707-26 doxorubicin hydrochloride (doxorubicin hydrochloride)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68001070825",
+   "medicaid": "Palonosetron HCl Injection / BLUEPOINT LABORATORIES",
+   "openfda": "68001-708-25 Palonosetron (Palonosetron Hydrochloride)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68001071337",
+   "medicaid": "Decitabine Injection / BLUEPOINT LABORATORIES",
+   "openfda": "68001-713-37 Decitabine (Decitabine)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68002010002",
+   "medicaid": "Carbidopa & Levodopa / American Health Packaging",
+   "openfda": null,
+   "verdict": "not in openFDA NDC directory (not checked further: repackager/relabeller rows from American Health Packaging and Viona)"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "68002010004",
+   "medicaid": "Carbidopa & Levodopa / American Health Packaging",
+   "openfda": "68002-100-04 Carbidopa-levodopa (carbidopa and levodopa)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "69238183701",
+   "medicaid": "Levothyroxine Sodium 137mcg Tablets / AMNEAL PHARMACEUTICALS, LLC",
+   "openfda": "69238-1837-1 Levothyroxine Sodium (Levothyroxine Sodium)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "69238183707",
+   "medicaid": "Levothyroxine Sodium 137mcg Tablets / AMNEAL PHARMACEUTICALS, LLC",
+   "openfda": "69238-1837-7 Levothyroxine Sodium (Levothyroxine Sodium)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "69238183801",
+   "medicaid": "Levothyroxine Sodium 150mcg Tablets / AMNEAL PHARMACEUTICALS, LLC",
+   "openfda": "69238-1838-1 Levothyroxine Sodium (Levothyroxine Sodium)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "69238183807",
+   "medicaid": "Levothyroxine Sodium 150mcg Tablets / AMNEAL PHARMACEUTICALS, LLC",
+   "openfda": "69238-1838-7 Levothyroxine Sodium (Levothyroxine Sodium)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "69238183901",
+   "medicaid": "Levothyroxine Sodium 175mcg Tablets / AMNEAL PHARMACEUTICALS, LLC",
+   "openfda": "69238-1839-1 Levothyroxine Sodium (Levothyroxine Sodium)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "72578010730",
+   "medicaid": "ARIPIPRAZOLE ODT TABS 15MG 10CT BLISTER / VIONA PHARMACEUTICALS INC.",
+   "openfda": null,
+   "verdict": "not in openFDA NDC directory (not checked further: repackager/relabeller rows from American Health Packaging and Viona)"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "72578010778",
+   "medicaid": "ARIPIPRAZOLE ODT TABS 15MG (10 x 3) BOX / VIONA PHARMACEUTICALS INC.",
+   "openfda": "72578-107-78 Aripiprazole (Aripiprazole)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "72578011101",
+   "medicaid": "Bisoprolol Fumarate Tablets, USP 5 mg 100 ct / VIONA PHARMACEUTICALS INC.",
+   "openfda": "72578-111-01 Bisoprolol Fumarate (Bisoprolol Fumarate)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "72578011106",
+   "medicaid": "Bisoprolol Fumarate Tablets, USP 5 mg 30 ct / VIONA PHARMACEUTICALS INC.",
+   "openfda": "72578-111-06 Bisoprolol Fumarate (Bisoprolol Fumarate)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "72578011201",
+   "medicaid": "Bisoprolol Fumarate Tablets, USP 10 mg 100 ct / VIONA PHARMACEUTICALS INC.",
+   "openfda": "72578-112-01 Bisoprolol Fumarate (Bisoprolol Fumarate)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "75907005860",
+   "medicaid": "TAMOXIFEN CITRATE 10MG, 60S / DR. REDDY'S LABORATORIES, INC.",
+   "openfda": "75907-058-60 Tamoxifen Citrate (Tamoxifen Citrate)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "75907005910",
+   "medicaid": "Tamoxifen Citrate 20mg, 1000s / DR. REDDY'S LABORATORIES, INC.",
+   "openfda": "75907-059-10 Tamoxifen Citrate (Tamoxifen Citrate)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "75907005930",
+   "medicaid": "Tamoxifen Citrate 20mg, 30s / DR. REDDY'S LABORATORIES, INC.",
+   "openfda": "75907-059-30 Tamoxifen Citrate (Tamoxifen Citrate)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "75907006030",
+   "medicaid": "Nystatin Topical Powder,USP 30gm Ct / DR. REDDY'S LABORATORIES, INC.",
+   "openfda": "75907-060-30 Nystatin (Nystatin)",
+   "verdict": "same product"
+  },
+  {
+   "join": "NDC Medicaid MDRP -> openFDA NDC directory",
+   "ndc": "75907006044",
+   "medicaid": "Nystatin Topical Powder,USP 15gm Ct / DR. REDDY'S LABORATORIES, INC.",
+   "openfda": "75907-060-44 Nystatin (Nystatin)",
+   "verdict": "same product"
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "ATORVASTATIN",
+   "strength": "20mg",
+   "ontario": [
+    [
+     "ATORVASTATIN CALCIUM",
+     "20mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Atorvastatin 20mg tablets x28 Part VIIIA Category M 83p VMPP 1271511000001104",
+   "france": [
+    "ATORVASTATINE VIATRIS GENERIQUES 20 mg, comprimé pelliculé",
+    "plaquette(s) polyamide aluminium PVC-Aluminium de 28 comprimé(s)",
+    "3400922371436",
+    "65%",
+    "2,99"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "METFORMIN",
+   "strength": "500mg",
+   "ontario": [
+    [
+     "METFORMIN HCL",
+     "500mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Metformin 500mg tablets x28 Part VIIIA Category M 67p VMPP 1320811000001101",
+   "france": [
+    "METFORMINE EG LABO 500 mg, comprimé pelliculé",
+    "plaquette(s) PVC aluminium de 30 comprimé(s)",
+    "3400930272336",
+    "65 %",
+    "1,64"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "RAMIPRIL",
+   "strength": "5mg",
+   "ontario": [
+    [
+     "RAMIPRIL",
+     "5mg",
+     "",
+     false
+    ]
+   ],
+   "england": "Ramipril 5mg tablets x28 Part VIIIA Category M 99p VMPP 5011011000001107",
+   "france": [
+    "RAMIPRIL KRKA 5 mg, comprimé",
+    "plaquette(s) polyamide aluminium PVC-Aluminium de 30 comprimé(s)",
+    "3400927405051",
+    "65%",
+    "3,33"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "AMLODIPINE",
+   "strength": "5mg",
+   "ontario": [
+    [
+     "AMLODIPINE",
+     "5mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Amlodipine 5mg tablets x28 Part VIIIA Category M 67p VMPP 995011000001102",
+   "france": [
+    "AMLODIPINE ALMUS 5 mg, gélule",
+    "plaquette(s) PVC PVDC aluminium de 30 gélule(s)",
+    "3400937976602",
+    "65%",
+    "3,01"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "APIXABAN",
+   "strength": "5mg",
+   "ontario": [
+    [
+     "APIXABAN",
+     "5mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Apixaban 5mg tablets x56 Part VIIIA Category M 208p VMPP 21677411000001106",
+   "france": [
+    "ELIQUIS 5 mg, comprimé pelliculé",
+    "plaquette(s) thermoformée(s) aluminium PVC PVDC de 60 comprimé(s)",
+    "3400926784102",
+    "65%",
+    "28,30"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "SITAGLIPTIN",
+   "strength": "100mg",
+   "ontario": [
+    [
+     "SITAGLIPTIN",
+     "100mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Sitagliptin 100mg tablets x28 Part VIIIA Category M 205p VMPP 11473611000001104",
+   "france": [
+    "SITAGLIPTINE TEVA 100 mg, comprimé pelliculé",
+    "plaquette(s) OPA : polyamide orienté aluminium PVC-Aluminium de 30 comprimé(s)",
+    "3400930136690",
+    "30 %",
+    "8,62"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "ROSUVASTATIN",
+   "strength": "10mg",
+   "ontario": [
+    [
+     "ROSUVASTATIN CALCIUM",
+     "10mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Rosuvastatin 10mg tablets x28 Part VIIIA Category M 168p VMPP 4170911000001107",
+   "france": [
+    "ROSUVASTATINE SUN 10 mg, comprimé pelliculé",
+    "plaquette(s) OPA : polyamide orienté aluminium PVC-Aluminium de 30 comprimé(s)",
+    "3400930150276",
+    "65%",
+    "4,41"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "LEVOTHYROXINE",
+   "strength": "100microgram",
+   "ontario": [
+    [
+     "LEVOTHYROXINE (SODIUM)",
+     "0.1mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Levothyroxine sodium 100microgram tablets x28 Part VIIIA Category M 86p VMPP 1163011000001102",
+   "france": [
+    "L-THYROXIN HENNING 100 microgrammes, comprimé sécable",
+    "plaquette(s) PVC-Aluminium de 100 comprimé(s)",
+    "3400930119808",
+    "65%",
+    "5,76"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "OMEPRAZOLE",
+   "strength": "20mg",
+   "ontario": [
+    [
+     "OMEPRAZOLE",
+     "20mg",
+     "",
+     true
+    ],
+    [
+     "OMEPRAZOLE MAGNESIUM",
+     "20mg",
+     "",
+     true
+    ]
+   ],
+   "england": "Omeprazole 20mg gastro-resistant tablets x28 Part VIIIA Category M 662p VMPP 3198711000001102",
+   "france": [
+    "OMEPRAZOLE ALMUS 20 mg, gélule gastro-résistante",
+    "plaquette(s) thermoformée(s) aluminium de 7 gélule(s)",
+    "3400949763016",
+    "65 %",
+    "0,95"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "SERTRALINE",
+   "strength": "50mg",
+   "ontario": [
+    [
+     "SERTRALINE HCL",
+     "50mg",
+     "Cap",
+     false
+    ]
+   ],
+   "england": "Sertraline 50mg tablets x28 Part VIIIA Category M 100p VMPP 1040511000001102",
+   "france": [
+    "SERTRALINE CRISTERS 50 mg, gélule",
+    "plaquette(s) PVC PVDC aluminium de 28 gélule(s)",
+    "3400939754000",
+    "65%",
+    "4,10"
+   ],
+   "verdict_ontario_england": "different dose form",
+   "verdict_england_france": "different dose form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": "Ontario capsules, England tablets only, France gélules only: same ingredient and strength, different dose form"
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "EMPAGLIFLOZIN",
+   "strength": "10mg",
+   "ontario": [
+    [
+     "EMPAGLIFLOZIN",
+     "10mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Empagliflozin 10mg tablets x28 Part VIIIA Category C 3659p VMPP 25238711000001104",
+   "france": [
+    "JARDIANCE 10 mg, comprimé pelliculé",
+    "30 plaquette(s) thermoformée(s) PVC-Aluminium de 1 comprimé(s)",
+    "3400927892851",
+    "65%",
+    "36,59"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "RIVAROXABAN",
+   "strength": "20mg",
+   "ontario": [
+    [
+     "RIVAROXABAN",
+     "20mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Rivaroxaban 20mg tablets x28 Part VIIIA Category M 96p VMPP 19841211000001100",
+   "france": [
+    "RIVAROXABAN ALMUS 20 mg, comprimé pelliculé",
+    "plaquette(s) OPA : polyamide orienté aluminium PVC-Aluminium de 28 comprimé(s)",
+    "3400930257395",
+    "65%",
+    "11,43"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "BISOPROLOL",
+   "strength": "5mg",
+   "ontario": [
+    [
+     "BISOPROLOL FUMARATE",
+     "5mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Bisoprolol 5mg tablets x28 Part VIIIA Category M 83p VMPP 1121411000001102",
+   "france": [
+    "BISOPROLOL EG 5 mg, comprimé sécable",
+    "plaquette(s) PVC PVDC aluminium de 30 comprimé(s)",
+    "3400930069110",
+    "65%",
+    "2,13"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "LOSARTAN",
+   "strength": "50mg",
+   "ontario": [
+    [
+     "LOSARTAN POTASSIUM",
+     "50mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Losartan 50mg tablets x28 Part VIIIA Category M 81p VMPP 1234911000001107",
+   "france": [
+    "LOSARTAN ZYDUS 50 mg, comprimé pelliculé sécable",
+    "plaquette(s) PVC PVDC aluminium de 30 comprimé(s)",
+    "3400938527841",
+    "65%",
+    "3,64"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "CLOPIDOGREL",
+   "strength": "75mg",
+   "ontario": [
+    [
+     "CLOPIDOGREL BISULFATE",
+     "75mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Clopidogrel 75mg tablets x28 Part VIIIA Category M 93p VMPP 1005311000001106",
+   "france": [
+    "CLOPIDOGREL ZF 75 mg, comprimé pelliculé",
+    "plaquette(s) aluminium de 30 comprimé(s)",
+    "3400922457116",
+    "65%",
+    "7,75"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "ESCITALOPRAM",
+   "strength": "10mg",
+   "ontario": [
+    [
+     "ESCITALOPRAM",
+     "10mg",
+     "Orally Disintegrating Tab",
+     false
+    ],
+    [
+     "ESCITALOPRAM",
+     "10mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Escitalopram 10mg tablets x28 Part VIIIA Category M 109p VMPP 3388211000001103",
+   "france": [
+    "ESCITALOPRAM VIATRIS 10 mg, comprimé pelliculé sécable",
+    "28 plaquette(s) PVC PVDC aluminium de 1 comprimé(s)",
+    "3400930074848",
+    "65%",
+    "3,85"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "SIMVASTATIN",
+   "strength": "40mg",
+   "ontario": [
+    [
+     "SIMVASTATIN",
+     "40mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Simvastatin 40mg tablets x28 Part VIIIA Category M 93p VMPP 1287911000001106",
+   "france": [
+    "SIMVASTATINE ALMUS 40 mg, comprimé pelliculé",
+    "plaquette(s) thermoformée(s) PVC polyéthylène PVDC aluminium de 28 comprimé(s)",
+    "3400937131209",
+    "65%",
+    "2,72"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "PREGABALIN",
+   "strength": "75mg",
+   "ontario": [
+    [
+     "PREGABALIN",
+     "75mg",
+     "Cap",
+     false
+    ]
+   ],
+   "england": "Pregabalin 75mg tablets x56 Part VIIIA Category A 1274p VMPP 37853711000001101",
+   "france": [
+    "PREGABALINE ARROW 75 mg, gélule",
+    "plaquette(s) PVC-Aluminium de 56 gélule(s)",
+    "3400930147801",
+    "65%",
+    "10,11"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "DAPAGLIFLOZIN",
+   "strength": "10mg",
+   "ontario": [
+    [
+     "DAPAGLIFLOZIN",
+     "10mg",
+     "Tab",
+     false
+    ]
+   ],
+   "england": "Dapagliflozin 10mg tablets x28 Part VIIIA Category M 232p VMPP 21609711000001100",
+   "france": [
+    "FORXIGA 10 mg, comprimé pelliculé",
+    "30 plaquette(s) thermoformée(s) aluminium de 1 comprimé(s)",
+    "3400926649975",
+    "65 %",
+    "36,57"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  },
+  {
+   "join": "ingredient + strength (Ontario generic, England Part VIIIA medicine, France CIS composition)",
+   "molecule": "TICAGRELOR",
+   "strength": "90mg",
+   "ontario": [
+    [
+     "TICAGRELOR",
+     "90mg",
+     "Tab",
+     true
+    ]
+   ],
+   "england": "Ticagrelor 90mg tablets x56 Part VIIIA Category M 250p VMPP 18290211000001107",
+   "france": [
+    "TICAGRELOR EG 90 mg, comprimé pelliculé",
+    "plaquette(s) PVC PVDC aluminium de 60 comprimé(s)",
+    "3400930233870",
+    "65 %",
+    "20,31"
+   ],
+   "verdict_ontario_england": "same ingredient, strength and oral form",
+   "verdict_england_france": "same ingredient, strength and oral form",
+   "verdict_ontario_france": "same ingredient, strength and oral form",
+   "note": ""
+  }
+ ]
+}

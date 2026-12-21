@@ -1,0 +1,123 @@
+{
+ "round": "2026-12-21",
+ "dataset": "telephone-numbering-allocations",
+ "method": "Each candidate match from tnum_measure.json was read back against both source bodies: the NANPA npa_report.csv row (NPA_ID, LOCATION, COUNTRY, IN_SERVICE_DT, OVERLAY_COMPLEX), the CNAC COCodeStatus_ALL.csv rows for the NPA or NPA-NXX (status, exchange area, province, company, OCN, date assigned), and the NANPA planning-letter subject on the listing page plus the test-number table in the letter PDF (pdftotext -layout). A match is 'correct' when both sides describe the same numbering resource (same NPA in the same province, or the same NPA-NXX with the same exchange area and the same carrier group). Only matched pairs are hand-checked; unmatched rows are reported as measured counts.",
+ "joins": {
+  "nanpa_npa_database_cnac": {
+   "checked": 6,
+   "correct": 6,
+   "items": [
+    {
+     "npa": "204",
+     "nanpa": "204 General Purpose Code, LOCATION MANITOBA, CANADA, in service 01-Jan-1947, overlay complex 204/431/584",
+     "cnac": "780 NPA 204 codes with a company, all MB except 1 blank-province row (e.g. 204-200 Winnipeg MB ISP Telecom Inc., OCN 4727)",
+     "verdict": "correct: same area code, Manitoba"
+    },
+    {
+     "npa": "368",
+     "nanpa": "LOCATION ALBERTA, in service 23-Apr-2022, overlay complex 368/403/568/587/780/825",
+     "cnac": "118 codes, all AB (368-200 Calgary IXICA Communications Inc.; 368-201 Calgary Bell Mobility)",
+     "verdict": "correct"
+    },
+    {
+     "npa": "257",
+     "nanpa": "LOCATION BRITISH COLUMBIA, in service 24-May-2025, overlay complex 236/250/257/604/672/778",
+     "cnac": "23 codes, all BC (257-200 Langley, 257-222 Vancouver, IXICA)",
+     "verdict": "correct"
+    },
+    {
+     "npa": "879",
+     "nanpa": "LOCATION NEWFOUNDLAND AND LABRADOR, in service 17-Feb-2024, overlay 709/879",
+     "cnac": "4 codes, all NL (879-382 St. John's Bell Mobility Aliant, assigned 2024-01-10)",
+     "verdict": "correct"
+    },
+    {
+     "npa": "942",
+     "nanpa": "LOCATION ONTARIO, in service 26-Apr-2025, overlay 416/437/647/942",
+     "cnac": "59 codes, all ON (942-200 Toronto IXICA; 942-201 Toronto Bell Mobility)",
+     "verdict": "correct"
+    },
+    {
+     "npa": "867",
+     "nanpa": "LOCATION NORTHWEST TERRITORIES -YUKON - NUNAVUT, in service 21-Oct-1997",
+     "cnac": "261 codes: NT 113, NU 86, YT 62 (867-200 Yellowknife NT SSi Micro Ltd.)",
+     "verdict": "correct: one NPA across three territories; CNAC gives the territory per exchange"
+    }
+   ]
+  },
+  "planning_letter_test_codes_cnac": {
+   "checked": 3,
+   "correct": 3,
+   "items": [
+    {
+     "npanxx": "273-610",
+     "letter": "PL-632 (17 Oct 2025, CNA): test number 273-610, exchange area Québec, carrier Bell Canada",
+     "cnac": "273-610 New NPA Testing, Quebec, QC, Bell Canada, OCN 8050, assigned 2026-06-29",
+     "verdict": "correct"
+    },
+    {
+     "npanxx": "273-710",
+     "letter": "PL-632: 273-710, Sainte-Marie-de-Beauce, TELUS Communications (Quebec)",
+     "cnac": "273-710 New NPA Testing, Sainte-Marie-de-Beauce, QC, TELUS Quebec, OCN 8083, assigned 2026-06-17",
+     "verdict": "correct: same block; the letter names the TELUS group, CNAC its Quebec operating entity"
+    },
+    {
+     "npanxx": "257-999",
+     "letter": "PL-612 (11 May 2023, CNA): 257-999 TELUS Mobility, Vancouver (the letter's table prints carrier under the 'Exchange Area' heading and the exchange under 'Carrier')",
+     "cnac": "257-999 In Service, Vancouver, BC, TELUS Mobility, OCN 8301, assigned 2024-09-05",
+     "verdict": "correct: the test code stayed with TELUS Mobility as an in-service code after the 2025 test period"
+    }
+   ],
+   "not_matched_note": "12 of the 15 test codes have no company in CNAC: 6 in NPA 568 (4 New NPA, 2 Moratorium on Assignment; relief 2028), 851-610 and 942-610 (Moratorium on Assignment), and 4 in NPA 257 after the 2025 test period (257-580 and 257-710 Available, 257-610 and 257-810 Moratorium on Assignment)."
+  },
+  "planning_letter_overlay_npa_cnac": {
+   "checked": 5,
+   "correct": 5,
+   "items": [
+    {
+     "letter": "PL-640",
+     "npa": "368 (overlaid)",
+     "letter_subject": "NPA 568 to Overlay NPA 368/403/587/780/825 (Province of Alberta)",
+     "cnac": "368 codes all AB",
+     "verdict": "correct"
+    },
+    {
+     "letter": "PL-622",
+     "npa": "879 (new)",
+     "letter_subject": "NPA 879 to Overlay NPA 709 (Newfoundland & Labrador, Canada)",
+     "cnac": "879 codes all NL",
+     "verdict": "correct"
+    },
+    {
+     "letter": "PL-612",
+     "npa": "257 (new)",
+     "letter_subject": "NPA 257 to Overlay NPA 236/250/604/672/778 (British Columbia)",
+     "cnac": "257 codes all BC",
+     "verdict": "correct"
+    },
+    {
+     "letter": "PL-561",
+     "npa": "742 (new)",
+     "letter_subject": "NPA 742 to Overlay NPA 289/365/905 (Southern Ontario, Canada)",
+     "cnac": "742 codes all ON",
+     "verdict": "correct"
+    },
+    {
+     "letter": "PL-639",
+     "npa": "902 (overlaid)",
+     "letter_subject": "NPA 851 to Overlay NPA 782/902 (Nova Scotia and Prince Edward Island)",
+     "cnac": "902 codes NS and PE (plus non-geographic rows without a province)",
+     "verdict": "correct"
+    }
+   ],
+   "not_matched_note": "The 2 unmatched NPAs are the new 568 (Alberta, relief 10 June 2028) and 851 (NS/PE, relief 27 May 2028), which have no assigned codes yet."
+  }
+ },
+ "evidence_only_not_members": {
+  "itu_american_samoa_usvi_vs_nanpa": {
+   "checked": 14,
+   "correct": 14,
+   "note": "ITU is RED (terms forbid commercial use), so this is not a dataset join. ITU 2004 American Samoa list: 684-622/633/644/655/677/688/691/699 localities and 733 cellular, operator ASTCA = NANPA AMERICAN SAMOA TELECOMMUNICATIONS AUTHORITY (OCN 3900; 733 under OCN 909H); 684-258 PCS Blue Sky = NANPA AST TELECOM, LLC (OCN 1460); ITU 1995 USVI 340-712..715 Virgin Islands Telephone Corporation = NANPA VIRGIN ISLANDS TEL. CORP. DBA INNOVATIVE TELEPHONE (OCN 3300), rate centres CHNSTDSTCR (St. Croix) and CHTAMSTTHS (St. Thomas) as in the ITU localities."
+  }
+ }
+}

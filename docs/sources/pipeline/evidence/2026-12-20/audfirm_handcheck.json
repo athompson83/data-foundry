@@ -1,0 +1,67 @@
+{
+ "round": "2026-12-20",
+ "dataset": "audit-firm-registry",
+ "method": "Verdicts on the joins measured by audfirm_measure.py, checked against the PCAOB Form AP rows for the same issuer CIK (firm ID, firm name, fiscal period end, issuing city) and the UK register firm detail pages. No person's name was read out or recorded.",
+ "join_sec_dei_firm_id_to_form_ap": {
+  "mode": "declared (PCAOB firm ID, with SEC CIK)",
+  "measured": "41/43 10-K dei:AuditorFirmId values (50 sampled issuers, 45 with an annual report, 43 tagged) have a Form AP row with the same issuer CIK, the same firm ID and a fiscal period end equal to the 10-K report date",
+  "exceptions": [
+   {"cik": "1800373", "dei_firm_id": "6104", "verdict": "filer error in the 10-K cover tag", "evidence": "dei:AuditorName MICHAEL GILLESPIE & ASSOCIATES, PLLC; firm ID 6104 has no Form AP row; Form AP files the FY 2025-12-31 audit of this CIK under firm ID 6108, MICHAEL GILLESPIE & ASSOCIATES, PLLC (252 Form AP rows, Seattle/Vancouver). Form AP corrects the cover tag."},
+   {"cik": "2010982", "dei_firm_id": "7002", "verdict": "not yet in Form AP", "evidence": "dei:AuditorName RAJ GUPTA & CO.; firm ID 7002 has no Form AP row at all; the CIK's Form AP rows (FY2022, FY2023) are M&K CPAS, PLLC (2738). Either the Form AP is late or the firm has not filed one yet."}
+  ],
+  "name_note": "40/43 dei auditor names equal a Form AP name for the same firm ID after normalisation; the other 3 are the two exceptions above and 'Ramirez Jimenez International CPAs PCAOB ID No.820' (firm ID 820 correct, the filer typed the ID into the name)."
+ },
+ "join_8k_401_auditor_name_to_pcaob_firm_id": {
+  "mode": "candidate (auditor name)",
+  "sample": "20 resolved names drawn with random.Random(20261220) from 161 resolved former/new auditor names in the 120 Item 4.01 filings of sec8k_assess.json",
+  "verdicts": [
+   {"cik": "1883685", "role": "former", "name": "BDO USA, P.C.", "firm_id": "243", "verdict": "correct", "why": "4 Form AP rows for this CIK under 243"},
+   {"cik": "1739410", "role": "former", "name": "Deloitte & Touche LLP", "firm_id": "34", "verdict": "correct", "why": "7 Deloitte firm IDs share the name; the CIK's 5 Form AP rows pick 34"},
+   {"cik": "866439", "role": "new", "name": "M&K CPAS, PLLC", "firm_id": "2738", "verdict": "unconfirmed", "why": "single PCAOB firm with this name; no Form AP for the new engagement yet"},
+   {"cik": "1820190", "role": "former", "name": "BPM LLP", "firm_id": "207", "verdict": "correct", "why": "3 Form AP rows"},
+   {"cik": "1882464", "role": "former", "name": "UHY LLP", "firm_id": "1195", "verdict": "correct", "why": "2 firm IDs share the name; 9 Form AP rows pick 1195"},
+   {"cik": "1378140", "role": "former", "name": "Moss Adams LLP", "firm_id": "659", "verdict": "uncertain", "why": "659 is Moss Adams LLP (988 Form AP rows) but this CIK's Form AP shows KPMG, EisnerAmper and Baker Tilly US (23), never Moss Adams; the 8-K extraction or the issuer mapping needs a look"},
+   {"cik": "1624985", "role": "new", "name": "Simon & Edward, LLP", "firm_id": "2485", "verdict": "unconfirmed", "why": "single firm; no Form AP for the new engagement yet"},
+   {"cik": "1948864", "role": "former", "name": "UHY LLP", "firm_id": "1195", "verdict": "correct", "why": "2 Form AP rows"},
+   {"cik": "1056358", "role": "new", "name": "CBIZ CPAs P.C.", "firm_id": "199", "verdict": "unconfirmed", "why": "single firm; no Form AP yet"},
+   {"cik": "1157075", "role": "new", "name": "Grassi & Co., CPAs, P.C.", "firm_id": "606", "verdict": "unconfirmed", "why": "single firm; no Form AP yet"},
+   {"cik": "1716166", "role": "former", "name": "Baker Tilly US, LLP", "firm_id": "23", "verdict": "correct", "why": "1 Form AP row"},
+   {"cik": "1997296", "role": "new", "name": "EisnerAmper LLP", "firm_id": "274", "verdict": "correct", "why": "1 Form AP row (filed 2025-03-31)"},
+   {"cik": "1882781", "role": "former", "name": "Michael Gillespie & Associates, PLLC", "firm_id": "6108", "verdict": "correct", "why": "2 Form AP rows"},
+   {"cik": "1739174", "role": "former", "name": "Barzily & Co.", "firm_id": "2015", "verdict": "uncertain", "why": "2015 is Barzily&Co (Jerusalem), but this CIK's Form AP rows are Marcum, Brightman Almagor Zohar and Kesselman & Kesselman through FY2025"},
+   {"cik": "1283789", "role": "new", "name": "Beckles & Co.", "firm_id": "7116", "verdict": "unconfirmed", "why": "single firm; no Form AP yet"},
+   {"cik": "2034161", "role": "former", "name": "LAO Professionals", "firm_id": "7057", "verdict": "correct", "why": "2 Form AP rows"},
+   {"cik": "1973056", "role": "new", "name": "INBERGO CPA LLP", "firm_id": "7312", "verdict": "correct", "why": "1 Form AP row (filed 2026-10-13)"},
+   {"cik": "2030617", "role": "former", "name": "MaloneBailey, LLP", "firm_id": "206", "verdict": "correct", "why": "3 Form AP rows"},
+   {"cik": "1104038", "role": "former", "name": "MaloneBailey, LLP", "firm_id": "206", "verdict": "correct", "why": "10 Form AP rows"},
+   {"cik": "1883835", "role": "former", "name": "TQ International, PLLC", "firm_id": "7080", "verdict": "correct", "why": "1 Form AP row"}
+  ],
+  "summary": {"checked": 20, "correct": 12, "unconfirmed_new_engagement": 6, "uncertain": 2, "wrong": 0},
+  "note": "Correct means Form AP shows the resolved firm ID auditing the same CIK. New auditors usually have no Form AP yet, so they stay unconfirmed until one is filed. Exact name equality is ambiguous for network names (18 PwC and 7 Deloitte firm IDs); the issuer CIK's Form AP rows pick one."
+ },
+ "join_form_ap_uk_firms_to_uk_register": {
+  "mode": "candidate (firm name)",
+  "measured": "13/20 PCAOB firm IDs located in the United Kingdom (10 lead auditors, 10 more named only as other participants) match a UK register firm name; every match was checked on the register detail pages",
+  "verdicts": [
+   {"firm_id": "876", "name": "PricewaterhouseCoopers LLP", "verdict": "correct", "why": "4 register entries share the name (Dublin, Belfast, London, Isle of Man); the ICAEW entry at 1 Embankment Place LONDON matches the Form AP city"},
+   {"firm_id": "1118", "name": "KPMG LLP", "verdict": "correct", "why": "London ICAEW entry of 2 (the other is Dublin)"},
+   {"firm_id": "1119", "name": "KPMG AUDIT PLC", "verdict": "wrong", "why": "both register entries are Jersey and Isle of Man firms of the same name; Form AP cities are London and Manchester"},
+   {"firm_id": "1147", "name": "Deloitte LLP", "verdict": "correct", "why": "London ICAEW entry of 2 (the other is Belfast, CAI)"},
+   {"firm_id": "1295", "name": "BDO LLP", "verdict": "correct", "why": "London ICAEW entries of 7 (Dublin, Guernsey and Jersey entries share the name)"},
+   {"firm_id": "1337", "name": "Grant Thornton UK LLP", "verdict": "correct", "why": "single entry, LONDON"},
+   {"firm_id": "1438", "name": "Ernst & Young LLP", "verdict": "correct", "why": "London ICAEW entry of 3"},
+   {"firm_id": "1545", "name": "RSM UK Audit LLP", "verdict": "correct", "why": "single entry, LONDON (registered by ICAS)"},
+   {"firm_id": "2186", "name": "Lovewell Blake LLP", "verdict": "uncertain", "why": "single entry, main office Great Yarmouth; Form AP city Norwich (the firm may have both offices)"},
+   {"firm_id": "2385", "name": "Hart Shaw LLP", "verdict": "correct", "why": "single entry, SHEFFIELD"},
+   {"firm_id": "2814", "name": "PKF Littlejohn LLP", "verdict": "correct", "why": "single entry, LONDON"},
+   {"firm_id": "6326", "name": "Nortons Assurance Limited", "verdict": "correct", "why": "single entry, READING"},
+   {"firm_id": "6562", "name": "Ecovis Wingrave Yeats LLP", "verdict": "correct", "why": "single entry, LONDON"}
+  ],
+  "summary": {"checked": 13, "correct": 11, "uncertain": 1, "wrong": 1},
+  "unmatched": "7/20: renamed firms (Moore Stephens, Mazars LLP now Forvis Mazars, Saffery Champness, Nexia Smith & Williamson, MacIntyre Hudson, Cooper Parry) and PricewaterhouseCoopers AS LLP. Network names recur across the UK, Ireland and the Crown Dependencies, so a match must also agree on the city."
+ },
+ "inspection_pdf_extraction": {
+  "measured": "15/15 seeded report PDFs give text and a PCAOB release number; the first Part I.A count after its label equals the CSV value in 12/12 reports that print it, and the Part I.A percentage equals the CSV rate in 9/9 reports that print it (2023 onwards)",
+  "caveat": "The overview table holds this and the previous inspection side by side and footnote markers run into numbers ('Total audits reviewed 2 6 6'), so counts other than the first Part I.A value need a column-aware parser. The CSV data sets already carry these counts; the PDFs add the Part I.A/I.B/II narrative."
+ }
+}

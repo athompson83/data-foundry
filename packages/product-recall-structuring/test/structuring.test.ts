@@ -245,6 +245,24 @@ describe('cross-references', () => {
   it('canonicalises Health Canada URLs and labels other agencies', () => {
     expect(crossReference('http://recalls-rappels.canada.ca/en/alert-recall/Some-Slug/')).toEqual({ agency: 'HC', url: 'https://recalls-rappels.canada.ca/en/alert-recall/some-slug' });
     expect(crossReference('https://recalls-rappels.canada.ca/en')).toBeNull();
+    // The recalls platform's hosting host, cited by CPSC 24167, 23040, 22176 and 22120, is the same notice.
+    expect(crossReference('https://rsams.prod.cloud.openplus.ca/en/alert-recall/laars-mini-therm-jx-gas-fired-boilers-recalled-due-carbon-monoxide-poisoning-hazard')).toEqual({
+      agency: 'HC',
+      url: 'https://recalls-rappels.canada.ca/en/alert-recall/laars-mini-therm-jx-gas-fired-boilers-recalled-due-carbon-monoxide-poisoning-hazard',
+    });
+    expect(crossReference('https://rsams.prod.cloud.openplus.ca/en')).toBeNull();
+    // CPSC 22143 wraps the Health Canada notice URL inside a cpsc.gov URL.
+    expect(
+      crossReference('https://www.cpsc.gov/Recalls/2022/:%20https://recalls-rappels.canada.ca/en/alert-recall/certain-frigidaire-and-electrolux-refrigerators-recalled-due-choking-hazard-ice-maker'),
+    ).toEqual({ agency: 'HC', url: 'https://recalls-rappels.canada.ca/en/alert-recall/certain-frigidaire-and-electrolux-refrigerators-recalled-due-choking-hazard-ice-maker' });
+    expect(crossReference('https://www.cpsc.gov/Recalls/2022/Some-Recall')?.agency).toBe('CPSC');
+    // CPSC 23271 repeats the Health Canada prefix; CPSC 23786 puts a Transport Canada URL after it.
+    expect(
+      crossReference('https://recalls-rappels.canada.ca/en/alert-recall/https://recalls-rappels.canada.ca/en/alert-recall/prime-line-defender-security-glass-knobs-recalled-due-laceration-hazard'),
+    ).toEqual({ agency: 'HC', url: 'https://recalls-rappels.canada.ca/en/alert-recall/prime-line-defender-security-glass-knobs-recalled-due-laceration-hazard' });
+    expect(
+      crossReference('https://recalls-rappels.canada.ca/en/alert-recall/https://wwwapps.tc.gc.ca/Saf-Sec-Sur/7/VRDB-BDRV/search-recherche/detail.aspx?lang=eng&rn=2023123')?.agency,
+    ).toBe('TC');
     expect(crossReference('http://healthycanadians.gc.ca/recall-alert-rappel-avis/hc-sc/2015/53585r-eng.php')?.agency).toBe('HC-LEGACY');
     expect(crossReference('http://www.profeco.gob.mx/Verificacion/alertas_nvo.asp')?.agency).toBe('PROFECO');
   });

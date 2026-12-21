@@ -1,0 +1,66 @@
+{
+ "round": "2026-12-21",
+ "dataset": "spectrum-frequency-allocations",
+ "method": "Each item was read in both records as recorded by spec_measure.py (spec_measure.json) on 2026-12-21: the footnote text or allocation cell on each side, with the band edges in Hz. A footnote join is correct when both records carry the same ITU Radio Regulations provision (same number, same subject and band), even if the edition differs. An allocation-row join is correct when both records describe the same ITU Region 1 band with the same services and the same primary/secondary status; a row whose services or status disagree is counted as not correct unless the difference is a printing artefact. The ITU Radio Regulations themselves could not be used as a referee (ITU terms forbid commercial use), so disagreements between ACMA and ECA are left unresolved.",
+ "joins": {
+  "eca_rr_footnote_to_ecfr": {
+   "mode": "declared (cited ITU Radio Regulations footnote reference number; footnote level, not allocation row)",
+   "measured": "532/581 distinct RR footnote numbers cited in the ECA CSV have an eCFR 47 CFR 2.106(b) text; 487 of the 532 eCFR texts name a band that overlaps an ECA band citing the footnote, 44 name no band, 1 is a proxy miss",
+   "checked": 8,
+   "correct": 8,
+   "items": [
+    {"footnote": "5.53", "eca_band": "0-8.3 kHz", "ecfr": "use of frequencies below 8.3 kHz", "verdict": "correct, same provision and band"},
+    {"footnote": "5.132B", "eca_band": "4438-4488 kHz", "ecfr": "alternative allocation 4438-4488 kHz in Armenia, Belarus, Moldova, Kyrgyzstan", "verdict": "correct"},
+    {"footnote": "5.197", "eca_band": "108-117.975 MHz", "ecfr": "Syria, 108-111.975 MHz additional mobile allocation", "verdict": "correct, footnote covers part of the ECA band"},
+    {"footnote": "5.270", "eca_band": "420-430 and 440-450 MHz", "ecfr": "Australia, US, Jamaica, Philippines amateur 420-430 and 440-450 MHz", "verdict": "correct"},
+    {"footnote": "5.348B", "eca_band": "1518-1525 MHz", "ecfr": "1518-1525 MHz MSS vs aeronautical mobile telemetry", "verdict": "correct"},
+    {"footnote": "5.427", "eca_band": "2900-3100 and 9300-9500 MHz", "ecfr": "radar transponders in 2900-3100 and 9300-9500 MHz", "verdict": "correct"},
+    {"footnote": "5.461AA", "eca_band": "7375-7750 MHz (three ECA sub-bands)", "ecfr": "7375-7750 MHz maritime MSS limited to GSO", "verdict": "correct"},
+    {"footnote": "5.413", "eca_band": "2520-2655 and 2655-2670 MHz", "ecfr": "BSS 'in the bands between 2500 MHz and 2690 MHz' protecting radio astronomy at 2690-2700 MHz", "verdict": "correct; the automatic band proxy missed it because the band is given in words"}
+   ]
+  },
+  "acma_footnote_to_ecfr": {
+   "mode": "declared (cited ITU Radio Regulations footnote reference number; ACMA prints the number without '5.')",
+   "measured": "660/726 ACMA international footnote texts have an eCFR text of the same number; similarity >=0.9 for 593, 0.6-0.9 for 38, <0.6 for 29",
+   "checked": 11,
+   "correct": 11,
+   "items": [
+    {"footnote": "5.340", "similarity": 0.085, "verdict": "correct; ACMA prints the lead-in 'All emissions are prohibited in the following bands:' and lists the bands in following paragraphs, eCFR inlines them"},
+    {"footnote": "5.379A", "similarity": 0.968, "verdict": "correct, same text (digit grouping differs)"},
+    {"footnote": "5.414", "similarity": 0.993, "verdict": "correct"},
+    {"footnote": "5.332", "similarity": 0.997, "verdict": "correct"},
+    {"footnote": "5.242", "similarity": 1.0, "verdict": "correct"},
+    {"footnote": "5.88", "similarity": 1.0, "verdict": "correct"},
+    {"footnote": "5.143A", "similarity": 0.099, "verdict": "correct provision, different edition: ACMA keeps the 'until 29 March 2009' wording, eCFR the later text"},
+    {"footnote": "5.499C", "similarity": 0.276, "verdict": "correct; ACMA splits the list after 'limited to:' into following paragraphs"},
+    {"footnote": "5.551I", "similarity": 0.372, "verdict": "correct; ACMA puts the pfd table in following paragraphs"},
+    {"footnote": "5.394", "similarity": 0.481, "verdict": "correct provision, different edition: eCFR 'band 2300-2390 MHz' for the United States, ACMA (WRC-23) '2 360-2 395 MHz'"},
+    {"footnote": "5.89", "similarity": 0.6, "verdict": "correct; eCFR carries a second sentence ACMA omits"}
+   ]
+  },
+  "acma_region1_to_eca_region1": {
+   "mode": "candidate (ITU Region 1 band lower edge + upper edge + service set and status; no row identifier)",
+   "measured": "492/494 ACMA Region 1 or worldwide band cells have an ECA band at the same lower edge; 482/492 have the same services and status (465 with equal edges, 17 where ECA subdivides the band); 4 differ in status only, 6 in services",
+   "checked": 12,
+   "correct": 10,
+   "items": [
+    {"band": "70-72 kHz (R1)", "both": "RADIONAVIGATION 5.60", "verdict": "correct"},
+    {"band": "255-283.5 kHz (R1)", "both": "AERONAUTICAL RADIONAVIGATION, BROADCASTING", "verdict": "correct"},
+    {"band": "3900-3950 kHz (R1)", "both": "AERONAUTICAL MOBILE (OR)", "verdict": "correct"},
+    {"band": "24600-24890 kHz (R1)", "both": "FIXED, LAND MOBILE", "verdict": "correct"},
+    {"band": "156.8125-156.8375 MHz (R1)", "both": "MARITIME MOBILE, Mobile-satellite (Earth-to-space) secondary", "verdict": "correct"},
+    {"band": "8.3-9 kHz (all Regions)", "both": "METEOROLOGICAL AIDS 5.54A", "verdict": "correct"},
+    {"band": "12050-12100 kHz (all Regions)", "both": "BROADCASTING 5.134", "verdict": "correct"},
+    {"band": "26175-26200 kHz (all Regions)", "both": "FIXED, MOBILE except aeronautical mobile", "verdict": "correct"},
+    {"band": "40.98-41.015 MHz (all Regions)", "acma": "prints the upper edge as 41.105 MHz", "eca": "40.98-41.015 MHz FIXED, MOBILE, Earth exploration-satellite (active), Space research", "verdict": "correct row; ACMA prints '40.98 – 41.105' (twice, either side of a table break) where ECA has 40.98-41.015 MHz; read as an ACMA typographical error in the upper edge"},
+    {"band": "155.5-158.5 GHz (all Regions)", "acma": "FIXED, MOBILE, RADIO ASTRONOMY", "eca": "adds EARTH EXPLORATION-SATELLITE (PASSIVE) and SPACE RESEARCH (PASSIVE) (5.562B)", "verdict": "correct row; edition difference (ACMA drops the passive allocations that 5.562B limited in time)"},
+    {"band": "11.7-12.5 GHz (R1)", "acma": "MOBILE except aeronautical mobile in capitals (primary)", "eca": "Mobile except aeronautical mobile (secondary)", "verdict": "not correct: status disagreement, unresolved without the ITU text"},
+    {"band": "37-37.5 GHz (all Regions)", "acma": "SPACE RESEARCH (space-to-Earth)", "eca": "SPACE OPERATION (space-to-Earth)", "verdict": "not correct: service disagreement, unresolved"}
+   ]
+  }
+ },
+ "not_counted": {
+  "fcc_table_to_ecfr": "555/571 distinct footnotes cited in the 2022 FCC online table have an eCFR text; the 16 without are footnotes deleted since July 2022 (e.g. NG185, cited at 3650-3700 MHz) or WRC-era footnotes not carried by eCFR. Same rule, so no hand check was needed beyond reading NG185's absence.",
+  "efis_uk": "EFIS UK national entries (3410-3600 MHz MOBILE; 3600-4200 MHz FIXED, FIXED-SATELLITE (space-to-Earth), Mobile) were read but not joined; EFIS also returns an 'Allocations: AMATEUR' entry spanning 0 Hz-30000 GHz, a data artefact."
+ }
+}

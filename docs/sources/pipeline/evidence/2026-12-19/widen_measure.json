@@ -1,0 +1,1332 @@
+{
+ "brand_join_fsa": {
+  "distinct_fsa_base_alerts_in_a_pair": 39,
+  "fsa_alerts": 1395,
+  "rc_food_notices": 14249,
+  "rc_notices_in_a_pair": 113,
+  "review_units_base_alert_x_rc_brand": 50,
+  "rule": "RappelConso brand token (5+ letters, not in a stop list, in at most 5 FSA alerts and 40 RappelConso brands) appears in the FSA alert title, product names or reporting business, alert created within 45 days of the notice",
+  "units": [
+   {
+    "fsa_alert": "FSA-AA-03-2024",
+    "fsa_created": "2024-01-31",
+    "fsa_title": "Lidl GB recalls Duc De Coeur Salted Caramel & Chocolate Tartlets because soya is not emphasised in the ingredients list",
+    "rc_brand": "coeur de jardin",
+    "rc_first_product": "cèleri branche coeur",
+    "rc_first_reason": "dépassement lmr pesticides¤- 1,4 dimethylnaphtalène ¤- fludioxonil ¤- prothioconazole desthio ¤- bixafen",
+    "rc_notices": [
+     "2024-01-0248",
+     "2024-01-0249",
+     "2024-01-0251"
+    ],
+    "shared_tokens": [
+     "coeur"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-20-2024",
+    "fsa_created": "2024-06-07",
+    "fsa_title": "Beagley Copperman B.V. recalls Leslie Clover Chips Barbecue because of undeclared cereals containing gluten",
+    "rc_brand": "leslie corporation",
+    "rc_first_product": "clover chips",
+    "rc_first_reason": "des recherches ont montré que le produit suivant n'est pas conforme à la législation européenne sur les additifs. de plu",
+    "rc_notices": [
+     "2024-06-0044"
+    ],
+    "shared_tokens": [
+     "leslie"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-31-2026",
+    "fsa_created": "2026-06-21",
+    "fsa_title": "Krispy Kreme recalls Individual Pitch Perfect Doughnut & Match Day Dozen because of undeclared hazelnuts (nuts)",
+    "rc_brand": "supermarche match",
+    "rc_first_product": "steack de thon albacore",
+    "rc_first_reason": "présence d'histamine",
+    "rc_notices": [
+     "2026-05-0136"
+    ],
+    "shared_tokens": [
+     "match"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-35-2025",
+    "fsa_created": "2025-07-07",
+    "fsa_title": "Woodstock Foods recalls Woodstock Vanilla Crème Crowns because of undeclared hazelnuts (nuts)",
+    "rc_brand": "double creme",
+    "rc_first_product": "ovale",
+    "rc_first_reason": "suspicion de contamination à listeria monocytogenes",
+    "rc_notices": [
+     "2025-08-0169"
+    ],
+    "shared_tokens": [
+     "creme"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-36-2022",
+    "fsa_created": "2022-07-20",
+    "fsa_title": "Hovis Ltd recalls Ormo (Hovis) Food Service Frozen Pancakes with Buttermilk because of undeclared egg",
+    "rc_brand": "sans marque (vendu au rayon stand avec service)",
+    "rc_first_product": "pavé de porc mariné",
+    "rc_first_reason": "présence de salmonelles",
+    "rc_notices": [
+     "2022-06-0241",
+     "2022-07-0109"
+    ],
+    "shared_tokens": [
+     "service"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-36-2025",
+    "fsa_created": "2025-07-18",
+    "fsa_title": "Sarah Gray’s recalls various Raspberry and Prosecco Jam and Strawberry and Champagne Jam because of undeclared sulphites",
+    "rc_brand": "le lion un fromage royal",
+    "rc_first_product": "fromage",
+    "rc_first_reason": "suspicion de contamination à listeria monocytogenes",
+    "rc_notices": [
+     "2025-08-0170"
+    ],
+    "shared_tokens": [
+     "royal"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-37-2026",
+    "fsa_created": "2026-07-14",
+    "fsa_title": "Lidl Northern Ireland recalls 1001 Delights Dubai Style Pistachio Ice Cream because of undeclared cashew (nuts)",
+    "rc_brand": "1001 delights",
+    "rc_first_product": "crème glacée dubaï style saveur pistache et chocolat 500ml",
+    "rc_first_reason": "il ne peut être exclu que le produit contienne des noix de cajou (allergène non étiqueté sur l'emballage du produit).",
+    "rc_notices": [
+     "2026-07-0124"
+    ],
+    "shared_tokens": [
+     "delights"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-38-2025",
+    "fsa_created": "2025-07-28",
+    "fsa_title": "Denar Limited recalls Destan Pistazien Crème Dubai Style because of undeclared milk",
+    "rc_brand": "destan",
+    "rc_first_product": "crème de pistache",
+    "rc_first_reason": "présence de l'allergène lait non mentionnée sur l'étiquette",
+    "rc_notices": [
+     "2025-07-0244"
+    ],
+    "shared_tokens": [
+     "destan"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-38-2025",
+    "fsa_created": "2025-07-28",
+    "fsa_title": "Denar Limited recalls Destan Pistazien Crème Dubai Style because of undeclared milk",
+    "rc_brand": "double creme",
+    "rc_first_product": "ovale",
+    "rc_first_reason": "suspicion de contamination à listeria monocytogenes",
+    "rc_notices": [
+     "2025-08-0169"
+    ],
+    "shared_tokens": [
+     "creme"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-40-2024",
+    "fsa_created": "2024-09-13",
+    "fsa_title": "Infinity Foods Co-operative recalls several herb and spice products because of undeclared mustard",
+    "rc_brand": "croqu'provence",
+    "rc_first_product": "mais croustillant aromatise bbq",
+    "rc_first_reason": "presence de coprs etrangers",
+    "rc_notices": [
+     "2024-08-0260",
+     "2024-08-0332",
+     "2024-08-0339"
+    ],
+    "shared_tokens": [
+     "provence"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-54-2024",
+    "fsa_created": "2024-11-15",
+    "fsa_title": "Aldi recalls Let’s Party Vegetable Bao Buns because of undeclared sesame and duck",
+    "rc_brand": "grillo party",
+    "rc_first_product": "chipolata x6",
+    "rc_first_reason": "présence de salmonelle",
+    "rc_notices": [
+     "2024-10-0365"
+    ],
+    "shared_tokens": [
+     "party"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-55-2021",
+    "fsa_created": "2021-08-30",
+    "fsa_title": "Bayley and Sage recalls Beher Lomo because of undeclared milk",
+    "rc_brand": "beher",
+    "rc_first_product": "lomo iberique",
+    "rc_first_reason": "erreur étiquetage (le fabricant n'a pas inscrit l'allergène lait sur la liste des ingrédients)",
+    "rc_notices": [
+     "2021-08-0602",
+     "2021-08-0632",
+     "2021-09-0007"
+    ],
+    "shared_tokens": [
+     "beher"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-56-2023",
+    "fsa_created": "2023-11-30",
+    "fsa_title": "Lidl GB recalls XXL Ocean Sea Cooked and Peeled Large Prawns because of undeclared sulphites",
+    "rc_brand": "sar'ocean",
+    "rc_first_product": "acras de morue 1 kg",
+    "rc_first_reason": "presence listeria monocytogenes detectee dans 25g a un taux inferieur a 10/g",
+    "rc_notices": [
+     "2023-11-0202"
+    ],
+    "shared_tokens": [
+     "ocean"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-AA-60-2023",
+    "fsa_created": "2023-12-23",
+    "fsa_title": "Mondelez International recalls The Natural Confectionery Co. Jelly Snakes because of undeclared wheat (gluten)",
+    "rc_brand": "mondelez",
+    "rc_first_product": "toblerone chocolat au lait 4x100g",
+    "rc_first_reason": "présence éventuelle de morceaux de plastique",
+    "rc_notices": [
+     "2024-01-0190"
+    ],
+    "shared_tokens": [
+     "mondelez"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-02-2026",
+    "fsa_created": "2026-01-05",
+    "fsa_title": "Nestlé recalls several SMA Infant Formula and Follow-On Formula as a precaution because of the possible presence of cereulide (toxin)",
+    "rc_brand": "alfamino hmo",
+    "rc_first_product": "alfamino",
+    "rc_first_reason": "rappel volontaire : un ingrédient provenant d’un fournisseur est à l’origine de la présence potentielle de céréulide pro",
+    "rc_notices": [
+     "2026-01-0039"
+    ],
+    "shared_tokens": [
+     "alfamino"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-06-2024",
+    "fsa_created": "2024-02-16",
+    "fsa_title": "Lidl recalls various Tower Gate cookies because of the possible presence of metal",
+    "rc_brand": "mcennedy",
+    "rc_first_product": "mcennedy american star cookies_nougatelli 175g",
+    "rc_first_reason": "un risque de présence de corps étrangers métalliques a été mis en évidence.",
+    "rc_notices": [
+     "2024-02-0171"
+    ],
+    "shared_tokens": [
+     "mcennedy"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-06-2026",
+    "fsa_created": "2026-02-06",
+    "fsa_title": "Tanpopo Japanese Food recalls Surimi & Avocado Roll and Chicken Katsu Roll because of incorrect use-by dates",
+    "rc_brand": "qlove japanese style",
+    "rc_first_product": "dubaï mochi arôme pistache, kunafa flavor",
+    "rc_first_reason": "'absence d'indication de la présence de gluten sur des mochi - dubai mochi pistaches, marque qlove japanese style proven",
+    "rc_notices": [
+     "2026-03-0053"
+    ],
+    "shared_tokens": [
+     "japanese"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-07-2025",
+    "fsa_created": "2025-01-31",
+    "fsa_title": "Lidl GB recalls AlpenFest Style Salted Mini Pretzels (chocolate covered) because of a possible burning sensation when consumed",
+    "rc_brand": "alpenfest",
+    "rc_first_product": "bretzels enrobés de chocolat (lait et noir)",
+    "rc_first_reason": "risque potentiel de sensation de brûlure dans la bouche et plaies sur la langue et dans la bouche.",
+    "rc_notices": [
+     "2025-02-0023"
+    ],
+    "shared_tokens": [
+     "alpenfest"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-13-2026",
+    "fsa_created": "2026-03-22",
+    "fsa_title": "MOMA Foods is recalling various porridge pots and sachet products because of possible mouse contamination",
+    "rc_brand": "sans marque (vrac étale poissonnerie) et l'estran à pénestin (uvc sachet 1,5 kg)",
+    "rc_first_product": "moules de filiere de l'ile d'houat",
+    "rc_first_reason": "suspicion de toxines diarrhéiques (dsp)",
+    "rc_notices": [
+     "2026-04-0317"
+    ],
+    "shared_tokens": [
+     "sachet"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-17-2025",
+    "fsa_created": "2025-04-02",
+    "fsa_title": "Tony’s Chocolonely recalls two chocolate bar products because of possible presence of small stones",
+    "rc_brand": "tony's chocolonely",
+    "rc_first_product": "tony's chocolonely almond sea salt 180g",
+    "rc_first_reason": "présence potentielle de fragments de pierre dans le produit et le lot concerné.",
+    "rc_notices": [
+     "2025-04-0066"
+    ],
+    "shared_tokens": [
+     "chocolonely"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-18-2025",
+    "fsa_created": "2025-04-04",
+    "fsa_title": "Tony’s Chocolonely recalls two Large Hollow Easter Eggs because they may contain pieces of metal ",
+    "rc_brand": "tony's chocolonely",
+    "rc_first_product": "tony's chocolonely almond sea salt 180g",
+    "rc_first_reason": "présence potentielle de fragments de pierre dans le produit et le lot concerné.",
+    "rc_notices": [
+     "2025-04-0066"
+    ],
+    "shared_tokens": [
+     "chocolonely"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-21-2022",
+    "fsa_created": "2022-04-01",
+    "fsa_title": "Village Quality Products recalls Al Burj Halwa Pistachio because of the presence of Salmonella",
+    "rc_brand": "bio village",
+    "rc_first_product": "noix d’amazonie bio – bio village – vendues en vrac",
+    "rc_first_reason": "présence d'aflatoxines b1 et aflatoxines totales",
+    "rc_notices": [
+     "2022-04-0247"
+    ],
+    "shared_tokens": [
+     "village"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2021",
+    "fsa_created": "2021-04-03",
+    "fsa_title": "Morrisons recalls Morrisons Choco Crackles breakfast cereal because it contains pieces of plastic",
+    "rc_brand": "cereal bio",
+    "rc_first_product": "sables sesame & pavot",
+    "rc_first_reason": "présence possible d'oxyde d'éthylène supérieure à la limite autorisée sur un lot de matière première",
+    "rc_notices": [
+     "2021-04-0163"
+    ],
+    "shared_tokens": [
+     "cereal"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2022",
+    "fsa_created": "2022-04-02",
+    "fsa_title": "Ferrero recalls Kinder Surprise because of the possible presence of Salmonella",
+    "rc_brand": "kinder",
+    "rc_first_product": "assortiments de différents produits kinder",
+    "rc_first_reason": "rappel volontaire",
+    "rc_notices": [
+     "2022-04-0062",
+     "2022-04-0063",
+     "2022-04-0064",
+     "2022-04-0065",
+     "2022-04-0066",
+     "2022-04-0070",
+     "2022-04-0072",
+     "2022-04-0097",
+     "2022-04-0098",
+     "2022-04-0099",
+     "2022-04-0100",
+     "2022-04-0101",
+     "2022-04-0102",
+     "2022-04-0105",
+     "2022-04-0139"
+    ],
+    "shared_tokens": [
+     "kinder"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2022",
+    "fsa_created": "2022-04-02",
+    "fsa_title": "Ferrero recalls Kinder Surprise because of the possible presence of Salmonella",
+    "rc_brand": "kinder schoko-bons",
+    "rc_first_product": "bonbons de chocolat supérieur au lait fourrés lait et noisettes",
+    "rc_first_reason": "rappel volontaire",
+    "rc_notices": [
+     "2022-04-0067",
+     "2022-04-0103"
+    ],
+    "shared_tokens": [
+     "kinder"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2022",
+    "fsa_created": "2022-04-02",
+    "fsa_title": "Ferrero recalls Kinder Surprise because of the possible presence of Salmonella",
+    "rc_brand": "kinder schoko-bons white",
+    "rc_first_product": "bonbons de chocolat blanc supérieur au lait fourrés lait et noisettes",
+    "rc_first_reason": "rappel volontaire",
+    "rc_notices": [
+     "2022-04-0069",
+     "2022-04-0104"
+    ],
+    "shared_tokens": [
+     "kinder"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-22-2022",
+    "fsa_created": "2022-04-02",
+    "fsa_title": "Ferrero recalls Kinder Surprise because of the possible presence of Salmonella",
+    "rc_brand": "kinder surprise",
+    "rc_first_product": "confiserie recouverte de chocolat supérieur au lait contenant une surprise dans ",
+    "rc_first_reason": "rappel volontaire",
+    "rc_notices": [
+     "2022-04-0068",
+     "2022-04-0106"
+    ],
+    "shared_tokens": [
+     "kinder"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-23-2026",
+    "fsa_created": "2026-05-20",
+    "fsa_title": "Glenisk recalls Organic Baby Fromage Frais due to the possible presence of mould",
+    "rc_brand": "fromage blanc de chevre",
+    "rc_first_product": "fromage blanc de chevre",
+    "rc_first_reason": "listeria",
+    "rc_notices": [
+     "2026-05-0200"
+    ],
+    "shared_tokens": [
+     "fromage"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-25-2022",
+    "fsa_created": "2022-04-08",
+    "fsa_title": "Update 2: Ferrero extends recalls of a selection of Kinder products because of possible presence of Salmonella",
+    "rc_brand": "kinder",
+    "rc_first_product": "assortiments de différents produits kinder",
+    "rc_first_reason": "rappel volontaire",
+    "rc_notices": [
+     "2022-04-0062",
+     "2022-04-0063",
+     "2022-04-0064",
+     "2022-04-0065",
+     "2022-04-0066",
+     "2022-04-0070",
+     "2022-04-0072",
+     "2022-04-0097",
+     "2022-04-0098",
+     "2022-04-0099",
+     "2022-04-0100",
+     "2022-04-0101",
+     "2022-04-0102",
+     "2022-04-0105",
+     "2022-04-0139"
+    ],
+    "shared_tokens": [
+     "kinder"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-25-2022",
+    "fsa_created": "2022-04-08",
+    "fsa_title": "Update 2: Ferrero extends recalls of a selection of Kinder products because of possible presence of Salmonella",
+    "rc_brand": "kinder schoko-bons",
+    "rc_first_product": "bonbons de chocolat supérieur au lait fourrés lait et noisettes",
+    "rc_first_reason": "rappel volontaire",
+    "rc_notices": [
+     "2022-04-0067",
+     "2022-04-0103"
+    ],
+    "shared_tokens": [
+     "kinder"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-25-2022",
+    "fsa_created": "2022-04-08",
+    "fsa_title": "Update 2: Ferrero extends recalls of a selection of Kinder products because of possible presence of Salmonella",
+    "rc_brand": "kinder schoko-bons white",
+    "rc_first_product": "bonbons de chocolat blanc supérieur au lait fourrés lait et noisettes",
+    "rc_first_reason": "rappel volontaire",
+    "rc_notices": [
+     "2022-04-0069",
+     "2022-04-0104"
+    ],
+    "shared_tokens": [
+     "kinder"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-25-2022",
+    "fsa_created": "2022-04-08",
+    "fsa_title": "Update 2: Ferrero extends recalls of a selection of Kinder products because of possible presence of Salmonella",
+    "rc_brand": "kinder surprise",
+    "rc_first_product": "confiserie recouverte de chocolat supérieur au lait contenant une surprise dans ",
+    "rc_first_reason": "rappel volontaire",
+    "rc_notices": [
+     "2022-04-0068",
+     "2022-04-0106"
+    ],
+    "shared_tokens": [
+     "kinder"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-28-2023",
+    "fsa_created": "2023-08-18",
+    "fsa_title": "St Pierre is recalling 6 Pains Au Chocolat because of the possible presence of mould",
+    "rc_brand": "pierre schmidt",
+    "rc_first_product": "saucisse de jambon 250g",
+    "rc_first_reason": "boyau défectueux, entrainant le développement de moisissures sur le boyau et une possible¤contamination de la saucisse c",
+    "rc_notices": [
+     "2023-07-0201",
+     "2023-07-0202"
+    ],
+    "shared_tokens": [
+     "pierre"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-29-2024",
+    "fsa_created": "2024-06-09",
+    "fsa_title": "The Real Wrap Company recalls ready-to-eat products because of possible contamination with Listeria monocytogenes",
+    "rc_brand": "monsieur muesli",
+    "rc_first_product": "muesli croquant chocolat cacahuètes",
+    "rc_first_reason": "présence d'allergène (lactose) non indiqué sur le paquet",
+    "rc_notices": [
+     "2024-07-0030",
+     "2024-07-0096",
+     "2024-07-0097",
+     "2024-07-0099"
+    ],
+    "shared_tokens": [
+     "monsieur"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-30-2022",
+    "fsa_created": "2022-04-29",
+    "fsa_title": "Strauss Israel recalls Elite confectionery products because of the possible presence of Salmonella",
+    "rc_brand": "elite / strauss",
+    "rc_first_product": "rappel / retrait produits elite /strauss",
+    "rc_first_reason": "suspicion de salmonelle",
+    "rc_notices": [
+     "2022-04-0248",
+     "2022-05-0001",
+     "2022-05-0002",
+     "2022-05-0003",
+     "2022-05-0004",
+     "2022-05-0005",
+     "2022-05-0006",
+     "2022-05-0007",
+     "2022-05-0008",
+     "2022-05-0009",
+     "2022-05-0010",
+     "2022-05-0011",
+     "2022-05-0012",
+     "2022-05-0013",
+     "2022-05-0014",
+     "2022-05-0015",
+     "2022-05-0016",
+     "2022-05-0017",
+     "2022-05-0018",
+     "2022-05-0019",
+     "2022-05-0020",
+     "2022-05-0023",
+     "2022-05-0024",
+     "2022-05-0025",
+     "2022-05-0026",
+     "2022-05-0028",
+     "2022-05-0029"
+    ],
+    "shared_tokens": [
+     "elite",
+     "strauss"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-32-2022",
+    "fsa_created": "2022-05-12",
+    "fsa_title": "Cranswick Country Foods recalls several products containing chicken because salmonella has been found",
+    "rc_brand": "bergerie lou ye tu (produit vendu à la découpe et à la pièce)",
+    "rc_first_product": "tomme nature - tomme au piment espelette - bleu - lactiques",
+    "rc_first_reason": "présence de salmonelle",
+    "rc_notices": [
+     "2022-04-0012"
+    ],
+    "shared_tokens": [
+     "piece"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-34-2024",
+    "fsa_created": "2024-07-05",
+    "fsa_title": "AB World Foods Ltd recalls Al’Fez Natural Tahini because of contamination with Salmonella",
+    "rc_brand": "alfez",
+    "rc_first_product": "natural tahini 160g",
+    "rc_first_reason": "présence de salmonelles",
+    "rc_notices": [
+     "2024-07-0058",
+     "2024-07-0089"
+    ],
+    "shared_tokens": [
+     "alfez"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-35-2024",
+    "fsa_created": "2024-07-13",
+    "fsa_title": "Leo’s Import Export & Trading Ltd recalls Buram Cerezli Nuts in Syrup because of possible contamination with foreign bodies",
+    "rc_brand": "buram",
+    "rc_first_product": "noix au sirop 420 gros",
+    "rc_first_reason": "corps étrangers ressemblant à du bois",
+    "rc_notices": [
+     "2024-07-0091"
+    ],
+    "shared_tokens": [
+     "buram"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-36-2021",
+    "fsa_created": "2021-06-15",
+    "fsa_title": "Fold Hill Foods recall several cat food products because of safety concerns",
+    "rc_brand": "peche ocean",
+    "rc_first_product": "filets de maquereaux sauce escabeche 169g",
+    "rc_first_reason": "risque de présence d’oxyde d’éthylène à une teneur supérieure à la limite maximale réglementaire.",
+    "rc_notices": [
+     "2021-05-0113"
+    ],
+    "shared_tokens": [
+     "ocean"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-43-2021",
+    "fsa_created": "2021-07-23",
+    "fsa_title": "Cahill’s Farm Cheese recalls Cahill’s Original Irish Porter Cheddar because of contamination with Listeria monocytogenes",
+    "rc_brand": "cahill's",
+    "rc_first_product": "cheddar cahills orig irish porter 32% 2k27",
+    "rc_first_reason": "présence listeria",
+    "rc_notices": [
+     "2021-06-0223",
+     "2021-07-1002"
+    ],
+    "shared_tokens": [
+     "cahill",
+     "cahills"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-43-2021",
+    "fsa_created": "2021-07-23",
+    "fsa_title": "Cahill’s Farm Cheese recalls Cahill’s Original Irish Porter Cheddar because of contamination with Listeria monocytogenes",
+    "rc_brand": "sysco",
+    "rc_first_product": "croque monsieur 140g",
+    "rc_first_reason": "présence d'eto dans la graine de caroube incorporée dans la préparation pour béchamel. ¤taux d'eto dans le produits fini",
+    "rc_notices": [
+     "2021-07-0943"
+    ],
+    "shared_tokens": [
+     "sysco"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-49-2023",
+    "fsa_created": "2023-12-22",
+    "fsa_title": "Route des Terroirs recalls Morbier Maison Monts & Terroirs Chalet De Vevy Cheese because of contamination with E. Coli",
+    "rc_brand": "maison monts et terroirs",
+    "rc_first_product": "morbier aop 90j m m&t 7kg-car de 1",
+    "rc_first_reason": "présence d’escherichia coli entéro-hémorragiques",
+    "rc_notices": [
+     "2023-12-0050",
+     "2023-12-0099",
+     "2023-12-0106",
+     "2023-12-0112"
+    ],
+    "shared_tokens": [
+     "monts",
+     "terroirs"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-49-2023",
+    "fsa_created": "2023-12-22",
+    "fsa_title": "Route des Terroirs recalls Morbier Maison Monts & Terroirs Chalet De Vevy Cheese because of contamination with E. Coli",
+    "rc_brand": "monts et terroirs",
+    "rc_first_product": "morbier aop prestige monts et terroirs",
+    "rc_first_reason": "présence d’escherichia coli entéro-hémorragiques",
+    "rc_notices": [
+     "2023-12-0049",
+     "2023-12-0086",
+     "2023-12-0087",
+     "2023-12-0088",
+     "2023-12-0089",
+     "2023-12-0104",
+     "2023-12-0107",
+     "2023-12-0130",
+     "2023-12-0131"
+    ],
+    "shared_tokens": [
+     "monts",
+     "terroirs"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-49-2023",
+    "fsa_created": "2023-12-22",
+    "fsa_title": "Route des Terroirs recalls Morbier Maison Monts & Terroirs Chalet De Vevy Cheese because of contamination with E. Coli",
+    "rc_brand": "monts et terroirs - sélection crémier",
+    "rc_first_product": "raclette lait cru monts et terroirs selection cremier",
+    "rc_first_reason": "présence d’escherichia coli entéro-hémorragiques",
+    "rc_notices": [
+     "2023-12-0092"
+    ],
+    "shared_tokens": [
+     "monts",
+     "terroirs"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-49-2023",
+    "fsa_created": "2023-12-22",
+    "fsa_title": "Route des Terroirs recalls Morbier Maison Monts & Terroirs Chalet De Vevy Cheese because of contamination with E. Coli",
+    "rc_brand": "saveurs de terroirs",
+    "rc_first_product": "le plateau des médaillés - saveurs de terroirs (310g)",
+    "rc_first_reason": "suspicion d'escherichia coli shiga toxinogène (stec) dans le morbier au lait cru",
+    "rc_notices": [
+     "2023-12-0117"
+    ],
+    "shared_tokens": [
+     "terroirs"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-50-2026",
+    "fsa_created": "2026-10-21",
+    "fsa_title": "SuperValu and Centra recall salmon and prawn cocktail products because of contamination with Listeria monocytogenes",
+    "rc_brand": "signature du poissonnier",
+    "rc_first_product": "crevettes entières cuites réfrigérées élevage penaeus monodon 300g calibre 30/40",
+    "rc_first_reason": "présence listéria monocytogènes",
+    "rc_notices": [
+     "2026-10-0072"
+    ],
+    "shared_tokens": [
+     "signature"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-51-2025",
+    "fsa_created": "2025-11-21",
+    "fsa_title": "Dunnes Stores recalls Sage and Herbes de Provence because they may contain pieces of blue plastic and large pieces of natural stalk and bark",
+    "rc_brand": "herbes et plantes",
+    "rc_first_product": "poudre de prêle biologique",
+    "rc_first_reason": "détection de pesticides dans la poudre de prêle biologique",
+    "rc_notices": [
+     "2025-12-0064",
+     "2025-12-0067"
+    ],
+    "shared_tokens": [
+     "herbes"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-52-2022",
+    "fsa_created": "2022-09-30",
+    "fsa_title": "PASCO Foods recalls PASCO Delhi Tikka Masala and PASCO Rajestani Jalfrezi cooking sauces because of shortened shelf life",
+    "rc_brand": "pasco",
+    "rc_first_product": "ail en puree 6x270g pasco",
+    "rc_first_reason": "non-conformité de l’étanchéité du couvercle provoquant un non-respect de la date de péremption indiquée.",
+    "rc_notices": [
+     "2022-09-0232"
+    ],
+    "shared_tokens": [
+     "pasco"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-53-2024",
+    "fsa_created": "2024-12-05",
+    "fsa_title": "Waitrose recalls ZOE Daily 30+ 7 Day because of possible presence of small stones and small pieces of metal",
+    "rc_brand": "daily monop",
+    "rc_first_product": "sandwichs au saumon",
+    "rc_first_reason": "suspicion de présence de listéria monocytogenes dans l'un des ingrédients utilisé (fromage frais au saumon)",
+    "rc_notices": [
+     "2024-11-0133",
+     "2024-11-0202"
+    ],
+    "shared_tokens": [
+     "daily"
+    ]
+   },
+   {
+    "fsa_alert": "FSA-PRIN-64-2022",
+    "fsa_created": "2022-12-13",
+    "fsa_title": "Osem UK recalls Yarden Tahina, Salad of Sesame Paste with Garlic and Parsley because of possible Salmonella contamination",
+    "rc_brand": "yarden",
+    "rc_first_product": "yarden tehina, salade de pâte de sésame à l'ail et au persil 250g",
+    "rc_first_reason": "possible contamination par salmonella",
+    "rc_notices": [
+     "2022-11-0215"
+    ],
+    "shared_tokens": [
+     "yarden"
+    ]
+   }
+  ]
+ },
+ "fetched": {
+  "etalab_open_licence_2.md": {
+   "bytes": 6444,
+   "sha256": "8ead98cc22756015f4ff21a29d9c6eac4511b7703f2eba44f13af4bb297d8ac1",
+   "url": "https://raw.githubusercontent.com/etalab/licence-ouverte/master/open-licence.md"
+  },
+  "fda_food_enf.zip": {
+   "bytes": 5975407,
+   "sha256": "fdeacda63dfb26be82a7487e08419b63aa1054b2aba9c384923e313a3c54aa21",
+   "url": "https://download.open.fda.gov/food/enforcement/food-enforcement-0001-of-0001.json.zip"
+  },
+  "fr_meta.json": {
+   "bytes": 14605,
+   "sha256": "501fc6b3d70aea86dce003bc70708037fcffdb5b525c26fca0ff56d4c6bf4d0b",
+   "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces"
+  },
+  "fr_rc_food.json": {
+   "bytes": 36741534,
+   "sha256": "7234d85124887ee773b9f25382f0cbb23141cbadfbcd0ca8d9615d0cba3853d2",
+   "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/json?where=categorie_produit%3D%22alimentation%22"
+  },
+  "fsa_alerts.json": {
+   "bytes": 2695337,
+   "sha256": "70b190f3d03cf15ad20401051baf7b5073b4c2a2d9809e486dd0c6da8b38ef29",
+   "url": "https://data.food.gov.uk/food-alerts/id?_limit=5000"
+  },
+  "ogl3.html": {
+   "bytes": 10450,
+   "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5",
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "sfa_terms.html": {
+   "bytes": 213613,
+   "sha256": "8ace69ffb7608475c339322e449fb229505046c1b91b1580e72fab47c6764a83",
+   "url": "https://www.sfa.gov.sg/terms-of-use"
+  }
+ },
+ "fsis_retest_http_status": {
+  "https://www.foodsafety.gov/recalls-and-outbreaks": 403,
+  "https://www.fsis.usda.gov/fsis/api/recall/v/1": 403,
+  "https://www.fsis.usda.gov/policy/fsis-website-policies-and-important-links": 403,
+  "https://www.fsis.usda.gov/recalls": 403,
+  "https://www.fsis.usda.gov/robots.txt": 403
+ },
+ "gtin_join_fda": {
+  "distinct_shared_gtins": 20,
+  "fda_distinct_valid_gtin14_in_code_info_or_description": 13121,
+  "fda_food_enforcement_rows": 29681,
+  "fda_last_updated": "2026-12-16",
+  "fda_recall_numbers_matched": 20,
+  "fda_report_date_range": [
+   "20120620",
+   "20261209"
+  ],
+  "pairs": [
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE SHTIX WITH MILK CREAM  UPC:815871011037 & 815871011822 NET WT. 3.45oz (98 g). Shtix, blue label.",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1228-2022",
+    "gtin14": "00815871011037",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0001",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE SHTIX WITH CREAM AND LENTILS\tUPC:815871011051 NET WT. 3.45oz (98 g). Shtix, blue label.",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1227-2022",
+    "gtin14": "00815871011051",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0001",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE SNAP WHITE AND MILK UPC:815871011747 NET WT. 1.59oz (45 g). Snap bar.",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1218-2022",
+    "gtin14": "00815871011747",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0002",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE SNAP MILK\t UPC:815871013307\tNET WT. 1.59 oz (45 g). Snap bar",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1217-2022",
+    "gtin14": "00815871013307",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0002",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE MINI CARAMEL UPC: 815871011464\t NET WT. 6.7OZ (190 g). Passover Bar",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1212-2022",
+    "gtin14": "00815871011464",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0007",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE MINI COCONUT CREAM CHOCOLATE BARS\t UPC: 815871014977 NET WT. 7.05 OZ\t(200 g). Passover Bar.",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1213-2022",
+    "gtin14": "00815871014977",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0007",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE CHOCOLATE FLAVORED WAFERS    UPC:815871013147\tNET WT. 7.05oz (200g)",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1254-2022",
+    "gtin14": "00815871013147",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0010",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE GLUTEN FREE CHOCOLATE FLAVORED WAFERS UPC: 815871013161 & 815871011945\tNET WT. 14.11 (400 g) & 7.05oz\t(200 g)",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1253-2022",
+    "gtin14": "00815871013161",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0010",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE NIMNIMS\tUPC:815871015097 & 815871015660 \tNET WT. 1.4Zoz (40 g) & 5.99oz (170g)",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1234-2022",
+    "gtin14": "00815871015660",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0016",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE MILK CHOCOLATE WITH BERRY FLAVOR TRUFFLE CREAM BAR UPC: 815871011105\t\tNet Wt. 3.53 oz (100g). Red packaging.",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1180-2022",
+    "gtin14": "00815871011105",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0020",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE WHITE CHOCOLATE BAR\tUPC:815871011471 & 815871012799. Net Wt. 3.53 oz (100g). Red packaging.",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1179-2022",
+    "gtin14": "00815871012799",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0023",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE WHITE CHOCOLATE WITH COOKIE PIECES\tUPC: 815871015707\tNet Wt. 3.53 oz (100g). Red packaging.",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1190-2022",
+    "gtin14": "00815871015707",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0023",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE BLONDY WITH MILK CREAM\tUPC:815871015004\t Net Wt. 3.53oz (100g). Yellow packaging",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1199-2022",
+    "gtin14": "00815871015004",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0024",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE BLONDY WITH HAZELNUT CREAM UPC: 815871015011 Net Wt. 3.53oz (100g).Yellow packaging",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1198-2022",
+    "gtin14": "00815871015011",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0024",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE CRUNCH MILK CHOCOLATE & CREAM BISCUIT\tUPC:815871012256\tNET WT. 3.53oz (100 g). Biscuit Crunch, red label.",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1222-2022",
+    "gtin14": "00815871012256",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0025",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE SPEARMINT FLAVORED CHEWING GUM\tUPC:815871014625\tNET WT. 2.32oz (66 g)",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1246-2022",
+    "gtin14": "00815871014625",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0028",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE REFRESHING MINT  FLAVORED CHEWING GUM UPC:815871014632\tNET WT. 2.32oz (66 g)",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1247-2022",
+    "gtin14": "00815871014632",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0028",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE  BAZOOKA BAZOOKA FLAVORED GUM UPC:815871012638 NET WT. 6.7OZ (190 g)",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1251-2022",
+    "gtin14": "00815871012638",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0029",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "ELITE CONFECTIONERY LTD",
+    "fda_initiation": "20220428",
+    "fda_product": "ELITE  BAZOOKA BAZOOKA FLAVORED GUM UPC:815871012744 & 815871011778 NET WT. 2.32oz (66g) & .99oz (28g)",
+    "fda_reason": "Potential contamination with Salmonella",
+    "fda_recall_number": "F-1248-2022",
+    "gtin14": "00815871012744",
+    "rc_brand": "elite / strauss",
+    "rc_date": "2022-05-05",
+    "rc_notice": "2022-05-0029",
+    "rc_product": "rappel / retrait produits elite /strauss",
+    "rc_reason": "suspicion de salmonelle"
+   },
+   {
+    "fda_firm": "Italianway Import, Inc.",
+    "fda_initiation": "20260210",
+    "fda_product": "VERGANI 1944 MILANO 'PANDORO CLASSICO' Gluten Free, 600g NET WT. 1 LBS. 5.2 OZ., packaged in paper cartons, 6 units per ",
+    "fda_reason": "Potential contamination with foreign material (Teflon fragments) from flaking cooking molds.",
+    "fda_recall_number": "H-0540-2026",
+    "gtin14": "08002114019833",
+    "rc_brand": "vergani",
+    "rc_date": "2026-01-06",
+    "rc_notice": "2026-01-0031",
+    "rc_product": "pandoro classico vergani 600g",
+    "rc_reason": "présence de corps étrangers (résidus de revêtement ptfe du moule de cuisson)"
+   },
+   {
+    "fda_firm": "Italianway Import, Inc.",
+    "fda_initiation": "20260210",
+    "fda_product": "VERGANI 1944 MILANO 'PANDORO CLASSICO' Gluten Free, 600g NET WT. 1 LBS. 5.2 OZ., packaged in paper cartons, 6 units per ",
+    "fda_reason": "Potential contamination with foreign material (Teflon fragments) from flaking cooking molds.",
+    "fda_recall_number": "H-0540-2026",
+    "gtin14": "08002114019833",
+    "rc_brand": "vergani",
+    "rc_date": "2026-01-14",
+    "rc_notice": "2026-01-0063",
+    "rc_product": "gluten free classic pandoro 600g",
+    "rc_reason": "présence éventuelle de corps étrangers provenant des contenants utilisés lors du processus de cuisson"
+   }
+  ],
+  "rc_food_records_with_valid_gtin": 9379,
+  "rc_notices_with_a_gtin_in_fda": 13
+ },
+ "rappelconso_food": {
+  "by_subcategory": {
+   "aliments diététiques et nutrition": 749,
+   "autres": 1077,
+   "cacao, café et thé": 172,
+   "céréales et produits de boulangerie": 839,
+   "fruits et légumes": 534,
+   "herbes et épices": 344,
+   "lait et produits laitiers": 3320,
+   "plats préparés et snacks": 1013,
+   "produits de la pêche et d'aquaculture": 1210,
+   "produits sucrés": 640,
+   "soupes, sauces et condiments": 281,
+   "viandes": 3402
+  },
+  "by_year": {
+   "2021": 3247,
+   "2022": 2442,
+   "2023": 2023,
+   "2024": 2086,
+   "2025": 2319,
+   "2026": 2132
+  },
+  "distinct_gtin14": 10621,
+  "distinct_ids": 14249,
+  "distinct_parsed_eu_health_marks": 870,
+  "food_records": 14249,
+  "free_text_characters_by_field": {
+   "description_complementaire_risque": 336173,
+   "informations_complementaires_publiques": 316288,
+   "motif_rappel": 963256,
+   "preconisations_sanitaires": 5240672,
+   "risques_encourus": 662742
+  },
+  "health_mark_country_prefixes": {
+   "FR": 3663,
+   "PL": 6
+  },
+  "median_notices_per_week_2026": 40,
+  "metadata": {
+   "data_processed": "2026-12-19T13:05:34.455000+00:00",
+   "license": "Licence Ouverte v2.0 (Etalab)",
+   "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+   "modified": "2026-12-19T13:05:34.455000+00:00",
+   "publisher": "DGCCRF",
+   "records_count": 19490,
+   "title": "RappelConso V2 - Rappels de produits"
+  },
+  "newest_publication": "2026-12-14",
+  "oldest_publication": "2021-03-26",
+  "published_2026_12_01_or_later": 85,
+  "reason_mentions": {
+   "allergen": 670,
+   "e_coli_stec": 623,
+   "ethylene_oxide": 2759,
+   "foreign_body": 490,
+   "listeria": 3729,
+   "salmonella": 1361
+  },
+  "records_with_brand": 14249,
+  "records_with_contact_number": 10760,
+  "records_with_image_link": 14249,
+  "records_with_marque_salubrite_text": 6065,
+  "records_with_parsed_eu_health_mark": 3637,
+  "records_with_recall_reason": 14249,
+  "records_with_valid_gtin": 9379,
+  "records_with_version_above_1": 729,
+  "weeks_of_2026_with_a_notice": 51
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 6,
+  "made_this_run": 27,
+  "source_bodies": 7
+ },
+ "run_date": "2026-12-19",
+ "sfa_food_alerts_page_status": 404,
+ "terms_check": [
+  {
+   "bytes": 6444,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The \"Grantor\" grants the \"Reuser\" the free, non-exclusive right to \"Reuse\" the \"Information\" subject of this licence, for commercial or non-commercial purposes, worldwide and for an unlimited period, in accordance with the conditions stated below.": true
+   },
+   "url": "https://raw.githubusercontent.com/etalab/licence-ouverte/master/open-licence.md"
+  },
+  {
+   "bytes": 10450,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application.": true
+   },
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  {
+   "bytes": 213613,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You can use, access, download, copy, distribute, transmit, modify, and adapt the datasets, or any derived analyses or applications, whether commercially or non-commercially": true,
+    "no part of The Website may be reproduced or reused for any commercial purposes whatsoever without our prior written permission.": true
+   },
+   "url": "https://www.sfa.gov.sg/terms-of-use"
+  }
+ ],
+ "uk_fsa_capture": {
+  "api_limit_requested": 5000,
+  "by_type": {
+   "AA": 779,
+   "FAFA": 17,
+   "PRIN": 599
+  },
+  "by_year": {
+   "2018": 188,
+   "2019": 178,
+   "2020": 150,
+   "2021": 152,
+   "2022": 153,
+   "2023": 122,
+   "2024": 160,
+   "2025": 157,
+   "2026": 135
+  },
+  "distinct_notations": 1395,
+  "first_alert_of_each_year_page_status": {
+   "2018": {
+    "alertURL": "https://www.food.gov.uk/news-alerts/alert/FSA-AA-01-2018",
+    "alerts_host_status": 403,
+    "alerts_host_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-01-2018",
+    "notation": "FSA-AA-01-2018",
+    "status": 410
+   },
+   "2019": {
+    "alertURL": "https://www.food.gov.uk/news-alerts/alert/fsa-aa-01-2019",
+    "alerts_host_status": 403,
+    "alerts_host_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-01-2019",
+    "notation": "FSA-AA-01-2019",
+    "status": 410
+   },
+   "2020": {
+    "alertURL": "https://www.food.gov.uk/news-alerts/alert/fsa-aa-01-2020",
+    "alerts_host_status": 403,
+    "alerts_host_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-01-2020",
+    "notation": "FSA-AA-01-2020",
+    "status": 410
+   },
+   "2021": {
+    "alertURL": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-01-2021",
+    "alerts_host_status": 403,
+    "alerts_host_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-01-2021",
+    "notation": "FSA-PRIN-01-2021",
+    "status": 410
+   },
+   "2022": {
+    "alertURL": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-01-2022",
+    "alerts_host_status": 403,
+    "alerts_host_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-01-2022",
+    "notation": "FSA-PRIN-01-2022",
+    "status": 410
+   },
+   "2023": {
+    "alertURL": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-68-2023",
+    "alerts_host_status": 403,
+    "alerts_host_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-68-2023",
+    "notation": "FSA-PRIN-68-2023",
+    "status": 410
+   },
+   "2024": {
+    "alertURL": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-01-2024",
+    "alerts_host_status": 403,
+    "alerts_host_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-01-2024",
+    "notation": "FSA-PRIN-01-2024",
+    "status": 410
+   },
+   "2025": {
+    "alertURL": "https://www.food.gov.uk/news-alerts/alert/fsa-aa-01-2025",
+    "alerts_host_status": 403,
+    "alerts_host_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-01-2025",
+    "notation": "FSA-AA-01-2025",
+    "status": 410
+   },
+   "2026": {
+    "alertURL": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-01-2026",
+    "alerts_host_status": 403,
+    "alerts_host_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-01-2026",
+    "notation": "FSA-PRIN-01-2026",
+    "status": 410
+   }
+  },
+  "items_returned": 1395,
+  "newest_created": "2026-12-18",
+  "old_alerts_search_page_redirect_status": 403,
+  "oldest_alert_page_status": 410,
+  "oldest_created": "2018-01-09",
+  "registry_claim_2026_10_01": "1,359 alerts 2018-01-09 to 2026-09-25"
+ }
+}

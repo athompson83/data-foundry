@@ -1,0 +1,302 @@
+{
+ "checked_on": "2026-12-01",
+ "method": "20 Wikidata items whose NRHP reference number (P649) resolves to a row of the NPS listed-properties spreadsheet, drawn by hist_measure.py (seed 20261201); the Wikidata label and located-in places were read against the NPS property name, other names, city, county, state and category.",
+ "checked": 20,
+ "correct": 20,
+ "state_agrees": 20,
+ "name_identical": 13,
+ "name_is_the_nps_inverted_form": 4,
+ "name_is_an_nps_other_name": 2,
+ "name_differs_same_building": 1,
+ "note": "All 20 are the same listed property and the state agrees in all 20. 13 names are identical; 4 are the NPS inverted form (Lindemann, Robert, House for Robert Lindemann House); 2 are the NPS 'Other Names' value (Madewood Plantation House, House in the Horseshoe); 1 (02000413) is named for its current use, Vermont Granite Museum, while NPS lists the Jones Brothers Granite Shed in Barre: the same building.",
+ "pairs": [
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Honolulu",
+   "nps_county": "Honolulu",
+   "nps_name": "Moana Hotel",
+   "nps_other_names": "",
+   "nps_state": "HAWAII",
+   "nrhp_ref": "72000417",
+   "wikidata": "Q5976838",
+   "wikidata_label": "Moana Hotel",
+   "wikidata_located_in": [
+    "Hawaii",
+    "Honolulu"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Heathsville",
+   "nps_county": "Northumberland",
+   "nps_name": "St. Stephen's Church",
+   "nps_other_names": "St. Stephen's Episcopal Church",
+   "nps_state": "VIRGINIA",
+   "nrhp_ref": "79003060",
+   "wikidata": "Q7591747",
+   "wikidata_label": "St. Stephen's Church",
+   "wikidata_located_in": [
+    "Virginia"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Jonesboro",
+   "nps_county": "Washington",
+   "nps_name": "Jonesboro Union Church",
+   "nps_other_names": "",
+   "nps_state": "MAINE",
+   "nrhp_ref": "02000788",
+   "wikidata": "Q6275389",
+   "wikidata_label": "Jonesboro Union Church",
+   "wikidata_located_in": [
+    "Maine"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Enderlin",
+   "nps_county": "Cass",
+   "nps_name": "Lindemann, Robert, House",
+   "nps_other_names": "Karl Lindemann House",
+   "nps_state": "NORTH DAKOTA",
+   "nrhp_ref": "94001073",
+   "wikidata": "Q7346905",
+   "wikidata_label": "Robert Lindemann House",
+   "wikidata_located_in": [
+    "Cass County",
+    "North Dakota"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Jerome",
+   "nps_county": "Jerome",
+   "nps_name": "North Side Canal Company Slaughter House",
+   "nps_other_names": "22",
+   "nps_state": "IDAHO",
+   "nrhp_ref": "83002331",
+   "wikidata": "Q7056741",
+   "wikidata_label": "North Side Canal Company Slaughter House",
+   "wikidata_located_in": [
+    "Idaho"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Napoleonville",
+   "nps_county": "Assumption",
+   "nps_name": "Madewood",
+   "nps_other_names": "Madewood Plantation House",
+   "nps_state": "LOUISIANA",
+   "nrhp_ref": "73000860",
+   "wikidata": "Q6727170",
+   "wikidata_label": "Madewood Plantation House",
+   "wikidata_located_in": [
+    "Louisiana"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Medfield",
+   "nps_county": "Norfolk",
+   "nps_name": "Peak House",
+   "nps_other_names": "",
+   "nps_state": "MASSACHUSETTS",
+   "nrhp_ref": "75000288",
+   "wikidata": "Q2065833",
+   "wikidata_label": "Peak House",
+   "wikidata_located_in": [
+    "Massachusetts",
+    "Medfield"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Jerome",
+   "nps_county": "Jerome",
+   "nps_name": "Falls City School House",
+   "nps_other_names": "61",
+   "nps_state": "IDAHO",
+   "nrhp_ref": "83002352",
+   "wikidata": "Q5432472",
+   "wikidata_label": "Falls City School House",
+   "wikidata_located_in": [
+    "Idaho"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Lincoln",
+   "nps_county": "Providence",
+   "nps_name": "Saylesville Meetinghouse",
+   "nps_other_names": "Smithfield Lower Meetinghouse",
+   "nps_state": "RHODE ISLAND",
+   "nrhp_ref": "78000008",
+   "wikidata": "Q7429258",
+   "wikidata_label": "Saylesville Meetinghouse",
+   "wikidata_located_in": [
+    "Lincoln",
+    "Rhode Island"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Glendon",
+   "nps_county": "Moore",
+   "nps_name": "Alston House",
+   "nps_other_names": "House in the Horseshoe",
+   "nps_state": "NORTH CAROLINA",
+   "nrhp_ref": "70000462",
+   "wikidata": "Q5914609",
+   "wikidata_label": "House in the Horseshoe",
+   "wikidata_located_in": [
+    "North Carolina"
+   ]
+  },
+  {
+   "nps_category": "DISTRICT",
+   "nps_city": "Huntington",
+   "nps_county": "Hampshire",
+   "nps_name": "Huntington Village Historic District",
+   "nps_other_names": "",
+   "nps_state": "MASSACHUSETTS",
+   "nrhp_ref": "99001080",
+   "wikidata": "Q14715605",
+   "wikidata_label": "Huntington Village Historic District",
+   "wikidata_located_in": [
+    "Massachusetts"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Indiana",
+   "nps_county": "Indiana",
+   "nps_name": "Breezedale",
+   "nps_other_names": "Sutton-Elkin House",
+   "nps_state": "PENNSYLVANIA",
+   "nrhp_ref": "79002238",
+   "wikidata": "Q4960348",
+   "wikidata_label": "Breezedale",
+   "wikidata_located_in": [
+    "Pennsylvania"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Barre",
+   "nps_county": "Washington",
+   "nps_name": "Jones Brothers Granite Shed",
+   "nps_other_names": "",
+   "nps_state": "VERMONT",
+   "nrhp_ref": "02000413",
+   "wikidata": "Q28123745",
+   "wikidata_label": "Vermont Granite Museum",
+   "wikidata_located_in": [
+    "Barre",
+    "Vermont"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Wakefield",
+   "nps_county": "Middlesex",
+   "nps_name": "Sweetser, Michael, House",
+   "nps_other_names": "",
+   "nps_state": "MASSACHUSETTS",
+   "nrhp_ref": "89000699",
+   "wikidata": "Q6834724",
+   "wikidata_label": "Michael Sweetser House",
+   "wikidata_located_in": [
+    "Massachusetts"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Parma",
+   "nps_county": "Cuyahoga",
+   "nps_name": "Henninger, Phillip, House",
+   "nps_other_names": "",
+   "nps_state": "OHIO",
+   "nrhp_ref": "03000859",
+   "wikidata": "Q137734621",
+   "wikidata_label": "Phillip Henninger House",
+   "wikidata_located_in": [
+    "Ohio",
+    "Parma"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Appleton",
+   "nps_county": "Outagamie",
+   "nps_name": "Washington School",
+   "nps_other_names": "The New Fifth Ward School",
+   "nps_state": "WISCONSIN",
+   "nrhp_ref": "84003772",
+   "wikidata": "Q141345900",
+   "wikidata_label": "Washington School",
+   "wikidata_located_in": [
+    "Appleton",
+    "Wisconsin"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Belfast",
+   "nps_county": "Waldo",
+   "nps_name": "First Church of Belfast",
+   "nps_other_names": "",
+   "nps_state": "MAINE",
+   "nrhp_ref": "76000115",
+   "wikidata": "Q5452659",
+   "wikidata_label": "First Church of Belfast",
+   "wikidata_located_in": [
+    "Maine"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Beacon",
+   "nps_county": "Dutchess",
+   "nps_name": "Bogardus-DeWindt House",
+   "nps_other_names": "",
+   "nps_state": "NEW YORK",
+   "nrhp_ref": "93000280",
+   "wikidata": "Q14706191",
+   "wikidata_label": "Bogardus-DeWindt House",
+   "wikidata_located_in": [
+    "New York"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Orleans",
+   "nps_county": "Jefferson",
+   "nps_name": "Rottiers, John N., Farm",
+   "nps_other_names": "",
+   "nps_state": "NEW YORK",
+   "nrhp_ref": "96001022",
+   "wikidata": "Q6250106",
+   "wikidata_label": "John N. Rottiers Farm",
+   "wikidata_located_in": [
+    "New York"
+   ]
+  },
+  {
+   "nps_category": "BUILDING",
+   "nps_city": "Lancaster",
+   "nps_county": "Dallas",
+   "nps_name": "Rawlins, Capt. R. A., House",
+   "nps_other_names": "",
+   "nps_state": "TEXAS",
+   "nrhp_ref": "78002921",
+   "wikidata": "Q110001840",
+   "wikidata_label": "Rawlins, Capt. R. A., House",
+   "wikidata_located_in": [
+    "Lancaster",
+    "Texas"
+   ]
+  }
+ ]
+}

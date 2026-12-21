@@ -1,0 +1,344 @@
+{
+ "run_date": "2026-12-03",
+ "method": "Each pair read from aton_measure.json: the Wikidata label and number against the layer aid name and number; the Coast Pilot sentence name and coordinates against the layer aid name and position. A pair is correct when both describe the same physical aid.",
+ "wikidata_p3723_to_marinecadastre": {
+  "checked": 20,
+  "correct": 19,
+  "pairs": [
+   {
+    "qid": "Q5646382",
+    "p3723": "3-32845",
+    "objectid": 17843,
+    "lightlistnumber": 32845,
+    "km": 0.294,
+    "same_aid": true
+   },
+   {
+    "qid": "Q7288480",
+    "p3723": "1-7575",
+    "objectid": 3969,
+    "lightlistnumber": 7575,
+    "km": 0.002,
+    "same_aid": true
+   },
+   {
+    "qid": "Q1130607",
+    "p3723": "6-0650",
+    "objectid": 48461,
+    "lightlistnumber": 650,
+    "km": 0.046,
+    "same_aid": true
+   },
+   {
+    "qid": "Q6817255",
+    "p3723": "7-21935",
+    "objectid": 45335,
+    "lightlistnumber": 21935,
+    "km": 0.017,
+    "same_aid": true,
+    "note": "name differs only in wording (pier/pierhead, breakwater, obstruction, number suffix, Light/Lighthouse); same number and position"
+   },
+   {
+    "qid": "Q8024300",
+    "p3723": "2-7330",
+    "objectid": 13830,
+    "lightlistnumber": 7330,
+    "km": 0.022,
+    "same_aid": true
+   },
+   {
+    "qid": "Q6816728",
+    "p3723": "7-15151",
+    "objectid": 42318,
+    "lightlistnumber": 15151,
+    "km": 0.019,
+    "same_aid": true
+   },
+   {
+    "qid": "Q5430706",
+    "p3723": "7-3870",
+    "objectid": 45182,
+    "lightlistnumber": 3870,
+    "km": 0.004,
+    "same_aid": true
+   },
+   {
+    "qid": "Q7553442",
+    "p3723": "7-2170",
+    "objectid": 42754,
+    "lightlistnumber": 2170,
+    "km": 0.014,
+    "same_aid": true
+   },
+   {
+    "qid": "Q7208154",
+    "p3723": "6-19965",
+    "objectid": 47799,
+    "lightlistnumber": 19965,
+    "km": 0.004,
+    "same_aid": true
+   },
+   {
+    "qid": "Q5737997",
+    "p3723": "2-0090",
+    "objectid": 9103,
+    "lightlistnumber": 90,
+    "km": 0.095,
+    "same_aid": true,
+    "note": "name differs only in wording (pier/pierhead, breakwater, obstruction, number suffix, Light/Lighthouse); same number and position"
+   },
+   {
+    "qid": "Q5471825",
+    "p3723": "1-10090",
+    "objectid": 2829,
+    "lightlistnumber": 10090,
+    "km": 0.007,
+    "same_aid": true
+   },
+   {
+    "qid": "Q7448550",
+    "p3723": "7-2015",
+    "objectid": 42659,
+    "lightlistnumber": 2015,
+    "km": 0.078,
+    "same_aid": true,
+    "note": "Wikidata names the historic Selkirk lighthouse; the layer names the same structure by its aid name Port Ontario Light (78 m apart)"
+   },
+   {
+    "qid": "Q81311742",
+    "p3723": "7-4320",
+    "objectid": 44989,
+    "lightlistnumber": 4320,
+    "km": 0.011,
+    "same_aid": true,
+    "note": "name differs only in wording (pier/pierhead, breakwater, obstruction, number suffix, Light/Lighthouse); same number and position"
+   },
+   {
+    "qid": "Q88349781",
+    "p3723": "7-19515",
+    "objectid": 43160,
+    "lightlistnumber": 19515,
+    "km": 0.015,
+    "same_aid": true,
+    "note": "name differs only in wording (pier/pierhead, breakwater, obstruction, number suffix, Light/Lighthouse); same number and position"
+   },
+   {
+    "qid": "Q2071814",
+    "p3723": "7-5670",
+    "objectid": 44885,
+    "lightlistnumber": 5670,
+    "km": 0.014,
+    "same_aid": false,
+    "note": "Wikidata item is the memorial column that carries the light (Perry's Victory and International Peace Memorial), not the aid itself; filter items by instance-of before linking"
+   },
+   {
+    "qid": "Q80772845",
+    "p3723": "7-5550",
+    "objectid": 44972,
+    "lightlistnumber": 5550,
+    "km": 0.001,
+    "same_aid": true
+   },
+   {
+    "qid": "Q6787581",
+    "p3723": "1-10",
+    "objectid": 67,
+    "lightlistnumber": 10,
+    "km": 0.001,
+    "same_aid": true
+   },
+   {
+    "qid": "Q7597392",
+    "p3723": "1-25195",
+    "objectid": 8604,
+    "lightlistnumber": 25195,
+    "km": 0.056,
+    "same_aid": true,
+    "note": "name differs only in wording (pier/pierhead, breakwater, obstruction, number suffix, Light/Lighthouse); same number and position"
+   },
+   {
+    "qid": "Q7996282",
+    "p3723": "1-27215",
+    "objectid": 1805,
+    "lightlistnumber": 27215,
+    "km": 0.018,
+    "same_aid": true,
+    "note": "name differs only in wording (pier/pierhead, breakwater, obstruction, number suffix, Light/Lighthouse); same number and position"
+   },
+   {
+    "qid": "Q3378379",
+    "p3723": "1-21115",
+    "objectid": 5287,
+    "lightlistnumber": 21115,
+    "km": 0.008,
+    "same_aid": true
+   }
+  ]
+ },
+ "coast_pilot_to_marinecadastre": {
+  "checked": 20,
+  "correct": 20,
+  "pairs": [
+   {
+    "coast_pilot_volume": 9,
+    "coast_pilot_name": "Ulakta Head Light",
+    "objectid": 51093,
+    "lightlistnumber": 27450,
+    "km": 0.004,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 5,
+    "coast_pilot_name": "Sabine Pass East Jetty Light",
+    "objectid": 32029,
+    "lightlistnumber": 22440,
+    "km": 0.013,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 9,
+    "coast_pilot_name": "Seal Rocks Light",
+    "objectid": 51187,
+    "lightlistnumber": 1150,
+    "km": 0.01,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 1,
+    "coast_pilot_name": "Bakers Island Light",
+    "objectid": 2853,
+    "lightlistnumber": 9975,
+    "km": 0.01,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 10,
+    "coast_pilot_name": "Cape Disappointment Light",
+    "objectid": 47674,
+    "lightlistnumber": 695,
+    "km": 0.006,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 1,
+    "coast_pilot_name": "Boston Light",
+    "objectid": 6708,
+    "lightlistnumber": 425,
+    "km": 0.007,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 9,
+    "coast_pilot_name": "Unalakleet River South Spit Light",
+    "objectid": 52199,
+    "lightlistnumber": 27920,
+    "km": 0.013,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 1,
+    "coast_pilot_name": "Little River Light",
+    "objectid": 4237,
+    "lightlistnumber": 1075,
+    "km": 0.012,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 9,
+    "coast_pilot_name": "North Head Light",
+    "objectid": 51815,
+    "lightlistnumber": 1240,
+    "km": 0.013,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 6,
+    "coast_pilot_name": "Miller Memorial Light",
+    "objectid": 42539,
+    "lightlistnumber": 8875,
+    "km": 0.015,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 8,
+    "coast_pilot_name": "Bushy Island Light",
+    "objectid": 51563,
+    "lightlistnumber": 22510,
+    "km": 0.007,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 8,
+    "coast_pilot_name": "Kashevarof Passage Light",
+    "objectid": 51560,
+    "lightlistnumber": 22495,
+    "km": 0.009,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 7,
+    "coast_pilot_name": "Piedras Blancas Light",
+    "objectid": 46258,
+    "lightlistnumber": 265,
+    "km": 0.012,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 8,
+    "coast_pilot_name": "Mary Island Light",
+    "objectid": 51283,
+    "lightlistnumber": 21940,
+    "km": 0.016,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 8,
+    "coast_pilot_name": "Turnabout Island Light",
+    "objectid": 51508,
+    "lightlistnumber": 23570,
+    "km": 0.014,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 7,
+    "coast_pilot_name": "Bodega Head Light",
+    "objectid": 46196,
+    "lightlistnumber": 7770,
+    "km": 0.013,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 9,
+    "coast_pilot_name": "Woody Island Light",
+    "objectid": 52119,
+    "lightlistnumber": 26590,
+    "km": 0.003,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 2,
+    "coast_pilot_name": "Penfield Reef Light",
+    "objectid": 5250,
+    "lightlistnumber": 21290,
+    "km": 0.018,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 4,
+    "coast_pilot_name": "Tennessee Reef Light",
+    "objectid": 18223,
+    "lightlistnumber": 990,
+    "km": 0.014,
+    "same_aid": true
+   },
+   {
+    "coast_pilot_volume": 9,
+    "coast_pilot_name": "Morgan Point Light",
+    "objectid": 51161,
+    "lightlistnumber": 27195,
+    "km": 0.007,
+    "same_aid": true
+   }
+  ]
+ }
+}

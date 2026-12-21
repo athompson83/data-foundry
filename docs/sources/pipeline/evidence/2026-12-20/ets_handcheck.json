@@ -1,0 +1,721 @@
+{
+ "round": "2026-12-20",
+ "dataset": "emissions-trading-installations",
+ "checked_by": "scout (manual reading of the measured pairs in ets_measure.json)",
+ "uk_permit_to_eutl_permit": {
+  "checked": 20,
+  "correct": 20,
+  "records": [
+   {
+    "permit": "UK-E-IN-11581",
+    "uk_installation": "BYK Additives Limited",
+    "eutl_installation": "BYK Additives Limited",
+    "eutl_key": "GB 246",
+    "eutl_2020_t": 7213.0,
+    "uk_2021_t": "6914",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-11598",
+    "uk_installation": "Southampton Geothermal Heating Company",
+    "eutl_installation": "Southampton Geothermal Heating Company",
+    "eutl_key": "GB 272",
+    "eutl_2020_t": 14793.0,
+    "uk_2021_t": "15720",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-13273",
+    "uk_installation": "Greenergy Biodiesel Processing Plant",
+    "eutl_installation": "Greenergy Biodiesel Processing Plant",
+    "eutl_key": "GB 758",
+    "eutl_2020_t": 22961.0,
+    "uk_2021_t": "23683",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-13702",
+    "uk_installation": "Ford Dunton Technical Centre",
+    "eutl_installation": "Ford Dunton Technical Centre",
+    "eutl_key": "GB 703",
+    "eutl_2020_t": 12065.0,
+    "uk_2021_t": "14522",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-13303",
+    "uk_installation": "Jacobs Douwe Egberts - UK Coffee",
+    "eutl_installation": "Jacobs Douwe Egberts - UK Coffee",
+    "eutl_key": "GB 804",
+    "eutl_2020_t": 53243.0,
+    "uk_2021_t": "48198",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-12594",
+    "uk_installation": "Teesside Hydrogen Plant",
+    "eutl_installation": "Teesside Hydrogen Plant",
+    "eutl_key": "GB 201961",
+    "eutl_2020_t": 228008.0,
+    "uk_2021_t": "222339",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-13560",
+    "uk_installation": "Warrington Power Station",
+    "eutl_installation": "Warrington Power Station",
+    "eutl_key": "GB 210466",
+    "eutl_2020_t": 7212.0,
+    "uk_2021_t": "9786",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-11399",
+    "uk_installation": "Boulby Mine",
+    "eutl_installation": "Boulby Mine",
+    "eutl_key": "GB 84",
+    "eutl_2020_t": 8882.0,
+    "uk_2021_t": "9081",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-11850",
+    "uk_installation": "ULEC Ashton Street Energy Centre",
+    "eutl_installation": "ULEC Ashton Street Energy Centre",
+    "eutl_key": "GB 563",
+    "eutl_2020_t": 31076.0,
+    "uk_2021_t": "34623",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-11409",
+    "uk_installation": "Sofidel UK Limited",
+    "eutl_installation": "Sofidel UK Limited",
+    "eutl_key": "GB 850",
+    "eutl_2020_t": 27420.0,
+    "uk_2021_t": "26636",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-13385",
+    "uk_installation": "Agecroft Asphalt",
+    "eutl_installation": "Agecroft Asphalt",
+    "eutl_key": "GB 208464",
+    "eutl_2020_t": 3006.0,
+    "uk_2021_t": "2713",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-12651",
+    "uk_installation": "Broomfleet Works",
+    "eutl_installation": "Broomfleet Works",
+    "eutl_key": "GB 205516",
+    "eutl_2020_t": 15999.0,
+    "uk_2021_t": "23908",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-11924",
+    "uk_installation": "ETEX Building Performance Limited – Ferrybridge",
+    "eutl_installation": "Etex Building Performance Ltd- Ferrybridge",
+    "eutl_key": "GB 943",
+    "eutl_2020_t": 23328.0,
+    "uk_2021_t": "25346",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-S-IN-13507",
+    "uk_installation": "Tullos Test Facility",
+    "eutl_installation": "Tullos Test Facility",
+    "eutl_key": "GB 209402",
+    "eutl_2020_t": 2210.0,
+    "uk_2021_t": "2026",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-12731",
+    "uk_installation": "Egger (UK)  Limited",
+    "eutl_installation": "Egger (UK) Limited",
+    "eutl_key": "GB 205861",
+    "eutl_2020_t": 9689.0,
+    "uk_2021_t": "15505",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-12604",
+    "uk_installation": "Corby Tubeworks",
+    "eutl_installation": "Corby Tubeworks",
+    "eutl_key": "GB 204985",
+    "eutl_2020_t": 18567.0,
+    "uk_2021_t": "18848",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-11883",
+    "uk_installation": "Prinovis Liverpool",
+    "eutl_installation": "Prinovis Liverpool Ltd.",
+    "eutl_key": "GB 779",
+    "eutl_2020_t": 26635.0,
+    "uk_2021_t": "22922",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-W-IN-11397",
+    "uk_installation": "Padeswood Works",
+    "eutl_installation": "Padeswood Works",
+    "eutl_key": "GB 673",
+    "eutl_2020_t": 447678.0,
+    "uk_2021_t": "534888",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-11532",
+    "uk_installation": "Solvay Interox Limited",
+    "eutl_installation": "Solvay Interox Limited",
+    "eutl_key": "GB 1022",
+    "eutl_2020_t": 39438.0,
+    "uk_2021_t": "50542",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   },
+   {
+    "permit": "UK-E-IN-12700",
+    "uk_installation": "Bardon Hill",
+    "eutl_installation": "Bardon Hill",
+    "eutl_key": "GB 206084",
+    "eutl_2020_t": 18500.0,
+    "uk_2021_t": "17811",
+    "verdict": "same installation",
+    "why": "same permit, same installation name (case/punctuation aside), EUTL emissions end 2020 and UK ETS emissions start 2021 at a similar level"
+   }
+  ]
+ },
+ "ghgrp_to_carb_mrr_zip_and_name": {
+  "checked": 20,
+  "correct": 18,
+  "records": [
+   {
+    "ghgrp_facility_id": 1000545,
+    "ghgrp_name": "Midway Peaking, LLC",
+    "arb_id": "101744",
+    "carb_name": "Midway Peaking, LLC",
+    "zip": "93622",
+    "ghgrp_co2e": 12279,
+    "carb_total_co2e": 12278,
+    "verdict": "same",
+    "why": "name, ZIP and CO2e agree"
+   },
+   {
+    "ghgrp_facility_id": 1007539,
+    "ghgrp_name": "ECO SERVICES DOMINGUEZ",
+    "arb_id": "100259",
+    "carb_name": "Eco Services - Dominguez",
+    "zip": "90810",
+    "ghgrp_co2e": 35808,
+    "carb_total_co2e": 35835,
+    "verdict": "same",
+    "why": "name, ZIP and CO2e agree"
+   },
+   {
+    "ghgrp_facility_id": 1014612,
+    "ghgrp_name": "Air Products West Coast Hydrogen LLC - Torrance",
+    "arb_id": "104917",
+    "carb_name": "Air Products West Coast Hydrogen LLC - Torrance ",
+    "zip": "90504",
+    "ghgrp_co2e": 881224,
+    "carb_total_co2e": 886106,
+    "verdict": "same",
+    "why": "name, ZIP and CO2e agree"
+   },
+   {
+    "ghgrp_facility_id": 1005565,
+    "ghgrp_name": "EF Oxnard LLC",
+    "arb_id": "101355",
+    "carb_name": "E.F. Oxnard LLC",
+    "zip": "93030",
+    "ghgrp_co2e": 3043,
+    "carb_total_co2e": 3026,
+    "verdict": "same",
+    "why": "E.F. Oxnard = EF Oxnard; CO2e agrees"
+   },
+   {
+    "ghgrp_facility_id": 1012025,
+    "ghgrp_name": "IDEMITSU APOLLO CORP",
+    "arb_id": "104229",
+    "carb_name": "Idemitsu Apollo Corporation",
+    "zip": "95811",
+    "ghgrp_co2e": 0,
+    "carb_total_co2e": 1501011,
+    "verdict": "same",
+    "why": "same company and Sacramento ZIP; GHGRP sector table carries no direct emissions (supplier reporting), so CO2e is not comparable"
+   },
+   {
+    "ghgrp_facility_id": 1001964,
+    "ghgrp_name": "Phillips 66 Los Angeles Refinery - Carson Plant",
+    "arb_id": "100913",
+    "carb_name": "Phillips 66 Company - Los Angeles Refinery - Carson Plant",
+    "zip": "90745",
+    "ghgrp_co2e": 20245328,
+    "carb_total_co2e": 954863,
+    "verdict": "same",
+    "why": "same refinery (Carson Plant); GHGRP total includes supplier-side quantities, CARB total is the plant only"
+   },
+   {
+    "ghgrp_facility_id": 1001886,
+    "ghgrp_name": "Loma Linda University",
+    "arb_id": "100207",
+    "carb_name": "Loma Linda University",
+    "zip": "92354",
+    "ghgrp_co2e": 49210,
+    "carb_total_co2e": 49176,
+    "verdict": "same",
+    "why": "name, ZIP and CO2e agree"
+   },
+   {
+    "ghgrp_facility_id": 1012414,
+    "ghgrp_name": "Pio Pico Energy Center",
+    "arb_id": "104667",
+    "carb_name": "Pio Pico Energy Center",
+    "zip": "92154",
+    "ghgrp_co2e": 52926,
+    "carb_total_co2e": 52926,
+    "verdict": "same",
+    "why": "name, ZIP and CO2e agree"
+   },
+   {
+    "ghgrp_facility_id": 1010231,
+    "ghgrp_name": "Imperial Irrigation District (SF6)",
+    "arb_id": "3038",
+    "carb_name": "Imperial Irrigation District (IID) - EPE",
+    "zip": "92251",
+    "ghgrp_co2e": 0,
+    "carb_total_co2e": 554910,
+    "verdict": "different",
+    "why": "GHGRP record is the IID SF6 electrical transmission reporter; CARB row is IID as electricity importer (EPE); different reporting obligations"
+   },
+   {
+    "ghgrp_facility_id": 1000560,
+    "ghgrp_name": "El Cajon Energy Center",
+    "arb_id": "104079",
+    "carb_name": "El Cajon Energy, LLC",
+    "zip": "92020",
+    "ghgrp_co2e": 0,
+    "carb_total_co2e": 4664,
+    "verdict": "same",
+    "why": "El Cajon Energy Center / El Cajon Energy, LLC at the same ZIP; GHGRP sector CO2e is 0 in this table so not compared"
+   },
+   {
+    "ghgrp_facility_id": 1000070,
+    "ghgrp_name": "High Desert Power Project",
+    "arb_id": "101478",
+    "carb_name": "High Desert Power Project, LLC",
+    "zip": "92394",
+    "ghgrp_co2e": 1585414,
+    "carb_total_co2e": 1585390,
+    "verdict": "same",
+    "why": "name, ZIP and CO2e agree"
+   },
+   {
+    "ghgrp_facility_id": 1000082,
+    "ghgrp_name": "Goose Haven Energy Center",
+    "arb_id": "100383",
+    "carb_name": "Calpine - Goose Haven Energy Center, Peaker",
+    "zip": "94585",
+    "ghgrp_co2e": 0,
+    "carb_total_co2e": 8829,
+    "verdict": "same",
+    "why": "Goose Haven Energy Center = Calpine Goose Haven peaker; GHGRP sector CO2e 0 in this table"
+   },
+   {
+    "ghgrp_facility_id": 1002122,
+    "ghgrp_name": "AIR PRODUCTS & CHEMICALS, INC, Tesoro Martinez",
+    "arb_id": "101017",
+    "carb_name": "Air Products & Chemicals, Inc., Martinez",
+    "zip": "94553",
+    "ghgrp_co2e": 34812,
+    "carb_total_co2e": 34800,
+    "verdict": "same",
+    "why": "Air Products Martinez at Tesoro Martinez; CO2e agrees (34,812 vs 34,800)"
+   },
+   {
+    "ghgrp_facility_id": 1005044,
+    "ghgrp_name": "Algonquin Power Sanger, LLC",
+    "arb_id": "101433",
+    "carb_name": "Algonquin Power Sanger, LLC",
+    "zip": "93657",
+    "ghgrp_co2e": 8237,
+    "carb_total_co2e": 7899,
+    "verdict": "same",
+    "why": "name and ZIP agree; CO2e within 5%"
+   },
+   {
+    "ghgrp_facility_id": 1000283,
+    "ghgrp_name": "Henrietta Peaker Plant",
+    "arb_id": "101364",
+    "carb_name": "Henrietta Peaker Plant",
+    "zip": "93245",
+    "ghgrp_co2e": 2048,
+    "carb_total_co2e": 2048,
+    "verdict": "same",
+    "why": "name, ZIP and CO2e agree"
+   },
+   {
+    "ghgrp_facility_id": 1001447,
+    "ghgrp_name": "AES Huntington Beach",
+    "arb_id": "100194",
+    "carb_name": "AES Huntington Beach, LLC",
+    "zip": "92646",
+    "ghgrp_co2e": 1275616,
+    "carb_total_co2e": 1237512,
+    "verdict": "same",
+    "why": "name and ZIP agree; CO2e within 4%"
+   },
+   {
+    "ghgrp_facility_id": 1000128,
+    "ghgrp_name": "Indigo Generation Facility",
+    "arb_id": "101343",
+    "carb_name": "Wildflower Energy, LP - Indigo Generation, LLC",
+    "zip": "92258",
+    "ghgrp_co2e": 15513,
+    "carb_total_co2e": 15513,
+    "verdict": "same",
+    "why": "Indigo Generation; CO2e identical"
+   },
+   {
+    "ghgrp_facility_id": 1006842,
+    "ghgrp_name": "CalPortland Company Mojave Plant",
+    "arb_id": "101029",
+    "carb_name": "CalPortland Company, Mojave Plant",
+    "zip": "93501",
+    "ghgrp_co2e": 991489,
+    "carb_total_co2e": 991653,
+    "verdict": "same",
+    "why": "name, ZIP and CO2e agree"
+   },
+   {
+    "ghgrp_facility_id": 1012752,
+    "ghgrp_name": "Southern California Gas Co Transmission",
+    "arb_id": "104082",
+    "carb_name": "Southern California Gas Co - Distribution",
+    "zip": "90013",
+    "ghgrp_co2e": 5301,
+    "carb_total_co2e": 1626157,
+    "verdict": "different",
+    "why": "SoCalGas Transmission (GHGRP) vs SoCalGas Distribution (CARB): different segments of the same company"
+   },
+   {
+    "ghgrp_facility_id": 1007265,
+    "ghgrp_name": "DTE Stockton",
+    "arb_id": "104455",
+    "carb_name": "DTE Stockton, LLC",
+    "zip": "95203",
+    "ghgrp_co2e": 0,
+    "carb_total_co2e": 475836,
+    "verdict": "same",
+    "why": "DTE Stockton at the same ZIP; GHGRP sector CO2e 0 in this table"
+   }
+  ]
+ },
+ "ea_penalty_to_uk_registry_name": {
+  "checked": 10,
+  "correct": 8,
+  "records": [
+   {
+    "participant": "Imperium Centre Limited",
+    "sheet": "UK ETS Installations",
+    "scheme_year": "2021",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ],
+    "verdict": "same account holder, corroborated",
+    "why": "exact normalised name; one UK account of the matching type; registry static surrender status for the penalty year is B or C"
+   },
+   {
+    "participant": "ARL 011 Limited (In Administration)",
+    "sheet": "UK ETS Installations",
+    "scheme_year": "2021",
+    "uk_account_types": [
+     "OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     "C"
+    ],
+    "verdict": "same account holder, corroborated",
+    "why": "exact normalised name; one UK account of the matching type; registry static surrender status for the penalty year is B or C"
+   },
+   {
+    "participant": "CHINA SOUTHERN AIRLINES COMPANY LIMITED",
+    "sheet": "UK ETS Aviaton",
+    "scheme_year": "2021",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ],
+    "verdict": "same account holder, corroborated",
+    "why": "exact normalised name; one UK account of the matching type; registry static surrender status for the penalty year is B or C"
+   },
+   {
+    "participant": "DREAMJET (TRADING AS LA COMPAGNIE)",
+    "sheet": "UK ETS Aviaton",
+    "scheme_year": "2021",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ],
+    "verdict": "same account holder, corroborated",
+    "why": "exact normalised name; one UK account of the matching type; registry static surrender status for the penalty year is B or C"
+   },
+   {
+    "participant": "Jet Stream Aviation LLC",
+    "sheet": "UK ETS Aviaton",
+    "scheme_year": "2021",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     ""
+    ],
+    "verdict": "name match only, not corroborated",
+    "why": "exact normalised name and one account of the matching type, but the registry status for that year is blank, so the penalty cannot be confirmed from the registry"
+   },
+   {
+    "participant": "MYCO 61 LIMITED",
+    "sheet": "UK ETS Aviaton",
+    "scheme_year": "2021",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ],
+    "verdict": "same account holder, corroborated",
+    "why": "exact normalised name; one UK account of the matching type; registry static surrender status for the penalty year is B or C"
+   },
+   {
+    "participant": "NETFLIX INC",
+    "sheet": "UK ETS Aviaton",
+    "scheme_year": "2021",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     ""
+    ],
+    "verdict": "name match only, not corroborated",
+    "why": "exact normalised name and one account of the matching type, but the registry status for that year is blank, so the penalty cannot be confirmed from the registry"
+   },
+   {
+    "participant": "WIND ROSE AVIATION COMPANY LLC",
+    "sheet": "UK ETS Aviaton",
+    "scheme_year": "2021",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ],
+    "verdict": "same account holder, corroborated",
+    "why": "exact normalised name; one UK account of the matching type; registry static surrender status for the penalty year is B or C"
+   },
+   {
+    "participant": "Aeroitalia Societa' A Responsabilita' Limitata",
+    "sheet": "UK ETS Aviaton",
+    "scheme_year": "2022",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ],
+    "verdict": "same account holder, corroborated",
+    "why": "exact normalised name; one UK account of the matching type; registry static surrender status for the penalty year is B or C"
+   },
+   {
+    "participant": "ARTEMIS",
+    "sheet": "UK ETS Aviaton",
+    "scheme_year": "2022",
+    "uk_account_types": [
+     "AIRCRAFT_OPERATOR_HOLDING_ACCOUNT"
+    ],
+    "uk_status_that_year": [
+     "B"
+    ],
+    "verdict": "same account holder, corroborated",
+    "why": "exact normalised name; one UK account of the matching type; registry static surrender status for the penalty year is B or C"
+   }
+  ],
+  "automatic_corroboration": {
+   "surrender_penalties_matched": 68,
+   "with_registry_status_B_or_C_that_year": 50
+  }
+ },
+ "cer_letter_to_cer_table": {
+  "checked": 23,
+  "correct": 23,
+  "records": [
+   {
+    "letter": "/document/2024-25-30-explanation-letter-ashton-coal-mine-underground",
+    "table_facility": "Ashton Coal Mine (Underground)",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-bengalla-operations",
+    "table_facility": "Bengalla Operations",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-brockman-2-nammuldi-mines",
+    "table_facility": "Brockman 2 / Nammuldi Mines",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-brockman-4-mine",
+    "table_facility": "Brockman 4 Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-byerwen-mine",
+    "table_facility": "Byerwen Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-carborough-downs-mine",
+    "table_facility": "Carborough Downs Coal Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility; Carborough Downs letter matched by hand (table name adds 'Coal')"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-centurion-coal-mine",
+    "table_facility": "Centurion Coal Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-cook-colliery",
+    "table_facility": "Cook Colliery",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-den01",
+    "table_facility": "DEN01",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-fimiston-operations",
+    "table_facility": "Fimiston Operations",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-goonyella-broadmeadow-mine",
+    "table_facility": "Goonyella Broadmeadow Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-gruyere-mine-site",
+    "table_facility": "Gruyere Mine Site",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-hope-downs-1-mine",
+    "table_facility": "Hope Downs 1 Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-hope-downs-4-mine",
+    "table_facility": "Hope Downs 4 Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-kestrel-mine",
+    "table_facility": "Kestrel Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-marandoo-mine",
+    "table_facility": "Marandoo Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-montara-operations",
+    "table_facility": "Montara Operations",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-narrabri-underground-mine",
+    "table_facility": "Narrabri Underground Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-olive-downs-complex",
+    "table_facility": "Olive Downs Complex",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-telfer-gold-mine",
+    "table_facility": "Telfer Gold Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-tt-line-victorian-operation",
+    "table_facility": "TT-Line - Victorian Operation",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-warkworth-mine",
+    "table_facility": "Warkworth Mine",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   },
+   {
+    "letter": "/document/2024-25-30-explanation-letter-west-pilbara-iron-ore-project",
+    "table_facility": "West Pilbara Iron Ore Project",
+    "verdict": "same facility",
+    "why": "letter slug names the facility"
+   }
+  ]
+ }
+}

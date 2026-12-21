@@ -1,0 +1,5097 @@
+{
+ "car_current_rows": 1,
+ "car_deficiency_sample": {
+  "fetched": 25,
+  "median_chars": 513,
+  "n": 25,
+  "records": [
+   {
+    "chars": 474,
+    "codes": 9,
+    "grounds_phrase": true,
+    "id": "12395"
+   },
+   {
+    "chars": 742,
+    "codes": 15,
+    "grounds_phrase": true,
+    "id": "11618"
+   },
+   {
+    "chars": 549,
+    "codes": 11,
+    "grounds_phrase": true,
+    "id": "12659"
+   },
+   {
+    "chars": 176,
+    "codes": 2,
+    "grounds_phrase": false,
+    "id": "11582"
+   },
+   {
+    "chars": 987,
+    "codes": 18,
+    "grounds_phrase": true,
+    "id": "11770"
+   },
+   {
+    "chars": 293,
+    "codes": 5,
+    "grounds_phrase": true,
+    "id": "10523"
+   },
+   {
+    "chars": 182,
+    "codes": 4,
+    "grounds_phrase": true,
+    "id": "10825"
+   },
+   {
+    "chars": 873,
+    "codes": 13,
+    "grounds_phrase": true,
+    "id": "12008"
+   },
+   {
+    "chars": 179,
+    "codes": 3,
+    "grounds_phrase": true,
+    "id": "10222"
+   },
+   {
+    "chars": 285,
+    "codes": 3,
+    "grounds_phrase": true,
+    "id": "11919"
+   },
+   {
+    "chars": 1122,
+    "codes": 18,
+    "grounds_phrase": true,
+    "id": "12734"
+   },
+   {
+    "chars": 619,
+    "codes": 13,
+    "grounds_phrase": true,
+    "id": "10456"
+   },
+   {
+    "chars": 452,
+    "codes": 10,
+    "grounds_phrase": true,
+    "id": "12334"
+   },
+   {
+    "chars": 546,
+    "codes": 8,
+    "grounds_phrase": true,
+    "id": "10846"
+   },
+   {
+    "chars": 513,
+    "codes": 9,
+    "grounds_phrase": true,
+    "id": "10789"
+   },
+   {
+    "chars": 456,
+    "codes": 11,
+    "grounds_phrase": true,
+    "id": "10554"
+   },
+   {
+    "chars": 66,
+    "codes": 1,
+    "grounds_phrase": true,
+    "id": "11583"
+   },
+   {
+    "chars": 540,
+    "codes": 9,
+    "grounds_phrase": true,
+    "id": "10552"
+   },
+   {
+    "chars": 306,
+    "codes": 5,
+    "grounds_phrase": true,
+    "id": "12138"
+   },
+   {
+    "chars": 265,
+    "codes": 5,
+    "grounds_phrase": true,
+    "id": "12775"
+   },
+   {
+    "chars": 725,
+    "codes": 14,
+    "grounds_phrase": true,
+    "id": "12794"
+   },
+   {
+    "chars": 913,
+    "codes": 8,
+    "grounds_phrase": true,
+    "id": "10737"
+   },
+   {
+    "chars": 674,
+    "codes": 17,
+    "grounds_phrase": true,
+    "id": "11752"
+   },
+   {
+    "chars": 1027,
+    "codes": 28,
+    "grounds_phrase": true,
+    "id": "12283"
+   },
+   {
+    "chars": 129,
+    "codes": 1,
+    "grounds_phrase": true,
+    "id": "11011"
+   }
+  ],
+  "with_codes": 25,
+  "with_grounds_for_detention_text": 24
+ },
+ "car_detentions": {
+  "by_authority": [
+   [
+    "Jamaica",
+    26
+   ],
+   [
+    "France",
+    21
+   ],
+   [
+    "The Netherlands",
+    20
+   ],
+   [
+    "Cura?ao",
+    9
+   ],
+   [
+    "Antigua and Barbuda",
+    9
+   ],
+   [
+    "Bahamas",
+    4
+   ],
+   [
+    "Saint Vincent and the Grenadines",
+    3
+   ],
+   [
+    "St. Lucia",
+    2
+   ],
+   [
+    "Cayman Islands",
+    1
+   ],
+   [
+    "British Virgin Islands",
+    1
+   ],
+   [
+    "Sint Maarten",
+    1
+   ],
+   [
+    "St. Kitts & Nevis",
+    1
+   ],
+   [
+    "Cuba",
+    1
+   ]
+  ],
+  "by_year": {
+   "2014": 1,
+   "2015": 17,
+   "2016": 15,
+   "2017": 11,
+   "2018": 9,
+   "2019": 9,
+   "2020": 5,
+   "2021": 5,
+   "2022": 4,
+   "2023": 8,
+   "2024": 4,
+   "2025": 4,
+   "2026": 7
+  },
+  "class_named": 58,
+  "detained_dates": [
+   "2014-06-04",
+   "2026-11-06"
+  ],
+  "distinct_detentions": 99,
+  "distinct_valid_imo": 69,
+  "imo_check_digit_valid": 75,
+  "pages": 7,
+  "table_rows": 136,
+  "test_rows_dropped": 3,
+  "with_deficiency_link": 33,
+  "with_release_date": 99
+ },
+ "dataset": "vessel-detentions",
+ "fetched": {
+  "abuja_frame": {
+   "bytes": 1954,
+   "sha256": "0371e1686cb788d9c44dafd8dc2656ff11cc87c55e793fa452aeb301354bf2c1",
+   "url": "https://abuja.marinet.ru/public_det/"
+  },
+  "abuja_getinspections": {
+   "bytes": 0,
+   "form": {
+    "auth": "",
+    "from": "01.01.2026",
+    "held": "",
+    "till": "19.12.2026"
+   },
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "url": "https://abuja.marinet.ru/public_det/?action=getinspections"
+  },
+  "car_current": {
+   "bytes": 20614,
+   "sha256": "cde67e50df8654c423a1b5695b1ba3106413b8aaefe225f86789dfa723bc27ba",
+   "url": "https://www.caribbeanmou.org/content/inspection-detention-data"
+  },
+  "car_def_10222": {
+   "bytes": 17987,
+   "sha256": "8909d2a39d07e4ea8a3a036ed40d162d3a062d4827eaa68aff2c2e73d039284d",
+   "url": "https://www.caribbeanmou.org/deficiency-data/10222"
+  },
+  "car_def_10456": {
+   "bytes": 18434,
+   "sha256": "8600fd4ff661792c6cdc738cd2d50327688a55578e874744486ac60383538865",
+   "url": "https://www.caribbeanmou.org/deficiency-data/10456"
+  },
+  "car_def_10523": {
+   "bytes": 18113,
+   "sha256": "936ca7780f43ce00423dcd401e6e7cb8c0ac4cd4e9148c5b379b2e087a3303a5",
+   "url": "https://www.caribbeanmou.org/deficiency-data/10523"
+  },
+  "car_def_10552": {
+   "bytes": 18358,
+   "sha256": "2da3cb4c27cdb2ff50afd533179ba36673b59a432a18ae57795410e26602d8b1",
+   "url": "https://www.caribbeanmou.org/deficiency-data/10552"
+  },
+  "car_def_10554": {
+   "bytes": 18296,
+   "sha256": "d312ac4bd3503f44817c2a72b781e424b1c1f4a4d1325e48cd0005f293192779",
+   "url": "https://www.caribbeanmou.org/deficiency-data/10554"
+  },
+  "car_def_10737": {
+   "bytes": 18730,
+   "sha256": "7524bd9f69319ac6d40f5e871e913498b898e8d84bd2202d6d7ae1c47e567e9a",
+   "url": "https://www.caribbeanmou.org/deficiency-data/10737"
+  },
+  "car_def_10789": {
+   "bytes": 18328,
+   "sha256": "4ac24e45bf7c61f7ebdd72a6db3972dedb7534175ffb6f950c9b01cd545aa55e",
+   "url": "https://www.caribbeanmou.org/deficiency-data/10789"
+  },
+  "car_def_10825": {
+   "bytes": 18028,
+   "sha256": "074f3da01a525717579867ea2a1c5fa903f8acebd7ed3e118d066513c3acb60f",
+   "url": "https://www.caribbeanmou.org/deficiency-data/10825"
+  },
+  "car_def_10846": {
+   "bytes": 18382,
+   "sha256": "4bda83c17498e1f673b9f9d683f6a79878e501838e9d8a1a557c03b6111267fe",
+   "url": "https://www.caribbeanmou.org/deficiency-data/10846"
+  },
+  "car_def_11011": {
+   "bytes": 17939,
+   "sha256": "d85edaf0e17f5b3e836c46250e50d6582c4e9e78d69ee4ad81d026a93e3cec16",
+   "url": "https://www.caribbeanmou.org/deficiency-data/11011"
+  },
+  "car_def_11582": {
+   "bytes": 18004,
+   "sha256": "0ed4f6d017dbb4cd8fe9d5922cf420087b1e97d7f158f38c0b3ba201b014f24d",
+   "url": "https://www.caribbeanmou.org/deficiency-data/11582"
+  },
+  "car_def_11583": {
+   "bytes": 17903,
+   "sha256": "4fc80397aa1479a463919a06a368adfec84004e8aa22161279f99eb186bb3b54",
+   "url": "https://www.caribbeanmou.org/deficiency-data/11583"
+  },
+  "car_def_11618": {
+   "bytes": 18568,
+   "sha256": "78ba8a533ddee27cbd3ee39421e2b553b1341ff8bd9e33e02f703067b17185a3",
+   "url": "https://www.caribbeanmou.org/deficiency-data/11618"
+  },
+  "car_def_11752": {
+   "bytes": 18534,
+   "sha256": "38eaf6cd3607759e3b0768e2126192c6204a8e3bc11a8d0c00f79ab8db8ff00b",
+   "url": "https://www.caribbeanmou.org/deficiency-data/11752"
+  },
+  "car_def_11770": {
+   "bytes": 18801,
+   "sha256": "e20dc85d82b8d48238901cc2b66bd8426c778b48097687c16320a9c5f88cacce",
+   "url": "https://www.caribbeanmou.org/deficiency-data/11770"
+  },
+  "car_def_11919": {
+   "bytes": 18114,
+   "sha256": "811c18669639905eb3249b54fd01d69922c148924391aae2708a01b0517ebf5b",
+   "url": "https://www.caribbeanmou.org/deficiency-data/11919"
+  },
+  "car_def_12008": {
+   "bytes": 18732,
+   "sha256": "2432081a992b0d3d09bb7cea3c5b4365ac5a7540052d4fce99c6f90aebcfc4af",
+   "url": "https://www.caribbeanmou.org/deficiency-data/12008"
+  },
+  "car_def_12138": {
+   "bytes": 18123,
+   "sha256": "e827fe2f1ab3fb53dc9a9ea1f4e0c9dfdadeeb96581dc888389c78525e73ba1b",
+   "url": "https://www.caribbeanmou.org/deficiency-data/12138"
+  },
+  "car_def_12283": {
+   "bytes": 18856,
+   "sha256": "3c5a5c7cda0d29a6c46521aa4cbea3733f0c3a352363781c07869c52bc1626e7",
+   "url": "https://www.caribbeanmou.org/deficiency-data/12283"
+  },
+  "car_def_12334": {
+   "bytes": 18267,
+   "sha256": "3ae492872b15a3a8d17714f4fc4b5960f1bc86e822e75edf50d1c5638a881e11",
+   "url": "https://www.caribbeanmou.org/deficiency-data/12334"
+  },
+  "car_def_12395": {
+   "bytes": 18294,
+   "sha256": "bb9d1e85de183c97ae68b6fada9e2e6d5837c434f877ce79386d50c1b7af170e",
+   "url": "https://www.caribbeanmou.org/deficiency-data/12395"
+  },
+  "car_def_12659": {
+   "bytes": 18367,
+   "sha256": "98326426d5568cb2fbf1345541187568e28e40c002a4229500d0987f831916b0",
+   "url": "https://www.caribbeanmou.org/deficiency-data/12659"
+  },
+  "car_def_12734": {
+   "bytes": 18938,
+   "sha256": "58cc9b7bb0543d0875e20435cb364638ad8b8ea20d52083133412df43d2fb77b",
+   "url": "https://www.caribbeanmou.org/deficiency-data/12734"
+  },
+  "car_def_12775": {
+   "bytes": 18101,
+   "sha256": "058cf2a81c70c495a545812d6f28937ab65510bf477d30fb8e2e18a13ba7569c",
+   "url": "https://www.caribbeanmou.org/deficiency-data/12775"
+  },
+  "car_def_12794": {
+   "bytes": 18542,
+   "sha256": "372d77c5410ad3aab5df939cc85825e3fbb467722a2fff7083e7d08c4184f7be",
+   "url": "https://www.caribbeanmou.org/deficiency-data/12794"
+  },
+  "car_det_p0": {
+   "bytes": 63475,
+   "sha256": "85a69430117df2092d50cd84c47e7b4c7ae41f04ddae78132a65f9dfa4b33f35",
+   "url": "https://www.caribbeanmou.org/content/inspection-detention-data?qt-inspection_detention=1&page=0"
+  },
+  "car_det_p1": {
+   "bytes": 64093,
+   "sha256": "388ca2d194d20465b78573e17d3c3394eda710190e17cc8ece88f018923fac37",
+   "url": "https://www.caribbeanmou.org/content/inspection-detention-data?qt-inspection_detention=1&page=1"
+  },
+  "car_det_p2": {
+   "bytes": 64289,
+   "sha256": "35e227bd7d5f8a8a7aba463101e47b3a568080ab5d46bfa962df38c3bf80db3e",
+   "url": "https://www.caribbeanmou.org/content/inspection-detention-data?qt-inspection_detention=1&page=2"
+  },
+  "car_det_p3": {
+   "bytes": 62191,
+   "sha256": "446dd3528f35f121e3cea6fb612f661ec26896285e79574a89ebcb6807a7c5b8",
+   "url": "https://www.caribbeanmou.org/content/inspection-detention-data?qt-inspection_detention=1&page=3"
+  },
+  "car_det_p4": {
+   "bytes": 61955,
+   "sha256": "67da066511ff92d81f99d744641d25b2cc32ba7edac80f284de44f246ffaa433",
+   "url": "https://www.caribbeanmou.org/content/inspection-detention-data?qt-inspection_detention=1&page=4"
+  },
+  "car_det_p5": {
+   "bytes": 61910,
+   "sha256": "b6e813fe3102b65d1d5018d69d20d721c538e84e1ac745467c4bcb2d5912dd6f",
+   "url": "https://www.caribbeanmou.org/content/inspection-detention-data?qt-inspection_detention=1&page=5"
+  },
+  "car_det_p6": {
+   "bytes": 54628,
+   "sha256": "aa929c465bcc884e815fff82ee163599a0f5761836ac5485620549f6f93d7ea7",
+   "url": "https://www.caribbeanmou.org/content/inspection-detention-data?qt-inspection_detention=1&page=6"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-april-2024-under-paris-mou": {
+   "bytes": 24142,
+   "sha256": "d5fb44433ee83605d5d39020bf34cfc53c32e15f7b624cdcf5ce735e20892d98",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-april-2024-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-december-2023-under-paris-mou": {
+   "bytes": 24191,
+   "sha256": "02d9a6805c32ce3d1de14927a8a271ffead7331b7509a53eadf248579242fca0",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-december-2023-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-february-2024-under-paris-mou": {
+   "bytes": 31134,
+   "sha256": "eaa3f10f436553bf933e1213c2e0305400bd4e00bc88be989f3f042d47ad088d",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-february-2024-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-january-2024-under-paris-mou": {
+   "bytes": 28979,
+   "sha256": "dbedcf81c44311a5c2eca7be5ab269610619cba78de84a3ec8b7fbbe696a2b6c",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-january-2024-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-july-2024-under-paris-mou": {
+   "bytes": 25554,
+   "sha256": "768cdb77c0a2b202f35fd02c534268abea2dce160d19e1c18290c7d96af3c963",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-july-2024-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-june-2024-under-paris-mou": {
+   "bytes": 29793,
+   "sha256": "57d0211666d5e31a5ed32b0d13d0b9bf74c2fcd7d8350928586e685efc2902fb",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-june-2024-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-march-2024-under-paris-mou": {
+   "bytes": 23911,
+   "sha256": "14ef3882f9a7236d2e4689786528d3e41f2b38cc9a1c24861fb2d1b583fbbc65",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-march-2024-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-may-2024-under-paris-mou": {
+   "bytes": 20951,
+   "sha256": "5b48834ba810e3cc421d33baf28ccd1a0ca4ed44fb479a9e606282195e56c803",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-may-2024-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-november-2023-under-paris-mou": {
+   "bytes": 27438,
+   "sha256": "61bac2ab2b9df6a02bbc63d90ff1b69db35a286358b00c3baa9e831860aaec96",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-november-2023-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-october-2023-under-paris-mou": {
+   "bytes": 29656,
+   "sha256": "7affdd224a29a06d49fd747308db819525f173495009739e473e72b3e9e8fc19",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-october-2023-under-paris-mou"
+  },
+  "mca_foreign-flagged-ships-detained-in-the-uk-during-september-2023-under-paris-mou": {
+   "bytes": 27874,
+   "sha256": "7651d4a841001c8198617ffd5f22e57f566bc2749f93c4f84f318e0a06f73de6",
+   "url": "https://www.gov.uk/api/content/government/news/foreign-flagged-ships-detained-in-the-uk-during-september-2023-under-paris-mou"
+  },
+  "mca_search": {
+   "bytes": 44540,
+   "sha256": "8fadcb53001409d383c57744a79e00ede3d581bcc27a21df674a2e3776dee063",
+   "url": "https://www.gov.uk/api/search.json?filter_organisations=maritime-and-coastguard-agency&filter_format=press_release&count=1000&order=-public_timestamp&fields=title,link,public_timestamp"
+  },
+  "med_current": {
+   "bytes": 14912,
+   "sha256": "948da796733b0f362af0ae51cc66d33c29e028b4e7d4a25e3339eb1a335f3997",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/detention/getCurrentDetentions.json"
+  },
+  "med_det_2017": {
+   "bytes": 143,
+   "form": {
+    "inspectionResults": "DETAINED",
+    "limit": "3000",
+    "page": "1",
+    "periodMax": "19/12/2020",
+    "periodMin": "20/12/2017",
+    "pscInspectionRegime": "1",
+    "start": "0"
+   },
+   "sha256": "34bd3b272ebcd1e870a9ad493efe1bf0e1535e3e38cd68d235fcd7d8f7380409",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getPublicInspections.json"
+  },
+  "med_det_2020": {
+   "bytes": 312025,
+   "form": {
+    "inspectionResults": "DETAINED",
+    "limit": "3000",
+    "page": "1",
+    "periodMax": "19/12/2023",
+    "periodMin": "20/12/2020",
+    "pscInspectionRegime": "1",
+    "start": "0"
+   },
+   "sha256": "1f4aa49441b2f0ffd64d1c7a515b27b78e5f9422aa483e94d923ffee5ecfa626",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getPublicInspections.json"
+  },
+  "med_det_2023": {
+   "bytes": 787943,
+   "form": {
+    "inspectionResults": "DETAINED",
+    "limit": "3000",
+    "page": "1",
+    "periodMax": "19/12/2026",
+    "periodMin": "20/12/2023",
+    "pscInspectionRegime": "1",
+    "start": "0"
+   },
+   "sha256": "7d0f6bd6a1a11b2e32bf184f07a30c0948bc1fe965ce95320fb10625e84534ee",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getPublicInspections.json"
+  },
+  "med_detail_53467166": {
+   "bytes": 20095,
+   "sha256": "7340061a2e9ecc09069b0846164880a1e6052fc1b4356c61317595e48cd38185",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=53467166"
+  },
+  "med_detail_59892790": {
+   "bytes": 26768,
+   "sha256": "3164910c7559b7f8701a88e2aa97acad646e3775315cb60a9b136ac60eaf37d5",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=59892790"
+  },
+  "med_detail_61238809": {
+   "bytes": 20242,
+   "sha256": "36773c7935d03bb50675e97f5f27dc4ec73d38e1435c5530deeae73a23b839f4",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=61238809"
+  },
+  "med_detail_62212604": {
+   "bytes": 18639,
+   "sha256": "9b2e7fde21d1074911126881bdcbb50d1ab3bd6533ca006e1daaa130a692eb19",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=62212604"
+  },
+  "med_detail_63921900": {
+   "bytes": 20934,
+   "sha256": "3adb10e4dec61760fa66b10e70c472f7f9119ed63d3fabab7c8426a3d01dc52e",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=63921900"
+  },
+  "med_detail_68898515": {
+   "bytes": 22117,
+   "sha256": "0f3cede4a0a42725316d2a6fabe44ad6be79b5d8f926800c9aaa53885b5e4d66",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=68898515"
+  },
+  "med_detail_69386095": {
+   "bytes": 21492,
+   "sha256": "97abc47365f1479532f6a9b5930f3e26eaa6ab3823fb4d1af1e592f2c3535b8c",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=69386095"
+  },
+  "med_detail_70132256": {
+   "bytes": 25572,
+   "sha256": "b6be2ad5d58b896d2c7db3466c41b948674ee9b4c777213a2eddfb9d5a81a9f7",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=70132256"
+  },
+  "med_detail_71007559": {
+   "bytes": 19082,
+   "sha256": "60d3b763042efd387cbdeb50278453220edd3337a581a572d5a568b4dfccbc10",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=71007559"
+  },
+  "med_detail_73909259": {
+   "bytes": 17851,
+   "sha256": "8c933d10e67637c48a24dd0690bcc7fc97b60726866c1c0cb8eab4ccc5682d1f",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=73909259"
+  },
+  "med_detail_74555653": {
+   "bytes": 19245,
+   "sha256": "5c1b0944ac243184cf812fc93642ced34e734f167b08b52b5b8c3e3d467b1d36",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=74555653"
+  },
+  "med_detail_75284237": {
+   "bytes": 32077,
+   "sha256": "9cc6a53af10be30dc8af6052417bd35d7ee19ce95ebdf61c0cfae36a7e6e8cc8",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=75284237"
+  },
+  "med_detail_75683918": {
+   "bytes": 22312,
+   "sha256": "9e502bbcb76811d5488bb7797f2122da05e2630ba1b039e71affbb6a4849e2a1",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=75683918"
+  },
+  "med_detail_76401891": {
+   "bytes": 21707,
+   "sha256": "1369618da6e394620a605dbebfdd080bccb2076e431b1292fad9f92f968b3399",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=76401891"
+  },
+  "med_detail_76983919": {
+   "bytes": 25085,
+   "sha256": "4ab4417f76ba67086542478d9f0b51c39295ffada6000f27ca5576a53f66b8b0",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=76983919"
+  },
+  "med_detail_77740218": {
+   "bytes": 25739,
+   "sha256": "03fd1c5eff142ef334f424124353989c8bca378b84c666bc589606a12e14c615",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=77740218"
+  },
+  "med_detail_78871905": {
+   "bytes": 24163,
+   "sha256": "c6cb272868ab2efe9a9bfd1dd40df6ef9977a97c88846547560a3ce4f02b9eea",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=78871905"
+  },
+  "med_detail_79079528": {
+   "bytes": 30952,
+   "sha256": "12bf8100425c1ccc77339623fe35bb90d4cb0b0ad77036d749bc1e70bd9f0cb3",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=79079528"
+  },
+  "med_detail_79629901": {
+   "bytes": 23970,
+   "sha256": "aebbc4bdc22ebc3fd9ce952ba68e72315d749dacd15525315b5c61c3d21bc6a0",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=79629901"
+  },
+  "med_detail_79894010": {
+   "bytes": 21022,
+   "sha256": "e0fab33b81321f87c2daf9055354cf47d0415a5e0068ada1365559096090ad32",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=79894010"
+  },
+  "med_detail_82381183": {
+   "bytes": 27268,
+   "sha256": "02eb99d9ce2ba55532533777fd2e65c1e4158f96238305f26850963ee23fe3ed",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=82381183"
+  },
+  "med_detail_83240848": {
+   "bytes": 19021,
+   "sha256": "063418ced89dd1645845c2f628186e69e006ce7a1716ccf3ec02f72616cac7fe",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=83240848"
+  },
+  "med_detail_88413957": {
+   "bytes": 25135,
+   "sha256": "0438ab4b48c8acc02285b2d9762b04bb7a35c70c13bdb23aa8d59865eb901077",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=88413957"
+  },
+  "med_detail_92592371": {
+   "bytes": 21268,
+   "sha256": "59b0082756e897deb69deeffa1a02a92ec68c03c481f0f75a8c795427093e4be",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=92592371"
+  },
+  "med_detail_94053534": {
+   "bytes": 23823,
+   "sha256": "3e36353e26d5eb3c34a6cfb8a814f06dc812e840074bee082f90f1a8d39e23a9",
+   "url": "https://portal.emsa.europa.eu/o/portlet-thetismed-public/rest/inspection/getInspectionDetail.json?inspectionId=94053534"
+  },
+  "psix_cases_1022366": {
+   "bytes": 7347,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1022366"
+   },
+   "sha256": "517fde524f964e71acaa2d2ea2c87fff0bce559e79c1bb93dc33bc64136e2436",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1053698": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1053698"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1062754": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1062754"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1072887": {
+   "bytes": 11193,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1072887"
+   },
+   "sha256": "5613fe57ded7dee32145e5e91125ea3d09f229909585ad0fbadd0484dce2fce2",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1104220": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1104220"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_11085": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "11085"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1109596": {
+   "bytes": 1205,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1109596"
+   },
+   "sha256": "e386685833ee5416e13ad998658d7b1b548cd9d0ec82d3cb02bd20f95620c0f3",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1130404": {
+   "bytes": 10597,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1130404"
+   },
+   "sha256": "fc6681beff94167428bf1feddb0b06bdc4a50c5372c5b89ea2a18beea3231409",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1165213": {
+   "bytes": 5115,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1165213"
+   },
+   "sha256": "273076bc9e86237a923568bdbeae27a214b0aafa8686ae9220dc1ac07cc1ba3c",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1169138": {
+   "bytes": 1963,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1169138"
+   },
+   "sha256": "a703c9965cc75b121b9073bc28ba2db1dd59baa324765f1386669fbe72bc4011",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1177274": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1177274"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1187895": {
+   "bytes": 5884,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1187895"
+   },
+   "sha256": "217f3699a20bf7ff4eac6524baff4a752f94d1757c3d8b5f6139c796dc1acc5d",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1219507": {
+   "bytes": 3534,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1219507"
+   },
+   "sha256": "a3ec560f487eecd1e12d7fd92473535ab5c8936681ee9a8e7303280daf53c0a9",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1267152": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1267152"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1272230": {
+   "bytes": 1210,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1272230"
+   },
+   "sha256": "ae4e051d5324c19d5bee2cce69647430a8653905df00e8fd7800ad4a9b362c85",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1379942": {
+   "bytes": 6534,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1379942"
+   },
+   "sha256": "29d5b1515ddadd681900210888e6e63d1613659b03c3bff3fab4eeca38982f59",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1517092": {
+   "bytes": 12680,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1517092"
+   },
+   "sha256": "d2947015f3986aa0ca9a4256e8b355d0f873315e6ae178b4c9ef8d9bbd817865",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1533093": {
+   "bytes": 38381,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1533093"
+   },
+   "sha256": "d482d44b2ba85fc26a3919c86457ea72c69f957aca7d1407278841f81323627d",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_1761460": {
+   "bytes": 10495,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "1761460"
+   },
+   "sha256": "2094b15f311cecacdabbeffbdd6535844d65989ff1e9f3b4e17539267f660b8a",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_19689": {
+   "bytes": 17116,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "19689"
+   },
+   "sha256": "c881b6141b7e7c5af7199aec6f6b7e0a51ad529856d3d3222525ef0c54717ad0",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_21926": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "21926"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_221865": {
+   "bytes": 1207,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "221865"
+   },
+   "sha256": "d6da2f99b482a82b81e4e3c959ca19e97094441fe7aa20535e620efb33303535",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_279808": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "279808"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_284673": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "284673"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_316505": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "316505"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_33219": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "33219"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_348468": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "348468"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_358643": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "358643"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_371247": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "371247"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_374727": {
+   "bytes": 8280,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "374727"
+   },
+   "sha256": "0cdd21f983ee822c03ecea546619b35be07ba119f1cf32ffbaee4f08b12832ff",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_383382": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "383382"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_390618": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "390618"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_39575": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "39575"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_398421": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "398421"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_401693": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "401693"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_418519": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "418519"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_420349": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "420349"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_425337": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "425337"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_446865": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "446865"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_448968": {
+   "bytes": 1979,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "448968"
+   },
+   "sha256": "b499a38f9b7b86c8b04cdb1df64246d6436684b7d772946f21ec42b5353e1e93",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_465341": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "465341"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_465662": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "465662"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_467576": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "467576"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_468239": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "468239"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_483595": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "483595"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_485361": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "485361"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_497615": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "497615"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_51768": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "51768"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_53121": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "53121"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_566103": {
+   "bytes": 5885,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "566103"
+   },
+   "sha256": "7efd96c333de8d0de4679d4bb71094709dc2ef08f3afc09f775d3e63191e3902",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_6127": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "6127"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_619589": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "619589"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_759414": {
+   "bytes": 5764,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "759414"
+   },
+   "sha256": "b3b1114a289e47653503b97d976078613ff6dda51545b81faa27714eae3a26ed",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_798732": {
+   "bytes": 1199,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "798732"
+   },
+   "sha256": "24dca86438e16908b88e3694ba2bce5b3606228ec7a7cd2d8482551ad46012f2",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_809555": {
+   "bytes": 18705,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "809555"
+   },
+   "sha256": "27bb91da2d697188c7cf30cb4d916fd5302649067b8de25c578c562a4a9ecc72",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_864468": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "864468"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_873815": {
+   "bytes": 14828,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "873815"
+   },
+   "sha256": "cabfd74ee4e7f2ee35b84d31dce45559de6516540a39da63c58cbf23211bb61d",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_923885": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "923885"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_931401": {
+   "bytes": 5064,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "931401"
+   },
+   "sha256": "9224903556a175d93ebe4b31022b1a0ca0fcefc4c983305432fa40b18923be7a",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_9575": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "9575"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_cases_977924": {
+   "bytes": 427,
+   "params": {
+    "MaxSearchDate": "12/19/2026",
+    "MinSearchDate": "01/01/2016",
+    "VesselID": "977924"
+   },
+   "sha256": "f9401cee416fcc39935a09008bdb9011ef5be8d8ed73ff5c27358b4c8727629e",
+   "soap_op": "getVesselCasesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_def_7787730": {
+   "bytes": 6555,
+   "params": {
+    "ActivityNumber": "7787730"
+   },
+   "sha256": "fc896e05f43b1f0b3aef6b3db108bcd095ce52b61c245a03314a699b0d9db8ef",
+   "soap_op": "getVesselDeficienciesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_def_7810411": {
+   "bytes": 9355,
+   "params": {
+    "ActivityNumber": "7810411"
+   },
+   "sha256": "bf4a96a4ce8f89848e288e424ac7e412a9f26193b85dcee3a5307b6ff6c55716",
+   "soap_op": "getVesselDeficienciesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_def_8086181": {
+   "bytes": 31342,
+   "params": {
+    "ActivityNumber": "8086181"
+   },
+   "sha256": "5420cdc061c44c0d0ae7689dc7569a3916db7e229fe343b1ebe06d1fad6244b9",
+   "soap_op": "getVesselDeficienciesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_def_8235615": {
+   "bytes": 10784,
+   "params": {
+    "ActivityNumber": "8235615"
+   },
+   "sha256": "99ff495939c06aa9703321425b897c7c27bd403a498a275ba601953256c58c0e",
+   "soap_op": "getVesselDeficienciesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_def_8308529": {
+   "bytes": 20398,
+   "params": {
+    "ActivityNumber": "8308529"
+   },
+   "sha256": "f0f5eab55458d6bfe91bda87bf1f4b8a5620dd4dfd73c3c845ce1373bba37bc6",
+   "soap_op": "getVesselDeficienciesXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7121094": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7121094"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7148947": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7148947"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7156071": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7156071"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7171023": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7171023"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7178364": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7178364"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7185423": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7185423"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7223611": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7223611"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7271346": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7271346"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7282759": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7282759"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7410343": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7410343"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7411501": {
+   "bytes": 1280,
+   "params": {
+    "ActivityID": "7411501"
+   },
+   "sha256": "50bc14710742264a518edcacb7aaf0fd6f7b382f6d02a1033e9e2ef0805af9c6",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7418059": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7418059"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7444093": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7444093"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7533869": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7533869"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7543120": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7543120"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7552264": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7552264"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7617833": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7617833"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7619360": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7619360"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7626954": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7626954"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7635130": {
+   "bytes": 1280,
+   "params": {
+    "ActivityID": "7635130"
+   },
+   "sha256": "10af2f3afb0e38d7f202c084f32b89348c740e9cb0f9138bebe7bb3a5157f5c0",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7650646": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7650646"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7677489": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7677489"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7742340": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7742340"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7762926": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7762926"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7787730": {
+   "bytes": 2071,
+   "params": {
+    "ActivityID": "7787730"
+   },
+   "sha256": "ec7e3025d8ed01c64099ccc770ff68418b17d48526b0ff1d8d0127b477860ebc",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7810411": {
+   "bytes": 1261,
+   "params": {
+    "ActivityID": "7810411"
+   },
+   "sha256": "909e97f57a349c640d3678f82d4ec1f0a8736be0636b7e14d350ffecf909958d",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7877754": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7877754"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7882799": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7882799"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7895528": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7895528"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7912124": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7912124"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_7988937": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "7988937"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8019611": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8019611"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8041162": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8041162"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8073096": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8073096"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8086181": {
+   "bytes": 1279,
+   "params": {
+    "ActivityID": "8086181"
+   },
+   "sha256": "df07a2c9947a2933c71b420ce9bafd9db873ac336f99494905494f153d57d071",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8112627": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8112627"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8117048": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8117048"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8165920": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8165920"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8207922": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8207922"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8228902": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8228902"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8235615": {
+   "bytes": 1261,
+   "params": {
+    "ActivityID": "8235615"
+   },
+   "sha256": "610f0d229c4b75afa6d9a00eb8a7706017a9de1a14d7dc758f947e3a1539f70a",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8240182": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8240182"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8270116": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8270116"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8276115": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8276115"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8284271": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8284271"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8297291": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8297291"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8308529": {
+   "bytes": 1261,
+   "params": {
+    "ActivityID": "8308529"
+   },
+   "sha256": "500ed6d2cd192d0dba3a39c1c523b4668c943ba72e9ac63e0d99c7f319ce6417",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8361266": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8361266"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8530618": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8530618"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_op_8537341": {
+   "bytes": 451,
+   "params": {
+    "ActivityID": "8537341"
+   },
+   "sha256": "b3e4aaf9a4cee1e4b13cb5302a7e2327898b6d4bb52341b8b0b4546ff4837633",
+   "soap_op": "getOperationControlsXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_5036327": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "5036327",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_5377953": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "5377953",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_6707064": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "6707064",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_6719885": {
+   "bytes": 999,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "6719885",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "71560ad10fd90c04b52b1472ebf2f8fd9111f6b6cd96cb6014cbc8c0001abfdc",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_6816906": {
+   "bytes": 969,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "6816906",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "2394c12d99cbae8f64260411d3030f50494760d3b334ad7468274cc2cd14069b",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_6924404": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "6924404",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7006467": {
+   "bytes": 990,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7006467",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "7143b9f5a85f31cf224f21d7f499763542c0b4c2fb7f278d078a5f7862ee3f0a",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7007473": {
+   "bytes": 997,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7007473",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "e1effb0de290d974a0f28f57f5d5eb1ce7261444914e5cc3df7a3baebd5b7bbd",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7030523": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7030523",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7127376": {
+   "bytes": 991,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7127376",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "c54de19aef0c0f1ed6b5932433a76aff3f65c4010c2451f3946fdea353256be9",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7213979": {
+   "bytes": 972,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7213979",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "fc0d952c01742499e1366910e4375cd1901644bec94fb0c37595507810efc433",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7228297": {
+   "bytes": 974,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7228297",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "b8d3ff9ef359c55624d1cac4c79a3bca107acdec5af9db1762f073492d7ff404",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7333327": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7333327",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7382976": {
+   "bytes": 971,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7382976",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "89dbc26335277f680150ad447c4abc443ea8f2792831fad2dfd680ff5827d1ca",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7416961": {
+   "bytes": 976,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7416961",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "3d83382256f65040dce7ef8fa06da40980fb9cf2335b8de6f0d068c2ed2f5e43",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7507875": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7507875",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7607429": {
+   "bytes": 991,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7607429",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "b7a55e83f82196519d4786d52e6868cb1e41dcb82b6ac49fdfc63ad1f31cde0e",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7613014": {
+   "bytes": 978,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7613014",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "8f7e6f3acc619e7e25a1eaa3e7afee65ec7af9ee820c8722d8b31e8514881d9b",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7623083": {
+   "bytes": 978,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7623083",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "4fd9b8997e6a7abd188a4d67d7d10e04bb61600bd80c77b800314c135bb6d096",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7724215": {
+   "bytes": 975,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7724215",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "b50433c6627c45b1d4412d23e48337f805cc35e43cf9f4bc5984f4d79b58e209",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7808188": {
+   "bytes": 974,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7808188",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "da6e25546d3e5e5a92cc90f760b7e4330eb98efb54ee78e25b614d4fe7b98827",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7902738": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7902738",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7917757": {
+   "bytes": 1071,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7917757",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "18b636ce383e5c415e7e4a58c84bb24b161ec2967af41aa24e0f06042798cecf",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7928768": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7928768",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7931129": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7931129",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_7939315": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "7939315",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8011043": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8011043",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8121379": {
+   "bytes": 997,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8121379",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "c0968d2728c4e342fc92b1c420154115ae627152d6ae6f7f02bdff8e962e4711",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8203256": {
+   "bytes": 978,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8203256",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "c1b24296589a765099bdec0e004f54e778fe779896d9417443edef681fb6d251",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8203529": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8203529",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8218380": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8218380",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8356974": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8356974",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8403337": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8403337",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8415689": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8415689",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8505939": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8505939",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8511885": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8511885",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8609175": {
+   "bytes": 970,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8609175",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "f858e656aab5d506fd33117415eed27bde57e3f45305ebafcade9c1e0ccf08a9",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8624280": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8624280",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8807088": {
+   "bytes": 1132,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8807088",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "aa3470047a35395a88ab799f5b0e084067b9cd2fc9923bd7c4f39170b9d2c08d",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8851900": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8851900",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8894574": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8894574",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8895126": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8895126",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8915299": {
+   "bytes": 986,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8915299",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "418f3135ea91709fe087052eb5a1dedf9d82084935dbb456c5d26461e8902034",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8926121": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8926121",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8954350": {
+   "bytes": 991,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8954350",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "4b0f22915b01fc60002f21af623d8f2a22a2e69d5417887234cffb034b4d5c9f",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_8990627": {
+   "bytes": 1066,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "8990627",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "fe934bf2acc8cc135a0963adb69c76aa908727928d005622ae88c02f1e6fc24f",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9012525": {
+   "bytes": 998,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9012525",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "5ca841d0419e5f4806ac8f5adba013c1cb15faee022a2bebc0eaaa11b483d77d",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9038555": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9038555",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9040089": {
+   "bytes": 1047,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9040089",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "8549c904052df0f348349e79451283036851b04f3cc4e5fb321959c0077510d3",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9043122": {
+   "bytes": 991,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9043122",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "06d9b2d414616c48d9e701a2dc95980dfc65886ec8c1724fe38cf63d116bc7db",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9085443": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9085443",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9085675": {
+   "bytes": 981,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9085675",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "cec586267fb0a1867a7f9cedaa8d0190294943f942121271d2134af51d6d0c8d",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9088263": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9088263",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9088299": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9088299",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9100176": {
+   "bytes": 973,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9100176",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "ae002bae273fef87101fd03bd492fc8a7a66fb18de445374dbce1cf7cb88ae3b",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9103829": {
+   "bytes": 966,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9103829",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "672460c201c880d2f3c2e5475486abf08d574a643fa422bbc38d12e3672ae026",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9107033": {
+   "bytes": 987,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9107033",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "f25394068dda2261bccd00f010746149fbf3171bdc2b251446347e4d7c1f36ee",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9109005": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9109005",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9110183": {
+   "bytes": 974,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9110183",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "ea445f15c412ebd8bb491e1153d42b863cb8faf89c13efecbda668c6537d42cf",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9118795": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9118795",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9125152": {
+   "bytes": 981,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9125152",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "5779b0d01aa2ca53684d859385c174e8221a7b72b9892f620ca7677125a77993",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9133575": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9133575",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9134622": {
+   "bytes": 990,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9134622",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "d403bea986be80e3620d464567f654b2adbafb556870427598886d8acc12db0f",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9143855": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9143855",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9148518": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9148518",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9157131": {
+   "bytes": 975,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9157131",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "5b6cd920384eea6aaacac6fb33f0a0fd45b7210df8f8d677b0b4a6c2503384c8",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9160932": {
+   "bytes": 968,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9160932",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "8aff67a8db801ea39f9848d357b2de81fe0809d6682f320ab9e4840d37d87038",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9164859": {
+   "bytes": 973,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9164859",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "cbc2209c754099745270ffd6c8bd7027890938270ba19c088ea4913eb63d763c",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9169811": {
+   "bytes": 978,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9169811",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "66ffe46127e0f50811b7bec290d48dc23cf3c47d7e0e949a8f1a3b1a65baa930",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9171383": {
+   "bytes": 981,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9171383",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "d84ab828f0cb3893cf0655e396837a8dd89769a7bac25e17c03d91a29a6a5e64",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9177765": {
+   "bytes": 974,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9177765",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "eb2d801a553845035cf1feff21b6c188976d15706d08d1c4988f146dc4017524",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9179048": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9179048",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9180334": {
+   "bytes": 981,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9180334",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "6246aa6f3ab0e4309bb6504ea032f9e68e0ceca95abefa5fa34515610fb18298",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9181833": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9181833",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9182667": {
+   "bytes": 975,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9182667",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "1225646e5d954834dcbcebedec9d4cd7cf5f11a2fbc15f0a63e1146b4aa7ea4a",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9197428": {
+   "bytes": 971,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9197428",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "7a8b971379fd58a963f603ca3d4cfd2840f24eb25cc4988d71528a3d59519cca",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9204491": {
+   "bytes": 985,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9204491",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "21ea23e9643ec19502d8cdccf26e715e7744745755e284b0492bf3574a788a1b",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9215050": {
+   "bytes": 978,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9215050",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "e2af79fa62517c3d2f5d79b5f88f33b4a1e7f572c51c0dd336de800804ddfe8e",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9224051": {
+   "bytes": 983,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9224051",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "d5603e7ace969f4e4b8db6ba93b89fb9bb799fa47fab272d3a860f7ba2d8606a",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9230098": {
+   "bytes": 974,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9230098",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "12a954ed600549390004adae1b6d7fb9d0902717b23043ee5f8e76b029efff4b",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9251327": {
+   "bytes": 977,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9251327",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "0df2c2289bbcfc0cc891bdb09c6e71d13097b6cf161025613cef7e4f6184b665",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9255763": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9255763",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9280225": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9280225",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9281487": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9281487",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9298521": {
+   "bytes": 974,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9298521",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "aaf9b7a842918e3e7139c378be7526e758ba7b2896dd4ec2ab46a8d6dd066277",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9314739": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9314739",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9321108": {
+   "bytes": 981,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9321108",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "83b504e8675775e00b9b8e16a4f456e522bfae815b178a388746e00dbff2f20d",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9340908": {
+   "bytes": 977,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9340908",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "bf7f3db72d518ce46825ff8312bd3e09f84387247e0b545aad9ad4eb66818a82",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9393072": {
+   "bytes": 970,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9393072",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "70454c42be2021388d175f4994925b3d10f3a8676e1dc03339aa69f4d1a455c8",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9407665": {
+   "bytes": 980,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9407665",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "4a1283a58931440deb57d7141cf1ebfef5314a6ad9cd348debd6deaccacfea92",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9412452": {
+   "bytes": 977,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9412452",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "03ce8f0c166ec32246377752a1b3b61df710d01164eeb6591c2df9f5028c302e",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9414773": {
+   "bytes": 982,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9414773",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "d2bde5f286f23826406efac5b9c718619fa91880641be43d2522e62a951048e2",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9420136": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9420136",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9449699": {
+   "bytes": 978,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9449699",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "4ac1d21d54d45263386f8a3cad286843766ab0331d95d89d1426a51fdde58ced",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9452256": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9452256",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9468865": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9468865",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9481960": {
+   "bytes": 978,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9481960",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "ea6a1e3615b36b4c82b989c7805f758c0ad16afffb6d459761e45a3d05f9fcff",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9483774": {
+   "bytes": 978,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9483774",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "0411ba2016a6f69db49d63d2862d5ec7bfe41607547f20318dbb4eb270fcf69f",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9491824": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9491824",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9495612": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9495612",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9505156": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9505156",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9532331": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9532331",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9539676": {
+   "bytes": 966,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9539676",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "60fe0fd4afa32a3c317464ea226abe680ffd97189b0a1c38736109282ff6cee3",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9543500": {
+   "bytes": 969,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9543500",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "f466021af01a092ccceda363f546d7ed1b3d4980c4bae9c9542f743a8be8e5f7",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9570670": {
+   "bytes": 985,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9570670",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "065c93b01c62d3bd149e2d8127043c78d1ec1564a61412d4c39b0b98e24c0200",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9666364": {
+   "bytes": 982,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9666364",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "b1405c7407bc87e64d4d24f6d9021994d34154676d5b8835b5710a2c2b0cf5d5",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9675418": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9675418",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9675822": {
+   "bytes": 982,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9675822",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "ede1186147f9d8eb05eb49b5debfc66cf0b9d369679c7a014b87c5b9cb317c1a",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "psix_sum_9712838": {
+   "bytes": 435,
+   "params": {
+    "BuildYear": "",
+    "CallSign": "",
+    "Flag": "",
+    "HIN": "",
+    "Service": "",
+    "VIN": "9712838",
+    "VesselID": "",
+    "VesselName": ""
+   },
+   "sha256": "254101ddb1ee770a9cfd6adf708e0231ac108ad48ed964c51d5d101882195351",
+   "soap_op": "getVesselSummaryXMLString",
+   "url": "https://cgmix.uscg.mil/xml/PSIXData.asmx"
+  },
+  "riyadh_detention_list": {
+   "bytes": 75878,
+   "sha256": "c2dcb70e191dc4d9fda6e92a494ae4c4888d28aec9de20ac3298c3dd170d2e04",
+   "url": "https://riyadhmou.org/detention-list/"
+  },
+  "terms_cmou_bulk": {
+   "bytes": 21680,
+   "sha256": "8894242a4d11e95d640b000dd5f48c2e3c833b87c5ac383d6439565aab406b12",
+   "url": "https://www.caribbeanmou.org/content/cmou-bulk-data-availability"
+  },
+  "terms_emsa": {
+   "bytes": 167605,
+   "sha256": "e073f90b55b74d728c8baaae1f163c80c7e3163e8d56e113c595e4ccea8231f2",
+   "url": "https://www.emsa.europa.eu/disclaimer.html"
+  },
+  "terms_govuk": {
+   "bytes": 80624,
+   "sha256": "eef080d8c8bfd2abc8056df09d05248393ef630eb7588aeb826af09f18fedde1",
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "terms_medmou": {
+   "bytes": 51489,
+   "sha256": "7768c4203749d3985884eb77b3ac4d1c640c61ab5f66daea05d50cd8069cd559",
+   "url": "https://www.medmou.org/"
+  },
+  "terms_usagov": {
+   "bytes": 42242,
+   "sha256": "43d19fbcbe8f53308e4fcca65f0f4be8c78d090362c8c7448d6ef95cb27e56a0",
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "joins_imo": {
+  "car_x_mca": {
+   "imos_a": 69,
+   "imos_b": 63,
+   "matched": 0,
+   "pairs": {}
+  },
+  "car_x_uscg": {
+   "found_in_psix": 46,
+   "imos": 69,
+   "pairs": {
+    "6719885": {
+     "source": [
+      {
+       "date": "2017-07-06",
+       "flag": "Guyana",
+       "name": "STEENBORG",
+       "port": "Kingstown, Saint Vincent and the Grenadines",
+       "type": "General cargo/multi-purpose ship"
+      }
+     ],
+     "uscg": {
+      "detentions": [
+       {
+        "activity": "7810411",
+        "imposed": "2023-10-27",
+        "port": "Miami Beach, Florida",
+        "reason": "Identified Hazardous/Unsafe Condition",
+        "removed": "2023-11-14",
+        "unit": "Sector Miami"
+       },
+       {
+        "activity": "7787730",
+        "imposed": "2023-09-13",
+        "port": "Miami Beach, Florida",
+        "reason": "Identified Hazardous/Unsafe Condition",
+        "removed": "2023-09-20",
+        "unit": "Sector Miami"
+       }
+      ],
+      "name_flag": [
+       "LA TEMPERANCE",
+       "TANZANIA, UNITED REPUBLIC OF"
+      ]
+     }
+    },
+    "8203256": {
+     "source": [
+      {
+       "date": "2026-11-06",
+       "flag": "Gambia",
+       "name": "TURBULENCE",
+       "port": "Kingston, Jamaica",
+       "type": "General cargo/multi-purpose ship"
+      }
+     ],
+     "uscg": {
+      "detentions": [
+       {
+        "activity": "8308529",
+        "imposed": "2026-02-18",
+        "port": "Miami Beach, Florida",
+        "reason": "Identified Hazardous/Unsafe Condition",
+        "removed": "2026-03-10",
+        "unit": "Sector Miami"
+       },
+       {
+        "activity": "8235615",
+        "imposed": "2025-10-07",
+        "port": "Miami Beach, Florida",
+        "reason": "Identified Hazardous/Unsafe Condition",
+        "removed": "2025-11-14",
+        "unit": "Sector Miami"
+       },
+       {
+        "activity": "8086181",
+        "imposed": "2025-03-09",
+        "port": "Brownsville, Texas",
+        "reason": "Identified Hazardous/Unsafe Operation",
+        "removed": "2025-04-11",
+        "unit": "Marine Safety Unit Brownsville"
+       }
+      ],
+      "name_flag": [
+       "TURBULENCE",
+       "GAMBIA"
+      ]
+     }
+    }
+   },
+   "with_uscg_detention": 2
+  },
+  "med_x_car": {
+   "imos_a": 1030,
+   "imos_b": 69,
+   "matched": 1,
+   "pairs": {
+    "9118795": {
+     "car": [
+      {
+       "date": "2025-12-02",
+       "flag": "Belize",
+       "name": "Phospherus NH",
+       "port": "Freeport, Bahamas",
+       "type": "General cargo/multi-purpose ship"
+      }
+     ],
+     "med": [
+      {
+       "date": "2024-02-04",
+       "flag": "Belize",
+       "name": "PHOSPHERUS NH ",
+       "port": "Egypt - Adabiya",
+       "type": "General cargo/multipurpose"
+      }
+     ]
+    }
+   }
+  },
+  "med_x_mca": {
+   "imos_a": 1030,
+   "imos_b": 63,
+   "matched": 3,
+   "pairs": {
+    "8806149": {
+     "mca": [
+      {
+       "date": "15 December 2023",
+       "name": "INDIANA JONES",
+       "port": "Bromborough doc"
+      }
+     ],
+     "med": [
+      {
+       "date": "2026-08-03",
+       "flag": "Palau",
+       "name": "INDIANA JONES 1",
+       "port": "Croatia - Rijeka",
+       "type": "General cargo/multipurpose"
+      }
+     ]
+    },
+    "9549267": {
+     "mca": [
+      {
+       "date": "13 November 2023",
+       "name": "SAADET C",
+       "port": "Immingham"
+      },
+      {
+       "date": "13 November 2023",
+       "name": "SAADET C",
+       "port": "Immingham"
+      }
+     ],
+     "med": [
+      {
+       "date": "2025-06-20",
+       "flag": "Panama",
+       "name": "SAADET C",
+       "port": "Turkiye - Istanbul",
+       "type": "Bulk carrier"
+      }
+     ]
+    },
+    "9630016": {
+     "mca": [
+      {
+       "date": "23 November 2023",
+       "name": "WIND S",
+       "port": "Belfast"
+      }
+     ],
+     "med": [
+      {
+       "date": "2025-07-17",
+       "flag": "Vanuatu",
+       "name": "TOPTERIX",
+       "port": "Turkiye - Kocaeli",
+       "type": "General cargo/multipurpose"
+      }
+     ]
+    }
+   }
+  },
+  "medsample_x_uscg": {
+   "found_in_psix": 15,
+   "imos": 40,
+   "pairs": {},
+   "with_uscg_detention": 0
+  }
+ },
+ "mca": {
+  "detention_notices": 11,
+  "detentions_parsed": 103,
+  "imo_check_digit_valid": 92,
+  "median_prose_chars": 751,
+  "newest": "2024-08-08",
+  "oldest": "2023-10-12",
+  "press_releases_indexed": 108,
+  "prose_chars_total": 86891,
+  "with_class_society": 103,
+  "with_date_and_port": 72,
+  "with_deficiency_code_rows": 103,
+  "with_imo": 92,
+  "with_release_date": 58
+ },
+ "med_current": {
+  "by_port_state": [
+   [
+    "Turkiye",
+    6
+   ],
+   [
+    "Albania",
+    2
+   ],
+   [
+    "Lebanon",
+    1
+   ]
+  ],
+  "detention_dates": [
+   "2024-01-15",
+   "2026-12-17"
+  ],
+  "imo_check_digit_valid": 9,
+  "ships": 9
+ },
+ "med_detail_sample": {
+  "additional_information_chars": [],
+  "fetched": 25,
+  "grounds_for_detention_total": 140,
+  "median_duration_days": 5,
+  "n": 25,
+  "records": [
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "CRSCLASS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 17,
+    "deficiency_codes_coded": 17,
+    "detention_date": "2025-11-23",
+    "detention_end": "2025-11-27",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 5,
+    "grounds_for_detention": 3,
+    "id": 78871905,
+    "imo": "9122887",
+    "inspection_date": "2025-11-23",
+    "ism_company_present": true,
+    "port": "Aqaba",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 3
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "IS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 20,
+    "deficiency_codes_coded": 19,
+    "detention_date": "2025-05-22",
+    "detention_end": "2025-05-26",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 5,
+    "grounds_for_detention": 3,
+    "id": 70132256,
+    "imo": "7116793",
+    "inspection_date": "2025-05-22",
+    "ism_company_present": true,
+    "port": "Mersin",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 3
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "CRSCLASS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 13,
+    "deficiency_codes_coded": 13,
+    "detention_date": "2026-09-10",
+    "detention_end": "2026-09-12",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 3,
+    "grounds_for_detention": 4,
+    "id": 92592371,
+    "imo": "9000728",
+    "inspection_date": "2026-09-10",
+    "ism_company_present": true,
+    "port": "Aliaga",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "CRSCLASS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 38,
+    "deficiency_codes_coded": 38,
+    "detention_date": "2025-11-27",
+    "detention_end": "2025-12-04",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 8,
+    "grounds_for_detention": 10,
+    "id": 79079528,
+    "imo": "9104158",
+    "inspection_date": "2025-11-27",
+    "ism_company_present": true,
+    "port": "Kocaeli",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "INSB"
+    ],
+    "class_society_named": true,
+    "deficiencies": 13,
+    "deficiency_codes_coded": 13,
+    "detention_date": "2026-03-10",
+    "detention_end": "2026-03-13",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 4,
+    "grounds_for_detention": 3,
+    "id": 83240848,
+    "imo": "9078531",
+    "inspection_date": "2026-03-10",
+    "ism_company_present": true,
+    "port": "Aliaga",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 4
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "CRSCLASS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 16,
+    "deficiency_codes_coded": 16,
+    "detention_date": "2025-09-28",
+    "detention_end": "2025-10-05",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 8,
+    "grounds_for_detention": 15,
+    "id": 76401891,
+    "imo": "9071155",
+    "inspection_date": "2025-09-28",
+    "ism_company_present": true,
+    "port": "Suez",
+    "ro_related_grounds": 12,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "PRS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 21,
+    "deficiency_codes_coded": 20,
+    "detention_date": "2025-09-12",
+    "detention_end": "2025-09-16",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 5,
+    "grounds_for_detention": 7,
+    "id": 75683918,
+    "imo": "8884555",
+    "inspection_date": "2025-09-12",
+    "ism_company_present": true,
+    "port": "Gemlik",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 4
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "DNV"
+    ],
+    "class_society_named": true,
+    "deficiencies": 14,
+    "deficiency_codes_coded": 14,
+    "detention_date": "2025-04-22",
+    "detention_end": "2025-05-02",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 11,
+    "grounds_for_detention": 3,
+    "id": 68898515,
+    "imo": "9337315",
+    "inspection_date": "2025-04-22",
+    "ism_company_present": true,
+    "port": "Istanbul",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "RINA"
+    ],
+    "class_society_named": true,
+    "deficiencies": 25,
+    "deficiency_codes_coded": 25,
+    "detention_date": "2025-10-10",
+    "detention_end": "2025-10-18",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 9,
+    "grounds_for_detention": 6,
+    "id": 76983919,
+    "imo": "9140528",
+    "inspection_date": "2025-10-10",
+    "ism_company_present": true,
+    "port": "Kocaeli",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 3
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "RINA"
+    ],
+    "class_society_named": true,
+    "deficiencies": 22,
+    "deficiency_codes_coded": 22,
+    "detention_date": "2024-10-07",
+    "detention_end": "2024-10-09",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 3,
+    "grounds_for_detention": 6,
+    "id": 59892790,
+    "imo": "9513373",
+    "inspection_date": "2024-10-07",
+    "ism_company_present": true,
+    "port": "Tekirdag",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "ABS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 14,
+    "deficiency_codes_coded": 13,
+    "detention_date": "2026-02-13",
+    "detention_end": "2026-02-17",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 5,
+    "grounds_for_detention": 6,
+    "id": 82381183,
+    "imo": "9533567",
+    "inspection_date": "2026-02-13",
+    "ism_company_present": true,
+    "port": "Valletta",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "CRSCLASS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 14,
+    "deficiency_codes_coded": 14,
+    "detention_date": "2025-12-18",
+    "detention_end": "2025-12-19",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 2,
+    "grounds_for_detention": 7,
+    "id": 79894010,
+    "imo": "8877825",
+    "inspection_date": "2025-12-18",
+    "ism_company_present": true,
+    "port": "Iskenderun",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "INSB"
+    ],
+    "class_society_named": true,
+    "deficiencies": 19,
+    "deficiency_codes_coded": 19,
+    "detention_date": "2026-10-07",
+    "detention_end": "2026-10-08",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 2,
+    "grounds_for_detention": 4,
+    "id": 94053534,
+    "imo": "9161211",
+    "inspection_date": "2026-10-07",
+    "ism_company_present": true,
+    "port": "Ambarli",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "NKK"
+    ],
+    "class_society_named": true,
+    "deficiencies": 8,
+    "deficiency_codes_coded": 8,
+    "detention_date": "2024-10-31",
+    "detention_end": "2024-11-01",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 2,
+    "grounds_for_detention": 5,
+    "id": 61238809,
+    "imo": "9145920",
+    "inspection_date": "2024-10-31",
+    "ism_company_present": true,
+    "port": "Valletta",
+    "ro_related_grounds": 1,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "RMRS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 9,
+    "deficiency_codes_coded": 9,
+    "detention_date": "2025-01-02",
+    "detention_end": "2025-01-06",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 5,
+    "grounds_for_detention": 2,
+    "id": 63921900,
+    "imo": "8033132",
+    "inspection_date": "2025-01-02",
+    "ism_company_present": true,
+    "port": "Ambarli",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "SRU"
+    ],
+    "class_society_named": true,
+    "deficiencies": 13,
+    "deficiency_codes_coded": 13,
+    "detention_date": "2025-06-10",
+    "detention_end": "2025-06-17",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 8,
+    "grounds_for_detention": 2,
+    "id": 71007559,
+    "imo": "9318400",
+    "inspection_date": "2025-06-10",
+    "ism_company_present": true,
+    "port": "Aliaga",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "PHRS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 18,
+    "deficiency_codes_coded": 18,
+    "detention_date": "2025-08-19",
+    "detention_end": "2025-08-20",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 2,
+    "grounds_for_detention": 4,
+    "id": 74555653,
+    "imo": "8911360",
+    "inspection_date": "2025-08-19",
+    "ism_company_present": true,
+    "port": "Antalya",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "MSR"
+    ],
+    "class_society_named": true,
+    "deficiencies": 13,
+    "deficiency_codes_coded": 12,
+    "detention_date": "2025-08-06",
+    "detention_end": "2025-08-08",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 3,
+    "grounds_for_detention": 4,
+    "id": 73909259,
+    "imo": "7740491",
+    "inspection_date": "2025-08-06",
+    "ism_company_present": true,
+    "port": "Mersin",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "ML"
+    ],
+    "class_society_named": true,
+    "deficiencies": 41,
+    "deficiency_codes_coded": 41,
+    "detention_date": "2025-09-03",
+    "detention_end": "2025-09-08",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 6,
+    "grounds_for_detention": 7,
+    "id": 75284237,
+    "imo": "7926095",
+    "inspection_date": "2025-09-03",
+    "ism_company_present": true,
+    "port": "Kocaeli",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "INSB"
+    ],
+    "class_society_named": true,
+    "deficiencies": 27,
+    "deficiency_codes_coded": 26,
+    "detention_date": "2025-10-27",
+    "detention_end": "2025-10-29",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 3,
+    "grounds_for_detention": 6,
+    "id": 77740218,
+    "imo": "9100061",
+    "inspection_date": "2025-10-27",
+    "ism_company_present": true,
+    "port": "Kocaeli",
+    "ro_related_grounds": 3,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "GBS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 20,
+    "deficiency_codes_coded": 20,
+    "detention_date": "2025-12-11",
+    "detention_end": "2025-12-16",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 6,
+    "grounds_for_detention": 10,
+    "id": 79629901,
+    "imo": "9571337",
+    "inspection_date": "2025-12-11",
+    "ism_company_present": true,
+    "port": "Iskenderun",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 3
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "OMCS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 12,
+    "deficiency_codes_coded": 12,
+    "detention_date": "2024-05-29",
+    "detention_end": "2024-05-30",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 2,
+    "grounds_for_detention": 3,
+    "id": 53467166,
+    "imo": "8036110",
+    "inspection_date": "2024-05-29",
+    "ism_company_present": true,
+    "port": "Aliaga",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 3
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "NKK"
+    ],
+    "class_society_named": true,
+    "deficiencies": 15,
+    "deficiency_codes_coded": 15,
+    "detention_date": "2025-05-05",
+    "detention_end": "2025-05-07",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 3,
+    "grounds_for_detention": 5,
+    "id": 69386095,
+    "imo": "9244087",
+    "inspection_date": "2025-05-05",
+    "ism_company_present": true,
+    "port": "Aliaga",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "NKK"
+    ],
+    "class_society_named": true,
+    "deficiencies": 12,
+    "deficiency_codes_coded": 12,
+    "detention_date": "2024-11-25",
+    "detention_end": "2024-11-28",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 4,
+    "grounds_for_detention": 5,
+    "id": 62212604,
+    "imo": "9279551",
+    "inspection_date": "2024-11-25",
+    "ism_company_present": true,
+    "port": "Gemlik",
+    "ro_related_grounds": 0,
+    "statutory_certificate_issuers": 2
+   },
+   {
+    "additional_information_chars": 0,
+    "class_certificates": 1,
+    "class_societies": [
+     "VRS"
+    ],
+    "class_society_named": true,
+    "deficiencies": 23,
+    "deficiency_codes_coded": 23,
+    "detention_date": "2026-06-25",
+    "detention_end": "2026-07-02",
+    "detention_type": "DEFICIENCY",
+    "duration_days": 8,
+    "grounds_for_detention": 10,
+    "id": 88413957,
+    "imo": "9206669",
+    "inspection_date": "2026-06-25",
+    "ism_company_present": true,
+    "port": "Iskenderun",
+    "ro_related_grounds": 2,
+    "statutory_certificate_issuers": 4
+   }
+  ],
+  "with_additional_information_text": 0,
+  "with_class_certificate": 25,
+  "with_class_society_named": 25,
+  "with_detention_end_date": 25,
+  "with_ground_for_detention_coded": 25,
+  "with_ism_company_imo": 25,
+  "with_ro_related_ground": 4
+ },
+ "med_detentions": {
+  "by_flag_top": [
+   [
+    "Panama",
+    212
+   ],
+   [
+    "Comoros",
+    126
+   ],
+   [
+    "Saint Kitts and Nevis",
+    119
+   ],
+   [
+    "Palau",
+    116
+   ],
+   [
+    "Tanzania, United Republic of",
+    111
+   ],
+   [
+    "Togo",
+    102
+   ],
+   [
+    "Cameroon",
+    67
+   ],
+   [
+    "Vanuatu",
+    51
+   ],
+   [
+    "Sierra Leone",
+    50
+   ],
+   [
+    "Belize",
+    46
+   ]
+  ],
+  "by_port_state": [
+   [
+    "Turkiye",
+    946
+   ],
+   [
+    "Egypt",
+    93
+   ],
+   [
+    "Israel",
+    61
+   ],
+   [
+    "Jordan",
+    59
+   ],
+   [
+    "Croatia",
+    49
+   ],
+   [
+    "Malta",
+    41
+   ],
+   [
+    "Cyprus",
+    35
+   ],
+   [
+    "Tunisia",
+    29
+   ],
+   [
+    "Algeria",
+    22
+   ],
+   [
+    "France",
+    11
+   ],
+   [
+    "Lebanon",
+    3
+   ],
+   [
+    "Morocco",
+    3
+   ],
+   [
+    "Albania",
+    1
+   ]
+  ],
+  "by_ship_type_top": [
+   [
+    "General cargo/multipurpose",
+    908
+   ],
+   [
+    "Bulk carrier",
+    193
+   ],
+   [
+    "Container",
+    58
+   ],
+   [
+    "Oil tanker",
+    40
+   ],
+   [
+    "Ro-Ro cargo",
+    24
+   ],
+   [
+    "Chemical tanker",
+    19
+   ],
+   [
+    "Gas carrier",
+    18
+   ],
+   [
+    "Oil tanker/Chemical tanker ",
+    18
+   ]
+  ],
+  "by_year": {
+   "2020": 2,
+   "2021": 103,
+   "2022": 133,
+   "2023": 158,
+   "2024": 201,
+   "2025": 441,
+   "2026": 315
+  },
+  "deficiencies_total": 23623,
+  "distinct_imo": 1030,
+  "imo_check_digit_valid": 1353,
+  "inspection_dates": [
+   "2020-12-25",
+   "2026-12-15"
+  ],
+  "inspections_with_detention": 1353,
+  "last_30_days": 19,
+  "with_deficiencies": 1353
+ },
+ "med_windows": [
+  {
+   "from": "20/12/2023",
+   "resume": {
+    "bans": 0,
+    "detentions": 968,
+    "inspections": 968,
+    "ismDeficiencies": 746,
+    "nonISMDeficiencies": 16938,
+    "ships": 780
+   },
+   "returned": 968,
+   "to": "19/12/2026",
+   "total": 968
+  },
+  {
+   "from": "20/12/2020",
+   "resume": {
+    "bans": 0,
+    "detentions": 385,
+    "inspections": 385,
+    "ismDeficiencies": 217,
+    "nonISMDeficiencies": 5722,
+    "ships": 341
+   },
+   "returned": 385,
+   "to": "19/12/2023",
+   "total": 385
+  },
+  {
+   "from": "20/12/2017",
+   "resume": {
+    "bans": 0,
+    "detentions": 0,
+    "inspections": 0,
+    "ismDeficiencies": 0,
+    "nonISMDeficiencies": 0,
+    "ships": 0
+   },
+   "returned": 0,
+   "to": "19/12/2020",
+   "total": 0
+  }
+ ],
+ "psix": {
+  "caribbean_imos": {
+   "errors": 0,
+   "found_in_psix": 46,
+   "imos_queried": 69,
+   "op_controls_checked": 43,
+   "uscg_detentions_found": 5,
+   "with_psc_exam_since_2016": 19,
+   "with_uscg_imo_related_detention_since_2021": 2
+  },
+  "detentions": {
+   "6719885": [
+    {
+     "activity": "7810411",
+     "imposed": "2023-10-27",
+     "port": "Miami Beach, Florida",
+     "reason": "Identified Hazardous/Unsafe Condition",
+     "removed": "2023-11-14",
+     "unit": "Sector Miami"
+    },
+    {
+     "activity": "7787730",
+     "imposed": "2023-09-13",
+     "port": "Miami Beach, Florida",
+     "reason": "Identified Hazardous/Unsafe Condition",
+     "removed": "2023-09-20",
+     "unit": "Sector Miami"
+    }
+   ],
+   "8203256": [
+    {
+     "activity": "8308529",
+     "imposed": "2026-02-18",
+     "port": "Miami Beach, Florida",
+     "reason": "Identified Hazardous/Unsafe Condition",
+     "removed": "2026-03-10",
+     "unit": "Sector Miami"
+    },
+    {
+     "activity": "8235615",
+     "imposed": "2025-10-07",
+     "port": "Miami Beach, Florida",
+     "reason": "Identified Hazardous/Unsafe Condition",
+     "removed": "2025-11-14",
+     "unit": "Sector Miami"
+    },
+    {
+     "activity": "8086181",
+     "imposed": "2025-03-09",
+     "port": "Brownsville, Texas",
+     "reason": "Identified Hazardous/Unsafe Operation",
+     "removed": "2025-04-11",
+     "unit": "Marine Safety Unit Brownsville"
+    }
+   ]
+  },
+  "med_sample_from": 780,
+  "med_sample_imos": {
+   "errors": 0,
+   "found_in_psix": 15,
+   "imos_queried": 40,
+   "op_controls_checked": 7,
+   "uscg_detentions_found": 0,
+   "with_psc_exam_since_2016": 3,
+   "with_uscg_imo_related_detention_since_2021": 0
+  },
+  "name_flag": {
+   "6719885": [
+    "LA TEMPERANCE",
+    "TANZANIA, UNITED REPUBLIC OF"
+   ],
+   "6816906": [
+    "ALEX P",
+    "PANAMA"
+   ],
+   "7006467": [
+    "HYBUR TRADER",
+    "ANTIGUA AND BARBUDA"
+   ],
+   "7007473": [
+    "ANITA P",
+    "SAINT VINCENT AND THE GRENADINES"
+   ],
+   "7127376": [
+    "ADDIE",
+    "SAINT VINCENT AND THE GRENADINES"
+   ],
+   "7213979": [
+    "TOUAREG",
+    "DOMINICA"
+   ],
+   "7228297": [
+    "BUSTEIN",
+    "DOMINICA"
+   ],
+   "7382976": [
+    "DON FELIX I",
+    "PANAMA"
+   ],
+   "7416961": [
+    "RORA MERU",
+    "VENEZUELA"
+   ],
+   "7607429": [
+    "BARHOM II",
+    "TANZANIA, UNITED REPUBLIC OF"
+   ],
+   "7613014": [
+    "V.B. ARTICO",
+    "PANAMA"
+   ],
+   "7623083": [
+    "JORGEN VESTA",
+    "DENMARK"
+   ],
+   "7724215": [
+    "PAP PA DAP PLUS",
+    "TOGO"
+   ],
+   "7808188": [
+    "NATHAN M",
+    "BAHAMAS"
+   ],
+   "7917757": [
+    "MUTTY'S PRIDE",
+    "SAINT KITTS AND NEVIS"
+   ],
+   "8121379": [
+    "SABINA A",
+    "SAINT VINCENT AND THE GRENADINES"
+   ],
+   "8203256": [
+    "TURBULENCE",
+    "GAMBIA"
+   ],
+   "8609175": [
+    "KARAVI",
+    "MALTA"
+   ],
+   "8807088": [
+    "HORIZON",
+    "MALTA"
+   ],
+   "8915299": [
+    "ORIENTAL WING",
+    "RUSSIAN FEDERATION"
+   ],
+   "8954350": [
+    "TRIUMPH-R",
+    "SAINT KITTS AND NEVIS"
+   ],
+   "8990627": [
+    "SEA FISH",
+    "DOMINICAN REPUBLIC"
+   ],
+   "9012525": [
+    "MIAMI SUPER",
+    "TANZANIA, UNITED REPUBLIC OF"
+   ],
+   "9040089": [
+    "DARA DESGAGNES",
+    "CANADA"
+   ],
+   "9043122": [
+    "ONEGO TRAMPER",
+    "ANTIGUA AND BARBUDA"
+   ],
+   "9085675": [
+    "BOLIVAR LIGHT",
+    "HONG KONG"
+   ],
+   "9100176": [
+    "MOSTEIN",
+    "BAHAMAS"
+   ],
+   "9103829": [
+    "PEARL",
+    "GREECE"
+   ],
+   "9107033": [
+    "OCEAN STAR",
+    "KOREA, REPUBLIC OF"
+   ],
+   "9110183": [
+    "MORNING GLORY",
+    "LIBERIA"
+   ],
+   "9125152": [
+    "BALTIMAR ZEPHYR",
+    "PANAMA"
+   ],
+   "9134622": [
+    "RITA SCHEPERS",
+    "ANTIGUA AND BARBUDA"
+   ],
+   "9157131": [
+    "CS SETUBAL",
+    "PANAMA"
+   ],
+   "9160932": [
+    "BRO ATLAND",
+    "SWEDEN"
+   ],
+   "9164859": [
+    "VFM ANDRES",
+    "PANAMA"
+   ],
+   "9169811": [
+    "ZIA BELLE",
+    "PHILIPPINES"
+   ],
+   "9171383": [
+    "LADY SHAM",
+    "SIERRA LEONE"
+   ],
+   "9177765": [
+    "ACTIVE",
+    "GIBRALTAR"
+   ],
+   "9180334": [
+    "ORIENTE VICTORIA",
+    "PANAMA"
+   ],
+   "9182667": [
+    "CHEMTRANS RAY",
+    "LIBERIA"
+   ],
+   "9197428": [
+    "CYGNUS",
+    "PORTUGAL"
+   ],
+   "9204491": [
+    "MARCHASER",
+    "ANTIGUA AND BARBUDA"
+   ],
+   "9215050": [
+    "MAERSK PROSPER",
+    "SINGAPORE"
+   ],
+   "9224051": [
+    "WELLINGTON EXPRESS",
+    "GERMANY"
+   ],
+   "9230098": [
+    "MINERVA ASTRA",
+    "MALTA"
+   ],
+   "9251327": [
+    "LISSA TOPIC",
+    "LIBERIA"
+   ],
+   "9298521": [
+    "VIGOROUS",
+    "LIBERIA"
+   ],
+   "9321108": [
+    "FWN BONAFIDE",
+    "NETHERLANDS"
+   ],
+   "9340908": [
+    "CURACAO TRADER",
+    "MALTA"
+   ],
+   "9393072": [
+    "CT LONGFORD",
+    "MALTA"
+   ],
+   "9407665": [
+    "HOEGH CARIBIA",
+    "SINGAPORE"
+   ],
+   "9412452": [
+    "ELLI",
+    "MARSHALL ISLANDS"
+   ],
+   "9414773": [
+    "NEW LEGEND PEARL",
+    "PANAMA"
+   ],
+   "9449699": [
+    "CONTSHIP EVE",
+    "CYPRUS"
+   ],
+   "9481960": [
+    "BRIGHT STAR",
+    "LIBERIA"
+   ],
+   "9483774": [
+    "ASPHALT TRADER",
+    "LIBERIA"
+   ],
+   "9539676": [
+    "ZETA I",
+    "PANAMA"
+   ],
+   "9543500": [
+    "YARE",
+    "VENEZUELA"
+   ],
+   "9570670": [
+    "BORSUM",
+    "ANTIGUA AND BARBUDA"
+   ],
+   "9666364": [
+    "CARIB WARRIOR",
+    "PANAMA"
+   ],
+   "9675822": [
+    "NPDL CALIFORNIA",
+    "SINGAPORE"
+   ]
+  },
+  "narrative_sample": {
+   "deficiencies": 53,
+   "description_chars": 22562,
+   "median_description_chars_per_detention": 3905,
+   "n": 5,
+   "records": [
+    {
+     "activity": "7810411",
+     "deficiencies": 6,
+     "description_chars": 2820,
+     "imo": "6719885",
+     "resolution_chars": 322,
+     "systems": [
+      [
+       "07 - Fire Safety",
+       1
+      ],
+      [
+       "10 - Safety of Navigation",
+       1
+      ],
+      [
+       "05 - Radio Communications",
+       1
+      ]
+     ],
+     "with_convention_citation": 1
+    },
+    {
+     "activity": "7787730",
+     "deficiencies": 4,
+     "description_chars": 1930,
+     "imo": "6719885",
+     "resolution_chars": 633,
+     "systems": [
+      [
+       "07 - Fire Safety",
+       2
+      ],
+      [
+       "10 - Safety of Navigation",
+       1
+      ],
+      [
+       "15 - Safety Management Systems (ISM)",
+       1
+      ]
+     ],
+     "with_convention_citation": 2
+    },
+    {
+     "activity": "8308529",
+     "deficiencies": 13,
+     "description_chars": 6798,
+     "imo": "8203256",
+     "resolution_chars": 686,
+     "systems": [
+      [
+       "07 - Fire Safety",
+       3
+      ],
+      [
+       "14 - Pollution Prevention",
+       3
+      ],
+      [
+       "04 - Emergency Systems",
+       3
+      ]
+     ],
+     "with_convention_citation": 11
+    },
+    {
+     "activity": "8235615",
+     "deficiencies": 6,
+     "description_chars": 3905,
+     "imo": "8203256",
+     "resolution_chars": 485,
+     "systems": [
+      [
+       "11 - Life Saving Appliances",
+       2
+      ],
+      [
+       "10 - Safety of Navigation",
+       1
+      ],
+      [
+       "09 - Working and Living Conditions",
+       1
+      ]
+     ],
+     "with_convention_citation": 5
+    },
+    {
+     "activity": "8086181",
+     "deficiencies": 24,
+     "description_chars": 7109,
+     "imo": "8203256",
+     "resolution_chars": 1599,
+     "systems": [
+      [
+       "07 - Fire Safety",
+       7
+      ],
+      [
+       "11 - Life Saving Appliances",
+       5
+      ],
+      [
+       "14 - Pollution Prevention",
+       3
+      ]
+     ],
+     "with_convention_citation": 23
+    }
+   ],
+   "with_convention_citation": 5
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 0,
+  "made_this_run": 314,
+  "source_bodies": 307
+ },
+ "round": "2026-12-19",
+ "status": {
+  "abuja_detention_frame": {
+   "listed_on": "https://abujamou.org/detention-list",
+   "loads_by": "POST ./?action=getinspections",
+   "page_bytes": 1954,
+   "post_body_bytes": 0
+  },
+  "amsa_detained_ships": 403,
+  "bsmou": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "equasis": 200,
+  "iomou": 403,
+  "riyadh_detention_list": {
+   "bytes": 75860,
+   "hcaptcha_script": true,
+   "table_rows": 0
+  },
+  "uscg_dco_psc_page": 403,
+  "vina_del_mar_acuerdolatino": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
+  "vina_del_mar_ciala": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ },
+ "terms": {
+  "cmou_bulk": {
+   "bytes": 21680,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Once an account is obtained for the Bulk Data Download webpage, the inspection results can be accessed.": true,
+    "The CMOU holds no responsibility or liability for any inaccuracies or omissions resulting from errors or omissions in the data provided to or obtained from the system.": true
+   },
+   "url": "https://www.caribbeanmou.org/content/cmou-bulk-data-availability"
+  },
+  "emsa": {
+   "bytes": 167605,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Reproduction is authorised, provided the source is acknowledged, save where otherwise stated.": true
+   },
+   "url": "https://www.emsa.europa.eu/disclaimer.html"
+  },
+  "govuk": {
+   "bytes": 80624,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You can reproduce content published on GOV.UK under the OGL as long as you follow the licence’s conditions.": true
+   },
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "medmou_home": {
+   "bytes": 51489,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.medmou.org/"
+  },
+  "usagov": {
+   "bytes": 42242,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true,
+    "You cannot use government materials in a way that implies endorsement by a government agency, official, or employee.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ }
+}

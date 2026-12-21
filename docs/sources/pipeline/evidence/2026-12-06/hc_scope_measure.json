@@ -1,0 +1,231 @@
+{
+ "consumer_categories": 123,
+ "consumer_org_rows": 5245,
+ "fetched": {
+  "HCRSAMOpenData.json": {
+   "bytes": 15939622,
+   "sha256": "20141070d1a452b8faf57612ecdb8bc4c246170626512a649c7c45f24361f9b8",
+   "url": "https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json?t=1796565415"
+  }
+ },
+ "index_rows": 34482,
+ "outside_by_org_and_category": [
+  [
+   "Communications and Public Affairs Branch",
+   "Household items",
+   21
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Chemicals",
+   7
+  ],
+  [
+   "Controlled substances and cannabis",
+   "Consumer products",
+   5
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Electronics",
+   5
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Beauty and personal care",
+   5
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Household items - Outdoor living",
+   4
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Toys and games",
+   3
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Household items - Other",
+   3
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Chemicals - Specialized products",
+   2
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Consumer products",
+   2
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Chemicals - Drugs",
+   2
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Outdoor living",
+   2
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Chemicals - Household items",
+   2
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Electronics - Specialized products",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Hobby and craft items",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Electronics - Household items - Other",
+   1
+  ],
+  [
+   "Controlled substances and cannabis",
+   "Household items",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Electronics - Household items",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Jewellery - Toys and games",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Jewellery",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Household items - Tools and accessories",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Chemicals - Outdoor living",
+   1
+  ],
+  [
+   "CFIA",
+   "Tools and accessories",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Household items - Toys and games",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Household items - Specialized products",
+   1
+  ],
+  [
+   "Communications and Public Affairs Branch",
+   "Specialized products - Other",
+   1
+  ]
+ ],
+ "outside_newest_last_updated": "2026-11-16",
+ "outside_nids": [
+  "22592",
+  "22651",
+  "22671",
+  "22693",
+  "22721",
+  "22772",
+  "22773",
+  "22887",
+  "22996",
+  "23031",
+  "23622",
+  "23729",
+  "23732",
+  "23988",
+  "23989",
+  "24022",
+  "25358",
+  "25414",
+  "25705",
+  "48032",
+  "48515",
+  "48527",
+  "48532",
+  "48533",
+  "49117",
+  "49296",
+  "49579",
+  "50363",
+  "52257",
+  "52558",
+  "52839",
+  "52913",
+  "53084",
+  "53493",
+  "53730",
+  "53824",
+  "53894",
+  "54496",
+  "54621",
+  "54771",
+  "55095",
+  "55160",
+  "55463",
+  "55523",
+  "55778",
+  "55840",
+  "56581",
+  "56696",
+  "56797",
+  "56998",
+  "57231",
+  "57776",
+  "58827",
+  "58889",
+  "58962",
+  "59142",
+  "59703",
+  "60789",
+  "60945",
+  "61465",
+  "62070",
+  "62846",
+  "63143",
+  "63254",
+  "63338",
+  "63361",
+  "63838",
+  "64049",
+  "64368",
+  "73653",
+  "74325",
+  "74834",
+  "78019",
+  "78093",
+  "81720",
+  "82955"
+ ],
+ "outside_oldest_last_updated": "2005-09-28",
+ "outside_rows_consumer_category_excluding_food_health_other": 76,
+ "requests": {
+  "bodies_reused_from_same_day_cache": 0,
+  "made_this_run": 1,
+  "source_bodies": 1
+ },
+ "run_date": "2026-12-06"
+}

@@ -1,0 +1,770 @@
+{
+ "blocked_or_unreachable": [
+  {
+   "bytes": 118,
+   "http_status": 403,
+   "url": "https://www.navcen.uscg.gov/light-list"
+  },
+  {
+   "error": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>",
+   "url": "https://msi.nga.mil/api/publications/ngalol/lights-buoys?volume=110&output=json"
+  },
+  {
+   "bytes": 70806,
+   "http_status": 200,
+   "url": "https://www.notmar.gc.ca/list-lights"
+  }
+ ],
+ "coast_pilot": {
+  "light_mentions_with_coordinates": 722,
+  "volumes": {
+   "cp1": {
+    "distinct_light_names": 67,
+    "light_mentions_with_coordinates": 69,
+    "mentions_of_word_light": 490,
+    "pdf_bytes": 7744477,
+    "text_characters": 2180829
+   },
+   "cp10": {
+    "distinct_light_names": 64,
+    "light_mentions_with_coordinates": 66,
+    "mentions_of_word_light": 285,
+    "pdf_bytes": 6792120,
+    "text_characters": 2490244
+   },
+   "cp2": {
+    "distinct_light_names": 51,
+    "light_mentions_with_coordinates": 51,
+    "mentions_of_word_light": 463,
+    "pdf_bytes": 7906222,
+    "text_characters": 2167982
+   },
+   "cp3": {
+    "distinct_light_names": 35,
+    "light_mentions_with_coordinates": 36,
+    "mentions_of_word_light": 297,
+    "pdf_bytes": 7230273,
+    "text_characters": 1895475
+   },
+   "cp4": {
+    "distinct_light_names": 33,
+    "light_mentions_with_coordinates": 35,
+    "mentions_of_word_light": 290,
+    "pdf_bytes": 7143598,
+    "text_characters": 2246004
+   },
+   "cp5": {
+    "distinct_light_names": 37,
+    "light_mentions_with_coordinates": 37,
+    "mentions_of_word_light": 335,
+    "pdf_bytes": 8497285,
+    "text_characters": 3045365
+   },
+   "cp6": {
+    "distinct_light_names": 119,
+    "light_mentions_with_coordinates": 120,
+    "mentions_of_word_light": 1040,
+    "pdf_bytes": 8033316,
+    "text_characters": 2573938
+   },
+   "cp7": {
+    "distinct_light_names": 36,
+    "light_mentions_with_coordinates": 36,
+    "mentions_of_word_light": 244,
+    "pdf_bytes": 4961917,
+    "text_characters": 1848489
+   },
+   "cp8": {
+    "distinct_light_names": 160,
+    "light_mentions_with_coordinates": 162,
+    "mentions_of_word_light": 505,
+    "pdf_bytes": 7888303,
+    "text_characters": 2116424
+   },
+   "cp9": {
+    "distinct_light_names": 110,
+    "light_mentions_with_coordinates": 110,
+    "mentions_of_word_light": 493,
+    "pdf_bytes": 10284098,
+    "text_characters": 2889830
+   }
+  }
+ },
+ "fetched": {
+  "aton_count.json": {
+   "bytes": 15,
+   "sha256": "eb670591a9504a3a2611f580c4de7f146b6fc71156b082fc8fcb87187fd2761a",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json"
+  },
+  "aton_cp1.pdf": {
+   "bytes": 7744477,
+   "sha256": "ad82426193600421103cecebe3fb167a04571619ca7056ffff52c60028212b81",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp1/CPB1_WEB.pdf"
+  },
+  "aton_cp10.pdf": {
+   "bytes": 6792120,
+   "sha256": "85911b3a3c3f26346f02115c882a5faccd59e2b380ec94e396f735976560d790",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp10/CPB10_WEB.pdf"
+  },
+  "aton_cp2.pdf": {
+   "bytes": 7906222,
+   "sha256": "579577adf14c5f4bfc3706ca7a018877310b588f45f6971dabedd400d10cc0ee",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp2/CPB2_WEB.pdf"
+  },
+  "aton_cp3.pdf": {
+   "bytes": 7230273,
+   "sha256": "d70f67459604af95b7b8a1245bc6a86caa9d1770114c46cc55c00a45a0e37c65",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp3/CPB3_WEB.pdf"
+  },
+  "aton_cp4.pdf": {
+   "bytes": 7143598,
+   "sha256": "226f2112efa4d57e540a8cb6c6f29dbec261d17cff8309a525a28d49b123bbd7",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp4/CPB4_WEB.pdf"
+  },
+  "aton_cp5.pdf": {
+   "bytes": 8497285,
+   "sha256": "9e6040804feea5bc4b6faec748340b15ebd601636da0169f605df7a380b2078a",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp5/CPB5_WEB.pdf"
+  },
+  "aton_cp6.pdf": {
+   "bytes": 8033316,
+   "sha256": "c6471c70873d49866a12cdcdcb9170273a6fb420158989c8163f8118fc19cf0b",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp6/CPB6_WEB.pdf"
+  },
+  "aton_cp7.pdf": {
+   "bytes": 4961917,
+   "sha256": "e7c73a2fb13e28fa39879774388092d564ab5c20e520b4ae5fdf9e92a3018730",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp7/CPB7_WEB.pdf"
+  },
+  "aton_cp8.pdf": {
+   "bytes": 7888303,
+   "sha256": "91aead0b80c93a4f8d2fa4a5c77606f43a9fe25efa3278e8889e6de01e1ddea8",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_WEB.pdf"
+  },
+  "aton_cp9.pdf": {
+   "bytes": 10284098,
+   "sha256": "b52202950497c1ed9d6de0bb86ef658ad25f1d140c6cd8dfb80dd981acd03740",
+   "url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_WEB.pdf"
+  },
+  "aton_item.json": {
+   "bytes": 3125,
+   "sha256": "492ce9732d60eee427f217d5ea6079a6bf13b65b1adaa8b5c86dd463e8002604",
+   "url": "https://www.arcgis.com/sharing/rest/content/items/3b44085a647241509d2f9a9a370c2722?f=json"
+  },
+  "aton_item_terms.json": {
+   "bytes": 3125,
+   "sha256": "492ce9732d60eee427f217d5ea6079a6bf13b65b1adaa8b5c86dd463e8002604",
+   "url": "https://www.arcgis.com/sharing/rest/content/items/3b44085a647241509d2f9a9a370c2722?f=json"
+  },
+  "aton_layer.json": {
+   "bytes": 8893,
+   "sha256": "3aee1e77760abcc30f4745daf4a317da84d2dbb2c1c861be11390b6874a747a5",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0?f=json"
+  },
+  "aton_page_0.json": {
+   "bytes": 522691,
+   "sha256": "a586b2c384bf3c134c2c213a6152a28abd642bb5b170ada66c21d5106c4222f6",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=0&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_10000.json": {
+   "bytes": 536198,
+   "sha256": "d40ab2b144529f93ec312152fd96e88f85a2b9866332b4adfe303b00f988ce2d",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=10000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_12000.json": {
+   "bytes": 529655,
+   "sha256": "f8f11a60bf98c146c9a09ab84369462fa1d03b07c9aebef90e6c73f529c0fdc4",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=12000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_14000.json": {
+   "bytes": 539216,
+   "sha256": "c682a2286fa307e548c031ceaeca0bfede9b5c575040ee67040681eee6e00ef2",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=14000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_16000.json": {
+   "bytes": 539160,
+   "sha256": "cf6d2606ee5b503bc23e1eabba9881a640007039f3b0844669366133e5e4779c",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=16000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_18000.json": {
+   "bytes": 515862,
+   "sha256": "fb8218bf5e6f9c3241e0844b0fca07dcc4d93b44b300de3508ab7122282bb83f",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=18000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_2000.json": {
+   "bytes": 520792,
+   "sha256": "9ab5c51fde64f8f214e31b3c68c73b57a7959156496d38bb0ad658fe3b1df79f",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=2000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_20000.json": {
+   "bytes": 514928,
+   "sha256": "b36ead1b2a4b173f6525fad0c02e877741cfe949960b2003e3f4433abac32a1d",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=20000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_22000.json": {
+   "bytes": 513131,
+   "sha256": "696c73f0cacd2ec88108270e3d32f50558c420a163b443212b1b396b0dcbe81d",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=22000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_24000.json": {
+   "bytes": 520755,
+   "sha256": "fa8d3dc075a551142657672d429b3c9c3825b195aaca1d41a9fb33df4feeead1",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=24000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_26000.json": {
+   "bytes": 520932,
+   "sha256": "196f0fc568fe6b658c004039270889c7aea8d7e5e100937c0bfd9be9c50d3581",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=26000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_28000.json": {
+   "bytes": 517736,
+   "sha256": "f96b416b4576cf7ae3124c6a8e12f423b1dc4df8a06d07131f695a11b141eba4",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=28000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_30000.json": {
+   "bytes": 526049,
+   "sha256": "25286e98ba214b62d45217bc256501e78f9cd0f2ccfa41b6a7d4afd0a8150c42",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=30000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_32000.json": {
+   "bytes": 537327,
+   "sha256": "990d93b327dcdf842f3f9c8f9edb6d29129b9d6eac6cf4d0c409df88e09e8600",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=32000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_34000.json": {
+   "bytes": 526351,
+   "sha256": "e77bbfc2d3d06b4415eb42f11e3e2cc382fc70fcf6b71e38c99696808bd41915",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=34000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_36000.json": {
+   "bytes": 532743,
+   "sha256": "af199b27871d5a13f3ed73309b6513f0c95b611da48bd19556c0baec5f5e2515",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=36000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_38000.json": {
+   "bytes": 562259,
+   "sha256": "e90255e151a16a2dd05d7e355b8967a40f259ae41158206c2969e93dded64f82",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=38000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_4000.json": {
+   "bytes": 518110,
+   "sha256": "c9a0a9b2507d616128cd64ce714d15959a50ca43ecedb370be786cf95ee8372a",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=4000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_40000.json": {
+   "bytes": 559084,
+   "sha256": "19c1bd6b426c7d8fbf37331e7c85ee953dfb9bfa7baafa6fb306f486bb69a279",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=40000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_42000.json": {
+   "bytes": 557129,
+   "sha256": "1ddde55ad1ad56708992a94ccb91be022741b51fc54ce38bab29baac5f7ab2f2",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=42000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_44000.json": {
+   "bytes": 547562,
+   "sha256": "e21b35aa802f167f549ac30d132ec7c4b60f7d07905849f30d12506f1e0f25e4",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=44000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_46000.json": {
+   "bytes": 550011,
+   "sha256": "90457f5826f2038488e0d875878d129e826208c4c72ae03b8cdf3bcd6b495761",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=46000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_48000.json": {
+   "bytes": 535957,
+   "sha256": "d196c4925c47abf1bc15a2dcd12121166fd5d6e1d8a0d1c5a50182a62154fc02",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=48000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_50000.json": {
+   "bytes": 384508,
+   "sha256": "ee076303ef6de73748395e157fe1cc53bcffb440b4b70894243e0e2951062bb2",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=50000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_6000.json": {
+   "bytes": 525857,
+   "sha256": "e421ee49dd0d2b8b7bf09977a65b1a7737b91ada8f868a2fa6fe0194b3c00a63",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=6000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_page_8000.json": {
+   "bytes": 525779,
+   "sha256": "e5e8257c5264bde3ca0cd0a9e5de398fc0e5f4852c58409d834f455d57cce662",
+   "url": "https://coast.noaa.gov/arcgis/rest/services/Hosted/AtoNs/FeatureServer/0/query?where=1%3D1&outFields=%2A&orderByFields=objectid&resultOffset=8000&resultRecordCount=2000&returnGeometry=false&f=json"
+  },
+  "aton_wikidata_p3723.csv": {
+   "bytes": 66855,
+   "sha256": "3c731eef252e330cd99bb3d1bcdfd92ea559649ebbcb5e54d5be3e8c0bfb463c",
+   "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Fv+%3Flabel+%3Fcoord+WHERE+%7B+%3Fitem+wdt%3AP3723+%3Fv+.+OPTIONAL+%7B+%3Fitem+rdfs%3Alabel+%3Flabel+FILTER%28lang%28%3Flabel%29%3D%22en%22%29+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP625+%3Fcoord+%7D+%7D"
+  },
+  "canada_terms.html": {
+   "bytes": 35421,
+   "sha256": "6158b4af1770a1dbf6dfae1cc913e1227959080c66e816df79fb3494cc22c185",
+   "url": "https://www.canada.ca/en/transparency/terms.html"
+  },
+  "ocs_licensing.html": {
+   "bytes": 42016,
+   "sha256": "d6ebc09875187c15e3d28144742912df0d271c69a1e5d731d787ec7138fd7140",
+   "url": "https://nauticalcharts.noaa.gov/data/data-licensing.html"
+  },
+  "wikidata_licensing.html": {
+   "bytes": 64930,
+   "sha256": "910cda5ba591ce1b68955e242bd16256d82fa5cdcf75b894c1d4b21c0d185d64",
+   "url": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+  }
+ },
+ "join_coast_pilot_sample_for_handcheck": [
+  {
+   "aidname": "Ulakta Head Light",
+   "coast_pilot_name": "Ulakta Head Light",
+   "coast_pilot_volume": 9,
+   "km": 0.004,
+   "lightlistnumber": 27450,
+   "objectid": 51093
+  },
+  {
+   "aidname": "Sabine Pass East Jetty Light",
+   "coast_pilot_name": "Sabine Pass East Jetty Light",
+   "coast_pilot_volume": 5,
+   "km": 0.013,
+   "lightlistnumber": 22440,
+   "objectid": 32029
+  },
+  {
+   "aidname": "Seal Rocks Light",
+   "coast_pilot_name": "Seal Rocks Light",
+   "coast_pilot_volume": 9,
+   "km": 0.01,
+   "lightlistnumber": 1150,
+   "objectid": 51187
+  },
+  {
+   "aidname": "Bakers Island Light",
+   "coast_pilot_name": "Bakers Island Light",
+   "coast_pilot_volume": 1,
+   "km": 0.01,
+   "lightlistnumber": 9975,
+   "objectid": 2853
+  },
+  {
+   "aidname": "Cape Disappointment Light",
+   "coast_pilot_name": "Cape Disappointment Light",
+   "coast_pilot_volume": 10,
+   "km": 0.006,
+   "lightlistnumber": 695,
+   "objectid": 47674
+  },
+  {
+   "aidname": "Boston Light",
+   "coast_pilot_name": "Boston Light",
+   "coast_pilot_volume": 1,
+   "km": 0.007,
+   "lightlistnumber": 425,
+   "objectid": 6708
+  },
+  {
+   "aidname": "Unalakleet River South Spit Light",
+   "coast_pilot_name": "Unalakleet River South Spit Light",
+   "coast_pilot_volume": 9,
+   "km": 0.013,
+   "lightlistnumber": 27920,
+   "objectid": 52199
+  },
+  {
+   "aidname": "Little River Light",
+   "coast_pilot_name": "Little River Light",
+   "coast_pilot_volume": 1,
+   "km": 0.012,
+   "lightlistnumber": 1075,
+   "objectid": 4237
+  },
+  {
+   "aidname": "North Head Light",
+   "coast_pilot_name": "North Head Light",
+   "coast_pilot_volume": 9,
+   "km": 0.013,
+   "lightlistnumber": 1240,
+   "objectid": 51815
+  },
+  {
+   "aidname": "Miller Memorial Light",
+   "coast_pilot_name": "Miller Memorial Light",
+   "coast_pilot_volume": 6,
+   "km": 0.015,
+   "lightlistnumber": 8875,
+   "objectid": 42539
+  },
+  {
+   "aidname": "Bushy Island Light",
+   "coast_pilot_name": "Bushy Island Light",
+   "coast_pilot_volume": 8,
+   "km": 0.007,
+   "lightlistnumber": 22510,
+   "objectid": 51563
+  },
+  {
+   "aidname": "Kashevarof Passage Light",
+   "coast_pilot_name": "Kashevarof Passage Light",
+   "coast_pilot_volume": 8,
+   "km": 0.009,
+   "lightlistnumber": 22495,
+   "objectid": 51560
+  },
+  {
+   "aidname": "Piedras Blancas Light",
+   "coast_pilot_name": "Piedras Blancas Light",
+   "coast_pilot_volume": 7,
+   "km": 0.012,
+   "lightlistnumber": 265,
+   "objectid": 46258
+  },
+  {
+   "aidname": "Mary Island Light",
+   "coast_pilot_name": "Mary Island Light",
+   "coast_pilot_volume": 8,
+   "km": 0.016,
+   "lightlistnumber": 21940,
+   "objectid": 51283
+  },
+  {
+   "aidname": "Turnabout Island Light",
+   "coast_pilot_name": "Turnabout Island Light",
+   "coast_pilot_volume": 8,
+   "km": 0.014,
+   "lightlistnumber": 23570,
+   "objectid": 51508
+  },
+  {
+   "aidname": "Bodega Head Light",
+   "coast_pilot_name": "Bodega Head Light",
+   "coast_pilot_volume": 7,
+   "km": 0.013,
+   "lightlistnumber": 7770,
+   "objectid": 46196
+  },
+  {
+   "aidname": "Woody Island Light",
+   "coast_pilot_name": "Woody Island Light",
+   "coast_pilot_volume": 9,
+   "km": 0.003,
+   "lightlistnumber": 26590,
+   "objectid": 52119
+  },
+  {
+   "aidname": "Penfield Reef Light",
+   "coast_pilot_name": "Penfield Reef Light",
+   "coast_pilot_volume": 2,
+   "km": 0.018,
+   "lightlistnumber": 21290,
+   "objectid": 5250
+  },
+  {
+   "aidname": "Tennessee Reef Light",
+   "coast_pilot_name": "Tennessee Reef Light",
+   "coast_pilot_volume": 4,
+   "km": 0.014,
+   "lightlistnumber": 990,
+   "objectid": 18223
+  },
+  {
+   "aidname": "Morgan Point Light",
+   "coast_pilot_name": "Morgan Point Light",
+   "coast_pilot_volume": 9,
+   "km": 0.007,
+   "lightlistnumber": 27195,
+   "objectid": 51161
+  }
+ ],
+ "join_coast_pilot_to_layer": {
+  "distinct_mentions": 707,
+  "name_equal_within_500_m": 516,
+  "no_layer_light_within_500_m": 9,
+  "other_named_light_within_500_m": 182
+ },
+ "join_wikidata_p3723_sample_for_handcheck": [
+  {
+   "aidname": "Hams Bluff Light",
+   "km": 0.294,
+   "lightlistnumber": 32845,
+   "objectid": 17843,
+   "p3723": "3-32845",
+   "qid": "Q5646382",
+   "wikidata_label": "Hams Bluff Light"
+  },
+  {
+   "aidname": "Ram Island Ledge Light",
+   "km": 0.002,
+   "lightlistnumber": 7575,
+   "objectid": 3969,
+   "p3723": "1-7575",
+   "qid": "Q7288480",
+   "wikidata_label": "Ram Island Ledge Light"
+  },
+  {
+   "aidname": "Yaquina Head Light",
+   "km": 0.046,
+   "lightlistnumber": 650,
+   "objectid": 48461,
+   "p3723": "6-0650",
+   "qid": "Q1130607",
+   "wikidata_label": "Yaquina Head Light"
+  },
+  {
+   "aidname": "Menominee Pierhead Light 4",
+   "km": 0.017,
+   "lightlistnumber": 21935,
+   "objectid": 45335,
+   "p3723": "7-21935",
+   "qid": "Q6817255",
+   "wikidata_label": "Menominee Pier Light"
+  },
+  {
+   "aidname": "Windmill Point Light",
+   "km": 0.022,
+   "lightlistnumber": 7330,
+   "objectid": 13830,
+   "p3723": "2-7330",
+   "qid": "Q8024300",
+   "wikidata_label": "Windmill Point Light"
+  },
+  {
+   "aidname": "Mendota Light",
+   "km": 0.019,
+   "lightlistnumber": 15151,
+   "objectid": 42318,
+   "p3723": "7-15151",
+   "qid": "Q6816728",
+   "wikidata_label": "Mendota Light"
+  },
+  {
+   "aidname": "Fairport Harbor West Breakwater Light",
+   "km": 0.004,
+   "lightlistnumber": 3870,
+   "objectid": 45182,
+   "p3723": "7-3870",
+   "qid": "Q5430706",
+   "wikidata_label": "Fairport Harbor West Breakwater Light"
+  },
+  {
+   "aidname": "Sodus Outer Light",
+   "km": 0.014,
+   "lightlistnumber": 2170,
+   "objectid": 42754,
+   "p3723": "7-2170",
+   "qid": "Q7553442",
+   "wikidata_label": "Sodus Outer Light"
+  },
+  {
+   "aidname": "Point Roberts Light",
+   "km": 0.004,
+   "lightlistnumber": 19965,
+   "objectid": 47799,
+   "p3723": "6-19965",
+   "qid": "Q7208154",
+   "wikidata_label": "Point Roberts Light"
+  },
+  {
+   "aidname": "Hereford Inlet Light",
+   "km": 0.095,
+   "lightlistnumber": 90,
+   "objectid": 9103,
+   "p3723": "2-0090",
+   "qid": "Q5737997",
+   "wikidata_label": "Hereford Inlet Lighthouse"
+  },
+  {
+   "aidname": "Fort Pickering Light",
+   "km": 0.007,
+   "lightlistnumber": 10090,
+   "objectid": 2829,
+   "p3723": "1-10090",
+   "qid": "Q5471825",
+   "wikidata_label": "Fort Pickering Light"
+  },
+  {
+   "aidname": "Port Ontario Light",
+   "km": 0.078,
+   "lightlistnumber": 2015,
+   "objectid": 42659,
+   "p3723": "7-2015",
+   "qid": "Q7448550",
+   "wikidata_label": "Selkirk Light"
+  },
+  {
+   "aidname": "Lorain Harbor Light",
+   "km": 0.011,
+   "lightlistnumber": 4320,
+   "objectid": 44989,
+   "p3723": "7-4320",
+   "qid": "Q81311742",
+   "wikidata_label": "Lorain East Breakwater Light"
+  },
+  {
+   "aidname": "St. Joseph North Pierhead Light",
+   "km": 0.015,
+   "lightlistnumber": 19515,
+   "objectid": 43160,
+   "p3723": "7-19515",
+   "qid": "Q88349781",
+   "wikidata_label": "St. Joseph North Pier Outer Light"
+  },
+  {
+   "aidname": "Perry Memorial Monument Light",
+   "km": 0.014,
+   "lightlistnumber": 5670,
+   "objectid": 44885,
+   "p3723": "7-5670",
+   "qid": "Q2071814",
+   "wikidata_label": "Perry's Victory and International Peace Memorial"
+  },
+  {
+   "aidname": "West Sister Island Light",
+   "km": 0.001,
+   "lightlistnumber": 5550,
+   "objectid": 44972,
+   "p3723": "7-5550",
+   "qid": "Q80772845",
+   "wikidata_label": "West Sister Island Light"
+  },
+  {
+   "aidname": "Matinicus Rock Light",
+   "km": 0.001,
+   "lightlistnumber": 10,
+   "objectid": 67,
+   "p3723": "1-10",
+   "qid": "Q6787581",
+   "wikidata_label": "Matinicus Rock Light"
+  },
+  {
+   "aidname": "Stamford Harbor Ledge Obstruction Light",
+   "km": 0.056,
+   "lightlistnumber": 25195,
+   "objectid": 8604,
+   "p3723": "1-25195",
+   "qid": "Q7597392",
+   "wikidata_label": "Stamford Harbor Ledge Light"
+  },
+  {
+   "aidname": "Whitestone Point Light 1",
+   "km": 0.018,
+   "lightlistnumber": 27215,
+   "objectid": 1805,
+   "p3723": "1-27215",
+   "qid": "Q7996282",
+   "wikidata_label": "Whitestone Point Light"
+  },
+  {
+   "aidname": "Saybrook Breakwater Light",
+   "km": 0.008,
+   "lightlistnumber": 21115,
+   "objectid": 5287,
+   "p3723": "1-21115",
+   "qid": "Q3378379",
+   "wikidata_label": "Saybrook Breakwater Light"
+  }
+ ],
+ "join_wikidata_p3723_to_layer": {
+  "citations": 680,
+  "matched_within_2_km": 595,
+  "number_absent_from_layer": 4,
+  "number_present_nearest_over_2_km": 77,
+  "number_present_no_wikidata_coordinates": 4,
+  "number_present_rows_with_that_number": 639
+ },
+ "marinecadastre_atons": {
+  "count_reported": 51443,
+  "distinct_light_list_numbers": 24660,
+  "distinct_objectids": 51443,
+  "fields": [
+   "objectid",
+   "lightlistnumber",
+   "aidname",
+   "longitude",
+   "latitude",
+   "characteristics",
+   "aidheight",
+   "aidrange",
+   "structure",
+   "remark"
+  ],
+  "item": {
+   "accessInformation": "U.S. Coast Guard",
+   "modified_ms": 1766497982000,
+   "owner": "marinecadastre_noaa"
+  },
+  "layer_last_edit_ms": 1764688881578,
+  "light_list_numbers_on_more_than_one_row": 8736,
+  "named_buoy": 18828,
+  "named_daybeacon": 16041,
+  "named_light": 14746,
+  "remark_characters": 406514,
+  "remark_mentions_ais": 650,
+  "remark_mentions_fog_signal": 429,
+  "remark_mentions_racon": 9,
+  "rows_read": 51443,
+  "with_characteristics": 23587,
+  "with_coordinates": 51442,
+  "with_light_list_number": 51443,
+  "with_remark_text": 11276
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 29,
+  "made_this_run": 18,
+  "source_bodies": 44
+ },
+ "run_date": "2026-12-03",
+ "terms": {
+  "canada_ca_terms": {
+   "bytes": 35421,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Unless otherwise specified, you may not reproduce materials on this site, in whole or in part, for the purposes of commercial redistribution without prior written permission from the copyright administrator.": true
+   },
+   "url": "https://www.canada.ca/en/transparency/terms.html"
+  },
+  "marinecadastre_item": {
+   "bytes": 3125,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The information on government web pages is in the public domain and not subject to copyright protection within the United States unless specifically annotated otherwise": true
+   },
+   "url": "https://www.arcgis.com/sharing/rest/content/items/3b44085a647241509d2f9a9a370c2722?f=json"
+  },
+  "noaa_ocs_licensing": {
+   "bytes": 42016,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All data acquired by Coast Survey is formally dedicated to the public domain via the Creative Commons Zero 1.0 Universal Public Domain Dedication (CC0-1.0), which removes all copyright from the data so that it may be used by anyone, for any purpose.": true
+   },
+   "url": "https://nauticalcharts.noaa.gov/data/data-licensing.html"
+  },
+  "wikidata": {
+   "bytes": 64930,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the Creative Commons CC0 License": true
+   },
+   "url": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+  }
+ },
+ "wikidata_p3723": {
+  "distinct_values": 664,
+  "items": 667,
+  "rows": 680,
+  "value_shape": {
+   "vol-num": 680
+  },
+  "volumes": {
+   "1": 217,
+   "2": 91,
+   "3": 53,
+   "4": 27,
+   "6": 100,
+   "7": 192
+  },
+  "with_coordinates": 662
+ }
+}

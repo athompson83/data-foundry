@@ -1,0 +1,551 @@
+{
+ "run_date": "2026-12-12",
+ "criteria": {
+  "bls_lat": "same stoppage: same employer, start date and union",
+  "bls_f7": "same employer and same union, so the F-7 notice belongs to the bargaining relationship that struck",
+  "press_release": "the stoppage the release describes is among the proposed BLS/LAT records"
+ },
+ "summary": {
+  "bls_lat": {
+   "correct": 14,
+   "checked": 14
+  },
+  "bls_f7": {
+   "correct": 9,
+   "checked": 12
+  },
+  "press_release": {
+   "correct": 4,
+   "checked": 7
+  }
+ },
+ "pairs": [
+  {
+   "bls_employer": "California State University",
+   "bls_start": "2024-01-22",
+   "bls_states": "CA",
+   "bls_union": "CFA",
+   "bls_workers": "29000",
+   "lat_id": 2793,
+   "lat_employer": "California State University",
+   "lat_start": "2024-01-22",
+   "lat_labor_org": "California Faculty Association (CFA) - SEIU/AAUP",
+   "lat_participants": 29000,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "MGM Grand Detroit, MotorCity Casino, and Hollywood Casino at Greektown",
+   "bls_start": "2023-10-17",
+   "bls_states": "MI",
+   "bls_union": "DCC",
+   "bls_workers": "3700",
+   "lat_id": 2440,
+   "lat_employer": "MGM Grand Detroit; MotorCity Casino; Hollywood Casino at Greektown",
+   "lat_start": "2023-10-17",
+   "lat_labor_org": "UNITE HERE; United Auto Workers (UAW); Teamsters (IBT); International Union of Operating Engineers (IUOE); Michigan Regional Council of Carpenters and Millwrights - UBC",
+   "lat_participants": 3700,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "Volvo Trucks North America",
+   "bls_start": "2021-04-17",
+   "bls_states": "VA",
+   "bls_union": "UAW",
+   "bls_workers": "2900",
+   "lat_id": 173,
+   "lat_employer": "New River Valley Plant - Volvo Trucks",
+   "lat_start": "2021-04-17",
+   "lat_labor_org": "United Auto Workers (UAW)",
+   "lat_participants": null,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Volvo Trucks New River Valley plant (Dublin, VA), UAW, same start date."
+  },
+  {
+   "bls_employer": "Allegheny Technologies Incorporated",
+   "bls_start": "2021-03-30",
+   "bls_states": "PA",
+   "bls_union": "USW",
+   "bls_workers": "1300",
+   "lat_id": 119,
+   "lat_employer": "Allegheny Technologies",
+   "lat_start": "2021-03-30",
+   "lat_labor_org": "United Steelworkers (USW)",
+   "lat_participants": null,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Allegheny Technologies USW strike from 2021-03-30; LAT lists every plant state, BLS the PA count."
+  },
+  {
+   "bls_employer": "Chukchansi Gold Resort and Casino",
+   "bls_start": "2025-07-12",
+   "bls_states": "CA",
+   "bls_union": "UNITE HERE",
+   "bls_workers": "1200",
+   "lat_id": 4143,
+   "lat_employer": "Chukchansi Gold Resort and Casino",
+   "lat_start": "2025-07-12",
+   "lat_labor_org": "UNITE HERE",
+   "lat_participants": null,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "UCSF Benioff  Children's Hospital - Oakland",
+   "bls_start": "2025-06-18",
+   "bls_states": "CA",
+   "bls_union": "NUHW",
+   "bls_workers": "1300",
+   "lat_id": 4032,
+   "lat_employer": "UCSF Benioff Children's Hospital Oakland",
+   "lat_start": "2025-06-18",
+   "lat_labor_org": "National Union of Healthcare Workers (NUHW)",
+   "lat_participants": 1300,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "University of California Health",
+   "bls_start": "2025-04-01",
+   "bls_states": "CA",
+   "bls_union": "UPTE-CWA",
+   "bls_workers": "20000",
+   "lat_id": 3831,
+   "lat_employer": "University of California; University of California Health",
+   "lat_start": "2025-04-01",
+   "lat_labor_org": "University Professional Technical Employees (UPTE) - (CWA); American Federation of State, County and Municpal Employees (AFSCME)",
+   "lat_participants": 57000,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same UC Health stoppage on the same day; LAT records the joint UPTE and AFSCME strike (57,000), BLS the UPTE unit (20,000)."
+  },
+  {
+   "bls_employer": "Cornell University",
+   "bls_start": "2024-08-18",
+   "bls_states": "NY",
+   "bls_union": "UAW",
+   "bls_workers": "1000",
+   "lat_id": 3298,
+   "lat_employer": "Cornell University",
+   "lat_start": "2024-08-18",
+   "lat_labor_org": "United Auto Workers (UAW)",
+   "lat_participants": 1000,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "University of California Health",
+   "bls_start": "2025-05-01",
+   "bls_states": "CA",
+   "bls_union": "UPTE-CWA",
+   "bls_workers": "20000",
+   "lat_id": 3921,
+   "lat_employer": "University of California; University of California Health",
+   "lat_start": "2025-05-01",
+   "lat_labor_org": "University Professional Technical Employees (UPTE) - (CWA); American Federation of State, County and Municpal Employees (AFSCME)",
+   "lat_participants": 57000,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same UC Health stoppage on the same day; LAT records the joint UPTE and AFSCME strike (57,000), BLS the UPTE unit (20,000)."
+  },
+  {
+   "bls_employer": "UCSF Benioff Children's Hospital Oakland",
+   "bls_start": "2023-04-19",
+   "bls_states": "CA",
+   "bls_union": "NUHW, IUOE",
+   "bls_workers": "1200",
+   "lat_id": 1905,
+   "lat_employer": "UCSF Benioff Children's Hospital - Oakland",
+   "lat_start": "2023-04-19",
+   "lat_labor_org": "NUHW; CNA - NNU; IUOE",
+   "lat_participants": 2000,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "Starbucks",
+   "bls_start": "2025-11-13",
+   "bls_states": "AR, AZ, CA, CO, GA, IL, IN, KY, MA, MI MN, MO, NH, NY, OH, OR, PA, SC, TN, TX, UT, VA, WA, WI",
+   "bls_union": "SBWU",
+   "bls_workers": "4500",
+   "lat_id": 4496,
+   "lat_employer": "Starbucks",
+   "lat_start": "2025-11-13",
+   "lat_labor_org": "Starbucks Workers United - SEIU",
+   "lat_participants": 4500,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "Pratt & Whitney",
+   "bls_start": "2025-05-05",
+   "bls_states": "CT",
+   "bls_union": "IAM",
+   "bls_workers": "3000",
+   "lat_id": 3922,
+   "lat_employer": "Pratt & Whitney - RTX Corporation",
+   "lat_start": "2025-05-05",
+   "lat_labor_org": "International Association of Machinists (IAM)",
+   "lat_participants": 3000,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "Bradford White",
+   "bls_start": "2026-09-16",
+   "bls_states": "Michigan",
+   "bls_union": "UAW",
+   "bls_workers": "1200",
+   "lat_id": 5143,
+   "lat_employer": "Bradford White",
+   "lat_start": "2026-09-16",
+   "lat_labor_org": "United Auto Workers (UAW)",
+   "lat_participants": 1200,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "University of California and University of California Health",
+   "bls_start": "2025-11-17",
+   "bls_states": "CA",
+   "bls_union": "AFSCME",
+   "bls_workers": "40000",
+   "lat_id": 4506,
+   "lat_employer": "University of California; University of California Health",
+   "lat_start": "2025-11-17",
+   "lat_labor_org": "American Federation of State, County, and Municipal Employees (AFSCME)",
+   "lat_participants": 37000,
+   "join": "bls_lat",
+   "verdict": "correct",
+   "reason": "Same employer, same start date and the same union; LAT and BLS describe the same stoppage."
+  },
+  {
+   "bls_employer": "Providence Hospitals",
+   "bls_start": "2025-01-10",
+   "bls_states": "OR",
+   "bls_union": "Oregon Nurses Association",
+   "f7_employer": "Providence Elderplace",
+   "f7_city": "Portland",
+   "f7_state": "OR",
+   "f7_union": "Oregon Nurses Association",
+   "f7_notice": "2024-09-18",
+   "f7_expiry": null,
+   "f7_unit_size": "300",
+   "join": "bls_f7",
+   "verdict": "incorrect",
+   "reason": "The F-7 is for Providence ElderPlace, a separate Oregon Nurses Association unit; nothing ties it to the hospital strike."
+  },
+  {
+   "bls_employer": "Cargill Meat Solutions",
+   "bls_start": "2026-05-20",
+   "bls_states": "Colorado",
+   "bls_union": "International Brotherhood of Teamsters",
+   "f7_employer": "Cargill Meat Solutions",
+   "f7_city": "Fort Morgan",
+   "f7_state": "CO",
+   "f7_union": "International Brotherhood of Teamsters Local 455",
+   "f7_notice": "2025-12-22",
+   "f7_expiry": "2026-02-22",
+   "f7_unit_size": "2,000",
+   "join": "bls_f7",
+   "verdict": "correct",
+   "reason": "Cargill Fort Morgan, CO, Teamsters Local 455, 2,000-worker unit; contract expired 2026-02-22 before the May strike."
+  },
+  {
+   "bls_employer": "Pratt & Whitney",
+   "bls_start": "2025-05-05",
+   "bls_states": "CT",
+   "bls_union": "International Association of Machinists and Aerospace Workers",
+   "f7_employer": "Pratt & Whitney/RTX",
+   "f7_city": "East Hartford",
+   "f7_state": "CT",
+   "f7_union": "International Association of Machinists & Aerospace Workers District 26, LL 1746 & 700",
+   "f7_notice": "2025-02-24",
+   "f7_expiry": "2025-05-04",
+   "f7_unit_size": "3,000",
+   "join": "bls_f7",
+   "verdict": "correct",
+   "reason": "Pratt & Whitney East Hartford, IAM District 26; contract expiry 2025-05-04, strike began the next day."
+  },
+  {
+   "bls_employer": "Olin Winchester Ammunition",
+   "bls_start": "2026-04-04",
+   "bls_states": "Missouri",
+   "bls_union": "International Association of Machinists",
+   "f7_employer": "Olin Winchester, LLC",
+   "f7_city": "Independence",
+   "f7_state": "MO",
+   "f7_union": "International Association of Machinists & Aerospace Workers Local 778",
+   "f7_notice": "2026-01-22",
+   "f7_expiry": "2026-04-03",
+   "f7_unit_size": "1,400",
+   "join": "bls_f7",
+   "verdict": "correct",
+   "reason": "Olin Winchester, Independence MO, IAM Local 778, 1,400-worker unit; expiry 2026-04-03, strike 2026-04-04."
+  },
+  {
+   "bls_employer": "Starbucks",
+   "bls_start": "2025-11-13",
+   "bls_states": "Nationwide",
+   "bls_union": "Starbucks Workers United",
+   "f7_employer": "Starbucks Corporation",
+   "f7_city": "New York",
+   "f7_state": "NY",
+   "f7_union": "Starbucks Workers United, affiliated with SEIU",
+   "f7_notice": "2024-12-04",
+   "f7_expiry": null,
+   "f7_unit_size": "16",
+   "join": "bls_f7",
+   "verdict": "correct",
+   "reason": "Same employer and union (Starbucks Workers United); the notice covers one 16-worker unit of the nationwide strike."
+  },
+  {
+   "bls_employer": "Prime Healthcare",
+   "bls_start": "2026-09-03",
+   "bls_states": "California, Nevada, Illinois",
+   "bls_union": "National Nurses United",
+   "f7_employer": "Prime Healthcare-St. Francis Medical Center",
+   "f7_city": "Lynwood",
+   "f7_state": "CA",
+   "f7_union": "United Nurses Association Of California/Union of Health Care Professionals 1199",
+   "f7_notice": "2026-08-31",
+   "f7_expiry": "2026-12-11",
+   "f7_unit_size": "709",
+   "join": "bls_f7",
+   "verdict": "incorrect",
+   "reason": "F-7 union is UNAC/UHCP at St. Francis Lynwood; the strike was National Nurses United."
+  },
+  {
+   "bls_employer": "Swift Beef Co.",
+   "bls_start": "2026-03-16",
+   "bls_states": "Colorado",
+   "bls_union": "United Food and Commercial Workers",
+   "f7_employer": "JBS Swift & CO.",
+   "f7_city": "Greeley",
+   "f7_state": "CO",
+   "f7_union": "United Food & Commercial Workers Local 540",
+   "f7_notice": "2026-02-19",
+   "f7_expiry": "2026-06-14",
+   "f7_unit_size": "3,631",
+   "join": "bls_f7",
+   "verdict": "correct",
+   "reason": "JBS Swift Greeley, CO, UFCW, 3,631-worker unit; notice 25 days before the March 2026 strike."
+  },
+  {
+   "bls_employer": "PECO Energy Company",
+   "bls_start": "2026-07-04",
+   "bls_states": "Pennsylvania",
+   "bls_union": "International Brotherhood of Electrical Workers",
+   "f7_employer": "PECO Energy Company",
+   "f7_city": "Philadelphia",
+   "f7_state": "PA",
+   "f7_union": "International Brotherhood Of Electrical Workers Local Union 614",
+   "f7_notice": "2025-11-24",
+   "f7_expiry": "2026-03-31",
+   "f7_unit_size": "1,361",
+   "join": "bls_f7",
+   "verdict": "correct",
+   "reason": "PECO Energy, Philadelphia, IBEW Local 614, 1,361-worker unit."
+  },
+  {
+   "bls_employer": "Encore Boston Harbor",
+   "bls_start": "2026-09-04",
+   "bls_states": "Massachusetts",
+   "bls_union": "UNITE HERE, Teamsters",
+   "f7_employer": "Encore Boston Harbor",
+   "f7_city": "Everett",
+   "f7_state": "MA",
+   "f7_union": "International Brotherhood of Teamsters 25",
+   "f7_notice": "2026-06-24",
+   "f7_expiry": "2026-08-31",
+   "f7_unit_size": "215",
+   "join": "bls_f7",
+   "verdict": "correct",
+   "reason": "Encore Boston Harbor, Everett MA, Teamsters Local 25; expiry 2026-08-31, strike 2026-09-04 (BLS lists UNITE HERE and Teamsters)."
+  },
+  {
+   "bls_employer": "Mass General Brigham",
+   "bls_start": "2026-07-08",
+   "bls_states": "Massachusetts",
+   "bls_union": "Massachusetts Nurses Association",
+   "f7_employer": "MASS GENERAL BRIGHAM",
+   "f7_city": "SOMERVILLE",
+   "f7_state": "MA",
+   "f7_union": "Massachusetts Nurses Association",
+   "f7_notice": "2025-06-02",
+   "f7_expiry": null,
+   "f7_unit_size": "29",
+   "join": "bls_f7",
+   "verdict": "correct",
+   "reason": "Mass General Brigham and the Massachusetts Nurses Association; the notice names a 29-worker unit, so it is the bargaining relationship, not the striking unit size."
+  },
+  {
+   "bls_employer": "Prime Healthcare",
+   "bls_start": "2026-09-15",
+   "bls_states": "California, Nevada, Illinois, Maine",
+   "bls_union": "National Nurses United",
+   "f7_employer": "Prime Healthcare-St. Francis Medical Center",
+   "f7_city": "Lynwood",
+   "f7_state": "CA",
+   "f7_union": "United Nurses Association Of California/Union of Health Care Professionals 1199",
+   "f7_notice": "2026-08-31",
+   "f7_expiry": "2026-12-11",
+   "f7_unit_size": "709",
+   "join": "bls_f7",
+   "verdict": "incorrect",
+   "reason": "Same mismatch as above: UNAC/UHCP notice against a National Nurses United strike."
+  },
+  {
+   "bls_employer": "MarinHealth Medical Center",
+   "bls_start": "2026-02-18",
+   "bls_states": "California",
+   "bls_union": "California Nurses Association/National Nurses United, International Brotherhood of Teamsters",
+   "f7_employer": "MarinHealth Medical Center",
+   "f7_city": "Greenbrae",
+   "f7_state": "CA",
+   "f7_union": "California Nurses Association/National Nurses United",
+   "f7_notice": "2025-03-25",
+   "f7_expiry": "2025-06-30",
+   "f7_unit_size": "670",
+   "join": "bls_f7",
+   "verdict": "correct",
+   "reason": "MarinHealth Medical Center, Greenbrae CA, California Nurses Association/NNU, 670-worker unit."
+  },
+  {
+   "join": "press_release",
+   "pr": "2024-10-FMCS-Mediates-Agreement-to-End-JTRAN-Strike.pdf",
+   "release_date": "2024-10-15",
+   "proposed_bls": [],
+   "proposed_lat": [
+    [
+     3072,
+     "MV Transportation ",
+     "2024-04-27"
+    ]
+   ],
+   "verdict": "incorrect",
+   "reason": "The release covers the 14-day September 2024 JTRAN stoppage (LAT 3320); the rule proposed LAT 3072, a 2-day April 2024 MV Transportation strike."
+  },
+  {
+   "join": "press_release",
+   "pr": "2023-05-FMCS-Helps-End-Strikes-at-Multiple-Illinois-Universities.pdf",
+   "release_date": "2023-05-15",
+   "proposed_bls": [],
+   "proposed_lat": [
+    [
+     1868,
+     "Chicago State University",
+     "2023-04-03"
+    ],
+    [
+     1878,
+     "Governors State University",
+     "2023-04-11"
+    ],
+    [
+     1879,
+     "Eastern Illinois University",
+     "2023-04-06"
+    ]
+   ],
+   "verdict": "correct",
+   "reason": "Chicago State, Governors State and Eastern Illinois strikes of April 2023 are the ones the release names."
+  },
+  {
+   "join": "press_release",
+   "pr": "2023-05-FMCS-Helps-End-Strike-at-Rhode-Island-School-of-Design.pdf",
+   "release_date": "2023-05-15",
+   "proposed_bls": [],
+   "proposed_lat": [
+    [
+     1846,
+     "Rhode Island School of Design",
+     "2023-03-23"
+    ],
+    [
+     1870,
+     "Rhode Island School of Design",
+     "2023-04-03"
+    ]
+   ],
+   "verdict": "correct",
+   "reason": "RISD Teamsters strike; the April 2023 stoppage (LAT 1870) is among the proposed records."
+  },
+  {
+   "join": "press_release",
+   "pr": "2023-05-Federal-Mediator-Helps-Henry-Mayo-Newhall-Hospital-and-Union-Reach-Agreement-Following-Workers-Strike.pdf",
+   "release_date": "2023-05-15",
+   "proposed_bls": [],
+   "proposed_lat": [
+    [
+     1844,
+     "Henry Mayo Newhall Hospital",
+     "2023-03-20"
+    ]
+   ],
+   "verdict": "correct",
+   "reason": "One-day UE Local 1004 strike of March 2023 (LAT 1844)."
+  },
+  {
+   "join": "press_release",
+   "pr": "2023-02-NYC-Nurses-Strike-Ends-After-Successful-Federal-Mediation.pdf",
+   "release_date": "2023-02-15",
+   "proposed_bls": [
+    [
+     "New York Times",
+     "2022-12-08"
+    ]
+   ],
+   "proposed_lat": [
+    [
+     1623,
+     "The New York Times",
+     "2022-12-08"
+    ]
+   ],
+   "verdict": "incorrect",
+   "reason": "\"New York Times\" appears only in the photo credit; the release is about the NYSNA Montefiore strike."
+  },
+  {
+   "join": "press_release",
+   "pr": "2024-11-FMCS-RESOLVES-CRITICAL-WORK-STOPPAGE-IN-HONOLULU.pdf",
+   "release_date": "2024-11-15",
+   "proposed_bls": [],
+   "proposed_lat": [
+    [
+     2794,
+     "Kapi'olani Medical Center",
+     "2024-01-21"
+    ]
+   ],
+   "verdict": "incorrect",
+   "reason": "Same dispute, wrong stoppage: the release covers the September 2024 lockout; LAT 2794 is the January 2024 strike."
+  },
+  {
+   "join": "press_release",
+   "pr": "2024-10-Federal-Mediation-Helps-NEA-NEASO-Reach-Agreement-After-Work-Stoppage.pdf",
+   "release_date": "2024-10-15",
+   "proposed_bls": [],
+   "proposed_lat": [
+    [
+     3210,
+     "National Education Association (NEA)",
+     "2024-07-05"
+    ]
+   ],
+   "verdict": "correct",
+   "reason": "NEASO staff stoppage at the NEA from July 2024 (LAT 3210)."
+  }
+ ]
+}

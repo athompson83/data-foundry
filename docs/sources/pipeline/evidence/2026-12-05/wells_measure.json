@@ -1,0 +1,361 @@
+{
+ "boem_borehole": {
+  "api12_shape_ok": 57528,
+  "distinct_api12": 57528,
+  "fracfocus_api12_also_in_boem": 0,
+  "newest_spud": "2026-11-07",
+  "oldest_spud": "1947-05-10",
+  "rows": 57528,
+  "spud_2025": 112,
+  "spud_2026": 99,
+  "state_code_prefix": {
+   "04": 1538,
+   "17": 41123,
+   "42": 6836,
+   "56": 177,
+   "60": 7631
+  },
+  "status_code_top": {
+   "AST": 20,
+   "CNL": 1025,
+   "COM": 4218,
+   "DRL": 22,
+   "DSI": 58,
+   "PA": 31347,
+   "ST": 17804,
+   "TA": 3012
+  },
+  "zip_members": [
+   "BoreholeRawData/",
+   "BoreholeRawData/mv_boreholes_all.txt"
+  ]
+ },
+ "ecmc_spills": {
+  "columns": 106,
+  "distinct_document_numbers": 21516,
+  "distinct_tracking_numbers": 11257,
+  "facility_type_top": {
+   "FLOWLINE": 768,
+   "FLOWLINE SYSTEM": 2642,
+   "OFF-LOCATION FLOWLINE": 609,
+   "OIL AND GAS LOCATION": 1414,
+   "OTHER": 593,
+   "PIPELINE": 648,
+   "TANK BATTERY": 6327,
+   "WELL": 4219,
+   "WELL PAD": 769,
+   "WELL SITE": 1320
+  },
+  "free_text": {
+   "Additional Spill Details": {
+    "characters": 1924562,
+    "rows": 9123
+   },
+   "Area Depth Determined": {
+    "characters": 5219297,
+    "rows": 14147
+   },
+   "Geology Description": {
+    "characters": 466282,
+    "rows": 14147
+   },
+   "Other Description": {
+    "characters": 8628,
+    "rows": 233
+   },
+   "Other Disposition Description": {
+    "characters": 7887,
+    "rows": 260
+   },
+   "Preventative Measures": {
+    "characters": 2556318,
+    "rows": 13347
+   },
+   "Root Cause": {
+    "characters": 2953456,
+    "rows": 13426
+   },
+   "Spill Description": {
+    "characters": 10472724,
+    "rows": 21542
+   }
+  },
+  "initial_reports_2025": 4154,
+  "initial_reports_2026": 2338,
+  "newest_discovery": "2026-11-26",
+  "newest_initial_report": "2026-11-29",
+  "oldest_discovery": "1994-11-14",
+  "person_columns_note": "No person-name column is read; Surface Owner is a category (FEE, STATE, FEDERAL). Operator is a company.",
+  "regex_rows": {
+   "api_number_in_text": 341,
+   "corrosion_or_failure": 6636,
+   "flowline_or_pipeline": 6664,
+   "groundwater": 6097,
+   "produced_water": 5608,
+   "tank_or_separator": 7900,
+   "volume_bbl": 5448,
+   "wildlife_or_surface_water": 1609
+  },
+  "report_kind": {
+   "I": 4248,
+   "I w/S": 7013,
+   "S": 10281
+  },
+  "rows": 21542,
+  "rows_with_any_text": 21542,
+  "rows_with_structured_api": 7082,
+  "zip_members": [
+   "Spills.xlsx",
+   "SpillsMetaData.pdf"
+  ]
+ },
+ "ecmc_wells": {
+  "api_label_shape_ok": 124486,
+  "dbf_rows": 124502,
+  "distinct_api_label": 124486,
+  "distinct_operators": 3625,
+  "facility_status": {
+   "AC": 406,
+   "AL": 22454,
+   "AP": 647,
+   "DG": 303,
+   "EP": 469,
+   "IJ": 686,
+   "PA": 55962,
+   "PR": 36012,
+   "SI": 6075,
+   "SO": 134,
+   "TA": 981,
+   "WO": 373
+  },
+  "fields": [
+   "API",
+   "API_County",
+   "API_Seq",
+   "API_Label",
+   "Operat_Num",
+   "Operator",
+   "Well_Num",
+   "Well_Name",
+   "Well_Title",
+   "Citing_Typ",
+   "Spud_Date",
+   "Ground_Ele",
+   "Max_MD",
+   "Max_TVD",
+   "Field_Code",
+   "Field_Name",
+   "Facil_Id",
+   "Facil_Type",
+   "Facil_Stat",
+   "Well_Class",
+   "Stat_Date",
+   "Loc_Qual",
+   "Loc_ID",
+   "Loc_Name",
+   "Dist_N_S",
+   "Dir_N_S",
+   "Dist_E_W",
+   "Dir_E_W",
+   "Qtr_Qtr",
+   "Section",
+   "Township",
+   "Range",
+   "Meridian",
+   "Latitude",
+   "Longitude",
+   "Utm_X",
+   "Utm_Y"
+  ],
+  "newest_spud": "20261221",
+  "newest_status_date": "20261207",
+  "oldest_spud": "18980101",
+  "rows": 124502,
+  "spud_2025": 707,
+  "spud_2026": 617,
+  "well_class": {
+   "": 1110,
+   "CBM": 5422,
+   "DA": 25396,
+   "DSP": 607,
+   "ERI": 1114,
+   "GW": 37023,
+   "LO": 22950,
+   "OBW": 231,
+   "OW": 30091,
+   "STO": 275
+  },
+  "with_coordinates": 124502,
+  "zip_members": [
+   "Wells.dbf",
+   "Wells.prj",
+   "Wells.shp",
+   "Wells.shx"
+  ]
+ },
+ "fetched": {
+  "boem_borehole.zip": {
+   "bytes": 3490246,
+   "sha256": "8b39fe0d1e973f87509058d6a6e82e18cdb8c6ecbb00562e142f8942824f18fb",
+   "url": "https://www.data.boem.gov/Well/Files/BoreholeRawData.zip"
+  },
+  "boem_disclaimer.html": {
+   "bytes": 26209,
+   "sha256": "2e77757d7c92f4652eaca11891165e2e0a9a75cf55a8ef52753d6d5dc3dfb037",
+   "url": "https://www.data.boem.gov/Main/HtmlPage.aspx?page=Disclaimer"
+  },
+  "co_spills.zip": {
+   "bytes": 11928745,
+   "sha256": "31baa149ee682e5a2fd843a9a70050cfce2383f3444aae181a70b6035fc451be",
+   "url": "https://ecmc.state.co.us/documents/data/downloads/environmental/SPILLS.zip"
+  },
+  "co_wells.zip": {
+   "bytes": 15771008,
+   "sha256": "cce01f20652a04b06ebbfcaa35e61d1e30d1273c93b270d61070f604b2f2113b",
+   "url": "https://ecmc.state.co.us/documents/data/downloads/gis/WELLS_SHP.ZIP"
+  },
+  "ff_disclosurelist.part": {
+   "bytes": 16454336,
+   "range": "bytes=0-16454335",
+   "sha256": "c76828cf7221b7aabefaa0ed9882e72d875d8ef77484726f71e694ef15953fbf",
+   "url": "https://www.fracfocusdata.org/digitaldownload/FracFocusCSV.zip"
+  },
+  "ff_tail.bin": {
+   "bytes": 200000,
+   "range": "bytes=444928506-445128505",
+   "sha256": "735bf80215cbc284b975c51004380016474e5b87af98c8f91e669d4ced947ad6",
+   "url": "https://www.fracfocusdata.org/digitaldownload/FracFocusCSV.zip"
+  },
+  "usa_gov_copyright.html": {
+   "bytes": 40560,
+   "sha256": "450ce10fdf3ed29662e509be3bce0bc0c6888a5f03c28f64f73e7b0738c068ac",
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "fracfocus": {
+  "api14_shape_ok": 253095,
+  "archive_bytes": 445128506,
+  "archive_last_modified": "Sat, 05 Dec 2026 08:59:01 GMT",
+  "archive_members": [
+   "DisclosureList_1.csv",
+   "FracFocusRegistry_1.csv",
+   "FracFocusRegistry_10.csv",
+   "FracFocusRegistry_11.csv",
+   "FracFocusRegistry_12.csv",
+   "FracFocusRegistry_13.csv",
+   "FracFocusRegistry_14.csv",
+   "FracFocusRegistry_15.csv",
+   "FracFocusRegistry_2.csv",
+   "FracFocusRegistry_3.csv",
+   "FracFocusRegistry_4.csv",
+   "FracFocusRegistry_5.csv",
+   "FracFocusRegistry_6.csv",
+   "FracFocusRegistry_7.csv",
+   "FracFocusRegistry_8.csv",
+   "FracFocusRegistry_9.csv",
+   "readme csv.txt",
+   "WaterSource_1.csv"
+  ],
+  "columns": [
+   "DisclosureId",
+   "JobStartDate",
+   "JobEndDate",
+   "APINumber",
+   "StateName",
+   "CountyName",
+   "OperatorName",
+   "WellName",
+   "Latitude",
+   "Longitude",
+   "Projection",
+   "TVD",
+   "TotalBaseWaterVolume",
+   "TotalBaseNonWaterVolume",
+   "FFVersion",
+   "FederalWell",
+   "IndianWell"
+  ],
+  "disclosure_rows": 253099,
+  "distinct_api10": 240501,
+  "distinct_api14": 240810,
+  "distinct_disclosure_ids": 253099,
+  "federal_well_true": 18631,
+  "indian_well_true": 1877,
+  "job_start_years": {
+   "2020": 8363,
+   "2021": 11627,
+   "2022": 13943,
+   "2023": 13611,
+   "2024": 12376,
+   "2025": 11953,
+   "2026": 8492,
+   "2323": 1,
+   "3012": 1
+  },
+  "newest_job_start_year": 2026,
+  "states_top": {
+   "California": 3825,
+   "Colorado": 22361,
+   "Louisiana": 5123,
+   "New Mexico": 18267,
+   "North Dakota": 18885,
+   "Ohio": 4019,
+   "Oklahoma": 20654,
+   "Pennsylvania": 11999,
+   "Texas": 124360,
+   "Utah": 6423,
+   "West Virginia": 3903,
+   "Wyoming": 7079
+  }
+ },
+ "join_fracfocus_to_ecmc": {
+  "distance_m": {
+   "over_1km": 226,
+   "p50": 0.1,
+   "p90": 3.7,
+   "p99": 1236.9,
+   "pairs": 21453,
+   "within_250m": 21091
+  },
+  "ecmc_wells_with_a_disclosure": 21453,
+  "fracfocus_colorado_distinct_api10": 21457,
+  "fracfocus_colorado_rows": 22361,
+  "resolved_api10": 21453,
+  "unresolved_api10": 4
+ },
+ "join_spills_to_wells": {
+  "structured_api_distinct": 3669,
+  "structured_api_resolved": 3669,
+  "text_api_distinct": 167,
+  "text_api_not_in_structured": 100,
+  "text_api_resolved": 167
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 5,
+  "made_this_run": 5,
+  "source_bodies": 7
+ },
+ "run_date": "2026-12-05",
+ "terms": {
+  "boem_disclaimer": {
+   "bytes": 26209,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "This accessible computer data is from a working database which is derived by entering data from documents submitted to the Federal Government from oil companies, other Government Agencies, and/or the public.": true
+   },
+   "url": "https://www.data.boem.gov/Main/HtmlPage.aspx?page=Disclaimer"
+  },
+  "ecmc_downloads_page_status_from_this_egress": 403,
+  "fracfocus_data_download_status_from_this_egress": 403,
+  "usa_gov": {
+   "bytes": 40560,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ }
+}

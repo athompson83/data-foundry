@@ -1,6 +1,274 @@
 # Progress
 
-## Current session — 2026-11-28: daily dataset scout (round 35)
+## Current session — 2026-12-21: daily dataset scout (round 45)
+
+- **Step 0.** PR #119 was green and Codex-clean on `dd65650`, and `main` had no new commits. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`, so no archive workflow was dispatched.
+- **Health.** No regression.
+  - FDA synced 2026-12-21 at 12:17Z. Its newest report is 2026-12-09, the same as openFDA.
+  - CPSC: we hold 10,144 notices, the same as the CPSC API. The newest is 2026-12-17.
+  - Health Canada: the newest notice is 2026-12-18 on both sides. We hold 5,268: the 5,267 listed plus 1 no longer listed.
+  - Declared cross-agency links: 362.
+- **Stage advance.** `widen2-es-aesan-food-alerts` (Spain AESAN) moved SCREENED → EVIDENCED → RIGHTS_DETERMINED (GREEN).
+  - It is a census of all 194 alerts. Its 20-page held-out hand check gave 20/20 on the reference, date, brand, product, GTIN and origin, and 17/20 on best-before dates, which stay held back.
+  - Its inputs are in R2 (`research/pipeline/2026-12-21/inputs.tar.gz`, 2,845,959 bytes, SHA-256 `f80b881d…`). They were read back, and the replay was byte-identical.
+- **Added 7 data types at SCREENED:**
+  - `spectrum-frequency-allocations`:
+    - Members: 47 CFR 2.106 footnotes (eCFR), FCC table, CEPT ECA, EFIS UK and ACMA ARSP.
+    - Joins: footnote-level joins on the cited ITU Radio Regulations footnote are declared (ECA 532/581, ACMA 660/726).
+    - Parked: ISED, ITU and NZ RSM are RED; Ofcom and NTIA answered 403.
+  - `patent-office-appeal-decisions`:
+    - Members: USPTO precedential and informative decisions (free text), Federal Circuit appeals from the PTO, Germany's Federal Patent Court (BPatG) and PubChem patent families.
+    - Joins: a Federal Circuit opinion citing a PTAB case number is declared (9/30 pairs; hand check 8/8).
+    - Parked: the EPO Boards of Appeal site is RED, and its bulk data needs a licence. The PTAB API needs a key.
+  - `drinking-water-quality-standards`:
+    - Members: nine jurisdictions or publishers (US eCFR and EPA, EU, UK, Ireland, Germany, Health Canada, Minnesota, California).
+    - Joins: CAS number is declared (eCFR to Minnesota 41/58); name joins are reviewed candidates.
+    - Parked: WHO is RED (non-commercial licence); NHMRC and NZ are unreachable.
+  - `harmonised-standards-references`:
+    - Members: EU summary lists and Official Journal decisions, UK designated-standard lists and notices, the FDA recognised consensus standards database and its Federal Register notices.
+    - Joins: EU list to the cited decision is declared (377/380). EU to UK is declared (2,593/3,460; hand check 10/10).
+  - `agricultural-market-price-reports`:
+    - Members: USDA AMS DataMart and AMS PDF reports (free text), the EC agri-food prices API, FAO GIEWS and Statistics Canada.
+    - Joins: FAO to EC raw milk is a candidate (483/546; hand check 5/7).
+    - Parked: the USDA MARS API needs a key; AHDB is RED.
+  - `drug-reimbursement-listings`:
+    - Members: Ontario formulary and its change notices, NHS Drug Tariff, French BDPM and HAS opinions, US Medicaid drug rebate products, plus the existing Health Canada DPD and openFDA NDC candidates.
+    - Joins: Ontario DIN to Health Canada DPD is declared (40/40). Medicaid NDC package code to openFDA is declared (35/40).
+    - Parked: PBS needs a key; RAMQ answered 403.
+  - `telephone-numbering-allocations`:
+    - Members: NANPA CO codes, NPA database and planning letters (free text), Canada's CNAC and New Zealand's NAD register.
+    - Joins: NANPA to CNAC is a reviewed candidate (55/55).
+    - Parked: ITU and ARCEP are RED; Ofcom and ACMA are unreachable.
+  - In all: 74 new candidates, 42 SCREENED and 32 PARKED.
+- **Widening.** Two free-text members were added to `food-and-health-recalls-global`:
+  - Food Standards Scotland (GREEN). Its cited FSA alert reference resolves 323/324, declared, with a hand check of 20/20.
+  - Hungary Nébih (AMBER). It has a reviewed brand candidate to RappelConso, 2/9 correct.
+  - Parked: RecallSwiss, AGES and Luxembourg are RED, and Norway lists current notices only. Japan, BAuA and METI were unreachable.
+- **Capture.** The Health Canada organisation-filter gap is unchanged: 89 rows, none newer than 2024-02-16. It still needs its own PR. No other gap was found.
+- **Test change.** `FDA recognition number` was added to the declared-identifier list.
+- **Registry:** 1,069 candidates and 186 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 10,369 passed, and `pnpm collector:policy:check` passes. See `docs/sources/pipeline/research-2026-12-21.md`.
+
+## Previous session — 2026-12-20: daily dataset scout (round 44)
+
+- **Step 0.** PR #119 was green and Codex-clean on `eac8b54`; `main` had nothing new. `tropical-cyclones` is still the only plan without an archive (it waits for this PR's multi-part upload fix to reach `main`), so no archive workflow was dispatched.
+- **Health.** No regression.
+  - FDA synced 2026-12-20 12:17Z. Newest report is 2026-12-09, equal to openFDA; the 2/2/1 gap is exactly the records without a usable recall number.
+  - CPSC: 10,144 = 10,144, newest 2026-12-17, complete back to 1973.
+  - Health Canada: newest 2026-12-18 on both sides, 5,268 held = 5,267 listed + 1 no longer listed. Declared cross-agency links: 362.
+- **Capture gap fixed.** The LIVE FDA sync archived every record verbatim but not the openFDA response envelope. Each R2 page now carries `source_last_updated` and `source_total` (`apps/recalls-worker/src/sync.ts`, regression test in `worker.test.ts`). It reaches production with the next Worker deploy after merge. The Health Canada organisation-filter gap is unchanged and still needs its own PR.
+- **Stage advance.** `dsc-fda-drug-safety-communications` SCREENED → EVIDENCED → RIGHTS_DETERMINED (GREEN, `docs/sources/dsc-fda-drug-safety-communications-rights-record-20261220.md`).
+  - All 44 communications in FDA's index (2020-01-14 to 2026-11-09). Hand check of 20 held-out pages: date, removal and application numbers 20/20; brand and class 16/20; generic, safety issue and action type 14 to 15/20, held back until 18/20.
+  - Inputs in R2 (`research/pipeline/2026-12-20/inputs.tar.gz`, 612,307 bytes, SHA-256 `a0155fdc…`), read back, and the replay matched byte for byte.
+- **Added 6 data types at SCREENED:**
+  - `minimum-wage-rates`: DOL state tables and GOV.UK (free text), ESDC Canada, Nova Scotia, Oregon BOLI, Eurostat, ILOSTAT and OECD. Joins are rate-and-date candidates, hand-checked (for example Eurostat to ILOSTAT 742/780). The Canadian members are not yet connected to the rest.
+  - `air-carrier-safety-bans`: EU Air Safety List and its Official Journal acts (free text), UK Air Safety List (free text), EASA third-country operators, Wikidata ICAO codes. The ICAO airline designator joins are declared (EU to Wikidata 73/84). FAA IASA answered 403; ICAO Doc 8585 is paid (RED).
+  - `audit-firm-registry`: PCAOB Form AP (158,174 rows), PCAOB inspection reports (free text), SEC 10-K auditor tags, `sec-8k-events` and the UK audit register. SEC firm ID + CIK = Form AP is declared, 41/43. PCAOB terms both allow distribution of public materials and forbid commercial exploitation and data mining of the site, so they are provisional AMBER until a rights record reconciles them. CPAB is RED.
+  - `chemical-toxicity-reference-values`: EPA IRIS (tables and free-text summaries), ATSDR MRLs and EPA RSL tables, declared on CAS number (IRIS to ATSDR 142/204). WHO JECFA is RED (non-commercial licence).
+  - `research-data-repositories`: re3data (CC0), DataCite repositories and CoreTrustSeal certificates (free text). re3data DOIs cited by DataCite resolve 276/276. FAIRsharing (login) and OpenDOAR (challenge) are RED.
+  - `emissions-trading-installations`: EU Union Registry, UK ETS registry, Environment Agency penalty notices (free text), EPA GHGRP, CARB, Australia's Safeguard Mechanism tables and explanation letters (free text). The UK permit identifier = EU permit identifier is declared, 545/779 (20/20 hand-checked).
+  - 50 new candidates: 33 SCREENED, 17 PARKED (7 RED, 7 unreachable or unknown, 3 other). 3 existing candidates were re-measured.
+- **Widening.** Spain AESAN (GREEN) and Denmark Fødevarestyrelsen (AMBER), both free text, were added to `food-and-health-recalls-global`. They join RappelConso by declared GTIN (Denmark 1/92, 12/12 pairs; Spain 1/16) and by reviewed brand candidates (Spain 23/32). Italy's Ministry of Health served a browser challenge, Belgium AFSCA is RED (non-commercial only), and Sweden lists only current recalls.
+- **Test change.** Four authority identifiers were added to the declared-identifier list: ICAO airline designator, AOC number, PCAOB firm ID and ETS permit identifier.
+- **Registry:** 995 candidates, 179 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 9,675 passed. The recalls Worker gives 267 passed, and `tsc` is clean. `pnpm collector:policy:check` and `pnpm ingestion:check` pass. See `docs/sources/pipeline/research-2026-12-20.md`.
+
+## Previous session — 2026-12-19: daily dataset scout (round 43)
+
+- **Step 0.** PR #119 was green and Codex-clean on `10c5ff1`. No round was recorded from 2026-12-14 to 2026-12-18. `main` had two new commits (Health Canada no-longer-listed notices, the `automation_runs` containment record); the merge was clean. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`, so no archive workflow was dispatched.
+- **Health.** No regression.
+  - FDA synced 2026-12-19 12:18Z. Newest report is 2026-12-09, equal to openFDA, and the gap is 2/2/1.
+  - CPSC: 10,144 = 10,144, newest 2026-12-17, complete back to 1973.
+  - Health Canada: newest 2026-12-18 on both sides, 5,268 held = 5,267 listed + 1 no longer listed. Declared cross-agency links: 362.
+- **Capture gap still open.** Health Canada consumer-type rows filed under other organisations are still outside the LIVE organisation filter. The fix needs its own reviewed PR.
+- **Stage advance.** `sec-8k-events` EVIDENCED → RIGHTS_DETERMINED (GREEN, `docs/sources/sec-8k-events-rights-record-20261219.md`).
+  - 327 filings: the full census of 87 Item 1.05 filings (EDGAR holds no more), plus the 120 most recent 1.03 and the 120 most recent 4.01 filings.
+  - Hand-checked precision on 20 held-out filings per item is 16/20 to 20/20 for 17 fields. Two fields are not served until fixed: the 1.03 event (10/20) and the 4.01 change date (12/20).
+  - The inputs were uploaded to R2 (`research/pipeline/2026-12-19/inputs.tar.gz`, 2,123,908 bytes, SHA-256 `89e3355f…`). They were read back, and the replay matched the committed results byte for byte.
+- **Added 6 data types at SCREENED:**
+  - `vessel-detentions`: Med MoU (1,353 detentions since 2020), Caribbean MoU, USCG PSIX (free text) and UK MCA notices. The IMO number joins are declared but small (Caribbean to USCG 2 ships with USCG detentions). Paris MoU, Tokyo MOU and Transport Canada stay RED.
+  - `iuu-fishing-vessel-listings`: CCAMLR, ICCAT, NAFO, IOTC, NPFC, SIOFA, the EU Union list and NOAA's report to Congress. The IMO number joins are declared and match fully (18/18, 29/29, 44/44). The EU cites ICCAT and IOTC reference numbers, 161/162 and 195/203 of which resolve.
+  - `oil-chemical-spill-incidents`: NOAA IncidentNews (4,953 incidents), US National Response Center reports and BSEE offshore incidents. 72/74 NRC report numbers cited in the NOAA narratives resolve (declared). Texas RRC and Alberta AER are RED.
+  - `securities-trading-halts`: SEC trading suspensions (1,351 orders), Wikidata CIKs, TWSE, TPEx and MOPS. This one is thin: every US exchange and FINRA halt feed is RED, and the joins rest on 1 match each.
+  - `vehicle-emissions-certifications`: EPA light-duty and heavy-duty certification and CARB executive orders (workbooks and ZEV order PDFs). The EPA test group cited by CARB is declared: 18/30 in the PDFs (all 18 hand-checked correct), 4,717/4,836 in the summary, and 715/937 for heavy duty.
+  - `taxonomic-names`: GBIF, ITIS, WoRMS, Catalogue of Life, NCBI and Plazi treatments (free text). Five declared cross-identifier joins have matches (for example the WoRMS TSN in ITIS 6/6, and Plazi's CoL id 15/17). GBIF to CoL by name is a candidate, 20/20.
+  - 46 new candidates: 22 SCREENED, 23 PARKED (9 RED, 11 gated or unreachable, 3 AMBER but gated) and 1 DISCOVERED. 14 existing candidates were re-measured.
+- **Widening.** France's RappelConso food notices were added to `food-and-health-recalls-global`. A GTIN join to openFDA food enforcement is declared, 13 notices with 20 FDA recall numbers (21/21). A brand join to UK FSA alerts is a candidate (16/39). USDA FSIS still answers 403 to every request; Singapore SFA is RED. The UK FSA API still gives its full history (1,395 alerts since 2018-01-09), but its oldest alert pages now answer 410.
+- **Test change.** Six genuine authority identifiers were added to the declared-identifier list in `tooling/test/source-pipeline.test.ts`: EPA test group, EPA engine family, ITIS TSN, NCBI taxid, WoRMS AphiaID and CoL usage id. The TPEx bond-code join and the MOPS join were set to candidate.
+- **Registry:** 945 candidates, 173 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 9,201 passed. `pnpm collector:policy:check` and `pnpm ingestion:check` pass. See `docs/sources/pipeline/research-2026-12-19.md`.
+
+## Previous session — 2026-12-13: daily dataset scout (round 42)
+
+- **Step 0.** PR #119 was red: `pnpm ingestion:check` found the generated hvac ingestion runtime stale after round 41's lockfile change. This is a deterministic failure. The digest was regenerated (`e8cc60c`) and regenerated again after today's new package. `main` had nothing new. `tropical-cyclones` is still the only plan without an archive; it waits for this PR's multi-part upload fix to reach `main`, so no archive workflow was dispatched.
+- **Health.** No regression.
+  - FDA synced 2026-12-13 12:18Z. Newest report is 2026-12-02, equal to openFDA, and the gap is 2/2/1.
+  - CPSC: 10,126 = 10,126, newest 2026-12-10, complete back to 1973 (recall 15190 is missing at the source too).
+  - Health Canada: newest 2026-12-10 on both sides, 5,258 held = 5,257 listed + 1 no longer listed. Declared cross-agency links: 359.
+- **Capture gap still open.** 89 Health Canada consumer-type rows are filed under other organisations and fall outside the LIVE organisation filter. Most are general advisories. The fix needs its own reviewed PR, because it changes the LIVE sync, intake rule and reconciliation.
+- **Stage advance.** `fda-device-510k-pma-clearances` RIGHTS_DETERMINED → PROTOTYPED.
+  - Both R2 archives were read back and matched.
+  - New package `packages/device-clearance-structuring` with 39 golden tests, and runner `tooling/prototypes/fda-device-510k-pma-clearances.ts`. It has 0 errors over 241,400 records: 176,747 510(k)/De Novo, 57,548 PMA and 7,105 classification.
+  - Product code resolves for 175,100 of 175,302 510(k)s, agreeing with openFDA in every case. In the 30 archived summary PDFs, 77 of 78 predicate numbers resolve. The hand check of 30 random records found every structured field correct.
+- **Added 6 data types at SCREENED:**
+  - `financial-consumer-complaints`: CFPB complaints (19.8 million, structured; narratives are no longer published), Ireland FSPO decisions (free text) and FDIC institutions. CFPB company to FDIC institution is a candidate, 49 matches (20/20). UK FOS is RED.
+  - `food-import-refusals`: FDA import refusals and Import Alerts, Australia IFIS failing food, Japan MHLW violations and EU RASFF border rejections. Australia to FDA by firm is a candidate (19/20), and Japan to FDA too (18/19).
+  - `trade-remedy-measures`: Commerce ITA and USITC Federal Register notices, EU CELLAR trade-defence regulations and UK TRA cases. US order to EU regulation is a candidate (18/20). CBSA and WTO I-TIP are RED.
+  - `environmental-impact-assessments`: the EPA EIS database (reopened), Federal Register weekly EIS notices, Canada CEAA 1992 screenings and Australia EPBC referrals. The EIS number cited in the notices is declared, 223/224 (20/20). The IAAC registry is RED.
+  - `drug-safety-communications`: FDA Drug Safety Communications, MHRA Drug Safety Update, EMA DHPCs and referrals, Health Canada health-product advisories and openFDA boxed warnings. The EMA referral URL cited by MHRA is a reviewed candidate, 16/17 (11/12): one article cites a referral on a different issue as background.
+  - `disease-outbreak-reports`: CDC HAN, UKHSA news, ECDC CDTR and CDC NORS. HAN to UKHSA is a candidate (7/13). WHO DON and PAHO stay RED.
+  - 31 new candidates, 9 of them PARKED and 1 DISCOVERED. 6 existing candidates were reused.
+- **Widening.** US Coast Guard recreational boat and equipment recalls (1,705 campaigns, 1975 to 2026) were added to `home-product-recalls-global`, with a candidate join to Health Canada (6/6 correct). They are staged for `consumer-product-recalls-north-america`, which accepts only members at BUILDING or later.
+- **Registry:** 899 candidates, 167 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 8,763 passed. The device-clearance-structuring tests give 39 passed. `pnpm typecheck`, `pnpm ingestion:check` and `pnpm collector:policy:check` pass. See `docs/sources/pipeline/research-2026-12-13.md`.
+
+## Previous session — 2026-12-12: daily dataset scout (round 41)
+
+- **Step 0.** PR #119 was green and Codex-clean, and `main` had nothing new, so today's round is added to the same PR. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`.
+- **Health.** No regression.
+  - FDA synced 2026-12-12 12:18Z. Newest report is 2026-12-02, equal to openFDA, and the gap is 3/2/1.
+  - CPSC: 10,126 = 10,126, newest 2026-12-10.
+  - Health Canada: newest 2026-12-10 on both sides, 5,258 held = 5,257 listed + 1 no longer listed. Declared cross-agency links: 358.
+- **Capture gap still open.** The 76 Health Canada consumer-category notices filed under other organisations (measured 2026-12-06) need their own reviewed PR, because the fix changes the LIVE sync, intake rule and reconciliation.
+- **Stage advance.** `federal-register-obligations` EVIDENCED → RIGHTS_DETERMINED → PROTOTYPED.
+  - A replayable round over the 2026-11-29 R2 snapshot: 120,069 final rules, 1994 to 2026-10. The SHA-256 and all 395 manifest entries matched, and the GovInfo terms page has not changed.
+  - New package `packages/regulatory-obligation-structuring` with 19 golden tests, and runner `tooling/prototypes/federal-register-obligations.ts`. It has 0 errors over all rules.
+  - Its effective date equals the API's in 99.4% of rules. It finds 1,506 compliance dates and 1,453 delay or stay actions. The hand checks of 30 random and 30 stratified rules were all correct.
+- **Added 7 data types at SCREENED:**
+  - `nuclear-event-reports`: NRC event notifications and reactor lists, EIA nuclear outages, IAEA PRIS, CNSC and ONR. Event unit to EIA generator is a candidate join, 156/163 (14/14). INL LERSearch and the French ASNR notices are RED.
+  - `work-stoppages`: BLS major work stoppages, the Labor Action Tracker, FMCS F-7 notices and press releases, and Quebec MTESS. BLS to the tracker is a candidate, 149/162 (14/14).
+  - `trademark-registrations`: CIPO, IP Australia IPGOD, UK IPO international registrations and the USPTO Official Gazette. The Madrid international registration number is declared, CIPO to IPGOD 30,019/119,032 (10/10). The USPTO ODP and WIPO Madrid Monitor are RED.
+  - `legislative-bills`: GovInfo BILLSTATUS and public laws, Federal Register public law citations, Congress.gov, the UK Parliament Bills API with legislation.gov.uk, and California. Public law number is declared, 30/31 and 152/152. UK Act chapter citation is declared, 47/47.
+  - `veterinary-medicines`: Animal Drugs @ FDA, the EU Union Product Database, the EMA register, the Health Canada DPD, APVMA and openFDA veterinary adverse events. Joins across publishers are reviewed candidates, 24/30 correct.
+  - `landslides`: the NASA GLC (re-screened from PARKED), the USGS US Landslide Inventory, NWS debris flows, Oregon SLIDO and Wikidata. NWS to GLC is a candidate within 10 km, 14/14. The BGS database is RED (paid licence).
+  - `mineral-deposits`: USGS MRDS and USMIN, MSHA mines, Geoscience Australia critical minerals and Wikidata. The Wikidata MRDS deposit ID is declared, 95/95 (10/10). BC MINFILE is RED.
+  - 43 new candidates, 10 of them PARKED and 5 DISCOVERED. 13 existing candidates were reused. 6 phrases were added to the declared-identifier regex.
+- **Widening.** Argentina's consumer product alerts (CC BY 4.0, 549 alerts) were added to `home-product-recalls-global`. They are candidate joins to CPSC (7/9 correct) and Health Canada (3/3). Mexico PROFECO and South Africa NCC are PARKED RED on their terms.
+- **Registry:** 868 candidates, 161 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 8,460 passed, and the regulatory-obligation-structuring tests give 19 passed. See `docs/sources/pipeline/research-2026-12-12.md`.
+
+## Previous session — 2026-12-06: daily dataset scout (round 40)
+
+- **Step 0.** PR #119 was green and Codex-clean at `79eccbe`, and `main` had nothing new, so today's round is added to the same PR. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`.
+- **Health.** No regression.
+  - FDA synced 2026-12-06 12:17Z. Newest report is 2026-11-25, equal to openFDA, and the gap is 2/2/1.
+  - CPSC: 10,111 = 10,111, newest 2026-12-03.
+  - Health Canada: newest 2026-12-04 on both sides, 5,246 held = 5,245 listed + 1 no longer listed.
+- **Capture gap measured, not fixed.** 76 Health Canada index rows carry a consumer-product category under another organisation (69 Communications and Public Affairs Branch, 6 Controlled substances and cannabis, 1 CFIA; 2005 to 2026), so the LIVE sync's organisation filter skips them. Most are advisories. Widening the filter changes the LIVE sync, the intake rule and reconciliation, so it needs its own reviewed PR.
+- **Stage advance.** `drug-cost-cms-nadac` RIGHTS_DETERMINED → PROTOTYPED.
+  - New package `packages/drug-price-structuring` with 14 golden tests, and runner `tooling/prototypes/drug-cost-cms-nadac.ts`.
+  - The runner covers all 17,498,032 weekly rows and 1,432 first-time rows from the R2 archive (SHA-256 re-verified), with 0 errors. The 30-row hand check passed 30/30.
+- **Added 7 data types at SCREENED:**
+  - `tornadoes`: NCEI Storm Events narratives, NWS damage survey tracks, Wikidata and ECCC. Wikidata to Storm Events is a candidate join, 123/187 proposed, 19/20. The SPC database is RED (robots.txt).
+  - `drought-conditions`: US Drought Monitor county statistics (GREEN) and weekly narratives, plus the Storm Events drought rows. County FIPS is declared, 8,725/8,826, 20/20.
+  - `court-opinions-us`: CAP, CourtListener bulk, Supreme Court slip opinions, GovInfo USCOURTS and Wikidata. U.S. Reports citation is declared: Supreme Court to CourtListener 502/585, Wikidata 3,515/3,517. The Supreme Court docket number from Wikidata is declared 287/555, 20/20.
+  - `government-agencies`: the Federal Register agencies API, USAspending codes, the USA.gov index, the Government Manual and Wikidata. All joins are candidates (website or name), checks 20/20, 20/20 and 19/20.
+  - `listed-securities`: SEC tickers, trading suspensions, Form 25 notices, Wikidata CIK and OpenFIGI. SEC CIK is declared, Wikidata 1,713/3,691, 20/20. The Nasdaq symbol directory is RED.
+  - `highway-rail-grade-crossings`: FRA inventory and Form 57 narratives, Caltrans/CPUC, DelDOT and Transport Canada. USDOT crossing number: DelDOT declared 701/701 (8/8); Caltrans 8,360/8,434 is a reviewed candidate (11/12, one number on a different crossing).
+  - `protected-areas`: PAD-US, NPS, Natural England layers and SSSI citations, JNCC and Wikidata. SSSI site code is declared 2,234/2,251; Natura 2000 site code is declared 260/260 and 88/88. Protected Planet WDPA is RED.
+  - 34 new candidates, 4 of them PARKED and 1 DISCOVERED. 5 existing candidates were reused. 5 phrases were added to the declared-identifier regex.
+- **Widening.** The Netherlands NVWA safety warnings were added to `home-product-recalls-global`: 563 warnings from 2023-12 to 2026-12, CC0 text. GTIN is declared to RappelConso (32/325, 14/14) and to EU Safety Gate (25/325, 6/6). Germany's lebensmittelwarnung.de API needs an app header and was not measured.
+- **Registry:** 825 candidates, 154 datasets.
+- **Verification:** see `docs/sources/pipeline/research-2026-12-06.md` and the PR description.
+
+## Previous session — 2026-12-05: daily dataset scout (round 39)
+
+- **Step 0.** PR #119 was green and Codex-clean at `5ce6f77`, and `main` had nothing new, so today's round is added to the same PR. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`.
+- **Health.** No regression.
+  - FDA synced 2026-12-05 12:17Z. Newest report is 2026-11-25, equal to openFDA, and the gap is 2/2/1.
+  - CPSC: 10,111 = 10,111, newest 2026-12-03.
+  - Health Canada: newest 2026-12-04 on both sides, 5,246 held = 5,245 listed + 1 no longer listed.
+- **Stage advance.** `drug-cost-cms-nadac` SCREENED → EVIDENCED → RIGHTS_DETERMINED.
+  - The 2026-11-29 R2 archive was read back with wrangler and its SHA-256 matched. `evidence/2026-12-05/replay.sh` prints `ok`.
+  - The assessment covers 17,498,032 weekly rows from 2013 to 2026 and 63,102 NDCs, with 0 rows rejected and a 30/30 typed sample.
+  - The archived licence-label URL turned out to be only a meta-refresh. The metastore licence fields carry the determination, and the rights record stands.
+- **Added 8 data types at SCREENED:**
+  - `bank-failures`: FDIC certificate number declared 576/579; the FDIC OIG reviews link 111/124, 20/20.
+  - `dams`: NID ID declared. Reclamation 42/46, Colorado 1,694/2,165, Wikidata 44,623/46,688.
+  - `oil-gas-wells`: API well number declared, FracFocus to Colorado ECMC 21,453/21,457, 20/20. ECMC spill narratives are the free-text member.
+  - `hospitals`: CMS Certification Number declared, CDPH 350/393 and 379/393. The CMS 2567 deficiency narratives are the free-text member.
+  - `animal-disease-outbreaks`: the EU ADIS outbreak number cited by Poland's GIW, 1,822/1,822, 20/20.
+  - `space-objects`: NASA NSSDCA to GCAT on NORAD catalog number 33/34, 20/20, plus COSPAR designators. The UNOOSA index is RED.
+  - `bathing-water-sites`: the EU bathing water identifier, BfG to Schleswig-Holstein 329/329 and NRW 116/116. The EEA and the England Environment Agency were unreachable today (503 and 429).
+  - `fish-stock-assessments`: the ICES assessment key cited by RAM Legacy 1,045/1,217, and a candidate join to NOAA Stock SMART.
+  - 31 new candidates, 5 of them PARKED. 7 phrases were added to the declared-identifier regex.
+- **Widening.** Ireland's CCPC product safety notices were added to `home-product-recalls-global`: 833 notices, GREEN under CC BY 4.0, a GTIN declared to EU Safety Gate 95/180, 20/20. TGA, BAuA and SFA were unreachable. No new capture gap in the LIVE members.
+- **Registry:** 790 candidates, 147 datasets.
+- **Verification:** see `docs/sources/pipeline/research-2026-12-05.md` and the PR description.
+
+## Previous session — 2026-12-03: daily dataset scout (round 38)
+
+- **Step 0.** PR #119 was Codex-clean but red on `pnpm ingestion:check`: `pnpm-lock.yaml`, an input of the ingestion runtime digest, had gained the `vehicle-recall-structuring` entry. The digest was regenerated (`pnpm ingestion:compile`), checked locally and pushed first.
+  - `tropical-cyclones` is the only plan without an archive. It was not dispatched: its 326 MB tarball needs the multi-part upload in this PR, and the workflow runs from `main`.
+- **Health.** No regression.
+  - FDA synced 2026-12-03 12:17Z. Newest report is 2026-11-25, equal to openFDA, and the back-dated gap fell to 2/2/1.
+  - CPSC: 10,105 = 10,105, newest 2026-11-25. Health Canada: newest 2026-12-02 on both sides.
+  - The CPSC 12:17Z attempt failed on CPSC's own HTTP-200 error body ("The underlying provider failed on Open"). That is 3 such failures in 5 days, each recovered within 6 h, and the last success is under 24 h old.
+- **Capture gap fixed** in `packages/product-recall-structuring/src/links.ts`: CPSC citations are now read by their innermost URL and on Health Canada's hosting host. This adds 5 declared CPSC-to-Health-Canada links (352 to 357) and corrects 2 Transport Canada URLs that were read as Health Canada notices. It takes effect after merge and deploy.
+- **Stage advance.** `fda-device-510k-pma-clearances` SCREENED → RIGHTS_DETERMINED.
+  - The R2 archive (2026-11-29) was read back with wrangler and its SHA-256 matched. `evidence/2026-12-03/replay.sh` replays it.
+  - Archive totals: 176,747 510(k)/De Novo records and 57,548 PMA records.
+  - Summary PDFs, 30 seeded samples: text 30/30, Indications for Use 30/30, predicates 28/30; 100 of 101 predicate numbers resolve to an earlier clearance.
+- **Added 8 data types at SCREENED:**
+  - `industrial-pollutant-releases`: EPA TRI, NPRI and NPI, with free-text comments.
+  - `wind-turbines`: USWTDB with the FAA study number declared 64,865/67,306, 20/20, and EIA plant code 1,278/1,348, 20/20.
+  - `public-transit-agencies`: NTD ID declared 139/139.
+  - `aircraft-wildlife-strikes`: FAA NWSD with 58M characters of remarks.
+  - `aids-to-navigation`: USCG aids and NOAA Coast Pilot, 20/20.
+  - `shipwrecks`: Australian National Shipwreck ID declared, 20/20.
+  - `broadcast-stations`: FCC facility ID 1,044/1,163, 17/20; call sign 19/20.
+  - `conformity-assessment-bodies`: UKMCAB and OSHA NRTL notices, a candidate join confirmed 2 of 6.
+  - 40 new candidates, 13 of them PARKED.
+- **Widening.** The Japan Consumer Affairs Agency recall site was added to `home-product-recalls-global`: 2,413 product notices, a candidate join to CPSC with 8/20 hand-checked, AMBER because its terms page answered 403. PROFECO, datos.gob.mx and dados.gov.br remain blocked.
+- **Registry:** 759 candidates, 139 datasets.
+- **Verification:**
+  - `npx vitest run tooling/test/source-pipeline.test.ts tooling/test/local-collector.test.ts tooling/test/repository-policy.test.ts tooling/test/source-snapshots.test.ts`: 7,446 passed.
+  - `pnpm typecheck`: 0 errors.
+  - `packages/product-recall-structuring`: 67 passed. `apps/recalls-worker`: 267 passed.
+  - `pnpm ingestion:check`: OK.
+  - See `docs/sources/pipeline/research-2026-12-03.md`.
+
+## Previous session — 2026-12-01: daily dataset scout (round 37)
+
+- **Step 0.** PR #119 (round 36) was green and Codex-clean but behind `main`. `main` was merged in, `sources.json` regenerated, and today's round was added to the same PR.
+  - The `tropical-cyclones` archive retry of 2026-11-30 (run 46433113699) downloaded everything but failed on Wrangler's 300 MiB upload limit (326,648,747 bytes). `archive-source-snapshot.yml` now uploads archives over 256 MiB as verified parts.
+  - The flaky NCEI metadata URL was replaced in the plan. The dispatch follows the merge.
+  - Transport Canada's monthly file changed, so `ca-tc-vehicle-recalls-database` was re-archived: run 46662561518, 8,784,652 bytes, SHA-256 `540f9d41…`.
+- **Health.** Both LIVE recall datasets synced 2026-12-01 at about 12:18Z.
+  - FDA newest report week is 2026-11-25, equal to openFDA. The back-dated gap of 8/13/3 is unchanged.
+  - CPSC: 10,105 = 10,105, newest 2026-11-25.
+  - Health Canada: newest notice 2026-11-26 on both sides.
+  - No regression.
+- **Stage advance.** `ca-tc-vehicle-recalls-database` RIGHTS_DETERMINED → PROTOTYPED.
+  - New package `packages/vehicle-recall-structuring` with 19 golden tests.
+  - 0 errors over all 147,678 archived rows (18,071 recalls).
+  - Remedy split 88.7%, hand-checked 30/30.
+  - Replayable round in `evidence/2026-12-01/`.
+- **Added 6 data types at SCREENED,** each with a measured cross-publisher join and a 20-pair hand check:
+  - `mine-sites`: EIA to MSHA mine ID 706/706.
+  - `ev-charging-stations`: Open Charge Map to AFDC station id 26/123; the German Bundesnetzagentur register added.
+  - `federal-rulemaking-agenda`: Federal Register RIN to Unified Agenda 584/744; 19/20.
+  - `aircraft-type-certificates`: EASA-cited certificate numbers in the Canadian register 24/103, candidate.
+  - `meteorites`: Wikidata to NASA on the Meteoritical Bulletin id 1,235/1,545; 19/20.
+  - `historic-places`: Wikidata to NPS on the NRHP number 87,499/90,484.
+  - 21 new source candidates; 4 PARKED as RED: FAA DRS key, Meteoritical Bulletin and Historic England bot challenges, TCCA terms.
+- **Widening.** `ca-tc-vehicle-recalls-database` was added to `home-product-recalls-global` with a declared, 20/20 hand-checked join: 76/81 CPSC citations of a VRDB recall number resolve. It is staged for the BUILDING `consumer-product-recalls-north-america`.
+- **Registry:** 717 candidates, 131 datasets.
+- **Verification:** see the PR for the exact commands. See `docs/sources/pipeline/research-2026-12-01.md`.
+
+## Current session — 2026-11-29: daily dataset scout (round 36)
+
+- Step 0: PR #88 (the rolling scout PR, open since 2026-10-01; green, Codex-clean, mergeable) was squash-merged as `cbc40ed`. PR #118 (which contains #117) was tested on the new `main` (267 recalls-worker tests), squash-merged as `dcd0096`, deployed (`Deploy recalls Worker` run 46272970221) and accepted (`Recalls production acceptance` run 46273330955). Production now reports `no_longer_listed: 1` for Health Canada and marks `hc-82932`. PR #117 closed as superseded.
+- Health: both LIVE recall datasets synced 2026-11-29 at about 12:18Z and hold the newest source records (FDA report week 2026-11-18; CPSC 10,098 = 10,098; Health Canada newest notice 2026-11-26). No sync failed. The gap of 8/13/3 back-dated FDA records is unchanged (openFDA has published nothing since 2026-11-18).
+- Archives: `Archive source snapshot` ran on `main` for the five staged plans. Four are in R2, read back and matched: `federal-register-obligations` (38,840,968 bytes), `fda-device-510k-pma-clearances` (275,958,353), `ca-tc-vehicle-recalls-database` (8,771,373), `drug-cost-cms-nadac` (260,804,933). `tropical-cyclones` failed on an NCEI metadata endpoint that answered HTTP 502; not repeated while the endpoint is down.
+- Stage advance: `ca-tc-vehicle-recalls-database` SCREENED → EVIDENCED → RIGHTS_DETERMINED, the first source past SCREENED on new evidence since 2026-10-01. Replayable round over all 147,328 archived rows: 18,044 recalls, a remedy read by fixed rules in 15,995 (88.6%).
+- Added 7 data types at SCREENED, each with a declared join and a 20-pair hand check: `cell-lines` (Cellosaurus accession, ENCODE to Cellosaurus 492/492), `enzyme-classes` (EC number, GO mapping to ENZYME 4,585/4,585), `us-geographic-names` (GNIS feature id, Census places to GNIS 2,588/2,588 in four states), `patent-classification-entries` (IPC group symbol, CPC concordance to IPC 180,873/180,873), `carcinogen-listings` (CAS number, NTP profiles to EPA IRIS 81/234; 1 of 20 checked wrong), `federal-product-service-codes` (PSC code, USAspending to the GSA manual 3,408/3,408) and `instructional-program-classifications` (CIP code, O*NET crosswalk to CIP 2020 8,501/8,501). 25 new source candidates, one of them PARKED (California Proposition 65, behind a bot challenge).
+- Widening: `widen-nz-medsafe-recall-actions` (401 device and 16 medicine recall rows in 2026) added to `food-and-health-recalls-global`, with a review-only link to openFDA device recalls confirmed for 7 of 20.
+- Capture gap fixed: the archived Transport Canada monthly file ends at 2026-10-22 and lacks 33 recalls that the daily file holds; the daily file is now in the snapshot plan.
+- Registry: 696 candidates, 125 datasets.
+- Verification: see the PR for the exact commands. See `docs/sources/pipeline/research-2026-11-29.md`.
+
+## Previous session — 2026-11-28: daily dataset scout (round 35)
 
 - Health: both LIVE recall datasets synced 2026-11-28 at about 12:18Z and hold the newest source records (FDA report week 2026-11-18, the latest openFDA has published; CPSC 10,098 = 10,098, newest 2026-11-19; Health Canada newest notice 2026-11-26). No sync failed. The gap of 8/13/3 back-dated FDA records is unchanged since 2026-11-25 (openFDA published nothing new). The Health Canada update to notice 82874 has arrived. `hc-82932` is still served as current until PR #118 is merged and deployed.
 - Added 6 data types at SCREENED, each with a declared join and a 20-pair hand check: `languages` (ISO 639-3 code, Glottolog to SIL 7,830/8,207), `top-level-domains` (delegated TLD string, ICANN to IANA 1,121/1,121), `protein-structures` (UniProt accession, PDB to UniProtKB 47/48), `us-code-sections` (U.S.C. section citation, eCFR authority lines to the Code 971/1,099), `units-of-measure` (UNECE common code, QUDT to Recommendation 20 1,570/1,572) and `software-weakness-types` (CWE id, NVD to CWE 2,128/2,137). 20 new source candidates.

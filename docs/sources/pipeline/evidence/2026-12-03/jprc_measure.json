@@ -1,0 +1,3796 @@
+{
+ "candidate_join": {
+  "cpsc_recalls_proposed": 252,
+  "jp_notices_with_a_proposal": 151,
+  "proposals": 352,
+  "rule": "Latin-script token (>=4 letters, stop-list removed) shared by the JP title and a CPSC title; CPSC date within 120 days"
+ },
+ "fetched": {
+  "cpsc_full.json": {
+   "bytes": 27904222,
+   "sha256": "f4fe478f368a195f6457413750485471373f1aec43a10975b1b94ff28e4af5d3",
+   "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json"
+  },
+  "jprc_cat2_p1.html": {
+   "bytes": 73804,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "0",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "398880d822e7cf774f481e6078300b52146bca6e0939f6cbeebff986236ddd49",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p10.html": {
+   "bytes": 73709,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "9",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "6bbf72ad49fffac13093ec469caa9c3f393cc9f2966f43755d1648beed45cd27",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p11.html": {
+   "bytes": 72591,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "10",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "f70a3ce1e4e5e89ecfd924848c2abe13f88a5998469fe3617ffcac54bcf36d7e",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p12.html": {
+   "bytes": 73644,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "11",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "24ff3df46e1230cea32b5971396be44129ff866c6f1d5c3ac3f96942c8462907",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p13.html": {
+   "bytes": 71977,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "12",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "5fb8df88cbb4b4ebee61befb1cc02d1bb54d985332d086a2fff18395da0873e9",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p14.html": {
+   "bytes": 72972,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "13",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "ec7d3d9471b72196533bb60cb4b26861634768df1ae73eb4245efc50e5f54b14",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p15.html": {
+   "bytes": 71752,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "14",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "f9b5e3f770400ab7bb203869cf1069d3fa5e4b94b1d850806538c2d00e872967",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p16.html": {
+   "bytes": 59846,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "15",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "dfc8bcd4deefeb39ca77ccc8d2a34742152c5f11a1998ecd1ea4b441fa62b948",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p2.html": {
+   "bytes": 73589,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "1",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "4e5e770743c27952d7479f2359e04052ff7a2c050623513244689110e8dc0e68",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p3.html": {
+   "bytes": 74056,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "2",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "cfba8a23b6088312b9bac993685330dd9490662e5eec9db5a6be4e7e692895bb",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p4.html": {
+   "bytes": 74362,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "3",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "b6c72ee68be7ecbb110c750f931072d0040f1133a7a613ada4c5ceeeddefa279",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p5.html": {
+   "bytes": 74626,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "4",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "b973c0f0ece1b775a4da2a9863959e3b0dc661f8b8d6ac2a6c4ae21a4deac549",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p6.html": {
+   "bytes": 74662,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "5",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "db3343a0459d6f22f053fef0b8e0c7b4dae04378a2ce265d896e085010515501",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p7.html": {
+   "bytes": 74834,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "6",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "cafaa5fc8b5368580d3e54ebcfb3399212361334bc4aec5cd8fded4ca859b9cb",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p8.html": {
+   "bytes": 72653,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "7",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "def179635eea55183acd27e6f0ed9e9795aa92e14824574c95333a388aef5def",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat2_p9.html": {
+   "bytes": 74709,
+   "form": {
+    "actionorder": "0",
+    "category": "2",
+    "pagingHidden": "8",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "f290ed9c694d81b4f090b0a4efe9a8ca3848138558946670683e2e20e322b97c",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p1.html": {
+   "bytes": 73623,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "0",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "eaac2f4aa8ca9268e6310f060b6d9808d689863217bf2cb3c75eeb24275e2659",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p10.html": {
+   "bytes": 72291,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "9",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "23d605f488abbf2dba32d5ae0a508d02a5486e4876dcd1631cd274297ae014c0",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p11.html": {
+   "bytes": 71926,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "10",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "62e335b1fe43b2d819bee3ce39958f8d4ba23bd846b24b1eb51ab1df6351555a",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p12.html": {
+   "bytes": 69582,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "11",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "919263693cedc7eb53e767bcc02b06e061d6e660963391d50dad00168597b5e4",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p13.html": {
+   "bytes": 31857,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "12",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "7efee95414f6e950ae23c9d2080b81a3f167fcea5a4e52e673c6fd0c6ed7ee00",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p2.html": {
+   "bytes": 72306,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "1",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "e9a97e4edb048c7e643bbc80c070b591adf95f38707cd94bf7ddba3831b62476",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p3.html": {
+   "bytes": 74286,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "2",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "29651877acc7e1dbd897aa098994c4dfc1f2ec12dbfa48ea66da497a430446c0",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p4.html": {
+   "bytes": 74812,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "3",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "83543f3f2040d1a87a0a53fbe796d4a632f33b8d2bcda29d344d3efab8b7e0f4",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p5.html": {
+   "bytes": 74581,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "4",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "a9f023c120a2684dee13caa75117b647ff92b6eb48e43ee260fa919f5db0b626",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p6.html": {
+   "bytes": 72964,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "5",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "aa0fb00d004254da72a757b747a0eedcea90d71c952029a96e206ca3c9b9bb2a",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p7.html": {
+   "bytes": 73876,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "6",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "35269d76feef1e5123aa680626b5f3363cfdbdb000049bba96f72a6e96e8c41f",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p8.html": {
+   "bytes": 70836,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "7",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "78950d1dcadd23d75b4ad1a64cd529b013280c7a544e870d9a2b9684a9bc3679",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat3_p9.html": {
+   "bytes": 73572,
+   "form": {
+    "actionorder": "0",
+    "category": "3",
+    "pagingHidden": "8",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "c278b31fe13f5d4cd2edba8b6037cb3c11612e4be5c2f8aa2593d8dd9b57d9e7",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p1.html": {
+   "bytes": 74266,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "0",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "2b1f71ee07fbeeca780a1a58bf3c7e0d6315c852e0db80c61ab71eb07aa8abec",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p10.html": {
+   "bytes": 71681,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "9",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "955dd515fa42e4accd97b5f376a1d168d00b02f8c377d2dd00964862ae8c5e59",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p11.html": {
+   "bytes": 70099,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "10",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "f3624d8674455be6c12018dff80533c5e3a6e4194aa103dd194010dcfc4fbbfb",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p12.html": {
+   "bytes": 68350,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "11",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "ff4f39aeabb3600f4d0a8fa9d1f66d0659b87be483f6f8723dce0d2cab9f8cc6",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p13.html": {
+   "bytes": 14999,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "12",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "c71c3b11c444224683650f09b7b479f74c2350a134c6d0f82367081f25f0a4aa",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p2.html": {
+   "bytes": 74485,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "1",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "fca98e7f646c6018a4368e09deee6c343ebc097e63f971efa0dc3c054528b651",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p3.html": {
+   "bytes": 74460,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "2",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "dbedf56503bfec6b023f3025b898c39b3d03b9b319f97d2f0edf54701683ffab",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p4.html": {
+   "bytes": 75725,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "3",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "be6a7a241a20cb2ca9d7f6dc7cbec7856b6a47b8b4eafeb8c733c29282074860",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p5.html": {
+   "bytes": 75182,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "4",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "4102eb9262cb5ce76b805551382c1ecfef6961bf5bfd5a0a4bf3eb5f2fa3dcbe",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p6.html": {
+   "bytes": 76083,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "5",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "690d0c0416223be98b53fdfc69a810f24d2abd098dc1605d218128da4d58d9e3",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p7.html": {
+   "bytes": 75344,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "6",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "2bfbd7a7e28ca183871f04d0b1e30cc91dffd1b268baec115b447bdbea90a466",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p8.html": {
+   "bytes": 71677,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "7",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "a8bfbdebc278fa6a242e69c5ffce263918cedb1bd013fa269ce7fce8301f7046",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  },
+  "jprc_cat4_p9.html": {
+   "bytes": 72864,
+   "form": {
+    "actionorder": "0",
+    "category": "4",
+    "pagingHidden": "8",
+    "portarorder": "2",
+    "screenkbn": "01",
+    "viewCount": "60",
+    "viewCountdden": "60"
+   },
+   "sha256": "358c3633991a1e88e62ef7491119781602a2a45690cdc983a96719d442fabb62",
+   "url": "https://www.recall.caa.go.jp/result/index.php"
+  }
+ },
+ "jp": {
+  "by_category": {
+   "2": 951,
+   "3": 741,
+   "4": 721
+  },
+  "listed_since_2026_11_01": 6,
+  "newest_listed": "2026-12-03",
+  "notices": 2413,
+  "oldest_listed": "1986-12-06",
+  "pages_read": {
+   "2": 16,
+   "3": 13,
+   "4": 13
+  },
+  "titles_with_latin_token": 720
+ },
+ "proposals": [
+  {
+   "cpsc_date": "2009-11-23",
+   "cpsc_recall_number": "10046",
+   "cpsc_title": "Infant Entrapment and Suffocation Prompts Stork Craft to Recall More Than 2.1 Million Drop-Side Cribs",
+   "jp_id": "00000001302",
+   "jp_listed": "2009-11-24",
+   "jp_title": "Vita Craft(ビタクラフト)「スーパー圧力鍋」 (2008年～2009年製) - 部品交換",
+   "token": "Craft"
+  },
+  {
+   "cpsc_date": "2008-11-13",
+   "cpsc_recall_number": "09044",
+   "cpsc_title": "Cobra Electronics Recalls Children's Two-Way Radios with Rechargeable Batteries Due to Chemical Burn Hazard; Sold Exclusively in Toys \"R\" Us Stores",
+   "jp_id": "00000002179",
+   "jp_listed": "2008-12-17",
+   "jp_title": "LG Electronics Japan(旧 LG電子ジャパン）「電気冷蔵庫」 - 使用中止",
+   "token": "Electronics"
+  },
+  {
+   "cpsc_date": "2008-10-08",
+   "cpsc_recall_number": "09004",
+   "cpsc_title": "Coby Electronics Recalls Rechargeable Batteries Sold with Portable DVD/CD/MP3 Players Due to Fire Hazard",
+   "jp_id": "00000002179",
+   "jp_listed": "2008-12-17",
+   "jp_title": "LG Electronics Japan(旧 LG電子ジャパン）「電気冷蔵庫」 - 使用中止",
+   "token": "Electronics"
+  },
+  {
+   "cpsc_date": "2011-11-30",
+   "cpsc_recall_number": "12049",
+   "cpsc_title": "Mophie Recalls iPod Touch Rechargeable External Battery Case Due to Burn Hazard",
+   "jp_id": "00000002227",
+   "jp_listed": "2012-01-01",
+   "jp_title": "エレコム株式会社「iPod用 2.1ch木のスピーカー」 - 交換",
+   "token": "iPod"
+  },
+  {
+   "cpsc_date": "2009-10-28",
+   "cpsc_recall_number": "10027",
+   "cpsc_title": "Sony Recalls Computer AC Adapters Due to Shock Hazard",
+   "jp_id": "00000002259",
+   "jp_listed": "2009-10-27",
+   "jp_title": "Sony「VAIOパーソナルコンピューター用ACアダプター VGP-AC19V17」 - 交換",
+   "token": "Sony"
+  },
+  {
+   "cpsc_date": "2011-11-30",
+   "cpsc_recall_number": "12048",
+   "cpsc_title": "Rocketfish Battery Case for iPhone 3G/3GS Recalled by Best Buy Due to Fire Hazard",
+   "jp_id": "00000002395",
+   "jp_listed": "2012-01-01",
+   "jp_title": "エレコム株式会社「iPod/iPhone用AC充電器」 - 交換",
+   "token": "iPhone"
+  },
+  {
+   "cpsc_date": "2011-11-30",
+   "cpsc_recall_number": "12049",
+   "cpsc_title": "Mophie Recalls iPod Touch Rechargeable External Battery Case Due to Burn Hazard",
+   "jp_id": "00000002395",
+   "jp_listed": "2012-01-01",
+   "jp_title": "エレコム株式会社「iPod/iPhone用AC充電器」 - 交換",
+   "token": "iPod"
+  },
+  {
+   "cpsc_date": "2011-11-30",
+   "cpsc_recall_number": "12049",
+   "cpsc_title": "Mophie Recalls iPod Touch Rechargeable External Battery Case Due to Burn Hazard",
+   "jp_id": "00000002482",
+   "jp_listed": "2012-01-01",
+   "jp_title": "フォーカルポイントコンピュータ株式会社「バッテリー（携帯電話機用）：Juice Pack Air for iPod touch 4G」 - 交換／返金",
+   "token": "iPod"
+  },
+  {
+   "cpsc_date": "2012-02-22",
+   "cpsc_recall_number": "12115",
+   "cpsc_title": "Meijer Recalls Touch Point Fan Heaters Due to Fire, Shock Hazards",
+   "jp_id": "00000002482",
+   "jp_listed": "2012-01-01",
+   "jp_title": "フォーカルポイントコンピュータ株式会社「バッテリー（携帯電話機用）：Juice Pack Air for iPod touch 4G」 - 交換／返金",
+   "token": "touch"
+  },
+  {
+   "cpsc_date": "2011-11-30",
+   "cpsc_recall_number": "12049",
+   "cpsc_title": "Mophie Recalls iPod Touch Rechargeable External Battery Case Due to Burn Hazard",
+   "jp_id": "00000002482",
+   "jp_listed": "2012-01-01",
+   "jp_title": "フォーカルポイントコンピュータ株式会社「バッテリー（携帯電話機用）：Juice Pack Air for iPod touch 4G」 - 交換／返金",
+   "token": "touch"
+  },
+  {
+   "cpsc_date": "2011-01-31",
+   "cpsc_recall_number": "11114",
+   "cpsc_title": "Sassy Inc. Recalls Refreshing Rings Infant Teethers/Rattles Due to an Ingestion Hazard",
+   "jp_id": "00000002601",
+   "jp_listed": "2011-02-07",
+   "jp_title": "株式会社 ダッドウェイ 「乳児用玩具：Sassy Black&White」 - 交換",
+   "token": "Sassy"
+  },
+  {
+   "cpsc_date": "2010-09-02",
+   "cpsc_recall_number": "10330",
+   "cpsc_title": "Toshiba Recalls T Series Notebook Computers Due to Burn Hazard",
+   "jp_id": "00000003172",
+   "jp_listed": "2010-05-10",
+   "jp_title": "TOSHIBA(東芝)「住宅用火災警報器：なるるミニ煙式」 (2009年～2010年に販売) - 交換",
+   "token": "TOSHIBA"
+  },
+  {
+   "cpsc_date": "2012-04-24",
+   "cpsc_recall_number": "12159",
+   "cpsc_title": "Lenovo Expands Recall of ThinkCentre Desktop Computers Due to Fire Hazard",
+   "jp_id": "00000003183",
+   "jp_listed": "2012-03-09",
+   "jp_title": "レノボ・ジャパン「デスクトップPC：ThinkCentre」 - 修理",
+   "token": "ThinkCentre"
+  },
+  {
+   "cpsc_date": "2012-03-08",
+   "cpsc_recall_number": "12129",
+   "cpsc_title": "Lenovo Recalls ThinkCentre Desktop Computers Due to Fire Hazard",
+   "jp_id": "00000003183",
+   "jp_listed": "2012-03-09",
+   "jp_title": "レノボ・ジャパン「デスクトップPC：ThinkCentre」 - 修理",
+   "token": "ThinkCentre"
+  },
+  {
+   "cpsc_date": "2007-08-29",
+   "cpsc_recall_number": "07292",
+   "cpsc_title": "Weather Radios Recalled by Oregon Scientific Due to Failure to Receive National Weather Service Alerts",
+   "jp_id": "00000003432",
+   "jp_listed": "2007-05-30",
+   "jp_title": "National(ナショナル)「電子レンジ」 (1988年～1993年製) - 修理",
+   "token": "National"
+  },
+  {
+   "cpsc_date": "2011-11-30",
+   "cpsc_recall_number": "12049",
+   "cpsc_title": "Mophie Recalls iPod Touch Rechargeable External Battery Case Due to Burn Hazard",
+   "jp_id": "00000003576",
+   "jp_listed": "2011-11-11",
+   "jp_title": "携帯型音楽プレーヤー「iPod nano（第一世代）」 (2005年9月～2006年12月に販売) - 注意喚起",
+   "token": "iPod"
+  },
+  {
+   "cpsc_date": "2012-05-17",
+   "cpsc_recall_number": "12182",
+   "cpsc_title": "Circulon 13-Piece Cookware Set Recalled by Meyer Corporation Due to Laceration Hazard from Glass Lid",
+   "jp_id": "00000004188",
+   "jp_listed": "2012-08-06",
+   "jp_title": "東方興産「スケーター：ONE PIECE キックスケーター」 - 交換",
+   "token": "PIECE"
+  },
+  {
+   "cpsc_date": "2012-08-16",
+   "cpsc_recall_number": "12743",
+   "cpsc_title": "Heated Mats for Pets Recalled by World Class Due to Fire and Electrical Shock Hazards to Consumers; Sold Exclusively at Amazon.com",
+   "jp_id": "00000004561",
+   "jp_listed": "2012-09-24",
+   "jp_title": "バッファロー「Bluetooth3.0+EDR対応 USBアダプター(class2)」 - 交換",
+   "token": "class"
+  },
+  {
+   "cpsc_date": "2013-07-23",
+   "cpsc_recall_number": "13244",
+   "cpsc_title": "Kids II Recalls Baby Einstein Activity Jumpers Due to Impact Hazard; Sun Toy Can Snap Backward",
+   "jp_id": "00000005985",
+   "jp_listed": "2013-03-25",
+   "jp_title": "トイザらスで販売された乳幼児用押し車「Imaginarium Activity Walker (イマジナリウム アクティビティ ウォーカー)」 - 回収",
+   "token": "Activity"
+  },
+  {
+   "cpsc_date": "2013-03-13",
+   "cpsc_recall_number": "13139",
+   "cpsc_title": "Toys R Us Recalls Imaginarium Activity Walker Due to Choking Hazard",
+   "jp_id": "00000005985",
+   "jp_listed": "2013-03-25",
+   "jp_title": "トイザらスで販売された乳幼児用押し車「Imaginarium Activity Walker (イマジナリウム アクティビティ ウォーカー)」 - 回収",
+   "token": "Activity"
+  },
+  {
+   "cpsc_date": "2013-03-13",
+   "cpsc_recall_number": "13139",
+   "cpsc_title": "Toys R Us Recalls Imaginarium Activity Walker Due to Choking Hazard",
+   "jp_id": "00000005985",
+   "jp_listed": "2013-03-25",
+   "jp_title": "トイザらスで販売された乳幼児用押し車「Imaginarium Activity Walker (イマジナリウム アクティビティ ウォーカー)」 - 回収",
+   "token": "Imaginarium"
+  },
+  {
+   "cpsc_date": "2013-03-13",
+   "cpsc_recall_number": "13139",
+   "cpsc_title": "Toys R Us Recalls Imaginarium Activity Walker Due to Choking Hazard",
+   "jp_id": "00000005985",
+   "jp_listed": "2013-03-25",
+   "jp_title": "トイザらスで販売された乳幼児用押し車「Imaginarium Activity Walker (イマジナリウム アクティビティ ウォーカー)」 - 回収",
+   "token": "Walker"
+  },
+  {
+   "cpsc_date": "2013-06-06",
+   "cpsc_recall_number": "13210",
+   "cpsc_title": "IKEA Recalls LYDA Jumbo Coffee/Tea Cups Due to Burn Hazard",
+   "jp_id": "00000006460",
+   "jp_listed": "2013-06-07",
+   "jp_title": "イケア・ジャパン「LYDA/リーダ ジャンボカップ」 (2012年～2013年に販売) - 返金",
+   "token": "LYDA"
+  },
+  {
+   "cpsc_date": "2007-10-09",
+   "cpsc_recall_number": "08015",
+   "cpsc_title": "Toshiba Recalls AC Adapters sold with Portable DVD Players Due to Burn Hazard",
+   "jp_id": "00000006871",
+   "jp_listed": "2007-09-10",
+   "jp_title": "TOSHIBA(東芝)「カセットVTR A-B8シリーズ」 (1998年～1999年製) - 点検修理",
+   "token": "TOSHIBA"
+  },
+  {
+   "cpsc_date": "2007-08-09",
+   "cpsc_recall_number": "07267",
+   "cpsc_title": "Toshiba Recalls Notebook Computer Batteries Due to Fire Hazard",
+   "jp_id": "00000006871",
+   "jp_listed": "2007-09-10",
+   "jp_title": "TOSHIBA(東芝)「カセットVTR A-B8シリーズ」 (1998年～1999年製) - 点検修理",
+   "token": "TOSHIBA"
+  },
+  {
+   "cpsc_date": "2013-09-25",
+   "cpsc_recall_number": "13291",
+   "cpsc_title": "Votive Candle Holders Sold at Cracker Barrel Old Country Store Recalled Due to Fire Hazard; Made by Mercuries Asia",
+   "jp_id": "00000007433",
+   "jp_listed": "2013-10-10",
+   "jp_title": "英国WILD COUNTRY社製「アナダイズドロックス」 - 回収",
+   "token": "COUNTRY"
+  },
+  {
+   "cpsc_date": "2013-07-03",
+   "cpsc_recall_number": "13233",
+   "cpsc_title": "Angel’s Touch Collections Recalls Butterfly and Shell Lamps Due to Shock and Fire Hazards; Sold Exclusively at Cracker Barrel Old Country Store",
+   "jp_id": "00000007433",
+   "jp_listed": "2013-10-10",
+   "jp_title": "英国WILD COUNTRY社製「アナダイズドロックス」 - 回収",
+   "token": "COUNTRY"
+  },
+  {
+   "cpsc_date": "1996-11-14",
+   "cpsc_recall_number": "97022",
+   "cpsc_title": "Bosch Mini-Grinder Alert by S-B Power Tool",
+   "jp_id": "00000007847",
+   "jp_listed": "1997-02-13",
+   "jp_title": "リンナイ製「ビルトインコンロ」 (1989年～1990年製)、Sunwave、Clean up、MIKADO、BOSCHのシステムキッチンにも組込み - 点検交換",
+   "token": "BOSCH"
+  },
+  {
+   "cpsc_date": "2013-11-21",
+   "cpsc_recall_number": "14028",
+   "cpsc_title": "Angelcare Recalls to Repair Movement and Sound Baby Monitors After Two Deaths Due to Strangulation Hazard",
+   "jp_id": "00000007927",
+   "jp_listed": "2013-12-04",
+   "jp_title": "Angelcare Monitors Inc.(アメリカ合衆国)が販売した「ベビーモニター：Angelcare Movement and Sound Baby Monitors」 - 修理",
+   "token": "Angelcare"
+  },
+  {
+   "cpsc_date": "2013-11-21",
+   "cpsc_recall_number": "14028",
+   "cpsc_title": "Angelcare Recalls to Repair Movement and Sound Baby Monitors After Two Deaths Due to Strangulation Hazard",
+   "jp_id": "00000007927",
+   "jp_listed": "2013-12-04",
+   "jp_title": "Angelcare Monitors Inc.(アメリカ合衆国)が販売した「ベビーモニター：Angelcare Movement and Sound Baby Monitors」 - 修理",
+   "token": "Monitors"
+  },
+  {
+   "cpsc_date": "2013-11-21",
+   "cpsc_recall_number": "14028",
+   "cpsc_title": "Angelcare Recalls to Repair Movement and Sound Baby Monitors After Two Deaths Due to Strangulation Hazard",
+   "jp_id": "00000007927",
+   "jp_listed": "2013-12-04",
+   "jp_title": "Angelcare Monitors Inc.(アメリカ合衆国)が販売した「ベビーモニター：Angelcare Movement and Sound Baby Monitors」 - 修理",
+   "token": "Movement"
+  },
+  {
+   "cpsc_date": "2013-11-21",
+   "cpsc_recall_number": "14028",
+   "cpsc_title": "Angelcare Recalls to Repair Movement and Sound Baby Monitors After Two Deaths Due to Strangulation Hazard",
+   "jp_id": "00000007927",
+   "jp_listed": "2013-12-04",
+   "jp_title": "Angelcare Monitors Inc.(アメリカ合衆国)が販売した「ベビーモニター：Angelcare Movement and Sound Baby Monitors」 - 修理",
+   "token": "Sound"
+  },
+  {
+   "cpsc_date": "2007-10-09",
+   "cpsc_recall_number": "08015",
+   "cpsc_title": "Toshiba Recalls AC Adapters sold with Portable DVD Players Due to Burn Hazard",
+   "jp_id": "00000008161",
+   "jp_listed": "2007-09-11",
+   "jp_title": "TOSHIBA(東芝)「密閉式石油ストーブ」 - 点検修理",
+   "token": "TOSHIBA"
+  },
+  {
+   "cpsc_date": "2007-08-09",
+   "cpsc_recall_number": "07267",
+   "cpsc_title": "Toshiba Recalls Notebook Computer Batteries Due to Fire Hazard",
+   "jp_id": "00000008161",
+   "jp_listed": "2007-09-11",
+   "jp_title": "TOSHIBA(東芝)「密閉式石油ストーブ」 - 点検修理",
+   "token": "TOSHIBA"
+  },
+  {
+   "cpsc_date": "2003-09-25",
+   "cpsc_recall_number": "03197",
+   "cpsc_title": "CPSC, Sony Electronics Inc. Announce Recall of Certain VAIO Notebook Computers",
+   "jp_id": "00000008216",
+   "jp_listed": "2003-07-10",
+   "jp_title": "Sony「VAIOノートFR」 - 修理",
+   "token": "Sony"
+  },
+  {
+   "cpsc_date": "2003-09-25",
+   "cpsc_recall_number": "03197",
+   "cpsc_title": "CPSC, Sony Electronics Inc. Announce Recall of Certain VAIO Notebook Computers",
+   "jp_id": "00000008216",
+   "jp_listed": "2003-07-10",
+   "jp_title": "Sony「VAIOノートFR」 - 修理",
+   "token": "VAIO"
+  },
+  {
+   "cpsc_date": "2003-09-25",
+   "cpsc_recall_number": "03197",
+   "cpsc_title": "CPSC, Sony Electronics Inc. Announce Recall of Certain VAIO Notebook Computers",
+   "jp_id": "00000008219",
+   "jp_listed": "2003-07-29",
+   "jp_title": "1998年から1999年に製造されたSONY(ソニー)「25/28/32型カラーテレビ」 - 点検修理",
+   "token": "SONY"
+  },
+  {
+   "cpsc_date": "2005-09-13",
+   "cpsc_recall_number": "05267",
+   "cpsc_title": "CPSC, Sony Computer Entertainment America Inc. Announce Recall of Certain AC Adaptors Sold with Slim Version PlayStation 2 Systems",
+   "jp_id": "00000008225",
+   "jp_listed": "2005-07-13",
+   "jp_title": "2003年から2005年に販売されたSONY(ソニー)「液晶テレビ KDL-L28HX2」 - 点検修理",
+   "token": "SONY"
+  },
+  {
+   "cpsc_date": "2008-09-04",
+   "cpsc_recall_number": "08392",
+   "cpsc_title": "Sony Recalls Notebook Computers Due to Burn Hazard",
+   "jp_id": "00000008229",
+   "jp_listed": "2008-09-04",
+   "jp_title": "Sony「VAIOパーソナルコンピューターtype T TZシリーズ」 - 点検修理",
+   "token": "Sony"
+  },
+  {
+   "cpsc_date": "2003-03-27",
+   "cpsc_recall_number": "03101",
+   "cpsc_title": "CPSC, Hitachi Koki U.S.A., Ltd. Announce Recall to Repair Circular Saws",
+   "jp_id": "00000008243",
+   "jp_listed": "2003-01-29",
+   "jp_title": "1999年から2000年に製造されたHITACHI (日立製作所)「28型カラーテレビ」 - 点検修理",
+   "token": "HITACHI"
+  },
+  {
+   "cpsc_date": "2014-03-05",
+   "cpsc_recall_number": "14122",
+   "cpsc_title": "Hitachi Koki Recalls Grass Trimmers Due to Fire and Burn Hazards",
+   "jp_id": "00000008379",
+   "jp_listed": "2014-01-23",
+   "jp_title": "HITACHI(日立)「液晶テレビおよびデジタルチューナー」（2007年～2010年に製造） - 交換／回収",
+   "token": "HITACHI"
+  },
+  {
+   "cpsc_date": "2006-08-15",
+   "cpsc_recall_number": "06231",
+   "cpsc_title": "Dell Recall of Notebook Computer Batteries Due To Fire Hazard",
+   "jp_id": "00000008459",
+   "jp_listed": "2006-04-20",
+   "jp_title": "日本ヒューレット・パッカード「Compaq Notebook PC nx4800 シリーズ用バッテリー」（2006年1月に製造） - 交換",
+   "token": "Notebook"
+  },
+  {
+   "cpsc_date": "2006-04-20",
+   "cpsc_recall_number": "06145",
+   "cpsc_title": "HP Recalls Notebook Computer Batteries Due to Fire Hazard",
+   "jp_id": "00000008459",
+   "jp_listed": "2006-04-20",
+   "jp_title": "日本ヒューレット・パッカード「Compaq Notebook PC nx4800 シリーズ用バッテリー」（2006年1月に製造） - 交換",
+   "token": "Notebook"
+  },
+  {
+   "cpsc_date": "2014-01-30",
+   "cpsc_recall_number": "14097",
+   "cpsc_title": "Fred & Friends Recalls Infant Pacifiers Due to Choking Hazard",
+   "jp_id": "00000008792",
+   "jp_listed": "2014-02-28",
+   "jp_title": "Fred(フレッド)スチーム式加湿器 (2011年～2013年に販売) - 使用中止",
+   "token": "Fred"
+  },
+  {
+   "cpsc_date": "2014-02-27",
+   "cpsc_recall_number": "14118",
+   "cpsc_title": "Mammut Recalls Crevasse Rescue Devices Due to Risk of Injury",
+   "jp_id": "00000008927",
+   "jp_listed": "2014-03-11",
+   "jp_title": "MAMMUTのレスキュー用デバイス 2210-01160「Resc You」 - 交換",
+   "token": "MAMMUT"
+  },
+  {
+   "cpsc_date": "2014-03-27",
+   "cpsc_recall_number": "14142",
+   "cpsc_title": "Lenovo Recalls Battery Packs for ThinkPad Notebook Computers Due to Fire Hazard",
+   "jp_id": "00000009142",
+   "jp_listed": "2014-03-28",
+   "jp_title": "レノボ・ジャパン「リチウムイオン・バッテリー：ThinkPadノートブック・コンピュータ用」 - 交換／回収",
+   "token": "ThinkPad"
+  },
+  {
+   "cpsc_date": "2014-07-01",
+   "cpsc_recall_number": "14220",
+   "cpsc_title": "Sony Recalls VAIO Flip PC Laptops Due to Fire and Burn Hazards",
+   "jp_id": "00000009232",
+   "jp_listed": "2014-04-11",
+   "jp_title": "Sony「VAIOパーソナルコンピューター Fit 11A用バッテリー」 - 修理",
+   "token": "Sony"
+  },
+  {
+   "cpsc_date": "2014-07-01",
+   "cpsc_recall_number": "14220",
+   "cpsc_title": "Sony Recalls VAIO Flip PC Laptops Due to Fire and Burn Hazards",
+   "jp_id": "00000009232",
+   "jp_listed": "2014-04-11",
+   "jp_title": "Sony「VAIOパーソナルコンピューター Fit 11A用バッテリー」 - 修理",
+   "token": "VAIO"
+  },
+  {
+   "cpsc_date": "2004-09-09",
+   "cpsc_recall_number": "04212",
+   "cpsc_title": "CPSC, Hasbro Inc. Announce Recall of Monster Rockets",
+   "jp_id": "00000009403",
+   "jp_listed": "2004-10-08",
+   "jp_title": "株式会社トミーダイレクト／HASBRO,INC.「玩具（ロケット型）」 - 回収",
+   "token": "HASBRO"
+  },
+  {
+   "cpsc_date": "1998-08-27",
+   "cpsc_recall_number": "98158",
+   "cpsc_title": "Mini Audio Systems Repair/Recall by AIWA America",
+   "jp_id": "00000009456",
+   "jp_listed": "1998-05-21",
+   "jp_title": "AIWA(アイワ)ダブル放電イオン式空気清浄機「ACL-C1」 (1997年～1998年販売分) - 回収",
+   "token": "AIWA"
+  },
+  {
+   "cpsc_date": "2007-08-29",
+   "cpsc_recall_number": "07292",
+   "cpsc_title": "Weather Radios Recalled by Oregon Scientific Due to Failure to Receive National Weather Service Alerts",
+   "jp_id": "00000010051",
+   "jp_listed": "2007-09-07",
+   "jp_title": "National「長期使用扇風機」 - 注意喚起",
+   "token": "National"
+  },
+  {
+   "cpsc_date": "2014-07-01",
+   "cpsc_recall_number": "14220",
+   "cpsc_title": "Sony Recalls VAIO Flip PC Laptops Due to Fire and Burn Hazards",
+   "jp_id": "00000010593",
+   "jp_listed": "2014-09-18",
+   "jp_title": "SONY (ソニー) 「ブルーレイディスクレコーダー付属リモコン」 - 注意喚起",
+   "token": "SONY"
+  },
+  {
+   "cpsc_date": "2014-12-22",
+   "cpsc_recall_number": "15714",
+   "cpsc_title": "James Trading Group Recalls Croker Kids Fleece Panel Hoodie Due to Strangulation Hazard (Recall Alert)",
+   "jp_id": "00000010595",
+   "jp_listed": "2014-09-17",
+   "jp_title": "MAMMUT SPORTS GROUP JAPAN「ザック」 - 返金／回収",
+   "token": "GROUP"
+  },
+  {
+   "cpsc_date": "2014-07-31",
+   "cpsc_recall_number": "14243",
+   "cpsc_title": "Harris Products Group Recalls Welding Torch Handles Due to Fire Hazard",
+   "jp_id": "00000010595",
+   "jp_listed": "2014-09-17",
+   "jp_title": "MAMMUT SPORTS GROUP JAPAN「ザック」 - 返金／回収",
+   "token": "GROUP"
+  },
+  {
+   "cpsc_date": "2014-07-17",
+   "cpsc_recall_number": "14234",
+   "cpsc_title": "Cycling Sports Group Recalls GT Brand Mountain Bicycles Due to Crash, Injury Hazards",
+   "jp_id": "00000010595",
+   "jp_listed": "2014-09-17",
+   "jp_title": "MAMMUT SPORTS GROUP JAPAN「ザック」 - 返金／回収",
+   "token": "GROUP"
+  },
+  {
+   "cpsc_date": "2014-12-12",
+   "cpsc_recall_number": "15045",
+   "cpsc_title": "Bicycle Helmets Recalled by UVEX Sports Due to Risk of Head Injury",
+   "jp_id": "00000010595",
+   "jp_listed": "2014-09-17",
+   "jp_title": "MAMMUT SPORTS GROUP JAPAN「ザック」 - 返金／回収",
+   "token": "SPORTS"
+  },
+  {
+   "cpsc_date": "2014-08-27",
+   "cpsc_recall_number": "14264",
+   "cpsc_title": "NRS Recalls Water Sports Helmets Due to Risk of Head Injury",
+   "jp_id": "00000010595",
+   "jp_listed": "2014-09-17",
+   "jp_title": "MAMMUT SPORTS GROUP JAPAN「ザック」 - 返金／回収",
+   "token": "SPORTS"
+  },
+  {
+   "cpsc_date": "2014-07-23",
+   "cpsc_recall_number": "14739",
+   "cpsc_title": "East Coast Cycle Supply Recalls Trayl TRN Mountain Bikes Due to Crash Hazard; Sold Exclusively at Sports Authority (Recall Alert)",
+   "jp_id": "00000010595",
+   "jp_listed": "2014-09-17",
+   "jp_title": "MAMMUT SPORTS GROUP JAPAN「ザック」 - 返金／回収",
+   "token": "SPORTS"
+  },
+  {
+   "cpsc_date": "2014-07-17",
+   "cpsc_recall_number": "14234",
+   "cpsc_title": "Cycling Sports Group Recalls GT Brand Mountain Bicycles Due to Crash, Injury Hazards",
+   "jp_id": "00000010595",
+   "jp_listed": "2014-09-17",
+   "jp_title": "MAMMUT SPORTS GROUP JAPAN「ザック」 - 返金／回収",
+   "token": "SPORTS"
+  },
+  {
+   "cpsc_date": "2014-07-10",
+   "cpsc_recall_number": "14227",
+   "cpsc_title": "Master Cutlery Recalls Neck Knives Due to Laceration Hazard; Sold Exclusively at Big 5 Sports",
+   "jp_id": "00000010595",
+   "jp_listed": "2014-09-17",
+   "jp_title": "MAMMUT SPORTS GROUP JAPAN「ザック」 - 返金／回収",
+   "token": "SPORTS"
+  },
+  {
+   "cpsc_date": "2014-11-18",
+   "cpsc_recall_number": "15028",
+   "cpsc_title": "Black Diamond Equipment Recalls Whippet Ski Poles Due to Risk of Injury",
+   "jp_id": "00000011166",
+   "jp_listed": "2014-12-02",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「ウィペット、カーボンウィペットスキーポール」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2015-03-03",
+   "cpsc_recall_number": "15087",
+   "cpsc_title": "Flow Sports Inc. Recalls Snowboard Bindings Due to Fall Hazard",
+   "jp_id": "00000011785",
+   "jp_listed": "2015-03-12",
+   "jp_title": "Flow社製 スノーボード用バイディング 2014年モデル - 交換／回収",
+   "token": "Flow"
+  },
+  {
+   "cpsc_date": "2005-12-15",
+   "cpsc_recall_number": "06055",
+   "cpsc_title": "CPSC, General Electric Announce Recall of Gas Ranges Posing Fire Hazard",
+   "jp_id": "00000011796",
+   "jp_listed": "2005-09-02",
+   "jp_title": "FUJITSU GENERAL(富士通ゼネラル)空気清浄機「ACS - 510FD、ACS - 510FA」 (2000年～2005年に販売) - 回収",
+   "token": "GENERAL"
+  },
+  {
+   "cpsc_date": "2005-09-22",
+   "cpsc_recall_number": "05278",
+   "cpsc_title": "CPSC, Dollar General Corp. Announce Recall of Costume Jewelry",
+   "jp_id": "00000011796",
+   "jp_listed": "2005-09-02",
+   "jp_title": "FUJITSU GENERAL(富士通ゼネラル)空気清浄機「ACS - 510FD、ACS - 510FA」 (2000年～2005年に販売) - 回収",
+   "token": "GENERAL"
+  },
+  {
+   "cpsc_date": "2005-05-12",
+   "cpsc_recall_number": "05171",
+   "cpsc_title": "CPSC, Dollar General Corp. Announce Recall of Metal Heart-Shaped Pendants",
+   "jp_id": "00000011796",
+   "jp_listed": "2005-09-02",
+   "jp_title": "FUJITSU GENERAL(富士通ゼネラル)空気清浄機「ACS - 510FD、ACS - 510FA」 (2000年～2005年に販売) - 回収",
+   "token": "GENERAL"
+  },
+  {
+   "cpsc_date": "2015-08-18",
+   "cpsc_recall_number": "15747",
+   "cpsc_title": "Tvilum Recalls Chairs Sold Exclusively at Copenhagen Imports Due to Fall Hazard (Recall Alert)",
+   "jp_id": "00000012506",
+   "jp_listed": "2015-05-25",
+   "jp_title": "Flying Tiger Copenhagen「木製玩具」 - 回収",
+   "token": "Copenhagen"
+  },
+  {
+   "cpsc_date": "2015-06-03",
+   "cpsc_recall_number": "15156",
+   "cpsc_title": "Apple Recalls Beats Pill XL Portable Wireless Speakers Due to Fire Hazard",
+   "jp_id": "00000012630",
+   "jp_listed": "2015-06-09",
+   "jp_title": "Apple Japan「スピーカー：BEATS by Dr Dre Pill XL」 - 返金／回収",
+   "token": "Apple"
+  },
+  {
+   "cpsc_date": "2015-06-03",
+   "cpsc_recall_number": "15156",
+   "cpsc_title": "Apple Recalls Beats Pill XL Portable Wireless Speakers Due to Fire Hazard",
+   "jp_id": "00000012630",
+   "jp_listed": "2015-06-09",
+   "jp_title": "Apple Japan「スピーカー：BEATS by Dr Dre Pill XL」 - 返金／回収",
+   "token": "BEATS"
+  },
+  {
+   "cpsc_date": "2015-06-03",
+   "cpsc_recall_number": "15156",
+   "cpsc_title": "Apple Recalls Beats Pill XL Portable Wireless Speakers Due to Fire Hazard",
+   "jp_id": "00000012630",
+   "jp_listed": "2015-06-09",
+   "jp_title": "Apple Japan「スピーカー：BEATS by Dr Dre Pill XL」 - 返金／回収",
+   "token": "Pill"
+  },
+  {
+   "cpsc_date": "2015-10-21",
+   "cpsc_recall_number": "16703",
+   "cpsc_title": "Liquid Force Recalls Response Kiteboard Control Systems Due to Risk of Injury (Recall Alert)",
+   "jp_id": "00000013145",
+   "jp_listed": "2015-08-05",
+   "jp_title": "ハーマンインターナショナル「JBL コンパクトスピーカー control one 」 - 部品交換",
+   "token": "control"
+  },
+  {
+   "cpsc_date": "2015-09-09",
+   "cpsc_recall_number": "15239",
+   "cpsc_title": "Cabrinha Recalls Kiteboard Control Systems Due to Risk of Injury; Trim Line Can Break",
+   "jp_id": "00000013145",
+   "jp_listed": "2015-08-05",
+   "jp_title": "ハーマンインターナショナル「JBL コンパクトスピーカー control one 」 - 部品交換",
+   "token": "control"
+  },
+  {
+   "cpsc_date": "2015-07-31",
+   "cpsc_recall_number": "15204",
+   "cpsc_title": "NVIDIA Recalls Tablet Computers Due to Fire Hazard",
+   "jp_id": "00000013156",
+   "jp_listed": "2015-08-07",
+   "jp_title": "NVIDIA SHIELDタブレット - 交換／回収",
+   "token": "NVIDIA"
+  },
+  {
+   "cpsc_date": "2015-09-03",
+   "cpsc_recall_number": "15232",
+   "cpsc_title": "Prestone Products Recalls Windshield De-Icer and Ice and Frost Shield Due to Failure to Meet Child Resistant Closure Requirement ",
+   "jp_id": "00000013156",
+   "jp_listed": "2015-08-07",
+   "jp_title": "NVIDIA SHIELDタブレット - 交換／回収",
+   "token": "SHIELD"
+  },
+  {
+   "cpsc_date": "2015-09-24",
+   "cpsc_recall_number": "15249",
+   "cpsc_title": "Fujitsu America Recalls Battery Packs for Fujitsu Notebook Computers Due to Fire Hazard",
+   "jp_id": "00000013309",
+   "jp_listed": "2015-08-27",
+   "jp_title": "FUJITSU「ノートパソコン用バッテリーパック」（2011年8月～2012年5月に製造） - 交換",
+   "token": "FUJITSU"
+  },
+  {
+   "cpsc_date": "2015-08-26",
+   "cpsc_recall_number": "15225",
+   "cpsc_title": "CAMP USA Recalls Blade Runner Crampons Due to Fall Hazard",
+   "jp_id": "00000013693",
+   "jp_listed": "2015-10-16",
+   "jp_title": "キャラバン「CAMP社製ブレードランナー」 - 交換",
+   "token": "CAMP"
+  },
+  {
+   "cpsc_date": "2015-08-26",
+   "cpsc_recall_number": "15226",
+   "cpsc_title": "CAMP USA Recalls Tour Nanotech Crampons Due to Fall Hazard",
+   "jp_id": "00000013693",
+   "jp_listed": "2015-10-16",
+   "jp_title": "キャラバン「CAMP社製ブレードランナー」 - 交換",
+   "token": "CAMP"
+  },
+  {
+   "cpsc_date": "2015-08-26",
+   "cpsc_recall_number": "15225",
+   "cpsc_title": "CAMP USA Recalls Blade Runner Crampons Due to Fall Hazard",
+   "jp_id": "00000013694",
+   "jp_listed": "2015-10-16",
+   "jp_title": "キャラバン「CAMP社製ツアーナノテク」 - 交換",
+   "token": "CAMP"
+  },
+  {
+   "cpsc_date": "2015-08-26",
+   "cpsc_recall_number": "15226",
+   "cpsc_title": "CAMP USA Recalls Tour Nanotech Crampons Due to Fall Hazard",
+   "jp_id": "00000013694",
+   "jp_listed": "2015-10-16",
+   "jp_title": "キャラバン「CAMP社製ツアーナノテク」 - 交換",
+   "token": "CAMP"
+  },
+  {
+   "cpsc_date": "2015-10-27",
+   "cpsc_recall_number": "16018",
+   "cpsc_title": "LaRose Industries Recalls Peanuts Flying Ace Ride-On Toys Due to Choking Hazard; Sold Exclusively at Target",
+   "jp_id": "00000014236",
+   "jp_listed": "2015-12-18",
+   "jp_title": "株式会社スパイス「FLYING SANTA」 - 回収",
+   "token": "FLYING"
+  },
+  {
+   "cpsc_date": "2016-03-21",
+   "cpsc_recall_number": "16126",
+   "cpsc_title": "Panasonic Recalls Lithium-ion Laptop Battery Packs Due to Fire Hazard",
+   "jp_id": "00000014440",
+   "jp_listed": "2016-01-28",
+   "jp_title": "Panasonic(パナソニック)「ノートパソコン用バッテリーパック」 (2011年～2012年製) - 交換",
+   "token": "Panasonic"
+  },
+  {
+   "cpsc_date": "2016-02-18",
+   "cpsc_recall_number": "16106",
+   "cpsc_title": "Apple Recalls Travel Adapter Kits and Plugs Due to Risk of Electric Shock",
+   "jp_id": "00000014449",
+   "jp_listed": "2016-02-24",
+   "jp_title": "Apple Japan「Apple AC電源アダプタ」 - 交換",
+   "token": "Apple"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16168",
+   "cpsc_title": "Black Diamond Recalls Camming Climbing Devices Due to Fall Hazard",
+   "jp_id": "00000014541",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「カラビナ/クイックドロー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16164",
+   "cpsc_title": "Black Diamond Recalls Climbing Ascenders Due to Fall Hazard",
+   "jp_id": "00000014541",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「カラビナ/クイックドロー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16169",
+   "cpsc_title": "Black Diamond Recalls Via Ferrata Climbing Equipment Due to Fall Hazard",
+   "jp_id": "00000014541",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「カラビナ/クイックドロー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16132",
+   "cpsc_title": "Black Diamond Recalls Nylon Runners Due to Fall Hazard",
+   "jp_id": "00000014541",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「カラビナ/クイックドロー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16130",
+   "cpsc_title": "Black Diamond Recalls to Inspect Carabiners Due to Fall Hazard",
+   "jp_id": "00000014541",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「カラビナ/クイックドロー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16168",
+   "cpsc_title": "Black Diamond Recalls Camming Climbing Devices Due to Fall Hazard",
+   "jp_id": "00000014543",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「18mmナイロンランナー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16164",
+   "cpsc_title": "Black Diamond Recalls Climbing Ascenders Due to Fall Hazard",
+   "jp_id": "00000014543",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「18mmナイロンランナー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16169",
+   "cpsc_title": "Black Diamond Recalls Via Ferrata Climbing Equipment Due to Fall Hazard",
+   "jp_id": "00000014543",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「18mmナイロンランナー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16132",
+   "cpsc_title": "Black Diamond Recalls Nylon Runners Due to Fall Hazard",
+   "jp_id": "00000014543",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「18mmナイロンランナー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16130",
+   "cpsc_title": "Black Diamond Recalls to Inspect Carabiners Due to Fall Hazard",
+   "jp_id": "00000014543",
+   "jp_listed": "2016-02-08",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「18mmナイロンランナー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16168",
+   "cpsc_title": "Black Diamond Recalls Camming Climbing Devices Due to Fall Hazard",
+   "jp_id": "00000014582",
+   "jp_listed": "2016-02-12",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「NEW バイパーアッズ、バイパーハンマー」 - 交換／返金",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16164",
+   "cpsc_title": "Black Diamond Recalls Climbing Ascenders Due to Fall Hazard",
+   "jp_id": "00000014582",
+   "jp_listed": "2016-02-12",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「NEW バイパーアッズ、バイパーハンマー」 - 交換／返金",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16169",
+   "cpsc_title": "Black Diamond Recalls Via Ferrata Climbing Equipment Due to Fall Hazard",
+   "jp_id": "00000014582",
+   "jp_listed": "2016-02-12",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「NEW バイパーアッズ、バイパーハンマー」 - 交換／返金",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16132",
+   "cpsc_title": "Black Diamond Recalls Nylon Runners Due to Fall Hazard",
+   "jp_id": "00000014582",
+   "jp_listed": "2016-02-12",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「NEW バイパーアッズ、バイパーハンマー」 - 交換／返金",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16130",
+   "cpsc_title": "Black Diamond Recalls to Inspect Carabiners Due to Fall Hazard",
+   "jp_id": "00000014582",
+   "jp_listed": "2016-02-12",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「NEW バイパーアッズ、バイパーハンマー」 - 交換／返金",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-06-15",
+   "cpsc_recall_number": "16197",
+   "cpsc_title": "Sony Recalls VAIO Laptop Computer Battery Packs Due to Burn and Fire Hazards",
+   "jp_id": "00000014785",
+   "jp_listed": "2016-03-08",
+   "jp_title": "Sony「ノートパソコン用バッテリーパック」 - 交換",
+   "token": "Sony"
+  },
+  {
+   "cpsc_date": "2016-04-19",
+   "cpsc_recall_number": "16147",
+   "cpsc_title": "Flying Tiger Copenhagen Recalls Wooden Toys Due to Choking Hazard",
+   "jp_id": "00000014794",
+   "jp_listed": "2016-03-14",
+   "jp_title": "Flying Tiger Copenhagen「ブロック（英語表記： TWIST & LOCK BLOCKS）」（2015年11月～2016年3月に販売） - 回収",
+   "token": "Copenhagen"
+  },
+  {
+   "cpsc_date": "2016-04-19",
+   "cpsc_recall_number": "16147",
+   "cpsc_title": "Flying Tiger Copenhagen Recalls Wooden Toys Due to Choking Hazard",
+   "jp_id": "00000014794",
+   "jp_listed": "2016-03-14",
+   "jp_title": "Flying Tiger Copenhagen「ブロック（英語表記： TWIST & LOCK BLOCKS）」（2015年11月～2016年3月に販売） - 回収",
+   "token": "Flying"
+  },
+  {
+   "cpsc_date": "2016-04-19",
+   "cpsc_recall_number": "16147",
+   "cpsc_title": "Flying Tiger Copenhagen Recalls Wooden Toys Due to Choking Hazard",
+   "jp_id": "00000014794",
+   "jp_listed": "2016-03-14",
+   "jp_title": "Flying Tiger Copenhagen「ブロック（英語表記： TWIST & LOCK BLOCKS）」（2015年11月～2016年3月に販売） - 回収",
+   "token": "Tiger"
+  },
+  {
+   "cpsc_date": "2016-04-19",
+   "cpsc_recall_number": "16147",
+   "cpsc_title": "Flying Tiger Copenhagen Recalls Wooden Toys Due to Choking Hazard",
+   "jp_id": "00000014795",
+   "jp_listed": "2016-03-14",
+   "jp_title": "Flying Tiger Copenhagen「ブロック （英語表記： TWIST & LOCK ANIMALS）」(2015年11月～2016年3月に販売) - 回収",
+   "token": "Copenhagen"
+  },
+  {
+   "cpsc_date": "2016-04-19",
+   "cpsc_recall_number": "16147",
+   "cpsc_title": "Flying Tiger Copenhagen Recalls Wooden Toys Due to Choking Hazard",
+   "jp_id": "00000014795",
+   "jp_listed": "2016-03-14",
+   "jp_title": "Flying Tiger Copenhagen「ブロック （英語表記： TWIST & LOCK ANIMALS）」(2015年11月～2016年3月に販売) - 回収",
+   "token": "Flying"
+  },
+  {
+   "cpsc_date": "2016-04-19",
+   "cpsc_recall_number": "16147",
+   "cpsc_title": "Flying Tiger Copenhagen Recalls Wooden Toys Due to Choking Hazard",
+   "jp_id": "00000014795",
+   "jp_listed": "2016-03-14",
+   "jp_title": "Flying Tiger Copenhagen「ブロック （英語表記： TWIST & LOCK ANIMALS）」(2015年11月～2016年3月に販売) - 回収",
+   "token": "Tiger"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16131",
+   "cpsc_title": "Toshiba Recalls Laptop Computer Battery Packs Due to Burn and Fire Hazards",
+   "jp_id": "00000014796",
+   "jp_listed": "2016-03-11",
+   "jp_title": "TOSHIBA(東芝)「CDラジカセ TY-CDW88」(2015年製)に同梱のリモコン - 交換",
+   "token": "TOSHIBA"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16168",
+   "cpsc_title": "Black Diamond Recalls Camming Climbing Devices Due to Fall Hazard",
+   "jp_id": "00000015044",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「インデックス アッセンダー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16164",
+   "cpsc_title": "Black Diamond Recalls Climbing Ascenders Due to Fall Hazard",
+   "jp_id": "00000015044",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「インデックス アッセンダー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16169",
+   "cpsc_title": "Black Diamond Recalls Via Ferrata Climbing Equipment Due to Fall Hazard",
+   "jp_id": "00000015044",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「インデックス アッセンダー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16132",
+   "cpsc_title": "Black Diamond Recalls Nylon Runners Due to Fall Hazard",
+   "jp_id": "00000015044",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「インデックス アッセンダー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16130",
+   "cpsc_title": "Black Diamond Recalls to Inspect Carabiners Due to Fall Hazard",
+   "jp_id": "00000015044",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「インデックス アッセンダー」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16168",
+   "cpsc_title": "Black Diamond Recalls Camming Climbing Devices Due to Fall Hazard",
+   "jp_id": "00000015045",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「キャメロット、キャメロット ウルトラライト」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16164",
+   "cpsc_title": "Black Diamond Recalls Climbing Ascenders Due to Fall Hazard",
+   "jp_id": "00000015045",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「キャメロット、キャメロット ウルトラライト」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16169",
+   "cpsc_title": "Black Diamond Recalls Via Ferrata Climbing Equipment Due to Fall Hazard",
+   "jp_id": "00000015045",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「キャメロット、キャメロット ウルトラライト」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16132",
+   "cpsc_title": "Black Diamond Recalls Nylon Runners Due to Fall Hazard",
+   "jp_id": "00000015045",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「キャメロット、キャメロット ウルトラライト」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16130",
+   "cpsc_title": "Black Diamond Recalls to Inspect Carabiners Due to Fall Hazard",
+   "jp_id": "00000015045",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「キャメロット、キャメロット ウルトラライト」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16168",
+   "cpsc_title": "Black Diamond Recalls Camming Climbing Devices Due to Fall Hazard",
+   "jp_id": "00000015046",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「イージーライダー&アイアンクルーザー ヴィアフェラータ」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16164",
+   "cpsc_title": "Black Diamond Recalls Climbing Ascenders Due to Fall Hazard",
+   "jp_id": "00000015046",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「イージーライダー&アイアンクルーザー ヴィアフェラータ」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-05-19",
+   "cpsc_recall_number": "16169",
+   "cpsc_title": "Black Diamond Recalls Via Ferrata Climbing Equipment Due to Fall Hazard",
+   "jp_id": "00000015046",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「イージーライダー&アイアンクルーザー ヴィアフェラータ」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16132",
+   "cpsc_title": "Black Diamond Recalls Nylon Runners Due to Fall Hazard",
+   "jp_id": "00000015046",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「イージーライダー&アイアンクルーザー ヴィアフェラータ」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-03-30",
+   "cpsc_recall_number": "16130",
+   "cpsc_title": "Black Diamond Recalls to Inspect Carabiners Due to Fall Hazard",
+   "jp_id": "00000015046",
+   "jp_listed": "2016-04-15",
+   "jp_title": "Black Diamond(ブラックダイヤモンド)「イージーライダー&アイアンクルーザー ヴィアフェラータ」 - 交換",
+   "token": "Diamond"
+  },
+  {
+   "cpsc_date": "2016-06-14",
+   "cpsc_recall_number": "16195",
+   "cpsc_title": "STIHL Recalls Battery-Powered Hedge Trimmers Due to Laceration Hazard",
+   "jp_id": "00000015282",
+   "jp_listed": "2016-05-17",
+   "jp_title": "STIHL バッテリーヘッジトリマー「HSA 65 及び HSA 85」（2011年6月～2016年5月 に販売） - 交換",
+   "token": "STIHL"
+  },
+  {
+   "cpsc_date": "2016-05-26",
+   "cpsc_recall_number": "16178",
+   "cpsc_title": "Osprey Recalls Child Backpack Carriers Due to Fall Hazard",
+   "jp_id": "00000015404",
+   "jp_listed": "2016-06-07",
+   "jp_title": "OSPREY(オスプレー)「ポコAGシリーズ チャイルドキャリア」（2016年3月～2016年5月に販売） - 点検交換",
+   "token": "OSPREY"
+  },
+  {
+   "cpsc_date": "2016-10-18",
+   "cpsc_recall_number": "17016",
+   "cpsc_title": "TUSA Recalls Diving Computers Due to Drowning and Injury Hazards",
+   "jp_id": "00000015706",
+   "jp_listed": "2016-06-28",
+   "jp_title": "タバタ「TUSA ソーラー充電式ダイブコンピュータ DC Solar LINK (品番：IQ1204)」 - 点検修理",
+   "token": "TUSA"
+  },
+  {
+   "cpsc_date": "2016-07-19",
+   "cpsc_recall_number": "16227",
+   "cpsc_title": "GSI Outdoors Recalls Children’s Water Bottles Due to Violation of Lead Standard; Sold Exclusively at L.L.Bean",
+   "jp_id": "00000016161",
+   "jp_listed": "2016-09-06",
+   "jp_title": "PREMIUM WATER「ウォーターサーバー WFD-1050、WFD-1070」 (2011年～2013年製） - 部品交換",
+   "token": "WATER"
+  },
+  {
+   "cpsc_date": "2016-07-15",
+   "cpsc_recall_number": "16757",
+   "cpsc_title": "Nestlé Waters North America Recalls AccuPure Water Dispensers Due to Fire and Burn Hazard (Recall Alert)",
+   "jp_id": "00000016161",
+   "jp_listed": "2016-09-06",
+   "jp_title": "PREMIUM WATER「ウォーターサーバー WFD-1050、WFD-1070」 (2011年～2013年製） - 部品交換",
+   "token": "WATER"
+  },
+  {
+   "cpsc_date": "2016-05-26",
+   "cpsc_recall_number": "16177",
+   "cpsc_title": "Rheem Recalls to Repair Water Heaters Due to Fire and Burn Hazards; Sold Exclusively at Home Depot",
+   "jp_id": "00000016161",
+   "jp_listed": "2016-09-06",
+   "jp_title": "PREMIUM WATER「ウォーターサーバー WFD-1050、WFD-1070」 (2011年～2013年製） - 部品交換",
+   "token": "WATER"
+  },
+  {
+   "cpsc_date": "2016-05-24",
+   "cpsc_recall_number": "16171",
+   "cpsc_title": "Water Heating Technologies Recalls Gas Water Heaters Due to Fire Hazard",
+   "jp_id": "00000016161",
+   "jp_listed": "2016-09-06",
+   "jp_title": "PREMIUM WATER「ウォーターサーバー WFD-1050、WFD-1070」 (2011年～2013年製） - 部品交換",
+   "token": "WATER"
+  },
+  {
+   "cpsc_date": "2016-10-13",
+   "cpsc_recall_number": "17011",
+   "cpsc_title": "Samsung Expands Recall of Galaxy Note7 Smartphones Based on Additional Incidents with Replacement Phones; Serious Fire and Burn Hazards",
+   "jp_id": "00000016286",
+   "jp_listed": "2016-09-16",
+   "jp_title": "海外やオンラインで販売された「Galaxy Note7」について - 注意喚起",
+   "token": "Galaxy"
+  },
+  {
+   "cpsc_date": "2016-09-15",
+   "cpsc_recall_number": "16266",
+   "cpsc_title": "Samsung Recalls Galaxy Note7 Smartphones Due to Serious Fire and Burn Hazards",
+   "jp_id": "00000016286",
+   "jp_listed": "2016-09-16",
+   "jp_title": "海外やオンラインで販売された「Galaxy Note7」について - 注意喚起",
+   "token": "Galaxy"
+  },
+  {
+   "cpsc_date": "2016-10-13",
+   "cpsc_recall_number": "17011",
+   "cpsc_title": "Samsung Expands Recall of Galaxy Note7 Smartphones Based on Additional Incidents with Replacement Phones; Serious Fire and Burn Hazards",
+   "jp_id": "00000016286",
+   "jp_listed": "2016-09-16",
+   "jp_title": "海外やオンラインで販売された「Galaxy Note7」について - 注意喚起",
+   "token": "Note"
+  },
+  {
+   "cpsc_date": "2016-09-15",
+   "cpsc_recall_number": "16266",
+   "cpsc_title": "Samsung Recalls Galaxy Note7 Smartphones Due to Serious Fire and Burn Hazards",
+   "jp_id": "00000016286",
+   "jp_listed": "2016-09-16",
+   "jp_title": "海外やオンラインで販売された「Galaxy Note7」について - 注意喚起",
+   "token": "Note"
+  },
+  {
+   "cpsc_date": "2017-01-10",
+   "cpsc_recall_number": "17723",
+   "cpsc_title": "Active Kyds Recalls Children's Toy Shovels and Garden Tool Sets Due to Lead Violations; Sold Exclusively on Amazon.com (Recall Alert)",
+   "jp_id": "00000016347",
+   "jp_listed": "2016-09-28",
+   "jp_title": "新潟精機「TOOL WORLD、CAINZ：ハロゲンセンサーライトツイン」 - 交換",
+   "token": "TOOL"
+  },
+  {
+   "cpsc_date": "2016-12-13",
+   "cpsc_recall_number": "17051",
+   "cpsc_title": "World Trading Recalls Orbit Self-Balancing Scooters/Hoverboards Due to Fire Hazard; Sold by Evine",
+   "jp_id": "00000016347",
+   "jp_listed": "2016-09-28",
+   "jp_title": "新潟精機「TOOL WORLD、CAINZ：ハロゲンセンサーライトツイン」 - 交換",
+   "token": "WORLD"
+  },
+  {
+   "cpsc_date": "2016-08-04",
+   "cpsc_recall_number": "16766",
+   "cpsc_title": "Cinmar Recalls World Magnetic Travel Maps Due To Risk of Magnet Ingestion by Children; Sold Exclusively at Frontgate (Recall Alert)",
+   "jp_id": "00000016347",
+   "jp_listed": "2016-09-28",
+   "jp_title": "新潟精機「TOOL WORLD、CAINZ：ハロゲンセンサーライトツイン」 - 交換",
+   "token": "WORLD"
+  },
+  {
+   "cpsc_date": "2017-01-04",
+   "cpsc_recall_number": "17064",
+   "cpsc_title": "Toshiba Expands Recall of Laptop Computer Battery Packs Due to Burn and Fire Hazards",
+   "jp_id": "00000016612",
+   "jp_listed": "2016-11-11",
+   "jp_title": "TOSHIBA（東芝）「ノートパソコン用バッテリーパック」（2013年7月～2014年8月に製造） - 交換",
+   "token": "TOSHIBA"
+  },
+  {
+   "cpsc_date": "2017-02-07",
+   "cpsc_recall_number": "17732",
+   "cpsc_title": "Sony Expands Recall of VAIO Laptop Computer Battery Packs Due to Burn and Fire Hazards (Recall Alert)",
+   "jp_id": "00000016689",
+   "jp_listed": "2016-11-24",
+   "jp_title": "Sony「VAIOノートパソコン用バッテリーパック:VGP-BPS26」（2014年1月26日に製造） - 交換",
+   "token": "Sony"
+  },
+  {
+   "cpsc_date": "2017-02-07",
+   "cpsc_recall_number": "17732",
+   "cpsc_title": "Sony Expands Recall of VAIO Laptop Computer Battery Packs Due to Burn and Fire Hazards (Recall Alert)",
+   "jp_id": "00000016689",
+   "jp_listed": "2016-11-24",
+   "jp_title": "Sony「VAIOノートパソコン用バッテリーパック:VGP-BPS26」（2014年1月26日に製造） - 交換",
+   "token": "VAIO"
+  },
+  {
+   "cpsc_date": "2020-02-06",
+   "cpsc_recall_number": "20066",
+   "cpsc_title": "Juratoys Recalls Bead Maze Toys Due to Choking Hazard",
+   "jp_id": "00000017600",
+   "jp_listed": "2019-12-19",
+   "jp_title": "Juratoys 社（製造）ジャノーブランド 「 FRENCH COCOTTE木製トローリー」（2015年5月～2017年4月6日に販売） - 返金／回収",
+   "token": "Juratoys"
+  },
+  {
+   "cpsc_date": "2017-02-23",
+   "cpsc_recall_number": "17095",
+   "cpsc_title": "STIHL Recalls Chain Saws Due to Fire and Burn Hazards",
+   "jp_id": "00000017722",
+   "jp_listed": "2017-05-15",
+   "jp_title": "スチール「STIHL チェンソーMS 461及びコンクリートカッターGS 461」 - 部品交換",
+   "token": "STIHL"
+  },
+  {
+   "cpsc_date": "2017-10-04",
+   "cpsc_recall_number": "18003",
+   "cpsc_title": "Suunto Recalls Wireless Tank Transmitter and Tank POD Due to Injury Hazard",
+   "jp_id": "00000018060",
+   "jp_listed": "2017-08-03",
+   "jp_title": "Suuntoワイヤレスシリンダ圧トランスミッターおよびSuunto Tank POD - 点検修理",
+   "token": "Suunto"
+  },
+  {
+   "cpsc_date": "2017-10-04",
+   "cpsc_recall_number": "18003",
+   "cpsc_title": "Suunto Recalls Wireless Tank Transmitter and Tank POD Due to Injury Hazard",
+   "jp_id": "00000018060",
+   "jp_listed": "2017-08-03",
+   "jp_title": "Suuntoワイヤレスシリンダ圧トランスミッターおよびSuunto Tank POD - 点検修理",
+   "token": "Tank"
+  },
+  {
+   "cpsc_date": "2017-08-15",
+   "cpsc_recall_number": "17207",
+   "cpsc_title": "BRIO Recalls Baby Rattles Due to Choking Hazard",
+   "jp_id": "00000018125",
+   "jp_listed": "2017-07-28",
+   "jp_title": "ブリオ「乳児用玩具：BRIOソフトハンマーラトル」（2015年4月～2017年6月に販売） - 返金／回収",
+   "token": "BRIO"
+  },
+  {
+   "cpsc_date": "2017-08-24",
+   "cpsc_recall_number": "17210",
+   "cpsc_title": "Arc'teryx Recalls Ski Mountaineering Boots Due to Fall Hazard",
+   "jp_id": "00000018343",
+   "jp_listed": "2017-08-29",
+   "jp_title": "アメア スポーツ ジャパン「スキーブーツ：ARC'TERYX「PROCLINE BOOT」」（2015年11月〜2017年3月に製造） - 交換／回収",
+   "token": "ARC'TERYX"
+  },
+  {
+   "cpsc_date": "2017-08-15",
+   "cpsc_recall_number": "17205",
+   "cpsc_title": "Dan Post Boot Company Recalls Safety Boots and Shoes Due to Injury Hazard",
+   "jp_id": "00000018343",
+   "jp_listed": "2017-08-29",
+   "jp_title": "アメア スポーツ ジャパン「スキーブーツ：ARC'TERYX「PROCLINE BOOT」」（2015年11月〜2017年3月に製造） - 交換／回収",
+   "token": "BOOT"
+  },
+  {
+   "cpsc_date": "2016-04-19",
+   "cpsc_recall_number": "16147",
+   "cpsc_title": "Flying Tiger Copenhagen Recalls Wooden Toys Due to Choking Hazard",
+   "jp_id": "00000018481",
+   "jp_listed": "2016-05-01",
+   "jp_title": "Flying Tiger Copenhagen「ホイッスル」(2015年11月から販売) - 返金／回収",
+   "token": "Copenhagen"
+  },
+  {
+   "cpsc_date": "2016-04-19",
+   "cpsc_recall_number": "16147",
+   "cpsc_title": "Flying Tiger Copenhagen Recalls Wooden Toys Due to Choking Hazard",
+   "jp_id": "00000018481",
+   "jp_listed": "2016-05-01",
+   "jp_title": "Flying Tiger Copenhagen「ホイッスル」(2015年11月から販売) - 返金／回収",
+   "token": "Flying"
+  },
+  {
+   "cpsc_date": "2016-04-19",
+   "cpsc_recall_number": "16147",
+   "cpsc_title": "Flying Tiger Copenhagen Recalls Wooden Toys Due to Choking Hazard",
+   "jp_id": "00000018481",
+   "jp_listed": "2016-05-01",
+   "jp_title": "Flying Tiger Copenhagen「ホイッスル」(2015年11月から販売) - 返金／回収",
+   "token": "Tiger"
+  },
+  {
+   "cpsc_date": "2017-07-27",
+   "cpsc_recall_number": "17757",
+   "cpsc_title": "Really Good Stuff Recalls Magnetic Dry Erase Boards Due to Laceration Hazard (Recall Alert)",
+   "jp_id": "00000018505",
+   "jp_listed": "2017-09-26",
+   "jp_title": "Wow Stuff（製造）「玩具：フライングミニオンズ」（2017年7月～9月に日本トイザらスが販売） - 返金／回収",
+   "token": "Stuff"
+  },
+  {
+   "cpsc_date": "2018-01-19",
+   "cpsc_recall_number": "18081",
+   "cpsc_title": "Panasonic Recalls Flat Screen Televisions and Swivel Stands Due to Tip-Over Hazard",
+   "jp_id": "00000018909",
+   "jp_listed": "2017-12-06",
+   "jp_title": "Panasonic(パナソニック)「ノートパソコン用バッテリーパック」 (2012年2月～2014年2月製) - 交換",
+   "token": "Panasonic"
+  },
+  {
+   "cpsc_date": "2018-02-08",
+   "cpsc_recall_number": "18096",
+   "cpsc_title": "Fujitsu Recalls Battery Packs for Fujitsu Notebook Computers and Workstations Due to Fire and Burn Hazards",
+   "jp_id": "00000018986",
+   "jp_listed": "2017-12-13",
+   "jp_title": "FUJITSU「ノートパソコン用バッテリーパック」（2012年～2013年に製造） - 交換／回収",
+   "token": "FUJITSU"
+  },
+  {
+   "cpsc_date": "2018-01-09",
+   "cpsc_recall_number": "18078",
+   "cpsc_title": "Skip Hop Recalls Convertible High Chairs Due to Fall Hazard",
+   "jp_id": "00000019000",
+   "jp_listed": "2017-12-14",
+   "jp_title": "MSソリューションズ「LEPLUS arrows NX F-01K 保護フィルム 「SHIELD・G HIGH SPEC FILM」 高光沢/マット」（2017年11月に出荷） - 回収",
+   "token": "HIGH"
+  },
+  {
+   "cpsc_date": "2018-03-07",
+   "cpsc_recall_number": "18117",
+   "cpsc_title": "Topson Downs Recalls Cat & Jack Girls' Star Studded Jeans Due to Laceration Hazard; Sold Exclusively at Target",
+   "jp_id": "00000019506",
+   "jp_listed": "2018-03-14",
+   "jp_title": "クリエイティブヨーコ「STAR WARS BB-8リュック付ハーネス」（2017年12月～2018年3月に販売） - 返金／回収",
+   "token": "STAR"
+  },
+  {
+   "cpsc_date": "2017-11-14",
+   "cpsc_recall_number": "18028",
+   "cpsc_title": "Go Wheels Self-Balancing Scooters/Hoverboards Recalled by Four Star Imports Due to Fire and Explosion Hazards; Sold Exclusively at Village Mart",
+   "jp_id": "00000019506",
+   "jp_listed": "2018-03-14",
+   "jp_title": "クリエイティブヨーコ「STAR WARS BB-8リュック付ハーネス」（2017年12月～2018年3月に販売） - 返金／回収",
+   "token": "STAR"
+  },
+  {
+   "cpsc_date": "2018-05-01",
+   "cpsc_recall_number": "18147",
+   "cpsc_title": "Sharper Image and Frigidaire Mandoline Slicers Recalled by Premier Kitchen Products Due to Laceration Hazard",
+   "jp_id": "00000019723",
+   "jp_listed": "2018-04-13",
+   "jp_title": "LEPLUS MONO MO-01K 上質PUレザーブックケース「PREMIER」 - 回収",
+   "token": "PREMIER"
+  },
+  {
+   "cpsc_date": "2018-02-13",
+   "cpsc_recall_number": "18724",
+   "cpsc_title": "West Elm Recalls Glass Tables Due to Risk of Injury (Recall Alert)",
+   "jp_id": "00000019762",
+   "jp_listed": "2018-04-19",
+   "jp_title": "サザビーリーグ「Saguaro Glass（6個セット）」（RHC ロンハーマンの店舗にて、2018年2月～4月に販売） - 注意喚起",
+   "token": "Glass"
+  },
+  {
+   "cpsc_date": "2018-03-07",
+   "cpsc_recall_number": "18118",
+   "cpsc_title": "First Aid Research Recalls Maximum Strength Bacitraycin Plus Ointment With Lidocaine Due to Failure to Meet Child Resistant Closure Requirement",
+   "jp_id": "00000019785",
+   "jp_listed": "2018-04-23",
+   "jp_title": "ポルシェジャパン「木製玩具：My First Porsche 木製の車」（2015年7月～2018年3月に販売） - 返金／回収",
+   "token": "First"
+  },
+  {
+   "cpsc_date": "2018-05-22",
+   "cpsc_recall_number": "18162",
+   "cpsc_title": "Porsche Recalls Toy Cars Due to Choking Hazard",
+   "jp_id": "00000019785",
+   "jp_listed": "2018-04-23",
+   "jp_title": "ポルシェジャパン「木製玩具：My First Porsche 木製の車」（2015年7月～2018年3月に販売） - 返金／回収",
+   "token": "Porsche"
+  },
+  {
+   "cpsc_date": "2018-05-10",
+   "cpsc_recall_number": "18153",
+   "cpsc_title": "Munchkin Recalls Waterpede Bath Toys Due to Choking Hazard",
+   "jp_id": "00000019983",
+   "jp_listed": "2018-05-28",
+   "jp_title": "ダッドウェイ munchkin「ちょろくるワーム」 - 返金／回収",
+   "token": "munchkin"
+  },
+  {
+   "cpsc_date": "2018-07-10",
+   "cpsc_recall_number": "18185",
+   "cpsc_title": "ORTOVOX Recalls Avalanche Transceivers Due to Loss of Emergency Communications Capability",
+   "jp_id": "00000020005",
+   "jp_listed": "2018-05-28",
+   "jp_title": "マジックマウンテン「ドイツORTOVOX社製：アバランチトランシーバー「3+」」（2010年秋より販売） - 修理",
+   "token": "ORTOVOX"
+  },
+  {
+   "cpsc_date": "2018-10-23",
+   "cpsc_recall_number": "19018",
+   "cpsc_title": "Huish Outdoors Recalls Buoyancy Control Devices (BCDs) Due to Drowning Hazard",
+   "jp_id": "00000020945",
+   "jp_listed": "2018-09-27",
+   "jp_title": "Pioneer DJ「rekordbox dvs専用 Control Vinyl RB-VD1」（2017年9月より販売） - 交換",
+   "token": "Control"
+  },
+  {
+   "cpsc_date": "2019-06-27",
+   "cpsc_recall_number": "19152",
+   "cpsc_title": "Apple Recalls 15-Inch MacBook Pro Laptop Computers Due to Fire Hazard",
+   "jp_id": "00000022963",
+   "jp_listed": "2019-05-07",
+   "jp_title": "Apple「AC電源プラグ（3芯）」（2003年1月～2015年1月に販売） - 交換",
+   "token": "Apple"
+  },
+  {
+   "cpsc_date": "2019-06-05",
+   "cpsc_recall_number": "19132",
+   "cpsc_title": "Apple Recalls Three-Prong Wall Plug Adapters Included in World Travel Adapter Kit Due to Risk of Electric Shock",
+   "jp_id": "00000022963",
+   "jp_listed": "2019-05-07",
+   "jp_title": "Apple「AC電源プラグ（3芯）」（2003年1月～2015年1月に販売） - 交換",
+   "token": "Apple"
+  },
+  {
+   "cpsc_date": "2019-03-21",
+   "cpsc_recall_number": "19086",
+   "cpsc_title": "Air King America Recalls Wall-Mounted Range Hoods Due to Injury Hazard",
+   "jp_id": "00000023408",
+   "jp_listed": "2019-06-14",
+   "jp_title": "バルミューダ「家庭用オーブンレンジ：BALMUDA The Range（バルミューダ ザ・レンジ）」（2017 年10 月～2018 年4 月に製造） - 交換／回収",
+   "token": "Range"
+  },
+  {
+   "cpsc_date": "2019-06-27",
+   "cpsc_recall_number": "19152",
+   "cpsc_title": "Apple Recalls 15-Inch MacBook Pro Laptop Computers Due to Fire Hazard",
+   "jp_id": "00000023601",
+   "jp_listed": "2019-06-24",
+   "jp_title": "Apple「ノートパソコン：15 インチ MacBook Pro バッテリー」 - 交換",
+   "token": "Apple"
+  },
+  {
+   "cpsc_date": "2019-06-05",
+   "cpsc_recall_number": "19132",
+   "cpsc_title": "Apple Recalls Three-Prong Wall Plug Adapters Included in World Travel Adapter Kit Due to Risk of Electric Shock",
+   "jp_id": "00000023601",
+   "jp_listed": "2019-06-24",
+   "jp_title": "Apple「ノートパソコン：15 インチ MacBook Pro バッテリー」 - 交換",
+   "token": "Apple"
+  },
+  {
+   "cpsc_date": "2019-06-27",
+   "cpsc_recall_number": "19152",
+   "cpsc_title": "Apple Recalls 15-Inch MacBook Pro Laptop Computers Due to Fire Hazard",
+   "jp_id": "00000023601",
+   "jp_listed": "2019-06-24",
+   "jp_title": "Apple「ノートパソコン：15 インチ MacBook Pro バッテリー」 - 交換",
+   "token": "MacBook"
+  },
+  {
+   "cpsc_date": "2019-08-27",
+   "cpsc_recall_number": "19188",
+   "cpsc_title": "Happy Plugs Recalls Wireless Headphones Due to Burn Hazard",
+   "jp_id": "00000024323",
+   "jp_listed": "2019-08-16",
+   "jp_title": "ASUS「ROG Gladius II Wirelessマウス：USBドングル」（2019年4月より販売） - 交換／返金",
+   "token": "Wireless"
+  },
+  {
+   "cpsc_date": "2019-07-26",
+   "cpsc_recall_number": "19764",
+   "cpsc_title": "Spansive Recalls Wireless Phone Chargers Due To Burn Hazard (Recall Alert)",
+   "jp_id": "00000024323",
+   "jp_listed": "2019-08-16",
+   "jp_title": "ASUS「ROG Gladius II Wirelessマウス：USBドングル」（2019年4月より販売） - 交換／返金",
+   "token": "Wireless"
+  },
+  {
+   "cpsc_date": "2019-05-09",
+   "cpsc_recall_number": "19118",
+   "cpsc_title": "Imagine Nation Books Recalls Wireless Charging Pads Due to Burn Hazard",
+   "jp_id": "00000024323",
+   "jp_listed": "2019-08-16",
+   "jp_title": "ASUS「ROG Gladius II Wirelessマウス：USBドングル」（2019年4月より販売） - 交換／返金",
+   "token": "Wireless"
+  },
+  {
+   "cpsc_date": "2019-09-05",
+   "cpsc_recall_number": "19201",
+   "cpsc_title": "STIHL PolyCut Mowing Heads Recalled Due to Injury Hazard",
+   "jp_id": "00000024680",
+   "jp_listed": "2019-09-10",
+   "jp_title": "STIHL「刈払機用ヘッド：PolyCut 27-3」（2018年8月～2019年8月に販売） - 返金／回収",
+   "token": "PolyCut"
+  },
+  {
+   "cpsc_date": "2019-09-05",
+   "cpsc_recall_number": "19201",
+   "cpsc_title": "STIHL PolyCut Mowing Heads Recalled Due to Injury Hazard",
+   "jp_id": "00000024680",
+   "jp_listed": "2019-09-10",
+   "jp_title": "STIHL「刈払機用ヘッド：PolyCut 27-3」（2018年8月～2019年8月に販売） - 返金／回収",
+   "token": "STIHL"
+  },
+  {
+   "cpsc_date": "2019-08-27",
+   "cpsc_recall_number": "19186",
+   "cpsc_title": "Contigo Recalls 5.7 Million Kids Water Bottles Due to Choking Hazard",
+   "jp_id": "00000024740",
+   "jp_listed": "2019-09-12",
+   "jp_title": "コストコ「水筒：Contigo キッズ・クリーナブル・ウォーター・ボトル」（2019年2月～6月に販売） - 返金／回収",
+   "token": "Contigo"
+  },
+  {
+   "cpsc_date": "2020-03-18",
+   "cpsc_recall_number": "20093",
+   "cpsc_title": "Belle Chemical Recalls Sodium Hydroxide and Potassium Hydroxide Products Due to Failure to Meet Child-Resistant Packaging Requirement and Violation of FHSA Labeling Requirement",
+   "jp_id": "00000025628",
+   "jp_listed": "2019-12-20",
+   "jp_title": "Pelican Products, Inc.「懐中電灯（充電式）」（2011年1月～2019年8月に輸入） - 交換／回収",
+   "token": "Products"
+  },
+  {
+   "cpsc_date": "2020-02-27",
+   "cpsc_recall_number": "20082",
+   "cpsc_title": "Just Blanks Children's Nightgowns Recalled by Ishtex Textile Products Due to Violation of Federal Flammability Standard; Burn Hazard",
+   "jp_id": "00000025628",
+   "jp_listed": "2019-12-20",
+   "jp_title": "Pelican Products, Inc.「懐中電灯（充電式）」（2011年1月～2019年8月に輸入） - 交換／回収",
+   "token": "Products"
+  },
+  {
+   "cpsc_date": "2020-02-06",
+   "cpsc_recall_number": "20070",
+   "cpsc_title": "Country Home Products Recalls DR Walk Behind Leaf Blowers Due to Projectile Hazard",
+   "jp_id": "00000025628",
+   "jp_listed": "2019-12-20",
+   "jp_title": "Pelican Products, Inc.「懐中電灯（充電式）」（2011年1月～2019年8月に輸入） - 交換／回収",
+   "token": "Products"
+  },
+  {
+   "cpsc_date": "2019-11-26",
+   "cpsc_recall_number": "20033",
+   "cpsc_title": "Recalled Products Sold by T.J. Maxx, Marshalls and HomeGoods After Recalls Were Announced",
+   "jp_id": "00000025628",
+   "jp_listed": "2019-12-20",
+   "jp_title": "Pelican Products, Inc.「懐中電灯（充電式）」（2011年1月～2019年8月に輸入） - 交換／回収",
+   "token": "Products"
+  },
+  {
+   "cpsc_date": "2019-11-14",
+   "cpsc_recall_number": "20019",
+   "cpsc_title": "Quest Products Recalls ALOCANE Emergency Burn Pads Due to Failure to Meet Child Resistant Closure Requirement; Risk of Poisoning",
+   "jp_id": "00000025628",
+   "jp_listed": "2019-12-20",
+   "jp_title": "Pelican Products, Inc.「懐中電灯（充電式）」（2011年1月～2019年8月に輸入） - 交換／回収",
+   "token": "Products"
+  },
+  {
+   "cpsc_date": "2019-10-29",
+   "cpsc_recall_number": "20014",
+   "cpsc_title": "Hit Promotional Products Recalls Ceramic Mugs Due to Burn and Laceration Hazards",
+   "jp_id": "00000025628",
+   "jp_listed": "2019-12-20",
+   "jp_title": "Pelican Products, Inc.「懐中電灯（充電式）」（2011年1月～2019年8月に輸入） - 交換／回収",
+   "token": "Products"
+  },
+  {
+   "cpsc_date": "2019-08-22",
+   "cpsc_recall_number": "19772",
+   "cpsc_title": "Piping Rock Health Products Recalls Wintergreen Essential Oil Due to Failure to Meet Child Resistant Closure Requirements; Risk of Poisoning (Recall Alert)",
+   "jp_id": "00000025628",
+   "jp_listed": "2019-12-20",
+   "jp_title": "Pelican Products, Inc.「懐中電灯（充電式）」（2011年1月～2019年8月に輸入） - 交換／回収",
+   "token": "Products"
+  },
+  {
+   "cpsc_date": "2020-04-02",
+   "cpsc_recall_number": "20104",
+   "cpsc_title": "VP Harrier and Giant Pinner Bicycle Pedals Recalled Due to Fall and Injury Hazards; Made by VP Components",
+   "jp_id": "00000025685",
+   "jp_listed": "2020-01-06",
+   "jp_title": "キャラバン「CAMP SAFETY【GIANT_ジャイアント】」 - 注意喚起",
+   "token": "GIANT"
+  },
+  {
+   "cpsc_date": "2020-03-19",
+   "cpsc_recall_number": "20098",
+   "cpsc_title": "Children's Tool Kits Recalled by Grizzly Industrial Due to Violation of Federal Lead Content Ban and Toy Safety Requirements",
+   "jp_id": "00000025685",
+   "jp_listed": "2020-01-06",
+   "jp_title": "キャラバン「CAMP SAFETY【GIANT_ジャイアント】」 - 注意喚起",
+   "token": "SAFETY"
+  },
+  {
+   "cpsc_date": "2019-09-19",
+   "cpsc_recall_number": "19780",
+   "cpsc_title": "Exploding Kittens Recalls Safety Goggles Sold with Extreme Edition Dodgeball Game Sets Due to Laceration Hazard; Sold Exclusively on Kickstarter (Recall Alert)",
+   "jp_id": "00000025685",
+   "jp_listed": "2020-01-06",
+   "jp_title": "キャラバン「CAMP SAFETY【GIANT_ジャイアント】」 - 注意喚起",
+   "token": "SAFETY"
+  },
+  {
+   "cpsc_date": "2020-06-17",
+   "cpsc_recall_number": "20139",
+   "cpsc_title": "Republic Wireless Recalls Relay Charging Cables Due to Overheating and Burn Hazards",
+   "jp_id": "00000026401",
+   "jp_listed": "2020-03-13",
+   "jp_title": "ヤマハミュージックジャパン「ギターワイヤレス・システム：Line 6 Relay G10、Relay G10S、Relay G10T：ファームウェア・アップデート/Relay G10T USB Cable：回収」 - 注意喚起",
+   "token": "Relay"
+  },
+  {
+   "cpsc_date": "2020-07-30",
+   "cpsc_recall_number": "20767",
+   "cpsc_title": "Bio Source Naturals Recalls Wintergreen and Birch Sweet Essential Oils Due to Failure to Meet Child Resistant Packaging Requirement; Risk of Poisoning (Recall Alert)",
+   "jp_id": "00000026861",
+   "jp_listed": "2020-07-31",
+   "jp_title": "オカダインターナショナル「パワーサプライ：Source Audio Collider付属」 - 交換",
+   "token": "Source"
+  },
+  {
+   "cpsc_date": "2020-10-21",
+   "cpsc_recall_number": "21010",
+   "cpsc_title": "Jakks Pacific Recalls to Repair Morfboard® Skate & Scoot Scooters Due to Fall Hazard",
+   "jp_id": "00000027003",
+   "jp_listed": "2020-09-07",
+   "jp_title": "アスク「Thermaltake社カスタム水冷製品：Pacific TF2」 - 交換／回収",
+   "token": "Pacific"
+  },
+  {
+   "cpsc_date": "2021-02-12",
+   "cpsc_recall_number": "21078",
+   "cpsc_title": "NZXT Recalls H1 Computer Cases Due to Fire Hazard",
+   "jp_id": "00000027300",
+   "jp_listed": "2020-12-03",
+   "jp_title": "タイムリー「PCケース：NZXT H1 (CA-H16WR-B1-JP/CA-H16WR-W1-JP)」（2020年4月～11月に販売） - 修理",
+   "token": "NZXT"
+  },
+  {
+   "cpsc_date": "2021-02-17",
+   "cpsc_recall_number": "21083",
+   "cpsc_title": "Anker Play Products Recalls 10-in-1 Incredible Inventions Science Kit Due to Violation of the Federal Lead Paint Ban",
+   "jp_id": "00000027521",
+   "jp_listed": "2021-02-16",
+   "jp_title": "アンカー・ジャパン「Anker Roav FM Transmitter F0、ほか3製品（2018年7月から販売）」 - 返金／回収",
+   "token": "Anker"
+  },
+  {
+   "cpsc_date": "2021-02-25",
+   "cpsc_recall_number": "21722",
+   "cpsc_title": "Home Depot Recalls Wood Windsor Dining Chair Sets Due to Fall Hazard (Recall Alert)",
+   "jp_id": "00000027734",
+   "jp_listed": "2021-05-07",
+   "jp_title": "ランドウェル「Compact Chair Booby Foot（全3色）」 - 返金／回収",
+   "token": "Chair"
+  },
+  {
+   "cpsc_date": "2021-08-19",
+   "cpsc_recall_number": "21776",
+   "cpsc_title": "John Deere Recalls Compact Utility Tractors Due to Risk of Injury (Recall Alert)",
+   "jp_id": "00000027734",
+   "jp_listed": "2021-05-07",
+   "jp_title": "ランドウェル「Compact Chair Booby Foot（全3色）」 - 返金／回収",
+   "token": "Compact"
+  },
+  {
+   "cpsc_date": "2021-03-10",
+   "cpsc_recall_number": "21092",
+   "cpsc_title": "Lifetime Products Recalls 6-Foot Seminar Tables Due to Injury Risk",
+   "jp_id": "00000027734",
+   "jp_listed": "2021-05-07",
+   "jp_title": "ランドウェル「Compact Chair Booby Foot（全3色）」 - 返金／回収",
+   "token": "Foot"
+  },
+  {
+   "cpsc_date": "2021-11-04",
+   "cpsc_recall_number": "22706",
+   "cpsc_title": "Backyard Play Systems Recalls Playsets with Wooden Roof Due to Entrapment Hazard (Recall Alert)",
+   "jp_id": "00000028066",
+   "jp_listed": "2021-07-14",
+   "jp_title": "マテル・インターナショナル「乳幼児用スイング：フィッシャープライス 2-in-1 Soothe 'n Play Glider」 - 返金／回収",
+   "token": "Play"
+  },
+  {
+   "cpsc_date": "2021-06-03",
+   "cpsc_recall_number": "21147",
+   "cpsc_title": "Fisher-Price Recalls 4-in-1 Rock 'n Glide Soothers After Four Infant Deaths; 2-in-1 Soothe 'n Play Gliders Also Recalled",
+   "jp_id": "00000028066",
+   "jp_listed": "2021-07-14",
+   "jp_title": "マテル・インターナショナル「乳幼児用スイング：フィッシャープライス 2-in-1 Soothe 'n Play Glider」 - 返金／回収",
+   "token": "Play"
+  },
+  {
+   "cpsc_date": "2021-06-03",
+   "cpsc_recall_number": "21147",
+   "cpsc_title": "Fisher-Price Recalls 4-in-1 Rock 'n Glide Soothers After Four Infant Deaths; 2-in-1 Soothe 'n Play Gliders Also Recalled",
+   "jp_id": "00000028066",
+   "jp_listed": "2021-07-14",
+   "jp_title": "マテル・インターナショナル「乳幼児用スイング：フィッシャープライス 2-in-1 Soothe 'n Play Glider」 - 返金／回収",
+   "token": "Soothe"
+  },
+  {
+   "cpsc_date": "2021-09-22",
+   "cpsc_recall_number": "21199",
+   "cpsc_title": "Huish Outdoors Recalls Oceanic Adult Dry Top Snorkels Due to Drowning Hazard; Sold Exclusively at Costco",
+   "jp_id": "00000028167",
+   "jp_listed": "2021-08-02",
+   "jp_title": "コストコホールセールジャパン「OCEANIC大人用シュノーケルセット」 - 返金／回収",
+   "token": "OCEANIC"
+  },
+  {
+   "cpsc_date": "2021-12-22",
+   "cpsc_recall_number": "22036",
+   "cpsc_title": "Longwood Forest Recalls Angel Line Bunk Beds with Angled Ladders Due to Serious Entrapment and Strangulation Hazards; 2-Year-Old Child's Death Reported",
+   "jp_id": "00000028412",
+   "jp_listed": "2021-09-30",
+   "jp_title": "【倒産】すみとも商店「掃除機用リチウムイオンバッテリー Orange Line」 - 使用中止",
+   "token": "Line"
+  },
+  {
+   "cpsc_date": "2021-11-03",
+   "cpsc_recall_number": "22015",
+   "cpsc_title": "Power Handles Recalled Due to Fire and Burn Hazards; Manufactured by Elektron Music Machines",
+   "jp_id": "00000028642",
+   "jp_listed": "2021-11-17",
+   "jp_title": "Elektron Distribution Group「電源ユニット（音楽機器用）：Elektron Power Handle BP-1」 - 返金／回収",
+   "token": "Elektron"
+  },
+  {
+   "cpsc_date": "2022-02-17",
+   "cpsc_recall_number": "22730",
+   "cpsc_title": "Lovevery Recalls Drinking Cup With Handle in The Inspector Play Kits Due to Choking Hazard (Recall Alert)",
+   "jp_id": "00000028642",
+   "jp_listed": "2021-11-17",
+   "jp_title": "Elektron Distribution Group「電源ユニット（音楽機器用）：Elektron Power Handle BP-1」 - 返金／回収",
+   "token": "Handle"
+  },
+  {
+   "cpsc_date": "2022-02-02",
+   "cpsc_recall_number": "22067",
+   "cpsc_title": "Games Workshop Recalls Koyo Bounca The Squig Plush Toys Due to Choking Hazard",
+   "jp_id": "00000028748",
+   "jp_listed": "2021-12-08",
+   "jp_title": "Games Workshop Ltd.「ぬいぐるみ：Bounca The Squig Limited Edition Plush」 - 返金／回収",
+   "token": "Bounca"
+  },
+  {
+   "cpsc_date": "2022-02-02",
+   "cpsc_recall_number": "22067",
+   "cpsc_title": "Games Workshop Recalls Koyo Bounca The Squig Plush Toys Due to Choking Hazard",
+   "jp_id": "00000028748",
+   "jp_listed": "2021-12-08",
+   "jp_title": "Games Workshop Ltd.「ぬいぐるみ：Bounca The Squig Limited Edition Plush」 - 返金／回収",
+   "token": "Games"
+  },
+  {
+   "cpsc_date": "2022-02-02",
+   "cpsc_recall_number": "22067",
+   "cpsc_title": "Games Workshop Recalls Koyo Bounca The Squig Plush Toys Due to Choking Hazard",
+   "jp_id": "00000028748",
+   "jp_listed": "2021-12-08",
+   "jp_title": "Games Workshop Ltd.「ぬいぐるみ：Bounca The Squig Limited Edition Plush」 - 返金／回収",
+   "token": "Plush"
+  },
+  {
+   "cpsc_date": "2022-02-02",
+   "cpsc_recall_number": "22067",
+   "cpsc_title": "Games Workshop Recalls Koyo Bounca The Squig Plush Toys Due to Choking Hazard",
+   "jp_id": "00000028748",
+   "jp_listed": "2021-12-08",
+   "jp_title": "Games Workshop Ltd.「ぬいぐるみ：Bounca The Squig Limited Edition Plush」 - 返金／回収",
+   "token": "Squig"
+  },
+  {
+   "cpsc_date": "2022-02-02",
+   "cpsc_recall_number": "22067",
+   "cpsc_title": "Games Workshop Recalls Koyo Bounca The Squig Plush Toys Due to Choking Hazard",
+   "jp_id": "00000028748",
+   "jp_listed": "2021-12-08",
+   "jp_title": "Games Workshop Ltd.「ぬいぐるみ：Bounca The Squig Limited Edition Plush」 - 返金／回収",
+   "token": "Workshop"
+  },
+  {
+   "cpsc_date": "2022-02-09",
+   "cpsc_recall_number": "22075",
+   "cpsc_title": "Harbor Freight Tools Recalls Seats Due to Fall Hazard",
+   "jp_id": "00000028751",
+   "jp_listed": "2021-12-08",
+   "jp_title": "トラスコ中山「KLEIN TOOLS 検電器（交流専用）50～1000V」 - 返金／回収",
+   "token": "TOOLS"
+  },
+  {
+   "cpsc_date": "2021-09-16",
+   "cpsc_recall_number": "21782",
+   "cpsc_title": "Harbor Freight Tools Recalls to Repair Propane Portable Heaters Due to Fire Hazard (Recall Alert)",
+   "jp_id": "00000028751",
+   "jp_listed": "2021-12-08",
+   "jp_title": "トラスコ中山「KLEIN TOOLS 検電器（交流専用）50～1000V」 - 返金／回収",
+   "token": "TOOLS"
+  },
+  {
+   "cpsc_date": "2022-03-17",
+   "cpsc_recall_number": "22734",
+   "cpsc_title": "ToolGuards Portable Water Immersion Heaters Recalled Due to Shock, Electrocution and Fire Hazards; Imported by FXswede AB; Sold Exclusively at Amazon.com (Recall Alert)",
+   "jp_id": "00000028911",
+   "jp_listed": "2022-01-26",
+   "jp_title": "旭電機化成「フードプロセッサー（充電式）：asahi スーパーブレンダー MINI PORTABLE」 - 交換／回収",
+   "token": "PORTABLE"
+  },
+  {
+   "cpsc_date": "2021-12-22",
+   "cpsc_recall_number": "22040",
+   "cpsc_title": "Compass Health Brands Recalls Carex Adult Portable Bed Rails After Three Deaths; Entrapment and Asphyxiation Hazards",
+   "jp_id": "00000028911",
+   "jp_listed": "2022-01-26",
+   "jp_title": "旭電機化成「フードプロセッサー（充電式）：asahi スーパーブレンダー MINI PORTABLE」 - 交換／回収",
+   "token": "PORTABLE"
+  },
+  {
+   "cpsc_date": "2021-12-22",
+   "cpsc_recall_number": "22039",
+   "cpsc_title": "Essential Medical Supply Recalls Adult Portable Bed Rails Due to Entrapment and Asphyxia Hazard; One Death Reported",
+   "jp_id": "00000028911",
+   "jp_listed": "2022-01-26",
+   "jp_title": "旭電機化成「フードプロセッサー（充電式）：asahi スーパーブレンダー MINI PORTABLE」 - 交換／回収",
+   "token": "PORTABLE"
+  },
+  {
+   "cpsc_date": "2021-12-22",
+   "cpsc_recall_number": "22037",
+   "cpsc_title": "Royal Sovereign Recalls Portable Air Conditioners Due to Fire and Burn Hazards; One Death Reported",
+   "jp_id": "00000028911",
+   "jp_listed": "2022-01-26",
+   "jp_title": "旭電機化成「フードプロセッサー（充電式）：asahi スーパーブレンダー MINI PORTABLE」 - 交換／回収",
+   "token": "PORTABLE"
+  },
+  {
+   "cpsc_date": "2021-12-06",
+   "cpsc_recall_number": "22025",
+   "cpsc_title": "Drive DeVilbiss Healthcare Recalls Adult Portable Bed Rails After Two Deaths; Entrapment and Asphyxiation Hazards",
+   "jp_id": "00000028911",
+   "jp_listed": "2022-01-26",
+   "jp_title": "旭電機化成「フードプロセッサー（充電式）：asahi スーパーブレンダー MINI PORTABLE」 - 交換／回収",
+   "token": "PORTABLE"
+  },
+  {
+   "cpsc_date": "2022-03-02",
+   "cpsc_recall_number": "22089",
+   "cpsc_title": "Fitbit Recalls Ionic Smartwatches Due to Burn Hazard; One Million Sold in the U.S.",
+   "jp_id": "00000029148",
+   "jp_listed": "2022-04-11",
+   "jp_title": "Fitbit LLC「ウェアラブル端末（リストバンド型、充電式）：Fitbit Ionic Smartwatch」 - 返金",
+   "token": "Fitbit"
+  },
+  {
+   "cpsc_date": "2022-03-02",
+   "cpsc_recall_number": "22089",
+   "cpsc_title": "Fitbit Recalls Ionic Smartwatches Due to Burn Hazard; One Million Sold in the U.S.",
+   "jp_id": "00000029148",
+   "jp_listed": "2022-04-11",
+   "jp_title": "Fitbit LLC「ウェアラブル端末（リストバンド型、充電式）：Fitbit Ionic Smartwatch」 - 返金",
+   "token": "Ionic"
+  },
+  {
+   "cpsc_date": "2022-07-21",
+   "cpsc_recall_number": "22187",
+   "cpsc_title": "Aqualung Recalls i330R SCUBA Diving Computers Due to Injury and Drowning Hazards",
+   "jp_id": "00000029173",
+   "jp_listed": "2022-04-18",
+   "jp_title": "日本アクアラング「ウェアラブル端末（ダイビング用）：AQUALUNG i330R ダイブコンピュータ」 - 修理",
+   "token": "AQUALUNG"
+  },
+  {
+   "cpsc_date": "2022-09-14",
+   "cpsc_recall_number": "22221",
+   "cpsc_title": "CPSC, thyssenkrupp Access Corp. Settle Lawsuit: Firm to Conduct Recall to Inspect Home Elevators Due to Entrapment Hazard Posing Risk of Serious Injury or Death to Children; One Child Death Reported",
+   "jp_id": "00000029362",
+   "jp_listed": "2022-06-06",
+   "jp_title": "ケイツージャパン「無線機：Backcountry Access TRACKER4」 - 交換／回収",
+   "token": "Access"
+  },
+  {
+   "cpsc_date": "2022-06-02",
+   "cpsc_recall_number": "22147",
+   "cpsc_title": "Elevate Outdoor Collective Recalls Backcountry Access Avalanche Transceivers Due to Risk of Loss of Emergency Communications",
+   "jp_id": "00000029362",
+   "jp_listed": "2022-06-06",
+   "jp_title": "ケイツージャパン「無線機：Backcountry Access TRACKER4」 - 交換／回収",
+   "token": "Access"
+  },
+  {
+   "cpsc_date": "2022-06-02",
+   "cpsc_recall_number": "22147",
+   "cpsc_title": "Elevate Outdoor Collective Recalls Backcountry Access Avalanche Transceivers Due to Risk of Loss of Emergency Communications",
+   "jp_id": "00000029362",
+   "jp_listed": "2022-06-06",
+   "jp_title": "ケイツージャパン「無線機：Backcountry Access TRACKER4」 - 交換／回収",
+   "token": "Backcountry"
+  },
+  {
+   "cpsc_date": "2022-11-17",
+   "cpsc_recall_number": "23710",
+   "cpsc_title": "Polaris Industries Recalls MATRYX, AXYS and Pro-Ride Snowmobiles Due to Fire Hazard (Recall Alert)",
+   "jp_id": "00000029794",
+   "jp_listed": "2022-09-06",
+   "jp_title": "Thorley Industries, LLC「乳幼児用スイング：MamaRoo infant swing、RockaRoo infant rocker」 - 部品交換",
+   "token": "Industries"
+  },
+  {
+   "cpsc_date": "2022-10-06",
+   "cpsc_recall_number": "23003",
+   "cpsc_title": "Swift Industries Recalls Rubber Straps for Swift Bicycle Bags Due to Crash and Injury Hazard",
+   "jp_id": "00000029794",
+   "jp_listed": "2022-09-06",
+   "jp_title": "Thorley Industries, LLC「乳幼児用スイング：MamaRoo infant swing、RockaRoo infant rocker」 - 部品交換",
+   "token": "Industries"
+  },
+  {
+   "cpsc_date": "2022-09-29",
+   "cpsc_recall_number": "22232",
+   "cpsc_title": "North States Industries Recalls Toddleroo Rotating Cabinet Latches Due to Choking Hazard",
+   "jp_id": "00000029794",
+   "jp_listed": "2022-09-06",
+   "jp_title": "Thorley Industries, LLC「乳幼児用スイング：MamaRoo infant swing、RockaRoo infant rocker」 - 部品交換",
+   "token": "Industries"
+  },
+  {
+   "cpsc_date": "2022-08-25",
+   "cpsc_recall_number": "22767",
+   "cpsc_title": "Polaris Industries Recalls Patriot Boost Snowmobiles Due to Injury Hazard (Recall Alert)",
+   "jp_id": "00000029794",
+   "jp_listed": "2022-09-06",
+   "jp_title": "Thorley Industries, LLC「乳幼児用スイング：MamaRoo infant swing、RockaRoo infant rocker」 - 部品交換",
+   "token": "Industries"
+  },
+  {
+   "cpsc_date": "2022-08-15",
+   "cpsc_recall_number": "22200",
+   "cpsc_title": "4moms Recalls More than 2 Million MamaRoo and RockaRoo Infant Swings and Rockers Due to Entanglement and Strangulation Hazards; One Death Reported",
+   "jp_id": "00000029794",
+   "jp_listed": "2022-09-06",
+   "jp_title": "Thorley Industries, LLC「乳幼児用スイング：MamaRoo infant swing、RockaRoo infant rocker」 - 部品交換",
+   "token": "MamaRoo"
+  },
+  {
+   "cpsc_date": "2022-08-15",
+   "cpsc_recall_number": "22200",
+   "cpsc_title": "4moms Recalls More than 2 Million MamaRoo and RockaRoo Infant Swings and Rockers Due to Entanglement and Strangulation Hazards; One Death Reported",
+   "jp_id": "00000029794",
+   "jp_listed": "2022-09-06",
+   "jp_title": "Thorley Industries, LLC「乳幼児用スイング：MamaRoo infant swing、RockaRoo infant rocker」 - 部品交換",
+   "token": "RockaRoo"
+  },
+  {
+   "cpsc_date": "2022-09-01",
+   "cpsc_recall_number": "22768",
+   "cpsc_title": "Yuboloo Recalls Infant Bath Seats Due to Drowning Hazard; Sold Exclusively on Amazon.com (Recall Alert)",
+   "jp_id": "00000029794",
+   "jp_listed": "2022-09-06",
+   "jp_title": "Thorley Industries, LLC「乳幼児用スイング：MamaRoo infant swing、RockaRoo infant rocker」 - 部品交換",
+   "token": "infant"
+  },
+  {
+   "cpsc_date": "2022-08-15",
+   "cpsc_recall_number": "22200",
+   "cpsc_title": "4moms Recalls More than 2 Million MamaRoo and RockaRoo Infant Swings and Rockers Due to Entanglement and Strangulation Hazards; One Death Reported",
+   "jp_id": "00000029794",
+   "jp_listed": "2022-09-06",
+   "jp_title": "Thorley Industries, LLC「乳幼児用スイング：MamaRoo infant swing、RockaRoo infant rocker」 - 部品交換",
+   "token": "infant"
+  },
+  {
+   "cpsc_date": "2023-02-09",
+   "cpsc_recall_number": "23118",
+   "cpsc_title": "IKEA Recalls ODGER Swivel Chairs Due to Fall and Injury Hazards",
+   "jp_id": "00000030235",
+   "jp_listed": "2022-12-21",
+   "jp_title": "イケア・ジャパン「ODGER オドゲル 回転チェア チャコール」 - 返金／回収",
+   "token": "ODGER"
+  },
+  {
+   "cpsc_date": "2023-03-09",
+   "cpsc_recall_number": "23147",
+   "cpsc_title": "Fantasia Trading Recalls Anker Power Banks Due to Fire Hazard",
+   "jp_id": "00000030413",
+   "jp_listed": "2023-02-08",
+   "jp_title": "アンカー・ジャパン「リチウム電池内蔵充電器：Anker 535 Power Bank（PowerCore 20000）」 - 返金／回収",
+   "token": "Anker"
+  },
+  {
+   "cpsc_date": "2022-11-03",
+   "cpsc_recall_number": "23031",
+   "cpsc_title": "Anker Play Products Recalls Bolt Foldable Children's Scooters Due to Violation of Federal Lead Paint Ban; Lead Poisoning Hazard",
+   "jp_id": "00000030413",
+   "jp_listed": "2023-02-08",
+   "jp_title": "アンカー・ジャパン「リチウム電池内蔵充電器：Anker 535 Power Bank（PowerCore 20000）」 - 返金／回収",
+   "token": "Anker"
+  },
+  {
+   "cpsc_date": "2023-02-09",
+   "cpsc_recall_number": "23117",
+   "cpsc_title": "Skip Hop Recalls Silver Lining Cloud Activity Gyms Due to Choking Hazard",
+   "jp_id": "00000030471",
+   "jp_listed": "2023-02-20",
+   "jp_title": "ダッドウェイ「玩具：SKIP HOP シルバークラウド・アクティビティジム」 - 返金／回収",
+   "token": "SKIP"
+  },
+  {
+   "cpsc_date": "2023-06-01",
+   "cpsc_recall_number": "23212",
+   "cpsc_title": "Chervon North America Recalls EGO Power+ Cordless Brushless Hedge Trimmers Due to Laceration Hazard",
+   "jp_id": "00000030491",
+   "jp_listed": "2023-02-27",
+   "jp_title": "ゴールドウイン「THE NORTH FACE：NAUTILUS 4×4、NAUTILUS 2×2」 - 部品交換",
+   "token": "NORTH"
+  },
+  {
+   "cpsc_date": "2023-02-23",
+   "cpsc_recall_number": "23131",
+   "cpsc_title": "SCARPA North America Recalls F1 Ski Boots Due to Fall Hazard",
+   "jp_id": "00000030491",
+   "jp_listed": "2023-02-27",
+   "jp_title": "ゴールドウイン「THE NORTH FACE：NAUTILUS 4×4、NAUTILUS 2×2」 - 部品交換",
+   "token": "NORTH"
+  },
+  {
+   "cpsc_date": "2022-12-22",
+   "cpsc_recall_number": "23075",
+   "cpsc_title": "KTM North America Recalls GASGAS Off-Road Motorcycles Due to Crash and Injury Hazards",
+   "jp_id": "00000030491",
+   "jp_listed": "2023-02-27",
+   "jp_title": "ゴールドウイン「THE NORTH FACE：NAUTILUS 4×4、NAUTILUS 2×2」 - 部品交換",
+   "token": "NORTH"
+  },
+  {
+   "cpsc_date": "2023-09-07",
+   "cpsc_recall_number": "23274",
+   "cpsc_title": "Emporia Recalls North America Smart Plugs Due to Electric Shock Hazard",
+   "jp_id": "00000030923",
+   "jp_listed": "2023-06-26",
+   "jp_title": "ゴールドウイン「THE NORTH FACE：寝袋（Eco Trail Bed）」 - 交換／返金",
+   "token": "NORTH"
+  },
+  {
+   "cpsc_date": "2023-06-01",
+   "cpsc_recall_number": "23212",
+   "cpsc_title": "Chervon North America Recalls EGO Power+ Cordless Brushless Hedge Trimmers Due to Laceration Hazard",
+   "jp_id": "00000030923",
+   "jp_listed": "2023-06-26",
+   "jp_title": "ゴールドウイン「THE NORTH FACE：寝袋（Eco Trail Bed）」 - 交換／返金",
+   "token": "NORTH"
+  },
+  {
+   "cpsc_date": "2023-11-22",
+   "cpsc_recall_number": "24031",
+   "cpsc_title": "Lenovo Recalls USB-C Laptop Power Banks Due to Fire Hazard",
+   "jp_id": "00000031244",
+   "jp_listed": "2023-09-12",
+   "jp_title": "レノボ・ジャパン「リチウム電池内蔵充電器：Lenovo Go USB Type-C ノートブックパワーバンク20000mAh（ブラック）」 - 交換",
+   "token": "Lenovo"
+  },
+  {
+   "cpsc_date": "2024-02-01",
+   "cpsc_recall_number": "24100",
+   "cpsc_title": "Children's Nightgowns Recalled Due to Fire and Burn Hazard; Violation of Federal Flammability Regulations; Imported by Shenzhen Weite Information Technology Co., Ltd.; Sold Exclusively by Ekouaer at Amazon.com",
+   "jp_id": "00000031375",
+   "jp_listed": "2023-10-06",
+   "jp_title": "NTT e-Drone Technology「無人航空機（薬剤散布用）：農業用マルチローター」 - 交換",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2024-02-01",
+   "cpsc_recall_number": "24100",
+   "cpsc_title": "Children's Nightgowns Recalled Due to Fire and Burn Hazard; Violation of Federal Flammability Regulations; Imported by Shenzhen Weite Information Technology Co., Ltd.; Sold Exclusively by Ekouaer at Amazon.com",
+   "jp_id": "00000031468",
+   "jp_listed": "2023-10-24",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源（リチウムイオン）：EFDELTA」 - 交換",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2023-12-28",
+   "cpsc_recall_number": "24069",
+   "cpsc_title": "BlendJet Recalls 4.8 Million BlendJet 2 Portable Blenders Due to Fire and Laceration Hazards",
+   "jp_id": "00000031852",
+   "jp_listed": "2024-01-24",
+   "jp_title": "BLENDJET Inc.「フッドミキサー（フードプロセッサー）：BlendJet 2 Portable Blenders」 - 交換",
+   "token": "BLENDJET"
+  },
+  {
+   "cpsc_date": "2023-12-28",
+   "cpsc_recall_number": "24069",
+   "cpsc_title": "BlendJet Recalls 4.8 Million BlendJet 2 Portable Blenders Due to Fire and Laceration Hazards",
+   "jp_id": "00000031852",
+   "jp_listed": "2024-01-24",
+   "jp_title": "BLENDJET Inc.「フッドミキサー（フードプロセッサー）：BlendJet 2 Portable Blenders」 - 交換",
+   "token": "BlendJet"
+  },
+  {
+   "cpsc_date": "2023-12-28",
+   "cpsc_recall_number": "24069",
+   "cpsc_title": "BlendJet Recalls 4.8 Million BlendJet 2 Portable Blenders Due to Fire and Laceration Hazards",
+   "jp_id": "00000031852",
+   "jp_listed": "2024-01-24",
+   "jp_title": "BLENDJET Inc.「フッドミキサー（フードプロセッサー）：BlendJet 2 Portable Blenders」 - 交換",
+   "token": "Blenders"
+  },
+  {
+   "cpsc_date": "2024-04-04",
+   "cpsc_recall_number": "24179",
+   "cpsc_title": "Essential Medical Supply Reannounces Recall of Adult Portable Bed Rails Due to Entrapment and Asphyxia Hazards; Two Additional Deaths Reported After 2021 Recall",
+   "jp_id": "00000031852",
+   "jp_listed": "2024-01-24",
+   "jp_title": "BLENDJET Inc.「フッドミキサー（フードプロセッサー）：BlendJet 2 Portable Blenders」 - 交換",
+   "token": "Portable"
+  },
+  {
+   "cpsc_date": "2024-02-29",
+   "cpsc_recall_number": "24137",
+   "cpsc_title": "The Home Appliances Recalls Camplux Brand Portable Tankless Water Heaters Due to Fire Hazard",
+   "jp_id": "00000031852",
+   "jp_listed": "2024-01-24",
+   "jp_title": "BLENDJET Inc.「フッドミキサー（フードプロセッサー）：BlendJet 2 Portable Blenders」 - 交換",
+   "token": "Portable"
+  },
+  {
+   "cpsc_date": "2024-02-15",
+   "cpsc_recall_number": "24119",
+   "cpsc_title": "BRS and BULin Liquid Fuel Bottles Recalled Due to Risk of Poisoning, Burn, and Flash Fire; Violation of the Children's Gasoline Burn Prevention Safety Act and the Portable Fuel Container Safety Act; Sold Exclusively on Amazon.com by WAOLi",
+   "jp_id": "00000031852",
+   "jp_listed": "2024-01-24",
+   "jp_title": "BLENDJET Inc.「フッドミキサー（フードプロセッサー）：BlendJet 2 Portable Blenders」 - 交換",
+   "token": "Portable"
+  },
+  {
+   "cpsc_date": "2023-12-28",
+   "cpsc_recall_number": "24069",
+   "cpsc_title": "BlendJet Recalls 4.8 Million BlendJet 2 Portable Blenders Due to Fire and Laceration Hazards",
+   "jp_id": "00000031852",
+   "jp_listed": "2024-01-24",
+   "jp_title": "BLENDJET Inc.「フッドミキサー（フードプロセッサー）：BlendJet 2 Portable Blenders」 - 交換",
+   "token": "Portable"
+  },
+  {
+   "cpsc_date": "2023-12-05",
+   "cpsc_recall_number": "24726",
+   "cpsc_title": "Foiresoft Zebra Roller Blinds Recalled Due to Strangulation and Entanglement Hazards; Sold Exclusively on Amazon.com by Softfunch (Recall Alert)",
+   "jp_id": "00000031936",
+   "jp_listed": "2024-02-15",
+   "jp_title": "Zebra Japan「玩具：ソード（ライト&サウンド）」 - 返金／回収",
+   "token": "Zebra"
+  },
+  {
+   "cpsc_date": "2024-02-08",
+   "cpsc_recall_number": "24112",
+   "cpsc_title": "GPU Angled Adapters Recalled Due to Fire and Burn Hazards; Manufactured by CableMod",
+   "jp_id": "00000031972",
+   "jp_listed": "2024-02-26",
+   "jp_title": "CableMod Ltd.、オリオスペック「アングルアダプター(グラフィックスカード用)」 - 返金",
+   "token": "CableMod"
+  },
+  {
+   "cpsc_date": "2024-03-07",
+   "cpsc_recall_number": "24146",
+   "cpsc_title": "Anker EverFrost Lithium-Ion Battery Powered Coolers Recalled Due to Battery Fire Hazard; Manufactured by Anker Innovations",
+   "jp_id": "00000032193",
+   "jp_listed": "2024-04-04",
+   "jp_title": "アンカー・ジャパン「スピーカー：Anker SoundCore ブラック」 - 交換／回収",
+   "token": "Anker"
+  },
+  {
+   "cpsc_date": "2024-03-07",
+   "cpsc_recall_number": "24146",
+   "cpsc_title": "Anker EverFrost Lithium-Ion Battery Powered Coolers Recalled Due to Battery Fire Hazard; Manufactured by Anker Innovations",
+   "jp_id": "00000032194",
+   "jp_listed": "2024-04-04",
+   "jp_title": "アンカー・ジャパン「スピーカーフォン：Anker PowerConf S3（グレー、ネイビー）」 - 交換／回収",
+   "token": "Anker"
+  },
+  {
+   "cpsc_date": "2024-04-11",
+   "cpsc_recall_number": "24191",
+   "cpsc_title": "Fischer Sports Recalls Junior Ski Boots Due to Fall Hazard",
+   "jp_id": "00000032252",
+   "jp_listed": "2024-04-18",
+   "jp_title": "ゴールドウイン「FISCHER ジュニア用ブーツ」 - 修理",
+   "token": "FISCHER"
+  },
+  {
+   "cpsc_date": "2024-06-13",
+   "cpsc_recall_number": "24266",
+   "cpsc_title": "Retrospec Recalls Beaumont Plus ST Bikes with Disc Brakes Due to Crash and Injury Hazards",
+   "jp_id": "00000032284",
+   "jp_listed": "2024-04-26",
+   "jp_title": "サミーネットワークス「DISC UPシンディ スタンド式ワイヤレス充電器」 - 返金／回収",
+   "token": "DISC"
+  },
+  {
+   "cpsc_date": "2024-08-15",
+   "cpsc_recall_number": "24344",
+   "cpsc_title": "IKEA Recalls VARMFRONT Power Banks Due to Fire Hazard",
+   "jp_id": "00000032593",
+   "jp_listed": "2024-07-17",
+   "jp_title": "イケア・ジャパン「VARMFRONT ヴァルムフロントモバイルバッテリー（ダークブルー、ブルー）」 - 返金／回収",
+   "token": "VARMFRONT"
+  },
+  {
+   "cpsc_date": "2024-06-27",
+   "cpsc_recall_number": "24287",
+   "cpsc_title": "Baseus Magnetic Wireless Charging Power Banks Recalled Due to Fire Hazard; Imported by Shenzhen Baseus Technology",
+   "jp_id": "00000032609",
+   "jp_listed": "2024-07-19",
+   "jp_title": "Shenzhen Baseus Technology「リチウム電池内蔵充電器」 - 返金／回収",
+   "token": "Baseus"
+  },
+  {
+   "cpsc_date": "2024-10-10",
+   "cpsc_recall_number": "25008",
+   "cpsc_title": "Gimars Playpens Recalled Due to Entrapment and Suffocation Hazards; Violation of Federal Regulations for Play Yards; Imported by Shenzhen Jingdu Technology and Sold Exclusively on Amazon.com",
+   "jp_id": "00000032609",
+   "jp_listed": "2024-07-19",
+   "jp_title": "Shenzhen Baseus Technology「リチウム電池内蔵充電器」 - 返金／回収",
+   "token": "Shenzhen"
+  },
+  {
+   "cpsc_date": "2024-08-01",
+   "cpsc_recall_number": "24325",
+   "cpsc_title": "Papablic Infant Swings Recalled Due to Suffocation Hazard; Violations of Federal Regulations for Infant Sleep Products; Imported by Shenzhen Two Pony",
+   "jp_id": "00000032609",
+   "jp_listed": "2024-07-19",
+   "jp_title": "Shenzhen Baseus Technology「リチウム電池内蔵充電器」 - 返金／回収",
+   "token": "Shenzhen"
+  },
+  {
+   "cpsc_date": "2024-06-27",
+   "cpsc_recall_number": "24287",
+   "cpsc_title": "Baseus Magnetic Wireless Charging Power Banks Recalled Due to Fire Hazard; Imported by Shenzhen Baseus Technology",
+   "jp_id": "00000032609",
+   "jp_listed": "2024-07-19",
+   "jp_title": "Shenzhen Baseus Technology「リチウム電池内蔵充電器」 - 返金／回収",
+   "token": "Shenzhen"
+  },
+  {
+   "cpsc_date": "2024-10-31",
+   "cpsc_recall_number": "25029",
+   "cpsc_title": "Sanven Technology Recalls Vevor Baby Gates Due to Entrapment Hazard; Violation of Federal Regulations for Gates and Enclosures",
+   "jp_id": "00000032609",
+   "jp_listed": "2024-07-19",
+   "jp_title": "Shenzhen Baseus Technology「リチウム電池内蔵充電器」 - 返金／回収",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2024-10-10",
+   "cpsc_recall_number": "25008",
+   "cpsc_title": "Gimars Playpens Recalled Due to Entrapment and Suffocation Hazards; Violation of Federal Regulations for Play Yards; Imported by Shenzhen Jingdu Technology and Sold Exclusively on Amazon.com",
+   "jp_id": "00000032609",
+   "jp_listed": "2024-07-19",
+   "jp_title": "Shenzhen Baseus Technology「リチウム電池内蔵充電器」 - 返金／回収",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2024-06-27",
+   "cpsc_recall_number": "24287",
+   "cpsc_title": "Baseus Magnetic Wireless Charging Power Banks Recalled Due to Fire Hazard; Imported by Shenzhen Baseus Technology",
+   "jp_id": "00000032609",
+   "jp_listed": "2024-07-19",
+   "jp_title": "Shenzhen Baseus Technology「リチウム電池内蔵充電器」 - 返金／回収",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2024-08-22",
+   "cpsc_recall_number": "24347",
+   "cpsc_title": "Head Rush Technologies Recalls TRUBLUE Speed Auto Belay Devices Due to Fall Hazard",
+   "jp_id": "00000032674",
+   "jp_listed": "2024-08-01",
+   "jp_title": "サラヤ「ディスペンサー：WASH BON AUTO SOAP DISPENSER（SILVER、WHITE、BLUE GREEN）」 - 交換／回収",
+   "token": "AUTO"
+  },
+  {
+   "cpsc_date": "2024-06-20",
+   "cpsc_recall_number": "24277",
+   "cpsc_title": "Head Rush Technologies Recalls TRUBLUE iQ Auto Belay Devices Due to Fall Hazard",
+   "jp_id": "00000032674",
+   "jp_listed": "2024-08-01",
+   "jp_title": "サラヤ「ディスペンサー：WASH BON AUTO SOAP DISPENSER（SILVER、WHITE、BLUE GREEN）」 - 交換／回収",
+   "token": "AUTO"
+  },
+  {
+   "cpsc_date": "2024-12-05",
+   "cpsc_recall_number": "25056",
+   "cpsc_title": "Anker Soundcore Lithium-Ion Battery Powered Bluetooth Speakers Recalled Due to Fire Hazard; Sold Exclusively on Amazon.com by Anker Innovations",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Anker"
+  },
+  {
+   "cpsc_date": "2024-10-17",
+   "cpsc_recall_number": "25011",
+   "cpsc_title": "Anker Power Banks Recalled Due to Fire and Burn Hazards; Manufactured by Anker Innovations",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Anker"
+  },
+  {
+   "cpsc_date": "2025-01-08",
+   "cpsc_recall_number": "25087",
+   "cpsc_title": "SIG SAUER Recalls ROMEO5 Red Dot Firearm Sights Due to Ingestion Hazard; Violations of Reese's Law Federal Safety Regulations for Consumer Products with Button Cell Batteries and Child Resistant Button Cell Battery Packaging",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-12-12",
+   "cpsc_recall_number": "25066",
+   "cpsc_title": "HTRC C240 Battery Chargers Recalled Due to Fire and Burn Hazards; Risk of Serious Injury and Death; Manufactured by Shenzhen Haitan Technology Co.",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-12-12",
+   "cpsc_recall_number": "25065",
+   "cpsc_title": "Yoto Reannounces Recall of Yoto Mini Speakers for Children Due to Burn and Fire Hazards; New Full Battery Replacement Kit Now Available",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-12-05",
+   "cpsc_recall_number": "25056",
+   "cpsc_title": "Anker Soundcore Lithium-Ion Battery Powered Bluetooth Speakers Recalled Due to Fire Hazard; Sold Exclusively on Amazon.com by Anker Innovations",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-12-05",
+   "cpsc_recall_number": "25061",
+   "cpsc_title": "Belkin Recalls Portable Wireless Battery Chargers for Smart Watches Due to Fire Hazard ",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-11-07",
+   "cpsc_recall_number": "25035",
+   "cpsc_title": "Quad Lock MAG Battery Pack Recalled Due to Fire Hazard; Imported by Quad Lock",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-11-07",
+   "cpsc_recall_number": "25038",
+   "cpsc_title": "Tala North America Recalls Battery Powered Portable Lamps Due to Fire Hazard",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-10-31",
+   "cpsc_recall_number": "25026",
+   "cpsc_title": "Humane Recalls Charge Case Accessory for Ai Pin Due to Lithium Battery Fire Hazard",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-09-12",
+   "cpsc_recall_number": "24363",
+   "cpsc_title": "Intellio Toys Recalls Bright Builder Fort Kits Due to Battery Ingestion Hazard; Violation of Federal Regulations for Battery-Operated Toys",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-08-15",
+   "cpsc_recall_number": "24345",
+   "cpsc_title": "Stanley Black & Decker Recalls DeWALT Battery Walk-Behind Mowers Due to Laceration Hazard",
+   "jp_id": "00000032881",
+   "jp_listed": "2024-09-20",
+   "jp_title": "アンカージャパン「リチウム電池内蔵充電器：Anker 334 MagGo Battery、Anker Power Bank」 - 交換／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-12-05",
+   "cpsc_recall_number": "25061",
+   "cpsc_title": "Belkin Recalls Portable Wireless Battery Chargers for Smart Watches Due to Fire Hazard ",
+   "jp_id": "00000033012",
+   "jp_listed": "2024-10-23",
+   "jp_title": "ベルキン「リチウム電池内蔵充電器：Belkin BoostCharge Pro Fast Wireless Charger for Apple Watch + Power Bank 10K」 - 返金",
+   "token": "Belkin"
+  },
+  {
+   "cpsc_date": "2024-12-12",
+   "cpsc_recall_number": "25067",
+   "cpsc_title": "Mr. Christmas Recalls Wireless Decorative Tree Light Controllers Due to Fire Hazard",
+   "jp_id": "00000033012",
+   "jp_listed": "2024-10-23",
+   "jp_title": "ベルキン「リチウム電池内蔵充電器：Belkin BoostCharge Pro Fast Wireless Charger for Apple Watch + Power Bank 10K」 - 返金",
+   "token": "Wireless"
+  },
+  {
+   "cpsc_date": "2024-12-05",
+   "cpsc_recall_number": "25061",
+   "cpsc_title": "Belkin Recalls Portable Wireless Battery Chargers for Smart Watches Due to Fire Hazard ",
+   "jp_id": "00000033012",
+   "jp_listed": "2024-10-23",
+   "jp_title": "ベルキン「リチウム電池内蔵充電器：Belkin BoostCharge Pro Fast Wireless Charger for Apple Watch + Power Bank 10K」 - 返金",
+   "token": "Wireless"
+  },
+  {
+   "cpsc_date": "2024-06-27",
+   "cpsc_recall_number": "24287",
+   "cpsc_title": "Baseus Magnetic Wireless Charging Power Banks Recalled Due to Fire Hazard; Imported by Shenzhen Baseus Technology",
+   "jp_id": "00000033012",
+   "jp_listed": "2024-10-23",
+   "jp_title": "ベルキン「リチウム電池内蔵充電器：Belkin BoostCharge Pro Fast Wireless Charger for Apple Watch + Power Bank 10K」 - 返金",
+   "token": "Wireless"
+  },
+  {
+   "cpsc_date": "2025-03-20",
+   "cpsc_recall_number": "25186",
+   "cpsc_title": "Kimpex Recalls Snowmobile Ski and Adaptor Kits Due to Crash Hazard and Risk of Serious Injury",
+   "jp_id": "00000033159",
+   "jp_listed": "2024-11-25",
+   "jp_title": "ドウシシャ「ACアダプター（スピーカー用）：アンプ内蔵スピーカー、RAPHAIE AC ADAPTOR（付属ACアダプター）」 - 交換／回収",
+   "token": "ADAPTOR"
+  },
+  {
+   "cpsc_date": "2025-02-20",
+   "cpsc_recall_number": "25142",
+   "cpsc_title": "Fjorden iPhone Camera Grips Recalled Due to Battery Ingestion Hazard; Violation of Reese's Law Federal Safety Regulations for Consumer Products with Coin Batteries; Sold Exclusively on shop.fjorden.co by Fjorden Electra AS",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2025-02-20",
+   "cpsc_recall_number": "25143",
+   "cpsc_title": "Holosun Technologies Recalls Two Firearm Dot Sights Due to Battery Ingestion Hazard; Violations of Reese's Law Federal Safety Regulations for Consumer Products with Coin Batteries and Child Resistant Coin Battery Packaging",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2025-02-06",
+   "cpsc_recall_number": "25120",
+   "cpsc_title": "Pella Recalls Sliding Patio Doors and Windows Due to Battery Ingestion Hazard; Violation of Reese's Law Federal Safety Regulations for Consumer Products with Button Cell Batteries",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2025-01-30",
+   "cpsc_recall_number": "25111",
+   "cpsc_title": "Greater Goods Recalls Digital Kitchen Scales Due to Ingestion Hazard; Violations of Reese's Law Federal Safety Regulations for Consumer Products with Coin Batteries and Child Resistant Coin Battery Packaging",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2025-01-08",
+   "cpsc_recall_number": "25087",
+   "cpsc_title": "SIG SAUER Recalls ROMEO5 Red Dot Firearm Sights Due to Ingestion Hazard; Violations of Reese's Law Federal Safety Regulations for Consumer Products with Button Cell Batteries and Child Resistant Button Cell Battery Packaging",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-12-12",
+   "cpsc_recall_number": "25066",
+   "cpsc_title": "HTRC C240 Battery Chargers Recalled Due to Fire and Burn Hazards; Risk of Serious Injury and Death; Manufactured by Shenzhen Haitan Technology Co.",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-12-12",
+   "cpsc_recall_number": "25065",
+   "cpsc_title": "Yoto Reannounces Recall of Yoto Mini Speakers for Children Due to Burn and Fire Hazards; New Full Battery Replacement Kit Now Available",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-12-05",
+   "cpsc_recall_number": "25056",
+   "cpsc_title": "Anker Soundcore Lithium-Ion Battery Powered Bluetooth Speakers Recalled Due to Fire Hazard; Sold Exclusively on Amazon.com by Anker Innovations",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-12-05",
+   "cpsc_recall_number": "25061",
+   "cpsc_title": "Belkin Recalls Portable Wireless Battery Chargers for Smart Watches Due to Fire Hazard ",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-11-07",
+   "cpsc_recall_number": "25035",
+   "cpsc_title": "Quad Lock MAG Battery Pack Recalled Due to Fire Hazard; Imported by Quad Lock",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-11-07",
+   "cpsc_recall_number": "25038",
+   "cpsc_title": "Tala North America Recalls Battery Powered Portable Lamps Due to Fire Hazard",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-10-31",
+   "cpsc_recall_number": "25026",
+   "cpsc_title": "Humane Recalls Charge Case Accessory for Ai Pin Due to Lithium Battery Fire Hazard",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2024-09-12",
+   "cpsc_recall_number": "24363",
+   "cpsc_title": "Intellio Toys Recalls Bright Builder Fort Kits Due to Battery Ingestion Hazard; Violation of Federal Regulations for Battery-Operated Toys",
+   "jp_id": "00000033300",
+   "jp_listed": "2024-12-24",
+   "jp_title": "テイーエム「パオック ポータブル蓄電池 Battery CUBE」 - 返金／回収",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2025-05-01",
+   "cpsc_recall_number": "25248",
+   "cpsc_title": "Baseus Portable Chargers Recalled Due to Fire Hazard; Sold on Amazon.com by Shenzhen Baseus Technology",
+   "jp_id": "00000033326",
+   "jp_listed": "2025-01-07",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EFDELTA」 - 交換／回収",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2024-12-12",
+   "cpsc_recall_number": "25066",
+   "cpsc_title": "HTRC C240 Battery Chargers Recalled Due to Fire and Burn Hazards; Risk of Serious Injury and Death; Manufactured by Shenzhen Haitan Technology Co.",
+   "jp_id": "00000033326",
+   "jp_listed": "2025-01-07",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EFDELTA」 - 交換／回収",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2024-10-31",
+   "cpsc_recall_number": "25029",
+   "cpsc_title": "Sanven Technology Recalls Vevor Baby Gates Due to Entrapment Hazard; Violation of Federal Regulations for Gates and Enclosures",
+   "jp_id": "00000033326",
+   "jp_listed": "2025-01-07",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EFDELTA」 - 交換／回収",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2024-10-10",
+   "cpsc_recall_number": "25008",
+   "cpsc_title": "Gimars Playpens Recalled Due to Entrapment and Suffocation Hazards; Violation of Federal Regulations for Play Yards; Imported by Shenzhen Jingdu Technology and Sold Exclusively on Amazon.com",
+   "jp_id": "00000033326",
+   "jp_listed": "2025-01-07",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EFDELTA」 - 交換／回収",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2025-05-08",
+   "cpsc_recall_number": "25251",
+   "cpsc_title": "Sanven Technology Recalls Vevor Cable Railing Kits Due to Entrapment Hazard",
+   "jp_id": "00000033395",
+   "jp_listed": "2025-01-29",
+   "jp_title": "CIO「モバイルバッテリー：SMARTCOBY Ex01 SLIM Qi2 & CABLE」 - 返金／回収",
+   "token": "CABLE"
+  },
+  {
+   "cpsc_date": "2024-12-26",
+   "cpsc_recall_number": "25078",
+   "cpsc_title": "Precor Recalls Resolute™ Cable Multi-Station Exercise Equipment Due to Impact Injury Hazard",
+   "jp_id": "00000033395",
+   "jp_listed": "2025-01-29",
+   "jp_title": "CIO「モバイルバッテリー：SMARTCOBY Ex01 SLIM Qi2 & CABLE」 - 返金／回収",
+   "token": "CABLE"
+  },
+  {
+   "cpsc_date": "2024-10-17",
+   "cpsc_recall_number": "25012",
+   "cpsc_title": "Oliva Cigars Recalls Cigar Slim Lighters Due to Missing Child Safety Feature, Posing Burn and Fire Hazards; Violations of Federal Regulations for Cigarette Lighters",
+   "jp_id": "00000033395",
+   "jp_listed": "2025-01-29",
+   "jp_title": "CIO「モバイルバッテリー：SMARTCOBY Ex01 SLIM Qi2 & CABLE」 - 返金／回収",
+   "token": "SLIM"
+  },
+  {
+   "cpsc_date": "2024-12-12",
+   "cpsc_recall_number": "25063",
+   "cpsc_title": "Stanley Recalls 2.6 Million Switchback and Trigger Action Travel Mugs Due to Burn Hazard",
+   "jp_id": "00000033528",
+   "jp_listed": "2025-03-03",
+   "jp_title": "Stanley 1913「水筒（ステンレス製）：サーマルトラベルマグ（Switchback Travel Mug、Trigger-Action Travel Mug）」 - 部品交換",
+   "token": "Stanley"
+  },
+  {
+   "cpsc_date": "2024-12-12",
+   "cpsc_recall_number": "25063",
+   "cpsc_title": "Stanley Recalls 2.6 Million Switchback and Trigger Action Travel Mugs Due to Burn Hazard",
+   "jp_id": "00000033528",
+   "jp_listed": "2025-03-03",
+   "jp_title": "Stanley 1913「水筒（ステンレス製）：サーマルトラベルマグ（Switchback Travel Mug、Trigger-Action Travel Mug）」 - 部品交換",
+   "token": "Switchback"
+  },
+  {
+   "cpsc_date": "2025-04-03",
+   "cpsc_recall_number": "25209",
+   "cpsc_title": "AliExpress Recalls Foldable Travel Hair Dryers Due to Electrocution and Shock Hazards; Sold on AliExpress.com",
+   "jp_id": "00000033528",
+   "jp_listed": "2025-03-03",
+   "jp_title": "Stanley 1913「水筒（ステンレス製）：サーマルトラベルマグ（Switchback Travel Mug、Trigger-Action Travel Mug）」 - 部品交換",
+   "token": "Travel"
+  },
+  {
+   "cpsc_date": "2025-04-03",
+   "cpsc_recall_number": "25210",
+   "cpsc_title": "AliExpress Recalls Mini Travel Hair Dryers Due to Electrocution and Shock Hazards; Sold on AliExpress.com",
+   "jp_id": "00000033528",
+   "jp_listed": "2025-03-03",
+   "jp_title": "Stanley 1913「水筒（ステンレス製）：サーマルトラベルマグ（Switchback Travel Mug、Trigger-Action Travel Mug）」 - 部品交換",
+   "token": "Travel"
+  },
+  {
+   "cpsc_date": "2024-12-12",
+   "cpsc_recall_number": "25063",
+   "cpsc_title": "Stanley Recalls 2.6 Million Switchback and Trigger Action Travel Mugs Due to Burn Hazard",
+   "jp_id": "00000033528",
+   "jp_listed": "2025-03-03",
+   "jp_title": "Stanley 1913「水筒（ステンレス製）：サーマルトラベルマグ（Switchback Travel Mug、Trigger-Action Travel Mug）」 - 部品交換",
+   "token": "Travel"
+  },
+  {
+   "cpsc_date": "2024-11-07",
+   "cpsc_recall_number": "25030",
+   "cpsc_title": "Dreamgro Recalls Lullaby Travel Soothers Due to Choking Hazard",
+   "jp_id": "00000033528",
+   "jp_listed": "2025-03-03",
+   "jp_title": "Stanley 1913「水筒（ステンレス製）：サーマルトラベルマグ（Switchback Travel Mug、Trigger-Action Travel Mug）」 - 部品交換",
+   "token": "Travel"
+  },
+  {
+   "cpsc_date": "2025-07-31",
+   "cpsc_recall_number": "25420",
+   "cpsc_title": "IKEA Recalls Garlic Presses Due to Laceration and Ingestion Hazards",
+   "jp_id": "00000033916",
+   "jp_listed": "2025-06-11",
+   "jp_title": "イケア・ジャパン「IKEA 365+ VÄRDEFULL/ヴェールデフル ガーリックプレス ブラック」 - 返金／回収",
+   "token": "IKEA"
+  },
+  {
+   "cpsc_date": "2025-06-12",
+   "cpsc_recall_number": "25338",
+   "cpsc_title": "More than One Million Anker Power Banks Recalled Due to Fire and Burn Hazards; Manufactured by Anker Innovations",
+   "jp_id": "00000034018",
+   "jp_listed": "2025-07-07",
+   "jp_title": "アンカー・ジャパン「リチウム電池内蔵充電器：Anker Power Bank、Anker MagGo Power Bank」 - 交換／回収",
+   "token": "Anker"
+  },
+  {
+   "cpsc_date": "2025-06-05",
+   "cpsc_recall_number": "25311",
+   "cpsc_title": "Johnson Health Tech Trading Recalls BowFlex Adjustable Dumbbells Due to Impact Hazard, Including 3.7 Million Sold by Nautilus Inc.",
+   "jp_id": "00000034028",
+   "jp_listed": "2025-07-08",
+   "jp_title": "Bigblue Tech「リチウム電池内蔵充電器：X tormモバイルバッテリー」 - 返金／回収",
+   "token": "Tech"
+  },
+  {
+   "cpsc_date": "2025-04-10",
+   "cpsc_recall_number": "25222",
+   "cpsc_title": "Costway Recalls Babyjoy Convertible High Chair Activity Centers Due to Entrapment and Serious Hazards; Violation of Federal Regulations for High Chairs and Stationary Activity Centers",
+   "jp_id": "00000034089",
+   "jp_listed": "2025-07-17",
+   "jp_title": "アーバンリサーチ「ラウンジチェア：BOTHY LOUNGE CHAIR」 - 返金／回収",
+   "token": "CHAIR"
+  },
+  {
+   "cpsc_date": "2025-10-02",
+   "cpsc_recall_number": "26001",
+   "cpsc_title": "In Motion Design Recalls Evermore Surprise Eggs Due to Risk of Serious Injury; Violates Federal Lead Content Ban",
+   "jp_id": "00000034462",
+   "jp_listed": "2025-10-21",
+   "jp_title": "アンカー・ジャパン「リチウム電池内蔵充電器、スピーカー：Anker PowerCore 10000、Soundcore 3、Anker PowerConf S500、Soundcore Motion X600」 - 交換／回収",
+   "token": "Motion"
+  },
+  {
+   "cpsc_date": "2025-11-06",
+   "cpsc_recall_number": "26072",
+   "cpsc_title": "STIHL Recalls BR 800 Backpack Blowers Due to Laceration Hazard",
+   "jp_id": "00000034493",
+   "jp_listed": "2025-10-29",
+   "jp_title": "スチール「STIHL 背負式ブロワー」 - 点検修理",
+   "token": "STIHL"
+  },
+  {
+   "cpsc_date": "2025-10-09",
+   "cpsc_recall_number": "26010",
+   "cpsc_title": "EcoFlow Technology Recalls Delta Max 2000 Power Stations Due to Risk of Serious Burn Injury and Fire Hazard",
+   "jp_id": "00000034892",
+   "jp_listed": "2026-02-05",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EcoFlow RIVER Pro、EcoFlow RIVER Pro 専用エクストラバッテリー」 - その他",
+   "token": "EcoFlow"
+  },
+  {
+   "cpsc_date": "2026-04-09",
+   "cpsc_recall_number": "26401",
+   "cpsc_title": "Shenzhen Shijingjie Network Technology Male-to-Male Extension Cords Recalled Due to Risk of Serious Injury and Death from Electrocution and Carbon Monoxide Poisoning Hazards; Sold on Walmart",
+   "jp_id": "00000034892",
+   "jp_listed": "2026-02-05",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EcoFlow RIVER Pro、EcoFlow RIVER Pro 専用エクストラバッテリー」 - その他",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2026-04-02",
+   "cpsc_recall_number": "26379",
+   "cpsc_title": "HTRC and Haisito T400 Battery Chargers Recalled Due to Risk of Serious Injury and Death from Fire Hazard; Manufactured by Huizhou Haitan Technology",
+   "jp_id": "00000034892",
+   "jp_listed": "2026-02-05",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EcoFlow RIVER Pro、EcoFlow RIVER Pro 専用エクストラバッテリー」 - その他",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2026-02-26",
+   "cpsc_recall_number": "26264",
+   "cpsc_title": "Sanven Technology Recalls Vevor Baby Gates Due to Risk of Serious Injury from Entrapment Hazard; Violates Mandatory Standard for Gates and Enclosures",
+   "jp_id": "00000034892",
+   "jp_listed": "2026-02-05",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EcoFlow RIVER Pro、EcoFlow RIVER Pro 専用エクストラバッテリー」 - その他",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2025-12-18",
+   "cpsc_recall_number": "26156",
+   "cpsc_title": "17 Stories Furniture 18-Drawer Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violates Mandatory Standard for Clothing Storage Units; Imported by Shenzhen Jinhongzhen Technology Co",
+   "jp_id": "00000034892",
+   "jp_listed": "2026-02-05",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EcoFlow RIVER Pro、EcoFlow RIVER Pro 専用エクストラバッテリー」 - その他",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2025-12-11",
+   "cpsc_recall_number": "26147",
+   "cpsc_title": "Sanven Technology Recalls Vevor Ice Crushers Due to Fire Hazard",
+   "jp_id": "00000034892",
+   "jp_listed": "2026-02-05",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EcoFlow RIVER Pro、EcoFlow RIVER Pro 専用エクストラバッテリー」 - その他",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2025-12-11",
+   "cpsc_recall_number": "26142",
+   "cpsc_title": "Sanven Technology Recalls VEVOR Steamers Due to Risk of Serious Injury from Burn Hazard",
+   "jp_id": "00000034892",
+   "jp_listed": "2026-02-05",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EcoFlow RIVER Pro、EcoFlow RIVER Pro 専用エクストラバッテリー」 - その他",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2025-11-06",
+   "cpsc_recall_number": "26074",
+   "cpsc_title": "Sanven Technology Recalls Vevor Baby Swings Due to Risk of Serious Injury from Suffocation Hazard; Violates Mandatory Standard for Infant Sleep Products and Inclined Sleepers Ban",
+   "jp_id": "00000034892",
+   "jp_listed": "2026-02-05",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EcoFlow RIVER Pro、EcoFlow RIVER Pro 専用エクストラバッテリー」 - その他",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2025-10-09",
+   "cpsc_recall_number": "26010",
+   "cpsc_title": "EcoFlow Technology Recalls Delta Max 2000 Power Stations Due to Risk of Serious Burn Injury and Fire Hazard",
+   "jp_id": "00000034892",
+   "jp_listed": "2026-02-05",
+   "jp_title": "EcoFlow Technology Japan「ポータブル電源：EcoFlow RIVER Pro、EcoFlow RIVER Pro 専用エクストラバッテリー」 - その他",
+   "token": "Technology"
+  },
+  {
+   "cpsc_date": "2026-04-23",
+   "cpsc_recall_number": "26437",
+   "cpsc_title": "HappyGira Recalls Sweetie Baby and Style Life Eleven Baby Loungers Due to Risk of Serious Injury or Death from Suffocation and Fall Hazards; Violates Mandatory Standard for Infant Sleep Products",
+   "jp_id": "00000035281",
+   "jp_listed": "2026-05-19",
+   "jp_title": "ウォルト・ディズニー・ジャパン株式会社「ミッキー&ミニー ポット ステンレス life with Cafe」 - 返金／回収",
+   "token": "life"
+  },
+  {
+   "cpsc_date": "2026-04-30",
+   "cpsc_recall_number": "26450",
+   "cpsc_title": "Residential Elevators Recalls Elevator StrikeLock Hoistway Door Locking Device Due to Risk of Serious Injury or Death from Fall and Injury Hazards",
+   "jp_id": "00000035385",
+   "jp_listed": "2026-06-08",
+   "jp_title": "Alphaespace「電気オーブン：Oster Extra-Large French Door Air Fryer Countertop Oven」 - 修理",
+   "token": "Door"
+  },
+  {
+   "cpsc_date": "2026-05-14",
+   "cpsc_recall_number": "26489",
+   "cpsc_title": "ZWILLING J. A. Henckels Aktiengesellschaft Recalls Electric Water Kettles Due to Risk of Serious Injury Due to Burn Hazard",
+   "jp_id": "00000035487",
+   "jp_listed": "2026-07-01",
+   "jp_title": "ツヴィリングJ.A.ヘンケルスジャパン「ZWILLING ENFINIGY 電気ケトル、電気ケトルプロ」 - 回収",
+   "token": "ZWILLING"
+  },
+  {
+   "cpsc_date": "2026-08-06",
+   "cpsc_recall_number": "26677",
+   "cpsc_title": "Head Watersports Recalls Apeks Second Stage Scuba Regulators Recalled Due to Risk of Serious Injury or Death from Drowning Hazard",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "APEKS"
+  },
+  {
+   "cpsc_date": "2026-09-24",
+   "cpsc_recall_number": "26789",
+   "cpsc_title": "5Color Recalls Children’s Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-09-17",
+   "cpsc_recall_number": "26785",
+   "cpsc_title": "Tongyang Cycling Recalls Basecamp Bicycle Helmets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-09-10",
+   "cpsc_recall_number": "26749",
+   "cpsc_title": "Victgoal Recalls Bicycle Helmets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-08-06",
+   "cpsc_recall_number": "26677",
+   "cpsc_title": "Head Watersports Recalls Apeks Second Stage Scuba Regulators Recalled Due to Risk of Serious Injury or Death from Drowning Hazard",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-06-04",
+   "cpsc_recall_number": "26528",
+   "cpsc_title": "Bicycle Helmets Recalled Due to Risk of Serious Injury or Death from Head Injury; Violates Mandatory Standard for Bicycle Helmets; Sold on Amazon by Gudook Outdoor Sports",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-05-07",
+   "cpsc_recall_number": "26467",
+   "cpsc_title": "Favoto Bicycle Helmets Recalled Due to Risk of Serious Head Injury; Violate Mandatory Standard for Bicycle Helmets; Sold on Amazon by Favoto",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-05-07",
+   "cpsc_recall_number": "26470",
+   "cpsc_title": "Multi-Purpose Helmets Recalled Due to Risk of Serious Injury or Death from Head Injury; Violates Mandatory Standard for Bicycle Helmets; Sold on Temu by Foubeaka and Geniuss",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-04-09",
+   "cpsc_recall_number": "26395",
+   "cpsc_title": "Head USA Recalls Ski Boots Due to Risk of Serious Injury from Fall Hazard",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-03-19",
+   "cpsc_recall_number": "26335",
+   "cpsc_title": "Aisstxoer Adult Bicycle Helmets Recalled Due to Risk of Serious Injury or Death from Head Injury; Violates Mandatory Standard for Bicycle Helmets; Sold on Amazon by YXTDZ Store",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-03-12",
+   "cpsc_recall_number": "26320",
+   "cpsc_title": "ProRider Recalls Bicycle Helmets Due to Risk of Serious Injury or Death from Head Injury; Violates Mandatory Standard for Bicycle Helmets",
+   "jp_id": "00000035499",
+   "jp_listed": "2026-07-03",
+   "jp_title": "HEAD Japan「APEKS XL4 OCEA レギュレーター MINTAPEKS XL4+ レギュレーター」 - 交換／回収",
+   "token": "HEAD"
+  },
+  {
+   "cpsc_date": "2026-07-30",
+   "cpsc_recall_number": "26647",
+   "cpsc_title": "BenQ America Recalls GV31 Portable Projectors Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+   "jp_id": "00000035609",
+   "jp_listed": "2026-07-27",
+   "jp_title": "ベンキュージャパン「プロジェクター（充電式）：BenQ GV31 / BenQ GV31-JP」 - 交換／回収",
+   "token": "BenQ"
+  },
+  {
+   "cpsc_date": "2026-07-09",
+   "cpsc_recall_number": "26610",
+   "cpsc_title": "Flaunt Recalls Magsafe Battery Chargers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+   "jp_id": "00000035643",
+   "jp_listed": "2026-08-05",
+   "jp_title": "ネクセルインターナショナル「MagSafe Charger Pro ワイヤレス充電器（MagSafe対応急速充電器）」 - 交換／回収",
+   "token": "MagSafe"
+  },
+  {
+   "cpsc_date": "2026-07-09",
+   "cpsc_recall_number": "26611",
+   "cpsc_title": "Greenworks Tools Recalls 24V and 48V Kobalt Yard Power Tools with USB-C Batteries Due to Risk of Serious Injury from Fire Hazard",
+   "jp_id": "00000035784",
+   "jp_listed": "2026-09-03",
+   "jp_title": "加賀ソルネット「j5create JUP2445 45W 2ポート USB-C PD 充電器」 - 交換／返金",
+   "token": "USB-C"
+  },
+  {
+   "cpsc_date": "2026-10-29",
+   "cpsc_recall_number": "27056",
+   "cpsc_title": "HAIARA Power Banks Recalled Due to Risk of Serious Injury or Death from Fire and Burn Hazards; Sold on Amazon.com by Mitrytech",
+   "jp_id": "00000035913",
+   "jp_listed": "2026-10-05",
+   "jp_title": "平南商事「HAIARA モバイルバッテリー」 - 返金／回収",
+   "token": "HAIARA"
+  },
+  {
+   "cpsc_date": "2026-07-16",
+   "cpsc_recall_number": "26618",
+   "cpsc_title": "Panasonic Recalls Electric Toaster Ovens Due to Shock and Fire Hazards",
+   "jp_id": "00000035977",
+   "jp_listed": "2026-10-16",
+   "jp_title": "パナソニック「ドラム式電気洗濯乾燥機（ブランド名：Panasonic）」 - 部品交換",
+   "token": "Panasonic"
+  },
+  {
+   "cpsc_date": "2026-11-19",
+   "cpsc_recall_number": "27090",
+   "cpsc_title": "Hultafors Group North America Recalls Lighted Portfolios, Angle Locators, Calipers and Calculators Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-11-19",
+   "cpsc_recall_number": "27097",
+   "cpsc_title": "Ororo Recalls Rechargeable Lithium-Ion Battery Packs Due to Risk of Serious Injury from Fire and Burn Hazards",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-11-12",
+   "cpsc_recall_number": "27085",
+   "cpsc_title": "Kakgold Recalls 4WD Remote-Controlled Car Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-11-05",
+   "cpsc_recall_number": "27065",
+   "cpsc_title": "Bose Recalls Lithium-Ion Battery Packs for S1 Pro and S1 Pro+ Bluetooth Speaker Systems Due to Risk of Injury from Fire and Overheating Hazards",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-10-22",
+   "cpsc_recall_number": "27042",
+   "cpsc_title": "BAMAMON Recalls LED Projecting Finger Light Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-10-22",
+   "cpsc_recall_number": "27038",
+   "cpsc_title": "FoShanShiNanHaiQuNuoAiTongZhuangShangHang Recalls CIYTI Light-Up Princess Costumes Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-10-08",
+   "cpsc_recall_number": "27015",
+   "cpsc_title": "Giant Bicycle Recalls LED-Light Keys Included with SureLock Bike Lock Sets Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Button Cell Batteries",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-09-24",
+   "cpsc_recall_number": "26799",
+   "cpsc_title": "ABC Trading Recalls Light-Up Children’s Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-09-24",
+   "cpsc_recall_number": "26791",
+   "cpsc_title": "The Blue Cactus Company Reclining Chair Battery Packs Recalled Due to Fire and Burn Hazards; Sold on Amazon",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-09-10",
+   "cpsc_recall_number": "26761",
+   "cpsc_title": "Cade California Electronic Recalls Finger Light Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-09-10",
+   "cpsc_recall_number": "26766",
+   "cpsc_title": "ZMC Group Expands Recall of Light-Up Children’s Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-08-20",
+   "cpsc_recall_number": "26713",
+   "cpsc_title": "JINHEZO Mini Waterproof LED Tea Lights Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries; Imported by Mystic ZO",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-08-13",
+   "cpsc_recall_number": "26697",
+   "cpsc_title": "Shengsen Prank Sound Makers Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries; Imported by Shengsen Toys",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-08-06",
+   "cpsc_recall_number": "26670",
+   "cpsc_title": "A2batt Recalls EEMB Lithium Coin Battery Chargers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-08-06",
+   "cpsc_recall_number": "26673",
+   "cpsc_title": "KC Imports and Exports Recalls Mini Laser Pointer Keychains Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-08-06",
+   "cpsc_recall_number": "26662",
+   "cpsc_title": "OKK Trading Recalls Easter LED Headbands Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-08-06",
+   "cpsc_recall_number": "26672",
+   "cpsc_title": "Syera Projecting Finger Light Toys Recalled Due to Risk of Serious Injury from Battery Ingestion; Violate Mandatory Standard for Toys; Sold on TEMU by Senyu",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  },
+  {
+   "cpsc_date": "2026-07-30",
+   "cpsc_recall_number": "26650",
+   "cpsc_title": "Golden Link Recalls Fantastic Four Cups and Captain America Popcorn Helmet Containers with LED Lights Due to Risk of Serious Injury or Death from Battery Ingestion Hazard; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+   "jp_id": "00000036157",
+   "jp_listed": "2026-11-19",
+   "jp_title": "ボーズ「バッテリー（リチウムイオン、スピーカー用）：S1 Pro System Battery Pack、ほか1商品」 - 交換",
+   "token": "Battery"
+  }
+ ],
+ "requests": {
+  "bodies_reused_from_same_day_cache": 1,
+  "made_this_run": 42,
+  "source_bodies": 43
+ },
+ "run_date": "2026-12-03"
+}

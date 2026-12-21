@@ -1,0 +1,60 @@
+{
+ "fetched": {
+  "sec_accessing_edgar_data.html": {
+   "bytes": 80091,
+   "sha256": "58ca06ff91be0a9b9398237477aa20dca566b4d7b9c409f97cbf055691373a56",
+   "url": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data"
+  },
+  "sec_privacy_information.html": {
+   "bytes": 92706,
+   "sha256": "addc6411037b2296e1361845ed0bccfe6ca2ce65204fceda38cb26f340d9a1d2",
+   "url": "https://www.sec.gov/about/privacy-information"
+  }
+ },
+ "os_accessing_edgar_data_status_after_redirect": 200,
+ "pages": {
+  "sec_accessing_edgar_data.html": {
+   "bytes": 80091,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Anyone can access and download this information for free or query it through a variety of EDGAR public searches .",
+    "Fair access Current max request rate: 10 requests/second.",
+    "SEC reserves the right to limit request rates to preserve fair access for all users.",
+    "Please declare your user agent in request headers: Sample Declared Bot Request Headers: User-Agent: Sample Company Name AdminContact@<sample company domain>.com Accept-Encoding: gzip, deflate Host: www.sec.gov We do not offer technical support for developing or debugging scripted processes.",
+    "Paper copies of filing documents prior to 1994 may be available by filing a Freedom of Information Act request."
+   ],
+   "quotes": {
+    "Anyone can access and download this information for free or query it through a variety of EDGAR public searches": true,
+    "Current max request rate: 10 requests/second.": true,
+    "Download only what you need and please moderate requests to minimize server load.": true,
+    "Please declare your user agent in request headers": true
+   },
+   "url": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data"
+  },
+  "sec_privacy_information.html": {
+   "bytes": 92706,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Current guidelines limit users to a total of no more than 10 requests per second, regardless of the number of machines used to submit requests.",
+    "If a user or application submits more than 10 requests per second, further requests from the IP address(es) may be limited for a brief period.",
+    "Comments made in response to a Request for Comments are public information and are posted on the site in the rulemaking section.",
+    "Website Dissemination Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.",
+    "Please do not use the SEC seal or any of the other logos or artwork from this site.",
+    "In addition, please be advised that “SEC,” the EDGAR logo, and the names EDGAR, EDGARLink, and EDGARLink Online are the SEC's registered trademarks."
+   ],
+   "quotes": {
+    "Current guidelines limit users to a total of no more than 10 requests per second, regardless of the number of machines used to submit requests.": true,
+    "In addition, please be advised that “SEC,” the EDGAR logo, and the names EDGAR, EDGARLink, and EDGARLink Online are the SEC's registered trademarks.": true,
+    "Information presented on sec.gov is considered public information and may be copied or further distributed by users of the web site without the SEC’s permission.": true,
+    "Please consider appropriate citation to the SEC as the source.": true,
+    "Please do not use the SEC seal or any of the other logos or artwork from this site.": true
+   },
+   "url": "https://www.sec.gov/about/privacy-information"
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 2,
+  "made_this_run": 1,
+  "source_bodies": 2
+ }
+}

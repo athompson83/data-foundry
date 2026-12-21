@@ -1,0 +1,178 @@
+{
+ "cpsc_rows": 10105,
+ "cpsc_to_hc_current_host": {
+  "after_fix": {
+   "cpsc_recalls_linked": 360,
+   "hc_citations": 384,
+   "resolved_consumer_product": 357,
+   "resolved_in_index": 361,
+   "resolved_other_organisation": {
+    "TC": 4
+   },
+   "tc_urls_read_as_hc_notice": 0
+  },
+  "before_fix": {
+   "cpsc_recalls_linked": 355,
+   "hc_citations": 379,
+   "resolved_consumer_product": 352,
+   "resolved_in_index": 356,
+   "resolved_other_organisation": {
+    "TC": 4
+   },
+   "tc_urls_read_as_hc_notice": 2
+  }
+ },
+ "fetched": {
+  "cpsc_full.json": {
+   "bytes": 27904222,
+   "sha256": "f4fe478f368a195f6457413750485471373f1aec43a10975b1b94ff28e4af5d3",
+   "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json"
+  },
+  "hc_index.json": {
+   "bytes": 15926889,
+   "sha256": "ecf8ac918ce69d60a31261eb5a25c1ff64f02025a56d3a6aedc27ab76f950663",
+   "url": "https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json?scout=20261203"
+  },
+  "jp_cat_1.html": {
+   "bytes": 29313,
+   "sha256": "ac065d0394d9b45ffa8b0212d5771d40bf8ffa7091dd2fce6020f1b7999f0cda",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=1"
+  },
+  "jp_cat_10.html": {
+   "bytes": 12623,
+   "sha256": "928dcd2973cc229cc9dd87a9973d0efc3b039e5d8fee3a5fd67330700ffa1875",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=10"
+  },
+  "jp_cat_2.html": {
+   "bytes": 29020,
+   "sha256": "8a9ba1f0a6605acb6e21e645c984b87ed26cb014166c11c4811fbc52a183a9f3",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=2"
+  },
+  "jp_cat_3.html": {
+   "bytes": 29247,
+   "sha256": "7dafe76e4aebb27d66595cff612c37d641123ace9b93959b4a711d77587bad76",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=3"
+  },
+  "jp_cat_4.html": {
+   "bytes": 28869,
+   "sha256": "1b346092887788dd9e1ca813e6ef0165b8a4b8052fcc2dbbfb71e2fbed701994",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=4"
+  },
+  "jp_cat_5.html": {
+   "bytes": 25550,
+   "sha256": "30db90e551858a395e84648dd0c1a792e3a61f41331266a3e0ef2c63791a047b",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=5"
+  },
+  "jp_cat_6.html": {
+   "bytes": 29165,
+   "sha256": "365b8298798585af042e92a7ea06322b705b22ca8d228eb4b132a048d7048a1e",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=6"
+  },
+  "jp_cat_7.html": {
+   "bytes": 25944,
+   "sha256": "d12557e196c43462ec4564f3269626dfc15eea7b4ab4306dec1b4d79afe008a8",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=7"
+  },
+  "jp_cat_8.html": {
+   "bytes": 27889,
+   "sha256": "82f34c2556728d2d1a69f9f4fc33cd5fe2dca69578fd8e55570ff1d662e5199a",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=8"
+  },
+  "jp_cat_9.html": {
+   "bytes": 29085,
+   "sha256": "14e8300e9ba0b2e2c60817f5b7a1c50cc91b84ebfa642a176f758e2fdd45b147",
+   "url": "https://www.recall.caa.go.jp/result/index.php?screenkbn=01&category=9"
+  },
+  "jp_detail_36234.html": {
+   "bytes": 19886,
+   "sha256": "60169f3cbb8c1303596cd0df62426b666c009bd838db3a64f436449c7e5a665f",
+   "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036234&screenkbn=06"
+  },
+  "jp_home.html": {
+   "bytes": 26264,
+   "sha256": "ed596289c8125f5ab3f2c13da3c6e081a1547c5c8b454a5bb3cfa1645d76495e",
+   "url": "https://www.recall.caa.go.jp/"
+  }
+ },
+ "hc_rows": 34464,
+ "jp_caa_recall_site": {
+  "detail_labels_present": [
+   "商品名",
+   "連絡先",
+   "対応方法",
+   "対応開始日",
+   "対象の特定情報",
+   "参照情報",
+   "備考",
+   "管理番号"
+  ],
+  "footer_all_rights_reserved": true,
+  "listing_count_by_category_1_to_10": {
+   "1": 402,
+   "2": 951,
+   "3": 741,
+   "4": 721,
+   "5": 28,
+   "6": 642,
+   "7": 329,
+   "8": 4627,
+   "9": 186,
+   "10": 1
+  },
+  "max_id": 36236,
+  "newest_ids_on_home_page": [
+   36232,
+   36233,
+   36234,
+   36235,
+   36236
+  ]
+ },
+ "jp_terms": {
+  "http_status": 403,
+  "url": "https://www.caa.go.jp/policy/"
+ },
+ "links_gained": [
+  {
+   "cpsc_recall_date": "2024-03-21",
+   "cpsc_recall_number": "24167",
+   "hc_last_updated": "2024-03-21",
+   "hc_nid": "75264",
+   "hc_organisation": "Consumer product safety"
+  },
+  {
+   "cpsc_recall_date": "2023-08-31",
+   "cpsc_recall_number": "23271",
+   "hc_last_updated": "2023-08-31",
+   "hc_nid": "74227",
+   "hc_organisation": "Consumer product safety"
+  },
+  {
+   "cpsc_recall_date": "2023-08-31",
+   "cpsc_recall_number": "23272",
+   "hc_last_updated": "2023-08-31",
+   "hc_nid": "74228",
+   "hc_organisation": "Consumer product safety"
+  },
+  {
+   "cpsc_recall_date": "2022-11-10",
+   "cpsc_recall_number": "23040",
+   "hc_last_updated": "2022-11-10",
+   "hc_nid": "62590",
+   "hc_organisation": "Consumer product safety"
+  },
+  {
+   "cpsc_recall_date": "2022-06-30",
+   "cpsc_recall_number": "22176",
+   "hc_last_updated": "2022-06-30",
+   "hc_nid": "64299",
+   "hc_organisation": "Consumer product safety"
+  }
+ ],
+ "requests": {
+  "bodies_reused_from_same_day_cache": 2,
+  "made_this_run": 13,
+  "source_bodies": 14
+ },
+ "run_date": "2026-12-03"
+}

@@ -1,0 +1,2168 @@
+{
+ "method": "Hand check of fda-device-510k-pma-clearances (device-clearance-structuring@1). (1) random: 30 records drawn by the runner --sample=30 with mulberry32 seed 20261213, 20 from the 176,747 510(k)/De Novo records and 10 from the 57,548 PMA records in partition order; each structured field was compared with the archived record (personal-data fields removed) and the archived classification row, and each PMA approval-order statement was read for its change categories. (2) approval_order_extra: 20 more non-empty approval-order statements (mulberry32 seed 20261214) read for their categories. (3) summary_pdfs: all 30 summary PDFs of the 2026-12-03 round archive, structured from their pdftotext -layout text and read against it.",
+ "precision": {
+  "k510_record_fields": {
+   "correct": 20,
+   "checked": 20,
+   "method": "The 20 random 510(k)/De Novo records of handcheck.json (mulberry32 seed 20261213, two thirds of --sample=30): review type, decision code and qualifier, dates and review days, product-code resolution to device class, regulation, specialty and panel, committees, flags, summary type and PDF URL compared field by field with the archived record and the archived classification row."
+  },
+  "pma_record_fields": {
+   "correct": 10,
+   "checked": 10,
+   "method": "The 10 random PMA records of handcheck.json (same seed, one third of --sample=30): record id, supplement sequence, type and reason, decision family, review days and device class compared with the archived record."
+  },
+  "ao_category_tags": {
+   "correct": 34,
+   "checked": 38,
+   "method": "Every change-category tag of 30 approval-order statements read by the scout: the 10 PMA records of the random sample (15 tags, all correct) and 20 more statements drawn with mulberry32 seed 20261214 (23 tags, 19 correct: 3 design and 1 distribution tags are extra). 5 of the 30 statements get no category although they describe a change; handcheck.json."
+  },
+  "summary_letter_header": {
+   "correct": 30,
+   "checked": 30,
+   "method": "Product codes, regulation number and class of the decision-letter header of all 30 summary PDFs of the 2026-12-03 round archive, read against the PDF text."
+  },
+  "summary_indications_for_use": {
+   "correct": 27,
+   "checked": 29,
+   "method": "The 29 summary PDFs that carry an Indications for Use statement (K242390 holds only the decision letter and correctly yields none): 27 complete, 2 partial (K151681 reads only the first page of a two-page form; K223415 stops before a drug table). Read against the PDF text."
+  },
+  "summary_predicate_numbers": {
+   "correct": 77,
+   "checked": 78,
+   "method": "All 78 predicate K-numbers read from the 30 summary PDFs, checked against each summary's predicate section: 77 correct (K242394 also took K190866, a separately cleared console software mentioned in prose). No printed predicate number was missed; K152273 names pre-amendment predicates without numbers."
+  },
+  "summary_reference_numbers": {
+   "correct": 18,
+   "checked": 19,
+   "method": "All 19 reference-device numbers read from the 30 summary PDFs: 18 correct (K260852 K213693 is cited under \"Reference standard\")."
+  },
+  "summary_primary_predicate": {
+   "correct": 5,
+   "checked": 5,
+   "method": "All 5 primary predicates read (K162127, K162800, K171909, K180056, K203150), checked against the summary text."
+  }
+ },
+ "random": [
+  {
+   "partition": "510k",
+   "index": 3660,
+   "record": "K132669",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2014-01-13",
+   "date_received": "2013-08-27",
+   "product_code": "GDW",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 139,
+    "device_class": "2",
+    "regulation": "878.4750",
+    "medical_specialty": "SU",
+    "review_panel": "SU",
+    "summary_type": "summary",
+    "summary_pdf_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/K132669.pdf"
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 9677,
+   "record": "K223913",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2023-09-20",
+   "date_received": "2022-12-29",
+   "product_code": "NRY",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 265,
+    "device_class": "2",
+    "regulation": "870.1250",
+    "medical_specialty": "CV",
+    "review_panel": "NE",
+    "summary_type": "summary",
+    "summary_pdf_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223913.pdf"
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 15666,
+   "record": "K010938",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2001-06-26",
+   "date_received": "2001-03-29",
+   "product_code": "LLZ",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 89,
+    "device_class": "2",
+    "regulation": "892.2050",
+    "medical_specialty": "RA",
+    "review_panel": "RA",
+    "summary_type": "summary",
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 20175,
+   "record": "K092892",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2010-08-03",
+   "date_received": "2009-09-21",
+   "product_code": "DWL",
+   "statement_or_summary": "Statement",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 316,
+    "device_class": "2",
+    "regulation": "880.5780",
+    "medical_specialty": "HO",
+    "review_panel": "HO",
+    "summary_type": "statement",
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 27182,
+   "record": "K012740",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2001-09-14",
+   "date_received": "2001-08-14",
+   "product_code": "EBF",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 31,
+    "device_class": "2",
+    "regulation": "872.3690",
+    "medical_specialty": "DE",
+    "review_panel": "DE",
+    "summary_type": "summary",
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 29989,
+   "record": "K944769",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1994-12-08",
+   "date_received": "1994-09-27",
+   "product_code": "JDL",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 72,
+    "device_class": "3",
+    "regulation": "888.3320",
+    "medical_specialty": "OR",
+    "review_panel": "OR",
+    "summary_type": "summary",
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 34589,
+   "record": "K862083",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1986-07-02",
+   "date_received": "1986-06-02",
+   "product_code": "JHJ",
+   "statement_or_summary": "",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 30,
+    "device_class": "2",
+    "regulation": "862.1155",
+    "medical_specialty": "CH",
+    "review_panel": "CH",
+    "summary_type": null,
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 48023,
+   "record": "K020132",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2002-02-26",
+   "date_received": "2002-01-15",
+   "product_code": "DXZ",
+   "statement_or_summary": "Statement",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 42,
+    "device_class": "2",
+    "regulation": "870.3470",
+    "medical_specialty": "CV",
+    "review_panel": "CV",
+    "summary_type": "statement",
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 55930,
+   "record": "K983590",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1998-12-21",
+   "date_received": "1998-10-13",
+   "product_code": "MQF",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 69,
+    "device_class": "2",
+    "regulation": "884.6110",
+    "medical_specialty": "OB",
+    "review_panel": "OB",
+    "summary_type": "summary",
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 90202,
+   "record": "K183038",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2018-11-26",
+   "date_received": "2018-11-01",
+   "product_code": "LLZ",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 25,
+    "device_class": "2",
+    "regulation": "892.2050",
+    "medical_specialty": "RA",
+    "review_panel": "RA",
+    "summary_type": "summary",
+    "summary_pdf_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf18/K183038.pdf"
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 98759,
+   "record": "K873304",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1987-09-11",
+   "date_received": "1987-08-18",
+   "product_code": "LJX",
+   "statement_or_summary": "",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 24,
+    "device_class": "1",
+    "regulation": "864.7675",
+    "medical_specialty": "HE",
+    "review_panel": "HE",
+    "summary_type": null,
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 104887,
+   "record": "K961593",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1996-11-07",
+   "date_received": "1996-04-24",
+   "product_code": "LRB",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 197,
+    "device_class": "1",
+    "regulation": "874.3300",
+    "medical_specialty": "EN",
+    "review_panel": "EN",
+    "summary_type": "summary",
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 114925,
+   "record": "K024010",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2003-06-11",
+   "date_received": "2002-12-04",
+   "product_code": "EZL",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 189,
+    "device_class": "2",
+    "regulation": "876.5130",
+    "medical_specialty": "GU",
+    "review_panel": "GU",
+    "summary_type": "summary",
+    "summary_pdf_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf2/K024010.pdf"
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 117274,
+   "record": "K933329",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1993-10-22",
+   "date_received": "1993-07-08",
+   "product_code": "JMO",
+   "statement_or_summary": "Statement",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 106,
+    "device_class": "1",
+    "regulation": "862.1415",
+    "medical_specialty": "CH",
+    "review_panel": "CH",
+    "summary_type": "statement",
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 118145,
+   "record": "K171215",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2017-09-27",
+   "date_received": "2017-04-25",
+   "product_code": "LGZ",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 155,
+    "device_class": "2",
+    "regulation": "880.5725",
+    "medical_specialty": "HO",
+    "review_panel": "HO",
+    "summary_type": "summary",
+    "summary_pdf_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K171215.pdf"
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 124153,
+   "record": "K870403",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1987-05-01",
+   "date_received": "1987-02-02",
+   "product_code": "FOZ",
+   "statement_or_summary": "",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 88,
+    "device_class": "2",
+    "regulation": "880.5200",
+    "medical_specialty": "HO",
+    "review_panel": "HO",
+    "summary_type": null,
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 131211,
+   "record": "K842586",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1984-09-26",
+   "date_received": "1984-07-03",
+   "product_code": "LGR",
+   "statement_or_summary": "",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 85,
+    "device_class": "2",
+    "regulation": "862.3350",
+    "medical_specialty": "TX",
+    "review_panel": "TX",
+    "summary_type": null,
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 145901,
+   "record": "K881697",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1988-09-14",
+   "date_received": "1988-04-19",
+   "product_code": "IZH",
+   "statement_or_summary": "",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 148,
+    "device_class": "2",
+    "regulation": "892.1710",
+    "medical_specialty": "RA",
+    "review_panel": "RA",
+    "summary_type": null,
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 169685,
+   "record": "K001596",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "2000-07-06",
+   "date_received": "2000-05-23",
+   "product_code": "LLZ",
+   "statement_or_summary": "Summary",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 44,
+    "device_class": "2",
+    "regulation": "892.2050",
+    "medical_specialty": "RA",
+    "review_panel": "RA",
+    "summary_type": "summary",
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "510k",
+   "index": 173534,
+   "record": "K830634",
+   "clearance_type": "Traditional",
+   "decision_code": "SESE",
+   "decision_date": "1983-06-30",
+   "date_received": "1983-03-01",
+   "product_code": "JOD",
+   "statement_or_summary": "",
+   "structured": {
+    "review_type": "traditional",
+    "decision": {
+     "code": "SESE",
+     "family": "substantially_equivalent",
+     "qualifier": "Substantially Equivalent"
+    },
+    "review_days": 121,
+    "device_class": "2",
+    "regulation": "870.4270",
+    "medical_specialty": "CV",
+    "review_panel": "CV",
+    "summary_type": null,
+    "summary_pdf_url": null
+   },
+   "checks": {
+    "review_type": true,
+    "submission": true,
+    "decision": true,
+    "dates": true,
+    "review_days": true,
+    "classification": true,
+    "matches_openfda_enrichment": true,
+    "committees": true,
+    "flags": true,
+    "summary_type": true,
+    "summary_pdf_url": true
+   },
+   "verdict": "correct"
+  },
+  {
+   "partition": "pma",
+   "index": 2728,
+   "record": "P860004/S100",
+   "supplement_type": "Special (Immediate Track)",
+   "supplement_reason": "Labeling Change - Indications/instructions/shelf life/tradename",
+   "decision_code": "APPR",
+   "decision_date": "2008-09-03",
+   "date_received": "2008-08-04",
+   "product_code": "LKK",
+   "ao_statement": "APPROVAL FOR LABELING CHANGES FOR INTRATHECAL CATHETER MODELS 8709SC, 8731SC, 8578 AND 8596SC.",
+   "structured": {
+    "supplement_sequence": 100,
+    "supplement_type": "special_immediate",
+    "supplement_reason": "labeling_change",
+    "decision": {
+     "code": "APPR",
+     "family": "approved"
+    },
+    "review_days": 30,
+    "device_class": "3",
+    "ao_categories": [
+     "labeling"
+    ]
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": true
+   },
+   "verdict": "correct",
+   "ao_note": "labeling changes"
+  },
+  {
+   "partition": "pma",
+   "index": 19814,
+   "record": "P830055/S144",
+   "supplement_type": "Normal 180 Day Track No User Fee",
+   "supplement_reason": "Location Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "decision_code": "APPR",
+   "decision_date": "2014-05-28",
+   "date_received": "2014-04-30",
+   "product_code": "NJL",
+   "ao_statement": "APPROVAL FOR THE STERILIZATION SITE BE ADDED AT SYNERGY HEALTH WESTPORT LTD., IN MAYO, IRELAND.",
+   "structured": {
+    "supplement_sequence": 144,
+    "supplement_type": "normal_180_day_no_user_fee",
+    "supplement_reason": "location_change",
+    "decision": {
+     "code": "APPR",
+     "family": "approved"
+    },
+    "review_days": 28,
+    "device_class": "3",
+    "ao_categories": [
+     "manufacturing_site",
+     "sterilization"
+    ]
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": true
+   },
+   "verdict": "correct",
+   "ao_note": "a sterilization site added"
+  },
+  {
+   "partition": "pma",
+   "index": 23080,
+   "record": "P180003/S011",
+   "supplement_type": "30-Day Notice",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "decision_code": "OK30",
+   "decision_date": "2024-11-14",
+   "date_received": "2024-10-18",
+   "product_code": "NIP",
+   "ao_statement": "approval for a material change to the ePCD pouches",
+   "structured": {
+    "supplement_sequence": 11,
+    "supplement_type": "thirty_day_notice",
+    "supplement_reason": "process_change",
+    "decision": {
+     "code": "OK30",
+     "family": "thirty_day_notice"
+    },
+    "review_days": 27,
+    "device_class": "3",
+    "ao_categories": [
+     "design",
+     "packaging"
+    ]
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": true
+   },
+   "verdict": "correct",
+   "ao_note": "a material change to the pouches: design and packaging"
+  },
+  {
+   "partition": "pma",
+   "index": 27802,
+   "record": "P940015/S013",
+   "supplement_type": "135 Review Track For 30-Day Notice",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "decision_code": "APPR",
+   "decision_date": "2009-04-10",
+   "date_received": "2008-09-25",
+   "product_code": "MOZ",
+   "ao_statement": "APPROVAL FOR THE RELOCATION OF MANUFACTURING PROCESSES WITHIN THE SAME FACILITY AND THE ADDITION OF AN ALTERNATE SYRINGE FILLING MACHINE.",
+   "structured": {
+    "supplement_sequence": 13,
+    "supplement_type": "thirty_day_notice_135_day_review",
+    "supplement_reason": "process_change",
+    "decision": {
+     "code": "APPR",
+     "family": "approved"
+    },
+    "review_days": 197,
+    "device_class": "3",
+    "ao_categories": [
+     "manufacturing_site",
+     "manufacturing_process"
+    ]
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": true
+   },
+   "verdict": "correct",
+   "ao_note": "relocation of manufacturing processes and an alternate filling machine"
+  },
+  {
+   "partition": "pma",
+   "index": 30010,
+   "record": "P030049/S011",
+   "supplement_type": "Real-Time Process",
+   "supplement_reason": "Change Design/Components/Specifications/Material",
+   "decision_code": "APPR",
+   "decision_date": "2014-10-28",
+   "date_received": "2014-07-10",
+   "product_code": "LOM",
+   "ao_statement": "APPROVAL FOR THE ADDITION OF TWO WASHES OF THE ANCILLARY PROBE ON THE ADVIA CENTAUR AND ADVIA CENTAUR XP INSTRUMENTS WHEN THE ADVIA CENTAUR HBSAG ASSAY IS RUN IMMEDIATELY FOLLOWING THE ADVIA CENTAUR SYPHILIS ASSAY.",
+   "structured": {
+    "supplement_sequence": 11,
+    "supplement_type": "real_time",
+    "supplement_reason": "design_change",
+    "decision": {
+     "code": "APPR",
+     "family": "approved"
+    },
+    "review_days": 110,
+    "device_class": "2",
+    "ao_categories": []
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": false
+   },
+   "verdict": "correct",
+   "ao_note": "two added probe washes (an assay procedure change) match no category"
+  },
+  {
+   "partition": "pma",
+   "index": 38445,
+   "record": "P050019/S023",
+   "supplement_type": "30-Day Notice",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "decision_code": "OK30",
+   "decision_date": "2015-12-16",
+   "date_received": "2015-11-20",
+   "product_code": "NIM",
+   "ao_statement": "MODIFICATIONS TO THE STENT MOUNT PROCESS.",
+   "structured": {
+    "supplement_sequence": 23,
+    "supplement_type": "thirty_day_notice",
+    "supplement_reason": "process_change",
+    "decision": {
+     "code": "OK30",
+     "family": "thirty_day_notice"
+    },
+    "review_days": 26,
+    "device_class": "3",
+    "ao_categories": [
+     "manufacturing_process"
+    ]
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": true
+   },
+   "verdict": "correct",
+   "ao_note": "stent mount process modification"
+  },
+  {
+   "partition": "pma",
+   "index": 40338,
+   "record": "P110001/S020",
+   "supplement_type": "30-Day Notice",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "decision_code": "OK30",
+   "decision_date": "2023-06-14",
+   "date_received": "2023-05-15",
+   "product_code": "NIN",
+   "ao_statement": "Alternative sourcing of raw materials for one of the adhesives.",
+   "structured": {
+    "supplement_sequence": 20,
+    "supplement_type": "thirty_day_notice",
+    "supplement_reason": "process_change",
+    "decision": {
+     "code": "OK30",
+     "family": "thirty_day_notice"
+    },
+    "review_days": 30,
+    "device_class": "3",
+    "ao_categories": [
+     "design",
+     "supplier"
+    ]
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": true
+   },
+   "verdict": "correct",
+   "ao_note": "alternative sourcing of raw materials: supplier and material"
+  },
+  {
+   "partition": "pma",
+   "index": 41807,
+   "record": "P170011/S012",
+   "supplement_type": "30-Day Notice",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "decision_code": "OK30",
+   "decision_date": "2019-06-28",
+   "date_received": "2019-05-31",
+   "product_code": "PYX",
+   "ao_statement": "Relocation of selected manufacturing processes.",
+   "structured": {
+    "supplement_sequence": 12,
+    "supplement_type": "thirty_day_notice",
+    "supplement_reason": "process_change",
+    "decision": {
+     "code": "OK30",
+     "family": "thirty_day_notice"
+    },
+    "review_days": 28,
+    "device_class": "3",
+    "ao_categories": [
+     "manufacturing_site",
+     "manufacturing_process"
+    ]
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": true
+   },
+   "verdict": "correct",
+   "ao_note": "relocation of manufacturing processes"
+  },
+  {
+   "partition": "pma",
+   "index": 45512,
+   "record": "P020012/S025",
+   "supplement_type": "30-Day Notice",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "decision_code": "OK30",
+   "decision_date": "2018-04-23",
+   "date_received": "2018-03-27",
+   "product_code": "LMH",
+   "ao_statement": "Modification to the shrink wrap process which occurs during final packaging of Bellafill Dermal Filler.",
+   "structured": {
+    "supplement_sequence": 25,
+    "supplement_type": "thirty_day_notice",
+    "supplement_reason": "process_change",
+    "decision": {
+     "code": "OK30",
+     "family": "thirty_day_notice"
+    },
+    "review_days": 27,
+    "device_class": "3",
+    "ao_categories": [
+     "manufacturing_process",
+     "packaging"
+    ]
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": true
+   },
+   "verdict": "correct",
+   "ao_note": "shrink-wrap process in final packaging"
+  },
+  {
+   "partition": "pma",
+   "index": 47766,
+   "record": "P030036/S157",
+   "supplement_type": "30-Day Notice",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "decision_code": "OK30",
+   "decision_date": "2026-03-06",
+   "date_received": "2026-02-17",
+   "product_code": "NVN",
+   "ao_statement": "expanding the existing lead repackaging process to include additional trigger defects",
+   "structured": {
+    "supplement_sequence": 157,
+    "supplement_type": "thirty_day_notice",
+    "supplement_reason": "process_change",
+    "decision": {
+     "code": "OK30",
+     "family": "thirty_day_notice"
+    },
+    "review_days": 17,
+    "device_class": "3",
+    "ao_categories": [
+     "manufacturing_process"
+    ]
+   },
+   "checks": {
+    "record_id": true,
+    "supplement_sequence": true,
+    "supplement_type": true,
+    "supplement_reason": true,
+    "decision": true,
+    "review_days": true,
+    "classification": true,
+    "ao_categories": true
+   },
+   "verdict": "correct",
+   "ao_note": "repackaging process (packaging not tagged; process correct)"
+  }
+ ],
+ "approval_order_extra": [
+  {
+   "index": 26438,
+   "record": "P240006/S020",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "an additional supplier for critical components",
+   "categories": [
+    "design",
+    "supplier"
+   ],
+   "verdict": "partial",
+   "note": "supplier correct; design tagged from \"components\" although only the supplier changes"
+  },
+  {
+   "index": 39429,
+   "record": "P030017/S274",
+   "supplement_reason": "Change Design/Components/Specifications/Material",
+   "ao_statement": "Approval for modifications to the design and materials of the Entrada Needle Insertion Tool including additional length configurations, plastic needle hubs, a custom sheath, and improved loss of resistance performance.",
+   "categories": [
+    "design"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 39259,
+   "record": "P980035/S575",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "Addition of a capacitor inspection step and an updated packaging method used at an external supplier.",
+   "categories": [
+    "supplier",
+    "packaging",
+    "testing"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 48139,
+   "record": "P020001/S005",
+   "supplement_reason": "Change Design/Components/Specifications/Material",
+   "ao_statement": "APPROVAL FOR A CHANGE TO THE PATIENT INTERFACE BOX AND CABLES.",
+   "categories": [],
+   "verdict": "missed",
+   "note": "a change to the interface box and cables (design) matches no category"
+  },
+  {
+   "index": 34085,
+   "record": "P990052",
+   "supplement_reason": "",
+   "ao_statement": "APPROVAL FOR THE VIBRANT SOUNDBRIDGE SYSTEM.  THIS DEVICE IS INDICATED FOR PROVIDING A USEFUL LEVEL OF SOUND PERCEPTION TO INDIVIDUALS VIA MECHANICAL STIMULATINO OF THE OSSICLES.  THE VIBRANT SOUNDBRIDGE IS INTENDED FOR USE IN ADULTS, 18 YEARS OF AGE OR OLDER, WHO HAVE A MODERATE TO SEVERE SENSORINEURAL HEARING LOSS AND DESIRE AN ALTERNATIVE TO AN ACOUSTIC HEARING AID.  PRIOR TO RECEIVING THE DEVICE, IT IS RECOMMENDED THAT AN INDIVIDUAL HAVE EXPERIENCE WITH APPROPRIATELY FIT HEARING AIDS.",
+   "categories": [],
+   "verdict": "correct",
+   "note": "an original approval naming the device; indication clause read, no change category"
+  },
+  {
+   "index": 33941,
+   "record": "P010015/S280",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "IMPLEMENTATION OF NEW SERIAL NUMBER PRINTING SOFTWARE WITHIN THE EXISTING TRACEABILITY SYSTEM.",
+   "categories": [
+    "software"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 32003,
+   "record": "P980044/S002",
+   "supplement_reason": "Change Design/Components/Specifications/Material",
+   "ao_statement": "APPROVAL FOR ADDITION OF A PLASTIC SYRING BARREL WITH LUER LOCK, IN ADDITION TO THE EXISTING GLASS SYRINGE BARREL PRODUCT.",
+   "categories": [],
+   "verdict": "missed",
+   "note": "an added plastic syringe barrel (design) matches no category"
+  },
+  {
+   "index": 10254,
+   "record": "P030017/S238",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "USE OF AN ALTERNATE DEGREASING CHEMICAL DURING THE VAPOR DEGREASING PROCESS OF THE SET SCREWS, END STOPS, AND FEED THROUGH BLANKS USED IN IPG HEADERS AND LEAD EXTENSIONS.",
+   "categories": [
+    "manufacturing_process"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 35876,
+   "record": "P840001/S151",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "ADDITION OF AN ALTERNATE SUPPLIER FOR THE GOLD PLATING PROCESS.",
+   "categories": [
+    "manufacturing_process",
+    "supplier"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 32645,
+   "record": "P890003/S346",
+   "supplement_reason": "Change Design/Components/Specifications/Material",
+   "ao_statement": "Approval for firmware updates to the MyCareLink patient home monitor.",
+   "categories": [
+    "software"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 3726,
+   "record": "P130019/S001",
+   "supplement_reason": "Labeling Change - PAS",
+   "ao_statement": "APPROVAL OF THE POST-APPROVAL STUDY PROTOCOL.",
+   "categories": [
+    "post_approval_study"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 28476,
+   "record": "P120008/S003",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "CHANGE FOR THE ADDITION OF A QUALITY CONTROL TEST FOR PROTEIN PURITY OF INCOMING RAW MATERIAL (ALBUMIN BOVINE 30% SOLUTION WITH 0.1% SODIUM AZIDE (BOVINE ALBUMIN SOLUTION) USED IN THE MANUFACTURING OF CONTROLS AND CALIBRATORS FOR THE ARCHITECT AFP ASSAY. DUE TO THE RAW MATERIAL DISTRIBUTOR NOT HAVING A VALIDATED QUALITY CONTROL TEST FOR PROTEIN PURITY, THE ADDITIONAL QUALITY CONTROL TEST WILL BE IMPLEMENTED TO ENSURE THE PROTEIN PURITY OF THE RAW MATERIAL MEETS THE MANUFACTURERS SPECIFICATIONS.",
+   "categories": [
+    "design",
+    "manufacturing_process",
+    "testing",
+    "distribution"
+   ],
+   "verdict": "partial",
+   "note": "process and testing correct; design (\"raw material\") and distribution (\"distributor\") are extra"
+  },
+  {
+   "index": 9487,
+   "record": "P030022/S040",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "Approval for the addition of an inspection step to the R3 Shells.",
+   "categories": [
+    "testing"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 38995,
+   "record": "P950020/S069",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "IMPLEMENT AN INSPECTION PROTOCOL OF THE BALLOON PROTECTOR COMPONENT OF THE FLEXTOME CUTTING BALLOON MICROSURGICAL DILATATION DEVICE.",
+   "categories": [
+    "design",
+    "testing"
+   ],
+   "verdict": "partial",
+   "note": "testing correct; design tagged from \"component\""
+  },
+  {
+   "index": 3237,
+   "record": "P190002/S007",
+   "supplement_reason": "Change Design/Components/Specifications/Material",
+   "ao_statement": "Approval for design changes to the Evoke® SCS System, lead (including the trial lead) and stylet components.",
+   "categories": [
+    "design"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 6598,
+   "record": "P040021/S012",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "APPROVAL FOR REMOVAL OF A FINAL PRODUCT QUALITY INSPECTION.",
+   "categories": [
+    "testing"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "index": 27861,
+   "record": "P900070/S006",
+   "supplement_reason": "Change Design/Components/Specifications/Material",
+   "ao_statement": "APPROVAL FOR THE META DDDR PACEMAKER PULSE GENERATORS MODELS 1256, 1256D, & 1256B TO BE MANUFACTURED AT THE MIAMI LAKES, FLORIDA SITE.",
+   "categories": [
+    "manufacturing_process"
+   ],
+   "verdict": "partial",
+   "note": "manufacturing correct; the new \"Florida site\" is not tagged manufacturing_site"
+  },
+  {
+   "index": 47998,
+   "record": "P950018/S019",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "Replacement of clean steam generator.",
+   "categories": [],
+   "verdict": "missed",
+   "note": "replacement of a clean-steam generator (process equipment) matches no category"
+  },
+  {
+   "index": 56176,
+   "record": "P130016/S028",
+   "supplement_reason": "Change Design/Components/Specifications/Material",
+   "ao_statement": "Approval order for the remote programing of Nucleus Hybrid L24 Implant System using telehealth technology should be issued.",
+   "categories": [],
+   "verdict": "missed",
+   "note": "remote programming by telehealth matches no category"
+  },
+  {
+   "index": 4669,
+   "record": "P960004/S030",
+   "supplement_reason": "Process Change - Manufacturer/Sterilizer/Packager/Supplier",
+   "ao_statement": "ADDITION OF SECOND SUPPLIER FOR THE TUBING USED AS THE MAIN BODY TUBING ON THE FINELINE II / THINLINE II FAMILY OF LEADS.",
+   "categories": [
+    "supplier"
+   ],
+   "verdict": "correct"
+  }
+ ],
+ "summary_pdfs": [
+  {
+   "k_number": "K141237",
+   "record_product_code": "ONF",
+   "letter_product_codes": [
+    "ONF",
+    "ILY"
+   ],
+   "letter_regulation_numbers": [
+    "878.4810"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The Harmony Lite is intended for use in aesthetic, cosmetic, and surgical applications requiring the ablation, vaporization, excision, incision, and photothermo",
+   "predicate_numbers": [
+    "K072564",
+    "K140009"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K151456",
+   "record_product_code": "HSB",
+   "letter_product_codes": [
+    "HSB"
+   ],
+   "letter_regulation_numbers": [
+    "888.3020"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "summary_section",
+   "indications_start": "The Tapered Small Bone Nail Implant (SBNI) is indicated for use in fractures and osteotomies of the fibula, radius, and ulna.",
+   "predicate_numbers": [
+    "K031438",
+    "K071944",
+    "K982953",
+    "K854338",
+    "K973812",
+    "K052614"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K151681",
+   "record_product_code": "DSI",
+   "letter_product_codes": [
+    "MHX",
+    "DSI",
+    "MLD",
+    "DSJ",
+    "DSK",
+    "DXN",
+    "DXG",
+    "KRB",
+    "DRQ",
+    "DRT",
+    "DPS",
+    "MLC",
+    "DRW",
+    "KRC",
+    "DRJ",
+    "DQA",
+    "DSB",
+    "DSH",
+    "DSF",
+    "DRS",
+    "DSA",
+    "MSX",
+    "DRG",
+    "CCK",
+    "CBQ",
+    "NHO",
+    "NHP",
+    "NHQ",
+    "CBS",
+    "CBR",
+    "CCL",
+    "BZC",
+    "BZQ",
+    "LKD",
+    "KLK",
+    "KOI",
+    "GWR",
+    "GWS",
+    "FLL"
+   ],
+   "letter_regulation_numbers": [
+    "870.1025"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The monitors are indicated for use by health care professionals whenever there is a need for monitoring the physiological parameters of patients. The monitors a",
+   "predicate_numbers": [
+    "K141015",
+    "K130849",
+    "K131872",
+    "K122439",
+    "K120366",
+    "K113441",
+    "K113657",
+    "K110474",
+    "K110622",
+    "K102562",
+    "K101449",
+    "K100939",
+    "K093268",
+    "K091927",
+    "K083517",
+    "K082633",
+    "K081793",
+    "K072020",
+    "K071426",
+    "K063315",
+    "K063725",
+    "K062283",
+    "K062392",
+    "K061610",
+    "K061052",
+    "K060541"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": [],
+   "notes": {
+    "indications_for_use": "partial: the form continues on a second page that is not read"
+   }
+  },
+  {
+   "k_number": "K152273",
+   "record_product_code": "LEJ",
+   "letter_product_codes": [
+    "LEJ"
+   ],
+   "letter_regulation_numbers": [
+    "878.4635"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "INTENDED USE: This ultraviolet lamp is intended for use in sunlamp products for tanning of the human skin.",
+   "predicate_numbers": [],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": [],
+   "notes": {
+    "predicates": "predicates are pre-amendment sunlamps named without K-numbers (empty is correct)"
+   }
+  },
+  {
+   "k_number": "K162127",
+   "record_product_code": "LPH",
+   "letter_product_codes": [
+    "LPH",
+    "LZO",
+    "KWY"
+   ],
+   "letter_regulation_numbers": [
+    "888.3358"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "Bencox M Stem Lateralized & Bencox Mirabo Cup System of Bencox Total Hip System is intended for Cementless use in partial or total hip arthroplasty in primary o",
+   "predicate_numbers": [
+    "K152084",
+    "K120924",
+    "K150007",
+    "K010367",
+    "K000306",
+    "K062148"
+   ],
+   "primary_predicate": "K152084",
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K162800",
+   "record_product_code": "KWS",
+   "letter_product_codes": [
+    "KWS"
+   ],
+   "letter_regulation_numbers": [
+    "888.3660"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "Hardware The BLUEPRINT™ Glenoid Guides are patient-specific drill guides. They have been specially designed to assist in the intraoperative positioning of gleno",
+   "predicate_numbers": [
+    "K160555"
+   ],
+   "primary_predicate": "K160555",
+   "reference_numbers": [
+    "K153602",
+    "K160001",
+    "K132636",
+    "K101342"
+   ],
+   "other_numbers": [
+    "K111902",
+    "K160975",
+    "K151293"
+   ]
+  },
+  {
+   "k_number": "K171909",
+   "record_product_code": "PHL",
+   "letter_product_codes": [
+    "PHL",
+    "HCC"
+   ],
+   "letter_regulation_numbers": [
+    "890.3480"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "HAL for Medical Use (Lower Limb Type) orthotically fits to the lower limbs and trunk; the device is intended for individuals with spinal cord injury at levels C",
+   "predicate_numbers": [
+    "K131798"
+   ],
+   "primary_predicate": "K131798",
+   "reference_numbers": [
+    "K971708"
+   ],
+   "other_numbers": [],
+   "notes": {
+    "predicates": "K131798 (ReWalk) is printed as the predicate but is not in the archived 510(k) partition"
+   }
+  },
+  {
+   "k_number": "K172351",
+   "record_product_code": "KWS",
+   "letter_product_codes": [
+    "KWS",
+    "HSD",
+    "PHX"
+   ],
+   "letter_regulation_numbers": [
+    "888.3660"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "summary_section",
+   "indications_start": "Indications for AltiVate™ Stem: Anatomic Total Shoulder Indications: The AltiVate™ Shoulder Prosthesis Stem is indicated as an Anatomic shoulder joint replaceme",
+   "predicate_numbers": [
+    "K141990",
+    "K100741",
+    "K111061",
+    "K111735",
+    "K141006",
+    "K052906"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K172410",
+   "record_product_code": "BSP",
+   "letter_product_codes": [
+    "CAZ"
+   ],
+   "letter_regulation_numbers": [
+    "868.5140"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "PORTEX® products and components with the NRFit™ Connector are intended for the injection or infusion of regional anesthetics or narcotics. The PORTEX® LOR Syrin",
+   "predicate_numbers": [
+    "K110053"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": [],
+   "notes": {
+    "letter": "letter product code CAZ; the openFDA record carries BSP (source disagreement, kept)"
+   }
+  },
+  {
+   "k_number": "K180056",
+   "record_product_code": "OVE",
+   "letter_product_codes": [
+    "OVE"
+   ],
+   "letter_regulation_numbers": [
+    "888.3080"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "summary_section",
+   "indications_start": "The Genesys Spine AIS-C Cervical Anchored Interbody System is indicated for use in skeletally mature patients with degenerative disc disease (DDD) of the cervic",
+   "predicate_numbers": [
+    "K152099",
+    "K091088",
+    "K113559",
+    "K132582",
+    "K141314",
+    "K103034"
+   ],
+   "primary_predicate": "K152099",
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K181467",
+   "record_product_code": "CCK",
+   "letter_product_codes": [
+    "CCK"
+   ],
+   "letter_regulation_numbers": [
+    "868.1400"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "summary_section",
+   "indications_start": "Intended to conduct a sample of the patient's breathing from a ventilator or anesthesia machine to a gas measurement device for measuring the percentage of CO2 ",
+   "predicate_numbers": [
+    "K980324"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [
+    "K980327"
+   ],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K182184",
+   "record_product_code": "FRG",
+   "letter_product_codes": [
+    "FRG",
+    "JOJ"
+   ],
+   "letter_regulation_numbers": [
+    "880.6850"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "Sterilization Pouch Flat The Sterilization Pouch Flat are intended to be used to enclose another medical devices that is to be sterilized by a health care provi",
+   "predicate_numbers": [
+    "K143637"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K182190",
+   "record_product_code": "KNG",
+   "letter_product_codes": [
+    "KNG"
+   ],
+   "letter_regulation_numbers": [
+    "884.2660"
+   ],
+   "regulatory_class": "II",
+   "indications_source": "form_3881",
+   "indications_start": "The Fetal Doppler is intended to detect fetal heart beats, display fetal heart rate and play the fetal heart sound from early gestation thru delivery for single",
+   "predicate_numbers": [
+    "K180419"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K202966",
+   "record_product_code": "LNH",
+   "letter_product_codes": [
+    "LNH",
+    "LNI",
+    "MOS"
+   ],
+   "letter_regulation_numbers": [
+    "892.1000"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The SIGNA Architect system is a whole body magnetic resonance scanner designed to support high resolution, high signal-to-noise ratio, and short scan times. It ",
+   "predicate_numbers": [
+    "K163331"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [
+    "K162722",
+    "K142085"
+   ],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K203150",
+   "record_product_code": "GEI",
+   "letter_product_codes": [
+    "GEI"
+   ],
+   "letter_regulation_numbers": [
+    "878.4400"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "summary_section",
+   "indications_start": "The Covidien Cool-tipTM RF Ablation System E Series (generator, pump, patient return electrodes, water container, active electrodes, footswitch, and accessories",
+   "predicate_numbers": [
+    "K052796",
+    "K070446"
+   ],
+   "primary_predicate": "K052796",
+   "reference_numbers": [],
+   "other_numbers": [
+    "K133821"
+   ]
+  },
+  {
+   "k_number": "K212496",
+   "record_product_code": "NXC",
+   "letter_product_codes": [
+    "NXC"
+   ],
+   "letter_regulation_numbers": [
+    "872.5470"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The Ortho Aligner System is indicated for the treatment of tooth malocclusion in patients with permanent dentition (i.e. all second molars). The Ortho Aligner S",
+   "predicate_numbers": [
+    "K172765"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K212696",
+   "record_product_code": "DWM",
+   "letter_product_codes": [
+    "DWM"
+   ],
+   "letter_regulation_numbers": [
+    "870.5050"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The Aspira Pleural Drainage System is intended for long-term intermittent drainage of pleural fluid accumulated in the pleural cavity forth purpose of relieving",
+   "predicate_numbers": [
+    "K110409"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [
+    "K201155",
+    "K160450"
+   ],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K212769",
+   "record_product_code": "OPL",
+   "letter_product_codes": [
+    "OPL"
+   ],
+   "letter_regulation_numbers": [
+    "866.3510"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The DYNEX SmartPLEX MMRV IgG Assay Kit is a multiplex immunoassay intended for the qualitative detection of IgG antibodies to Measles, Mumps, Rubella, and Varic",
+   "predicate_numbers": [
+    "K091616"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K223415",
+   "record_product_code": "LZA",
+   "letter_product_codes": [
+    "LZA",
+    "LZC",
+    "OPJ",
+    "QDO"
+   ],
+   "letter_regulation_numbers": [
+    "880.6250"
+   ],
+   "regulatory_class": "Class I, reserved",
+   "indications_source": "summary_section",
+   "indications_start": "A patient examination glove is a disposable device intended for medical purpose that is worn on the examiner’s hand or finger to prevent contamination between p",
+   "predicate_numbers": [
+    "K192954"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": [],
+   "notes": {
+    "indications_for_use": "partial: stops before the chemotherapy-drug table"
+   }
+  },
+  {
+   "k_number": "K232162",
+   "record_product_code": "KNS",
+   "letter_product_codes": [
+    "KNS"
+   ],
+   "letter_regulation_numbers": [
+    "876.4300"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The Autotome Pro RX Sphincterotome is indicated for use in the selective cannulation of the Common Bile Ducts (CBD) and the transendoscopic sphincterotomy of th",
+   "predicate_numbers": [
+    "K013153"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [
+    "K122505"
+   ],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K232200",
+   "record_product_code": "FBK",
+   "letter_product_codes": [
+    "FBK"
+   ],
+   "letter_regulation_numbers": [
+    "876.1500"
+   ],
+   "regulatory_class": "II",
+   "indications_source": "form_3881",
+   "indications_start": "The device is intended to be used with an endoscope to perform endoscopic vascular or submucosal injection in the GI tract.",
+   "predicate_numbers": [
+    "K213914"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K240743",
+   "record_product_code": "KLE",
+   "letter_product_codes": [
+    "KLE"
+   ],
+   "letter_regulation_numbers": [
+    "872.3200"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "Use for virtually all etching and bonding needs in restorative dentistry for patients of all ages. Peak Universal Bond is used for desensitizing/sealing of toot",
+   "predicate_numbers": [
+    "K100752",
+    "K230465"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K240966",
+   "record_product_code": "DZE",
+   "letter_product_codes": [
+    "DZE"
+   ],
+   "letter_regulation_numbers": [
+    "872.3640"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The Prima PIusTM Conical Implant System is intended for use in single-stage or two-stage surgical procedures for replacing single or multiple missing teeth in p",
+   "predicate_numbers": [
+    "K223814"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [
+    "K220200",
+    "K163194",
+    "K180536"
+   ],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K242324",
+   "record_product_code": "EOQ",
+   "letter_product_codes": [
+    "EOQ"
+   ],
+   "letter_regulation_numbers": [
+    "874.4680"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The DUTAU-NOVATECH® is intended for rigid bronchoscopy. For use in trachea and bronchi. To be used by qualified surgeons during ENT endoscopic procedures. The D",
+   "predicate_numbers": [
+    "K943700"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K242390",
+   "record_product_code": "FRN",
+   "letter_product_codes": [
+    "FRN"
+   ],
+   "letter_regulation_numbers": [
+    "880.5725"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": null,
+   "indications_start": null,
+   "predicate_numbers": [],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": [],
+   "notes": {
+    "all": "the PDF holds only the decision letter; no enclosure or summary, so no indications or predicates (correct)"
+   }
+  },
+  {
+   "k_number": "K242394",
+   "record_product_code": "MQB",
+   "letter_product_codes": [
+    "MQB"
+   ],
+   "letter_regulation_numbers": [
+    "892.1680"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "Digital Flat Panel X-Ray Detector is indicated for digital imaging solution designed for general radiographic system for human anatomy. It is intended to replac",
+   "predicate_numbers": [
+    "K231467",
+    "K190866"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": [],
+   "notes": {
+    "predicates": "K190866 (a separate console software named in prose near \"predicate device\") is not a predicate"
+   }
+  },
+  {
+   "k_number": "K243239",
+   "record_product_code": "MYN",
+   "letter_product_codes": [
+    "MYN"
+   ],
+   "letter_regulation_numbers": [
+    "892.2070"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "Lung AI software device is a Computer-Aided Detection (CADe) tool designed to assist in the detection of consolidation/atelectasis and pleural effusion during t",
+   "predicate_numbers": [
+    "K230085"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K250122",
+   "record_product_code": "LRK",
+   "letter_product_codes": [
+    "LRK"
+   ],
+   "letter_regulation_numbers": [
+    "872.5570"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "Prescription (Rx): The SleepRight Snore Aid is intended for use on adults 18 years of age or older as an aid for the reduction in mild to moderate obstructive s",
+   "predicate_numbers": [
+    "K170825",
+    "K223901"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [
+    "K200657",
+    "K172223"
+   ],
+   "other_numbers": []
+  },
+  {
+   "k_number": "K260852",
+   "record_product_code": "LNH",
+   "letter_product_codes": [
+    "LNH",
+    "LNI",
+    "MOS"
+   ],
+   "letter_regulation_numbers": [
+    "892.1000"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881",
+   "indications_start": "The MAGNETOM system is indicated for use as a magnetic resonance diagnostic device (MRDD) that produces transverse, sagittal, coronal and oblique cross-sectiona",
+   "predicate_numbers": [
+    "K252838"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [
+    "K251822",
+    "K232322",
+    "K213693"
+   ],
+   "other_numbers": [],
+   "notes": {
+    "references": "K213693 is cited under \"Reference standard\" (training data), not as a reference device"
+   }
+  },
+  {
+   "k_number": "K261869",
+   "record_product_code": "MBI",
+   "letter_product_codes": [
+    "MBI"
+   ],
+   "letter_regulation_numbers": [
+    "888.3040"
+   ],
+   "regulatory_class": "Class II",
+   "indications_source": "form_3881_2025",
+   "indications_start": "The Integrity Bone Staple Fixation System is indicated for the fixation of soft tissue grafts or reinforcement meshes to bone during rotator cuff repairs.",
+   "predicate_numbers": [
+    "K223860"
+   ],
+   "primary_predicate": null,
+   "reference_numbers": [],
+   "other_numbers": []
+  }
+ ]
+}

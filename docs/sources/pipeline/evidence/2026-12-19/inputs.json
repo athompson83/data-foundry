@@ -1,0 +1,1661 @@
+{
+ "archive": {
+  "bucket": "data-foundry-raw-artifacts",
+  "key": "research/pipeline/2026-12-19/inputs.tar.gz",
+  "bytes": 2123908,
+  "sha256": "89e3355fe1ecc6b1fd1950d2f3295ee827fcd2d73e9e1c3dd19275ba3472cc70"
+ },
+ "note": "Round 43 (2026-12-19) inputs for sec-8k-events: index.json and the 327 EDGAR 8-K primary documents (Item 1.05 census of 87, the 120 most recent Item 1.03 and the 120 most recent Item 4.01 filings) as fetched by sec8k_fetch.py on 2026-12-19, kept privately as raw evidence (AGENTS.md rule 10). Filer documents are third-party text and are not redistributed. The scout session uploaded the deterministic tarball with wrangler and read it back; the SHA-256 matched. replay.sh re-runs sec8k_assess.py from it.",
+ "replay": [
+  [
+   "sec8k_assess.py",
+   "sec8k_assess.json"
+  ]
+ ],
+ "acquisition_only": [
+  "sec8k_fetch.py",
+  "sec8k_terms.py"
+ ],
+ "files": [
+  {
+   "path": "index.json",
+   "bytes": 156051,
+   "sha256": "46ce48f2e5ed31ddcb32085dbe781bbe3aca0d0f2e7855b35ab13820cdfaddef"
+  },
+  {
+   "path": "filings/0000045012-24-000052.htm",
+   "bytes": 30127,
+   "sha256": "451cacf8130fd8f3c561a013ab5680663210569bc123c6b7f166eda35a8a5808"
+  },
+  {
+   "path": "filings/0000063754-26-000322.htm",
+   "bytes": 35678,
+   "sha256": "a8f8af475d89cfe691053d9edc8c77843a4c7e99b90e5e6038610931accea7d9"
+  },
+  {
+   "path": "filings/0000105770-26-000068.htm",
+   "bytes": 37265,
+   "sha256": "2f6b813eb7eba99784d9ba22dd60f9b104fd28b224abd121b32b6559f4db3def"
+  },
+  {
+   "path": "filings/0000105770-26-000077.htm",
+   "bytes": 35306,
+   "sha256": "873fb155c89ca163b1e79d63dab3d60a10ff9512bcf891682d7551f9b2312ed5"
+  },
+  {
+   "path": "filings/0000318154-26-000119.htm",
+   "bytes": 53074,
+   "sha256": "dd0def1d1c87fdb44e0143b32d1500a0c9a76dc08383aab65c1bab471c5c291f"
+  },
+  {
+   "path": "filings/0000719733-24-000015.htm",
+   "bytes": 31380,
+   "sha256": "325361e4b3e7130660a03c46f1faa92f025dd0f9a9d2f0f3e88bdf373ee893d1"
+  },
+  {
+   "path": "filings/0000719733-24-000035.htm",
+   "bytes": 34392,
+   "sha256": "1f15914acd59982baa13208ae8f4c6b38efca168a420911628c7eb21c202d986"
+  },
+  {
+   "path": "filings/0000719733-24-000047.htm",
+   "bytes": 34374,
+   "sha256": "8d5bae90542f9e9064304e603483ce0310a4da75853f81850654b9e77428b3ed"
+  },
+  {
+   "path": "filings/0000731766-24-000045.htm",
+   "bytes": 28843,
+   "sha256": "4ca0b4ab725a6bee70209414b4efcc1dbc0afc15f424029eb2adb2f10bda903b"
+  },
+  {
+   "path": "filings/0000731766-24-000085.htm",
+   "bytes": 32874,
+   "sha256": "29fa836c510aa02af27e8f4666bbf149f0ff50a5f5386cd91a6fc0c785717c2c"
+  },
+  {
+   "path": "filings/0000731766-24-000150.htm",
+   "bytes": 31823,
+   "sha256": "d5a150050e4abc0a72f8711e7bee25c536aeeefc758d6d78a3294516be5dd662"
+  },
+  {
+   "path": "filings/0000732717-24-000046.htm",
+   "bytes": 77961,
+   "sha256": "23119a01d390991bfa0c75c3c62100fd9f74719dc126825e8998f12650b7b152"
+  },
+  {
+   "path": "filings/0000768835-25-000034.htm",
+   "bytes": 29843,
+   "sha256": "71943339580b920870ea8709252d82f058f7cdbbd5d7d70bb2025070e24feb22"
+  },
+  {
+   "path": "filings/0000861459-26-000006.htm",
+   "bytes": 37902,
+   "sha256": "762625bd522fb910c791bc1f41b987f676f269349c4e61cef7c5654b5727c9bc"
+  },
+  {
+   "path": "filings/0000885725-26-000059.htm",
+   "bytes": 35296,
+   "sha256": "50dfe48f3aafefbfc05df19759db9155d5ede75fb8f911597c42e174fe321d3e"
+  },
+  {
+   "path": "filings/0000950103-24-002017.htm",
+   "bytes": 36824,
+   "sha256": "5b283dbcda5f0e9bf31ad5da9ff2e364106198a0a83f99ef1057bced685ab258"
+  },
+  {
+   "path": "filings/0000950103-25-011031.htm",
+   "bytes": 49950,
+   "sha256": "b8d5452cc47754fdd81002a0efaee515be126c41932f76d252427ca6c6f7eb30"
+  },
+  {
+   "path": "filings/0000950103-26-008891.htm",
+   "bytes": 56320,
+   "sha256": "3cc37f028ac2fa5d099446cd52cb7127fcf3496af7406b4121d8dcb6f3445773"
+  },
+  {
+   "path": "filings/0000950123-23-011228.htm",
+   "bytes": 33699,
+   "sha256": "993e505c2f30b3716a8be1affcf679c61c710b00e72f7e92024811a23faaa1a5"
+  },
+  {
+   "path": "filings/0000950170-23-072513.htm",
+   "bytes": 42440,
+   "sha256": "d8adfe1c910f9ddeb1cf7aa0e3e089ebf14137427ed36c3526eba2f963c540e9"
+  },
+  {
+   "path": "filings/0000950170-23-073848.htm",
+   "bytes": 44049,
+   "sha256": "1abb7a7c2e92ccf6793d9c6e33caca2c5c0426554ef67b121d574a182edcbb35"
+  },
+  {
+   "path": "filings/0000950170-24-004247.htm",
+   "bytes": 45036,
+   "sha256": "03d3bd52478f6363e2e02f7f7d529b229df745b946d768ded9fab41f30e9af3d"
+  },
+  {
+   "path": "filings/0000950170-24-030041.htm",
+   "bytes": 48027,
+   "sha256": "ad9458b33562b1e21f55cfe424b7512c856750d07a0d1d46e87f024ff9fb124c"
+  },
+  {
+   "path": "filings/0000950170-24-033954.htm",
+   "bytes": 40168,
+   "sha256": "daf541a7d41ea46b06f729777dfcae9ec6f75f1c9422eb4bf06bb45de69dce80"
+  },
+  {
+   "path": "filings/0000950170-24-038881.htm",
+   "bytes": 50771,
+   "sha256": "ce0a3e1b4934c8c400509ab170ba75534fb0023adb76a56c9e6203b0413dd67a"
+  },
+  {
+   "path": "filings/0000950170-24-089345.htm",
+   "bytes": 41831,
+   "sha256": "dd3f0788d530489e15c8e167f670dc9c04d561b5f9f05acca6594322d764e3d8"
+  },
+  {
+   "path": "filings/0000950170-25-093994.htm",
+   "bytes": 78714,
+   "sha256": "442b9a9e2d7e24bef524ced5516f14ff4b62c7afd94eb9c2b7ed4575d84543d2"
+  },
+  {
+   "path": "filings/0000950170-25-102108.htm",
+   "bytes": 64914,
+   "sha256": "c4d03761134aad4c49435dbf5f83f80ffa524f8f8837e411f3bd4e21e3c032f5"
+  },
+  {
+   "path": "filings/0000950170-25-113236.htm",
+   "bytes": 65369,
+   "sha256": "dd750d53be5b0b90de4a4dae3a5d978d5aa9b5557be95f9d310efd63b53ba36f"
+  },
+  {
+   "path": "filings/0001020859-25-000036.htm",
+   "bytes": 30629,
+   "sha256": "a8d98e72dfea5929e0379058ac7e9f198bf63dadbdfb3c15a35c2356bd70ae0d"
+  },
+  {
+   "path": "filings/0001023731-26-000084.htm",
+   "bytes": 27887,
+   "sha256": "e6cc7659ff42449f30efc06b3c19620b92fc783f3d6070fdfe52a201a6970fcb"
+  },
+  {
+   "path": "filings/0001043509-24-000060.htm",
+   "bytes": 28094,
+   "sha256": "b6293d2c92b2c9171c68dd84d6da454e64fefee52b469ff0355cd6310d7ea324"
+  },
+  {
+   "path": "filings/0001043509-24-000063.htm",
+   "bytes": 28246,
+   "sha256": "d12cfca165b72916cbeab9fa0fb99a0cfc50743417d86eb77d34b01c16d07561"
+  },
+  {
+   "path": "filings/0001048695-25-000149.htm",
+   "bytes": 39227,
+   "sha256": "a3da24f92f0d966cf51721a2ad2b3f8dc87650e458c87195d1be9107d34daf43"
+  },
+  {
+   "path": "filings/0001062993-26-000178.htm",
+   "bytes": 18089,
+   "sha256": "346b94ea2c5768980c9c77a92a4e190bb358371326d71cd61207644f32ba7987"
+  },
+  {
+   "path": "filings/0001062993-26-005917.htm",
+   "bytes": 19126,
+   "sha256": "0953e0e5f6bda8aebff78a9d606527a5c1b416f7923b5d4d654de9b61d6c0e42"
+  },
+  {
+   "path": "filings/0001062993-26-006335.htm",
+   "bytes": 24998,
+   "sha256": "5d6911b5e70e9a69df73e2e9fe5808116c1a1232fd811ab7b1e5c45bfd2752b6"
+  },
+  {
+   "path": "filings/0001079973-25-001631.htm",
+   "bytes": 29018,
+   "sha256": "2cf3fa0f7ccd2c6da8b54f4cf0b7f3a44f8f45a4c7764dfd4ca3ecbae93d80be"
+  },
+  {
+   "path": "filings/0001079973-26-000721.htm",
+   "bytes": 35826,
+   "sha256": "0202140fc3d058971ad663c1c2a1ee72e6251220458051d343b2d4124167c686"
+  },
+  {
+   "path": "filings/0001079973-26-001329.htm",
+   "bytes": 39992,
+   "sha256": "dce6930e59a9ff741164a68cd52267cbd3e6ff6b884c1ce5c074f1f0296ccebc"
+  },
+  {
+   "path": "filings/0001079973-26-001389.htm",
+   "bytes": 29345,
+   "sha256": "939a1e9bde0e036acd2afffbfc40a403efdc15343788d85fadbb622436b7f59f"
+  },
+  {
+   "path": "filings/0001096906-26-001549.htm",
+   "bytes": 21788,
+   "sha256": "5c788cc1a84b300c83716f7c3967b8b21e28653b994cb1d7c681a3cada7cc618"
+  },
+  {
+   "path": "filings/0001104659-24-028288.htm",
+   "bytes": 27023,
+   "sha256": "6306545e356927b2e1be731fcea0c6c1e6149ab4d7a83767d9672d5dc621f5e8"
+  },
+  {
+   "path": "filings/0001104659-24-084351.htm",
+   "bytes": 30669,
+   "sha256": "223827ddf7711c87e26d8fd4a2a49d0d5b9782633e41c1484fe59668b3d18f71"
+  },
+  {
+   "path": "filings/0001104659-25-052703.htm",
+   "bytes": 48503,
+   "sha256": "039029da7559e299172031a52ffb38ce6d3a1443feb5c8e9de59e3d1660a8c84"
+  },
+  {
+   "path": "filings/0001104659-25-079855.htm",
+   "bytes": 39325,
+   "sha256": "4c01e037af39eecd4113effaac74679e649f2978daa8ad66e0ff4f4cc6ddc3cb"
+  },
+  {
+   "path": "filings/0001104659-25-086777.htm",
+   "bytes": 38702,
+   "sha256": "4c39c31b2fa60071ae4cd9af7c0538ee6238e1cc51a9821c8bbdb3d55192dd46"
+  },
+  {
+   "path": "filings/0001104659-25-104631.htm",
+   "bytes": 66936,
+   "sha256": "5da1cfad35c6836be1666c1d43c522a71d0f149ea0e03470fbae089af40d9192"
+  },
+  {
+   "path": "filings/0001104659-25-107765.htm",
+   "bytes": 42923,
+   "sha256": "a94b61246f32ae7cc0ec83cf0a91b6600c3eedca250c5ba18e32e8324076d188"
+  },
+  {
+   "path": "filings/0001104659-25-108571.htm",
+   "bytes": 66600,
+   "sha256": "b6b750a73602e62ce55ec2f3a2f41ba366ecc90597b8faa560763f61ab3f2ecb"
+  },
+  {
+   "path": "filings/0001104659-25-108692.htm",
+   "bytes": 74530,
+   "sha256": "6d35fa8d1d000da5a0bf36ca429c11d1cb496fb5d0a400d3bcd26d2bafc0f649"
+  },
+  {
+   "path": "filings/0001104659-25-121390.htm",
+   "bytes": 76026,
+   "sha256": "5fde27bdd4dd03f0dc7fd0b526bd30378606103a9b208c0d36e868378f3b9ee8"
+  },
+  {
+   "path": "filings/0001104659-25-122563.htm",
+   "bytes": 71949,
+   "sha256": "bfbe89f61e285f859bbb81597cd1e5f7b136b6c22084d71dd15094515ae9da2a"
+  },
+  {
+   "path": "filings/0001104659-26-004122.htm",
+   "bytes": 47739,
+   "sha256": "03d694dfdca7bef3987ec9f604f2678034a911d12dda9b67768670d386c7a1ad"
+  },
+  {
+   "path": "filings/0001104659-26-009241.htm",
+   "bytes": 47321,
+   "sha256": "76784ca10de01f16bd3048519731d22235f59db0172e7fd1bce3f64f00d48589"
+  },
+  {
+   "path": "filings/0001104659-26-011514.htm",
+   "bytes": 36373,
+   "sha256": "ca89b51e86fbe25e9f23e8f8c06f8bec895a319a0db4f58bf5cd4463ebfac88d"
+  },
+  {
+   "path": "filings/0001104659-26-013411.htm",
+   "bytes": 47226,
+   "sha256": "59b1d6e158749a1610df99c8402fff60e3b47d577ce63b1a3ef7cec20d041122"
+  },
+  {
+   "path": "filings/0001104659-26-023038.htm",
+   "bytes": 33309,
+   "sha256": "3d6f3d5dc0be640706cfe1af8e04525364229b7d13089f3266c5543472d55af9"
+  },
+  {
+   "path": "filings/0001104659-26-023855.htm",
+   "bytes": 74703,
+   "sha256": "4a59644959adc236e4c1efe459cacddc0d0d24e458e8f982c129578379c46e43"
+  },
+  {
+   "path": "filings/0001104659-26-032723.htm",
+   "bytes": 61990,
+   "sha256": "8ba567610cbb5929d80f7e0c2128057c763d1e622d507f2bc82fb25b407b80bc"
+  },
+  {
+   "path": "filings/0001104659-26-044521.htm",
+   "bytes": 68210,
+   "sha256": "c324910e006c6f0b8c29597c418840c29a889f2845ebad198e22a92622afdba6"
+  },
+  {
+   "path": "filings/0001104659-26-044600.htm",
+   "bytes": 65594,
+   "sha256": "9e627315b961be4ad987ab78b12a4bf06e9d9f214056870211a469b658fd8e90"
+  },
+  {
+   "path": "filings/0001104659-26-044909.htm",
+   "bytes": 58531,
+   "sha256": "404d86f6df167755639084aaa079b0f5253d4e79e2fdf9db95f32976af7d8ba2"
+  },
+  {
+   "path": "filings/0001104659-26-050398.htm",
+   "bytes": 47375,
+   "sha256": "35e37b188ab9beddcb9f1ebced6cf0399c8d726dec2f272a27675dcc404fc724"
+  },
+  {
+   "path": "filings/0001104659-26-066376.htm",
+   "bytes": 50304,
+   "sha256": "26e2fb0db14972bac0b79436c27b8362c5f89a91ece24fe2d289cce19b375855"
+  },
+  {
+   "path": "filings/0001104659-26-069950.htm",
+   "bytes": 67973,
+   "sha256": "3f9191c9ac6d490e7511e01bd3d65d110da14238985ec84a4d6f84949072f9ca"
+  },
+  {
+   "path": "filings/0001104659-26-076652.htm",
+   "bytes": 91680,
+   "sha256": "342e5cf89dfe02813aac66f98ba314df95d151e0964cbfc10e28ce66586c143e"
+  },
+  {
+   "path": "filings/0001104659-26-080297.htm",
+   "bytes": 39449,
+   "sha256": "4927fa20ba02135083e754c0c130d619e1da8836cc1025d4a7f9576c542e9bce"
+  },
+  {
+   "path": "filings/0001104659-26-086686.htm",
+   "bytes": 46188,
+   "sha256": "387b9e54f276abd06f334989bf6f86c71c95e20712279dc26de33c0daeaa7fad"
+  },
+  {
+   "path": "filings/0001104659-26-086692.htm",
+   "bytes": 46107,
+   "sha256": "19e14648e26ba5a917804930fad2b2a58f8ae5813bab561ace80a12b30400efb"
+  },
+  {
+   "path": "filings/0001104659-26-102570.htm",
+   "bytes": 40211,
+   "sha256": "25417ac193dbe6c3d262394c02705aaa10b62e0dd0cd5e9ccf6947006d4b080d"
+  },
+  {
+   "path": "filings/0001104659-26-104300.htm",
+   "bytes": 28946,
+   "sha256": "a33027ca39e2e7ccabeb750b1f76612ceb70ec25b12259305b06154dc55dc65e"
+  },
+  {
+   "path": "filings/0001104659-26-105905.htm",
+   "bytes": 38823,
+   "sha256": "df0a59656444f2bc9391a71faaa8d5239ba490ac7b029482b6fcbbc9d0211c20"
+  },
+  {
+   "path": "filings/0001104659-26-109813.htm",
+   "bytes": 36105,
+   "sha256": "b6a28d807f1a0c9fc6972d53b9cc15403da2c4332952e7934aa06d06f7f1a67b"
+  },
+  {
+   "path": "filings/0001104659-26-112399.htm",
+   "bytes": 26209,
+   "sha256": "22d647edd8584a753236ba027836d3f0d600b3c49407ef3523399272b199b06b"
+  },
+  {
+   "path": "filings/0001104659-26-114654.htm",
+   "bytes": 30833,
+   "sha256": "67c1d312e44188def9a903da88660fcc21efe4fcbc455044e701faa90e26faab"
+  },
+  {
+   "path": "filings/0001104659-26-115541.htm",
+   "bytes": 33059,
+   "sha256": "48d5fcaebf715d2c59055e46efebe8d5bee508d89daa6ff98287c2c22e8833a5"
+  },
+  {
+   "path": "filings/0001104659-26-116470.htm",
+   "bytes": 95420,
+   "sha256": "4dcfdfdc0a6ff0b92a6eef6f76a2048fb6ed34ea2acd2566427263ab0c07baa2"
+  },
+  {
+   "path": "filings/0001104659-26-118778.htm",
+   "bytes": 26461,
+   "sha256": "f59291ae5a4a778db64cf8a7fd6e93475877d811bf6927d0f00150f9f0953e06"
+  },
+  {
+   "path": "filings/0001104659-26-124175.htm",
+   "bytes": 55385,
+   "sha256": "684378e75cf1fa371cee3cef2a524152b627ecf13572bf398899f1101e514190"
+  },
+  {
+   "path": "filings/0001104659-26-135257.htm",
+   "bytes": 41803,
+   "sha256": "cf58a23597a6bf06919629199640087d6cb41fc03486f584c0caa4da7de17739"
+  },
+  {
+   "path": "filings/0001104659-26-135614.htm",
+   "bytes": 48505,
+   "sha256": "9bb85b0b94fe8e58cf27140dbbb0dd9e5d2e51db9b812528d907013b0f7b7efe"
+  },
+  {
+   "path": "filings/0001104659-26-136595.htm",
+   "bytes": 30895,
+   "sha256": "6a849f0cb6555fdbd9f997599fcce41167bd613cbb766057199887096f89c5c1"
+  },
+  {
+   "path": "filings/0001104659-26-139112.htm",
+   "bytes": 45531,
+   "sha256": "600acbb6e14f312e5300c73b4303205d6c79906e686c76f135c802d6c5bedfcb"
+  },
+  {
+   "path": "filings/0001140361-25-045494.htm",
+   "bytes": 63675,
+   "sha256": "e7e72396ef4af49ae5248445b2e4052a017c48a677dc9730281a1e92c03859d7"
+  },
+  {
+   "path": "filings/0001140361-26-010926.htm",
+   "bytes": 50364,
+   "sha256": "1f8144382820b43a591d8a97c15131e34efe93a89371a355877666f73e1d2d39"
+  },
+  {
+   "path": "filings/0001140361-26-013403.htm",
+   "bytes": 44395,
+   "sha256": "9dfadd955137feb3a41e6b1d834141b3b0062ce1019adf2ef91681c44f9d4779"
+  },
+  {
+   "path": "filings/0001140361-26-027441.htm",
+   "bytes": 35875,
+   "sha256": "37df3f8164300d2c0f30c6042f328b6832e046f3b9a31c9a5626510e5c23bbc1"
+  },
+  {
+   "path": "filings/0001140361-26-039929.htm",
+   "bytes": 34178,
+   "sha256": "b0444328d7592616c0f36c71d7614c281f1b8c26ce9e6aabd9a625ea65ba9fad"
+  },
+  {
+   "path": "filings/0001140361-26-040902.htm",
+   "bytes": 31548,
+   "sha256": "fb560a173003b890b13ad465982365727dba0aff33255387dc1930050031c7cc"
+  },
+  {
+   "path": "filings/0001159167-26-000006.htm",
+   "bytes": 51160,
+   "sha256": "66959e2e848a6d4aee9d51945f203163a003a4594f7d66ac6b551845d323cb9e"
+  },
+  {
+   "path": "filings/0001171843-25-005450.htm",
+   "bytes": 40028,
+   "sha256": "f2cb95fcd8dbb5f707b711bfa4e1c1ec87b555ec7c82d7e92826909660552c69"
+  },
+  {
+   "path": "filings/0001171843-26-007671.htm",
+   "bytes": 46777,
+   "sha256": "24af9fd12b56b4326e3e12bc46784be3dc3fdd121acf3a069fa6f11099f21e45"
+  },
+  {
+   "path": "filings/0001171843-26-007728.htm",
+   "bytes": 27330,
+   "sha256": "11a08226bf10800f1111f9f9d1f8618b04292cdb25bd0897396307b67e083ee3"
+  },
+  {
+   "path": "filings/0001193125-24-010243.htm",
+   "bytes": 36158,
+   "sha256": "9751bdcc5420c52e42614bc15cb76fcedee8085960cd5c2fa899aa29468a8fa8"
+  },
+  {
+   "path": "filings/0001193125-24-011295.htm",
+   "bytes": 29056,
+   "sha256": "5c21b9bba629bb2917354f68d9258ec8d0b045ce045a9ef08c61cd90ab404fef"
+  },
+  {
+   "path": "filings/0001193125-24-033753.htm",
+   "bytes": 29655,
+   "sha256": "6fdff3a456ec66498977b9baa2e396426cfa369eb5e512a929597d534d67b73a"
+  },
+  {
+   "path": "filings/0001193125-24-040749.htm",
+   "bytes": 30616,
+   "sha256": "883ee0fcf6eb5d62f97d82d9a700400b866f949693a45bb4e4a331942bc99b53"
+  },
+  {
+   "path": "filings/0001193125-24-062997.htm",
+   "bytes": 33323,
+   "sha256": "c19f2d9c16ab77f7bc150f424886811f0844dbcb41948e8915fcb6e13274a6b5"
+  },
+  {
+   "path": "filings/0001193125-24-094797.htm",
+   "bytes": 29250,
+   "sha256": "a2f51162ba7459b7247f3873219b33c0e8695f126192a3e0088ec0958e03869d"
+  },
+  {
+   "path": "filings/0001193125-24-100764.htm",
+   "bytes": 26668,
+   "sha256": "fc0f975d99533ebb64dbf0866ff3b7f099c34dfdcd4a970d842121b7c18bd7ec"
+  },
+  {
+   "path": "filings/0001193125-24-133132.htm",
+   "bytes": 39355,
+   "sha256": "6a20ffd3d4c173d191ca57b5600c59124d704555dcf438aa39c3714f9c501bc4"
+  },
+  {
+   "path": "filings/0001193125-24-147625.htm",
+   "bytes": 35846,
+   "sha256": "55610ed04ab537d74ac34034ebd68c12f1bfac63cbb36e192042f5c583b455a8"
+  },
+  {
+   "path": "filings/0001193125-25-119311.htm",
+   "bytes": 32453,
+   "sha256": "45c0c73c0ddae4af325b3009d8200775af037d7110dca2d6380528bdad862520"
+  },
+  {
+   "path": "filings/0001193125-25-122542.htm",
+   "bytes": 47987,
+   "sha256": "cffc74712ea1c654f80220ba95d71a464c203c0cc5103de16d237099cb85ce88"
+  },
+  {
+   "path": "filings/0001193125-25-132797.htm",
+   "bytes": 37593,
+   "sha256": "c265c62788caab77ab8e82eb87a296e8def3f422b5b109ba2c20a77af16cf212"
+  },
+  {
+   "path": "filings/0001193125-25-139955.htm",
+   "bytes": 47844,
+   "sha256": "cb99001b3cc687eb4f57416022ab99a0283dafe08d8070726312fdeecda40830"
+  },
+  {
+   "path": "filings/0001193125-25-142383.htm",
+   "bytes": 46681,
+   "sha256": "1db562cff94379d135000b01ae042cbfac28d169945ae3b072afd6ec88f12f3f"
+  },
+  {
+   "path": "filings/0001193125-25-143135.htm",
+   "bytes": 35449,
+   "sha256": "b7bbf208ac67d6a2782be1f7b222013ee295ef4d5ae88321dcc6d0d9c05c07d5"
+  },
+  {
+   "path": "filings/0001193125-25-153145.htm",
+   "bytes": 51095,
+   "sha256": "47e0ecf93cabb6dc2ec5537f45ccdff3e961a1ab0c80e502b4b751eda504f8d3"
+  },
+  {
+   "path": "filings/0001193125-25-199310.htm",
+   "bytes": 46246,
+   "sha256": "47ce22e4650844435a2c8d2d0059990707ffff02c8b49ef78389799f4af270a7"
+  },
+  {
+   "path": "filings/0001193125-25-224251.htm",
+   "bytes": 95575,
+   "sha256": "63ebf08649e466bac0c517dfaf2f1aeaa046c7a20e5af283fb2ef51bc42b0514"
+  },
+  {
+   "path": "filings/0001193125-25-297177.htm",
+   "bytes": 30176,
+   "sha256": "c4eb4e4226365bfa282dabc5338706e54a7cb38fd86b573cbf6e7f4effbbd1ed"
+  },
+  {
+   "path": "filings/0001193125-25-308060.htm",
+   "bytes": 54979,
+   "sha256": "8942909fb1c3d302a2e46fb7185cf48e9581723b03e88bd812a1fd96a503ddec"
+  },
+  {
+   "path": "filings/0001193125-25-318337.htm",
+   "bytes": 72017,
+   "sha256": "b4a2a3ff9d37dbd60cefcfc3bb2d07b13e5bba33e2bf69a7b84231dd18fc291e"
+  },
+  {
+   "path": "filings/0001193125-25-332152.htm",
+   "bytes": 35333,
+   "sha256": "d6c6a45f1f6d5bcb1f5f3ded1bccfecf52538e417c3ccefad78d0d2b64d16762"
+  },
+  {
+   "path": "filings/0001193125-26-126180.htm",
+   "bytes": 22264,
+   "sha256": "1a6f567dad643eb86f99cd395c23550541af1bfa562cb709d9306328914b0025"
+  },
+  {
+   "path": "filings/0001193125-26-127785.htm",
+   "bytes": 58225,
+   "sha256": "6e418129d80ebec74413b8b91f734b589a75af2e62f425e130b556730deb333b"
+  },
+  {
+   "path": "filings/0001193125-26-133331.htm",
+   "bytes": 28762,
+   "sha256": "03db780d845ade9a11ee86f6e19f116cccccd177ac3b7f3d5b2c7dbe5e67653c"
+  },
+  {
+   "path": "filings/0001193125-26-147772.htm",
+   "bytes": 82967,
+   "sha256": "fe6adf55176302c6e43cb6960f396eacb102e4504e7b68ca8721f0adaa90e61c"
+  },
+  {
+   "path": "filings/0001193125-26-149607.htm",
+   "bytes": 46684,
+   "sha256": "c2903e5c3b8ac9a848928d577debd732333d4b3b13f3c2d1951b56768a49f7fa"
+  },
+  {
+   "path": "filings/0001193125-26-227832.htm",
+   "bytes": 43672,
+   "sha256": "21968d11c42bd1ed039a8eee148c5e2c14fa07f7148a4dd543ae8802540747db"
+  },
+  {
+   "path": "filings/0001193125-26-278582.htm",
+   "bytes": 50294,
+   "sha256": "583dc700cb91b8ea980e4bd165df68df0f454fb0023d7c0455d8f4c42c1b44e3"
+  },
+  {
+   "path": "filings/0001193125-26-282946.htm",
+   "bytes": 55111,
+   "sha256": "65cf18714c5b6360b011c8086f1806d80af1ef1b469800288c170ef8c0d144a2"
+  },
+  {
+   "path": "filings/0001193125-26-295704.htm",
+   "bytes": 52333,
+   "sha256": "00d054d89a9b657e2d24656b20fb0c4153fe6204250ac541f358e8983b57984b"
+  },
+  {
+   "path": "filings/0001193125-26-300763.htm",
+   "bytes": 53172,
+   "sha256": "3567c7ceb39e6e7783a8aa82f572644c4b7ce77c6ce524abb6bbc41f085c7fdc"
+  },
+  {
+   "path": "filings/0001193125-26-307288.htm",
+   "bytes": 52791,
+   "sha256": "e8ba1bfe20a6a54e6d9d48bf7724b1e368c4cbc5305f06753e2780e978513242"
+  },
+  {
+   "path": "filings/0001193125-26-309012.htm",
+   "bytes": 28791,
+   "sha256": "4040a49588fb4cf301743bb06b3625e621313c65d8f30c266205654ea0c0593e"
+  },
+  {
+   "path": "filings/0001193125-26-325324.htm",
+   "bytes": 52746,
+   "sha256": "26a2672b141f8cd7d23468f896b9895902b9794fe397bd0742f006d68894cde0"
+  },
+  {
+   "path": "filings/0001193125-26-374328.htm",
+   "bytes": 42624,
+   "sha256": "0bafa82bc6e49126c6bc7c38f8c10d7455a68e25e67b2b21afa5c37dd2a3c942"
+  },
+  {
+   "path": "filings/0001193125-26-389901.htm",
+   "bytes": 49120,
+   "sha256": "13d7664ee55f36522232aa6d87fcbf31104015eb48ffe930bf185758231b2585"
+  },
+  {
+   "path": "filings/0001193125-26-395292.htm",
+   "bytes": 55235,
+   "sha256": "9ee2fbe4447eaadc8d78dfbcd9613697f13d9cb190d6598693e76892b4d1ee0b"
+  },
+  {
+   "path": "filings/0001193125-26-396644.htm",
+   "bytes": 31444,
+   "sha256": "80cfa620164f28fdc04b46faf44fb615ba182921db2638cea6c2e08213634bec"
+  },
+  {
+   "path": "filings/0001193125-26-399300.htm",
+   "bytes": 48365,
+   "sha256": "1095d4f4ed371ce7b1d58798ebcea4e03c5574df1df771e4ff3331ea251281a6"
+  },
+  {
+   "path": "filings/0001193125-26-401110.htm",
+   "bytes": 51698,
+   "sha256": "fe7e49a486740c4f6fbbc047114d2ec973e502d15c7fc5898a7b30ad86a22b5a"
+  },
+  {
+   "path": "filings/0001193125-26-408874.htm",
+   "bytes": 74539,
+   "sha256": "4b49f485534874d077b891eed6d5864e91497bc2e9807c67e86abdb12650469e"
+  },
+  {
+   "path": "filings/0001193125-26-409052.htm",
+   "bytes": 40975,
+   "sha256": "21c0bc9865ceab86a71b7e2a9e05280283d1b43efbb4266efbb62037424366d1"
+  },
+  {
+   "path": "filings/0001193125-26-412301.htm",
+   "bytes": 77468,
+   "sha256": "78339f5a35a9befc0a912006fa317068170f477c61a212db576e9c2f152c9006"
+  },
+  {
+   "path": "filings/0001193125-26-414287.htm",
+   "bytes": 43078,
+   "sha256": "c1389ef2350e83195f5f05da1529be235a90128bb9ce8bfdb3776dcb4f5bd470"
+  },
+  {
+   "path": "filings/0001193125-26-417083.htm",
+   "bytes": 59310,
+   "sha256": "d9d914c2a7e2ebb821d6276daa8d687bedec27318941c84b6663fc02e2f929b9"
+  },
+  {
+   "path": "filings/0001193125-26-428048.htm",
+   "bytes": 63380,
+   "sha256": "f4deb1c57a88594286cbf1bacd6dc9eb622af07d785d8b2648c1c9a409054efd"
+  },
+  {
+   "path": "filings/0001193125-26-441754.htm",
+   "bytes": 36209,
+   "sha256": "e9f709f7ac66a823bc27bc5463f502d2d50adacb1de16430c0ffea6ef05b9725"
+  },
+  {
+   "path": "filings/0001193125-26-444164.htm",
+   "bytes": 84493,
+   "sha256": "9c4f5e731e2c127d1a47417e6b40b9a1468e1008e356974b595e175ddc2f2d2a"
+  },
+  {
+   "path": "filings/0001193125-26-454094.htm",
+   "bytes": 51037,
+   "sha256": "3c21a582bf4583d642765389f67786ceb389114d7b5e71b254ad3213fbe799ad"
+  },
+  {
+   "path": "filings/0001193125-26-458735.htm",
+   "bytes": 58285,
+   "sha256": "ec58619b9e073d14322a9b050031c1c5cef01d6583dae712ea78f4c5c39ba33b"
+  },
+  {
+   "path": "filings/0001193125-26-465507.htm",
+   "bytes": 52899,
+   "sha256": "bee434855220ff0cf0d8ab88253171b349ac3d9832c9935f932e3479092ca9a9"
+  },
+  {
+   "path": "filings/0001193125-26-468852.htm",
+   "bytes": 33733,
+   "sha256": "bce0298de07ce4763b356058066172a3a97fd294b11e4f3a4c2f1ded75c7224f"
+  },
+  {
+   "path": "filings/0001193125-26-478423.htm",
+   "bytes": 297124,
+   "sha256": "b074b4aac8e2cb3d26258b990236c49b08f75052aa6e00ff2b414ef90440b530"
+  },
+  {
+   "path": "filings/0001193125-26-482130.htm",
+   "bytes": 240672,
+   "sha256": "34f7445bd062f1ce11a33e43b93a231ee733291bb39c84d3d776087c4a2c6236"
+  },
+  {
+   "path": "filings/0001193125-26-483756.htm",
+   "bytes": 81605,
+   "sha256": "26a3475da5eaf62c8eff29fb0799431a2bc8e4acc65b8220aee8fa324b9ec420"
+  },
+  {
+   "path": "filings/0001193125-26-492234.htm",
+   "bytes": 440418,
+   "sha256": "264dae2ec4cbc6a3da09da89da652f69a87b3ab50425c9f253f72d8a8fff70d3"
+  },
+  {
+   "path": "filings/0001193125-26-493365.htm",
+   "bytes": 112690,
+   "sha256": "479ae04a80830f46b7e043ab31d02e97f196040fcdb2e9497b09ff1bebdb02bd"
+  },
+  {
+   "path": "filings/0001193125-26-494638.htm",
+   "bytes": 52116,
+   "sha256": "d3663cf74ed2dba68693a7b2d3db3dd8f14ea8e5b4e215aed37581fd67dc74ba"
+  },
+  {
+   "path": "filings/0001193125-26-501356.htm",
+   "bytes": 34819,
+   "sha256": "380b57dbd22b89fe9ac828c19eb6868a6bb6b8416c7f707d4e39ee0f48332d27"
+  },
+  {
+   "path": "filings/0001213900-24-031252.htm",
+   "bytes": 47003,
+   "sha256": "5868145ed68ef84096061616312c8336dc003cae2edbd4d4cd9680ffd8c50f0b"
+  },
+  {
+   "path": "filings/0001213900-24-099394.htm",
+   "bytes": 46500,
+   "sha256": "d441643a0149f3675d9ed277832694b523ac867471f20316e9ed764171bc30e0"
+  },
+  {
+   "path": "filings/0001213900-25-054319.htm",
+   "bytes": 27650,
+   "sha256": "a018d21e7a0df0b258d1f1782405ddfb1678f0c99676f62cb9b2d62185c92c46"
+  },
+  {
+   "path": "filings/0001213900-25-074670.htm",
+   "bytes": 67814,
+   "sha256": "2beeb4b9325f8a53f71e18562124a2556481454358fe51f5783a102df9a24bdd"
+  },
+  {
+   "path": "filings/0001213900-26-010501.htm",
+   "bytes": 70184,
+   "sha256": "a395a20104651116e986c887dfa8e7679933bf2aa52380ea92753dbfc1de988f"
+  },
+  {
+   "path": "filings/0001213900-26-025721.htm",
+   "bytes": 75551,
+   "sha256": "bb3ec288be43eb47644285b54e8d510c191ef9d0f47cb0f61a3a8755f56e7ed7"
+  },
+  {
+   "path": "filings/0001213900-26-051696.htm",
+   "bytes": 36612,
+   "sha256": "c015a390698d5f6cecf2a68cd4e04d77894314140708ba3ee464a55617d7a27a"
+  },
+  {
+   "path": "filings/0001213900-26-097802.htm",
+   "bytes": 28667,
+   "sha256": "65ac0258eec8d58c41eaaa527f7c0eacf143dc52cb59486167fd6ea7fd759176"
+  },
+  {
+   "path": "filings/0001213900-26-101435.htm",
+   "bytes": 33528,
+   "sha256": "50adcb88f311ca775503f7e90ce6733211212b5128f71d5c55f016ec422f3322"
+  },
+  {
+   "path": "filings/0001213900-26-101474.htm",
+   "bytes": 26252,
+   "sha256": "6a22e1aa3e2ec76a7231eb0e8c8ef330ddfad097fd2edf31217e0d1f813f7a44"
+  },
+  {
+   "path": "filings/0001213900-26-107056.htm",
+   "bytes": 22657,
+   "sha256": "92b09ca5e3965a7c77083f233c70cd8078185f2aa3bfdc98905a364cd58c6403"
+  },
+  {
+   "path": "filings/0001213900-26-108552.htm",
+   "bytes": 29603,
+   "sha256": "99c41845f1449fdff038463d0b7e0a72f2429f6af308ae025845a061c639e67c"
+  },
+  {
+   "path": "filings/0001213900-26-111193.htm",
+   "bytes": 48164,
+   "sha256": "e4eb0b37472d198300e06e08146bdcc4bb70c7307de0cc3c556f2031d8248b18"
+  },
+  {
+   "path": "filings/0001213900-26-112265.htm",
+   "bytes": 46782,
+   "sha256": "1ee0609a7a09548b3891cb1b5308b04c69165a28acd7926032d5eb9bd674bb88"
+  },
+  {
+   "path": "filings/0001213900-26-116898.htm",
+   "bytes": 198701,
+   "sha256": "51ffd2ac378d9ae51d4b2c5d97c3e255705c9971d28918fa06c524ef76694c50"
+  },
+  {
+   "path": "filings/0001213900-26-120969.htm",
+   "bytes": 72166,
+   "sha256": "ddfbeef124c7fc6788e394f20b2319cfd876e5a2fa7af36254eb599992098cf8"
+  },
+  {
+   "path": "filings/0001213900-26-121407.htm",
+   "bytes": 30967,
+   "sha256": "bc16596c6d0c8a2e9dc13dda892d3066d3cea73fb34f77e579a48c18a403210c"
+  },
+  {
+   "path": "filings/0001213900-26-124660.htm",
+   "bytes": 271484,
+   "sha256": "a6621206e258f4eb6b02ade3643ebeafd6693eaf0a8136cb1cf5925f432d71c9"
+  },
+  {
+   "path": "filings/0001213900-26-124939.htm",
+   "bytes": 30758,
+   "sha256": "eaaacf13b46b5db7c9bea7e970685662a1898bc891226f9444a59a7f394939c2"
+  },
+  {
+   "path": "filings/0001213900-26-129771.htm",
+   "bytes": 30979,
+   "sha256": "98565833defbafcca3e672e44f72d755002aab8f90e54ba3be5baff00307f944"
+  },
+  {
+   "path": "filings/0001213900-26-129796.htm",
+   "bytes": 32615,
+   "sha256": "ad995e5aea3ac8e5124b84b7aaa9f5a05420f05e69c23199af875903424e2857"
+  },
+  {
+   "path": "filings/0001213900-26-130300.htm",
+   "bytes": 92049,
+   "sha256": "b26e4190f292eba92b87757e5b8a7740a50059dcf976b75f92e349007df69eb6"
+  },
+  {
+   "path": "filings/0001213900-26-130533.htm",
+   "bytes": 36279,
+   "sha256": "604588018cc1b15c5af7a1545f79462f70c2be6fedc47f728f8831949a8f0cee"
+  },
+  {
+   "path": "filings/0001214659-26-012713.htm",
+   "bytes": 29024,
+   "sha256": "e4d6e637b4fd16687d32806bb8177abde7c22acd397df038d094ec1d38c6c107"
+  },
+  {
+   "path": "filings/0001279569-25-000595.htm",
+   "bytes": 25347,
+   "sha256": "739fffde65918befb8b0be16db4988e9ca2dc14b40d3f823618afc18b6b3e528"
+  },
+  {
+   "path": "filings/0001279569-25-000673.htm",
+   "bytes": 27005,
+   "sha256": "1954c8ea8ae822b919131bbc5854b77bee5e8dd3f1fde75c224f3f020ceedd3e"
+  },
+  {
+   "path": "filings/0001376474-26-000649.htm",
+   "bytes": 34619,
+   "sha256": "e235bc381ebfdba8bf3d803a7cb5c14ecbdf927f7559f282da2a39ac23d27695"
+  },
+  {
+   "path": "filings/0001376474-26-000654.htm",
+   "bytes": 20236,
+   "sha256": "a2bd4d735cb2d1a9f44172e1a2fc988702e386cb26a08faa33c7e8277c152f06"
+  },
+  {
+   "path": "filings/0001388658-26-000055.htm",
+   "bytes": 25948,
+   "sha256": "f31fef31e6eadbdda2a669c4c78e1119db39eff30c6fb2282936bdd78fb1e0d2"
+  },
+  {
+   "path": "filings/0001415404-26-000038.htm",
+   "bytes": 77065,
+   "sha256": "3abc78a2decd0eee7ad403eefe83801262370866a94dd892b42064e00a4a3f73"
+  },
+  {
+   "path": "filings/0001437749-24-022743.htm",
+   "bytes": 29994,
+   "sha256": "4495b0516ac2264d095135f6b0dff83cb5a334dee900ec9b4409b20e08defb9c"
+  },
+  {
+   "path": "filings/0001437749-24-024679.htm",
+   "bytes": 31377,
+   "sha256": "4c6c4d9250dd87883ed9656adc27974444717cb07c60efb86f87dae1ca08c02d"
+  },
+  {
+   "path": "filings/0001437749-25-006475.htm",
+   "bytes": 34396,
+   "sha256": "7e26df09bb16ab32781382b6994f232d4663f8dfc28b61225daa481281939622"
+  },
+  {
+   "path": "filings/0001437749-25-027478.htm",
+   "bytes": 74343,
+   "sha256": "8fcefa8d2eaab7736bcdd05d8781eac11d1ef50275dfb2f78163c889f179b8d6"
+  },
+  {
+   "path": "filings/0001437749-25-038831.htm",
+   "bytes": 66180,
+   "sha256": "47e64d2bfdc527c03d4299f4c52a436846484ac86aeb9cbff5e5d5da227779db"
+  },
+  {
+   "path": "filings/0001437749-26-009193.htm",
+   "bytes": 28362,
+   "sha256": "be48c68aea4ea3e2f52e757bce8d44ec0efa83762d33e3dfd2c6d515003fa16f"
+  },
+  {
+   "path": "filings/0001437749-26-019764.htm",
+   "bytes": 32545,
+   "sha256": "8c989162f62dd9600af24ddd3dd4589efd64772a2d22e287636677362ac62cd5"
+  },
+  {
+   "path": "filings/0001437749-26-030077.htm",
+   "bytes": 33248,
+   "sha256": "cec8203ca1951e07b01b3965430a5b8324a96d568204f2c6064e1e7ba9907b64"
+  },
+  {
+   "path": "filings/0001437749-26-030517.htm",
+   "bytes": 35283,
+   "sha256": "965ae2ed970fc230c78222cb4ebcccf144e137b2cdef1aa62b10fdc4db0931d6"
+  },
+  {
+   "path": "filings/0001437749-26-032036.htm",
+   "bytes": 42115,
+   "sha256": "f95c180731e9800049291dd3136bff4ce418a24f858e1b4bfef21eed895b8ba8"
+  },
+  {
+   "path": "filings/0001437749-26-033029.htm",
+   "bytes": 27251,
+   "sha256": "f38e22738c4c246de76f616c8f2ecf3ca98386045bbe25e90c956b54d822370d"
+  },
+  {
+   "path": "filings/0001437749-26-033426.htm",
+   "bytes": 27025,
+   "sha256": "e172b7cde3581657730acd6ea6e98c2692ada83d9450b5b2314a5c98da521ed1"
+  },
+  {
+   "path": "filings/0001437749-26-036721.htm",
+   "bytes": 51666,
+   "sha256": "3b52e21b66fbfdad99c23c272c3620c2b6ae765ad9c9d7d7755aff7af2b1ce42"
+  },
+  {
+   "path": "filings/0001437749-26-038355.htm",
+   "bytes": 35694,
+   "sha256": "1fe2e78f1823ccd06f8c70cf3d61d469fe85231e05407a89f52c4db5879a96c9"
+  },
+  {
+   "path": "filings/0001437749-26-039335.htm",
+   "bytes": 30793,
+   "sha256": "de449fbe37bb9e3398b132de3c0d0e07ff932703c7b50314b72250312f7f1078"
+  },
+  {
+   "path": "filings/0001437749-26-040042.htm",
+   "bytes": 39106,
+   "sha256": "5bbde9a03d424e176e29e7e4f006f7b05117dbb59e5c9a4be66a2a54a4ac888f"
+  },
+  {
+   "path": "filings/0001467623-24-000024.htm",
+   "bytes": 30418,
+   "sha256": "412607c9eb2452c74ed37868cab78ae23a0681210b006937df961257cf4477a3"
+  },
+  {
+   "path": "filings/0001472375-26-000229.htm",
+   "bytes": 19271,
+   "sha256": "2ff0d05a4249ea0d0195eaaa282040710e4f455142655e117a06948d2214961a"
+  },
+  {
+   "path": "filings/0001477294-25-000047.htm",
+   "bytes": 29717,
+   "sha256": "b3bbf3367f28684e19bfc94be08b2c84baf4005c0dc144643d32d57c9033ed5b"
+  },
+  {
+   "path": "filings/0001477932-25-004389.htm",
+   "bytes": 26203,
+   "sha256": "a32fa7acfa5c2a226d65e3a00f4bcde5429187fa10bd108593f57dce55220577"
+  },
+  {
+   "path": "filings/0001477932-26-005892.htm",
+   "bytes": 26706,
+   "sha256": "fbe48a18861da8f70c343d4fc362baaead08e657adf2d10bd47751a22dc9b301"
+  },
+  {
+   "path": "filings/0001477932-26-005980.htm",
+   "bytes": 24595,
+   "sha256": "d54f4d38d1d5170b09224e377fa363b32f93709dd98e4b2befbd73a69924b5d0"
+  },
+  {
+   "path": "filings/0001477932-26-006099.htm",
+   "bytes": 23307,
+   "sha256": "03cc88556a0614a16e3ae393646f0b5e7551a2524215676e3fb85d700b9d53a8"
+  },
+  {
+   "path": "filings/0001477932-26-006156.htm",
+   "bytes": 23150,
+   "sha256": "9dd8848f388980a45ff4edb8a98ab3940fea44bf28bac7003d944259577c14dd"
+  },
+  {
+   "path": "filings/0001477932-26-007363.htm",
+   "bytes": 38797,
+   "sha256": "29bea92c9bf5b1c1053b3adb9f72fa4eaf1d6ad67701665ba37b88a67fd07b87"
+  },
+  {
+   "path": "filings/0001482541-26-000103.htm",
+   "bytes": 37854,
+   "sha256": "823becaa7b114485dc539d30cba7ed6751a231e3189274ce3c0396b03bfe329e"
+  },
+  {
+   "path": "filings/0001493152-25-018533.htm",
+   "bytes": 37495,
+   "sha256": "defe0a3bbe2fb85f333d16ce6456d15d5a0fc2589f6a2d8f564013bc21984ecb"
+  },
+  {
+   "path": "filings/0001493152-25-025447.htm",
+   "bytes": 76025,
+   "sha256": "52a60d69f058b867fe4c5bd4203c00b409982863386505cdbf82b7eb0f24354d"
+  },
+  {
+   "path": "filings/0001493152-26-003696.htm",
+   "bytes": 87343,
+   "sha256": "67770541ce328af255920968c4f17bb30ad82902f4485802c70c4b9937ccd2af"
+  },
+  {
+   "path": "filings/0001493152-26-003699.htm",
+   "bytes": 81578,
+   "sha256": "deefa68a1449b3e3dd013793140ce5ece1d7ac6a7299b432109a943308a968ad"
+  },
+  {
+   "path": "filings/0001493152-26-013239.htm",
+   "bytes": 51217,
+   "sha256": "5026149d8f447352917f92961295fbf0bb92a7fc2c06c1721024af45428eff66"
+  },
+  {
+   "path": "filings/0001493152-26-017470.htm",
+   "bytes": 39785,
+   "sha256": "85afba67e9dc1f02029a08048e0cf4dba59387e1c4823c9961fa0836e5402339"
+  },
+  {
+   "path": "filings/0001493152-26-023162.htm",
+   "bytes": 45788,
+   "sha256": "25367395e0387ee079e3fb7705e151651a43e41ef83182139df67a640b1aaf81"
+  },
+  {
+   "path": "filings/0001493152-26-039848.htm",
+   "bytes": 29546,
+   "sha256": "ef268b7b505d0b2b5004162e84bc5c3fac29d9762bb551512aeb54e17bc555e6"
+  },
+  {
+   "path": "filings/0001493152-26-042171.htm",
+   "bytes": 47734,
+   "sha256": "01f7ae4ba334c51f6fba1525ee2df7a0db8d0e482c815316821b0b8229df0176"
+  },
+  {
+   "path": "filings/0001493152-26-042876.htm",
+   "bytes": 43730,
+   "sha256": "2a91c254f0ad0d2217f71f00c4814c5934bbdd53ba8f73b23955cd0b1522aed2"
+  },
+  {
+   "path": "filings/0001493152-26-042938.htm",
+   "bytes": 39872,
+   "sha256": "67c801786cf8678fd15512d6312ab4869a60f35e54645ac0b167f58c47a2e7ec"
+  },
+  {
+   "path": "filings/0001493152-26-043070.htm",
+   "bytes": 42109,
+   "sha256": "4c5c6165bd1adc0cd56904c39584184a170c5195b22b1be48b4e7138df19e8a1"
+  },
+  {
+   "path": "filings/0001493152-26-043135.htm",
+   "bytes": 111187,
+   "sha256": "961061936bfd8bbe25daafa636e1c3add3978f5f71040c5b76c3a134db92856b"
+  },
+  {
+   "path": "filings/0001493152-26-043719.htm",
+   "bytes": 42777,
+   "sha256": "895c65a55e94d86a08ca40f2e46b59d6496cb4f5932b194238043be8bb1074b4"
+  },
+  {
+   "path": "filings/0001493152-26-043802.htm",
+   "bytes": 41902,
+   "sha256": "893e609a9be1a9e980a65f011b555268eb8817f706d986b45c9ea74cb2ae9c00"
+  },
+  {
+   "path": "filings/0001493152-26-044154.htm",
+   "bytes": 44358,
+   "sha256": "290f310bfac6155b029d16f66edd95595ca2cdd70493b6b858c1f387d3a0b44f"
+  },
+  {
+   "path": "filings/0001493152-26-044337.htm",
+   "bytes": 46496,
+   "sha256": "3b9c294348a082b6fe86d39eaff00737bd201cbcc4f29b883eb0cb9cb47bbbc8"
+  },
+  {
+   "path": "filings/0001493152-26-044432.htm",
+   "bytes": 41596,
+   "sha256": "102567a7aa0ced0c306e0d7eeaf34bd0d24c2bff301554d9ba975f75e630d1cd"
+  },
+  {
+   "path": "filings/0001493152-26-044908.htm",
+   "bytes": 50044,
+   "sha256": "4d376e85a5a58c78b62408b2943f0205b05d28aae6700b5934ba5cdba486de24"
+  },
+  {
+   "path": "filings/0001493152-26-044921.htm",
+   "bytes": 42401,
+   "sha256": "1f2911a1fbd5661772cb72c2c60ca5f0aa36e65dff9a8f2d1a59f34e9e1050ee"
+  },
+  {
+   "path": "filings/0001493152-26-045097.htm",
+   "bytes": 50760,
+   "sha256": "89e15bb732e8a62e77c40d690971c9058232b868e6cf4d98b0f1dda52299cd0b"
+  },
+  {
+   "path": "filings/0001493152-26-045193.htm",
+   "bytes": 44854,
+   "sha256": "3d170a03834a19637c44b751dc79129c61196b3e4da60f0db65750e28ae3d2b7"
+  },
+  {
+   "path": "filings/0001493152-26-045385.htm",
+   "bytes": 98681,
+   "sha256": "1e5af6f0a1cd27edd6e5c361eb2f21a3bf8e5f1db994eec1fda4389327b2e549"
+  },
+  {
+   "path": "filings/0001493152-26-046030.htm",
+   "bytes": 47998,
+   "sha256": "5d7e78d66f6dee719f9ee7b1672641ccd6a5724bd1bbd1d2717c5506f221bc82"
+  },
+  {
+   "path": "filings/0001493152-26-046517.htm",
+   "bytes": 41998,
+   "sha256": "7b25571a2ca5c8b0daab5cac2e4e5887c135df9fd82e786209ae9b25a5882003"
+  },
+  {
+   "path": "filings/0001493152-26-047004.htm",
+   "bytes": 41806,
+   "sha256": "8abdedd0e99515eda3f285aca540edb00791ee318082288d6dc86b6c8e04d764"
+  },
+  {
+   "path": "filings/0001493152-26-047156.htm",
+   "bytes": 39695,
+   "sha256": "d29dbb527bd152b364fbc6065cbcc9911327f7ca32d4781cda51600a6ba407de"
+  },
+  {
+   "path": "filings/0001493152-26-047256.htm",
+   "bytes": 40290,
+   "sha256": "a8210d6b957d14859944c0e72244df4cae753fd51e068934e2dc27c497c6c10c"
+  },
+  {
+   "path": "filings/0001493152-26-047406.htm",
+   "bytes": 46835,
+   "sha256": "3a6172393102565928e0b442ed0417fd510de3be5dc9d3d8251e29375a60a787"
+  },
+  {
+   "path": "filings/0001493152-26-048112.htm",
+   "bytes": 47945,
+   "sha256": "341c8f67756ae581a8b0ca1e8540e7870b1b326922761bed1f7ba093ce284701"
+  },
+  {
+   "path": "filings/0001493152-26-048802.htm",
+   "bytes": 46188,
+   "sha256": "f71af59c85bc772404831bf82d020915bc6b11deb2ce71eb217beeed4cdd08bf"
+  },
+  {
+   "path": "filings/0001493152-26-048997.htm",
+   "bytes": 52758,
+   "sha256": "fbe84d0932258bedd8bd197b87d2eff876dd434f49155971197d1f0587277065"
+  },
+  {
+   "path": "filings/0001493152-26-050532.htm",
+   "bytes": 37117,
+   "sha256": "df6f24a794370ea1035a19c4ec8612bb5e04c4d5b54382887e126fa7a0229d8e"
+  },
+  {
+   "path": "filings/0001493152-26-051118.htm",
+   "bytes": 43152,
+   "sha256": "bcac9c1fd32c4a0f0432a9d020fc4b0455c95684b08511b9335827ec0021841e"
+  },
+  {
+   "path": "filings/0001493152-26-051707.htm",
+   "bytes": 41324,
+   "sha256": "7d13a7ebdb806dfd4d44e24cfaef0d2480eb3856852a111294c2b5b32dc9092d"
+  },
+  {
+   "path": "filings/0001493152-26-052892.htm",
+   "bytes": 41688,
+   "sha256": "d417da3dcc75c56751cb0aa1a9974ae8234c43f94f5f5b26d49b7dbcba76b47b"
+  },
+  {
+   "path": "filings/0001493152-26-052894.htm",
+   "bytes": 42985,
+   "sha256": "8d13ba8830f35913071b4ac0bb61690749c0175618684b04edadbb10a9805ffa"
+  },
+  {
+   "path": "filings/0001493152-26-053548.htm",
+   "bytes": 50675,
+   "sha256": "9ed4cebf0d15f23f996e2a1660b460db5eb94a2dc8fba1fe7a1647c4873cb699"
+  },
+  {
+   "path": "filings/0001493152-26-055151.htm",
+   "bytes": 50246,
+   "sha256": "700abb5b7d32891b6138386a3f7f267edb78ed73d868258ac49399380c4290af"
+  },
+  {
+   "path": "filings/0001493152-26-055550.htm",
+   "bytes": 41183,
+   "sha256": "ca9b3ecc129e384a4f98b8115c3a44bb29392279a3106711e81cc9ffacd98bbe"
+  },
+  {
+   "path": "filings/0001493152-26-055592.htm",
+   "bytes": 37078,
+   "sha256": "f70ae63ff04cf7d5f265c80fdc6dea555fa62f40013f637f83c26c7bffa78fb4"
+  },
+  {
+   "path": "filings/0001493152-26-055796.htm",
+   "bytes": 40059,
+   "sha256": "9a05866cafe4ebd75f93d117b8c24fee13e2a7d94b2de614bde26f1a254b1214"
+  },
+  {
+   "path": "filings/0001493152-26-056661.htm",
+   "bytes": 42168,
+   "sha256": "246539b3733e025e3f20fb97d98ffcabc598244e135bbd359b2e8a2e07e63897"
+  },
+  {
+   "path": "filings/0001493152-26-057073.htm",
+   "bytes": 222968,
+   "sha256": "5d839b23d17bf3bcd2b776549d00ff991b603225b251e91d903e75eb971f2dbc"
+  },
+  {
+   "path": "filings/0001520138-26-000399.htm",
+   "bytes": 24083,
+   "sha256": "83ad5d709550d82b32b0941fa161791c942d7c0f5a031b3e24196053e2e7866b"
+  },
+  {
+   "path": "filings/0001520138-26-000444.htm",
+   "bytes": 32796,
+   "sha256": "3bcf8fb9986eaf16cd9c602684add8a741f9f02cf19b694b04cd4a2a8cbca008"
+  },
+  {
+   "path": "filings/0001520138-26-000541.htm",
+   "bytes": 36259,
+   "sha256": "113751521471575ef04a066e52c456aced912916b1b75c5c5564582172ae6901"
+  },
+  {
+   "path": "filings/0001520138-26-000591.htm",
+   "bytes": 35328,
+   "sha256": "c671cbf6863ca2b29ab5c9e14c18e445528219765ac785b6c3b98ee6565ff2ac"
+  },
+  {
+   "path": "filings/0001558370-24-004390.htm",
+   "bytes": 45935,
+   "sha256": "11d9695032afb56655991f97046bafb7a2fa58fbd3a0d2d40f324e31d1d0ff2e"
+  },
+  {
+   "path": "filings/0001562151-24-000032.htm",
+   "bytes": 26283,
+   "sha256": "11d7d76c7efc8d99b6c47db8872a169e74fbfaa509225116c6b91017db58e8a2"
+  },
+  {
+   "path": "filings/0001605301-26-000021.htm",
+   "bytes": 31930,
+   "sha256": "e11cb4f960fc07bd4fd8a9cd5e5ae610454f7c7d9e95b9f622950bae4947b4f6"
+  },
+  {
+   "path": "filings/0001625297-26-000036.htm",
+   "bytes": 34426,
+   "sha256": "12982d749729740752bff9b5aa9477eb91bfa163652fe64572da2c0174b601c4"
+  },
+  {
+   "path": "filings/0001628280-25-005855.htm",
+   "bytes": 27434,
+   "sha256": "107c3a5bcf144728a364ad31bb5e6849a088db8b20edf13a6ff36a4176ed7848"
+  },
+  {
+   "path": "filings/0001628280-25-010944.htm",
+   "bytes": 30034,
+   "sha256": "6a9451b40532634de0a0351de8bc2c608216a1272168d51fef08bce8b389d1b1"
+  },
+  {
+   "path": "filings/0001628280-25-052329.htm",
+   "bytes": 51883,
+   "sha256": "c3994fd555456adc949f1f73edf79a4cf4345653aa763564d4b4a7ca143b9263"
+  },
+  {
+   "path": "filings/0001628280-26-011152.htm",
+   "bytes": 27602,
+   "sha256": "44125c314eea2bc143ee05778a599085d4b9e9b585dcad1899107d492c7cd92c"
+  },
+  {
+   "path": "filings/0001628280-26-041369.htm",
+   "bytes": 61147,
+   "sha256": "16e51754ff55cd02f900722f023eecec4b436e1142caa3c67bd709f5d969e05f"
+  },
+  {
+   "path": "filings/0001628280-26-048369.htm",
+   "bytes": 46202,
+   "sha256": "258fb799d281243a92d0082498795c40bf220984295dbe63c8a0861cc6fa7562"
+  },
+  {
+   "path": "filings/0001628280-26-059602.htm",
+   "bytes": 34871,
+   "sha256": "09d36948d727a46992fb6e81574ac45c14b2b200cbde0aad2c52551a62fa1648"
+  },
+  {
+   "path": "filings/0001628280-26-074499.htm",
+   "bytes": 31784,
+   "sha256": "5b0463eeeef1ceaa9e06611a3e576f1098b671c12cd3f3521fef0c3fd1ba712e"
+  },
+  {
+   "path": "filings/0001628280-26-075306.htm",
+   "bytes": 35434,
+   "sha256": "76fdaae52561a778da411a5f3c5a8900958e72a2a4a65b8c68d64a78e992382f"
+  },
+  {
+   "path": "filings/0001640334-26-001562.htm",
+   "bytes": 28169,
+   "sha256": "be8ebce8b17390e8e3c178764b45e84ccf35e0ad435889a8bfb093f2ab629408"
+  },
+  {
+   "path": "filings/0001641172-25-012288.htm",
+   "bytes": 66374,
+   "sha256": "0cd10feeb0335e352c5cfafc6968844204814f910b9f61f2549a39cff51f6d9d"
+  },
+  {
+   "path": "filings/0001641172-25-015685.htm",
+   "bytes": 45986,
+   "sha256": "9a7b1e5abd0054728c6f5efe82640f0b9f981154a8749cd7f988b5ed59a16ed7"
+  },
+  {
+   "path": "filings/0001641172-25-021728.htm",
+   "bytes": 41720,
+   "sha256": "911e3e6a9559a7d1924772db8a35a82593a3ab4b80f6671470c7d51944d07ce7"
+  },
+  {
+   "path": "filings/0001641172-25-021981.htm",
+   "bytes": 29344,
+   "sha256": "dd2f17331e4e160f2a4c6e95997966ccf6bf667efa1dc7728e61f14cb10daaaa"
+  },
+  {
+   "path": "filings/0001641172-25-025820.htm",
+   "bytes": 27622,
+   "sha256": "4ef01a53865136b66473902f9e0c27a312f565e3f92fd4b925eb45a47a92bdff"
+  },
+  {
+   "path": "filings/0001641172-25-027228.htm",
+   "bytes": 55508,
+   "sha256": "2d74b05a8c32c8c711922ef80bb5ff98070627e3df3c3739bf22022bcad2b039"
+  },
+  {
+   "path": "filings/0001645590-24-000009.htm",
+   "bytes": 31547,
+   "sha256": "d123edf9fde2ce865b120ad645c83b61a198ae1d48e0b071afd24c94bbf541ac"
+  },
+  {
+   "path": "filings/0001649739-25-000246.htm",
+   "bytes": 36111,
+   "sha256": "4359d50e219d171833c016e250778edbb7d73606c14ef6850af24d3b17995a27"
+  },
+  {
+   "path": "filings/0001654954-24-002505.htm",
+   "bytes": 23372,
+   "sha256": "e3d6e481ce262bb7eab670bb58321d263a436689c4d80986bfaa84dfa30f387c"
+  },
+  {
+   "path": "filings/0001654954-24-015098.htm",
+   "bytes": 27722,
+   "sha256": "4e0f97344d1756f5d13bc609e23a337ac3daf9ce679abb6e2a6fcc825d62106d"
+  },
+  {
+   "path": "filings/0001654954-25-000798.htm",
+   "bytes": 30748,
+   "sha256": "2ce849254aadcd48ffa609fc87314e52c70aeaf117cb260e4f542e78291664c1"
+  },
+  {
+   "path": "filings/0001654954-25-009925.htm",
+   "bytes": 25603,
+   "sha256": "df73290a8e5df98be20e736e96210dc4c62abbb06bee7c111adf50d1faf29cf4"
+  },
+  {
+   "path": "filings/0001654954-25-010613.htm",
+   "bytes": 27233,
+   "sha256": "0ea7753607aca0dde6bbefb4239e6b0c3963f08650fd88797cc56f865a9708d2"
+  },
+  {
+   "path": "filings/0001654954-26-010441.htm",
+   "bytes": 32172,
+   "sha256": "e74193264b4c141ba223b8680a88a3d9bd07472e1984511cb3d3047e0335a25b"
+  },
+  {
+   "path": "filings/0001677703-25-000067.htm",
+   "bytes": 28677,
+   "sha256": "a0f80d804d2e12a9d65870a5ae8c3b86087220606afdec11c5466ad74ea800bb"
+  },
+  {
+   "path": "filings/0001679788-25-000094.htm",
+   "bytes": 37714,
+   "sha256": "3649626fe28bf883ef98ad3cbd7a57462f6890b5bdcc5af1221b58645b4ad57b"
+  },
+  {
+   "path": "filings/0001683168-25-006583.htm",
+   "bytes": 29109,
+   "sha256": "04c5d12f43b350145e23eb489f2867e1766156f6e4c7daba67689daea274f536"
+  },
+  {
+   "path": "filings/0001683168-25-007069.htm",
+   "bytes": 28016,
+   "sha256": "9b4892b25b1d4f712a34065108f8691d59a13c84a7cceaeb0eaed26f74eab9ac"
+  },
+  {
+   "path": "filings/0001683168-26-000732.htm",
+   "bytes": 29395,
+   "sha256": "37f3a78ca0f02fe3e7f1dfe8ab0a71a39fa1a63f749ca4af0a3e7e9117ccc43b"
+  },
+  {
+   "path": "filings/0001683168-26-005603.htm",
+   "bytes": 38095,
+   "sha256": "e5733bae999b3b7379030e1fd7df765ca9dc8a4861bb0ccd00ba189ccac905ad"
+  },
+  {
+   "path": "filings/0001683168-26-007212.htm",
+   "bytes": 29183,
+   "sha256": "8eadf8f53edae25b2910aa5a33a3ae04bbf249e2ecbd94d2f152ed34eb7242cb"
+  },
+  {
+   "path": "filings/0001683168-26-007352.htm",
+   "bytes": 34802,
+   "sha256": "f4a0852599dba626103ce54458ab5b32362d29a879ff388df52f80257a5f7bef"
+  },
+  {
+   "path": "filings/0001683168-26-007478.htm",
+   "bytes": 39410,
+   "sha256": "60321704c18f63ec35973561a6a2846e86bdc04c2310ff381b6f027657f69082"
+  },
+  {
+   "path": "filings/0001683168-26-007522.htm",
+   "bytes": 31561,
+   "sha256": "e1a4bf82e8075c5e8e01e94ac9a9b5083b42a6c8df0c051f788d8cca75884f50"
+  },
+  {
+   "path": "filings/0001683168-26-007802.htm",
+   "bytes": 32427,
+   "sha256": "11589066ecade9de936bc50d6837c45939b6161fec67ddb06170c60195295c6f"
+  },
+  {
+   "path": "filings/0001683168-26-007934.htm",
+   "bytes": 32141,
+   "sha256": "707f7c504786fc01610c25aa787ad3b915c612a35b9aabdb78a3d5ee582af569"
+  },
+  {
+   "path": "filings/0001683168-26-009247.htm",
+   "bytes": 30799,
+   "sha256": "b30241f8ca3ed36d6777b1a7e3b5b298821787f4652f3f4f6c5dee5270130f4e"
+  },
+  {
+   "path": "filings/0001683168-26-009348.htm",
+   "bytes": 36033,
+   "sha256": "f7c72dafc53cdf6894d743d87dacaf9dd170d15b962f35d4cfb8be6a673c8711"
+  },
+  {
+   "path": "filings/0001683168-26-009450.htm",
+   "bytes": 28071,
+   "sha256": "677fd46ae99bd2c48fcad28f856cf1c264f78774adcf8766855a7470c78b7960"
+  },
+  {
+   "path": "filings/0001683168-26-009528.htm",
+   "bytes": 30779,
+   "sha256": "dc85f8ec6ed91661d240d24e45fdf2197c03e82b2941ceede8923fcb832272e7"
+  },
+  {
+   "path": "filings/0001683168-26-009552.htm",
+   "bytes": 25216,
+   "sha256": "e12768eeb17fe64c1dbd1a6bcdf52119929d0b4072438d6de36ce4dcea1f3419"
+  },
+  {
+   "path": "filings/0001731122-26-001287.htm",
+   "bytes": 31631,
+   "sha256": "a18129919ba0af4b31c85ec1c00370fb0ef3311d26b52111a40e7e7cedb363cb"
+  },
+  {
+   "path": "filings/0001753926-26-000577.htm",
+   "bytes": 22009,
+   "sha256": "3f41f52c205cfb97e34e0dee58ddbed7f70700a752e92d71eb741deb59326cea"
+  },
+  {
+   "path": "filings/0001753926-26-001173.htm",
+   "bytes": 34823,
+   "sha256": "85766978bc2c5daebddd6040495f32d8d7110c9155cfad7b118ff1e4aebaccdd"
+  },
+  {
+   "path": "filings/0001753926-26-001687.htm",
+   "bytes": 76994,
+   "sha256": "4a316e1849acf216ecc5e57acd92c93dd134150140a7d54049f796ff9161f14c"
+  },
+  {
+   "path": "filings/0001753926-26-002420.htm",
+   "bytes": 45781,
+   "sha256": "85b714e6e72e9d73aa67acc16699049fec06ab399779ea46f3f05cb8417bbf93"
+  },
+  {
+   "path": "filings/0001765107-26-000028.htm",
+   "bytes": 36758,
+   "sha256": "4ccf315aafd324e87fd65b308803a948cab571b128132e2f9b9809295d082c4b"
+  },
+  {
+   "path": "filings/0001772695-25-000105.htm",
+   "bytes": 44853,
+   "sha256": "76ca029812b258bfdf62d88f490cd3f6cdae3e6bca04b780dc83d7c27bc312d8"
+  },
+  {
+   "path": "filings/0001819438-26-000091.htm",
+   "bytes": 30767,
+   "sha256": "4d77029212515615feccfdba491553d985d6c178eecf1591328732eb96903651"
+  },
+  {
+   "path": "filings/0001829126-25-007474.htm",
+   "bytes": 29702,
+   "sha256": "035053f0b656e02a2d7b56f541d8ab65f9d341a7c769391ce622be751f6a0af3"
+  },
+  {
+   "path": "filings/0001829126-26-012883.htm",
+   "bytes": 219603,
+   "sha256": "08fa184a2b1d4b3e23dcf0fcb3ad5eaadba9f6166b70359196826d4d07a6d16a"
+  },
+  {
+   "path": "filings/0001834584-25-000196.htm",
+   "bytes": 27749,
+   "sha256": "c83257406a500030e5f8c095f77396d5ef91b7c6917a63749e6bac20d57a8b92"
+  },
+  {
+   "path": "filings/0001834584-25-000202.htm",
+   "bytes": 33935,
+   "sha256": "d2fef0c87ffc1394cac9f6366a01d34165c4e21f69042e0d104c487d65f993a4"
+  },
+  {
+   "path": "filings/0001840425-26-000010.htm",
+   "bytes": 13069,
+   "sha256": "e0fc75ec3333b629532627891be0458536ab9e740cda89a3b6cbb29ede405a29"
+  },
+  {
+   "path": "filings/0001842356-25-000090.htm",
+   "bytes": 55628,
+   "sha256": "7d38b34d36ed7b09f3e7db8980e3ffcbe515cdea7358df7fc72da845f05a34d9"
+  },
+  {
+   "path": "filings/0001842356-25-000098.htm",
+   "bytes": 36269,
+   "sha256": "d3702eef088455715bdcb0a3a984dcd591cacd7a356d8abbace249a4fbdefcfa"
+  },
+  {
+   "path": "filings/0001857154-24-000123.htm",
+   "bytes": 27016,
+   "sha256": "e7ad89baa79531023c1220904ddcab68db1dc03e716c22a9633137f808a37b8a"
+  },
+  {
+   "path": "filings/0001882781-26-000049.htm",
+   "bytes": 41366,
+   "sha256": "2ae879a4ee0e98a277bffd142003217d0cbb4c9460cbccf42f46fad9f07aaaf0"
+  },
+  {
+   "path": "filings/0001883685-26-000034.htm",
+   "bytes": 27393,
+   "sha256": "33609a50a222b4d89ce9d02f9bde34392088e21733124524237bc99941df6aa4"
+  },
+  {
+   "path": "filings/0001898795-26-000141.htm",
+   "bytes": 47099,
+   "sha256": "1153a293a27e73b3fc022203e5b7851715bb361d0eca2745b65c3c2a8090d1c9"
+  },
+  {
+   "path": "filings/0001903596-26-000374.htm",
+   "bytes": 38134,
+   "sha256": "c97bd8ba682231df27cd65b6d4ae0d20dd33ac9529d58cd275050ae6c0a60050"
+  },
+  {
+   "path": "filings/0001960262-26-000006.htm",
+   "bytes": 9228,
+   "sha256": "245241ab4f522c59e4fdb663640425a8ee8964c60398c305a9e1821010f7e5e1"
+  },
+  {
+   "path": "filings/0002001557-26-000209.htm",
+   "bytes": 39930,
+   "sha256": "3351eab4a0f5c062c4bde80ffb9b1d417f97e8ed59336f3357fb9d3d96a24157"
+  },
+  {
+   "path": "filings/0002077096-26-000284.htm",
+   "bytes": 32978,
+   "sha256": "ae013773d586a354b722933a0401bc78ef5a8b5f4e67a545e3c6b7690947cc23"
+  },
+  {
+   "path": "filings/0002136853-26-000008.htm",
+   "bytes": 32452,
+   "sha256": "26b81275e8bea7dbdae625870f3a843d154cb5912e43231880c337e011ecc8b8"
+  }
+ ]
+}

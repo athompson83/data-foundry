@@ -1,0 +1,681 @@
+{
+ "adis_current_year": {
+  "bytes": 595232,
+  "pages": 173,
+  "pl_asf_refs": 1981,
+  "pl_asf_wild_boar_refs": 1971,
+  "pl_hpai_poultry_refs": 146,
+  "references": 16888,
+  "reporting_period": [
+   "01/01/2026",
+   "02/12/2026"
+  ]
+ },
+ "fetched": {
+  "adis_current_year.pdf": {
+   "bytes": 595232,
+   "sha256": "cb102154cacfab31453a91ec928a94d8e35db9f9cd637a938c5f0099a8bcdb79",
+   "url": "https://webgate.ec.europa.eu/tracesnt/adis/public/notification/outbreaks-current-year-report"
+  },
+  "giw_asf_page.html": {
+   "bytes": 631228,
+   "sha256": "941742b7a037ccba069759322611721d228e6070ea9bcea5f6af47a1982d9f8b",
+   "url": "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/asf-w-polsce"
+  },
+  "giw_birdflu_page.html": {
+   "bytes": 42703,
+   "sha256": "393353cd0486925149297dc1ec5fc5dd38fc883f350897525a38a0bf96fccdb4",
+   "url": "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/grypa-ptakow"
+  },
+  "giw_boar_00.xlsx": {
+   "bytes": 273938,
+   "sha256": "6303779164dabed0d9fd2915ec4c4fa85e6a8c18bfa369a1591c3ebdd1dbc2a1",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1896-1946-,5745.xlsx"
+  },
+  "giw_boar_01.xlsx": {
+   "bytes": 275863,
+   "sha256": "9266a70607947edb87a0c741f046f4bc9bc06d188f97b90a427e58d7f9fe1280",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1840-1895,5742.xlsx"
+  },
+  "giw_boar_02.xlsx": {
+   "bytes": 277917,
+   "sha256": "1a835dbd8fcca7ef44890e35976206d5c2c3193b81267fb0266e5cf70ad5ad40",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1804-1839,5736.xlsx"
+  },
+  "giw_boar_03.xlsx": {
+   "bytes": 277097,
+   "sha256": "0ce4d7e8b4a7ebb6964957446f0bf4899864d7e3d2f854c05c5a6d1d4c03a9db",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1785-1803-,5730.xlsx"
+  },
+  "giw_boar_04.xlsx": {
+   "bytes": 277054,
+   "sha256": "9e2861475757a5157f8a2bdf51de421311ca84a8f3a4ce600c8142dc2aa1fd7a",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1769-1784-,5726.xlsx"
+  },
+  "giw_boar_05.xlsx": {
+   "bytes": 282021,
+   "sha256": "0158cd1c040ccfd534f484b62079be83dab359f51ab3d0011e5aa53c4691b09c",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1722-1768-,5724.xlsx"
+  },
+  "giw_boar_06.xlsx": {
+   "bytes": 280359,
+   "sha256": "c4a3a2190fb73c9149141b1f03003ad16bf2efd363ac6162665fbac7d4dce280",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1700-1721-,5718.xlsx"
+  },
+  "giw_boar_07.xlsx": {
+   "bytes": 433808,
+   "sha256": "82deced612acca31c0a1b88d4b2568519b78183d78570b25f7fdc810985d04e8",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1662-1699-,5708.xlsx"
+  },
+  "giw_boar_08.xlsx": {
+   "bytes": 284403,
+   "sha256": "9e16f626c21d487e7f6e7a07fba25b5bc4f53fbb3b754f3da18a3223d8caa7dd",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1617-1661-,5702.xlsx"
+  },
+  "giw_boar_09.xlsx": {
+   "bytes": 289434,
+   "sha256": "62ee16c98a01748ab455934827847fe17338f8d88ec7c753e930e494ca4d4c42",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1554-1616-,5692.xlsx"
+  },
+  "giw_boar_10.xlsx": {
+   "bytes": 288570,
+   "sha256": "fdfb4db07e3649aab6bc24f27cb6e018d2909e3b9f23b9d5f37c913d7c7e6fd2",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1518-1553-,5685.xlsx"
+  },
+  "giw_boar_11.xlsx": {
+   "bytes": 439109,
+   "sha256": "7d955f89086a7a18bc882173fabbed103fa15f6678d49d06c9b6c12696da3b07",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1484-1517-,5680.xlsx"
+  },
+  "giw_boar_12.xlsx": {
+   "bytes": 291345,
+   "sha256": "30f2e3d1605e47a44688ac99d0a777751966051637f793091841f7fda49562a7",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1448-1483-,5676.xlsx"
+  },
+  "giw_boar_13.xlsx": {
+   "bytes": 293404,
+   "sha256": "a0b33d08021c08095cad4ef607e21c0f6cfaffcba42c7089ecc8f4e504cb29ba",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1411-1447-,5672.xlsx"
+  },
+  "giw_boar_14.xlsx": {
+   "bytes": 295418,
+   "sha256": "310360f9b579c6bb691a16b7ef5c65194fbb00306952fc7f17dbfde321480ba2",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1378-1410,5665.xlsx"
+  },
+  "giw_boar_15.xlsx": {
+   "bytes": 297158,
+   "sha256": "ec6d831df5e0d21869d386f072822256674b2d333106d68852c7ff6c228e1b49",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1334-1377,5662.xlsx"
+  },
+  "giw_boar_16.xlsx": {
+   "bytes": 297029,
+   "sha256": "505e34a335c83061d8a9a8a01a166ed9d645b503071ffa3fbfd28e7628111a9f",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1306-1333-,5660.xlsx"
+  },
+  "giw_boar_17.xlsx": {
+   "bytes": 298530,
+   "sha256": "c9b437635ead0e862d71185953d420cdf2a814a09d213ae10326b26f612f807f",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1276-1305-,5638.xlsx"
+  },
+  "giw_boar_18.xlsx": {
+   "bytes": 300872,
+   "sha256": "640fb1d62d3a95661e663949e21ad012c869d47e1ccce8378c692cfd63b25a77",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1246-1275,5632.xlsx"
+  },
+  "giw_boar_19.xlsx": {
+   "bytes": 306260,
+   "sha256": "2d993022307a8020e631336b2b25e0c1e133a187a6626662e621da633e739db3",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1172-1245,5626.xlsx"
+  },
+  "giw_boar_20.xlsx": {
+   "bytes": 304573,
+   "sha256": "9cdfef26543d46f2c26131d8407aced07b0bb68de0e583a8853c51d1612bdb06",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1121-1171,5623.xlsx"
+  },
+  "giw_boar_21.xlsx": {
+   "bytes": 308538,
+   "sha256": "c091d53275ae2b33295417d6acc1f31f32ba277e9b1c29b9bd4f46494a5686d1",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1057-1120,5619.xlsx"
+  },
+  "giw_boar_22.xlsx": {
+   "bytes": 311900,
+   "sha256": "bd34b82ada8c41f20fc6b263125a151cc2f1395a26a17a3c7e740722ef08ef66",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-988-1056-,5602.xlsx"
+  },
+  "giw_boar_23.xlsx": {
+   "bytes": 313538,
+   "sha256": "816bac228cf44988c257bc9a42278f2eb737b49ad2683e7db25d46d925eb059a",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-939-987,5600.xlsx"
+  },
+  "giw_boar_24.xlsx": {
+   "bytes": 316481,
+   "sha256": "5fcf5669e78ba69407db4dbcd9b90a926432bfa36f46e51c6b37995301c02b03",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-872-938,5596.xlsx"
+  },
+  "giw_boar_25.xlsx": {
+   "bytes": 321159,
+   "sha256": "40d1bd61e5edb580d6df4d89d04ef485802f14d0ec151b82327c3f5be18bc06b",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-792-871,5588.xlsx"
+  },
+  "giw_boar_26.xlsx": {
+   "bytes": 322953,
+   "sha256": "76b9b38a41945317be9c21133fa54beb12ee6b97ab818d88c351dc86d722a315",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-723-791,5582.xlsx"
+  },
+  "giw_boar_27.xlsx": {
+   "bytes": 322932,
+   "sha256": "917b51f36fb0f5fab3372c91f432f5c239d7b31f6be88c4713a5812cd486f560",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-669-722,5580.xlsx"
+  },
+  "giw_boar_28.xlsx": {
+   "bytes": 334074,
+   "sha256": "ce00d86f1d0fba145c8d8e248f63af705f72b3130322166d7ea7119ed7371b40",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-461-550,5573.xlsx"
+  },
+  "giw_boar_29.xlsx": {
+   "bytes": 334074,
+   "sha256": "ce00d86f1d0fba145c8d8e248f63af705f72b3130322166d7ea7119ed7371b40",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-461-550,5567.xlsx"
+  },
+  "giw_boar_30.xlsx": {
+   "bytes": 337754,
+   "sha256": "1efabec7751e3c340e00e702293c6046036d621b728f7f5d1cfdf6ec6e7b52d7",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-377-460,5564.xlsx"
+  },
+  "giw_boar_31.xlsx": {
+   "bytes": 338380,
+   "sha256": "2d90f6dace770ee3f354067e3178bef1da27dafedc00de837e8c1946fcff3373",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-336-376,5561.xlsx"
+  },
+  "giw_boar_32.xlsx": {
+   "bytes": 340003,
+   "sha256": "0bc07dfe80a3e297a4f9c28779fef8102b265f85f8344353474db2ba81a24005",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-297-335,5556.xlsx"
+  },
+  "giw_boar_33.xlsx": {
+   "bytes": 342124,
+   "sha256": "41a25365c6d954211716aec727e58d827c235406294d49a92521261144230c3c",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-251-296,5550.xlsx"
+  },
+  "giw_boar_34.xlsx": {
+   "bytes": 345661,
+   "sha256": "d313e05604f2096d33df57b0b8153c40eb6c97b1027e8ba8f999ec34e5dbe8bb",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-190-250,5545.xlsx"
+  },
+  "giw_boar_35.xlsx": {
+   "bytes": 349895,
+   "sha256": "9a9c04c32d42cc45c068b271a67c3bb0aa813c8fdb0eb898fb0620df6364e090",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-121-189,5541.xlsx"
+  },
+  "giw_boar_36.xlsx": {
+   "bytes": 344470,
+   "sha256": "0cfa0d49aef7400de4152aa2b721c846eb4994b793ee037cfb8d3dcb6e9a9037",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-70-120,5533.xlsx"
+  },
+  "giw_boar_37.xlsx": {
+   "bytes": 350072,
+   "sha256": "e58cf612d6c2d83b549cc65ba8d85d993227abe613f2be265abbf21ab6bc6fb1",
+   "url": "https://www.wetgiw.gov.pl/download/ASF-outbreaks-1-69,5524.xlsx"
+  },
+  "giw_hpai_season.pdf": {
+   "bytes": 86946,
+   "served_path": "/sites/hpai/Shared Documents/Sezon jesienno-zimowy 2026-2027/HPAI_obszary_ograniczenia_sezon2026-2027.pdf",
+   "sha256": "3c30caf3e92f38f94e898b8c8f7ced5445fd34d1f0e9012736bc01f60ee651f4",
+   "url": "https://iwgiw.sharepoint.com/:b:/s/hpai/IQDWoOaPQ7uGSKSEo2Jsv26eARUN_TteZftQogL-m2eD900?e=Ia7LUH"
+  },
+  "giw_legal.html": {
+   "bytes": 32103,
+   "sha256": "513d3c476d442455d38c36a0492e75b77e9d3418cf3bb1595113e7e4e0efbe4d",
+   "url": "https://www.wetgiw.gov.pl/main/zastrzezenia"
+  },
+  "giw_pigs_2026.pdf": {
+   "bytes": 129598,
+   "sha256": "018cb6107ebfb64c8e4a1ce53b3cbccf85e65ee2628b771409042869f153f9e6",
+   "url": "https://www.wetgiw.gov.pl/download/Ogniska-ASF-u-swin-w-2026,5634.pdf"
+  },
+  "giw_reuse.html": {
+   "bytes": 48971,
+   "sha256": "9e21fe75a6affd8dd384f13629cfdf64847dea3a7563d2b5769fdba2b7afcebf",
+   "url": "https://bip.wetgiw.gov.pl/743---ponowne-wykorzystanie-informacji"
+  }
+ },
+ "giw_asf_page": {
+  "english_files": 38,
+  "pig_outbreak_pdfs_listed": 13,
+  "wild_boar_2026_files_listed": 76
+ },
+ "giw_hpai_season_pdf": {
+  "rows": [
+   {
+    "adis_ref": "PL-HPAI(P)-2026-00145",
+    "district": "nowomiejski",
+    "locality": "Lipinki",
+    "municipality": "Biskupiec",
+    "national_no": "144",
+    "voivodeship": "warmińsko-mazurskie"
+   },
+   {
+    "adis_ref": "PL-HPAI(P)-2026-00146",
+    "district": "kaliski",
+    "locality": "Sobiesęki",
+    "municipality": "Brzeziny",
+    "national_no": "145",
+    "voivodeship": "wielkopolskie"
+   },
+   {
+    "adis_ref": "PL-HPAI(P)-2026-00147",
+    "district": "ostrzeszowski",
+    "locality": "Giżyce Akacyjki",
+    "municipality": "Grabów nad Prosną",
+    "national_no": "146",
+    "voivodeship": "wielkopolskie"
+   }
+  ],
+  "share_link_found": true,
+  "updated": "03.12.2026"
+ },
+ "giw_pigs_2026_pdf": {
+  "date_range": [
+   "07.07.2026",
+   "22.08.2026"
+  ],
+  "has_adis_column": false,
+  "outbreak_rows": 10
+ },
+ "giw_wild_boar_2026": {
+  "confirmation_date_range_2026": [
+   "2026-01-02",
+   "2026-11-25"
+  ],
+  "dates_outside_2026": [
+   "2025-03-26",
+   "2025-05-28",
+   "2062-07-29"
+  ],
+  "description_values": [
+   [
+    "found dead",
+    1590
+   ],
+   [
+    "shot",
+    268
+   ],
+   [
+    "killed in traffic accident",
+    43
+   ],
+   [
+    "shot with symptoms",
+    12
+   ],
+   [
+    "euthanasia",
+    4
+   ],
+   [
+    "killed  in traffic accident",
+    1
+   ]
+  ],
+  "distinct_national_refs": 1827,
+  "rows_with_adis_number": 1827,
+  "top_voivodeships": [
+   [
+    "zachodniopomorskie",
+    378
+   ],
+   [
+    "kujawsko-pomorskie",
+    362
+   ],
+   [
+    "podkarpackie",
+    340
+   ],
+   [
+    "pomorskie",
+    218
+   ],
+   [
+    "lubelskie",
+    195
+   ]
+  ],
+  "voivodeships": 12,
+  "with_coordinates": 1827
+ },
+ "handcheck_pairs": [
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-01935",
+   "confirmed": "2026-11-17",
+   "description": "found dead",
+   "locality": "Redkowice",
+   "municipality": "Nowa Wieś Lęborska",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "1925",
+   "positive": "1",
+   "voivodeship": "pomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00376",
+   "confirmed": "2026-02-20",
+   "description": "found dead",
+   "locality": "Czarna Glina ob. 58",
+   "municipality": "Ćmielów",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "376",
+   "positive": "1",
+   "voivodeship": "świętokrzyskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-01070",
+   "confirmed": "2026-04-27",
+   "description": "found dead",
+   "locality": "Koryciny obw.290",
+   "municipality": "Grodzisk",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "1070",
+   "positive": "1",
+   "voivodeship": "podlaskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00465",
+   "confirmed": "2026-03-03",
+   "description": "found dead",
+   "locality": "Turznice",
+   "municipality": "Grudziądz",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "465",
+   "positive": "2",
+   "voivodeship": "kujawsko-pomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-01952",
+   "confirmed": "2026-11-25",
+   "description": "shot",
+   "locality": "Kolin",
+   "municipality": "Dolice",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "1942",
+   "positive": "1",
+   "voivodeship": "zachodniopomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-01944",
+   "confirmed": "2026-11-24",
+   "description": "found dead",
+   "locality": "Jasionka",
+   "municipality": "Trzebownisko",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "1934",
+   "positive": "1",
+   "voivodeship": "podkarpackie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00492",
+   "confirmed": "2026-03-04",
+   "description": "found dead",
+   "locality": "Siedlice",
+   "municipality": "Radowo Małe",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "492",
+   "positive": "1",
+   "voivodeship": "zachodniopomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00168",
+   "confirmed": "2026-01-23",
+   "description": "found dead",
+   "locality": "Dargomyśl (154)",
+   "municipality": "Radowo Małe",
+   "municipality_in_adis_block": true,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "168",
+   "positive": "1",
+   "voivodeship": "zachodniopomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-01155",
+   "confirmed": "2026-05-06",
+   "description": "found dead",
+   "locality": "Reptowo",
+   "municipality": "Dąbrowa Chełmińska",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "1155",
+   "positive": "1",
+   "voivodeship": "kujawsko-pomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-01008",
+   "confirmed": "2026-04-23",
+   "description": "shot",
+   "locality": "Lubicz",
+   "municipality": "Widuchowa",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "1008",
+   "positive": "1",
+   "voivodeship": "zachodniopomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00735",
+   "confirmed": "2026-03-25",
+   "description": "found dead",
+   "locality": "Uciekajka",
+   "municipality": "Ludwin",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "735",
+   "positive": "2",
+   "voivodeship": "lubelskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-01606",
+   "confirmed": "2026-08-13",
+   "description": "found dead",
+   "locality": "Nowy Borek",
+   "municipality": "Błażowa",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "1601",
+   "positive": "3",
+   "voivodeship": "podkarpackie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-01771",
+   "confirmed": "2026-10-09",
+   "description": "found dead",
+   "locality": "Grudziądz",
+   "municipality": "miasto Grudziądz",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "1761",
+   "positive": "1",
+   "voivodeship": "kujawsko-pomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00796",
+   "confirmed": "2026-04-01",
+   "description": "found dead",
+   "locality": "Smugi",
+   "municipality": "Kalisz Pomorski",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "796",
+   "positive": "4",
+   "voivodeship": "zachodniopomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00171",
+   "confirmed": "2026-01-23",
+   "description": "found dead",
+   "locality": "Dargomyśl (154)",
+   "municipality": "Radowo Małe",
+   "municipality_in_adis_block": true,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "171",
+   "positive": "2",
+   "voivodeship": "zachodniopomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00862",
+   "confirmed": "2026-04-02",
+   "description": "found dead",
+   "locality": "Hucisko Nienadowskie 145pk",
+   "municipality": "Dubiecko",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "862",
+   "positive": "3",
+   "voivodeship": "podkarpackie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00532",
+   "confirmed": "2026-03-06",
+   "description": "found dead",
+   "locality": "Koscielnik",
+   "municipality": "Dobra",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "532",
+   "positive": "1",
+   "voivodeship": "zachodniopomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00414",
+   "confirmed": "2026-02-26",
+   "description": "found dead",
+   "locality": "Dobropole",
+   "municipality": "Wolin",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "414",
+   "positive": "1",
+   "voivodeship": "zachodniopomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-01807",
+   "confirmed": "2026-10-20",
+   "description": "killed in traffic accident",
+   "locality": "Przebędowo Słupskie",
+   "municipality": "Główczyce",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "1797",
+   "positive": "1",
+   "voivodeship": "pomorskie"
+  },
+  {
+   "adis_block_label": "A.S.F. in wild boar",
+   "adis_ref": "PL-ASF-2026-00469",
+   "confirmed": "2026-03-03",
+   "description": "killed in traffic accident",
+   "locality": "Grudziądz",
+   "municipality": "Grudziądz",
+   "municipality_in_adis_block": false,
+   "municipality_in_adis_disease_section": true,
+   "national_ref": "469",
+   "positive": "1",
+   "voivodeship": "kujawsko-pomorskie"
+  }
+ ],
+ "join_giw_adis_number": {
+  "giw_rows_after_adis_period": 5,
+  "giw_rows_confirmed_within_adis_period": 1822,
+  "matched_adis_reference": 1822,
+  "matched_in_wild_boar_block": 1822,
+  "municipality_listed_in_adis_disease_section": 1814,
+  "municipality_listed_in_own_adis_line_block": 355
+ },
+ "join_giw_hpai_season": [
+  {
+   "adis_ref": "PL-HPAI(P)-2026-00145",
+   "district": "nowomiejski",
+   "in_adis_current_year": true,
+   "locality": "Lipinki",
+   "municipality": "Biskupiec",
+   "national_no": "144",
+   "voivodeship": "warmińsko-mazurskie"
+  },
+  {
+   "adis_ref": "PL-HPAI(P)-2026-00146",
+   "district": "kaliski",
+   "in_adis_current_year": true,
+   "locality": "Sobiesęki",
+   "municipality": "Brzeziny",
+   "national_no": "145",
+   "voivodeship": "wielkopolskie"
+  },
+  {
+   "adis_ref": "PL-HPAI(P)-2026-00147",
+   "district": "ostrzeszowski",
+   "in_adis_current_year": true,
+   "locality": "Giżyce Akacyjki",
+   "municipality": "Grabów nad Prosną",
+   "national_no": "146",
+   "voivodeship": "wielkopolskie"
+  }
+ ],
+ "requests": {
+  "bodies_reused_from_same_day_cache": 44,
+  "made_this_run": 0,
+  "source_bodies": 45
+ },
+ "retried": [],
+ "run_date": "2026-12-05",
+ "terms": {
+  "giw_legal_notice": {
+   "bytes": 32103,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Copyright Główny Inspektorat Weterynarii. Wszelkie prawa zastrzeżone.": true
+   },
+   "url": "https://www.wetgiw.gov.pl/main/zastrzezenia"
+  },
+  "giw_reuse": {
+   "bytes": 48971,
+   "http_status": 200,
+   "keyword_sentences": [
+    "GIW może określić również inne warunki, jeśli ponowne wykorzystywanie dotyczy informacji sektora publicznego spełniającej cechy utworu lub przedmiotu praw pokrewnych w rozumieniu przepisów ustawy z dnia 4 lutego 1994 r.",
+    "GIW nie ponosi odpowiedzialności za dalsze ponowne wykorzystywanie informacji udostępnionej na stronie www.wetgiw.gov.pl oraz old.wetgiw.gov.pl.",
+    "Środki odwoławcze W przypadku wydania przez Głównego Lekarza Weterynarii decyzji o odmowie przekazania informacji sektora publicznego w celu ponownego wykorzystywania Wnioskodawca z niej niezadowolony może złożyć w terminie 14 dni od dnia doręczenia decyzji, do Głównego Lekarza Weterynarii, wniosek o ponowne rozpoznanie sprawy.",
+    "W terminie 30 dni od dnia doręczenia decyzji wydanej w następstwie rozpatrzenia wniosku o ponowne rozpoznanie sprawy, Wnioskodawcy przysługuje prawo wniesienia - za pośrednictwem Głównego Lekarza Weterynarii - skargi do Wojewódzkiego Sądu Administracyjnego w Warszawie.",
+    "Wnioskodawca, który otrzymał od GIW ofertę zawierającą warunki ponownego wykorzystywania lub informację o wysokości opłaty za ponowne wykorzystywanie informacji sektora publicznego, ma prawo do złożenia, w ciągu 14 dni od otrzymania oferty, sprzeciwu z powodu naruszenia przepisów ustawy o ponownym wykorzystaniu informacji sektora publicznego albo zawiadomi GIW o przyjęciu oferty.",
+    "W przypadku otrzymania sprzeciwu Główny Lekarz Weterynarii, w drodze decyzji, rozstrzygnie o warunkach ponownego wykorzystywania lub o wysokości opłaty za ponowne wykorzystywanie informacji sektora publicznego."
+   ],
+   "quotes": {
+    "w celach komercyjnych lub niekomercyjnych, innych niż pierwotny publiczny cel dla którego informacja została wytworzona": true
+   },
+   "url": "https://bip.wetgiw.gov.pl/743---ponowne-wykorzystanie-informacji"
+  }
+ }
+}

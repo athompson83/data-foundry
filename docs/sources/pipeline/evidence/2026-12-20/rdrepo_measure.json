@@ -1,0 +1,1939 @@
+{
+ "coretrustseal_assessments": {
+  "cite_an_r3d_id_or_re3data_doi": 17,
+  "cite_fairsharing": 6,
+  "dataset_licence": [
+   [
+    "CC-BY-4.0",
+    24
+   ],
+   [
+    null,
+    1
+   ]
+  ],
+  "errors": [
+   {
+    "cts_id": "155",
+    "pdf_error": "bot challenge page (Anubis), not PDF"
+   },
+   {
+    "cts_id": "222",
+    "pdf_error": "bot challenge page (Anubis), not PDF"
+   },
+   {
+    "cts_id": "190",
+    "error": "bot challenge page (Anubis), not JSON"
+   }
+  ],
+  "mention_cc_licence": 18,
+  "mention_re3data": 19,
+  "of_current_with_dataversenl_doi": 176,
+  "pdf_text_chars_median": 88096.0,
+  "pdf_text_chars_total": 1942180,
+  "pdf_text_extracted": 22,
+  "sampled": 25,
+  "with_requirement_headings_ge_10": 22
+ },
+ "coretrustseal_list": {
+  "assessment_doi_prefix": [
+   [
+    "10.34894",
+    304
+   ]
+  ],
+  "certificates": 304,
+  "country_top": [
+   [
+    "US",
+    30
+   ],
+   [
+    "DE",
+    21
+   ],
+   [
+    "GB",
+    14
+   ],
+   [
+    "NL",
+    14
+   ],
+   [
+    "FR",
+    11
+   ],
+   [
+    "AU",
+    8
+   ],
+   [
+    "CA",
+    7
+   ],
+   [
+    "PL",
+    6
+   ],
+   [
+    "AT",
+    6
+   ],
+   [
+    "IT",
+    5
+   ],
+   [
+    "CH",
+    5
+   ],
+   [
+    "ZA",
+    5
+   ]
+  ],
+  "distinct_repositories": 239,
+  "shown_as_current_by_page_rule_(expired_less_than_6_months)": 176,
+  "valid_until_range": [
+   "2021-08-09",
+   "2029-12-03"
+  ],
+  "valid_until_today_or_later": 140,
+  "with_assessment_doi": 304,
+  "with_website": 304
+ },
+ "datacite": {
+  "active": 4333,
+  "client_type": [
+   [
+    "repository",
+    3856
+   ],
+   [
+    "periodical",
+    756
+   ],
+   [
+    "igsnCatalog",
+    40
+   ],
+   [
+    "raidRegistry",
+    17
+   ]
+  ],
+  "created_years": [
+   "2010-12-07",
+   "2026-12-20"
+  ],
+  "providers": 1881,
+  "providers_with_ror": 1097,
+  "repositories": 4669,
+  "repository_type": [
+   [
+    "institutional",
+    781
+   ],
+   [
+    "disciplinary",
+    277
+   ],
+   [
+    "multidisciplinary",
+    161
+   ],
+   [
+    "project-related",
+    98
+   ],
+   [
+    "governmental",
+    63
+   ],
+   [
+    "other",
+    51
+   ]
+  ],
+  "updated_latest": "2026-12-20",
+  "with_certificate": [
+   [
+    "CoreTrustSeal",
+    36
+   ],
+   [
+    "RatSWD",
+    32
+   ],
+   [
+    "DINI",
+    14
+   ],
+   [
+    "WDS",
+    7
+   ],
+   [
+    "DSA",
+    6
+   ],
+   [
+    "CLARIN",
+    2
+   ],
+   [
+    "DIN 31644",
+    1
+   ]
+  ],
+  "with_description": 1475,
+  "with_opendoar": 0,
+  "with_re3data": 281,
+  "with_subjects": 136,
+  "with_url": 2228
+ },
+ "dataset": "research-data-repositories",
+ "fetched": {
+  "cts_certificates.json": {
+   "bytes": 122255,
+   "graphql_query": "{ certificates { id certificateFileKey certificationRequest { validUntil pidUrl repository { name website institution { name city country } } } } }",
+   "sha256": "e5d71198473a0abc255a5c336e26e0db242508cbab6e40e966835d17504fe7f4",
+   "url": "https://backend.amt.coretrustseal.org/graphql"
+  },
+  "dc_providers_1.json": {
+   "bytes": 1002277,
+   "sha256": "cbf13578f4cd03bb13d02a4b2c9bd9478403a0e563fb3543266e8eead8d0b5ab",
+   "url": "https://api.datacite.org/providers?page%5Bsize%5D=1000&page%5Bnumber%5D=1"
+  },
+  "dc_providers_2.json": {
+   "bytes": 828879,
+   "sha256": "114802eba2a05a10c8eca2d4688872c6d64b640a28e7a57d27620b133058526d",
+   "url": "https://api.datacite.org/providers?page%5Bsize%5D=1000&page%5Bnumber%5D=2"
+  },
+  "dc_repos_1.json": {
+   "bytes": 827443,
+   "sha256": "494fe388d0749d9b42c80fd76452ee0de864df383c59b5078f2190c40ec913ad",
+   "url": "https://api.datacite.org/repositories?page%5Bsize%5D=1000&page%5Bnumber%5D=1"
+  },
+  "dc_repos_2.json": {
+   "bytes": 876054,
+   "sha256": "45b4965fdec745a6a85ca9da889519257ca93632008c54c772a1e40d11cd5961",
+   "url": "https://api.datacite.org/repositories?page%5Bsize%5D=1000&page%5Bnumber%5D=2"
+  },
+  "dc_repos_3.json": {
+   "bytes": 1011171,
+   "sha256": "85753f8227b8c73816d741dd4153adb9061dfdd30743b42bd1d72016307c7348",
+   "url": "https://api.datacite.org/repositories?page%5Bsize%5D=1000&page%5Bnumber%5D=3"
+  },
+  "dc_repos_4.json": {
+   "bytes": 869979,
+   "sha256": "38257a1347244729c847b4d95ded22d5a8ee37bd2111e95250243088ad9f9c40",
+   "url": "https://api.datacite.org/repositories?page%5Bsize%5D=1000&page%5Bnumber%5D=4"
+  },
+  "dc_repos_5.json": {
+   "bytes": 526676,
+   "sha256": "21592f2892723f22245b221f832092346a5227dafad8be6e74ec677e8f5cc83d",
+   "url": "https://api.datacite.org/repositories?page%5Bsize%5D=1000&page%5Bnumber%5D=5"
+  },
+  "dvn_134.json": {
+   "bytes": 3461,
+   "sha256": "4dde74bb20550f1371268ea06e3280033fc9bf45ad40b9bd72b8480cb8a0401a",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/jkgr1b"
+  },
+  "dvn_134.pdf": {
+   "bytes": 272869,
+   "sha256": "b72b1f3a32f3c7c5597041c500e37ea0219f834ff60acb3ef0c932fcf2ddebf3",
+   "url": "https://dataverse.nl/api/access/datafile/412111"
+  },
+  "dvn_137.json": {
+   "bytes": 3397,
+   "sha256": "4425d9a509d1b5d60773d501c6cd71a67dd4069977ad98185b1f7852414dcf4b",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/eqii8m"
+  },
+  "dvn_137.pdf": {
+   "bytes": 265633,
+   "sha256": "838a1e354cfb371e6f58b1e312e8b4ce0d31786a03fe199c72e787294043f945",
+   "url": "https://dataverse.nl/api/access/datafile/412040"
+  },
+  "dvn_153.json": {
+   "bytes": 3457,
+   "sha256": "1c3b8872a052484427a6fbf32c59b79c0863d01d57e89657a9cf85942567e9e7",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/iezgnv"
+  },
+  "dvn_153.pdf": {
+   "bytes": 266467,
+   "sha256": "862ecf13d73b43a15a4bde243376a90fbbd85b2ecede0082d92e9501d3a10efc",
+   "url": "https://dataverse.nl/api/access/datafile/412128"
+  },
+  "dvn_155.json": {
+   "bytes": 3501,
+   "sha256": "1c0438a72e164c5828507d042b9a92348a2ed9955c02836cd4368ca6faacce03",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/mwdgud"
+  },
+  "dvn_155.pdf": {
+   "bytes": 2290,
+   "sha256": "9f3dd85d242d3371c452873eb388d5293577d46bf5163f9517d49a27a271a822",
+   "url": "https://dataverse.nl/api/access/datafile/412049"
+  },
+  "dvn_172.json": {
+   "bytes": 3343,
+   "sha256": "f11a64dc3ff3ab00154fe728d3e23983986fb5273c085d5dd8dae2c3004b8878",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/swvpft"
+  },
+  "dvn_172.pdf": {
+   "bytes": 216354,
+   "sha256": "c347a628c4b66ba3c788d3a1756b5d9a419268f7da87c52d5695915301fad67d",
+   "url": "https://dataverse.nl/api/access/datafile/410675"
+  },
+  "dvn_174.json": {
+   "bytes": 3539,
+   "sha256": "53f59126432e340cb94e3d19548c2998f8d874522c32e323787d0205cef07239",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/95ztwl"
+  },
+  "dvn_174.pdf": {
+   "bytes": 204186,
+   "sha256": "97667e5658c51d53ec34c2f7fe823583459cd6918e40f10f1ef6c77787278bf4",
+   "url": "https://dataverse.nl/api/access/datafile/410687"
+  },
+  "dvn_176.json": {
+   "bytes": 3459,
+   "sha256": "a1dd3a26098f0f9c5bbd01d61041557c5aedea3d33843f6517d483479c7cbfa0",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/8gko7b"
+  },
+  "dvn_176.pdf": {
+   "bytes": 220788,
+   "sha256": "49d9d5fb130680a63c466c759336a0cf62478795308fad3ac207a835ecfb2e31",
+   "url": "https://dataverse.nl/api/access/datafile/410703"
+  },
+  "dvn_189.json": {
+   "bytes": 3359,
+   "sha256": "a976d2dc8c805b8019060c5407183c50a3cd2b00824930ddae46f889dbd97c83",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/iphzze"
+  },
+  "dvn_189.pdf": {
+   "bytes": 206986,
+   "sha256": "4fcbbb2a15beef01b284c61ae8619a6dbbc2f0321dbcc95560d5d02268630374",
+   "url": "https://dataverse.nl/api/access/datafile/425541"
+  },
+  "dvn_190.json": {
+   "bytes": 2290,
+   "sha256": "5cba965e8b784e311bd2ccc93e1cabef745242a5b8b6996e67ee772dd9325d6a",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/emasun"
+  },
+  "dvn_192.json": {
+   "bytes": 3331,
+   "sha256": "d7f40564759e659614827273b5350b4b355431f89cda7e6085feb52faf88ead0",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/0qsajn"
+  },
+  "dvn_192.pdf": {
+   "bytes": 250680,
+   "sha256": "4706d2b0a1630772353c634245a78e24030124fafbc28a60bea1d382fad6fae2",
+   "url": "https://dataverse.nl/api/access/datafile/448098"
+  },
+  "dvn_197.json": {
+   "bytes": 3389,
+   "sha256": "2fbf24e43d08bc6bbc73298f062bf7f156eef493740e0f68796058a7b0357bfc",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/l1f7bs"
+  },
+  "dvn_197.pdf": {
+   "bytes": 290196,
+   "sha256": "89146aed36032a0e7e425f3259f39eb837cd279721edb0d6c6c8b06da749d241",
+   "url": "https://dataverse.nl/api/access/datafile/449885"
+  },
+  "dvn_206.json": {
+   "bytes": 3417,
+   "sha256": "c392cdc8df9b59a8569a581e4684a5e486a29105c00e5f436200b727f994cb97",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/pfsulp"
+  },
+  "dvn_206.pdf": {
+   "bytes": 316221,
+   "sha256": "ae70f2aa4ee6df2a8de428e28d747eb7b7b9319e81acf88ce2cae59c85b95703",
+   "url": "https://dataverse.nl/api/access/datafile/452561"
+  },
+  "dvn_207.json": {
+   "bytes": 3511,
+   "sha256": "a287b6c3eb3988cda4c91354f12eb03269adc64ddcb6650c88e3f9802a6ac21c",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/qp2lvk"
+  },
+  "dvn_207.pdf": {
+   "bytes": 231995,
+   "sha256": "6d83b50718d14096a562103e2af960553f4f94c0a21ba35b9ce40ee60444c846",
+   "url": "https://dataverse.nl/api/access/datafile/452768"
+  },
+  "dvn_210.json": {
+   "bytes": 3355,
+   "sha256": "e6b6343f5d734b1470b2abdfda7b4370627d184a884595a15adec1a044b4ecc9",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/f1xdx5"
+  },
+  "dvn_210.pdf": {
+   "bytes": 273361,
+   "sha256": "3e806957a31aee032d7d4292c11d4b7fcdd913feef831b1d6185585eb538770c",
+   "url": "https://dataverse.nl/api/access/datafile/455194"
+  },
+  "dvn_222.json": {
+   "bytes": 3327,
+   "sha256": "87a9eea7f40f0f43f66e986a491b062d27bb230ac6c09af9c6cd85f9bd9f3034",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/vq1dja"
+  },
+  "dvn_222.pdf": {
+   "bytes": 2290,
+   "sha256": "bca85b214032d018580806f5fe5a85c3a7a15e4c268e0738edd5eaa30b99bf06",
+   "url": "https://dataverse.nl/api/access/datafile/469782"
+  },
+  "dvn_231.json": {
+   "bytes": 3463,
+   "sha256": "5994264593633eb24c49ffa66e9722bfc4b71ce6ce5afdbdd729f5c267c63874",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/ekdh99"
+  },
+  "dvn_231.pdf": {
+   "bytes": 265459,
+   "sha256": "ce57f1b01b89a09d00fd65c68700c3f43ace5c60af380a465aa51963b126c26a",
+   "url": "https://dataverse.nl/api/access/datafile/478205"
+  },
+  "dvn_253.json": {
+   "bytes": 3457,
+   "sha256": "cc17545da2fbaa346e102ed06d7494309cf60cf58252a00a41d7b8b6bc48a36e",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/pccpaz"
+  },
+  "dvn_253.pdf": {
+   "bytes": 249635,
+   "sha256": "6f17b5fc49cdb53fddc9191d769fa8baee56b52e8038519640231034adef9fbc",
+   "url": "https://dataverse.nl/api/access/datafile/551924"
+  },
+  "dvn_269.json": {
+   "bytes": 3344,
+   "sha256": "434c8c7371ab2363df02d7960049667e3d66b6a2101bc0b776773ec86202d64b",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/wqchal"
+  },
+  "dvn_269.pdf": {
+   "bytes": 256026,
+   "sha256": "09e7df28247649797229087e6d6c53da7cd42dfd8f6d35dbc53c54a708a33499",
+   "url": "https://dataverse.nl/api/access/datafile/571150"
+  },
+  "dvn_270.json": {
+   "bytes": 3310,
+   "sha256": "210fdfdb845fb7315f3122ccee52803e5b162803f36b243e96bf8c9a1b54e8d0",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/vhxrau"
+  },
+  "dvn_270.pdf": {
+   "bytes": 258425,
+   "sha256": "d916433619eb659cbdd6991f339f7bfe6c345daa46e32941018480df7dacb50d",
+   "url": "https://dataverse.nl/api/access/datafile/573796"
+  },
+  "dvn_272.json": {
+   "bytes": 3404,
+   "sha256": "4f8b874318e54c6b385a6a3b42321a759fa26961dfa33ebeb720917485b6d787",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/ngauwl"
+  },
+  "dvn_272.pdf": {
+   "bytes": 246803,
+   "sha256": "e489f06c520783a56c1ac7b35d566df185189b8f07fda10d57263668f6cea0d1",
+   "url": "https://dataverse.nl/api/access/datafile/577432"
+  },
+  "dvn_274.json": {
+   "bytes": 3318,
+   "sha256": "241694f53a6eddb4dce6ed7b60ae219eaeb8225362b22c1a699832bde60c75dc",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/lny9vq"
+  },
+  "dvn_274.pdf": {
+   "bytes": 279143,
+   "sha256": "46347a7253a377af859a0d55bd0391002560536063928b3170c877b0c74b51b1",
+   "url": "https://dataverse.nl/api/access/datafile/604951"
+  },
+  "dvn_276.json": {
+   "bytes": 3436,
+   "sha256": "27f80153ac208849f98d51ea3610cf480ea68139d6c61193bf5f533c80ed6bcd",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/7lpzfk"
+  },
+  "dvn_276.pdf": {
+   "bytes": 262367,
+   "sha256": "de6c1fcfe6717f67b4f684d7b836e23d4db20731315287e16793b585b4475245",
+   "url": "https://dataverse.nl/api/access/datafile/615684"
+  },
+  "dvn_286.json": {
+   "bytes": 3314,
+   "sha256": "28302ed5c8b4cd20a483631b29fd92f4173583c6177f751f8d09167917981452",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/xaibhw"
+  },
+  "dvn_286.pdf": {
+   "bytes": 268860,
+   "sha256": "d5837d82bc4fe43f607ac9d63cd9b242e4adcc6284e97969dbf18850fbc4ea50",
+   "url": "https://dataverse.nl/api/access/datafile/655642"
+  },
+  "dvn_287.json": {
+   "bytes": 3422,
+   "sha256": "5857643420473f57ca2a15d30598e71e3061adfdfcb8338661cd3344a68f76a9",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/9jh7l3"
+  },
+  "dvn_287.pdf": {
+   "bytes": 515195,
+   "sha256": "7daa62721224ea0e7b4f065b7339c51b311ea92a14c8d1d487d13ac301f33c86",
+   "url": "https://dataverse.nl/api/access/datafile/657646"
+  },
+  "dvn_307.json": {
+   "bytes": 3536,
+   "sha256": "5492c96fdfb3ddc0fd6cc098ebda67be48f21264e1bc578f985227c2901267a1",
+   "url": "https://dataverse.nl/api/datasets/:persistentId/?persistentId=doi:10.34894/dnuheb"
+  },
+  "dvn_307.pdf": {
+   "bytes": 231751,
+   "sha256": "e593f04c1f059f6b72a8a8ddaf6213add963c810494f4fadf2db844f186e7a0e",
+   "url": "https://dataverse.nl/api/access/datafile/715239"
+  },
+  "r3d_list.xml": {
+   "bytes": 1032333,
+   "sha256": "cf2b57d875c76eebf78cb220b704eea79c71e8e2f51e38ad0ea445fe0de89324",
+   "url": "https://www.re3data.org/api/v1/repositories"
+  },
+  "r3d_r3d100000002.xml": {
+   "bytes": 7135,
+   "sha256": "17dc521140ebec6d87ca0f1a1129e58d5f875618b13c17a4501323a00467ac0e",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100000002"
+  },
+  "r3d_r3d100000005.xml": {
+   "bytes": 10477,
+   "sha256": "256108d0f13a83cbcd8c87c59e8ecd8a122a042bf3c085850ec27eebb199f044",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100000005"
+  },
+  "r3d_r3d100010093.xml": {
+   "bytes": 9145,
+   "sha256": "94896ccfa1f872be6fcc2de38e24a18934f97a5a332615cf2b03e36c05688e56",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010093"
+  },
+  "r3d_r3d100010169.xml": {
+   "bytes": 12840,
+   "sha256": "18d59202ee5f5e6ffe0d2ea0eecabeadd6788c44babfbbe5b0c59d4c96bde265",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010169"
+  },
+  "r3d_r3d100010215.xml": {
+   "bytes": 14165,
+   "sha256": "d908a8ff300134f9cf7c41af98fd13c7c9243e2c81b7f33d2644991e9e50d7d0",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010215"
+  },
+  "r3d_r3d100010218.xml": {
+   "bytes": 11493,
+   "sha256": "b30d96d558670c19f989e9ffbaa95495024aa780f3d4b4af4f9f8f38964b803a",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010218"
+  },
+  "r3d_r3d100010252.xml": {
+   "bytes": 9506,
+   "sha256": "719066ba690f7bd227b9c4072457d9c5e8de2074d0acb6392bd372bd0a52272c",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010252"
+  },
+  "r3d_r3d100010311.xml": {
+   "bytes": 10117,
+   "sha256": "ee5070b9920f02d6ee02a1880e03b42e879d6e07a2d8130a1d43b18fc4a5bf06",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010311"
+  },
+  "r3d_r3d100010328.xml": {
+   "bytes": 10387,
+   "sha256": "c8ad51c395b2d2b872d43c434ccb8254ad141624676f6d17a53b614bacbeddb3",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010328"
+  },
+  "r3d_r3d100010331.xml": {
+   "bytes": 7447,
+   "sha256": "ed2a64aff13e997f7a394d3174ee1b0c991aeca440b7b90265fa8074b70e1f79",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010331"
+  },
+  "r3d_r3d100010333.xml": {
+   "bytes": 7699,
+   "sha256": "52eeb49322b3fac98018e3e93b72ecea3178b617abfbe6d3c40aa60514bd1368",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010333"
+  },
+  "r3d_r3d100010342.xml": {
+   "bytes": 5523,
+   "sha256": "2f3acd9331a551dd6632437527e96c0a621aa8173955a365673714b5c3146c9c",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010342"
+  },
+  "r3d_r3d100010382.xml": {
+   "bytes": 12015,
+   "sha256": "39ce373e4ff5bd6224ca65330d215e927c4d73c50f598d92bd8255041c18ff13",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010382"
+  },
+  "r3d_r3d100010384.xml": {
+   "bytes": 15425,
+   "sha256": "ff808f1ecbef3398420e9dff1c48b3f7e9c13fba9e7453c1b341d81d69363fe0",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010384"
+  },
+  "r3d_r3d100010468.xml": {
+   "bytes": 11043,
+   "sha256": "29a04d4cbb62ea9d8be33b532a5197159353814a8ac2bc88d0e72d2aa50220f7",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010468"
+  },
+  "r3d_r3d100010491.xml": {
+   "bytes": 12873,
+   "sha256": "5d3580d73e02008eb1d7b079b12659d7e49887c1e90511e937adc88659e50f4f",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010491"
+  },
+  "r3d_r3d100010494.xml": {
+   "bytes": 11132,
+   "sha256": "8e64b43b8cf45e54686933795e72ce418473e7d84c81da4c26bb2d6d6902fe46",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010494"
+  },
+  "r3d_r3d100010512.xml": {
+   "bytes": 8012,
+   "sha256": "f241bec3f93d8fc4450f8094774832648c324729368b28489b4ff4e7135f41ed",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010512"
+  },
+  "r3d_r3d100010584.xml": {
+   "bytes": 10939,
+   "sha256": "c662a5fd2b7aceec00da86bd5aec6e91bfae7eddd9520b8772fedc1618a34e83",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010584"
+  },
+  "r3d_r3d100010624.xml": {
+   "bytes": 13752,
+   "sha256": "ad1173e4be8435dea2cc3d183905b4c5392a9029492e76e3a060774e9e2d4902",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010624"
+  },
+  "r3d_r3d100010627.xml": {
+   "bytes": 11041,
+   "sha256": "9b4c5f73523f50d442fc68191952f66b9cacadc29bfd7378df6436f9e91b996b",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010627"
+  },
+  "r3d_r3d100010683.xml": {
+   "bytes": 8587,
+   "sha256": "4527177b1c4ca62d818b3a9fbbacc3e84d5e655143868e248247b9d057a1b0c6",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010683"
+  },
+  "r3d_r3d100010700.xml": {
+   "bytes": 7314,
+   "sha256": "4fe21a5f6641d75dde6bd7b559afafad8a6afaef9b91d62420d9317dd9a60901",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010700"
+  },
+  "r3d_r3d100010716.xml": {
+   "bytes": 10825,
+   "sha256": "c98d9ff1659000d906c998ffea6d851a0945edf562b9ead382e68e5dd6976d15",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010716"
+  },
+  "r3d_r3d100010718.xml": {
+   "bytes": 8205,
+   "sha256": "0426cbe059f6c0a2c7f68a9b603d8abd0e9e889e58aa39be678dcda121a20b08",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010718"
+  },
+  "r3d_r3d100010796.xml": {
+   "bytes": 7205,
+   "sha256": "b8c326f38f6783f02e29071eb04d8a8d69da77d5f2d364349fca1fa8b81e281a",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010796"
+  },
+  "r3d_r3d100010847.xml": {
+   "bytes": 6865,
+   "sha256": "d4dc64f9105e9fa8a17e7374c9801f606ff301296fae117694daa4d90a185fb9",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010847"
+  },
+  "r3d_r3d100010884.xml": {
+   "bytes": 7607,
+   "sha256": "099a2024dc2451374f6689c7ece679a3e76678c92c5e20eb206df9d2f43454fb",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010884"
+  },
+  "r3d_r3d100010888.xml": {
+   "bytes": 7031,
+   "sha256": "316e8e3be1090ca376584b87227c1007d544604353468c994435cd3c3820b0fe",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010888"
+  },
+  "r3d_r3d100010914.xml": {
+   "bytes": 15326,
+   "sha256": "bfa2cf14d20d0259b7de5dc2cece74838143fe939118b7a3666cd8e9f5390cd1",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010914"
+  },
+  "r3d_r3d100010920.xml": {
+   "bytes": 8920,
+   "sha256": "453bc852db468cda12f17b7809512d42ad73b89997ab9d3fa81a6cf0d7d1e709",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010920"
+  },
+  "r3d_r3d100010951.xml": {
+   "bytes": 8098,
+   "sha256": "1399e97735eba5a96471186122f0ec5247632b8bb44718d2d1cae1f277317a77",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010951"
+  },
+  "r3d_r3d100010976.xml": {
+   "bytes": 9609,
+   "sha256": "a498be09c505558e8d6f2d36cffec76e782e6de85d8a21817d78a6017ecbb0e9",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100010976"
+  },
+  "r3d_r3d100011022.xml": {
+   "bytes": 7013,
+   "sha256": "deedc700382baf7f26d38cefbcf41f4137869012bada535a1e0128755cfaccac",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011022"
+  },
+  "r3d_r3d100011041.xml": {
+   "bytes": 11108,
+   "sha256": "b46c0699ba0883c1ebaa1cb34e94087fae99152e03e68629ce3ee215cd535240",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011041"
+  },
+  "r3d_r3d100011089.xml": {
+   "bytes": 9120,
+   "sha256": "2dbea87692dcce788286867f768c42cdf83a56666ba41a6ee746cf95c0715167",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011089"
+  },
+  "r3d_r3d100011104.xml": {
+   "bytes": 13415,
+   "sha256": "58e9feb07d4348d03906f6b7c0adfad2ec4af26fb8d65479801144108e6e7317",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011104"
+  },
+  "r3d_r3d100011119.xml": {
+   "bytes": 10771,
+   "sha256": "622b92281f4fc2ab951298a7d5c9b7df620fd26a7ce1e3699da06ebcf232cfc7",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011119"
+  },
+  "r3d_r3d100011125.xml": {
+   "bytes": 9102,
+   "sha256": "f8f490c4529038a09a6fe75bacc14e2d64c5ab2181739a4471b2cd14d40ba3b0",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011125"
+  },
+  "r3d_r3d100011137.xml": {
+   "bytes": 10532,
+   "sha256": "8b0fbabc62a0256e5e2630c6b37a0154bf0e103c3b0d2751cd4a86f10b35cece",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011137"
+  },
+  "r3d_r3d100011159.xml": {
+   "bytes": 8728,
+   "sha256": "857cd5bc285a9a7fed387feb94c92c4c26d2a63bfaca45902528574f807e351a",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011159"
+  },
+  "r3d_r3d100011245.xml": {
+   "bytes": 9350,
+   "sha256": "4ef7862ac7076266732e27222d99213ace715995de4318cf8bd046f04d1f39e9",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011245"
+  },
+  "r3d_r3d100011293.xml": {
+   "bytes": 6096,
+   "sha256": "a77ae3ff71766601630bca3548efbc0fe82526943cbceb1dfefec14c2740a05c",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011293"
+  },
+  "r3d_r3d100011300.xml": {
+   "bytes": 6350,
+   "sha256": "051c1e37bae59c2332277d610a68e412490324c0697817b5c663cbd6176e3535",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011300"
+  },
+  "r3d_r3d100011339.xml": {
+   "bytes": 7246,
+   "sha256": "815cc04529af20a0f9c26f596e902fb8e0695068774bfc6184b778e10b4caadd",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011339"
+  },
+  "r3d_r3d100011345.xml": {
+   "bytes": 11689,
+   "sha256": "44b4c642fc21407433accccae44749c8eba1ce37b9caa6724fdfb24a1f6d2054",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011345"
+  },
+  "r3d_r3d100011352.xml": {
+   "bytes": 10327,
+   "sha256": "d513a3243242d92d3684f4f229f1412f5b7e48b9bb402a38692947694e5a93e4",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011352"
+  },
+  "r3d_r3d100011365.xml": {
+   "bytes": 11560,
+   "sha256": "97c97a317c87c7b195d90e4aeb39c2d905e3f14955230d0f843464c27a5a3e09",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011365"
+  },
+  "r3d_r3d100011471.xml": {
+   "bytes": 12872,
+   "sha256": "c7ce5eb5ac9a3b1f26e4a0d5354968006234c9b46d84608324aea7fd1ea4d4b1",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011471"
+  },
+  "r3d_r3d100011480.xml": {
+   "bytes": 10442,
+   "sha256": "21c1f75ee7ef781450768b55cde11b3fa072e5cc128139bb9a1299060453730b",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011480"
+  },
+  "r3d_r3d100011552.xml": {
+   "bytes": 8770,
+   "sha256": "84fa217a188eaf394e7a7e86685e7a66ac0f0133119683488b63293bd1ac3cb9",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011552"
+  },
+  "r3d_r3d100011564.xml": {
+   "bytes": 9020,
+   "sha256": "376e664a014e409346c5d3151cd834ef478e77ec4f4c4c6a58b016c1abc4d2b7",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011564"
+  },
+  "r3d_r3d100011638.xml": {
+   "bytes": 8513,
+   "sha256": "aa084ea0085d3abd75f09454e4fa18df9ada884a62b25e467969bc3f9d164795",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011638"
+  },
+  "r3d_r3d100011805.xml": {
+   "bytes": 12700,
+   "sha256": "79c0c0bd3dc771e21572a4b1103dd5508c93c4692149827ac774021740045339",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011805"
+  },
+  "r3d_r3d100011890.xml": {
+   "bytes": 11471,
+   "sha256": "0777925ffd6ae7905066982da59c03b488efa7be841736804564d9c3111b96e7",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011890"
+  },
+  "r3d_r3d100011894.xml": {
+   "bytes": 12610,
+   "sha256": "c91861cc6b6d00215b660cef8628d094a72d1131e1686ef2a61fd56ff58c25e7",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011894"
+  },
+  "r3d_r3d100011902.xml": {
+   "bytes": 8909,
+   "sha256": "40ed8cc751e5c1f9d96fc8405ee8bd255016e23ee681f8e17e18dbb65ea13d11",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011902"
+  },
+  "r3d_r3d100011931.xml": {
+   "bytes": 11808,
+   "sha256": "3759226bc2e9eb6caf7b268c69f74c605bb2c7886cc9e6ed2053e8b6eff5652a",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100011931"
+  },
+  "r3d_r3d100012002.xml": {
+   "bytes": 8093,
+   "sha256": "c7293f1910d2e285dc76173a85d2a98d4b7b268d2083434e596d332e55876dcc",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012002"
+  },
+  "r3d_r3d100012084.xml": {
+   "bytes": 8653,
+   "sha256": "113b2997194dd136bc3d5783ec0898a989f564fcf525b5fc9401569bd154f8c8",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012084"
+  },
+  "r3d_r3d100012102.xml": {
+   "bytes": 8632,
+   "sha256": "ada2c938ccb2ac37de2dbc5e701d0486715f326ee9445afe43b9e06610e95b81",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012102"
+  },
+  "r3d_r3d100012200.xml": {
+   "bytes": 9315,
+   "sha256": "fef4a5d5c3eb00e98e5dd022eda766c41f856a0d4b347fba64b306e825a4ffbf",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012200"
+  },
+  "r3d_r3d100012222.xml": {
+   "bytes": 12177,
+   "sha256": "e82fc6f9eca376f0ff1ee0bdc7b3de962e9572431abd1f178d7304cee149a12a",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012222"
+  },
+  "r3d_r3d100012227.xml": {
+   "bytes": 7048,
+   "sha256": "f3b57698932e24daa44e888914293aad69835336829437e190090e299c0fcd76",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012227"
+  },
+  "r3d_r3d100012244.xml": {
+   "bytes": 6630,
+   "sha256": "cdabd95c106752d9edafa5d9f98f4d96d09472c093a6dbe019b5622511fd1bd7",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012244"
+  },
+  "r3d_r3d100012285.xml": {
+   "bytes": 7098,
+   "sha256": "0fdcb08e70aefd80f00409fbcceb7e044b2b312c39ba8c811328a6adb36e1dec",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012285"
+  },
+  "r3d_r3d100012296.xml": {
+   "bytes": 9238,
+   "sha256": "7493b91413b8fa3c68773898c29ca9701fbc7f21b4d67196cafdc93abc9b0c53",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012296"
+  },
+  "r3d_r3d100012384.xml": {
+   "bytes": 8841,
+   "sha256": "5685eaab9c7f2f54740b1af227de72872d02f80068f8ad66de6480cd3ebc1351",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012384"
+  },
+  "r3d_r3d100012404.xml": {
+   "bytes": 9814,
+   "sha256": "dfb2b680031bcaaebc4feba0ca5c266fe1b959d9ee3866e854d1f8d3d08c8988",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012404"
+  },
+  "r3d_r3d100012440.xml": {
+   "bytes": 10849,
+   "sha256": "0de7c2b2aba4062c7f94db89fe8af15848c983c8c19de95f45f249747fffc8d7",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012440"
+  },
+  "r3d_r3d100012543.xml": {
+   "bytes": 6993,
+   "sha256": "7a5142dec0ce2686f90fe43056091fe90107774a3fdc5ad8f7339cc966ccbb6f",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012543"
+  },
+  "r3d_r3d100012578.xml": {
+   "bytes": 7944,
+   "sha256": "6fff8cd6cee1152e1dead90ef54ced1e6af91ad524c4dea95cb73914099f16ab",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012578"
+  },
+  "r3d_r3d100012617.xml": {
+   "bytes": 9215,
+   "sha256": "d87149d1f80aa1f69d7ce521ef5059d747ffbfa3aa6934a4dc92eb5eb3754c91",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012617"
+  },
+  "r3d_r3d100012628.xml": {
+   "bytes": 6392,
+   "sha256": "23d803a237131eded4c9a746fc356b77e711d65e90db218a8c0a64c871c81373",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012628"
+  },
+  "r3d_r3d100012638.xml": {
+   "bytes": 6494,
+   "sha256": "801df194ab27f53eed033a69126a31c82dda1813c6b6256550518c23cb31faf0",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012638"
+  },
+  "r3d_r3d100012646.xml": {
+   "bytes": 8790,
+   "sha256": "10ec6aa0cd2740d800263e5e56cd2975b76aa570f866327aceeaab63aaaec43d",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012646"
+  },
+  "r3d_r3d100012674.xml": {
+   "bytes": 8557,
+   "sha256": "03d27e1e01b291b3631e9d9626047467c0c1bee990172d5103e3eb0a9608756d",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012674"
+  },
+  "r3d_r3d100012690.xml": {
+   "bytes": 9981,
+   "sha256": "7a23ce54a2814ae23c381fecaa3d508c373ee5fecdc0c9e482a9bd6b0fd76840",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012690"
+  },
+  "r3d_r3d100012696.xml": {
+   "bytes": 9801,
+   "sha256": "8c858b0bcfc9719f5eca9b56be746fd690a31acfe18e870ec5246955b1bf405e",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012696"
+  },
+  "r3d_r3d100012704.xml": {
+   "bytes": 7065,
+   "sha256": "e534b567c190fdcf4a3f43a4b6e70fad65b5e88798215962c1ce263f9aec3d32",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012704"
+  },
+  "r3d_r3d100012725.xml": {
+   "bytes": 8565,
+   "sha256": "253a4b1daf932887bcc1d75aa09e26c3afa7c30eec3ef8545818b591b5d5466c",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012725"
+  },
+  "r3d_r3d100012818.xml": {
+   "bytes": 7333,
+   "sha256": "a51d4506dc62f1d646e7fea47ac8334efcce00d65c1b58a3e440709801786ab0",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012818"
+  },
+  "r3d_r3d100012936.xml": {
+   "bytes": 7433,
+   "sha256": "2454a89029b7f78edceed05750b92a4f3c6b98ae0915b82ed3df56b40b211fa1",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012936"
+  },
+  "r3d_r3d100012975.xml": {
+   "bytes": 5740,
+   "sha256": "1bb62e8fedb18ae6b7390cb282df8ad681b4c2f61b20b34742598299f31fabb3",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012975"
+  },
+  "r3d_r3d100012994.xml": {
+   "bytes": 10458,
+   "sha256": "81e26932ca6b14a971e785a808a043e867a4cc72613527df6f59df7d56ac68a3",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100012994"
+  },
+  "r3d_r3d100013012.xml": {
+   "bytes": 6667,
+   "sha256": "cd5345c330e4d91d89e8d0d06ab7679c9d35b1cee0754b1ae82fc8a9d7a734da",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013012"
+  },
+  "r3d_r3d100013015.xml": {
+   "bytes": 7482,
+   "sha256": "864054410d79ef796fee2c82120de3bbb86c761e6bac2cad18016baaeb12c541",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013015"
+  },
+  "r3d_r3d100013036.xml": {
+   "bytes": 7273,
+   "sha256": "12fd842ef7f624b66a99f086d13ee47f8e03b1da864ea8b05faa238c1c402b14",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013036"
+  },
+  "r3d_r3d100013068.xml": {
+   "bytes": 8566,
+   "sha256": "8be3b45a4c825bb5256fbc87cd7c4566b9969c9aa0d1bc5c5ee0728a579f9b38",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013068"
+  },
+  "r3d_r3d100013108.xml": {
+   "bytes": 8453,
+   "sha256": "1ba5eea7fbff6f68f7e3f31f744b2cb51a90057e4706dcd3b2a6057e2c4c1568",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013108"
+  },
+  "r3d_r3d100013120.xml": {
+   "bytes": 8378,
+   "sha256": "a38a1fcae154b347adc3520ea2201311ab2ddfe4ec538e7b95f5fb9f95c86df1",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013120"
+  },
+  "r3d_r3d100013154.xml": {
+   "bytes": 8823,
+   "sha256": "69804e0983138e97478a2d7022415ca9d1e743c880a19ca09ba8f698a53f1487",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013154"
+  },
+  "r3d_r3d100013168.xml": {
+   "bytes": 6895,
+   "sha256": "beaae6cbb860bc072762d0d32710be35e1f71970264ab8a36a7e65fd8dac37cb",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013168"
+  },
+  "r3d_r3d100013169.xml": {
+   "bytes": 8743,
+   "sha256": "a8209501347773becdde82d520d345f0223ec8a164fa02938f9e0e781c18a7a4",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013169"
+  },
+  "r3d_r3d100013273.xml": {
+   "bytes": 8829,
+   "sha256": "ab180b239326d79588b723dc69f4851d620388050e74b6b22c6affeef1bccc03",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013273"
+  },
+  "r3d_r3d100013285.xml": {
+   "bytes": 7822,
+   "sha256": "e57184e4008c25939b5151c5b4b248a0f78fe7187e151be2ae519c25a805dbff",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013285"
+  },
+  "r3d_r3d100013336.xml": {
+   "bytes": 5958,
+   "sha256": "63e09827a9ed4ddd901e358ad01b15e34089bf6eb7b1bd67d2e49f380d62d398",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013336"
+  },
+  "r3d_r3d100013342.xml": {
+   "bytes": 7970,
+   "sha256": "b479ff9d6881eb6586c6ea5837d569c63d7337c08674788d7df0285e2007bd67",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013342"
+  },
+  "r3d_r3d100013370.xml": {
+   "bytes": 11212,
+   "sha256": "efa9de8e7997effb74991a53fe1f30a85d0e08a6ed9036ba2861db1c5ba5aab4",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013370"
+  },
+  "r3d_r3d100013423.xml": {
+   "bytes": 9420,
+   "sha256": "23bcb6c6de61158c9441ad8bd1431784e40b1dc4acd06c75e264e62e9c0d7961",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013423"
+  },
+  "r3d_r3d100013429.xml": {
+   "bytes": 8554,
+   "sha256": "09e528cc1ce1cfee91680db312b153cbfa5150ac34cdbf8b754fb0965dc522a6",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013429"
+  },
+  "r3d_r3d100013451.xml": {
+   "bytes": 10004,
+   "sha256": "d6e25227a9df0c27fdbed504d0ececc4ecb4d5b139b8100fbfc10b1540febada",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013451"
+  },
+  "r3d_r3d100013461.xml": {
+   "bytes": 35470,
+   "sha256": "51e313843f68a7317e4557f27df28dfd629de1745c7a1c8a2e7d400019bd5cd9",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013461"
+  },
+  "r3d_r3d100013494.xml": {
+   "bytes": 11909,
+   "sha256": "bd49b22bf0676818e71237ed6418d84fb5ab2a3c6d59072d4562c78599ecb027",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013494"
+  },
+  "r3d_r3d100013556.xml": {
+   "bytes": 10706,
+   "sha256": "4529d9763f218631101054f088944f553170febf8ed22d8ab1507140562c9106",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013556"
+  },
+  "r3d_r3d100013564.xml": {
+   "bytes": 6433,
+   "sha256": "1bc9689bc12a9fe95d48c25fa42d10181ac5290ccaa0389cce03d080c47d16fc",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013564"
+  },
+  "r3d_r3d100013576.xml": {
+   "bytes": 11411,
+   "sha256": "e3e119f5095a34e81aaab01f93acfec19657719dfc43b1bbab34db608ebf1f4b",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013576"
+  },
+  "r3d_r3d100013585.xml": {
+   "bytes": 6145,
+   "sha256": "8cc9ca9be6d126a65dc60bdc6becd05029e68d7091d71685fafd4f149d2f8d6b",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013585"
+  },
+  "r3d_r3d100013623.xml": {
+   "bytes": 12640,
+   "sha256": "e21fde65d5304b93cea4e0d5ea63fc5a74bcfc1e08728d5d8584fb0c8c98384c",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013623"
+  },
+  "r3d_r3d100013635.xml": {
+   "bytes": 6364,
+   "sha256": "a005f4e3f6109eaf4e81ca5bacd4902b664428368d756633fc2728a9ac361937",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013635"
+  },
+  "r3d_r3d100013679.xml": {
+   "bytes": 7227,
+   "sha256": "885403429b2ee47349067c0dcc55d3af1c9d8aee0e823593441fb81f93049424",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013679"
+  },
+  "r3d_r3d100013711.xml": {
+   "bytes": 8631,
+   "sha256": "4c588e71f4c1e54bd2c11f7ceff3dcf68758b4c336f8ba513945e3ea7708db36",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013711"
+  },
+  "r3d_r3d100013783.xml": {
+   "bytes": 9465,
+   "sha256": "67bd170fa1a40a33a98ed62d1854e56742f3ecd7a28bb58ac52818aaec1c6b63",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013783"
+  },
+  "r3d_r3d100013824.xml": {
+   "bytes": 7784,
+   "sha256": "11fd00e18238211c6cc71b33e4b632b4891c9c8d34e3d81e8564e4bd1d9674c1",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013824"
+  },
+  "r3d_r3d100013931.xml": {
+   "bytes": 15243,
+   "sha256": "b81527f9dd982f36affad4ab5c5b28c5a7180cfe813df3ed4de2687b172daffe",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013931"
+  },
+  "r3d_r3d100013950.xml": {
+   "bytes": 6261,
+   "sha256": "6ca694710fbc76366e7e63b8f3994f9e9ef8cff0ab0d0b9860c565eea674b292",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013950"
+  },
+  "r3d_r3d100013973.xml": {
+   "bytes": 5847,
+   "sha256": "726ad870f74dff296fa86f66974fd32f274baf905323088e1eb1659d354dd864",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100013973"
+  },
+  "r3d_r3d100014013.xml": {
+   "bytes": 5532,
+   "sha256": "249f7bebb3c2ead5f965cb2f0dfaad98ff87ef4037f306d248b52a2019e55e37",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014013"
+  },
+  "r3d_r3d100014092.xml": {
+   "bytes": 5909,
+   "sha256": "e6b88ba8ba086ae1fa9ab5bc993a7bd55e8477bbad538224bc600f82d1ca6ad3",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014092"
+  },
+  "r3d_r3d100014101.xml": {
+   "bytes": 7911,
+   "sha256": "780434cdb7ba39ed9775a21a87b5170e4705fa2477f06c6a0bcc42bffe762b0e",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014101"
+  },
+  "r3d_r3d100014236.xml": {
+   "bytes": 9594,
+   "sha256": "89772929922058843f8d2a531d5e1a8817a4c84b4aa01dd7de4c03e705658c30",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014236"
+  },
+  "r3d_r3d100014321.xml": {
+   "bytes": 8864,
+   "sha256": "11a26919890a61078e21cada8fe78b345fab5279285191263ec0204500450534",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014321"
+  },
+  "r3d_r3d100014355.xml": {
+   "bytes": 10216,
+   "sha256": "8138969be0189eb0939b619a2566e6674c15b5b2f933887e9c00b3091d1c97f6",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014355"
+  },
+  "r3d_r3d100014374.xml": {
+   "bytes": 8208,
+   "sha256": "1721a7c6d3e7338deea37a9e254d22f1d6af7d9f3a0085691574ca8418d10dcf",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014374"
+  },
+  "r3d_r3d100014438.xml": {
+   "bytes": 8130,
+   "sha256": "aae9ca7c539d0cadba12e327054a11d69ef7325d6defe2218ad914a145721875",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014438"
+  },
+  "r3d_r3d100014457.xml": {
+   "bytes": 9199,
+   "sha256": "6d264949853c74f559e59efffc555e58577673eae420bb26ac006028b4a323b8",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014457"
+  },
+  "r3d_r3d100014458.xml": {
+   "bytes": 4738,
+   "sha256": "29d7deaaf11b76c4872f0a7e01b911e881f98313a8f39bc43f7b1ced1d04dead",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014458"
+  },
+  "r3d_r3d100014502.xml": {
+   "bytes": 6614,
+   "sha256": "1aaa44884c44ca220cc256c85e2ed98a5b4cc8b02154bfe4a7c951ee50d14e8c",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014502"
+  },
+  "r3d_r3d100014517.xml": {
+   "bytes": 4522,
+   "sha256": "7b4a2e9393e905052190c667f5a2d68675fb0faa9a98e58e9cd9e076cb940e41",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014517"
+  },
+  "r3d_r3d100014555.xml": {
+   "bytes": 6495,
+   "sha256": "933aece23ac7d008b3b634dfd2ff75f8844c8e294cf22a4b534324c308f87143",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014555"
+  },
+  "r3d_r3d100014564.xml": {
+   "bytes": 5479,
+   "sha256": "a9a6cdde71a22b7a6630357fdaa394451f1553547c47a166dc2331de6000354d",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014564"
+  },
+  "r3d_r3d100014642.xml": {
+   "bytes": 6918,
+   "sha256": "aa938ae8c983edea77cdac907295c938f82daccf0bcfe6999f82c9c0d9008ff6",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014642"
+  },
+  "r3d_r3d100014669.xml": {
+   "bytes": 5595,
+   "sha256": "799763a8bc1d9f8316d6ce3963d3fb45d72bc8cba6248bd23eeb43f47e9796d3",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014669"
+  },
+  "r3d_r3d100014725.xml": {
+   "bytes": 5676,
+   "sha256": "578e9f1f59cc09e565c2946a0032e590d95ff10e6a7f96183a6f47946883ddce",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014725"
+  },
+  "r3d_r3d100014776.xml": {
+   "bytes": 7219,
+   "sha256": "9ec18011e1b2e434262dc4d5e3a98d13358f44fabc9b3f15aa477d2726e74772",
+   "url": "https://www.re3data.org/api/v1/repository/r3d100014776"
+  },
+  "roar_home.html": {
+   "bytes": 8593,
+   "sha256": "188e84241c1290a20cf30d5633e20f27336ad36cfe6836cfefa230095babd9b5",
+   "url": "http://roar.eprints.org/"
+  },
+  "t_cts_home": {
+   "bytes": 90398,
+   "sha256": "dced3a953454a1bd782e61441b28d1e7931d2313cc3f8c8397f7ebdb95eec91a",
+   "url": "https://www.coretrustseal.org/"
+  },
+  "t_dc_policy": {
+   "bytes": 334108,
+   "sha256": "1ba3ae16cddb0cd853fb9f57f761cf115f0fde20df3eeed11a4adb2a960c21a3",
+   "url": "https://support.datacite.org/docs/datacite-data-file-use-policy"
+  },
+  "t_dc_web": {
+   "bytes": 83179,
+   "sha256": "e871266366891bb61c35497bc8970d0a51dd4cad6b38193aa34350ab6212a3f3",
+   "url": "https://datacite.org/terms-and-conditions/"
+  },
+  "t_r3d_about": {
+   "bytes": 12053,
+   "sha256": "b2259181d51407776a639b039aced9800805d35fade3a3cc280b2004d3dc78d8",
+   "url": "https://www.re3data.org/about"
+  }
+ },
+ "join_cts_assessment_r3d_id": {
+  "assessments_citing_an_r3d_id": 17,
+  "assessments_read": 22,
+  "distinct_assessment_r3d_pairs": 17,
+  "host_equal_after_resolution": 13,
+  "pairs": [
+   {
+    "cts_host": "earth.esa.int",
+    "cts_id": "287",
+    "cts_repository": "EO Space Data Preservation Archive",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "earth.esa.int",
+    "r3d_id": "r3d100014564",
+    "r3d_name": "ESA Space Data Preservation Archive"
+   },
+   {
+    "cts_host": "dataverse.unc.edu",
+    "cts_id": "269",
+    "cts_repository": "UNC Dataverse",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "dataverse.unc.edu",
+    "r3d_id": "r3d100000005",
+    "r3d_name": "UNC Dataverse"
+   },
+   {
+    "cts_host": "wwpdb.org",
+    "cts_id": "206",
+    "cts_repository": "Worldwide Protein Data Bank",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "wwpdb.org",
+    "r3d_id": "r3d100011104",
+    "r3d_name": "Worldwide Protein Data Bank"
+   },
+   {
+    "cts_host": "ncdc.noaa.gov",
+    "cts_id": "231",
+    "cts_repository": "World Data Service for Paleoclimatology",
+    "host_equal": false,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "ncei.noaa.gov",
+    "r3d_id": "r3d100010311",
+    "r3d_name": "NOAA National Centers for Environmental Information -  Paleoclimatology Data"
+   },
+   {
+    "cts_host": "huma-num.fr",
+    "cts_id": "274",
+    "cts_repository": "NAKALA",
+    "host_equal": false,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "nakala.fr",
+    "r3d_id": "r3d100012102",
+    "r3d_name": "NAKALA"
+   },
+   {
+    "cts_host": "erfgoedcentrumzutphen.nl",
+    "cts_id": "207",
+    "cts_repository": "Regionaal Archief Zutphen (part of Gemeente Zutphen)",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "erfgoedcentrumzutphen.nl",
+    "r3d_id": "r3d100013336",
+    "r3d_name": "Regionaal Archief Zutphen (part of Gemeente Zutphen)"
+   },
+   {
+    "cts_host": "fedora.clarin-d.uni-saarland.de",
+    "cts_id": "189",
+    "cts_repository": "CLARIND-UDS",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "CLARIN certificate B",
+     "other"
+    ],
+    "r3d_host": "fedora.clarin-d.uni-saarland.de",
+    "r3d_id": "r3d100010384",
+    "r3d_name": "CLARIND-UdS: Language Resources Repository at UdS"
+   },
+   {
+    "cts_host": "erfgoedleiden-e-depot.access.preservica.com",
+    "cts_id": "276",
+    "cts_repository": "E-depot of Erfgoed Leiden en Omstreken",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "erfgoedleiden-e-depot.access.preservica.com",
+    "r3d_id": "r3d100014669",
+    "r3d_name": "E-depot of Erfgoed Leiden en Omstreken (part of Gemeente Leiden)"
+   },
+   {
+    "cts_host": "data.dassi-archive.it",
+    "cts_id": "286",
+    "cts_repository": "DASSI",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "data.dassi-archive.it",
+    "r3d_id": "r3d100014374",
+    "r3d_name": "Data Archive for Social Sciences in Italy"
+   },
+   {
+    "cts_host": "yareta.unige.ch",
+    "cts_id": "172",
+    "cts_repository": "Yareta",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "yareta.unige.ch",
+    "r3d_id": "r3d100013423",
+    "r3d_name": "Yareta"
+   },
+   {
+    "cts_host": "fdat.uni-tuebingen.de",
+    "cts_id": "270",
+    "cts_repository": "FDAT",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "fdat.uni-tuebingen.de",
+    "r3d_id": "r3d100012296",
+    "r3d_name": "Research Data Repository FDAT"
+   },
+   {
+    "cts_host": "dataverse.unimi.it",
+    "cts_id": "210",
+    "cts_repository": "Data@UNIMI",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "dataverse.unimi.it",
+    "r3d_id": "r3d100012994",
+    "r3d_name": "Dataverse UNIMI"
+   },
+   {
+    "cts_host": "purr.purdue.edu",
+    "cts_id": "192",
+    "cts_repository": "PURR",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "purr.purdue.edu",
+    "r3d_id": "r3d100010951",
+    "r3d_name": "Purdue University Research Repository"
+   },
+   {
+    "cts_host": "seismology.resif.fr",
+    "cts_id": "176",
+    "cts_repository": "RESIF seismological Data Repository",
+    "host_equal": false,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "seismology.epos-france.fr",
+    "r3d_id": "r3d100012222",
+    "r3d_name": "EPOS-FRANCE Seismological Data Center"
+   },
+   {
+    "cts_host": "astromat.org",
+    "cts_id": "253",
+    "cts_repository": "Astromaterials Data System (Astromat)",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "astromat.org",
+    "r3d_id": "r3d100013429",
+    "r3d_name": "Astromaterials Data System"
+   },
+   {
+    "cts_host": "imos.org.au",
+    "cts_id": "272",
+    "cts_repository": "Australian Ocean Data Network",
+    "host_equal": false,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "portal.aodn.org.au",
+    "r3d_id": "r3d100010914",
+    "r3d_name": "Australian Ocean Data Network Portal"
+   },
+   {
+    "cts_host": "textgridrep.org",
+    "cts_id": "197",
+    "cts_repository": "TextGrid Repository",
+    "host_equal": true,
+    "in_re3data_list": true,
+    "r3d_certificates": [
+     "other"
+    ],
+    "r3d_host": "textgridrep.org",
+    "r3d_id": "r3d100011365",
+    "r3d_name": "TextGrid Repository"
+   }
+  ],
+  "re3data_record_lists_CoreTrustSeal": 0,
+  "resolve_to_re3data_list": 17
+ },
+ "join_cts_datacite_url_host": {
+  "cts_current_with_website": 176,
+  "datacite_certificate_CoreTrustSeal_among_hits": 19,
+  "examples": [
+   {
+    "cts": "Center for Socio-Political Data (CDSP)",
+    "datacite": [
+     "Centre de données socio-politiques"
+    ],
+    "host": "cdsp.sciences-po.fr"
+   },
+   {
+    "cts": "FORS",
+    "datacite": [
+     "FORS DARIS - Replication material repository",
+     "FORS Guides"
+    ],
+    "host": "forscenter.ch"
+   },
+   {
+    "cts": "SAEON Open Data Platform",
+    "datacite": [
+     "SAEON Data Centre"
+    ],
+    "host": "catalogue.saeon.ac.za"
+   },
+   {
+    "cts": "ETH Zurich Research Collection",
+    "datacite": [
+     "ETH Zürich Research Collection"
+    ],
+    "host": "research-collection.ethz.ch"
+   },
+   {
+    "cts": "IFREMER-SISMER",
+    "datacite": [
+     "Institut Français de Recherche pour l'Exploitation de la Mer"
+    ],
+    "host": "data.ifremer.fr"
+   },
+   {
+    "cts": "QSAR DataBank",
+    "datacite": [
+     "QsarDB"
+    ],
+    "host": "qsardb.org"
+   },
+   {
+    "cts": "Canadian Astronomy Data Centre (CADC)",
+    "datacite": [
+     "Canadian Astronomy Data Centre"
+    ],
+    "host": "cadc-ccda.hia-iha.nrc-cnrc.gc.ca"
+   },
+   {
+    "cts": "ISRIC - World Soil Information  - WDC -Soils",
+    "datacite": [
+     "ISRIC - World Soil Information"
+    ],
+    "host": "isric.org"
+   }
+  ],
+  "host_matches_a_datacite_repository_url": 60
+ },
+ "join_cts_website_re3data_url_host": {
+  "cts_current_hosts_found": 26,
+  "pairs": [
+   {
+    "cts": "QSAR DataBank",
+    "host": "qsardb.org",
+    "r3d": [
+     "r3d100013451"
+    ]
+   },
+   {
+    "cts": "GAMS - Geisteswissenschaftliches Asset Management System",
+    "host": "gams.uni-graz.at",
+    "r3d": [
+     "r3d100011339"
+    ]
+   },
+   {
+    "cts": "Yareta",
+    "host": "yareta.unige.ch",
+    "r3d": [
+     "r3d100013423"
+    ]
+   },
+   {
+    "cts": "DARIAH-DE Repository",
+    "host": "repository.de.dariah.eu",
+    "r3d": [
+     "r3d100011345"
+    ]
+   },
+   {
+    "cts": "Strasbourg Astronomical Data Centre",
+    "host": "cds.unistra.fr",
+    "r3d": [
+     "r3d100010584"
+    ]
+   },
+   {
+    "cts": "CLARIND-UDS",
+    "host": "fedora.clarin-d.uni-saarland.de",
+    "r3d": [
+     "r3d100010384"
+    ]
+   },
+   {
+    "cts": "PURR",
+    "host": "purr.purdue.edu",
+    "r3d": [
+     "r3d100010951"
+    ]
+   },
+   {
+    "cts": "TextGrid Repository",
+    "host": "textgridrep.org",
+    "r3d": [
+     "r3d100011365"
+    ]
+   },
+   {
+    "cts": "Roper Center for Public Opinion Research",
+    "host": "ropercenter.cornell.edu",
+    "r3d": [
+     "r3d100010331",
+     "r3d100010333"
+    ]
+   },
+   {
+    "cts": "Worldwide Protein Data Bank",
+    "host": "wwpdb.org",
+    "r3d": [
+     "r3d100011104"
+    ]
+   },
+   {
+    "cts": "Regionaal Archief Zutphen (part of Gemeente Zutphen)",
+    "host": "erfgoedcentrumzutphen.nl",
+    "r3d": [
+     "r3d100013336"
+    ]
+   },
+   {
+    "cts": "University of Victoria Dataverse",
+    "host": "borealisdata.ca",
+    "r3d": [
+     "r3d100014642"
+    ]
+   },
+   {
+    "cts": "Data@UNIMI",
+    "host": "dataverse.unimi.it",
+    "r3d": [
+     "r3d100012994"
+    ]
+   },
+   {
+    "cts": "National Centers for Environmental Information (NCEI)",
+    "host": "ncei.noaa.gov",
+    "r3d": [
+     "r3d100010311"
+    ]
+   },
+   {
+    "cts": "KU Leuven RDR",
+    "host": "rdr.kuleuven.be",
+    "r3d": [
+     "r3d100013824"
+    ]
+   },
+   {
+    "cts": "UK Data Archive",
+    "host": "data-archive.ac.uk",
+    "r3d": [
+     "r3d100010215"
+    ]
+   },
+   {
+    "cts": "Astromaterials Data System (Astromat)",
+    "host": "astromat.org",
+    "r3d": [
+     "r3d100013429"
+    ]
+   },
+   {
+    "cts": "UNC Dataverse",
+    "host": "dataverse.unc.edu",
+    "r3d": [
+     "r3d100000005"
+    ]
+   },
+   {
+    "cts": "FDAT",
+    "host": "fdat.uni-tuebingen.de",
+    "r3d": [
+     "r3d100012296"
+    ]
+   },
+   {
+    "cts": "E-depot of Erfgoed Leiden en Omstreken",
+    "host": "erfgoedleiden-e-depot.access.preservica.com",
+    "r3d": [
+     "r3d100014669"
+    ]
+   }
+  ],
+  "parsed_re3data_records": 135
+ },
+ "join_datacite_provider_ror_re3data_ror": {
+  "both_sides_have_ror": 31,
+  "doi_matched_pairs_with_parsed_re3data_xml": 54,
+  "provider_ror_in_re3data_institution_rors": 26
+ },
+ "join_datacite_re3data_doi": {
+  "datacite_repositories_with_re3data": 281,
+  "distinct_re3data_dois_cited": 276,
+  "exact_normalised_name_agrees": 176,
+  "re3data_entries_with_a_datacite_account": 276,
+  "resolve_to_re3data_list": 276,
+  "share_of_re3data_list": "276/3553",
+  "unresolved_examples": []
+ },
+ "re3data_list": {
+  "distinct_ids": 3553,
+  "doi_prefix": [
+   [
+    "10.17616",
+    3553
+   ]
+  ],
+  "repositories": 3553,
+  "with_doi": 3553
+ },
+ "re3data_records": {
+  "agent_question_proxy_all_parsed": 18,
+  "api_types_all_parsed": [
+   [
+    "REST",
+    39
+   ],
+   [
+    "OAI-PMH",
+    35
+   ],
+   [
+    "other",
+    10
+   ],
+   [
+    "FTP",
+    7
+   ],
+   [
+    "NetCDF",
+    4
+   ],
+   [
+    "SWORD",
+    4
+   ],
+   [
+    "OpenDAP",
+    1
+   ],
+   [
+    "SPARQL",
+    1
+   ]
+  ],
+  "certificates_all_parsed": [
+   [
+    "other",
+    30
+   ],
+   [
+    "RatSWD",
+    4
+   ],
+   [
+    "CLARIN certificate B",
+    2
+   ],
+   [
+    "Trusted Digital Repository",
+    1
+   ],
+   [
+    "DINI Certificate",
+    1
+   ]
+  ],
+  "data_access_all_parsed": [
+   [
+    "open",
+    120
+   ],
+   [
+    "restricted",
+    80
+   ],
+   [
+    "embargoed",
+    32
+   ],
+   [
+    "closed",
+    17
+   ]
+  ],
+  "data_licence_all_parsed": [
+   [
+    "CC",
+    75
+   ],
+   [
+    "other",
+    62
+   ],
+   [
+    "Copyrights",
+    47
+   ],
+   [
+    "CC0",
+    12
+   ],
+   [
+    "Public Domain",
+    11
+   ],
+   [
+    "ODC",
+    6
+   ],
+   [
+    "BSD",
+    4
+   ],
+   [
+    "Apache License 2.0",
+    3
+   ],
+   [
+    "OGL",
+    2
+   ],
+   [
+    "OGLC",
+    1
+   ]
+  ],
+  "errors": [],
+  "fetched": 135,
+  "parsed": 135,
+  "pid_systems_all_parsed": [
+   [
+    "DOI",
+    77
+   ],
+   [
+    "none",
+    27
+   ],
+   [
+    "hdl",
+    13
+   ],
+   [
+    "other",
+    9
+   ],
+   [
+    "URN",
+    3
+   ],
+   [
+    "ARK",
+    2
+   ],
+   [
+    "PURL",
+    2
+   ],
+   [
+    "IGSN",
+    2
+   ]
+  ],
+  "random_sample": 80,
+  "random_sample_coverage": {
+   "any_repository_identifier": 36,
+   "api": 35,
+   "certificate": 6,
+   "content_types": 75,
+   "data_access_type": 80,
+   "data_licence": 78,
+   "description": 80,
+   "fairsharing_doi_identifier": 17,
+   "institution_country": 80,
+   "institution_ror": 58,
+   "pid_system_not_none": 39,
+   "subjects": 75,
+   "url": 80
+  },
+  "random_sample_description_chars_median": 407.5,
+  "random_sample_last_update_range": [
+   "2021-08-19",
+   "2026-11-26"
+  ],
+  "subject_schemes_top_all_parsed": [
+   [
+    "2 Life Sciences",
+    74
+   ],
+   [
+    "3 Natural Sciences",
+    66
+   ],
+   [
+    "1 Humanities and Social Sciences",
+    65
+   ],
+   [
+    "4 Engineering Sciences",
+    39
+   ],
+   [
+    "21 Biology",
+    34
+   ],
+   [
+    "34 Geosciences (including Geography)",
+    30
+   ],
+   [
+    "12 Social and Behavioural Sciences",
+    29
+   ],
+   [
+    "22 Medicine",
+    29
+   ]
+  ]
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 198,
+  "made_this_run": 5,
+  "source_bodies": 198
+ },
+ "roar_notice": true,
+ "round": "2026-12-20",
+ "status": {
+  "fairsharing_api_records": {
+   "cloudflare_challenge": false,
+   "location": "http://api.fairsharing.org/users/sign_in",
+   "status": 302
+  },
+  "roar_home": {
+   "status": 200
+  },
+  "sherpa_api_retrieve_no_key": {
+   "cloudflare_challenge": true,
+   "location": null,
+   "status": 403
+  },
+  "sherpa_opendoar_web": {
+   "cloudflare_challenge": true,
+   "location": null,
+   "status": 403
+  },
+  "wikidata_api_property_search": {
+   "cloudflare_challenge": false,
+   "location": null,
+   "status": 429
+  }
+ },
+ "terms": {
+  "coretrustseal_home": {
+   "bytes": 90398,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.coretrustseal.org/"
+  },
+  "datacite_data_file_use_policy": {
+   "bytes": 334108,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The DataCite Data File includes all DOIs and deposited metadata in our database.": true,
+    "To the extent possible under law, DataCite e.V. has waived all copyright and related or neighboring rights to DataCite Data File.": true
+   },
+   "url": "https://support.datacite.org/docs/datacite-data-file-use-policy"
+  },
+  "datacite_website_terms": {
+   "bytes": 83179,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "reproduce, duplicate, copy or otherwise exploit material on this website for a commercial purpose": true
+   },
+   "url": "https://datacite.org/terms-and-conditions/"
+  },
+  "re3data_about": {
+   "bytes": 12053,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The registry is managed and operated by the Karlsruhe Institute of Technology and Purdue University Libraries": true,
+    "re3data shares all of its metadata as open data without restriction using Creative Commons Zero": true
+   },
+   "url": "https://www.re3data.org/about"
+  }
+ }
+}

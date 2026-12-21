@@ -1,0 +1,2308 @@
+{
+ "sec-8k-events": {
+  "population": "EDGAR 8-K and 8-K/A filings whose header items carry 1.05 (every filing 2023-12-18 to 2026-12-18: 87), 1.03 (161 filed 2025-01-01 to 2026-12-18) or 4.01 (289 filed 2026-06-01 to 2026-12-17), listed by efts.sec.gov/LATEST/search-index with its items filter",
+  "sample": "All 87 Item 1.05 filings; the 120 most recent Item 1.03 filings (2025-05-19 to 2026-12-18) and the 120 most recent Item 4.01 filings (2026-09-10 to 2026-12-17); primary documents fetched by sec8k_fetch.py; 20 per item hand-checked (sec8k_handcheck.json)",
+  "sample_size": 327,
+  "scripts": [
+   "sec8k_fetch.py",
+   "sec8k_assess.py",
+   "sec8k_terms.py"
+  ],
+  "results": [
+   "sec8k_assess.json"
+  ],
+  "identifiers": {
+   "filings": [
+    {
+     "item": "1.05",
+     "accession": "0000950123-23-011228",
+     "form": "8-K",
+     "file_date": "2023-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/103379/000095012323011228/d659095d8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000950170-23-072513",
+     "form": "8-K",
+     "file_date": "2023-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472787/000095017023072513/faf-20231220.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000950170-23-073848",
+     "form": "8-K/A",
+     "file_date": "2023-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472787/000095017023073848/faf-20231220.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000950170-24-004247",
+     "form": "8-K/A",
+     "file_date": "2024-01-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1472787/000095017024004247/faf-20231220.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-24-010243",
+     "form": "8-K/A",
+     "file_date": "2024-01-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/103379/000119312524010243/d641969d8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-24-011295",
+     "form": "8-K",
+     "file_date": "2024-01-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312524011295/d708866d8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001645590-24-000009",
+     "form": "8-K",
+     "file_date": "2024-01-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/hpe-20240119.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000950103-24-002017",
+     "form": "8-K",
+     "file_date": "2024-02-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/764038/000095010324002017/dp206600_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-24-033753",
+     "form": "8-K",
+     "file_date": "2024-02-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312524033753/d770643d8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-24-040749",
+     "form": "8-K/A",
+     "file_date": "2024-02-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312524040749/d766318d8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000731766-24-000045",
+     "form": "8-K",
+     "file_date": "2024-02-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/unh-20240221.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001104659-24-028288",
+     "form": "8-K",
+     "file_date": "2024-02-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1140859/000110465924028288/tm247267d1_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001654954-24-002505",
+     "form": "8-K",
+     "file_date": "2024-03-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495424002505/fhlbny_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000731766-24-000085",
+     "form": "8-K/A",
+     "file_date": "2024-03-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000085/unh-20240221.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-24-062997",
+     "form": "8-K/A",
+     "file_date": "2024-03-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312524062997/d808756d8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000950170-24-030041",
+     "form": "8-K",
+     "file_date": "2024-03-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1057060/000095017024030041/hzo-20240310.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000950170-24-033954",
+     "form": "8-K",
+     "file_date": "2024-03-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1171155/000095017024033954/rlgt-20240319.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001558370-24-004390",
+     "form": "8-K/A",
+     "file_date": "2024-03-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/764038/000155837024004390/ssb-20240206x8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000950170-24-038881",
+     "form": "8-K/A",
+     "file_date": "2024-04-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1057060/000095017024038881/hzo-20240310.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001213900-24-031252",
+     "form": "8-K",
+     "file_date": "2024-04-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1464790/000121390024031252/ea0203500-8k_briley.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-24-094797",
+     "form": "8-K",
+     "file_date": "2024-04-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1116463/000119312524094797/d825009d8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-24-100764",
+     "form": "8-K",
+     "file_date": "2024-04-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/20520/000119312524100764/d784189d8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000731766-24-000150",
+     "form": "8-K/A",
+     "file_date": "2024-04-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000150/unh-20240221.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001467623-24-000024",
+     "form": "8-K",
+     "file_date": "2024-05-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000024/dbx-20240429.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-24-133132",
+     "form": "8-K",
+     "file_date": "2024-05-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/790816/000119312524133132/d824906d8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000719733-24-000015",
+     "form": "8-K",
+     "file_date": "2024-05-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/719733/000071973324000015/ktcc-20240506.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-24-147625",
+     "form": "8-K/A",
+     "file_date": "2024-05-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/790816/000119312524147625/d774339d8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000719733-24-000035",
+     "form": "8-K/A",
+     "file_date": "2024-06-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/719733/000071973324000035/ktcc-20240506.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001043509-24-000060",
+     "form": "8-K",
+     "file_date": "2024-07-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000060/sah-20240705.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000732717-24-000046",
+     "form": "8-K",
+     "file_date": "2024-07-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001437749-24-022743",
+     "form": "8-K",
+     "file_date": "2024-07-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/10329/000143774924022743/bset20240715_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001562151-24-000032",
+     "form": "8-K",
+     "file_date": "2024-07-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1562151/000156215124000032/cwgl-20240725.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001104659-24-084351",
+     "form": "8-K/A",
+     "file_date": "2024-07-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1140859/000110465924084351/tm2420501d1_8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000950170-24-089345",
+     "form": "8-K",
+     "file_date": "2024-08-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1431959/000095017024089345/mmat-20240725.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001043509-24-000063",
+     "form": "8-K/A",
+     "file_date": "2024-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000063/sah-20240705.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000719733-24-000047",
+     "form": "8-K/A",
+     "file_date": "2024-08-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/719733/000071973324000047/ktcc-20240506.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001437749-24-024679",
+     "form": "8-K/A",
+     "file_date": "2024-08-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/10329/000143774924024679/bset20240805_8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000045012-24-000052",
+     "form": "8-K",
+     "file_date": "2024-09-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000052/hal-20240830.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001213900-24-099394",
+     "form": "8-K",
+     "file_date": "2024-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835972/000121390024099394/ea0221424-8k_ilearning.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001654954-24-015098",
+     "form": "8-K",
+     "file_date": "2024-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/933738/000165495424015098/eng_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001857154-24-000123",
+     "form": "8-K",
+     "file_date": "2024-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1857154/000185715424000123/dnut-20241211.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001654954-25-000798",
+     "form": "8-K/A",
+     "file_date": "2025-01-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/933738/000165495425000798/eng_8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001628280-25-005855",
+     "form": "8-K",
+     "file_date": "2025-02-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/58361/000162828025005855/lee-20250212.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001437749-25-006475",
+     "form": "8-K",
+     "file_date": "2025-03-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/80172/000143774925006475/npk20250306_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001628280-25-010944",
+     "form": "8-K/A",
+     "file_date": "2025-03-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/58361/000162828025010944/lee-20250212.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001477294-25-000047",
+     "form": "8-K",
+     "file_date": "2025-04-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001677703-25-000067",
+     "form": "8-K",
+     "file_date": "2025-04-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/cndt-20250409.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-25-119311",
+     "form": "8-K",
+     "file_date": "2025-05-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312525119311/d795264d8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001679788-25-000094",
+     "form": "8-K",
+     "file_date": "2025-05-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001213900-25-054319",
+     "form": "8-K",
+     "file_date": "2025-06-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1854275/000121390025054319/ea0245724-8k_zoomcar.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-25-143135",
+     "form": "8-K/A",
+     "file_date": "2025-06-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312525143135/d926586d8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001020859-25-000036",
+     "form": "8-K",
+     "file_date": "2025-06-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000036/unfi-20250621.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001654954-25-009925",
+     "form": "8-K",
+     "file_date": "2025-08-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/351998/000165495425009925/daio_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001683168-25-006583",
+     "form": "8-K",
+     "file_date": "2025-08-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1560143/000168316825006583/wytec_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001654954-25-010613",
+     "form": "8-K",
+     "file_date": "2025-09-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/351998/000165495425010613/daio_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001048695-25-000149",
+     "form": "8-K",
+     "file_date": "2025-10-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000149/ffiv-20251015.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001079973-25-001631",
+     "form": "8-K",
+     "file_date": "2025-10-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/885307/000107997325001631/jctc_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001649739-25-000246",
+     "form": "8-K",
+     "file_date": "2025-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649739/000164973925000246/bafn-20251028.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001834584-25-000196",
+     "form": "8-K",
+     "file_date": "2025-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/cpng-20251215.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001834584-25-000202",
+     "form": "8-K/A",
+     "file_date": "2025-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000202/cpng-20251215.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001683168-26-000732",
+     "form": "8-K/A",
+     "file_date": "2026-02-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1560143/000168316826000732/wytec_8ka1.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001628280-26-011152",
+     "form": "8-K",
+     "file_date": "2026-02-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/ufpt-20260219.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001437749-26-009193",
+     "form": "8-K",
+     "file_date": "2026-03-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/732026/000143774926009193/trt20260320_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001493152-26-013239",
+     "form": "8-K",
+     "file_date": "2026-03-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582982/000149315226013239/form8-k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-26-147772",
+     "form": "8-K",
+     "file_date": "2026-04-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1901799/000119312526147772/btm-20260406.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-26-149607",
+     "form": "8-K/A",
+     "file_date": "2026-04-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/310764/000119312526149607/d112875d8ka.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000105770-26-000068",
+     "form": "8-K",
+     "file_date": "2026-05-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/wst-20260507.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001605301-26-000021",
+     "form": "8-K",
+     "file_date": "2026-05-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1605301/000160530126000021/cbfv-20260507.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000105770-26-000077",
+     "form": "8-K/A",
+     "file_date": "2026-05-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/wst-20260507.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001079973-26-000721",
+     "form": "8-K",
+     "file_date": "2026-05-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326000721/toi_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001388658-26-000055",
+     "form": "8-K",
+     "file_date": "2026-06-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/irtc-20260610.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001023731-26-000084",
+     "form": "8-K",
+     "file_date": "2026-06-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000084/eght-20260617.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-26-282946",
+     "form": "8-K",
+     "file_date": "2026-06-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526282946/ck0001641601-20260619.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001104659-26-080297",
+     "form": "8-K",
+     "file_date": "2026-07-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/ahco-20260627x8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001140361-26-027441",
+     "form": "8-K",
+     "file_date": "2026-07-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593538/000114036126027441/ef20077249_8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-26-295704",
+     "form": "8-K/A",
+     "file_date": "2026-07-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526295704/ck0001641601-20260619.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-26-300763",
+     "form": "8-K/A",
+     "file_date": "2026-07-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526300763/ck0001641601-20260619.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-26-307288",
+     "form": "8-K/A",
+     "file_date": "2026-07-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526307288/ck0001641601-20260619.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001193125-26-325324",
+     "form": "8-K/A",
+     "file_date": "2026-07-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526325324/ck0001641601-20260619.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000318154-26-000119",
+     "form": "8-K",
+     "file_date": "2026-07-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001628280-26-059602",
+     "form": "8-K",
+     "file_date": "2026-08-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001104659-26-104300",
+     "form": "8-K",
+     "file_date": "2026-09-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926104300/park-20260828x8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0000885725-26-000059",
+     "form": "8-K",
+     "file_date": "2026-09-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001104659-26-109813",
+     "form": "8-K",
+     "file_date": "2026-09-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926109813/asth-20260922x8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001104659-26-115541",
+     "form": "8-K",
+     "file_date": "2026-10-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926115541/park-20261007x8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001104659-26-135257",
+     "form": "8-K",
+     "file_date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm"
+    },
+    {
+     "item": "1.05",
+     "accession": "0001104659-26-135614",
+     "form": "8-K",
+     "file_date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-122542",
+     "form": "8-K",
+     "file_date": "2025-05-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1828811/000119312525122542/d892872d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001641172-25-012288",
+     "form": "8-K",
+     "file_date": "2025-05-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1537561/000164117225012288/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-25-052703",
+     "form": "8-K",
+     "file_date": "2025-05-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1830210/000110465925052703/tm2515920d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-132797",
+     "form": "8-K",
+     "file_date": "2025-06-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/105319/000119312525132797/d11056d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001477932-25-004389",
+     "form": "8-K",
+     "file_date": "2025-06-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1906133/000147793225004389/icct_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001772695-25-000105",
+     "form": "8-K",
+     "file_date": "2025-06-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1772695/000177269525000105/nova-20250608.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001279569-25-000595",
+     "form": "8-K",
+     "file_date": "2025-06-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783875/000127956925000595/form8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-139955",
+     "form": "8-K",
+     "file_date": "2025-06-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/105319/000119312525139955/d949818d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-142383",
+     "form": "8-K",
+     "file_date": "2025-06-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/105319/000119312525142383/d943798d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001641172-25-015685",
+     "form": "8-K",
+     "file_date": "2025-06-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559998/000164117225015685/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001279569-25-000673",
+     "form": "8-K",
+     "file_date": "2025-06-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783875/000127956925000673/form8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-153145",
+     "form": "8-K",
+     "file_date": "2025-07-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312525153145/d755867d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0000950170-25-093994",
+     "form": "8-K",
+     "file_date": "2025-07-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1389002/000095017025093994/mrin-20250630.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001842356-25-000090",
+     "form": "8-K",
+     "file_date": "2025-07-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842356/000184235625000090/pet-20250720.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001641172-25-021728",
+     "form": "8-K",
+     "file_date": "2025-07-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/799698/000164117225021728/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0000950170-25-102108",
+     "form": "8-K",
+     "file_date": "2025-08-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1389002/000095017025102108/mrin-20250729.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001641172-25-021981",
+     "form": "8-K",
+     "file_date": "2025-08-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/844887/000164117225021981/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001213900-25-074670",
+     "form": "8-K",
+     "file_date": "2025-08-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/748790/000121390025074670/ea0251950-8k_global.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001171843-25-005450",
+     "form": "8-K",
+     "file_date": "2025-08-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1455684/000117184325005450/f8k_081525.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-25-079855",
+     "form": "8-K",
+     "file_date": "2025-08-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/727207/000110465925079855/tm2523695d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001437749-25-027478",
+     "form": "8-K",
+     "file_date": "2025-08-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1220754/000143774925027478/modv20250818_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001641172-25-025820",
+     "form": "8-K",
+     "file_date": "2025-08-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1413909/000164117225025820/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0000950103-25-011031",
+     "form": "8-K",
+     "file_date": "2025-08-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1498710/000095010325011031/dp233724_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-25-086777",
+     "form": "8-K",
+     "file_date": "2025-09-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1830210/000110465925086777/tm2525102d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001842356-25-000098",
+     "form": "8-K",
+     "file_date": "2025-09-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1842356/000184235625000098/pet-20250829.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0000950170-25-113236",
+     "form": "8-K",
+     "file_date": "2025-09-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1389002/000095017025113236/mrin-20250829.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-199310",
+     "form": "8-K",
+     "file_date": "2025-09-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312525199310/d36059d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001641172-25-027228",
+     "form": "8-K",
+     "file_date": "2025-09-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1805024/000164117225027228/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001683168-25-007069",
+     "form": "8-K",
+     "file_date": "2025-09-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1210618/000168316825007069/spi_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001829126-25-007474",
+     "form": "8-K",
+     "file_date": "2025-09-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1893311/000182912625007474/luxurban_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-224251",
+     "form": "8-K",
+     "file_date": "2025-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312525224251/d22768d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-25-018533",
+     "form": "8-K",
+     "file_date": "2025-10-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1643988/000149315225018533/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0000768835-25-000034",
+     "form": "8-K",
+     "file_date": "2025-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/768835/000076883525000034/big-20251024.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-25-104631",
+     "form": "8-K",
+     "file_date": "2025-10-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1456772/000110465925104631/tm2529875d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-25-107765",
+     "form": "8-K",
+     "file_date": "2025-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1456772/000110465925107765/tm2530037d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-25-108571",
+     "form": "8-K",
+     "file_date": "2025-11-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761510/000110465925108571/tilt-20251103x8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-25-108692",
+     "form": "8-K/A",
+     "file_date": "2025-11-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1761510/000110465925108692/tilt-20251103x8ka.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001628280-25-052329",
+     "form": "8-K",
+     "file_date": "2025-11-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819395/000162828025052329/son-20251107.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-297177",
+     "form": "8-K",
+     "file_date": "2025-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1539029/000119312525297177/d41251d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-25-025447",
+     "form": "8-K",
+     "file_date": "2025-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1721741/000149315225025447/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-308060",
+     "form": "8-K",
+     "file_date": "2025-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1804591/000119312525308060/d12373d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001140361-25-045494",
+     "form": "8-K",
+     "file_date": "2025-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1758057/000114036125045494/ef20061234_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-318337",
+     "form": "8-K",
+     "file_date": "2025-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1159167/000119312525318337/d97115d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-25-121390",
+     "form": "8-K",
+     "file_date": "2025-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/846475/000110465925121390/zyxi-20251215x8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-25-122563",
+     "form": "8-K",
+     "file_date": "2025-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/846475/000110465925122563/zyxi-20251217x8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-25-332152",
+     "form": "8-K",
+     "file_date": "2025-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1539029/000119312525332152/d63805d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001437749-25-038831",
+     "form": "8-K",
+     "file_date": "2025-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1220754/000143774925038831/modv20251226_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001062993-26-000178",
+     "form": "8-K",
+     "file_date": "2026-01-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/720875/000106299326000178/form8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-004122",
+     "form": "8-K",
+     "file_date": "2026-01-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/846475/000110465926004122/zyxi-20260114x8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001159167-26-000006",
+     "form": "8-K",
+     "file_date": "2026-01-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1159167/000115916726000006/irbt-20260122.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-26-003696",
+     "form": "8-K",
+     "file_date": "2026-01-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1705012/000149315226003696/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-26-003699",
+     "form": "8-K",
+     "file_date": "2026-01-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2011954/000149315226003699/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-009241",
+     "form": "8-K",
+     "file_date": "2026-02-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/846475/000110465926009241/zyxi-20260129x8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001213900-26-010501",
+     "form": "8-K",
+     "file_date": "2026-02-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1532286/000121390026010501/ea0274803-8k_nineenergy.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-011514",
+     "form": "8-K",
+     "file_date": "2026-02-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1456772/000110465926011514/tm265338d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-013411",
+     "form": "8-K",
+     "file_date": "2026-02-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/846475/000110465926013411/zyxi-20260207x8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0000861459-26-000006",
+     "form": "8-K",
+     "file_date": "2026-02-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/861459/000086145926000006/gva-20260218.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-023038",
+     "form": "8-K",
+     "file_date": "2026-03-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1015155/000110465926023038/tm267752d2_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-023855",
+     "form": "8-K",
+     "file_date": "2026-03-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1058623/000110465926023855/tm267873d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001213900-26-025721",
+     "form": "8-K",
+     "file_date": "2026-03-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1532286/000121390026025721/ea0280259-8k_nineenergy.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-032723",
+     "form": "8-K",
+     "file_date": "2026-03-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/846475/000110465926032723/zyxi-20260319x8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001140361-26-010926",
+     "form": "8-K",
+     "file_date": "2026-03-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776738/000114036126010926/ef20068552_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-126180",
+     "form": "8-K",
+     "file_date": "2026-03-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/764897/000119312526126180/d53205d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-127785",
+     "form": "8-K",
+     "file_date": "2026-03-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1659323/000119312526127785/itrm-20260327.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-133331",
+     "form": "8-K",
+     "file_date": "2026-03-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1865494/000119312526133331/d87973d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001753926-26-000577",
+     "form": "8-K",
+     "file_date": "2026-03-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347242/000175392626000577/g085465_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001140361-26-013403",
+     "form": "8-K",
+     "file_date": "2026-04-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1758057/000114036126013403/ef20069881_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-044521",
+     "form": "8-K",
+     "file_date": "2026-04-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1355096/000110465926044521/tm2611635d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-044600",
+     "form": "8-K",
+     "file_date": "2026-04-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1254699/000110465926044600/tm2611636d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-044909",
+     "form": "8-K",
+     "file_date": "2026-04-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1058623/000110465926044909/tm2611967d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-26-017470",
+     "form": "8-K",
+     "file_date": "2026-04-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1413754/000149315226017470/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-050398",
+     "form": "8-K",
+     "file_date": "2026-04-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1456772/000110465926050398/tm2612569d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001213900-26-051696",
+     "form": "8-K",
+     "file_date": "2026-05-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026051696/ea0289100-8k_olenox.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-26-023162",
+     "form": "8-K",
+     "file_date": "2026-05-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1817511/000149315226023162/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-227832",
+     "form": "8-K",
+     "file_date": "2026-05-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1901799/000119312526227832/d130621d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-066376",
+     "form": "8-K",
+     "file_date": "2026-05-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1519061/000110465926066376/tm2615591d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-069950",
+     "form": "8-K",
+     "file_date": "2026-06-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/720154/000110465926069950/tm2616729d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001437749-26-019764",
+     "form": "8-K",
+     "file_date": "2026-06-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1446687/000143774926019764/sspr20260605c_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001628280-26-041369",
+     "form": "8-K",
+     "file_date": "2026-06-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1808220/000162828026041369/goco-20260605.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0000950103-26-008891",
+     "form": "8-K",
+     "file_date": "2026-06-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/827187/000095010326008891/dp248362_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-076652",
+     "form": "8-K",
+     "file_date": "2026-06-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1456772/000110465926076652/tm2618043d2_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-278582",
+     "form": "8-K",
+     "file_date": "2026-06-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526278582/d161847d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001753926-26-001173",
+     "form": "8-K",
+     "file_date": "2026-07-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347242/000175392626001173/g085807_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001628280-26-048369",
+     "form": "8-K",
+     "file_date": "2026-07-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/720154/000162828026048369/notv-20260714.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001683168-26-005603",
+     "form": "8-K",
+     "file_date": "2026-07-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/842722/000168316826005603/fuse_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-309012",
+     "form": "8-K",
+     "file_date": "2026-07-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526309012/d125683d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-086686",
+     "form": "8-K",
+     "file_date": "2026-07-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1355096/000110465926086686/tm2621254d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-086692",
+     "form": "8-K",
+     "file_date": "2026-07-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1254699/000110465926086692/tm2621257d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001415404-26-000038",
+     "form": "8-K",
+     "file_date": "2026-08-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540426000038/sats-20260728x8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-26-039848",
+     "form": "8-K",
+     "file_date": "2026-08-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1873722/000149315226039848/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-102570",
+     "form": "8-K",
+     "file_date": "2026-08-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-374328",
+     "form": "8-K",
+     "file_date": "2026-08-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526374328/d116527d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001753926-26-001687",
+     "form": "8-K",
+     "file_date": "2026-09-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590695/000175392626001687/g085921_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-105905",
+     "form": "8-K",
+     "file_date": "2026-09-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001233/000110465926105905/tm2624942d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001213900-26-097802",
+     "form": "8-K",
+     "file_date": "2026-09-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1562733/000121390026097802/ea0304695-8k_synergy.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-389901",
+     "form": "8-K",
+     "file_date": "2026-09-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1738177/000119312526389901/cmbmf-20260911.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-396644",
+     "form": "8-K",
+     "file_date": "2026-09-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526396644/d178611d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-112399",
+     "form": "8-K",
+     "file_date": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1815903/000110465926112399/tm2626722d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-408874",
+     "form": "8-K",
+     "file_date": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1821806/000119312526408874/d175109d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-414287",
+     "form": "8-K",
+     "file_date": "2026-10-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1821806/000119312526414287/d190635d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-26-046030",
+     "form": "8-K",
+     "file_date": "2026-10-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226046030/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-26-047256",
+     "form": "8-K",
+     "file_date": "2026-10-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226047256/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-116470",
+     "form": "8-K",
+     "file_date": "2026-10-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1058623/000110465926116470/tm2625433d5_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001213900-26-111193",
+     "form": "8-K",
+     "file_date": "2026-10-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea0309225-8k_getty.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-428048",
+     "form": "8-K",
+     "file_date": "2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1821806/000119312526428048/lesl-20261020.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001213900-26-112265",
+     "form": "8-K",
+     "file_date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026112265/ea0309581-8k_getty.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-444164",
+     "form": "8-K",
+     "file_date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-124175",
+     "form": "8-K",
+     "file_date": "2026-11-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-454094",
+     "form": "8-K",
+     "file_date": "2026-11-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/d112556d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001819438-26-000091",
+     "form": "8-K",
+     "file_date": "2026-11-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819438/000181943826000091/wk-20261113.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001171843-26-007671",
+     "form": "8-K",
+     "file_date": "2026-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007671/f8k_112426.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001171843-26-007728",
+     "form": "8-K/A",
+     "file_date": "2026-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007728/f8ka_112426.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0002001557-26-000209",
+     "form": "8-K",
+     "file_date": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001493152-26-055796",
+     "form": "8-K",
+     "file_date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/form8-k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001898795-26-000141",
+     "form": "8-K",
+     "file_date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001683168-26-009450",
+     "form": "8-K",
+     "file_date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826009450/kartoon_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001753926-26-002420",
+     "form": "8-K",
+     "file_date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1347242/000175392626002420/g086079_8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001193125-26-501356",
+     "form": "8-K",
+     "file_date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526501356/d188173d8k.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001213900-26-130300",
+     "form": "8-K",
+     "file_date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm"
+    },
+    {
+     "item": "1.03",
+     "accession": "0001104659-26-139112",
+     "form": "8-K",
+     "file_date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926139112/tm2632303d1_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001437749-26-030077",
+     "form": "8-K",
+     "file_date": "2026-09-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926030077/adom20260910_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-042171",
+     "form": "8-K",
+     "file_date": "2026-09-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226042171/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001437749-26-030517",
+     "form": "8-K",
+     "file_date": "2026-09-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/884269/000143774926030517/apt20260915_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-042876",
+     "form": "8-K/A",
+     "file_date": "2026-09-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1559998/000149315226042876/form8-ka.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-042938",
+     "form": "8-K",
+     "file_date": "2026-09-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226042938/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001640334-26-001562",
+     "form": "8-K",
+     "file_date": "2026-09-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1794942/000164033426001562/stark_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-043070",
+     "form": "8-K",
+     "file_date": "2026-09-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1882464/000149315226043070/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-043135",
+     "form": "8-K",
+     "file_date": "2026-09-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1948864/000149315226043135/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-007212",
+     "form": "8-K",
+     "file_date": "2026-09-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826007212/darkpulse_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-395292",
+     "form": "8-K",
+     "file_date": "2026-09-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526395292/gold-20260914.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-101435",
+     "form": "8-K",
+     "file_date": "2026-09-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1879403/000121390026101435/ea0305684-8k_larosa.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-101474",
+     "form": "8-K",
+     "file_date": "2026-09-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026101474/ea0305978-8k_ittech.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-043719",
+     "form": "8-K",
+     "file_date": "2026-09-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226043719/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-399300",
+     "form": "8-K",
+     "file_date": "2026-09-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1568385/000119312526399300/bmtm-20260923.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-043802",
+     "form": "8-K",
+     "file_date": "2026-09-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226043802/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-401110",
+     "form": "8-K",
+     "file_date": "2026-09-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526401110/bntc-20260918.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-044154",
+     "form": "8-K",
+     "file_date": "2026-09-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226044154/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-007352",
+     "form": "8-K/A",
+     "file_date": "2026-09-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826007352/darkpulse_8ka.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-044337",
+     "form": "8-K",
+     "file_date": "2026-09-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226044337/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001731122-26-001287",
+     "form": "8-K",
+     "file_date": "2026-09-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1701756/000173112226001287/e7972_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001765107-26-000028",
+     "form": "8-K",
+     "file_date": "2026-09-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1765107/000176510726000028/cim-20260921.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001883685-26-000034",
+     "form": "8-K",
+     "file_date": "2026-09-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1883685/000188368526000034/dkng-20260925.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0000063754-26-000322",
+     "form": "8-K",
+     "file_date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000322/mkc-20260924.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-044432",
+     "form": "8-K",
+     "file_date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1583771/000149315226044432/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001520138-26-000399",
+     "form": "8-K",
+     "file_date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000399/bnev-20260928_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001477932-26-005892",
+     "form": "8-K",
+     "file_date": "2026-09-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1800373/000147793226005892/gdwl_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-044908",
+     "form": "8-K",
+     "file_date": "2026-09-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226044908/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-044921",
+     "form": "8-K/A",
+     "file_date": "2026-09-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226044921/form8-ka.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-007478",
+     "form": "8-K",
+     "file_date": "2026-09-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1283789/000168316826007478/reynaldos_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-409052",
+     "form": "8-K",
+     "file_date": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526409052/bntc-20260929.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-045097",
+     "form": "8-K/A",
+     "file_date": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045097/form8-ka.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-045193",
+     "form": "8-K",
+     "file_date": "2026-10-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226045193/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-045385",
+     "form": "8-K",
+     "file_date": "2026-10-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2009312/000149315226045385/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-007522",
+     "form": "8-K",
+     "file_date": "2026-10-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1343009/000168316826007522/cnbx_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-412301",
+     "form": "8-K",
+     "file_date": "2026-10-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1643303/000119312526412301/nndm-20260928.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001477932-26-005980",
+     "form": "8-K",
+     "file_date": "2026-10-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1289047/000147793226005980/aipg_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001437749-26-032036",
+     "form": "8-K",
+     "file_date": "2026-10-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1757715/000143774926032036/ater20261002_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001079973-26-001329",
+     "form": "8-K",
+     "file_date": "2026-10-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001329/amfn_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-107056",
+     "form": "8-K",
+     "file_date": "2026-10-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026107056/ea0307827-8k_ittech.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001960262-26-000006",
+     "form": "8-K",
+     "file_date": "2026-10-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1960262/000196026226000006/ludg_8k_item401_ascii.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-417083",
+     "form": "8-K",
+     "file_date": "2026-10-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526417083/d332956d8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001477932-26-006099",
+     "form": "8-K",
+     "file_date": "2026-10-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006099/ctth_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001104659-26-114654",
+     "form": "8-K",
+     "file_date": "2026-10-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2063863/000110465926114654/tm2627243d1_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001214659-26-012713",
+     "form": "8-K",
+     "file_date": "2026-10-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926012713/b1062648k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-108552",
+     "form": "8-K",
+     "file_date": "2026-10-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1859807/000121390026108552/ea0308134-8k_profusa.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001477932-26-006156",
+     "form": "8-K",
+     "file_date": "2026-10-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006156/ctth_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-046517",
+     "form": "8-K",
+     "file_date": "2026-10-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1506929/000149315226046517/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-007802",
+     "form": "8-K",
+     "file_date": "2026-10-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1624985/000168316826007802/supa_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-047004",
+     "form": "8-K",
+     "file_date": "2026-10-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226047004/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001096906-26-001549",
+     "form": "8-K",
+     "file_date": "2026-10-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2034161/000109690626001549/boum-20261012_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001376474-26-000649",
+     "form": "8-K",
+     "file_date": "2026-10-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1530185/000137647426000649/atvk-20260811_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-047156",
+     "form": "8-K",
+     "file_date": "2026-10-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226047156/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001140361-26-039929",
+     "form": "8-K",
+     "file_date": "2026-10-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126039929/ef20083892_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-047406",
+     "form": "8-K",
+     "file_date": "2026-10-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818274/000149315226047406/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-007934",
+     "form": "8-K",
+     "file_date": "2026-10-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1157075/000168316826007934/pharmacyte_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0002077096-26-000284",
+     "form": "8-K",
+     "file_date": "2026-10-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/33533/000207709626000284/ea0308814-8k_espey.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001376474-26-000654",
+     "form": "8-K",
+     "file_date": "2026-10-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1530185/000137647426000654/atvk-20261015_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001437749-26-033029",
+     "form": "8-K",
+     "file_date": "2026-10-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926033029/mtex20261012c_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001079973-26-001389",
+     "form": "8-K/A",
+     "file_date": "2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001389/amfn_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-048112",
+     "form": "8-K",
+     "file_date": "2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226048112/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001903596-26-000374",
+     "form": "8-K",
+     "file_date": "2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1497130/000190359626000374/vnth_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001437749-26-033426",
+     "form": "8-K/A",
+     "file_date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926033426/mtex20261022_8ka.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001104659-26-118778",
+     "form": "8-K/A",
+     "file_date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2053641/000110465926118778/tm2628149d1_8ka.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001140361-26-040902",
+     "form": "8-K",
+     "file_date": "2026-10-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126040902/ef20084402_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-048802",
+     "form": "8-K",
+     "file_date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226048802/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-048997",
+     "form": "8-K",
+     "file_date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226048997/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001520138-26-000444",
+     "form": "8-K",
+     "file_date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1883835/000152013826000444/esgh-20260521.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-441754",
+     "form": "8-K",
+     "file_date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/759944/000119312526441754/d184921d8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-116898",
+     "form": "8-K",
+     "file_date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026116898/ea0311204-8k_churchill11.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-050532",
+     "form": "8-K",
+     "file_date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226050532/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001062993-26-005917",
+     "form": "8-K",
+     "file_date": "2026-11-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326005917/form8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-458735",
+     "form": "8-K",
+     "file_date": "2026-11-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1643154/000119312526458735/ithuf-20261112.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-051118",
+     "form": "8-K",
+     "file_date": "2026-11-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226051118/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001437749-26-036721",
+     "form": "8-K",
+     "file_date": "2026-11-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/928953/000143774926036721/pscr20261106_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-051707",
+     "form": "8-K",
+     "file_date": "2026-11-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/880984/000149315226051707/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001840425-26-000010",
+     "form": "8-K",
+     "file_date": "2026-11-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1840425/000184042526000010/osrh-20261106.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001472375-26-000229",
+     "form": "8-K",
+     "file_date": "2026-11-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357878/000147237526000229/ixform8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-465507",
+     "form": "8-K",
+     "file_date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526465507/sclx-20261111.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-120969",
+     "form": "8-K",
+     "file_date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1802450/000121390026120969/ea0312452-8k_msp.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-121407",
+     "form": "8-K",
+     "file_date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026121407/ea0312425-8k_aibdata.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-052892",
+     "form": "8-K/A",
+     "file_date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226052892/form8-ka.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-052894",
+     "form": "8-K",
+     "file_date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226052894/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001628280-26-074499",
+     "form": "8-K",
+     "file_date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2086716/000162828026074499/stdn-20261112.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-468852",
+     "form": "8-K",
+     "file_date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1728328/000119312526468852/d163854d8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-053548",
+     "form": "8-K",
+     "file_date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1857086/000149315226053548/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001628280-26-075306",
+     "form": "8-K",
+     "file_date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/snti-20261117.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001625297-26-000036",
+     "form": "8-K",
+     "file_date": "2026-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000036/supn-20261124.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-478423",
+     "form": "8-K",
+     "file_date": "2026-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039d8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001829126-26-012883",
+     "form": "8-K",
+     "file_date": "2026-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2000775/000182912626012883/vesicorsuper_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001437749-26-038355",
+     "form": "8-K",
+     "file_date": "2026-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926038355/pmi20260831_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001062993-26-006335",
+     "form": "8-K",
+     "file_date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-482130",
+     "form": "8-K",
+     "file_date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677d8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-124660",
+     "form": "8-K",
+     "file_date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea0312588-8k_quantum.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-124939",
+     "form": "8-K",
+     "file_date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026124939/ea0313929-8k_tessera.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-483756",
+     "form": "8-K/A",
+     "file_date": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526483756/sclx-20261111.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001477932-26-007363",
+     "form": "8-K",
+     "file_date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/sobr_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-055151",
+     "form": "8-K",
+     "file_date": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001520138-26-000541",
+     "form": "8-K",
+     "file_date": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000541/youmiinc-20261201.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-009247",
+     "form": "8-K",
+     "file_date": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826009247/cibatella_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0002136853-26-000008",
+     "form": "8-K",
+     "file_date": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000008/mn8-20261201.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-055550",
+     "form": "8-K",
+     "file_date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1575858/000149315226055550/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-055592",
+     "form": "8-K",
+     "file_date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1358633/000149315226055592/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001654954-26-010441",
+     "form": "8-K",
+     "file_date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/314227/000165495426010441/tomz_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-009348",
+     "form": "8-K",
+     "file_date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/palisades_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001882781-26-000049",
+     "form": "8-K",
+     "file_date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1882781/000188278126000049/form8kcblo12926o.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-492234",
+     "form": "8-K",
+     "file_date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2102713/000119312526492234/nth-20261203.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-493365",
+     "form": "8-K",
+     "file_date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/d174587d8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001437749-26-039335",
+     "form": "8-K",
+     "file_date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1654948/000143774926039335/harv20261126_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001104659-26-136595",
+     "form": "8-K",
+     "file_date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/tm2631774d1_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001193125-26-494638",
+     "form": "8-K",
+     "file_date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526494638/buru-20261210.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-056661",
+     "form": "8-K",
+     "file_date": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/924396/000149315226056661/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-129771",
+     "form": "8-K",
+     "file_date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1999261/000121390026129771/ea0315549-8k_tegoverseas.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-129796",
+     "form": "8-K/A",
+     "file_date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/ea0315616-8ka1_tessera.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001520138-26-000591",
+     "form": "8-K",
+     "file_date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000591/bnev-20261210.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-009528",
+     "form": "8-K",
+     "file_date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1980295/000168316826009528/imaa_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001437749-26-040042",
+     "form": "8-K",
+     "file_date": "2026-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/hl20261215_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001493152-26-057073",
+     "form": "8-K",
+     "file_date": "2026-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/form8-k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001683168-26-009552",
+     "form": "8-K",
+     "file_date": "2026-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816554/000168316826009552/eventiko_8k.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001213900-26-130533",
+     "form": "8-K",
+     "file_date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/ea0315908-8k_modular.htm"
+    },
+    {
+     "item": "4.01",
+     "accession": "0001482541-26-000103",
+     "form": "8-K",
+     "file_date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000103/bnc-20261216.htm"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,412 @@
+{
+ "run_date": "2026-12-12",
+ "criteria": {
+  "en_scram_to_eia_generator": "the EIA plant and generator are the same reactor unit as the EN facility and unit (outage onset recorded separately)",
+  "cnsc_site_to_pris": "the PRIS site is the CNSC-licensed generating station"
+ },
+ "summary": {
+  "en_scram_to_eia_generator": {
+   "correct": 14,
+   "checked": 14,
+   "outage_rises_after_event": 11
+  },
+  "cnsc_site_to_pris": {
+   "correct": 5,
+   "checked": 5
+  }
+ },
+ "pairs": [
+  {
+   "en": "58349",
+   "facility": "Fermi",
+   "state": "MI",
+   "unit": "2",
+   "event_date": "2026-07-03",
+   "scram": "A/R",
+   "init_pwr": 83,
+   "docket": "05000341",
+   "eia_plant_code": "1729",
+   "eia_name": "Fermi",
+   "eia_generator": "2",
+   "eia_outage_mw_day_before_to_plus2": [
+    193.97,
+    193.97,
+    1141.0,
+    1141.0
+   ],
+   "eia_capacity_mw": 1141.0,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Fermi unit 2 is EIA Fermi (plant 1729) generator 2; EIA outage rises to 1141 MW after the 2026-07-03 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58408",
+   "facility": "Saint Lucie",
+   "state": "FL",
+   "unit": "1",
+   "event_date": "2026-08-13",
+   "scram": "M/R",
+   "init_pwr": 100,
+   "docket": "05000335",
+   "eia_plant_code": "6045",
+   "eia_name": "St Lucie",
+   "eia_generator": "1",
+   "eia_outage_mw_day_before_to_plus2": [
+    0.0,
+    0.0,
+    981.0,
+    470.88
+   ],
+   "eia_capacity_mw": 981.0,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Saint Lucie unit 1 is EIA St Lucie (plant 6045) generator 1; EIA outage rises to 981 MW after the 2026-08-13 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58551",
+   "facility": "Millstone",
+   "state": "CT",
+   "unit": "3",
+   "event_date": "2026-11-27",
+   "scram": "A/R",
+   "init_pwr": 72,
+   "docket": "05000423",
+   "eia_plant_code": "566",
+   "eia_name": "Millstone",
+   "eia_generator": "3",
+   "eia_outage_mw_day_before_to_plus2": [
+    null,
+    651.144,
+    1252.2,
+    626.1
+   ],
+   "eia_capacity_mw": 1252.2,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Millstone unit 3 is EIA Millstone (plant 566) generator 3; EIA outage rises to 1252.2 MW after the 2026-11-27 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58517",
+   "facility": "Arkansas Nuclear",
+   "state": "AR",
+   "unit": "2",
+   "event_date": "2026-11-03",
+   "scram": "A/R",
+   "init_pwr": 100,
+   "docket": "05000368",
+   "eia_plant_code": "8055",
+   "eia_name": "Arkansas Nuclear One",
+   "eia_generator": "2",
+   "eia_outage_mw_day_before_to_plus2": [
+    0.0,
+    0.0,
+    991.9,
+    991.9
+   ],
+   "eia_capacity_mw": 991.9,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Arkansas Nuclear unit 2 is EIA Arkansas Nuclear One (plant 8055) generator 2; EIA outage rises to 991.9 MW after the 2026-11-03 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58489",
+   "facility": "Hatch",
+   "state": "GA",
+   "unit": "1",
+   "event_date": "2026-10-10",
+   "scram": "A/R",
+   "init_pwr": 100,
+   "docket": "05000321",
+   "eia_plant_code": "6051",
+   "eia_name": "Edwin I Hatch",
+   "eia_generator": "1",
+   "eia_outage_mw_day_before_to_plus2": [
+    0.0,
+    0.0,
+    876.0,
+    876.0
+   ],
+   "eia_capacity_mw": 876.0,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Hatch unit 1 is EIA Edwin I Hatch (plant 6051) generator 1; EIA outage rises to 876 MW after the 2026-10-10 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58163",
+   "facility": "Columbia Generating Station",
+   "state": "WA",
+   "unit": "2",
+   "event_date": "2026-02-12",
+   "scram": "M/R",
+   "init_pwr": 100,
+   "docket": null,
+   "eia_plant_code": "371",
+   "eia_name": "Columbia Generating Station",
+   "eia_generator": "2",
+   "eia_outage_mw_day_before_to_plus2": [
+    0.0,
+    0.0,
+    1172.0,
+    1172.0
+   ],
+   "eia_capacity_mw": 1172.0,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Columbia Generating Station unit 2 is EIA Columbia Generating Station (plant 371) generator 2; EIA outage rises to 1172 MW after the 2026-02-12 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58392",
+   "facility": "Millstone",
+   "state": "CT",
+   "unit": "2",
+   "event_date": "2026-08-03",
+   "scram": "M/R",
+   "init_pwr": 100,
+   "docket": "05000336",
+   "eia_plant_code": "566",
+   "eia_name": "Millstone",
+   "eia_generator": "2",
+   "eia_outage_mw_day_before_to_plus2": [
+    0.0,
+    0.0,
+    863.4,
+    863.4
+   ],
+   "eia_capacity_mw": 863.4,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Millstone unit 2 is EIA Millstone (plant 566) generator 2; EIA outage rises to 863.4 MW after the 2026-08-03 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58177",
+   "facility": "Hatch",
+   "state": "GA",
+   "unit": "1",
+   "event_date": "2026-02-26",
+   "scram": "M/R",
+   "init_pwr": 1,
+   "docket": "05000321",
+   "eia_plant_code": "6051",
+   "eia_name": "Edwin I Hatch",
+   "eia_generator": "1",
+   "eia_outage_mw_day_before_to_plus2": [
+    876.0,
+    876.0,
+    876.0,
+    876.0
+   ],
+   "eia_capacity_mw": 876.0,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit (Edwin I Hatch generator 1); the SCRAM came at 1% power during a start-up, so EIA already shows the unit out and the outage series does not mark the event itself.",
+   "outage_rises_after_event": false
+  },
+  {
+   "en": "58314",
+   "facility": "Millstone",
+   "state": "CT",
+   "unit": "2",
+   "event_date": "2026-06-11",
+   "scram": "M/R",
+   "init_pwr": 1,
+   "docket": "05000336",
+   "eia_plant_code": "566",
+   "eia_name": "Millstone",
+   "eia_generator": "2",
+   "eia_outage_mw_day_before_to_plus2": [
+    863.4,
+    863.4,
+    863.4,
+    863.4
+   ],
+   "eia_capacity_mw": 863.4,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit (Millstone generator 2); the SCRAM came at 1% power during a start-up, so EIA already shows the unit out and the outage series does not mark the event itself.",
+   "outage_rises_after_event": false
+  },
+  {
+   "en": "58514",
+   "facility": "Cooper",
+   "state": "NE",
+   "unit": "1",
+   "event_date": "2026-11-01",
+   "scram": "M/R",
+   "init_pwr": 9,
+   "docket": null,
+   "eia_plant_code": "8036",
+   "eia_name": "Cooper",
+   "eia_generator": "1",
+   "eia_outage_mw_day_before_to_plus2": [
+    768.5,
+    760.815,
+    768.5,
+    768.5
+   ],
+   "eia_capacity_mw": 768.5,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit (Cooper generator 1); the SCRAM came at 9% power during a start-up, so EIA already shows the unit out and the outage series does not mark the event itself.",
+   "outage_rises_after_event": false
+  },
+  {
+   "en": "58211",
+   "facility": "Palo Verde",
+   "state": "AZ",
+   "unit": "2",
+   "event_date": "2026-03-19",
+   "scram": "M/R",
+   "init_pwr": 95,
+   "docket": "05000529",
+   "eia_plant_code": "6008",
+   "eia_name": "Palo Verde",
+   "eia_generator": "2",
+   "eia_outage_mw_day_before_to_plus2": [
+    40.08,
+    66.8,
+    1336.0,
+    1336.0
+   ],
+   "eia_capacity_mw": 1336.0,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Palo Verde unit 2 is EIA Palo Verde (plant 6008) generator 2; EIA outage rises to 1336 MW after the 2026-03-19 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58322",
+   "facility": "South Texas",
+   "state": "TX",
+   "unit": "2",
+   "event_date": "2026-06-17",
+   "scram": "A/R",
+   "init_pwr": 100,
+   "docket": "05000499",
+   "eia_plant_code": "6251",
+   "eia_name": "South Texas Project",
+   "eia_generator": "2",
+   "eia_outage_mw_day_before_to_plus2": [
+    0.0,
+    0.0,
+    1280.0,
+    1280.0
+   ],
+   "eia_capacity_mw": 1280.0,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC South Texas unit 2 is EIA South Texas Project (plant 6251) generator 2; EIA outage rises to 1280 MW after the 2026-06-17 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58501",
+   "facility": "Waterford",
+   "state": "LA",
+   "unit": "3",
+   "event_date": "2026-10-16",
+   "scram": "A/R",
+   "init_pwr": 75,
+   "docket": "05000382",
+   "eia_plant_code": "4270",
+   "eia_name": "Waterford 3",
+   "eia_generator": "3",
+   "eia_outage_mw_day_before_to_plus2": [
+    98.739,
+    98.739,
+    1097.1,
+    1097.1
+   ],
+   "eia_capacity_mw": 1097.1,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Waterford unit 3 is EIA Waterford 3 (plant 4270) generator 3; EIA outage rises to 1097.1 MW after the 2026-10-16 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "en": "58121",
+   "facility": "Cook",
+   "state": "MI",
+   "unit": "2",
+   "event_date": "2026-01-18",
+   "scram": "A/R",
+   "init_pwr": 100,
+   "docket": "05000316",
+   "eia_plant_code": "6000",
+   "eia_name": "Donald C Cook",
+   "eia_generator": "2",
+   "eia_outage_mw_day_before_to_plus2": [
+    0.0,
+    1194.0,
+    1194.0,
+    1194.0
+   ],
+   "eia_capacity_mw": 1194.0,
+   "join": "en_scram_to_eia_generator",
+   "verdict": "correct",
+   "reason": "Same unit: NRC Cook unit 2 is EIA Donald C Cook (plant 6000) generator 2; EIA outage rises to 1194 MW after the 2026-01-18 SCRAM.",
+   "outage_rises_after_event": true
+  },
+  {
+   "join": "cnsc_site_to_pris",
+   "cnsc_site": "DNGS",
+   "cnsc_name": "Darlington Nuclear Generating Station",
+   "pris_sites": [
+    "DARLINGTON"
+   ],
+   "pris_reactors": 5,
+   "verdict": "correct",
+   "reason": "Darlington Nuclear Generating Station is the PRIS site(s) DARLINGTON."
+  },
+  {
+   "join": "cnsc_site_to_pris",
+   "cnsc_site": "PNGS",
+   "cnsc_name": "Pickering Nuclear Generating Station",
+   "pris_sites": [
+    "PICKERING"
+   ],
+   "pris_reactors": 8,
+   "verdict": "correct",
+   "reason": "Pickering Nuclear Generating Station is the PRIS site(s) PICKERING."
+  },
+  {
+   "join": "cnsc_site_to_pris",
+   "cnsc_site": "BNGS",
+   "cnsc_name": "Bruce Nuclear Generating Station",
+   "pris_sites": [
+    "BRUCE A",
+    "BRUCE B"
+   ],
+   "pris_reactors": 8,
+   "verdict": "correct",
+   "reason": "Bruce Nuclear Generating Station is the PRIS site(s) BRUCE A, BRUCE B. Bruce Power reports one site; PRIS splits it into Bruce A and Bruce B."
+  },
+  {
+   "join": "cnsc_site_to_pris",
+   "cnsc_site": "PLNGS",
+   "cnsc_name": "Point Lepreau Nuclear Generating Station",
+   "pris_sites": [
+    "POINT LEPREAU"
+   ],
+   "pris_reactors": 1,
+   "verdict": "correct",
+   "reason": "Point Lepreau Nuclear Generating Station is the PRIS site(s) POINT LEPREAU."
+  },
+  {
+   "join": "cnsc_site_to_pris",
+   "cnsc_site": "Gentilly-2",
+   "cnsc_name": "Gentilly-2",
+   "pris_sites": [
+    "GENTILLY"
+   ],
+   "pris_reactors": 2,
+   "verdict": "correct",
+   "reason": "Gentilly-2 is the PRIS site(s) GENTILLY."
+  }
+ ]
+}

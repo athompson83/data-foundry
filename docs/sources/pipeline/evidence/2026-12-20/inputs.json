@@ -1,0 +1,251 @@
+{
+ "archive": {
+  "bucket": "data-foundry-raw-artifacts",
+  "key": "research/pipeline/2026-12-20/inputs.tar.gz",
+  "bytes": 612307,
+  "sha256": "a0155fdcdacc48dc3d4800a6942d73eb04af5a837c14335ff5f5b99adf392556"
+ },
+ "note": "Round 44 (2026-12-20) inputs for dsc-fda-drug-safety-communications: the FDA Drug Safety Communications index page (index.html), index.json and all 44 communication pages it lists (2020-01-14 to 2026-11-09) as fetched by dsc_fetch.py on 2026-12-20, kept privately as raw evidence (AGENTS.md rule 10). The pages are FDA works in the public domain. The scout session uploaded the deterministic tarball (tar --sort=name --mtime=2026-12-20 --owner=0 --group=0 --numeric-owner, gzip -n -9) with wrangler and read it back; the SHA-256 matched. replay.sh re-runs dsc_assess.py from it.",
+ "replay": [
+  [
+   "dsc_assess.py",
+   "dsc_assess.json"
+  ]
+ ],
+ "acquisition_only": [
+  "dsc_fetch.py",
+  "dsc_terms.py"
+ ],
+ "files": [
+  {
+   "path": "index.html",
+   "bytes": 59336,
+   "sha256": "507809c044336d35272825456b72fb2e42ab339e71b24f8b1ceb130cbfb2ec5f"
+  },
+  {
+   "path": "index.json",
+   "bytes": 25855,
+   "sha256": "d4e136b6a198381a500cdc37afb62ba6e303521e75b49f9030a0162d3511cc25"
+  },
+  {
+   "path": "pages/due-risk-serious-liver-injury-fda-restricts-use-ocaliva-obeticholic-acid-primary-biliary-cholangitis.html",
+   "bytes": 63653,
+   "sha256": "be7b177ca6745d62aeb2847f292775ff3599c9dcfbf516d8f4edd22b9f97b7ce"
+  },
+  {
+   "path": "pages/fda-adds-boxed-warning-about-rare-serious-allergic-reaction-called-anaphylaxis-multiple-sclerosis.html",
+   "bytes": 65136,
+   "sha256": "0cd22f30097b8f5a9aac51b21e2b41b6dffd8cfa6c950aeb6a263114b624dcd2"
+  },
+  {
+   "path": "pages/fda-adds-boxed-warning-increased-risk-severe-hypocalcemia-patients-advanced-chronic-kidney-disease.html",
+   "bytes": 63289,
+   "sha256": "65d82200907ede170f09c3cabfbaa8d82da021fe6d9ed84aff0fc2fa45332881"
+  },
+  {
+   "path": "pages/fda-adds-boxed-warning-labeling-ferric-carboxymaltose-injection-injectafer-describe-risk-low.html",
+   "bytes": 40865,
+   "sha256": "c99f4d5832b70967feb57630835dab366ab6545416e5eec2e2232219571621bb"
+  },
+  {
+   "path": "pages/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due.html",
+   "bytes": 55178,
+   "sha256": "de15e0bfe96b3318a659d68bc06b1191b74b5a74c826b4f8b213520d32c31ab8"
+  },
+  {
+   "path": "pages/fda-adds-warning-about-serious-risk-heat-related-complications-antinausea-patch-transderm-scop.html",
+   "bytes": 57422,
+   "sha256": "ec208fd9f7dfe5cbc129bbb8f4d2e977fcacdbc77e289dec8f8b853f7d60ee5f"
+  },
+  {
+   "path": "pages/fda-approval-lymphoma-medicine-ukoniq-umbralisib-withdrawn-due-safety-concerns.html",
+   "bytes": 43963,
+   "sha256": "5dced2439edbdffab57d8cec80733c6dac9eb3101fd94c524221348f62a80f64"
+  },
+  {
+   "path": "pages/fda-approves-additional-information-labeling-kybella-deoxycholic-acid-injection-warning-adverse.html",
+   "bytes": 41630,
+   "sha256": "e7b2670f3f60333fe07884c304ca0c7c1879b1da214f651275dee7e69248b421"
+  },
+  {
+   "path": "pages/fda-approves-labeling-changes-over-counter-otc-weight-loss-drug-alli-orlistat-warn-risk-kidney.html",
+   "bytes": 42132,
+   "sha256": "a10592a5a3eb42634fc8c9a8a5c37510cfeff73270274d7c01d97f326cca7625"
+  },
+  {
+   "path": "pages/fda-cautions-against-use-hydroxychloroquine-or-chloroquine-covid-19-outside-hospital-setting-or.html",
+   "bytes": 50964,
+   "sha256": "c90cf03fb0bd52daba57795e20c27728d93ac01f306f04e2dfce29043c2cd329"
+  },
+  {
+   "path": "pages/fda-identifies-cases-serious-liver-injury-patients-taking-tavneos-avacopan-severe-active-anti.html",
+   "bytes": 41491,
+   "sha256": "9601a53e56690cb41547ee389d675e9df17699b195b8591c71e34c6d69172da8"
+  },
+  {
+   "path": "pages/fda-investigating-possible-increased-risk-death-lymphoma-medicine-ukoniq-umbralisib.html",
+   "bytes": 43777,
+   "sha256": "71686d64c232346a23f0b9d74ec007db5ce2383c820e2817e04ade1e4c0dd10e"
+  },
+  {
+   "path": "pages/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab.html",
+   "bytes": 48227,
+   "sha256": "26410180f9337700125244651641cb635cbc77d614ea0d0a38cedf67c9d79163"
+  },
+  {
+   "path": "pages/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic.html",
+   "bytes": 73279,
+   "sha256": "5a1cf9b908b0417d71275bc92ae6e9add5b44265408471c12bf26523c8d82abe"
+  },
+  {
+   "path": "pages/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain.html",
+   "bytes": 60017,
+   "sha256": "22a5f65dc929f86523d423a3bbe75f8db9c7c4d29ead0daf5e6c3610e14597a4"
+  },
+  {
+   "path": "pages/fda-recommends-thyroid-monitoring-babies-and-young-children-who-receive-injections-iodine-containing.html",
+   "bytes": 65989,
+   "sha256": "544fee63bb622f43eecac4fd2e0b081bdb4cc75f571ea27d02e09b6bc61d8411"
+  },
+  {
+   "path": "pages/fda-removes-boxed-warning-about-risk-leg-and-foot-amputations-diabetes-medicine-canagliflozin.html",
+   "bytes": 43620,
+   "sha256": "6faed6f1bd66711f755f7a8c6915b552847b870cdf9655d52b97debc222702ea"
+  },
+  {
+   "path": "pages/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine.html",
+   "bytes": 48040,
+   "sha256": "638b532f9719db2dc644040ca1ac1110122e3d8db053a335aaf7d6ad8f2edf7f"
+  },
+  {
+   "path": "pages/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy.html",
+   "bytes": 68827,
+   "sha256": "9f4a39a7b01a4d0dcb9572d35fb217a5ac440752a72ebab2e97a4d014d2b04af"
+  },
+  {
+   "path": "pages/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp.html",
+   "bytes": 44608,
+   "sha256": "cea22e6ded5c1896486d36e9a30b57a98e659d62dd1be3d9bbfb81525990d308"
+  },
+  {
+   "path": "pages/fda-requests-withdrawal-weight-loss-drug-belviq-belviq-xr-lorcaserin-market.html",
+   "bytes": 44212,
+   "sha256": "1e58e24c5d8ea93385ab30642173bebfd76951b6d7150220d6a3959fffd0e883"
+  },
+  {
+   "path": "pages/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug.html",
+   "bytes": 66163,
+   "sha256": "9b427be23d4d1e4a48aa3fd926de4e0a1be18fc08a02e23e06d321a0874d1534"
+  },
+  {
+   "path": "pages/fda-requires-expanded-labeling-about-weight-loss-risk-patients-younger-6-years-taking-extended.html",
+   "bytes": 53083,
+   "sha256": "3f195b4ba5056004bad0abdc0569712b492fe4a4bfde45a80b779ffa41e95b98"
+  },
+  {
+   "path": "pages/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential.html",
+   "bytes": 46569,
+   "sha256": "d33cca050672d12c500489962523328482b5fa6568057b493c29258c50b869b5"
+  },
+  {
+   "path": "pages/fda-requires-warning-about-rare-severe-itching-after-stopping-long-term-use-oral-allergy-medicines.html",
+   "bytes": 60947,
+   "sha256": "5cdbcb31c86f87da6c1d1c1db8e5beb475e632abe666ad7a32d6187098d595c6"
+  },
+  {
+   "path": "pages/fda-requires-warnings-about-increased-risk-serious-heart-related-events-cancer-blood-clots-and-death.html",
+   "bytes": 71608,
+   "sha256": "82124400a0bbc4a4e4203f098f239fdef3e2d3e06b6e41d5c8fae653d5b583af"
+  },
+  {
+   "path": "pages/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class.html",
+   "bytes": 78068,
+   "sha256": "13596a9550e2b643dcaa2296cb9b3a57f2e653e0ed5001d249953f0dbc1fcce4"
+  },
+  {
+   "path": "pages/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term.html",
+   "bytes": 78448,
+   "sha256": "d3c7487649aee6a64a4acaf0a166e49717794e24caa2c19e56f923cd575971c0"
+  },
+  {
+   "path": "pages/fda-requiring-warning-about-vitamin-b6-deficiency-and-associated-seizures-drug-products-containing.html",
+   "bytes": 41720,
+   "sha256": "1ac75371edb59c9fc419c75e79a2ed7857e79f29f6a2c63c29bb28979f5b0d4a"
+  },
+  {
+   "path": "pages/fda-strengthens-warning-untreated-constipation-caused-schizophrenia-medicine-clozapine-clozaril-can.html",
+   "bytes": 59316,
+   "sha256": "a9f907c92ceafe131647fd0371658d2afa93ea7e9e583bffec7a59e6b9acb66e"
+  },
+  {
+   "path": "pages/fda-updates-prescribing-information-all-opioid-pain-medicines-provide-additional-guidance-safe-use.html",
+   "bytes": 82143,
+   "sha256": "10975021e2632ed8e4e7bd4a15e0b376debeb0520f744aeb71b353c4ade9267b"
+  },
+  {
+   "path": "pages/fda-updating-warnings-improve-safe-use-prescription-stimulants-used-treat-adhd-and-other-conditions.html",
+   "bytes": 75796,
+   "sha256": "84958fbf52295c11916d01ef36e6daeb825c03f4f122c54862b13868e37b3814"
+  },
+  {
+   "path": "pages/fda-warns-about-dental-problems-buprenorphine-medicines-dissolved-mouth-treat-opioid-use-disorder.html",
+   "bytes": 71241,
+   "sha256": "c9acc483a8e521c90dfaaa285a593d377c9f4de6a54b437017f6bbd7c9c93807"
+  },
+  {
+   "path": "pages/fda-warns-about-possible-increased-risk-death-and-serious-side-effects-cancer-drug-copiktra.html",
+   "bytes": 58273,
+   "sha256": "3f0b9c801696ca225c43beab442f3a277a2034f9153e3f78aa05e260ad3b0151"
+  },
+  {
+   "path": "pages/fda-warns-about-serious-problems-high-doses-allergy-medicine-diphenhydramine-benadryl.html",
+   "bytes": 44150,
+   "sha256": "509fda2067ef0e828dadb00b981392cdccccc5302ab55dfa7be55ba829787e15"
+  },
+  {
+   "path": "pages/fda-warns-abuse-and-misuse-nasal-decongestant-propylhexedrine-causes-serious-harm.html",
+   "bytes": 69631,
+   "sha256": "1b111372690c08e248c32048d739d38416eee776102d8a0cb382d6c3ef1fbb90"
+  },
+  {
+   "path": "pages/fda-warns-getting-alcohol-based-hand-sanitizer-eyes-can-cause-serious-injury.html",
+   "bytes": 65640,
+   "sha256": "f6d2429e34f2d866af8f22339a068cd4845bf2da739f0a2c90b0e79bfdf0efa4"
+  },
+  {
+   "path": "pages/fda-warns-rare-serious-drug-reaction-antiseizure-medicines-levetiracetam-keppra-keppra-xr-elepsia-xr.html",
+   "bytes": 62201,
+   "sha256": "600609bb5f1e8729052fd4b7bdf9781c2d71993d08cfe710201c5428aa013be8"
+  },
+  {
+   "path": "pages/fda-warns-vapors-alcohol-based-hand-sanitizers-can-have-side-effects.html",
+   "bytes": 62749,
+   "sha256": "9f276858956369e531003743490dd93683f3a18f925694e0f196442321cc9622"
+  },
+  {
+   "path": "pages/initial-safety-trial-results-find-increased-risk-serious-heart-related-problems-and-cancer-arthritis.html",
+   "bytes": 46571,
+   "sha256": "c216cb98b8a275ce83ae3a4da85ba882bfc97f6ea42ba1eb8eb956a7fab68d4e"
+  },
+  {
+   "path": "pages/safety-clinical-trial-shows-possible-increased-risk-cancer-weight-loss-medicine-belviq-belviq-xr.html",
+   "bytes": 36069,
+   "sha256": "bcf434a435d1c6a6f77d9d8b1713ae8a3da3e08d8314aa1f1646ea2f4685fc59"
+  },
+  {
+   "path": "pages/serious-liver-injury-being-observed-patients-without-cirrhosis-taking-ocaliva-obeticholic-acid-treat.html",
+   "bytes": 44334,
+   "sha256": "b2fd8e056dc3acd55b5256ab1ae703977b8605b54b90679d237614b1814e9fca"
+  },
+  {
+   "path": "pages/studies-show-increased-risk-heart-rhythm-problems-seizure-and-mental-health-medicine-lamotrigine.html",
+   "bytes": 48448,
+   "sha256": "daa724e2ddcb854551648c5350b2f65fc99ed1402d5a1c01707be48531a56d30"
+  },
+  {
+   "path": "pages/update-fdas-ongoing-evaluation-reports-suicidal-thoughts-or-actions-patients-taking-certain-type.html",
+   "bytes": 43634,
+   "sha256": "0e996865185076a6b87d4d1e79d6cdba8129720979c7387c584fb1d7f0cf99e6"
+  }
+ ]
+}

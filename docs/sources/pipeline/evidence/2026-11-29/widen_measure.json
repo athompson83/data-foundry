@@ -1,0 +1,1729 @@
+{
+ "candidate_link_to_openfda_device_recalls": {
+  "device_actions_sampled": 20,
+  "with_a_manufacturer_on_the_detail_page": 20,
+  "with_at_least_one_openfda_recall_by_a_like_named_firm_in_2026": 16
+ },
+ "fetched": {
+  "medsafe_detail_36471.html": {
+   "bytes": 16439,
+   "sha256": "479446acd91ee700e1f042841c15636e210c990c53d33d5454ea1b170dd0beb6",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=36471"
+  },
+  "medsafe_detail_36533.html": {
+   "bytes": 18258,
+   "sha256": "31d02da3c70a254948eff0bc1a5b2c89d1b9bb46b99f0adcb758f6cb0928fc0d",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=36533"
+  },
+  "medsafe_detail_36575.html": {
+   "bytes": 17466,
+   "sha256": "fa58a3942322a8680151f33cd56e0fce285db6b9859db00f1328a8df9bcc94f0",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=36575"
+  },
+  "medsafe_detail_36650.html": {
+   "bytes": 16356,
+   "sha256": "1dc9894b2bb501c5463060fee8a1637b674721d194fe894aa26091cf36b113dc",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=36650"
+  },
+  "medsafe_detail_36811.html": {
+   "bytes": 17624,
+   "sha256": "3807e1413bf6fda1dc36324f0649805a98da3c636b6f685e803bd46d4613e1d7",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=36811"
+  },
+  "medsafe_detail_36873.html": {
+   "bytes": 16741,
+   "sha256": "90ae29ec213ee211e98c19a580a669a83d24f9e2ba11d4d87cbfd548fc5c637e",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=36873"
+  },
+  "medsafe_detail_36929.html": {
+   "bytes": 16460,
+   "sha256": "52b93ac636c79d32894ba4dc94f71d65d53d0d028a6094e63910aa2f1ac0fdb2",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=36929"
+  },
+  "medsafe_detail_36991.html": {
+   "bytes": 16609,
+   "sha256": "2d5c8d78b46b8765e0854538c6d9b0b9464d3fab90bfd3c6ace38475bb0f45ad",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=36991"
+  },
+  "medsafe_detail_37228.html": {
+   "bytes": 18230,
+   "sha256": "cccbf4398e5415a6690210723c0de352aad073151f340636ffb14301d20bf10b",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37228"
+  },
+  "medsafe_detail_37257.html": {
+   "bytes": 18728,
+   "sha256": "1da83558198d1f4fd54b78b63af165127d909e2562f4243e842a1ae55d5ef7b3",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37257"
+  },
+  "medsafe_detail_37442.html": {
+   "bytes": 17853,
+   "sha256": "e0a0d1bcc67c93741c8f6b6d8c9f2bdebf4ee7de40db30fab640f18d75b203df",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37442"
+  },
+  "medsafe_detail_37520.html": {
+   "bytes": 17187,
+   "sha256": "e0d163eea067316f51a9c3b23300df6de05be4de1129bada799440c88cd297dc",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37520"
+  },
+  "medsafe_detail_37592.html": {
+   "bytes": 16619,
+   "sha256": "9582bdc11851e5b3d71ed5f26ef1fcd8be8d7a5ae8f76b57b44473c20741c1ff",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37592"
+  },
+  "medsafe_detail_37664.html": {
+   "bytes": 16640,
+   "sha256": "49a48469fc8bf6fed5656670e0f88c89798f10432001acbb0461b75b762acad0",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37664"
+  },
+  "medsafe_detail_37694.html": {
+   "bytes": 16810,
+   "sha256": "ff4f308671802ae39c8bd01a19e329accec40fcf00f232a2f1ce1f957b7bd870",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37694"
+  },
+  "medsafe_detail_37838.html": {
+   "bytes": 19627,
+   "sha256": "ad0712c73e39f462ecd5525240fcb5e00efb25f3b6a463e8c495861ea6182463",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37838"
+  },
+  "medsafe_detail_37900.html": {
+   "bytes": 17432,
+   "sha256": "c365aa9268b1c037fe862c70df918e85deb732a5ab600c08d3959c5b09763ced",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37900"
+  },
+  "medsafe_detail_37934.html": {
+   "bytes": 17912,
+   "sha256": "1faef2a14a10304237a330312499c939d48f46bd0ec45f4a690f8f70e70f1844",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=37934"
+  },
+  "medsafe_detail_38011.html": {
+   "bytes": 16649,
+   "sha256": "da5b36d66c0d631007a082b08abc36df590b70d0d257a38bb692659db6e83e19",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=38011"
+  },
+  "medsafe_detail_38024.html": {
+   "bytes": 16571,
+   "sha256": "93f2155c84ca8b93254bc7b0458cb860812797910322edfe3ba8da2ca12146fb",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=38024"
+  },
+  "medsafe_search_device.html": {
+   "bytes": 107148,
+   "form": {
+    "Ingredients": "",
+    "cmdSearch": "Search",
+    "optType": "Device",
+    "txtDateFrom": "01/11/2026",
+    "txtDateTo": "29/11/2026",
+    "txtName": ""
+   },
+   "sha256": "a8fa2821e469a9a3d682595d1045bd85bbc4356e6e0276144eb70064c02d1b14",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallSearch.asp"
+  },
+  "medsafe_search_medicine.html": {
+   "bytes": 48803,
+   "form": {
+    "Ingredients": "",
+    "cmdSearch": "Search",
+    "optType": "Medicine",
+    "txtDateFrom": "01/11/2026",
+    "txtDateTo": "29/11/2026",
+    "txtName": ""
+   },
+   "sha256": "63c8a878868ad3083bb7ff9adc2cf15a2c85d8e4ac1aea1fee91a34d764131ca",
+   "url": "https://www.medsafe.govt.nz/hot/Recalls/RecallSearch.asp"
+  },
+  "openfda_device_recall_angiodynamics.json": {
+   "bytes": 459840,
+   "sha256": "15ec4ce6fc15b9e4abef6d828bc607086cdf6e9e923ad008b33c8f8ba3116106",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22AngioDynamics%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_arrow.json": {
+   "bytes": 246408,
+   "sha256": "707d417d039124983d410fa5ff54495e934b8e5a0fc43572448e1d22576f715b",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Arrow%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_bio.json": {
+   "bytes": 19131,
+   "sha256": "c3902bff0e7711ff2fce08a32fb2bb848a6822d2952cabd78cc33dc939d2c235",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Bio%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_boston.json": {
+   "bytes": 353373,
+   "sha256": "31a5c7d10f5505c9aaa83f4af073c1a4b48964cbc7883ba8ebfbb198364cb6fb",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Boston%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_datex.json": {
+   "bytes": 154046,
+   "sha256": "1d91a6c70362bd52938a730a0641791f0cfc6fdcea87842a32fa652c6e45af8c",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Datex%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_hologic.json": {
+   "bytes": 19301,
+   "sha256": "6c03a597a463387320b1878d982ef37d78e851d22da4ae4da557df8fc6f88c9f",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Hologic%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_intersurgical.json": {
+   "bytes": 28947,
+   "sha256": "788def515f8441d16ceafdb4a5007367b9396d82659eb5eec36c269dd9cb141a",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Intersurgical%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_philips.json": {
+   "bytes": 671485,
+   "sha256": "02d3a71dfdce33fd939793b909778237e73a5f7d76f87d91328555ebfe22f59b",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Philips%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_radiometer.json": {
+   "bytes": 9196,
+   "sha256": "6886241208053462f430802d3af76b4e839e89a205ad8849bde40d0a013a2534",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Radiometer%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_resmed.json": {
+   "bytes": 22266,
+   "sha256": "3933c8d5e8f35302372362e37a1ff327f6966bcd973c21b0e02457e13036a34b",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22ResMed%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_respironics.json": {
+   "bytes": 166845,
+   "sha256": "563c4763147f728ed0bfcbbe7fc9854f0bc522777a14915085c5f4a5825c99d0",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Respironics%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_stryker.json": {
+   "bytes": 224243,
+   "sha256": "a39819bbb67cd287ddf8d16f1fdcf6b3d1a6e5636b1a4e82a21f6dec19b28a89",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Stryker%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "openfda_device_recall_thoratec.json": {
+   "bytes": 16919,
+   "sha256": "365fa0f575aa48fddb38053c08a0cc6778551d9fc4169d7d1c02d22110086c8b",
+   "url": "https://api.fda.gov/device/recall.json?limit=25&search=recalling_firm%3A%22Thoratec%22%20AND%20event_date_initiated%3A%5B2026-01-01%20TO%202026-11-29%5D"
+  },
+  "terms_medsafe.html": {
+   "bytes": 9257,
+   "sha256": "9a0d9658be160b182f03479a3e030815643665f2478e5f20a1349f96c0039c9b",
+   "url": "https://www.medsafe.govt.nz/other/copyright.asp"
+  },
+  "terms_medsafe_recalls.html": {
+   "bytes": 15694,
+   "sha256": "b9f5740a12b38b3bc02cabf435858e84790d6e7d9c5ebf1ca86d42089c2d245b",
+   "url": "https://www.medsafe.govt.nz/hot/ProductRecallInformation/ProductRecallHome.asp"
+  }
+ },
+ "handcheck_sample": [
+  {
+   "medsafe_action": "Software to be upgraded",
+   "medsafe_brand": "ABL90 FLEX and ABL90 FLEX PLUS Analysers",
+   "medsafe_date": "19/11/2026",
+   "medsafe_id": "38011",
+   "medsafe_manufacturer": "Radiometer Medical ApS",
+   "medsafe_reference": "38011",
+   "openfda_candidates": [
+    {
+     "firm": "Radiometer Medical ApS",
+     "initiated": "2026-08-18",
+     "product": "The ABL90 FLEX and ABL90 FLEX PLUS analyzers are intended for use by trained technologists, nurses, physicians and therapists. It is intended for use in a labor",
+     "res": "Z-0190-2027"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 1
+  },
+  {
+   "medsafe_action": "Product to be returned to supplier",
+   "medsafe_brand": "Guedel Airway Intersurgical",
+   "medsafe_date": "11/6/2026",
+   "medsafe_id": "36873",
+   "medsafe_manufacturer": "Intersurgical Ltd",
+   "medsafe_reference": "36873",
+   "openfda_candidates": [
+    {
+     "firm": "Intersurgical Inc",
+     "initiated": "2026-06-15",
+     "product": "One-Piece Guedel Airway, size 00, ISO 5.0, Blue. Oropharyngeal Airway Device.",
+     "res": "Z-2952-2026"
+    },
+    {
+     "firm": "Intersurgical Inc",
+     "initiated": "2026-06-15",
+     "product": "One-Piece Guedel Airway, size 000, ISO 3.5, Light Green. Oropharyngeal Airway Device.",
+     "res": "Z-2953-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 2
+  },
+  {
+   "medsafe_action": "Software to be upgraded",
+   "medsafe_brand": "Trilogy EVO",
+   "medsafe_date": "23/2/2026",
+   "medsafe_id": "36575",
+   "medsafe_manufacturer": "Respironics Inc",
+   "medsafe_reference": "36575",
+   "openfda_candidates": [
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1614-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo O2, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1615-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy EV300, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1616-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo Universal, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1617-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1646-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo O2, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1647-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy EV300, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1648-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo Universal, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1649-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 8
+  },
+  {
+   "medsafe_action": "Product to be returned to supplier",
+   "medsafe_brand": "Howmedica Osteonics Corporation - Trident 0 Degree Constrained Acetabular Insert",
+   "medsafe_date": "12/8/2026",
+   "medsafe_id": "37257",
+   "medsafe_manufacturer": "Stryker Howmedica Osteonics",
+   "medsafe_reference": "37257",
+   "openfda_candidates": [
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-08-18",
+     "product": "BARD EP XT DECAPOLAR STEERABLE, DIAGNOSTIC EP CATHETER, 6F, LARGE 4.0, 10, 2-5-2MM, REF: 201007",
+     "res": "Z-0085-2027"
+    },
+    {
+     "firm": "Stryker Leibinger GmbH & Co. KG",
+     "initiated": "2026-09-24",
+     "product": "Precision Pointer Electromagnetic (8000-050-001)",
+     "res": "Z-0314-2027"
+    },
+    {
+     "firm": "Stryker Corporation",
+     "initiated": "2026-01-21",
+     "product": "MOLLI 2 System\nSystem includes:\nMM1000 (Pack of 10) - MOLLI Introducer (8cm, 14G) and MOLLI Marker\nUDI (GTIN): 00850024195028\n\nMS-00009 (Pack of 10) - MOLLI Int",
+     "res": "Z-1427-2026"
+    },
+    {
+     "firm": "Stryker Medical Division of Stryker Corporation",
+     "initiated": "2026-02-18",
+     "product": "Cub Pediatric Crib, Model FL19H",
+     "res": "Z-1580-2026"
+    },
+    {
+     "firm": "Stryker Communications",
+     "initiated": "2026-02-23",
+     "product": "Stryker CHROMOPHARE Softlit Ring Surgical Light System\nREF: CH00000001",
+     "res": "Z-1688-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-03-12",
+     "product": "Stryker Sustainability Solution Color Cuff 24\" (Yellow) Quick Connect Dual Port Single Bladder REF 5921-024-235\n\nStryker Sustainability Solution Color Cuff 18\" ",
+     "res": "Z-1804-2026"
+    },
+    {
+     "firm": "Stryker Corporation",
+     "initiated": "2026-04-09",
+     "product": "Thermedx FluidSmart Urology Tube Set REF LL0006\nUDI-DI code: 00860936000365\n\nThe FluidSmart Tube Sets are intended to be used with the FluidSmart Fluid Manageme",
+     "res": "Z-2166-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BARD Dynamic Deca Steerable, Product Number 201101; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2174-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BARD Dynamic Tip Steerable, Product Number 200131; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2175-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BARD Dynamic Tip Steerable, Product Number 200344; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2176-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BARD Dynamic Tip Steerable, Product Number 6DYNTP001;",
+     "res": "Z-2177-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BARD Dynamic XT Deca Steerable, Product Number 201102, REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2178-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BARD Dynamic XT Steerable, Product Number 201103, REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2179-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BARD Dynamic XT Steerable, Product Number 201104; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2180-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BARD EP XT Decapolar Steerable, Product Number 201007; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2181-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BARD EP XT Steerable, Product Number 200794; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2182-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "BW Webster Duo-Decapolar, Product Number D728260RT; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2183-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "CS Uni-Directional w Auto ID, Product Number D135303; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2184-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "CS Uni-Directional w Auto ID, Product Number D135304; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2185-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "Daig Livewire Steerable, Product Number 401575; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2186-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "Daig Livewire Steerable, Product Number 401581; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2187-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "Daig Livewire Steerable, Product Number 401582; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2188-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "Daig Livewire Steerable, Product Number 401603, REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2189-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "Daig Livewire Steerable, Product Number 401652; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2190-2026"
+    },
+    {
+     "firm": "Stryker Sustainability Solutions",
+     "initiated": "2026-04-10",
+     "product": "Daig Livewire Steerable, Product Number 401904; REPROCESSED ELECTROPHYSIOLOGY CATHETER",
+     "res": "Z-2191-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 53
+  },
+  {
+   "medsafe_action": "Software to be upgraded",
+   "medsafe_brand": "[MDR] MR Systems on R11, R12.1.1, and R12.2.0",
+   "medsafe_date": "5/10/2026",
+   "medsafe_id": "37664",
+   "medsafe_manufacturer": "Philips Medical Systems Nederland BV",
+   "medsafe_reference": "37664",
+   "openfda_candidates": [
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS",
+     "initiated": "2026-08-21",
+     "product": "Spectral CT and Spectral CT 7500 RT;\nSoftware Version Numbers: 5.2.X (U.S.); 5.0.X, 5.2.X, 5.4.X (Outside U.S.);\nModel Numbers: 1. 728333 (U.S. and Outside U.S.",
+     "res": "Z-0078-2027"
+    },
+    {
+     "firm": "Philips Ultrasound, LLC",
+     "initiated": "2026-09-24",
+     "product": "Philips Lumify Diagnostic Ultrasound System",
+     "res": "Z-0152-2027"
+    },
+    {
+     "firm": "Philips North America",
+     "initiated": "2026-09-16",
+     "product": "Philips Smart-hopping 2.0 AP 1.4 GHz;\nProduct/Model Number: 867216;",
+     "res": "Z-0199-2027"
+    },
+    {
+     "firm": "Philips North America",
+     "initiated": "2026-09-18",
+     "product": "Model Number: 712010.",
+     "res": "Z-0288-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 3 M12. Model Numbers: 722063, 722221.",
+     "res": "Z-0292-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 3 M15. Model Number: 722064, 722222, 722280.",
+     "res": "Z-0293-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 5 M12. Model Number: 722227.",
+     "res": "Z-0294-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 5 M20. Model Numbers: 722228, 722281.",
+     "res": "Z-0295-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 B12. Model Numbers: 722067, 722225.",
+     "res": "Z-0296-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 B20. Model Numbers: 722068, 722226.",
+     "res": "Z-0297-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 M12. Model Numbers: 722078, 722223.",
+     "res": "Z-0298-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 M20. Model Numbers: 722079, 722224, 722282.",
+     "res": "Z-0299-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion S. Model Number: 722285.",
+     "res": "Z-0300-2027"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "Brilliance iCT;\nProduct Code (REF): 728306;",
+     "res": "Z-1315-2026"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "IQon Spectral CT;\nProduct Code (REF): 728332;",
+     "res": "Z-1316-2026"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "Spectral CT;\nProduct Code (REF): 728333;",
+     "res": "Z-1317-2026"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "Spectral CT 7500 on Rails;\nProduct Code (REF): 728334;",
+     "res": "Z-1318-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 3 M12\nSystem Model Numbers: (1) 722063, (2) 722221, (3) 722229;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1344-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 3 M15\nSystem Model Numbers: (1) 722064, (2) 722222, (3) 722230, (4)722280(OUS only);\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1345-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 B12\nSystem Model Numbers:(1) 722067, (2) 722225, (3) 722235;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1346-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 B20\nSystem Model Numbers: (1)722068, (2)722226, (3)722236;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1347-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 M12\nSystem Model Numbers: (1)722078, (2)722223, (3)722233;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1348-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 M20\nSystem Model Numbers: (1)722079, (2)722224, (3)722234, (4)722282(OUS only);\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1349-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 5 M12\nSystem Model Numbers: (1)722227, (2)722231;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1350-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 5 M20\nSystem Model Numbers: (1)722228, (2)722232, (3)722281(OUS only);\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1351-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 134
+  },
+  {
+   "medsafe_action": "Product to be returned to supplier",
+   "medsafe_brand": "Arrow International - Peripherally-inserted central venous catheter",
+   "medsafe_date": "11/11/2026",
+   "medsafe_id": "37934",
+   "medsafe_manufacturer": "Arrow International LLC (Subsidiary of Teleflex Incorporated)",
+   "medsafe_reference": "37934",
+   "openfda_candidates": [
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-03-11",
+     "product": "Arrow Echogenic Introducer Needle REF ASK-04001-BWK2\nUDI code: (01)10801902220315(17)261231(11)251210(10)33F25J0347\n\nThis device is intended for injection or as",
+     "res": "Z-1910-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-03-11",
+     "product": "ARROW RADIAL ARTERY CATHETERIZATION KIT \nREF ASK-04220-UCL1\nUDI code: (01)10801902159127(17)270331(11)251203(10)33F25J0352\n\nREF ASK-04020-EUH2\nUDI code: (01)108",
+     "res": "Z-1911-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-03-11",
+     "product": "PERCUTANEOUS SHEATH INTRODUCER with 7.5 - 8 Fr. Catheter REF ASK-09903-MGH3\nUDI code: (01)10801902159127(17)270331(11)251203(10)33F25J0352\n\nThe Arrow percutaneo",
+     "res": "Z-1912-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-03-11",
+     "product": "FLEXTIP PLUS EPIDURAL CATHETER;FLEXBLOCK CONTINOUS PERIPHERAL NERVE BLOCK CATHETER KIT/SET REF ASK-05502-BSM\nUDI code: (01)10801902209853(17)270831(11)251210(10",
+     "res": "Z-1913-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-03-11",
+     "product": "ARROW, ARROWG+ARD AND ARROWG+ARD BLUE PLUS PRESSURE INJECTABLE CENTRAL\nVENOUS CATHETER \n\nREF ASK-42802-PLH\nUDI code: (01)10801902133110(17)261231(11)251211(10)3",
+     "res": "Z-1914-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-03-11",
+     "product": "Pressure Injectable Arrowg+ard Blue Plus Four-Lumen CVC Kit REF ASK-45854-PUPM1\nUDI code: (01)10801902159578(17)270531(11)251205(10)33F25M0011\n\nThe Arrowg+ard t",
+     "res": "Z-1915-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-03-11",
+     "product": "MAC\" Two-Lumen Central Venous Access Kit for use with 7.5 - 8 Fr. Catheters REF ASK-11142-LC2\nUDI code: (01)10801902206807(17)270531(11)251211(10)33F25M0670\n\nTh",
+     "res": "Z-1916-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-03-11",
+     "product": "Arrowg+ard Blue MAC\" Two-Lumen Central Venous Access Kit for use with 7.5 - 8 Fr. Catheters REF ASK-21142-DMC\nUDI code: (01)10801902218930(17)270630(11)251211(1",
+     "res": "Z-1917-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-10",
+     "product": "Arrow Edge Hemodialysis Catheterization Product, REF: CS-15242-I, CS-15282-I, CS-15322-I",
+     "res": "Z-2156-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-10",
+     "product": "Arrow-Clark VectorFlow Antegrade Chronic Hemodialysis Catheter: REF: ACS-15192-VFI, ACS-15232-VFI, ACS-15272-VFI, CS-15192-VFI, CS-15192-VFIE, CS-15232-VFI, CS-",
+     "res": "Z-2157-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-10",
+     "product": "Cannon II Plus Hemodialysis Catheter, REF: CS-15242-VSP, CS-15282-VSP, CS-15322-VSP, CS-15362-VSP, CS-15552-VSP, CSD-15242-SP, CSD-15282-SP;\n\nCannon II Plus Hem",
+     "res": "Z-2158-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-10",
+     "product": "NextStep Antegrade Chronic Hemodialysis Catheter, REF: AC-15192-SFX, AC-15232-SFX, CS-15192-SFX, CS-15232-SFX, CS-15272-SFX, CS-15312-SFX, CS-15422-SFX, CS-1550",
+     "res": "Z-2159-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "PARACENTESIS KIT, REF: AK-00376, ASK-00376-VCU",
+     "res": "Z-2363-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nACCESS TRAY/ASK-04001-SUH-S;\nACCESS TRAY/ASK-04001-VM1;\nSTIMUCATH SFTY KIT: 19G CTH, 17Gx4CM NDL/AB-19604-KS;\nSTIMUCATH SFTY KIT: 19G CTH, 17Gx",
+     "res": "Z-2364-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nBIOPSY SYSTEM COMPREHENSIVE KIT/ASK-09458-AH, ASK-09458-COC, ASK-09458-EUH, ASK-09458-SD, ASK-09458-VU",
+     "res": "Z-2365-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nPACING PSI KIT: 6 FR/AI-06210-KS,\nPACING PSI KIT: 5 FR 2-L/AI-07155-KS,\nPACING PSI KIT: 5 FR 2L/ASK-07155-UPM",
+     "res": "Z-2366-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nAGBA PICC G4 Stylet: 3L 6FR x 55CM BP/DLX-45563-VPSB;\nAGBA PICC G4 Stylet: 3L 6FR x 55CM TCG/DLX-45563-VPSC;\nARROW(R) VPS(R) ACCESS KIT/ASK-040",
+     "res": "Z-2367-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nRA CATH KIT: 20 GA X 1 3/4 IN/TJ-04020-1;\nRA CATH KIT: 20 GA X 1 1/2IN/NA-04220-S1A;\nARTERIAL LINE KIT/AK-04510-S;\nARTERIAL CATH KIT: 18 GA X 6",
+     "res": "Z-2368-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nPSI KIT: 7 FR X 4IN ANTIMICROBIAL/ASK-09701-UMH;\nPSI KIT: 8.5 FR X 4 1/8 IN (10 CM)/ASK-09803-OSU4;\nPSI/CVC KIT: 9 FR/7 FR X 6IN (16CM)/ASK-099",
+     "res": "Z-2369-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nPI AGBA PICC KIT: 3L 6 FR X 40 CM W/VPS/ASK-44063-NS\nAGBA PICC/DELTA: 2L 5.5 FR X 50 CM/ASK-45052-NS\nAGBA PICC/DELTA KIT: 1L 4.5 FR X 55 CM/ASK",
+     "res": "Z-2370-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nEPIDURAL CATHETER KIT: 19 GA X 90 CM/ASK-05502-VM1;\nEPIDURAL CATHETERIZATION KIT: 19 GA/AK-05501;\nEPIDURAL CATHETERIZATION KIT/AK-05502;\nEPIDUR",
+     "res": "Z-2371-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nHEMODIALYSIS KIT: 2L 14 FR X 20 CM AGB\tCDC-25142-X1A",
+     "res": "Z-2372-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nHEMODIALYSIS KIT: 2-LUMEN 8 FR X 11 CM/AK-11802-F;\nHEMODIALYSIS KIT: 2-LUMEN 12 FR X 16 CM/AK-22122;\nHEMODIALYSIS KIT 2L: 14 FR X 15CM AGB/AK-2",
+     "res": "Z-2373-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nAHDC KIT: 3-L 12 FR X 16 CM/AK-12123-PCDC;\nAHDC KIT: 3-L 12 FR X 20 CM/AK-15123-PCDC;\nAHDC KIT: 3-L 12 FR X 20 CM/CDC-15123-XP1A;\nAHDC KIT: 3-L",
+     "res": "Z-2374-2026"
+    },
+    {
+     "firm": "ARROW INTERNATIONAL, LLC",
+     "initiated": "2026-04-21",
+     "product": "Description/REF:\nPI CVC KIT: 3L 7 FR X 16 CM AGB+/ASK-42703-PNHS2;\nPI CVC KIT: 3L 7 FR X 20 CM AGB+/ASK-45703-PNHS2;\nPI CVC KIT: 4L 8.5 FR X 20 CM AGB+/ASK-4585",
+     "res": "Z-2375-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 47
+  },
+  {
+   "medsafe_action": "Manufacturer to issue advice regarding use",
+   "medsafe_brand": "Portable ventilator, electric",
+   "medsafe_date": "25/6/2026",
+   "medsafe_id": "36929",
+   "medsafe_manufacturer": "ResMed Pty Ltd",
+   "medsafe_reference": "36929",
+   "openfda_candidates": [
+    {
+     "firm": "ResMed Ltd.",
+     "initiated": "2026-06-25",
+     "product": "Resmed Astral 100/150\n\nResmed Astral 100/50 is a ventilator system that provides continuous or intermittent ventilatory support for patients weighing more than ",
+     "res": "Z-2735-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 1
+  },
+  {
+   "medsafe_action": "Software to be upgraded",
+   "medsafe_brand": "Angiographic X-Ray",
+   "medsafe_date": "10/8/2026",
+   "medsafe_id": "37228",
+   "medsafe_manufacturer": "Philips Medical Systems Nederland BV",
+   "medsafe_reference": "37228",
+   "openfda_candidates": [
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS",
+     "initiated": "2026-08-21",
+     "product": "Spectral CT and Spectral CT 7500 RT;\nSoftware Version Numbers: 5.2.X (U.S.); 5.0.X, 5.2.X, 5.4.X (Outside U.S.);\nModel Numbers: 1. 728333 (U.S. and Outside U.S.",
+     "res": "Z-0078-2027"
+    },
+    {
+     "firm": "Philips Ultrasound, LLC",
+     "initiated": "2026-09-24",
+     "product": "Philips Lumify Diagnostic Ultrasound System",
+     "res": "Z-0152-2027"
+    },
+    {
+     "firm": "Philips North America",
+     "initiated": "2026-09-16",
+     "product": "Philips Smart-hopping 2.0 AP 1.4 GHz;\nProduct/Model Number: 867216;",
+     "res": "Z-0199-2027"
+    },
+    {
+     "firm": "Philips North America",
+     "initiated": "2026-09-18",
+     "product": "Model Number: 712010.",
+     "res": "Z-0288-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 3 M12. Model Numbers: 722063, 722221.",
+     "res": "Z-0292-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 3 M15. Model Number: 722064, 722222, 722280.",
+     "res": "Z-0293-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 5 M12. Model Number: 722227.",
+     "res": "Z-0294-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 5 M20. Model Numbers: 722228, 722281.",
+     "res": "Z-0295-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 B12. Model Numbers: 722067, 722225.",
+     "res": "Z-0296-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 B20. Model Numbers: 722068, 722226.",
+     "res": "Z-0297-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 M12. Model Numbers: 722078, 722223.",
+     "res": "Z-0298-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 M20. Model Numbers: 722079, 722224, 722282.",
+     "res": "Z-0299-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion S. Model Number: 722285.",
+     "res": "Z-0300-2027"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "Brilliance iCT;\nProduct Code (REF): 728306;",
+     "res": "Z-1315-2026"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "IQon Spectral CT;\nProduct Code (REF): 728332;",
+     "res": "Z-1316-2026"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "Spectral CT;\nProduct Code (REF): 728333;",
+     "res": "Z-1317-2026"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "Spectral CT 7500 on Rails;\nProduct Code (REF): 728334;",
+     "res": "Z-1318-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 3 M12\nSystem Model Numbers: (1) 722063, (2) 722221, (3) 722229;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1344-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 3 M15\nSystem Model Numbers: (1) 722064, (2) 722222, (3) 722230, (4)722280(OUS only);\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1345-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 B12\nSystem Model Numbers:(1) 722067, (2) 722225, (3) 722235;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1346-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 B20\nSystem Model Numbers: (1)722068, (2)722226, (3)722236;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1347-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 M12\nSystem Model Numbers: (1)722078, (2)722223, (3)722233;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1348-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 M20\nSystem Model Numbers: (1)722079, (2)722224, (3)722234, (4)722282(OUS only);\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1349-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 5 M12\nSystem Model Numbers: (1)722227, (2)722231;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1350-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 5 M20\nSystem Model Numbers: (1)722228, (2)722232, (3)722281(OUS only);\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1351-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 134
+  },
+  {
+   "medsafe_action": "Product to be returned to supplier",
+   "medsafe_brand": "Medihoney Antibacterial Tulle Dressing",
+   "medsafe_date": "10/2/2026",
+   "medsafe_id": "36533",
+   "medsafe_manufacturer": "Derma Sciences Inc.",
+   "medsafe_reference": "36533",
+   "openfda_candidates": [],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": "HTTP 404"
+  },
+  {
+   "medsafe_action": "Product to be destroyed",
+   "medsafe_brand": "Side-notch biopsy gun, single-use",
+   "medsafe_date": "14/1/2026",
+   "medsafe_id": "36471",
+   "medsafe_manufacturer": "Hologic Inc",
+   "medsafe_reference": "36471",
+   "openfda_candidates": [
+    {
+     "firm": "Hologic, Inc.",
+     "initiated": "2026-02-18",
+     "product": "Brand Name: Aptima HPV Assay\nProduct Name: Aptima HPV Assay\nModel/Catalog Number: 303585\nProduct Description: Aptima HPV assay\nComponent: No",
+     "res": "Z-1586-2026"
+    },
+    {
+     "firm": "Hologic, Inc",
+     "initiated": "2026-03-23",
+     "product": "Brand Name: Genius\" Review Station\nProduct Name: Genius\" Review Station Display (Barco Monitor)\nModel/Catalog Number: CMP-01669\nSoftware Version: N/A - not soft",
+     "res": "Z-1949-2026"
+    },
+    {
+     "firm": "Hologic, Inc",
+     "initiated": "2026-04-08",
+     "product": "SELENIA DIMENSIONS MAMMOGRAPHY SYSTEMS. Model Numbers: SDA-SYS-3000-2D-HTC, SDA-SYS-3000-3D, SDM-SYS-6000-2D, SDM-SYS-6000-3D, SDM-00001-2D, SDM-00001-3D, SDM-0",
+     "res": "Z-2167-2026"
+    },
+    {
+     "firm": "Hologic, Inc",
+     "initiated": "2026-04-08",
+     "product": "3DIMENSIONS MAMMOGRAPHY SYSTEM; Model Numbers: 3DM-SYS-INTL2D, 3DM-SYS-INTL2D-MOB, 3DM-SYS-INTL2D-NS, 3DM-SYS-INTL3D, 3DM-SYS-INTL3D-MOB, 3DM-SYS-INTL3D-NS, 3DM",
+     "res": "Z-2168-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 4
+  },
+  {
+   "medsafe_action": "Product to be returned to supplier",
+   "medsafe_brand": "Soltive Fibres",
+   "medsafe_date": "29/9/2026",
+   "medsafe_id": "37520",
+   "medsafe_manufacturer": "Gyrus ACMI Inc",
+   "medsafe_reference": "37520",
+   "openfda_candidates": [],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": "HTTP 404"
+  },
+  {
+   "medsafe_action": "Software to be upgraded",
+   "medsafe_brand": "MRI Systems - MR 7700",
+   "medsafe_date": "18/9/2026",
+   "medsafe_id": "37592",
+   "medsafe_manufacturer": "Philips Medical Systems Nederland BV",
+   "medsafe_reference": "37592",
+   "openfda_candidates": [
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS",
+     "initiated": "2026-08-21",
+     "product": "Spectral CT and Spectral CT 7500 RT;\nSoftware Version Numbers: 5.2.X (U.S.); 5.0.X, 5.2.X, 5.4.X (Outside U.S.);\nModel Numbers: 1. 728333 (U.S. and Outside U.S.",
+     "res": "Z-0078-2027"
+    },
+    {
+     "firm": "Philips Ultrasound, LLC",
+     "initiated": "2026-09-24",
+     "product": "Philips Lumify Diagnostic Ultrasound System",
+     "res": "Z-0152-2027"
+    },
+    {
+     "firm": "Philips North America",
+     "initiated": "2026-09-16",
+     "product": "Philips Smart-hopping 2.0 AP 1.4 GHz;\nProduct/Model Number: 867216;",
+     "res": "Z-0199-2027"
+    },
+    {
+     "firm": "Philips North America",
+     "initiated": "2026-09-18",
+     "product": "Model Number: 712010.",
+     "res": "Z-0288-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 3 M12. Model Numbers: 722063, 722221.",
+     "res": "Z-0292-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 3 M15. Model Number: 722064, 722222, 722280.",
+     "res": "Z-0293-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 5 M12. Model Number: 722227.",
+     "res": "Z-0294-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 5 M20. Model Numbers: 722228, 722281.",
+     "res": "Z-0295-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 B12. Model Numbers: 722067, 722225.",
+     "res": "Z-0296-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 B20. Model Numbers: 722068, 722226.",
+     "res": "Z-0297-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 M12. Model Numbers: 722078, 722223.",
+     "res": "Z-0298-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion 7 M20. Model Numbers: 722079, 722224, 722282.",
+     "res": "Z-0299-2027"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-10-06",
+     "product": "Philips Azurion S. Model Number: 722285.",
+     "res": "Z-0300-2027"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "Brilliance iCT;\nProduct Code (REF): 728306;",
+     "res": "Z-1315-2026"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "IQon Spectral CT;\nProduct Code (REF): 728332;",
+     "res": "Z-1316-2026"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "Spectral CT;\nProduct Code (REF): 728333;",
+     "res": "Z-1317-2026"
+    },
+    {
+     "firm": "Philips North America Llc",
+     "initiated": "2026-01-07",
+     "product": "Spectral CT 7500 on Rails;\nProduct Code (REF): 728334;",
+     "res": "Z-1318-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 3 M12\nSystem Model Numbers: (1) 722063, (2) 722221, (3) 722229;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1344-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 3 M15\nSystem Model Numbers: (1) 722064, (2) 722222, (3) 722230, (4)722280(OUS only);\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1345-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 B12\nSystem Model Numbers:(1) 722067, (2) 722225, (3) 722235;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1346-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 B20\nSystem Model Numbers: (1)722068, (2)722226, (3)722236;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1347-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 M12\nSystem Model Numbers: (1)722078, (2)722223, (3)722233;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1348-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 7 M20\nSystem Model Numbers: (1)722079, (2)722224, (3)722234, (4)722282(OUS only);\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1349-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 5 M12\nSystem Model Numbers: (1)722227, (2)722231;\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1350-2026"
+    },
+    {
+     "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+     "initiated": "2026-01-26",
+     "product": "Azurion 5 M20\nSystem Model Numbers: (1)722228, (2)722232, (3)722281(OUS only);\nSoftware Version Number - All versions: R1.X, R2.X, R3.X",
+     "res": "Z-1351-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 134
+  },
+  {
+   "medsafe_action": "Product to be returned to supplier",
+   "medsafe_brand": "AngioDynamic Radiology Range",
+   "medsafe_date": "12/3/2026",
+   "medsafe_id": "36650",
+   "medsafe_manufacturer": "AngioDynamics Inc (US)",
+   "medsafe_reference": "36650",
+   "openfda_candidates": [
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Pigtail, Non-Braided;\nSOFT-VU PT 4F X 100CM 035 NB 10SH;\nCatalog No.: 10707103;\nProduct/UPN No.: H787107071035 (Box), H7871070710",
+     "res": "Z-1856-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft -Vu Angiographic Catheter, Kumpe, Non-Braided;\nSOFT-VU KMP 4F X 40CM 038 NB 0SH;\nCatalog No.: 10710013;\nProduct/UPN No.: H787107100135 (Box), H787107100130",
+     "res": "Z-1857-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Omni Flush, Non-Braided;\nSOFT-VU OF 4F X 65CM 038 NB 6SH;\nCatalog No.: 10714001;\nProduct/UPN No.: H787107140015 (Box), H787107140",
+     "res": "Z-1858-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Pigtail, Non-Braided;\nSOFT-VU PT 4F X 65CM 038 NB 10SH;\nCatalog No.: 10714002;\nProduct/UPN No.: H787107140025 (Box), H78710714002",
+     "res": "Z-1859-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Berenstein, Non-Braided;\nSOFT-VU BER 4F X 65CM 038 NB 0SH;\nCatalog No.: 10714009;\nProduct/UPN No.: H787107140095 (Box), H78710714",
+     "res": "Z-1860-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Cobra (2), Non-Braided;\nSOFT-VU CB2 4F X 65CM 038 NB 0SH;\nCatalog No.: 10714011;\nProduct/UPN No.: H787107140115 (Box), H787107140",
+     "res": "Z-1861-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Kumpe, Non-Braided;\nSOFT-VU KMP 4F X 65CM 038 NB 0SH;\nCatalog No.: 10714014;\nProduct/UPN No.: H787107140145 (Box), H787107140140 ",
+     "res": "Z-1862-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Berenstein, Non-Braided;\nSOFT-VU BER 4F X 100CM 038 NB 0SH;\nCatalog No.: 10714016;\nProduct/UPN No.: H787107140165 (Box), H7871071",
+     "res": "Z-1863-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Cobra (1), Non-Braided;\nSOFT-VU CB1 4F X 100CM 038 NB 0SH;\nCatalog No.: 10714017;\nProduct/UPN No.: H787107140175 (Box), H78710714",
+     "res": "Z-1864-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Cobra (2), Non-Braided;\nSOFT-VU CB2 4F X 100CM 038 NB 0SH;\nCatalog No.: 10714018;\nProduct/UPN No.: H787107140185 (Box), H78710714",
+     "res": "Z-1865-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Kumpe, Non-Braided;\nSOFT-VU KMP 4F X 100CM 038 NB 0SH;\nCatalog No.: 10714021;\nProduct/UPN No.: H787107140215 (Box), H787107140210",
+     "res": "Z-1866-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Sos Omni Selective (1), Non-Braided;\nSOFT-VU SO1 4F X 80CM 038 NB 0SH;\nCatalog No.: 10714024;\nProduct/UPN No.: H787107140245 (Box",
+     "res": "Z-1867-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Headhunter (1), Non-Braided;\nSOFT-VU HH1 4F X 100CM 038 NB 0SH;\nCatalog No.: 10714040;\nProduct/UPN No.: H787107140405 (Box), H787",
+     "res": "Z-1868-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Straight Art, Non-Braided;\nSOFT-VU STR ART 4F X 65CM 035 NB 0SH;\nCatalog No.: 10731401;\nProduct/UPN No.: H787107314015 (Box), H78",
+     "res": "Z-1869-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Omni Flush, Non-Braided;\nSOFT-VU OF 4F X 65CM 035 NB 6SH;\nCatalog No.: 10732301;\nProduct/UPN No.: H787107323015 (Box), H787107323",
+     "res": "Z-1870-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "Soft-Vu Angiographic Catheter, Kumpe, Non-Braided;\nSOFT-VU KMP 4F X 40CM 035 NB 0SH;\nCatalog No.: 10734301;\nProduct/UPN No.: H787107343015 (Box), H787107343010 ",
+     "res": "Z-1871-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "AccuVu Angiographic Catheter, Omni Flush, Non-Braided, With 2 R/O Markers;\nACCU-VU OF 4F X 70CM 035 NB 6SH 2 R/O 2CM;\nCatalog No.: 13709005;\nProduct/UPN No.: H7",
+     "res": "Z-1872-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "AccuVu Angiographic Catheter, Straight Flush, Non-Braided, With 10 R/O Markers;\nACCU-VU STR FL 4F X 100CM 035 NB 6SH 10 R/O 6@1CM 4@5CM;\nCatalog No.: 13709604;\n",
+     "res": "Z-1873-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "AccuVu Angiographic Catheter, Omni Flush, Non-Braided, With 21 R/O Markers;\nACCU-VU OF 4F X 70CM 035 NB 6SH 21 R/O 1CM;\nCatalog No.: 13709704;\nProduct/UPN No.: ",
+     "res": "Z-1874-2026"
+    },
+    {
+     "firm": "Angiodynamics, Inc.",
+     "initiated": "2026-03-03",
+     "product": "AccuVu Angiographic Catheter, Pigtail, Non-Braided, With 21 R/O Markers;\nACCU-VU PT 4F X 70CM 035 NB 10SH 21 R/O 1CM;\nCatalog No.: 13709804;\nProduct/UPN No.: H7",
+     "res": "Z-1875-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 20
+  },
+  {
+   "medsafe_action": "Product to be destroyed",
+   "medsafe_brand": "Infinity Ammonia Reagent for Beckman Coulter AU Chemistry Analyzers",
+   "medsafe_date": "19/11/2026",
+   "medsafe_id": "38024",
+   "medsafe_manufacturer": "Fisher Diagnostics",
+   "medsafe_reference": "38024",
+   "openfda_candidates": [],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": "HTTP 404"
+  },
+  {
+   "medsafe_action": "Manufacturer to issue advice regarding use",
+   "medsafe_brand": "Liquid Unassayed Multiqual",
+   "medsafe_date": "2/11/2026",
+   "medsafe_id": "37838",
+   "medsafe_manufacturer": "Bio-Rad Laboratories Inc",
+   "medsafe_reference": "37838",
+   "openfda_candidates": [
+    {
+     "firm": "Greiner Bio-One North America, Inc.",
+     "initiated": "2026-07-29",
+     "product": "Brand Name: VACUETTE\nProduct Name: LH Lithium Heparin Separator\nModel/Catalog Number: 454008P\nProduct Description: Greiner VACUETTE Blood Collection Tube with L",
+     "res": "Z-0200-2027"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 1
+  },
+  {
+   "medsafe_action": "Manufacturer to issue advice regarding use",
+   "medsafe_brand": "Giraffe and Panda Stand-alone",
+   "medsafe_date": "15/5/2026",
+   "medsafe_id": "36811",
+   "medsafe_manufacturer": "Datex-Ohmeda Inc",
+   "medsafe_reference": "36811",
+   "openfda_candidates": [
+    {
+     "firm": "Datex-Ohmeda Inc",
+     "initiated": "2026-05-08",
+     "product": "Giraffe Stand-alone Infant Resuscitation System; Powered emergency ventilator (resuscitator)\nProduct identifiers: 2082663-001, 2082663-002, M1241424\n\nProduct im",
+     "res": "Z-2357-2026"
+    },
+    {
+     "firm": "Datex-Ohmeda Inc",
+     "initiated": "2026-05-08",
+     "product": "Giraffe Warmer with Integrated Resuscitation System (iRes), Panda Warmer with\nIntegrated Resuscitation System (iRes)\nProduct Identifiers: M1118179, M1112198\n\nIm",
+     "res": "Z-2358-2026"
+    },
+    {
+     "firm": "Datex-Ohmeda Inc",
+     "initiated": "2026-05-08",
+     "product": "Panda Freestanding Warmer, Infant Radiant Warmer\nProduct Identifiers: 2063568-001\n\nImpacted only if service blender M1091607-R was installed during the last Pre",
+     "res": "Z-2359-2026"
+    },
+    {
+     "firm": "Datex-Ohmeda, Inc.",
+     "initiated": "2026-07-30",
+     "product": "Aisys, Datex-Ohmeda anesthesia system, Part Number 1011-9050-000",
+     "res": "Z-3189-2026"
+    },
+    {
+     "firm": "Datex-Ohmeda, Inc.",
+     "initiated": "2026-07-30",
+     "product": "Aisys CS2, Datex-Ohmeda anesthesia system, Part Number 1011-9055-000",
+     "res": "Z-3190-2026"
+    },
+    {
+     "firm": "Datex-Ohmeda, Inc.",
+     "initiated": "2026-07-30",
+     "product": "Aisys CS2 with Et Control, Datex-Ohmeda anesthesia system, Part Number 1011-9000-000",
+     "res": "Z-3191-2026"
+    },
+    {
+     "firm": "Datex-Ohmeda, Inc.",
+     "initiated": "2026-07-30",
+     "product": "Et Control, Software option for anesthesia gas machine to achieve and maintain targeted end tidal oxygen and anesthetic agents, Field replaceable unit (FRU) par",
+     "res": "Z-3192-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 7
+  },
+  {
+   "medsafe_action": "Instructions for use to be updated",
+   "medsafe_brand": "INKA - Uterine curette",
+   "medsafe_date": "12/10/2026",
+   "medsafe_id": "37694",
+   "medsafe_manufacturer": "INKA Surgical Instruments",
+   "medsafe_reference": "37694",
+   "openfda_candidates": [],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": "HTTP 404"
+  },
+  {
+   "medsafe_action": "Instructions for use to be updated",
+   "medsafe_brand": "Vercise Neural Navigator Software",
+   "medsafe_date": "9/11/2026",
+   "medsafe_id": "37900",
+   "medsafe_manufacturer": "Boston Scientific Neuromodulation Corporation",
+   "medsafe_reference": "37900",
+   "openfda_candidates": [
+    {
+     "firm": "Boston Scientific Corporation",
+     "initiated": "2026-09-10",
+     "product": "NaviFlex LW Pusher;\nAdvx Panc. Stent 4/5F;\nMaterial Number (UPN): M00535030;",
+     "res": "Z-0143-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/STRAIGHT/1RO/105;\nMaterial Number: M001195200",
+     "res": "Z-0223-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/STRAIGHT/1RO/130;\nMaterial Number: M001195210",
+     "res": "Z-0224-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/STRAIGHT/1RO/155;\nMaterial Number: M001195220",
+     "res": "Z-0225-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/BERN/1RO/105;\nMaterial Number: M001195230",
+     "res": "Z-0226-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/BERN/1RO/130;\nMaterial Number: M001195240",
+     "res": "Z-0227-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/BERN/1RO/155;\nMaterial Number: M001195250",
+     "res": "Z-0228-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/J/1RO/105;\nMaterial Number: M001195260",
+     "res": "Z-0229-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/J/1RO/130;\nMaterial Number: M001195270",
+     "res": "Z-0230-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/J/1RO/155;\nMaterial Number: M001195280",
+     "res": "Z-0231-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/SWAN/1RO/105;\nMaterial Number: M001195290",
+     "res": "Z-0232-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/SWAN/1RO/130;\nMaterial Number: M001195300",
+     "res": "Z-0233-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/SWAN/1RO/155;\nMaterial Number: M001195310",
+     "res": "Z-0234-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/STRAIGHT/2RO/130;\nMaterial Number: M001195320",
+     "res": "Z-0235-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/STRAIGHT/2RO/155;\nMaterial Number: M001195330",
+     "res": "Z-0236-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/BERN/2RO/130;\nMaterial Number: M001195340",
+     "res": "Z-0237-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/021/BERN/2RO/155;\nMaterial Number: M001195350",
+     "res": "Z-0238-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/027/STRAIGHT/1RO/105;\nMaterial Number: M001195400",
+     "res": "Z-0239-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/027/STRAIGHT/1RO/130;\nMaterial Number: M001195410",
+     "res": "Z-0240-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/027/STRAIGHT/1RO/155;\nMaterial Number: M001195420",
+     "res": "Z-0241-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/027/BERN/1RO/105;\nMaterial Number: M001195430",
+     "res": "Z-0242-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/027/BERN/1RO/130;\nMaterial Number: M001195440",
+     "res": "Z-0243-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/027/BERN/1RO/155;\nMaterial Number: M001195450",
+     "res": "Z-0244-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/027/J/1RO/130;\nMaterial Number: M001195470",
+     "res": "Z-0245-2027"
+    },
+    {
+     "firm": "Boston Scientific Cork, Ltd.",
+     "initiated": "2026-09-16",
+     "product": "Direxion Torqueable Microcatheter, NGMC/SINGLE/027/J/1RO/155;\nMaterial Number: M001195480",
+     "res": "Z-0246-2027"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 89
+  },
+  {
+   "medsafe_action": "Manufacturer to issue advice regarding use",
+   "medsafe_brand": "HM3 LVAS Implant Kit (ABT, MDR)",
+   "medsafe_date": "1/9/2026",
+   "medsafe_id": "37442",
+   "medsafe_manufacturer": "Thoratec Corporation",
+   "medsafe_reference": "37442",
+   "openfda_candidates": [
+    {
+     "firm": "Thoratec LLC",
+     "initiated": "2026-05-13",
+     "product": "Brand Name: HeartMate\nProduct Name: HeartMate 3 Left Ventricular System (LVAS) Kits\nModel/Catalog Number: 106524US\nSoftware Version: N/A\nProduct Description: Th",
+     "res": "Z-2518-2026"
+    },
+    {
+     "firm": "Thoratec LLC",
+     "initiated": "2026-05-13",
+     "product": "Brand Name: HeartMate\nProduct Name: HeartMate 3\" System Controller\nModel/Catalog Number: 106531US\nSoftware Version: N/A\nProduct Description: The HeartMate 3\" Sy",
+     "res": "Z-2519-2026"
+    },
+    {
+     "firm": "Thoratec LLC",
+     "initiated": "2026-05-13",
+     "product": "Brand Name: HeartMate\nProduct Name: HM 11V Li-ion Backup Battery, ABT\nModel/Catalog Number: 106128\nSoftware Version: N/A\nProduct Description: The HeartMate 11 V",
+     "res": "Z-2520-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 3
+  },
+  {
+   "medsafe_action": "Software to be upgraded",
+   "medsafe_brand": "Trilogy EVO",
+   "medsafe_date": "2/7/2026",
+   "medsafe_id": "36991",
+   "medsafe_manufacturer": "Respironics Inc",
+   "medsafe_reference": "36991",
+   "openfda_candidates": [
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1614-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo O2, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1615-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy EV300, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1616-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo Universal, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1617-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1646-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo O2, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1647-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy EV300, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1648-2026"
+    },
+    {
+     "firm": "Philips Respironics, Inc.",
+     "initiated": "2026-03-02",
+     "product": "Philips Respironics Trilogy Evo Universal, Software Version 1.05.15.00. Continuous home-use ventilator device.",
+     "res": "Z-1649-2026"
+    }
+   ],
+   "openfda_recalls_of_a_firm_with_the_same_first_word_in_2026": 8
+  }
+ ],
+ "medsafe_detail_pages": {
+  "characters_in_fields": 15689,
+  "field_labels_with_a_value": {
+   "Affected": 14,
+   "Brand Name": 20,
+   "Contact Information": 18,
+   "Date Commenced": 20,
+   "Issue": 20,
+   "Level of recall": 20,
+   "Manufacturer": 20,
+   "Medsafe Reference": 20,
+   "Model": 19,
+   "Recall action": 20,
+   "Recall action type": 20,
+   "Recalling Organisation": 20,
+   "Type of Product": 20
+  },
+  "read": 20
+ },
+ "medsafe_search": {
+  "device_actions_stated": 401,
+  "device_by_action": {
+   "": 6,
+   "Instructions for use to be updated": 65,
+   "Manufacturer to issue advice regarding use": 90,
+   "Product to be destroyed": 28,
+   "Product to be exchanged": 20,
+   "Product to be modified": 17,
+   "Product to be returned to supplier": 78,
+   "Software to be upgraded": 97
+  },
+  "device_dates": [
+   "2026-01-12",
+   "2026-11-25"
+  ],
+  "device_rows_parsed": 401,
+  "distinct_detail_ids": 312,
+  "medicine_actions_stated": 16,
+  "medicine_by_action": {
+   "Product alert": 4,
+   "Recall": 12
+  },
+  "medicine_dates": [
+   "2026-03-03",
+   "2026-08-24"
+  ],
+  "medicine_rows_parsed": 16,
+  "window_echoed_by_the_page": "11/1/2026 and 29/11/2026"
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 40,
+  "made_this_run": 4,
+  "source_bodies": 37
+ },
+ "run_date": "2026-11-29",
+ "terms": {
+  "medsafe_copyright": {
+   "bytes": 9257,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.medsafe.govt.nz/other/copyright.asp"
+  },
+  "medsafe_recalls_home": {
+   "bytes": 15694,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {},
+   "url": "https://www.medsafe.govt.nz/hot/ProductRecallInformation/ProductRecallHome.asp"
+  }
+ }
+}

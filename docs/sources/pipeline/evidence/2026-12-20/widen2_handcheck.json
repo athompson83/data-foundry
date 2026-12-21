@@ -1,0 +1,226 @@
+{
+ "brand_denmark_to_rappelconso": {
+  "totals": {
+   "checked": 5,
+   "correct": 1,
+   "uncertain": 0,
+   "wrong": 4
+  },
+  "verdicts": {
+   "2025/jul/moshmoah-i-bugles-chips": {
+    "verdict": "wrong",
+    "why": "Bugles chips, MOSH/MOAH vs RC 'le lion un fromage royal', Listeria: shares only 'royal' (from the recalling firm)"
+   },
+   "2025/jun/for-hoejt-indhold-af-farvestof-i-tyrkisk-slik-narli-cevizli-sucuk": {
+    "verdict": "correct",
+    "why": "Yörükoglu Narli Cevizli Sucuk, Ponceau 4R (E124) too high; RC 2025-06-0148 öz yörükoglu narli cevizli sucuk 300 g, E124 above limit"
+   },
+   "2025/maj/metalstykker-i-ispinde": {
+    "verdict": "wrong",
+    "why": "ice lollies, metal vs RC 'premier plateau' sausages, Listeria"
+   },
+   "2026/okt/tilbagekald-ikke-deklareret-aspartam-i-energidrik": {
+    "verdict": "wrong",
+    "why": "energy drink, undeclared aspartame vs RC 'royal orient' bamboo shoots, BPA"
+   },
+   "2026/sep/tilbagekald-spegepoelser-og-paalaegsprodukter-med-manglende-maerkning-af-allergener": {
+    "verdict": "wrong",
+    "why": "salami, missing allergen labelling vs RC 'limousine' beef carcass, myositis"
+   }
+  }
+ },
+ "brand_denmark_to_uk_fsa": {
+  "totals": {
+   "checked": 1,
+   "correct": 0,
+   "uncertain": 0,
+   "wrong": 1
+  },
+  "verdicts": {
+   "2025/jul/moshmoah-i-bugles-chips": {
+    "verdict": "wrong",
+    "why": "Bugles chips vs FSA-AA-36-2025 Sarah Gray's jams: shares only 'royal'"
+   }
+  }
+ },
+ "brand_spain_to_rappelconso": {
+  "totals": {
+   "checked": 32,
+   "correct": 23,
+   "uncertain": 1,
+   "wrong": 8
+  },
+  "verdicts": {
+   "/alertas/2025_05": {
+    "verdict": "correct",
+    "why": "Jean Perrin Morbier, STEC, France; RC notices 2025-01/02 'rappel préventif suite enquête cas SHU' on the same brand's raw-milk cheeses: same outbreak recall"
+   },
+   "/alertas/2025_12": {
+    "verdict": "correct",
+    "why": "Calnort dehydrated soups and stocks, undeclared celery; RC 2025-03-0182 calnort bouillons, céleri non déclaré"
+   },
+   "/alertas/2025_16": {
+    "verdict": "correct",
+    "why": "Tony's Chocolonely almond sea salt 180 g, stone fragments; RC 2025-04-0066 same product and hazard"
+   },
+   "/alertas/2025_21": {
+    "verdict": "correct",
+    "why": "BioTechUSA protein bars, undeclared gluten; RC 2025-04-0120 biotechusa barres protéinées, allergène non déclaré"
+   },
+   "/alertas/2025_24": {
+    "verdict": "wrong",
+    "why": "AUCHAN Collection wholemeal breadsticks, soy traces vs RC 'nautilus collection' smoked trout, Listeria: shares only 'collection'"
+   },
+   "/alertas/2025_26": {
+    "verdict": "correct",
+    "why": "Cellier des Dauphins Côtes du Rhône, glass; RC 2025-05-0128 same wine and hazard (also the GTIN pair)"
+   },
+   "/alertas/2025_29": {
+    "verdict": "correct",
+    "why": "Valldan sliced fuet, Salmonella; RC 2025-06-0167 valldan fuet, Salmonella"
+   },
+   "/alertas/2025_29_Amp": {
+    "verdict": "correct",
+    "why": "update of 2025_29 (adds AVIÀ fuet); same event as RC 2025-06-0167"
+   },
+   "/alertas/2025_32": {
+    "verdict": "wrong",
+    "why": "Erix Elite Sport Nutrition vitamin D capsules vs RC scitec nutrition / natural nutrition plant supplements: shares only 'nutrition'"
+   },
+   "/alertas/2025_34": {
+    "verdict": "correct",
+    "why": "Mang Tomas All Purpose Sauce, undeclared soy; RC 2025-07-0058 ph mang tomas, soja non déclaré"
+   },
+   "/alertas/2025_39": {
+    "verdict": "correct",
+    "why": "Can Duran Fuet Extra, Salmonella (lot 252534428); RC 2025-07-0285 can duran fuet extra 170g, salmonelle"
+   },
+   "/alertas/2025_43_Amp": {
+    "verdict": "correct",
+    "why": "Mariotte Brie Meule 1 kg, Listeria; RC 2025-08-0154/0167 mariotte brie and camembert, Listeria"
+   },
+   "/alertas/2025_45": {
+    "verdict": "correct",
+    "why": "Bioporc confit de foie de volaille au porto, metal fragments; RC 2025-09-0304 same product, corps étrangers (other Bioporc notices are the same recall's further products)"
+   },
+   "/alertas/2025_47": {
+    "verdict": "correct",
+    "why": "Dubois Boulay Crottin de Chavignol, STEC; RC 2025-10-0160 same product and hazard"
+   },
+   "/alertas/2025_52": {
+    "verdict": "correct",
+    "why": "Lotus Belgian waffles, plastic; RC 2025-10-0308 gaufres de liège lotus, plastiques (RC 2025-10-0001 lotus palm sugar, sulphites, is a wrong unit)"
+   },
+   "/alertas/2025_59": {
+    "verdict": "uncertain",
+    "why": "Knorr chicken noodle soup, metal and rubber pieces, Romania; RC 2025-11-0059 Knorr soupe paysanne, corps étrangers: same brand and hazard class, different product, not confirmed as one event"
+   },
+   "/alertas/2025_65_amp": {
+    "verdict": "wrong",
+    "why": "Medina popcorn maize, soy vs RC medina halal sausages, Salmonella"
+   },
+   "/alertas/2026_04_amp": {
+    "verdict": "correct",
+    "why": "Almirón and Blédina infant formula, cereulide; RC 2026-01-0142 and 2026-02-0078..0093 bledilait, precautionary recall: same Danone cereulide recall"
+   },
+   "/alertas/2026_05": {
+    "verdict": "correct",
+    "why": "Babybio Optima 1 and Caprea 1, cereulide; RC 2026-01-0153 and 2026-02-0004/0005 same products"
+   },
+   "/alertas/2026_08": {
+    "verdict": "correct",
+    "why": "Boy Bawang Cornick, undeclared wheat; RC 2026-02-0162/0164 boy bawang, gluten/blé non déclaré"
+   },
+   "/alertas/2026_09": {
+    "verdict": "correct",
+    "why": "Qlove Japanese Style Dubai mochi pistachio kunafa, gluten; RC 2026-03-0053 same product and hazard"
+   },
+   "/alertas/2026_12": {
+    "verdict": "correct",
+    "why": "Sanrio Hello Kitty apple konjac jelly, choking; RC 2026-03-0019 same product, risque de suffocation"
+   },
+   "/alertas/2026_47": {
+    "verdict": "correct",
+    "why": "ApnaBaba linseed, hydrocyanic acid; RC 2026-06-0240 apnababa graine de lin, acide cyanhydrique"
+   },
+   "/alertas/2026_51": {
+    "verdict": "correct",
+    "why": "Can Duran Fuet Extra 170 g, Salmonella 2026; RC 2026-06-0138 same product and hazard"
+   },
+   "/alertas/2026_52": {
+    "verdict": "wrong",
+    "why": "Jamones Alfredo Monfort lomo, undeclared lactose vs RC nico jamones chorizo, Listeria"
+   },
+   "/alertas/2026_52_Ampliacion_1": {
+    "verdict": "wrong",
+    "why": "update of 2026_52; same wrong pair"
+   },
+   "/alertas/2026_57": {
+    "verdict": "wrong",
+    "why": "Ocean Sea cooked prawns, Salmonella vs RC cap océan rillettes, cold chain"
+   },
+   "/alertas/2026_61": {
+    "verdict": "correct",
+    "why": "Bonne Maman jams and honey, glass; RC 2026-08-0004 bonne maman mini pots verre, bris de verre"
+   },
+   "/alertas/2026_68": {
+    "verdict": "wrong",
+    "why": "Sensation banana brownie ice cream, peanut vs RC carrefour sensation dip/saucisson"
+   },
+   "/alertas/2026_76": {
+    "verdict": "correct",
+    "why": "Arla Protein vanilla cookie pudding, glass; RC 2026-10-0288 arla protein pudding, bris de verre"
+   },
+   "/alertas/2026_88": {
+    "verdict": "wrong",
+    "why": "several nut products, glass vs RC medina poultry sausage, Salmonella"
+   },
+   "/alertas/2026_89": {
+    "verdict": "correct",
+    "why": "Hakubaku organic soba, undeclared mustard; RC 2026-11-0198/0216 and 2026-12-0002 same product and hazard"
+   }
+  }
+ },
+ "brand_spain_to_uk_fsa": {
+  "totals": {
+   "checked": 3,
+   "correct": 1,
+   "uncertain": 0,
+   "wrong": 2
+  },
+  "verdicts": {
+   "/alertas/2025_16": {
+    "verdict": "correct",
+    "why": "Tony's Chocolonely stone fragments; FSA-PRIN-17-2025 Tony's Chocolonely bars, small stones (FSA-PRIN-18-2025, Easter eggs with metal, is a wrong unit)"
+   },
+   "/alertas/2025_63": {
+    "verdict": "wrong",
+    "why": "Milka Pop-Up 3D advent calendar, missing Spanish allergen labelling vs FSA-AA-68-2025 TJ Morris Milka bars without English allergen labelling: same brand, different product and importer"
+   },
+   "/alertas/2026_09": {
+    "verdict": "wrong",
+    "why": "Qlove mochi gluten vs FSA-PRIN-06-2026 Tanpopo sushi rolls: shares only 'japanese'"
+   }
+  }
+ },
+ "extraction_spot_checks": {
+  "aesan_2026_48": "Capdevila bloc de foie gras, Listeria (ES2026/350): product, brand (Nombre de marca comercial), lot L26029311821 and 'Fecha de caducidad: 29/01/27' are labelled fields.",
+  "aesan_2026_94": "Abrus precatorius seeds in pink pepper (ES2026/747): the parsed brands (Especies Teixidor, Gurmalia, Copima, Casa Pià) and 8 lot lines (e.g. 'L 251201, L 260651, L 262451, L 263851') match the page.",
+  "fvst_2026_dec_kamille_the": "Clipper Chamomile (Nature Source), pyrrolizidine alkaloids: 'Stregkode: 5021991941726' (valid GTIN-13), 'Lotnummer: L14 135', 'Mindst holdbar til: 10.11.2028'.",
+  "fvst_2026_dec_oksekoed": "Danish Crown minced beef, blue plastic: no EAN or lot, products identified by production site and date range only."
+ },
+ "gtin_denmark_to_rappelconso": {
+  "checked": 12,
+  "correct": 12,
+  "note": "Fødevarestyrelsen 2026-09-23 'For højt indhold af glycerol (E422) i læskedrik' lists FROSTY POCKET in 4 variants; the 4 EANs 08435660200750/767/774/781 appear in RappelConso 2026-09-0153, 2026-09-0163, 2026-09-0164 (frosty pocket / granité, glycérol above the limit). Same product and hazard: 12/12 pairs.",
+  "pairs": 12
+ },
+ "gtin_spain_to_rappelconso": {
+  "checked": 1,
+  "correct": 1,
+  "note": "AESAN /alertas/2025_26 Cellier des Dauphins Côtes du Rhône, glass in bottles (2025-05-30) and RappelConso 2025-05-0128 (2025-05-19), GTIN 03179071000978: same product and hazard.",
+  "pairs": 1
+ },
+ "method": "Every candidate pair produced by widen2_measure.py was read against both notices (AESAN alert page text, Fødevarestyrelsen notice text, RappelConso brand/product/reason, FSA title). A pair is correct when brand, product and hazard agree and the dates fall within the window, i.e. the same recall event; GTIN pairs are correct when the GTIN identifies the same product with the same hazard. Verdicts are per new-member notice (any paired counterpart notice correct), with unit-level notes.",
+ "missed_cross_border_event_noted": "Read by hand, not produced by any rule: Fødevarestyrelsen 2026-12-17 (La Dehesa ApS recalls 'Andepaté med fire slags peberkorn' from Mitjans, risk of Abrus precatorius seeds; LOT 480126133 and others) and AESAN /alertas/2026_90 (Marca Mitjans: 'Paté de pato a las 4 pimientas', ES2026/747) are the same product and hazard. Denmark names the brand only in prose ('fra Mitjans'), so the brand rule (recalling firm and labelled fields) missed it, and no Denmark-Spain brand rule was run. Not counted in any total."
+}
