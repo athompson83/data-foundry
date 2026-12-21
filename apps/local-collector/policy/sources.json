@@ -1,7 +1,7 @@
 {
   "generated_by": "tooling/scripts/local-collector-policy.ts",
   "registry": "docs/sources/pipeline/candidates.yaml",
-  "registry_sha256": "6f14b47a9d68ac06133f28811534d986ac91337f6affd252dbe9840a7b3b163e",
+  "registry_sha256": "9831e6dfd0df04c93b1c4d18e1daeb117a497293587e49bdef0e012ec832e0cc",
   "tasks": [
     {
       "task": "health-canada-product-identifiers@1",
@@ -199,7 +199,9 @@
         "widen-nz-medsafe-recall-actions",
         "fr-rappelconso-v2",
         "widen2-es-aesan-food-alerts",
-        "widen2-dk-fvst-food-recalls"
+        "widen2-dk-fvst-food-recalls",
+        "widen3-uk-fss-food-alerts",
+        "widen3-hu-nebih-food-recalls"
       ]
     },
     "public-procurement-notices": {
@@ -1829,6 +1831,90 @@
         "ets-carb-mrr-emissions",
         "ets-au-cer-safeguard-baselines-emissions",
         "ets-au-cer-safeguard-explanation-letters"
+      ]
+    },
+    "spectrum-frequency-allocations": {
+      "name": "Spectrum frequency allocations: national and regional tables of frequency allocations from the FCC, eCFR 47 CFR 2.106, CEPT ECA/EFIS and ACMA",
+      "stage": "SCREENED",
+      "sources": [
+        "spec-ecfr-47cfr-2106-footnotes",
+        "spec-fcc-online-table",
+        "spec-cept-eca-table",
+        "spec-efis-uk-national-table",
+        "spec-acma-arsp"
+      ]
+    },
+    "patent-office-appeal-decisions": {
+      "name": "Patent office appeal and trial decisions: USPTO PTAB precedential and informative decisions, Federal Circuit review of PTO decisions, German Federal Patent Court nullity decisions on European patents, linked by case number and patent family",
+      "stage": "SCREENED",
+      "sources": [
+        "ptab-uspto-precedential-informative",
+        "ptab-cafc-pto-appeals",
+        "ptab-de-bpatg-decisions",
+        "ptab-pubchem-patent-family"
+      ]
+    },
+    "drinking-water-quality-standards": {
+      "name": "Drinking water quality standards: legal and guideline limits per parameter and jurisdiction from 40 CFR 141 (eCFR), EPA's NPDWR table, EU Directive 2020/2184, the UK, Irish and German regulations, Health Canada's guidelines, Minnesota's guidance values and California's MCLs, linked by CAS number",
+      "stage": "SCREENED",
+      "sources": [
+        "dwqs-us-ecfr-40cfr141",
+        "dwqs-us-epa-npdwr-table",
+        "dwqs-eu-directive-2020-2184-annex-i",
+        "dwqs-uk-ws-wq-regs-2016-sch1",
+        "dwqs-ie-si-99-2023-schedule",
+        "dwqs-de-trinkwv-2023-anlagen",
+        "dwqs-hc-gcdwq-summary-table",
+        "dwqs-mn-mdh-water-guidance-values",
+        "dwqs-ca-swrcb-mcls-dlrs-phgs"
+      ]
+    },
+    "harmonised-standards-references": {
+      "name": "Harmonised and designated standards references: EU harmonised standards (Commission summary lists and Official Journal implementing decisions), UK designated standards (DBT lists and notices) and FDA recognised consensus standards (database and Federal Register recognition lists)",
+      "stage": "SCREENED",
+      "sources": [
+        "hstd-ec-harmonised-standards-summary-lists",
+        "hstd-eu-oj-harmonised-standards-decisions",
+        "hstd-uk-designated-standards-lists",
+        "hstd-uk-designated-standards-notices",
+        "hstd-fda-recognized-consensus-standards",
+        "hstd-fr-fda-recognized-standards-notices"
+      ]
+    },
+    "agricultural-market-price-reports": {
+      "name": "Agricultural market price reports: reported commodity price observations from USDA AMS (LMR DataMart and Market News PDFs), the European Commission agri-food data portal, FAO GIEWS FPMA and Statistics Canada",
+      "stage": "SCREENED",
+      "sources": [
+        "agmkt-usda-ams-lmr-datamart",
+        "agmkt-usda-ams-market-news-pdf-reports",
+        "agmkt-ec-agrifood-prices-api",
+        "agmkt-fao-giews-fpma",
+        "agmkt-statcan-farm-product-prices"
+      ]
+    },
+    "drug-reimbursement-listings": {
+      "name": "Drug reimbursement listings: public formulary and reimbursement-list entries from Ontario (ODB), England and Wales (Drug Tariff Part VIIIA), France (BDPM with HAS opinions) and US Medicaid, linked by DIN, NDC, dm+d and CIP13",
+      "stage": "SCREENED",
+      "sources": [
+        "rmb-ontario-odb-formulary-xml",
+        "rmb-ontario-odb-summary-of-changes",
+        "dpat-ca-hc-drug-product-database",
+        "rmb-nhsbsa-drug-tariff-part-viiia",
+        "rmb-fr-bdpm-reimbursement",
+        "rmb-fr-has-smr-opinions",
+        "rmb-us-medicaid-drug-rebate-products",
+        "drug-cost-openfda-ndc"
+      ]
+    },
+    "telephone-numbering-allocations": {
+      "name": "Telephone numbering allocations: NANP central office codes and area codes from NANPA, Canadian CO codes from CNAC, NANPA planning letters, and the New Zealand Number Register",
+      "stage": "SCREENED",
+      "sources": [
+        "tnum-nanpa-co-code-assignments",
+        "tnum-nanpa-npa-database",
+        "tnum-nanpa-planning-letters",
+        "tnum-cnac-co-code-status",
+        "tnum-nad-nz-number-register"
       ]
     }
   },
@@ -14552,14 +14638,13 @@
     "widen2-es-aesan-food-alerts": {
       "name": "Spain AESAN alertas alimentarias (food alerts for the general population, allergy/intolerance warnings and food-supplement alerts; brand, product, lot, best-before or use-by date, barcode, SCIRI reference, origin, hazard text)",
       "rights": "GREEN",
-      "stage": "SCREENED",
+      "stage": "RIGHTS_DETERMINED",
       "format": "free-text",
       "publisher": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [
-        "no ADR-0013 rights record in the registry evidence",
-        "stage SCREENED is before PROTOTYPED"
+        "stage RIGHTS_DETERMINED is before PROTOTYPED"
       ]
     },
     "widen2-dk-fvst-food-recalls": {
@@ -14737,6 +14822,968 @@
       "stage": "PARKED",
       "format": "structured",
       "publisher": "Swiss Federal Office for the Environment (FOEN/BAFU)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "spec-ecfr-47cfr-2106-footnotes": {
+      "name": "eCFR 47 CFR 2.106 Table of Frequency Allocations footnotes (international 5.xxx, US, NG and G footnote texts; the table rows themselves are GIF images)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of the Federal Register (eCFR), text of the FCC rule 47 CFR 2.106",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "spec-fcc-online-table": {
+      "name": "FCC Online Table of Frequency Allocations (OET PDF; International Region 1/2/3, US Federal and Non-Federal columns, FCC rule parts, footnote texts)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Federal Communications Commission, Office of Engineering and Technology",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "spec-cept-eca-table": {
+      "name": "CEPT ECC European Common Allocation (ECA) Table, ERC Report 25, as the EFIS CSV export (RR Region 1 allocation, ECA allocation, footnotes, harmonisation measures, applications, standards)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "CEPT Electronic Communications Committee (European Communications Office, EFIS)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "spec-efis-uk-national-table": {
+      "name": "EFIS national frequency table for the United Kingdom (CEPT ECO EFIS general search and XLSX export; allocations and applications by band)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "CEPT European Communications Office (EFIS), national data supplied for the United Kingdom",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "spec-acma-arsp": {
+      "name": "ACMA Australian Radiofrequency Spectrum Plan (2025 Update) 2021 (Federal Register of Legislation Word file; Region 1/2/3 columns, Australian Table of Allocations, international and AUS footnote texts)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Australian Communications and Media Authority (Federal Register of Legislation)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "spec-ised-ctfa": {
+      "name": "ISED Canadian Table of Frequency Allocations 2026 (JSON files behind the ISED page: bands in kHz, services, footnote references, footnote texts)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Innovation, Science and Economic Development Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "spec-itu-rr-article5": {
+      "name": "ITU Radio Regulations Article 5 (international Table of Frequency Allocations and footnotes)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "International Telecommunication Union (ITU-R)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "spec-rsm-nz-pib21": {
+      "name": "Radio Spectrum Management New Zealand PIB 21, Table of Radio Spectrum Usage in New Zealand (PDF; Region 3 allocation, NZ allocation, usage summary, references)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Radio Spectrum Management, New Zealand Ministry of Business, Innovation and Employment",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "spec-ofcom-uk-fat": {
+      "name": "Ofcom UK Frequency Allocation Table (PDF)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Ofcom",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "spec-ntia-redbook": {
+      "name": "NTIA Manual of Regulations and Procedures for Federal Radio Frequency Management (Redbook) chapter 4 allocation table",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "National Telecommunications and Information Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "ptab-uspto-precedential-informative": {
+      "name": "USPTO Patent Trial and Appeal Board precedential and informative decisions (uspto.gov list page by statutory topic, linking each decision PDF)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "United States Patent and Trademark Office (Patent Trial and Appeal Board)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ptab-cafc-pto-appeals": {
+      "name": "US Court of Appeals for the Federal Circuit opinions and orders on appeals from the USPTO (Origin = PTO; release date, appeal number, document type, case name, precedential status, PDF)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "United States Court of Appeals for the Federal Circuit",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ptab-de-bpatg-decisions": {
+      "name": "German Federal Patent Court (Bundespatentgericht) decisions on rechtsprechung-im-internet.de (XML per decision with ECLI, senate, Aktenzeichen, norms, tenor; nullity actions on European patents and appeals from the DPMA)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Federal Ministry of Justice and Federal Office of Justice (Bundespatentgericht decisions)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ptab-pubchem-patent-family": {
+      "name": "PubChem patent records (NCBI, from Google Patents Research Data) as the free patent-family linking member (US and EP publication numbers with kind code, family member list)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "National Center for Biotechnology Information (PubChem; Google Patents Research Data)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "ptab-uspto-odp-ptab-api": {
+      "name": "USPTO Open Data Portal PTAB trials and appeals API (all proceedings, documents and decisions)",
+      "rights": "GREEN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "United States Patent and Trademark Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "ptab-epo-boa-website": {
+      "name": "EPO Boards of Appeal decisions on epo.org (decision pages with ECLI, case number, application number, board, legal provisions, keywords, cited cases, order)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Patent Office (Boards of Appeal)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "ptab-epo-boa-bulk-xml": {
+      "name": "EPO Boards of Appeal decisions bulk data set (full text XML, 1979 onwards, more than 40 000 decisions, twice a year)",
+      "rights": "AMBER",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "European Patent Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "ptab-ukipo-patent-decisions": {
+      "name": "UK IPO patent hearing decisions (BL O/ decisions on ipo.gov.uk)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "UK Intellectual Property Office",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "ptab-upc-decisions": {
+      "name": "Unified Patent Court decisions and orders (Court of Appeal and divisions; EP patent numbers)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Unified Patent Court",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-us-ecfr-40cfr141": {
+      "name": "US 40 CFR part 141 National Primary Drinking Water Regulations through the eCFR versioner API (MCLs with CAS numbers for organics, MCLGs, DBP MCLs, radionuclide MCLs, lead and copper action levels; section-level amendment history)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Office of the Federal Register (eCFR), codifying US EPA rules",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-us-epa-npdwr-table": {
+      "name": "US EPA National Primary Drinking Water Regulations table (epa.gov HTML: MCLG, MCL or treatment technique, health effects and sources prose for 94 contaminants)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "US Environmental Protection Agency",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-eu-directive-2020-2184-annex-i": {
+      "name": "EU Drinking Water Directive (EU) 2020/2184 Annex I parametric values (Publications Office Cellar XHTML: microbiological, chemical, indicator and domestic-distribution parameters with notes and transitional dates)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "EU Publications Office (act of the European Parliament and of the Council)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-uk-ws-wq-regs-2016-sch1": {
+      "name": "UK Water Supply (Water Quality) Regulations 2016 (SI 2016/614, England and Wales) Schedule 1 prescribed concentrations and values (legislation.gov.uk CLML XML)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "UK National Archives (legislation.gov.uk)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-ie-si-99-2023-schedule": {
+      "name": "Ireland European Union (Drinking Water) Regulations 2023 (S.I. No. 99 of 2023) Schedule parametric values (irishstatutebook.ie HTML)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Government of Ireland (Office of the Attorney General, Irish Statute Book)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-de-trinkwv-2023-anlagen": {
+      "name": "Germany Trinkwasserverordnung 2023 (TrinkwV) Anlagen 1-3 Grenzwerte and Indikatorparameter (gesetze-im-internet.de HTML, dated successor values and PFAS-20 / PFAS-4 sums)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "German Federal Office of Justice (Bundesamt fuer Justiz, Gesetze im Internet)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-hc-gcdwq-summary-table": {
+      "name": "Health Canada Guidelines for Canadian Drinking Water Quality summary table (canada.ca HTML: MACs, aesthetic objectives, operational guidance values, treatment goals and comments; listed on open.canada.ca under the Open Government Licence - Canada)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Health Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-mn-mdh-water-guidance-values": {
+      "name": "Minnesota Department of Health human-health-based water guidance table (HRL rules, HBVs and RAAs by exposure duration, with CAS numbers)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Minnesota Department of Health",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-ca-swrcb-mcls-dlrs-phgs": {
+      "name": "California State Water Board MCLs, DLRs and PHGs for regulated drinking water contaminants (PDF, 22 CCR with effective dates, superseded MCLs and US EPA comparison columns)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "California State Water Resources Control Board (Division of Drinking Water)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-au-nhmrc-adwg": {
+      "name": "NHMRC Australian Drinking Water Guidelines (health-based and aesthetic guideline values, fact sheets)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "National Health and Medical Research Council (Australia)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-nz-dws-regulations-2022": {
+      "name": "New Zealand Water Services (Drinking Water Standards for New Zealand) Regulations 2022 maximum acceptable values (legislation.govt.nz; administered by Taumata Arowai)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "New Zealand Parliamentary Counsel Office (legislation.govt.nz)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-who-gdwq": {
+      "name": "WHO Guidelines for drinking-water quality, 4th edition incorporating the first and second addenda (guideline values and chemical fact sheets with CAS numbers)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "World Health Organization",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "dwqs-ca-oehha-phgs": {
+      "name": "California OEHHA public health goals (PHG) list and technical support documents",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "California Office of Environmental Health Hazard Assessment",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "hstd-ec-harmonised-standards-summary-lists": {
+      "name": "European Commission (DG GROW) summary lists of harmonised standards per directive/regulation (single-market-economy.ec.europa.eu legislation pages and their 'Summary list' xlsx files)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Commission (DG Internal Market, Industry, Entrepreneurship and SMEs)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hstd-eu-oj-harmonised-standards-decisions": {
+      "name": "Commission implementing decisions on harmonised standards in the Official Journal (L series), fetched as English XHTML from the Publications Office CELLAR by CELEX number",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Publications Office of the European Union (Official Journal, CELLAR)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hstd-uk-designated-standards-lists": {
+      "name": "UK designated standards consolidated lists (Department for Business and Trade, GOV.UK 'Designated standards: ...' publications, .ods/.xlsx per regulation)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "UK Department for Business and Trade (Office for Product Safety and Standards)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hstd-uk-designated-standards-notices": {
+      "name": "UK notices of publication of designated standards (Department for Business and Trade PDFs attached to each GOV.UK 'Designated standards' publication)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "UK Department for Business and Trade (Office for Product Safety and Standards)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hstd-fda-recognized-consensus-standards": {
+      "name": "FDA CDRH Recognized Consensus Standards database (accessdata.fda.gov cfStandards search results and detail pages with FR recognition numbers)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "US Food and Drug Administration (CDRH)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hstd-fr-fda-recognized-standards-notices": {
+      "name": "Federal Register notices 'Modifications to the List of Recognized Standards' (FDA, recognition lists 001-066), via the FR API listing and GovInfo HTML text",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Office of the Federal Register (GovInfo), for the US Food and Drug Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "hstd-osha-nrtl-test-standards": {
+      "name": "OSHA NRTL program current list of appropriate test standards",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "US Occupational Safety and Health Administration",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "hstd-cpsc-certification-rules": {
+      "name": "CPSC list of rules requiring a General Certificate of Conformity (cpsc.gov lab accreditation pages)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "US Consumer Product Safety Commission",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "agmkt-usda-ams-lmr-datamart": {
+      "name": "USDA AMS Livestock Mandatory Reporting DataMart (mpr.datamart.ams.usda.gov public JSON; cattle, swine, beef, pork, lamb and dairy price reports by slug id)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "USDA Agricultural Marketing Service (Livestock, Poultry and Grain Market News)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "agmkt-usda-ams-market-news-pdf-reports": {
+      "name": "USDA AMS Market News report PDFs (www.ams.usda.gov/mnreports/ams_<slug>.pdf; fixed-width tables and narrative, incl. grain bids with no DataMart counterpart)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "USDA Agricultural Marketing Service (Livestock, Poultry and Grain Market News)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "agmkt-ec-agrifood-prices-api": {
+      "name": "European Commission DG AGRI agri-food data portal prices API (beef carcase, cereals by market, raw milk and other sectors by member state)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "European Commission Directorate-General for Agriculture and Rural Development",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "agmkt-fao-giews-fpma": {
+      "name": "FAO GIEWS Food Price Monitoring and Analysis tool (FPMA price module API; 4,935 domestic and international price series in 139 countries)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Food and Agriculture Organization of the United Nations (GIEWS)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "agmkt-statcan-farm-product-prices": {
+      "name": "Statistics Canada table 32-10-0077-01 Farm product prices, crops and livestock (monthly, by province, 1980 to present)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Statistics Canada",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "agmkt-usda-ams-mars-api": {
+      "name": "USDA AMS My Market News / MARS API (all Market News reports, incl. grain, dairy, specialty crops, as JSON)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "USDA Agricultural Marketing Service (Market News)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "agmkt-ahdb-uk-prices": {
+      "name": "AHDB UK market prices (GB deadweight cattle, sheep and pig prices, EU and global price comparisons, cereals Corn Returns)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Agriculture and Horticulture Development Board (AHDB)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "agmkt-bordbia-cattle-prices": {
+      "name": "Bord Bia cattle trade prices and selected EU prices (Ireland)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Bord Bia (Irish Food Board)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "rmb-ontario-odb-formulary-xml": {
+      "name": "Ontario Drug Benefit Formulary / Comparative Drug Index XML data extract (DIN listings, unit prices, amount the Ministry pays, Limited Use criteria text)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Ontario Ministry of Health (Ontario Drug Benefit program)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rmb-ontario-odb-summary-of-changes": {
+      "name": "Ontario Drug Benefit Formulary monthly Summary of Changes PDF (new listings, delistings, discontinued products, Limited Use changes)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Ontario Ministry of Health (Ontario Drug Benefit program)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rmb-nhsbsa-drug-tariff-part-viiia": {
+      "name": "NHSBSA Drug Tariff Part VIIIA (England and Wales) monthly CSV of reimbursement prices with dm+d VMP and VMPP SNOMED codes and Category A/C/M/H",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "NHS Business Services Authority (for the Department of Health and Social Care)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rmb-fr-bdpm-reimbursement": {
+      "name": "France Base de données publique des médicaments, presentations with CIP13, reimbursement rate, public price and reimbursement-indication text (CIS, CIS_CIP, CIS_COMPO)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "French Ministry of Health and ANSM (Base de données publique des médicaments)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rmb-fr-has-smr-opinions": {
+      "name": "Haute Autorité de Santé Transparency Committee medical-benefit (SMR) opinions per speciality, as published in the BDPM (level, date, prose rationale)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Haute Autorité de Santé (Transparency Committee)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rmb-us-medicaid-drug-rebate-products": {
+      "name": "CMS Drug Products in the Medicaid Drug Rebate Program (quarterly covered outpatient drug list by 11-digit NDC)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Centers for Medicare & Medicaid Services (Medicaid Drug Rebate Program)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "rmb-au-pbs-schedule": {
+      "name": "Australian Pharmaceutical Benefits Scheme schedule (PBS API v3 and pbs.gov.au monthly text downloads)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Australian Government Department of Health, Disability and Ageing (PBS)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "rmb-qc-ramq-liste-medicaments": {
+      "name": "Quebec RAMQ Liste des médicaments (monthly legal publication PDF, exception-drug criteria)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Régie de l'assurance maladie du Québec",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "tnum-nanpa-co-code-assignments": {
+      "name": "NANPA central office code assignment records (US and territories, every utilised NPA-NXX with OCN, company, rate centre and assignment date; daily tab-delimited ZIP)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "North American Numbering Plan Administrator (NANPA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tnum-nanpa-npa-database": {
+      "name": "NANPA NPA database (every NANP area code with type, use, location, country, in-service date, overlay complex, cited planning letters and dialling plan; CSV)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "North American Numbering Plan Administrator (NANPA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tnum-nanpa-planning-letters": {
+      "name": "NANPA planning letters (prose PDFs announcing new area codes, overlays and non-geographic NPAs, with relief dates, exchange areas and test NPA-NXX codes by carrier)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "North American Numbering Plan Administrator (NANPA; the Canadian letters are prepared by the Canadian Numbering Administrator)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tnum-cnac-co-code-status": {
+      "name": "Canadian Numbering Administrator CO code status (every NPA-NXX in Canada with status, exchange area, province, company, OCN and date assigned; daily CSV)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Canadian Numbering Administration Consortium (CNAC; Canadian Numbering Administrator operated by COMsolve)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tnum-nad-nz-number-register": {
+      "name": "New Zealand Number Register (Number Administration Deed; code blocks by service category with applicant, status, local calling area and date; CSV export per category)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "structured",
+      "publisher": "Number Administration Deed (NAD), New Zealand",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "tnum-itu-national-numbering-plans": {
+      "name": "ITU-T national numbering plan communications (Word/PDF prose per country, E.129 tables of NDCs and usage, some with operator per range)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "International Telecommunication Union (ITU-T TSB, communications from national administrations)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "tnum-arcep-majnum": {
+      "name": "ARCEP MAJNUM (France, every allocated number range EZABPQM with start and end, operator code, territory and allocation date; CSV)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "tnum-ofcom-numbering-data": {
+      "name": "Ofcom telephone numbering data (UK, CSV per number range type with communications provider and allocation date)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Ofcom",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "tnum-acma-numbering": {
+      "name": "ACMA numbering plan and number allocations (Australia, Register of Numbers)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "structured",
+      "publisher": "Australian Communications and Media Authority (ACMA)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen3-uk-fss-food-alerts": {
+      "name": "Food Standards Scotland food and allergy alerts (Scotland-led recall notices with firm, product table, pack size, batch code, use-by or best-before date and risk; listing cards for UK-wide alerts cite the FSA alert reference)",
+      "rights": "GREEN",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Food Standards Scotland",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "widen3-hu-nebih-food-recalls": {
+      "name": "Hungary Nébih termékvisszahívás (food recall notices in a public JSON list: date, product, problem type, notifier, recall mode, RASFF reference, brand, origin, lot, best-before)",
+      "rights": "AMBER",
+      "stage": "SCREENED",
+      "format": "free-text",
+      "publisher": "Nemzeti Élelmiszerlánc-biztonsági Hivatal (Nébih, Hungary)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage SCREENED is before PROTOTYPED"
+      ]
+    },
+    "widen3-ch-recallswiss-recalls": {
+      "name": "Switzerland RecallSwiss (federal recall and safety-information register of BLV, BFU, ESTI, Swissmedic, BAG, ASTRA and others; public JSON with hazard taxonomy, product group, distributor and press-release PDFs)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Swiss Federal Administration (RecallSwiss; BLV, BFU, ESTI and other market-surveillance bodies)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen3-at-ages-product-warnings": {
+      "name": "Austria AGES Produktwarnungen und Produktrückrufe (food and consumer-product warnings and recalls)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Österreichische Agentur für Gesundheit und Ernährungssicherheit (AGES)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen3-lu-securite-alimentaire-recalls": {
+      "name": "Luxembourg sécurité alimentaire rappels de produits (food and feed recall news of the Luxembourg food-safety authority)",
+      "rights": "RED",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Administration luxembourgeoise vétérinaire et alimentaire (securite-alimentaire.public.lu)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is RED",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen3-no-mattilsynet-recalls": {
+      "name": "Norway Mattilsynet tilbakekallinger (current food, feed and cosmetics recall notices)",
+      "rights": "AMBER",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Mattilsynet (Norwegian Food Safety Authority)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "no ADR-0013 rights record in the registry evidence",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen3-jp-mhlw-ifas-food-recalls": {
+      "name": "Japan MHLW food recall notification register (食品衛生申請等システム, ifas.mhlw.go.jp; mandatory voluntary-recall reports since 2021)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Ministry of Health, Labour and Welfare (Japan)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen3-jp-meti-product-recalls": {
+      "name": "Japan METI product safety recall list (経済産業省 製品安全 リコール情報)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Ministry of Economy, Trade and Industry (Japan)",
+      "acquisition": "blocked",
+      "tasks": [],
+      "blocked_because": [
+        "rights verdict is UNKNOWN",
+        "stage PARKED is before PROTOTYPED"
+      ]
+    },
+    "widen3-de-baua-product-recalls": {
+      "name": "Germany BAuA Produktrückrufe (federal register of consumer-product recalls and warnings under the product safety law)",
+      "rights": "UNKNOWN",
+      "stage": "PARKED",
+      "format": "free-text",
+      "publisher": "Bundesanstalt für Arbeitsschutz und Arbeitsmedizin (BAuA)",
       "acquisition": "blocked",
       "tasks": [],
       "blocked_because": [

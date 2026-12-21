@@ -1,0 +1,1179 @@
+{
+ "ams_iowa_cash_grain_2850": {
+  "lines": 95,
+  "regional_bid_rows_parsed": 14,
+  "regional_rows_sample": [
+   {
+    "average": "4.1596",
+    "basis_high": "-13.00H",
+    "basis_low": "-32.00H",
+    "price_high": "4.2825",
+    "price_low": "4.0925",
+    "region": "Northwest",
+    "year_ago": "4.0346"
+   },
+   {
+    "average": "4.0665",
+    "basis_high": "-25.00H",
+    "basis_low": "-45.00H",
+    "price_high": "4.1625",
+    "price_low": "3.9625",
+    "region": "North Central",
+    "year_ago": "4.0585"
+   },
+   {
+    "average": "4.0625",
+    "basis_high": "-25.00H",
+    "basis_low": "-48.00H",
+    "price_high": "4.1625",
+    "price_low": "3.9325",
+    "region": "Northeast",
+    "year_ago": "4.1364"
+   },
+   {
+    "average": "4.1282",
+    "basis_high": "-18.00H",
+    "basis_low": "-35.00H",
+    "price_high": "4.2325",
+    "price_low": "4.0625",
+    "region": "Southwest",
+    "year_ago": "4.0518"
+   },
+   {
+    "average": "4.1282",
+    "basis_high": "-20.00H",
+    "basis_low": "-36.00H",
+    "price_high": "4.2125",
+    "price_low": "4.0525",
+    "region": "South Central",
+    "year_ago": "4.0604"
+   },
+   {
+    "average": "4.0592",
+    "basis_high": "-12.00H",
+    "basis_low": "-50.00H",
+    "price_high": "4.2925",
+    "price_low": "3.9125",
+    "region": "Southeast",
+    "year_ago": "3.9825"
+   },
+   {
+    "average": "4.3275",
+    "basis_high": "-5.00H",
+    "basis_low": "-12.00H",
+    "price_high": "4.3625",
+    "price_low": "4.2925",
+    "region": "Southwest",
+    "year_ago": "4.3075"
+   },
+   {
+    "average": "12.0925",
+    "basis_high": "-58.00F",
+    "basis_low": "-72.00F",
+    "price_high": "12.1325",
+    "price_low": "11.9925",
+    "region": "Northwest",
+    "year_ago": "9.7468"
+   }
+  ],
+  "report_date": "12/18/2026",
+  "state_average": {
+   "corn": "4.10",
+   "corn_basis": "-.32H",
+   "corn_change": "Up 1 cent",
+   "soybeans": "12.04",
+   "soybeans_basis": "-.67F",
+   "soybeans_change": "Up 11 cents"
+  }
+ },
+ "ams_pdf_vs_datamart": {
+  "mismatches_sample": [],
+  "per_slug": {
+   "2453": {
+    "code": "LM_XB403",
+    "datamart_error": null,
+    "datamart_report_date": "12/18/2026",
+    "datamart_rows": 1,
+    "pdf_bytes": 331168,
+    "pdf_cites_report_code": true,
+    "pdf_cites_viewreport_slug": true,
+    "pdf_error": null,
+    "pdf_lines": 234,
+    "pdf_pages": 6,
+    "pdf_report_date": "December 18, 2026",
+    "price_rows_checked": 1,
+    "price_rows_found_in_pdf": 1,
+    "section": "Current Cutout Values"
+   },
+   "2466": {
+    "code": "LM_CT100",
+    "datamart_error": null,
+    "datamart_report_date": "12/18/2026",
+    "datamart_rows": 64,
+    "pdf_bytes": 299902,
+    "pdf_cites_report_code": true,
+    "pdf_cites_viewreport_slug": true,
+    "pdf_error": null,
+    "pdf_lines": 169,
+    "pdf_pages": 5,
+    "pdf_report_date": "December 18, 2026",
+    "price_rows_checked": 28,
+    "price_rows_found_in_pdf": 28,
+    "section": "Detail"
+   },
+   "2477": {
+    "code": "LM_CT150",
+    "datamart_error": null,
+    "datamart_report_date": "12/14/2026",
+    "datamart_rows": 64,
+    "pdf_bytes": 322959,
+    "pdf_cites_report_code": true,
+    "pdf_cites_viewreport_slug": true,
+    "pdf_error": null,
+    "pdf_lines": 273,
+    "pdf_pages": 7,
+    "pdf_report_date": "December 14, 2026",
+    "price_rows_checked": 36,
+    "price_rows_found_in_pdf": 36,
+    "section": "Detail"
+   },
+   "2481": {
+    "code": "LM_CT154",
+    "datamart_error": null,
+    "datamart_report_date": "12/14/2026",
+    "datamart_rows": 312,
+    "pdf_bytes": 414921,
+    "pdf_cites_report_code": true,
+    "pdf_cites_viewreport_slug": true,
+    "pdf_error": null,
+    "pdf_lines": 680,
+    "pdf_pages": 15,
+    "pdf_report_date": "December 14, 2026",
+    "price_rows_checked": 80,
+    "price_rows_found_in_pdf": 80,
+    "section": "Detail"
+   },
+   "2485": {
+    "code": "LM_CT158",
+    "datamart_error": null,
+    "datamart_report_date": "12/14/2026",
+    "datamart_rows": 208,
+    "pdf_bytes": 362572,
+    "pdf_cites_report_code": true,
+    "pdf_cites_viewreport_slug": true,
+    "pdf_error": null,
+    "pdf_lines": 473,
+    "pdf_pages": 11,
+    "pdf_report_date": "December 14, 2026",
+    "price_rows_checked": 39,
+    "price_rows_found_in_pdf": 39,
+    "section": "Detail"
+   },
+   "2487": {
+    "code": "LM_CT167",
+    "datamart_error": null,
+    "datamart_report_date": "12/14/2026",
+    "datamart_rows": 208,
+    "pdf_bytes": 363169,
+    "pdf_cites_report_code": true,
+    "pdf_cites_viewreport_slug": true,
+    "pdf_error": null,
+    "pdf_lines": 470,
+    "pdf_pages": 11,
+    "pdf_report_date": "December 14, 2026",
+    "price_rows_checked": 41,
+    "price_rows_found_in_pdf": 41,
+    "section": "Detail"
+   },
+   "2488": {
+    "code": "LM_CT168",
+    "datamart_error": null,
+    "datamart_report_date": "12/18/2026",
+    "datamart_rows": 70,
+    "pdf_bytes": 321086,
+    "pdf_cites_report_code": true,
+    "pdf_cites_viewreport_slug": true,
+    "pdf_error": null,
+    "pdf_lines": 246,
+    "pdf_pages": 6,
+    "pdf_report_date": "December 18, 2026",
+    "price_rows_checked": 64,
+    "price_rows_found_in_pdf": 64,
+    "section": "Detail"
+   },
+   "2511": {
+    "code": "LM_HG201",
+    "datamart_error": null,
+    "datamart_report_date": "12/18/2026",
+    "datamart_rows": 8,
+    "pdf_bytes": 286774,
+    "pdf_cites_report_code": true,
+    "pdf_cites_viewreport_slug": true,
+    "pdf_error": null,
+    "pdf_lines": 134,
+    "pdf_pages": 4,
+    "pdf_report_date": "December 18, 2026",
+    "price_rows_checked": 6,
+    "price_rows_found_in_pdf": 6,
+    "section": "Barrows/Gilts"
+   },
+   "2524": {
+    "code": "LM_HG214",
+    "datamart_error": null,
+    "datamart_report_date": "12/14/2026",
+    "datamart_rows": 4,
+    "pdf_bytes": 294403,
+    "pdf_cites_report_code": true,
+    "pdf_cites_viewreport_slug": true,
+    "pdf_error": null,
+    "pdf_lines": 131,
+    "pdf_pages": 4,
+    "pdf_report_date": "December 14, 2026",
+    "price_rows_checked": 4,
+    "price_rows_found_in_pdf": 4,
+    "section": "Weekly Volume and Weighted Average Price of Barrows/Gilts by Purchase Type"
+   }
+  },
+  "same_issue_date": 9,
+  "total_checked": 299,
+  "total_matched": 299
+ },
+ "ct150_week50": {
+  "report_date_now": "12/14/2026",
+  "report_date_year_ago": "12/15/2025",
+  "steers_live_fob_now": {
+   "0 - 35% Choice": [
+    null,
+    null
+   ],
+   "35 - 65% Choice": [
+    "215.94",
+    "434"
+   ],
+   "65 - 80% Choice": [
+    "215.20",
+    "1,965"
+   ],
+   "Over 80% Choice": [
+    "210.67",
+    "11,726"
+   ],
+   "Total all grades": [
+    "211.46",
+    "14,125"
+   ]
+  },
+  "steers_live_fob_year_ago": {
+   "0 - 35% Choice": [
+    null,
+    null
+   ],
+   "35 - 65% Choice": [
+    "230.00",
+    "2,427"
+   ],
+   "65 - 80% Choice": [
+    "229.71",
+    "2,909"
+   ],
+   "Over 80% Choice": [
+    "227.90",
+    "30,946"
+   ],
+   "Total all grades": [
+    "228.19",
+    "36,282"
+   ]
+  }
+ },
+ "datamart_catalogue": {
+  "market_types": {
+   "Direct Livestock - LMR Beef": 15,
+   "Direct Livestock - LMR Cattle": 69,
+   "Direct Livestock - LMR Lamb": 4,
+   "Direct Livestock - LMR Pork": 14,
+   "Direct Livestock - LMR Swine": 25,
+   "FMMOS": 22,
+   "LMR Dairy": 5
+  },
+  "published_in_2026": 115,
+  "published_year_counts": {
+   "2020": 16,
+   "2023": 4,
+   "2024": 2,
+   "2025": 17,
+   "2026": 115
+  },
+  "reports": 154,
+  "with_report_code_in_title": 103
+ },
+ "dataset": "agricultural-market-price-reports",
+ "ec_beef_ie": {
+  "categories": {
+   "Adult male indicative price": 3,
+   "Bulls": 3,
+   "Cows": 21,
+   "Heifers": 27,
+   "Steers": 21,
+   "Young bulls": 18,
+   "Young cattle": 18
+  },
+  "product_codes": 37,
+  "rows": 111,
+  "weeks": [
+   48,
+   49,
+   50
+  ],
+  "young_bulls_R3_week50_2025": [
+   "€719.50"
+  ],
+  "young_bulls_R3_week50_2026": [
+   "€651.36"
+  ]
+ },
+ "ec_cereal_fr": {
+  "milling_wheat_rouen_2025": [
+   "€191,45"
+  ],
+  "milling_wheat_rouen_2026": [
+   "€239,65"
+  ],
+  "products_markets": [
+   [
+    "Durum wheat",
+    "La Pallice",
+    "Rendu Port - Delivered"
+   ],
+   [
+    "Durum wheat",
+    "Rouen",
+    "Rendu Port - Delivered"
+   ],
+   [
+    "Feed barley",
+    "Rouen",
+    "Rendu Port - Delivered"
+   ],
+   [
+    "Feed maize",
+    "Bordeaux",
+    "Rendu Port - Delivered"
+   ],
+   [
+    "Feed maize",
+    "Rhin",
+    "Free On Board - Incoterm"
+   ],
+   [
+    "Milling wheat",
+    "La Pallice",
+    "Rendu Port - Delivered"
+   ],
+   [
+    "Milling wheat",
+    "Rouen",
+    "Rendu Port - Delivered"
+   ]
+  ],
+  "rows_week_2026_12_07": 7,
+  "week_numbers_reported": [
+   24
+  ]
+ },
+ "ec_raw_milk": {
+  "latest_month": [
+   2026,
+   11
+  ],
+  "member_states": 25,
+  "products": {
+   "Organic raw milk": 440,
+   "Raw milk": 573
+  },
+  "raw_milk_values": 573,
+  "rows": 1013
+ },
+ "fetched": {
+  "ahdb_gb_deadweight.html": {
+   "bytes": 261632,
+   "sha256": "1cb096087210020fb5c81840fc1cb6a11d0e0166cba64cc3d9c8b09db8a22701",
+   "url": "https://ahdb.org.uk/beef/gb-deadweight-cattle-prices"
+  },
+  "ams_2453.pdf": {
+   "bytes": 331168,
+   "sha256": "a0b53eba6055bc49696eb7cc10559ca1b9e6fc9caf2e4a93613d9d8d8c8b47d3",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2453.pdf"
+  },
+  "ams_2466.pdf": {
+   "bytes": 299902,
+   "sha256": "09e2d3bcadb8c0499d400c394a14e28020be5f03430bf415c1ab810aa93afa8a",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2466.pdf"
+  },
+  "ams_2477.pdf": {
+   "bytes": 322959,
+   "sha256": "7059ba31be0ff34f06820d88140d3e62eab72f6e74ead4eefac3f250e9e88c95",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2477.pdf"
+  },
+  "ams_2481.pdf": {
+   "bytes": 414921,
+   "sha256": "3b31542d2f38de77dc3d9f27b6055d5d6bb057aeb88919e8137ac1d1b7a638fb",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2481.pdf"
+  },
+  "ams_2485.pdf": {
+   "bytes": 362572,
+   "sha256": "b3d503abdda63082794f6aef9e6ce485ac57cc96c3db69e97a3112b98d9c66ef",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2485.pdf"
+  },
+  "ams_2487.pdf": {
+   "bytes": 363169,
+   "sha256": "3984f21604f38e7cadfcdf69f228522fa8aa53e8ab6a445fb03afb5226a921eb",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2487.pdf"
+  },
+  "ams_2488.pdf": {
+   "bytes": 321086,
+   "sha256": "b3deaeabe5ce849f1bd91de91c883c8335a91326ee440a2772a9bde171cd59ef",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2488.pdf"
+  },
+  "ams_2511.pdf": {
+   "bytes": 286774,
+   "sha256": "ac5032db3723e80f9250be95163f95aa20f8998bbca050b225e507e3ca4ae428",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2511.pdf"
+  },
+  "ams_2524.pdf": {
+   "bytes": 294403,
+   "sha256": "3ebcf900e8682277cd46922b953d1c334ea1fc0d150ea4336232d1f12c97bab4",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2524.pdf"
+  },
+  "ams_2850.pdf": {
+   "bytes": 291403,
+   "sha256": "51bd2e31a9540dad2fdd1a19856dfb3ce62444c100521c91be3dbf4d68dbc576",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2850.pdf"
+  },
+  "dm_2453_latest.json": {
+   "bytes": 1180,
+   "sha256": "b97c28d53c16133f88af6fdb042493b3d617ed8679e91704cfe4e095a73dec9f",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2453/Current%20Cutout%20Values?lastReports=1"
+  },
+  "dm_2466_latest.json": {
+   "bytes": 83294,
+   "sha256": "5441e929cdf3f7069033d938245376ddf02b7b610e5dcb874690deecedcfee0e",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2466/Detail?lastReports=1"
+  },
+  "dm_2477_20251215.json": {
+   "bytes": 73959,
+   "sha256": "3fb0493ec828790fd95d86300b2aaf1c8d4c8b204cf253cfbf225f0e31b666df",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2477/Detail?q=report_date=12/15/2025"
+  },
+  "dm_2477_latest.json": {
+   "bytes": 73935,
+   "sha256": "f2d56d061c81f32093b960e33c3106a51c967d1f6e8e2deed2e1938031591667",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2477/Detail?lastReports=1"
+  },
+  "dm_2481_latest.json": {
+   "bytes": 361903,
+   "sha256": "5a62138caf6d5f64efe78233081e15c8d3ab2e34750b7f28cbd43a876cc4a1d6",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2481/Detail?lastReports=1"
+  },
+  "dm_2485_latest.json": {
+   "bytes": 240929,
+   "sha256": "d3646d4d548db4cd5d4b8f02ad3a2b6ee20ea53b2cd523e9d8ab158c83d8fbb6",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2485/Detail?lastReports=1"
+  },
+  "dm_2487_latest.json": {
+   "bytes": 243634,
+   "sha256": "c5f3b914d7f0a79f0d46ebd0b5f7a76de713254d0118ae6023b45c6f90578aa1",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2487/Detail?lastReports=1"
+  },
+  "dm_2488_latest.json": {
+   "bytes": 73972,
+   "sha256": "694fa24bed7bef11c88053ef6472f87b9a2df289cd64b50c18d8e079edd93e24",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2488/Detail?lastReports=1"
+  },
+  "dm_2511_latest.json": {
+   "bytes": 9240,
+   "sha256": "270aadbf95c2d5424b5a9cc96c62ade4b12cf0631121881690bd4b19e6492856",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2511/Barrows/Gilts?lastReports=1"
+  },
+  "dm_2524_latest.json": {
+   "bytes": 5379,
+   "sha256": "c72f0de4aea7c2298f5bcf7de85c8b919f2637c734e5189ad05bd856e7824123",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2524/Weekly%20Volume%20and%20Weighted%20Average%20Price%20of%20Barrows/Gilts%20by%20Purchase%20Type?lastReports=1"
+  },
+  "dm_reports.json": {
+   "bytes": 68602,
+   "sha256": "a04fb973930d5569c2c8eeacb3dc7d114bfa83074958caa3d9b743b7022a4825",
+   "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports"
+  },
+  "ec_beef_IE_2025w50.json": {
+   "bytes": 9077,
+   "sha256": "9b31a53ec648f5a1f01d2539fa68ba43bd0286ef3974f84eb5c03c10a87707e2",
+   "url": "https://api.tech.ec.europa.eu/agrifood/api/beef/prices?memberStateCodes=IE&beginDate=08/12/2025&endDate=14/12/2025"
+  },
+  "ec_beef_IE_2026w48_50.json": {
+   "bytes": 27227,
+   "sha256": "a070ef8b4574b201735c39df67a6b16c4425673ee9cd518ff81539d59e47180c",
+   "url": "https://api.tech.ec.europa.eu/agrifood/api/beef/prices?memberStateCodes=IE&beginDate=23/11/2026&endDate=13/12/2026"
+  },
+  "ec_cereal_FR_2025w50.json": {
+   "bytes": 3711,
+   "sha256": "59bcd0a542c73c75b14cb52a9c494c9bce0bc4c6437dd95b42038f65c9d9e250",
+   "url": "https://api.tech.ec.europa.eu/agrifood/api/cereal/prices?memberStateCodes=FR&beginDate=08/12/2025&endDate=14/12/2025"
+  },
+  "ec_cereal_FR_2026w50.json": {
+   "bytes": 2300,
+   "sha256": "10215163fb5e2d9884afa577bac2bed8e8d28a7667fed83c88f93a9a570c6c23",
+   "url": "https://api.tech.ec.europa.eu/agrifood/api/cereal/prices?memberStateCodes=FR&beginDate=07/12/2026&endDate=13/12/2026"
+  },
+  "ec_rawmilk_2025_2026.json": {
+   "bytes": 254949,
+   "sha256": "9029d65575ca5f41f12d3991b0900ce73ac2ceff8d9235fc847947cfa1dbe7b5",
+   "url": "https://api.tech.ec.europa.eu/agrifood/api/rawMilk/prices?memberStateCodes=AT,BE,BG,CY,CZ,DE,DK,EE,ES,FI,FR,GR,HR,HU,IE,IT,LT,LU,LV,MT,NL,PL,PT,RO,SE,SI,SK&beginDate=01/01/2025&endDate=30/11/2026"
+  },
+  "fpma_milk_prices.json": {
+   "bytes": 1109814,
+   "sha256": "9f144fa8c03cfb08f4bb020856491a3aa6757b3f9e9b48a8df34b924f7b76a09",
+   "url": "https://fpma.fao.org/giews/v4/global/price_module/api/v1/FpmaSeriePrice/?format=json&uuid__in=967d0f95-7e5b-4f65-8b0d-3128a9b4cc52,96e1f105-5c12-4618-a943-abc7c168b960,dc655621-fb8b-4427-9893-7e5c4ef2e00b,4efe90d1-2db6-4b7d-ad30-6f1655d653fd,366b2c0d-669b-4fe1-b86a-6752a0a3a871,d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0,01896fd9-5c95-4c98-8cde-04980adaba76,3f78c721-35c8-440c-90d8-9e157a1116a9,583c35bd-8ca8-4e5a-8709-4c0aee49b51f,263b4e11-6b2a-4fe3-b0ce-76055a26efdd,b12ffc8b-75cd-4796-bdaf-6ef37b122082,4db5cafd-2769-4b7f-ad35-9d7cfb211af4,c53b184b-3a6d-428a-a9a2-699adbcdf8ad,790da88c-77a3-4437-ade6-94ba25a05c6f,9662a3d9-a4d0-4f87-ba71-558f5a725c5e,07de426e-58fc-44c5-9a22-bad8c1e9c652,38fcb6b9-b63e-4cd5-908c-dc3bfb628846,f9c5ec9b-75b2-4758-b8ff-18b91cafff1c,04f0fa7a-9b41-4d34-a8fd-4facd38af2c6,e9a067f4-e3ff-4350-a31b-76d668ac9e0a,d734e322-6856-4f1b-9df8-037e466bf33f,c7999691-6a37-4a94-8c1b-f8728dcdd61e,f57d3f77-f353-477c-b967-7fba7749693f,a56800e7-b29c-47a4-8994-2913e11158b7,5491b1a9-d042-4890-b4bc-8889bc3f2879,5f7886f7-afb8-4a38-8157-0f81d6502f78,4076c2b2-db8d-4753-9cf3-54eb4b9d0f74"
+  },
+  "fpma_series.json": {
+   "bytes": 4089694,
+   "sha256": "b08565be7fa48e43b0012b2e45eec5b0ac2b370ea5235ff2561cabeb156c563d",
+   "url": "https://fpma.fao.org/giews/v4/global/price_module/api/v1/FpmaSerie/?format=json"
+  },
+  "gx_gr110.txt": {
+   "bytes": 2453,
+   "sha256": "572e37904fd7f0ada18cdebbe53f39753e2202af965a357758a7d8ca98f8d9c6",
+   "url": "https://www.ams.usda.gov/mnreports/gx_gr110.txt"
+  },
+  "lm_ct150.txt": {
+   "bytes": 869,
+   "sha256": "c95e91e96f499608791faab4cbf3a28fbf8c345bdc6a770151dae612d1e4d560",
+   "url": "https://www.ams.usda.gov/mnreports/lm_ct150.txt"
+  },
+  "statcan_32100077.zip": {
+   "bytes": 1519514,
+   "sha256": "8890167920d26d97e349795d8df7332f20ca0cdb3ed013a5e41e72c3d72b6ca0",
+   "url": "https://www150.statcan.gc.ca/n1/tbl/csv/32100077-eng.zip"
+  },
+  "t_ahdb.html": {
+   "bytes": 261632,
+   "sha256": "eb9078b217947ed7dc556fc57ef96dc5372d4682226da7cf914e6b46b65ec030",
+   "url": "https://ahdb.org.uk/terms-and-conditions"
+  },
+  "t_ec.html": {
+   "bytes": 154910,
+   "sha256": "12b8b1dfb54fbd3078cb9fbd3e0ee6757fe996e05fc976ca4d90d50365bb0e45",
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "t_fao.html": {
+   "bytes": 65341,
+   "sha256": "2d68b32b426492185e92be81a72819687ff6dc1ee192ffb4067189b7a1ae2d72",
+   "url": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  },
+  "t_statcan.html": {
+   "bytes": 26607,
+   "sha256": "a50bcff9ac5b726537e30a78dec02d4063900a9974dc2fee0ff1a6cf1521bdd2",
+   "url": "https://www.statcan.gc.ca/en/reference/licence"
+  },
+  "t_usagov.html": {
+   "bytes": 42242,
+   "sha256": "43d19fbcbe8f53308e4fcca65f0f4be8c78d090362c8c7448d6ef95cb27e56a0",
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "fpma_catalogue": {
+  "countries": 139,
+  "ec_series_commodities": {
+   "Chicken (whole)": 26,
+   "Eggs": 26,
+   "Milk (raw)": 27,
+   "Wheat (bread making quality)": 21,
+   "Wheat (durum)": 12
+  },
+  "ec_series_source_urls": {
+   "https://agriculture.ec.europa.eu/data-and-analysis/markets_en": 112
+  },
+  "periodicity": {
+   "daily": 198,
+   "monthly": 4935,
+   "weekly": 775
+  },
+  "price_types": {
+   "EXPORT": 83,
+   "IMPORT": 7,
+   "RETAIL": 3898,
+   "WHOLESALE": 947
+  },
+  "series": 4935,
+  "series_citing_ec_dg_agri": 112,
+  "series_citing_usda": {
+   "Dairy Market News (USDA)": 4,
+   "USDA": 5,
+   "USDA Market News": 6,
+   "USDA: US trade exports": 3
+  },
+  "series_with_latest_end_2026": 4113,
+  "sources": 151
+ },
+ "join_fpma_vs_ec_raw_milk": {
+  "countries": 25,
+  "diff_median_unequal": -0.08,
+  "equal": 483,
+  "fpma_series": 27,
+  "pairs": 546,
+  "pairs_sample": [
+   {
+    "ec": 49.85,
+    "equal": false,
+    "equals_ec_previous_month": false,
+    "fpma": 49.3,
+    "fpma_datapoint_id": 11558592,
+    "fpma_uuid": "967d0f95-7e5b-4f65-8b0d-3128a9b4cc52",
+    "month": "2026-10",
+    "ms": "AT"
+   },
+   {
+    "ec": 57.56,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 57.56,
+    "fpma_datapoint_id": 6265722,
+    "fpma_uuid": "967d0f95-7e5b-4f65-8b0d-3128a9b4cc52",
+    "month": "2025-09",
+    "ms": "AT"
+   },
+   {
+    "ec": 38.19,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 38.19,
+    "fpma_datapoint_id": 11046525,
+    "fpma_uuid": "96e1f105-5c12-4618-a943-abc7c168b960",
+    "month": "2026-06",
+    "ms": "BE"
+   },
+   {
+    "ec": 53.62,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 53.62,
+    "fpma_datapoint_id": 5771725,
+    "fpma_uuid": "96e1f105-5c12-4618-a943-abc7c168b960",
+    "month": "2025-05",
+    "ms": "BE"
+   },
+   {
+    "ec": 44.8,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 44.8,
+    "fpma_datapoint_id": 7806719,
+    "fpma_uuid": "dc655621-fb8b-4427-9893-7e5c4ef2e00b",
+    "month": "2026-02",
+    "ms": "BG"
+   },
+   {
+    "ec": 48.47,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 48.47,
+    "fpma_datapoint_id": 5728043,
+    "fpma_uuid": "dc655621-fb8b-4427-9893-7e5c4ef2e00b",
+    "month": "2025-01",
+    "ms": "BG"
+   },
+   {
+    "ec": 64.45,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 64.45,
+    "fpma_datapoint_id": 6265731,
+    "fpma_uuid": "4efe90d1-2db6-4b7d-ad30-6f1655d653fd",
+    "month": "2025-09",
+    "ms": "CY"
+   },
+   {
+    "ec": 39.29,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 39.29,
+    "fpma_datapoint_id": 11046534,
+    "fpma_uuid": "366b2c0d-669b-4fe1-b86a-6752a0a3a871",
+    "month": "2026-06",
+    "ms": "CZ"
+   },
+   {
+    "ec": 52.23,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 52.23,
+    "fpma_datapoint_id": 5771731,
+    "fpma_uuid": "366b2c0d-669b-4fe1-b86a-6752a0a3a871",
+    "month": "2025-05",
+    "ms": "CZ"
+   },
+   {
+    "ec": 40.75,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 40.75,
+    "fpma_datapoint_id": 7806728,
+    "fpma_uuid": "d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0",
+    "month": "2026-02",
+    "ms": "DE"
+   },
+   {
+    "ec": 54.65,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 54.65,
+    "fpma_datapoint_id": 5728055,
+    "fpma_uuid": "d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0",
+    "month": "2025-01",
+    "ms": "DE"
+   },
+   {
+    "ec": 53.03,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 53.03,
+    "fpma_datapoint_id": 6265741,
+    "fpma_uuid": "01896fd9-5c95-4c98-8cde-04980adaba76",
+    "month": "2025-10",
+    "ms": "DK"
+   },
+   {
+    "ec": 45.05,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 45.05,
+    "fpma_datapoint_id": 11046550,
+    "fpma_uuid": "3f78c721-35c8-440c-90d8-9e157a1116a9",
+    "month": "2026-07",
+    "ms": "ES"
+   },
+   {
+    "ec": 48.16,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 48.16,
+    "fpma_datapoint_id": 6153280,
+    "fpma_uuid": "3f78c721-35c8-440c-90d8-9e157a1116a9",
+    "month": "2025-06",
+    "ms": "ES"
+   },
+   {
+    "ec": 40.64,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 40.64,
+    "fpma_datapoint_id": 7806735,
+    "fpma_uuid": "583c35bd-8ca8-4e5a-8709-4c0aee49b51f",
+    "month": "2026-03",
+    "ms": "EE"
+   },
+   {
+    "ec": 52.45,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 52.45,
+    "fpma_datapoint_id": 5728064,
+    "fpma_uuid": "583c35bd-8ca8-4e5a-8709-4c0aee49b51f",
+    "month": "2025-02",
+    "ms": "EE"
+   },
+   {
+    "ec": 55.37,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 55.37,
+    "fpma_datapoint_id": 6580990,
+    "fpma_uuid": "263b4e11-6b2a-4fe3-b0ce-76055a26efdd",
+    "month": "2025-11",
+    "ms": "FI"
+   },
+   {
+    "ec": 44.52,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 44.52,
+    "fpma_datapoint_id": 11309262,
+    "fpma_uuid": "b12ffc8b-75cd-4796-bdaf-6ef37b122082",
+    "month": "2026-08",
+    "ms": "FR"
+   },
+   {
+    "ec": 49.04,
+    "equal": false,
+    "equals_ec_previous_month": false,
+    "fpma": 49.18,
+    "fpma_datapoint_id": 6153287,
+    "fpma_uuid": "b12ffc8b-75cd-4796-bdaf-6ef37b122082",
+    "month": "2025-07",
+    "ms": "FR"
+   },
+   {
+    "ec": 48.85,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 48.85,
+    "fpma_datapoint_id": 10793471,
+    "fpma_uuid": "c53b184b-3a6d-428a-a9a2-699adbcdf8ad",
+    "month": "2026-04",
+    "ms": "HR"
+   },
+   {
+    "ec": 49.16,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 49.16,
+    "fpma_datapoint_id": 5761521,
+    "fpma_uuid": "c53b184b-3a6d-428a-a9a2-699adbcdf8ad",
+    "month": "2025-03",
+    "ms": "HR"
+   },
+   {
+    "ec": 49.25,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 49.25,
+    "fpma_datapoint_id": 6735209,
+    "fpma_uuid": "790da88c-77a3-4437-ade6-94ba25a05c6f",
+    "month": "2025-12",
+    "ms": "HU"
+   },
+   {
+    "ec": 48.36,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 48.36,
+    "fpma_datapoint_id": 11558618,
+    "fpma_uuid": "9662a3d9-a4d0-4f87-ba71-558f5a725c5e",
+    "month": "2026-09",
+    "ms": "IE"
+   },
+   {
+    "ec": 51.37,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 51.37,
+    "fpma_datapoint_id": 6223425,
+    "fpma_uuid": "9662a3d9-a4d0-4f87-ba71-558f5a725c5e",
+    "month": "2025-08",
+    "ms": "IE"
+   },
+   {
+    "ec": 45.43,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 45.43,
+    "fpma_datapoint_id": 10815141,
+    "fpma_uuid": "07de426e-58fc-44c5-9a22-bad8c1e9c652",
+    "month": "2026-05",
+    "ms": "IT"
+   },
+   {
+    "ec": 57.58,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 57.58,
+    "fpma_datapoint_id": 5761531,
+    "fpma_uuid": "07de426e-58fc-44c5-9a22-bad8c1e9c652",
+    "month": "2025-04",
+    "ms": "IT"
+   },
+   {
+    "ec": 40.4,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 40.4,
+    "fpma_datapoint_id": 6735219,
+    "fpma_uuid": "38fcb6b9-b63e-4cd5-908c-dc3bfb628846",
+    "month": "2026-01",
+    "ms": "LT"
+   },
+   {
+    "ec": 38.7,
+    "equal": false,
+    "equals_ec_previous_month": false,
+    "fpma": 38.38,
+    "fpma_datapoint_id": 11558625,
+    "fpma_uuid": "04f0fa7a-9b41-4d34-a8fd-4facd38af2c6",
+    "month": "2026-10",
+    "ms": "LV"
+   },
+   {
+    "ec": 47.83,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 47.83,
+    "fpma_datapoint_id": 6265773,
+    "fpma_uuid": "04f0fa7a-9b41-4d34-a8fd-4facd38af2c6",
+    "month": "2025-09",
+    "ms": "LV"
+   },
+   {
+    "ec": 63.66,
+    "equal": false,
+    "equals_ec_previous_month": true,
+    "fpma": 63.25,
+    "fpma_datapoint_id": 7806768,
+    "fpma_uuid": "e9a067f4-e3ff-4350-a31b-76d668ac9e0a",
+    "month": "2026-03",
+    "ms": "MT"
+   },
+   {
+    "ec": 61.75,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 61.75,
+    "fpma_datapoint_id": 5728108,
+    "fpma_uuid": "e9a067f4-e3ff-4350-a31b-76d668ac9e0a",
+    "month": "2025-02",
+    "ms": "MT"
+   },
+   {
+    "ec": 46.0,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 46.0,
+    "fpma_datapoint_id": 6581017,
+    "fpma_uuid": "d734e322-6856-4f1b-9df8-037e466bf33f",
+    "month": "2025-11",
+    "ms": "NL"
+   },
+   {
+    "ec": 41.45,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 41.45,
+    "fpma_datapoint_id": 11309280,
+    "fpma_uuid": "c7999691-6a37-4a94-8c1b-f8728dcdd61e",
+    "month": "2026-08",
+    "ms": "PL"
+   },
+   {
+    "ec": 52.78,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 52.78,
+    "fpma_datapoint_id": 6153314,
+    "fpma_uuid": "c7999691-6a37-4a94-8c1b-f8728dcdd61e",
+    "month": "2025-07",
+    "ms": "PL"
+   },
+   {
+    "ec": 44.43,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 44.43,
+    "fpma_datapoint_id": 10793496,
+    "fpma_uuid": "f57d3f77-f353-477c-b967-7fba7749693f",
+    "month": "2026-04",
+    "ms": "PT"
+   },
+   {
+    "ec": 46.13,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 46.13,
+    "fpma_datapoint_id": 5761548,
+    "fpma_uuid": "f57d3f77-f353-477c-b967-7fba7749693f",
+    "month": "2025-03",
+    "ms": "PT"
+   },
+   {
+    "ec": 45.41,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 45.41,
+    "fpma_datapoint_id": 6735236,
+    "fpma_uuid": "a56800e7-b29c-47a4-8994-2913e11158b7",
+    "month": "2025-12",
+    "ms": "RO"
+   },
+   {
+    "ec": 39.08,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 39.08,
+    "fpma_datapoint_id": 11558640,
+    "fpma_uuid": "5491b1a9-d042-4890-b4bc-8889bc3f2879",
+    "month": "2026-09",
+    "ms": "SK"
+   },
+   {
+    "ec": 49.68,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 49.68,
+    "fpma_datapoint_id": 6223458,
+    "fpma_uuid": "5491b1a9-d042-4890-b4bc-8889bc3f2879",
+    "month": "2025-08",
+    "ms": "SK"
+   },
+   {
+    "ec": 37.86,
+    "equal": true,
+    "equals_ec_previous_month": false,
+    "fpma": 37.86,
+    "fpma_datapoint_id": 10815165,
+    "fpma_uuid": "5f7886f7-afb8-4a38-8157-0f81d6502f78",
+    "month": "2026-05",
+    "ms": "SI"
+   }
+  ],
+  "unequal_but_equal_to_ec_previous_month": 12,
+  "within_0_10_not_equal": 23
+ },
+ "parked_probes": {
+  "ahdb_gb_deadweight": {
+   "head": "\r\n<!DOCTYPE html> \r\n<html lang=\"en-GB\" class=\"static detail-page dir-ltr contents\" dir=\"ltr\">\r\n<head>\r\n\r\n\r\n    <meta charset=\"utf-8\" />\r\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n    <meta name=\"viewport\" content=\"width=dev",
+   "result": "HTTP 200, 261632 bytes",
+   "url": "https://ahdb.org.uk/beef/gb-deadweight-cattle-prices"
+  },
+  "ams_legacy_text_gx_gr110": {
+   "head": "GX_GR110\r\nSpringfield, IL    Fri, Jul 24, 2020    USDA-IL Dept of Ag Market News\r\n\r\nNOTICE:� As Market News transitions Grain reports to the MARS platform and My Market News, report formats will be converted from a text version to a more us",
+   "result": "HTTP 200, 2453 bytes",
+   "url": "https://www.ams.usda.gov/mnreports/gx_gr110.txt"
+  },
+  "ams_legacy_text_lm_ct150": {
+   "head": "LM_CT150\r\nSt. Joseph, MO    Mon Apr 20, 2020    USDA Market News Service\r\n\r\n5 AREA WEEKLY WEIGHTED AVERAGE DIRECT SLAUGHTER CATTLE\r\nTexas/Oklahoma/New Mexico; Kansas; Nebraska; Colorado; Iowa/Minnesota feedlots\r\n(Includes all transactions r",
+   "result": "HTTP 200, 869 bytes",
+   "url": "https://www.ams.usda.gov/mnreports/lm_ct150.txt"
+  },
+  "bordbia_cattle_prices": {
+   "head": null,
+   "result": "HTTP 403",
+   "url": "https://www.bordbia.ie/farmers-growers/prices-markets/cattle-trade-prices/"
+  },
+  "mars_api_reports": {
+   "head": null,
+   "result": "HTTP 403",
+   "url": "https://marsapi.ams.usda.gov/services/v1.2/reports"
+  },
+  "mymarketnews_viewreport_2477": {
+   "head": null,
+   "result": "RemoteDisconnected",
+   "url": "https://mymarketnews.ams.usda.gov/viewReport/2477"
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 1,
+  "made_this_run": 42,
+  "source_bodies": 37
+ },
+ "round": "2026-12-21",
+ "statcan_32100077": {
+  "alberta_slaughter_steers_recent": {
+   "2025-09": "313.64",
+   "2025-10": "302.35",
+   "2025-11": "292.95",
+   "2025-12": "293.40",
+   "2026-01": "302.17",
+   "2026-02": "312.71",
+   "2026-03": "321.37",
+   "2026-04": "330.45",
+   "2026-05": "345.77",
+   "2026-06": "352.29",
+   "2026-07": "340.59",
+   "2026-08": "311.45",
+   "2026-09": "295.95",
+   "2026-10": "297.37"
+  },
+  "geos": [
+   "Alberta",
+   "British Columbia",
+   "Manitoba",
+   "New Brunswick",
+   "Newfoundland and Labrador",
+   "Nova Scotia",
+   "Ontario",
+   "Prince Edward Island",
+   "Quebec",
+   "Saskatchewan"
+  ],
+  "products": 46,
+  "products_not_terminated": 37,
+  "ref_date_max": "2026-10",
+  "ref_date_min": "1980-01",
+  "rows": 119053,
+  "rows_not_terminated": 106669,
+  "rows_with_value": 110890,
+  "status_flags": {
+   "": 110890,
+   "..": 7282,
+   "x": 881
+  },
+  "units": {
+   "Dollars per dozen": 5020,
+   "Dollars per hundredweight": 59142,
+   "Dollars per kilogram": 9036,
+   "Dollars per kilolitre": 3637,
+   "Dollars per metric tonne": 42218
+  },
+  "vectors": 278,
+  "zip_members": [
+   "32100077.csv",
+   "32100077_MetaData.csv"
+  ]
+ },
+ "terms": {
+  "ahdb_terms": {
+   "bytes": 261632,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You may not, except with our prior written permission: 5.5.1 commercially exploit any content owned or licensed by AHDB": true,
+    "You must not copy, modify, republish, sell or commercially use content without permission unless the relevant licence terms allow it.": true
+   },
+   "url": "https://ahdb.org.uk/terms-and-conditions"
+  },
+  "ec_legal_notice": {
+   "bytes": 154910,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "This means that reuse is allowed, provided appropriate credit is given and changes are indicated.": true,
+    "content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence": true
+   },
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "fao_db_terms": {
+   "bytes": 65341,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Unless specified otherwise in their metadata or webpage, all datasets disseminated through FAO corporate statistical databases (see examples in Annex 1) are licensed under the Creative Commons Attribution-4.0 International licence (CC BY 4.0) available here as complemented by the Terms of Use outlined below."
+   ],
+   "quotes": {
+    "Datasets shall not be used for or in conjunction with the promotion of a commercial enterprise and/or its product(s) or services (s), and/or in any way that suggests that FAO endorses any specific company, products or services.": true,
+    "FAO corporate statistical databases may include data provided by third parties which may not be redistributed or reused without the consent of the original data provider": true,
+    "all datasets disseminated through FAO corporate statistical databases (see examples in Annex 1) are licensed under the Creative Commons Attribution-4.0 International licence (CC BY 4.0)": true
+   },
+   "url": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  },
+  "statcan_licence": {
+   "bytes": 26607,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Subject to this licence, Statistics Canada grants you a worldwide, royalty-free, non-exclusive licence to: use, reproduce, publish, freely distribute, or sell the Information": true
+   },
+   "url": "https://www.statcan.gc.ca/en/reference/licence"
+  },
+  "usa_gov": {
+   "bytes": 42242,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Government work is something created by a U.S. government officer or employee as part of their official duties.": true,
+    "You cannot use government materials in a way that implies endorsement by a government agency, official, or employee.": true
+   },
+   "url": "https://www.usa.gov/government-copyright"
+  }
+ },
+ "terms_status_codes": {
+  "ams_policies": 403,
+  "usda_policies_and_links": 403
+ }
+}

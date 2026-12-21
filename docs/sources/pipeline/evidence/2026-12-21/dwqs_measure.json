@@ -1,0 +1,2954 @@
+{
+ "ca_swrcb_mcls_phgs": {
+  "cas_numbers": 0,
+  "dated_cells_yyyy_mm_dd": 223,
+  "pages": 12,
+  "pdf_bytes": 266749,
+  "rows_starting_with_a_name_and_value": 81,
+  "section_headings": [
+   "Inorganic Chemicals",
+   "Volatile Organic Chemicals (VOCs)",
+   "Synthetic Organic Chemicals (SOCs)",
+   "Disinfection Byproducts",
+   "Disinfection Byproducts                MCL Effective                         PHG                MCL Effective",
+   "Radionuclides",
+   "Radionuclides                         MCL Effective                          PHG                     MCL Effective",
+   "Treatment Techniques"
+  ],
+  "text_chars": 35028,
+  "updated_line": "Updated September 2025"
+ },
+ "cas_coverage": {
+  "by_source": {
+   "de": {
+    "mapped_by_name_key_to_ecfr_or_mdh_cas": 11,
+    "own_cas": 0,
+    "records": 45
+   },
+   "ecfr": {
+    "mapped_by_name_key_to_ecfr_or_mdh_cas": 65,
+    "own_cas": 60,
+    "records": 87
+   },
+   "epa_npdwr": {
+    "mapped_by_name_key_to_ecfr_or_mdh_cas": 61,
+    "own_cas": 0,
+    "records": 94
+   },
+   "eu": {
+    "mapped_by_name_key_to_ecfr_or_mdh_cas": 13,
+    "own_cas": 0,
+    "records": 58
+   },
+   "hc": {
+    "mapped_by_name_key_to_ecfr_or_mdh_cas": 31,
+    "own_cas": 0,
+    "records": 84
+   },
+   "ie": {
+    "mapped_by_name_key_to_ecfr_or_mdh_cas": 13,
+    "own_cas": 0,
+    "records": 56
+   },
+   "mn": {
+    "mapped_by_name_key_to_ecfr_or_mdh_cas": 200,
+    "own_cas": 200,
+    "records": 203
+   },
+   "uk": {
+    "mapped_by_name_key_to_ecfr_or_mdh_cas": 10,
+    "own_cas": 0,
+    "records": 37
+   }
+  },
+  "name_to_cas_dictionary_size": 223
+ },
+ "dataset": "drinking-water-quality-standards",
+ "de_trinkwv_2023": {
+  "notes_chars": 8347,
+  "records": 45,
+  "records_with_dated_validity_note": 8,
+  "sample": [
+   {
+    "anlage": 2,
+    "notes": "Der Grenzwert gilt bis zum Ablauf des 11. Januar 2030.",
+    "param": "Chrom",
+    "table": 0,
+    "unit": "mg/L",
+    "value": 0.025,
+    "value_text": "0,025"
+   },
+   {
+    "anlage": 2,
+    "dated_successor": true,
+    "notes": "Der Grenzwert gilt ab dem 12. Januar 2030.",
+    "param": "Chrom",
+    "table": 0,
+    "unit": "mg/L",
+    "value": 0.005,
+    "value_text": "0,005 0"
+   },
+   {
+    "anlage": 2,
+    "notes": "Der Grenzwert gilt bis zum Ablauf des 11. Januar 2028. Der Grenzwert gilt für Wasserversorgungsanlagen, die vor dem 12. Januar 2028 in Betrieb genommen worden sind, bis zum Ablauf des 11. Januar 2036.",
+    "param": "Arsen",
+    "table": 1,
+    "unit": "mg/L",
+    "value": 0.01,
+    "value_text": "0,010"
+   },
+   {
+    "anlage": 2,
+    "dated_successor": true,
+    "notes": "Der Grenzwert gilt ab dem 12. Januar 2036 für alle Wasserversorgungsanlagen. Der Grenzwert gilt für Wasserversorgungsanlagen, die ab dem 12. Januar 2028 neu in Betrieb genommen werden, bereits ab dem 12. Januar 2028.",
+    "param": "Arsen",
+    "table": 1,
+    "unit": "mg/L",
+    "value": 0.004,
+    "value_text": "0,004 0"
+   },
+   {
+    "anlage": 2,
+    "notes": "Der Grenzwert gilt bis zum Ablauf des 11. Januar 2028. Er gilt als überschritten, wenn bei einer gestaffelten Stagnationsbeprobung der Messwert einer der drei Proben S0, S1 oder S2 oder bei der Zufallsstichprobe der Messwert über dem Grenzwert liegt.",
+    "param": "Blei",
+    "table": 1,
+    "unit": "mg/L",
+    "value": 0.01,
+    "value_text": "0,010"
+   },
+   {
+    "anlage": 2,
+    "dated_successor": true,
+    "notes": "Der Grenzwert gilt ab dem 12. Januar 2028. Er gilt als überschritten, wenn bei einer gestaffelten Stagnationsbeprobung der Messwert einer der drei Proben S0, S1 oder S2 oder bei der Zufallsstichprobe der Messwert über dem Grenzwert liegt.",
+    "param": "Blei",
+    "table": 1,
+    "unit": "mg/L",
+    "value": 0.005,
+    "value_text": "0,005 0"
+   }
+  ],
+  "status": {
+   "anlage_1": 7784,
+   "anlage_2": 32253,
+   "anlage_3": 20692
+  }
+ },
+ "ecfr_40cfr141": {
+  "cas_check_digit_valid": 58,
+  "cas_discrepancies_between_mcl_and_bat_tables": [
+   {
+    "bat_table_cas": "1646-88-4",
+    "bat_table_cas_check_digit_valid": true,
+    "mcl_table_cas": "1646-87-4",
+    "mcl_table_cas_check_digit_valid": false,
+    "param": "Aldicarb sulfone"
+   },
+   {
+    "bat_table_cas": null,
+    "bat_table_cas_check_digit_valid": null,
+    "mcl_table_cas": "1071-53-6",
+    "mcl_table_cas_check_digit_valid": false,
+    "param": "Glyphosate"
+   },
+   {
+    "bat_table_cas": "77-47-3",
+    "bat_table_cas_check_digit_valid": false,
+    "mcl_table_cas": "77-47-4",
+    "mcl_table_cas_check_digit_valid": true,
+    "param": "Hexachlorocyclopentadiene"
+   }
+  ],
+  "distinct_cas": 60,
+  "inorganic_mcls": [
+   {
+    "param": "Fluoride",
+    "value_text": "4.0"
+   },
+   {
+    "param": "Asbestos",
+    "value_text": "7 Million Fibers/liter (longer than 10 µm)"
+   },
+   {
+    "param": "Barium",
+    "value_text": "2"
+   },
+   {
+    "param": "Cadmium",
+    "value_text": "0.005"
+   },
+   {
+    "param": "Chromium",
+    "value_text": "0.1"
+   },
+   {
+    "param": "Mercury",
+    "value_text": "0.002"
+   },
+   {
+    "param": "Nitrate",
+    "value_text": "10 (as Nitrogen)"
+   },
+   {
+    "param": "Nitrite",
+    "value_text": "1 (as Nitrogen)"
+   },
+   {
+    "param": "Total Nitrate and Nitrite",
+    "value_text": "10 (as Nitrogen)"
+   },
+   {
+    "param": "Selenium",
+    "value_text": "0.05"
+   },
+   {
+    "param": "Antimony",
+    "value_text": "0.006"
+   },
+   {
+    "param": "Beryllium",
+    "value_text": "0.004"
+   },
+   {
+    "param": "Cyanide (as free cyanide)",
+    "value_text": "0.2"
+   },
+   {
+    "param": "[Reserved]",
+    "value_text": ""
+   },
+   {
+    "param": "Thallium",
+    "value_text": "0.002"
+   },
+   {
+    "param": "Arsenic",
+    "value_text": "0.010"
+   }
+  ],
+  "issue_date_read": "2026-02-02",
+  "lead_copper": {
+   "action_levels": [
+    {
+     "cas": null,
+     "citation": "40 CFR 141.80(c)",
+     "limit_type": "action level (90th percentile, treatment technique trigger)",
+     "param": "Lead",
+     "unit": "mg/L",
+     "value": 0.01,
+     "value_text": "0.010"
+    },
+    {
+     "cas": null,
+     "citation": "40 CFR 141.80(c)",
+     "limit_type": "action level (90th percentile, treatment technique trigger)",
+     "param": "Copper",
+     "unit": "mg/L",
+     "value": 1.3,
+     "value_text": "1.3"
+    }
+   ],
+   "comply_by": "November 1, 2027",
+   "effective": "December 30, 2024"
+  },
+  "limit_records": 166,
+  "mcl_or_action_level_records": 87,
+  "mclg_records": 79,
+  "pfas_rows": [
+   {
+    "cas": null,
+    "hbwc_mg_l": null,
+    "param": "Hazard Index PFAS (HFPO-DA, PFBS, PFHxS, and PFNA)",
+    "value_text": "1 (unitless) 1"
+   },
+   {
+    "cas": "122499-17-6",
+    "hbwc_mg_l": 1e-05,
+    "param": "HFPO-DA",
+    "value_text": "0.00001"
+   },
+   {
+    "cas": "45187-15-3",
+    "hbwc_mg_l": 0.002,
+    "param": "PFBS",
+    "value_text": "No individual MCL"
+   },
+   {
+    "cas": "108427-53-8",
+    "hbwc_mg_l": 1e-05,
+    "param": "PFHxS",
+    "value_text": "0.00001"
+   },
+   {
+    "cas": "72007-68-2",
+    "hbwc_mg_l": 1e-05,
+    "param": "PFNA",
+    "value_text": "0.00001"
+   },
+   {
+    "cas": "45285-51-6",
+    "hbwc_mg_l": null,
+    "param": "PFOA",
+    "value_text": "0.0000040"
+   },
+   {
+    "cas": "45298-90-6",
+    "hbwc_mg_l": null,
+    "param": "PFOS",
+    "value_text": "0.0000040"
+   }
+  ],
+  "records_by_citation": {
+   "40 CFR 141.50": 37,
+   "40 CFR 141.50(a)": 25,
+   "40 CFR 141.51": 17,
+   "40 CFR 141.61": 61,
+   "40 CFR 141.62(b)": 16,
+   "40 CFR 141.64": 4,
+   "40 CFR 141.66": 4,
+   "40 CFR 141.80(c)": 2
+  },
+  "records_with_cas": 60,
+  "section_last_amended": {
+   "141.50": "2024-06-25",
+   "141.51": "2016-12-28",
+   "141.53": "2016-12-28",
+   "141.55": "2016-12-28",
+   "141.61": "2025-09-10",
+   "141.62": "2016-12-28",
+   "141.64": "2016-12-28",
+   "141.65": "2016-12-28",
+   "141.66": "2016-12-28",
+   "141.80": "2024-12-30"
+  },
+  "sections_versions": 553,
+  "versions_meta": {
+   "latest_amendment_date": "2025-09-10",
+   "latest_issue_date": "2026-02-02",
+   "part": "141",
+   "result_count": "553",
+   "title": "40"
+  }
+ },
+ "epa_npdwr_html": {
+  "cas_numbers_on_page": 0,
+  "health_effects_prose_chars": 6145,
+  "page_modified": [
+   "August 31, 2026"
+  ],
+  "rows": 94,
+  "rows_by_group": {
+   "Disinfectants": 3,
+   "Disinfection byproducts": 4,
+   "Inorganic chemicals": 16,
+   "Microorganisms": 7,
+   "Organic chemicals": 53,
+   "PFAS": 7,
+   "Radionuclides": 4
+  },
+  "rows_mrdl": 3,
+  "rows_treatment_technique": 10,
+  "sample_rows": [
+   {
+    "group": "Inorganic chemicals",
+    "health_effects": "Skin damage or problems with circulatory systems, and may have increased risk of getting cancer",
+    "mcl_or_tt": "0.010 as of 01/23/06",
+    "mclg": "0",
+    "param": "Arsenic",
+    "sources": "Erosion of natural deposits; runoff from orchards, runoff from glass and electronics production wastes"
+   },
+   {
+    "group": "Inorganic chemicals",
+    "health_effects": "Infants and children: Delays in physical or mental development; children could show slight deficits in attention span and learning abilities Adults: Kidney problems; high blood pressure",
+    "mcl_or_tt": "TT 7 ; Action Level=0.015*",
+    "mclg": "zero",
+    "param": "Lead",
+    "sources": "Corrosion of household plumbing systems; erosion of natural deposits"
+   },
+   {
+    "group": "Inorganic chemicals",
+    "health_effects": "Infants below the age of six months who drink water containing nitrate in excess of the MCL could become seriously ill and, if untreated, may die. Symptoms include shortness of breath and blue-baby syndrome.",
+    "mcl_or_tt": "10",
+    "mclg": "10",
+    "param": "Nitrate (measured as Nitrogen)",
+    "sources": "Runoff from fertilizer use; leaking from septic tanks, sewage; erosion of natural deposits"
+   },
+   {
+    "group": "Organic chemicals",
+    "health_effects": "Anemia; decrease in blood platelets; increased risk of cancer",
+    "mcl_or_tt": "0.005",
+    "mclg": "zero",
+    "param": "Benzene",
+    "sources": "Discharge from factories; leaching from gas storage tanks and landfills"
+   },
+   {
+    "group": "PFAS",
+    "health_effects": "Cardiovascular, immune and liver effects; increased incidence of certain types of cancers including kidney and testicular Developmental and immune effects following repeated exposure during pregnancy and/or childhood",
+    "mcl_or_tt": "0.0000040",
+    "mclg": "zero",
+    "param": "PFOA",
+    "sources": "Discharge from manufacturing and industrial chemical facilities, use of certain consumer products, occupational exposures, and certain firefighting activities."
+   }
+  ],
+  "sources_prose_chars": 5930,
+  "tables": 7
+ },
+ "eu_2020_2184": {
+  "annex_i_records": 58,
+  "annex_iii_sum_of_pfas_list_chars": 6740,
+  "cas_numbers_in_annex_i": 0,
+  "cas_numbers_in_whole_act": 0,
+  "cellar_bytes": 533089,
+  "eurlex_html_status": 202,
+  "notes_chars": 7425,
+  "records_by_part": {
+   "A microbiological": 2,
+   "B chemical": 36,
+   "C indicator": 18,
+   "D domestic distribution": 2
+  },
+  "records_with_notes": 34,
+  "sample": [
+   {
+    "notes": "",
+    "param": "Arsenic",
+    "part": "B chemical",
+    "unit": "μg/l",
+    "value": 10.0,
+    "value_text": "10"
+   },
+   {
+    "notes": "",
+    "param": "Benzene",
+    "part": "B chemical",
+    "unit": "μg/l",
+    "value": 1.0,
+    "value_text": "1,0"
+   },
+   {
+    "notes": "The parametric value of 5 μg/l shall be met, at the latest, by 12 January 2036. The parametric value for lead until that date shall be 10 μg/l.",
+    "param": "Lead",
+    "part": "B chemical",
+    "unit": "μg/l",
+    "value": 5.0,
+    "value_text": "5"
+   },
+   {
+    "notes": "Member States shall ensure that the condition [nitrate]/50 + [nitrite]/3 ≤ 1, where the square brackets signify the concentrations in mg/l for nitrate (NO3) and nitrite (NO2), is complied with and that the parametric value of 0,10 mg/l for nitrites is complied with ex water treatment works.",
+    "param": "Nitrate",
+    "part": "B chemical",
+    "unit": "mg/l",
+    "value": 50.0,
+    "value_text": "50"
+   },
+   {
+    "notes": "‘PFAS Total’ means the totality of per- and polyfluoroalkyl substances. This parametric value shall only apply once technical guidelines for monitoring this parameter are developed in accordance with Article 13(7). Member States may then decide to use either one or both of the parameters ‘PFAS Total’ or ‘Sum of PFAS’.",
+    "param": "PFAS Total",
+    "part": "B chemical",
+    "unit": "μg/l",
+    "value": 0.5,
+    "value_text": "0,50"
+   },
+   {
+    "notes": "‘Sum of PFAS’ means the sum of per- and polyfluoroalkyl substances considered a concern as regards water intended for human consumption listed in point 3 of Part B of Annex III. This is a subset of ‘PFAS Total’ substances that contain a perfluoroalkyl moiety with three or more carbons (i.e. –CnF2n–, n ≥ 3) or a perfluoroalkylether moiety with two or more carbons (i.e. –CnF2nOCmF2m–, n and m ≥ 1).",
+    "param": "Sum of PFAS",
+    "part": "B chemical",
+    "unit": "μg/l",
+    "value": 0.1,
+    "value_text": "0,10"
+   },
+   {
+    "notes": "This parametric value is set for the purposes of Articles 10 and 14. Member States should use their best endeavours to achieve the lower value of 5 μg/l by 12 January 2036.",
+    "param": "Lead",
+    "part": "D domestic distribution",
+    "unit": "μg/l",
+    "value": 10.0,
+    "value_text": "10"
+   }
+  ]
+ },
+ "fetched": {
+  "ca_mcls_dlrs_phgs.pdf": {
+   "bytes": 266749,
+   "sha256": "b2ac2a6ab6c79f8110113f7c33389a5426c7167932befaf67b0ed0e27e9265b8",
+   "url": "https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/mclreview/mcls_dlrs_phgs.pdf"
+  },
+  "ckan_gcdwq_all.json": {
+   "bytes": 1046027,
+   "sha256": "46a56fd4820f48d8be0abe8aa12a95db07ea3c922e44f7fe35b6f12ab62a6dc5",
+   "url": "https://open.canada.ca/data/api/3/action/package_search?q=%22Guidelines%20for%20Canadian%20Drinking%20Water%20Quality%22&fq=organization:hc-sc&rows=300"
+  },
+  "de_trinkwv_anlage1.html": {
+   "bytes": 7784,
+   "sha256": "da11cff252d6a78a816e428e5553a5c132ea9a50a1dcc64cd574f82c4676ec3b",
+   "url": "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_1.html"
+  },
+  "de_trinkwv_anlage2.html": {
+   "bytes": 32253,
+   "sha256": "1239ec2caa1340c3b1dfd51abf3d9862b96468e9d13eadb6379d3109085ce5e5",
+   "url": "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_2.html"
+  },
+  "de_trinkwv_anlage3.html": {
+   "bytes": 20692,
+   "sha256": "6f31785d5396d37baf667634de2de04f7b62941382dc5aba4cc9741e27e5a4e5",
+   "url": "https://www.gesetze-im-internet.de/trinkwv_2023/anlage_3.html"
+  },
+  "ecfr_141.50.xml": {
+   "bytes": 5820,
+   "sha256": "59ca640c295b83872faedce004159b4ff545e7855da05bf738fcd8fa26b9e747",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.50"
+  },
+  "ecfr_141.51.xml": {
+   "bytes": 2874,
+   "sha256": "282a570848572477b94578409fc01c2494601f81718afe9950e177a74301b30f",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.51"
+  },
+  "ecfr_141.53.xml": {
+   "bytes": 1830,
+   "sha256": "0cd9ff936e724e486abc76c6011919b7011840b90d0c0298febcca5cfa1579ed",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.53"
+  },
+  "ecfr_141.55.xml": {
+   "bytes": 1333,
+   "sha256": "1cc96b6ef8c059fba40bf77a8808e231789198f155ad11e6a8541954b65f0a5a",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.55"
+  },
+  "ecfr_141.61.xml": {
+   "bytes": 31727,
+   "sha256": "c9206e6ac44f1c59ee126d93f96e6ddceeeb2c3abf9f23ec46e9a41ec0bc0d5f",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.61"
+  },
+  "ecfr_141.62.xml": {
+   "bytes": 10335,
+   "sha256": "f9663296a764bbd6c8c48bb4c69bbe2b872810fa69b26768efd007e6bfe001e6",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.62"
+  },
+  "ecfr_141.64.xml": {
+   "bytes": 8152,
+   "sha256": "36ea31cce09d34067ba80371e3bf7d385e6a90d128e0005c762edf81800640ae",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.64"
+  },
+  "ecfr_141.65.xml": {
+   "bytes": 2552,
+   "sha256": "9195c94dbadbce5d242220bf632ff4af01fc37618c5c37fa34a2e39c655e5b17",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.65"
+  },
+  "ecfr_141.66.xml": {
+   "bytes": 13899,
+   "sha256": "c2758902ea21449f75eceee68771f8dad1ad2321d9d215d2916bf803820fb4f5",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.66"
+  },
+  "ecfr_141.80.xml": {
+   "bytes": 10869,
+   "sha256": "0f1f6bfaf4f23dad20bb535a3d44505d22c968c6b15b2dff3c9fee23d8562359",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-02-02/title-40.xml?part=141&section=141.80"
+  },
+  "ecfr_versions.json": {
+   "bytes": 148224,
+   "sha256": "2963cbfe0e9c01296801a3ded515b945d8660b12128fdfdb316f9e3418d144ec",
+   "url": "https://www.ecfr.gov/api/versioner/v1/versions/title-40.json?part=141"
+  },
+  "epa_npdwr.html": {
+   "bytes": 95729,
+   "sha256": "31c45a26b2cc7798862b6a9c5a765852ddd4a8b0b36471c058843d90823432c3",
+   "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  },
+  "eu_2020_2184.xhtml": {
+   "bytes": 534098,
+   "sha256": "49c37c623efc99e1afbcffa7a5679df200cdec860838768a819bba6be76db345",
+   "url": "https://publications.europa.eu/resource/cellar/7e65c36f-44c0-11eb-b59f-01aa75ed71a1.0006.03/DOC_1"
+  },
+  "hc_gtd_pfoa.html": {
+   "bytes": 134722,
+   "sha256": "75afc505a5f8ff0e96b8cd66e6d8cee88e39591db6dd57e2222654fc1960650a",
+   "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/guidelines-canadian-drinking-water-quality-technical-document-perfluorooctanoic-acid/document.html"
+  },
+  "hc_summary.html": {
+   "bytes": 125450,
+   "sha256": "52158096cc93e142a505f530349a88bdfed7eaf23ee6edb1a898604b64f2b0fd",
+   "url": "https://www.canada.ca/en/health-canada/services/environmental-workplace-health/reports-publications/water-quality/guidelines-canadian-drinking-water-quality-summary-table.html"
+  },
+  "ie_si_99_2023.html": {
+   "bytes": 372754,
+   "sha256": "bdcb68e1b390bd118c26671f2813acea4378cadcdce7f971206a1a9f99127fa0",
+   "url": "https://www.irishstatutebook.ie/eli/2023/si/99/made/en/print"
+  },
+  "mn_guidance.html": {
+   "bytes": 277155,
+   "sha256": "9df21e1244e173d517229be3eb53f326137b384319a35f731bc0529a501d6c75",
+   "url": "https://www.health.state.mn.us/communities/environment/risk/guidance/gw/table.html"
+  },
+  "oehha_phg.html": {
+   "bytes": 212,
+   "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "url": "https://oehha.ca.gov/water/public-health-goals-phgs"
+  },
+  "terms_cawb.html": {
+   "bytes": 68463,
+   "sha256": "ceb5b46a9b7123212f5176ffcf6f92f5238ee8ac93f15cb2dd42f1c5d16e4ad6",
+   "url": "https://www.waterboards.ca.gov/conditions_of_use.html"
+  },
+  "terms_epa_license.html": {
+   "bytes": 10968,
+   "sha256": "deff40a15da6593a56f4c3bf4a975b1430c809635d382da95cb9dbd3da4ef052",
+   "url": "https://edg.epa.gov/EPA_Data_License.html"
+  },
+  "terms_gii.html": {
+   "bytes": 12996,
+   "sha256": "d4a663fe8142492fed659c8939755be6e3b72de3ce6f050fffdf969f90e271a9",
+   "url": "https://www.gesetze-im-internet.de/hinweise.html"
+  },
+  "terms_govinfo.html": {
+   "bytes": 64169,
+   "sha256": "ea3c749f2d4bd404dcc07a180d3b98eaa656c8cd74f490e71adfe6fa8de50bf6",
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "terms_ie.html": {
+   "bytes": 23934,
+   "sha256": "ce804cfb1ab2c6d68552ff42c627afe3bd7468711e3db7b0285cf0cb0ebff71c",
+   "url": "https://www.irishstatutebook.ie/open-data.html"
+  },
+  "terms_leg.html": {
+   "bytes": 28164,
+   "sha256": "d7229075df205a65199d454db522f92ea37bb56b3c6cd0c6bb4d586c3fe44777",
+   "url": "https://www.legislation.gov.uk/developer/formats/xml"
+  },
+  "terms_ogl3.html": {
+   "bytes": 10450,
+   "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5",
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "terms_oglc.html": {
+   "bytes": 23088,
+   "sha256": "256d78a52c0670fbab5bd9ae9085d10b10917670bd2f28d0cdb1b0a7bb223925",
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "terms_op.html": {
+   "bytes": 382986,
+   "sha256": "e66a8163105754149e885c75f1e78352d8d6bd62dbd73372405c97ebbba1f2da",
+   "url": "https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright"
+  },
+  "terms_who_iris.html": {
+   "bytes": 591390,
+   "sha256": "6534d8cb78e1b127a83f1f877bbd8ef01422e8d3e90c08c93e1a51145c012788",
+   "url": "https://iris.who.int/handle/10665/352532"
+  },
+  "uk_2016_614_sch1.xml": {
+   "bytes": 20144,
+   "sha256": "4f4a728128168a08c367393757e747448293d9a941669cbc6ab9cf4459437327",
+   "url": "https://www.legislation.gov.uk/uksi/2016/614/schedule/1/data.xml"
+  }
+ },
+ "hc_gcdwq_summary": {
+  "alara_flags": 5,
+  "cas_numbers_on_summary_page": 0,
+  "chemical_with_aesthetic_or_operational_value": 19,
+  "chemical_with_numeric_mac": 52,
+  "ckan_gcdwq_records": 164,
+  "ckan_licences": {
+   "ca-ogl-lgo": 164
+  },
+  "ckan_records_listing_the_summary_table_url": [
+   {
+    "id": "31f703d1-6b52-4628-9ee4-4f1ff9ab3b70",
+    "license_id": "ca-ogl-lgo",
+    "metadata_modified": "2020-10-07T13:05:23.835414",
+    "title": "Guidelines for Canadian Drinking Water Quality - Summary Table"
+   },
+   {
+    "id": "5f38d16a-19ca-4629-ba67-8fe88e5149a2",
+    "license_id": "ca-ogl-lgo",
+    "metadata_modified": "2021-11-29T17:10:59.384165",
+    "title": "Guidelines for Canadian Drinking Water Quality - Summary Table"
+   },
+   {
+    "id": "ad643ed2-501e-4807-bf72-08af833682fc",
+    "license_id": "ca-ogl-lgo",
+    "metadata_modified": "2022-09-26T14:33:29.872412",
+    "title": "Guidelines for Canadian Drinking Water Quality - Summary Tables (Updated version, July 18, 2022)"
+   }
+  ],
+  "comments_chars": 16711,
+  "dcterms_modified": "2026-01-21",
+  "pfoa_technical_document": {
+   "bytes": 134495,
+   "has_pfoa_acid_cas_335_67_1": true,
+   "has_pfoa_anion_cas_45285_51_6": false,
+   "valid_cas_numbers": 26
+  },
+  "records": 84,
+  "records_by_table": {
+   "chemical/physical": 76,
+   "microbiological": 5,
+   "radiological": 3
+  },
+  "sample": [
+   {
+    "comments": "MAC based on treatment achievability; elevated levels associated with certain groundwaters; levels should be kept as low as reasonably achievable.",
+    "mac": "0.010 ALARA",
+    "other": "None",
+    "param": "Arsenic (2006) Arsenic in Drinking Water",
+    "table": "chemical/physical",
+    "type": "I"
+   },
+   {
+    "comments": "MAC takes into consideration all exposures from drinking water, which include ingestion, as well as inhalation and dermal absorption during showering and bathing.",
+    "mac": "0.005",
+    "other": "None",
+    "param": "Benzene (2009)",
+    "table": "chemical/physical",
+    "type": "O"
+   },
+   {
+    "comments": "MAC is for total lead. Lead levels should be kept as low as reasonably achievable. Sampling should be done at the tap to reflect average exposure. The most significant contribution of lead in drinking water is generally from the lead service line that supplies drinking water to the home. The best approach to minimize exposure to lead from drinking water is to remove the full lead service line. Drinking water treatment devices are also an effective option.",
+    "mac": "0.005 ALARA",
+    "other": "None",
+    "param": "Lead (2019)",
+    "table": "chemical/physical",
+    "type": "I"
+   },
+   {
+    "comments": "Systems using chloramine disinfection or that have naturally occurring ammonia should monitor the level of nitrate in the distribution system. Homeowners with a well should test concentration of nitrate in their water supply.",
+    "mac": "45 as nitrate; 10 as nitrate-nitrogen",
+    "other": "None",
+    "param": "Nitrate (2013)",
+    "table": "chemical/physical",
+    "type": "I"
+   },
+   {
+    "comments": "The objective is based on analytical and treatment achievability and applies to the sum of 25 specified PFAS. If measurements of PFAS in drinking water are approaching or exceed the 30 ng/L objective, it may be useful to examine the types of PFAS that are present in the greatest concentrations. When treatment is required, it is also recommended that treatment plants strive to maintain PFAS concentrations in drinking water as low as reasonably achievable (ALARA).",
+    "mac": "None",
+    "other": "Objective: 0.00003 ALARA",
+    "param": "Per-and polyfluoroalkyl substances (PFAS) (2024)",
+    "table": "chemical/physical",
+    "type": "O"
+   }
+  ]
+ },
+ "headline_parameters": {
+  "arsenic": {
+   "CA_HC": [
+    {
+     "mac": "0.010 ALARA",
+     "other": "None",
+     "param": "Arsenic (2006) Arsenic in Drinking Water"
+    }
+   ],
+   "DE": [
+    {
+     "notes": "Der Grenzwert gilt bis zum Ablauf des 11. Januar 2028. Der Grenzwert gilt für Wasserversorgungsanlagen, die vor dem 12. Januar 2028 in Betrieb genommen worden sind, bis zum Ablauf des 11. Januar 2036.",
+     "param": "Arsen",
+     "unit": "mg/L",
+     "value_text": "0,010"
+    },
+    {
+     "notes": "Der Grenzwert gilt ab dem 12. Januar 2036 für alle Wasserversorgungsanlagen. Der Grenzwert gilt für Wasserversorgungsanlagen, die ab dem 12. Januar 2028 neu in Betrieb genommen werden, bereits ab dem 12. Januar 2028.",
+     "param": "Arsen",
+     "unit": "mg/L",
+     "value_text": "0,004 0"
+    }
+   ],
+   "EU": [
+    {
+     "param": "Arsenic",
+     "unit": "μg/l",
+     "value_text": "10"
+    }
+   ],
+   "IE": [
+    {
+     "param": "Arsenic",
+     "unit": "μg/l",
+     "value_text": "10"
+    }
+   ],
+   "MN": [],
+   "UK": [
+    {
+     "param": "Arsenic",
+     "unit": "µgAs/1",
+     "value_text": "10"
+    }
+   ],
+   "US_ecfr": [
+    {
+     "citation": "40 CFR 141.62(b)",
+     "limit_type": "MCL",
+     "param": "Arsenic",
+     "unit": "mg/L",
+     "value_text": "0.010"
+    }
+   ],
+   "US_npdwr": [
+    {
+     "mcl_or_tt": "0.010 as of 01/23/06",
+     "mclg": "0",
+     "param": "Arsenic"
+    }
+   ]
+  },
+  "benzene": {
+   "CA_HC": [
+    {
+     "mac": "0.005",
+     "other": "None",
+     "param": "Benzene (2009)"
+    }
+   ],
+   "DE": [
+    {
+     "notes": "",
+     "param": "Benzol",
+     "unit": "mg/L",
+     "value_text": "0,001 0"
+    }
+   ],
+   "EU": [
+    {
+     "param": "Benzene",
+     "unit": "μg/l",
+     "value_text": "1,0"
+    }
+   ],
+   "IE": [
+    {
+     "param": "Benzene",
+     "unit": "μg/l",
+     "value_text": "1.0"
+    }
+   ],
+   "MN": [
+    {
+     "cas": [
+      "71-43-2"
+     ],
+     "param": "Benzene",
+     "value_type": "HRL",
+     "values": {
+      "Acute": "10",
+      "Cancer": "2",
+      "Chronic": "3**",
+      "Short-term": "10",
+      "Subchronic": "3"
+     }
+    }
+   ],
+   "UK": [
+    {
+     "param": "Benzene",
+     "unit": "µg/1",
+     "value_text": "1.0"
+    }
+   ],
+   "US_ecfr": [
+    {
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "Benzene",
+     "unit": "mg/L",
+     "value_text": "0.005"
+    }
+   ],
+   "US_npdwr": [
+    {
+     "mcl_or_tt": "0.005",
+     "mclg": "zero",
+     "param": "Benzene"
+    }
+   ]
+  },
+  "lead": {
+   "CA_HC": [
+    {
+     "mac": "0.005 ALARA",
+     "other": "None",
+     "param": "Lead (2019)"
+    }
+   ],
+   "DE": [
+    {
+     "notes": "Der Grenzwert gilt bis zum Ablauf des 11. Januar 2028. Er gilt als überschritten, wenn bei einer gestaffelten Stagnationsbeprobung der Messwert einer der drei Proben S0, S1 oder S2 oder bei der Zufallsstichprobe der Messwert über dem Grenzwert liegt.",
+     "param": "Blei",
+     "unit": "mg/L",
+     "value_text": "0,010"
+    },
+    {
+     "notes": "Der Grenzwert gilt ab dem 12. Januar 2028. Er gilt als überschritten, wenn bei einer gestaffelten Stagnationsbeprobung der Messwert einer der drei Proben S0, S1 oder S2 oder bei der Zufallsstichprobe der Messwert über dem Grenzwert liegt.",
+     "param": "Blei",
+     "unit": "mg/L",
+     "value_text": "0,005 0"
+    }
+   ],
+   "EU": [
+    {
+     "param": "Lead",
+     "unit": "μg/l",
+     "value_text": "5"
+    },
+    {
+     "param": "Lead",
+     "unit": "μg/l",
+     "value_text": "10"
+    }
+   ],
+   "IE": [
+    {
+     "param": "Lead",
+     "unit": "μg/l",
+     "value_text": "5"
+    },
+    {
+     "param": "Lead",
+     "unit": "μg/l",
+     "value_text": "10"
+    }
+   ],
+   "MN": [],
+   "UK": [
+    {
+     "param": "Lead",
+     "unit": "µgPb/1",
+     "value_text": "10"
+    }
+   ],
+   "US_ecfr": [
+    {
+     "citation": "40 CFR 141.80(c)",
+     "limit_type": "action level (90th percentile, treatment technique trigger)",
+     "param": "Lead",
+     "unit": "mg/L",
+     "value_text": "0.010"
+    }
+   ],
+   "US_npdwr": [
+    {
+     "mcl_or_tt": "TT 7 ; Action Level=0.015*",
+     "mclg": "zero",
+     "param": "Lead"
+    }
+   ]
+  },
+  "nitrate": {
+   "CA_HC": [
+    {
+     "mac": "45 as nitrate; 10 as nitrate-nitrogen",
+     "other": "None",
+     "param": "Nitrate (2013)"
+    }
+   ],
+   "DE": [
+    {
+     "notes": "Die Summe der Beträge aus Nitratkonzentration in mg/l geteilt durch 50 und Nitritkonzentration in mg/l geteilt durch 3 darf nicht größer als 1 sein.",
+     "param": "Nitrat",
+     "unit": "mg/L",
+     "value_text": "50"
+    }
+   ],
+   "EU": [
+    {
+     "param": "Nitrate",
+     "unit": "mg/l",
+     "value_text": "50"
+    }
+   ],
+   "IE": [
+    {
+     "param": "Nitrate",
+     "unit": "mg/l",
+     "value_text": "50"
+    }
+   ],
+   "MN": [
+    {
+     "cas": [
+      "14797-55-8"
+     ],
+     "param": "Nitrate (as nitrogen)",
+     "value_type": "HRL",
+     "values": {
+      "Acute": "10,000"
+     }
+    }
+   ],
+   "UK": [
+    {
+     "param": "Nitrate 2",
+     "unit": "mgNO3/1",
+     "value_text": "50"
+    }
+   ],
+   "US_ecfr": [
+    {
+     "citation": "40 CFR 141.62(b)",
+     "limit_type": "MCL",
+     "param": "Nitrate",
+     "unit": "mg/L",
+     "value_text": "10 (as Nitrogen)"
+    }
+   ],
+   "US_npdwr": [
+    {
+     "mcl_or_tt": "10",
+     "mclg": "10",
+     "param": "Nitrate (measured as Nitrogen)"
+    }
+   ]
+  },
+  "pfas_group_limits": {
+   "CA_HC": [
+    {
+     "comments": "The objective is based on analytical and treatment achievability and applies to the sum of 25 specified PFAS. If measurements of PFAS in drinking water are approaching or exceed the 30 ng/L objective, it may be useful to examine the types of PFAS that are present in the greatest concentrations. When treatment is required, it is also recommended that treatment plants strive to maintain PFAS concentrations in drinking water as low as reasonably achievable (ALARA).",
+     "mac": "None",
+     "other": "Objective: 0.00003 ALARA",
+     "param": "Per-and polyfluoroalkyl substances (PFAS) (2024)",
+     "table": "chemical/physical",
+     "type": "O"
+    }
+   ],
+   "DE": [],
+   "EU": [
+    {
+     "notes": "‘PFAS Total’ means the totality of per- and polyfluoroalkyl substances. This parametric value shall only apply once technical guidelines for monitoring this parameter are developed in accordance with Article 13(7). Member States may then decide to use either one or both of the parameters ‘PFAS Total’ or ‘Sum of PFAS’.",
+     "param": "PFAS Total",
+     "part": "B chemical",
+     "unit": "μg/l",
+     "value": 0.5,
+     "value_text": "0,50"
+    },
+    {
+     "notes": "‘Sum of PFAS’ means the sum of per- and polyfluoroalkyl substances considered a concern as regards water intended for human consumption listed in point 3 of Part B of Annex III. This is a subset of ‘PFAS Total’ substances that contain a perfluoroalkyl moiety with three or more carbons (i.e. –CnF2n–, n ≥ 3) or a perfluoroalkylether moiety with two or more carbons (i.e. –CnF2nOCmF2m–, n and m ≥ 1).",
+     "param": "Sum of PFAS",
+     "part": "B chemical",
+     "unit": "μg/l",
+     "value": 0.1,
+     "value_text": "0,10"
+    }
+   ],
+   "IE": [
+    {
+     "notes": "Note 16",
+     "param": "PFAS Total",
+     "unit": "μg/l",
+     "value": 0.5,
+     "value_text": "0.50"
+    },
+    {
+     "notes": "Note 17",
+     "param": "Sum of PFAS",
+     "unit": "μg/l",
+     "value": 0.1,
+     "value_text": "0.10"
+    }
+   ],
+   "UK_schedule_1": []
+  },
+  "pfoa": {
+   "CA_HC": [],
+   "DE": [],
+   "EU": [],
+   "IE": [],
+   "MN": [
+    {
+     "cas": [
+      "45285-51-6",
+      "335-67-1",
+      "3825-26-1",
+      "2395-00-8",
+      "335-95-5",
+      "335-93-3"
+     ],
+     "param": "Perfluorooctanoate (PFOA)",
+     "value_type": "HRL",
+     "values": {
+      "Acute": "NA",
+      "Cancer": "0.0000079",
+      "Chronic": "0.00024",
+      "Short-term": "0.00024",
+      "Subchronic": "0.00024"
+     }
+    }
+   ],
+   "UK": [],
+   "US_ecfr": [
+    {
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "PFOA",
+     "unit": "mg/L",
+     "value_text": "0.0000040"
+    }
+   ],
+   "US_npdwr": [
+    {
+     "mcl_or_tt": "0.0000040",
+     "mclg": "zero",
+     "param": "PFOA"
+    }
+   ]
+  },
+  "trichloroethylene": {
+   "CA_HC": [
+    {
+     "mac": "0.005",
+     "other": "None",
+     "param": "Trichloroethylene (2005)"
+    }
+   ],
+   "DE": [],
+   "EU": [],
+   "IE": [],
+   "MN": [],
+   "UK": [],
+   "US_ecfr": [
+    {
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "Trichloroethylene",
+     "unit": "mg/L",
+     "value_text": "0.005"
+    }
+   ],
+   "US_npdwr": [
+    {
+     "mcl_or_tt": "0.005",
+     "mclg": "zero",
+     "param": "Trichloroethylene"
+    }
+   ]
+  },
+  "uranium": {
+   "CA_HC": [
+    {
+     "mac": "0.02",
+     "other": "None",
+     "param": "Uranium (2019)"
+    }
+   ],
+   "DE": [
+    {
+     "notes": "",
+     "param": "Uran",
+     "unit": "mg/L",
+     "value_text": "0,010"
+    }
+   ],
+   "EU": [
+    {
+     "param": "Uranium",
+     "unit": "μg/l",
+     "value_text": "30"
+    }
+   ],
+   "IE": [
+    {
+     "param": "Uranium",
+     "unit": "μg/l",
+     "value_text": "30"
+    }
+   ],
+   "MN": [],
+   "UK": [],
+   "US_ecfr": [
+    {
+     "citation": "40 CFR 141.66",
+     "limit_type": "MCL",
+     "param": "Uranium",
+     "unit": "µg/L",
+     "value_text": "uranium is 30 µg/L"
+    }
+   ],
+   "US_npdwr": [
+    {
+     "mcl_or_tt": "30 ug/L as of 12/08/03",
+     "mclg": "zero",
+     "param": "Uranium"
+    }
+   ]
+  }
+ },
+ "ie_si_99_2023": {
+  "cas_numbers": 0,
+  "records": 56,
+  "sample": [
+   {
+    "notes": "",
+    "param": "Arsenic",
+    "unit": "μg/l",
+    "value": 10.0,
+    "value_text": "10"
+   },
+   {
+    "notes": "Notes 8 & 9",
+    "param": "Lead",
+    "unit": "μg/l",
+    "value": 5.0,
+    "value_text": "5"
+   },
+   {
+    "notes": "Note 16",
+    "param": "PFAS Total",
+    "unit": "μg/l",
+    "value": 0.5,
+    "value_text": "0.50"
+   },
+   {
+    "notes": "Note 17",
+    "param": "Sum of PFAS",
+    "unit": "μg/l",
+    "value": 0.1,
+    "value_text": "0.10"
+   },
+   {
+    "notes": "This parametric value is set for the purposes of Regulations 12 and 17. Water suppliers should use their best endeavours to achieve the lower value of 5 μg/l by 12 January 2036.",
+    "param": "Lead",
+    "unit": "μg/l",
+    "value": 10.0,
+    "value_text": "10"
+   }
+  ],
+  "transitional_provision_34_1": "The parametric values set under Regulation 6 in respect of Bisphenol A, Chlorate, Chlorite, Haloacetic Acids, Microcystin-LR, PFAS Total, Sum of PFAS and Uranium shall not apply in respect of water intended for human consumption up to, and including, 11 January 2026."
+ },
+ "join_ecfr_cas_to_mdh": {
+  "ecfr_valid_distinct_cas": 58,
+  "found_in_mdh": 41,
+  "invalid_ecfr_cas_found_in_mdh": [],
+  "not_found": [
+   "100-42-5",
+   "103-23-1",
+   "122499-17-6",
+   "145-73-3",
+   "1563-66-2",
+   "1646-87-3",
+   "1746-01-6",
+   "23135-22-0",
+   "57-74-9",
+   "58-89-9",
+   "72-20-8",
+   "72-43-5",
+   "72007-68-2",
+   "75-99-0",
+   "77-47-4",
+   "85-00-7",
+   "96-12-8"
+  ],
+  "pfoa_pfos_forms": {
+   "1763-23-1": [
+    "Perfluorooctane Sulfonate (PFOS)"
+   ],
+   "335-67-1": [
+    "Perfluorooctanoate (PFOA)"
+   ],
+   "45285-51-6": [
+    "Perfluorooctanoate (PFOA)"
+   ],
+   "45298-90-6": [
+    "Perfluorooctane Sulfonate (PFOS)"
+   ]
+  },
+  "sample_pairs": [
+   {
+    "cas": "100-41-4",
+    "ecfr": {
+     "cas": "100-41-4",
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "Ethylbenzene",
+     "unit": "mg/L",
+     "value": 0.7,
+     "value_text": "0.7"
+    },
+    "mdh": {
+     "cas": [
+      "100-41-4"
+     ],
+     "param": "Ethylbenzene",
+     "value_type": "HRL",
+     "values": {
+      "Acute": "300",
+      "Cancer": "NA",
+      "Chronic": "40",
+      "Short-term": "300",
+      "Subchronic": "90"
+     },
+     "year": "23"
+    }
+   },
+   {
+    "cas": "108-88-3",
+    "ecfr": {
+     "cas": "108-88-3",
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "Toluene",
+     "unit": "mg/L",
+     "value": 1.0,
+     "value_text": "1"
+    },
+    "mdh": {
+     "cas": [
+      "108-88-3"
+     ],
+     "param": "Toluene",
+     "value_type": "HRL",
+     "values": {
+      "Acute": "ND",
+      "Cancer": "6",
+      "Chronic": "10*",
+      "Short-term": "10",
+      "Subchronic": "10*"
+     },
+     "year": "23"
+    }
+   },
+   {
+    "cas": "118-74-1",
+    "ecfr": {
+     "cas": "118-74-1",
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "Hexacholorbenzene",
+     "unit": "mg/L",
+     "value": 0.001,
+     "value_text": "0.001"
+    },
+    "mdh": {
+     "cas": [
+      "118-74-1"
+     ],
+     "param": "Hexachlorobenzene",
+     "value_type": "HRL",
+     "values": {
+      "Cancer": "0.2"
+     },
+     "year": "93"
+    }
+   },
+   {
+    "cas": "1336-36-3",
+    "ecfr": {
+     "cas": "1336-36-3",
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "Polychlorinated biphenyls",
+     "unit": "mg/L",
+     "value": 0.0005,
+     "value_text": "0.0005"
+    },
+    "mdh": {
+     "cas": [
+      "1336-36-3"
+     ],
+     "param": "Polychlorinated biphenyls (PCBs)",
+     "value_type": "HRL",
+     "values": {
+      "Cancer": "0.04"
+     },
+     "year": "94"
+    }
+   },
+   {
+    "cas": "1918-02-1",
+    "ecfr": {
+     "cas": "1918-02-1",
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "Picloram",
+     "unit": "mg/L",
+     "value": 0.5,
+     "value_text": "0.5"
+    },
+    "mdh": {
+     "cas": [
+      "1918-02-1"
+     ],
+     "param": "Picloram",
+     "value_type": "HRL",
+     "values": {
+      "Chronic": "500"
+     },
+     "year": "93"
+    }
+   },
+   {
+    "cas": "56-23-5",
+    "ecfr": {
+     "cas": "56-23-5",
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "Carbon tetrachloride",
+     "unit": "mg/L",
+     "value": 0.005,
+     "value_text": "0.005"
+    },
+    "mdh": {
+     "cas": [
+      "56-23-5"
+     ],
+     "param": "Carbon tetrachloride",
+     "value_type": "HRL",
+     "values": {
+      "Acute": "100",
+      "Cancer": "1",
+      "Chronic": "3*",
+      "Short-term": "3",
+      "Subchronic": "3*"
+     },
+     "year": "13"
+    }
+   },
+   {
+    "cas": "75-35-4",
+    "ecfr": {
+     "cas": "75-35-4",
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "1,1-Dichloroethylene",
+     "unit": "mg/L",
+     "value": 0.007,
+     "value_text": "0.007"
+    },
+    "mdh": {
+     "cas": [
+      "75-35-4"
+     ],
+     "param": "1,1-Dichloroethylene (Vinylidene chloride)",
+     "value_type": "HRL",
+     "values": {
+      "Acute": "ND",
+      "Cancer": "NA",
+      "Chronic": "200",
+      "Short-term": "ND",
+      "Subchronic": "200"
+     },
+     "year": "23"
+    }
+   },
+   {
+    "cas": "8001-35-2",
+    "ecfr": {
+     "cas": "8001-35-2",
+     "citation": "40 CFR 141.61",
+     "limit_type": "MCL",
+     "param": "Toxaphene",
+     "unit": "mg/L",
+     "value": 0.003,
+     "value_text": "0.003"
+    },
+    "mdh": {
+     "cas": [
+      "8001-35-2"
+     ],
+     "param": "Toxaphene",
+     "value_type": "HRL",
+     "values": {
+      "Cancer": "0.3"
+     },
+     "year": "93"
+    }
+   }
+  ]
+ },
+ "joins_by_name": {
+  "alias_table_entries": 128,
+  "ecfr_params_named_in_ca_pdf": {
+   "ecfr_records": 87,
+   "named": 69
+  },
+  "epa_npdwr_to_ecfr": {
+   "a_records": 94,
+   "matched_by_name_key": 75,
+   "same_value_and_unit_family": 68
+  },
+  "epa_npdwr_to_ecfr_differences": [
+   {
+    "a": {
+     "param": "Asbestos (fiber > 10 micrometers)",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Asbestos",
+     "unit": "MFL",
+     "value_text": "7 Million Fibers/liter (longer than 10 µm)"
+    },
+    "key": "asbestos",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Copper",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Copper",
+     "unit": "mg/L",
+     "value_text": "1.3"
+    },
+    "key": "copper",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Lead",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Lead",
+     "unit": "mg/L",
+     "value_text": "0.010"
+    },
+    "key": "lead",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Hazard Index PFAS (HFPO-DA, PFBS, PFHxS, and PFNA)",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Hazard Index PFAS (HFPO-DA, PFBS, PFHxS, and PFNA)",
+     "unit": "unitless",
+     "value_text": "1 (unitless) 1"
+    },
+    "key": "hazard index pfas",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "PFBS",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "PFBS",
+     "unit": "mg/L",
+     "value_text": "No individual MCL"
+    },
+    "key": "pfbs",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Radium 226 and Radium 228 (combined)",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Combined radium-226 and radium-228",
+     "unit": "pCi/L",
+     "value_text": "radium-228 is 5 pCi/L"
+    },
+    "key": "radium-226 + radium-228",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Uranium",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Uranium",
+     "unit": "µg/L",
+     "value_text": "uranium is 30 µg/L"
+    },
+    "key": "uranium",
+    "same_value": false
+   }
+  ],
+  "eu_to_de": {
+   "a_records": 58,
+   "matched_by_name_key": 33,
+   "same_value_and_unit_family": 24
+  },
+  "eu_to_de_differences": [
+   {
+    "a": {
+     "param": "Antimony",
+     "unit": "μg/l",
+     "value_text": "10"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Antimon",
+     "unit": "mg/L",
+     "value_text": "0,005 0"
+    },
+    "key": "antimony",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Boron",
+     "unit": "mg/l",
+     "value_text": "1,5"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Bor",
+     "unit": "mg/L",
+     "value_text": "1,0"
+    },
+    "key": "boron",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Cadmium",
+     "unit": "μg/l",
+     "value_text": "5,0"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Cadmium",
+     "unit": "mg/L",
+     "value_text": "0,003 0"
+    },
+    "key": "cadmium",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Chlorate",
+     "unit": "mg/l",
+     "value_text": "0,25"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Chlorat",
+     "unit": "mg/L",
+     "value_text": "0,070"
+    },
+    "key": "chlorate",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Chlorite",
+     "unit": "mg/l",
+     "value_text": "0,25"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Chlorit",
+     "unit": "mg/L",
+     "value_text": "0,20"
+    },
+    "key": "chlorite",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Lead",
+     "unit": "μg/l",
+     "value_text": "5"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Blei",
+     "unit": "mg/L",
+     "value_text": "0,010"
+    },
+    "key": "lead",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Selenium",
+     "unit": "μg/l",
+     "value_text": "20"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Selen",
+     "unit": "mg/L",
+     "value_text": "0,010"
+    },
+    "key": "selenium",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Trihalomethanes Total",
+     "unit": "μg/l",
+     "value_text": "100"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Trihalogenmethane (THM)",
+     "unit": "mg/L",
+     "value_text": "0,050"
+    },
+    "key": "total trihalomethanes",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Uranium",
+     "unit": "μg/l",
+     "value_text": "30"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Uran",
+     "unit": "mg/L",
+     "value_text": "0,010"
+    },
+    "key": "uranium",
+    "same_value": false
+   }
+  ],
+  "eu_to_ie": {
+   "a_records": 58,
+   "matched_by_name_key": 54,
+   "same_value_and_unit_family": 45
+  },
+  "eu_to_ie_differences": [
+   {
+    "a": {
+     "param": "Colour",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Colour",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "key": "colour",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Conductivity",
+     "unit": "μS cm-1 at 20 °C",
+     "value_text": "2 500"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Conductivity",
+     "unit": "μS cm -1 at 20 °C",
+     "value_text": "2,500"
+    },
+    "key": "conductivity",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Hydrogen ion concentration",
+     "unit": "pH units",
+     "value_text": "≥ 6,5 and ≤ 9,5"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Hydrogen ion concentration",
+     "unit": "pH units",
+     "value_text": "≥ 6.5 and ≤9.5"
+    },
+    "key": "hydrogen ion concentration",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Odour",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Odour",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "key": "odour",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Taste",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Taste",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "key": "taste",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Total organic carbon (TOC)",
+     "unit": "",
+     "value_text": "No abnormal change"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Total organic carbon (TOC)",
+     "unit": "",
+     "value_text": "No abnormal change"
+    },
+    "key": "total organic carbon",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Turbidity",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Turbidity",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "key": "turbidity",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Legionella",
+     "unit": "CFU/l",
+     "value_text": "< 1 000"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Legionella",
+     "unit": "CFU/1",
+     "value_text": "< 1000"
+    },
+    "key": "legionella",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Lead",
+     "unit": "μg/l",
+     "value_text": "10"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Lead",
+     "unit": "μg/l",
+     "value_text": "5"
+    },
+    "key": "lead",
+    "same_value": false
+   }
+  ],
+  "eu_to_uk": {
+   "a_records": 58,
+   "matched_by_name_key": 30,
+   "same_value_and_unit_family": 18
+  },
+  "eu_to_uk_differences": [
+   {
+    "a": {
+     "param": "Antimony",
+     "unit": "μg/l",
+     "value_text": "10"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Antimony",
+     "unit": "µgSb/1",
+     "value_text": "5.0"
+    },
+    "key": "antimony",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Boron",
+     "unit": "mg/l",
+     "value_text": "1,5"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Boron",
+     "unit": "mgB/1",
+     "value_text": "1.0"
+    },
+    "key": "boron",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Chromium",
+     "unit": "μg/l",
+     "value_text": "25"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Chromium",
+     "unit": "µgCr/1",
+     "value_text": "50"
+    },
+    "key": "chromium",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Copper",
+     "unit": "mg/l",
+     "value_text": "2,0"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Copper",
+     "unit": "mgCu/1",
+     "value_text": "2.0"
+    },
+    "key": "copper",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Fluoride",
+     "unit": "mg/l",
+     "value_text": "1,5"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Fluoride",
+     "unit": "mgF/1",
+     "value_text": "1.5"
+    },
+    "key": "fluoride",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Lead",
+     "unit": "μg/l",
+     "value_text": "5"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Lead",
+     "unit": "µgPb/1",
+     "value_text": "10"
+    },
+    "key": "lead",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Nitrate",
+     "unit": "mg/l",
+     "value_text": "50"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Nitrate 2",
+     "unit": "mgNO3/1",
+     "value_text": "50"
+    },
+    "key": "nitrate",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Nitrite",
+     "unit": "mg/l",
+     "value_text": "0,50"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Nitrite 2",
+     "unit": "mgNO2/1",
+     "value_text": "0.50"
+    },
+    "key": "nitrite",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Selenium",
+     "unit": "μg/l",
+     "value_text": "20"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Selenium",
+     "unit": "µgSe/1",
+     "value_text": "10"
+    },
+    "key": "selenium",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Colour",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Colour",
+     "unit": "mg/1 Pt/Co",
+     "value_text": "20"
+    },
+    "key": "colour",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Sodium",
+     "unit": "mg/l",
+     "value_text": "200"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Sodium",
+     "unit": "mgNa/1",
+     "value_text": "200"
+    },
+    "key": "sodium",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Turbidity",
+     "unit": "",
+     "value_text": "Acceptable to consumers and no abnormal change"
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": null,
+     "param": "Turbidity",
+     "unit": "NTU",
+     "value_text": "4"
+    },
+    "key": "turbidity",
+    "same_value": false
+   }
+  ],
+  "handcheck_pairs": {
+   "ca_pdf_lines": [
+    "Arsenic",
+    "Chromium, Hexavalent          10        2024-10-01      0.1       0.02    2011       --          --         --",
+    "Perchlorate                     6       2007-10-18      1         1       2015      --           --             --",
+    "Benzene                                1       1989-02-25      0.5      0.15   2001          5     1989-01-09       zero",
+    "Alachlor                       2               1994-09-08     1             4        1997    2              1992-07-30     zero",
+    "Atrazine",
+    "Uranium"
+   ],
+   "epa_npdwr_to_ecfr": [
+    {
+     "a": {
+      "param": "Arsenic",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Arsenic",
+      "unit": "mg/L",
+      "value_text": "0.010"
+     },
+     "key": "arsenic",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Lead",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Lead",
+      "unit": "mg/L",
+      "value_text": "0.010"
+     },
+     "key": "lead",
+     "same_value": false
+    },
+    {
+     "a": {
+      "param": "Atrazine",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Atrazine",
+      "unit": "mg/L",
+      "value_text": "0.003"
+     },
+     "key": "atrazine",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Benzene",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Benzene",
+      "unit": "mg/L",
+      "value_text": "0.005"
+     },
+     "key": "benzene",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "PFOA",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "PFOA",
+      "unit": "mg/L",
+      "value_text": "0.0000040"
+     },
+     "key": "pfoa",
+     "same_value": true
+    }
+   ],
+   "eu_to_de": [
+    {
+     "a": {
+      "param": "Arsenic",
+      "unit": "μg/l",
+      "value_text": "10"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Arsen",
+      "unit": "mg/L",
+      "value_text": "0,010"
+     },
+     "key": "arsenic",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Benzene",
+      "unit": "μg/l",
+      "value_text": "1,0"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Benzol",
+      "unit": "mg/L",
+      "value_text": "0,001 0"
+     },
+     "key": "benzene",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Lead",
+      "unit": "μg/l",
+      "value_text": "5"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Blei",
+      "unit": "mg/L",
+      "value_text": "0,010"
+     },
+     "key": "lead",
+     "same_value": false
+    },
+    {
+     "a": {
+      "param": "Nitrate",
+      "unit": "mg/l",
+      "value_text": "50"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Nitrat",
+      "unit": "mg/L",
+      "value_text": "50"
+     },
+     "key": "nitrate",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Uranium",
+      "unit": "μg/l",
+      "value_text": "30"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Uran",
+      "unit": "mg/L",
+      "value_text": "0,010"
+     },
+     "key": "uranium",
+     "same_value": false
+    },
+    {
+     "a": {
+      "param": "Lead",
+      "unit": "μg/l",
+      "value_text": "10"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Blei",
+      "unit": "mg/L",
+      "value_text": "0,010"
+     },
+     "key": "lead",
+     "same_value": true
+    }
+   ],
+   "eu_to_ie": [
+    {
+     "a": {
+      "param": "Arsenic",
+      "unit": "μg/l",
+      "value_text": "10"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Arsenic",
+      "unit": "μg/l",
+      "value_text": "10"
+     },
+     "key": "arsenic",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Benzene",
+      "unit": "μg/l",
+      "value_text": "1,0"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Benzene",
+      "unit": "μg/l",
+      "value_text": "1.0"
+     },
+     "key": "benzene",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Lead",
+      "unit": "μg/l",
+      "value_text": "5"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Lead",
+      "unit": "μg/l",
+      "value_text": "5"
+     },
+     "key": "lead",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "PFAS Total",
+      "unit": "μg/l",
+      "value_text": "0,50"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "PFAS Total",
+      "unit": "μg/l",
+      "value_text": "0.50"
+     },
+     "key": "pfas total",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Sum of PFAS",
+      "unit": "μg/l",
+      "value_text": "0,10"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Sum of PFAS",
+      "unit": "μg/l",
+      "value_text": "0.10"
+     },
+     "key": "sum of pfas",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Uranium",
+      "unit": "μg/l",
+      "value_text": "30"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Uranium",
+      "unit": "μg/l",
+      "value_text": "30"
+     },
+     "key": "uranium",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Lead",
+      "unit": "μg/l",
+      "value_text": "10"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Lead",
+      "unit": "μg/l",
+      "value_text": "5"
+     },
+     "key": "lead",
+     "same_value": false
+    }
+   ],
+   "eu_to_uk": [
+    {
+     "a": {
+      "param": "Antimony",
+      "unit": "μg/l",
+      "value_text": "10"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Antimony",
+      "unit": "µgSb/1",
+      "value_text": "5.0"
+     },
+     "key": "antimony",
+     "same_value": false
+    },
+    {
+     "a": {
+      "param": "Arsenic",
+      "unit": "μg/l",
+      "value_text": "10"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Arsenic",
+      "unit": "µgAs/1",
+      "value_text": "10"
+     },
+     "key": "arsenic",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Benzene",
+      "unit": "μg/l",
+      "value_text": "1,0"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Benzene",
+      "unit": "µg/1",
+      "value_text": "1.0"
+     },
+     "key": "benzene",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Chromium",
+      "unit": "μg/l",
+      "value_text": "25"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Chromium",
+      "unit": "µgCr/1",
+      "value_text": "50"
+     },
+     "key": "chromium",
+     "same_value": false
+    },
+    {
+     "a": {
+      "param": "Lead",
+      "unit": "μg/l",
+      "value_text": "5"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Lead",
+      "unit": "µgPb/1",
+      "value_text": "10"
+     },
+     "key": "lead",
+     "same_value": false
+    },
+    {
+     "a": {
+      "param": "Lead",
+      "unit": "μg/l",
+      "value_text": "10"
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": null,
+      "param": "Lead",
+      "unit": "µgPb/1",
+      "value_text": "10"
+     },
+     "key": "lead",
+     "same_value": true
+    }
+   ],
+   "hc_to_epa_npdwr": [
+    {
+     "a": {
+      "param": "Arsenic (2006) Arsenic in Drinking Water",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": "0.010 as of 01/23/06",
+      "param": "Arsenic",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "key": "arsenic",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Barium (2020)",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": "2",
+      "param": "Barium",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "key": "barium",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Benzene (2009)",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": "0.005",
+      "param": "Benzene",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "key": "benzene",
+     "same_value": true
+    },
+    {
+     "a": {
+      "param": "Lead (2019)",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": "TT 7 ; Action Level=0.015*",
+      "param": "Lead",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "key": "lead",
+     "same_value": false
+    },
+    {
+     "a": {
+      "param": "Tetrachloroethylene (2015)",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": "0.005",
+      "param": "Tetrachloroethylene",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "key": "tetrachloroethylene",
+     "same_value": false
+    },
+    {
+     "a": {
+      "param": "Uranium (2019)",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "b": {
+      "mac": null,
+      "mcl_or_tt": "30 ug/L as of 12/08/03",
+      "param": "Uranium",
+      "unit": "mg/L",
+      "value_text": null
+     },
+     "key": "uranium",
+     "same_value": false
+    }
+   ]
+  },
+  "hc_to_epa_npdwr": {
+   "a_records": 84,
+   "matched_by_name_key": 36,
+   "same_value_and_unit_family": 11
+  },
+  "hc_to_epa_npdwr_pairs_sample": [
+   {
+    "a": {
+     "param": "Total coliforms (2020)",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": "5.0% 4",
+     "param": "Total Coliforms (including fecal coliform and E. Coli )",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "key": "coliform bacteria",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Barium (2020)",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": "2",
+     "param": "Barium",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "key": "barium",
+    "same_value": true
+   },
+   {
+    "a": {
+     "param": "Chlorine (2009)",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": "MRDL =4.0 1",
+     "param": "Chlorine (as Cl 2 )",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "key": "chlorine",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "1,2-Dichloroethane (2014)",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": "0.005",
+     "param": "1,2-Dichloroethane",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "key": "1,2-dichloroethane",
+    "same_value": true
+   },
+   {
+    "a": {
+     "param": "Lead (2019)",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": "TT 7 ; Action Level=0.015*",
+     "param": "Lead",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "key": "lead",
+    "same_value": false
+   },
+   {
+    "a": {
+     "param": "Tetrachloroethylene (2015)",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "b": {
+     "mac": null,
+     "mcl_or_tt": "0.005",
+     "param": "Tetrachloroethylene",
+     "unit": "mg/L",
+     "value_text": null
+    },
+    "key": "tetrachloroethylene",
+    "same_value": false
+   }
+  ]
+ },
+ "mn_mdh_guidance": {
+  "cas_check_digit_valid": 242,
+  "chemicals": 203,
+  "chemicals_with_numeric_value": 199,
+  "distinct_cas": 242,
+  "duration_values": 469,
+  "sample": [
+   {
+    "cas": [
+     "71-43-2"
+    ],
+    "param": "Benzene",
+    "value_type": "HRL",
+    "values": {
+     "Acute": "10",
+     "Cancer": "2",
+     "Chronic": "3**",
+     "Short-term": "10",
+     "Subchronic": "3"
+    },
+    "year": "09"
+   },
+   {
+    "cas": [
+     "45285-51-6",
+     "335-67-1",
+     "3825-26-1",
+     "2395-00-8",
+     "335-95-5",
+     "335-93-3"
+    ],
+    "param": "Perfluorooctanoate (PFOA)",
+    "value_type": "HRL",
+    "values": {
+     "Acute": "NA",
+     "Cancer": "0.0000079",
+     "Chronic": "0.00024",
+     "Short-term": "0.00024",
+     "Subchronic": "0.00024"
+    },
+    "year": "25"
+   },
+   {
+    "cas": [
+     "45298-90-6",
+     "1763-23-1",
+     "29081-56-9",
+     "70225-14-8",
+     "2795-39-3",
+     "29457-72-5"
+    ],
+    "param": "Perfluorooctane Sulfonate (PFOS)",
+    "value_type": "HRL",
+    "values": {
+     "Acute": "NA",
+     "Cancer": "0.0076",
+     "Chronic": "0.0023",
+     "Short-term": "0.0023",
+     "Subchronic": "0.0023"
+    },
+    "year": "25"
+   }
+  ],
+  "value_types": {
+   "HBV": 11,
+   "HRL": 159,
+   "RAA": 31,
+   "none": 2
+  },
+  "with_cas": 200
+ },
+ "overlap": {
+  "distinct_keys": 333,
+  "keys_in_5_or_more": [
+   "1,2-dichloroethane",
+   "acrylamide",
+   "antimony",
+   "arsenic",
+   "benzene",
+   "benzo[a]pyrene",
+   "boron",
+   "bromate",
+   "cadmium",
+   "chlorite",
+   "chromium",
+   "coliform bacteria",
+   "copper",
+   "cyanide",
+   "e. coli",
+   "epichlorohydrin",
+   "fluoride",
+   "lead",
+   "manganese",
+   "mercury",
+   "nitrate",
+   "nitrite",
+   "selenium",
+   "turbidity",
+   "uranium",
+   "vinyl chloride"
+  ],
+  "keys_in_all": [
+   "antimony",
+   "benzene",
+   "cadmium",
+   "nitrate",
+   "selenium",
+   "vinyl chloride"
+  ],
+  "keys_in_n_jurisdictions": {
+   "1": 230,
+   "2": 47,
+   "3": 20,
+   "4": 10,
+   "5": 8,
+   "6": 12,
+   "7": 6
+  },
+  "keys_per_jurisdiction": {
+   "Canada": 84,
+   "EU": 56,
+   "Germany": 40,
+   "Ireland": 55,
+   "Minnesota": 201,
+   "UK (E+W)": 36,
+   "US (eCFR)": 106
+  }
+ },
+ "parked_status": {
+  "nhmrc_adwg": "TimeoutError",
+  "nz_dws_regulations_2022": 202,
+  "oehha_phgs": "Incapsula challenge page, 212 bytes"
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 34,
+  "made_this_run": 3,
+  "source_bodies": 34
+ },
+ "run_date": "2026-12-21",
+ "terms": {
+  "ca_water_boards": {
+   "bytes": 68463,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "In general, information presented on this web site, unless otherwise indicated, is considered in the public domain. It may be distributed or copied as permitted by law.": true
+   },
+   "url": "https://www.waterboards.ca.gov/conditions_of_use.html"
+  },
+  "epa_data_license": {
+   "bytes": 10968,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain and is not subject to domestic copyright protection under 17 U.S.C. § 105": true
+   },
+   "url": "https://edg.epa.gov/EPA_Data_License.html"
+  },
+  "gesetze_im_internet_hinweise": {
+   "bytes": 12996,
+   "error": null,
+   "mentions_urheberrecht_or_lizenz": false,
+   "quotes": {
+    "Dieses Format ist insbes. für die Nutzer geeignet, die die hier zur Verfügung gestellten Gesetze und Rechtsverordnungen über automatisierte Verfahren weiterverarbeiten möchten.": true
+   },
+   "url": "https://www.gesetze-im-internet.de/hinweise.html"
+  },
+  "govinfo_policies": {
+   "bytes": 64169,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Copyright protection under this title is not available for any work of the United States Government": true
+   },
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "irishstatutebook_open_data": {
+   "bytes": 23934,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "This licence incorporates the Creative Commons Attribution 4.0 International License for the re-use of Public Sector Information.": true
+   },
+   "url": "https://www.irishstatutebook.ie/open-data.html"
+  },
+  "legislation_gov_uk": {
+   "bytes": 28164,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "All content is available under the Open Government Licence v3.0 except where otherwise stated": true
+   },
+   "url": "https://www.legislation.gov.uk/developer/formats/xml"
+  },
+  "ogl_canada": {
+   "bytes": 23088,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information, including for commercial purposes, subject to the terms below.": true
+   },
+   "url": "https://open.canada.ca/en/open-government-licence-canada"
+  },
+  "ogl_v3": {
+   "bytes": 10450,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "exploit the Information commercially and non-commercially": true
+   },
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "publications_office": {
+   "bytes": 382986,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "This means that you can reuse it provided you acknowledge the source and indicate any changes you have made.": true
+   },
+   "url": "https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright"
+  },
+  "who_gdwq_iris_record": {
+   "bytes": 591390,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "License: CC BY-NC-SA 3.0 IGO": true
+   },
+   "url": "https://iris.who.int/handle/10665/352532"
+  }
+ },
+ "uk_si_2016_614": {
+  "cas_numbers": 0,
+  "dc_modified": "2025-04-22",
+  "footnotes_chars": 1396,
+  "has_pfas_parameter": false,
+  "records": 37,
+  "restrict_extent": "E+W",
+  "sample": [
+   {
+    "item": "3.",
+    "param": "Arsenic",
+    "point_of_compliance": "Consumers' taps",
+    "unit": "µgAs/1",
+    "value": 10.0,
+    "value_text": "10"
+   },
+   {
+    "item": "4.",
+    "param": "Benzene",
+    "point_of_compliance": "Consumers' taps",
+    "unit": "µg/1",
+    "value": 1.0,
+    "value_text": "1.0"
+   },
+   {
+    "item": "15.",
+    "param": "Lead",
+    "point_of_compliance": "Consumers' taps",
+    "unit": "µgPb/1",
+    "value": 10.0,
+    "value_text": "10"
+   },
+   {
+    "item": "18.",
+    "param": "Nitrate 2",
+    "point_of_compliance": "Consumers' taps",
+    "unit": "mgNO3/1",
+    "value": 50.0,
+    "value_text": "50"
+   }
+  ]
+ }
+}

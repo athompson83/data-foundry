@@ -1,0 +1,37 @@
+{
+ "alert_pages_scanned": 194,
+ "alert_pages_with_reuse_or_copyright_wording": [],
+ "all_quotes_verbatim": true,
+ "fetched": {
+  "aesan_aviso_legal.html": {
+   "bytes": 120027,
+   "sha256": "75b93c218f79edb9a211e3f83ea43a0182649fa4a512c90f990e72fb8605f694",
+   "url": "https://www.aesan.gob.es/aviso-legal"
+  }
+ },
+ "pages": {
+  "aesan_aviso_legal.html": {
+   "bytes": 120027,
+   "http_status": 200,
+   "keyword_sentences": [
+    "La información disponible en este sitio web, salvo indicación expresa en contrario, es susceptible de reutilización; quedando autorizada su reproducción total o parcial, modificación, distribución y comunicación, para usos comerciales y no comerciales, con sujeción a las siguientes condiciones: Queda prohibida en cualquier circunstancia la desnaturalización del contenido de la información.",
+    "El usuario queda obligado a citar la fuente de los documentos objeto de la reutilización.",
+    "El usuario queda obligado a mencionar la fecha de la última actualización de los documentos objeto de la reutilización."
+   ],
+   "quotes": {
+    "El usuario queda obligado a citar la fuente de los documentos objeto de la reutilización.": true,
+    "El usuario queda obligado a mencionar la fecha de la última actualización de los documentos objeto de la reutilización.": true,
+    "La información disponible en este sitio web, salvo indicación expresa en contrario, es susceptible de reutilización; quedando autorizada su reproducción total o parcial, modificación, distribución y comunicación, para usos comerciales y no comerciales, con sujeción a las siguientes condiciones:": true,
+    "Queda prohibida en cualquier circunstancia la desnaturalización del contenido de la información.": true,
+    "Tampoco garantiza que éste se encuentre siempre y en todos los casos actualizado, aunque hará todo lo posible para subsanar los errores técnicos y velará por la actualidad y exactitud de sus contenidos.": true,
+    "Tanto el diseño del Portal y sus códigos fuente, como los logos, marcas, elementos gráficos asociados a campañas institucionales, y demás signos distintivos que aparecen en el mismo, pertenecen a la Agencia Española de Seguridad Alimentaria y Nutrición o entidades colaboradoras y están protegidos por los correspondientes derechos de propiedad intelectual e industrial.": true
+   },
+   "url": "https://www.aesan.gob.es/aviso-legal"
+  }
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 0,
+  "made_this_run": 1,
+  "source_bodies": 1
+ }
+}

@@ -1,0 +1,3515 @@
+{
+ "cpsc_gcc_rules": {
+  "astm_designations": 0,
+  "cfr_citations": 40,
+  "current_as_of": "August 8, 2024"
+ },
+ "dataset": "harmonised-standards-references",
+ "eu_lists": {
+  "distinct_base_references": 3825,
+  "distinct_reference_components": 5760,
+  "eso": {
+   "(blank)": 23,
+   "CEN": 2681,
+   "Cenelec": 1430,
+   "ETSI": 279
+  },
+  "hub_legislation_pages": 42,
+  "legislation_values": 19,
+  "pages": {
+   "accessibility-websites-and-mobile-applications": {
+    "eli_decisions_linked": 1,
+    "xlsx_links": 0
+   },
+   "artificial-intelligence-ai": {
+    "eli_decisions_linked": 1,
+    "xlsx_links": 0
+   },
+   "cableway-installations": {
+    "eli_decisions_linked": 1,
+    "generated": [
+     "Legislation reference (A)"
+    ],
+    "layouts": [
+     "split reference and title columns"
+    ],
+    "rows": 23,
+    "xlsx_links": 1
+   },
+   "chemical-substances-reach": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "construction-products-cpdcpr": {
+    "eli_decisions_linked": 3,
+    "xlsx_links": 0
+   },
+   "cosmetic-products": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "digital-product-passport-dpp": {
+    "eli_decisions_linked": 1,
+    "xlsx_links": 0
+   },
+   "ecodesign": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "electromagnetic-compatibility-emc": {
+    "eli_decisions_linked": 2,
+    "generated": [
+     "Legislation reference (A)"
+    ],
+    "layouts": [
+     "split reference and title columns"
+    ],
+    "rows": 175,
+    "xlsx_links": 1
+   },
+   "equipment-explosive-atmospheres-atex": {
+    "eli_decisions_linked": 9,
+    "generated": [
+     "Generated on 11 November 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 147,
+    "xlsx_links": 1
+   },
+   "eu-battery-regulation": {
+    "eli_decisions_linked": 1,
+    "xlsx_links": 0
+   },
+   "explosives-civil-uses": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "fertilising-products-standards": {
+    "eli_decisions_linked": 2,
+    "xlsx_links": 0
+   },
+   "formal-objections": {
+    "eli_decisions_linked": 8,
+    "xlsx_links": 0
+   },
+   "gas-appliances": {
+    "eli_decisions_linked": 4,
+    "generated": [
+     "Created on 11.9.2025"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 37,
+    "xlsx_links": 1
+   },
+   "general-product-safety": {
+    "eli_decisions_linked": 1,
+    "generated": [
+     "Generated on 27.4.2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 81,
+    "xlsx_links": 1
+   },
+   "implantable-medical-devices": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "inspection-pesticide-application-equipment": {
+    "eli_decisions_linked": 1,
+    "generated": [
+     "Legislation reference (A)"
+    ],
+    "layouts": [
+     "split reference and title columns"
+    ],
+    "rows": 5,
+    "xlsx_links": 1
+   },
+   "iv-diagnostic-medical-devices": {
+    "eli_decisions_linked": 9,
+    "generated": [
+     "Generated on 11 November 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 26,
+    "xlsx_links": 1
+   },
+   "iv-diagnostic-medical-devices-old": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "lifts": {
+    "eli_decisions_linked": 4,
+    "generated": [
+     "Legislation"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 28,
+    "xlsx_links": 1
+   },
+   "low-voltage-lvd": {
+    "eli_decisions_linked": 6,
+    "generated": [
+     "Generated on 2 October 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 922,
+    "xlsx_links": 1
+   },
+   "machinery-md": {
+    "eli_decisions_linked": 8,
+    "generated": [
+     "Generated on 25 November 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 1468,
+    "xlsx_links": 1
+   },
+   "machinery-mr": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "measuring-instruments-mid": {
+    "eli_decisions_linked": 3,
+    "generated": [
+     "Created on 25.9.2025"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 32,
+    "xlsx_links": 1
+   },
+   "medical-devices": {
+    "eli_decisions_linked": 12,
+    "generated": [
+     "Generated on 11 November 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 82,
+    "xlsx_links": 1
+   },
+   "medical-devices-old": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "new-legislative-framework-and-eco-management-audit-scheme": {
+    "eli_decisions_linked": 2,
+    "generated": [
+     "Generated 25.2.2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 61,
+    "xlsx_links": 1
+   },
+   "non-automatic-weighing-instruments-nawi": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "packaging-and-packaging-waste": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "personal-protective-equipment": {
+    "eli_decisions_linked": 3,
+    "generated": [
+     "Generated on 24 November 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 285,
+    "xlsx_links": 1
+   },
+   "plastic-caps-and-lids": {
+    "eli_decisions_linked": 1,
+    "xlsx_links": 0
+   },
+   "postal-services": {
+    "eli_decisions_linked": 1,
+    "xlsx_links": 0
+   },
+   "pressure-equipment": {
+    "eli_decisions_linked": 3,
+    "generated": [
+     "Generated on 2 October 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 339,
+    "xlsx_links": 1
+   },
+   "pyrotechnic-articles": {
+    "eli_decisions_linked": 1,
+    "xlsx_links": 0
+   },
+   "radio-equipment": {
+    "eli_decisions_linked": 7,
+    "generated": [
+     "Generated on 18 December 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 290,
+    "xlsx_links": 1
+   },
+   "rail-system-interoperability": {
+    "eli_decisions_linked": 3,
+    "generated": [
+     "Generated 22.4.2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 228,
+    "xlsx_links": 1
+   },
+   "recreational-craft": {
+    "eli_decisions_linked": 5,
+    "generated": [
+     "Generated on 15 December 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 137,
+    "xlsx_links": 1
+   },
+   "restriction-use-certain-hazardous-substances-rohs": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "simple-pressure-vessels": {
+    "eli_decisions_linked": 0,
+    "xlsx_links": 0
+   },
+   "toy-safety": {
+    "eli_decisions_linked": 5,
+    "generated": [
+     "Generated on 14 December 2026"
+    ],
+    "layouts": [
+     "combined reference-and-title cell"
+    ],
+    "rows": 47,
+    "xlsx_links": 1
+   },
+   "unmanned-aircraft-systems": {
+    "eli_decisions_linked": 2,
+    "xlsx_links": 0
+   }
+  },
+  "pages_with_xlsx": 19,
+  "pages_without_xlsx": [
+   "accessibility-websites-and-mobile-applications",
+   "artificial-intelligence-ai",
+   "chemical-substances-reach",
+   "construction-products-cpdcpr",
+   "cosmetic-products",
+   "digital-product-passport-dpp",
+   "ecodesign",
+   "eu-battery-regulation",
+   "explosives-civil-uses",
+   "fertilising-products-standards",
+   "formal-objections",
+   "implantable-medical-devices",
+   "iv-diagnostic-medical-devices-old",
+   "machinery-mr",
+   "medical-devices-old",
+   "non-automatic-weighing-instruments-nawi",
+   "packaging-and-packaging-waste",
+   "plastic-caps-and-lids",
+   "postal-services",
+   "pyrotechnic-articles",
+   "restriction-use-certain-hazardous-substances-rohs",
+   "simple-pressure-vessels",
+   "unmanned-aircraft-systems"
+  ],
+  "rows": 4413,
+  "rows_by_legislation_top": {
+   "2006/42/EC - Machinery (MD)": 1468,
+   "2009/48/EC - Safety of Toys": 47,
+   "2013/53/EU - Recreational craft (RCD)": 137,
+   "2014/30/EU": 175,
+   "2014/32/EU - Measuring instruments (MID)": 32,
+   "2014/34/EU - Equipment explosive atmospheres (ATEX)": 147,
+   "2014/35/EU - Low Voltage (LVD)": 922,
+   "2014/53/EU - Radio Equipment (RED)": 290,
+   "2014/68/EU - Pressure equipment (PED)": 339,
+   "2016/425 - Personal protective equipment (PPER)": 285,
+   "2016/426 - Appliances burning gaseous fuels (GAR)": 37,
+   "2016/797/EU - Rail system interoperability": 228,
+   "2017/745 - Medical Devices (MDR)": 82,
+   "2023/988 - General product safety (GPSR)": 81,
+   "765/2008 - New Legislative Framework (NLF) and 1221/2009 - EMAS": 61
+  },
+  "rows_citing_only_oj_c_communication": 3059,
+  "rows_citing_publication_decision": 1319,
+  "rows_in_force": 2908,
+  "rows_with_end_date": 2532,
+  "rows_with_restriction_or_notice": 152,
+  "rows_without_parsed_reference": 0
+ },
+ "fda_database": {
+  "distinct_recognition_numbers": 31,
+  "errors": {
+   "11137": "HTTP 503",
+   "12870": "HTTP 503",
+   "13485": "HTTP 503",
+   "14160": "HTTP 503",
+   "14630": "HTTP 503",
+   "15883": "HTTP 503",
+   "18113": "HTTP 503",
+   "20916": "HTTP 503"
+  },
+  "extent": {
+   "Complete": 18,
+   "Partial": 13
+  },
+  "fr_entries_for_answered_numbers_whose_recognition_number_is_in_the_database": "6/6",
+  "fr_entries_not_found_sample": [],
+  "numbers_answered": [
+   "10993",
+   "11607",
+   "14971",
+   "17664"
+  ],
+  "numbers_queried": [
+   "10993",
+   "11137",
+   "11607",
+   "12870",
+   "13485",
+   "14160",
+   "14630",
+   "14971",
+   "15883",
+   "17664",
+   "18113",
+   "20916"
+  ],
+  "of_which_same_edition_year_as_an_eu_row": "10/22",
+  "rows": 31,
+  "rows_whose_iso_iec_base_is_in_an_eu_medical_device_list": "22/30",
+  "rows_with_iso_iec_base": 30,
+  "unfiltered_search_status": 503
+ },
+ "fda_fr_notices": {
+  "entries_parsed": 272,
+  "entries_whose_iso_iec_base_is_in_an_eu_medical_device_list": "18/127",
+  "entries_with_iso_iec_base": 127,
+  "eu_medical_device_list_bases": 64,
+  "first": "1998-10-16",
+  "fr_api_notices_listed": 67,
+  "last": "2026-08-24",
+  "match_sample": [
+   {
+    "doc": "2026-17229",
+    "eu": "EN ISO 10993-1:2025",
+    "eu_page": "medical-devices",
+    "fda": "ISO 10993-1 Sixth Withdrawn and",
+    "rec": "2-313"
+   },
+   {
+    "doc": "2026-17229",
+    "eu": "EN ISO 10993-12:2021",
+    "eu_page": "medical-devices",
+    "fda": "ISO 10993-12 Fifth Withdrawn and",
+    "rec": "2-314"
+   },
+   {
+    "doc": "2026-03310",
+    "eu": "EN ISO 10993-4:2017",
+    "eu_page": "medical-devices",
+    "fda": "ISO 10993-4 Third edition 2017- Withdrawn and replaced",
+    "rec": "2-311"
+   },
+   {
+    "doc": "2026-03310",
+    "eu": "EN ISO 80369-1:2026",
+    "eu_page": "medical-devices",
+    "fda": "ISO 80369-1 Third edition 2025- Withdrawn and replaced",
+    "rec": "5-147"
+   },
+   {
+    "doc": "2026-03310",
+    "eu": "EN ISO 15223-1:2021",
+    "eu_page": "medical-devices",
+    "fda": "ISO 15223-1 Fourth edition 2021- Withdrawn and replaced",
+    "rec": "5-148"
+   },
+   {
+    "doc": "2026-03310",
+    "eu": "EN ISO 1135-4:2025",
+    "eu_page": "medical-devices",
+    "fda": "ISO 1135-4 Seventh edition 2025- Withdrawn and replaced",
+    "rec": "6-514"
+   },
+   {
+    "doc": "2025-11792",
+    "eu": "EN ISO 23908:2025",
+    "eu_page": "medical-devices",
+    "fda": "ISO 23908 Second Withdrawn and",
+    "rec": "6-507"
+   },
+   {
+    "doc": "2025-11792",
+    "eu": "EN ISO 11137-1:2026",
+    "eu_page": "medical-devices",
+    "fda": "ISO 11137-1 Second Withdrawn and",
+    "rec": "14-611"
+   },
+   {
+    "doc": "2024-13777",
+    "eu": "EN ISO 18562-1:2024",
+    "eu_page": "medical-devices",
+    "fda": "ISO 18562-1 Second Withdrawn and",
+    "rec": "1-173"
+   },
+   {
+    "doc": "2024-13777",
+    "eu": "EN ISO 18562-2:2024",
+    "eu_page": "medical-devices",
+    "fda": "ISO 18562-2 Second Withdrawn and",
+    "rec": "1-174"
+   },
+   {
+    "doc": "2024-13777",
+    "eu": "EN ISO 18562-3:2024",
+    "eu_page": "medical-devices",
+    "fda": "ISO 18562-3 Second Withdrawn and",
+    "rec": "1-175"
+   },
+   {
+    "doc": "2024-13777",
+    "eu": "EN ISO 18562-4:2024",
+    "eu_page": "medical-devices",
+    "fda": "ISO 18562-4 Second Withdrawn and",
+    "rec": "1-176"
+   }
+  ],
+  "texts_measured": [
+   {
+    "chars": 43454,
+    "date": "2026-08-24",
+    "doc": "2026-17229",
+    "entries_parsed": 28,
+    "recognition_list": "066"
+   },
+   {
+    "chars": 63915,
+    "date": "2026-02-19",
+    "doc": "2026-03310",
+    "entries_parsed": 72,
+    "recognition_list": "065"
+   },
+   {
+    "chars": 64946,
+    "date": "2025-06-26",
+    "doc": "2025-11792",
+    "entries_parsed": 52,
+    "recognition_list": "064"
+   },
+   {
+    "chars": 54416,
+    "date": "2025-03-20",
+    "doc": "2025-04711",
+    "entries_parsed": 48,
+    "recognition_list": "063"
+   },
+   {
+    "chars": 48346,
+    "date": "2024-06-24",
+    "doc": "2024-13777",
+    "entries_parsed": 30,
+    "recognition_list": "062"
+   },
+   {
+    "chars": 47083,
+    "date": "2024-03-01",
+    "doc": "2024-04376",
+    "entries_parsed": 42,
+    "recognition_list": "061"
+   }
+  ]
+ },
+ "fetched": {
+  "cellar_32019D1254.html": {
+   "bytes": 15739,
+   "sha256": "9b6ef6fc9ba17d2e11504b6cc51e9038de1a3b969b28812e576716916f200839",
+   "url": "https://publications.europa.eu/resource/celex/32019D1254"
+  },
+  "cellar_32019D1728.html": {
+   "bytes": 23835,
+   "sha256": "4c05d193b46073bdca31f69e4ba3e6abfe940a01dc5a8e4c207fcf4fc20b5c16",
+   "url": "https://publications.europa.eu/resource/celex/32019D1728"
+  },
+  "cellar_32019D1956.html": {
+   "bytes": 60705,
+   "sha256": "cf023c37070909c814722f239ea3cf9035a772050791641b1b89fdd419554986",
+   "url": "https://publications.europa.eu/resource/celex/32019D1956"
+  },
+  "cellar_32020D0167.html": {
+   "bytes": 36931,
+   "sha256": "8a0b1a740d83eaaa98cadb4c3917759e83bd36c1fb2a88c501439f1fb87d8f93",
+   "url": "https://publications.europa.eu/resource/celex/32020D0167"
+  },
+  "cellar_32020D0553.html": {
+   "bytes": 23560,
+   "sha256": "a276c2b75be402574ef2ad6e95093bcbcef2c26882f7b162f696ecc847a97989",
+   "url": "https://publications.europa.eu/resource/celex/32020D0553"
+  },
+  "cellar_32020D1146.html": {
+   "bytes": 91826,
+   "sha256": "3fdae73543f862e5dc7dd4d00926949f3fe0e9c05e2433265f771c09158936cc",
+   "url": "https://publications.europa.eu/resource/celex/32020D1146"
+  },
+  "cellar_32020D1562.html": {
+   "bytes": 40085,
+   "sha256": "79a88e5b7b01f861ce8c95173102197399bf69844b6933abe07a136c40b16799",
+   "url": "https://publications.europa.eu/resource/celex/32020D1562"
+  },
+  "cellar_32020D1779.html": {
+   "bytes": 41687,
+   "sha256": "0ba4a22dba92f36944e01d59609b25cef48c201dc4f126d37bc0e7fc366e6c0d",
+   "url": "https://publications.europa.eu/resource/celex/32020D1779"
+  },
+  "cellar_32021D0076.html": {
+   "bytes": 27426,
+   "sha256": "b51e32b34b60100ba02a5db3f1075bf65494cb622bf5a4064026cb1f600bd067",
+   "url": "https://publications.europa.eu/resource/celex/32021D0076"
+  },
+  "cellar_32021D0867.html": {
+   "bytes": 36752,
+   "sha256": "82f930fdff5c97fe1f13a6e192e99de850e6dba596f8afbd50780e70a1db5b90",
+   "url": "https://publications.europa.eu/resource/celex/32021D0867"
+  },
+  "cellar_32021D1015.html": {
+   "bytes": 100281,
+   "sha256": "95b083ac57f5bc8af89a98e91efc91fd8f82408ce6d579bf5a7361d0f70980ce",
+   "url": "https://publications.europa.eu/resource/celex/32021D1015"
+  },
+  "cellar_32021D1196.html": {
+   "bytes": 38517,
+   "sha256": "74fbba6c8663f36da87e7ded4a18cda88033bd2c59cd16a1c30efcc5c0b5928c",
+   "url": "https://publications.europa.eu/resource/celex/32021D1196"
+  },
+  "cellar_32021D1220.html": {
+   "bytes": 19268,
+   "sha256": "7536196ec1801652f704e5dbc8b5c088090207e00ff7a4a20d81a01701d352d0",
+   "url": "https://publications.europa.eu/resource/celex/32021D1220"
+  },
+  "cellar_32021D1402.html": {
+   "bytes": 81452,
+   "sha256": "094473b9186ea3ec061484dbed2165b9efae2a62a5eefc743e3ffba185b848ef",
+   "url": "https://publications.europa.eu/resource/celex/32021D1402"
+  },
+  "cellar_32021D1992.html": {
+   "bytes": 39465,
+   "sha256": "b9c979a0160a8fc8887f1e0d6ce4223a03af2af714a7a7d55a788f94be7e0d3e",
+   "url": "https://publications.europa.eu/resource/celex/32021D1992"
+  },
+  "cellar_32021D2273.html": {
+   "bytes": 66934,
+   "sha256": "60bf74a99daff7e1ec43f08b5872c24f1f78a43d34c74214771bdd9a42bfe7f7",
+   "url": "https://publications.europa.eu/resource/celex/32021D2273"
+  },
+  "cellar_32022D0405.html": {
+   "bytes": 39204,
+   "sha256": "7d059481e76151b9cb571cead0ab1c93324fc29ed70dd2a075baf9666b1bc52c",
+   "url": "https://publications.europa.eu/resource/celex/32022D0405"
+  },
+  "cellar_32022D0498.html": {
+   "bytes": 69188,
+   "sha256": "ecf582118c2917c87600ef396e4a091018e4147efd2bef70bb3c45f87ea65101",
+   "url": "https://publications.europa.eu/resource/celex/32022D0498"
+  },
+  "cellar_32022D0713.html": {
+   "bytes": 64699,
+   "sha256": "387dcc9b3dc4a609a2c6ae9fa8f00d4155546684de177d01de2316f7257e16e8",
+   "url": "https://publications.europa.eu/resource/celex/32022D0713"
+  },
+  "cellar_32022D1199.html": {
+   "bytes": 20644,
+   "sha256": "99817a2f96c75086957d87200e901cd3f837bd7133adb10588f434f7ed5443e0",
+   "url": "https://publications.europa.eu/resource/celex/32022D1199"
+  },
+  "cellar_32022D2191.html": {
+   "bytes": 171266,
+   "sha256": "3abe8e3c71aae1792f4111a3c33a035b9df259868834f282e591ba506763cfb5",
+   "url": "https://publications.europa.eu/resource/celex/32022D2191"
+  },
+  "cellar_32023D0098.html": {
+   "bytes": 31128,
+   "sha256": "9153dddcf13ea45bf1dc9a16fd765c2e1741ef859c43379a830cb722c5f773b1",
+   "url": "https://publications.europa.eu/resource/celex/32023D0098"
+  },
+  "cellar_32023D0600.html": {
+   "bytes": 29846,
+   "sha256": "3136b778e0bea58e62199f2e18a50c0cd0a9dc3e2da6f27f8e959e7946848598",
+   "url": "https://publications.europa.eu/resource/celex/32023D0600"
+  },
+  "cellar_32023D0740.html": {
+   "bytes": 25273,
+   "sha256": "801c861ace5f590a9255472b2cffef4d31698427f207b0ab2da178f5e7f5c49d",
+   "url": "https://publications.europa.eu/resource/celex/32023D0740"
+  },
+  "cellar_32023D1646.html": {
+   "bytes": 26655,
+   "sha256": "a285767f6862bf050a33e2143865d5ad6265d75d9d3f39a71a6dc68f7d20a0af",
+   "url": "https://publications.europa.eu/resource/celex/32023D1646"
+  },
+  "cellar_32023D2392.html": {
+   "bytes": 22542,
+   "sha256": "10bbae960036d5142e08a90d7545d3b563a5fa31f47ed1e21b32d5e2cef16f4c",
+   "url": "https://publications.europa.eu/resource/celex/32023D2392"
+  },
+  "cellar_32023D2669.html": {
+   "bytes": 19229,
+   "sha256": "c888b45c09892650bad092efe25b4698cfe14f2f8351e3e6439698d8002541d6",
+   "url": "https://publications.europa.eu/resource/celex/32023D2669"
+  },
+  "cellar_32023D2723.html": {
+   "bytes": 409437,
+   "sha256": "3b857640acfc1b31e9e95b97eef30685908df3e215410e4aeeeb7ef2f0a5a790",
+   "url": "https://publications.europa.eu/resource/celex/32023D2723"
+  },
+  "cellar_32024D0224.html": {
+   "bytes": 28190,
+   "sha256": "ebb9934ae225916f70e5e2293571242d1c78bb851632e1b60e14fa2e152f4093",
+   "url": "https://publications.europa.eu/resource/celex/32024D0224"
+  },
+  "cellar_32024D1198.html": {
+   "bytes": 27154,
+   "sha256": "0a3ac08d92c8be9c29bc6daf06762f568f9898628aa931d8f78b633ecab7f860",
+   "url": "https://publications.europa.eu/resource/celex/32024D1198"
+  },
+  "cellar_32024D2764.html": {
+   "bytes": 26601,
+   "sha256": "47a102d883fa23bd01947d7fde35d0d29e27d920437f7d254d2c5a58bdc0006c",
+   "url": "https://publications.europa.eu/resource/celex/32024D2764"
+  },
+  "cellar_32024D2944.html": {
+   "bytes": 26381,
+   "sha256": "d78592b4422d2797b94fe0b5ea36137521e265fe081df757e903ebdd9fb836b1",
+   "url": "https://publications.europa.eu/resource/celex/32024D2944"
+  },
+  "cellar_32025D0138.html": {
+   "bytes": 25696,
+   "sha256": "90343a1d523fa1db4ed40a140b3a55b6bf55c2233edd15c57d4798f29a3f059e",
+   "url": "https://publications.europa.eu/resource/celex/32025D0138"
+  },
+  "cellar_32025D0375.html": {
+   "bytes": 19441,
+   "sha256": "ae8caefba1379de33089a06fd3681232ad6a1e7b78e315156b67dbf5cac781e8",
+   "url": "https://publications.europa.eu/resource/celex/32025D0375"
+  },
+  "cellar_32025D0893.html": {
+   "bytes": 53940,
+   "sha256": "416afda8aaa98c91f69a26e59359c1bb549e672d89953edb4946f88baf71d538",
+   "url": "https://publications.europa.eu/resource/celex/32025D0893"
+  },
+  "cellar_32025D1457.html": {
+   "bytes": 31809,
+   "sha256": "19734d3fcbdd89a34000291ab981e72f52e3800c24607bba66bc7a892252d954",
+   "url": "https://publications.europa.eu/resource/celex/32025D1457"
+  },
+  "cellar_32025D1488.html": {
+   "bytes": 19999,
+   "sha256": "19bb37d8ea2280401de3defdc347ff8796ad3389aa763632cd410e08c2c966ae",
+   "url": "https://publications.europa.eu/resource/celex/32025D1488"
+  },
+  "cellar_32025D1741.html": {
+   "bytes": 26692,
+   "sha256": "f8d521f1a59c5e73636df9172e3988b48d076b508087b0af7be88ff03c0ea5fe",
+   "url": "https://publications.europa.eu/resource/celex/32025D1741"
+  },
+  "cellar_32025D1785.html": {
+   "bytes": 24708,
+   "sha256": "2660c0071b13cc43306983115d34eac2d5c9df59237f2cb59b6787b49227d4e9",
+   "url": "https://publications.europa.eu/resource/celex/32025D1785"
+  },
+  "cellar_32025D1793.html": {
+   "bytes": 24816,
+   "sha256": "4ac633f5d72837966ad7310915f0b7012c94c64210c8072e7541b0b43fddecd1",
+   "url": "https://publications.europa.eu/resource/celex/32025D1793"
+  },
+  "cellar_32025D1939.html": {
+   "bytes": 23611,
+   "sha256": "553cf17e66673023a98cfc13ef18731f7a494b1af69587f92841c453f5815110",
+   "url": "https://publications.europa.eu/resource/celex/32025D1939"
+  },
+  "cellar_32025D2383.html": {
+   "bytes": 16000,
+   "sha256": "c818f4fa16f6c30f5903f96b0997addf49f6648195c274ed82869b775d08d3a2",
+   "url": "https://publications.europa.eu/resource/celex/32025D2383"
+  },
+  "cellar_32025D2499.html": {
+   "bytes": 23865,
+   "sha256": "1ff0632769ece7ecd0b48ec15b5ee95950f89dcae39cfc73a696efb9c9520e25",
+   "url": "https://publications.europa.eu/resource/celex/32025D2499"
+  },
+  "cellar_32025D2519.html": {
+   "bytes": 19452,
+   "sha256": "ddb621dd08fc3339caa8e97a0d6d5fbce13183e849f24093d3c809292a0b9da3",
+   "url": "https://publications.europa.eu/resource/celex/32025D2519"
+  },
+  "cellar_32026D2003.html": {
+   "bytes": 38557,
+   "sha256": "d3198968bb4124fac9b0ee2ebdd832aee2290f047b772bbf1536d6d0d25611cd",
+   "url": "https://publications.europa.eu/resource/celex/32026D2003"
+  },
+  "cellar_32026D2032.html": {
+   "bytes": 20117,
+   "sha256": "b0f6856c2324f0808523aec58bbd2cb3b2ebd809f6ec4ac65f94794c18ed963d",
+   "url": "https://publications.europa.eu/resource/celex/32026D2032"
+  },
+  "cellar_32026D2716.html": {
+   "bytes": 24046,
+   "sha256": "3bd62b4da62717b544a45559908d58a3467ee25c0ff78f7d013ee6abecf695ff",
+   "url": "https://publications.europa.eu/resource/celex/32026D2716"
+  },
+  "cellar_32026D2770.html": {
+   "bytes": 25131,
+   "sha256": "cbed39f3b8f84c31b8ceba223fbcd4b674f59db427d4e5e8654be9d9a872adb0",
+   "url": "https://publications.europa.eu/resource/celex/32026D2770"
+  },
+  "cpsc_gcc_rules.html": {
+   "bytes": 79485,
+   "sha256": "560df1e14409bffd6b267e1bdf31d4cfef236a8c559ad121da3803c624a27ce9",
+   "url": "https://www.cpsc.gov/Business--Manufacturing/Testing-Certification/Lab-Accreditation/Rules-Requiring-a-General-Certificate-of-Conformity"
+  },
+  "ec_accessibility-websites-and-mobile-applications.html": {
+   "bytes": 99482,
+   "sha256": "21474657719d240656815dd1623ed6336c36dcd5871597a4f8c16179f66988b8",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/accessibility-websites-and-mobile-applications_en"
+  },
+  "ec_artificial-intelligence-ai.html": {
+   "bytes": 99462,
+   "sha256": "435e4b4e770b0e907b8e0bf9ec2b28b631ffec11b2542074f7aa0be06c2e5272",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/artificial-intelligence-ai_en"
+  },
+  "ec_cableway-installations.html": {
+   "bytes": 101009,
+   "sha256": "7a847bc8be7a76b408c30a081fd51ef345ccf893e96f5b33e5364fa73edc8c28",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/cableway-installations_en"
+  },
+  "ec_cableway-installations_0.xlsx": {
+   "bytes": 6758,
+   "sha256": "b062c6f1592294c40a5f2a868f84f821add00c98b3710a2941f8cd9c49e679a2",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/52c593d2-58a5-4cf2-bfb4-5ab1827e2d6f_en?filename=2016_424_Summary%20list%20of%20harmonised%20standards_Generated%20on%2023.1.2024.xlsx"
+  },
+  "ec_chemical-substances-reach.html": {
+   "bytes": 99211,
+   "sha256": "fb12fba702af34003c263d844f10a4e22e8208953abcdbcd421425a1cf9d3cf8",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/chemical-substances-reach_en"
+  },
+  "ec_construction-products-cpdcpr.html": {
+   "bytes": 104064,
+   "sha256": "653c3292b4436744301ddf06ba14ac76b5e8d5e4e4a8f1d685c33800abfe03bf",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/construction-products-cpdcpr_en"
+  },
+  "ec_cosmetic-products.html": {
+   "bytes": 104193,
+   "sha256": "2c1dbbe09f98bbb646896bc6bb400c57ac6965da94fe7faa431e23001c5eb501",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/cosmetic-products_en"
+  },
+  "ec_digital-product-passport-dpp.html": {
+   "bytes": 99136,
+   "sha256": "4959f87f0acf29f2de114959926998cc6639df420370229b298b268d791b9fa1",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/digital-product-passport-dpp_en"
+  },
+  "ec_ecodesign.html": {
+   "bytes": 118628,
+   "sha256": "a62297a31005fdee82dd8c989ac87b0b9211f16ae84df63e61c16c594c58d170",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/ecodesign_en"
+  },
+  "ec_electromagnetic-compatibility-emc.html": {
+   "bytes": 104793,
+   "sha256": "46dc34238579bef1b604f793ce2b2009216731f1e762e748f43098654fd0c1a8",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/electromagnetic-compatibility-emc_en"
+  },
+  "ec_electromagnetic-compatibility-emc_0.xlsx": {
+   "bytes": 24602,
+   "sha256": "4668e839e2bff4ad5014946c6fa2fb8c78049c6f473130c3303035fd2255a68d",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/0af395ce-e9e0-417c-a7d4-988f5ef3ef7d_en?filename=2014_30_EU_EMC_Summary%20list%20of%20harmonised%20standards_Generated%20on%2019.9.2022.xlsx"
+  },
+  "ec_equipment-explosive-atmospheres-atex.html": {
+   "bytes": 103017,
+   "sha256": "89c01010e8afa1d87b2103302ffb4172579619b863ee30f8372aa607d1e05cfb",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/equipment-explosive-atmospheres-atex_en"
+  },
+  "ec_equipment-explosive-atmospheres-atex_0.xlsx": {
+   "bytes": 23290,
+   "sha256": "5b1e03976d50f511aa1401bfc4497835c5f857d79e67d383d8cbdde874eff543",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/a268d803-abd6-4c6b-b1ed-103504361d81_en?filename=Directive%202014%2034%20EU%20ATEX%20-%20Summary%20list%20as%20xlsx%20file.xlsx"
+  },
+  "ec_eu-battery-regulation.html": {
+   "bytes": 99187,
+   "sha256": "1571f29a838a928042eaf6260399654304c57dda91830f01eb87727c275f48ce",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/eu-battery-regulation_en"
+  },
+  "ec_explosives-civil-uses.html": {
+   "bytes": 144592,
+   "sha256": "94c94f655f2c101e07c67480a23ec853245aae13248edf909bacac3d17c6680e",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/explosives-civil-uses_en"
+  },
+  "ec_fertilising-products-standards.html": {
+   "bytes": 101869,
+   "sha256": "29b1819f4017c1a99d8211f69ecc78d963a9eb75e0691423ea559e698bb0c7fb",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/fertilising-products-standards_en"
+  },
+  "ec_formal-objections.html": {
+   "bytes": 113594,
+   "sha256": "e13f812f18ee99f9ff28f1382a1c99034a8c42e82293b28109366f3309a84b9f",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/formal-objections_en"
+  },
+  "ec_gas-appliances.html": {
+   "bytes": 101214,
+   "sha256": "5d2ba34fa10d1f74b3248304c0c2480fc620b3f14314d0c6730d3a116ea8ebae",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/gas-appliances_en"
+  },
+  "ec_gas-appliances_0.xlsx": {
+   "bytes": 14506,
+   "sha256": "b5afd4ba81c18a2a19434b5762583df6efe315cc59e46b8d8e75bf91b4d5ddaf",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/6aeabbcb-f143-4faf-811f-53414cf45f31_en?filename=Regulation%202016%20426%20-%20Summary%20list%20as%20xlsx%20file.xlsx"
+  },
+  "ec_general-product-safety.html": {
+   "bytes": 100558,
+   "sha256": "3ff8fab9ea1c2ef1c66d355ff44442e06ac84ff3a35a5726e4812e1ee2f98b2c",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/general-product-safety_en"
+  },
+  "ec_general-product-safety_0.xlsx": {
+   "bytes": 20049,
+   "sha256": "95728a25bfd5ef7bd19a429dbad32cc959e61b6ecc0b29f2b8dcb1cf75ea96c6",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/8d9295ae-715f-40ef-a7fc-3c73098e0530_en?filename=SummaryListForLegislation_1010211.xlsx"
+  },
+  "ec_hub.html": {
+   "bytes": 105838,
+   "sha256": "1a196a2f9035566d5ef244822b2a53a336e0151dadc3dba7825714f48ab13d84",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards_en"
+  },
+  "ec_implantable-medical-devices.html": {
+   "bytes": 100671,
+   "sha256": "58bbf703907882c9e2280cfc321c7e358d6a8c180938c902d3937496db402f6b",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/implantable-medical-devices_en"
+  },
+  "ec_inspection-pesticide-application-equipment.html": {
+   "bytes": 101765,
+   "sha256": "fa8764b006ca700061fe524ea9f926f431b178955ce0f6b91cdcda3c96590fd2",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/inspection-pesticide-application-equipment_en"
+  },
+  "ec_inspection-pesticide-application-equipment_0.xlsx": {
+   "bytes": 4997,
+   "sha256": "e6510137d441765b4d197b1dfb57688c69494a1b5b2c67db0ae442515a79fc9b",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/95b22246-c1d5-45cf-8672-0aabe9c09b22_en?filename=2009_128_Summary%20list%20of%20harmonised%20standards_Generated%20on%2025.1.2024.xlsx"
+  },
+  "ec_iv-diagnostic-medical-devices-old.html": {
+   "bytes": 101007,
+   "sha256": "a7d0244b226f7332fd8ac4cb27f6af7504b96ad13c20d5b72e26375e91a1dbc4",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/iv-diagnostic-medical-devices-old_en"
+  },
+  "ec_iv-diagnostic-medical-devices.html": {
+   "bytes": 102959,
+   "sha256": "576148e4420ee6d76c900a13be27d339c36fc92eda5025a2c761e1bee71df940",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/iv-diagnostic-medical-devices_en"
+  },
+  "ec_iv-diagnostic-medical-devices_0.xlsx": {
+   "bytes": 13791,
+   "sha256": "7c9f38c1778b0aef2d510f8e0bea9c97816b97d2376d15e793c45acc08910397",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/a3a5c48d-bd65-48db-9efb-187a1eca2586_en?filename=SummaryListForLegislation_2017_746%201.30.2026.xlsx"
+  },
+  "ec_lifts.html": {
+   "bytes": 101599,
+   "sha256": "b8844059c0bd9b489eee1341dcbc582d43ab83035f2ca84d2733c5c90123a0b7",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/lifts_en"
+  },
+  "ec_lifts_0.xlsx": {
+   "bytes": 14874,
+   "sha256": "d4a7ea9b652bc7807b11cf7c74b975b8aa0ff3bc29294e4d6c876ac8b484e227",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/d42a0c48-03c0-4432-889c-8eef8e123fdf_en?filename=2014_33_EU%20Lifts_Generated%2026.11.2025.xlsx"
+  },
+  "ec_low-voltage-lvd.html": {
+   "bytes": 102055,
+   "sha256": "6674394103ec29b8bcb97baca5d504ab65652ae86038dc338c65e4a203508d45",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/low-voltage-lvd_en"
+  },
+  "ec_low-voltage-lvd_0.xlsx": {
+   "bytes": 86240,
+   "sha256": "11ae2427e6d782f429ebde2247b44420825c4108903204bcb1b2c36bc5493799",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/1b03b18b-da1f-48f2-a428-dfdfbfff6695_en?filename=Summary%20list%20as%20xlsx%20file%20-%20Low%20voltage%20-%20Directive%202014%2035%20EU"
+  },
+  "ec_machinery-md.html": {
+   "bytes": 102413,
+   "sha256": "41a99efdb8be96dec34fa1a50e2b5527600b4397dc91d54301dc202b816abb38",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-md_en"
+  },
+  "ec_machinery-md_0.xlsx": {
+   "bytes": 134412,
+   "sha256": "0b25c61bad26b442810f7255dcef403932f8b02b80661aa39598dc0026c52cd6",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/c4aee6e9-e647-4806-aa0d-9feecb171a43_en?filename=SummaryListForLegislation_14.10.2025.xlsx"
+  },
+  "ec_machinery-mr.html": {
+   "bytes": 99128,
+   "sha256": "5ef9db480407b3850de84dcc65cb538b548f83a9ad62c7a3a45306ef4055e788",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en"
+  },
+  "ec_measuring-instruments-mid.html": {
+   "bytes": 101486,
+   "sha256": "8d55acbb42968be17181d473d17a1ec14c8ea1f2fafc9e1f258bd8f97a41cd3b",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/measuring-instruments-mid_en"
+  },
+  "ec_measuring-instruments-mid_0.xlsx": {
+   "bytes": 15440,
+   "sha256": "9fb004efda4f7fcf675837e494c3ae8a9c643d03497848bd1442a3868864fd89",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/dc862bd8-49b1-4c5b-987c-b0303082a064_en?filename=SummaryListForLegislation_25.9.2025.xlsx"
+  },
+  "ec_medical-devices-old.html": {
+   "bytes": 100282,
+   "sha256": "f74928e6356a8a0f1b037afddb7c990fad9bc4d088bbde9a9286cc95bcf6a436",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/medical-devices-old_en"
+  },
+  "ec_medical-devices.html": {
+   "bytes": 102925,
+   "sha256": "645007f490d52df533174bf53687fc8162942ce3618c8ef3e7fade8abdebe1b3",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/medical-devices_en"
+  },
+  "ec_medical-devices_0.xlsx": {
+   "bytes": 18529,
+   "sha256": "380445296eff19f066ff375d41beaf648b35ff16726319b8f9a5bf9a2f6e34a0",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/2dc955f5-4d31-4099-b60a-48000153b29c_en?filename=SummaryListForLegislation_20.10.2025.xlsx"
+  },
+  "ec_new-legislative-framework-and-eco-management-audit-scheme.html": {
+   "bytes": 107181,
+   "sha256": "edaf4a4dea82797414a65a016d334bcf4ae31a143dbc8bcc3900138b380181d7",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/new-legislative-framework-and-eco-management-audit-scheme_en"
+  },
+  "ec_new-legislative-framework-and-eco-management-audit-scheme_0.xlsx": {
+   "bytes": 18953,
+   "sha256": "de7aca06993511ef38f0a7ec67fe08fdcac5e20240cc60dbb5f7118000bdd7b8",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/98b31289-31ac-4b7b-a027-941d51fd9123_en?filename=SummaryListForLegislation_1682%2026.2.2026.xlsx"
+  },
+  "ec_non-automatic-weighing-instruments-nawi.html": {
+   "bytes": 105586,
+   "sha256": "4aaead9cf7c7e66f1e12b18b39ba7d2b0278b4f4c4091197170d952b662b9a70",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/non-automatic-weighing-instruments-nawi_en"
+  },
+  "ec_packaging-and-packaging-waste.html": {
+   "bytes": 105042,
+   "sha256": "2d37b700eac11686bed403cd920153c2f8d953099c3748594366238eaca764aa",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/packaging-and-packaging-waste_en"
+  },
+  "ec_personal-protective-equipment.html": {
+   "bytes": 101954,
+   "sha256": "3db5b0038bf8a77a3f53535a6be6b4c1c9c2cdc8598afd39f6ffe18f1d13100a",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/personal-protective-equipment_en"
+  },
+  "ec_personal-protective-equipment_0.xlsx": {
+   "bytes": 34515,
+   "sha256": "ee43fe783454cdae34b901b727acbc163ad95d1cc03883a1e064f7b38578c979",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/8cdb86a1-87be-4c79-b586-53f07ceefe4f_en?filename=SummaryListForLegislation_1543%20%281%29.xlsx"
+  },
+  "ec_plastic-caps-and-lids.html": {
+   "bytes": 99746,
+   "sha256": "d53e30fed49dbc9f30938712116d18ddc6ca0ae04b2e2667b4caff617f04094a",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/plastic-caps-and-lids_en"
+  },
+  "ec_postal-services.html": {
+   "bytes": 99476,
+   "sha256": "b4183e0b95beac9d89442052f057dd83d2313ed911263232c7349af1d831b81a",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/postal-services_en"
+  },
+  "ec_pressure-equipment.html": {
+   "bytes": 101781,
+   "sha256": "961bae2e3ce251320999bd5df36f9ab5a7ad3d806066c67479a1862dc441f068",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/pressure-equipment_en"
+  },
+  "ec_pressure-equipment_0.xlsx": {
+   "bytes": 36511,
+   "sha256": "dd7b818b3ca4d405ab0e8b9c9bbf7f51d6ec6229d6fa743ab48b6341c5ffea61",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/64c71e3a-a553-4902-ba07-ebfca3923b92_en?filename=SummaryListForLegislation_PED%2013.1.2026%281%29.xlsx"
+  },
+  "ec_pyrotechnic-articles.html": {
+   "bytes": 99402,
+   "sha256": "cecd4774cc17e660a7bbd8b6f577598bc364247db3615bb1f33c5d1bec73bb83",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/pyrotechnic-articles_en"
+  },
+  "ec_radio-equipment.html": {
+   "bytes": 105300,
+   "sha256": "a5f6550d269663ec256aaf5293178a048253af980a64fddde47590f5850a0e91",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/radio-equipment_en"
+  },
+  "ec_radio-equipment_0.xlsx": {
+   "bytes": 41675,
+   "sha256": "274e02c1166a9650b00c389e783a24f582440a889b4fc82fd9f52c66dfd064b8",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/1b07bf21-0158-466f-9865-2fcba3bf67d6_en?filename=SummaryListForLegislation_generated%2013.10.2025.xlsx"
+  },
+  "ec_rail-system-interoperability.html": {
+   "bytes": 102971,
+   "sha256": "9326e73507a3420c207ffb031b3dbde6c509c61fd6afc914fd9972c025575725",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/rail-system-interoperability_en"
+  },
+  "ec_rail-system-interoperability_0.xlsx": {
+   "bytes": 38315,
+   "sha256": "bd6725e061ce58368a5ece60d1531ac91dbd58e492c6804e3589caf83dd04456",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/a7027dbc-6d0a-426a-ad8f-91c08b1d947b_en?filename=SummaryListForLegislation_1782.xlsx"
+  },
+  "ec_recreational-craft.html": {
+   "bytes": 102257,
+   "sha256": "339b484cebf661dce374b28083e356685b73144f9d19898f986d01d0afa730f0",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/recreational-craft_en"
+  },
+  "ec_recreational-craft_0.xlsx": {
+   "bytes": 21987,
+   "sha256": "feca4729ac2cf4bcb8e829e33923b72a2e5682c329cd2a28a82b9da336993798",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/6594eaba-a3b0-47e3-baf6-466afc1f0784_en?filename=SummaryListForLegislation_1402.xlsx"
+  },
+  "ec_restriction-use-certain-hazardous-substances-rohs.html": {
+   "bytes": 105426,
+   "sha256": "c1d519910b6cebb4be1668c3114122f9b071dfdbf735c3e29459b8fa833cf8a3",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/restriction-use-certain-hazardous-substances-rohs_en"
+  },
+  "ec_simple-pressure-vessels.html": {
+   "bytes": 109003,
+   "sha256": "cd4577aca1d2079a4e29d5e0533ba9a8b2bd277ce2146b047759e6f30b6811b8",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/simple-pressure-vessels_en"
+  },
+  "ec_toy-safety.html": {
+   "bytes": 102669,
+   "sha256": "aee3ed4212101e8e91b5cd34218467b412c255cb5b70ceba2c2adc43025ffd7a",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/toy-safety_en"
+  },
+  "ec_toy-safety_0.xlsx": {
+   "bytes": 16106,
+   "sha256": "4abda5264140c6f6a5c5d3e2265731777ffa8fa1e377f3197da3571d654515a6",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/c8719473-b201-443e-a973-77f2839eb4de_en?filename=SummaryListForLegislation_248%20%2810%29.xlsx"
+  },
+  "ec_unmanned-aircraft-systems.html": {
+   "bytes": 99847,
+   "sha256": "b44f78be5a86651feeed3696962c8ce499b0bb9b0568494384b9dbd7a2a25c88",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/unmanned-aircraft-systems_en"
+  },
+  "fda_results_10993.html": {
+   "bytes": 77291,
+   "sha256": "0249de412862a5e8b1085c2c76f78bf558aa55e1c28e30f3bd9ebf040797f4d7",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/results.cfm?referencenumber=10993"
+  },
+  "fda_results_11607.html": {
+   "bytes": 46881,
+   "sha256": "9d5a108f880dc62fcd98f0f77345092e22259eb3b2e816d16e3ca394eb23ae63",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/results.cfm?referencenumber=11607"
+  },
+  "fda_results_14971.html": {
+   "bytes": 42218,
+   "sha256": "fb347fc6d4c0449db27111251209de2cc841702ed5156d385a1ceee49f31443e",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/results.cfm?referencenumber=14971"
+  },
+  "fda_results_17664.html": {
+   "bytes": 42989,
+   "sha256": "2a3b6d742a925b06099e3335c5ec6b49f458a3fb01b99a96300948f8aff48cf2",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/results.cfm?referencenumber=17664"
+  },
+  "fr_fda_list.json": {
+   "bytes": 15886,
+   "sha256": "009ac3b19e5b66d9ed2db0a12c3044a45f9e97511984ac41c6b2dfc306b4cdea",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest&conditions%5Bagencies%5D%5B%5D=food-and-drug-administration&conditions%5Bterm%5D=%22Modifications+to+the+List+of+Recognized+Standards%22&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=document_number&fields%5B%5D=type"
+  },
+  "govinfo_2024-04376.htm": {
+   "bytes": 49006,
+   "sha256": "b1a3fa5abe2330605c9fdc29dfec6e58ca2f6729b9bea2d332fbdf244dff4347",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-01/html/2024-04376.htm"
+  },
+  "govinfo_2024-13777.htm": {
+   "bytes": 50269,
+   "sha256": "297ca1275c80d0d813a3801d6976880bb63476811063afdbfb928ede99d19073",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2024-06-24/html/2024-13777.htm"
+  },
+  "govinfo_2025-04711.htm": {
+   "bytes": 56376,
+   "sha256": "eae7812e3980f6847b7224e7cee353827a254c070920be3a58d66106dcbb2c89",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-03-20/html/2025-04711.htm"
+  },
+  "govinfo_2025-11792.htm": {
+   "bytes": 66906,
+   "sha256": "ee4c235ea17326f349629802b69c65bb75b8f82aeedfc79f3fd56d84948d9f83",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-06-26/html/2025-11792.htm"
+  },
+  "govinfo_2026-03310.htm": {
+   "bytes": 65879,
+   "sha256": "242cc031800fe9ba0731fc8b09b1ca4a539fd9c8582dcec74856dd9a47835fd2",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-19/html/2026-03310.htm"
+  },
+  "govinfo_2026-17229.htm": {
+   "bytes": 45414,
+   "sha256": "601061c4c33b2d83a71c8429dae04a4b68bc39f604ed8df888fbd343e18d5c2c",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-24/html/2026-17229.htm"
+  },
+  "govuk_designated-standards-active-implantable-medical-devices.json": {
+   "bytes": 17080,
+   "sha256": "f13b00cee3e7406e556bebb455bc9afbfe6c09cbf39ce5725c0829cddb8febf1",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-active-implantable-medical-devices"
+  },
+  "govuk_designated-standards-active-implantable-medical-devices_list.ods": {
+   "bytes": 11182,
+   "sha256": "5fe5dec06f5611c7854d34cb6be4276a26bf13b7dd3387ba3646c227d1876329",
+   "url": "https://assets.publishing.service.gov.uk/media/6968fe805fd54abe6531a80c/ds-medical-devices-ai-list-v02.ods"
+  },
+  "govuk_designated-standards-active-implantable-medical-devices_notice.pdf": {
+   "bytes": 196460,
+   "sha256": "29f76577c651018b339b573e7823ce5cadebfe5fa51c1f552cb420cb43ac5b3f",
+   "url": "https://assets.publishing.service.gov.uk/media/6968fe586aedc683a7540cac/ds-0127-26-medical-devices-ai-notice.pdf"
+  },
+  "govuk_designated-standards-air-conditioners-and-fans.json": {
+   "bytes": 15713,
+   "sha256": "1305997a01e8b17ef94f045850d25d43bd032f0e25c77663154912516a317cfb",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-air-conditioners-and-fans"
+  },
+  "govuk_designated-standards-air-conditioners-and-fans_list.ods": {
+   "bytes": 5330,
+   "sha256": "0d1504dc17b7afea1b67eaedbccf8c285c9481e94628d2beb5b1c18046fa2053",
+   "url": "https://assets.publishing.service.gov.uk/media/5fe0df7cd3bf7f08a20244e6/ds-air-conditioners-and-comfort-fans-list-v01.ods"
+  },
+  "govuk_designated-standards-air-heating-and-cooling-products.json": {
+   "bytes": 8801,
+   "sha256": "215e4ed3425a31a870c9134a43584691c7364e7985a7064db84677ab1a58f2ec",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-air-heating-and-cooling-products"
+  },
+  "govuk_designated-standards-air-heating-and-cooling-products_list.ods": {
+   "bytes": 3957,
+   "sha256": "53c8eb423ac3b9da683ef4269eecb97507cba1a4e906d9d555edc349e40d3971",
+   "url": "https://assets.publishing.service.gov.uk/media/6b04554c992d28898996bc8a/ds-air-heating-and-cooling-products-list-v01.ods"
+  },
+  "govuk_designated-standards-atex.json": {
+   "bytes": 13200,
+   "sha256": "2e9dd8ae76d0782e6abc868742bf921fa10744c64fd5c21170a6ea1d91726ce5",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-atex"
+  },
+  "govuk_designated-standards-atex_list.ods": {
+   "bytes": 12070,
+   "sha256": "762b2002d30e3aaf43279d7e0d31b976c721b23501774a0d625b2bb419a65ade",
+   "url": "https://assets.publishing.service.gov.uk/media/6ace1e4ba57ddfe32196abb9/ds-equipment-for-explosive-atmospheres-list-v11.ods"
+  },
+  "govuk_designated-standards-cableway-installations.json": {
+   "bytes": 13647,
+   "sha256": "0656eee967c33cfcf752b23925df2b00508a153dedef385ace34b9d1c039ec0e",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-cableway-installations"
+  },
+  "govuk_designated-standards-cableway-installations_list.ods": {
+   "bytes": 7154,
+   "sha256": "43cab1ff5f6fd2689295800e0eb5ec8199d9475fadf6a7e02c312396c64e1b53",
+   "url": "https://assets.publishing.service.gov.uk/media/5fdccb21d3bf7f3a39b3e2a9/ds-cableway-installations-list-v01.ods"
+  },
+  "govuk_designated-standards-cableway-installations_notice.pdf": {
+   "bytes": 150022,
+   "sha256": "f35000f3f0e2da521a3bd151bbc8d68ea683b3003be518ccf71a2798cd0a091e",
+   "url": "https://assets.publishing.service.gov.uk/media/5fdccb08d3bf7f3a2fedb1d1/ds-0036-21-cableway-installations-notice.pdf"
+  },
+  "govuk_designated-standards-circulators.json": {
+   "bytes": 15514,
+   "sha256": "b21ca3afaa34643bf3e35f3e7a94f37bcade9dc66b005d2dd1455dc007ee263e",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-circulators"
+  },
+  "govuk_designated-standards-circulators_list.ods": {
+   "bytes": 5211,
+   "sha256": "fac05316b48226dd430015547e7a7fb9b0d7f22660339134e696dfb33a8bb0ef",
+   "url": "https://assets.publishing.service.gov.uk/media/5fe0dd828fa8f56af53c5d27/ds-circulators-list-v01.ods"
+  },
+  "govuk_designated-standards-conformity-assessment-and-management.json": {
+   "bytes": 11795,
+   "sha256": "14571a5405e1ee7b05e4ca26d3da7e0715d337d38e7c83dbc5adf9442882ec5c",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-conformity-assessment-and-management"
+  },
+  "govuk_designated-standards-conformity-assessment-and-management_list.ods": {
+   "bytes": 7480,
+   "sha256": "94048f068b6ee220b60343931f2aa3dd312bbbd060514ef1725dfd80e046e801",
+   "url": "https://assets.publishing.service.gov.uk/media/6005946cd3bf7f33b9bb9a3e/ds-conformity-assessment-and-management-systems-v01.ods"
+  },
+  "govuk_designated-standards-cosmetic-products.json": {
+   "bytes": 13212,
+   "sha256": "66306ea843a883337de040952bed129e6ca1258082403eea71a0556ce0e63fa4",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-cosmetic-products"
+  },
+  "govuk_designated-standards-cosmetic-products_list.ods": {
+   "bytes": 5336,
+   "sha256": "7ff31961b034d3accee4192354e25242382c27d74ba64814adbb0e55051a363b",
+   "url": "https://assets.publishing.service.gov.uk/media/5fcf8c67d3bf7f5d08464d09/ds-cosmetic-products-list-v01.ods"
+  },
+  "govuk_designated-standards-dishwashers.json": {
+   "bytes": 11735,
+   "sha256": "93b53d2260f575546dba0376e66b262e4e2a10f0d2ba99405105ad612f0565ff",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-dishwashers"
+  },
+  "govuk_designated-standards-dishwashers_list.ods": {
+   "bytes": 7296,
+   "sha256": "aabe8530db580b7923183fd676b975587a32a6be3cea0564d7a957be14fff2ed",
+   "url": "https://assets.publishing.service.gov.uk/media/61df04b28fa8f505953f4f2e/ds-dishwashers-list-v02.ods"
+  },
+  "govuk_designated-standards-domestic-ovens.json": {
+   "bytes": 15897,
+   "sha256": "d54dbfa6e8994ab35c20d55b5231658a5e431437414af498e4affe426bdb27d6",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-domestic-ovens"
+  },
+  "govuk_designated-standards-domestic-ovens_list.ods": {
+   "bytes": 5450,
+   "sha256": "1bf9aadcbffb5a6b019ad250b19ada56fec8576ab700387d4355c2f7387b9d0e",
+   "url": "https://assets.publishing.service.gov.uk/media/5fe0def3d3bf7f089f999877/ds-domestic-ovens-and-range-hoods-list-v01.ods"
+  },
+  "govuk_designated-standards-domestic-ovens_notice.pdf": {
+   "bytes": 166719,
+   "sha256": "d8e50cbf60a6120e1dede68df40f530929d682aa4d4c94353827e78f1ba4aaeb",
+   "url": "https://assets.publishing.service.gov.uk/media/5fe0ded48fa8f56af97b1e15/ds-0021-21-domestic-ovens-and-range-hoods-notice.pdf"
+  },
+  "govuk_designated-standards-electric-motors.json": {
+   "bytes": 15606,
+   "sha256": "b2baf045b884c7b6bb9a8fe463471ffe2a2abab5a299c6a7cb3871be9870aa00",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-electric-motors"
+  },
+  "govuk_designated-standards-electric-motors_list.ods": {
+   "bytes": 5047,
+   "sha256": "b7bb336c74ea789120c2358638a55638b565d13bb2e8988830f865d7e988c021",
+   "url": "https://assets.publishing.service.gov.uk/media/5fe1b9aae90e074532b21bb0/ds-electric-motors-list-v01.ods"
+  },
+  "govuk_designated-standards-emc.json": {
+   "bytes": 12915,
+   "sha256": "bf0763f9adfe2bebf246e991d16b6e0f358860f4333a23df2b1c9fc2c49c1ee1",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-emc"
+  },
+  "govuk_designated-standards-emc_list.ods": {
+   "bytes": 18554,
+   "sha256": "4dd801452508d6f9489997b86f84c09fe2155c4e386e48dc23757792d77e174d",
+   "url": "https://assets.publishing.service.gov.uk/media/6356a8018fa8f557d763056f/ds-emc-list-v03.ods"
+  },
+  "govuk_designated-standards-explosives-for-civil-uses.json": {
+   "bytes": 13748,
+   "sha256": "f33545451efbee0d29c41afb8f237678a90e631cec12f929cace0fdae99c0e72",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-explosives-for-civil-uses"
+  },
+  "govuk_designated-standards-explosives-for-civil-uses_list.ods": {
+   "bytes": 7795,
+   "sha256": "00fcf9d7cf434e049bdd15e2dc76e6991f6cf17a8fe1af6cf7ac62f75ed82e58",
+   "url": "https://assets.publishing.service.gov.uk/media/5fcf9434d3bf7f5d09db2714/ds-explosives-for-civil-uses-list-v01.ods"
+  },
+  "govuk_designated-standards-for-construction-products.json": {
+   "bytes": 14109,
+   "sha256": "32a09c400a78b1d0422984b4ebdfedd74b459fe01e8082645bee710ed862795f",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-for-construction-products"
+  },
+  "govuk_designated-standards-for-construction-products_list.ods": {
+   "bytes": 36576,
+   "sha256": "b117082df8548f803959607cbaecfea86a2cd38cca5c353cf98b11b19bcd6d7f",
+   "url": "https://assets.publishing.service.gov.uk/media/68d51425e65dc716bfb1dd94/ds-construction-products-list-v02.ods"
+  },
+  "govuk_designated-standards-for-construction-products_notice.pdf": {
+   "bytes": 514329,
+   "sha256": "7865d88503b5eb781710478ca8af65ba5c87e90ce68343c4cb2a54682b2782c8",
+   "url": "https://assets.publishing.service.gov.uk/media/68da4a7a8c1db6022d0c9e44/ds-0123-25-construction-products-notice.pdf"
+  },
+  "govuk_designated-standards-gas-appliances.json": {
+   "bytes": 14999,
+   "sha256": "6b976a1d1c64039f4ad033adf010bd87475c2962852001e5d64ad6250fe31b8b",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-gas-appliances"
+  },
+  "govuk_designated-standards-gas-appliances_list.ods": {
+   "bytes": 7528,
+   "sha256": "5f770236cedbd66f91376622c15da6f2ff1e8c8bedaa89257818bee3f5b130df",
+   "url": "https://assets.publishing.service.gov.uk/media/691afed60dcbf6343e9a2888/ds-gas-appliances-list-v04.ods"
+  },
+  "govuk_designated-standards-household-refrigeration-appliances.json": {
+   "bytes": 16019,
+   "sha256": "49dba8f41873983b7d148ea60458eb9df3528c1732899f396c2978f5b3ae1980",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-household-refrigeration-appliances"
+  },
+  "govuk_designated-standards-household-refrigeration-appliances_list.ods": {
+   "bytes": 4906,
+   "sha256": "dea1b2016254d3afd541a27a14cad8b18f0a2a8a655238972bc34aad66d0b53a",
+   "url": "https://assets.publishing.service.gov.uk/media/5fef15548fa8f53b790e731f/ds-household-refrigeration-appliances-v01.ods"
+  },
+  "govuk_designated-standards-in-vitro-diagnostic-medical-devices.json": {
+   "bytes": 17107,
+   "sha256": "d9f3e0a7efeebd9f508a8c34d51246b18feb78f6ab0ce4651d3203365d7a3fe2",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-in-vitro-diagnostic-medical-devices"
+  },
+  "govuk_designated-standards-in-vitro-diagnostic-medical-devices_list.ods": {
+   "bytes": 9413,
+   "sha256": "a1cdc91d05c0ebf73c8d730993ad68ca166bec2e98bcc36a4c6e2334a041359d",
+   "url": "https://assets.publishing.service.gov.uk/media/6968ff7e6958e5645144b0f6/ds-medical-devices-ivd-list-v02.ods"
+  },
+  "govuk_designated-standards-lifts.json": {
+   "bytes": 12213,
+   "sha256": "5e6e6f01c821cee0aeadbde8546ab6eef455f9fd8749f7385068ce4c072ae92b",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-lifts"
+  },
+  "govuk_designated-standards-lifts_list.ods": {
+   "bytes": 8095,
+   "sha256": "94ba371b842e35b86637da3ece20f1b93057c48cb407d500d066a4e1b4c12082",
+   "url": "https://assets.publishing.service.gov.uk/media/6968c75b50a5ef67d031a7a2/ds-lifts-list-v06.ods"
+  },
+  "govuk_designated-standards-lifts_notice.pdf": {
+   "bytes": 137593,
+   "sha256": "4675601a12710426dbc2a330dd8a81631948c75beb303ffce7ef899a01bb7382",
+   "url": "https://assets.publishing.service.gov.uk/media/6968c72f6aedc683a7540c57/ds-0126-26-lifts-notice.pdf"
+  },
+  "govuk_designated-standards-low-voltage.json": {
+   "bytes": 13659,
+   "sha256": "d735ceaf62cd9efd0578526a5e811211953d76b6d8bc0e6fded4d8261fdf6518",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-low-voltage"
+  },
+  "govuk_designated-standards-low-voltage_list.ods": {
+   "bytes": 63679,
+   "sha256": "f6a357df8cbec431f27130ac75adf21df3778cec5788d628747bff84defa0d9d",
+   "url": "https://assets.publishing.service.gov.uk/media/68b97a32d723ba6f74dba9de/ds-low-voltage-equipment-list-v13.ods"
+  },
+  "govuk_designated-standards-machinery.json": {
+   "bytes": 13700,
+   "sha256": "1f7d18d276d6c4da6752b72a84d19022fc1a86a31329dcd016d139a986754459",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-machinery"
+  },
+  "govuk_designated-standards-machinery_list.ods": {
+   "bytes": 79455,
+   "sha256": "624c5959b9d17b678be4ef709e71378bfba55f48faf7543b542023e04f7cf4e3",
+   "url": "https://assets.publishing.service.gov.uk/media/6b071528c49f083f621bd6fe/ds-machinery-list-v17.ods"
+  },
+  "govuk_designated-standards-measuring-instruments.json": {
+   "bytes": 20024,
+   "sha256": "855891cd651d19899f4fecdd6d950bbff158ab2b4d18ddde07c9c9f1a23e7cb4",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-measuring-instruments"
+  },
+  "govuk_designated-standards-measuring-instruments_list.ods": {
+   "bytes": 6936,
+   "sha256": "1f5b483a10068426a9e4c23671d5612ad2afb10acf97a58aa6600911ce95b85a",
+   "url": "https://assets.publishing.service.gov.uk/media/67f6452b32b0da5c2a09e1f8/ds-measuring-instruments-list-v03.ods"
+  },
+  "govuk_designated-standards-medical-devices.json": {
+   "bytes": 16752,
+   "sha256": "ccbe99138afcbb804724af3486fb101077f508cbfbe6324ddf43e5970b3fee7d",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-medical-devices"
+  },
+  "govuk_designated-standards-medical-devices_list.ods": {
+   "bytes": 28058,
+   "sha256": "d0b0388bf040f1d0167781446c6825dcb2d43a1b5658ffebc16699778da5637c",
+   "url": "https://assets.publishing.service.gov.uk/media/696900b450a5ef67d031a80d/ds-medical-devices-list-v02.ods"
+  },
+  "govuk_designated-standards-medical-devices_notice.pdf": {
+   "bytes": 397048,
+   "sha256": "dc9fac54c9b5fab2c52821b31908af965f878e8e7c6846dd50379e5365353e95",
+   "url": "https://assets.publishing.service.gov.uk/media/696900825fd54abe6531a80f/ds-0129-26-medical-devices-notice.pdf"
+  },
+  "govuk_designated-standards-nawi.json": {
+   "bytes": 11566,
+   "sha256": "340814cedceb3c0d08f5d29b2e5153305967d5d6098a122f39a698726a2aab1f",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-nawi"
+  },
+  "govuk_designated-standards-nawi_list.ods": {
+   "bytes": 5032,
+   "sha256": "b6bb662bbdaeb3b47c52d701138434db32c82feb9fe2ea14c191c4bb2fa16744",
+   "url": "https://assets.publishing.service.gov.uk/media/5fcf9201e90e07562d20988b/ds-nawi-list-v01.ods"
+  },
+  "govuk_designated-standards-power-supplies.json": {
+   "bytes": 18617,
+   "sha256": "3995a7a4cc42d8234d377c338f61d558aae232de429b59344f81ec44e2179610",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-power-supplies"
+  },
+  "govuk_designated-standards-power-supplies_list.ods": {
+   "bytes": 5107,
+   "sha256": "8a705c46af91b97b87b2ee6656179b896f48b06fc49016bc16f4f232bd8f03d6",
+   "url": "https://assets.publishing.service.gov.uk/media/601d4be88fa8f5147014322c/ds-power-supplies-list-v02.ods"
+  },
+  "govuk_designated-standards-ppe.json": {
+   "bytes": 13232,
+   "sha256": "574aa4f3e3fa449c32201b33182a9fb886add48a4171de5d623fa6c558470f3a",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-ppe"
+  },
+  "govuk_designated-standards-ppe_list.ods": {
+   "bytes": 23211,
+   "sha256": "e6f5e43befafc96620ca295d0231f121700818aa459c30f9d31ff31ab6be15a6",
+   "url": "https://assets.publishing.service.gov.uk/media/6ac7a7c7ec9d3aba1e013a9f/ds-ppe-list-v14.ods"
+  },
+  "govuk_designated-standards-pressure-equipment.json": {
+   "bytes": 12821,
+   "sha256": "12222fd4a759c939091c3b844e0d8def48a81f0b658d0272a6722ab901f5adc5",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-pressure-equipment"
+  },
+  "govuk_designated-standards-pressure-equipment_list.ods": {
+   "bytes": 20809,
+   "sha256": "d64f2ddaf5927a9f0f69cc36e0a4c2f00449eb7041a0dc6f5f6a7e20c2f64a07",
+   "url": "https://assets.publishing.service.gov.uk/media/6b07147e091d49d03c56c064/ds-pressure-equipment-list-v08.ods"
+  },
+  "govuk_designated-standards-pressure-equipment_notice.pdf": {
+   "bytes": 258679,
+   "sha256": "a2473c316301132e562bf54c62cccf18ed5c4fb0dcce21ca3d4689a6369d6f33",
+   "url": "https://assets.publishing.service.gov.uk/media/6b0713cc091d49d03c56c063/0156_26_Pressure_Equipment_Notice_of_Publication.pdf"
+  },
+  "govuk_designated-standards-professional-refrigerated-storage-cabinets.json": {
+   "bytes": 8929,
+   "sha256": "ec16c2ca165c4feb4c1000d78257288216521c687d9cc5a5a5c109944aaf5aa2",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-professional-refrigerated-storage-cabinets"
+  },
+  "govuk_designated-standards-pyrotechnic-articles.json": {
+   "bytes": 12751,
+   "sha256": "d0d96fe313767106791ab36258ad6ef31b6776bf5d915b75b68868bc6534dd96",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-pyrotechnic-articles"
+  },
+  "govuk_designated-standards-pyrotechnic-articles_list.ods": {
+   "bytes": 5675,
+   "sha256": "fcf75db455d907642856565d1590888bd76d5e9c260c55da43f376f58350349c",
+   "url": "https://assets.publishing.service.gov.uk/media/67f6445590615dd92bc90d96/ds-pyrotechnic-articles-list-v02.ods"
+  },
+  "govuk_designated-standards-radio-equipment.json": {
+   "bytes": 15164,
+   "sha256": "a25a59b4d46d4e717be4edc60d3860fb414d0d82a968844e458720333b875cd8",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-radio-equipment"
+  },
+  "govuk_designated-standards-radio-equipment_list.ods": {
+   "bytes": 33212,
+   "sha256": "3d0c492a0d1ae84aa12af200e8c84ff00ddf49322372ef39028ef0f51eb131b9",
+   "url": "https://assets.publishing.service.gov.uk/media/696f85dbf6aa424b452e3373/ds-radio-equipment-list-v10.ods"
+  },
+  "govuk_designated-standards-recreational-craft.json": {
+   "bytes": 12906,
+   "sha256": "ef71afee12d3c6b78bc55e0a71889c84c45117ffdf337f53d9d7c7a938497bcd",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-recreational-craft"
+  },
+  "govuk_designated-standards-recreational-craft_list.ods": {
+   "bytes": 10368,
+   "sha256": "9a7881b886debd134e87c2572d869e181607a7c6f27463808cb55852eb3953c6",
+   "url": "https://assets.publishing.service.gov.uk/media/69fb4ad42a6137e93226b7ea/ds-recreational-craft-list-v09.ods"
+  },
+  "govuk_designated-standards-recreational-craft_notice.pdf": {
+   "bytes": 165153,
+   "sha256": "34b6473d9f9bcb0630e898cbf9e2d6c2f87de7c0ecf75f86ef134abf3e3fa571",
+   "url": "https://assets.publishing.service.gov.uk/media/69fb4aa92a6137e93226b7e9/ds-0135-26-recreational-craft-notice.pdf"
+  },
+  "govuk_designated-standards-refrigerating-appliances-with-direct-sales-function.json": {
+   "bytes": 8992,
+   "sha256": "649192c14c3b4653930319e479e151884b4a9da3c14db272eb0659b9fe7f7134",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-refrigerating-appliances-with-direct-sales-function"
+  },
+  "govuk_designated-standards-refrigerating-appliances-with-direct-sales-function_list.ods": {
+   "bytes": 4505,
+   "sha256": "f25a13bbc2f77a721ef64d848df422d66c0c4d62178080487f60402a1a86763d",
+   "url": "https://assets.publishing.service.gov.uk/media/6b044d5d87fd9efe822cc25d/ds-refrigerating-appliances-with-a-dsf-list-v01.ods"
+  },
+  "govuk_designated-standards-rohs.json": {
+   "bytes": 13510,
+   "sha256": "de86ae5b3e7e8cca8fc684014dc1e3165688c582280b3699b5f25e80ac14c714",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-rohs"
+  },
+  "govuk_designated-standards-rohs_list.ods": {
+   "bytes": 5126,
+   "sha256": "77125246641363d48d0a91a7d455783232bf2d3b5b9353bfc73c31bee711fae0",
+   "url": "https://assets.publishing.service.gov.uk/media/602644ebe90e0705676ddb55/ds-rohs-list-v01.ods"
+  },
+  "govuk_designated-standards-servers-and-data-storage-products.json": {
+   "bytes": 13055,
+   "sha256": "335b860612e22bf92987898a378fcc040d593fe8c1bd2ef2752bf3218ee1170e",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-servers-and-data-storage-products"
+  },
+  "govuk_designated-standards-simple-pressure-vessels.json": {
+   "bytes": 11857,
+   "sha256": "38a4d79338e13aa8de78188b17e2b0e312e59d5be7a2db6cab9ddf1348d1ba82",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-simple-pressure-vessels"
+  },
+  "govuk_designated-standards-simple-pressure-vessels_list.ods": {
+   "bytes": 5476,
+   "sha256": "0650ce1e4f164a983a990b6f00aa183f880fbc739a46a1af6c927e385d1100bd",
+   "url": "https://assets.publishing.service.gov.uk/media/5fcf94b8e90e0756273576f7/ds-simple-pressure-vessels-list-v01.ods"
+  },
+  "govuk_designated-standards-solid-fuel-boilers.json": {
+   "bytes": 8562,
+   "sha256": "bd8d8aa75e12706f92d17710dc995a2630d833bb6562d8100a8cd9c99cc48906",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-solid-fuel-boilers"
+  },
+  "govuk_designated-standards-solid-fuel-boilers_notice.pdf": {
+   "bytes": 189556,
+   "sha256": "62eae935505d5710f33d9f0aa7cfe23070bd5f3bbfd805caaf959e5ddddf3971",
+   "url": "https://assets.publishing.service.gov.uk/media/6b044688da1531561296bc64/0148_26_Solid_fuel_boilers_Notice_of_Publication.pdf"
+  },
+  "govuk_designated-standards-space-heaters-and-combination-heaters.json": {
+   "bytes": 8741,
+   "sha256": "6a0036ea4f67a9ed365a10f81c1e8ca0b50e5b918d51e5fe246ac37eb4fa5a6e",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-space-heaters-and-combination-heaters"
+  },
+  "govuk_designated-standards-space-heaters-and-combination-heaters_list.ods": {
+   "bytes": 4321,
+   "sha256": "b7d90a75472ebf46d36d7172a6877c514707792ef7d8d0dd5689d44406ba8704",
+   "url": "https://assets.publishing.service.gov.uk/media/6b04512ada1531561296bc92/ds-space-heaters-list-v01.ods"
+  },
+  "govuk_designated-standards-standby-and-off-mode.json": {
+   "bytes": 18765,
+   "sha256": "2cb1f662569bec85f67a892e753cccf0a50fff65df654618e4cbbfb505c12877",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-standby-and-off-mode"
+  },
+  "govuk_designated-standards-standby-and-off-mode_list.ods": {
+   "bytes": 5498,
+   "sha256": "a22845b296c1ab4e57d887f35ef5547eb927ccfa37e4e726368e8e3c164d78ba",
+   "url": "https://assets.publishing.service.gov.uk/media/601d4b878fa8f514759de455/ds-standby-and-off-mode-list-v02.ods"
+  },
+  "govuk_designated-standards-televisions.json": {
+   "bytes": 12824,
+   "sha256": "6ff0c2dc44de1ff29f6d58e5e49cac8c127d65520154822292c6c3b7bb11d200",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-televisions"
+  },
+  "govuk_designated-standards-toy-safety.json": {
+   "bytes": 15303,
+   "sha256": "846b3dd6d901528ac9968e2e6566819e04b0ab47fc91bbff7f5154c11fcc13e8",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-toy-safety"
+  },
+  "govuk_designated-standards-toy-safety_list.ods": {
+   "bytes": 7278,
+   "sha256": "e157e29aff88c97b959f6f68feb7d9814ce671dd530db81e8e921665d7b6aa00",
+   "url": "https://assets.publishing.service.gov.uk/media/6ace1985f1ba855cc196aba1/ds-toys-list-v07.ods"
+  },
+  "govuk_designated-standards-transformers.json": {
+   "bytes": 15573,
+   "sha256": "d4f494eb100bd177b4e9e3ec33ae62ac9d3100c669caf030495357e78d0e0659",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-transformers"
+  },
+  "govuk_designated-standards-transformers_list.ods": {
+   "bytes": 4904,
+   "sha256": "6a0dec9cb700b269d534306d5f7faa37a313ae6adc29eb284ac4cb99df03c11e",
+   "url": "https://assets.publishing.service.gov.uk/media/5fe0e097e90e0745266c5d0b/ds-transformers-list-v01.ods"
+  },
+  "govuk_designated-standards-transformers_notice.pdf": {
+   "bytes": 175998,
+   "sha256": "d89843dcb95ba0048a5d6d59cfb1797223e9eeb8f41ba6e719fc7ebbbc64687e",
+   "url": "https://assets.publishing.service.gov.uk/media/5fe0e075d3bf7f0895217e2b/ds-0026-21-transformers-notice.pdf"
+  },
+  "govuk_designated-standards-tumble-dryers.json": {
+   "bytes": 15620,
+   "sha256": "c9042af8e38be7c50eb2680026b434bf73bfe3f4525b5f103650ff52344134e3",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-tumble-dryers"
+  },
+  "govuk_designated-standards-tumble-dryers_list.ods": {
+   "bytes": 5214,
+   "sha256": "4c02fa926cbffa5cfa65b740bca846b3837e0e6e11971985d259db3e2d51dab9",
+   "url": "https://assets.publishing.service.gov.uk/media/5fe0e1ded3bf7f08945c054c/ds-tumble-dryers-list-v01.ods"
+  },
+  "govuk_designated-standards-vacuum-cleaners.json": {
+   "bytes": 15616,
+   "sha256": "29c82adab410808749010b21e8686968327b3a45736c3b134cc18576d5eeee4d",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-vacuum-cleaners"
+  },
+  "govuk_designated-standards-washing-machines-and-washer-dryers.json": {
+   "bytes": 13310,
+   "sha256": "7edb7e3cb69073a24cac22c94d56ff016eac11428daa093a4df65d6a7c1cce04",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-washing-machines-and-washer-dryers"
+  },
+  "govuk_designated-standards-washing-machines-and-washer-dryers_list.ods": {
+   "bytes": 5269,
+   "sha256": "071b810169b3961394e5d35defddd73d95c25ad08863c5b815c921cabdb16fc1",
+   "url": "https://assets.publishing.service.gov.uk/media/61ba194fe90e070446653e36/ds-washing-machines-and-washer-dryers-list-v01.ods"
+  },
+  "govuk_designated-standards-water-heaters.json": {
+   "bytes": 8479,
+   "sha256": "48f9857f05abe16577afc0ae6a100274c287e2211ccdab0dce3cc99b0caeebd7",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-water-heaters"
+  },
+  "govuk_designated-standards-water-heaters_list.ods": {
+   "bytes": 3968,
+   "sha256": "c677c2f3d946f4b29ef31d34dc855ad7ba682a593e5621cc50420ad55b2686d7",
+   "url": "https://assets.publishing.service.gov.uk/media/6b0553cb87fd9efe822cc2a4/ds-water-heaters-list-v01.ods"
+  },
+  "govuk_designated-standards-welding-equipment.json": {
+   "bytes": 8492,
+   "sha256": "cd322ce5d749429c5f4bb08d3a2e8af1a3e377dcd248d1f2e50a231fcca28155",
+   "url": "https://www.gov.uk/api/content/government/publications/designated-standards-welding-equipment"
+  },
+  "govuk_search.json": {
+   "bytes": 82786,
+   "sha256": "541710150e4042f8fd1230f2415839d0dae10c15d2776a1866feaf32400d8368",
+   "url": "https://www.gov.uk/api/search.json?q=%22designated+standards%22&count=200&fields=title,link,format,public_timestamp"
+  },
+  "terms_commission.html": {
+   "bytes": 154910,
+   "sha256": "12b8b1dfb54fbd3078cb9fbd3e0ee6757fe996e05fc976ca4d90d50365bb0e45",
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "terms_fda.html": {
+   "bytes": 45474,
+   "sha256": "66dfe0309fa54da249a59a64479248e7a4f37485373d0adb763cba0fa753bd9f",
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  },
+  "terms_govinfo.html": {
+   "bytes": 64169,
+   "sha256": "ea3c749f2d4bd404dcc07a180d3b98eaa656c8cd74f490e71adfe6fa8de50bf6",
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "terms_govuk.html": {
+   "bytes": 80624,
+   "sha256": "1afada2c239bf3d3656cbc873e99727442d93caeaea539d90d7c1fb200e806fa",
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "terms_ogl.html": {
+   "bytes": 10450,
+   "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5",
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "terms_op.html": {
+   "bytes": 382986,
+   "sha256": "9f71f434450b1d5b97c1d64d412abd920ac5375d13a6e5cf41bfe7348071ba5c",
+   "url": "https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright"
+  }
+ },
+ "handcheck_candidates": {
+  "eu_oj_rows": [
+   {
+    "decision": "2024/224",
+    "decision_heading": "L_202400224EN.000101.fmx.xml Official Journal of the European Union EN Series L 2024/224 12.1.2024 COMMISSION IMPLEMENTING DECISION (EU) 2024/224 of 10 January 2024 on the harmonised standards for appliances burning gaseous fuels drafted in support of Regulati",
+    "decision_span": "burning appliances, EN 1106:2022 on manually operated taps for gas burning appliances, EN 1854:2022 on pressure sensing devices for gas burners and gas burning appliances and EN 15502-2-1:2022 on type C appliances and ty",
+    "legislation": "2016/426 - Appliances burning gaseous fuels (GAR)",
+    "refs": [
+     "EN 1106:2022"
+    ],
+    "start": "2024-01-12",
+    "title": "Manually operated taps for gas burning appliances"
+   },
+   {
+    "decision": "2023/1646",
+    "decision_heading": "L_2023206EN.01007001.xml 21.8.2023 EN Official Journal of the European Union L 206/70 COMMISSION IMPLEMENTING DECISION (EU) 2023/1646 of 17 August 2023 amending Implementing Decision (EU) 2021/76 as regards harmonised standards on safety rules for the construc",
+    "decision_span": "harmonised standard EN 81-77:2013, the reference of which are published by Commission Implementing Decision (EU) 2021/76 ( 5 ) . The revision was carried out to adapt those standards to the legal framework of Directive 2",
+    "legislation": "2014/33/EU - Lifts",
+    "refs": [
+     "EN 81-77:2022"
+    ],
+    "start": "2023-08-21",
+    "title": "Safety rules for the construction and installations of lifts - Particular applications for passenger and goods passenger lifts - Part 77: Lifts subject to seismic conditions"
+   },
+   {
+    "decision": "2019/1956",
+    "decision_heading": "L_2019306EN.01002601.xml 27.11.2019 EN Official Journal of the European Union L 306/26 COMMISSION IMPLEMENTING DECISION (EU) 2019/1956 of 26 November 2019 on the harmonised standards for electrical equipment designed for use within certain voltage limits and d",
+    "decision_span": "2-55:2003/A11:2018, EN 60335-2-59:2003/A11:2018, EN 60335-2-74:2003/A11:2018, EN 60335-2-85:2003/A11:2018, EN 60335-2-109:2010/A1:2018 and EN 60335-2-109:2010/A2:2018 for household and similar electrical appliances; EN 6",
+    "legislation": "2014/35/EU - Low Voltage (LVD)",
+    "refs": [
+     "EN 60335-2-59:2003",
+     "EN 60335-2-59:2003/A1:2006",
+     "EN 60335-2-59:2003/A2:2009",
+     "EN 60335-2-59:2003/A11:2018"
+    ],
+    "start": "2019-11-27",
+    "title": "Household and similar electrical appliances - Safety - Part 2-59: Particular requirements for insect killers"
+   },
+   {
+    "decision": "2020/1146",
+    "decision_heading": "L_2020250EN.01012101.xml 3.8.2020 EN Official Journal of the European Union L 250/121 COMMISSION IMPLEMENTING DECISION (EU) 2020/1146 of 31 July 2020 amending Implementing Decision (EU) 2019/1956 as regards harmonised standards for certain household appliances",
+    "decision_span": "EN 61347-2-11:2001; EN 61386-1:2008; and EN 62035:2014. This resulted in adoption of, respectively, the following amending harmonised standards: EN 60335-2-5:2015/A11:2019 for dishwashers; EN 60335-2-7:2010/A2:2019 for w",
+    "legislation": "2014/35/EU - Low Voltage (LVD)",
+    "refs": [
+     "EN 61386-1:2008",
+     "EN 61386-1:2008/A1:2019"
+    ],
+    "start": "2020-08-03",
+    "title": "Conduit systems for cable management - Part 1: General requirements"
+   },
+   {
+    "decision": "2020/1146",
+    "decision_heading": "L_2020250EN.01012101.xml 3.8.2020 EN Official Journal of the European Union L 250/121 COMMISSION IMPLEMENTING DECISION (EU) 2020/1146 of 31 July 2020 amending Implementing Decision (EU) 2019/1956 as regards harmonised standards for certain household appliances",
+    "decision_span": "N IEC 60974-3:2019, EN IEC 60974-5:2019 and EN IEC 60974-7:2019, for arc welding; EN IEC 61535:2019 installation couplers intended for permanent connection in fixed installations; EN IEC 61558-1:2019 for transformers, re",
+    "legislation": "2014/35/EU - Low Voltage (LVD)",
+    "refs": [
+     "EN IEC 60974-5:2019"
+    ],
+    "start": "2020-08-03",
+    "title": "Arc welding equipment - Part 5: Wire feeders"
+   },
+   {
+    "decision": "2025/1741",
+    "decision_heading": "L_202501741EN.000101.fmx.xml Official Journal of the European Union EN L series 2025/1741 14.8.2025 COMMISSION IMPLEMENTING DECISION (EU) 2025/1741 of 13 August 2025 amending Implementing Decision (EU) 2022/2191 as regards harmonised standards for wireless dig",
+    "decision_span": "armonised standards EN 300 487 V2.2.1, EN 301 908-14 V17.1.1, EN 301 908-18 V17.1.1 and EN 303 978 V2.2.1. Furthermore, ETSI drafted more specific standards in replacement of the generic harmonised standards EN 302 065-3",
+    "legislation": "2014/53/EU - Radio Equipment (RED)",
+    "refs": [
+     "EN 300 487 V2.2.1"
+    ],
+    "start": "2025-08-14",
+    "title": "Satellite Earth Stations and Systems (SES); Receive-Only Mobile Earth Stations (ROMES) providing data communications operating in the 1,5 GHz frequency band; Harmonised Standard for access to radio spectrum"
+   },
+   {
+    "decision": "2026/2770",
+    "decision_heading": "L_202602770EN.000101.fmx.xml Official Journal of the European Union EN L series 2026/2770 17.12.2026 COMMISSION IMPLEMENTING DECISION (EU) 2026/2770 of 16 December 2026 amending Implementing Decision (EU) 2022/2191 as regards harmonised standards for multipoin",
+    "decision_span": "armonised standards EN 302 065-2-5 V1.1.1, EN 302 729-2 V3.1.1, relating to short range devices, EN 301 489-55 V1.1.1 on ground-based equipment for air navigation, EN 302 194-1 V2.1.1 on navigation radars used on inland ",
+    "legislation": "2014/53/EU - Radio Equipment (RED)",
+    "refs": [
+     "EN 302 065-2-5 V1.1.1"
+    ],
+    "start": "2026-12-17",
+    "title": "Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised standard for access to radio spectrum; Part 2: Ultra Wide Band location tracking devices; Sub-part 5: Requirements for enhanced indoor devices within 6,0 GHz to 8,5GHz"
+   },
+   {
+    "decision": "2025/893",
+    "decision_heading": "L_202500893EN.000101.fmx.xml Official Journal of the European Union EN L series 2025/893 15.5.2025 COMMISSION IMPLEMENTING DECISION (EU) 2025/893 of 14 May 2025 amending Implementing Decision (EU) 2022/2191 as regards harmonised standards for digital enhanced ",
+    "decision_span": "301 908-25 V15.1.1, EN 303 363-2 V1.1.1, EN 303 661 V1.1.1, EN 303 687 V1.1.1, EN 303 753 V1.1.1, EN 304 220-1 V1.2.1 and EN 304 220-2 V1.2.1. (4) On the basis of the request, ETSI also revised harmonised standards EN 30",
+    "legislation": "2014/53/EU - Radio Equipment (RED)",
+    "refs": [
+     "EN 303 363-2 V1.1.1"
+    ],
+    "start": "2025-05-15",
+    "title": "Air Traffic Control Surveillance Radar Sensors; Secondary Surveillance Radar (SSR); Harmonised Standard for access to radio spectrum; Part 2: Far Field Monitor (FFM)"
+   }
+  ],
+  "eu_uk_version_matches": [
+   {
+    "eu": [
+     "EN 556-1:2024"
+    ],
+    "eu_decision": "2025/681",
+    "eu_legislation": "2017/745 - Medical Devices (MDR)",
+    "eu_start": "2025-04-09",
+    "eu_title": "Sterilization of medical devices - Requirements for medical devices to be designated \"STERILE\" - Part 1: Requirements for terminally sterilized medical devices",
+    "uk": [
+     "EN 556-1:2024"
+    ],
+    "uk_legislation": "S.I. 2002/618",
+    "uk_notice": "0127/26",
+    "uk_publication": "designated-standards-active-implantable-medical-devices",
+    "uk_start": "2026-01-17",
+    "uk_title": "Sterilization of medical devices - Requirements for medical devices to be designated “STERILE” - Part 1: Requirements for terminally sterilized medical devices"
+   },
+   {
+    "eu": [
+     "EN 61439-6:2012"
+    ],
+    "eu_decision": "",
+    "eu_legislation": "2014/35/EU - Low Voltage (LVD)",
+    "eu_start": "2016-04-20",
+    "eu_title": "Low-voltage switchgear and controlgear assemblies - Part 6: Busbar trunking systems (busways)",
+    "uk": [
+     "EN 61439-6:2012"
+    ],
+    "uk_legislation": "S.I. 2016 No. 1091",
+    "uk_notice": "0007/21",
+    "uk_publication": "designated-standards-emc",
+    "uk_start": "2021-01-01",
+    "uk_title": "Low-voltage switchgear and controlgear assemblies - Part 6: Busbar trunking systems (busways)"
+   },
+   {
+    "eu": [
+     "EN 60335-2-21:2021",
+     "EN 60335-2-21:2021/A1:2021"
+    ],
+    "eu_decision": "2022/713",
+    "eu_legislation": "2014/35/EU - Low Voltage (LVD)",
+    "eu_start": "2022-05-10",
+    "eu_title": "Household and similar electrical appliances - Safety - Part 2-21: Particular requirements for storage water heaters",
+    "uk": [
+     "EN 60335-2-21:2021",
+     "EN 60335-2-21:2021/A1:2021"
+    ],
+    "uk_legislation": "S.I. 2016 No. 1101",
+    "uk_notice": "0070/22",
+    "uk_publication": "designated-standards-low-voltage",
+    "uk_start": "2022-10-26",
+    "uk_title": "Household and similar electrical appliances - Safety - Part 2-21: Particular requirements for storage water heaters"
+   },
+   {
+    "eu": [
+     "EN 61143-1:1994",
+     "EN 61143-1:1994/A1:1997"
+    ],
+    "eu_decision": "",
+    "eu_legislation": "2014/35/EU - Low Voltage (LVD)",
+    "eu_start": "2016-04-20",
+    "eu_title": "Electrical measuring instruments - X-t recorders - Part 1: Definitions and requirements",
+    "uk": [
+     "EN 61143-1:1994",
+     "EN 61143-1:1994/A1:1997"
+    ],
+    "uk_legislation": "S.I. 2016 No. 1101",
+    "uk_notice": "0009/21",
+    "uk_publication": "designated-standards-low-voltage",
+    "uk_start": "2021-01-01",
+    "uk_title": "Electrical measuring instruments - X-t recorders - Part 1: Definitions and requirements"
+   },
+   {
+    "eu": [
+     "EN 1034-3:2011"
+    ],
+    "eu_decision": "",
+    "eu_legislation": "2006/42/EC - Machinery (MD)",
+    "eu_start": "2012-02-29",
+    "eu_title": "Safety of machinery - Safety requirements for the design and construction of paper making and finishing machines - Part 3: Rereelers and winders",
+    "uk": [
+     "EN 1034-3:2011"
+    ],
+    "uk_legislation": "S.I. 2008 No. 1597 - Machinery",
+    "uk_notice": "0015/21",
+    "uk_publication": "designated-standards-machinery",
+    "uk_start": "2021-01-01",
+    "uk_title": "Safety of machinery - Safety requirements for the design and construction of paper making and finishing machines - Part 3: Rereelers and winders"
+   },
+   {
+    "eu": [
+     "EN 13059:2002",
+     "EN 13059:2002/A1:2008"
+    ],
+    "eu_decision": "",
+    "eu_legislation": "2006/42/EC - Machinery (MD)",
+    "eu_start": "2009-12-29",
+    "eu_title": "Safety of industrial trucks - Test methods for measuring vibration",
+    "uk": [
+     "EN 13059:2002",
+     "EN 13059:2002/A1:2008"
+    ],
+    "uk_legislation": "S.I. 2008 No. 1597 - Machinery",
+    "uk_notice": "0015/21",
+    "uk_publication": "designated-standards-machinery",
+    "uk_start": "2021-01-01",
+    "uk_title": "Safety of industrial trucks - Test methods for measuring vibration"
+   },
+   {
+    "eu": [
+     "EN 62841-2-17:2017"
+    ],
+    "eu_decision": "2019/436",
+    "eu_legislation": "2006/42/EC - Machinery (MD)",
+    "eu_start": "2019-03-19",
+    "eu_title": "Electric motor-operated hand-held tools, transportable tools and lawn and garden machinery - Safety - Part 2-17: Particular requirements for hand-held routers",
+    "uk": [
+     "EN 62841-2-17:2017"
+    ],
+    "uk_legislation": "S.I. 2008 No. 1597 - Machinery",
+    "uk_notice": "0015/21",
+    "uk_publication": "designated-standards-machinery",
+    "uk_start": "2022-01-01",
+    "uk_title": "Electric motor-operated hand-held tools, transportable tools and lawn and garden machinery - Safety - Part 2-17: Particular requirements for hand-held routers"
+   },
+   {
+    "eu": [
+     "EN ISO 23063:2025"
+    ],
+    "eu_decision": "2026/2015",
+    "eu_legislation": "2006/42/EC - Machinery (MD)",
+    "eu_start": "2026-09-07",
+    "eu_title": "Foundry machinery - Safety requirements for high pressure die casting machines (ISO 23063:2024)",
+    "uk": [
+     "EN ISO 23063:2025"
+    ],
+    "uk_legislation": "S.I. 2008 No. 1597 - Machinery",
+    "uk_notice": "0155/26",
+    "uk_publication": "designated-standards-machinery",
+    "uk_start": "2026-11-26",
+    "uk_title": "Foundry machinery - Safety requirements for high pressure die casting machines (ISO 23063:2024)"
+   },
+   {
+    "eu": [
+     "EN ISO 14460:1999",
+     "EN ISO 14460:1999/AC:1999",
+     "EN ISO 14460:1999/A1:2002"
+    ],
+    "eu_decision": "",
+    "eu_legislation": "2016/425 - Personal protective equipment (PPER)",
+    "eu_start": "2018-04-21",
+    "eu_title": "Protective clothing for automobile racing drivers - Protection against heat and flame - Performance requirements and test methods (ISO 14460:1999)",
+    "uk": [
+     "EN ISO 14460:1999",
+     "EN ISO 14460:1999/AC:1999",
+     "EN ISO 14460:1999/A1:2002"
+    ],
+    "uk_legislation": "2016/425 - Personal protective equipment (PPER)",
+    "uk_notice": "0005/21",
+    "uk_publication": "designated-standards-ppe",
+    "uk_start": "2021-01-01",
+    "uk_title": "Protective clothing for automobile racing drivers - Protection against heat and flame - Performance requirements and test methods (ISO 14460:1999)"
+   },
+   {
+    "eu": [
+     "EN 302 065-3 V2.1.1"
+    ],
+    "eu_decision": "2020/167",
+    "eu_legislation": "2014/53/EU - Radio Equipment (RED)",
+    "eu_start": "2020-02-06",
+    "eu_title": "Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard covering the essential requirements of Article 3(2) of the Directive 2014/53/EU; Part 3: Requirements for UWB devices for ground based vehicular applications",
+    "uk": [
+     "EN 302 065-3 V2.1.1"
+    ],
+    "uk_legislation": "S.I. 2017 No. 1206",
+    "uk_notice": "0010/21",
+    "uk_publication": "designated-standards-radio-equipment",
+    "uk_start": "2021-01-01",
+    "uk_title": "Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard covering the essential requirements of article 3.2 of the Directive 2014/53/EU; Part 3: Require- ments for UWB devices for ground based vehicular applications"
+   }
+  ],
+  "fda_db_eu_same_year": [
+   {
+    "eu": [
+     "EN ISO 10993-4:2017"
+    ],
+    "eu_pages": [
+     "medical-devices"
+    ],
+    "eu_titles": [
+     "Biological evaluation of medical devices - Part 4: Selection of tests for interactions with blood (ISO 10993-4:2017)"
+    ],
+    "fda": "ISO 10993-4 Third edition 2017-04",
+    "fda_date": "08/21/2017",
+    "fda_id": "46605",
+    "fda_rec": "2-248",
+    "fda_title": "Biological evaluation of medical devices--Part 4: Selection of tests for interactions with blood"
+   },
+   {
+    "eu": [
+     "EN ISO 10993-5:2009"
+    ],
+    "eu_pages": [
+     "medical-devices"
+    ],
+    "eu_titles": [
+     "Biological evaluation of medical devices - Part 5: Tests for in vitro cytotoxicity (ISO 10993-5:2009)"
+    ],
+    "fda": "ISO 10993-5 Third edition 2009-06-01",
+    "fda_date": "12/23/2016",
+    "fda_id": "36819",
+    "fda_rec": "2-245",
+    "fda_title": "Biological evaluation of medical devices - Part 5: Tests for in vitro cytotoxicity"
+   },
+   {
+    "eu": [
+     "EN ISO 10993-4:2017"
+    ],
+    "eu_pages": [
+     "medical-devices"
+    ],
+    "eu_titles": [
+     "Biological evaluation of medical devices - Part 4: Selection of tests for interactions with blood (ISO 10993-4:2017)"
+    ],
+    "fda": "ISO 10993-4 Third edition 2017-04 [Including AMD1:2025]",
+    "fda_date": "12/22/2025",
+    "fda_id": "46604",
+    "fda_rec": "2-311",
+    "fda_title": "Biological evaluation of medical devices - Part 4: Selection of tests for interactions with blood [Including Amendment 1 (2025)]"
+   },
+   {
+    "eu": [
+     "EN ISO 10993-12:2021",
+     "EN ISO 10993-12:2021"
+    ],
+    "eu_pages": [
+     "medical-devices"
+    ],
+    "eu_titles": [
+     "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials (ISO 10993-12:2021)"
+    ],
+    "fda": "ISO 10993-12 Fifth edition 2021-01",
+    "fda_date": "12/19/2022",
+    "fda_id": "47333",
+    "fda_rec": "2-289",
+    "fda_title": "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials"
+   },
+   {
+    "eu": [
+     "EN ISO 10993-12:2021",
+     "EN ISO 10993-12:2021"
+    ],
+    "eu_pages": [
+     "medical-devices"
+    ],
+    "eu_titles": [
+     "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials (ISO 10993-12:2021)"
+    ],
+    "fda": "ISO 10993-12 Fifth edition 2021-01 [Including AMD1:2025]",
+    "fda_date": "05/25/2026",
+    "fda_id": "47115",
+    "fda_rec": "2-314",
+    "fda_title": "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials [Including AMENDMENT 1 (2025)]"
+   },
+   {
+    "eu": [
+     "EN ISO 10993-1:2025"
+    ],
+    "eu_pages": [
+     "medical-devices"
+    ],
+    "eu_titles": [
+     "Biological evaluation of medical devices - Part 1: Requirements and general principles for the evaluation of biological safety within a risk management process (ISO 10993-1:2025)"
+    ],
+    "fda": "ISO 10993-1 Sixth edition 2025-11",
+    "fda_date": "05/25/2026",
+    "fda_id": "47116",
+    "fda_rec": "2-313",
+    "fda_title": "Biological evaluation of medical devices - Part 1: Requirements and general principles for the evaluation of biological safety within a risk management process"
+   },
+   {
+    "eu": [
+     "EN ISO 10993-17:2023",
+     "EN ISO 10993-17:2023"
+    ],
+    "eu_pages": [
+     "medical-devices"
+    ],
+    "eu_titles": [
+     "Biological evaluation of medical devices - Part 17: Toxicological risk assessment of medical device constituents (ISO 10993-17:2023)"
+    ],
+    "fda": "ISO 10993-17 Second edition 2023-09",
+    "fda_date": "12/18/2023",
+    "fda_id": "44811",
+    "fda_rec": "2-303",
+    "fda_title": "Biological evaluation of medical devices - Part 17: Toxicological risk assessment of medical device constituents"
+   },
+   {
+    "eu": [
+     "EN ISO 10993-23:2021",
+     "EN ISO 10993-23:2021"
+    ],
+    "eu_pages": [
+     "medical-devices"
+    ],
+    "eu_titles": [
+     "Biological evaluation of medical devices - Part 23: Tests for irritation (ISO 10993-23:2021)"
+    ],
+    "fda": "ISO 10993-23 First edition 2021-01",
+    "fda_date": "06/07/2021",
+    "fda_id": "42430",
+    "fda_rec": "2-291",
+    "fda_title": "Biological evaluation of medical devices - Part 23: Tests for irritation"
+   }
+  ],
+  "fr_db_recognition_matches": [
+   {
+    "db": [
+     [
+      "ISO 10993-1 Sixth edition 2025-11",
+      "Biological evaluation of medical devices - Part 1: Requirements and general principles for the evaluation of biological safety within a risk management process",
+      "05/25/2026"
+     ]
+    ],
+    "doc": "2026-17229",
+    "fr": "ISO 10993-1 Sixth Withdrawn and",
+    "rec": "2-313"
+   },
+   {
+    "db": [
+     [
+      "ISO 10993-12 Fifth edition 2021-01 [Including AMD1:2025]",
+      "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials [Including AMENDMENT 1 (2025)]",
+      "05/25/2026"
+     ]
+    ],
+    "doc": "2026-17229",
+    "fr": "ISO 10993-12 Fifth Withdrawn and",
+    "rec": "2-314"
+   },
+   {
+    "db": [
+     [
+      "ISO 10993-4 Third edition 2017-04 [Including AMD1:2025]",
+      "Biological evaluation of medical devices - Part 4: Selection of tests for interactions with blood [Including Amendment 1 (2025)]",
+      "12/22/2025"
+     ]
+    ],
+    "doc": "2026-03310",
+    "fr": "ISO 10993-4 Third edition 2017- Withdrawn and replaced",
+    "rec": "2-311"
+   },
+   {
+    "db": [
+     [
+      "ISO 10993-17 Second edition 2023-09",
+      "Biological evaluation of medical devices - Part 17: Toxicological risk assessment of medical device constituents",
+      "12/18/2023"
+     ]
+    ],
+    "doc": "2024-04376",
+    "fr": "ISO 10993-17 Second Withdrawn and",
+    "rec": "2-303"
+   },
+   {
+    "db": [
+     [
+      "ISO 11607-1 Second edition 2019-02 [Including AMD1:2023]",
+      "Packaging for terminally sterilized medical devices - Part 1: Requirements for materials, sterile barrier systems and packaging systems [Including Amendment 1 (2023)]",
+      "12/18/2023"
+     ]
+    ],
+    "doc": "2024-04376",
+    "fr": "ISO 11607-1 Second Withdrawn and",
+    "rec": "14-594"
+   },
+   {
+    "db": [
+     [
+      "ISO 11607-2 Second edition 2019-02 [Including AMD1:2023]",
+      "Packaging for terminally sterilized medical devices - Part 2: Validation requirements for forming, sealing and assembly processes [Including Amendment 1 (2023)].",
+      "12/18/2023"
+     ]
+    ],
+    "doc": "2024-04376",
+    "fr": "ISO 11607-2 Second Withdrawn and",
+    "rec": "14-595"
+   }
+  ]
+ },
+ "join_eu_uk": {
+  "eu_in_force_rows_whose_exact_version_is_in_the_uk_lists": "2557/2908",
+  "eu_rows_in_force": 2908,
+  "eu_versions_confirmed_in_oj_decision_text_also_in_uk_lists": "329/365",
+  "uk_in_force_rows_not_in_eu_sample": [
+   "EN 1041:2008 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 10993-1:2009 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 10993-3:2014 | designated-standards-active-implantable-medical-devices",
+   "BN ISO 10993-4:2009 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 10993-6:2009 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 10993-7:2008 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 10993-9:2009 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 10993-11:2018 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 10993-13:2010 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 10993-16:2010 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 11138-2:2009 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 11138-3:2009 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 11140-1:2009 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 11607-1:2009 | designated-standards-active-implantable-medical-devices",
+   "EN ISO 13408-1:2015 | designated-standards-active-implantable-medical-devices"
+  ],
+  "uk_in_force_rows_whose_base_reference_is_in_an_eu_list": "2610/3460",
+  "uk_in_force_rows_whose_exact_version_is_in_an_eu_list": "2593/3460",
+  "uk_in_force_rows_whose_version_is_also_in_force_in_the_eu": "2574/3460",
+  "uk_rows_in_force": 3460,
+  "uk_versions_first_designated_after_eu_citation_post_2021": "753/769"
+ },
+ "oj_decisions": {
+  "chars_median": 9809,
+  "chars_total": 748029,
+  "decision_annex_refs_absent_from_eu_lists_sample": [
+   "EN 1776:2015",
+   "EN 437:2021",
+   "EN 55011:2016/A2:2021",
+   "EN 60068-2-1:2007",
+   "EN 60068-2-2:2007",
+   "EN 60068-2-30:2005",
+   "EN 60068-2-31:2008",
+   "EN 60068-2-5:2018",
+   "EN 60068-2-64:2008",
+   "EN 60068-2-64:2008/A1:2019",
+   "EN 60068-2-78:2013",
+   "EN 60068-3-1:2011",
+   "EN 60079-0:2018",
+   "EN 60079-0:2018/AC:2020-02",
+   "EN 60079-10-1:2021"
+  ],
+  "decision_annex_refs_in_eu_lists": 1372,
+  "decisions_cited_by_measured_lists": 48,
+  "decisions_with_restriction_wording": 12,
+  "distinct_decisions_cited_by_all_eu_lists": 147,
+  "distinct_refs_in_decision_annexes": 1417,
+  "errors": {},
+  "eu_rows_publication_decision_all_refs_in_text": "377/380",
+  "eu_rows_withdrawal_decision_base_ref_in_text": "381/381",
+  "fetched_english_xhtml": 48,
+  "lists_measured": [
+   "low-voltage-lvd",
+   "electromagnetic-compatibility-emc",
+   "radio-equipment",
+   "toy-safety",
+   "lifts",
+   "gas-appliances",
+   "restriction-use-certain-hazardous-substances-rohs",
+   "measuring-instruments-mid"
+  ],
+  "publication_misses_sample": [
+   {
+    "decision": "2022/498",
+    "missing": [
+     "EN 301 444 V2.1.9"
+    ],
+    "refs": [
+     "EN 301 444 V2.1.9"
+    ]
+   },
+   {
+    "decision": "2026/2003",
+    "missing": [
+     "EN 302 065-3-3 V3.1.1"
+    ],
+    "refs": [
+     "EN 302 065-3-3 V3.1.1"
+    ]
+   },
+   {
+    "decision": "2026/2003",
+    "missing": [
+     "EN 302 372 V0.1.3"
+    ],
+    "refs": [
+     "EN 302 372 V0.1.3"
+    ]
+   }
+  ],
+  "withdrawal_misses_sample": []
+ },
+ "osha_nrtl_test_standards_status": 403,
+ "requests": {
+  "bodies_reused_from_same_day_cache": 223,
+  "made_this_run": 10,
+  "source_bodies": 223
+ },
+ "round": "2026-12-21",
+ "target_question": {
+  "EN 60335-1:2012 in EU LVD (latest)": [
+   {
+    "end": null,
+    "legislation": "2014/35/EU - Low Voltage (LVD)",
+    "notes": "Restriction: The application of the following parts of standard EN 60335-1:2012, as last amended by A15:2021, does not confer a presumption of conformity with the safety objectives laid down in point 2(c) of Annex I to Directive 2014/35/EU: the part of clause 20.2 which refers to the test probe that is similar to test probe B.",
+    "notice": null,
+    "pub_decision": "2025/1457",
+    "refs": [
+     "EN 60335-1:2012",
+     "EN 60335-1:2012/AC:2014",
+     "EN 60335-1:2012/A11:2014",
+     "EN 60335-1:2012/A13:2017",
+     "EN 60335-1:2012/A1:2019",
+     "EN 60335-1:2012/A2:2019",
+     "EN 60335-1:2012/A14:2019",
+     "EN 60335-1:2012/A15:2021"
+    ],
+    "removal_notice": null,
+    "restriction": null,
+    "start": "2025-07-18",
+    "wd_decision": ""
+   }
+  ],
+  "EN 60335-1:2012 in UK LV (latest)": [
+   {
+    "end": null,
+    "legislation": "S.I. 2016 No. 1101",
+    "notes": "",
+    "notice": "0061/22",
+    "pub_decision": "",
+    "refs": [
+     "EN 60335-1:2012",
+     "EN 60335-1:2012/AC:2014",
+     "EN 60335-1:2012/A11:2014",
+     "EN 60335-1:2012/A13:2017",
+     "EN 60335-1:2012/A1:2019",
+     "EN 60335-1:2012/A14:2019",
+     "EN 60335-1:2012/A2:2019",
+     "EN 60335-1:2012/A15:2021"
+    ],
+    "removal_notice": null,
+    "restriction": null,
+    "start": "2022-08-09",
+    "wd_decision": ""
+   }
+  ],
+  "EN 62368-1:2014 in EU lists": [
+   {
+    "end": null,
+    "legislation": "2014/35/EU - Low Voltage (LVD)",
+    "notes": "",
+    "notice": null,
+    "pub_decision": "",
+    "refs": [
+     "EN 62368-1:2014",
+     "EN 62368-1:2014/AC:2015"
+    ],
+    "removal_notice": null,
+    "restriction": null,
+    "start": "2016-04-20",
+    "wd_decision": ""
+   }
+  ],
+  "EN 62368-1:2014 in UK lists": [
+   {
+    "end": null,
+    "legislation": "S.I. 2016 No. 1101",
+    "notes": "",
+    "notice": "0009/21",
+    "pub_decision": "",
+    "refs": [
+     "EN 62368-1:2014",
+     "EN 62368-1:2014/AC:2015"
+    ],
+    "removal_notice": null,
+    "restriction": null,
+    "start": "2021-01-01",
+    "wd_decision": ""
+   }
+  ],
+  "EN IEC 62368-1:2020 in EU lists": [
+   {
+    "end": null,
+    "legislation": "2023/988 - General product safety (GPSR)",
+    "notes": "Notice: this publication concerns only clauses 3.3.19 “Sound exposure” and 10.6 “Safeguard against acoustic energy sources” of EN IEC 62368-1:2020/A11:2020. Notice: this publication concerns only clauses 3.3.19 “Sound exposure” and 10.6 “Safeguard against acoustic energy sources” of EN IEC 62368-1:2020/A11:2020.",
+    "notice": null,
+    "pub_decision": "2022/1401",
+    "refs": [
+     "EN IEC 62368-1:2020",
+     "EN IEC 62368-1:2020/A11:2020"
+    ],
+    "removal_notice": null,
+    "restriction": null,
+    "start": "2024-12-13",
+    "wd_decision": ""
+   },
+   {
+    "end": null,
+    "legislation": "2023/988 - General product safety (GPSR)",
+    "notes": "Notice: this publication concerns only clauses 3.3.19 “Sound exposure” and 10.6 “Safeguard against acoustic energy sources” of EN IEC 62368-1:2020/A11:2020. Notice: this publication concerns only clauses 3.3.19 “Sound exposure” and 10.6 “Safeguard against acoustic energy sources” of EN IEC 62368-1:2020/A11:2020.",
+    "notice": null,
+    "pub_decision": "2026/901",
+    "refs": [
+     "EN IEC 62368-1:2020",
+     "EN IEC 62368-1:2020/A11:2020"
+    ],
+    "removal_notice": null,
+    "restriction": null,
+    "start": "2024-12-13",
+    "wd_decision": ""
+   }
+  ],
+  "EN IEC 62368-1:2020 in UK lists": []
+ },
+ "terms": {
+  "commission": {
+   "bytes": 154910,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Privacy policy Copyright notice © European Union, 1995-2026 The Commission's reuse policy is implemented by the Commission Decision of 12 December 2011 on the reuse of Commission documents .",
+    "in individual copyright notices), content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence .",
+    "This means that reuse is allowed, provided appropriate credit is given and changes are indicated.",
+    "Software or documents covered by industrial property rights, such as patents, trade marks, registered designs, logos and names, are excluded from the Commission's reuse policy and are not licensed to you."
+   ],
+   "quotes": {
+    "This means that reuse is allowed, provided appropriate credit is given and changes are indicated.": true,
+    "Unless otherwise indicated (e.g. in individual copyright notices), content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence": true
+   },
+   "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "fda": {
+   "bytes": 45474,
+   "http_status": 200,
+   "keyword_sentences": [
+    "They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA."
+   ],
+   "quotes": {
+    "They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA.": true
+   },
+   "url": "https://www.fda.gov/about-fda/about-website/website-policies"
+  },
+  "govinfo": {
+   "bytes": 64169,
+   "http_status": 200,
+   "keyword_sentences": [
+    "However, Government publications may contain copyrighted material which was used with permission of the copyright owner.",
+    "Publication in a Government document does not authorize any use or appropriation of such copyright material without consent of the owner.",
+    "Government, the copyright notice (if any) must identify those parts of the work in which copyright is claimed per 17 U.S.C.",
+    "Photo Credits and Copyright For many of the images on GPO's websites, GPO has purchased the right to use the image.",
+    "All other rights to the image, including those without limitation, copyright, and all other rights, are retained by the owner of the images."
+   ],
+   "quotes": {
+    "Copyright protection under this title is not available for any work of the United States Government": true
+   },
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "govuk": {
+   "bytes": 80624,
+   "http_status": 200,
+   "keyword_sentences": [
+    "You should read all terms and conditions, privacy policies and end user licences that relate to these websites before you use them.",
+    "Using GOV.UK content Most content on GOV.UK is subject to Crown copyright protection and is published under the Open Government Licence ( OGL ), which also sets out which content is exempt.",
+    "You can reproduce content published on GOV.UK under the OGL as long as you follow the licence’s conditions."
+   ],
+   "quotes": {
+    "Most content on GOV.UK is subject to Crown copyright protection and is published under the Open Government Licence": true
+   },
+   "url": "https://www.gov.uk/help/terms-conditions"
+  },
+  "ogl": {
+   "bytes": 10450,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application": true
+   },
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "publications_office": {
+   "bytes": 382986,
+   "http_status": 200,
+   "keyword_sentences": [
+    "This means that you can reuse it provided you acknowledge the source and indicate any changes you have made.",
+    "Most of the publications on this website are freely available , many of them under Creative Commons licences, and can be downloaded and reproduced provided the source is acknowledged.",
+    "If you would like to reuse them, please check their respective copyright notices.",
+    "If you would like to reuse specific content available on the websites EUR-Lex , European Data , EU Tenders or CORDIS , please consult their respective copyright notices in the links provided."
+   ],
+   "quotes": {
+    "The editorial content of this website, which is owned by the EU, is licensed under the Creative Commons Attribution 4.0 International licence": true,
+    "This means that you can reuse it provided you acknowledge the source and indicate any changes you have made.": true
+   },
+   "url": "https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright"
+  }
+ },
+ "uk_lists": {
+  "distinct_reference_components": 5556,
+  "layouts": {
+   "combined reference-and-title cell": 9,
+   "split reference and title columns": 30
+  },
+  "legislation_values": 32,
+  "publications": 45,
+  "publications_detail": {
+   "designated-standards-active-implantable-medical-devices": {
+    "attachments": 3,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction/Informative note (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Date of start of informative note (5)",
+     "Notice of Publication reference of a restriction 6)",
+     "Notice of Publication reference of an informative note (7)",
+     "Date of removal from publication (end of presumption of conformity) (8)",
+     "Notice of Publication reference for removal (9)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: active implantable medical devices – consolidated list, version 2, 17 January 2026",
+    "notice_pdfs": 2,
+    "rows": 72,
+    "title": "Designated standards: active implantable medical devices",
+    "updated_at": "2026-12-17T09:08:52+00:00"
+   },
+   "designated-standards-air-conditioners-and-fans": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: air conditioners and fans – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 6,
+    "title": "Designated standards: air conditioners and fans",
+    "updated_at": "2026-10-19T10:55:36+01:00"
+   },
+   "designated-standards-air-heating-and-cooling-products": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation",
+     "ESO",
+     "Reference and title Provision",
+     "Start of legal effect",
+     "Publication Notice reference",
+     "Notice Publication date",
+     "End of legal effect",
+     "Removal Notice reference",
+     "Removal Notice  date"
+    ],
+    "layout": "combined reference-and-title cell",
+    "list_title": "Designated standards: air heating and cooling products, consolidated list v1, 25 November 2026",
+    "notice_pdfs": 1,
+    "rows": 1,
+    "title": "Designated standards: Air heating and cooling products",
+    "updated_at": "2026-11-25T00:01:08+00:00"
+   },
+   "designated-standards-atex": {
+    "attachments": 4,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation",
+     "ESO",
+     "Reference and title Provision",
+     "Start of legal effect",
+     "Publication Notice reference",
+     "Notice Publication date",
+     "End of legal effect",
+     "Removal Notice reference",
+     "Removal Notice date"
+    ],
+    "layout": "combined reference-and-title cell",
+    "list_title": "Designated standards: equipment for explosive atmospheres – consolidated list, version 11, 22 October 2026",
+    "notice_pdfs": 3,
+    "rows": 116,
+    "title": "Designated standards: equipment for explosive atmospheres",
+    "updated_at": "2026-11-18T08:33:28+00:00"
+   },
+   "designated-standards-cableway-installations": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: cableway installations - consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 18,
+    "title": "Designated standards: cableway installations",
+    "updated_at": "2026-11-26T18:35:47+00:00"
+   },
+   "designated-standards-circulators": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of withdrawal (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: circulators – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 3,
+    "title": "Designated standards: circulators",
+    "updated_at": "2026-11-09T13:30:33+00:00"
+   },
+   "designated-standards-conformity-assessment-and-management": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: conformity assessment and management systems – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 21,
+    "title": "Designated standards: conformity assessment and management",
+    "updated_at": "2026-11-18T08:33:00+00:00"
+   },
+   "designated-standards-cosmetic-products": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: cosmetic products – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 0,
+    "rows": 1,
+    "title": "Designated standards: cosmetic products",
+    "updated_at": "2026-11-18T08:33:58+00:00"
+   },
+   "designated-standards-dishwashers": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: dishwashers – consolidated list, version 2, 15 January 2022",
+    "notice_pdfs": 1,
+    "rows": 2,
+    "title": "Designated standards: dishwashers",
+    "updated_at": "2026-11-25T00:01:07+00:00"
+   },
+   "designated-standards-domestic-ovens": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of withdrawal (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: domestic ovens, hobs and range hoods – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 6,
+    "title": "Designated standards: domestic ovens",
+    "updated_at": "2026-11-09T13:31:10+00:00"
+   },
+   "designated-standards-electric-motors": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: electric motors – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 2,
+    "title": "Designated standards: electric motors",
+    "updated_at": "2026-11-09T13:29:54+00:00"
+   },
+   "designated-standards-emc": {
+    "attachments": 4,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C) ",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: EMC – consolidated list, version 3, 26 October 2022",
+    "notice_pdfs": 3,
+    "rows": 156,
+    "title": "Designated standards: EMC",
+    "updated_at": "2026-11-18T08:33:54+00:00"
+   },
+   "designated-standards-explosives-for-civil-uses": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: explosives for civil uses – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 57,
+    "title": "Designated standards: explosives for civil uses",
+    "updated_at": "2026-12-03T17:04:17+00:00"
+   },
+   "designated-standards-for-construction-products": {
+    "attachments": 3,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Notice of Publication reference (1)",
+     "Restriction (2)",
+     "Notice of Publication reference of a restriction (3)",
+     "Reference of superseded standard (4)",
+     "Title of superseded standard (5)",
+     "Beginning of the coexistence period (dd.mm.yyyy.)(4)",
+     "End of the coexistence period (dd.mm.yyyy.) (5)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: construction products – consolidated list, version 2, 26 September 2025",
+    "notice_pdfs": 2,
+    "rows": 444,
+    "title": "Designated standards for construction products",
+    "updated_at": "2026-10-20T12:11:30+01:00"
+   },
+   "designated-standards-gas-appliances": {
+    "attachments": 6,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: gas appliances – consolidated list, version 4, 18 November 2025",
+    "notice_pdfs": 4,
+    "rows": 37,
+    "title": "Designated standards: gas appliances",
+    "updated_at": "2026-11-18T08:33:01+00:00"
+   },
+   "designated-standards-household-refrigeration-appliances": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: household refrigeration appliances – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 1,
+    "title": "Designated standards: household refrigeration appliances",
+    "updated_at": "2026-11-09T13:29:08+00:00"
+   },
+   "designated-standards-in-vitro-diagnostic-medical-devices": {
+    "attachments": 3,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction in (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: in vitro diagnostic medical devices – consolidated list, version 2, 17 January 2026",
+    "notice_pdfs": 2,
+    "rows": 57,
+    "title": "Designated standards: in vitro diagnostic medical devices",
+    "updated_at": "2026-12-17T09:11:45+00:00"
+   },
+   "designated-standards-lifts": {
+    "attachments": 4,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: lifts – consolidated list, version 6, 16 January 2026",
+    "notice_pdfs": 3,
+    "rows": 27,
+    "title": "Designated standards: lifts",
+    "updated_at": "2026-11-18T08:33:15+00:00"
+   },
+   "designated-standards-low-voltage": {
+    "attachments": 4,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C) ",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction / Informative Note (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: low voltage – consolidated list, version 13, 5 September 2025",
+    "notice_pdfs": 3,
+    "rows": 818,
+    "title": "Designated standards: low voltage",
+    "updated_at": "2026-11-18T08:32:52+00:00"
+   },
+   "designated-standards-machinery": {
+    "attachments": 4,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation",
+     "ESO",
+     "Reference and title Provision",
+     "Type \nStandard",
+     "Start of legal effect",
+     "Publication Notice reference",
+     "Notice Publication date",
+     "End of legal effect",
+     "Removal Notice reference",
+     "Removal Notice date"
+    ],
+    "layout": "combined reference-and-title cell",
+    "list_title": "Designated standards: machinery – consolidated list, version 17, 26 November 2026",
+    "notice_pdfs": 3,
+    "rows": 1135,
+    "title": "Designated standards: machinery",
+    "updated_at": "2026-12-17T15:02:25+00:00"
+   },
+   "designated-standards-measuring-instruments": {
+    "attachments": 7,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: measuring instruments – consolidated list, version 3, 12 April 2025",
+    "notice_pdfs": 3,
+    "rows": 18,
+    "title": "Designated standards: measuring instruments",
+    "updated_at": "2026-11-18T08:34:06+00:00"
+   },
+   "designated-standards-medical-devices": {
+    "attachments": 3,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction/Informative note (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Date of start of informative note (5)",
+     "Notice of Publication reference of a restriction (6)",
+     "Notice of Publication reference of an informative note (7)",
+     "Date of removal from publication (end of presumption of conformity) (8)",
+     "Notice of Publication reference for removal (9)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: medical devices – consolidated list, version 2, 17 January 2026",
+    "notice_pdfs": 2,
+    "rows": 310,
+    "title": "Designated standards: medical devices",
+    "updated_at": "2026-12-17T09:07:36+00:00"
+   },
+   "designated-standards-nawi": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: NAWI – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 1,
+    "title": "Designated standards: NAWI",
+    "updated_at": "2026-11-18T08:33:43+00:00"
+   },
+   "designated-standards-power-supplies": {
+    "attachments": 3,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: external power supplies – consolidated list, version 2, 3 February 2021",
+    "notice_pdfs": 2,
+    "rows": 1,
+    "title": "Designated standards: power supplies",
+    "updated_at": "2026-10-19T10:55:00+01:00"
+   },
+   "designated-standards-ppe": {
+    "attachments": 4,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation",
+     "ESO",
+     "Reference and title Provision",
+     "Start of legal effect",
+     "Publication Notice reference",
+     "Publication Notice date",
+     "End of legal effect",
+     "Removal Notice reference",
+     "Removal Notice date"
+    ],
+    "layout": "combined reference-and-title cell",
+    "list_title": "Designated standards: PPE – consolidated list, version 14, 15 October 2026",
+    "notice_pdfs": 3,
+    "rows": 275,
+    "title": "Designated standards: PPE",
+    "updated_at": "2026-11-18T08:34:13+00:00"
+   },
+   "designated-standards-pressure-equipment": {
+    "attachments": 4,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation",
+     "ESO",
+     "Reference and title Provision",
+     "Start of legal effect",
+     "Publication Notice reference",
+     "Notice Publication date",
+     "End of legal effect",
+     "Removal Notice reference",
+     "Removal Notice date"
+    ],
+    "layout": "combined reference-and-title cell",
+    "list_title": "Designated standards: pressure equipment – consolidated list, version 8, 26 November 2026",
+    "notice_pdfs": 3,
+    "rows": 291,
+    "title": "Designated standards: pressure equipment",
+    "updated_at": "2026-11-26T00:01:04+00:00"
+   },
+   "designated-standards-professional-refrigerated-storage-cabinets": {
+    "attachments": 2,
+    "consolidated_lists": 0,
+    "notice_pdfs": 1,
+    "title": "Designated standards: Professional refrigerated storage cabinets",
+    "updated_at": "2026-11-25T00:01:05+00:00"
+   },
+   "designated-standards-pyrotechnic-articles": {
+    "attachments": 3,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: pyrotechnic articles – consolidated list, version 2, 12 April 2025",
+    "notice_pdfs": 2,
+    "rows": 24,
+    "title": "Designated standards: pyrotechnic articles",
+    "updated_at": "2026-11-18T08:34:18+00:00"
+   },
+   "designated-standards-radio-equipment": {
+    "attachments": 6,
+    "consolidated_lists": 2,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for withdrawal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: radio equipment – consolidated list, version 10, 21 January 2026",
+    "notice_pdfs": 4,
+    "rows": 243,
+    "title": "Designated standards: radio equipment",
+    "updated_at": "2026-11-18T08:34:02+00:00"
+   },
+   "designated-standards-recreational-craft": {
+    "attachments": 4,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: recreational craft – consolidated list, version 9, 7 May 2026",
+    "notice_pdfs": 3,
+    "rows": 84,
+    "title": "Designated standards: recreational craft",
+    "updated_at": "2026-11-18T08:32:58+00:00"
+   },
+   "designated-standards-refrigerating-appliances-with-direct-sales-function": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation",
+     "ESO",
+     "Reference and title Provision",
+     "Start of legal effect",
+     "Publication Notice reference",
+     "Notice Publication date",
+     "End of legal effect",
+     "Removal Notice reference",
+     "Removal Notice  date"
+    ],
+    "layout": "combined reference-and-title cell",
+    "list_title": "Designated standards: Refrigerating appliances with a direct sales function, consolidated list v1, 25 November 2026",
+    "notice_pdfs": 1,
+    "rows": 2,
+    "title": "Designated standards: refrigerating appliances with direct sales function",
+    "updated_at": "2026-11-25T00:01:05+00:00"
+   },
+   "designated-standards-rohs": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: RoHS - consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 2,
+    "title": "Designated standards: RoHS",
+    "updated_at": "2026-10-21T13:24:14+01:00"
+   },
+   "designated-standards-servers-and-data-storage-products": {
+    "attachments": 1,
+    "consolidated_lists": 0,
+    "notice_pdfs": 0,
+    "title": "Designated standards: servers and data storage products",
+    "updated_at": "2026-11-09T13:29:05+00:00"
+   },
+   "designated-standards-simple-pressure-vessels": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: simple pressure vessels – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 4,
+    "title": "Designated standards: simple pressure vessels",
+    "updated_at": "2026-11-18T08:34:04+00:00"
+   },
+   "designated-standards-solid-fuel-boilers": {
+    "attachments": 2,
+    "consolidated_lists": 0,
+    "notice_pdfs": 1,
+    "title": "Designated standards: Solid fuel boilers",
+    "updated_at": "2026-11-30T13:39:42+00:00"
+   },
+   "designated-standards-space-heaters-and-combination-heaters": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation",
+     "ESO",
+     "Reference and title Provision",
+     "Start of legal effect",
+     "Publication Notice reference",
+     "Notice Publication date",
+     "End of legal effect",
+     "Removal Notice reference",
+     "Removal Notice  date"
+    ],
+    "layout": "combined reference-and-title cell",
+    "list_title": "Designated standards: space heaters and combination heaters consolidated list v1, 25 November 2026",
+    "notice_pdfs": 1,
+    "rows": 1,
+    "title": "Designated standards: Space Heaters and combination heaters",
+    "updated_at": "2026-11-25T00:01:08+00:00"
+   },
+   "designated-standards-standby-and-off-mode": {
+    "attachments": 3,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: standby and off mode – consolidated list, version 2, 3 February 2021",
+    "notice_pdfs": 2,
+    "rows": 7,
+    "title": "Designated standards: standby and off mode",
+    "updated_at": "2026-10-19T10:54:58+01:00"
+   },
+   "designated-standards-televisions": {
+    "attachments": 1,
+    "consolidated_lists": 0,
+    "notice_pdfs": 0,
+    "title": "Designated standards: televisions",
+    "updated_at": "2026-11-09T13:29:19+00:00"
+   },
+   "designated-standards-toy-safety": {
+    "attachments": 6,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation",
+     "ESO",
+     "Reference and title Provision",
+     "Start of legal effect",
+     "Publication Notice reference",
+     "Publication Notice date",
+     "End of legal effect",
+     "Removal Notice reference",
+     "Removal Notice date"
+    ],
+    "layout": "combined reference-and-title cell",
+    "list_title": "Designated standards: toy safety – consolidated list, version 7, 22 October 2026",
+    "notice_pdfs": 5,
+    "rows": 25,
+    "title": "Designated standards: toy safety",
+    "updated_at": "2026-11-18T08:33:09+00:00"
+   },
+   "designated-standards-transformers": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: power transformers – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 2,
+    "title": "Designated standards: transformers",
+    "updated_at": "2026-11-09T13:30:51+00:00"
+   },
+   "designated-standards-tumble-dryers": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: household tumble dryers – consolidated list, version 1, 1 January 2021",
+    "notice_pdfs": 1,
+    "rows": 3,
+    "title": "Designated standards: tumble dryers",
+    "updated_at": "2026-11-09T13:31:23+00:00"
+   },
+   "designated-standards-vacuum-cleaners": {
+    "attachments": 2,
+    "consolidated_lists": 0,
+    "notice_pdfs": 1,
+    "title": "Designated standards: vacuum cleaners",
+    "updated_at": "2026-11-09T13:31:12+00:00"
+   },
+   "designated-standards-washing-machines-and-washer-dryers": {
+    "attachments": 4,
+    "consolidated_lists": 2,
+    "header": [
+     "Legislation reference (A)",
+     "Reference number of the designated standard (B)",
+     "Title of the designated standard (C)",
+     "Date of start of presumption of conformity (1)",
+     "Notice of Publication reference (2)",
+     "Restriction (3)",
+     "Date of start of presumption of conformity with restriction (4)",
+     "Notice of Publication reference of a restriction (5)",
+     "Date of removal from publication (end of presumption of conformity) (6)",
+     "Notice of Publication reference for removal (7)"
+    ],
+    "layout": "split reference and title columns",
+    "list_title": "Designated standards: washing machines and washer dryers – consolidated list, version 1, 17 December 2021",
+    "notice_pdfs": 2,
+    "rows": 4,
+    "title": "Designated standards: washing machines and washer dryers",
+    "updated_at": "2026-11-25T00:01:08+00:00"
+   },
+   "designated-standards-water-heaters": {
+    "attachments": 2,
+    "consolidated_lists": 1,
+    "header": [
+     "Legislation",
+     "ESO",
+     "Reference and title Provision",
+     "Start of legal effect",
+     "Publication Notice reference",
+     "Notice Publication date",
+     "End of legal effect",
+     "Removal Notice reference",
+     "Removal Notice  date"
+    ],
+    "layout": "combined reference-and-title cell",
+    "list_title": "Designated standards: water heaters consolidated list v1, 25 November 2026",
+    "notice_pdfs": 1,
+    "rows": 1,
+    "title": "Designated standards: water heaters",
+    "updated_at": "2026-11-25T00:01:08+00:00"
+   },
+   "designated-standards-welding-equipment": {
+    "attachments": 2,
+    "consolidated_lists": 0,
+    "notice_pdfs": 1,
+    "title": "Designated standards: welding equipment",
+    "updated_at": "2026-11-25T00:01:05+00:00"
+   }
+  },
+  "publications_with_consolidated_list": 39,
+  "publications_without_consolidated_list": [
+   "designated-standards-professional-refrigerated-storage-cabinets",
+   "designated-standards-servers-and-data-storage-products",
+   "designated-standards-solid-fuel-boilers",
+   "designated-standards-televisions",
+   "designated-standards-vacuum-cleaners",
+   "designated-standards-welding-equipment"
+  ],
+  "rows": 4278,
+  "rows_by_legislation_top": {
+   "2016/425 - Personal protective equipment (PPER)": 275,
+   "Pressure Equipment (Safety) Regulations 2016 (S.I. 2016/1105)": 291,
+   "Regulation (EU) No 305/2011": 439,
+   "Regulation 2016/425": 37,
+   "S.I. 2002/618": 439,
+   "S.I. 2008 No. 1597 - Machinery": 1135,
+   "S.I. 2014 No. 1638": 57,
+   "S.I. 2016 No. 1091": 156,
+   "S.I. 2016 No. 1101": 818,
+   "S.I. 2016/1107 - Equipment explosive atmospheres": 116,
+   "S.I. 2017 No. 1206": 243,
+   "S.I. 2017 No. 737": 84
+  },
+  "rows_citing_superseded_standard": 8,
+  "rows_in_force": 3460,
+  "rows_with_restriction": 224
+ },
+ "uk_notice_pdfs": [
+  {
+   "bytes": 196460,
+   "chars": 18194,
+   "list_rows_citing_this_notice": 22,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 22,
+   "mentions_restriction": false,
+   "notice_number": "0127/26",
+   "publication": "designated-standards-active-implantable-medical-devices",
+   "refs": 62,
+   "refs_in_consolidated_lists": 62,
+   "title": "Designated standards: active implantable medical devices – notice of publication, 17 January 2026"
+  },
+  {
+   "bytes": 150022,
+   "chars": 8252,
+   "list_rows_citing_this_notice": 18,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 18,
+   "mentions_restriction": false,
+   "notice_number": "0036/21",
+   "publication": "designated-standards-cableway-installations",
+   "refs": 48,
+   "refs_in_consolidated_lists": 29,
+   "title": "Designated standards: cableway installations - notice of publication, 1 January 2021"
+  },
+  {
+   "bytes": 166719,
+   "chars": 2384,
+   "list_rows_citing_this_notice": 0,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 0,
+   "mentions_restriction": false,
+   "notice_number": null,
+   "publication": "designated-standards-domestic-ovens",
+   "refs": 12,
+   "refs_in_consolidated_lists": 12,
+   "title": "Designated standards: domestic ovens, hobs and range hoods – notice of publication, 1 January 2021"
+  },
+  {
+   "bytes": 514329,
+   "chars": 102020,
+   "list_rows_citing_this_notice": 6,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 6,
+   "mentions_restriction": false,
+   "notice_number": "0123/25",
+   "publication": "designated-standards-for-construction-products",
+   "refs": 498,
+   "refs_in_consolidated_lists": 484,
+   "title": "Designated standards: construction products – notice of publication, 26 September 2025"
+  },
+  {
+   "bytes": 137593,
+   "chars": 5978,
+   "list_rows_citing_this_notice": 1,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 1,
+   "mentions_restriction": false,
+   "notice_number": "0126/26",
+   "publication": "designated-standards-lifts",
+   "refs": 14,
+   "refs_in_consolidated_lists": 14,
+   "title": "Designated standards: lifts – notice of publication, 16 January 2026"
+  },
+  {
+   "bytes": 397048,
+   "chars": 78425,
+   "list_rows_citing_this_notice": 33,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 33,
+   "mentions_restriction": false,
+   "notice_number": "0129/26",
+   "publication": "designated-standards-medical-devices",
+   "refs": 303,
+   "refs_in_consolidated_lists": 301,
+   "title": "Designated standards: medical devices – notice of publication, 17 January 2026"
+  },
+  {
+   "bytes": 258679,
+   "chars": 54417,
+   "list_rows_citing_this_notice": 20,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 20,
+   "mentions_restriction": true,
+   "notice_number": "0156/26",
+   "publication": "designated-standards-pressure-equipment",
+   "refs": 262,
+   "refs_in_consolidated_lists": 262,
+   "title": "Designated standards: pressure equipment – notice of publication, 26 November 2026"
+  },
+  {
+   "bytes": 165153,
+   "chars": 14436,
+   "list_rows_citing_this_notice": 2,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 2,
+   "mentions_restriction": false,
+   "notice_number": "0135/26",
+   "publication": "designated-standards-recreational-craft",
+   "refs": 69,
+   "refs_in_consolidated_lists": 69,
+   "title": "Designated standards: recreational craft – notice of publication, 7 May 2026"
+  },
+  {
+   "bytes": 189556,
+   "chars": 1883,
+   "list_rows_citing_this_notice": 0,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 0,
+   "mentions_restriction": false,
+   "notice_number": "0148/26",
+   "publication": "designated-standards-solid-fuel-boilers",
+   "refs": 1,
+   "refs_in_consolidated_lists": 1,
+   "title": "Designated standards: soild fuel boilers-notice of publication 25 November 2026"
+  },
+  {
+   "bytes": 175998,
+   "chars": 1363,
+   "list_rows_citing_this_notice": 0,
+   "list_rows_citing_this_notice_with_base_reference_in_pdf": 0,
+   "mentions_restriction": false,
+   "notice_number": null,
+   "publication": "designated-standards-transformers",
+   "refs": 4,
+   "refs_in_consolidated_lists": 4,
+   "title": "Designated standards: power transformers – notice of publication, 1 January 2021"
+  }
+ ]
+}

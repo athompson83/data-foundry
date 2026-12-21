@@ -1,0 +1,1857 @@
+{
+ "austria_ages": {
+  "last_listing_page": 9,
+  "recall_links_on_page_1": 10
+ },
+ "fetched": {
+  "at_ages_list.html": {
+   "bytes": 335877,
+   "sha256": "2611bb31bc6f5b7b325a9c2adc48473f4e5a7118adbc17c0170a6c994c64b34c",
+   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe"
+  },
+  "ch_recall_1220.json": {
+   "bytes": 6280,
+   "sha256": "c72ef83565998c8b765a22a6fd155e80761bd46241a153d99d69e45bfab57df7",
+   "url": "https://www.recallswiss.admin.ch/customer-access-backend/resources/recalls/1220"
+  },
+  "ch_recall_1220_de.pdf": {
+   "bytes": 715498,
+   "sha256": "1f92e2f911556537d4cdff763b94c5ce5019a060b649a7a53d3deefb1d423857",
+   "url": "https://www.recallswiss.admin.ch/customer-access/share/8c5bc8ff-b4b4-44cd-8dd1-f11ffa9824f6.pdf"
+  },
+  "ch_recalls_p1.json": {
+   "bytes": 466789,
+   "sha256": "9bbd62483b1b881d9ce2c1cda3ae9cbed3bdf9ab73d9648bb7e1f31f05dab1ea",
+   "url": "https://www.recallswiss.admin.ch/customer-access-backend/resources/recalls?pageSize=200&page=1"
+  },
+  "ch_recalls_p2.json": {
+   "bytes": 451838,
+   "sha256": "91cd4269ea61b9c51cbc2adbcd241ffb6d25616327a532a17a3ac07402fea967",
+   "url": "https://www.recallswiss.admin.ch/customer-access-backend/resources/recalls?pageSize=200&page=2"
+  },
+  "ch_recalls_p3.json": {
+   "bytes": 455295,
+   "sha256": "c8541ecf1a854ccc22635ca8701557d05830fba0ab1194c657e2343d89c6840a",
+   "url": "https://www.recallswiss.admin.ch/customer-access-backend/resources/recalls?pageSize=200&page=3"
+  },
+  "ch_recalls_p4.json": {
+   "bytes": 437803,
+   "sha256": "7922fe2096d1b26d0f7c9a674db72dfd613e2d2e8881e47dc456d3ae79f6e7e7",
+   "url": "https://www.recallswiss.admin.ch/customer-access-backend/resources/recalls?pageSize=200&page=4"
+  },
+  "ch_recalls_p5.json": {
+   "bytes": 436366,
+   "sha256": "d78cd1252ea2c0301592672dc4b4d73ed4aa0027f6d2cd1578fd5247667757c7",
+   "url": "https://www.recallswiss.admin.ch/customer-access-backend/resources/recalls?pageSize=200&page=5"
+  },
+  "ch_recalls_p6.json": {
+   "bytes": 226091,
+   "sha256": "1615c4e68312eea9c16146d81581312abc2b16103cefcd0adf311c854bdbfcf1",
+   "url": "https://www.recallswiss.admin.ch/customer-access-backend/resources/recalls?pageSize=200&page=6"
+  },
+  "fr_rc_food.json": {
+   "bytes": 5647790,
+   "sha256": "7fc1a4a3a683a607da55cfccea875352497080da4ec08971edc79e0d0547f5ba",
+   "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/exports/json?where=categorie_produit%3D%22alimentation%22"
+  },
+  "fsa_alerts.json": {
+   "bytes": 2695337,
+   "sha256": "70b190f3d03cf15ad20401051baf7b5073b4c2a2d9809e486dd0c6da8b38ef29",
+   "url": "https://data.food.gov.uk/food-alerts/id?_limit=5000"
+  },
+  "fss_alert_ag-barr-recalls-rubicon-yuzu-pink-grapefruit-1l-tetra-cartons-because-they-may-contain-undeclared-sulphites.html": {
+   "bytes": 304740,
+   "sha256": "1d05706d98150a38b08ac494b7d29ffdd06b0077a9707920c8029260ebe4fc14",
+   "url": "https://www.foodstandards.gov.scot/alerts/ag-barr-recalls-rubicon-yuzu-pink-grapefruit-1l-tetra-cartons-because-they-may-contain-undeclared-sulphites"
+  },
+  "fss_alert_aldi-recalls-specially-selected-2-haggis-en-croutes-because-of-an-incorrect-use-by-date.html": {
+   "bytes": 296298,
+   "sha256": "dc8208dffe0e89f6ffe17a29422f707ceee61d997a2262a5d41017b7ca06b7f9",
+   "url": "https://www.foodstandards.gov.scot/alerts/aldi-recalls-specially-selected-2-haggis-en-croutes-because-of-an-incorrect-use-by-date"
+  },
+  "fss_alert_aldi-recalls-specially-selected-4-cheddar-cheese-scotch-beef-quarter-pounder-burgers-because-of-undeclared-wheat-gluten.html": {
+   "bytes": 297430,
+   "sha256": "b45d86e4daa20d00e699afc6cfd5540a313d2cbf0d2d02a87a68c1030da9a613",
+   "url": "https://www.foodstandards.gov.scot/alerts/aldi-recalls-specially-selected-4-cheddar-cheese-scotch-beef-quarter-pounder-burgers-because-of-undeclared-wheat-gluten"
+  },
+  "fss_alert_allergy-alert-dunnet-bay-distillers-recalls-rock-rose-gin-summer-cup-liqueur-because-of-undeclared-sulphites.html": {
+   "bytes": 298574,
+   "sha256": "31583bc1b385a68d7f9fd4a23aa9574073e7c7e3f061591f1bd2a92103e96a3c",
+   "url": "https://www.foodstandards.gov.scot/alerts/allergy-alert-dunnet-bay-distillers-recalls-rock-rose-gin-summer-cup-liqueur-because-of-undeclared-sulphites"
+  },
+  "fss_alert_anglesey-foods-ltd-recalls-various-jams-chutneys-and-pesto-because-of-undeclared-allergens.html": {
+   "bytes": 297899,
+   "sha256": "554e0a6418213b04d38a8f13a2fc27b66466cea9a1fbbf04e51b2fbf17202434",
+   "url": "https://www.foodstandards.gov.scot/alerts/anglesey-foods-ltd-recalls-various-jams-chutneys-and-pesto-because-of-undeclared-allergens"
+  },
+  "fss_alert_avogel-ltd-recalls-rapunzel-biosnacky-das-original-red-clover-seeds-for-sprouts-and-seedlings-because-of-contamination-w.html": {
+   "bytes": 304328,
+   "sha256": "f873e6c13f43dfedbd8346d373a646f4ea7e1a0278d5cf76d19916ac613a11ef",
+   "url": "https://www.foodstandards.gov.scot/alerts/avogel-ltd-recalls-rapunzel-biosnacky-das-original-red-clover-seeds-for-sprouts-and-seedlings-because-of-contamination-with-e-coli-stec"
+  },
+  "fss_alert_babas-sauce-recalls-babas-sweet-spicy-sauce-babas-naga-chilli-sauce-because-of-fermentation-issue.html": {
+   "bytes": 297149,
+   "sha256": "73811674502ac2a8d1a8f542a65624547efb8f2e9a54d881c879beaa8eb4711e",
+   "url": "https://www.foodstandards.gov.scot/alerts/babas-sauce-recalls-babas-sweet-spicy-sauce-babas-naga-chilli-sauce-because-of-fermentation-issue"
+  },
+  "fss_alert_baxters-food-group-recalls-baxters-sliced-gherkins-crunchy-sweet-because-of-undeclared-mustard.html": {
+   "bytes": 299268,
+   "sha256": "15e59ccec87f2177e7a92759cc1f98826c9d7a916508a63cc0ae53faee6c7310",
+   "url": "https://www.foodstandards.gov.scot/alerts/baxters-food-group-recalls-baxters-sliced-gherkins-crunchy-sweet-because-of-undeclared-mustard"
+  },
+  "fss_alert_baxters-recalls-their-chef-selections-cullen-skink-soup-because-of-a-manufacturing-fault-which-may-cause-spoilage-and-ca.html": {
+   "bytes": 304027,
+   "sha256": "f279e5342abc84c52487b69e4b930533664090ddbf1aad56e0fcc1650614da06",
+   "url": "https://www.foodstandards.gov.scot/alerts/baxters-recalls-their-chef-selections-cullen-skink-soup-because-of-a-manufacturing-fault-which-may-cause-spoilage-and-cans-to-rupture"
+  },
+  "fss_alert_brookie-bakery-recalls-bake-haus-cake-custard-because-of-undeclared-egg-and-soya.html": {
+   "bytes": 303750,
+   "sha256": "a30e8d1f821bd76b3a694bfded0a6533e83443e58d20be322b9468f097c25057",
+   "url": "https://www.foodstandards.gov.scot/alerts/brookie-bakery-recalls-bake-haus-cake-custard-because-of-undeclared-egg-and-soya"
+  },
+  "fss_alert_brookie-bakes-recalls-brookie-bakes-dubai-bar-pistachio-knafeh-because-of-undeclared-peanuts.html": {
+   "bytes": 298864,
+   "sha256": "3d2c9047d68e840463612092af86eff7f799d168573ad5f7311859dc20d3d99d",
+   "url": "https://www.foodstandards.gov.scot/alerts/brookie-bakes-recalls-brookie-bakes-dubai-bar-pistachio-knafeh-because-of-undeclared-peanuts"
+  },
+  "fss_alert_carmichael-estate-farm-meats-recalls-various-products-because-of-undeclared-soya.html": {
+   "bytes": 297953,
+   "sha256": "42a315e1a3e093f879962c97eb5b18b2028f67385f1a164444a8e8c40d67a180",
+   "url": "https://www.foodstandards.gov.scot/alerts/carmichael-estate-farm-meats-recalls-various-products-because-of-undeclared-soya"
+  },
+  "fss_alert_carmichael-estate-farm-meats-recalls-various-products-because-of-undeclared-sulphites.html": {
+   "bytes": 297632,
+   "sha256": "e6ad69d2d711372ecb64f49478c5cf18f18e908858174c89171bbde753acea10",
+   "url": "https://www.foodstandards.gov.scot/alerts/carmichael-estate-farm-meats-recalls-various-products-because-of-undeclared-sulphites"
+  },
+  "fss_alert_carron-contracts-ta-etcheteras-recalls-white-king-all-purpose-flour-because-it-contains-an-unauthorised-additive.html": {
+   "bytes": 296649,
+   "sha256": "f5d45a4214c599fb578095237c47ca021d87158f3be9fd7a274a28cabe8655cc",
+   "url": "https://www.foodstandards.gov.scot/alerts/carron-contracts-ta-etcheteras-recalls-white-king-all-purpose-flour-because-it-contains-an-unauthorised-additive"
+  },
+  "fss_alert_consumers-advised-not-to-eat-specific-jolly-rancher-products.html": {
+   "bytes": 295569,
+   "sha256": "9a7ed8063ee29b5440a9c22f048d6533596c5c4876c42ac97bd7a42f7cb9d422",
+   "url": "https://www.foodstandards.gov.scot/alerts/consumers-advised-not-to-eat-specific-jolly-rancher-products"
+  },
+  "fss_alert_cottage-delight-recalls-garlic-stuffed-gordal-olives-because-of-undeclared-almonds-nuts-0.html": {
+   "bytes": 304357,
+   "sha256": "f3867ea37c82a25ad27817288a20b242132caffe8b874753a0462bbd4ba97f41",
+   "url": "https://www.foodstandards.gov.scot/alerts/cottage-delight-recalls-garlic-stuffed-gordal-olives-because-of-undeclared-almonds-nuts-0"
+  },
+  "fss_alert_dookit-brewing-co-recalls-no-work-today-export-oyster-stout-because-of-undeclared-molluscs.html": {
+   "bytes": 296826,
+   "sha256": "153a8bca87185b2c8719778062d4b2de16c6a476049b98ade1f34af12626673b",
+   "url": "https://www.foodstandards.gov.scot/alerts/dookit-brewing-co-recalls-no-work-today-export-oyster-stout-because-of-undeclared-molluscs"
+  },
+  "fss_alert_farmfoods-is-recalling-farmfoods-chicken-spinach-pasta-because-of-undeclared-seafood.html": {
+   "bytes": 303848,
+   "sha256": "d71391bcfd1920ea64cb8424675840a8c8b18a783903e60d28556b72b0d0344c",
+   "url": "https://www.foodstandards.gov.scot/alerts/farmfoods-is-recalling-farmfoods-chicken-spinach-pasta-because-of-undeclared-seafood"
+  },
+  "fss_alert_farmfoods-recalls-50pk-cocktail-sausage-rolls-because-of-undeclared-milk.html": {
+   "bytes": 297003,
+   "sha256": "74461f3234832bf2a4f85535544b980bcaec8799eaa3334d1bac7ead948f3a8d",
+   "url": "https://www.foodstandards.gov.scot/alerts/farmfoods-recalls-50pk-cocktail-sausage-rolls-because-of-undeclared-milk"
+  },
+  "fss_alert_farmfoods-recalls-farmfoods-ultimate-keralan-chicken-curry-due-to-undeclared-prawns.html": {
+   "bytes": 297355,
+   "sha256": "dcbbcbae0801873b78a92e7a17b54cb5a2e0080e7ae0bf1d36a51bf2351184c4",
+   "url": "https://www.foodstandards.gov.scot/alerts/farmfoods-recalls-farmfoods-ultimate-keralan-chicken-curry-due-to-undeclared-prawns"
+  },
+  "fss_alert_farmfoods-recalls-packs-of-8-farmfoods-quarter-pounder-burgers-and-packs-of-16-farmfoods-beef-burgers-because-of-safety-.html": {
+   "bytes": 303528,
+   "sha256": "9d2f835b6e8255e59fca6a19c688e9f1a1cb9298c04664870b9196233cad93a6",
+   "url": "https://www.foodstandards.gov.scot/alerts/farmfoods-recalls-packs-of-8-farmfoods-quarter-pounder-burgers-and-packs-of-16-farmfoods-beef-burgers-because-of-safety-concerns"
+  },
+  "fss_alert_farmfoods-recalls-qualiko-frozen-chicken-battered-premium-nuggets-due-to-undeclared-milk.html": {
+   "bytes": 297592,
+   "sha256": "2cd7eddeb8b465cf24c58ccb8df06eeac1cfaeb3dd8d0e7b56de6356dc6bb15b",
+   "url": "https://www.foodstandards.gov.scot/alerts/farmfoods-recalls-qualiko-frozen-chicken-battered-premium-nuggets-due-to-undeclared-milk"
+  },
+  "fss_alert_farmfoods-recalls-ritz-cheese-sandwich-because-of-allergens-not-emphasised-on-the-label.html": {
+   "bytes": 304012,
+   "sha256": "dbb56c34f2738b9c9b1b758d7646853eca146a866a7d587258d950bb99cae349",
+   "url": "https://www.foodstandards.gov.scot/alerts/farmfoods-recalls-ritz-cheese-sandwich-because-of-allergens-not-emphasised-on-the-label"
+  },
+  "fss_alert_grahams-family-dairy-recalls-grahams-family-dairy-semi-skimmed-milk-due-to-the-presence-of-veterinary-medicines-includin.html": {
+   "bytes": 303733,
+   "sha256": "68d4ab16ae39c3e754d69cb04e8755f7605ee70d8738a9aeba1e100e2d6fb268",
+   "url": "https://www.foodstandards.gov.scot/alerts/grahams-family-dairy-recalls-grahams-family-dairy-semi-skimmed-milk-due-to-the-presence-of-veterinary-medicines-including-antibiotics"
+  },
+  "fss_alert_heineken-uk-recalls-newcastle-brown-ale-550ml-because-of-the-presence-of-glass-fragments-0.html": {
+   "bytes": 296336,
+   "sha256": "dd03f1593afe012932cd32816a803b3286f235059b744a1ce36e42c0aa9f5d16",
+   "url": "https://www.foodstandards.gov.scot/alerts/heineken-uk-recalls-newcastle-brown-ale-550ml-because-of-the-presence-of-glass-fragments-0"
+  },
+  "fss_alert_hugh-black-sons-recalls-hot-and-spicy-burgers-because-of-undeclared-sulphur-dioxide.html": {
+   "bytes": 296150,
+   "sha256": "dbc39b22325ed43ba93ffd322315d755b7f7cf665aa9b322254e05adcf748ea6",
+   "url": "https://www.foodstandards.gov.scot/alerts/hugh-black-sons-recalls-hot-and-spicy-burgers-because-of-undeclared-sulphur-dioxide"
+  },
+  "fss_alert_mabbo-168-limited-recalls-various-tofu-products-because-of-undeclared-soya.html": {
+   "bytes": 303889,
+   "sha256": "f2e14bfb2ed08dd9f0cf7ab1f8b90cd2feb657d3db82d0fccd7d7efff1028239",
+   "url": "https://www.foodstandards.gov.scot/alerts/mabbo-168-limited-recalls-various-tofu-products-because-of-undeclared-soya"
+  },
+  "fss_alert_moma-foods-recalls-various-porridge-pots-and-sachets-due-to-possible-mouse-contamination.html": {
+   "bytes": 305519,
+   "sha256": "060a9b870338e28b573222c31c72a982ccd96aedbd0662057aab01e81c309311",
+   "url": "https://www.foodstandards.gov.scot/alerts/moma-foods-recalls-various-porridge-pots-and-sachets-due-to-possible-mouse-contamination"
+  },
+  "fss_alert_pittenweem-preserves-recalls-raspberry-jam-because-of-undeclared-sulphites.html": {
+   "bytes": 296911,
+   "sha256": "67a02b16d6db555cfc80df3a777b933ece4b34da2aad3bae22b5860c80f1f2c6",
+   "url": "https://www.foodstandards.gov.scot/alerts/pittenweem-preserves-recalls-raspberry-jam-because-of-undeclared-sulphites"
+  },
+  "fss_alert_recall-of-noesis-palestine-schokolade-because-of-undeclared-peanuts.html": {
+   "bytes": 304318,
+   "sha256": "d6a8a108215bb74817f02843631134e6123b1fa74eba546ad4cf575062a9a238",
+   "url": "https://www.foodstandards.gov.scot/alerts/recall-of-noesis-palestine-schokolade-because-of-undeclared-peanuts"
+  },
+  "fss_alert_sarah-grays-recalls-various-raspberry-and-prosecco-jam-and-strawberry-and-champagne-jam-because-of-undeclared-sulphites.html": {
+   "bytes": 299534,
+   "sha256": "925170ebb0f9b2795c92fda87d7b1b3be3155cdbea61ec5b11398fc4ac4f6da5",
+   "url": "https://www.foodstandards.gov.scot/alerts/sarah-grays-recalls-various-raspberry-and-prosecco-jam-and-strawberry-and-champagne-jam-because-of-undeclared-sulphites"
+  },
+  "fss_alert_scottish-consumers-warned-not-to-eat-trotters-fresh-wild-garlic-pesto.html": {
+   "bytes": 295266,
+   "sha256": "0c18726e6fe7ae522d546bc0bd5cacc7dfc823190145fa0bf6885c4230ba0db4",
+   "url": "https://www.foodstandards.gov.scot/alerts/scottish-consumers-warned-not-to-eat-trotters-fresh-wild-garlic-pesto"
+  },
+  "fss_alert_swarna-spice-ltd-recalls-praveen-kumar-vegetable-korma-because-of-undeclared-nuts.html": {
+   "bytes": 297796,
+   "sha256": "88074952a6a2186c55fa42ff781b1fd72a0174d1f9f5f64fec953e158740d43e",
+   "url": "https://www.foodstandards.gov.scot/alerts/swarna-spice-ltd-recalls-praveen-kumar-vegetable-korma-because-of-undeclared-nuts"
+  },
+  "fss_alert_taylors-of-biggar-recalls-various-ice-cream-products-due-to-undeclared-allergens.html": {
+   "bytes": 298379,
+   "sha256": "d808fd0fb9121cd2e6900503c08274f0407b7cac95aeb54c26083e03d0a35dd9",
+   "url": "https://www.foodstandards.gov.scot/alerts/taylors-of-biggar-recalls-various-ice-cream-products-due-to-undeclared-allergens"
+  },
+  "fss_alert_the-firm-of-wg-young-overton-farm-butchery-recalls-overton-farm-butchery-beef-burgers-because-of-undeclared-soya.html": {
+   "bytes": 297679,
+   "sha256": "b1b0acaa98510df04f8d76ab09da0a550fe5bee7f47478ed2ad61be2dec53996",
+   "url": "https://www.foodstandards.gov.scot/alerts/the-firm-of-wg-young-overton-farm-butchery-recalls-overton-farm-butchery-beef-burgers-because-of-undeclared-soya"
+  },
+  "fss_alert_the-glasgow-sandwich-company-limited-recalls-snax4u-chicken-tandoori-wrap-and-snax4u-chicken-sweetcorn-wrap-because-of-u.html": {
+   "bytes": 297414,
+   "sha256": "f5869763da478d0b16010d1eab04653dbe0cf0b0df492dd6967b4d8e5791a8cb",
+   "url": "https://www.foodstandards.gov.scot/alerts/the-glasgow-sandwich-company-limited-recalls-snax4u-chicken-tandoori-wrap-and-snax4u-chicken-sweetcorn-wrap-because-of-undeclared-mustard"
+  },
+  "fss_alert_the-island-smokery-recalls-smoked-orkney-cheddar-with-ploughmans-pickle-because-of-undeclared-barley-gluten.html": {
+   "bytes": 297526,
+   "sha256": "465f05e7682aa543f90b36adfc19c10bb998a53f22ab0ce1a923e72bde778d97",
+   "url": "https://www.foodstandards.gov.scot/alerts/the-island-smokery-recalls-smoked-orkney-cheddar-with-ploughmans-pickle-because-of-undeclared-barley-gluten"
+  },
+  "fss_alert_top-scot-foods-recalls-various-products-because-of-undeclared-soy.html": {
+   "bytes": 297327,
+   "sha256": "77e250b74a809a94b476fdd0ca21ff32fea902e7c6dd9f331df2e83d5fc46de5",
+   "url": "https://www.foodstandards.gov.scot/alerts/top-scot-foods-recalls-various-products-because-of-undeclared-soy"
+  },
+  "fss_alert_true-origins-recalls-peach-and-ginger-jam-due-to-the-presence-of-mould.html": {
+   "bytes": 296435,
+   "sha256": "de65c7d59cab96dd8fbf521250f3ccdfe03bea969db7b122df301533cbaaa36a",
+   "url": "https://www.foodstandards.gov.scot/alerts/true-origins-recalls-peach-and-ginger-jam-due-to-the-presence-of-mould"
+  },
+  "fss_alert_tubbees-slushees-recalls-nutella-brownie-jar-because-of-undeclared-peanuts-and-nuts.html": {
+   "bytes": 304831,
+   "sha256": "ea4629939787f266a785a9a34369b0a7caa992061d062e571e8b72715f2f55d8",
+   "url": "https://www.foodstandards.gov.scot/alerts/tubbees-slushees-recalls-nutella-brownie-jar-because-of-undeclared-peanuts-and-nuts"
+  },
+  "fss_alert_update-1-moma-foods-recalls-various-porridge-pots-and-sachets-because-of-possible-mouse-contamination.html": {
+   "bytes": 305574,
+   "sha256": "cf9c424aadca00d651d1d55ceb89ea7d1063f394a31576eafe0ea5c52d72f04e",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-1-moma-foods-recalls-various-porridge-pots-and-sachets-because-of-possible-mouse-contamination"
+  },
+  "fss_alert_update-1-true-origins-recalls-various-products-due-to-the-presence-of-mould.html": {
+   "bytes": 296394,
+   "sha256": "53e2866375ca229a73c87cf7192bb764e30f055f0e2f2eaa4621ad6449069b0a",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-1-true-origins-recalls-various-products-due-to-the-presence-of-mould"
+  },
+  "fss_alert_update-10-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut-0.html": {
+   "bytes": 298461,
+   "sha256": "4413b73e2566f34c38b65e8ab3f55c8be1e72c4adb5537888775f1a60a472171",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-10-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut-0"
+  },
+  "fss_alert_update-11-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 298113,
+   "sha256": "61c65ed498a00963fcce6d987ebf33a9652e61fd89cc8087ffb0e834081fe790",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-11-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_update-12-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 298517,
+   "sha256": "985244b30f0651a518a37289719b49ac2bd7918165dcdb94ad9ac61496e7493e",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-12-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_update-13-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 298117,
+   "sha256": "e2646014ed8d1e7e83c7c8cc299f71f6405ba18e70f20b01d28b94cd386074ae",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-13-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_update-14-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 298135,
+   "sha256": "3f1e925940f724b584fe72f33f690fd3917f0ceb65602c1bdc2bfa82c3b1862d",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-14-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_update-17-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 298486,
+   "sha256": "d4d851901506ff915fe51b5b4901aa77def488227bb77ee6f049d989ab8d982f",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-17-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_update-5-fgs-ingredients-ltd-recalls-several-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 297843,
+   "sha256": "e12ceb2f8d9a3a9fe6dc7807525a8f55d75490f2de310a1a959dccd594c23a12",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-5-fgs-ingredients-ltd-recalls-several-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_update-6-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 298489,
+   "sha256": "1bb1ed86fdde43009f59945b1400c561b17dfa7c7d080f0f8ea594111cbceb6b",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-6-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_update-7-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 298467,
+   "sha256": "e027198b33fbaa979e85d8f2eedc519a9b55b2c7c1b611528eeb82402daa00ef",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-7-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_update-8-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 298442,
+   "sha256": "833788ccdf99576985ac528466e5116fbb7b48dc480867685f950cb533378997",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-8-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_update-9-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut.html": {
+   "bytes": 298446,
+   "sha256": "bfc1cf341f1c980522d0a06c8cb62717217da468c9108784132031c5cb50f4c4",
+   "url": "https://www.foodstandards.gov.scot/alerts/update-9-several-brands-recall-products-containing-mustard-because-they-may-be-contaminated-with-peanut"
+  },
+  "fss_alert_vault-city-brewing-recalls-mince-pie-pastry-sour-beer-because-of-undeclared-milk.html": {
+   "bytes": 304937,
+   "sha256": "574f8453d5d69d4c6f4c9744fe4e8254209ca9ed0d01868520734a279def53b8",
+   "url": "https://www.foodstandards.gov.scot/alerts/vault-city-brewing-recalls-mince-pie-pastry-sour-beer-because-of-undeclared-milk"
+  },
+  "fss_alert_waitrose-recalls-waitrose-tuna-pate-because-of-an-incorrect-use-by-date.html": {
+   "bytes": 303038,
+   "sha256": "2ee957614bfb6a14bfa110d3741a7a6c8cfc575b2fb71f44dbce0df8a2d3a8a7",
+   "url": "https://www.foodstandards.gov.scot/alerts/waitrose-recalls-waitrose-tuna-pate-because-of-an-incorrect-use-by-date"
+  },
+  "fss_alert_wee-knob-of-butter-recalls-sriracha-thyme-butter-because-of-undeclared-sulphites.html": {
+   "bytes": 296525,
+   "sha256": "bc9cb6c38ab3e000918565821acc53680210a03dc4dab686f39d99bd30d12788",
+   "url": "https://www.foodstandards.gov.scot/alerts/wee-knob-of-butter-recalls-sriracha-thyme-butter-because-of-undeclared-sulphites"
+  },
+  "fss_alert_ysss-food-recalls-kinder-cheesecake-and-pistachio-cheesecake-because-of-undeclared-hazelnut-nuts-and-pistachio-nuts.html": {
+   "bytes": 305165,
+   "sha256": "a0536b821cb6b65bd5842da26c83c62157137d96231fbc8b37a6f8a8352a9870",
+   "url": "https://www.foodstandards.gov.scot/alerts/ysss-food-recalls-kinder-cheesecake-and-pistachio-cheesecake-because-of-undeclared-hazelnut-nuts-and-pistachio-nuts"
+  },
+  "fss_alert_ysss-food-recalls-various-cheesecakes-because-of-inadequate-safety-controls-and-incorrect-date-labelling.html": {
+   "bytes": 304933,
+   "sha256": "c4d6bbf1b6bf1ccfcae212e89d3563ff9c4d12534cb25f3b1aa7e83cf4e6969a",
+   "url": "https://www.foodstandards.gov.scot/alerts/ysss-food-recalls-various-cheesecakes-because-of-inadequate-safety-controls-and-incorrect-date-labelling"
+  },
+  "fss_list_01.html": {
+   "bytes": 310515,
+   "sha256": "04d29c2f7b38885693c9ba327e843e3b889f0d0529720ad46c41ce9ed38db192",
+   "url": "https://www.foodstandards.gov.scot/alerts"
+  },
+  "fss_list_02.html": {
+   "bytes": 312557,
+   "sha256": "65abb44ac661b0200b124e10881f200c65213c2ff096b3204a720991ba745578",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=2"
+  },
+  "fss_list_03.html": {
+   "bytes": 312476,
+   "sha256": "3478686c7c8f3a6da801ae33a3d12a507966616678304332cb6f0d7aa7e87ed6",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=3"
+  },
+  "fss_list_04.html": {
+   "bytes": 312614,
+   "sha256": "1b8afde7bb987d0a7681046fe5889d4f109d7d00ed4e6796f6ac2bc4d9f4917b",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=4"
+  },
+  "fss_list_05.html": {
+   "bytes": 312050,
+   "sha256": "17073cc21947eb2f6ef114719ee97f3378e73cda16e440514755db4c50ac64e2",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=5"
+  },
+  "fss_list_06.html": {
+   "bytes": 312431,
+   "sha256": "b4f2a9b92ec4d4ef12e3e3b4e756f585c13cd349e38a937d76df0869ac5729b6",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=6"
+  },
+  "fss_list_07.html": {
+   "bytes": 312236,
+   "sha256": "49e75068c6173d1ffaf65cade266c4883620157c9c10c6106026702232578a20",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=7"
+  },
+  "fss_list_08.html": {
+   "bytes": 312384,
+   "sha256": "ad8686ebf453e180ae2043a7feba947d5e307a372062672acad55aa2ed7ae26f",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=8"
+  },
+  "fss_list_09.html": {
+   "bytes": 312488,
+   "sha256": "c6fc21d8b068d993d0fb05a405cb0b57f9fd72cbb2bb4d90275bdee72cc48447",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=9"
+  },
+  "fss_list_10.html": {
+   "bytes": 312164,
+   "sha256": "9a422abc9b479e3e5d252035cd4129dd23a387ff3f3c3444f864a21e2903e7b7",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=10"
+  },
+  "fss_list_11.html": {
+   "bytes": 312678,
+   "sha256": "69c241f8d3365f050918968329c64edcbe3b31b0056a70c920af38cd049dad1f",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=11"
+  },
+  "fss_list_12.html": {
+   "bytes": 311923,
+   "sha256": "6d55cce3e4f58de33ef8431e12a6f209cb66c795e466fcf533c33c3bceb196a1",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=12"
+  },
+  "fss_list_13.html": {
+   "bytes": 312155,
+   "sha256": "14baded8d02b2919e2f6d0df621402d3e313560a0e8e0de038a65cf029a48314",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=13"
+  },
+  "fss_list_14.html": {
+   "bytes": 311858,
+   "sha256": "d4554895954ec39c27f90ac80a0afd3dec487817fd92960ba184b1edfbe06aa0",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=14"
+  },
+  "fss_list_15.html": {
+   "bytes": 312022,
+   "sha256": "c8e109025c3fdd253d25e5fb6882375b294afa6dac386b68600cc68eac6d1257",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=15"
+  },
+  "fss_list_16.html": {
+   "bytes": 312137,
+   "sha256": "2577c485df1484776b387a0db84e3db886f103f5621739e80ceabee1a060176a",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=16"
+  },
+  "fss_list_17.html": {
+   "bytes": 311876,
+   "sha256": "a678095093d37f52f904943b5338e7df58c359481497f5e74381970b224c274e",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=17"
+  },
+  "fss_list_18.html": {
+   "bytes": 311999,
+   "sha256": "a4dec685fa37ef6868e85aa18866ae3bbbdd36f0a879cc507d5862a35ee7d9c3",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=18"
+  },
+  "fss_list_19.html": {
+   "bytes": 311838,
+   "sha256": "1b3b001164a0007e20e55238cabdd3422d7fa15ddc8542b9f3d6d5ce98192579",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=19"
+  },
+  "fss_list_20.html": {
+   "bytes": 311946,
+   "sha256": "168b9dd58f8defc79393ec55901f14f2d17a23937bf10cd6856a2062a58dd4bb",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=20"
+  },
+  "fss_list_21.html": {
+   "bytes": 312134,
+   "sha256": "ddc465610f042362f3850ac27b21fb422d271bd315021f488b1bbd735b92225f",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=21"
+  },
+  "fss_list_22.html": {
+   "bytes": 312139,
+   "sha256": "20997a83d6d1b0b8ce4971d7e857dbc909500e9990bdb2c2bd1cb67a51e1d969",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=22"
+  },
+  "fss_list_23.html": {
+   "bytes": 312207,
+   "sha256": "b8f6c693d982653652e507cf35e1b556376fbd65e44eb3fe5eec217c56890919",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=23"
+  },
+  "fss_list_24.html": {
+   "bytes": 312276,
+   "sha256": "32ad0a7c48e1a086188988a21c5d56fab5cd813b4a51d436633f723a28ab14e0",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=24"
+  },
+  "fss_list_25.html": {
+   "bytes": 312138,
+   "sha256": "a2603317af733a2c42f59a15c37faf567890b548c794d212feef8064625dd7f2",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=25"
+  },
+  "fss_list_26.html": {
+   "bytes": 312007,
+   "sha256": "a7b84c8f242bebedfa65517db82c7098747eaf12f4b63828f93d1ff17d8784d1",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=26"
+  },
+  "fss_list_27.html": {
+   "bytes": 311988,
+   "sha256": "fa3d45ea36c72ee5470bcb60b4b93424902a9af76c6265d696baace69c416e44",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=27"
+  },
+  "fss_list_28.html": {
+   "bytes": 312082,
+   "sha256": "73c7d3ac5bae28eb7a99c41005b359848a61396f4ca1071b806b802aa376821f",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=28"
+  },
+  "fss_list_29.html": {
+   "bytes": 311944,
+   "sha256": "8b476d82acd55d356bab059d60e015566a79cfaddd8d4e694802ba9926384d65",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=29"
+  },
+  "fss_list_30.html": {
+   "bytes": 311916,
+   "sha256": "8cce8757a1f0eb7396007a927d2c4818705408bb8f085cc9530432687a741e83",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=30"
+  },
+  "fss_list_31.html": {
+   "bytes": 311718,
+   "sha256": "eb4fac2b3b041e4588228571b6f1017efab91b559fb6553d75c51c8de064a97c",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=31"
+  },
+  "fss_list_32.html": {
+   "bytes": 310770,
+   "sha256": "dd917896b4f1821053425250f4bacbb161b0b2e68a9af8ba0a44c4ce753a1a5d",
+   "url": "https://www.foodstandards.gov.scot/alerts?&page=32"
+  },
+  "hc_index.json": {
+   "bytes": 16003074,
+   "sha256": "c48554cdd9f46beb0a213de58c2a0cbe3b860fdf4d71913d60a2cb7c332a613f",
+   "url": "https://recalls-rappels.canada.ca/sites/default/files/opendata-donneesouvertes/HCRSAMOpenData.json"
+  },
+  "hu_listing.html": {
+   "bytes": 165167,
+   "sha256": "2a5c1df98dd084a6c2e7c7c9fd354bf071cd9af71ebe444b069391a63e9b32bc",
+   "url": "https://portal.nebih.gov.hu/termekvisszahivas"
+  },
+  "hu_recalls.json": {
+   "bytes": 145556,
+   "sha256": "4251b6101a1f45b885bdd4b0bb5cb1017dbe77f7fe10b0e3d7abf10ea157a3df",
+   "url": "https://portal.nebih.gov.hu/o/c/datalisttermekvisszahivases/?pageSize=500"
+  },
+  "lu_actualites.html": {
+   "bytes": 88094,
+   "sha256": "ed7cdc8b345be2b9db57073f8511cd32a54c615fdd9ba32a6169fd3210a7ddb7",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites.html"
+  },
+  "no_list.html": {
+   "bytes": 83135,
+   "sha256": "38d4e7a062d5b15891d4b5ef34d492a6380164afb9969f06781b763996dd2345",
+   "url": "https://www.mattilsynet.no/tilbakekallinger"
+  },
+  "no_sitemap.xml": {
+   "bytes": 1432774,
+   "sha256": "11a3844bc19107469980ca7c408555ec98d05b3aae28a58459ac6030b55cf958",
+   "url": "https://www.mattilsynet.no/sitemap.xml"
+  },
+  "t_admin_ch_rechtliches.html": {
+   "bytes": 136250,
+   "sha256": "a987cc3d33e370a44d8f9d3444a4eb2777e8d6413cec175ae5cc9ff104fbb62d",
+   "url": "https://www.admin.ch/de/rechtliches"
+  },
+  "t_ages_impressum.html": {
+   "bytes": 303837,
+   "sha256": "e03fd90b027836e7dbe3af118eb6a7ac21c91e461b7ec7ee703630665b783581",
+   "url": "https://www.ages.at/impressum"
+  },
+  "t_fss_copyright.html": {
+   "bytes": 296959,
+   "sha256": "66037a73ccc88a5b7ecb5eefde3e0f716a11212626453240721994ffa3defc1e",
+   "url": "https://www.foodstandards.gov.scot/copyright"
+  },
+  "t_hu_kozadatok.html": {
+   "bytes": 189551,
+   "sha256": "2dcbfc35aab3a72b3e5256599cdf0da3a0a34f6e0a6498818677cf4c941b2abc",
+   "url": "https://portal.nebih.gov.hu/kozadatok-ujrahasznositasa"
+  },
+  "t_lu_aspects_legaux.html": {
+   "bytes": 87104,
+   "sha256": "ee06dda81ce192a7e7266cad3c5be067bf5de22bd03e77d68be5777250012acc",
+   "url": "https://securite-alimentaire.public.lu/fr/support/aspects-legaux.html"
+  },
+  "t_no_bruke_innhold.html": {
+   "bytes": 73459,
+   "sha256": "9906682e2160242055c06eaadb2479aeb2e634cbc1471b912358510e828f9403",
+   "url": "https://www.mattilsynet.no/om-mattilsynet/vil-du-bruke-innhold-fra-mattilsynet"
+  },
+  "t_ogl3.html": {
+   "bytes": 10450,
+   "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5",
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  }
+ },
+ "hc_org_filter_gap": {
+  "all_rows_under_cpab": 1814,
+  "all_rows_under_hc": 62,
+  "consumer_product_safety_rows": 5267,
+  "gap_by_category": {
+   "Appliances - Outdoor living - Specialized products": 1,
+   "Arts, crafts and needlework - Toys and games": 1,
+   "Beauty and personal care - Chemicals - Natural health products": 1,
+   "Chemicals": 7,
+   "Chemicals - Drugs": 2,
+   "Chemicals - Food": 1,
+   "Chemicals - Hobby and craft items - Household items - Specialized products": 1,
+   "Chemicals - Household items": 2,
+   "Chemicals - Household items - Outdoor living": 2,
+   "Chemicals - Household items - Specialized products - Other": 1,
+   "Chemicals - Outdoor living": 1,
+   "Chemicals - Outdoor living - Specialized products": 3,
+   "Chemicals - Specialized products": 2,
+   "Clothing and accessories - Hobby and craft items - Household items - Other": 2,
+   "Clothing and accessories - Household items - Jewellery - Other": 1,
+   "Consumer products": 2,
+   "Consumer products - Drugs": 7,
+   "Consumer products - Medical devices": 1,
+   "Consumer products - Natural health products": 1,
+   "Electronics": 5,
+   "Electronics - Hobby and craft items - Household items - Jewellery - Tools and accessories - Toys and games": 2,
+   "Electronics - Household items": 1,
+   "Electronics - Household items - Other": 1,
+   "Electronics - Specialized products": 1,
+   "Hobby and craft items - Household items - Other": 1,
+   "Household items": 21,
+   "Household items - Other": 3,
+   "Household items - Outdoor living": 4,
+   "Household items - Specialized products": 1,
+   "Household items - Tools and accessories": 1,
+   "Household items - Toys and games": 1,
+   "Household items - Veterinary drugs": 1,
+   "Jewellery - Toys and games": 1,
+   "Outdoor living": 2,
+   "Outdoor living - Specialized products": 1,
+   "Toys and games": 3
+  },
+  "gap_by_org": {
+   "Communications and Public Affairs Branch": 89
+  },
+  "gap_last_updated_newest": "2024-02-16",
+  "gap_last_updated_oldest": "2007-08-24",
+  "gap_newer_than_2026_12_13": 0,
+  "gap_rows": 89,
+  "index_rows": 34562,
+  "organizations": {
+   "CFIA": 5376,
+   "Communications and Public Affairs Branch": 1814,
+   "Consumer product safety": 5267,
+   "Controlled substances and cannabis": 107,
+   "Drugs and health products": 1958,
+   "HC": 62,
+   "Marketed health products": 1164,
+   "Medical devices": 8767,
+   "TC": 10047
+  },
+  "rule": "Organization in ('HC', 'Communications and Public Affairs Branch') and Category matches Household|Consumer products|Electronics|Chemicals|Outdoor|Sports|Children|Toys|Clothing|Furniture|Appliances (the 2026-12-13 rule)",
+  "sample": [
+   {
+    "category": "Chemicals - Specialized products",
+    "data_aroqon_status": 404,
+    "last_updated": "2022-04-29",
+    "nid": "63361",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Archived - Expedited access to cleaning products used in the workplace to help fight COVID-19",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/archived-expedited-access-cleaning-products-used-workplace-help-fight-covid-19"
+   },
+   {
+    "category": "Consumer products - Drugs",
+    "data_aroqon_status": 404,
+    "last_updated": "2010-01-16",
+    "nid": "23788",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Rolaids Antacid Tablets Packaged in Bottles Recalled Due to Possible Health Risks",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/rolaids-antacid-tablets-packaged-bottles-recalled-due-possible-health-risks"
+   },
+   {
+    "category": "Toys and games",
+    "data_aroqon_status": 404,
+    "last_updated": "2021-09-22",
+    "nid": "62846",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Health Canada warns of magnet sets that pose serious health risks",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/health-canada-warns-magnet-sets-pose-serious-health-risks"
+   },
+   {
+    "category": "Household items",
+    "data_aroqon_status": 404,
+    "last_updated": "2008-05-28",
+    "nid": "23622",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Archived – Health Canada Reminds Canadians to Put Safety Ahead of Savings During Garage Sale Season",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/archived-health-canada-reminds-canadians-put-safety-ahead-savings-during-garage-sale"
+   },
+   {
+    "category": "Chemicals - Specialized products",
+    "data_aroqon_status": 404,
+    "last_updated": "2015-07-02",
+    "nid": "53824",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Safe Use of Pesticides in and Around Your Home",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/safe-use-pesticides-and-around-your-home"
+   },
+   {
+    "category": "Toys and games",
+    "data_aroqon_status": 404,
+    "last_updated": "2012-11-29",
+    "nid": "48515",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Health Canada Encourages Holiday Shoppers to Consider Toy Safety",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/health-canada-encourages-holiday-shoppers-consider-toy-safety"
+   },
+   {
+    "category": "Electronics - Household items - Other",
+    "data_aroqon_status": 404,
+    "last_updated": "2021-11-15",
+    "nid": "78093",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Button batteries pose life-threatening dangers to young children",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/button-batteries-pose-life-threatening-dangers-young-children"
+   },
+   {
+    "category": "Outdoor living",
+    "data_aroqon_status": 404,
+    "last_updated": "2018-05-25",
+    "nid": "55778",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Safe use of personal insect repellents",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/safe-use-personal-insect-repellents"
+   },
+   {
+    "category": "Household items - Outdoor living",
+    "data_aroqon_status": 404,
+    "last_updated": "2018-05-17",
+    "nid": "60945",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Consumer Product Update: Have you inspected your wire barbecue brush lately?",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/consumer-product-update-have-you-inspected-your-wire-barbecue-brush-lately"
+   },
+   {
+    "category": "Clothing and accessories - Hobby and craft items - Household items - Other",
+    "data_aroqon_status": 404,
+    "last_updated": "2019-10-29",
+    "nid": "60074",
+    "org": "Communications and Public Affairs Branch",
+    "source_url_status": 200,
+    "title": "Staying Safe on Halloween",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/staying-safe-halloween"
+   }
+  ],
+  "sample_data_aroqon_200": 0,
+  "sample_seed": 20261221,
+  "sample_source_200": 10
+ },
+ "hungary_nebih": {
+  "api_url": "https://portal.nebih.gov.hu/o/c/datalisttermekvisszahivases/?pageSize=500",
+  "by_year": {
+   "2024": 1,
+   "2025": 1,
+   "2026": 35
+  },
+  "free_text_characters": 26334,
+  "item_fields": [
+   "actions",
+   "creator",
+   "dateCreated",
+   "dateModified",
+   "datum",
+   "defaultLanguageId",
+   "externalReferenceCode",
+   "friendlyUrlPath",
+   "friendlyUrlPath_i18n",
+   "id",
+   "keywords",
+   "objectEntryFolderExternalReferenceCode",
+   "objectEntryFolderId",
+   "problemaJellege",
+   "reszletek",
+   "reszletekRawText",
+   "scopeId",
+   "status",
+   "taxonomyCategoryBriefs",
+   "termekNeve"
+  ],
+  "items": 37,
+  "items_with_creator_person_name": 37,
+  "listing_page_object_path_present": true,
+  "newest": "2026-12-18",
+  "oldest": "2024-09-18",
+  "origins": {
+   "Kína": 1
+  },
+  "problem_types": {
+   "Határérték feletti gluténtartalom": 3,
+   "Határérték feletti hidrogén-cianid tartalom": 1,
+   "Idegen anyag (expandált polisztirol) szennyezettség": 1,
+   "Mikrobiológiai nem megfelelőség": 2,
+   "analitikai eltérés": 1,
+   "elégtelen hőkezelés miatt a termék romlott lehet": 1,
+   "fémdarabok jelenléte": 1,
+   "mikrobiológiai eltérés": 2,
+   "mikrobiológiai nem megfelelőség": 3,
+   "műanyag fóliadarab a termékben": 1,
+   "növényvédőszer-maradék jelenléte": 1,
+   "érzékszervi probléma (savanyú íz)": 1
+  },
+  "recall_mode": {
+   "Hatósági": 4,
+   "Hatósági elrendelés": 1,
+   "Hatósági kötelezés": 6,
+   "Önkéntes": 16
+  },
+  "sample": [
+   {
+    "brands": [
+     "Kübler"
+    ],
+    "date": "2024-09-18",
+    "id": "2879541663",
+    "lots": [],
+    "notifier": "Müller",
+    "problem": "elégtelen hőkezelés miatt a termék romlott lehet",
+    "rasff": [],
+    "title": "Vadász vagdalthús, 125 g"
+   },
+   {
+    "brands": [],
+    "date": "2025-05-10",
+    "id": "2879541667",
+    "lots": [
+     "2027.04.11."
+    ],
+    "notifier": "Bocco Doro",
+    "problem": "műanyag fóliadarab a termékben",
+    "rasff": [],
+    "title": "Dubai csokoládé jégkrém"
+   },
+   {
+    "brands": [],
+    "date": "2026-02-13",
+    "id": "2879541671",
+    "lots": [
+     "1295250645A-tól"
+    ],
+    "notifier": "Magyarvíz",
+    "problem": "mikrobiológiai nem megfelelőség",
+    "rasff": [],
+    "title": "Aro Mizse Természetes ásványvíz, szénsavmentes"
+   }
+  ],
+  "totalCount": 37,
+  "with_best_before": 22,
+  "with_brand": 28,
+  "with_ean_label": 0,
+  "with_embedded_images": 37,
+  "with_lot": 22,
+  "with_notifier": 36,
+  "with_rasff_reference": 15,
+  "with_valid_gtin": 0
+ },
+ "join_brand": {
+  "hungary_nebih": {
+   "rappelconso": {
+    "notices_in_a_pair": 9,
+    "pairs": [
+     {
+      "date": "2026-05-21",
+      "hu_notice": "2879541691",
+      "rc_brand": "dieti natura",
+      "rc_date": "2026-04-09",
+      "rc_notice": "2026-03-0355",
+      "rc_product": "zinc liposomal",
+      "rc_reason": "détection d'une quantité anormale de plomb dans une matière première contenue dans ce prod",
+      "shared_tokens": [
+       "natura"
+      ],
+      "title": "Dénes Natura Lucerna csíráztatásra, 200 g"
+     },
+     {
+      "date": "2026-05-23",
+      "hu_notice": "2879541695",
+      "rc_brand": "green box limited",
+      "rc_date": "2026-05-20",
+      "rc_notice": "2026-05-0137",
+      "rc_product": "cendawan enoki, enoki mushroom (champignons enoki)",
+      "rc_reason": "présence de listeria monocytogenes.",
+      "shared_tokens": [
+       "green"
+      ],
+      "title": "Csíramag - többféle"
+     },
+     {
+      "date": "2026-10-13",
+      "hu_notice": "2879541719",
+      "rc_brand": "natur und mensch lebensbaum",
+      "rc_date": "2026-10-26",
+      "rc_notice": "2026-10-0259",
+      "rc_product": "bohnenkraut - sarriette",
+      "rc_reason": "dépassement de la  lm pour les alcaloïdes pyrrolizidiniques dans la sarriette biologique m",
+      "shared_tokens": [
+       "natur"
+      ],
+      "title": "Aszalt sárgabarack termékek"
+     },
+     {
+      "date": "2026-10-21",
+      "hu_notice": "2879541731",
+      "rc_brand": "filet de poulet",
+      "rc_date": "2026-10-19",
+      "rc_notice": "2026-10-0170",
+      "rc_product": "poulet marinee thym cetron",
+      "rc_reason": "salmonelle trouvee dans un preparation de  poulet marinee thym cetron",
+      "shared_tokens": [
+       "filet"
+      ],
+      "title": "MOMENTS Filet Bites Tonhal és Szardella 50 g"
+     },
+     {
+      "date": "2026-11-17",
+      "hu_notice": "2879541759",
+      "rc_brand": "alnatura",
+      "rc_date": "2026-11-06",
+      "rc_notice": "2026-11-0045",
+      "rc_product": "mélange de graines pour salade 100g",
+      "rc_reason": "présence de salmonelle détectée dans des pignons de pin.",
+      "shared_tokens": [
+       "alnatura"
+      ],
+      "title": "Fenyőmagok/ Salátamagok-Mix"
+     },
+     {
+      "date": "2026-11-17",
+      "hu_notice": "2879541759",
+      "rc_brand": "alnatura",
+      "rc_date": "2026-11-09",
+      "rc_notice": "2026-11-0054",
+      "rc_product": "mélange graine salade bio 100g",
+      "rc_reason": "présence de salmonelle détectée dans des pignons de pin.",
+      "shared_tokens": [
+       "alnatura"
+      ],
+      "title": "Fenyőmagok/ Salátamagok-Mix"
+     },
+     {
+      "date": "2026-11-26",
+      "hu_notice": "2879541775",
+      "rc_brand": "natur und mensch lebensbaum",
+      "rc_date": "2026-10-26",
+      "rc_notice": "2026-10-0259",
+      "rc_product": "bohnenkraut - sarriette",
+      "rc_reason": "dépassement de la  lm pour les alcaloïdes pyrrolizidiniques dans la sarriette biologique m",
+      "shared_tokens": [
+       "natur"
+      ],
+      "title": "Inglese gluténmentes natúr keksz, 200 g"
+     },
+     {
+      "date": "2026-12-02",
+      "hu_notice": "2879541783",
+      "rc_brand": "natur und mensch lebensbaum",
+      "rc_date": "2026-10-26",
+      "rc_notice": "2026-10-0259",
+      "rc_product": "bohnenkraut - sarriette",
+      "rc_reason": "dépassement de la  lm pour les alcaloïdes pyrrolizidiniques dans la sarriette biologique m",
+      "shared_tokens": [
+       "natur"
+      ],
+      "title": "SPAR Natur Pur Bio kölesgolyó gluténmentes termékek"
+     },
+     {
+      "date": "2026-12-09",
+      "hu_notice": "2879560328",
+      "rc_brand": "natur und mensch lebensbaum",
+      "rc_date": "2026-10-26",
+      "rc_notice": "2026-10-0259",
+      "rc_product": "bohnenkraut - sarriette",
+      "rc_reason": "dépassement de la  lm pour les alcaloïdes pyrrolizidiniques dans la sarriette biologique m",
+      "shared_tokens": [
+       "natur"
+      ],
+      "title": "100% Natúr gyorsfagyasztott gesztenyemassza"
+     },
+     {
+      "date": "2026-12-09",
+      "hu_notice": "2879560660",
+      "rc_brand": "bialetti",
+      "rc_date": "2026-11-30",
+      "rc_notice": "2026-11-0131",
+      "rc_product": "perfetto moka nocciola - multipack perfetto moka nocciola",
+      "rc_reason": "teneurs en ochratoxine a supérieures aux limites réglementaires autorisées.",
+      "shared_tokens": [
+       "bialetti"
+      ],
+      "title": "Perfetto Moka Mogyoró ízű őrölt kávé"
+     }
+    ]
+   },
+   "rows": 37,
+   "rows_with_token": 37,
+   "rule": "brand, firm or product token (5+ letters, not in a stop list) rare on the new side (<=5 notices) and on the counterpart (<=40 RappelConso brands / <=5 FSA alerts) appears in the RappelConso brand, or in the FSA title, product names or reporting business; dates within 45 days",
+   "uk_fsa": {
+    "notices_in_a_pair": 2,
+    "pairs": [
+     {
+      "date": "2026-06-25",
+      "fsa_alert": "FSA-PRIN-30-2026",
+      "fsa_created": "2026-06-25",
+      "fsa_title": "Ferrero UK recalls frozen Nutella Croissant because it may contain pieces of metal",
+      "hu_notice": "2879541703",
+      "shared_tokens": [
+       "nutella"
+      ],
+      "title": "Frissítve: NUTELLA Muffin"
+     },
+     {
+      "date": "2026-12-09",
+      "fsa_alert": "FSA-AA-56-2026",
+      "fsa_created": "2026-12-04",
+      "fsa_title": "Pladis recalls 2 varieties of McVities Penguin Bites Baked Snack Crackers because of undeclared milk",
+      "hu_notice": "2879560284",
+      "shared_tokens": [
+       "crackers"
+      ],
+      "title": "Golden Turtle Wasabi Crackers, 125 g"
+     }
+    ]
+   }
+  },
+  "scotland_fss_own": {
+   "rappelconso": {
+    "notices_in_a_pair": 5,
+    "pairs": [
+     {
+      "date": "2026-03-22",
+      "fss_alert": "moma-foods-recalls-various-porridge-pots-and-sachets-due-to-possible-mouse-contamination",
+      "rc_brand": "black protein",
+      "rc_date": "2026-02-05",
+      "rc_notice": "2026-02-0064",
+      "rc_product": "black fire",
+      "rc_reason": "arrêté du ministère de l'agriculture et de la souveraineté alimentaire du 15 avril¤2025, p",
+      "shared_tokens": [
+       "protein"
+      ],
+      "title": "MOMA Foods recalls various porridge pots and sachets due to possible mouse contamination"
+     },
+     {
+      "date": "2025-07-25",
+      "fss_alert": "sarah-grays-recalls-various-raspberry-and-prosecco-jam-and-strawberry-and-champagne-jam-because-of-undeclared-sulphites",
+      "rc_brand": "house of foods group",
+      "rc_date": "2025-07-05",
+      "rc_notice": "2025-07-0044",
+      "rc_product": "gnocchi de purée de pomme de terre",
+      "rc_reason": "motif du rappel : erreur d'étiquetage - mention erronée d'une conservation à température a",
+      "shared_tokens": [
+       "house"
+      ],
+      "title": "Sarah Gray’s recalls various Raspberry and Prosecco Jam and Strawberry and Champagne Jam because of undeclared"
+     },
+     {
+      "date": "2025-07-25",
+      "fss_alert": "sarah-grays-recalls-various-raspberry-and-prosecco-jam-and-strawberry-and-champagne-jam-because-of-undeclared-sulphites",
+      "rc_brand": "le lion un fromage royal",
+      "rc_date": "2025-08-12",
+      "rc_notice": "2025-08-0170",
+      "rc_product": "fromage",
+      "rc_reason": "suspicion de contamination à listeria monocytogenes",
+      "shared_tokens": [
+       "royal"
+      ],
+      "title": "Sarah Gray’s recalls various Raspberry and Prosecco Jam and Strawberry and Champagne Jam because of undeclared"
+     },
+     {
+      "date": "2025-07-25",
+      "fss_alert": "sarah-grays-recalls-various-raspberry-and-prosecco-jam-and-strawberry-and-champagne-jam-because-of-undeclared-sulphites",
+      "rc_brand": "royal orient",
+      "rc_date": "2025-09-08",
+      "rc_notice": "2025-09-0073",
+      "rc_product": "sucre de palme",
+      "rc_reason": "présence de substance allergisante (dioxyde de souffre) non déclarée.¤",
+      "shared_tokens": [
+       "royal"
+      ],
+      "title": "Sarah Gray’s recalls various Raspberry and Prosecco Jam and Strawberry and Champagne Jam because of undeclared"
+     },
+     {
+      "date": "2025-06-20",
+      "fss_alert": "scottish-consumers-warned-not-to-eat-trotters-fresh-wild-garlic-pesto",
+      "rc_brand": "grand frais / fresh / mon-marche.fr",
+      "rc_date": "2025-05-26",
+      "rc_notice": "2025-05-0227",
+      "rc_product": "gambas entières crues 16/20 800g",
+      "rc_reason": "taux d'e.coli supérieur à la réglementation",
+      "shared_tokens": [
+       "fresh"
+      ],
+      "title": "Scottish consumers warned not to eat Trotter’s Fresh Wild Garlic Pesto"
+     },
+     {
+      "date": "2025-06-20",
+      "fss_alert": "scottish-consumers-warned-not-to-eat-trotters-fresh-wild-garlic-pesto",
+      "rc_brand": "grand frais / fresh",
+      "rc_date": "2025-07-25",
+      "rc_notice": "2025-07-0247",
+      "rc_product": "darne de thon blanc",
+      "rc_reason": "taux d'histamine supérieur aux critères à la réglementation à dlc",
+      "shared_tokens": [
+       "fresh"
+      ],
+      "title": "Scottish consumers warned not to eat Trotter’s Fresh Wild Garlic Pesto"
+     },
+     {
+      "date": "2024-09-17",
+      "fss_alert": "top-scot-foods-recalls-various-products-because-of-undeclared-soy",
+      "rc_brand": "steak hache bf vbf - steak hache veau - hache bf vrac vbf",
+      "rc_date": "2024-10-31",
+      "rc_notice": "2024-10-0364",
+      "rc_product": "steak hache bf vbf - steak hache veau - hache bf vrac vbf",
+      "rc_reason": "presence de salmonella sp.",
+      "shared_tokens": [
+       "steak"
+      ],
+      "title": "Top Scot Foods recalls various products because of undeclared soy"
+     },
+     {
+      "date": "2024-06-21",
+      "fss_alert": "wee-knob-of-butter-recalls-sriracha-thyme-butter-because-of-undeclared-sulphites",
+      "rc_brand": "filet de maquereau ap butter pf",
+      "rc_date": "2024-07-03",
+      "rc_notice": "2024-07-0023",
+      "rc_product": "filet de maquereau double",
+      "rc_reason": "présence d'histamine",
+      "shared_tokens": [
+       "butter"
+      ],
+      "title": "Wee Knob of Butter recalls Sriracha & Thyme Butter because of undeclared sulphites"
+     }
+    ]
+   },
+   "rows": 59,
+   "rows_with_token": 57,
+   "rule": "brand, firm or product token (5+ letters, not in a stop list) rare on the new side (<=5 notices) and on the counterpart (<=40 RappelConso brands / <=5 FSA alerts) appears in the RappelConso brand, or in the FSA title, product names or reporting business; dates within 45 days",
+   "uk_fsa": {
+    "notices_in_a_pair": 16,
+    "pairs": [
+     {
+      "date": "2026-11-04",
+      "fsa_alert": "FSA-AA-51-2026",
+      "fsa_created": "2026-11-05",
+      "fsa_title": "AG Barr recalls Rubicon Yuzu & Pink Grapefruit Cartons because they may contain undeclared sulphites",
+      "fss_alert": "ag-barr-recalls-rubicon-yuzu-pink-grapefruit-1l-tetra-cartons-because-they-may-contain-undeclared-sulphites",
+      "shared_tokens": [
+       "grapefruit",
+       "rubicon"
+      ],
+      "title": "AG Barr recalls Rubicon Yuzu & Pink Grapefruit 1L Tetra Cartons because they may contain undeclared sulphites"
+     },
+     {
+      "date": "2025-07-18",
+      "fsa_alert": "FSA-PRIN-33-2025",
+      "fsa_created": "2025-07-01",
+      "fsa_title": "The Compleat Food Group recalls Wall’s The Classic Scotch Egg and Wall’s 2 Classic Scotch Eggs because of cont",
+      "fss_alert": "aldi-recalls-specially-selected-4-cheddar-cheese-scotch-beef-quarter-pounder-burgers-because-of-undeclared-wheat-gluten",
+      "shared_tokens": [
+       "scotch"
+      ],
+      "title": "Aldi recalls Specially Selected 4 Cheddar Cheese Scotch Beef Quarter Pounder Burgers because of undeclared whe"
+     },
+     {
+      "date": "2025-04-15",
+      "fsa_alert": "FSA-AA-20-2025",
+      "fsa_created": "2025-04-08",
+      "fsa_title": "Anglesey Foods Ltd recalls various Jams, Chutneys and Pesto because of undeclared allergens",
+      "fss_alert": "anglesey-foods-ltd-recalls-various-jams-chutneys-and-pesto-because-of-undeclared-allergens",
+      "shared_tokens": [
+       "anglesey",
+       "cowboy"
+      ],
+      "title": "Anglesey Foods Ltd recalls various Jams, Chutneys and Pesto because of undeclared allergens"
+     },
+     {
+      "date": "2026-08-07",
+      "fsa_alert": "FSA-PRIN-39-2026",
+      "fsa_created": "2026-08-10",
+      "fsa_title": "A.Vogel Ltd recalls Rapunzel bioSnacky Das Original Red Clover – Seeds for Sprouts and Seedlings because of co",
+      "fss_alert": "avogel-ltd-recalls-rapunzel-biosnacky-das-original-red-clover-seeds-for-sprouts-and-seedlings-because-of-contamination-with-e-coli-stec",
+      "shared_tokens": [
+       "biosnacky",
+       "clover",
+       "rapunzel",
+       "seedlings",
+       "sprouts",
+       "vogel"
+      ],
+      "title": "A.Vogel Ltd recalls Rapunzel bioSnacky Das Original Red Clover – Seeds for Sprouts and Seedlings because of co"
+     },
+     {
+      "date": "2025-02-28",
+      "fsa_alert": "FSA-AA-10-2025",
+      "fsa_created": "2025-02-28",
+      "fsa_title": "Baxter’s Food Group recalls Baxter’s Sliced Gherkins Crunchy & Sweet because of undeclared mustard",
+      "fss_alert": "baxters-food-group-recalls-baxters-sliced-gherkins-crunchy-sweet-because-of-undeclared-mustard",
+      "shared_tokens": [
+       "baxters",
+       "gherkins"
+      ],
+      "title": "Baxters Food Group recalls Baxters Sliced Gherkins Crunchy & Sweet because of undeclared mustard"
+     },
+     {
+      "date": "2026-11-06",
+      "fsa_alert": "FSA-PRIN-52-2026",
+      "fsa_created": "2026-11-06",
+      "fsa_title": "Baxters recalls Chef Selections Cullen Skink soup because of a manufacturing fault which may cause spoilage an",
+      "fss_alert": "baxters-recalls-their-chef-selections-cullen-skink-soup-because-of-a-manufacturing-fault-which-may-cause-spoilage-and-cans-to-rupture",
+      "shared_tokens": [
+       "baxters",
+       "cullen",
+       "selections",
+       "skink"
+      ],
+      "title": "Baxters recalls their Chef Selections Cullen Skink soup because of a manufacturing fault which may cause spoil"
+     },
+     {
+      "date": "2025-12-18",
+      "fsa_alert": "FSA-AA-81-2025",
+      "fsa_created": "2025-12-18",
+      "fsa_title": "Brookie Bakes recalls Brookie Bakes Dubai Bar Pistachio & Knafeh because of undeclared peanuts",
+      "fss_alert": "brookie-bakes-recalls-brookie-bakes-dubai-bar-pistachio-knafeh-because-of-undeclared-peanuts",
+      "shared_tokens": [
+       "brookie",
+       "knafeh"
+      ],
+      "title": "Brookie Bakes recalls Brookie Bakes Dubai Bar Pistachio & Knafeh because of undeclared peanuts"
+     },
+     {
+      "date": "2026-02-03",
+      "fsa_alert": "FSA-AA-10-2026",
+      "fsa_created": "2026-01-28",
+      "fsa_title": "Cottage Delight recalls Garlic Stuffed Gordal Olives because of undeclared almonds (nuts)",
+      "fss_alert": "cottage-delight-recalls-garlic-stuffed-gordal-olives-because-of-undeclared-almonds-nuts-0",
+      "shared_tokens": [
+       "delight",
+       "gordal",
+       "stuffed"
+      ],
+      "title": "Cottage Delight recalls Garlic Stuffed Gordal Olives because of undeclared almonds (nuts)"
+     },
+     {
+      "date": "2025-08-14",
+      "fsa_alert": "FSA-AA-44-2025",
+      "fsa_created": "2025-08-14",
+      "fsa_title": "Farmfoods recalls Farmfoods Ultimate Keralan Chicken Curry because of undeclared prawns",
+      "fss_alert": "farmfoods-recalls-farmfoods-ultimate-keralan-chicken-curry-due-to-undeclared-prawns",
+      "shared_tokens": [
+       "keralan",
+       "ultimate"
+      ],
+      "title": "Farmfoods recalls Farmfoods Ultimate Keralan Chicken Curry due to undeclared prawns"
+     },
+     {
+      "date": "2026-07-22",
+      "fsa_alert": "FSA-PRIN-37-2026",
+      "fsa_created": "2026-07-22",
+      "fsa_title": "Graham’s Family Dairy recalls Graham’s Family Dairy Semi-Skimmed Milk due to the presence of veterinary medici",
+      "fss_alert": "grahams-family-dairy-recalls-grahams-family-dairy-semi-skimmed-milk-due-to-the-presence-of-veterinary-medicines-including-antibiotics",
+      "shared_tokens": [
+       "grahams",
+       "skimmed"
+      ],
+      "title": "Graham’s Family Dairy recalls Graham’s Family Dairy Semi-Skimmed Milk due to the presence of veterinary medici"
+     },
+     {
+      "date": "2025-01-23",
+      "fsa_alert": "FSA-PRIN-05-2025",
+      "fsa_created": "2025-01-24",
+      "fsa_title": "Heineken UK recalls Newcastle Brown Ale 550ml because of the presence of glass fragments",
+      "fss_alert": "heineken-uk-recalls-newcastle-brown-ale-550ml-because-of-the-presence-of-glass-fragments-0",
+      "shared_tokens": [
+       "heineken"
+      ],
+      "title": "Heineken UK recalls Newcastle Brown Ale 550ml because of the presence of glass fragments"
+     },
+     {
+      "date": "2026-03-22",
+      "fsa_alert": "FSA-PRIN-13-2026",
+      "fsa_created": "2026-03-22",
+      "fsa_title": "MOMA Foods is recalling various porridge pots and sachet products because of possible mouse contamination",
+      "fss_alert": "moma-foods-recalls-various-porridge-pots-and-sachets-due-to-possible-mouse-contamination",
+      "shared_tokens": [
+       "sachets"
+      ],
+      "title": "MOMA Foods recalls various porridge pots and sachets due to possible mouse contamination"
+     },
+     {
+      "date": "2025-07-25",
+      "fsa_alert": "FSA-AA-36-2025",
+      "fsa_created": "2025-07-18",
+      "fsa_title": "Sarah Gray’s recalls various Raspberry and Prosecco Jam and Strawberry and Champagne Jam because of undeclared",
+      "fss_alert": "sarah-grays-recalls-various-raspberry-and-prosecco-jam-and-strawberry-and-champagne-jam-because-of-undeclared-sulphites",
+      "shared_tokens": [
+       "britannia",
+       "bruar",
+       "champagne",
+       "grays",
+       "mccoo",
+       "prosecco",
+       "royal",
+       "sarah",
+       "steven",
+       "yacht"
+      ],
+      "title": "Sarah Gray’s recalls various Raspberry and Prosecco Jam and Strawberry and Champagne Jam because of undeclared"
+     },
+     {
+      "date": "2026-01-19",
+      "fsa_alert": "FSA-AA-06-2026",
+      "fsa_created": "2026-01-19",
+      "fsa_title": "Swarna Spice Ltd recalls Praveen Kumar Vegetable Korma because of undeclared nuts",
+      "fss_alert": "swarna-spice-ltd-recalls-praveen-kumar-vegetable-korma-because-of-undeclared-nuts",
+      "shared_tokens": [
+       "kumar",
+       "praveen",
+       "swarna"
+      ],
+      "title": "Swarna Spice Ltd recalls Praveen Kumar Vegetable Korma because of undeclared nuts"
+     },
+     {
+      "date": "2026-03-27",
+      "fsa_alert": "FSA-PRIN-13-2026",
+      "fsa_created": "2026-03-22",
+      "fsa_title": "MOMA Foods is recalling various porridge pots and sachet products because of possible mouse contamination",
+      "fss_alert": "update-1-moma-foods-recalls-various-porridge-pots-and-sachets-because-of-possible-mouse-contamination",
+      "shared_tokens": [
+       "instant",
+       "overnight",
+       "sachets"
+      ],
+      "title": "Update 1: MOMA Foods recalls various porridge pots and sachets because of possible mouse contamination"
+     },
+     {
+      "date": "2025-12-11",
+      "fsa_alert": "FSA-AA-79-2025",
+      "fsa_created": "2025-12-11",
+      "fsa_title": "Vault City Brewing recalls Mince Pie Pastry Sour (Beer) because of undeclared milk",
+      "fss_alert": "vault-city-brewing-recalls-mince-pie-pastry-sour-beer-because-of-undeclared-milk",
+      "shared_tokens": [
+       "brewing",
+       "vault"
+      ],
+      "title": "Vault City Brewing recalls Mince Pie Pastry Sour Beer because of undeclared milk"
+     }
+    ]
+   }
+  }
+ },
+ "join_fss_cited_fsa_ref": {
+  "cards_citing": 324,
+  "fsa_alerts_total": 1395,
+  "resolved_in_fsa_api": 323,
+  "resolved_same_title": 312,
+  "resolved_within_7_days": 323,
+  "seeded_pairs": [
+   {
+    "days_apart": 0,
+    "fsa_created": "2026-09-22",
+    "fsa_ref": "FSA-PRIN-45-2026",
+    "fsa_title": "Waitrose recalls Waitrose Essential Unsweetened Oat Drink because of poor temperature control",
+    "fss_date": "2026-09-22",
+    "fss_title": "Waitrose recalls Waitrose Essential Unsweetened Oat Drink because of poor temperature control",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2026-07-17",
+    "fsa_ref": "FSA-AA-38-2026",
+    "fsa_title": "PepsiCo recalls Doritos Chilli Heatwave because of undeclared milk",
+    "fss_date": "2026-07-17",
+    "fss_title": "PepsiCo recalls Doritos Chilli Heatwave because of undeclared milk",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2024-10-01",
+    "fsa_ref": "FSA-AA-42-2024-update-9",
+    "fsa_title": "Update 9: FGS Ingredients Ltd recalls a number of products containing mustard powder because of undeclared pea",
+    "fss_date": "2024-10-01",
+    "fss_title": "Update 9: FGS Ingredients Ltd recalls a number of products containing mustard powder because of undeclared pea",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2024-04-12",
+    "fsa_ref": "FSA-AA-17-2024",
+    "fsa_title": "Marks & Spencer recalls M&S Plant Kitchen Mushroom Pie because of undeclared soya",
+    "fss_date": "2024-04-12",
+    "fss_title": "Marks & Spencer recalls M&S Plant Kitchen Mushroom Pie because of undeclared soya",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2026-07-21",
+    "fsa_ref": "FSA-PRIN-36-2026",
+    "fsa_title": "Waitrose & Partners recall Waitrose & Partners 8 Chocolate Chip Brioche Rolls because they may contain pieces ",
+    "fss_date": "2026-07-21",
+    "fss_title": "Waitrose & Partners recall Waitrose & Partners 8 Chocolate Chip Brioche Rolls because they may contain pieces ",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2025-08-05",
+    "fsa_ref": "FSA-FAFA-03-2025-update-1",
+    "fsa_title": "Food Alert \"For Action\": To: Consumers and Food Business who have purchased Noesis, Fix it and Le Damas Dubai-",
+    "fss_date": "2025-08-05",
+    "fss_title": "Food Alert “For Action”: To: Consumers and Food Business who have purchased Noesis, Fix it and Le Damas Dubai-",
+    "in_fsa_api": true,
+    "same_title": false
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2025-08-04",
+    "fsa_ref": "FSA-AA-41-2025",
+    "fsa_title": "Mastermedia UK recalls European Food Viva Cream Snacks because of undeclared milk",
+    "fss_date": "2025-08-04",
+    "fss_title": "Mastermedia UK recalls European Food Viva Cream Snacks because of undeclared milk",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2026-02-04",
+    "fsa_ref": "FSA-AA-12-2026",
+    "fsa_title": "Aytac Foods Distribution Limited recalls Darna Tahini because of undeclared peanuts",
+    "fss_date": "2026-02-04",
+    "fss_title": "Aytac Foods Distribution Limited recalls Darna Tahini because of undeclared peanuts",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2026-09-03",
+    "fsa_ref": "FSA-AA-42-2026",
+    "fsa_title": "Tesco recalls Tesco Finest Caesar & Smoked Bacon Coleslaw because of undeclared mustard",
+    "fss_date": "2026-09-03",
+    "fss_title": "Tesco recalls Tesco Finest Caesar & Smoked Bacon Coleslaw because of undeclared mustard",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 1,
+    "fsa_created": "2025-10-30",
+    "fsa_ref": "FSA-AA-68-2025",
+    "fsa_title": "TJ Morris Ltd recalls Milka Hazelnut, Milka Whole Nut and Milka Oreo Brownie chocolate bars because allergens ",
+    "fss_date": "2025-10-31",
+    "fss_title": "TJ Morris Ltd recalls Milka Hazelnut, Milka Whole Nut and Milka Oreo Brownie chocolate bars because allergens ",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2025-06-13",
+    "fsa_ref": "FSA-PRIN-28-2025",
+    "fsa_title": "Pieminister Kitchens recalls various Pieminister pies because of incorrect use-by dates",
+    "fss_date": "2025-06-13",
+    "fss_title": "Pieminister Kitchens recalls various Pieminister pies because of incorrect use-by dates",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2024-07-11",
+    "fsa_ref": "FSA-PRIN-34-2024-update-1",
+    "fsa_title": "Update 1: AB World Foods Ltd recalls Al’Fez Natural Tahini because of contamination with Salmonella",
+    "fss_date": "2024-07-11",
+    "fss_title": "Update 1: AB World Foods Ltd recalls Al’Fez Natural Tahini because of contamination with Salmonella",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2024-06-18",
+    "fsa_ref": "FSA-PRIN-33-2024",
+    "fsa_title": "TK Maxx and Homesense recalls Kintra Foods Organic Premium Leaf Teas because of the presence of insects",
+    "fss_date": "2024-06-18",
+    "fss_title": "TK Maxx and Homesense recalls Kintra Foods Organic Premium Leaf Teas because of the presence of insects",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2025-09-19",
+    "fsa_ref": "FSA-AA-53-2025",
+    "fsa_title": "TJX Europe recalls Les Florentins Chocolat Biscuits because of undeclared gluten",
+    "fss_date": "2025-09-19",
+    "fss_title": "TJX Europe recalls Les Florentins Chocolat Biscuits because of undeclared gluten",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2024-01-03",
+    "fsa_ref": "FSA-PRIN-01-2024",
+    "fsa_title": "Reckitt recalls two infant formula powders because of the possible presence of Cronobacter sakazakii",
+    "fss_date": "2024-01-03",
+    "fss_title": "Reckitt recalls two infant formula powders because of the possible presence of Cronobacter sakazakii",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2026-04-18",
+    "fsa_ref": "FSA-AA-22-2026",
+    "fsa_title": "Marks & Spencer is recalling Authentic Greek Yoghurt with Vanilla because of undeclared gluten",
+    "fss_date": "2026-04-18",
+    "fss_title": "Marks & Spencer is recalling Authentic Greek Yoghurt with Vanilla because of undeclared gluten",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2026-01-16",
+    "fsa_ref": "FSA-AA-05-2026",
+    "fsa_title": "Kestrel Foods recalls Forest Feast Belgian Milk Chocolate Jumbo Raisins because of undeclared peanuts and nuts",
+    "fss_date": "2026-01-16",
+    "fss_title": "Kestrel Foods recalls Forest Feast Belgian Milk Chocolate Jumbo Raisins because of undeclared peanuts and nuts",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2024-07-04",
+    "fsa_ref": "FSA-AA-27-2024",
+    "fsa_title": "Asda recalls ASDA Extra Special Sea Salt & Chardonnay Wine Vinegar Hand Cooked Crisps because of undeclared mi",
+    "fss_date": "2024-07-04",
+    "fss_title": "Asda recalls ASDA Extra Special Sea Salt & Chardonnay Wine Vinegar Hand Cooked Crisps because of undeclared mi",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2024-10-07",
+    "fsa_ref": "FSA-PRIN-46-2024",
+    "fsa_title": "Spoldzielnia Mleczarska ‘Mlekpol’ recalls Mlekpol Zloty Mazur Cheese in Slices because of the presence of Salm",
+    "fss_date": "2024-10-07",
+    "fss_title": "Spoldzielnia Mleczarska ‘Mlekpol’ recalls Mlekpol Zloty Mazur Cheese in Slices because of the presence of Salm",
+    "in_fsa_api": true,
+    "same_title": true
+   },
+   {
+    "days_apart": 0,
+    "fsa_created": "2026-11-21",
+    "fsa_ref": "FSA-PRIN-54-2026",
+    "fsa_title": "Hotel Chocolat recalls several chocolate products because of the possible presence of Salmonella",
+    "fss_date": "2026-11-21",
+    "fss_title": "Hotel Chocolat recalls several chocolate products because of the possible presence of Salmonella",
+    "in_fsa_api": true,
+    "same_title": true
+   }
+  ],
+  "unresolved": [
+   {
+    "days_apart": null,
+    "fsa_created": null,
+    "fsa_ref": "FSA-AA-11-2025-update-1",
+    "fsa_title": null,
+    "fss_date": "2025-03-20",
+    "fss_title": "Updated: Safa Food 1 Limited recalls Dolma Spices because of undeclared peanut",
+    "in_fsa_api": false,
+    "same_title": false
+   }
+  ]
+ },
+ "join_gtin": {
+  "hungary_nebih": {
+   "pairs": [],
+   "rows_sharing_a_gtin_with_rappelconso": 0,
+   "rows_with_valid_gtin": 0
+  },
+  "rappelconso_distinct_gtin14": 10626,
+  "rappelconso_food_notices": 14262,
+  "scotland_fss_own": {
+   "pairs": [],
+   "rows_sharing_a_gtin_with_rappelconso": 0,
+   "rows_with_valid_gtin": 0
+  }
+ },
+ "luxembourg_alimentaire": {
+  "filter_rappels_de_produits_present": true
+ },
+ "norway_mattilsynet": {
+  "listing_hits": 39,
+  "recall_lastmod_by_year": {
+   "2026": 39
+  },
+  "recall_page_lastmod_newest": "2026-12-18",
+  "recall_page_lastmod_oldest": "2026-07-02",
+  "sitemap_recall_pages": 39,
+  "sitemap_urls": 6021
+ },
+ "reachability_only": {
+  "https://ifas.mhlw.go.jp/faspub/": "URLError",
+  "https://www.baua.de/DE/Themen/Monitoring-Evaluation/Produktsicherheit/Produktrueckrufe/Produktrueckrufe_node.html": 403,
+  "https://www.konsumentverket.se/produktsakerhet/aterkallelser/": 404,
+  "https://www.meti.go.jp/product_safety/recall/index.html": 403
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 115,
+  "made_this_run": 24,
+  "source_bodies": 114
+ },
+ "run_date": "2026-12-21",
+ "scotland_fss": {
+  "by_year": {
+   "2023": 7,
+   "2024": 157,
+   "2025": 124,
+   "2026": 96
+  },
+  "cards": 384,
+  "cards_citing_an_fsa_alert": 324,
+  "cards_other": 1,
+  "distinct_fsa_refs_cited": 324,
+  "fss_own_alert_pages": 59,
+  "fss_own_by_year": {
+   "2024": 25,
+   "2025": 20,
+   "2026": 14
+  },
+  "fss_own_pages_ok": 59,
+  "labels": {
+   "Allergy alert": 226,
+   "Food alert": 158
+  },
+  "listing_pages_read": 32,
+  "listing_url": "https://www.foodstandards.gov.scot/alerts",
+  "newest": "2026-12-18",
+  "oldest": "2023-12-23",
+  "other_card_examples": [
+   "https://www.foodstandards.gov.scot/news-and-alerts/isle-of-mull-cheese-is-recalling-hebridean-blue-cheese-because-of-contamination-with-ecoli"
+  ],
+  "own_free_text_characters": 101514,
+  "own_hazard_mentions": {
+   "allergen": 32,
+   "e_coli_stec": 1,
+   "foreign_body": 1,
+   "listeria": 0,
+   "salmonella": 0,
+   "toxin_or_contaminant": 1
+  },
+  "own_text_citing_an_fsa_ref": 0,
+  "own_with_batch_code": 21,
+  "own_with_firm_in_title": 56,
+  "own_with_product_name": 36,
+  "own_with_use_by_or_best_before": 42,
+  "own_with_valid_gtin": 0,
+  "sample_cited": [
+   {
+    "date": "2026-12-18",
+    "fsa_ref": "FSA-AA-56-2026-update-1",
+    "href": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1",
+    "label": "Allergy alert",
+    "title": "Update 1 - Pladis recalls various snack products because of undeclared milk"
+   },
+   {
+    "date": "2026-12-17",
+    "fsa_ref": "FSA-AA-61-2026",
+    "href": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-61-2026",
+    "label": "Allergy alert",
+    "title": "TK Maxx recalls Madam Hong Soft Dried Papaya because of undeclared sulphites"
+   },
+   {
+    "date": "2026-12-14",
+    "fsa_ref": "FSA-PRIN-57-2026",
+    "href": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026",
+    "label": "Food alert",
+    "title": "Asda recalls Asda Curly Parsley because it may contain small pieces of metal"
+   }
+  ],
+  "sample_own": [
+   {
+    "date": "2026-12-02",
+    "firm": "Brookie Bakery",
+    "href": "/alerts/brookie-bakery-recalls-bake-haus-cake-custard-because-of-undeclared-egg-and-soya",
+    "label": "Allergy alert",
+    "products": [
+     "Bake Haus Cake & Custard"
+    ],
+    "risk_line": "Egg, Soya",
+    "title": "Brookie Bakery recalls Bake Haus Cake & Custard because of undeclared egg and soya"
+   },
+   {
+    "date": "2026-11-06",
+    "firm": "Baxters",
+    "href": "/alerts/baxters-recalls-their-chef-selections-cullen-skink-soup-because-of-a-manufacturing-fault-which-may-cause-spoilage-and-cans-to-rupture",
+    "label": "Food alert",
+    "products": [
+     "Baxters Chef Selections Cullen Skink Soup"
+    ],
+    "risk_line": null,
+    "title": "Baxters recalls their Chef Selections Cullen Skink soup because of a manufacturing fault which may cause spoilage and cans to rupture"
+   },
+   {
+    "date": "2026-11-04",
+    "firm": "AG Barr",
+    "href": "/alerts/ag-barr-recalls-rubicon-yuzu-pink-grapefruit-1l-tetra-cartons-because-they-may-contain-undeclared-sulphites",
+    "label": "Allergy alert",
+    "products": [
+     "Rubicon Yuzu & Pink Grapefruit"
+    ],
+    "risk_line": null,
+    "title": "AG Barr recalls Rubicon Yuzu & Pink Grapefruit 1L Tetra Cartons because they may contain undeclared sulphites"
+   }
+  ],
+  "weeks_of_2026_with_an_fss_own_alert": 12
+ },
+ "switzerland_recallswiss": {
+  "api_url": "https://www.recallswiss.admin.ch/customer-access-backend/resources/recalls",
+  "authority": {
+   "ASTRA": 16,
+   "Agroscope": 1,
+   "BAG": 25,
+   "BAKOM": 3,
+   "BFU": 154,
+   "BLV": 780,
+   "ESTI": 79,
+   "Kantonale Laboratorien ": 1,
+   "SVGW": 5,
+   "SVS": 1,
+   "SVTI": 1,
+   "Suva": 7,
+   "Swissmedic": 37
+  },
+  "by_year": {
+   "2020": 128,
+   "2021": 134,
+   "2022": 114,
+   "2023": 151,
+   "2024": 142,
+   "2025": 181,
+   "2026": 253
+  },
+  "detail_disclaimer_de": "Die Rückrufe und Sicherheitsinformationen bestehen aus teilweise oder ganz übernommenen Pressemitteilungen der entsprechenden Unternehmen oder Institutionen und werden mit deren Einverständnis publiziert.",
+  "detail_keys": [
+   "addressMab",
+   "adminDescription",
+   "descriptionDe",
+   "descriptionFr",
+   "descriptionIt",
+   "disclaimerDe",
+   "disclaimerFr",
+   "disclaimerIt",
+   "documents",
+   "headerDe",
+   "headerFr",
+   "headerIt",
+   "id",
+   "image",
+   "kodierung",
+   "links",
+   "marktaufsichtsbehoerde",
+   "metaDe",
+   "metaFr",
+   "metaIt",
+   "publiziert",
+   "type",
+   "versendet"
+  ],
+  "detail_taxonomy": {
+   "branche": "Lebensmittel",
+   "gefahr": "Gefahr einer allergischen Reaktion wegen nicht deklarierten Allergenen",
+   "inverkehrbringer": "Import Amiri GmbH",
+   "produktegruppe": "Früchte und Gemüse"
+  },
+  "detail_type": "PRODUKT_RUECKRUF",
+  "distinct_ids": 1110,
+  "entries_read": 1110,
+  "languages_per_entry": [
+   "De",
+   "Fr",
+   "It"
+  ],
+  "meta": {
+   "count": 1110,
+   "pageSize": 200,
+   "pages": 6
+  },
+  "newest": "2026-12-18",
+  "oldest": "2020-01-03",
+  "press_release_pdf_has_mhd": true,
+  "press_release_pdf_text_head": "      ÖFFENTLICHER RÜCKRUF: GETROCKNETE APRIKOSEN\n                    (falsch etikettiert als «Getrocknete Aprikosenblätter»)\n\n\n\n\nGrund des Rückrufs:\nIm Rahmen einer amtlichen Kontrolle wurde festgestellt, dass das untenstehende Produkt nicht\ndeklarierte Sulfite (Schwefeldioxid) enthält und fälschlicherweise als «getrocknete\nAprikosenblätter» etikettiert wurde. Für Personen mit einer Sulfit-Allergie oder -Unverträglichkeit\nbesteht ein Gesundheitsrisiko.\n\n\n\n\nBetroffenes Produkt:\n• Bezeichnung auf der Verpackung: Getrocknete\n  Aprikosenblätter (Inhalt: Getrocknete Aprikosen)\n• Verpackungsgrösse:"
+ },
+ "terms_check": [
+  {
+   "bytes": 296959,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Any material on this site which is identified as the copyright of a third party is not covered by Crown copyright.": true,
+    "You may use and re-use the information featured on this website (not including logos) free of charge in any format or medium, under the terms of the Open Government Licence .": true
+   },
+   "url": "https://www.foodstandards.gov.scot/copyright"
+  },
+  {
+   "bytes": 10450,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application.": true
+   },
+   "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  {
+   "bytes": 136250,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Die Urheber- und alle anderen Rechte an Inhalten, Bildern, Fotos oder anderen Dateien auf den Websites der Bundesbehörden gehören ausschliesslich diesen oder den speziell genannten Rechtsinhabern.": true,
+    "Für die Reproduktion jeglicher Elemente ist die schriftliche Zustimmung der Urheberrechtsträger im Voraus einzuholen.": true
+   },
+   "url": "https://www.admin.ch/de/rechtliches"
+  },
+  {
+   "bytes": 303837,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Der Download sowie der Ausdruck zum persönlichen, nicht kommerziellen Gebrauch ist jedoch gestattet.": true,
+    "Die Vervielfältigung von Texten und Daten einschließlich der (digitalen) Speicherung und Nutzung auf optischen und elektronischen Datenträgern darf nur mit vorheriger schriftlicher Zustimmung durch die AGES erfolgen.": true
+   },
+   "url": "https://www.ages.at/impressum"
+  },
+  {
+   "bytes": 87104,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "De plus, aucune reproduction des informations ou Services, totale ou partielle, sous quelque forme que ce soit et par quelque moyen que ce soit, n'est permise sans l'autorisation écrite préalable de l’Organisme.": true,
+    "Les documents ne peuvent être utilisés qu'à titre personnel, pour information et dans un cadre strictement privé ;": true
+   },
+   "url": "https://securite-alimentaire.public.lu/fr/support/aspects-legaux.html"
+  },
+  {
+   "bytes": 73459,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Du kan ikkje bruke tekstane i samanhengar der dei kan misforståast, mistolkast eller villeie.": true,
+    "Du må oppgi oss som kjelde, og under ser du eksempel på korleis du kan gjere det.": true,
+    "Mattilsynet.no har mange tekstar som du gjerne kan spreie, så lenge du følger retningslinjene du finn her.": true
+   },
+   "url": "https://www.mattilsynet.no/om-mattilsynet/vil-du-bruke-innhold-fra-mattilsynet"
+  },
+  {
+   "bytes": 189551,
+   "http_status": 200,
+   "keyword_sentences": [
+    "1.7 További felhasználás A nemzeti adatvagyon körébe tartozó közadat vagy kulturális közadat felhasználása olyan kereskedelmi vagy nem kereskedelmi célra, amely kívül esik azon a közfeladat ellátása keretén belüli eredeti, a közfeladat ellátását előíró jogszabályból eredő célkitűzésen, amire az adatot előállították."
+   ],
+   "quotes": {},
+   "url": "https://portal.nebih.gov.hu/kozadatok-ujrahasznositasa"
+  }
+ ]
+}

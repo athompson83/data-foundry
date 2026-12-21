@@ -1,0 +1,4100 @@
+{
+ "spectrum-frequency-allocations": {
+  "population": "On 2026-12-21: eCFR 47 CFR 2.106 as of 2026-12-17 (956 footnote texts; the table itself is 68 GIF images), the FCC Online Table of Frequency Allocations PDF revised 1 July 2022 (180 pages, 34 table pages, 571 distinct footnotes cited), the CEPT ECA Table CSV export (3,431 rows, 589 bands, 8.3 kHz to 3000 GHz, 581 RR footnotes cited), the EFIS United Kingdom national table for 3400-3800 MHz (17 entries), and ACMA's Australian Radiofrequency Spectrum Plan (2025 Update) 2021, compilation F2025C01105 (515 Australian bands, 494 Region 1 or worldwide band cells, 726 international and 54 AUS footnote texts)",
+  "sample": "Every footnote number and every Region 1 band is compared by spec_measure.py (a census of the joins); 31 pairs were then read in both records: 8 ECA-cited footnotes against eCFR (every 60th of the 532 matched, plus the one band-proxy miss), 11 ACMA footnotes against eCFR (six spread across the similarity order plus five of the lowest-similarity pairs), and 12 Region 1 band rows (five Region 1-only and three worldwide agreeing rows, plus four of the ten disagreements) (spec_handcheck.json)",
+  "sample_size": 31,
+  "scripts": [
+   "spec_measure.py"
+  ],
+  "results": [
+   "spec_measure.json",
+   "spec_handcheck.json"
+  ],
+  "identifiers": {
+   "eca_rr_footnotes_to_ecfr": [
+    "5.53",
+    "5.132B",
+    "5.197",
+    "5.270",
+    "5.348B",
+    "5.427",
+    "5.461AA",
+    "5.413"
+   ],
+   "acma_footnotes_to_ecfr": [
+    "5.340",
+    "5.379A",
+    "5.414",
+    "5.332",
+    "5.242",
+    "5.88",
+    "5.143A",
+    "5.499C",
+    "5.551I",
+    "5.394",
+    "5.89"
+   ],
+   "region1_bands_acma_to_eca": [
+    "70-72 kHz (R1)",
+    "255-283.5 kHz (R1)",
+    "3900-3950 kHz (R1)",
+    "24600-24890 kHz (R1)",
+    "156.8125-156.8375 MHz (R1)",
+    "8.3-9 kHz (all Regions)",
+    "12050-12100 kHz (all Regions)",
+    "26175-26200 kHz (all Regions)",
+    "40.98-41.015 MHz (all Regions)",
+    "155.5-158.5 GHz (all Regions)",
+    "11.7-12.5 GHz (R1)",
+    "37-37.5 GHz (all Regions)"
+   ]
+  }
+ },
+ "patent-office-appeal-decisions": {
+  "population": "USPTO PTAB precedential and informative decisions page on 2026-12-21: 291 distinct decision PDFs (110 AIA trial, 79 ex parte); BPatG nullity decisions on European patents in rii-toc.xml: 639; Federal Circuit Origin=PTO rows: 3,630",
+  "sample": "All 110 AIA trial PDFs plus a stride sample of 20 ex parte PDFs (130 read); 38 BPatG Ni (EP) decisions by date stride (37 read); 30 PTAB-CAFC candidate pairs; 15 US and 15 EP PubChem lookups",
+  "sample_size": 130,
+  "scripts": [
+   "ptab_measure.py"
+  ],
+  "results": [
+   "ptab_measure.json"
+  ],
+  "identifiers": {
+   "ptab_decision_pdfs": [
+    "https://www.uspto.gov/sites/default/files/documents/IPR2018-01039%20Decision%20on%20POP%20Review.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025-01374_Paper_20.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/ipr201300010_motorola_mobility_v_arnouse_paper_20.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/garmin-intl-v-cuozzo-speed-techs-ipr2012-00001paper-26.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Bloomberg%20Inc%20v%20Market-Alerts%20Pty%20CBM2013-00005_Paper%2032.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2012-00022%20Ariosa%20v.%20Isis%20%28Paper%2055%29.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/IPR2013-00454_zte_corp_v_contentguard_holdings_inc_paper_12.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Athena%20Automation%20Ltd.%20v.%20Huskey%20Injection%20Molding%20Systems%20Ltd.%20IPR2013-00290_Paper%2018.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/IPR2013-00324_intelligent_bio-systems_inc_v_illumina_cambridge_limited_paper_19.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/cbm2014-00035_4-25-2014_325a.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/K-40%20Electronics%2C%20LLC%20v.%20Escort%2C%20Inc%2C%20IPR2013-00203%20%28Paper%2034%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2014-00360%20Amneal%20%28Paper%2015%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2014_00293_trw_automotive_v_magna_electronics_2014_06_27_p_18.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/IPR2014-00315_prism_pharma_co_v_choongwae_pharma_corp_paper_14.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Focal%20Therapeutics%20Inc.%20v.%20Senorx%20Inc.%20IPR2014-00116%20%28Paper%2019%29.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/IPR2014-00702_unified_patents_v_personalweb_paper_13.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2014_00454_cisco_systems_c_cation_techs_8_29_2014_p12.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/IRP2014-00487_medtronic_inc_v_nuvasive_inc_paper_8.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2014_00771_aol_inc_v_coho_licensing_3_24_2015_p12.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2015-00635%20arris%20v%20c_cation%20paper%2010%2020150501%20granting%20po%20motion%20for%20additional%20discovery.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/westlake-services-llc-v-credit-acceptance-corp-cbm2014-00176-paper28.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2014_00440_Paper_68.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/lg-electronics-v-mondis-tech-ipr2015-00937-paper8.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/lumentum-holdings-v-capella-photonics-ipr2015-00739_paper38.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Argentum%20v.%20Research%20Corp.%20IPR2016-00204%20Paper%2019.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Seabery%20v.%20Lincoln%20Global%20IPR2016-00840%20Paper%2011.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2016-01571_Unified_Patents_v_Berman_Paper_10.pdf",
+    "http://www.uspto.gov/sites/default/files/documents/kayak_v_ibm_cbm2016-00075_paper_16_03212018.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Curt%20G.%20Joa%2C%20Inc.%20v.%20Fameccanica.data%20S.P.A.%2C%20IPR2016-00906%20%28Paper%2061%29%20%281%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/GE%20v.%20United%20Tech.%20Corp.%20IPR2017-00491.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2017-00739_Hospira_v_Genentech_Paper_16_July_27_2017.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2017-00777_Cultec_v_Stormtech_Paper_7.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/general_plastic_industrial_co_ltd_v_canon_kabushiki_kaisha_ipr2016_01357_paper_19.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2017-01216%20Luvn%20Care%20%28Paper%2013%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/facebook_inc_v_skky_llc_cbm2016-00091_paper_12_09282017.pdf",
+    "http://www.uspto.gov/sites/default/files/documents/becton_dickinson_v_b_braun_ipr2017-01586_paper_8_03212018.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Becton%2C%20Dickinson%20%26%20Co.%20v.%20B.%20Braun%20Melsungen%20AG%2C%20IPR2017-01586%20%28Paper%208%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2017-01053%20Argentum%20v.%20Alcon%20%28Paper%2027%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2018-00242%20Colas%20v.%20Blacklidge%20%28Paper%209%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Sandoz%20v.%20Abbvie%20IPR2018-00156%20Paper%2011.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/NHK%20Spring%20Co.%20Ltd.%20v.%20Intri-Plex%20Techs.%20Inc.%20IPR2018-00752%20%28Paper%208%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Infiltrator%20Water%20Techs%20v%20Presby%20Patent%20Trust%20%20IPR2018-00224%20%20%28Paper%2018%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Johns%20Manville%20v.%20Knauf%20Insulation%2C%20IPR2018-00827.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Chevron-Oronite-Co.-v.-Infineum-USA-IPR2018-00923-%28Paper-9%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Huawei-Device-Co.-Ltd.-v.-Optis-Cellular-Tech.-LLC-IPR2018-00816-%28Paper-19%29_0.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Amazon.com%20v.%20Uniloc%20Luxembourg%2C%20IPR2017-00948%20%28Paper%2034%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/DePuy%20Synthes%20Prods.%2C%20Inc.%20v.%20Medidea%2C%20L.L.C.%2C%20IPR2018-00315%20%28Paper%2029%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Deeper-UAB-v.-Vexilar-Inc.-IPR2018-01310-%28Paper-7%29-%28002%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ventex-co-ltd-v-columbia-sportswear-n-am-inc-IPR2017-00651.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Cisco%20Systems%2C%20Inc.%20v.%20Chrimar%20Systems%2C%20Inc.%2C%20IPR2018-01511%20DDI%20%28Paper%2011%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Lectrosonics%2C%20Inc.%20v.%20Zaxcom%2C%20Inc.%2C%20IPR2018-01129%2C%20-01130%20%28Paper%2015%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Adaptics%20Ltd.%20v.%20Perfect%20Company%20IPR2018-01596%20%28Paper%2020%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Valve%20Corp.%20v.%20Elec.%20Scripting%20Prods.%20Inc.%20IPR2019-00064%2000065%2000085%20%28Paper%2010%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/DTN%2C%20LLC%20v.%20Farms%20Tech.%2C%20LLC%2C%20IPR2018-01412%20%28Paper%2021%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Sattler%20Tech%20Corp.%20v.%20Humancentric%20Ventures%2C%20LLC%2C%20PGR2019-00030%20%28Paper%209%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Hulu%2C%20LLC%20v.%20Sound%20View%20Innovations%2C%20LLC%2C%20IPR2018-00582.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Kokusai%20Electric%20Corp.%20v.%20ASM%20IP%20Holding%20B.V.%2C%20IPR2018-01151%20%28Paper%2038%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/GoPro%2C%20Inc.%20v.%20360Heros%2C%20Inc.%2C%20Case%20IPR2018-01754%20POP%20decision.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/In-Depth%20Geophysical%20IPR2019-00849%2C%20Paper%2014.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/oticon-v-cochlear-ipr2019-00975-paper15.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2019-01042%20DDI%2C%20Puma%20v.%20Nike%20i.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Lectrosonics%2C%20Inc.%20v.%20Zaxcom%2C%20Inc.%2C%20IPR2018-01129%20%28Paper%2033%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2019-01469-ddi-advanced-bionics.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2020-00019%2C%20Apple%20v.%20Fintiv%2C%20Paper%2011%20%283.20.20%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/Sand%20Revolution%20II%20LLC%20%20v.%20Continental%20Intermodel%20Group%20-%20Trucking%20LLC%20IPR2019-01393%20%28Paper%2024%29.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR20150175001752RedactedRPXvAIT.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/SnapvSRKTechnologyIPR2020-00820Paper15.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ApplevUnilocIPR202000854Paper9Oct282020.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/SoteravMasimoWirelessIPR2020-01019Paper12.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2021-00330_pop_dec_20220114.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2022-00861_and_00862_paper_18_dr_decision.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2022-00624_Paper9.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2021-01556_20220907_paper13.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2021_01064_paper_102_decision.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2021-01124_20221221_p14_20230104_.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2021-01229_paper102-2.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2020-01234_nested_bean_v_big_beings_dr_decision_20230224_.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2022-01242CommScopeTechv.DaliWirelessDecision.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2021-01466_paper_34_penumbra_v_rapidpulse_inc_20231115_.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2024-00952_paper_12_cambridge_v._sfara-informative.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2024-01252_01253_hulu_v_piranha_media_distribution_paper_27_inform.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2024-01280_paper_13_20250519_.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00260_paper_16.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00217_paper_9.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00408_paper_21.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00258_paper_16.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00324_paper_11.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2025-00068_paper25_.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00454_paper_11.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00464_paper_12.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/PGR2025_00025_paper_10.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/PGR2025_00025_paper__10.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00601_paper_9.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00480_paper_11.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00856_paper_11.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00893_paper_18.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00950_paper_11.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2025-00632_revvo_v_cerebrum_paper20_20251103_.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025-00340_tesla-informative.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_00687_paper40.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_01395_paper18.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2025-00098_paper38.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025-01485_Informative_Stamp.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025_01582_paper_11.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025-01579Paper12.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2025-01342Paper_27.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2026-00097_Director_Discretionary_Decision.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/IPR2026_00204_Tesla_v_Bulletproof_stamped.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2025-01072-dr-paper_30.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/ipr2026-00429_paper13_20261215-director-discretionary-decision.pdf",
+    "https://www.uspto.gov/sites/default/files/documents/fd2025-002261_exparte_Chowdhury_informative.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/bhide.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd051851.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd052447.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd060210.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd070441.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd071119.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd070820.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd071325.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd071823.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd080580.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd073424.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd074423.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd081619.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/rh073482.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd080568.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/sr08005829.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/prec/fd080693.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd09006493.pdf",
+    "https://www.uspto.gov/sites/default/files/ip/boards/bpai/decisions/inform/fd2010007531_1.pdf"
+   ],
+   "bpatg_ni_ep": [
+    "3 Ni 1/11 (EP)",
+    "4 Ni 7/11 (EP)",
+    "5 Ni 57/10 (EP)",
+    "5 Ni 39/10 (EP)",
+    "10 Ni 11/11 (EP)",
+    "2 Ni 60/11 (EP)",
+    "1 Ni 36/12 (EP)",
+    "4 Ni 4/12 (EP)",
+    "3 Ni 14/13 (EP)",
+    "4 Ni 12/12 (EP)",
+    "7 Ni 41/14 (EP)",
+    "4 Ni 22/13 (EP)",
+    "2 Ni 39/13 (EP)",
+    "2 Ni 5/12 (EP)",
+    "2 Ni 14/17 (EP)",
+    "5 Ni 26/14 (EP)",
+    "2 Ni 6/16 (EP), verb. mit 2 Ni 48/16 (EP)",
+    "4 Ni 7/17 (EP)",
+    "6 Ni 22/16 (EP)",
+    "3 Ni 46/16 (EP)",
+    "4 Ni 17/17 (EP)",
+    "2 Ni 23/18 (EP)",
+    "5 Ni 14/18 (EP)",
+    "4 Ni 4/18 (EP)",
+    "4 Ni 2/18 (EP)",
+    "5 Ni 25/18 (EP)",
+    "4 Ni 4/19 (EP)",
+    "6 Ni 20/18 (EP)",
+    "4 Ni 36/19 (EP)",
+    "6 Ni 3/20 (EP)",
+    "2 Ni 48/20 (EP), verb. m. 2 Ni 65/20 (EP)",
+    "6 Ni 7/20 (EP)",
+    "3 Ni 14/21 (EP)",
+    "3 Ni 20/20 (EP)",
+    "7 Ni 11/20 (EP)",
+    "2 Ni 2/21 (EP)",
+    "6 Ni 7/22 (EP)",
+    "2 Ni 5/21 (EP), 2 Ni 42/21 (EP)"
+   ]
+  }
+ },
+ "drinking-water-quality-standards": {
+  "population": "Every limit record read on 2026-12-21 from 9 members: 40 CFR 141 at the eCFR 2026-02-02 issue (166 records, 60 with a CAS number, 58 check-digit valid), EPA NPDWR (94 rows), EU 2020/2184 Annex I (58), UK SI 2016/614 Schedule 1 (37), Ireland SI 99/2023 (56), Germany TrinkwV 2023 Anlagen 1-3 (45), Health Canada GCDWQ summary table (84), Minnesota MDH guidance table (203 chemicals, 242 CAS numbers), California SWRCB MCL/DLR/PHG PDF (223 dated cells)",
+  "sample": "Census of the 58 check-digit-valid distinct CAS numbers in the 40 CFR 141.61 MCL tables joined to the MDH table by CAS (declared): 41 found, every one hand-checked. Plus 34 name-key candidate pairs hand-checked across six joins (EU-Ireland 7, EU-UK 6, EU-Germany 6, Health Canada-EPA 6, EPA-eCFR 5, California-eCFR 4), chosen as the headline parameters (arsenic, lead, benzene, nitrate, uranium, PFAS) plus pairs whose values differ (dwqs_handcheck.json)",
+  "sample_size": 58,
+  "scripts": [
+   "dwqs_measure.py"
+  ],
+  "results": [
+   "dwqs_measure.json",
+   "dwqs_handcheck.json"
+  ],
+  "identifiers": {
+   "ecfr_cas_numbers": [
+    {
+     "cas": "100-41-4",
+     "ecfr_contaminant": "Ethylbenzene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Ethylbenzene"
+    },
+    {
+     "cas": "100-42-5",
+     "ecfr_contaminant": "Styrene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "1024-57-3",
+     "ecfr_contaminant": "Heptachlor epoxide",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Heptachlor epoxide"
+    },
+    {
+     "cas": "103-23-1",
+     "ecfr_contaminant": "Di(2-ethylhexyl) adipate",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "106-46-7",
+     "ecfr_contaminant": "para-Dichlorobenzene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,4-Dichlorobenzene"
+    },
+    {
+     "cas": "106-93-4",
+     "ecfr_contaminant": "Ethylene dibromide",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,2-Dibromoethane (ethylene dibromide, EDB)"
+    },
+    {
+     "cas": "107-06-2",
+     "ecfr_contaminant": "1,2-Dichloroethane",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,2-Dichloroethane"
+    },
+    {
+     "cas": "108-88-3",
+     "ecfr_contaminant": "Toluene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Toluene"
+    },
+    {
+     "cas": "108-90-7",
+     "ecfr_contaminant": "Monochlorobenzene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Chlorobenzene"
+    },
+    {
+     "cas": "108427-53-8",
+     "ecfr_contaminant": "PFHxS",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Perfluorohexane sulfonate (PFHxS)"
+    },
+    {
+     "cas": "116-06-3",
+     "ecfr_contaminant": "Aldicarb",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Aldicarb"
+    },
+    {
+     "cas": "117-81-7",
+     "ecfr_contaminant": "Di(2-ethylhexyl) phthalate",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Di(2-ethylhexyl)phthalate (DEHP)"
+    },
+    {
+     "cas": "118-74-1",
+     "ecfr_contaminant": "Hexacholorbenzene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Hexachlorobenzene"
+    },
+    {
+     "cas": "120-82-1",
+     "ecfr_contaminant": "1,2,4-Trichloro- benzene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,2,4-Trichlorobenzene"
+    },
+    {
+     "cas": "122-34-9",
+     "ecfr_contaminant": "Simazine",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Simazine"
+    },
+    {
+     "cas": "122499-17-6",
+     "ecfr_contaminant": "HFPO-DA",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "127-18-4",
+     "ecfr_contaminant": "Tetrachloroethylene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Tetrachloroethylene (PERC or PCE)"
+    },
+    {
+     "cas": "1330-20-7",
+     "ecfr_contaminant": "Xylenes (total)",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Xylenes"
+    },
+    {
+     "cas": "1336-36-3",
+     "ecfr_contaminant": "Polychlorinated biphenyls",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Polychlorinated biphenyls (PCBs)"
+    },
+    {
+     "cas": "145-73-3",
+     "ecfr_contaminant": "Endothall",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "156-59-2",
+     "ecfr_contaminant": "cis-1,2-Dichloroethylene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "cis-1,2-Dichloroethene"
+    },
+    {
+     "cas": "156-60-5",
+     "ecfr_contaminant": "trans-1,2-Dichloroethylene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "trans-1,2-Dichloroethene"
+    },
+    {
+     "cas": "1563-66-2",
+     "ecfr_contaminant": "Carbofuran",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "15972-60-8",
+     "ecfr_contaminant": "Alachlor",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Alachlor"
+    },
+    {
+     "cas": "1646-87-3",
+     "ecfr_contaminant": "Aldicarb sulfoxide",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "1746-01-6",
+     "ecfr_contaminant": "2,3,7,8-TCDD (Dioxin)",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "1912-24-9",
+     "ecfr_contaminant": "Atrazine",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Atrazine"
+    },
+    {
+     "cas": "1918-02-1",
+     "ecfr_contaminant": "Picloram",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Picloram"
+    },
+    {
+     "cas": "23135-22-0",
+     "ecfr_contaminant": "Oxamyl (Vydate)",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "45187-15-3",
+     "ecfr_contaminant": "PFBS",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Perfluorobutane sulfonate (PFBS)"
+    },
+    {
+     "cas": "45285-51-6",
+     "ecfr_contaminant": "PFOA",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Perfluorooctanoate (PFOA)"
+    },
+    {
+     "cas": "45298-90-6",
+     "ecfr_contaminant": "PFOS",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Perfluorooctane Sulfonate (PFOS)"
+    },
+    {
+     "cas": "50-32-8",
+     "ecfr_contaminant": "Benzo[a]pyrene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Benzo[a]pyrene"
+    },
+    {
+     "cas": "56-23-5",
+     "ecfr_contaminant": "Carbon tetrachloride",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Carbon tetrachloride"
+    },
+    {
+     "cas": "57-74-9",
+     "ecfr_contaminant": "Chlordane",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "58-89-9",
+     "ecfr_contaminant": "Lindane",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "71-43-2",
+     "ecfr_contaminant": "Benzene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Benzene"
+    },
+    {
+     "cas": "71-55-6",
+     "ecfr_contaminant": "1,1,1-Trichloroethane",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,1,1-Trichloroethane"
+    },
+    {
+     "cas": "72-20-8",
+     "ecfr_contaminant": "Endrin",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "72-43-5",
+     "ecfr_contaminant": "Methoxychlor",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "72007-68-2",
+     "ecfr_contaminant": "PFNA",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "75-01-4",
+     "ecfr_contaminant": "Vinyl chloride",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Vinyl Chloride"
+    },
+    {
+     "cas": "75-09-2",
+     "ecfr_contaminant": "Dichloromethane",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Dichloromethane (Methylene chloride)"
+    },
+    {
+     "cas": "75-35-4",
+     "ecfr_contaminant": "1,1-Dichloroethylene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,1-Dichloroethylene (Vinylidene chloride)"
+    },
+    {
+     "cas": "75-99-0",
+     "ecfr_contaminant": "Dalapon",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "76-44-8",
+     "ecfr_contaminant": "Heptachlor",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Heptachlor"
+    },
+    {
+     "cas": "77-47-4",
+     "ecfr_contaminant": "Hexachlorocyclopentadiene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "78-87-5",
+     "ecfr_contaminant": "1,2-Dichloropropane",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,2-Dichloropropane"
+    },
+    {
+     "cas": "79-00-5",
+     "ecfr_contaminant": "1,1,2-Trichloro- ethane",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,1,2-Trichloroethane"
+    },
+    {
+     "cas": "79-01-6",
+     "ecfr_contaminant": "Trichloroethylene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,1,2-Trichloroethylene (TCE)"
+    },
+    {
+     "cas": "8001-35-2",
+     "ecfr_contaminant": "Toxaphene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Toxaphene"
+    },
+    {
+     "cas": "85-00-7",
+     "ecfr_contaminant": "Diquat",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    },
+    {
+     "cas": "87-86-5",
+     "ecfr_contaminant": "Pentachlorophenol",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Pentachlorophenol (PCP)"
+    },
+    {
+     "cas": "88-85-7",
+     "ecfr_contaminant": "Dinoseb",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "Dinoseb"
+    },
+    {
+     "cas": "93-72-1",
+     "ecfr_contaminant": "2,4,5-TP",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "2-(2,4,5-Trichlorophenoxy) propionic acid"
+    },
+    {
+     "cas": "94-75-7",
+     "ecfr_contaminant": "2,4-D",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "2,4-Dichlorophenoxyacetic acid (2,4-D)"
+    },
+    {
+     "cas": "95-50-1",
+     "ecfr_contaminant": "o-Dichlorobenzene",
+     "citation": "40 CFR 141.61",
+     "in_mdh": true,
+     "mdh_chemical": "1,2-Dichlorobenzene"
+    },
+    {
+     "cas": "96-12-8",
+     "ecfr_contaminant": "Dibromochloropropane",
+     "citation": "40 CFR 141.61",
+     "in_mdh": false,
+     "mdh_chemical": null
+    }
+   ],
+   "name_key_pairs_handchecked": [
+    {
+     "join": "eu-2020-2184-to-ie-si-99-2023",
+     "key": "arsenic",
+     "eu": "Arsenic 10 μg/l (Part B)",
+     "other": "Arsenic 10 μg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-ie-si-99-2023",
+     "key": "benzene",
+     "eu": "Benzene 1,0 μg/l",
+     "other": "Benzene 1.0 μg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-ie-si-99-2023",
+     "key": "lead",
+     "eu": "Lead 5 μg/l (Part B, 10 μg/l until 12 January 2036 in its note)",
+     "other": "Lead 5 μg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-ie-si-99-2023",
+     "key": "lead",
+     "eu": "Lead 10 μg/l (Part D, domestic distribution risk assessment)",
+     "other": "Lead 5 μg/l (the first Irish Lead row)",
+     "note": "same parameter; the Part D value pairs with the Part B row, so the limit context (part) must be part of the record key",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-ie-si-99-2023",
+     "key": "pfas total",
+     "eu": "PFAS Total 0,50 μg/l",
+     "other": "PFAS Total 0.50 μg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-ie-si-99-2023",
+     "key": "sum of pfas",
+     "eu": "Sum of PFAS 0,10 μg/l",
+     "other": "Sum of PFAS 0.10 μg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-ie-si-99-2023",
+     "key": "uranium",
+     "eu": "Uranium 30 μg/l",
+     "other": "Uranium 30 μg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-uk-si-2016-614",
+     "key": "antimony",
+     "eu": "Antimony 10 μg/l",
+     "other": "Antimony 5.0 µgSb/l",
+     "note": "same parameter; England and Wales keep the 98/83/EC-era 5.0 value",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-uk-si-2016-614",
+     "key": "arsenic",
+     "eu": "Arsenic 10 μg/l",
+     "other": "Arsenic 10 µgAs/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-uk-si-2016-614",
+     "key": "benzene",
+     "eu": "Benzene 1,0 μg/l",
+     "other": "Benzene 1.0 µg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-uk-si-2016-614",
+     "key": "chromium",
+     "eu": "Chromium 25 μg/l",
+     "other": "Chromium 50 µgCr/l",
+     "note": "same parameter, different value (UK not amended to the 2020 Directive)",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-uk-si-2016-614",
+     "key": "lead",
+     "eu": "Lead 5 μg/l (Part B)",
+     "other": "Lead 10 µgPb/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-uk-si-2016-614",
+     "key": "lead",
+     "eu": "Lead 10 μg/l (Part D)",
+     "other": "Lead 10 µgPb/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-de-trinkwv-2023",
+     "key": "arsenic",
+     "eu": "Arsenic 10 μg/l",
+     "other": "Arsen 0,010 mg/l (until 2028-01-11; 0,004 0 mg/l from 2036-01-12, from 2028-01-12 for new plants)",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-de-trinkwv-2023",
+     "key": "benzene",
+     "eu": "Benzene 1,0 μg/l",
+     "other": "Benzol 0,001 0 mg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-de-trinkwv-2023",
+     "key": "lead",
+     "eu": "Lead 5 μg/l",
+     "other": "Blei 0,010 mg/l until 2028-01-11, 0,005 0 mg/l from 2028-01-12",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-de-trinkwv-2023",
+     "key": "nitrate",
+     "eu": "Nitrate 50 mg/l",
+     "other": "Nitrat 50 mg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-de-trinkwv-2023",
+     "key": "uranium",
+     "eu": "Uranium 30 μg/l",
+     "other": "Uran 0,010 mg/l",
+     "note": "same parameter; Germany is stricter",
+     "verdict": "correct"
+    },
+    {
+     "join": "eu-2020-2184-to-de-trinkwv-2023",
+     "key": "lead",
+     "eu": "Lead 10 μg/l (Part D)",
+     "other": "Blei 0,010 mg/l",
+     "verdict": "correct"
+    },
+    {
+     "join": "hc-gcdwq-to-epa-npdwr",
+     "key": "arsenic",
+     "hc": "Arsenic MAC 0.010 mg/L ALARA",
+     "other": "Arsenic MCLG 0, MCL 0.010 as of 01/23/06",
+     "verdict": "correct"
+    },
+    {
+     "join": "hc-gcdwq-to-epa-npdwr",
+     "key": "barium",
+     "hc": "Barium MAC 2.0 mg/L",
+     "other": "Barium MCL 2",
+     "verdict": "correct"
+    },
+    {
+     "join": "hc-gcdwq-to-epa-npdwr",
+     "key": "benzene",
+     "hc": "Benzene MAC 0.005",
+     "other": "Benzene MCL 0.005",
+     "verdict": "correct"
+    },
+    {
+     "join": "hc-gcdwq-to-epa-npdwr",
+     "key": "lead",
+     "hc": "Lead MAC 0.005 ALARA",
+     "other": "Lead TT; Action Level=0.015",
+     "note": "same parameter, different limit type (MAC vs treatment-technique action level)",
+     "verdict": "correct"
+    },
+    {
+     "join": "hc-gcdwq-to-epa-npdwr",
+     "key": "tetrachloroethylene",
+     "hc": "Tetrachloroethylene MAC 0.01",
+     "other": "Tetrachloroethylene MCL 0.005",
+     "verdict": "correct"
+    },
+    {
+     "join": "hc-gcdwq-to-epa-npdwr",
+     "key": "uranium",
+     "hc": "Uranium MAC 0.02",
+     "other": "Uranium MCL 30 ug/L",
+     "verdict": "correct"
+    },
+    {
+     "join": "epa-npdwr-to-ecfr",
+     "key": "arsenic",
+     "npdwr": "0.010 as of 01/23/06",
+     "ecfr": "141.62(b)(16) Arsenic 0.010",
+     "verdict": "correct"
+    },
+    {
+     "join": "epa-npdwr-to-ecfr",
+     "key": "atrazine",
+     "npdwr": "0.003",
+     "ecfr": "141.61(c)(1)(v) Atrazine 0.003",
+     "verdict": "correct"
+    },
+    {
+     "join": "epa-npdwr-to-ecfr",
+     "key": "benzene",
+     "npdwr": "0.005",
+     "ecfr": "141.61(a)(2) Benzene 0.005",
+     "verdict": "correct"
+    },
+    {
+     "join": "epa-npdwr-to-ecfr",
+     "key": "lead",
+     "npdwr": "TT; Action Level=0.015",
+     "ecfr": "141.80(c)(1) lead action level 0.010 mg/L (LCRI, effective 2024-12-30, compliance by 2027-11-01)",
+     "note": "same parameter; the epa.gov table still shows the pre-LCRI 0.015 action level",
+     "verdict": "correct"
+    },
+    {
+     "join": "epa-npdwr-to-ecfr",
+     "key": "pfoa",
+     "npdwr": "MCLG zero, MCL 0.0000040",
+     "ecfr": "141.61(c)(2)(vi) 45285-51-6 PFOA 0.0000040",
+     "verdict": "correct"
+    },
+    {
+     "join": "ca-swrcb-pdf-to-ecfr",
+     "key": "benzene",
+     "ca_pdf": "Benzene CA MCL 1 (1989-02-25), PHG 0.15 (2001); US EPA MCL 5 (1989-01-09), MCLG zero (µg/L)",
+     "ecfr": "Benzene 0.005 mg/L",
+     "verdict": "correct"
+    },
+    {
+     "join": "ca-swrcb-pdf-to-ecfr",
+     "key": "alachlor",
+     "ca_pdf": "Alachlor CA MCL 2 (1994-09-08); US EPA MCL 2 (1992-07-30), MCLG zero",
+     "ecfr": "15972-60-8 Alachlor 0.002 mg/L",
+     "verdict": "correct"
+    },
+    {
+     "join": "ca-swrcb-pdf-to-ecfr",
+     "key": "arsenic",
+     "ca_pdf": "Arsenic CA MCL 10 (2008-11-28), PHG 0.004; US EPA MCL 10 (2006-01-23), MCLG zero",
+     "ecfr": "Arsenic 0.010 mg/L",
+     "verdict": "correct"
+    },
+    {
+     "join": "ca-swrcb-pdf-to-ecfr",
+     "key": "atrazine",
+     "ca_pdf": "Atrazine CA MCL 1 (2003-06-12), earlier 3 (1989-04-05); US EPA MCL 3 (1992-07-30), MCLG 3",
+     "ecfr": "1912-24-9 Atrazine 0.003 mg/L",
+     "verdict": "correct"
+    }
+   ]
+  }
+ },
+ "harmonised-standards-references": {
+  "population": "On 2026-12-21: 4,413 rows in the 19 European Commission summary-list xlsx files linked from the harmonised-standards hub (42 legislation pages), 48 Commission implementing decisions cited by 8 of those lists (CELLAR), 4,278 rows in 39 UK designated-standards consolidated lists (45 GOV.UK publications), 10 UK notice PDFs, 31 FDA database rows from 4 answered searches and 272 entries in the 6 newest FDA recognition-list notices (of 67 since 1998)",
+  "sample": "Joins measured on the whole population (EU rows vs cited decisions 377/380; UK in-force rows vs EU lists 2,593/3,460; UK list rows vs fetched notices 102/102; FR entries vs database 6/6; FDA vs EU medical lists 22/30). Hand check of 32 pairs picked deterministically (every n-th match) by hstd_measure.py: 8 EU-row/decision pairs, 10 EU/UK version pairs, 8 FDA/EU edition pairs, 6 FR/database recognition-number pairs (hstd_handcheck.json)",
+  "sample_size": 32,
+  "scripts": [
+   "hstd_measure.py"
+  ],
+  "results": [
+   "hstd_measure.json",
+   "hstd_handcheck.json"
+  ],
+  "identifiers": {
+   "eu_list_rows_vs_oj_decision": [
+    {
+     "refs": [
+      "EN 1106:2022"
+     ],
+     "decision": "2024/224",
+     "verdict": "correct"
+    },
+    {
+     "refs": [
+      "EN 81-77:2022"
+     ],
+     "decision": "2023/1646",
+     "verdict": "correct"
+    },
+    {
+     "refs": [
+      "EN 60335-2-59:2003",
+      "EN 60335-2-59:2003/A1:2006",
+      "EN 60335-2-59:2003/A2:2009",
+      "EN 60335-2-59:2003/A11:2018"
+     ],
+     "decision": "2019/1956",
+     "verdict": "correct"
+    },
+    {
+     "refs": [
+      "EN 61386-1:2008",
+      "EN 61386-1:2008/A1:2019"
+     ],
+     "decision": "2020/1146",
+     "verdict": "correct"
+    },
+    {
+     "refs": [
+      "EN IEC 60974-5:2019"
+     ],
+     "decision": "2020/1146",
+     "verdict": "correct"
+    },
+    {
+     "refs": [
+      "EN 300 487 V2.2.1"
+     ],
+     "decision": "2025/1741",
+     "verdict": "correct"
+    },
+    {
+     "refs": [
+      "EN 302 065-2-5 V1.1.1"
+     ],
+     "decision": "2026/2770",
+     "verdict": "correct"
+    },
+    {
+     "refs": [
+      "EN 303 363-2 V1.1.1"
+     ],
+     "decision": "2025/893",
+     "verdict": "correct"
+    }
+   ],
+   "eu_uk_version_pairs": [
+    {
+     "reference": "EN 556-1:2024",
+     "uk_notice": "0127/26",
+     "eu_legislation": "2017/745 - Medical Devices (MDR)",
+     "verdict": "correct"
+    },
+    {
+     "reference": "EN 61439-6:2012",
+     "uk_notice": "0007/21",
+     "eu_legislation": "2014/35/EU - Low Voltage (LVD)",
+     "verdict": "correct"
+    },
+    {
+     "reference": "EN 60335-2-21:2021",
+     "uk_notice": "0070/22",
+     "eu_legislation": "2014/35/EU - Low Voltage (LVD)",
+     "verdict": "correct"
+    },
+    {
+     "reference": "EN 61143-1:1994",
+     "uk_notice": "0009/21",
+     "eu_legislation": "2014/35/EU - Low Voltage (LVD)",
+     "verdict": "correct"
+    },
+    {
+     "reference": "EN 1034-3:2011",
+     "uk_notice": "0015/21",
+     "eu_legislation": "2006/42/EC - Machinery (MD)",
+     "verdict": "correct"
+    },
+    {
+     "reference": "EN 13059:2002",
+     "uk_notice": "0015/21",
+     "eu_legislation": "2006/42/EC - Machinery (MD)",
+     "verdict": "correct"
+    },
+    {
+     "reference": "EN 62841-2-17:2017",
+     "uk_notice": "0015/21",
+     "eu_legislation": "2006/42/EC - Machinery (MD)",
+     "verdict": "correct"
+    },
+    {
+     "reference": "EN ISO 23063:2025",
+     "uk_notice": "0155/26",
+     "eu_legislation": "2006/42/EC - Machinery (MD)",
+     "verdict": "correct"
+    },
+    {
+     "reference": "EN ISO 14460:1999",
+     "uk_notice": "0005/21",
+     "eu_legislation": "2016/425 - Personal protective equipment (PPER)",
+     "verdict": "correct"
+    },
+    {
+     "reference": "EN 302 065-3 V2.1.1",
+     "uk_notice": "0010/21",
+     "eu_legislation": "2014/53/EU - Radio Equipment (RED)",
+     "verdict": "correct"
+    }
+   ],
+   "fda_db_vs_eu_pairs": [
+    {
+     "fda_rec": "2-248",
+     "fda": "ISO 10993-4 Third edition 2017-04",
+     "eu": "EN ISO 10993-4:2017",
+     "verdict": "correct"
+    },
+    {
+     "fda_rec": "2-245",
+     "fda": "ISO 10993-5 Third edition 2009-06-01",
+     "eu": "EN ISO 10993-5:2009",
+     "verdict": "correct"
+    },
+    {
+     "fda_rec": "2-311",
+     "fda": "ISO 10993-4 Third edition 2017-04 [Including AMD1:2025]",
+     "eu": "EN ISO 10993-4:2017",
+     "verdict": "incorrect"
+    },
+    {
+     "fda_rec": "2-289",
+     "fda": "ISO 10993-12 Fifth edition 2021-01",
+     "eu": "EN ISO 10993-12:2021",
+     "verdict": "correct"
+    },
+    {
+     "fda_rec": "2-314",
+     "fda": "ISO 10993-12 Fifth edition 2021-01 [Including AMD1:2025]",
+     "eu": "EN ISO 10993-12:2021",
+     "verdict": "incorrect"
+    },
+    {
+     "fda_rec": "2-313",
+     "fda": "ISO 10993-1 Sixth edition 2025-11",
+     "eu": "EN ISO 10993-1:2025",
+     "verdict": "correct"
+    },
+    {
+     "fda_rec": "2-303",
+     "fda": "ISO 10993-17 Second edition 2023-09",
+     "eu": "EN ISO 10993-17:2023",
+     "verdict": "correct"
+    },
+    {
+     "fda_rec": "2-291",
+     "fda": "ISO 10993-23 First edition 2021-01",
+     "eu": "EN ISO 10993-23:2021",
+     "verdict": "correct"
+    }
+   ],
+   "fr_notice_vs_fda_db_pairs": [
+    {
+     "rec": "2-313",
+     "fr_doc": "2026-17229",
+     "verdict": "correct"
+    },
+    {
+     "rec": "2-314",
+     "fr_doc": "2026-17229",
+     "verdict": "correct"
+    },
+    {
+     "rec": "2-311",
+     "fr_doc": "2026-03310",
+     "verdict": "correct"
+    },
+    {
+     "rec": "2-303",
+     "fr_doc": "2024-04376",
+     "verdict": "correct"
+    },
+    {
+     "rec": "14-594",
+     "fr_doc": "2024-04376",
+     "verdict": "correct"
+    },
+    {
+     "rec": "14-595",
+     "fr_doc": "2024-04376",
+     "verdict": "correct"
+    }
+   ]
+  }
+ },
+ "agricultural-market-price-reports": {
+  "population": "USDA AMS LMR DataMart price rows in the latest issues of 9 report slugs (2477 LM_CT150, 2466 LM_CT100, 2481 LM_CT154, 2485 LM_CT158, 2487 LM_CT167, 2488 LM_CT168, 2524 LM_HG214, 2511 LM_HG201, 2453 LM_XB403) on 2026-12-21, and every FAO FPMA 'Milk (raw)' series that cites the European Commission DG AGRI (27 series) for months 2025-01 to 2026-10 that the EC rawMilk API also reports",
+  "sample": "A census of both: all 299 DataMart rows carrying a price in the 9 latest issues, each looked up in the AMS PDF of the same slug; and all 546 FPMA/EC country-months. 7 + 7 items hand-checked (agmkt_handcheck.json).",
+  "sample_size": 845,
+  "scripts": [
+   "agmkt_measure.py"
+  ],
+  "results": [
+   "agmkt_measure.json",
+   "agmkt_handcheck.json"
+  ],
+  "identifiers": {
+   "ams_datamart_rows_slug_date_class_grade_field": [
+    "2477|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=210.67|vol=11,726",
+    "2477|12/14/2026|STEER|65 - 80% Choice|weighted_avg_price=215.20|vol=1,965",
+    "2477|12/14/2026|STEER|35 - 65% Choice|weighted_avg_price=215.94|vol=434",
+    "2477|12/14/2026|STEER|Total all grades|weighted_avg_price=211.46|vol=14,125",
+    "2477|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=211.00|vol=38",
+    "2477|12/14/2026|STEER|Total all grades|weighted_avg_price=211.00|vol=38",
+    "2477|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=332.53|vol=12,385",
+    "2477|12/14/2026|STEER|65 - 80% Choice|weighted_avg_price=334.39|vol=554",
+    "2477|12/14/2026|STEER|Total all grades|weighted_avg_price=332.61|vol=12,939",
+    "2477|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=331.76|vol=1,474",
+    "2477|12/14/2026|STEER|Total all grades|weighted_avg_price=331.76|vol=1,474",
+    "2477|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=211.94|vol=6,466",
+    "2477|12/14/2026|HEIFER|65 - 80% Choice|weighted_avg_price=215.88|vol=1,114",
+    "2477|12/14/2026|HEIFER|35 - 65% Choice|weighted_avg_price=216.00|vol=57",
+    "2477|12/14/2026|HEIFER|Total all grades|weighted_avg_price=212.54|vol=7,637",
+    "2477|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=332.97|vol=4,187",
+    "2477|12/14/2026|HEIFER|65 - 80% Choice|weighted_avg_price=335.00|vol=40",
+    "2477|12/14/2026|HEIFER|Total all grades|weighted_avg_price=332.99|vol=4,227",
+    "2477|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=330.09|vol=268",
+    "2477|12/14/2026|HEIFER|Total all grades|weighted_avg_price=330.09|vol=268",
+    "2477|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=209.06|vol=1,656",
+    "2477|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=216.00|vol=356",
+    "2477|12/14/2026|MIXED STEER/HEIFER|35 - 65% Choice|weighted_avg_price=215.53|vol=168",
+    "2477|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=210.69|vol=2,180",
+    "2477|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=211.63|vol=158",
+    "2477|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=211.63|vol=158",
+    "2477|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=331.52|vol=2,241",
+    "2477|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=340.00|vol=73",
+    "2477|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=331.79|vol=2,314",
+    "2477|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=336.01|vol=79",
+    "2477|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=340.00|vol=16",
+    "2477|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=336.68|vol=95",
+    "2477|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=211.74|vol=23,942",
+    "2477|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=211.51|vol=196",
+    "2477|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=332.60|vol=19,480",
+    "2477|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=331.77|vol=1,837",
+    "2466|12/18/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=327.36|vol=5,323",
+    "2466|12/18/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=315.00|vol=80",
+    "2466|12/18/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=209.71|vol=408",
+    "2466|12/18/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=211.11|vol=13,664",
+    "2466|12/18/2026|HEIFER|Over 80% Choice|weighted_avg_price=328.00|vol=400",
+    "2466|12/18/2026|HEIFER|Total all grades|weighted_avg_price=328.00|vol=400",
+    "2466|12/18/2026|HEIFER|Over 80% Choice|weighted_avg_price=209.00|vol=78",
+    "2466|12/18/2026|HEIFER|Total all grades|weighted_avg_price=209.00|vol=78",
+    "2466|12/18/2026|HEIFER|65 - 80% Choice|weighted_avg_price=214.00|vol=884",
+    "2466|12/18/2026|HEIFER|Over 80% Choice|weighted_avg_price=210.46|vol=3,580",
+    "2466|12/18/2026|HEIFER|Total all grades|weighted_avg_price=211.16|vol=4,464",
+    "2466|12/18/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=328.00|vol=264",
+    "2466|12/18/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=328.00|vol=264",
+    "2466|12/18/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=315.00|vol=80",
+    "2466|12/18/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=315.00|vol=80",
+    "2466|12/18/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=209.97|vol=151",
+    "2466|12/18/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=209.97|vol=151",
+    "2466|12/18/2026|MIXED STEER/HEIFER|35 - 65% Choice|weighted_avg_price=212.00|vol=67",
+    "2466|12/18/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=213.75|vol=496",
+    "2466|12/18/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=209.80|vol=1,539",
+    "2466|12/18/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=210.80|vol=2,102",
+    "2466|12/18/2026|STEER|Over 80% Choice|weighted_avg_price=327.26|vol=4,659",
+    "2466|12/18/2026|STEER|Total all grades|weighted_avg_price=327.26|vol=4,659",
+    "2466|12/18/2026|STEER|Over 80% Choice|weighted_avg_price=209.79|vol=179",
+    "2466|12/18/2026|STEER|Total all grades|weighted_avg_price=209.79|vol=179",
+    "2466|12/18/2026|STEER|65 - 80% Choice|weighted_avg_price=213.77|vol=2,825",
+    "2466|12/18/2026|STEER|Over 80% Choice|weighted_avg_price=209.44|vol=4,273",
+    "2466|12/18/2026|STEER|Total all grades|weighted_avg_price=211.17|vol=7,098",
+    "2481|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=210.62|vol=14,611",
+    "2481|12/14/2026|STEER|65 - 80% Choice|weighted_avg_price=215.20|vol=1,965",
+    "2481|12/14/2026|STEER|35 - 65% Choice|weighted_avg_price=215.94|vol=434",
+    "2481|12/14/2026|STEER|Total all grades|weighted_avg_price=211.28|vol=17,010",
+    "2481|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=211.00|vol=38",
+    "2481|12/14/2026|STEER|Total all grades|weighted_avg_price=211.00|vol=38",
+    "2481|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=332.99|vol=15,137",
+    "2481|12/14/2026|STEER|65 - 80% Choice|weighted_avg_price=334.39|vol=554",
+    "2481|12/14/2026|STEER|Total all grades|weighted_avg_price=333.03|vol=15,691",
+    "2481|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=331.65|vol=1,508",
+    "2481|12/14/2026|STEER|Total all grades|weighted_avg_price=331.65|vol=1,508",
+    "2481|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=211.52|vol=7,745",
+    "2481|12/14/2026|HEIFER|65 - 80% Choice|weighted_avg_price=215.88|vol=1,114",
+    "2481|12/14/2026|HEIFER|35 - 65% Choice|weighted_avg_price=216.00|vol=57",
+    "2481|12/14/2026|HEIFER|Total all grades|weighted_avg_price=212.09|vol=8,916",
+    "2481|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=332.97|vol=4,397",
+    "2481|12/14/2026|HEIFER|65 - 80% Choice|weighted_avg_price=335.00|vol=40",
+    "2481|12/14/2026|HEIFER|Total all grades|weighted_avg_price=332.99|vol=4,437",
+    "2481|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=330.09|vol=268",
+    "2481|12/14/2026|HEIFER|Total all grades|weighted_avg_price=330.09|vol=268",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=209.62|vol=2,958",
+    "2481|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=216.00|vol=356",
+    "2481|12/14/2026|MIXED STEER/HEIFER|35 - 65% Choice|weighted_avg_price=215.53|vol=168",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=210.55|vol=3,482",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=211.63|vol=158",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=211.63|vol=158",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=331.63|vol=2,725",
+    "2481|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=340.00|vol=73",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=331.85|vol=2,798",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=336.01|vol=79",
+    "2481|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=340.00|vol=16",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=336.68|vol=95",
+    "2481|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=211.44|vol=29,408",
+    "2481|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=211.51|vol=196",
+    "2481|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=332.88|vol=22,926",
+    "2481|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=331.68|vol=1,871",
+    "2481|12/14/2026|DAIRYBRED STEER/HEIFER|Over 80% Choice|weighted_avg_price=203.00|vol=87",
+    "2481|12/14/2026|DAIRYBRED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=203.00|vol=108",
+    "2481|12/14/2026|DAIRYBRED STEER/HEIFER|Total all grades|weighted_avg_price=203.00|vol=195",
+    "2481|12/14/2026|DAIRYBRED STEER/HEIFER|Over 80% Choice|weighted_avg_price=315.00|vol=38",
+    "2481|12/14/2026|DAIRYBRED STEER/HEIFER|Total all grades|weighted_avg_price=315.00|vol=38",
+    "2481|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=215.23|vol=8,025",
+    "2481|12/14/2026|STEER|65 - 80% Choice|weighted_avg_price=216.00|vol=964",
+    "2481|12/14/2026|STEER|35 - 65% Choice|weighted_avg_price=216.00|vol=109",
+    "2481|12/14/2026|STEER|Total all grades|weighted_avg_price=215.32|vol=9,098",
+    "2481|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=211.00|vol=34",
+    "2481|12/14/2026|STEER|Total all grades|weighted_avg_price=211.00|vol=34",
+    "2481|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=334.45|vol=4,734",
+    "2481|12/14/2026|STEER|Total all grades|weighted_avg_price=334.45|vol=4,734",
+    "2481|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=333.00|vol=14",
+    "2481|12/14/2026|STEER|Total all grades|weighted_avg_price=333.00|vol=14",
+    "2481|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=215.61|vol=5,654",
+    "2481|12/14/2026|HEIFER|65 - 80% Choice|weighted_avg_price=216.00|vol=1,085",
+    "2481|12/14/2026|HEIFER|Total all grades|weighted_avg_price=215.67|vol=6,739",
+    "2481|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=333.98|vol=3,088",
+    "2481|12/14/2026|HEIFER|Total all grades|weighted_avg_price=333.98|vol=3,088",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=215.00|vol=384",
+    "2481|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=215.47|vol=442",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=215.25|vol=826",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=211.00|vol=70",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=211.00|vol=70",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=333.85|vol=2,766",
+    "2481|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=331.25|vol=96",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=333.76|vol=2,862",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=337.37|vol=118",
+    "2481|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=331.00|vol=54",
+    "2481|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=335.37|vol=172",
+    "2481|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=215.46|vol=16,663",
+    "2481|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=211.00|vol=104",
+    "2481|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=334.13|vol=10,684",
+    "2481|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=335.19|vol=186",
+    "2481|12/14/2026|DAIRYBRED STEER/HEIFER|Over 80% Choice|weighted_avg_price=317.84|vol=1,134",
+    "2481|12/14/2026|DAIRYBRED STEER/HEIFER|Total all grades|weighted_avg_price=317.84|vol=1,134",
+    "2481|12/14/2026|DAIRYBRED STEER/HEIFER|Over 80% Choice|weighted_avg_price=318.98|vol=246",
+    "2481|12/14/2026|DAIRYBRED STEER/HEIFER|Total all grades|weighted_avg_price=318.98|vol=246",
+    "2481|12/14/2026|MIXED STEER/HEIFER/COW| 0 - 35% Choice|weighted_avg_price=325.00|vol=206",
+    "2481|12/14/2026|MIXED STEER/HEIFER/COW|Total all grades|weighted_avg_price=325.00|vol=206",
+    "2481|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=339.27|vol=660",
+    "2481|12/14/2026|STEER|Total all grades|weighted_avg_price=339.27|vol=660",
+    "2481|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=339.27|vol=660",
+    "2485|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=211.37|vol=4,153",
+    "2485|12/14/2026|STEER|65 - 80% Choice|weighted_avg_price=212.00|vol=66",
+    "2485|12/14/2026|STEER|Total all grades|weighted_avg_price=211.38|vol=4,219",
+    "2485|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=332.71|vol=6,934",
+    "2485|12/14/2026|STEER|65 - 80% Choice|weighted_avg_price=334.39|vol=554",
+    "2485|12/14/2026|STEER|Total all grades|weighted_avg_price=332.84|vol=7,488",
+    "2485|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=332.68|vol=896",
+    "2485|12/14/2026|STEER|Total all grades|weighted_avg_price=332.68|vol=896",
+    "2485|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=211.83|vol=2,918",
+    "2485|12/14/2026|HEIFER|Total all grades|weighted_avg_price=211.83|vol=2,918",
+    "2485|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=332.84|vol=2,897",
+    "2485|12/14/2026|HEIFER|65 - 80% Choice|weighted_avg_price=335.00|vol=40",
+    "2485|12/14/2026|HEIFER|Total all grades|weighted_avg_price=332.87|vol=2,937",
+    "2485|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=335.00|vol=80",
+    "2485|12/14/2026|HEIFER|Total all grades|weighted_avg_price=335.00|vol=80",
+    "2485|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=208.00|vol=40",
+    "2485|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=208.00|vol=40",
+    "2485|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=331.78|vol=1,532",
+    "2485|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=331.78|vol=1,532",
+    "2485|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=335.00|vol=63",
+    "2485|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=335.00|vol=63",
+    "2485|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=211.54|vol=7,177",
+    "2485|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=332.71|vol=11,957",
+    "2485|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=333.00|vol=1,039",
+    "2485|12/14/2026|DAIRYBRED STEER/HEIFER|Over 80% Choice|weighted_avg_price=315.00|vol=38",
+    "2485|12/14/2026|DAIRYBRED STEER/HEIFER|Total all grades|weighted_avg_price=315.00|vol=38",
+    "2485|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=211.50|vol=1,328",
+    "2485|12/14/2026|STEER|Total all grades|weighted_avg_price=211.50|vol=1,328",
+    "2485|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=333.99|vol=2,180",
+    "2485|12/14/2026|STEER|Total all grades|weighted_avg_price=333.99|vol=2,180",
+    "2485|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=334.75|vol=1,522",
+    "2485|12/14/2026|HEIFER|Total all grades|weighted_avg_price=334.75|vol=1,522",
+    "2485|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=333.40|vol=501",
+    "2485|12/14/2026|MIXED STEER/HEIFER|65 - 80% Choice|weighted_avg_price=332.00|vol=60",
+    "2485|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=333.25|vol=561",
+    "2485|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=211.50|vol=1,328",
+    "2485|12/14/2026|ALL STEERS & HEIFERS|Total all grades|weighted_avg_price=334.17|vol=4,263",
+    "2485|12/14/2026|MIXED STEER/HEIFER/COW| 0 - 35% Choice|weighted_avg_price=325.00|vol=70",
+    "2485|12/14/2026|MIXED STEER/HEIFER/COW|Total all grades|weighted_avg_price=325.00|vol=70",
+    "2487|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=209.38|vol=6,129",
+    "2487|12/14/2026|STEER|Total all grades|weighted_avg_price=209.38|vol=6,129",
+    "2487|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=211.00|vol=38",
+    "2487|12/14/2026|STEER|Total all grades|weighted_avg_price=211.00|vol=38",
+    "2487|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=332.25|vol=5,338",
+    "2487|12/14/2026|STEER|Total all grades|weighted_avg_price=332.25|vol=5,338",
+    "2487|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=330.33|vol=578",
+    "2487|12/14/2026|STEER|Total all grades|weighted_avg_price=330.33|vol=578",
+    "2487|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=208.99|vol=2,015",
+    "2487|12/14/2026|HEIFER|Total all grades|weighted_avg_price=208.99|vol=2,015",
+    "2487|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=333.25|vol=1,290",
+    "2487|12/14/2026|HEIFER|Total all grades|weighted_avg_price=333.25|vol=1,290",
+    "2487|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=328.00|vol=188",
+    "2487|12/14/2026|HEIFER|Total all grades|weighted_avg_price=328.00|vol=188",
+    "2487|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=208.39|vol=1,468",
+    "2487|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=208.39|vol=1,468",
+    "2487|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=211.63|vol=158",
+    "2487|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=211.63|vol=158",
+    "2487|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=330.64|vol=672",
+    "2487|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=330.64|vol=672",
+    "2487|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=209.15|vol=9,612",
+    "2487|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=211.51|vol=196",
+    "2487|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=332.28|vol=7,300",
+    "2487|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=329.75|vol=766",
+    "2487|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=211.00|vol=34",
+    "2487|12/14/2026|STEER|Total all grades|weighted_avg_price=211.00|vol=34",
+    "2487|12/14/2026|STEER|Over 80% Choice|weighted_avg_price=335.03|vol=1,772",
+    "2487|12/14/2026|STEER|Total all grades|weighted_avg_price=335.03|vol=1,772",
+    "2487|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=212.00|vol=535",
+    "2487|12/14/2026|HEIFER|Total all grades|weighted_avg_price=212.00|vol=535",
+    "2487|12/14/2026|HEIFER|Over 80% Choice|weighted_avg_price=332.71|vol=1,209",
+    "2487|12/14/2026|HEIFER|Total all grades|weighted_avg_price=332.71|vol=1,209",
+    "2487|12/14/2026|MIXED STEER/HEIFER|Over 80% Choice|weighted_avg_price=333.37|vol=559",
+    "2487|12/14/2026|MIXED STEER/HEIFER|Total all grades|weighted_avg_price=333.37|vol=559",
+    "2487|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=212.00|vol=535",
+    "2487|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=211.00|vol=34",
+    "2487|12/14/2026|ALL BEEF TYPE|Total all grades|weighted_avg_price=333.98|vol=3,540",
+    "2487|12/14/2026|DAIRYBRED STEER/HEIFER|Over 80% Choice|weighted_avg_price=317.94|vol=415",
+    "2487|12/14/2026|DAIRYBRED STEER/HEIFER|Total all grades|weighted_avg_price=317.94|vol=415",
+    "2487|12/14/2026|DAIRYBRED STEER/HEIFER|Over 80% Choice|weighted_avg_price=312.00|vol=30",
+    "2487|12/14/2026|DAIRYBRED STEER/HEIFER|Total all grades|weighted_avg_price=312.00|vol=30",
+    "2488|12/18/2026|Premium White|DRESSED - DOMESTIC|wtd_avg_price=244.73|vol=5,800",
+    "2488|12/18/2026|Breaker (75% lean)|DRESSED - DOMESTIC|wtd_avg_price=230.56|vol=2,420",
+    "2488|12/18/2026|Breaker (75% lean)|DRESSED - DOMESTIC|wtd_avg_price=198.09|vol=96",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED - DOMESTIC|wtd_avg_price=230.67|vol=9,076",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED - DOMESTIC|wtd_avg_price=220.19|vol=1,017",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED - DOMESTIC|wtd_avg_price=234.85|vol=11,249",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED - DOMESTIC|wtd_avg_price=232.54|vol=4,476",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED - DOMESTIC|wtd_avg_price=215.54|vol=1,773",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED - DOMESTIC|wtd_avg_price=294.73|vol=1,810",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED - DOMESTIC|wtd_avg_price=245.98|vol=57",
+    "2488|12/18/2026|Premium White|LIVE - DOMESTIC|wtd_avg_price=119.56|vol=206",
+    "2488|12/18/2026|Breaker (75% lean)|LIVE - DOMESTIC|wtd_avg_price=118.00|vol=16",
+    "2488|12/18/2026|Boner (85% lean)|LIVE - DOMESTIC|wtd_avg_price=115.70|vol=37",
+    "2488|12/18/2026|Cutter (90% lean)|LIVE - DOMESTIC|wtd_avg_price=100.18|vol=831",
+    "2488|12/18/2026|Bull (92% lean)|LIVE - DOMESTIC|wtd_avg_price=155.93|vol=41",
+    "2488|12/18/2026|Breaker (75% lean)|DRESSED - IMPORTED|wtd_avg_price=244.15|vol=13",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED - IMPORTED|wtd_avg_price=235.73|vol=598",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED - IMPORTED|wtd_avg_price=226.00|vol=10",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED - IMPORTED|wtd_avg_price=236.27|vol=680",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED - IMPORTED|wtd_avg_price=234.47|vol=121",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED - IMPORTED|wtd_avg_price=224.33|vol=24",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED - IMPORTED|wtd_avg_price=310.96|vol=311",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED - IMPORTED|wtd_avg_price=238.50|vol=4",
+    "2488|12/18/2026|Premium White|DRESSED|wtd_avg_price=247.91|vol=2,615",
+    "2488|12/18/2026|Breaker (75% lean)|DRESSED|wtd_avg_price=241.92|vol=1,004",
+    "2488|12/18/2026|Breaker (75% lean)|DRESSED|wtd_avg_price=197.79|vol=39",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED|wtd_avg_price=232.66|vol=2,382",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED|wtd_avg_price=215.07|vol=276",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED|wtd_avg_price=235.63|vol=3,052",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED|wtd_avg_price=229.97|vol=1,399",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED|wtd_avg_price=213.74|vol=544",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED|wtd_avg_price=297.36|vol=416",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED|wtd_avg_price=241.67|vol=9",
+    "2488|12/18/2026|Premium White|LIVE|wtd_avg_price=119.23|vol=136",
+    "2488|12/18/2026|Breaker (75% lean)|LIVE|wtd_avg_price=118.88|vol=14",
+    "2488|12/18/2026|Boner (85% lean)|LIVE|wtd_avg_price=119.02|vol=4",
+    "2488|12/18/2026|Cutter (90% lean)|LIVE|wtd_avg_price=96.60|vol=487",
+    "2488|12/18/2026|Bull (92% lean)|LIVE|wtd_avg_price=155.83|vol=40",
+    "2488|12/18/2026|Premium White|DRESSED|wtd_avg_price=245.57|vol=2,563",
+    "2488|12/18/2026|Breaker (75% lean)|DRESSED|wtd_avg_price=223.97|vol=1,295",
+    "2488|12/18/2026|Breaker (75% lean)|DRESSED|wtd_avg_price=201.70|vol=46",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED|wtd_avg_price=236.28|vol=4,039",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED|wtd_avg_price=225.25|vol=648",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED|wtd_avg_price=244.05|vol=3,843",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED|wtd_avg_price=236.96|vol=2,067",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED|wtd_avg_price=219.53|vol=955",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED|wtd_avg_price=297.66|vol=1,099",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED|wtd_avg_price=249.75|vol=24",
+    "2488|12/18/2026|Cutter (90% lean)|LIVE|wtd_avg_price=123.13|vol=118",
+    "2488|12/18/2026|Premium White|DRESSED|wtd_avg_price=227.95|vol=622",
+    "2488|12/18/2026|Breaker (75% lean)|DRESSED|wtd_avg_price=206.88|vol=121",
+    "2488|12/18/2026|Breaker (75% lean)|DRESSED|wtd_avg_price=184.09|vol=11",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED|wtd_avg_price=220.35|vol=2,655",
+    "2488|12/18/2026|Boner (85% lean)|DRESSED|wtd_avg_price=200.22|vol=93",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED|wtd_avg_price=226.19|vol=4,354",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED|wtd_avg_price=227.04|vol=1,010",
+    "2488|12/18/2026|Cutter (90% lean)|DRESSED|wtd_avg_price=205.20|vol=274",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED|wtd_avg_price=280.07|vol=295",
+    "2488|12/18/2026|Bull (92% lean)|DRESSED|wtd_avg_price=243.83|vol=24",
+    "2488|12/18/2026|Premium White|LIVE|wtd_avg_price=120.21|vol=70",
+    "2488|12/18/2026|Breaker (75% lean)|LIVE|wtd_avg_price=111.88|vol=2",
+    "2488|12/18/2026|Boner (85% lean)|LIVE|wtd_avg_price=115.30|vol=33",
+    "2488|12/18/2026|Cutter (90% lean)|LIVE|wtd_avg_price=95.90|vol=226",
+    "2488|12/18/2026|Bull (92% lean)|LIVE|wtd_avg_price=160.00|vol=1",
+    "2524|12/14/2026|None|None|wtd_avg_1=34.06|vol=None",
+    "2524|12/14/2026|None|None|wtd_avg_1=34.84|vol=None",
+    "2524|12/14/2026|None|None|wtd_avg_1=34.55|vol=None",
+    "2524|12/14/2026|None|None|wtd_avg_1=33.02|vol=None",
+    "2511|12/18/2026|Prod. Sold Negotiated|None|base_price=34.60|vol=3,145",
+    "2511|12/18/2026|Prod. Sold Other Market Formula|None|base_price=57.64|vol=25,122",
+    "2511|12/18/2026|Prod. Sold Swine or Pork Market Formula|None|base_price=54.25|vol=128,714",
+    "2511|12/18/2026|Prod. Sold Other Purchase Arrangement|None|base_price=67.15|vol=84,143",
+    "2511|12/18/2026|Prod. Sold (All Purchase Types)|None|base_price=59.16|vol=242,187",
+    "2511|12/18/2026|Pack. Sold (All Purchase Types)|None|base_price=56.06|vol=35,893",
+    "2453|12/18/2026|None|None|choice_600_900_current=360.19|vol=None"
+   ],
+   "fpma_ec_raw_milk_country_months": [
+    "AT|2026-10|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#11558592=49.3|ec=49.85|equal=False",
+    "AT|2026-09|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#11558591=47.65|ec=47.65|equal=True",
+    "AT|2026-08|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#11309240=45.4|ec=45.4|equal=True",
+    "AT|2026-07|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#11046523=44.99|ec=44.99|equal=True",
+    "AT|2026-06|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#11046522=45.18|ec=45.18|equal=True",
+    "AT|2026-05|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#10815096=45.92|ec=45.92|equal=True",
+    "AT|2026-04|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#10793435=46.75|ec=46.75|equal=True",
+    "AT|2026-03|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#7806714=46.74|ec=46.74|equal=True",
+    "AT|2026-02|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#7806713=48.76|ec=48.76|equal=True",
+    "AT|2026-01|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#6735171=51.53|ec=51.53|equal=True",
+    "AT|2025-12|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#6735170=56.11|ec=56.11|equal=True",
+    "AT|2025-11|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#6580960=56.58|ec=56.58|equal=True",
+    "AT|2025-10|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#6265723=58.47|ec=58.47|equal=True",
+    "AT|2025-09|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#6265722=57.56|ec=57.56|equal=True",
+    "AT|2025-08|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#6223383=57.04|ec=57.04|equal=True",
+    "AT|2025-07|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#6153254=56.41|ec=56.41|equal=True",
+    "AT|2025-06|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#6153253=55.85|ec=55.85|equal=True",
+    "AT|2025-05|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#5771723=55.65|ec=55.65|equal=True",
+    "AT|2025-04|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#5761486=55.32|ec=55.32|equal=True",
+    "AT|2025-03|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#5761485=55.54|ec=55.54|equal=True",
+    "AT|2025-02|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#5728036=55.68|ec=55.68|equal=True",
+    "AT|2025-01|fpma 967d0f95-7e5b-4f65-8b0d-3128a9b4cc52#5728035=55.34|ec=55.34|equal=True",
+    "BE|2026-10|fpma 96e1f105-5c12-4618-a943-abc7c168b960#11558594=45.5|ec=44.24|equal=False",
+    "BE|2026-09|fpma 96e1f105-5c12-4618-a943-abc7c168b960#11558593=40.31|ec=40.31|equal=True",
+    "BE|2026-08|fpma 96e1f105-5c12-4618-a943-abc7c168b960#11309242=39.39|ec=39.39|equal=True",
+    "BE|2026-07|fpma 96e1f105-5c12-4618-a943-abc7c168b960#11046526=37.83|ec=37.83|equal=True",
+    "BE|2026-06|fpma 96e1f105-5c12-4618-a943-abc7c168b960#11046525=38.19|ec=38.19|equal=True",
+    "BE|2026-05|fpma 96e1f105-5c12-4618-a943-abc7c168b960#10815099=38.87|ec=38.87|equal=True",
+    "BE|2026-04|fpma 96e1f105-5c12-4618-a943-abc7c168b960#10793438=38.81|ec=38.81|equal=True",
+    "BE|2026-03|fpma 96e1f105-5c12-4618-a943-abc7c168b960#7806717=37.07|ec=37.07|equal=True",
+    "BE|2026-02|fpma 96e1f105-5c12-4618-a943-abc7c168b960#7806716=37.08|ec=37.08|equal=True",
+    "BE|2026-01|fpma 96e1f105-5c12-4618-a943-abc7c168b960#6735174=38.17|ec=38.17|equal=True",
+    "BE|2025-12|fpma 96e1f105-5c12-4618-a943-abc7c168b960#6735173=40.28|ec=40.28|equal=True",
+    "BE|2025-11|fpma 96e1f105-5c12-4618-a943-abc7c168b960#6580963=43.47|ec=43.47|equal=True",
+    "BE|2025-10|fpma 96e1f105-5c12-4618-a943-abc7c168b960#6265726=47.58|ec=47.58|equal=True",
+    "BE|2025-09|fpma 96e1f105-5c12-4618-a943-abc7c168b960#6265725=50.14|ec=50.14|equal=True",
+    "BE|2025-08|fpma 96e1f105-5c12-4618-a943-abc7c168b960#6223386=51.48|ec=51.48|equal=True",
+    "BE|2025-07|fpma 96e1f105-5c12-4618-a943-abc7c168b960#6153257=51.62|ec=51.58|equal=False",
+    "BE|2025-06|fpma 96e1f105-5c12-4618-a943-abc7c168b960#6153256=52.78|ec=52.78|equal=True",
+    "BE|2025-05|fpma 96e1f105-5c12-4618-a943-abc7c168b960#5771725=53.62|ec=53.62|equal=True",
+    "BE|2025-04|fpma 96e1f105-5c12-4618-a943-abc7c168b960#5761489=53.15|ec=53.15|equal=True",
+    "BE|2025-03|fpma 96e1f105-5c12-4618-a943-abc7c168b960#5761488=53.03|ec=53.03|equal=True",
+    "BE|2025-02|fpma 96e1f105-5c12-4618-a943-abc7c168b960#5728040=53.88|ec=53.88|equal=True",
+    "BE|2025-01|fpma 96e1f105-5c12-4618-a943-abc7c168b960#5728039=54.63|ec=54.63|equal=True",
+    "BG|2026-10|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#11558596=43.13|ec=44.09|equal=False",
+    "BG|2026-09|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#11558595=42.98|ec=42.98|equal=True",
+    "BG|2026-08|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#11309244=42.25|ec=42.25|equal=True",
+    "BG|2026-07|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#11046529=41.34|ec=41.34|equal=True",
+    "BG|2026-06|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#11046528=40.33|ec=40.33|equal=True",
+    "BG|2026-05|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#10815102=40.88|ec=40.88|equal=True",
+    "BG|2026-04|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#10793441=42.17|ec=42.17|equal=True",
+    "BG|2026-03|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#7806720=43.86|ec=43.86|equal=True",
+    "BG|2026-02|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#7806719=44.8|ec=44.8|equal=True",
+    "BG|2026-01|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#6735177=47.47|ec=47.47|equal=True",
+    "BG|2025-12|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#6735176=47.65|ec=47.65|equal=True",
+    "BG|2025-11|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#6580966=48.27|ec=48.27|equal=True",
+    "BG|2025-10|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#6265729=48.37|ec=48.37|equal=True",
+    "BG|2025-09|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#6265728=48.1|ec=48.1|equal=True",
+    "BG|2025-08|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#6223389=47.58|ec=47.58|equal=True",
+    "BG|2025-07|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#6153260=47.52|ec=47.52|equal=True",
+    "BG|2025-06|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#6153259=46.92|ec=46.92|equal=True",
+    "BG|2025-05|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#5771727=46.73|ec=46.73|equal=True",
+    "BG|2025-04|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#5761492=47.37|ec=47.37|equal=True",
+    "BG|2025-03|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#5761491=48.23|ec=48.23|equal=True",
+    "BG|2025-02|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#5728044=48.17|ec=48.17|equal=True",
+    "BG|2025-01|fpma dc655621-fb8b-4427-9893-7e5c4ef2e00b#5728043=48.47|ec=48.47|equal=True",
+    "CY|2026-09|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#11558597=65.45|ec=65.61|equal=False",
+    "CY|2026-08|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#11309246=65.45|ec=65.45|equal=True",
+    "CY|2026-07|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#11046532=66.55|ec=66.55|equal=True",
+    "CY|2026-06|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#11046531=66.12|ec=66.12|equal=True",
+    "CY|2026-05|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#10815105=66.07|ec=66.07|equal=True",
+    "CY|2026-04|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#10793444=66.82|ec=66.82|equal=True",
+    "CY|2026-03|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#7806723=67.62|ec=67.62|equal=True",
+    "CY|2026-02|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#7806722=67.01|ec=67.01|equal=True",
+    "CY|2026-01|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#6735180=66.93|ec=66.93|equal=True",
+    "CY|2025-12|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#6735179=66.7|ec=66.7|equal=True",
+    "CY|2025-11|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#6580969=65.89|ec=65.89|equal=True",
+    "CY|2025-10|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#6265732=66.74|ec=66.74|equal=True",
+    "CY|2025-09|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#6265731=64.45|ec=64.45|equal=True",
+    "CY|2025-08|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#6223392=63.8|ec=63.8|equal=True",
+    "CY|2025-07|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#6153263=64.8|ec=64.8|equal=True",
+    "CY|2025-06|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#6153262=65.7|ec=65.7|equal=True",
+    "CY|2025-05|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#5771729=67.4|ec=67.4|equal=True",
+    "CY|2025-04|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#5761495=66.06|ec=66.06|equal=True",
+    "CY|2025-03|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#5761494=66.96|ec=66.96|equal=True",
+    "CY|2025-02|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#5728048=66.64|ec=66.64|equal=True",
+    "CY|2025-01|fpma 4efe90d1-2db6-4b7d-ad30-6f1655d653fd#5728047=66.82|ec=66.82|equal=True",
+    "CZ|2026-10|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#11558599=41.4|ec=41.4|equal=True",
+    "CZ|2026-09|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#11558598=40.12|ec=40.12|equal=True",
+    "CZ|2026-08|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#11309248=39.57|ec=39.57|equal=True",
+    "CZ|2026-07|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#11046535=39.16|ec=39.16|equal=True",
+    "CZ|2026-06|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#11046534=39.29|ec=39.29|equal=True",
+    "CZ|2026-05|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#10815108=39.29|ec=39.29|equal=True",
+    "CZ|2026-04|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#10793447=39.91|ec=39.91|equal=True",
+    "CZ|2026-03|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#7806726=40.91|ec=40.91|equal=True",
+    "CZ|2026-02|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#7806725=43.2|ec=43.2|equal=True",
+    "CZ|2026-01|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#6735183=45.66|ec=45.66|equal=True",
+    "CZ|2025-12|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#6735182=48.74|ec=48.74|equal=True",
+    "CZ|2025-11|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#6580972=52.74|ec=52.74|equal=True",
+    "CZ|2025-10|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#6265735=54.11|ec=54.11|equal=True",
+    "CZ|2025-09|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#6265734=54.41|ec=54.41|equal=True",
+    "CZ|2025-08|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#6223395=53.82|ec=53.82|equal=True",
+    "CZ|2025-07|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#6153266=53.21|ec=53.21|equal=True",
+    "CZ|2025-06|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#6153265=52.52|ec=52.52|equal=True",
+    "CZ|2025-05|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#5771731=52.23|ec=52.23|equal=True",
+    "CZ|2025-04|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#5761498=51.8|ec=51.81|equal=False",
+    "CZ|2025-03|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#5761497=51.32|ec=51.32|equal=True",
+    "CZ|2025-02|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#5728052=50.76|ec=50.79|equal=False",
+    "CZ|2025-01|fpma 366b2c0d-669b-4fe1-b86a-6752a0a3a871#5728051=50.0|ec=50.0|equal=True",
+    "DE|2026-10|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#11558601=43.2|ec=45.39|equal=False",
+    "DE|2026-09|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#11558600=43.2|ec=43.06|equal=False",
+    "DE|2026-08|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#11309250=41.16|ec=41.16|equal=True",
+    "DE|2026-07|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#11046538=40.14|ec=40.14|equal=True",
+    "DE|2026-06|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#11046537=40.08|ec=40.08|equal=True",
+    "DE|2026-05|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#10815111=40.7|ec=40.7|equal=True",
+    "DE|2026-04|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#10793450=40.54|ec=40.54|equal=True",
+    "DE|2026-03|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#7806729=40.03|ec=40.03|equal=True",
+    "DE|2026-02|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#7806728=40.75|ec=40.75|equal=True",
+    "DE|2026-01|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#6735186=42.5|ec=42.5|equal=True",
+    "DE|2025-12|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#6735185=46.23|ec=46.23|equal=True",
+    "DE|2025-11|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#6580975=49.33|ec=49.33|equal=True",
+    "DE|2025-10|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#6265738=52.34|ec=52.34|equal=True",
+    "DE|2025-09|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#6265737=54.0|ec=54.0|equal=True",
+    "DE|2025-08|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#6223398=54.26|ec=54.26|equal=True",
+    "DE|2025-07|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#6153269=53.77|ec=53.77|equal=True",
+    "DE|2025-06|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#6153268=53.86|ec=53.86|equal=True",
+    "DE|2025-05|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#5771733=54.2|ec=54.17|equal=False",
+    "DE|2025-04|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#5761501=54.36|ec=54.37|equal=False",
+    "DE|2025-03|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#5761500=54.48|ec=54.48|equal=True",
+    "DE|2025-02|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#5728056=54.48|ec=54.48|equal=True",
+    "DE|2025-01|fpma d1ea1085-4ef9-4fd0-82fa-cb7a42f084a0#5728055=54.65|ec=54.65|equal=True",
+    "DK|2026-10|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#11558603=47.49|ec=47.49|equal=True",
+    "DK|2026-09|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#11558602=45.48|ec=45.48|equal=True",
+    "DK|2026-08|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#11309252=44.41|ec=44.41|equal=True",
+    "DK|2026-07|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#11046541=43.48|ec=43.48|equal=True",
+    "DK|2026-06|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#11046540=41.88|ec=41.88|equal=True",
+    "DK|2026-05|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#10815114=41.89|ec=41.89|equal=True",
+    "DK|2026-04|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#10793453=40.01|ec=40.01|equal=True",
+    "DK|2026-03|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#7806732=39.88|ec=39.88|equal=True",
+    "DK|2026-02|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#7806731=39.89|ec=39.89|equal=True",
+    "DK|2026-01|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#6735189=41.9|ec=41.9|equal=True",
+    "DK|2025-12|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#6735188=45.92|ec=45.92|equal=True",
+    "DK|2025-11|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#6580978=49.95|ec=49.95|equal=True",
+    "DK|2025-10|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#6265741=53.03|ec=53.03|equal=True",
+    "DK|2025-09|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#6265740=54.93|ec=54.93|equal=True",
+    "DK|2025-08|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#6223401=56.0|ec=56.0|equal=True",
+    "DK|2025-07|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#6153272=56.01|ec=56.01|equal=True",
+    "DK|2025-06|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#6153271=55.9|ec=55.9|equal=True",
+    "DK|2025-05|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#5771735=55.9|ec=55.9|equal=True",
+    "DK|2025-04|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#5761504=55.73|ec=55.73|equal=True",
+    "DK|2025-03|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#5761503=55.9|ec=55.9|equal=True",
+    "DK|2025-02|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#5728060=55.77|ec=55.77|equal=True",
+    "DK|2025-01|fpma 01896fd9-5c95-4c98-8cde-04980adaba76#5728059=55.76|ec=55.76|equal=True",
+    "ES|2026-10|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#11558609=46.02|ec=46.99|equal=False",
+    "ES|2026-09|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#11558608=46.02|ec=46.02|equal=True",
+    "ES|2026-08|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#11309258=45.53|ec=45.53|equal=True",
+    "ES|2026-07|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#11046550=45.05|ec=45.05|equal=True",
+    "ES|2026-06|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#11046549=45.53|ec=45.53|equal=True",
+    "ES|2026-05|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#10815123=46.31|ec=46.31|equal=True",
+    "ES|2026-04|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#10793462=47.48|ec=47.48|equal=True",
+    "ES|2026-03|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#7806741=51.84|ec=51.84|equal=True",
+    "ES|2026-02|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#7806740=52.23|ec=52.23|equal=True",
+    "ES|2026-01|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#6735198=52.52|ec=52.52|equal=True",
+    "ES|2025-12|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#6735197=52.62|ec=52.62|equal=True",
+    "ES|2025-11|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#6580987=52.62|ec=52.62|equal=True",
+    "ES|2025-10|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#6265750=51.94|ec=51.94|equal=True",
+    "ES|2025-09|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#6265749=51.36|ec=51.36|equal=True",
+    "ES|2025-08|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#6223410=50.39|ec=50.39|equal=True",
+    "ES|2025-07|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#6153281=48.74|ec=48.74|equal=True",
+    "ES|2025-06|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#6153280=48.16|ec=48.16|equal=True",
+    "ES|2025-05|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#5771741=48.64|ec=48.74|equal=False",
+    "ES|2025-04|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#5761513=48.64|ec=48.64|equal=True",
+    "ES|2025-03|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#5761512=48.16|ec=48.16|equal=True",
+    "ES|2025-02|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#5728072=48.06|ec=48.16|equal=False",
+    "ES|2025-01|fpma 3f78c721-35c8-440c-90d8-9e157a1116a9#5728071=48.06|ec=48.06|equal=True",
+    "EE|2026-10|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#11558605=39.0|ec=40.98|equal=False",
+    "EE|2026-09|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#11558604=39.78|ec=39.78|equal=True",
+    "EE|2026-08|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#11309254=38.37|ec=38.37|equal=True",
+    "EE|2026-07|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#11046544=38.32|ec=38.32|equal=True",
+    "EE|2026-06|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#11046543=38.95|ec=38.95|equal=True",
+    "EE|2026-05|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#10815117=39.39|ec=39.39|equal=True",
+    "EE|2026-04|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#10793456=40.02|ec=40.02|equal=True",
+    "EE|2026-03|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#7806735=40.64|ec=40.64|equal=True",
+    "EE|2026-02|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#7806734=43.86|ec=43.86|equal=True",
+    "EE|2026-01|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#6735192=46.49|ec=45.69|equal=False",
+    "EE|2025-12|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#6735191=50.0|ec=50.0|equal=True",
+    "EE|2025-11|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#6580981=50.48|ec=50.48|equal=True",
+    "EE|2025-10|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#6265744=50.82|ec=50.82|equal=True",
+    "EE|2025-09|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#6265743=50.37|ec=50.37|equal=True",
+    "EE|2025-08|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#6223404=49.83|ec=49.83|equal=True",
+    "EE|2025-07|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#6153275=50.08|ec=50.08|equal=True",
+    "EE|2025-06|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#6153274=50.75|ec=50.75|equal=True",
+    "EE|2025-05|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#5771737=51.4|ec=51.4|equal=True",
+    "EE|2025-04|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#5761507=51.89|ec=51.89|equal=True",
+    "EE|2025-03|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#5761506=51.88|ec=51.88|equal=True",
+    "EE|2025-02|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#5728064=52.45|ec=52.45|equal=True",
+    "EE|2025-01|fpma 583c35bd-8ca8-4e5a-8709-4c0aee49b51f#5728063=50.85|ec=50.85|equal=True",
+    "FI|2026-10|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#11558611=51.35|ec=51.35|equal=True",
+    "FI|2026-09|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#11558610=48.91|ec=48.91|equal=True",
+    "FI|2026-08|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#11309260=47.55|ec=47.55|equal=True",
+    "FI|2026-07|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#11046553=47.4|ec=47.4|equal=True",
+    "FI|2026-06|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#11046552=49.86|ec=49.86|equal=True",
+    "FI|2026-05|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#10815126=50.74|ec=50.74|equal=True",
+    "FI|2026-04|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#10793465=51.33|ec=51.33|equal=True",
+    "FI|2026-03|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#7806744=54.24|ec=54.24|equal=True",
+    "FI|2026-02|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#7806743=54.9|ec=54.9|equal=True",
+    "FI|2026-01|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#6735201=54.98|ec=54.98|equal=True",
+    "FI|2025-12|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#6735200=54.83|ec=54.83|equal=True",
+    "FI|2025-11|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#6580990=55.37|ec=55.37|equal=True",
+    "FI|2025-10|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#6265753=55.38|ec=55.38|equal=True",
+    "FI|2025-09|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#6265752=53.67|ec=53.67|equal=True",
+    "FI|2025-08|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#6223413=52.17|ec=52.17|equal=True",
+    "FI|2025-07|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#6153284=51.83|ec=51.83|equal=True",
+    "FI|2025-06|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#6153283=52.4|ec=52.4|equal=True",
+    "FI|2025-05|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#5771743=51.66|ec=51.66|equal=True",
+    "FI|2025-04|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#5761516=51.49|ec=51.49|equal=True",
+    "FI|2025-03|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#5761515=51.46|ec=51.46|equal=True",
+    "FI|2025-02|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#5728076=50.79|ec=50.79|equal=True",
+    "FI|2025-01|fpma 263b4e11-6b2a-4fe3-b0ce-76055a26efdd#5728075=51.04|ec=51.04|equal=True",
+    "FR|2026-10|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#11558613=46.25|ec=47.16|equal=False",
+    "FR|2026-09|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#11558612=45.91|ec=45.91|equal=True",
+    "FR|2026-08|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#11309262=44.52|ec=44.52|equal=True",
+    "FR|2026-07|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#11046556=42.65|ec=44.1|equal=False",
+    "FR|2026-06|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#11046555=42.54|ec=44.28|equal=False",
+    "FR|2026-05|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#10815129=44.41|ec=44.41|equal=True",
+    "FR|2026-04|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#10793468=45.19|ec=45.19|equal=True",
+    "FR|2026-03|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#7806747=45.4|ec=45.4|equal=True",
+    "FR|2026-02|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#7806746=46.74|ec=46.74|equal=True",
+    "FR|2026-01|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#6735204=48.5|ec=48.5|equal=True",
+    "FR|2025-12|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#6735203=50.01|ec=50.05|equal=False",
+    "FR|2025-11|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#6580993=50.58|ec=50.66|equal=False",
+    "FR|2025-10|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#6265756=51.69|ec=51.57|equal=False",
+    "FR|2025-09|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#6265755=51.12|ec=51.2|equal=False",
+    "FR|2025-08|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#6223416=49.75|ec=49.89|equal=False",
+    "FR|2025-07|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#6153287=49.18|ec=49.04|equal=False",
+    "FR|2025-06|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#6153286=48.9|ec=49.01|equal=False",
+    "FR|2025-05|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#5771745=49.17|ec=49.05|equal=False",
+    "FR|2025-04|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#5761519=49.19|ec=49.26|equal=False",
+    "FR|2025-03|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#5761518=49.74|ec=49.75|equal=False",
+    "FR|2025-02|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#5728080=51.0|ec=51.18|equal=False",
+    "FR|2025-01|fpma b12ffc8b-75cd-4796-bdaf-6ef37b122082#5728079=50.24|ec=50.2|equal=False",
+    "HR|2026-10|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#11558615=49.09|ec=49.09|equal=True",
+    "HR|2026-09|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#11558614=47.86|ec=47.86|equal=True",
+    "HR|2026-08|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#11309264=47.56|ec=47.56|equal=True",
+    "HR|2026-07|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#11046559=47.64|ec=47.64|equal=True",
+    "HR|2026-06|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#11046558=47.89|ec=47.89|equal=True",
+    "HR|2026-05|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#10815132=48.43|ec=48.43|equal=True",
+    "HR|2026-04|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#10793471=48.85|ec=48.85|equal=True",
+    "HR|2026-03|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#7806750=48.94|ec=48.94|equal=True",
+    "HR|2026-02|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#7806749=49.66|ec=49.66|equal=True",
+    "HR|2026-01|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#6735207=50.61|ec=50.61|equal=True",
+    "HR|2025-12|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#6735206=51.0|ec=51.0|equal=True",
+    "HR|2025-11|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#6580996=50.74|ec=50.74|equal=True",
+    "HR|2025-10|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#6265759=50.73|ec=50.73|equal=True",
+    "HR|2025-09|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#6265758=49.52|ec=49.52|equal=True",
+    "HR|2025-08|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#6223419=48.51|ec=48.51|equal=True",
+    "HR|2025-07|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#6153290=48.07|ec=48.07|equal=True",
+    "HR|2025-06|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#6153289=48.44|ec=48.44|equal=True",
+    "HR|2025-05|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#5771747=48.66|ec=48.66|equal=True",
+    "HR|2025-04|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#5761522=48.95|ec=48.95|equal=True",
+    "HR|2025-03|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#5761521=49.16|ec=49.16|equal=True",
+    "HR|2025-02|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#5728084=49.65|ec=49.65|equal=True",
+    "HR|2025-01|fpma c53b184b-3a6d-428a-a9a2-699adbcdf8ad#5728083=49.75|ec=49.75|equal=True",
+    "HU|2026-10|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#11558617=39.5|ec=39.5|equal=True",
+    "HU|2026-09|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#11558616=37.53|ec=37.53|equal=True",
+    "HU|2026-08|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#11309266=35.38|ec=35.38|equal=True",
+    "HU|2026-07|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#11046562=35.25|ec=35.25|equal=True",
+    "HU|2026-06|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#11046561=36.5|ec=36.5|equal=True",
+    "HU|2026-05|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#10815135=37.36|ec=37.36|equal=True",
+    "HU|2026-04|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#10793474=37.5|ec=37.5|equal=True",
+    "HU|2026-03|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#7806753=37.69|ec=37.69|equal=True",
+    "HU|2026-02|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#7806752=40.77|ec=40.77|equal=True",
+    "HU|2026-01|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#6735210=42.64|ec=42.64|equal=True",
+    "HU|2025-12|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#6735209=49.25|ec=49.25|equal=True",
+    "HU|2025-11|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#6580999=51.01|ec=51.01|equal=True",
+    "HU|2025-10|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#6265762=50.95|ec=50.95|equal=True",
+    "HU|2025-09|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#6265761=51.04|ec=51.04|equal=True",
+    "HU|2025-08|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#6223422=50.11|ec=50.11|equal=True",
+    "HU|2025-07|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#6153293=49.71|ec=49.71|equal=True",
+    "HU|2025-06|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#6153292=49.57|ec=49.57|equal=True",
+    "HU|2025-05|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#5771749=49.73|ec=49.73|equal=True",
+    "HU|2025-04|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#5761525=49.98|ec=50.01|equal=False",
+    "HU|2025-03|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#5761524=50.96|ec=50.96|equal=True",
+    "HU|2025-02|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#5728088=51.62|ec=51.73|equal=False",
+    "HU|2025-01|fpma 790da88c-77a3-4437-ade6-94ba25a05c6f#5728087=50.23|ec=50.27|equal=False",
+    "IE|2026-10|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#11558619=48.36|ec=51.37|equal=False",
+    "IE|2026-09|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#11558618=48.36|ec=48.36|equal=True",
+    "IE|2026-08|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#11309268=43.7|ec=43.66|equal=False",
+    "IE|2026-07|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#11046565=40.79|ec=40.79|equal=True",
+    "IE|2026-06|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#11046564=40.69|ec=40.69|equal=True",
+    "IE|2026-05|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#10815138=39.72|ec=39.72|equal=True",
+    "IE|2026-04|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#10793477=39.72|ec=39.72|equal=True",
+    "IE|2026-03|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#7806756=39.82|ec=39.82|equal=True",
+    "IE|2026-02|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#7806755=42.63|ec=42.63|equal=True",
+    "IE|2026-01|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#6735213=43.41|ec=43.41|equal=True",
+    "IE|2025-12|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#6735212=43.8|ec=43.8|equal=True",
+    "IE|2025-11|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#6581002=46.52|ec=46.52|equal=True",
+    "IE|2025-10|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#6265765=49.63|ec=49.63|equal=True",
+    "IE|2025-09|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#6265764=51.86|ec=51.86|equal=True",
+    "IE|2025-08|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#6223425=51.37|ec=51.37|equal=True",
+    "IE|2025-07|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#6153296=51.86|ec=51.86|equal=True",
+    "IE|2025-06|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#6153295=51.76|ec=51.76|equal=True",
+    "IE|2025-05|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#5771751=51.08|ec=51.08|equal=True",
+    "IE|2025-04|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#5761528=52.15|ec=52.15|equal=True",
+    "IE|2025-03|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#5761527=53.32|ec=53.32|equal=True",
+    "IE|2025-02|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#5728092=57.2|ec=57.2|equal=True",
+    "IE|2025-01|fpma 9662a3d9-a4d0-4f87-ba71-558f5a725c5e#5728091=58.66|ec=58.66|equal=True",
+    "IT|2026-10|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#11558621=46.31|ec=46.31|equal=True",
+    "IT|2026-09|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#11558620=46.42|ec=46.42|equal=True",
+    "IT|2026-08|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#11309270=46.27|ec=46.27|equal=True",
+    "IT|2026-07|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#11046568=46.2|ec=46.2|equal=True",
+    "IT|2026-06|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#11046567=45.58|ec=45.58|equal=True",
+    "IT|2026-05|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#10815141=45.43|ec=45.43|equal=True",
+    "IT|2026-04|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#10793480=45.53|ec=45.53|equal=True",
+    "IT|2026-03|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#7806759=47.14|ec=47.14|equal=True",
+    "IT|2026-02|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#7806758=47.49|ec=47.49|equal=True",
+    "IT|2026-01|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#6735216=48.57|ec=48.57|equal=True",
+    "IT|2025-12|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#6735215=53.49|ec=53.49|equal=True",
+    "IT|2025-11|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#6581005=54.59|ec=54.59|equal=True",
+    "IT|2025-10|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#6265768=58.25|ec=55.84|equal=False",
+    "IT|2025-09|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#6265767=58.25|ec=58.0|equal=False",
+    "IT|2025-08|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#6223428=58.25|ec=58.25|equal=True",
+    "IT|2025-07|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#6153299=58.13|ec=58.27|equal=False",
+    "IT|2025-06|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#6153298=58.13|ec=58.13|equal=True",
+    "IT|2025-05|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#5771753=57.58|ec=57.58|equal=True",
+    "IT|2025-04|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#5761531=57.58|ec=57.58|equal=True",
+    "IT|2025-03|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#5761530=57.63|ec=57.63|equal=True",
+    "IT|2025-02|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#5728096=57.11|ec=57.11|equal=True",
+    "IT|2025-01|fpma 07de426e-58fc-44c5-9a22-bad8c1e9c652#5728095=54.91|ec=57.11|equal=False",
+    "LT|2026-10|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#11558623=43.31|ec=43.31|equal=True",
+    "LT|2026-09|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#11558622=40.16|ec=40.16|equal=True",
+    "LT|2026-08|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#11309272=36.1|ec=36.1|equal=True",
+    "LT|2026-07|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#11046571=35.4|ec=35.4|equal=True",
+    "LT|2026-06|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#11046570=34.8|ec=34.8|equal=True",
+    "LT|2026-05|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#10815144=35.96|ec=35.96|equal=True",
+    "LT|2026-04|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#10793483=37.46|ec=37.46|equal=True",
+    "LT|2026-03|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#7806762=37.12|ec=37.12|equal=True",
+    "LT|2026-02|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#7806761=38.22|ec=38.22|equal=True",
+    "LT|2026-01|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#6735219=40.4|ec=40.4|equal=True",
+    "LT|2025-12|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#6735218=43.19|ec=43.19|equal=True",
+    "LT|2025-11|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#6581008=47.41|ec=47.41|equal=True",
+    "LT|2025-10|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#6265771=49.24|ec=49.24|equal=True",
+    "LT|2025-09|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#6265770=50.11|ec=50.11|equal=True",
+    "LT|2025-08|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#6223431=49.07|ec=49.07|equal=True",
+    "LT|2025-07|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#6153302=48.89|ec=48.89|equal=True",
+    "LT|2025-06|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#6153301=50.01|ec=50.01|equal=True",
+    "LT|2025-05|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#5771755=50.92|ec=50.92|equal=True",
+    "LT|2025-04|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#5761534=52.17|ec=52.17|equal=True",
+    "LT|2025-03|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#5761533=52.94|ec=52.94|equal=True",
+    "LT|2025-02|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#5728100=55.01|ec=55.01|equal=True",
+    "LT|2025-01|fpma 38fcb6b9-b63e-4cd5-908c-dc3bfb628846#5728099=54.89|ec=54.89|equal=True",
+    "LV|2026-10|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#11558625=38.38|ec=38.7|equal=False",
+    "LV|2026-09|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#11558624=37.9|ec=37.9|equal=True",
+    "LV|2026-08|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#11309274=37.32|ec=37.32|equal=True",
+    "LV|2026-07|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#11046574=37.13|ec=37.13|equal=True",
+    "LV|2026-06|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#11046573=37.59|ec=37.59|equal=True",
+    "LV|2026-05|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#10815147=38.02|ec=38.02|equal=True",
+    "LV|2026-04|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#10793486=38.64|ec=38.64|equal=True",
+    "LV|2026-03|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#7806765=38.91|ec=38.91|equal=True",
+    "LV|2026-02|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#7806764=40.51|ec=40.51|equal=True",
+    "LV|2026-01|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#6735222=42.76|ec=42.76|equal=True",
+    "LV|2025-12|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#6735221=45.02|ec=45.02|equal=True",
+    "LV|2025-11|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#6581011=46.14|ec=46.14|equal=True",
+    "LV|2025-10|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#6265774=47.09|ec=47.09|equal=True",
+    "LV|2025-09|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#6265773=47.83|ec=47.83|equal=True",
+    "LV|2025-08|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#6223434=47.56|ec=47.56|equal=True",
+    "LV|2025-07|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#6153305=47.53|ec=47.53|equal=True",
+    "LV|2025-06|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#6153304=47.86|ec=47.86|equal=True",
+    "LV|2025-05|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#5771757=48.32|ec=48.32|equal=True",
+    "LV|2025-04|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#5761537=48.57|ec=48.57|equal=True",
+    "LV|2025-03|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#5761536=48.7|ec=48.7|equal=True",
+    "LV|2025-02|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#5728104=49.02|ec=49.02|equal=True",
+    "LV|2025-01|fpma 04f0fa7a-9b41-4d34-a8fd-4facd38af2c6#5728103=48.63|ec=48.63|equal=True",
+    "MT|2026-10|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#11558627=66.82|ec=66.33|equal=False",
+    "MT|2026-09|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#11558626=66.82|ec=66.82|equal=True",
+    "MT|2026-08|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#11309276=66.76|ec=66.76|equal=True",
+    "MT|2026-04|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#10793489=63.66|ec=63.66|equal=True",
+    "MT|2026-03|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#7806768=63.25|ec=63.66|equal=False",
+    "MT|2026-02|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#7806767=63.25|ec=63.25|equal=True",
+    "MT|2026-01|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#6735225=63.74|ec=63.36|equal=False",
+    "MT|2025-12|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#6735224=63.74|ec=63.74|equal=True",
+    "MT|2025-11|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#6581014=62.86|ec=62.86|equal=True",
+    "MT|2025-10|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#6265777=63.39|ec=63.83|equal=False",
+    "MT|2025-09|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#6265776=63.39|ec=64.13|equal=False",
+    "MT|2025-08|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#6223437=63.39|ec=64.66|equal=False",
+    "MT|2025-07|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#6153308=63.39|ec=63.39|equal=True",
+    "MT|2025-06|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#6153307=63.09|ec=63.09|equal=True",
+    "MT|2025-05|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#5771759=61.58|ec=61.58|equal=True",
+    "MT|2025-04|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#5761540=60.81|ec=60.81|equal=True",
+    "MT|2025-03|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#5761539=60.71|ec=60.71|equal=True",
+    "MT|2025-02|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#5728108=61.75|ec=61.75|equal=True",
+    "MT|2025-01|fpma e9a067f4-e3ff-4350-a31b-76d668ac9e0a#5728107=60.94|ec=60.94|equal=True",
+    "NL|2026-10|fpma d734e322-6856-4f1b-9df8-037e466bf33f#11558629=45.5|ec=45.5|equal=True",
+    "NL|2026-09|fpma d734e322-6856-4f1b-9df8-037e466bf33f#11558628=44.0|ec=44.0|equal=True",
+    "NL|2026-08|fpma d734e322-6856-4f1b-9df8-037e466bf33f#11309278=42.5|ec=42.5|equal=True",
+    "NL|2026-07|fpma d734e322-6856-4f1b-9df8-037e466bf33f#11046577=41.25|ec=41.25|equal=True",
+    "NL|2026-06|fpma d734e322-6856-4f1b-9df8-037e466bf33f#11046576=41.5|ec=41.5|equal=True",
+    "NL|2026-05|fpma d734e322-6856-4f1b-9df8-037e466bf33f#10815150=41.75|ec=41.75|equal=True",
+    "NL|2026-04|fpma d734e322-6856-4f1b-9df8-037e466bf33f#10793490=41.5|ec=41.5|equal=True",
+    "NL|2026-03|fpma d734e322-6856-4f1b-9df8-037e466bf33f#7806770=39.0|ec=39.0|equal=True",
+    "NL|2026-02|fpma d734e322-6856-4f1b-9df8-037e466bf33f#7806769=39.0|ec=39.0|equal=True",
+    "NL|2026-01|fpma d734e322-6856-4f1b-9df8-037e466bf33f#6735228=39.5|ec=39.0|equal=False",
+    "NL|2025-12|fpma d734e322-6856-4f1b-9df8-037e466bf33f#6735227=43.5|ec=43.5|equal=True",
+    "NL|2025-11|fpma d734e322-6856-4f1b-9df8-037e466bf33f#6581017=46.0|ec=46.0|equal=True",
+    "NL|2025-10|fpma d734e322-6856-4f1b-9df8-037e466bf33f#6265780=53.0|ec=53.0|equal=True",
+    "NL|2025-09|fpma d734e322-6856-4f1b-9df8-037e466bf33f#6265779=55.75|ec=55.75|equal=True",
+    "NL|2025-08|fpma d734e322-6856-4f1b-9df8-037e466bf33f#6223440=56.25|ec=56.25|equal=True",
+    "NL|2025-07|fpma d734e322-6856-4f1b-9df8-037e466bf33f#6153311=56.75|ec=56.75|equal=True",
+    "NL|2025-06|fpma d734e322-6856-4f1b-9df8-037e466bf33f#6153310=56.75|ec=56.75|equal=True",
+    "NL|2025-05|fpma d734e322-6856-4f1b-9df8-037e466bf33f#5771761=56.5|ec=56.5|equal=True",
+    "NL|2025-04|fpma d734e322-6856-4f1b-9df8-037e466bf33f#5761543=55.25|ec=55.25|equal=True",
+    "NL|2025-03|fpma d734e322-6856-4f1b-9df8-037e466bf33f#5761542=53.75|ec=53.75|equal=True",
+    "NL|2025-02|fpma d734e322-6856-4f1b-9df8-037e466bf33f#5728112=55.0|ec=55.0|equal=True",
+    "NL|2025-01|fpma d734e322-6856-4f1b-9df8-037e466bf33f#5728111=56.0|ec=56.0|equal=True",
+    "PL|2026-10|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#11558631=44.05|ec=45.11|equal=False",
+    "PL|2026-09|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#11558630=43.58|ec=43.58|equal=True",
+    "PL|2026-08|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#11309280=41.45|ec=41.45|equal=True",
+    "PL|2026-07|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#11046580=40.23|ec=40.23|equal=True",
+    "PL|2026-06|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#11046579=41.19|ec=41.19|equal=True",
+    "PL|2026-05|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#10815153=43.16|ec=43.16|equal=True",
+    "PL|2026-04|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#10793493=43.5|ec=43.5|equal=True",
+    "PL|2026-03|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#7806773=43.45|ec=43.45|equal=True",
+    "PL|2026-02|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#7806772=44.67|ec=44.67|equal=True",
+    "PL|2026-01|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#6735231=45.23|ec=45.23|equal=True",
+    "PL|2025-12|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#6735230=47.58|ec=47.58|equal=True",
+    "PL|2025-11|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#6581020=50.76|ec=50.76|equal=True",
+    "PL|2025-10|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#6265783=52.81|ec=52.81|equal=True",
+    "PL|2025-09|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#6265782=52.93|ec=52.93|equal=True",
+    "PL|2025-08|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#6223443=53.36|ec=53.36|equal=True",
+    "PL|2025-07|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#6153314=52.78|ec=52.78|equal=True",
+    "PL|2025-06|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#6153313=53.12|ec=53.12|equal=True",
+    "PL|2025-05|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#5771763=53.44|ec=53.48|equal=False",
+    "PL|2025-04|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#5761546=53.56|ec=53.56|equal=True",
+    "PL|2025-03|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#5761545=54.8|ec=54.77|equal=False",
+    "PL|2025-02|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#5728116=54.57|ec=54.65|equal=False",
+    "PL|2025-01|fpma c7999691-6a37-4a94-8c1b-f8728dcdd61e#5728115=53.77|ec=53.83|equal=False",
+    "PT|2026-10|fpma f57d3f77-f353-477c-b967-7fba7749693f#11558633=42.34|ec=43.02|equal=False",
+    "PT|2026-09|fpma f57d3f77-f353-477c-b967-7fba7749693f#11558632=42.34|ec=42.34|equal=True",
+    "PT|2026-08|fpma f57d3f77-f353-477c-b967-7fba7749693f#11309282=42.54|ec=42.54|equal=True",
+    "PT|2026-07|fpma f57d3f77-f353-477c-b967-7fba7749693f#11046583=43.21|ec=43.21|equal=True",
+    "PT|2026-06|fpma f57d3f77-f353-477c-b967-7fba7749693f#11046582=43.34|ec=43.34|equal=True",
+    "PT|2026-05|fpma f57d3f77-f353-477c-b967-7fba7749693f#10815156=44.16|ec=44.16|equal=True",
+    "PT|2026-04|fpma f57d3f77-f353-477c-b967-7fba7749693f#10793496=44.43|ec=44.43|equal=True",
+    "PT|2026-03|fpma f57d3f77-f353-477c-b967-7fba7749693f#7806776=44.85|ec=44.85|equal=True",
+    "PT|2026-02|fpma f57d3f77-f353-477c-b967-7fba7749693f#7806775=45.03|ec=45.03|equal=True",
+    "PT|2026-01|fpma f57d3f77-f353-477c-b967-7fba7749693f#6735234=40.74|ec=45.77|equal=False",
+    "PT|2025-12|fpma f57d3f77-f353-477c-b967-7fba7749693f#6735233=47.63|ec=47.63|equal=True",
+    "PT|2025-11|fpma f57d3f77-f353-477c-b967-7fba7749693f#6581023=47.67|ec=47.67|equal=True",
+    "PT|2025-10|fpma f57d3f77-f353-477c-b967-7fba7749693f#6265786=46.93|ec=46.93|equal=True",
+    "PT|2025-09|fpma f57d3f77-f353-477c-b967-7fba7749693f#6265785=46.91|ec=46.91|equal=True",
+    "PT|2025-08|fpma f57d3f77-f353-477c-b967-7fba7749693f#6223446=45.79|ec=45.79|equal=True",
+    "PT|2025-07|fpma f57d3f77-f353-477c-b967-7fba7749693f#6153317=45.68|ec=45.68|equal=True",
+    "PT|2025-06|fpma f57d3f77-f353-477c-b967-7fba7749693f#6153316=45.75|ec=45.75|equal=True",
+    "PT|2025-05|fpma f57d3f77-f353-477c-b967-7fba7749693f#5771765=46.04|ec=46.04|equal=True",
+    "PT|2025-04|fpma f57d3f77-f353-477c-b967-7fba7749693f#5761549=46.44|ec=46.44|equal=True",
+    "PT|2025-03|fpma f57d3f77-f353-477c-b967-7fba7749693f#5761548=46.13|ec=46.13|equal=True",
+    "PT|2025-02|fpma f57d3f77-f353-477c-b967-7fba7749693f#5728120=45.87|ec=45.87|equal=True",
+    "PT|2025-01|fpma f57d3f77-f353-477c-b967-7fba7749693f#5728119=45.84|ec=45.84|equal=True",
+    "RO|2026-10|fpma a56800e7-b29c-47a4-8994-2913e11158b7#11558635=38.4|ec=41.07|equal=False",
+    "RO|2026-09|fpma a56800e7-b29c-47a4-8994-2913e11158b7#11558634=38.91|ec=38.91|equal=True",
+    "RO|2026-08|fpma a56800e7-b29c-47a4-8994-2913e11158b7#11309284=36.58|ec=36.58|equal=True",
+    "RO|2026-07|fpma a56800e7-b29c-47a4-8994-2913e11158b7#11046586=34.62|ec=34.62|equal=True",
+    "RO|2026-06|fpma a56800e7-b29c-47a4-8994-2913e11158b7#11046585=36.67|ec=36.67|equal=True",
+    "RO|2026-05|fpma a56800e7-b29c-47a4-8994-2913e11158b7#10815159=38.44|ec=38.44|equal=True",
+    "RO|2026-04|fpma a56800e7-b29c-47a4-8994-2913e11158b7#10793499=40.05|ec=40.05|equal=True",
+    "RO|2026-03|fpma a56800e7-b29c-47a4-8994-2913e11158b7#7806779=42.23|ec=42.23|equal=True",
+    "RO|2026-02|fpma a56800e7-b29c-47a4-8994-2913e11158b7#7806778=45.74|ec=45.74|equal=True",
+    "RO|2026-01|fpma a56800e7-b29c-47a4-8994-2913e11158b7#6735237=45.56|ec=45.56|equal=True",
+    "RO|2025-12|fpma a56800e7-b29c-47a4-8994-2913e11158b7#6735236=45.41|ec=45.41|equal=True",
+    "RO|2025-11|fpma a56800e7-b29c-47a4-8994-2913e11158b7#6581026=45.04|ec=45.04|equal=True",
+    "RO|2025-10|fpma a56800e7-b29c-47a4-8994-2913e11158b7#6265789=44.13|ec=44.13|equal=True",
+    "RO|2025-09|fpma a56800e7-b29c-47a4-8994-2913e11158b7#6265788=43.81|ec=43.81|equal=True",
+    "RO|2025-08|fpma a56800e7-b29c-47a4-8994-2913e11158b7#6223449=44.16|ec=44.16|equal=True",
+    "RO|2025-07|fpma a56800e7-b29c-47a4-8994-2913e11158b7#6153320=40.93|ec=40.93|equal=True",
+    "RO|2025-06|fpma a56800e7-b29c-47a4-8994-2913e11158b7#6153319=41.07|ec=41.07|equal=True",
+    "RO|2025-05|fpma a56800e7-b29c-47a4-8994-2913e11158b7#5771767=44.04|ec=43.97|equal=False",
+    "RO|2025-04|fpma a56800e7-b29c-47a4-8994-2913e11158b7#5761552=44.72|ec=44.72|equal=True",
+    "RO|2025-03|fpma a56800e7-b29c-47a4-8994-2913e11158b7#5761551=47.26|ec=47.26|equal=True",
+    "RO|2025-02|fpma a56800e7-b29c-47a4-8994-2913e11158b7#5728124=48.48|ec=48.48|equal=True",
+    "RO|2025-01|fpma a56800e7-b29c-47a4-8994-2913e11158b7#5728123=49.84|ec=49.84|equal=True",
+    "SK|2026-10|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#11558641=41.51|ec=41.51|equal=True",
+    "SK|2026-09|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#11558640=39.08|ec=39.08|equal=True",
+    "SK|2026-08|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#11309290=37.32|ec=37.32|equal=True",
+    "SK|2026-07|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#11046595=36.69|ec=36.69|equal=True",
+    "SK|2026-06|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#11046594=36.63|ec=36.63|equal=True",
+    "SK|2026-05|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#10815168=36.9|ec=36.9|equal=True",
+    "SK|2026-04|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#10793508=37.61|ec=37.61|equal=True",
+    "SK|2026-03|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#7806788=38.93|ec=38.93|equal=True",
+    "SK|2026-02|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#7806787=41.1|ec=41.1|equal=True",
+    "SK|2026-01|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#6735246=43.59|ec=43.59|equal=True",
+    "SK|2025-12|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#6735245=45.7|ec=45.7|equal=True",
+    "SK|2025-11|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#6581035=47.63|ec=47.63|equal=True",
+    "SK|2025-10|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#6265798=49.17|ec=49.17|equal=True",
+    "SK|2025-09|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#6265797=49.76|ec=49.76|equal=True",
+    "SK|2025-08|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#6223458=49.68|ec=49.68|equal=True",
+    "SK|2025-07|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#6153329=49.49|ec=49.49|equal=True",
+    "SK|2025-06|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#6153328=48.94|ec=48.94|equal=True",
+    "SK|2025-05|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#5771773=48.75|ec=48.75|equal=True",
+    "SK|2025-04|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#5761561=48.29|ec=48.29|equal=True",
+    "SK|2025-03|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#5761560=48.0|ec=48.0|equal=True",
+    "SK|2025-02|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#5728136=47.83|ec=47.83|equal=True",
+    "SK|2025-01|fpma 5491b1a9-d042-4890-b4bc-8889bc3f2879#5728135=47.2|ec=47.2|equal=True",
+    "SI|2026-10|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#11558639=40.13|ec=40.13|equal=True",
+    "SI|2026-09|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#11558638=39.69|ec=39.69|equal=True",
+    "SI|2026-08|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#11309288=38.86|ec=38.86|equal=True",
+    "SI|2026-07|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#11046592=38.51|ec=38.51|equal=True",
+    "SI|2026-06|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#11046591=38.01|ec=38.01|equal=True",
+    "SI|2026-05|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#10815165=37.86|ec=37.86|equal=True",
+    "SI|2026-04|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#10793505=38.87|ec=38.87|equal=True",
+    "SI|2026-03|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#7806785=39.86|ec=39.86|equal=True",
+    "SI|2026-02|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#7806784=41.39|ec=41.39|equal=True",
+    "SI|2026-01|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#6735243=44.26|ec=44.26|equal=True",
+    "SI|2025-12|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#6735242=47.27|ec=47.27|equal=True",
+    "SI|2025-11|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#6581032=49.17|ec=49.17|equal=True",
+    "SI|2025-10|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#6265795=50.05|ec=50.05|equal=True",
+    "SI|2025-09|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#6265794=50.47|ec=50.47|equal=True",
+    "SI|2025-08|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#6223455=50.52|ec=50.52|equal=True",
+    "SI|2025-07|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#6153326=50.11|ec=50.11|equal=True",
+    "SI|2025-06|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#6153325=48.85|ec=48.85|equal=True",
+    "SI|2025-05|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#5771771=48.58|ec=48.58|equal=True",
+    "SI|2025-04|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#5761558=48.97|ec=48.97|equal=True",
+    "SI|2025-03|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#5761557=49.16|ec=49.16|equal=True",
+    "SI|2025-02|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#5728132=49.6|ec=49.6|equal=True",
+    "SI|2025-01|fpma 5f7886f7-afb8-4a38-8157-0f81d6502f78#5728131=50.39|ec=50.39|equal=True",
+    "SE|2026-10|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#11558637=47.07|ec=48.96|equal=False",
+    "SE|2026-09|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#11558636=45.85|ec=45.85|equal=True",
+    "SE|2026-08|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#11309286=44.91|ec=44.91|equal=True",
+    "SE|2026-07|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#11046589=43.56|ec=43.56|equal=True",
+    "SE|2026-06|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#11046588=42.96|ec=42.96|equal=True",
+    "SE|2026-05|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#10815162=44.56|ec=44.56|equal=True",
+    "SE|2026-04|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#10793502=43.66|ec=43.66|equal=True",
+    "SE|2026-03|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#7806782=44.51|ec=44.51|equal=True",
+    "SE|2026-02|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#7806781=46.54|ec=46.54|equal=True",
+    "SE|2026-01|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#6735240=48.21|ec=48.21|equal=True",
+    "SE|2025-12|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#6735239=50.85|ec=50.85|equal=True",
+    "SE|2025-11|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#6581029=54.31|ec=54.31|equal=True",
+    "SE|2025-10|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#6265792=56.43|ec=56.43|equal=True",
+    "SE|2025-09|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#6265791=56.09|ec=56.09|equal=True",
+    "SE|2025-08|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#6223452=54.48|ec=54.48|equal=True",
+    "SE|2025-07|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#6153323=53.85|ec=53.85|equal=True",
+    "SE|2025-06|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#6153322=55.23|ec=55.23|equal=True",
+    "SE|2025-05|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#5771769=57.28|ec=57.35|equal=False",
+    "SE|2025-04|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#5761555=57.51|ec=57.59|equal=False",
+    "SE|2025-03|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#5761554=57.89|ec=57.99|equal=False",
+    "SE|2025-02|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#5728128=57.68|ec=57.79|equal=False",
+    "SE|2025-01|fpma 4076c2b2-db8d-4753-9cf3-54eb4b9d0f74#5728127=55.76|ec=55.75|equal=False"
+   ]
+  }
+ },
+ "drug-reimbursement-listings": {
+  "population": "Ontario Drug Benefit XML extract of 2026-11-23 (7,261 benefit DINs of 8,768), Medicaid Drug Rebate Program products for 2026 Q3 (47,735 NDCs), NHSBSA Drug Tariff Part VIIIA December 2026 (3,529 VMPPs) and the BDPM files of 30/11/2026 (20,933 CIP13 presentations)",
+  "sample": "40 benefit DINs drawn with random.Random(20261221).sample and looked up in the Health Canada DPD; 40 Medicaid NDCs from 8 random offsets x 5 rows (same generator) looked up in the openFDA NDC directory; 20 fixed molecule-strength targets looked up in Ontario, England and France; all hand-checked in rmb_handcheck.json",
+  "sample_size": 100,
+  "scripts": [
+   "rmb_measure.py"
+  ],
+  "results": [
+   "rmb_measure.json",
+   "rmb_handcheck.json"
+  ],
+  "identifiers": {
+   "ontario_dins": [
+    "00402796",
+    "00768820",
+    "00842664",
+    "01926845",
+    "01964070",
+    "01999869",
+    "02212307",
+    "02238048",
+    "02242118",
+    "02246624",
+    "02247946",
+    "02248088",
+    "02248761",
+    "02271443",
+    "02283417",
+    "02284391",
+    "02302373",
+    "02309114",
+    "02386208",
+    "02400561",
+    "02403005",
+    "02406977",
+    "02431823",
+    "02435993",
+    "02436906",
+    "02442361",
+    "02457539",
+    "02466120",
+    "02476770",
+    "02479745",
+    "02485907",
+    "02492148",
+    "02495473",
+    "02495902",
+    "02499576",
+    "02502321",
+    "02526484",
+    "02533340",
+    "02547473",
+    "02561573"
+   ],
+   "medicaid_ndcs": [
+    "00904674880",
+    "00904675060",
+    "00904675180",
+    "00904675415",
+    "00904676520",
+    "31722016701",
+    "31722016705",
+    "31722016860",
+    "31722016930",
+    "31722017030",
+    "60687060611",
+    "60687060711",
+    "60687060721",
+    "60687060801",
+    "60687060811",
+    "68001049500",
+    "68001049604",
+    "68001049704",
+    "68001049804",
+    "68001049904",
+    "68001070726",
+    "68001070825",
+    "68001071337",
+    "68002010002",
+    "68002010004",
+    "69238183701",
+    "69238183707",
+    "69238183801",
+    "69238183807",
+    "69238183901",
+    "72578010730",
+    "72578010778",
+    "72578011101",
+    "72578011106",
+    "72578011201",
+    "75907005860",
+    "75907005910",
+    "75907005930",
+    "75907006030",
+    "75907006044"
+   ],
+   "molecule_targets": [
+    "ATORVASTATIN 20mg",
+    "METFORMIN 500mg",
+    "RAMIPRIL 5mg",
+    "AMLODIPINE 5mg",
+    "APIXABAN 5mg",
+    "SITAGLIPTIN 100mg",
+    "ROSUVASTATIN 10mg",
+    "LEVOTHYROXINE 100microgram",
+    "OMEPRAZOLE 20mg",
+    "SERTRALINE 50mg",
+    "EMPAGLIFLOZIN 10mg",
+    "RIVAROXABAN 20mg",
+    "BISOPROLOL 5mg",
+    "LOSARTAN 50mg",
+    "CLOPIDOGREL 75mg",
+    "ESCITALOPRAM 10mg",
+    "SIMVASTATIN 40mg",
+    "PREGABALIN 75mg",
+    "DAPAGLIFLOZIN 10mg",
+    "TICAGRELOR 90mg"
+   ]
+  }
+ },
+ "telephone-numbering-allocations": {
+  "population": "Every Canadian geographic area code assigned in the NANPA NPA database (npa_report.csv, File Date 12/21/2026): 58 NPAs, 55 in service and 3 planned (273, 568, 851), compared with every row of the CNAC COCodeStatus_ALL.csv (data date 2026-12-20, 46,400 NPA-NXX rows); plus all 100 NANPA planning letters listed on 2026-12-21 (PL-543 to PL-642)",
+  "sample": "A census of the 58 Canadian NPAs (NPA_ID + LOCATION against CNAC NPA + Province) and of the 100 planning letters (subject, author, test codes); 6 NPA matches, 3 test-code matches and 5 overlay-subject matches hand-checked against both records (tnum_handcheck.json)",
+  "sample_size": 58,
+  "scripts": [
+   "tnum_measure.py"
+  ],
+  "results": [
+   "tnum_measure.json",
+   "tnum_handcheck.json"
+  ],
+  "identifiers": {
+   "canadian_npas": [
+    {
+     "npa": "204",
+     "nanpa_location": "MANITOBA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "MB"
+     ]
+    },
+    {
+     "npa": "226",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "236",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "BC"
+     ]
+    },
+    {
+     "npa": "249",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "250",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "BC"
+     ]
+    },
+    {
+     "npa": "257",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "BC"
+     ]
+    },
+    {
+     "npa": "263",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "QC"
+     ]
+    },
+    {
+     "npa": "273",
+     "nanpa_location": "QUEBEC",
+     "in_service": "N",
+     "cnac_provinces": [
+      "QC"
+     ]
+    },
+    {
+     "npa": "289",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "306",
+     "nanpa_location": "SASKATCHEWAN",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "SK"
+     ]
+    },
+    {
+     "npa": "343",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON",
+      "QC"
+     ]
+    },
+    {
+     "npa": "354",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "QC"
+     ]
+    },
+    {
+     "npa": "365",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "367",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "QC"
+     ]
+    },
+    {
+     "npa": "368",
+     "nanpa_location": "ALBERTA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "AB"
+     ]
+    },
+    {
+     "npa": "382",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "403",
+     "nanpa_location": "ALBERTA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "AB"
+     ]
+    },
+    {
+     "npa": "416",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "ON"
+     ]
+    },
+    {
+     "npa": "418",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "QC"
+     ]
+    },
+    {
+     "npa": "428",
+     "nanpa_location": "NEW BRUNSWICK",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "NB"
+     ]
+    },
+    {
+     "npa": "431",
+     "nanpa_location": "MANITOBA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "MB"
+     ]
+    },
+    {
+     "npa": "437",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "438",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "QC"
+     ]
+    },
+    {
+     "npa": "450",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "QC"
+     ]
+    },
+    {
+     "npa": "468",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "QC"
+     ]
+    },
+    {
+     "npa": "474",
+     "nanpa_location": "SASKATCHEWAN",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "SK"
+     ]
+    },
+    {
+     "npa": "506",
+     "nanpa_location": "NEW BRUNSWICK",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "NB"
+     ]
+    },
+    {
+     "npa": "514",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "QC"
+     ]
+    },
+    {
+     "npa": "519",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "ON"
+     ]
+    },
+    {
+     "npa": "548",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "568",
+     "nanpa_location": "ALBERTA",
+     "in_service": "N",
+     "cnac_provinces": []
+    },
+    {
+     "npa": "579",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "QC"
+     ]
+    },
+    {
+     "npa": "581",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "QC"
+     ]
+    },
+    {
+     "npa": "584",
+     "nanpa_location": "MANITOBA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "MB"
+     ]
+    },
+    {
+     "npa": "587",
+     "nanpa_location": "ALBERTA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "AB"
+     ]
+    },
+    {
+     "npa": "604",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "BC"
+     ]
+    },
+    {
+     "npa": "613",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "ON",
+      "QC"
+     ]
+    },
+    {
+     "npa": "639",
+     "nanpa_location": "SASKATCHEWAN",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "SK"
+     ]
+    },
+    {
+     "npa": "647",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "672",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "BC"
+     ]
+    },
+    {
+     "npa": "683",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "705",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "ON"
+     ]
+    },
+    {
+     "npa": "709",
+     "nanpa_location": "NEWFOUNDLAND AND LABRADOR",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "NL"
+     ]
+    },
+    {
+     "npa": "742",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    },
+    {
+     "npa": "753",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON",
+      "QC"
+     ]
+    },
+    {
+     "npa": "778",
+     "nanpa_location": "BRITISH COLUMBIA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "BC"
+     ]
+    },
+    {
+     "npa": "780",
+     "nanpa_location": "ALBERTA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "AB"
+     ]
+    },
+    {
+     "npa": "782",
+     "nanpa_location": "NOVA SCOTIA - PRINCE EDWARD ISLAND",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "NS",
+      "PE"
+     ]
+    },
+    {
+     "npa": "807",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "ON"
+     ]
+    },
+    {
+     "npa": "819",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "QC"
+     ]
+    },
+    {
+     "npa": "825",
+     "nanpa_location": "ALBERTA",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "AB"
+     ]
+    },
+    {
+     "npa": "851",
+     "nanpa_location": "NOVA SCOTIA - PRINCE EDWARD ISLAND",
+     "in_service": "N",
+     "cnac_provinces": []
+    },
+    {
+     "npa": "867",
+     "nanpa_location": "NORTHWEST TERRITORIES -YUKON - NUNAVUT",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "NT",
+      "NU",
+      "YT"
+     ]
+    },
+    {
+     "npa": "873",
+     "nanpa_location": "QUEBEC",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "QC"
+     ]
+    },
+    {
+     "npa": "879",
+     "nanpa_location": "NEWFOUNDLAND AND LABRADOR",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "NL"
+     ]
+    },
+    {
+     "npa": "902",
+     "nanpa_location": "NOVA SCOTIA - PRINCE EDWARD ISLAND",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "NS",
+      "PE"
+     ]
+    },
+    {
+     "npa": "905",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "",
+      "ON"
+     ]
+    },
+    {
+     "npa": "942",
+     "nanpa_location": "ONTARIO",
+     "in_service": "Y",
+     "cnac_provinces": [
+      "ON"
+     ]
+    }
+   ],
+   "planning_letters": [
+    {
+     "number": "PL-642",
+     "date": "12-08-2026",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-642.pdf"
+    },
+    {
+     "number": "PL-641",
+     "date": "11-10-2026",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-641_1.pdf"
+    },
+    {
+     "number": "PL-640",
+     "date": "09-30-2026",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-640.pdf"
+    },
+    {
+     "number": "PL-639",
+     "date": "09-30-2026",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-639.pdf"
+    },
+    {
+     "number": "PL-638",
+     "date": "09-21-2026",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-638.pdf"
+    },
+    {
+     "number": "PL-637",
+     "date": "09-04-2026",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-637.pdf"
+    },
+    {
+     "number": "PL-636",
+     "date": "07-16-2026",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-636_0.pdf"
+    },
+    {
+     "number": "PL-635",
+     "date": "05-26-2026",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-635.pdf"
+    },
+    {
+     "number": "PL-634",
+     "date": "03-16-2026",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-634_1.pdf"
+    },
+    {
+     "number": "PL-633",
+     "date": "10-28-2025",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-633.pdf"
+    },
+    {
+     "number": "PL-632",
+     "date": "10-17-2025",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-632.pdf"
+    },
+    {
+     "number": "PL-631",
+     "date": "07-02-2025",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-631.pdf"
+    },
+    {
+     "number": "PL-630",
+     "date": "03-26-2025",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-630.pdf"
+    },
+    {
+     "number": "PL-629",
+     "date": "11-06-2024",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-629.pdf"
+    },
+    {
+     "number": "PL-628",
+     "date": "11-04-2024",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-628_1.pdf"
+    },
+    {
+     "number": "PL-627",
+     "date": "08-19-2024",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-627_2.pdf"
+    },
+    {
+     "number": "PL-626",
+     "date": "05-07-2024",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-626.pdf"
+    },
+    {
+     "number": "PL-625",
+     "date": "02-13-2024",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-625.pdf"
+    },
+    {
+     "number": "PL-624",
+     "date": "02-06-2024",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-624.pdf"
+    },
+    {
+     "number": "PL-623",
+     "date": "12-06-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-623.pdf"
+    },
+    {
+     "number": "PL-622",
+     "date": "09-15-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-622.pdf"
+    },
+    {
+     "number": "PL-621",
+     "date": "08-08-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-621.pdf"
+    },
+    {
+     "number": "PL-620",
+     "date": "08-03-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-620.pdf"
+    },
+    {
+     "number": "PL-619",
+     "date": "07-24-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-619.pdf"
+    },
+    {
+     "number": "PL-618",
+     "date": "07-13-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-618.pdf"
+    },
+    {
+     "number": "PL-617",
+     "date": "06-23-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-617.pdf"
+    },
+    {
+     "number": "PL-616",
+     "date": "06-12-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-616.pdf"
+    },
+    {
+     "number": "PL-615",
+     "date": "05-25-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-615.pdf"
+    },
+    {
+     "number": "PL-614",
+     "date": "05-16-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-614.pdf"
+    },
+    {
+     "number": "PL-613",
+     "date": "05-11-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-613.pdf"
+    },
+    {
+     "number": "PL-612",
+     "date": "05-11-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-612.pdf"
+    },
+    {
+     "number": "PL-611",
+     "date": "04-10-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-611.pdf"
+    },
+    {
+     "number": "PL-610",
+     "date": "02-16-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-610.pdf"
+    },
+    {
+     "number": "PL-609",
+     "date": "01-26-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-609.pdf"
+    },
+    {
+     "number": "PL-608",
+     "date": "01-09-2023",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-608.pdf"
+    },
+    {
+     "number": "PL-607",
+     "date": "12-06-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-607.pdf"
+    },
+    {
+     "number": "PL-606",
+     "date": "11-28-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-606.pdf"
+    },
+    {
+     "number": "PL-605",
+     "date": "11-09-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-605_2.pdf"
+    },
+    {
+     "number": "PL-604",
+     "date": "10-31-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-604.pdf"
+    },
+    {
+     "number": "PL-603",
+     "date": "09-27-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-603.pdf"
+    },
+    {
+     "number": "PL-602",
+     "date": "09-16-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-602.pdf"
+    },
+    {
+     "number": "PL-601",
+     "date": "08-29-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-601.pdf"
+    },
+    {
+     "number": "PL-600",
+     "date": "08-19-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-600.pdf"
+    },
+    {
+     "number": "PL-599",
+     "date": "08-01-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-599.pdf"
+    },
+    {
+     "number": "PL-598",
+     "date": "07-14-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-598.pdf"
+    },
+    {
+     "number": "PL-597",
+     "date": "06-21-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-597.pdf"
+    },
+    {
+     "number": "PL-596",
+     "date": "06-17-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-596.pdf"
+    },
+    {
+     "number": "PL-595",
+     "date": "06-15-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-595.pdf"
+    },
+    {
+     "number": "PL-594",
+     "date": "06-06-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-594.pdf"
+    },
+    {
+     "number": "PL-593",
+     "date": "06-02-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-593.pdf"
+    },
+    {
+     "number": "PL-592",
+     "date": "05-31-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-592.pdf"
+    },
+    {
+     "number": "PL-591",
+     "date": "05-11-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-591.pdf"
+    },
+    {
+     "number": "PL-590",
+     "date": "04-20-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-590.pdf"
+    },
+    {
+     "number": "PL-589",
+     "date": "04-19-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-589.pdf"
+    },
+    {
+     "number": "PL-588",
+     "date": "04-14-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-588.pdf"
+    },
+    {
+     "number": "PL-587",
+     "date": "03-30-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-587.pdf"
+    },
+    {
+     "number": "PL-586",
+     "date": "03-16-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-586.pdf"
+    },
+    {
+     "number": "PL-585",
+     "date": "03-02-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-585.pdf"
+    },
+    {
+     "number": "PL-584",
+     "date": "02-25-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-584.pdf"
+    },
+    {
+     "number": "PL-583",
+     "date": "02-25-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-583.pdf"
+    },
+    {
+     "number": "PL-582",
+     "date": "02-18-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-582.pdf"
+    },
+    {
+     "number": "PL-581",
+     "date": "02-17-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-581.pdf"
+    },
+    {
+     "number": "PL-580",
+     "date": "02-11-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-580.pdf"
+    },
+    {
+     "number": "PL-579",
+     "date": "02-11-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-579.pdf"
+    },
+    {
+     "number": "PL-578",
+     "date": "01-13-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-578.pdf"
+    },
+    {
+     "number": "PL-577",
+     "date": "01-10-2022",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-577.pdf"
+    },
+    {
+     "number": "PL-576",
+     "date": "12-30-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-576.pdf"
+    },
+    {
+     "number": "PL-575",
+     "date": "12-02-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-575.pdf"
+    },
+    {
+     "number": "PL-574",
+     "date": "11-17-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-574.pdf"
+    },
+    {
+     "number": "PL-573",
+     "date": "11-15-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-573.pdf"
+    },
+    {
+     "number": "PL-572",
+     "date": "11-10-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-572.pdf"
+    },
+    {
+     "number": "PL-571",
+     "date": "11-10-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-571.pdf"
+    },
+    {
+     "number": "PL-570",
+     "date": "11-10-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-570.pdf"
+    },
+    {
+     "number": "PL-569",
+     "date": "11-09-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-569.pdf"
+    },
+    {
+     "number": "PL-568",
+     "date": "10-28-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-568.pdf"
+    },
+    {
+     "number": "PL-567",
+     "date": "10-28-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-567.pdf"
+    },
+    {
+     "number": "PL-566",
+     "date": "09-29-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-566.pdf"
+    },
+    {
+     "number": "PL-565",
+     "date": "09-01-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-565.pdf"
+    },
+    {
+     "number": "PL-564",
+     "date": "08-12-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-564.pdf"
+    },
+    {
+     "number": "PL-563",
+     "date": "07-29-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-563.pdf"
+    },
+    {
+     "number": "PL-562",
+     "date": "07-16-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-562.pdf"
+    },
+    {
+     "number": "PL-561",
+     "date": "06-07-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-561.pdf"
+    },
+    {
+     "number": "PL-560",
+     "date": "05-25-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-560.pdf"
+    },
+    {
+     "number": "PL-559",
+     "date": "05-10-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-559.pdf"
+    },
+    {
+     "number": "PL-558",
+     "date": "01-28-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-558.pdf"
+    },
+    {
+     "number": "PL-557",
+     "date": "01-20-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-557.pdf"
+    },
+    {
+     "number": "PL-556",
+     "date": "01-08-2021",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-556.pdf"
+    },
+    {
+     "number": "PL-555",
+     "date": "12-23-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-555.pdf"
+    },
+    {
+     "number": "PL-554",
+     "date": "12-16-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-554.pdf"
+    },
+    {
+     "number": "PL-553",
+     "date": "12-08-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-553.pdf"
+    },
+    {
+     "number": "PL-552",
+     "date": "12-04-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-552.pdf"
+    },
+    {
+     "number": "PL-551",
+     "date": "12-04-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-551.pdf"
+    },
+    {
+     "number": "PL-550",
+     "date": "12-01-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-550.pdf"
+    },
+    {
+     "number": "PL-549",
+     "date": "12-01-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-549.pdf"
+    },
+    {
+     "number": "PL-548",
+     "date": "10-29-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-548.pdf"
+    },
+    {
+     "number": "PL-547",
+     "date": "10-22-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-547.pdf"
+    },
+    {
+     "number": "PL-546",
+     "date": "08-20-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-546.pdf"
+    },
+    {
+     "number": "PL-545",
+     "date": "08-18-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-545.pdf"
+    },
+    {
+     "number": "PL-544",
+     "date": "08-17-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-544.pdf"
+    },
+    {
+     "number": "PL-543",
+     "date": "07-14-2020",
+     "url": "https://www.nanpa.com/sites/default/files/planning_letters/PL-543.pdf"
+    }
+   ]
+  }
+ },
+ "widen2-es-aesan-food-alerts": {
+  "population": "Every AESAN food alert listed by the alert search page https://www.aesan.gob.es/alertas/buscador-alertas?itemsPage=2000 on 2026-12-21: 194 alerts dated 2025-01-02 to 2026-12-18 (the sitemap lists the same 194; older alert paths answer 404)",
+  "sample": "All 194 listed alerts (a census): each page fetched by aesan_fetch.py and assessed by aesan_assess.py; 20 held-out pages (positions floor(i*194/20) by listing date) hand-checked against the page after the extractor was frozen (aesan_handcheck.json)",
+  "sample_size": 194,
+  "scripts": [
+   "aesan_fetch.py",
+   "aesan_assess.py",
+   "aesan_terms.py"
+  ],
+  "results": [
+   "aesan_assess.json"
+  ],
+  "identifiers": {
+   "alerts": [
+    {
+     "date": "2025-01-02",
+     "sciri_ref": "ES2025/002",
+     "url": "https://www.aesan.gob.es/alertas/2024_94"
+    },
+    {
+     "date": "2025-01-09",
+     "sciri_ref": "ES2025/007",
+     "url": "https://www.aesan.gob.es/alertas/2025_01"
+    },
+    {
+     "date": "2025-01-10",
+     "sciri_ref": "ES2025/020",
+     "url": "https://www.aesan.gob.es/alertas/2025_02"
+    },
+    {
+     "date": "2025-01-21",
+     "sciri_ref": "ES2025/036",
+     "url": "https://www.aesan.gob.es/alertas/2025_03"
+    },
+    {
+     "date": "2025-01-28",
+     "sciri_ref": "ES2025/050",
+     "url": "https://www.aesan.gob.es/alertas/2025_04"
+    },
+    {
+     "date": "2025-01-31",
+     "sciri_ref": "ES2025/055",
+     "url": "https://www.aesan.gob.es/alertas/2025_05"
+    },
+    {
+     "date": "2025-02-06",
+     "sciri_ref": "ES2025/055",
+     "url": "https://www.aesan.gob.es/alertas/2025_06"
+    },
+    {
+     "date": "2025-02-07",
+     "sciri_ref": "ES2025/057",
+     "url": "https://www.aesan.gob.es/alertas/2025_07"
+    },
+    {
+     "date": "2025-02-13",
+     "sciri_ref": "ES2025/085",
+     "url": "https://www.aesan.gob.es/alertas/2025_08"
+    },
+    {
+     "date": "2025-02-21",
+     "sciri_ref": "ES2025/108",
+     "url": "https://www.aesan.gob.es/alertas/2025_09"
+    },
+    {
+     "date": "2025-03-04",
+     "sciri_ref": "ES2025/121",
+     "url": "https://www.aesan.gob.es/alertas/2025_10"
+    },
+    {
+     "date": "2025-03-12",
+     "sciri_ref": "ES2025/133",
+     "url": "https://www.aesan.gob.es/alertas/2025_11"
+    },
+    {
+     "date": "2025-03-14",
+     "sciri_ref": "ES2025/139",
+     "url": "https://www.aesan.gob.es/alertas/2025_12"
+    },
+    {
+     "date": "2025-03-21",
+     "sciri_ref": "ES2025/156",
+     "url": "https://www.aesan.gob.es/alertas/2025_13"
+    },
+    {
+     "date": "2025-03-21",
+     "sciri_ref": "ES2025/159",
+     "url": "https://www.aesan.gob.es/alertas/2025_14"
+    },
+    {
+     "date": "2025-03-25",
+     "sciri_ref": "ES2025/156",
+     "url": "https://www.aesan.gob.es/alertas/2025_13_Amp"
+    },
+    {
+     "date": "2025-03-27",
+     "sciri_ref": "ES2025/156",
+     "url": "https://www.aesan.gob.es/alertas/2025_14_Amp"
+    },
+    {
+     "date": "2025-03-31",
+     "sciri_ref": "ES2025/174",
+     "url": "https://www.aesan.gob.es/alertas/2025_15"
+    },
+    {
+     "date": "2025-04-04",
+     "sciri_ref": "ES2025/181",
+     "url": "https://www.aesan.gob.es/alertas/2025_16"
+    },
+    {
+     "date": "2025-04-08",
+     "sciri_ref": "ES2025/191",
+     "url": "https://www.aesan.gob.es/alertas/2025_17"
+    },
+    {
+     "date": "2025-04-12",
+     "sciri_ref": "ES2025/198",
+     "url": "https://www.aesan.gob.es/alertas/2025_18"
+    },
+    {
+     "date": "2025-04-16",
+     "sciri_ref": "ES2025/204",
+     "url": "https://www.aesan.gob.es/alertas/2025_19"
+    },
+    {
+     "date": "2025-04-16",
+     "sciri_ref": "ES2025/205",
+     "url": "https://www.aesan.gob.es/alertas/2025_20"
+    },
+    {
+     "date": "2025-04-16",
+     "sciri_ref": "ES2025/206",
+     "url": "https://www.aesan.gob.es/alertas/2025_21"
+    },
+    {
+     "date": "2025-04-22",
+     "sciri_ref": "ES2025/208",
+     "url": "https://www.aesan.gob.es/alertas/2025_22"
+    },
+    {
+     "date": "2025-04-28",
+     "sciri_ref": "ES2025/227",
+     "url": "https://www.aesan.gob.es/alertas/2025_23"
+    },
+    {
+     "date": "2025-05-23",
+     "sciri_ref": "ES2025/277",
+     "url": "https://www.aesan.gob.es/alertas/2025_24"
+    },
+    {
+     "date": "2025-05-29",
+     "sciri_ref": "ES2025/289",
+     "url": "https://www.aesan.gob.es/alertas/2025_25"
+    },
+    {
+     "date": "2025-05-30",
+     "sciri_ref": "ES2025/292",
+     "url": "https://www.aesan.gob.es/alertas/2025_26"
+    },
+    {
+     "date": "2025-06-06",
+     "sciri_ref": "ES2025/312",
+     "url": "https://www.aesan.gob.es/alertas/2025_27"
+    },
+    {
+     "date": "2025-06-18",
+     "sciri_ref": "ES2025/335",
+     "url": "https://www.aesan.gob.es/alertas/2025_28"
+    },
+    {
+     "date": "2025-06-20",
+     "sciri_ref": "ES2025/340",
+     "url": "https://www.aesan.gob.es/alertas/2025_29"
+    },
+    {
+     "date": "2025-06-23",
+     "sciri_ref": "ES2025/340",
+     "url": "https://www.aesan.gob.es/alertas/2025_29_Amp"
+    },
+    {
+     "date": "2025-06-27",
+     "sciri_ref": "ES2025/361",
+     "url": "https://www.aesan.gob.es/alertas/2025_30"
+    },
+    {
+     "date": "2025-07-03",
+     "sciri_ref": "ES2025/373",
+     "url": "https://www.aesan.gob.es/alertas/2025_31"
+    },
+    {
+     "date": "2025-07-03",
+     "sciri_ref": "ES2025/374",
+     "url": "https://www.aesan.gob.es/alertas/2025_32"
+    },
+    {
+     "date": "2025-07-04",
+     "sciri_ref": "ES2025/375",
+     "url": "https://www.aesan.gob.es/alertas/2025_33"
+    },
+    {
+     "date": "2025-07-08",
+     "sciri_ref": "ES2025/385",
+     "url": "https://www.aesan.gob.es/alertas/2025_34"
+    },
+    {
+     "date": "2025-07-09",
+     "sciri_ref": "ES2025/392",
+     "url": "https://www.aesan.gob.es/alertas/2025_35"
+    },
+    {
+     "date": "2025-07-17",
+     "sciri_ref": "ES2025/417",
+     "url": "https://www.aesan.gob.es/alertas/2025_36"
+    },
+    {
+     "date": "2025-07-18",
+     "sciri_ref": "ES2025/424",
+     "url": "https://www.aesan.gob.es/alertas/2025_37"
+    },
+    {
+     "date": "2025-08-01",
+     "sciri_ref": "ES2025/414",
+     "url": "https://www.aesan.gob.es/alertas/2025_38"
+    },
+    {
+     "date": "2025-08-01",
+     "sciri_ref": "ES2025/452",
+     "url": "https://www.aesan.gob.es/alertas/2025_39"
+    },
+    {
+     "date": "2025-08-01",
+     "sciri_ref": "ES2025/455",
+     "url": "https://www.aesan.gob.es/alertas/2025_40"
+    },
+    {
+     "date": "2025-08-07",
+     "sciri_ref": "ES2025/417",
+     "url": "https://www.aesan.gob.es/alertas/2025_41"
+    },
+    {
+     "date": "2025-08-08",
+     "sciri_ref": "ES2025/459",
+     "url": "https://www.aesan.gob.es/alertas/2025_42"
+    },
+    {
+     "date": "2025-08-14",
+     "sciri_ref": "ES2025/483",
+     "url": "https://www.aesan.gob.es/alertas/2025_43"
+    },
+    {
+     "date": "2025-08-15",
+     "sciri_ref": "ES2025/483",
+     "url": "https://www.aesan.gob.es/alertas/2025_43_Amp"
+    },
+    {
+     "date": "2025-08-25",
+     "sciri_ref": "ES2025/507",
+     "url": "https://www.aesan.gob.es/alertas/2025_44"
+    },
+    {
+     "date": "2025-10-03",
+     "sciri_ref": "ES2025/571",
+     "url": "https://www.aesan.gob.es/alertas/2025_45"
+    },
+    {
+     "date": "2025-10-17",
+     "sciri_ref": "ES2025/607",
+     "url": "https://www.aesan.gob.es/alertas/2025_46"
+    },
+    {
+     "date": "2025-10-18",
+     "sciri_ref": "ES2025/608",
+     "url": "https://www.aesan.gob.es/alertas/2025_47"
+    },
+    {
+     "date": "2025-10-23",
+     "sciri_ref": "ES2025/615",
+     "url": "https://www.aesan.gob.es/alertas/2025_48"
+    },
+    {
+     "date": "2025-10-23",
+     "sciri_ref": "ES2025/618",
+     "url": "https://www.aesan.gob.es/alertas/2025_49"
+    },
+    {
+     "date": "2025-10-24",
+     "sciri_ref": "ES2025/616",
+     "url": "https://www.aesan.gob.es/alertas/2025_50"
+    },
+    {
+     "date": "2025-10-24",
+     "sciri_ref": "ES2025/624",
+     "url": "https://www.aesan.gob.es/alertas/2025_51"
+    },
+    {
+     "date": "2025-10-27",
+     "sciri_ref": "ES2025/622",
+     "url": "https://www.aesan.gob.es/alertas/2025_52"
+    },
+    {
+     "date": "2025-10-27",
+     "sciri_ref": "ES2025/628",
+     "url": "https://www.aesan.gob.es/alertas/2025_53"
+    },
+    {
+     "date": "2025-10-27",
+     "sciri_ref": "ES2025/627",
+     "url": "https://www.aesan.gob.es/alertas/2025_54"
+    },
+    {
+     "date": "2025-10-28",
+     "sciri_ref": "ES2025/615",
+     "url": "https://www.aesan.gob.es/alertas/2025_48_amp"
+    },
+    {
+     "date": "2025-10-31",
+     "sciri_ref": "ES2025/627",
+     "url": "https://www.aesan.gob.es/alertas/2025_54_amp"
+    },
+    {
+     "date": "2025-11-04",
+     "sciri_ref": "ES2025/627",
+     "url": "https://www.aesan.gob.es/alertas/2025_54_amp2"
+    },
+    {
+     "date": "2025-11-07",
+     "sciri_ref": "ES2025/648",
+     "url": "https://www.aesan.gob.es/alertas/2025_55"
+    },
+    {
+     "date": "2025-11-13",
+     "sciri_ref": "ES2025/627",
+     "url": "https://www.aesan.gob.es/alertas/2025_54_amp3"
+    },
+    {
+     "date": "2025-11-13",
+     "sciri_ref": "ES2025/658",
+     "url": "https://www.aesan.gob.es/alertas/2025_56"
+    },
+    {
+     "date": "2025-11-14",
+     "sciri_ref": "ES2025/658",
+     "url": "https://www.aesan.gob.es/alertas/2025_56_Correc"
+    },
+    {
+     "date": "2025-11-14",
+     "sciri_ref": "ES2025/663",
+     "url": "https://www.aesan.gob.es/alertas/2025_57"
+    },
+    {
+     "date": "2025-11-14",
+     "sciri_ref": "ES2025/664",
+     "url": "https://www.aesan.gob.es/alertas/2025_58"
+    },
+    {
+     "date": "2025-11-17",
+     "sciri_ref": "ES2025/648",
+     "url": "https://www.aesan.gob.es/alertas/2025_55_Amp"
+    },
+    {
+     "date": "2025-11-19",
+     "sciri_ref": "ES2025/628",
+     "url": "https://www.aesan.gob.es/alertas/2025_53_Amp"
+    },
+    {
+     "date": "2025-11-21",
+     "sciri_ref": "ES2025/664",
+     "url": "https://www.aesan.gob.es/alertas/2025_58_Amp"
+    },
+    {
+     "date": "2025-11-24",
+     "sciri_ref": "ES2025/627",
+     "url": "https://www.aesan.gob.es/alertas/2025_54_amp4"
+    },
+    {
+     "date": "2025-11-26",
+     "sciri_ref": "ES2025/650",
+     "url": "https://www.aesan.gob.es/alertas/2025_59"
+    },
+    {
+     "date": "2025-11-27",
+     "sciri_ref": "ES2025/683",
+     "url": "https://www.aesan.gob.es/alertas/2025_60"
+    },
+    {
+     "date": "2025-11-28",
+     "sciri_ref": "ES2025/685",
+     "url": "https://www.aesan.gob.es/alertas/2025_61"
+    },
+    {
+     "date": "2025-11-28",
+     "sciri_ref": "ES2025/692",
+     "url": "https://www.aesan.gob.es/alertas/2025_62"
+    },
+    {
+     "date": "2025-12-03",
+     "sciri_ref": "ES2025/683",
+     "url": "https://www.aesan.gob.es/alertas/2025_60_amp"
+    },
+    {
+     "date": "2025-12-03",
+     "sciri_ref": "ES2025/699",
+     "url": "https://www.aesan.gob.es/alertas/2025_63"
+    },
+    {
+     "date": "2025-12-12",
+     "sciri_ref": "ES2025/723",
+     "url": "https://www.aesan.gob.es/alertas/2025_64"
+    },
+    {
+     "date": "2025-12-16",
+     "sciri_ref": "ES2025/728",
+     "url": "https://www.aesan.gob.es/alertas/2025_65"
+    },
+    {
+     "date": "2025-12-17",
+     "sciri_ref": "ES2025/728",
+     "url": "https://www.aesan.gob.es/alertas/2025_65_amp"
+    },
+    {
+     "date": "2025-12-19",
+     "sciri_ref": "ES2025/727",
+     "url": "https://www.aesan.gob.es/alertas/2025_66"
+    },
+    {
+     "date": "2025-12-23",
+     "sciri_ref": "ES2025/744",
+     "url": "https://www.aesan.gob.es/alertas/2025_67"
+    },
+    {
+     "date": "2026-01-05",
+     "sciri_ref": "ES2025/723",
+     "url": "https://www.aesan.gob.es/alertas/2025_64_amp"
+    },
+    {
+     "date": "2026-01-05",
+     "sciri_ref": "ES2026/008",
+     "url": "https://www.aesan.gob.es/alertas/2026_01"
+    },
+    {
+     "date": "2026-01-10",
+     "sciri_ref": "ES2026/017",
+     "url": "https://www.aesan.gob.es/alertas/2026_02"
+    },
+    {
+     "date": "2026-01-22",
+     "sciri_ref": "ES2026/039",
+     "url": "https://www.aesan.gob.es/alertas/2026_03"
+    },
+    {
+     "date": "2026-01-24",
+     "sciri_ref": "ES2026/043",
+     "url": "https://www.aesan.gob.es/alertas/2026_04"
+    },
+    {
+     "date": "2026-02-04",
+     "sciri_ref": "ES2026/053",
+     "url": "https://www.aesan.gob.es/alertas/2026_05"
+    },
+    {
+     "date": "2026-02-06",
+     "sciri_ref": "ES2026/043",
+     "url": "https://www.aesan.gob.es/alertas/2026_04_amp"
+    },
+    {
+     "date": "2026-02-11",
+     "sciri_ref": "ES2026/067",
+     "url": "https://www.aesan.gob.es/alertas/2026_06"
+    },
+    {
+     "date": "2026-02-12",
+     "sciri_ref": "ES2026/072",
+     "url": "https://www.aesan.gob.es/alertas/2026_07"
+    },
+    {
+     "date": "2026-02-13",
+     "sciri_ref": "ES2026/074",
+     "url": "https://www.aesan.gob.es/alertas/2026_08"
+    },
+    {
+     "date": "2026-02-14",
+     "sciri_ref": "ES2026/027",
+     "url": "https://www.aesan.gob.es/alertas/2026_09"
+    },
+    {
+     "date": "2026-02-20",
+     "sciri_ref": "ES2026/085",
+     "url": "https://www.aesan.gob.es/alertas/2026_10"
+    },
+    {
+     "date": "2026-02-20",
+     "sciri_ref": "ES2026/085",
+     "url": "https://www.aesan.gob.es/alertas/2026_11"
+    },
+    {
+     "date": "2026-02-22",
+     "sciri_ref": "ES2026/087",
+     "url": "https://www.aesan.gob.es/alertas/2026_12"
+    },
+    {
+     "date": "2026-02-23",
+     "sciri_ref": "ES2026/089",
+     "url": "https://www.aesan.gob.es/alertas/2026_13"
+    },
+    {
+     "date": "2026-02-24",
+     "sciri_ref": "ES2026/090",
+     "url": "https://www.aesan.gob.es/alertas/2026_14"
+    },
+    {
+     "date": "2026-02-26",
+     "sciri_ref": "ES2026/090",
+     "url": "https://www.aesan.gob.es/alertas/2026_14_amp"
+    },
+    {
+     "date": "2026-03-03",
+     "sciri_ref": "ES2026/104",
+     "url": "https://www.aesan.gob.es/alertas/2026_15"
+    },
+    {
+     "date": "2026-03-03",
+     "sciri_ref": "ES2026/103",
+     "url": "https://www.aesan.gob.es/alertas/2026_16"
+    },
+    {
+     "date": "2026-03-14",
+     "sciri_ref": "ES2026/126",
+     "url": "https://www.aesan.gob.es/alertas/2026_17"
+    },
+    {
+     "date": "2026-03-17",
+     "sciri_ref": "ES2026/136",
+     "url": "https://www.aesan.gob.es/alertas/2026_18"
+    },
+    {
+     "date": "2026-03-18",
+     "sciri_ref": "ES2026/088",
+     "url": "https://www.aesan.gob.es/alertas/2026_088"
+    },
+    {
+     "date": "2026-03-18",
+     "sciri_ref": "ES2026/090",
+     "url": "https://www.aesan.gob.es/alertas/2026_19"
+    },
+    {
+     "date": "2026-03-23",
+     "sciri_ref": "ES2026/147",
+     "url": "https://www.aesan.gob.es/alertas/2026_20"
+    },
+    {
+     "date": "2026-03-23",
+     "sciri_ref": "ES2026/148",
+     "url": "https://www.aesan.gob.es/alertas/2026_21"
+    },
+    {
+     "date": "2026-03-24",
+     "sciri_ref": "ES2026/118",
+     "url": "https://www.aesan.gob.es/alertas/2026_22"
+    },
+    {
+     "date": "2026-03-26",
+     "sciri_ref": "ES2026/160",
+     "url": "https://www.aesan.gob.es/alertas/2026_23"
+    },
+    {
+     "date": "2026-03-26",
+     "sciri_ref": "ES2026/161",
+     "url": "https://www.aesan.gob.es/alertas/2026_24"
+    },
+    {
+     "date": "2026-03-31",
+     "sciri_ref": "ES2026/177",
+     "url": "https://www.aesan.gob.es/alertas/2026_25"
+    },
+    {
+     "date": "2026-04-01",
+     "sciri_ref": "ES2026/177",
+     "url": "https://www.aesan.gob.es/alertas/2026_26"
+    },
+    {
+     "date": "2026-04-01",
+     "sciri_ref": "ES2026/180",
+     "url": "https://www.aesan.gob.es/alertas/2026_27"
+    },
+    {
+     "date": "2026-04-02",
+     "sciri_ref": "ES2026/177",
+     "url": "https://www.aesan.gob.es/alertas/2026_26_amp"
+    },
+    {
+     "date": "2026-04-10",
+     "sciri_ref": "ES2026/181",
+     "url": "https://www.aesan.gob.es/alertas/2026_28"
+    },
+    {
+     "date": "2026-04-10",
+     "sciri_ref": "ES2026/198",
+     "url": "https://www.aesan.gob.es/alertas/2026_29"
+    },
+    {
+     "date": "2026-04-14",
+     "sciri_ref": "ES2026/206",
+     "url": "https://www.aesan.gob.es/alertas/2026_30"
+    },
+    {
+     "date": "2026-04-15",
+     "sciri_ref": "ES2026/208",
+     "url": "https://www.aesan.gob.es/alertas/2026_31"
+    },
+    {
+     "date": "2026-04-16",
+     "sciri_ref": "ES2026/212",
+     "url": "https://www.aesan.gob.es/alertas/2026_32"
+    },
+    {
+     "date": "2026-04-28",
+     "sciri_ref": "ES2026/240",
+     "url": "https://www.aesan.gob.es/alertas/2026_33"
+    },
+    {
+     "date": "2026-04-30",
+     "sciri_ref": "ES2026/240",
+     "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion"
+    },
+    {
+     "date": "2026-04-30",
+     "sciri_ref": "ES2026/252",
+     "url": "https://www.aesan.gob.es/alertas/2026_34"
+    },
+    {
+     "date": "2026-04-30",
+     "sciri_ref": "ES2026/240",
+     "url": "https://www.aesan.gob.es/alertas/2026_35"
+    },
+    {
+     "date": "2026-05-07",
+     "sciri_ref": "ES2026/263",
+     "url": "https://www.aesan.gob.es/alertas/2026_36"
+    },
+    {
+     "date": "2026-05-11",
+     "sciri_ref": "ES2026/266",
+     "url": "https://www.aesan.gob.es/alertas/2026_37"
+    },
+    {
+     "date": "2026-05-12",
+     "sciri_ref": "ES2026/271",
+     "url": "https://www.aesan.gob.es/alertas/2026_38"
+    },
+    {
+     "date": "2026-05-15",
+     "sciri_ref": "ES2026/271",
+     "url": "https://www.aesan.gob.es/alertas/2026_38_Ampliacion"
+    },
+    {
+     "date": "2026-05-15",
+     "sciri_ref": "ES2026/271",
+     "url": "https://www.aesan.gob.es/alertas/2026_38_Ampliacion_2"
+    },
+    {
+     "date": "2026-05-19",
+     "sciri_ref": "ES2026/271",
+     "url": "https://www.aesan.gob.es/alertas/2026_38_Ampliacion_3"
+    },
+    {
+     "date": "2026-05-21",
+     "sciri_ref": "ES2026/293",
+     "url": "https://www.aesan.gob.es/alertas/2026_39"
+    },
+    {
+     "date": "2026-05-21",
+     "sciri_ref": "ES2026/292",
+     "url": "https://www.aesan.gob.es/alertas/2026_40"
+    },
+    {
+     "date": "2026-05-22",
+     "sciri_ref": "ES2026/240",
+     "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_2"
+    },
+    {
+     "date": "2026-05-25",
+     "sciri_ref": "ES2026/240",
+     "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_3"
+    },
+    {
+     "date": "2026-05-27",
+     "sciri_ref": "ES2026/240",
+     "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_4"
+    },
+    {
+     "date": "2026-05-29",
+     "sciri_ref": "ES2026/312",
+     "url": "https://www.aesan.gob.es/alertas/2026_41"
+    },
+    {
+     "date": "2026-05-29",
+     "sciri_ref": "ES2026/322",
+     "url": "https://www.aesan.gob.es/alertas/2026_42"
+    },
+    {
+     "date": "2026-05-30",
+     "sciri_ref": "ES2026/323",
+     "url": "https://www.aesan.gob.es/alertas/2026_43"
+    },
+    {
+     "date": "2026-06-02",
+     "sciri_ref": "ES2026/300",
+     "url": "https://www.aesan.gob.es/alertas/2026_44"
+    },
+    {
+     "date": "2026-06-02",
+     "sciri_ref": "ES2026/327",
+     "url": "https://www.aesan.gob.es/alertas/2026_45"
+    },
+    {
+     "date": "2026-06-03",
+     "sciri_ref": "ES2026/327",
+     "url": "https://www.aesan.gob.es/alertas/2026_Ampliacion_45"
+    },
+    {
+     "date": "2026-06-04",
+     "sciri_ref": "ES2026/327",
+     "url": "https://www.aesan.gob.es/alertas/2026_Ampliacion_45_2"
+    },
+    {
+     "date": "2026-06-05",
+     "sciri_ref": "ES2026/332",
+     "url": "https://www.aesan.gob.es/alertas/2026_46"
+    },
+    {
+     "date": "2026-06-05",
+     "sciri_ref": "ES2026/327",
+     "url": "https://www.aesan.gob.es/alertas/2026_46_Ampliacion"
+    },
+    {
+     "date": "2026-06-15",
+     "sciri_ref": "ES2026/349",
+     "url": "https://www.aesan.gob.es/alertas/2026_47"
+    },
+    {
+     "date": "2026-06-15",
+     "sciri_ref": "ES2026/350",
+     "url": "https://www.aesan.gob.es/alertas/2026_48"
+    },
+    {
+     "date": "2026-06-17",
+     "sciri_ref": "ES2026/358",
+     "url": "https://www.aesan.gob.es/alertas/2026_49"
+    },
+    {
+     "date": "2026-06-19",
+     "sciri_ref": "ES2026/240",
+     "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_5"
+    },
+    {
+     "date": "2026-06-19",
+     "sciri_ref": "ES2026/370",
+     "url": "https://www.aesan.gob.es/alertas/2026_50"
+    },
+    {
+     "date": "2026-06-23",
+     "sciri_ref": "ES2026/369",
+     "url": "https://www.aesan.gob.es/alertas/2026_51"
+    },
+    {
+     "date": "2026-06-23",
+     "sciri_ref": "ES2026/382",
+     "url": "https://www.aesan.gob.es/alertas/2026_52"
+    },
+    {
+     "date": "2026-06-25",
+     "sciri_ref": "ES2026/240",
+     "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_6"
+    },
+    {
+     "date": "2026-06-26",
+     "sciri_ref": "ES2026/358",
+     "url": "https://www.aesan.gob.es/alertas/2026_49_Ampliacion_1"
+    },
+    {
+     "date": "2026-06-26",
+     "sciri_ref": "ES2026/382",
+     "url": "https://www.aesan.gob.es/alertas/2026_52_Ampliacion_1"
+    },
+    {
+     "date": "2026-06-29",
+     "sciri_ref": "ES2026/240",
+     "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_7"
+    },
+    {
+     "date": "2026-07-03",
+     "sciri_ref": "ES2026/406",
+     "url": "https://www.aesan.gob.es/alertas/2026_53"
+    },
+    {
+     "date": "2026-07-10",
+     "sciri_ref": "ES2026/431",
+     "url": "https://www.aesan.gob.es/alertas/2026_54"
+    },
+    {
+     "date": "2026-07-29",
+     "sciri_ref": "ES2026/469",
+     "url": "https://www.aesan.gob.es/alertas/2026_55"
+    },
+    {
+     "date": "2026-07-31",
+     "sciri_ref": "ES2026/469",
+     "url": "https://www.aesan.gob.es/alertas/2026_55_ampliacion_1"
+    },
+    {
+     "date": "2026-07-31",
+     "sciri_ref": "ES2026/473",
+     "url": "https://www.aesan.gob.es/alertas/2026_56"
+    },
+    {
+     "date": "2026-08-04",
+     "sciri_ref": "ES2026/477",
+     "url": "https://www.aesan.gob.es/alertas/2026_57"
+    },
+    {
+     "date": "2026-08-05",
+     "sciri_ref": "ES2026/481",
+     "url": "https://www.aesan.gob.es/alertas/2026_59"
+    },
+    {
+     "date": "2026-08-07",
+     "sciri_ref": "ES2026/482",
+     "url": "https://www.aesan.gob.es/alertas/2026_61"
+    },
+    {
+     "date": "2026-08-10",
+     "sciri_ref": "ES2026/485",
+     "url": "https://www.aesan.gob.es/alertas/2026_62"
+    },
+    {
+     "date": "2026-08-17",
+     "sciri_ref": "ES2026/478",
+     "url": "https://www.aesan.gob.es/alertas/2026_63"
+    },
+    {
+     "date": "2026-08-26",
+     "sciri_ref": "ES2026/517",
+     "url": "https://www.aesan.gob.es/alertas/2026_65"
+    },
+    {
+     "date": "2026-09-02",
+     "sciri_ref": "ES2026/535",
+     "url": "https://www.aesan.gob.es/alertas/2026_66"
+    },
+    {
+     "date": "2026-09-09",
+     "sciri_ref": "ES2026/543",
+     "url": "https://www.aesan.gob.es/alertas/2026_67"
+    },
+    {
+     "date": "2026-09-11",
+     "sciri_ref": "ES2026/517",
+     "url": "https://www.aesan.gob.es/alertas/2026_65_rev"
+    },
+    {
+     "date": "2026-09-25",
+     "sciri_ref": "ES2026/575",
+     "url": "https://www.aesan.gob.es/alertas/2026_68"
+    },
+    {
+     "date": "2026-10-05",
+     "sciri_ref": "ES2026/597",
+     "url": "https://www.aesan.gob.es/alertas/2026_69"
+    },
+    {
+     "date": "2026-10-08",
+     "sciri_ref": "ES2026/604",
+     "url": "https://www.aesan.gob.es/alertas/2026_70"
+    },
+    {
+     "date": "2026-10-09",
+     "sciri_ref": "ES2026/606",
+     "url": "https://www.aesan.gob.es/alertas/2026_71"
+    },
+    {
+     "date": "2026-10-22",
+     "sciri_ref": "ES2026/637",
+     "url": "https://www.aesan.gob.es/alertas/2026_72"
+    },
+    {
+     "date": "2026-10-23",
+     "sciri_ref": "ES2026/621",
+     "url": "https://www.aesan.gob.es/alertas/2026_73"
+    },
+    {
+     "date": "2026-10-23",
+     "sciri_ref": "ES2026/642",
+     "url": "https://www.aesan.gob.es/alertas/2026_74"
+    },
+    {
+     "date": "2026-10-26",
+     "sciri_ref": "ES2026/648",
+     "url": "https://www.aesan.gob.es/alertas/2026_75"
+    },
+    {
+     "date": "2026-10-27",
+     "sciri_ref": "ES2026/647",
+     "url": "https://www.aesan.gob.es/alertas/2026_76"
+    },
+    {
+     "date": "2026-10-28",
+     "sciri_ref": "ES2026/655",
+     "url": "https://www.aesan.gob.es/alertas/2026_77"
+    },
+    {
+     "date": "2026-10-28",
+     "sciri_ref": "ES2026/654",
+     "url": "https://www.aesan.gob.es/alertas/2026_78"
+    },
+    {
+     "date": "2026-11-04",
+     "sciri_ref": "ES2026/659",
+     "url": "https://www.aesan.gob.es/alertas/2026_79"
+    },
+    {
+     "date": "2026-11-04",
+     "sciri_ref": "ES2026/665",
+     "url": "https://www.aesan.gob.es/alertas/2026_80"
+    },
+    {
+     "date": "2026-11-10",
+     "sciri_ref": "ES2026/678",
+     "url": "https://www.aesan.gob.es/alertas/2026_81"
+    },
+    {
+     "date": "2026-11-13",
+     "sciri_ref": "ES2026/681",
+     "url": "https://www.aesan.gob.es/alertas/2026_83"
+    },
+    {
+     "date": "2026-11-20",
+     "sciri_ref": "ES2026/710",
+     "url": "https://www.aesan.gob.es/alertas/2026_84"
+    },
+    {
+     "date": "2026-11-20",
+     "sciri_ref": "ES2026/711",
+     "url": "https://www.aesan.gob.es/alertas/2026_86"
+    },
+    {
+     "date": "2026-11-20",
+     "sciri_ref": "ES2026/711",
+     "url": "https://www.aesan.gob.es/alertas/2026_87"
+    },
+    {
+     "date": "2026-11-25",
+     "sciri_ref": "ES2026/712",
+     "url": "https://www.aesan.gob.es/alertas/2026_88"
+    },
+    {
+     "date": "2026-11-27",
+     "sciri_ref": "ES2026/711",
+     "url": "https://www.aesan.gob.es/alertas/2026_87_ampliacion"
+    },
+    {
+     "date": "2026-11-27",
+     "sciri_ref": "ES2026/716",
+     "url": "https://www.aesan.gob.es/alertas/2026_89"
+    },
+    {
+     "date": "2026-12-16",
+     "sciri_ref": "ES2026/747",
+     "url": "https://www.aesan.gob.es/alertas/2026_90"
+    },
+    {
+     "date": "2026-12-18",
+     "sciri_ref": "ES2026/747",
+     "url": "https://www.aesan.gob.es/alertas/2026_91"
+    },
+    {
+     "date": "2026-12-18",
+     "sciri_ref": "ES2026/747",
+     "url": "https://www.aesan.gob.es/alertas/2026_94"
+    },
+    {
+     "date": "2026-12-18",
+     "sciri_ref": "ES2026/747",
+     "url": "https://www.aesan.gob.es/alertas/2026_94_amp"
+    }
+   ]
+  }
+ }
+}

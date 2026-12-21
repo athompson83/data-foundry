@@ -1,6 +1,55 @@
 # Progress
 
-## Current session — 2026-12-20: daily dataset scout (round 44)
+## Current session — 2026-12-21: daily dataset scout (round 45)
+
+- **Step 0.** PR #119 was green and Codex-clean on `dd65650`, and `main` had no new commits. `tropical-cyclones` is still the only plan without an archive. It waits for this PR's multi-part upload fix to reach `main`, so no archive workflow was dispatched.
+- **Health.** No regression.
+  - FDA synced 2026-12-21 at 12:17Z. Its newest report is 2026-12-09, the same as openFDA.
+  - CPSC: we hold 10,144 notices, the same as the CPSC API. The newest is 2026-12-17.
+  - Health Canada: the newest notice is 2026-12-18 on both sides. We hold 5,268: the 5,267 listed plus 1 no longer listed.
+  - Declared cross-agency links: 362.
+- **Stage advance.** `widen2-es-aesan-food-alerts` (Spain AESAN) moved SCREENED → EVIDENCED → RIGHTS_DETERMINED (GREEN).
+  - It is a census of all 194 alerts. Its 20-page held-out hand check gave 20/20 on the reference, date, brand, product, GTIN and origin, and 17/20 on best-before dates, which stay held back.
+  - Its inputs are in R2 (`research/pipeline/2026-12-21/inputs.tar.gz`, 2,845,959 bytes, SHA-256 `f80b881d…`). They were read back, and the replay was byte-identical.
+- **Added 7 data types at SCREENED:**
+  - `spectrum-frequency-allocations`:
+    - Members: 47 CFR 2.106 footnotes (eCFR), FCC table, CEPT ECA, EFIS UK and ACMA ARSP.
+    - Joins: footnote-level joins on the cited ITU Radio Regulations footnote are declared (ECA 532/581, ACMA 660/726).
+    - Parked: ISED, ITU and NZ RSM are RED; Ofcom and NTIA answered 403.
+  - `patent-office-appeal-decisions`:
+    - Members: USPTO precedential and informative decisions (free text), Federal Circuit appeals from the PTO, Germany's Federal Patent Court (BPatG) and PubChem patent families.
+    - Joins: a Federal Circuit opinion citing a PTAB case number is declared (9/30 pairs; hand check 8/8).
+    - Parked: the EPO Boards of Appeal site is RED, and its bulk data needs a licence. The PTAB API needs a key.
+  - `drinking-water-quality-standards`:
+    - Members: nine jurisdictions or publishers (US eCFR and EPA, EU, UK, Ireland, Germany, Health Canada, Minnesota, California).
+    - Joins: CAS number is declared (eCFR to Minnesota 41/58); name joins are reviewed candidates.
+    - Parked: WHO is RED (non-commercial licence); NHMRC and NZ are unreachable.
+  - `harmonised-standards-references`:
+    - Members: EU summary lists and Official Journal decisions, UK designated-standard lists and notices, the FDA recognised consensus standards database and its Federal Register notices.
+    - Joins: EU list to the cited decision is declared (377/380). EU to UK is declared (2,593/3,460; hand check 10/10).
+  - `agricultural-market-price-reports`:
+    - Members: USDA AMS DataMart and AMS PDF reports (free text), the EC agri-food prices API, FAO GIEWS and Statistics Canada.
+    - Joins: FAO to EC raw milk is a candidate (483/546; hand check 5/7).
+    - Parked: the USDA MARS API needs a key; AHDB is RED.
+  - `drug-reimbursement-listings`:
+    - Members: Ontario formulary and its change notices, NHS Drug Tariff, French BDPM and HAS opinions, US Medicaid drug rebate products, plus the existing Health Canada DPD and openFDA NDC candidates.
+    - Joins: Ontario DIN to Health Canada DPD is declared (40/40). Medicaid NDC package code to openFDA is declared (35/40).
+    - Parked: PBS needs a key; RAMQ answered 403.
+  - `telephone-numbering-allocations`:
+    - Members: NANPA CO codes, NPA database and planning letters (free text), Canada's CNAC and New Zealand's NAD register.
+    - Joins: NANPA to CNAC is a reviewed candidate (55/55).
+    - Parked: ITU and ARCEP are RED; Ofcom and ACMA are unreachable.
+  - In all: 74 new candidates, 42 SCREENED and 32 PARKED.
+- **Widening.** Two free-text members were added to `food-and-health-recalls-global`:
+  - Food Standards Scotland (GREEN). Its cited FSA alert reference resolves 323/324, declared, with a hand check of 20/20.
+  - Hungary Nébih (AMBER). It has a reviewed brand candidate to RappelConso, 2/9 correct.
+  - Parked: RecallSwiss, AGES and Luxembourg are RED, and Norway lists current notices only. Japan, BAuA and METI were unreachable.
+- **Capture.** The Health Canada organisation-filter gap is unchanged: 89 rows, none newer than 2024-02-16. It still needs its own PR. No other gap was found.
+- **Test change.** `FDA recognition number` was added to the declared-identifier list.
+- **Registry:** 1,069 candidates and 186 datasets.
+- **Verification:** `npx vitest run tooling/test/source-pipeline.test.ts` gives 10,369 passed, and `pnpm collector:policy:check` passes. See `docs/sources/pipeline/research-2026-12-21.md`.
+
+## Previous session — 2026-12-20: daily dataset scout (round 44)
 
 - **Step 0.** PR #119 was green and Codex-clean on `eac8b54`; `main` had nothing new. `tropical-cyclones` is still the only plan without an archive (it waits for this PR's multi-part upload fix to reach `main`), so no archive workflow was dispatched.
 - **Health.** No regression.

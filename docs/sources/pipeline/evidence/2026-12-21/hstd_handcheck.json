@@ -1,0 +1,530 @@
+{
+ "round": "2026-12-21",
+ "dataset": "harmonised-standards-references",
+ "method": "Each pair was read on both sides from the parsed records in hstd_measure.json (handcheck_candidates), which are drawn deterministically (every n-th match) by hstd_measure.py: reference, title, act and dates on the EU summary list row against the UK consolidated-list row; the EU row against the heading and annex span of the cited Commission implementing decision fetched from CELLAR; the FDA database row (designation, edition, title) against the EU medical-device list row; the Federal Register notice row against the FDA database row with the same recognition number. The 3 EU rows whose cited decision does not contain the reference were also read in the decision text (EN 301 444 V2.1.9 vs V2.2.1 in 2022/498; EN 302 065-3-3 V3.1.1 vs V3.1.0 and EN 302 372 V0.1.3 vs V3.1.1 in 2026/2003): the Excel carries a wrong version number; the Official Journal is authentic.",
+ "summary": {
+  "eu_list_to_oj_decision": {
+   "checked": 8,
+   "correct": 8
+  },
+  "eu_list_to_uk_list": {
+   "checked": 10,
+   "correct": 10
+  },
+  "fda_db_to_eu_medical": {
+   "checked": 8,
+   "correct": 6
+  },
+  "fr_notice_to_fda_db": {
+   "checked": 6,
+   "correct": 6
+  }
+ },
+ "eu_list_version_errors_found_against_oj": [
+  {
+   "decision": "2022/498",
+   "excel": "EN 301 444 V2.1.9",
+   "oj": "EN 301 444 V2.2.1"
+  },
+  {
+   "decision": "2026/2003",
+   "excel": "EN 302 065-3-3 V3.1.1",
+   "oj": "EN 302 065-3-3 V3.1.0"
+  },
+  {
+   "decision": "2026/2003",
+   "excel": "EN 302 372 V0.1.3",
+   "oj": "EN 302 372 V3.1.1"
+  }
+ ],
+ "items": [
+  {
+   "join": "EU summary list row -> cited implementing decision (CELLAR English XHTML)",
+   "eu_refs": [
+    "EN 1106:2022"
+   ],
+   "decision": "2024/224",
+   "decision_span": "burning appliances, EN 1106:2022 on manually operated taps for gas burning appliances, EN 1854:2022 on pressure sensing devices for gas burners and gas burning appliances and EN 15502-2-1:2022 on type C appliances and ty",
+   "verdict": "correct",
+   "note": "the cited decision is the act named by the row (heading checked) and its text lists the row's reference"
+  },
+  {
+   "join": "EU summary list row -> cited implementing decision (CELLAR English XHTML)",
+   "eu_refs": [
+    "EN 81-77:2022"
+   ],
+   "decision": "2023/1646",
+   "decision_span": "harmonised standard EN 81-77:2013, the reference of which are published by Commission Implementing Decision (EU) 2021/76 ( 5 ) . The revision was carried out to adapt those standards to the legal framework of Directive 2",
+   "verdict": "correct",
+   "note": "the cited decision is the act named by the row (heading checked) and its text lists the row's reference"
+  },
+  {
+   "join": "EU summary list row -> cited implementing decision (CELLAR English XHTML)",
+   "eu_refs": [
+    "EN 60335-2-59:2003",
+    "EN 60335-2-59:2003/A1:2006",
+    "EN 60335-2-59:2003/A2:2009",
+    "EN 60335-2-59:2003/A11:2018"
+   ],
+   "decision": "2019/1956",
+   "decision_span": "2-55:2003/A11:2018, EN 60335-2-59:2003/A11:2018, EN 60335-2-74:2003/A11:2018, EN 60335-2-85:2003/A11:2018, EN 60335-2-109:2010/A1:2018 and EN 60335-2-109:2010/A2:2018 for household and similar electrical appliances; EN 6",
+   "verdict": "correct",
+   "note": "the cited decision is the act named by the row (heading checked) and its text lists the row's reference"
+  },
+  {
+   "join": "EU summary list row -> cited implementing decision (CELLAR English XHTML)",
+   "eu_refs": [
+    "EN 61386-1:2008",
+    "EN 61386-1:2008/A1:2019"
+   ],
+   "decision": "2020/1146",
+   "decision_span": "EN 61347-2-11:2001; EN 61386-1:2008; and EN 62035:2014. This resulted in adoption of, respectively, the following amending harmonised standards: EN 60335-2-5:2015/A11:2019 for dishwashers; EN 60335-2-7:2010/A2:2019 for w",
+   "verdict": "correct",
+   "note": "the cited decision is the act named by the row (heading checked) and its text lists the row's reference"
+  },
+  {
+   "join": "EU summary list row -> cited implementing decision (CELLAR English XHTML)",
+   "eu_refs": [
+    "EN IEC 60974-5:2019"
+   ],
+   "decision": "2020/1146",
+   "decision_span": "N IEC 60974-3:2019, EN IEC 60974-5:2019 and EN IEC 60974-7:2019, for arc welding; EN IEC 61535:2019 installation couplers intended for permanent connection in fixed installations; EN IEC 61558-1:2019 for transformers, re",
+   "verdict": "correct",
+   "note": "the cited decision is the act named by the row (heading checked) and its text lists the row's reference"
+  },
+  {
+   "join": "EU summary list row -> cited implementing decision (CELLAR English XHTML)",
+   "eu_refs": [
+    "EN 300 487 V2.2.1"
+   ],
+   "decision": "2025/1741",
+   "decision_span": "armonised standards EN 300 487 V2.2.1, EN 301 908-14 V17.1.1, EN 301 908-18 V17.1.1 and EN 303 978 V2.2.1. Furthermore, ETSI drafted more specific standards in replacement of the generic harmonised standards EN 302 065-3",
+   "verdict": "correct",
+   "note": "the cited decision is the act named by the row (heading checked) and its text lists the row's reference"
+  },
+  {
+   "join": "EU summary list row -> cited implementing decision (CELLAR English XHTML)",
+   "eu_refs": [
+    "EN 302 065-2-5 V1.1.1"
+   ],
+   "decision": "2026/2770",
+   "decision_span": "armonised standards EN 302 065-2-5 V1.1.1, EN 302 729-2 V3.1.1, relating to short range devices, EN 301 489-55 V1.1.1 on ground-based equipment for air navigation, EN 302 194-1 V2.1.1 on navigation radars used on inland ",
+   "verdict": "correct",
+   "note": "the cited decision is the act named by the row (heading checked) and its text lists the row's reference"
+  },
+  {
+   "join": "EU summary list row -> cited implementing decision (CELLAR English XHTML)",
+   "eu_refs": [
+    "EN 303 363-2 V1.1.1"
+   ],
+   "decision": "2025/893",
+   "decision_span": "301 908-25 V15.1.1, EN 303 363-2 V1.1.1, EN 303 661 V1.1.1, EN 303 687 V1.1.1, EN 303 753 V1.1.1, EN 304 220-1 V1.2.1 and EN 304 220-2 V1.2.1. (4) On the basis of the request, ETSI also revised harmonised standards EN 30",
+   "verdict": "correct",
+   "note": "the cited decision is the act named by the row (heading checked) and its text lists the row's reference"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN 556-1:2024"
+   ],
+   "uk_title": "Sterilization of medical devices - Requirements for medical devices to be designated “STERILE” - Part 1: Requirements for terminally sterilized medical devices",
+   "uk_legislation": "S.I. 2002/618",
+   "uk_start": "2026-01-17",
+   "uk_notice": "0127/26",
+   "eu_refs": [
+    "EN 556-1:2024"
+   ],
+   "eu_title": "Sterilization of medical devices - Requirements for medical devices to be designated \"STERILE\" - Part 1: Requirements for terminally sterilized medical devices",
+   "eu_legislation": "2017/745 - Medical Devices (MDR)",
+   "eu_start": "2025-04-09",
+   "verdict": "correct",
+   "note": "same standard and title; the UK row sits in the active implantable medical devices list (S.I. 2002/618), the EU row in the MDR list: the match is at standard level, the legislation differs"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN 61439-6:2012"
+   ],
+   "uk_title": "Low-voltage switchgear and controlgear assemblies - Part 6: Busbar trunking systems (busways)",
+   "uk_legislation": "S.I. 2016 No. 1091",
+   "uk_start": "2021-01-01",
+   "uk_notice": "0007/21",
+   "eu_refs": [
+    "EN 61439-6:2012"
+   ],
+   "eu_title": "Low-voltage switchgear and controlgear assemblies - Part 6: Busbar trunking systems (busways)",
+   "eu_legislation": "2014/35/EU - Low Voltage (LVD)",
+   "eu_start": "2016-04-20",
+   "verdict": "correct",
+   "note": "same standard and title; UK row is in the EMC list (S.I. 2016/1091), EU row is in the LVD list: standard-level match, legislation differs"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN 60335-2-21:2021",
+    "EN 60335-2-21:2021/A1:2021"
+   ],
+   "uk_title": "Household and similar electrical appliances - Safety - Part 2-21: Particular requirements for storage water heaters",
+   "uk_legislation": "S.I. 2016 No. 1101",
+   "uk_start": "2022-10-26",
+   "uk_notice": "0070/22",
+   "eu_refs": [
+    "EN 60335-2-21:2021",
+    "EN 60335-2-21:2021/A1:2021"
+   ],
+   "eu_title": "Household and similar electrical appliances - Safety - Part 2-21: Particular requirements for storage water heaters",
+   "eu_legislation": "2014/35/EU - Low Voltage (LVD)",
+   "eu_start": "2022-05-10",
+   "verdict": "correct",
+   "note": "same standard version, same title, corresponding EU act and UK regulation; UK designation date on or after the EU date"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN 61143-1:1994",
+    "EN 61143-1:1994/A1:1997"
+   ],
+   "uk_title": "Electrical measuring instruments - X-t recorders - Part 1: Definitions and requirements",
+   "uk_legislation": "S.I. 2016 No. 1101",
+   "uk_start": "2021-01-01",
+   "uk_notice": "0009/21",
+   "eu_refs": [
+    "EN 61143-1:1994",
+    "EN 61143-1:1994/A1:1997"
+   ],
+   "eu_title": "Electrical measuring instruments - X-t recorders - Part 1: Definitions and requirements",
+   "eu_legislation": "2014/35/EU - Low Voltage (LVD)",
+   "eu_start": "2016-04-20",
+   "verdict": "correct",
+   "note": "same standard version, same title, corresponding EU act and UK regulation; UK designation date on or after the EU date"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN 1034-3:2011"
+   ],
+   "uk_title": "Safety of machinery - Safety requirements for the design and construction of paper making and finishing machines - Part 3: Rereelers and winders",
+   "uk_legislation": "S.I. 2008 No. 1597 - Machinery",
+   "uk_start": "2021-01-01",
+   "uk_notice": "0015/21",
+   "eu_refs": [
+    "EN 1034-3:2011"
+   ],
+   "eu_title": "Safety of machinery - Safety requirements for the design and construction of paper making and finishing machines - Part 3: Rereelers and winders",
+   "eu_legislation": "2006/42/EC - Machinery (MD)",
+   "eu_start": "2012-02-29",
+   "verdict": "correct",
+   "note": "same standard version, same title, corresponding EU act and UK regulation; UK designation date on or after the EU date"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN 13059:2002",
+    "EN 13059:2002/A1:2008"
+   ],
+   "uk_title": "Safety of industrial trucks - Test methods for measuring vibration",
+   "uk_legislation": "S.I. 2008 No. 1597 - Machinery",
+   "uk_start": "2021-01-01",
+   "uk_notice": "0015/21",
+   "eu_refs": [
+    "EN 13059:2002",
+    "EN 13059:2002/A1:2008"
+   ],
+   "eu_title": "Safety of industrial trucks - Test methods for measuring vibration",
+   "eu_legislation": "2006/42/EC - Machinery (MD)",
+   "eu_start": "2009-12-29",
+   "verdict": "correct",
+   "note": "same standard version, same title, corresponding EU act and UK regulation; UK designation date on or after the EU date"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN 62841-2-17:2017"
+   ],
+   "uk_title": "Electric motor-operated hand-held tools, transportable tools and lawn and garden machinery - Safety - Part 2-17: Particular requirements for hand-held routers",
+   "uk_legislation": "S.I. 2008 No. 1597 - Machinery",
+   "uk_start": "2022-01-01",
+   "uk_notice": "0015/21",
+   "eu_refs": [
+    "EN 62841-2-17:2017"
+   ],
+   "eu_title": "Electric motor-operated hand-held tools, transportable tools and lawn and garden machinery - Safety - Part 2-17: Particular requirements for hand-held routers",
+   "eu_legislation": "2006/42/EC - Machinery (MD)",
+   "eu_start": "2019-03-19",
+   "verdict": "correct",
+   "note": "same standard version, same title, corresponding EU act and UK regulation; UK designation date on or after the EU date"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN ISO 23063:2025"
+   ],
+   "uk_title": "Foundry machinery - Safety requirements for high pressure die casting machines (ISO 23063:2024)",
+   "uk_legislation": "S.I. 2008 No. 1597 - Machinery",
+   "uk_start": "2026-11-26",
+   "uk_notice": "0155/26",
+   "eu_refs": [
+    "EN ISO 23063:2025"
+   ],
+   "eu_title": "Foundry machinery - Safety requirements for high pressure die casting machines (ISO 23063:2024)",
+   "eu_legislation": "2006/42/EC - Machinery (MD)",
+   "eu_start": "2026-09-07",
+   "verdict": "correct",
+   "note": "same standard version, same title, corresponding EU act and UK regulation; UK designation date on or after the EU date"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN ISO 14460:1999",
+    "EN ISO 14460:1999/AC:1999",
+    "EN ISO 14460:1999/A1:2002"
+   ],
+   "uk_title": "Protective clothing for automobile racing drivers - Protection against heat and flame - Performance requirements and test methods (ISO 14460:1999)",
+   "uk_legislation": "2016/425 - Personal protective equipment (PPER)",
+   "uk_start": "2021-01-01",
+   "uk_notice": "0005/21",
+   "eu_refs": [
+    "EN ISO 14460:1999",
+    "EN ISO 14460:1999/AC:1999",
+    "EN ISO 14460:1999/A1:2002"
+   ],
+   "eu_title": "Protective clothing for automobile racing drivers - Protection against heat and flame - Performance requirements and test methods (ISO 14460:1999)",
+   "eu_legislation": "2016/425 - Personal protective equipment (PPER)",
+   "eu_start": "2018-04-21",
+   "verdict": "correct",
+   "note": "same standard version, same title, corresponding EU act and UK regulation; UK designation date on or after the EU date"
+  },
+  {
+   "join": "EU summary list <-> UK consolidated list, cited standard reference number (normalised, all amendments)",
+   "uk_refs": [
+    "EN 302 065-3 V2.1.1"
+   ],
+   "uk_title": "Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard covering the essential requirements of article 3.2 of the Directive 2014/53/EU; Part 3: Require- ments for UWB devices for ground based vehicular applications",
+   "uk_legislation": "S.I. 2017 No. 1206",
+   "uk_start": "2021-01-01",
+   "uk_notice": "0010/21",
+   "eu_refs": [
+    "EN 302 065-3 V2.1.1"
+   ],
+   "eu_title": "Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard covering the essential requirements of Article 3(2) of the Directive 2014/53/EU; Part 3: Requirements for UWB devices for ground based vehicular applications",
+   "eu_legislation": "2014/53/EU - Radio Equipment (RED)",
+   "eu_start": "2020-02-06",
+   "verdict": "correct",
+   "note": "same standard version, same title, corresponding EU act and UK regulation; UK designation date on or after the EU date"
+  },
+  {
+   "join": "FDA recognised-standards database <-> EU medical-device lists, ISO number and part + edition year (candidate)",
+   "fda": "ISO 10993-4 Third edition 2017-04",
+   "fda_rec": "2-248",
+   "fda_title": "Biological evaluation of medical devices--Part 4: Selection of tests for interactions with blood",
+   "fda_date": "08/21/2017",
+   "eu": [
+    "EN ISO 10993-4:2017"
+   ],
+   "eu_titles": [
+    "Biological evaluation of medical devices - Part 4: Selection of tests for interactions with blood (ISO 10993-4:2017)"
+   ],
+   "verdict": "correct",
+   "note": "same ISO standard, part and edition year; titles equal apart from the EU '(ISO ...)' suffix"
+  },
+  {
+   "join": "FDA recognised-standards database <-> EU medical-device lists, ISO number and part + edition year (candidate)",
+   "fda": "ISO 10993-5 Third edition 2009-06-01",
+   "fda_rec": "2-245",
+   "fda_title": "Biological evaluation of medical devices - Part 5: Tests for in vitro cytotoxicity",
+   "fda_date": "12/23/2016",
+   "eu": [
+    "EN ISO 10993-5:2009"
+   ],
+   "eu_titles": [
+    "Biological evaluation of medical devices - Part 5: Tests for in vitro cytotoxicity (ISO 10993-5:2009)"
+   ],
+   "verdict": "correct",
+   "note": "same ISO standard, part and edition year; titles equal apart from the EU '(ISO ...)' suffix"
+  },
+  {
+   "join": "FDA recognised-standards database <-> EU medical-device lists, ISO number and part + edition year (candidate)",
+   "fda": "ISO 10993-4 Third edition 2017-04 [Including AMD1:2025]",
+   "fda_rec": "2-311",
+   "fda_title": "Biological evaluation of medical devices - Part 4: Selection of tests for interactions with blood [Including Amendment 1 (2025)]",
+   "fda_date": "12/22/2025",
+   "eu": [
+    "EN ISO 10993-4:2017"
+   ],
+   "eu_titles": [
+    "Biological evaluation of medical devices - Part 4: Selection of tests for interactions with blood (ISO 10993-4:2017)"
+   ],
+   "verdict": "incorrect",
+   "note": "FDA recognises ISO 10993-4:2017 including AMD1:2025; the EU list cites EN ISO 10993-4:2017 without the amendment: same edition, different version"
+  },
+  {
+   "join": "FDA recognised-standards database <-> EU medical-device lists, ISO number and part + edition year (candidate)",
+   "fda": "ISO 10993-12 Fifth edition 2021-01",
+   "fda_rec": "2-289",
+   "fda_title": "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials",
+   "fda_date": "12/19/2022",
+   "eu": [
+    "EN ISO 10993-12:2021",
+    "EN ISO 10993-12:2021"
+   ],
+   "eu_titles": [
+    "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials (ISO 10993-12:2021)"
+   ],
+   "verdict": "correct",
+   "note": "same ISO standard, part and edition year; titles equal apart from the EU '(ISO ...)' suffix"
+  },
+  {
+   "join": "FDA recognised-standards database <-> EU medical-device lists, ISO number and part + edition year (candidate)",
+   "fda": "ISO 10993-12 Fifth edition 2021-01 [Including AMD1:2025]",
+   "fda_rec": "2-314",
+   "fda_title": "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials [Including AMENDMENT 1 (2025)]",
+   "fda_date": "05/25/2026",
+   "eu": [
+    "EN ISO 10993-12:2021",
+    "EN ISO 10993-12:2021"
+   ],
+   "eu_titles": [
+    "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials (ISO 10993-12:2021)"
+   ],
+   "verdict": "incorrect",
+   "note": "FDA recognises ISO 10993-12:2021 including AMD1:2025; the EU list cites EN ISO 10993-12:2021 without the amendment: same edition, different version"
+  },
+  {
+   "join": "FDA recognised-standards database <-> EU medical-device lists, ISO number and part + edition year (candidate)",
+   "fda": "ISO 10993-1 Sixth edition 2025-11",
+   "fda_rec": "2-313",
+   "fda_title": "Biological evaluation of medical devices - Part 1: Requirements and general principles for the evaluation of biological safety within a risk management process",
+   "fda_date": "05/25/2026",
+   "eu": [
+    "EN ISO 10993-1:2025"
+   ],
+   "eu_titles": [
+    "Biological evaluation of medical devices - Part 1: Requirements and general principles for the evaluation of biological safety within a risk management process (ISO 10993-1:2025)"
+   ],
+   "verdict": "correct",
+   "note": "same ISO standard, part and edition year; titles equal apart from the EU '(ISO ...)' suffix"
+  },
+  {
+   "join": "FDA recognised-standards database <-> EU medical-device lists, ISO number and part + edition year (candidate)",
+   "fda": "ISO 10993-17 Second edition 2023-09",
+   "fda_rec": "2-303",
+   "fda_title": "Biological evaluation of medical devices - Part 17: Toxicological risk assessment of medical device constituents",
+   "fda_date": "12/18/2023",
+   "eu": [
+    "EN ISO 10993-17:2023",
+    "EN ISO 10993-17:2023"
+   ],
+   "eu_titles": [
+    "Biological evaluation of medical devices - Part 17: Toxicological risk assessment of medical device constituents (ISO 10993-17:2023)"
+   ],
+   "verdict": "correct",
+   "note": "same ISO standard, part and edition year; titles equal apart from the EU '(ISO ...)' suffix"
+  },
+  {
+   "join": "FDA recognised-standards database <-> EU medical-device lists, ISO number and part + edition year (candidate)",
+   "fda": "ISO 10993-23 First edition 2021-01",
+   "fda_rec": "2-291",
+   "fda_title": "Biological evaluation of medical devices - Part 23: Tests for irritation",
+   "fda_date": "06/07/2021",
+   "eu": [
+    "EN ISO 10993-23:2021",
+    "EN ISO 10993-23:2021"
+   ],
+   "eu_titles": [
+    "Biological evaluation of medical devices - Part 23: Tests for irritation (ISO 10993-23:2021)"
+   ],
+   "verdict": "correct",
+   "note": "same ISO standard, part and edition year; titles equal apart from the EU '(ISO ...)' suffix"
+  },
+  {
+   "join": "Federal Register recognition-list notice <-> FDA database, FDA recognition number (declared)",
+   "fr": "ISO 10993-1 Sixth Withdrawn and",
+   "rec": "2-313",
+   "doc": "2026-17229",
+   "db": [
+    [
+     "ISO 10993-1 Sixth edition 2025-11",
+     "Biological evaluation of medical devices - Part 1: Requirements and general principles for the evaluation of biological safety within a risk management process",
+     "05/25/2026"
+    ]
+   ],
+   "verdict": "correct",
+   "note": "the database entry with this recognition number carries the designation and edition the notice lists"
+  },
+  {
+   "join": "Federal Register recognition-list notice <-> FDA database, FDA recognition number (declared)",
+   "fr": "ISO 10993-12 Fifth Withdrawn and",
+   "rec": "2-314",
+   "doc": "2026-17229",
+   "db": [
+    [
+     "ISO 10993-12 Fifth edition 2021-01 [Including AMD1:2025]",
+     "Biological evaluation of medical devices - Part 12: Sample preparation and reference materials [Including AMENDMENT 1 (2025)]",
+     "05/25/2026"
+    ]
+   ],
+   "verdict": "correct",
+   "note": "the database entry with this recognition number carries the designation and edition the notice lists"
+  },
+  {
+   "join": "Federal Register recognition-list notice <-> FDA database, FDA recognition number (declared)",
+   "fr": "ISO 10993-4 Third edition 2017- Withdrawn and replaced",
+   "rec": "2-311",
+   "doc": "2026-03310",
+   "db": [
+    [
+     "ISO 10993-4 Third edition 2017-04 [Including AMD1:2025]",
+     "Biological evaluation of medical devices - Part 4: Selection of tests for interactions with blood [Including Amendment 1 (2025)]",
+     "12/22/2025"
+    ]
+   ],
+   "verdict": "correct",
+   "note": "the database entry with this recognition number carries the designation and edition the notice lists"
+  },
+  {
+   "join": "Federal Register recognition-list notice <-> FDA database, FDA recognition number (declared)",
+   "fr": "ISO 10993-17 Second Withdrawn and",
+   "rec": "2-303",
+   "doc": "2024-04376",
+   "db": [
+    [
+     "ISO 10993-17 Second edition 2023-09",
+     "Biological evaluation of medical devices - Part 17: Toxicological risk assessment of medical device constituents",
+     "12/18/2023"
+    ]
+   ],
+   "verdict": "correct",
+   "note": "the database entry with this recognition number carries the designation and edition the notice lists"
+  },
+  {
+   "join": "Federal Register recognition-list notice <-> FDA database, FDA recognition number (declared)",
+   "fr": "ISO 11607-1 Second Withdrawn and",
+   "rec": "14-594",
+   "doc": "2024-04376",
+   "db": [
+    [
+     "ISO 11607-1 Second edition 2019-02 [Including AMD1:2023]",
+     "Packaging for terminally sterilized medical devices - Part 1: Requirements for materials, sterile barrier systems and packaging systems [Including Amendment 1 (2023)]",
+     "12/18/2023"
+    ]
+   ],
+   "verdict": "correct",
+   "note": "the database entry with this recognition number carries the designation and edition the notice lists"
+  },
+  {
+   "join": "Federal Register recognition-list notice <-> FDA database, FDA recognition number (declared)",
+   "fr": "ISO 11607-2 Second Withdrawn and",
+   "rec": "14-595",
+   "doc": "2024-04376",
+   "db": [
+    [
+     "ISO 11607-2 Second edition 2019-02 [Including AMD1:2023]",
+     "Packaging for terminally sterilized medical devices - Part 2: Validation requirements for forming, sealing and assembly processes [Including Amendment 1 (2023)].",
+     "12/18/2023"
+    ]
+   ],
+   "verdict": "correct",
+   "note": "the database entry with this recognition number carries the designation and edition the notice lists"
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "date": "2026-12-21",
+ "dataset": "drinking-water-quality-standards",
+ "method": "Each pair was read in both source records as returned by dwqs_measure.py (the eCFR XML rows and the MDH table cell with its CAS list; the EU Cellar, Irish, UK, German, Health Canada, epa.gov and California PDF rows) and judged on one question: do both records name the same parameter (the same substance, organism, radionuclide or sum parameter)? The limit values are compared separately and differences are expected between jurisdictions. For the declared CAS join every one of the 41 matches was read, not a sample.",
+ "summary": {
+  "ecfr-cas-to-mdh": {
+   "checked": 41,
+   "correct": 41
+  },
+  "eu-2020-2184-to-ie-si-99-2023": {
+   "checked": 7,
+   "correct": 7
+  },
+  "eu-2020-2184-to-uk-si-2016-614": {
+   "checked": 6,
+   "correct": 6
+  },
+  "eu-2020-2184-to-de-trinkwv-2023": {
+   "checked": 6,
+   "correct": 6
+  },
+  "hc-gcdwq-to-epa-npdwr": {
+   "checked": 6,
+   "correct": 6
+  },
+  "epa-npdwr-to-ecfr": {
+   "checked": 5,
+   "correct": 5
+  },
+  "ca-swrcb-pdf-to-ecfr": {
+   "checked": 4,
+   "correct": 4
+  }
+ },
+ "items": [
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "15972-60-8",
+   "ecfr_40cfr141_61": "Alachlor",
+   "mdh": "Alachlor",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "71-43-2",
+   "ecfr_40cfr141_61": "Benzene",
+   "mdh": "Benzene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "50-32-8",
+   "ecfr_40cfr141_61": "Benzo[a]pyrene",
+   "mdh": "Benzo[a]pyrene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "56-23-5",
+   "ecfr_40cfr141_61": "Carbon tetrachloride",
+   "mdh": "Carbon tetrachloride",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "106-93-4",
+   "ecfr_40cfr141_61": "Ethylene dibromide",
+   "mdh": "1,2-Dibromoethane (ethylene dibromide, EDB)",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "106-46-7",
+   "ecfr_40cfr141_61": "para-Dichlorobenzene",
+   "mdh": "1,4-Dichlorobenzene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "107-06-2",
+   "ecfr_40cfr141_61": "1,2-Dichloroethane",
+   "mdh": "1,2-Dichloroethane",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "156-59-2",
+   "ecfr_40cfr141_61": "cis-1,2-Dichloroethylene",
+   "mdh": "cis-1,2-Dichloroethene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "156-60-5",
+   "ecfr_40cfr141_61": "trans-1,2-Dichloroethylene",
+   "mdh": "trans-1,2-Dichloroethene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "75-35-4",
+   "ecfr_40cfr141_61": "1,1-Dichloroethylene",
+   "mdh": "1,1-Dichloroethylene (Vinylidene chloride)",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "94-75-7",
+   "ecfr_40cfr141_61": "2,4-D",
+   "mdh": "2,4-Dichlorophenoxyacetic acid (2,4-D)",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "78-87-5",
+   "ecfr_40cfr141_61": "1,2-Dichloropropane",
+   "mdh": "1,2-Dichloropropane",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "117-81-7",
+   "ecfr_40cfr141_61": "Di(2-ethylhexyl) phthalate",
+   "mdh": "Di(2-ethylhexyl)phthalate (DEHP)",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "88-85-7",
+   "ecfr_40cfr141_61": "Dinoseb",
+   "mdh": "Dinoseb",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "100-41-4",
+   "ecfr_40cfr141_61": "Ethylbenzene",
+   "mdh": "Ethylbenzene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "87-86-5",
+   "ecfr_40cfr141_61": "Pentachlorophenol",
+   "mdh": "Pentachlorophenol (PCP)",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "45187-15-3",
+   "ecfr_40cfr141_61": "PFBS",
+   "mdh": "Perfluorobutane sulfonate (PFBS)",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "108427-53-8",
+   "ecfr_40cfr141_61": "PFHxS",
+   "mdh": "Perfluorohexane sulfonate (PFHxS)",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "45285-51-6",
+   "ecfr_40cfr141_61": "PFOA",
+   "mdh": "Perfluorooctanoate (PFOA)",
+   "verdict": "correct",
+   "note": "same substance; MDH also lists the acid/salt CAS forms (PFOA 335-67-1, PFOS 1763-23-1), eCFR names the anion"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "45298-90-6",
+   "ecfr_40cfr141_61": "PFOS",
+   "mdh": "Perfluorooctane Sulfonate (PFOS)",
+   "verdict": "correct",
+   "note": "same substance; MDH also lists the acid/salt CAS forms (PFOA 335-67-1, PFOS 1763-23-1), eCFR names the anion"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "127-18-4",
+   "ecfr_40cfr141_61": "Tetrachloroethylene",
+   "mdh": "Tetrachloroethylene (PERC or PCE)",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "108-88-3",
+   "ecfr_40cfr141_61": "Toluene",
+   "mdh": "Toluene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "120-82-1",
+   "ecfr_40cfr141_61": "1,2,4-Trichloro- benzene",
+   "mdh": "1,2,4-Trichlorobenzene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "71-55-6",
+   "ecfr_40cfr141_61": "1,1,1-Trichloroethane",
+   "mdh": "1,1,1-Trichloroethane",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "79-01-6",
+   "ecfr_40cfr141_61": "Trichloroethylene",
+   "mdh": "1,1,2-Trichloroethylene (TCE)",
+   "verdict": "correct",
+   "note": "same substance; MDH's name '1,1,2-Trichloroethylene' is its own label for TCE (79-01-6)"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "75-01-4",
+   "ecfr_40cfr141_61": "Vinyl chloride",
+   "mdh": "Vinyl Chloride",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "1330-20-7",
+   "ecfr_40cfr141_61": "Xylenes (total)",
+   "mdh": "Xylenes",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "116-06-3",
+   "ecfr_40cfr141_61": "Aldicarb",
+   "mdh": "Aldicarb",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "1912-24-9",
+   "ecfr_40cfr141_61": "Atrazine",
+   "mdh": "Atrazine",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "108-90-7",
+   "ecfr_40cfr141_61": "Monochlorobenzene",
+   "mdh": "Chlorobenzene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "95-50-1",
+   "ecfr_40cfr141_61": "o-Dichlorobenzene",
+   "mdh": "1,2-Dichlorobenzene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "75-09-2",
+   "ecfr_40cfr141_61": "Dichloromethane",
+   "mdh": "Dichloromethane (Methylene chloride)",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "76-44-8",
+   "ecfr_40cfr141_61": "Heptachlor",
+   "mdh": "Heptachlor",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "1024-57-3",
+   "ecfr_40cfr141_61": "Heptachlor epoxide",
+   "mdh": "Heptachlor epoxide",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "118-74-1",
+   "ecfr_40cfr141_61": "Hexacholorbenzene",
+   "mdh": "Hexachlorobenzene",
+   "verdict": "correct",
+   "note": "same substance; the eCFR row misspells it 'Hexacholorbenzene'"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "1918-02-1",
+   "ecfr_40cfr141_61": "Picloram",
+   "mdh": "Picloram",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "1336-36-3",
+   "ecfr_40cfr141_61": "Polychlorinated biphenyls",
+   "mdh": "Polychlorinated biphenyls (PCBs)",
+   "verdict": "correct",
+   "note": "same CAS for the PCB mixture"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "122-34-9",
+   "ecfr_40cfr141_61": "Simazine",
+   "mdh": "Simazine",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "8001-35-2",
+   "ecfr_40cfr141_61": "Toxaphene",
+   "mdh": "Toxaphene",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "79-00-5",
+   "ecfr_40cfr141_61": "1,1,2-Trichloro- ethane",
+   "mdh": "1,1,2-Trichloroethane",
+   "verdict": "correct",
+   "note": "same substance"
+  },
+  {
+   "join": "ecfr-cas-to-mdh",
+   "cas": "93-72-1",
+   "ecfr_40cfr141_61": "2,4,5-TP",
+   "mdh": "2-(2,4,5-Trichlorophenoxy) propionic acid",
+   "verdict": "correct",
+   "note": "same substance (2,4,5-TP, Silvex)"
+  },
+  {
+   "join": "eu-2020-2184-to-ie-si-99-2023",
+   "key": "arsenic",
+   "eu": "Arsenic 10 μg/l (Part B)",
+   "other": "Arsenic 10 μg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-ie-si-99-2023",
+   "key": "benzene",
+   "eu": "Benzene 1,0 μg/l",
+   "other": "Benzene 1.0 μg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-ie-si-99-2023",
+   "key": "lead",
+   "eu": "Lead 5 μg/l (Part B, 10 μg/l until 12 January 2036 in its note)",
+   "other": "Lead 5 μg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-ie-si-99-2023",
+   "key": "lead",
+   "eu": "Lead 10 μg/l (Part D, domestic distribution risk assessment)",
+   "other": "Lead 5 μg/l (the first Irish Lead row)",
+   "verdict": "correct",
+   "note": "same parameter; the Part D value pairs with the Part B row, so the limit context (part) must be part of the record key"
+  },
+  {
+   "join": "eu-2020-2184-to-ie-si-99-2023",
+   "key": "pfas total",
+   "eu": "PFAS Total 0,50 μg/l",
+   "other": "PFAS Total 0.50 μg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-ie-si-99-2023",
+   "key": "sum of pfas",
+   "eu": "Sum of PFAS 0,10 μg/l",
+   "other": "Sum of PFAS 0.10 μg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-ie-si-99-2023",
+   "key": "uranium",
+   "eu": "Uranium 30 μg/l",
+   "other": "Uranium 30 μg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-uk-si-2016-614",
+   "key": "antimony",
+   "eu": "Antimony 10 μg/l",
+   "other": "Antimony 5.0 µgSb/l",
+   "verdict": "correct",
+   "note": "same parameter; England and Wales keep the 98/83/EC-era 5.0 value"
+  },
+  {
+   "join": "eu-2020-2184-to-uk-si-2016-614",
+   "key": "arsenic",
+   "eu": "Arsenic 10 μg/l",
+   "other": "Arsenic 10 µgAs/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-uk-si-2016-614",
+   "key": "benzene",
+   "eu": "Benzene 1,0 μg/l",
+   "other": "Benzene 1.0 µg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-uk-si-2016-614",
+   "key": "chromium",
+   "eu": "Chromium 25 μg/l",
+   "other": "Chromium 50 µgCr/l",
+   "verdict": "correct",
+   "note": "same parameter, different value (UK not amended to the 2020 Directive)"
+  },
+  {
+   "join": "eu-2020-2184-to-uk-si-2016-614",
+   "key": "lead",
+   "eu": "Lead 5 μg/l (Part B)",
+   "other": "Lead 10 µgPb/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-uk-si-2016-614",
+   "key": "lead",
+   "eu": "Lead 10 μg/l (Part D)",
+   "other": "Lead 10 µgPb/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-de-trinkwv-2023",
+   "key": "arsenic",
+   "eu": "Arsenic 10 μg/l",
+   "other": "Arsen 0,010 mg/l (until 2028-01-11; 0,004 0 mg/l from 2036-01-12, from 2028-01-12 for new plants)",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-de-trinkwv-2023",
+   "key": "benzene",
+   "eu": "Benzene 1,0 μg/l",
+   "other": "Benzol 0,001 0 mg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-de-trinkwv-2023",
+   "key": "lead",
+   "eu": "Lead 5 μg/l",
+   "other": "Blei 0,010 mg/l until 2028-01-11, 0,005 0 mg/l from 2028-01-12",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-de-trinkwv-2023",
+   "key": "nitrate",
+   "eu": "Nitrate 50 mg/l",
+   "other": "Nitrat 50 mg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "eu-2020-2184-to-de-trinkwv-2023",
+   "key": "uranium",
+   "eu": "Uranium 30 μg/l",
+   "other": "Uran 0,010 mg/l",
+   "verdict": "correct",
+   "note": "same parameter; Germany is stricter"
+  },
+  {
+   "join": "eu-2020-2184-to-de-trinkwv-2023",
+   "key": "lead",
+   "eu": "Lead 10 μg/l (Part D)",
+   "other": "Blei 0,010 mg/l",
+   "verdict": "correct"
+  },
+  {
+   "join": "hc-gcdwq-to-epa-npdwr",
+   "key": "arsenic",
+   "hc": "Arsenic MAC 0.010 mg/L ALARA",
+   "other": "Arsenic MCLG 0, MCL 0.010 as of 01/23/06",
+   "verdict": "correct"
+  },
+  {
+   "join": "hc-gcdwq-to-epa-npdwr",
+   "key": "barium",
+   "hc": "Barium MAC 2.0 mg/L",
+   "other": "Barium MCL 2",
+   "verdict": "correct"
+  },
+  {
+   "join": "hc-gcdwq-to-epa-npdwr",
+   "key": "benzene",
+   "hc": "Benzene MAC 0.005",
+   "other": "Benzene MCL 0.005",
+   "verdict": "correct"
+  },
+  {
+   "join": "hc-gcdwq-to-epa-npdwr",
+   "key": "lead",
+   "hc": "Lead MAC 0.005 ALARA",
+   "other": "Lead TT; Action Level=0.015",
+   "verdict": "correct",
+   "note": "same parameter, different limit type (MAC vs treatment-technique action level)"
+  },
+  {
+   "join": "hc-gcdwq-to-epa-npdwr",
+   "key": "tetrachloroethylene",
+   "hc": "Tetrachloroethylene MAC 0.01",
+   "other": "Tetrachloroethylene MCL 0.005",
+   "verdict": "correct"
+  },
+  {
+   "join": "hc-gcdwq-to-epa-npdwr",
+   "key": "uranium",
+   "hc": "Uranium MAC 0.02",
+   "other": "Uranium MCL 30 ug/L",
+   "verdict": "correct"
+  },
+  {
+   "join": "epa-npdwr-to-ecfr",
+   "key": "arsenic",
+   "npdwr": "0.010 as of 01/23/06",
+   "ecfr": "141.62(b)(16) Arsenic 0.010",
+   "verdict": "correct"
+  },
+  {
+   "join": "epa-npdwr-to-ecfr",
+   "key": "atrazine",
+   "npdwr": "0.003",
+   "ecfr": "141.61(c)(1)(v) Atrazine 0.003",
+   "verdict": "correct"
+  },
+  {
+   "join": "epa-npdwr-to-ecfr",
+   "key": "benzene",
+   "npdwr": "0.005",
+   "ecfr": "141.61(a)(2) Benzene 0.005",
+   "verdict": "correct"
+  },
+  {
+   "join": "epa-npdwr-to-ecfr",
+   "key": "lead",
+   "npdwr": "TT; Action Level=0.015",
+   "ecfr": "141.80(c)(1) lead action level 0.010 mg/L (LCRI, effective 2024-12-30, compliance by 2027-11-01)",
+   "verdict": "correct",
+   "note": "same parameter; the epa.gov table still shows the pre-LCRI 0.015 action level"
+  },
+  {
+   "join": "epa-npdwr-to-ecfr",
+   "key": "pfoa",
+   "npdwr": "MCLG zero, MCL 0.0000040",
+   "ecfr": "141.61(c)(2)(vi) 45285-51-6 PFOA 0.0000040",
+   "verdict": "correct"
+  },
+  {
+   "join": "ca-swrcb-pdf-to-ecfr",
+   "key": "benzene",
+   "ca_pdf": "Benzene CA MCL 1 (1989-02-25), PHG 0.15 (2001); US EPA MCL 5 (1989-01-09), MCLG zero (µg/L)",
+   "ecfr": "Benzene 0.005 mg/L",
+   "verdict": "correct"
+  },
+  {
+   "join": "ca-swrcb-pdf-to-ecfr",
+   "key": "alachlor",
+   "ca_pdf": "Alachlor CA MCL 2 (1994-09-08); US EPA MCL 2 (1992-07-30), MCLG zero",
+   "ecfr": "15972-60-8 Alachlor 0.002 mg/L",
+   "verdict": "correct"
+  },
+  {
+   "join": "ca-swrcb-pdf-to-ecfr",
+   "key": "arsenic",
+   "ca_pdf": "Arsenic CA MCL 10 (2008-11-28), PHG 0.004; US EPA MCL 10 (2006-01-23), MCLG zero",
+   "ecfr": "Arsenic 0.010 mg/L",
+   "verdict": "correct"
+  },
+  {
+   "join": "ca-swrcb-pdf-to-ecfr",
+   "key": "atrazine",
+   "ca_pdf": "Atrazine CA MCL 1 (2003-06-12), earlier 3 (1989-04-05); US EPA MCL 3 (1992-07-30), MCLG 3",
+   "ecfr": "1912-24-9 Atrazine 0.003 mg/L",
+   "verdict": "correct"
+  }
+ ]
+}

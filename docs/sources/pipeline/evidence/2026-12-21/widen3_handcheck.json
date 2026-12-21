@@ -1,0 +1,83 @@
+{
+ "round": "2026-12-21 (round 45), widen3",
+ "script": "docs/sources/pipeline/evidence/2026-12-21/widen3_measure.py",
+ "method": "Each pair in widen3_measure.json was read on both sides: the FSS listing card title and date against the FSA alert title and created date (data.food.gov.uk/food-alerts/id); the FSS alert page text (firm, product table, risk) against the FSA alert title, products and reporting business; the Nebih notice (reszletek: notifier, brand, product, RASFF reference, problem type) against the RappelConso food notice (brand, libelle, motif_rappel, date) or the FSA alert. A pair is correct when it is the same product recall event (same firm or brand, same product, same hazard, dates aligned); uncertain when product or hazard cannot be confirmed from the texts; wrong otherwise.",
+ "cited_fsa_ref_fss_to_fsa": {
+  "sample": "20 of the 323 resolved listing cards, random.Random(20261221).sample (seeded_pairs in widen3_measure.json)",
+  "totals": {"checked": 20, "correct": 20, "uncertain": 0, "wrong": 0},
+  "verdicts": {
+   "FSA-PRIN-45-2026": {"verdict": "correct", "why": "Waitrose Essential Unsweetened Oat Drink, poor temperature control; same title, same day"},
+   "FSA-AA-38-2026": {"verdict": "correct", "why": "PepsiCo Doritos Chilli Heatwave, undeclared milk; same title, same day"},
+   "FSA-AA-42-2024-update-9": {"verdict": "correct", "why": "Update 9, FGS Ingredients mustard powder; same title, same day"},
+   "FSA-AA-17-2024": {"verdict": "correct", "why": "M&S Plant Kitchen Mushroom Pie, undeclared soya; same title, same day"},
+   "FSA-PRIN-36-2026": {"verdict": "correct", "why": "Waitrose & Partners 8 Chocolate Chip Brioche Rolls; same title, same day"},
+   "FSA-FAFA-03-2025-update-1": {"verdict": "correct", "why": "Food Alert For Action on the same product; titles differ only in the quotation marks, same day"},
+   "FSA-AA-41-2025": {"verdict": "correct", "why": "Mastermedia UK European Food Viva Cream Snacks, undeclared milk; same title, same day"},
+   "FSA-AA-12-2026": {"verdict": "correct", "why": "Aytac Foods Darna Tahini, undeclared peanut; same title, same day"},
+   "FSA-AA-42-2026": {"verdict": "correct", "why": "Tesco Finest Caesar & Smoked Bacon Coleslaw; same title, same day"},
+   "FSA-AA-68-2025": {"verdict": "correct", "why": "TJ Morris Milka Hazelnut, Whole Nut and Oreo Brownie; same title, FSS one day later"},
+   "FSA-PRIN-28-2025": {"verdict": "correct", "why": "Pieminister pies, incorrect use-by date; same title, same day"},
+   "FSA-PRIN-34-2024-update-1": {"verdict": "correct", "why": "Update 1, AB World Foods Al'Fez Natural Tahini, Salmonella; same title, same day"},
+   "FSA-PRIN-33-2024": {"verdict": "correct", "why": "TK Maxx and Homesense Kintra Foods Organic Premium Leaf Teas; same title, same day"},
+   "FSA-AA-53-2025": {"verdict": "correct", "why": "TJX Europe Les Florentins Chocolat Biscuits, undeclared gluten; same title, same day"},
+   "FSA-PRIN-01-2024": {"verdict": "correct", "why": "Reckitt two infant formula powders, Cronobacter; same title, same day"},
+   "FSA-AA-22-2026": {"verdict": "correct", "why": "M&S Authentic Greek Yoghurt with Vanilla; same title, same day"},
+   "FSA-AA-05-2026": {"verdict": "correct", "why": "Kestrel Foods Forest Feast Belgian Milk Chocolate Jumbo Raisins; same title, same day"},
+   "FSA-AA-27-2024": {"verdict": "correct", "why": "ASDA Extra Special Sea Salt & Chardonnay Wine Vinegar crisps; same title, same day"},
+   "FSA-PRIN-46-2024": {"verdict": "correct", "why": "Mlekpol Zloty Mazur Cheese in Slices; same title, same day"},
+   "FSA-PRIN-54-2026": {"verdict": "correct", "why": "Hotel Chocolat chocolate products, possible Salmonella; same title, same day"}
+  }
+ },
+ "brand_fss_own_to_uk_fsa": {
+  "totals": {"checked": 16, "correct": 15, "uncertain": 0, "wrong": 1},
+  "verdicts": {
+   "ag-barr-recalls-rubicon-yuzu-pink-grapefruit-1l-tetra-cartons-because-they-may-contain-undeclared-sulphites": {"verdict": "correct", "why": "AG Barr Rubicon Yuzu & Pink Grapefruit cartons, undeclared sulphites; FSA-AA-51-2026 one day later"},
+   "aldi-recalls-specially-selected-4-cheddar-cheese-scotch-beef-quarter-pounder-burgers-because-of-undeclared-wheat-gluten": {"verdict": "wrong", "why": "Aldi Scotch beef burgers, undeclared wheat vs FSA-PRIN-33-2025 Wall's Scotch eggs: shares only 'scotch'"},
+   "anglesey-foods-ltd-recalls-various-jams-chutneys-and-pesto-because-of-undeclared-allergens": {"verdict": "correct", "why": "Anglesey Foods jams, chutneys and pesto (Cowboy Chutney), undeclared barley and sulphites; FSA-AA-20-2025"},
+   "avogel-ltd-recalls-rapunzel-biosnacky-das-original-red-clover-seeds-for-sprouts-and-seedlings-because-of-contamination-with-e-coli-stec": {"verdict": "correct", "why": "A.Vogel Rapunzel bioSnacky red clover seeds, STEC; FSA-PRIN-39-2026"},
+   "baxters-food-group-recalls-baxters-sliced-gherkins-crunchy-sweet-because-of-undeclared-mustard": {"verdict": "correct", "why": "Baxters Sliced Gherkins, undeclared mustard; FSA-AA-10-2025 same day"},
+   "baxters-recalls-their-chef-selections-cullen-skink-soup-because-of-a-manufacturing-fault-which-may-cause-spoilage-and-cans-to-rupture": {"verdict": "correct", "why": "Baxters Chef Selections Cullen Skink, can fault; FSA-PRIN-52-2026 same day"},
+   "brookie-bakes-recalls-brookie-bakes-dubai-bar-pistachio-knafeh-because-of-undeclared-peanuts": {"verdict": "correct", "why": "Brookie Bakes Dubai Bar Pistachio & Knafeh, undeclared peanuts; FSA-AA-81-2025 same day"},
+   "cottage-delight-recalls-garlic-stuffed-gordal-olives-because-of-undeclared-almonds-nuts-0": {"verdict": "correct", "why": "Cottage Delight Garlic Stuffed Gordal Olives, undeclared almonds; FSA-AA-10-2026"},
+   "farmfoods-recalls-farmfoods-ultimate-keralan-chicken-curry-due-to-undeclared-prawns": {"verdict": "correct", "why": "Farmfoods Ultimate Keralan Chicken Curry, undeclared prawns; FSA-AA-44-2025 same day"},
+   "grahams-family-dairy-recalls-grahams-family-dairy-semi-skimmed-milk-due-to-the-presence-of-veterinary-medicines-including-antibiotics": {"verdict": "correct", "why": "Graham's Family Dairy semi-skimmed milk, veterinary medicines; FSA-PRIN-37-2026 same day"},
+   "heineken-uk-recalls-newcastle-brown-ale-550ml-because-of-the-presence-of-glass-fragments-0": {"verdict": "correct", "why": "Heineken UK Newcastle Brown Ale 550ml, glass; FSA-PRIN-05-2025"},
+   "moma-foods-recalls-various-porridge-pots-and-sachets-due-to-possible-mouse-contamination": {"verdict": "correct", "why": "MOMA Foods porridge pots and sachets, mouse contamination; FSA-PRIN-13-2026 same day"},
+   "sarah-grays-recalls-various-raspberry-and-prosecco-jam-and-strawberry-and-champagne-jam-because-of-undeclared-sulphites": {"verdict": "correct", "why": "Sarah Gray's jams, undeclared sulphites; FSA-AA-36-2025 (FSS a week later)"},
+   "swarna-spice-ltd-recalls-praveen-kumar-vegetable-korma-because-of-undeclared-nuts": {"verdict": "correct", "why": "Swarna Spice Praveen Kumar Vegetable Korma, undeclared nuts; FSA-AA-06-2026 same day"},
+   "update-1-moma-foods-recalls-various-porridge-pots-and-sachets-because-of-possible-mouse-contamination": {"verdict": "correct", "why": "Update 1 of the MOMA Foods recall; same event as FSA-PRIN-13-2026"},
+   "vault-city-brewing-recalls-mince-pie-pastry-sour-beer-because-of-undeclared-milk": {"verdict": "correct", "why": "Vault City Brewing Mince Pie Pastry Sour, undeclared milk; FSA-AA-79-2025 same day"}
+  }
+ },
+ "brand_fss_own_to_rappelconso": {
+  "totals": {"checked": 5, "correct": 0, "uncertain": 0, "wrong": 5},
+  "verdicts": {
+   "moma-foods-recalls-various-porridge-pots-and-sachets-due-to-possible-mouse-contamination": {"verdict": "wrong", "why": "porridge vs RC 2026-02-0064 'black protein': shares only 'protein'"},
+   "sarah-grays-recalls-various-raspberry-and-prosecco-jam-and-strawberry-and-champagne-jam-because-of-undeclared-sulphites": {"verdict": "wrong", "why": "jams vs RC 'house of foods group' gnocchi, 'le lion un fromage royal' and 'royal orient': shares only 'house' or 'royal'"},
+   "scottish-consumers-warned-not-to-eat-trotters-fresh-wild-garlic-pesto": {"verdict": "wrong", "why": "wild garlic pesto vs RC 'grand frais / fresh' prawns and tuna: shares only 'fresh'"},
+   "top-scot-foods-recalls-various-products-because-of-undeclared-soy": {"verdict": "wrong", "why": "undeclared soy vs RC minced steak, Salmonella: shares only 'steak'"},
+   "wee-knob-of-butter-recalls-sriracha-thyme-butter-because-of-undeclared-sulphites": {"verdict": "wrong", "why": "flavoured butter vs RC mackerel fillet, histamine: shares only 'butter'"}
+  }
+ },
+ "brand_nebih_to_rappelconso": {
+  "totals": {"checked": 9, "correct": 2, "uncertain": 0, "wrong": 7},
+  "verdicts": {
+   "2879541759": {"verdict": "correct", "why": "Alnatura Fenyomagok/Salatamagok-Mix (pine nuts / salad seed mix), Salmonella, RASFF 2026.9864, notifier Muller Drogeria, origin Germany; RC 2026-11-0045 and 2026-11-0054 Alnatura melange de graines pour salade, Salmonella in pine nuts (both pairs)"},
+   "2879560660": {"verdict": "correct", "why": "Bialetti Perfetto Moka Mogyoro (hazelnut) ground coffee 250 g, ochratoxin A above the limit, RASFF 2026.8868, origin Italy; RC 2026-11-0131 Bialetti Perfetto Moka Nocciola, ochratoxin A above the limit"},
+   "2879541691": {"verdict": "wrong", "why": "Denes Natura alfalfa sprouting seeds vs RC 'dieti natura' zinc supplement, lead: shares only 'natura'"},
+   "2879541695": {"verdict": "wrong", "why": "sprouting seeds vs RC Green Box enoki, Listeria: shares only 'green'"},
+   "2879541719": {"verdict": "wrong", "why": "dried apricots vs RC Lebensbaum savory, pyrrolizidine alkaloids: shares only 'natur'"},
+   "2879541731": {"verdict": "wrong", "why": "MOMENTS tuna and anchovy Filet Bites vs RC chicken fillet, Salmonella: shares only 'filet'"},
+   "2879541775": {"verdict": "wrong", "why": "Inglese gluten-free biscuits vs RC Lebensbaum savory: shares only 'natur'"},
+   "2879541783": {"verdict": "wrong", "why": "SPAR Natur Pur millet balls vs RC Lebensbaum savory: shares only 'natur'"},
+   "2879560328": {"verdict": "wrong", "why": "frozen chestnut puree vs RC Lebensbaum savory: shares only 'natur'"}
+  }
+ },
+ "brand_nebih_to_uk_fsa": {
+  "totals": {"checked": 2, "correct": 0, "uncertain": 1, "wrong": 1},
+  "verdicts": {
+   "2879541703": {"verdict": "uncertain", "why": "NUTELLA Muffin (manufacturer Fresystem S.p.A., Italy), metal pieces, 2026-06-25 vs FSA-PRIN-30-2026 Ferrero UK frozen Nutella Croissant, metal, same day: same brand, hazard and date, but a different product named; one upstream event is likely but not shown by either text"},
+   "2879560284": {"verdict": "wrong", "why": "Golden Turtle Wasabi Crackers vs McVities Penguin Bites crackers: shares only 'crackers'"}
+  }
+ }
+}

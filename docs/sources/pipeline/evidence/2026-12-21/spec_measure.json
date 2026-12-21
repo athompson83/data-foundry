@@ -1,0 +1,1633 @@
+{
+ "acma_arsp": {
+  "australian_bands": 515,
+  "australian_bands_3400_3800_MHz": [
+   {
+    "band": "3 400 - 3 600 MHz",
+    "footnotes": [
+     "432B",
+     "433A",
+     "433",
+     "AUS101A",
+     "282"
+    ],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE",
+      true
+     ],
+     [
+      "RADIOLOCATION",
+      true
+     ],
+     [
+      "AMATEUR",
+      false
+     ],
+     [
+      "FIXED-SATELLITE (SPACE-TO-EARTH)",
+      false
+     ]
+    ]
+   },
+   {
+    "band": "3 600 - 4 200 MHz",
+    "footnotes": [],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "FIXED-SATELLITE (SPACE-TO-EARTH)",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ]
+   }
+  ],
+  "australian_primary_entries": 1245,
+  "australian_service_entries": 1513,
+  "band_cells": 1296,
+  "band_cells_by_column": {
+   "ALL": 381,
+   "AU": 515,
+   "R1": 113,
+   "R1R2?": 59,
+   "R2": 82,
+   "R3": 99,
+   "R3?": 47
+  },
+  "compilation": "1",
+  "docx_bytes": 562732,
+  "end": "2031-10-01T00:00:00",
+  "footnote_texts": 780,
+  "footnote_texts_by_kind": {
+   "AUS": 54,
+   "ITU": 726
+  },
+  "register_id": "F2025C01105",
+  "registered_at": "2025-11-26T14:51:41.0814334",
+  "start": "2025-10-09T00:00:00",
+  "title": "Australian Radiofrequency Spectrum Plan (2025 Update) 2021"
+ },
+ "cept_eca": {
+  "bands": 589,
+  "bands_3400_3800_MHz": [
+   {
+    "applications": [
+     "Amateur",
+     "MFCN",
+     "Radiolocation (civil)",
+     "Radiolocation (military)",
+     "UWB applications"
+    ],
+    "eca": "FIXED, FIXED-SATELLITE (SPACE-TO-EARTH), MOBILE EXCEPT AERONAUTICAL MOBILE(5.430A, ECA38), Amateur, Radiolocation",
+    "eca_fn": "ECA36",
+    "hi_hz": 3600000000,
+    "lo_hz": 3400000000,
+    "rr_band_fn": "5.431",
+    "rr_region1": "FIXED, FIXED-SATELLITE (SPACE-TO-EARTH), MOBILE EXCEPT AERONAUTICAL MOBILE(5.430A), Radiolocation"
+   },
+   {
+    "applications": [
+     "ESV",
+     "Fixed",
+     "MFCN",
+     "UWB applications",
+     "VSAT"
+    ],
+    "eca": "FIXED, FIXED-SATELLITE (SPACE-TO-EARTH), MOBILE(5.434A, 5.434B, ECA38)",
+    "eca_fn": "",
+    "hi_hz": 3800000000,
+    "lo_hz": 3600000000,
+    "rr_band_fn": "5.435A",
+    "rr_region1": "FIXED, FIXED-SATELLITE (SPACE-TO-EARTH), MOBILE EXCEPT AERONAUTICAL MOBILE(5.433B, 5.434A, 5.434B)"
+   }
+  ],
+  "bands_with_applications": 588,
+  "csv_header": [
+   "Lower Frequency",
+   "Upper Frequency",
+   "RR Region 1 Allocation and RR footnotes applicable to CEPT",
+   "RR Region 1 frequency range footnotes",
+   "European Common Allocation and ECA footnotes",
+   "ECA frequency range footnotes",
+   "ECC/ERC harmonisation measure",
+   "Applications",
+   "Standard",
+   "Notes"
+  ],
+  "csv_rows": 3431,
+  "distinct_eca_footnotes_cited": 28,
+  "distinct_rr_footnotes_cited": 581,
+  "erc_report25_published": "09-10-2026",
+  "erc_report25_versions_listed": 15,
+  "first_band_hz": 0,
+  "last_band_upper_hz": 3000000000000
+ },
+ "dataset": "spectrum-frequency-allocations",
+ "ecfr_2106": {
+  "footnote_chars_median": 287,
+  "footnotes": 956,
+  "footnotes_by_kind": {
+   "5.": 665,
+   "G": 31,
+   "NG": 61,
+   "US": 199
+  },
+  "latest_amended_on": "2026-12-17",
+  "paragraphs": 1453,
+  "sample_5_434": "In Canada, Chile, Colombia, Costa Rica, El Salvador, the United States and Paraguay, the frequency band 3600-3700 MHz, or portions thereof, is identified for use by these administrations wishing to implement International Mobile Telecommunications (IMT). This identification does not preclude the use",
+  "sample_US433": "In the band 3550-3650 MHz, the following provisions shall apply to Federal use of the aeronautical radionavigation (ground-based) and radiolocation services and to non-Federal use of the fixed and mobile except aeronautical mobile services:",
+  "table_images": 68,
+  "text_tables": 25,
+  "up_to_date_as_of": "2026-12-17"
+ },
+ "efis_uk": {
+  "allocation_entries": [
+   {
+    "band": "0 Hz - 30000 GHz",
+    "entry": "Allocations: AMATEUR"
+   },
+   {
+    "band": "3410 MHz - 3600 MHz",
+    "entry": "Allocations: MOBILE"
+   },
+   {
+    "band": "3600 MHz - 4200 MHz",
+    "entry": "Allocations: FIXED, FIXED-SATELLITE (SPACE-TO-EARTH), Mobile"
+   },
+   {
+    "band": "3300 MHz - 3410 MHz",
+    "entry": "Allocations: Amateur, Mobile, RADIOLOCATION"
+   }
+  ],
+  "entries": [
+   {
+    "band": "0 Hz - 30000 GHz",
+    "entry": "Allocations: AMATEUR"
+   },
+   {
+    "band": "9 kHz - 270 GHz",
+    "entry": "Applications: UWB applications"
+   },
+   {
+    "band": "9 kHz - 250 GHz",
+    "entry": "Applications: Other"
+   },
+   {
+    "band": "150 MHz - 4000 MHz",
+    "entry": "Applications: Radiolocation (civil)"
+   },
+   {
+    "band": "3100 MHz - 3402 MHz",
+    "entry": "Applications: PPDR"
+   },
+   {
+    "band": "3410 MHz - 3600 MHz",
+    "entry": "Allocations: MOBILE"
+   },
+   {
+    "band": "3600 MHz - 4200 MHz",
+    "entry": "Allocations: FIXED, FIXED-SATELLITE (SPACE-TO-EARTH), Mobile"
+   },
+   {
+    "band": "3300 MHz - 3410 MHz",
+    "entry": "Allocations: Amateur, Mobile, RADIOLOCATION"
+   },
+   {
+    "band": "3410 MHz - 3480 MHz",
+    "entry": "Applications: MFCN"
+   },
+   {
+    "band": "3480 MHz - 3500 MHz",
+    "entry": "Applications: MFCN"
+   },
+   {
+    "band": "3500 MHz - 3580 MHz",
+    "entry": "Applications: MFCN"
+   },
+   {
+    "band": "3580 MHz - 3600 MHz",
+    "entry": "Applications: MFCN"
+   },
+   {
+    "band": "3600 MHz - 3680 MHz",
+    "entry": "Applications: MFCN"
+   },
+   {
+    "band": "3680 MHz - 3800 MHz",
+    "entry": "Applications: MFCN"
+   },
+   {
+    "band": "3800 MHz - 4200 MHz",
+    "entry": "Applications: FSS Earth stations, MFCN, MSS Earth stations"
+   },
+   {
+    "band": "3400 MHz - 3410 MHz",
+    "entry": "Applications: Amateur, PMSE"
+   },
+   {
+    "band": "3800 MHz - 3925 MHz",
+    "entry": "Applications: Point-to-Point"
+   }
+  ],
+  "footnotes_shown": 0,
+  "query": "United Kingdom, 3400-3800 MHz",
+  "segments": 19,
+  "total_results_stated": "17"
+ },
+ "fcc_online_table": {
+  "body_source": "same-day cache (manual curl probe, HTTP 200)",
+  "bytes": 2125394,
+  "citations_in_table": 1825,
+  "cited_by_kind": {
+   "5.": 393,
+   "G": 21,
+   "NG": 36,
+   "US": 121
+  },
+  "cited_with_ecfr_text": 555,
+  "cited_without_ecfr_text": [
+   "5.415",
+   "5.418A",
+   "5.418B",
+   "5.418C",
+   "5.448B",
+   "5.448D",
+   "5.530D",
+   "5.547A",
+   "5.547B",
+   "5.547C",
+   "5.547D",
+   "5.547E",
+   "5.71",
+   "5.79A",
+   "5.95",
+   "NG185"
+  ],
+  "distinct_footnotes_cited_in_table": 571,
+  "ecfr_footnotes_not_cited_in_2022_table": 401,
+  "ecfr_footnotes_not_cited_sample": [
+   "5.112",
+   "5.114",
+   "5.115",
+   "5.117",
+   "5.133",
+   "5.133A",
+   "5.133B",
+   "5.149A",
+   "5.151",
+   "5.152",
+   "5.155",
+   "5.155A",
+   "5.155B",
+   "5.159",
+   "5.163",
+   "5.164",
+   "5.165",
+   "5.166B",
+   "5.166C",
+   "5.166D",
+   "5.166E",
+   "5.169",
+   "5.169A",
+   "5.169B",
+   "5.171"
+  ],
+  "fetch_error": null,
+  "footnote_definitions_after_table": 942,
+  "page_3600_5460_MHz_head": "Table of Frequency Allocations                                                          3600-5460 MHz (SHF)                                                                                 Page 41\n                                        International Table                                                                  United States Table                             FCC Rule Part(s)\nRegion 1 Table              Region 2 Table                    Region 3 Table                      Federal Table                     Non-Federal Table\n3400-3600 MHz: see          3500-3600                         3500-3600                           3500-3550                         3500-3600 MHz: see previous page\nprevious page               FIXED                             FIXED                               RADIOLOCATION G59\n                            FIXED-SATELLITE                   FIXED-SATELLITE (space-to-Earth)    AERONAUTICAL RADIONAVIGATION\n                              (space-to-Earth)                MOBILE except aeronautical mobile    (ground-based) G110\n                            MOBILE except aeronautical          5.433A                            US103 US431B\n                              mobile 5.431B                   Radiolocation 5.433                 3550-3650\n                            Radiolocation 5.433                                                   RADIOLOCATION G59\n3600-4200                   3600-3700                         3600-3700                           AERONAUTICAL RADIONAVIGATION     3600-3650\nFIXED                       FIXED                             FIXED                                (ground-based) G110             FIXED                                     Satellite\nFIXED-SATELLITE             FIXED-SATELLITE                   FIXED-SATELLITE (space-to-Earth)                                     FIXED-SATELLITE (space-to-Earth) US107     Communications (25)\n  (space-to-Earth)            (space-to-Earth)                MOBILE except aeronautical mobile                                      US245                                   Citizens Broadband (96)\nMobile                      MOBILE except aeronautical                                                                             MOBILE except aeronautical mobile\n                                                              Radiolocation\n                              mobile 5.434                                                                                         US105 US433\n                            Radiolocation 5.433\n                                                                                                  US105 US107 US245 US433\n                                                                                                  3650-3700                        3650-3700\n                                                                                                                                   FIXED\n                                                                                                                                   FIXED-SATELLITE (space-to-Earth) NG169\n                                                              5.435                                                                  NG185\n                                                                                                                                   MOBILE except aeronautical mobile\n                                                                                                  US109 US349                      US109 US349\n                            3700-4200                                                             3700-4200                        3700-4000\n                            FIXED                                                                                                  FIXED                                     Wireless\n                            FIXED-SATELLITE (space-to-Earth)                                                                       MOBILE except aeronautical mobile          Communications (27)\n                            MOBILE except aeronautical mobile                                                                      NG182 NG457A\n                                                                                                                                   4000-4200\n                                                                                                                                   FIXED                                     Satellite\n                                                                                                                                   FIXED-SATELLITE (space-to-Earth) NG457A    Communications (25)",
+  "pages": 180,
+  "python_client_status": 403,
+  "revised_on": "July 1, 2022",
+  "table_page_ranges_first_last": [
+   "0-137.8 kHz",
+   "191.8-3000 GHz"
+  ],
+  "table_pages": 34
+ },
+ "fetched": {
+  "arsp.docx": {
+   "bytes": 562732,
+   "sha256": "1b40e1ed0080978b79643897b98856fdfe8a9ee07b7ab0863735faf0d088dd2a",
+   "url": "https://api.prod.legislation.gov.au/v1/documents/find(titleid='F2021L00617',asatspecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)"
+  },
+  "arsp_versions.json": {
+   "bytes": 2214,
+   "sha256": "5155a55260acb7de6d82b63ed99de0abe0bab467e0b69aa3079d35326866d7f4",
+   "url": "https://api.prod.legislation.gov.au/v1/versions?$filter=titleId%20eq%20'F2021L00617'&$orderby=start%20desc&$top=3"
+  },
+  "ctfa_footnotes_2026.json": {
+   "bytes": 417083,
+   "sha256": "682f14977d94cb8f07c4fcbaa6f92bf827de72b1e473e9574f4728301320c821",
+   "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/documents/ctfa_footnotes_2026.json?open"
+  },
+  "ctfa_page.html": {
+   "bytes": 44673,
+   "sha256": "73065efdfc8ddfe3914e4642e0d568fe69a4d3368866eb5afdc260324d152712",
+   "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/spectrum-allocation/canadian-table-frequency-allocations-sf10759"
+  },
+  "ctfa_table_2026.json": {
+   "bytes": 196600,
+   "sha256": "2a17289d7e05d5d66b670f250fd782124f377f5416a8fcbc0856725c5fd46ef5",
+   "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/documents/ctfa_table_2026.json?open"
+  },
+  "eca_table.csv": {
+   "bytes": 983689,
+   "sha256": "e4e27220f7ffb45831376c708405ec8252bb91cccd5478910c7eefc19a106325",
+   "url": "https://efis.cept.org/reports/ReportDownloader?reportid=3"
+  },
+  "ecfr_2106.xml": {
+   "bytes": 562254,
+   "sha256": "660ecc8861147243c3fce116b5ab706976ef304f41c1ecc01497c864f6ceb33e",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-17/title-47.xml?part=2&section=2.106"
+  },
+  "ecfr_titles.json": {
+   "bytes": 8033,
+   "sha256": "f862a683889cd156f24ccdf4464c41a648cdfeba997a62418c3ecc67ebbe030a",
+   "url": "https://www.ecfr.gov/api/versioner/v1/titles.json"
+  },
+  "efis_home.html": {
+   "bytes": 18246,
+   "sha256": "bd9c132a08a2dee18755d548bcbb659cc8721ffc31e70ab532eee99d78151b1b",
+   "url": "https://efis.cept.org/"
+  },
+  "efis_uk_3400_3800.html": {
+   "bytes": 33681,
+   "form": {
+    "command": "search",
+    "high": "3800",
+    "low": "3400",
+    "unit": "MHz",
+    "user": "42"
+   },
+   "sha256": "86b5f43bda8c09f0171a617e953ca88d0044ac8c068f7d46f35dcf1bd8c280f1",
+   "url": "https://efis.cept.org/view/search-general.do"
+  },
+  "erc_report25_docdb.html": {
+   "bytes": 14609,
+   "sha256": "31833a5c7a2c7c15b09085fcf3f3544ad11341f81c66e9f0fa0eeed8ee53fe7c",
+   "url": "https://docdb.cept.org/document/593"
+  },
+  "fcctable.pdf": {
+   "bytes": 2125394,
+   "sha256": "c173b5362104883e5edce3b45fe54e1e912277360a0ceb3ecc8a2b0b53bef30a",
+   "url": "https://transition.fcc.gov/oet/spectrum/table/fcctable.pdf"
+  },
+  "govinfo_policies.html": {
+   "bytes": 64169,
+   "sha256": "ea3c749f2d4bd404dcc07a180d3b98eaa656c8cd74f490e71adfe6fa8de50bf6",
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "ised_terms.html": {
+   "bytes": 54269,
+   "sha256": "a81682e70b5bb371b107aac944b8a2c67eed671cb45ac7e628450d55b0ffd3a6",
+   "url": "https://ised-isde.canada.ca/site/ised/en/terms-and-conditions"
+  },
+  "itu_rr.html": {
+   "bytes": 81912,
+   "sha256": "5855a3350f9e3eb119a7a4a6e61c6ac078f761a61a92992e54602e4d3a1a4e47",
+   "url": "https://www.itu.int/pub/R-REG-RR"
+  },
+  "itu_terms.html": {
+   "bytes": 97236,
+   "sha256": "73d81c366d60d054e8df94e0a909c5eb15a34ece0f1f4ff0e967c6761fe16841",
+   "url": "https://www.itu.int/en/about/Pages/terms-of-use.aspx"
+  },
+  "nz_pib21.pdf": {
+   "bytes": 1778118,
+   "sha256": "a65eb54b995df19e88e4529048293c86d8b4a02352376ad0140a22f9018f5cd3",
+   "url": "https://www.rsm.govt.nz/assets/Uploads/documents/pibs/table-of-radio-spectrum-usage-in-new-zealand-pib-21.pdf"
+  },
+  "rsm_copyright.html": {
+   "bytes": 175884,
+   "sha256": "66a884733b462e16c8dbe80422bc8eecd89c5c8c167572f68112c38fcdabbc14",
+   "url": "https://www.rsm.govt.nz/copyright"
+  }
+ },
+ "ised_ctfa": {
+  "bands": 535,
+  "bands_3500_3700_MHz": [
+   {
+    "range": "3450 - 3500 MHz",
+    "refs": [
+     "5.431A",
+     "5.431B"
+    ],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ],
+     [
+      "AMATEUR",
+      false
+     ]
+    ]
+   },
+   {
+    "range": "3500 - 3650 MHz",
+    "refs": [
+     "5.431B",
+     "5.434"
+    ],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ]
+   },
+   {
+    "range": "3650 - 3700 MHz",
+    "refs": [
+     "5.434"
+    ],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ]
+   }
+  ],
+  "bands_raw": 535,
+  "first_band": "0 - 8.3 kHz",
+  "footnote_citations": 1273,
+  "footnotes": 425,
+  "footnotes_by_kind": {
+   "5.": 348,
+   "C": 77
+  },
+  "last_band": "275 - 300 GHz",
+  "page_date_modified": "2026-11-19",
+  "page_title": "Canadian Table of Frequency Allocations (2026)",
+  "primary_entries": 1147,
+  "service_entries": 1362
+ },
+ "join_acma_footnote_to_ctfa_RED_member_evidence_only": {
+  "of": 726,
+  "with_ctfa_text": 345
+ },
+ "join_acma_footnote_to_ecfr": {
+  "acma_itu_footnote_texts": 726,
+  "acma_without_ecfr_text": [
+   "5.10",
+   "5.12",
+   "5.137A",
+   "5.138A",
+   "5.139",
+   "5.141C",
+   "5.143E",
+   "5.159A",
+   "5.166A",
+   "5.198A",
+   "5.198B",
+   "5.260A",
+   "5.295A",
+   "5.307A",
+   "5.307B",
+   "5.312B",
+   "5.314A",
+   "5.329A",
+   "5.332A",
+   "5.372A",
+   "5.409A",
+   "5.415",
+   "5.418A",
+   "5.418B",
+   "5.418C",
+   "5.429G",
+   "5.433B",
+   "5.434A",
+   "5.434B",
+   "5.435A"
+  ],
+  "handcheck_items": [
+   {
+    "acma": "All emissions are prohibited in the following bands:",
+    "ecfr": "All emissions are prohibited in the bands 1400-1427 MHz, 2690-2700 MHz (except those provided for by paragraph (b)(422) of this section), 10.68-10.7 GHz (except those provided for by paragraph (b)(483) of this section), 15.35-15.4 GHz (except those provided for by paragraph (b)(511) of this section)",
+    "footnote": "5.340",
+    "similarity": 0.085
+   },
+   {
+    "acma": "Administrations are urged to give all practicable protection in the band 1 660.5–1 668.4 MHz for future research in radio astronomy, particularly by eliminating air-to-ground transmissions in the meteorological aids service in the band 1 664.4–1 668.4 MHz as soon as practicable.",
+    "ecfr": "Administrations are urged to give all practicable protection in the band 1660.5-1668.4 MHz for future research in radio astronomy, particularly by eliminating air-to-ground transmissions in the meteorological aids service in the band 1664.4-1668.4 MHz as soon as practicable.",
+    "footnote": "5.379A",
+    "similarity": 0.968
+   },
+   {
+    "acma": "The allocation of the frequency band 2 500–2 520 MHz to the mobile–satellite service (space-to-Earth) is subject to coordination under No. 9.11A.     (WRC-07)",
+    "ecfr": "The allocation of the frequency band 2500-2520 MHz to the mobile-satellite service (space-to-Earth) is subject to coordination under No. 9.11A.",
+    "footnote": "5.414",
+    "similarity": 0.993
+   },
+   {
+    "acma": "In the band 1 215–1 260 MHz, active spaceborne sensors in the Earth exploration–satellite and space research services shall not cause harmful interference to, claim protection from, or otherwise impose constraints on operation or development of the radiolocation service, the radionavigation–satellit",
+    "ecfr": "In the band 1215-1260 MHz, active spaceborne sensors in the Earth exploration-satellite and space research services shall not cause harmful interference to, claim protection from, or otherwise impose constraints on operation or development of the radiolocation service, the radionavigation-satellite ",
+    "footnote": "5.332",
+    "similarity": 0.997
+   },
+   {
+    "acma": "Additional allocation:  in Canada and Mexico, the frequency band 216–220 MHz is also allocated to the land mobile service on a primary basis.      (WRC-19)",
+    "ecfr": "Additional allocation: in Canada and Mexico, the frequency band 216-220 MHz is also allocated to the land mobile service on a primary basis.",
+    "footnote": "5.242",
+    "similarity": 1.0
+   },
+   {
+    "acma": "Additional allocation:  in China, the band 526.5–535 kHz is also allocated to the aeronautical radionavigation service on a secondary basis.",
+    "ecfr": "Additional allocation: in China, the band 526.5-535 kHz is also allocated to the aeronautical radionavigation service on a secondary basis.",
+    "footnote": "5.88",
+    "similarity": 1.0
+   }
+  ],
+  "lowest_similarity_items": [
+   {
+    "acma": "In Region 3, the band 7 350–7 450 kHz is allocated, until 29 March 2009, to the fixed service on a primary basis and to the land mobile service on a secondary basis. After 29 March 2009, frequencies in this band may be used by stations in the above-mentioned services, communicating only within the b",
+    "ecfr": "In Region 3, frequencies in the band 7350-7450 kHz may be used by stations in the fixed service on a primary basis and land mobile service on a secondary basis, communicating only within the boundary of the country in which they are located, on condition that harmful interference is not caused to th",
+    "footnote": "5.143A",
+    "similarity": 0.099
+   },
+   {
+    "acma": "The allocation of the frequency band 13.4–13.65 GHz to the space research service on a primary basis is limited to:",
+    "ecfr": "The allocation of the frequency band 13.4-13.65 GHz to the space research service on a primary basis is limited to: satellite systems operating in the space research service (space-to-space) to relay data from space stations in the geostationary-satellite orbit to associated space stations in non-ge",
+    "footnote": "5.499C",
+    "similarity": 0.276
+   },
+   {
+    "acma": "The power flux-density in the band 42.5–43.5 GHz produced by any geostationary space station in the fixed–satellite service (space-to-Earth), or the broadcasting–satellite service operating in the 42–42.5 GHz band, shall not exceed the following values at the site of any radio astronomy station:",
+    "ecfr": "The power flux-density in the band 42.5-43.5 GHz produced by any geostationary space station in the fixed-satellite service (space-to-Earth), or the broadcasting-satellite service operating in the 42-42.5 GHz band, shall not exceed the following values at the site of any radio astronomy station: −13",
+    "footnote": "5.551I",
+    "similarity": 0.372
+   },
+   {
+    "acma": "In the United States, the use of the frequency band 2 360–2 395 MHz by the aeronautical mobile service for telemetry has priority over other uses by the mobile services. In Canada, the use of the frequency band 2 360–2 400 MHz by the aeronautical mobile service for telemetry has priority over other ",
+    "ecfr": "In the United States, the use of the band 2300-2390 MHz by the aeronautical mobile service for telemetry has priority over other uses by the mobile services. In Canada, the use of the band 2360-2400 MHz by the aeronautical mobile service for telemetry has priority over other uses by the mobile servi",
+    "footnote": "5.394",
+    "similarity": 0.481
+   },
+   {
+    "acma": "In Region 2, the use of the band 1 605–1 705 kHz by stations of the broadcasting service is subject to the Plan established by the Regional Administrative Radio Conference (Rio de Janeiro, 1988).",
+    "ecfr": "In Region 2, the use of the band 1605-1705 kHz by stations of the broadcasting service is subject to the Plan established by the Regional Administrative Radio Conference (Rio de Janeiro, 1988). The examination of frequency assignments to stations of the fixed and mobile services in the band 1625-170",
+    "footnote": "5.89",
+    "similarity": 0.6
+   }
+  ],
+  "text_similarity_bins": {
+   "0.6-0.9": 38,
+   "ge0.9": 593,
+   "lt0.6": 29
+  },
+  "with_ecfr_text": 660
+ },
+ "join_acma_region1_to_eca_region1": {
+  "acma_region1_band_cells": 494,
+  "handcheck_items": [
+   {
+    "acma_band": "70 - 72 kHz",
+    "acma_column": "R1",
+    "acma_services": [
+     [
+      "RADIONAVIGATION",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     70000,
+     72000
+    ],
+    "eca_rr_region1": "RADIONAVIGATION(5.60)",
+    "eca_services": [
+     [
+      "RADIONAVIGATION",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_equal"
+   },
+   {
+    "acma_band": "255 - 283.5 kHz",
+    "acma_column": "R1",
+    "acma_services": [
+     [
+      "AERONAUTICAL RADIONAVIGATION",
+      true
+     ],
+     [
+      "BROADCASTING",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     255000,
+     283500
+    ],
+    "eca_rr_region1": "AERONAUTICAL RADIONAVIGATION, BROADCASTING",
+    "eca_services": [
+     [
+      "AERONAUTICAL RADIONAVIGATION",
+      true
+     ],
+     [
+      "BROADCASTING",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_equal"
+   },
+   {
+    "acma_band": "3 900 - 3 950 kHz",
+    "acma_column": "R1",
+    "acma_services": [
+     [
+      "AERONAUTICAL MOBILE (OR)",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     3900000,
+     3950000
+    ],
+    "eca_rr_region1": "AERONAUTICAL MOBILE (OR)",
+    "eca_services": [
+     [
+      "AERONAUTICAL MOBILE (OR)",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_equal"
+   },
+   {
+    "acma_band": "24 600 - 24 890 kHz",
+    "acma_column": "R1",
+    "acma_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "LAND MOBILE",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     24600000,
+     24890000
+    ],
+    "eca_rr_region1": "FIXED, LAND MOBILE",
+    "eca_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "LAND MOBILE",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_equal"
+   },
+   {
+    "acma_band": "156.8125 - 156.8375 MHz",
+    "acma_column": "R1",
+    "acma_services": [
+     [
+      "MARITIME MOBILE",
+      true
+     ],
+     [
+      "MOBILE-SATELLITE (EARTH-TO-SPACE)",
+      false
+     ]
+    ],
+    "eca_band_hz": [
+     156812500,
+     156837500
+    ],
+    "eca_rr_region1": "MARITIME MOBILE, Mobile-Satellite (Earth-to-space)",
+    "eca_services": [
+     [
+      "MARITIME MOBILE",
+      true
+     ],
+     [
+      "MOBILE-SATELLITE (EARTH-TO-SPACE)",
+      false
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_equal"
+   },
+   {
+    "acma_band": "8.3 - 9 kHz",
+    "acma_column": "ALL",
+    "acma_services": [
+     [
+      "METEOROLOGICAL AIDS",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     8300,
+     9000
+    ],
+    "eca_rr_region1": "METEOROLOGICAL AIDS(5.54A)",
+    "eca_services": [
+     [
+      "METEOROLOGICAL AIDS",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_equal"
+   },
+   {
+    "acma_band": "12 050 - 12 100 kHz",
+    "acma_column": "ALL",
+    "acma_services": [
+     [
+      "BROADCASTING",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     12050000,
+     12100000
+    ],
+    "eca_rr_region1": "BROADCASTING(5.134)",
+    "eca_services": [
+     [
+      "BROADCASTING",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_equal"
+   },
+   {
+    "acma_band": "26 175 - 26 200 kHz",
+    "acma_column": "ALL",
+    "acma_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     26175000,
+     26200000
+    ],
+    "eca_rr_region1": "FIXED, MOBILE EXCEPT AERONAUTICAL MOBILE",
+    "eca_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_equal"
+   }
+  ],
+  "matched_lower_edge": 492,
+  "not_equal_items": [
+   {
+    "acma_band": "40.98 - 41.105 MHz",
+    "acma_column": "ALL",
+    "acma_services": [
+     [
+      "EARTH EXPLORATION-SATELLITE (ACTIVE)",
+      false
+     ],
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     40980000,
+     41015000
+    ],
+    "eca_rr_region1": "FIXED, MOBILE, Earth exploration-satellite (active)(5.159A), Space research",
+    "eca_services": [
+     [
+      "EARTH EXPLORATION-SATELLITE (ACTIVE)",
+      false
+     ],
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE",
+      true
+     ],
+     [
+      "SPACE RESEARCH",
+      false
+     ]
+    ],
+    "verdict_auto": "eca_subband+services_differ"
+   },
+   {
+    "acma_band": "146 - 148 MHz",
+    "acma_column": "R1",
+    "acma_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE (R)",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     146000000,
+     148000000
+    ],
+    "eca_rr_region1": "FIXED, Mobile except aeronautical mobile (R)",
+    "eca_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE (R)",
+      false
+     ]
+    ],
+    "verdict_auto": "edges_equal+status_differs"
+   },
+   {
+    "acma_band": "1 621.35 - 1 626.5 MHz",
+    "acma_column": "R1",
+    "acma_services": [
+     [
+      "AERONAUTICAL RADIONAVIGATION",
+      true
+     ],
+     [
+      "MARITIME MOBILE-SATELLITE (SPACE-TO-EARTH)",
+      true
+     ],
+     [
+      "MOBILE-SATELLITE (EARTH-TO-SPACE)",
+      true
+     ],
+     [
+      "MOBILE-SATELLITE (SPACE-TO-EARTH)",
+      false
+     ]
+    ],
+    "eca_band_hz": [
+     1621350000,
+     1626500000
+    ],
+    "eca_rr_region1": "AERONAUTICAL RADIONAVIGATION, MARITIME MOBILE-SATELLITE (SPACE-TO-EARTH)(5.373A, 5.373), MOBILE-SATELLITE (EARTH-TO-SPACE)(5.351A), Mobile-Satellite (space-to-Earth)(5.208B), Mobile-satellite except maritime mobile satellite (space-to-Earth)",
+    "eca_services": [
+     [
+      "AERONAUTICAL RADIONAVIGATION",
+      true
+     ],
+     [
+      "MARITIME MOBILE-SATELLITE (SPACE-TO-EARTH)",
+      true
+     ],
+     [
+      "MOBILE-SATELLITE (EARTH-TO-SPACE)",
+      true
+     ],
+     [
+      "MOBILE-SATELLITE (SPACE-TO-EARTH)",
+      false
+     ],
+     [
+      "MOBILE-SATELLITE EXCEPT MARITIME MOBILE SATELLITE (SPACE-TO-EARTH)",
+      false
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_differ"
+   },
+   {
+    "acma_band": "9 000 - 9 200 MHz",
+    "acma_column": "ALL",
+    "acma_services": [
+     [
+      "AERONAUTICAL RADIONAVIGATION",
+      true
+     ],
+     [
+      "RADIOLOCATION",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     9000000000,
+     9200000000
+    ],
+    "eca_rr_region1": "AERONAUTICAL RADIONAVIGATION(5.337), Radiolocation",
+    "eca_services": [
+     [
+      "AERONAUTICAL RADIONAVIGATION",
+      true
+     ],
+     [
+      "RADIOLOCATION",
+      false
+     ]
+    ],
+    "verdict_auto": "edges_equal+status_differs"
+   },
+   {
+    "acma_band": "10.6 - 10.68 GHz",
+    "acma_column": "ALL",
+    "acma_services": [
+     [
+      "EARTH EXPLORATION-SATELLITE (PASSIVE)",
+      true
+     ],
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ],
+     [
+      "RADIO ASTRONOMY",
+      true
+     ],
+     [
+      "RADIOLOCATION",
+      false
+     ],
+     [
+      "SPACE RESEARCH (PASSIVE)",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     10600000000,
+     10680000000
+    ],
+    "eca_rr_region1": "EARTH EXPLORATION-SATELLITE (PASSIVE), FIXED, RADIO ASTRONOMY, SPACE RESEARCH (PASSIVE), Mobile except aeronautical mobile, Radiolocation",
+    "eca_services": [
+     [
+      "EARTH EXPLORATION-SATELLITE (PASSIVE)",
+      true
+     ],
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      false
+     ],
+     [
+      "RADIO ASTRONOMY",
+      true
+     ],
+     [
+      "RADIOLOCATION",
+      false
+     ],
+     [
+      "SPACE RESEARCH (PASSIVE)",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+status_differs"
+   },
+   {
+    "acma_band": "11.7 - 12.5 GHz",
+    "acma_column": "R1",
+    "acma_services": [
+     [
+      "BROADCASTING",
+      true
+     ],
+     [
+      "BROADCASTING-SATELLITE",
+      true
+     ],
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     11700000000,
+     12500000000
+    ],
+    "eca_rr_region1": "BROADCASTING, BROADCASTING-SATELLITE(5.492), FIXED, Mobile except aeronautical mobile",
+    "eca_services": [
+     [
+      "BROADCASTING",
+      true
+     ],
+     [
+      "BROADCASTING-SATELLITE",
+      true
+     ],
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      false
+     ]
+    ],
+    "verdict_auto": "edges_equal+status_differs"
+   },
+   {
+    "acma_band": "20.2 - 21.2 GHz",
+    "acma_column": "ALL",
+    "acma_services": [
+     [
+      "FIXED-SATELLITE (SPACE-TO-EARTH)",
+      true
+     ],
+     [
+      "MOBILE-SATELLITE (SPACE-TO-EARTH)",
+      true
+     ],
+     [
+      "STANDARD FREQUENCY AND TIME SIGNAL (SPACE-TO-EARTH)",
+      false
+     ]
+    ],
+    "eca_band_hz": [
+     20200000000,
+     21200000000
+    ],
+    "eca_rr_region1": "FIXED-SATELLITE (SPACE-TO-EARTH), MOBILE-SATELLITE (SPACE-TO-EARTH), Standard frequency and time signal-satellite (space-to-Earth)",
+    "eca_services": [
+     [
+      "FIXED-SATELLITE (SPACE-TO-EARTH)",
+      true
+     ],
+     [
+      "MOBILE-SATELLITE (SPACE-TO-EARTH)",
+      true
+     ],
+     [
+      "STANDARD FREQUENCY AND TIME SIGNAL-SATELLITE (SPACE-TO-EARTH)",
+      false
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_differ"
+   },
+   {
+    "acma_band": "24.75 - 25.25 GHz",
+    "acma_column": "R1",
+    "acma_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "FIXED-SATELLITE (EARTH-TO-SPACE)",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     24750000000,
+     25250000000
+    ],
+    "eca_rr_region1": "FIXED, FIXED-SATELLITE (EARTH-TO-SPACE)(5.532B), INTER-SATELLITE, MOBILE EXCEPT AERONAUTICAL MOBILE(5.338A, 5.532AB)",
+    "eca_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "FIXED-SATELLITE (EARTH-TO-SPACE)",
+      true
+     ],
+     [
+      "INTER-SATELLITE",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_differ"
+   },
+   {
+    "acma_band": "37 - 37.5 GHz",
+    "acma_column": "ALL",
+    "acma_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ],
+     [
+      "SPACE RESEARCH (SPACE-TO-EARTH)",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     37000000000,
+     37500000000
+    ],
+    "eca_rr_region1": "FIXED, MOBILE EXCEPT AERONAUTICAL MOBILE(5.550B), SPACE OPERATION (SPACE-TO-EARTH)",
+    "eca_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ],
+     [
+      "SPACE OPERATION (SPACE-TO-EARTH)",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_differ"
+   },
+   {
+    "acma_band": "155.5 - 158.5 GHz",
+    "acma_column": "ALL",
+    "acma_services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE",
+      true
+     ],
+     [
+      "RADIO ASTRONOMY",
+      true
+     ]
+    ],
+    "eca_band_hz": [
+     155500000000,
+     158500000000
+    ],
+    "eca_rr_region1": "EARTH EXPLORATION-SATELLITE (PASSIVE), FIXED, MOBILE, RADIO ASTRONOMY, SPACE RESEARCH (PASSIVE)(5.562B)",
+    "eca_services": [
+     [
+      "EARTH EXPLORATION-SATELLITE (PASSIVE)",
+      true
+     ],
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE",
+      true
+     ],
+     [
+      "RADIO ASTRONOMY",
+      true
+     ],
+     [
+      "SPACE RESEARCH (PASSIVE)",
+      true
+     ]
+    ],
+    "verdict_auto": "edges_equal+services_differ"
+   }
+  ],
+  "region1_only_rows_matched": 111,
+  "region1_only_rows_services_equal": 107,
+  "results": {
+   "both_unallocated": 1,
+   "column_ALL": 381,
+   "column_R1": 111,
+   "eca_subband+services_differ": 1,
+   "eca_subband+services_equal": 17,
+   "edges_equal+services_differ": 5,
+   "edges_equal+services_equal": 465,
+   "edges_equal+status_differs": 4,
+   "no_eca_band_at_lower_edge": 2
+  },
+  "services_equal": 482
+ },
+ "join_ctfa_footnote_to_ecfr_RED_member_evidence_only": {
+  "ctfa_itu_footnotes": 348,
+  "with_ecfr_text": 321
+ },
+ "join_eca_rr_footnote_to_ecfr": {
+  "distinct_cited": 581,
+  "ecfr_text_names_overlapping_band": {
+   "False": 1,
+   "None": 44,
+   "True": 487
+  },
+  "handcheck_items": [
+   {
+    "eca_bands_hz": [
+     [
+      0,
+      8300
+     ]
+    ],
+    "ecfr_text": "Administrations authorizing the use of frequencies below 8.3 kHz shall ensure that no harmful interference is caused to services to which the bands above 8.3 kHz are allocated.",
+    "footnote": "5.53"
+   },
+   {
+    "eca_bands_hz": [
+     [
+      4438000,
+      4488000
+     ]
+    ],
+    "ecfr_text": "Alternative allocation: in Armenia, Belarus, Moldova and Kyrgyzstan, the frequency band 4438-4488 kHz is allocated to the fixed and mobile, except aeronautical mobile (R), services on a primary basis.",
+    "footnote": "5.132B"
+   },
+   {
+    "eca_bands_hz": [
+     [
+      108000000,
+      117975000
+     ]
+    ],
+    "ecfr_text": "Additional allocation: in the Syrian Arab Republic, the band 108-111.975 MHz is also allocated to the mobile service on a secondary basis, subject to agreement obtained under No. 9.21. In order to ensure that harmful interference is not caused to stations of the aeronautical radionavigation service, stations of the mobile service shall not be introduced in the band until it is no longer required f",
+    "footnote": "5.197"
+   },
+   {
+    "eca_bands_hz": [
+     [
+      420000000,
+      430000000
+     ],
+     [
+      440000000,
+      450000000
+     ]
+    ],
+    "ecfr_text": "Additional allocation: in Australia, the United States, Jamaica and the Philippines, the bands 420-430 MHz and 440-450 MHz are also allocated to the amateur service on a secondary basis.",
+    "footnote": "5.270"
+   },
+   {
+    "eca_bands_hz": [
+     [
+      1518000000,
+      1525000000
+     ]
+    ],
+    "ecfr_text": "In the band 1518-1525 MHz, stations in the mobile-satellite service shall not claim protection from aeronautical mobile telemetry stations in the mobile service in the territory of the United States (see paragraphs (b)(343) and (344) of this section) and in the countries listed in paragraph (b)(342) of this section. No. 5.43A does not apply.",
+    "footnote": "5.348B"
+   },
+   {
+    "eca_bands_hz": [
+     [
+      2900000000,
+      3100000000
+     ],
+     [
+      9300000000,
+      9500000000
+     ]
+    ],
+    "ecfr_text": "In the bands 2900-3100 MHz and 9300-9500 MHz, the response from radar transponders shall not be capable of being confused with the response from radar beacons (racons) and shall not cause interference to ship or aeronautical radars in the radionavigation service, having regard, however, to No. 4.9.",
+    "footnote": "5.427"
+   },
+   {
+    "eca_bands_hz": [
+     [
+      7375000000,
+      7450000000
+     ],
+     [
+      7450000000,
+      7550000000
+     ],
+     [
+      7550000000,
+      7750000000
+     ]
+    ],
+    "ecfr_text": "The use of the frequency band 7375-7750 MHz by the maritime mobile-satellite service is limited to geostationary-satellite networks.",
+    "footnote": "5.461AA"
+   }
+  ],
+  "proxy_false_items": [
+   {
+    "eca_bands_hz": [
+     [
+      2520000000,
+      2655000000
+     ],
+     [
+      2655000000,
+      2670000000
+     ]
+    ],
+    "ecfr_text": "In the design of systems in the broadcasting-satellite service in the bands between 2500 MHz and 2690 MHz, administrations are urged to take all necessary steps to protect the radio astronomy service in the band 2690-2700 MHz.",
+    "footnote": "5.413"
+   }
+  ],
+  "with_ecfr_text": 532,
+  "without": [
+   "5.137A",
+   "5.159A",
+   "5.166A",
+   "5.198A",
+   "5.198B",
+   "5.260A",
+   "5.295A",
+   "5.307A",
+   "5.307B",
+   "5.312B",
+   "5.329A",
+   "5.332A",
+   "5.372A",
+   "5.409A",
+   "5.418B",
+   "5.418C",
+   "5.433B",
+   "5.434A",
+   "5.434B",
+   "5.435A",
+   "5.448A",
+   "5.448B",
+   "5.448C",
+   "5.448D",
+   "5.457E",
+   "5.461AC",
+   "5.496A",
+   "5.510A",
+   "5.511G",
+   "5.517B",
+   "5.521A",
+   "5.523DA",
+   "5.529A",
+   "5.531A",
+   "5.531B",
+   "5.531C",
+   "5.531D",
+   "5.531F",
+   "5.543A",
+   "5.547A"
+  ]
+ },
+ "nz_pib21": {
+  "band_rows": 581,
+  "bytes": 1778118,
+  "issue": "Issue 11",
+  "itu_footnote_citations": 2048,
+  "pages": 190
+ },
+ "requests": {
+  "bodies_reused_from_same_day_cache": 18,
+  "made_this_run": 5,
+  "source_bodies": 18
+ },
+ "round": "2026-12-21",
+ "status_checks": {
+  "acma_spectrum_plan_page": 403,
+  "fcc_www_allocation_page": 403,
+  "ntia_redbook_page": 403,
+  "ofcom_uk_fat": 403
+ },
+ "target_question_3550_3700_MHz": {
+  "AU_arsp": [
+   {
+    "band": "3 400 - 3 600 MHz",
+    "footnotes": [
+     "432B",
+     "433A",
+     "433",
+     "AUS101A",
+     "282"
+    ],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE",
+      true
+     ],
+     [
+      "RADIOLOCATION",
+      true
+     ],
+     [
+      "AMATEUR",
+      false
+     ],
+     [
+      "FIXED-SATELLITE (SPACE-TO-EARTH)",
+      false
+     ]
+    ]
+   },
+   {
+    "band": "3 600 - 4 200 MHz",
+    "footnotes": [],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "FIXED-SATELLITE (SPACE-TO-EARTH)",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ]
+   }
+  ],
+  "CA_ctfa_2026": [
+   {
+    "range": "3450 - 3500 MHz",
+    "refs": [
+     "5.431A",
+     "5.431B"
+    ],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ],
+     [
+      "AMATEUR",
+      false
+     ]
+    ]
+   },
+   {
+    "range": "3500 - 3650 MHz",
+    "refs": [
+     "5.431B",
+     "5.434"
+    ],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ]
+   },
+   {
+    "range": "3650 - 3700 MHz",
+    "refs": [
+     "5.434"
+    ],
+    "services": [
+     [
+      "FIXED",
+      true
+     ],
+     [
+      "MOBILE EXCEPT AERONAUTICAL MOBILE",
+      true
+     ]
+    ]
+   }
+  ],
+  "UK_efis": [
+   {
+    "band": "0 Hz - 30000 GHz",
+    "entry": "Allocations: AMATEUR"
+   },
+   {
+    "band": "3410 MHz - 3600 MHz",
+    "entry": "Allocations: MOBILE"
+   },
+   {
+    "band": "3600 MHz - 4200 MHz",
+    "entry": "Allocations: FIXED, FIXED-SATELLITE (SPACE-TO-EARTH), Mobile"
+   },
+   {
+    "band": "3300 MHz - 3410 MHz",
+    "entry": "Allocations: Amateur, Mobile, RADIOLOCATION"
+   }
+  ],
+  "US_ecfr_footnotes": {
+   "5.433": "In Regions 2 and 3, in the band 3400-3600 MHz the radiolocation service is allocated on a primary basis. However, all administrations operating radiolocation systems in this band are urged to cease op",
+   "5.434": "In Canada, Chile, Colombia, Costa Rica, El Salvador, the United States and Paraguay, the frequency band 3600-3700 MHz, or portions thereof, is identified for use by these administrations wishing to im",
+   "NG169": "In the band 3650-3700 MHz, use of the non-Federal fixed-satellite service (space-to-Earth) is limited to international inter-continental systems and, after December 1, 2000, primary operations are lim",
+   "NG185": "",
+   "US105": "In the band 3550-3650 MHz, non-Federal stations in the radiolocation service that were licensed or applied for prior to July 23, 2015 may continue to operate on a secondary basis until the end of the ",
+   "US107": "In the band 3600-3650 MHz, the following provisions shall apply to earth stations in the fixed-satellite service (space-to-Earth):",
+   "US245": "In the bands 3600-3650 MHz (space-to-Earth), 4500-4800 MHz (space-to-Earth), and 5850-5925 MHz (Earth-to-space), the use of the non-Federal fixed-satellite service is limited to international inter-co",
+   "US433": "In the band 3550-3650 MHz, the following provisions shall apply to Federal use of the aeronautical radionavigation (ground-based) and radiolocation services and to non-Federal use of the fixed and mob"
+  },
+  "US_fcc_online_table_2022_page": "see fcc_online_table.page_3600_5460_MHz_head (Federal and Non-Federal columns)"
+ },
+ "terms": {
+  "efis_footer": {
+   "bytes": 18246,
+   "http_status": 200,
+   "keyword_sentences": [
+    "Latest News Tue Nov 10 10:44:48 UTC 2026 Background on EFIS Mon Nov 10 10:30:37 UTC 2025 EFIS Questionnaire 2018 - Summary Wed Mar 23 13:30:10 UTC 2022 Rights-of-Use Statistics Thu Dec 04 13:09:05 UTC 2025 Spectrum Inventory Tue Dec 01 08:55:05 UTC 2026 User Guides National Frequency Tables Popular Documents ECO Report 03 ECO Report 03 on the licensing of mobile bands in Europe."
+   ],
+   "quotes": {
+    "ECO cannot be held responsible for any incorrect information in the EFIS system": true
+   },
+   "url": "https://efis.cept.org/"
+  },
+  "govinfo": {
+   "bytes": 64169,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Copyright protection under this title is not available for any work of the United States Government": true
+   },
+   "url": "https://www.govinfo.gov/about/policies"
+  },
+  "ised": {
+   "bytes": 54269,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "Unless otherwise specified, you may not reproduce materials on this site, in whole or in part, for the purposes of commercial redistribution without prior written permission from Innovation, Science and Economic Development Canada.": true
+   },
+   "url": "https://ised-isde.canada.ca/site/ised/en/terms-and-conditions"
+  },
+  "itu": {
+   "bytes": 97236,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "You may not modify, reproduce, distribute, sell, transmit, create derivative works or use the content for any commercial purpose without obtaining prior written permission from ITU.": true
+   },
+   "url": "https://www.itu.int/en/about/Pages/terms-of-use.aspx"
+  },
+  "itu_rr": {
+   "bytes": 81912,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "As per a 2013 Council decision, the pdf versions, not qualifying as carriage requirements, are now posted free of charge for personal use": true
+   },
+   "url": "https://www.itu.int/pub/R-REG-RR"
+  },
+  "rsm_nz": {
+   "bytes": 175884,
+   "http_status": 200,
+   "keyword_sentences": [],
+   "quotes": {
+    "The information provided on this website may be reproduced for personal or in-house use free of charge without further permission": true
+   },
+   "url": "https://www.rsm.govt.nz/copyright"
+  }
+ }
+}

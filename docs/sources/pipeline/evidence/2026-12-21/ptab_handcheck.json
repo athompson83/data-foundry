@@ -1,0 +1,157 @@
+{
+ "round": "2026-12-21",
+ "dataset": "patent-office-appeal-decisions",
+ "method": "Read the snippet extracted from each Federal Circuit opinion PDF around the cited PTAB case number together with the USPTO list item and PTAB decision caption (case number, patent number); a pair is correct when the opinion states it is an appeal from, or discusses, that PTAB proceeding. PubChem items: the US patent number and kind code from the PTAB caption resolve to a PubChem record whose family list holds EP publications.",
+ "ptab_cafc_case_number": {
+  "correct": 8,
+  "checked": 8,
+  "items": [
+   {
+    "ptab_proceeding": [
+     "IPR2013-00290"
+    ],
+    "cafc_appeal": "15-1726",
+    "cafc_name": "HUSKY INJECTION MOLDING SYSTEM v. ATHENA AUTOMATION LTD. [OPINION]",
+    "cafc_date": "2016-09-23",
+    "patent_numbers_cited_in_opinion": [
+     "5417913",
+     "5753153",
+     "7670536"
+    ],
+    "snippet": "________________ 2015-1726, 2015-1727 ______________________ Appeals from the United States Patent and Trade- mark Office, Patent Trial and Appeal Board in No. IPR2013-00290. ______________________ Decided: September 23, 2016 ______________",
+    "verdict": "correct: the opinion caption/text names the PTAB proceeding as the decision appealed from or reviewed"
+   },
+   {
+    "ptab_proceeding": [
+     "IPR2014-00360"
+    ],
+    "cafc_appeal": "16-1217",
+    "cafc_name": "AMNEAL PHARMACEUTICALS, LLC v. ENDO PHARMACEUTICALS INC. [RULE 36 JUDGMENT]",
+    "cafc_date": "2016-11-08",
+    "patent_numbers_cited_in_opinion": [],
+    "snippet": " NOTE: This disposition is nonprecedential. United States Court of Appeals for ",
+    "verdict": "correct: the opinion caption/text names the PTAB proceeding as the decision appealed from or reviewed"
+   },
+   {
+    "ptab_proceeding": [
+     "IPR2015-00635"
+    ],
+    "cafc_appeal": "16-2561",
+    "cafc_name": "C-CATION TECHNOLOGIES, LLC v. ARRIS GROUP, INC. [RULE 36 JUDGMENT]",
+    "cafc_date": "2017-08-11",
+    "patent_numbers_cited_in_opinion": [],
+    "snippet": " NOTE: This disposition is nonprecedential. United States Court of Appeals for ",
+    "verdict": "correct: the opinion caption/text names the PTAB proceeding as the decision appealed from or reviewed"
+   },
+   {
+    "ptab_proceeding": [
+     "CBM2014-00176"
+    ],
+    "cafc_appeal": "16-2001",
+    "cafc_name": "CREDIT ACCEPTANCE CORP. v. WESTLAKE SERVICES [OPINION]",
+    "cafc_date": "2017-06-09",
+    "patent_numbers_cited_in_opinion": [
+     "6950807"
+    ],
+    "snippet": " United States Court of Appeals for the Federal Circuit ______________________ ",
+    "verdict": "correct: the opinion caption/text names the PTAB proceeding as the decision appealed from or reviewed"
+   },
+   {
+    "ptab_proceeding": [
+     "IPR2016-00840"
+    ],
+    "cafc_appeal": "18-1255",
+    "cafc_name": "LINCOLN GLOBAL, INC. v. SEABERY NORTH AMERICA INC. [RULE 36 JUDGMENT]",
+    "cafc_date": "2019-01-15",
+    "patent_numbers_cited_in_opinion": [],
+    "snippet": " NOTE : This disposition is nonprecedential. United States Court of Appeals for",
+    "verdict": "correct: the opinion caption/text names the PTAB proceeding as the decision appealed from or reviewed"
+   },
+   {
+    "ptab_proceeding": [
+     "IPR2016-00906"
+    ],
+    "cafc_appeal": "18-1297",
+    "cafc_name": "CURT G. JOA, INC. v. FAMECCANICA.DATA S.P.A. [RULE 36 JUDGMENT]",
+    "cafc_date": "2018-11-13",
+    "patent_numbers_cited_in_opinion": [],
+    "snippet": " NOTE: This disposition is nonprecedential. United States Court of Appeals for ",
+    "verdict": "correct: the opinion caption/text names the PTAB proceeding as the decision appealed from or reviewed"
+   },
+   {
+    "ptab_proceeding": [
+     "IPR2018-01129"
+    ],
+    "cafc_appeal": "20-1921",
+    "cafc_name": "ZAXCOM, INC. v. LECTROSONICS, INC. [OPINION]",
+    "cafc_date": "2022-02-18",
+    "patent_numbers_cited_in_opinion": [
+     "7929902",
+     "8385814"
+    ],
+    "snippet": "d substitute claims, which it allowed to be added to the patents because Lectrosonics had not proved them unpatentable. Lectrosonics, Inc. v. Zaxcom, Inc., No. IPR2018-01129, 2020 WL 407145, at *31 (P.T.A.B. Jan. 24, 2020); Lectrosonics, In",
+    "verdict": "correct: the opinion caption/text names the PTAB proceeding as the decision appealed from or reviewed"
+   },
+   {
+    "ptab_proceeding": [
+     "IPR2020-00820"
+    ],
+    "cafc_appeal": "22-1284",
+    "cafc_name": "SRK TECHNOLOGY LLC v. SNAP INC. [RULE 36 JUDGMENT]",
+    "cafc_date": "2023-05-04",
+    "patent_numbers_cited_in_opinion": [],
+    "snippet": "_ 2022-1284, 2022-1285 ______________________ Appeals from the United States Patent and Trademark Office, Patent Trial and Appeal Board in Nos. IPR2020- 00819, IPR2020-00820. ______________________ JUDGMENT ______________________ VINCENT J.",
+    "verdict": "correct: the opinion caption/text names the PTAB proceeding as the decision appealed from or reviewed"
+   }
+  ]
+ },
+ "ptab_pubchem_us_patent_number": {
+  "correct": 5,
+  "checked": 5,
+  "items": [
+   {
+    "pubchem_id": "US-10174113-B2",
+    "title": "Treatment of PD-L1-negative melanoma using an anti-PD-1 antibody and an anti-CTLA-4 antibody",
+    "ep_members": [
+     "EP-3288982",
+     "EP-3988571"
+    ],
+    "verdict": "correct: PubChem record exists for the US patent number named in the PTAB caption; family list carries EP members (family membership is the publisher's own data, not re-verified)"
+   },
+   {
+    "pubchem_id": "US-10255994-B2",
+    "title": "Physiological parameter alarm delay",
+    "ep_members": [
+     "EP-2404253",
+     "EP-3605550"
+    ],
+    "verdict": "correct: PubChem record exists for the US patent number named in the PTAB caption; family list carries EP members (family membership is the publisher's own data, not re-verified)"
+   },
+   {
+    "pubchem_id": "US-10257319-B2",
+    "title": "System providing faster and more efficient data communication",
+    "ep_members": [
+     "EP-2486415"
+    ],
+    "verdict": "correct: PubChem record exists for the US patent number named in the PTAB caption; family list carries EP members (family membership is the publisher's own data, not re-verified)"
+   },
+   {
+    "pubchem_id": "US-10484510-B2",
+    "title": "System providing faster and more efficient data communication",
+    "ep_members": [
+     "EP-2486415"
+    ],
+    "verdict": "correct: PubChem record exists for the US patent number named in the PTAB caption; family list carries EP members (family membership is the publisher's own data, not re-verified)"
+   },
+   {
+    "pubchem_id": "US-10531883-B1",
+    "title": "Aspiration thrombectomy system and methods for thrombus removal with aspiration catheter",
+    "ep_members": [
+     "EP-3823686",
+     "EP-4461239"
+    ],
+    "verdict": "correct: PubChem record exists for the US patent number named in the PTAB caption; family list carries EP members (family membership is the publisher's own data, not re-verified)"
+   }
+  ]
+ }
+}

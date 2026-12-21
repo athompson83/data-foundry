@@ -1,0 +1,1020 @@
+{
+ "by_type": {
+  "allergy or intolerance": 77,
+  "food supplements": 17,
+  "general population": 99,
+  "notifications": 1
+ },
+ "by_year": {
+  "2025": 83,
+  "2026": 111
+ },
+ "bytes_total": 24228748,
+ "date_range": [
+  "2025-01-02",
+  "2026-12-18"
+ ],
+ "fetch_failures": [],
+ "fetched": {
+  "aesan_listing.html": {
+   "bytes": 279962,
+   "sha256": "d0df0201a9589c469f88327e8418c70a055546f4b344d66353328993e25a5709",
+   "url": "https://www.aesan.gob.es/alertas/buscador-alertas?itemsPage=2000"
+  },
+  "aesan_page_2024_94.html": {
+   "bytes": 123674,
+   "sha256": "8d9f9340c2dc06ca95638d87e041f0217e8b7eac6d23189e3cf68cc7fcc1b439",
+   "url": "https://www.aesan.gob.es/alertas/2024_94"
+  },
+  "aesan_page_2025_01.html": {
+   "bytes": 123680,
+   "sha256": "b0b48ef5532b3b85cf3a217c3f8bc5ab58238ce022f75016e72322e523d29d90",
+   "url": "https://www.aesan.gob.es/alertas/2025_01"
+  },
+  "aesan_page_2025_02.html": {
+   "bytes": 123476,
+   "sha256": "d253c64ad3a2eb65733b663466f717dd413607b0effacb08b3f75db7de258c29",
+   "url": "https://www.aesan.gob.es/alertas/2025_02"
+  },
+  "aesan_page_2025_03.html": {
+   "bytes": 124046,
+   "sha256": "5b9e8fcbfd6bb34d4d654d77a3d56eb10cf6c32dbac4735a18f708fbf4981744",
+   "url": "https://www.aesan.gob.es/alertas/2025_03"
+  },
+  "aesan_page_2025_04.html": {
+   "bytes": 124201,
+   "sha256": "9200f20e8edaa5373c64f576b629d83006bf58d6f9c37b06e81f2946dde3958e",
+   "url": "https://www.aesan.gob.es/alertas/2025_04"
+  },
+  "aesan_page_2025_05.html": {
+   "bytes": 124914,
+   "sha256": "17dd73d3cdb83f84d2e720da0dc1cc9185285c251d6ae4a6095e5753f7dbc89d",
+   "url": "https://www.aesan.gob.es/alertas/2025_05"
+  },
+  "aesan_page_2025_06.html": {
+   "bytes": 123391,
+   "sha256": "45508899ca6c3b4f6f1a04696e92fe9b4e719ab131b1bb5068d70f265934c64a",
+   "url": "https://www.aesan.gob.es/alertas/2025_06"
+  },
+  "aesan_page_2025_07.html": {
+   "bytes": 125429,
+   "sha256": "f71e4da6533e029afbc693033f6038c92757c7c7aeac238efb8157c58920b41a",
+   "url": "https://www.aesan.gob.es/alertas/2025_07"
+  },
+  "aesan_page_2025_08.html": {
+   "bytes": 123049,
+   "sha256": "8a0b4c2046b322dafb591dd7fa67492fceb050d53675394d422d0c3a47ad5b47",
+   "url": "https://www.aesan.gob.es/alertas/2025_08"
+  },
+  "aesan_page_2025_09.html": {
+   "bytes": 123902,
+   "sha256": "755490de1caa484ae6961435645dd2ef6ba5e050a4b3f3dcec5a3c139f61672d",
+   "url": "https://www.aesan.gob.es/alertas/2025_09"
+  },
+  "aesan_page_2025_10.html": {
+   "bytes": 123405,
+   "sha256": "f7a8a02930e56806ab3b07d3516c7bf2ec6d7f75f6d80d02dbcd1836f6f28971",
+   "url": "https://www.aesan.gob.es/alertas/2025_10"
+  },
+  "aesan_page_2025_11.html": {
+   "bytes": 124969,
+   "sha256": "262f575149b4e0e49178d58ab7c1fe2b6893fb1f92a202ab0a8a860331be992c",
+   "url": "https://www.aesan.gob.es/alertas/2025_11"
+  },
+  "aesan_page_2025_12.html": {
+   "bytes": 125540,
+   "sha256": "b9ad0ee4631b83ff865c8fce9146c1144e17b1f187bcfc7c9358606c2b8b347a",
+   "url": "https://www.aesan.gob.es/alertas/2025_12"
+  },
+  "aesan_page_2025_13.html": {
+   "bytes": 123096,
+   "sha256": "4fd36fc3df059ebf2a2489bca034f90c1d8dd4c7f94265db08b3e24a4ec174e1",
+   "url": "https://www.aesan.gob.es/alertas/2025_13"
+  },
+  "aesan_page_2025_13_Amp.html": {
+   "bytes": 124908,
+   "sha256": "7a63e6a1dc5a5630df626e9045c856ce569ef03f78b76311476700b7c2c58873",
+   "url": "https://www.aesan.gob.es/alertas/2025_13_Amp"
+  },
+  "aesan_page_2025_14.html": {
+   "bytes": 124223,
+   "sha256": "66e8c5157a8c7d3e87d8edb119c684ea831bb821fbad069615818b984ab78b6b",
+   "url": "https://www.aesan.gob.es/alertas/2025_14"
+  },
+  "aesan_page_2025_14_Amp.html": {
+   "bytes": 125793,
+   "sha256": "59fce310ff933c4d29b2545780713cc75f23d2fb2c1a83796f22156a1edef077",
+   "url": "https://www.aesan.gob.es/alertas/2025_14_Amp"
+  },
+  "aesan_page_2025_15.html": {
+   "bytes": 122385,
+   "sha256": "56b6ce5a3c75c9e37caab0f1b782aca7657bff17e28bd8934dbba592c5e84700",
+   "url": "https://www.aesan.gob.es/alertas/2025_15"
+  },
+  "aesan_page_2025_16.html": {
+   "bytes": 122368,
+   "sha256": "0a94ee46599a6cf76a131a7f8c95ec04e25fbfd018bae166935c124705bed7f2",
+   "url": "https://www.aesan.gob.es/alertas/2025_16"
+  },
+  "aesan_page_2025_17.html": {
+   "bytes": 125037,
+   "sha256": "155119212f7648ad5dd075e02d977c1c2381f4d1eafdd2029cf6b2a2de521ccd",
+   "url": "https://www.aesan.gob.es/alertas/2025_17"
+  },
+  "aesan_page_2025_18.html": {
+   "bytes": 123449,
+   "sha256": "048ca9bc501c7f166ceb0fa796ce3333b18aecea88edb4deacf9a8f6a229407d",
+   "url": "https://www.aesan.gob.es/alertas/2025_18"
+  },
+  "aesan_page_2025_19.html": {
+   "bytes": 122657,
+   "sha256": "5aa311387410677860df147ca3eedb0400df1130c0e4f62edb55366e1b30bc47",
+   "url": "https://www.aesan.gob.es/alertas/2025_19"
+  },
+  "aesan_page_2025_20.html": {
+   "bytes": 123696,
+   "sha256": "6ad4d0fdd653bd69fd148b22167a4750a1b29c2df6116f4e8bc277fe32fde579",
+   "url": "https://www.aesan.gob.es/alertas/2025_20"
+  },
+  "aesan_page_2025_21.html": {
+   "bytes": 126636,
+   "sha256": "1bee351d37f93bb7288db733d0483cca425ec4b107b271b816468abfbd8f1e6c",
+   "url": "https://www.aesan.gob.es/alertas/2025_21"
+  },
+  "aesan_page_2025_22.html": {
+   "bytes": 124032,
+   "sha256": "125f31695875a60e32c5abfaadc665d946ae282bd44f4266fe51d96ac4c67cd1",
+   "url": "https://www.aesan.gob.es/alertas/2025_22"
+  },
+  "aesan_page_2025_23.html": {
+   "bytes": 122327,
+   "sha256": "b3c7d0c29d35dbec74e19cf01cb81cef511e9f6a39004f79d2ef427f5b5ff05c",
+   "url": "https://www.aesan.gob.es/alertas/2025_23"
+  },
+  "aesan_page_2025_24.html": {
+   "bytes": 123910,
+   "sha256": "332ab3eb17eaab451417fcbc0004abc4ea68d0f068bb9838a7030262adaeae83",
+   "url": "https://www.aesan.gob.es/alertas/2025_24"
+  },
+  "aesan_page_2025_25.html": {
+   "bytes": 125262,
+   "sha256": "8f819cfbb0c6f001fdda5b335ef3c05527fa551d9ba3b21a864531cbeb9e89b9",
+   "url": "https://www.aesan.gob.es/alertas/2025_25"
+  },
+  "aesan_page_2025_26.html": {
+   "bytes": 122658,
+   "sha256": "9bd9c94d9577e3c67942b8049b0f202f25ffe033be00ec895dddd9622fdcf690",
+   "url": "https://www.aesan.gob.es/alertas/2025_26"
+  },
+  "aesan_page_2025_27.html": {
+   "bytes": 123131,
+   "sha256": "0b82ce8b8a4dfde48b5640044f4d7266e9921ba626d935a83bbd2f76fbdc6e43",
+   "url": "https://www.aesan.gob.es/alertas/2025_27"
+  },
+  "aesan_page_2025_28.html": {
+   "bytes": 122725,
+   "sha256": "2ede9dc9c38aeceb366342557d6a6b38d57ae00156f6cf14239e08a0b42265cb",
+   "url": "https://www.aesan.gob.es/alertas/2025_28"
+  },
+  "aesan_page_2025_29.html": {
+   "bytes": 122846,
+   "sha256": "072022b30a352ba8cbb615e4912af0f19f197df3d2fcf37f2361768db45f00a4",
+   "url": "https://www.aesan.gob.es/alertas/2025_29"
+  },
+  "aesan_page_2025_29_Amp.html": {
+   "bytes": 124002,
+   "sha256": "ad695fbaad3f85f1f8eef7ea8addc8ab18231e656c20bb36aaf5a6595c5bf66a",
+   "url": "https://www.aesan.gob.es/alertas/2025_29_Amp"
+  },
+  "aesan_page_2025_30.html": {
+   "bytes": 127942,
+   "sha256": "2dc3b686ae95a4853bc436a2b2abef8ab8d51362836b20131d2106dea9dab459",
+   "url": "https://www.aesan.gob.es/alertas/2025_30"
+  },
+  "aesan_page_2025_31.html": {
+   "bytes": 125707,
+   "sha256": "e3c8bd1c98c3c1b6f2b398cf610033b2780027280b1b1a7b67b2fba1d5dd0070",
+   "url": "https://www.aesan.gob.es/alertas/2025_31"
+  },
+  "aesan_page_2025_32.html": {
+   "bytes": 123151,
+   "sha256": "e4c1efbafb116d610cc86eb02ae97d0a37985f7c4490fc35db22a527d20828c0",
+   "url": "https://www.aesan.gob.es/alertas/2025_32"
+  },
+  "aesan_page_2025_33.html": {
+   "bytes": 124008,
+   "sha256": "bb8eca27904aafcdd06d1b0d853f2deb4b5bfc229501cca26c196ed4eac51837",
+   "url": "https://www.aesan.gob.es/alertas/2025_33"
+  },
+  "aesan_page_2025_34.html": {
+   "bytes": 123778,
+   "sha256": "77a146c715904a02d3e99c9beb20a0d7d080ff79dfc617c5ee5f5d5fcfbf956b",
+   "url": "https://www.aesan.gob.es/alertas/2025_34"
+  },
+  "aesan_page_2025_35.html": {
+   "bytes": 125771,
+   "sha256": "6b7fca0155da52496fa88014c7991eb1877ac1080b068bddfe6d8e3ddc26ba5a",
+   "url": "https://www.aesan.gob.es/alertas/2025_35"
+  },
+  "aesan_page_2025_36.html": {
+   "bytes": 124631,
+   "sha256": "6c46c7d570407b25b9beaad9c49ee17fa39682894a2e6c54e819335d657dbdbc",
+   "url": "https://www.aesan.gob.es/alertas/2025_36"
+  },
+  "aesan_page_2025_37.html": {
+   "bytes": 123940,
+   "sha256": "ec6e0b21bd8743bef767673e66135526252c73d86e9b72b8dfb570c513a87e55",
+   "url": "https://www.aesan.gob.es/alertas/2025_37"
+  },
+  "aesan_page_2025_38.html": {
+   "bytes": 123907,
+   "sha256": "f689b2f1bcba17d8bdb8c5aa6da4d76db9856141775e16480c79a3f5eba317f3",
+   "url": "https://www.aesan.gob.es/alertas/2025_38"
+  },
+  "aesan_page_2025_39.html": {
+   "bytes": 123912,
+   "sha256": "e20e96a12189ece1dcf75691368b462f561db9291c15105fc64544949e33ed38",
+   "url": "https://www.aesan.gob.es/alertas/2025_39"
+  },
+  "aesan_page_2025_40.html": {
+   "bytes": 122688,
+   "sha256": "88f0defc6e07e6301f92a9782d3dce22c4ae4a3d37190d57e260adc760dc442a",
+   "url": "https://www.aesan.gob.es/alertas/2025_40"
+  },
+  "aesan_page_2025_41.html": {
+   "bytes": 125986,
+   "sha256": "0621c03bd920cfaadd8a5993c66ca717bab3e630f8ee741d563ceb9744b34d9e",
+   "url": "https://www.aesan.gob.es/alertas/2025_41"
+  },
+  "aesan_page_2025_42.html": {
+   "bytes": 125250,
+   "sha256": "8d5093bdadc907b68b5c98a182f4cad5330804d4a8b23745d2869d3f152381fe",
+   "url": "https://www.aesan.gob.es/alertas/2025_42"
+  },
+  "aesan_page_2025_43.html": {
+   "bytes": 123710,
+   "sha256": "be18744b0ca012ae717c9a57ad97c8188b7c0c2d9adffb101a706b76d5ad2823",
+   "url": "https://www.aesan.gob.es/alertas/2025_43"
+  },
+  "aesan_page_2025_43_Amp.html": {
+   "bytes": 124689,
+   "sha256": "9d998ff25e8a8a4dad6b9fa5a0b0807ee2d279c08c528a1d435b2e8e3c314077",
+   "url": "https://www.aesan.gob.es/alertas/2025_43_Amp"
+  },
+  "aesan_page_2025_44.html": {
+   "bytes": 123070,
+   "sha256": "cd311e2566ace243dfc83f9f45f44f8e7b709450de6f3a0ecc08c2d956c5ebab",
+   "url": "https://www.aesan.gob.es/alertas/2025_44"
+  },
+  "aesan_page_2025_45.html": {
+   "bytes": 122283,
+   "sha256": "1f923c6cc48947d4dc5b5541d9f222656e69a5186cd96ab0f24c64e1ebc19816",
+   "url": "https://www.aesan.gob.es/alertas/2025_45"
+  },
+  "aesan_page_2025_46.html": {
+   "bytes": 123844,
+   "sha256": "a1cea60d1539f278a880f5c5b94402a491c64f34f037103615aa2940a2ffca1e",
+   "url": "https://www.aesan.gob.es/alertas/2025_46"
+  },
+  "aesan_page_2025_47.html": {
+   "bytes": 122712,
+   "sha256": "304beec366bdbd38c1fdaf4423a6623645dcfe14c024aab5f8d42c150025342b",
+   "url": "https://www.aesan.gob.es/alertas/2025_47"
+  },
+  "aesan_page_2025_48.html": {
+   "bytes": 124016,
+   "sha256": "5274b08324bd3f32ff6e2a0e324d14095cb61529ea23b1cce757a6a3da1e8608",
+   "url": "https://www.aesan.gob.es/alertas/2025_48"
+  },
+  "aesan_page_2025_48_amp.html": {
+   "bytes": 124868,
+   "sha256": "b56fb67c462b774f5daf4ae283ed822b3a3beb8160f8fdb3853d124312a35278",
+   "url": "https://www.aesan.gob.es/alertas/2025_48_amp"
+  },
+  "aesan_page_2025_49.html": {
+   "bytes": 122902,
+   "sha256": "fafef06e1d65c7ecca5bffa77ca30ed48f96a6b6ce8a723cb64515d39ea7eda6",
+   "url": "https://www.aesan.gob.es/alertas/2025_49"
+  },
+  "aesan_page_2025_50.html": {
+   "bytes": 124831,
+   "sha256": "e13b5c84a26e8122e50595cff33b7790ebb46e39d28025e94265eda8bdf2eac8",
+   "url": "https://www.aesan.gob.es/alertas/2025_50"
+  },
+  "aesan_page_2025_51.html": {
+   "bytes": 123552,
+   "sha256": "84432dba2112e9522e82db6c2cb51a9b102c009dd43693868b7aa236542f8db1",
+   "url": "https://www.aesan.gob.es/alertas/2025_51"
+  },
+  "aesan_page_2025_52.html": {
+   "bytes": 121991,
+   "sha256": "0d0e0fe8904f9d04ee597e229a97368f2c5e3d040f7365a452a92a7fd89a3acb",
+   "url": "https://www.aesan.gob.es/alertas/2025_52"
+  },
+  "aesan_page_2025_53.html": {
+   "bytes": 124213,
+   "sha256": "7828d08b10b6f2105a3c821cbf03a125433cb338ec77bc8b0410f6029d8041b7",
+   "url": "https://www.aesan.gob.es/alertas/2025_53"
+  },
+  "aesan_page_2025_53_Amp.html": {
+   "bytes": 128378,
+   "sha256": "22ac077bd4c8c830be97295736160a0e394f5f6087cb8384c33ec004ac566826",
+   "url": "https://www.aesan.gob.es/alertas/2025_53_Amp"
+  },
+  "aesan_page_2025_54.html": {
+   "bytes": 124969,
+   "sha256": "f7a8a14a9fb38d01c1e00b982bb7cfe3e1e0929ab07a54f6917fe5d5478bc133",
+   "url": "https://www.aesan.gob.es/alertas/2025_54"
+  },
+  "aesan_page_2025_54_amp.html": {
+   "bytes": 126724,
+   "sha256": "7d1928ac9548265894c7cd3f7146eb60125cadee4e7087b604789b9b8ecdc779",
+   "url": "https://www.aesan.gob.es/alertas/2025_54_amp"
+  },
+  "aesan_page_2025_54_amp2.html": {
+   "bytes": 127014,
+   "sha256": "c2dbea8273b9427bd903aca1ffc8cea64f8f294dca691d68b4e32e6a78cb767e",
+   "url": "https://www.aesan.gob.es/alertas/2025_54_amp2"
+  },
+  "aesan_page_2025_54_amp3.html": {
+   "bytes": 127975,
+   "sha256": "f64fc249760706c37f612e54fec2257b8b8cafc7aae091d5e634b56f262b530d",
+   "url": "https://www.aesan.gob.es/alertas/2025_54_amp3"
+  },
+  "aesan_page_2025_54_amp4.html": {
+   "bytes": 127938,
+   "sha256": "c3130d3b2fad69010a1f83cda872dc8ef056a1ac417fa360b47b969335057865",
+   "url": "https://www.aesan.gob.es/alertas/2025_54_amp4"
+  },
+  "aesan_page_2025_55.html": {
+   "bytes": 123507,
+   "sha256": "7531adb74fae3de889f5c996961356d541cba6e8a62822c12ba3e40ba0add234",
+   "url": "https://www.aesan.gob.es/alertas/2025_55"
+  },
+  "aesan_page_2025_55_Amp.html": {
+   "bytes": 127523,
+   "sha256": "0463501bb7f59baf33588ad9d194bca7da34e2671c0a26cc39422ea3efa8826b",
+   "url": "https://www.aesan.gob.es/alertas/2025_55_Amp"
+  },
+  "aesan_page_2025_56.html": {
+   "bytes": 126594,
+   "sha256": "bf2c13ab0020936d92ee17eda92e41c345d22a9efbaf5c8dd5b287642777a151",
+   "url": "https://www.aesan.gob.es/alertas/2025_56"
+  },
+  "aesan_page_2025_56_Correc.html": {
+   "bytes": 127254,
+   "sha256": "0edc2e05e08e2663b8d7dbce1e54132038a0b8f2fafe40760252b54c06504c97",
+   "url": "https://www.aesan.gob.es/alertas/2025_56_Correc"
+  },
+  "aesan_page_2025_57.html": {
+   "bytes": 124594,
+   "sha256": "4cb82e85bec9667dd6ff86f43e1ea633548b7b7936dcc55a2f0511f12a153271",
+   "url": "https://www.aesan.gob.es/alertas/2025_57"
+  },
+  "aesan_page_2025_58.html": {
+   "bytes": 124457,
+   "sha256": "3fc1755c9dea45eccd1d1ba4884a989b7b7a7ef11d7ddf2736196ce461121242",
+   "url": "https://www.aesan.gob.es/alertas/2025_58"
+  },
+  "aesan_page_2025_58_Amp.html": {
+   "bytes": 125998,
+   "sha256": "b40bd40e0f32172c9b4583fc7df90c9833700ead2f4211d6d62965a528d2fa7d",
+   "url": "https://www.aesan.gob.es/alertas/2025_58_Amp"
+  },
+  "aesan_page_2025_59.html": {
+   "bytes": 122502,
+   "sha256": "7bbda47b09f925678264902e78bcfffbcc832e9c80883c76d3c01a4bf6fbadea",
+   "url": "https://www.aesan.gob.es/alertas/2025_59"
+  },
+  "aesan_page_2025_60.html": {
+   "bytes": 122270,
+   "sha256": "a6b6a4a6838270a5e95b1cc442786c1d1c1dff4b9438cd527382621cb27ccdfe",
+   "url": "https://www.aesan.gob.es/alertas/2025_60"
+  },
+  "aesan_page_2025_60_amp.html": {
+   "bytes": 123185,
+   "sha256": "eb3cd4d4b00824e31b989613d0de1782e7074de06f573a7ff1581a90610a5b84",
+   "url": "https://www.aesan.gob.es/alertas/2025_60_amp"
+  },
+  "aesan_page_2025_61.html": {
+   "bytes": 124106,
+   "sha256": "30eea983aedfc775ae398c428e869d2791cd2cded7dc6368a7aac0700d8dffe6",
+   "url": "https://www.aesan.gob.es/alertas/2025_61"
+  },
+  "aesan_page_2025_62.html": {
+   "bytes": 122359,
+   "sha256": "1af4881c51ea59f57ffdc017c76ad34c61dea365c5086cb684f730367fb0c243",
+   "url": "https://www.aesan.gob.es/alertas/2025_62"
+  },
+  "aesan_page_2025_63.html": {
+   "bytes": 126841,
+   "sha256": "b1bef6a13539b89e71f0362fb55ad96bf02b9ab95ad64471f20791c3a4e9eb70",
+   "url": "https://www.aesan.gob.es/alertas/2025_63"
+  },
+  "aesan_page_2025_64.html": {
+   "bytes": 122910,
+   "sha256": "3428f4dc53e9adc91f265db9d3e213816fc0d6f0a2f7b0dd09aa7fc28419d950",
+   "url": "https://www.aesan.gob.es/alertas/2025_64"
+  },
+  "aesan_page_2025_64_amp.html": {
+   "bytes": 122715,
+   "sha256": "0bf4650d0a6c82200a95c258940357fc1dcc990e3b594f256df1365d318c7801",
+   "url": "https://www.aesan.gob.es/alertas/2025_64_amp"
+  },
+  "aesan_page_2025_65.html": {
+   "bytes": 124618,
+   "sha256": "110f376b095856836cdb08fb9d3c4bc5449ea5ec138d4c7bbeb5a843acf266f5",
+   "url": "https://www.aesan.gob.es/alertas/2025_65"
+  },
+  "aesan_page_2025_65_amp.html": {
+   "bytes": 124754,
+   "sha256": "7d00b9c0b2af6ca7f3bf2f86a8268af1ad3ce8cf7ad806108efb2f061458b3dc",
+   "url": "https://www.aesan.gob.es/alertas/2025_65_amp"
+  },
+  "aesan_page_2025_66.html": {
+   "bytes": 125372,
+   "sha256": "543c163c428e019b87ad9ba153d4111dbfd5d3d69aad9c0867357e7cc654a4f6",
+   "url": "https://www.aesan.gob.es/alertas/2025_66"
+  },
+  "aesan_page_2025_67.html": {
+   "bytes": 124544,
+   "sha256": "70908ecf57b2774be04eed50e506e3c614f4a2c10ba2e3d43c8bbec2060e5c15",
+   "url": "https://www.aesan.gob.es/alertas/2025_67"
+  },
+  "aesan_page_2026_01.html": {
+   "bytes": 122508,
+   "sha256": "63657d03098bc691c20117a5bbb8fde614cf8f109dcb1a0c34cb641e5b24c99a",
+   "url": "https://www.aesan.gob.es/alertas/2026_01"
+  },
+  "aesan_page_2026_02.html": {
+   "bytes": 123671,
+   "sha256": "943fc9812c074908dbc1aa6293e7250bb0b1721aaed6a2793dd94c7358613028",
+   "url": "https://www.aesan.gob.es/alertas/2026_02"
+  },
+  "aesan_page_2026_03.html": {
+   "bytes": 123274,
+   "sha256": "2604b58d7ed20b540efa92ab80156574ea5a4168e748f1a18557e9b16a151646",
+   "url": "https://www.aesan.gob.es/alertas/2026_03"
+  },
+  "aesan_page_2026_04.html": {
+   "bytes": 122617,
+   "sha256": "fc4a408e11a64b6dfc2249c86216e5fefd2e4d366a4b2deee793b9d4e08a18e3",
+   "url": "https://www.aesan.gob.es/alertas/2026_04"
+  },
+  "aesan_page_2026_04_amp.html": {
+   "bytes": 127711,
+   "sha256": "779673cc42de8c34bb19df7269d0b311386167d6a1a33882df7afbe53e648a9f",
+   "url": "https://www.aesan.gob.es/alertas/2026_04_amp"
+  },
+  "aesan_page_2026_05.html": {
+   "bytes": 123089,
+   "sha256": "cdb98860fee3cf79f936004c5b65e85386b02b48c8006059f9f4b2c4cb189138",
+   "url": "https://www.aesan.gob.es/alertas/2026_05"
+  },
+  "aesan_page_2026_06.html": {
+   "bytes": 122616,
+   "sha256": "02f535147f9d7bcc516c6257b9a0ee742722d156960be5dc3648cd023bdc6c87",
+   "url": "https://www.aesan.gob.es/alertas/2026_06"
+  },
+  "aesan_page_2026_07.html": {
+   "bytes": 126084,
+   "sha256": "64520439c9ffacc6752d9ce3141beb5b779f48bbabc09f4fbc2fd4bb1f32424f",
+   "url": "https://www.aesan.gob.es/alertas/2026_07"
+  },
+  "aesan_page_2026_08.html": {
+   "bytes": 123955,
+   "sha256": "1e038a041e3042d2875296d555471edcdcce7b0adb805d7ba859e0b72eb837db",
+   "url": "https://www.aesan.gob.es/alertas/2026_08"
+  },
+  "aesan_page_2026_088.html": {
+   "bytes": 131372,
+   "sha256": "50ff2d68953e6d0d36ff76d15ef33b299658e33e51bea30445d752f08c65e9f1",
+   "url": "https://www.aesan.gob.es/alertas/2026_088"
+  },
+  "aesan_page_2026_09.html": {
+   "bytes": 123436,
+   "sha256": "028d0f82fae95061daac311e95de636b02e9235f79c0413e2ff9b54a120d3eff",
+   "url": "https://www.aesan.gob.es/alertas/2026_09"
+  },
+  "aesan_page_2026_10.html": {
+   "bytes": 124651,
+   "sha256": "7951320469e4d2b739b5d8da29b4db8a079a75bb0a24c60cdf44386078343438",
+   "url": "https://www.aesan.gob.es/alertas/2026_10"
+  },
+  "aesan_page_2026_11.html": {
+   "bytes": 124644,
+   "sha256": "955acbf80b36b402fd8440350bf5065183d053a05faf675cb3632f9780fe0a4a",
+   "url": "https://www.aesan.gob.es/alertas/2026_11"
+  },
+  "aesan_page_2026_12.html": {
+   "bytes": 122345,
+   "sha256": "ef821dfe1c4c1f371558f9d71e0dbb1b25fc80c14be460e3559f6296d1ff4f22",
+   "url": "https://www.aesan.gob.es/alertas/2026_12"
+  },
+  "aesan_page_2026_13.html": {
+   "bytes": 123099,
+   "sha256": "2ec3fbc1d030d51c5f8d650f962951956bf053f73c12f73dae015047205a933e",
+   "url": "https://www.aesan.gob.es/alertas/2026_13"
+  },
+  "aesan_page_2026_14.html": {
+   "bytes": 124061,
+   "sha256": "6e0c45e746f549c2326e57193565423d52f2d39cda693f6cf1731cfb8a367c60",
+   "url": "https://www.aesan.gob.es/alertas/2026_14"
+  },
+  "aesan_page_2026_14_amp.html": {
+   "bytes": 124331,
+   "sha256": "8afaedb8a128d4b125502368c30d1a3021b98d48c0f9f8d336b70785cc7eb657",
+   "url": "https://www.aesan.gob.es/alertas/2026_14_amp"
+  },
+  "aesan_page_2026_15.html": {
+   "bytes": 125194,
+   "sha256": "1cee6d4acc032f816a0b1901c7e4e484e9efbdb20ed7cc91c7c47ee54b6c15d4",
+   "url": "https://www.aesan.gob.es/alertas/2026_15"
+  },
+  "aesan_page_2026_16.html": {
+   "bytes": 124604,
+   "sha256": "f9e5c7110bc60c2caeeb708ef8ea2e5f7a1d87bcf39e2a4b56f953c4fdd48c2a",
+   "url": "https://www.aesan.gob.es/alertas/2026_16"
+  },
+  "aesan_page_2026_17.html": {
+   "bytes": 124648,
+   "sha256": "cc92de7f65d9826a0cabc2f36de15ace307c2ea80ca90be66d24d5e5699d6fff",
+   "url": "https://www.aesan.gob.es/alertas/2026_17"
+  },
+  "aesan_page_2026_18.html": {
+   "bytes": 122767,
+   "sha256": "81bc9a61186c72a6b0babe68bf7dbcf788494bbcd5bdb24cfdc9ae868706a0a2",
+   "url": "https://www.aesan.gob.es/alertas/2026_18"
+  },
+  "aesan_page_2026_19.html": {
+   "bytes": 124214,
+   "sha256": "f49ac4152f558dd51ed5b12d7c8d3421562d9f2fe522bbf29be8bd2f4d04fe9f",
+   "url": "https://www.aesan.gob.es/alertas/2026_19"
+  },
+  "aesan_page_2026_20.html": {
+   "bytes": 123052,
+   "sha256": "dc337514cdb5257ef96460c3a217dd2d6501986d69155286d413bdb3c3a9a926",
+   "url": "https://www.aesan.gob.es/alertas/2026_20"
+  },
+  "aesan_page_2026_21.html": {
+   "bytes": 122794,
+   "sha256": "623b1cbc229ac35b6c9d9c33ee382194b562bbb7cd23d47cbf8bc7db499030a1",
+   "url": "https://www.aesan.gob.es/alertas/2026_21"
+  },
+  "aesan_page_2026_22.html": {
+   "bytes": 123082,
+   "sha256": "37d203e63d8e05266e1bbef300b1670d1608c90306947c3e8fa0a6f66fab3672",
+   "url": "https://www.aesan.gob.es/alertas/2026_22"
+  },
+  "aesan_page_2026_23.html": {
+   "bytes": 125426,
+   "sha256": "e6fe00332714e371105bef02e87cfba514fc870de661de86be8de0d6bab234f2",
+   "url": "https://www.aesan.gob.es/alertas/2026_23"
+  },
+  "aesan_page_2026_24.html": {
+   "bytes": 123146,
+   "sha256": "174cee20f46631eddaf157a632a36990567588ea167d3e2d7798a81ed7244764",
+   "url": "https://www.aesan.gob.es/alertas/2026_24"
+  },
+  "aesan_page_2026_25.html": {
+   "bytes": 122978,
+   "sha256": "c88e76011bd051ed1dbe261914bdb035a712def96efaa6063cb7f81f5afb3104",
+   "url": "https://www.aesan.gob.es/alertas/2026_25"
+  },
+  "aesan_page_2026_26.html": {
+   "bytes": 124261,
+   "sha256": "ba0c70cc0439202bfe947c3c92aac01d3f6272c9725af60bf55173781fbb654b",
+   "url": "https://www.aesan.gob.es/alertas/2026_26"
+  },
+  "aesan_page_2026_26_amp.html": {
+   "bytes": 124587,
+   "sha256": "fb3f1c1374da174f64f187214ac2d25db91c2215be402ac29ae7cf3637403328",
+   "url": "https://www.aesan.gob.es/alertas/2026_26_amp"
+  },
+  "aesan_page_2026_27.html": {
+   "bytes": 123900,
+   "sha256": "4c2bdd7f01a371ae997473218d63eae9bdbb2cb43dbe184a3c9638db805ae134",
+   "url": "https://www.aesan.gob.es/alertas/2026_27"
+  },
+  "aesan_page_2026_28.html": {
+   "bytes": 125528,
+   "sha256": "c80591f219acd30e325d52babc8e0ff754c3d62be687a0e16c337c243d6416d3",
+   "url": "https://www.aesan.gob.es/alertas/2026_28"
+  },
+  "aesan_page_2026_29.html": {
+   "bytes": 123155,
+   "sha256": "08d85ce31941a2f42a34e070714bcf6c47f8a13eed4938485f422b7baad5246b",
+   "url": "https://www.aesan.gob.es/alertas/2026_29"
+  },
+  "aesan_page_2026_30.html": {
+   "bytes": 125473,
+   "sha256": "73f3a7190544bd9661b8e1d578a17970549a66c5b2f398d0ef463c851f321a5e",
+   "url": "https://www.aesan.gob.es/alertas/2026_30"
+  },
+  "aesan_page_2026_31.html": {
+   "bytes": 123901,
+   "sha256": "a7fcda80d379be2cf5643a062767665091237e82019bb4d3c00a76ac7583733b",
+   "url": "https://www.aesan.gob.es/alertas/2026_31"
+  },
+  "aesan_page_2026_32.html": {
+   "bytes": 124111,
+   "sha256": "25751a6651a4dd7bb52a0f773f0bcbe7d405a52b4693b01ff93d43331242e3e8",
+   "url": "https://www.aesan.gob.es/alertas/2026_32"
+  },
+  "aesan_page_2026_33.html": {
+   "bytes": 123195,
+   "sha256": "0cb166bfd244dde39f94090caa6793d634c2c2f4d591e916dd8592a34addf045",
+   "url": "https://www.aesan.gob.es/alertas/2026_33"
+  },
+  "aesan_page_2026_33_ampliacion.html": {
+   "bytes": 125356,
+   "sha256": "e0fe09b4ecc217f4df8b7fb0c4cd89bf2103f42e4e4793efe325ee02e69cdcbb",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion"
+  },
+  "aesan_page_2026_33_ampliacion_2.html": {
+   "bytes": 129665,
+   "sha256": "d4d3f584e2c43e041808cfd08a636b2ba371a98214f5e09f521c2b13c80ed437",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_2"
+  },
+  "aesan_page_2026_33_ampliacion_3.html": {
+   "bytes": 129869,
+   "sha256": "ac183f62ec160d5f8603e0d29390a0d5d5f79038c97e0fe577846e6061e71b8c",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_3"
+  },
+  "aesan_page_2026_33_ampliacion_4.html": {
+   "bytes": 130219,
+   "sha256": "31ad2bc99dec624666688409be1c6c07cd4f8ab0cdf98911bffbd866ccca3fdd",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_4"
+  },
+  "aesan_page_2026_33_ampliacion_5.html": {
+   "bytes": 135729,
+   "sha256": "fea251c76f7c38d250a3b26534feb3e9652701c23e65815d1a40602103e09308",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_5"
+  },
+  "aesan_page_2026_33_ampliacion_6.html": {
+   "bytes": 136322,
+   "sha256": "d0978d3cdadcf7f2a35f823c03b90ad6751478e56a2680802cd52ccd44d4c08e",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_6"
+  },
+  "aesan_page_2026_33_ampliacion_7.html": {
+   "bytes": 136826,
+   "sha256": "77e3771ec397ce50a199434a98c17093f2d40bcb138a9fe03f3a2b1e70c154bc",
+   "url": "https://www.aesan.gob.es/alertas/2026_33_ampliacion_7"
+  },
+  "aesan_page_2026_34.html": {
+   "bytes": 122231,
+   "sha256": "327056f37450e37689991a6c0bf18251a138f5f5105260fa612947192d95507c",
+   "url": "https://www.aesan.gob.es/alertas/2026_34"
+  },
+  "aesan_page_2026_35.html": {
+   "bytes": 123557,
+   "sha256": "d9fce1ac44167925029e15277e5fbff84830569311fa315b7421d72f5e1a510f",
+   "url": "https://www.aesan.gob.es/alertas/2026_35"
+  },
+  "aesan_page_2026_36.html": {
+   "bytes": 124481,
+   "sha256": "0bb2614a26137f0d209f76f9820d7cb553912f76e930999158a7d4882cc3ef3d",
+   "url": "https://www.aesan.gob.es/alertas/2026_36"
+  },
+  "aesan_page_2026_37.html": {
+   "bytes": 124215,
+   "sha256": "7a1c2bb9c842ec35535067aad7bd15109d3bfc866ac53af458348b45fbae59be",
+   "url": "https://www.aesan.gob.es/alertas/2026_37"
+  },
+  "aesan_page_2026_38.html": {
+   "bytes": 123238,
+   "sha256": "f38a66123b7637bb26afe0c6520520b77b42f8e91c305d1e9d45d16a0459df82",
+   "url": "https://www.aesan.gob.es/alertas/2026_38"
+  },
+  "aesan_page_2026_38_Ampliacion.html": {
+   "bytes": 124947,
+   "sha256": "c0cace5f3c36959a0ec9da3cd9a195895f92cafda6ce9efb97a832bb4c5fd86f",
+   "url": "https://www.aesan.gob.es/alertas/2026_38_Ampliacion"
+  },
+  "aesan_page_2026_38_Ampliacion_2.html": {
+   "bytes": 128197,
+   "sha256": "7e18255d0277ac694d87bb612b23f36e2d7259590f8f581df98512b76369f8f2",
+   "url": "https://www.aesan.gob.es/alertas/2026_38_Ampliacion_2"
+  },
+  "aesan_page_2026_38_Ampliacion_3.html": {
+   "bytes": 133610,
+   "sha256": "493a69269c27428c11740bcf422d324281915b6b4ad81fd7e923b48b83fac60b",
+   "url": "https://www.aesan.gob.es/alertas/2026_38_Ampliacion_3"
+  },
+  "aesan_page_2026_39.html": {
+   "bytes": 122778,
+   "sha256": "71a97936c028d5b142f7353b0b13d83b36ee959f293e54cfed008f395d3fcde6",
+   "url": "https://www.aesan.gob.es/alertas/2026_39"
+  },
+  "aesan_page_2026_40.html": {
+   "bytes": 122821,
+   "sha256": "0f07b247ab135eb7051114a913ea61ef1be246a0dbbf0096df80969c8a1b22ab",
+   "url": "https://www.aesan.gob.es/alertas/2026_40"
+  },
+  "aesan_page_2026_41.html": {
+   "bytes": 124572,
+   "sha256": "93ba75fbaa523beec7f12ede1e9891947553f5a397751bb32266e5fe8556b69b",
+   "url": "https://www.aesan.gob.es/alertas/2026_41"
+  },
+  "aesan_page_2026_42.html": {
+   "bytes": 125260,
+   "sha256": "4ca49dcb70d94a56c5f13c9947a5dc3a581281bc08f87cb21aae6af0996c886d",
+   "url": "https://www.aesan.gob.es/alertas/2026_42"
+  },
+  "aesan_page_2026_43.html": {
+   "bytes": 123315,
+   "sha256": "87d5489b70b7f4246ba95b87fbdf3cfa46dfd26b433ba982106c51fd3ef554a1",
+   "url": "https://www.aesan.gob.es/alertas/2026_43"
+  },
+  "aesan_page_2026_44.html": {
+   "bytes": 125751,
+   "sha256": "143ef800dc1cdca4e0111ea83751cff01a5e75599de7e12617f94912447cc1d9",
+   "url": "https://www.aesan.gob.es/alertas/2026_44"
+  },
+  "aesan_page_2026_45.html": {
+   "bytes": 124212,
+   "sha256": "83b4dffb4afaf72f1233713548b81a55a3a91d0175271a9b36d3caeb55a90bb6",
+   "url": "https://www.aesan.gob.es/alertas/2026_45"
+  },
+  "aesan_page_2026_46.html": {
+   "bytes": 124388,
+   "sha256": "216776591fa70aa8761dc8034f668bc1b62f8abba738351e43df16c3661660c0",
+   "url": "https://www.aesan.gob.es/alertas/2026_46"
+  },
+  "aesan_page_2026_46_Ampliacion.html": {
+   "bytes": 125129,
+   "sha256": "12f0031f3228e181984f8d3d1545e5410ef38dc641e3e4c45ea4e5e616da0bd5",
+   "url": "https://www.aesan.gob.es/alertas/2026_46_Ampliacion"
+  },
+  "aesan_page_2026_47.html": {
+   "bytes": 122167,
+   "sha256": "abeb7f7f125768067d1f1c0f269367993245dc3e9daa7ecb87a8cfebda474dd5",
+   "url": "https://www.aesan.gob.es/alertas/2026_47"
+  },
+  "aesan_page_2026_48.html": {
+   "bytes": 123191,
+   "sha256": "e8ea8d1919e3a9aa2759ea48a27e4228d50f89996ef463e2ce4b106d697e4e67",
+   "url": "https://www.aesan.gob.es/alertas/2026_48"
+  },
+  "aesan_page_2026_49.html": {
+   "bytes": 124392,
+   "sha256": "6fceba10de9874d6ad28a7f91913e5f596f962b3c9c281559cc3c3299396fbaf",
+   "url": "https://www.aesan.gob.es/alertas/2026_49"
+  },
+  "aesan_page_2026_49_Ampliacion_1.html": {
+   "bytes": 125668,
+   "sha256": "aa460416c7d06ddb78307d0d558148e33c28688ba5f5b11cbebcb342684c4b77",
+   "url": "https://www.aesan.gob.es/alertas/2026_49_Ampliacion_1"
+  },
+  "aesan_page_2026_50.html": {
+   "bytes": 123530,
+   "sha256": "7ff412cae39a0d31d6b2ac7bcfb45b8b6dae6c50881593896e4e4730df7b9c3a",
+   "url": "https://www.aesan.gob.es/alertas/2026_50"
+  },
+  "aesan_page_2026_51.html": {
+   "bytes": 122418,
+   "sha256": "9bfc646a72e4463da3a51444a2bf6dabbdf692d44607f4ad9f9c7d0558ea193c",
+   "url": "https://www.aesan.gob.es/alertas/2026_51"
+  },
+  "aesan_page_2026_52.html": {
+   "bytes": 124340,
+   "sha256": "804e2c249a221f80630ff8d87d39066772e6c208a2f6bb499895b3888fb8081e",
+   "url": "https://www.aesan.gob.es/alertas/2026_52"
+  },
+  "aesan_page_2026_52_Ampliacion_1.html": {
+   "bytes": 124893,
+   "sha256": "6f97d3a558cbb45bbf949a065855025222c7649e81529b5fd6e0fa79c34113a0",
+   "url": "https://www.aesan.gob.es/alertas/2026_52_Ampliacion_1"
+  },
+  "aesan_page_2026_53.html": {
+   "bytes": 124327,
+   "sha256": "54a2a62669f0b94060125437bb7563c488a696c8a9ccd22445828789f52289a2",
+   "url": "https://www.aesan.gob.es/alertas/2026_53"
+  },
+  "aesan_page_2026_54.html": {
+   "bytes": 124869,
+   "sha256": "a61c7e8681499436b496fac55e3e88da2d9af62cc2ac9c374b22be3cd4cf0f1d",
+   "url": "https://www.aesan.gob.es/alertas/2026_54"
+  },
+  "aesan_page_2026_55.html": {
+   "bytes": 123670,
+   "sha256": "bc9be0a18ac6e3bbfcaf9ddb7a74a9d900a45374682a361a1c55ea012df467c2",
+   "url": "https://www.aesan.gob.es/alertas/2026_55"
+  },
+  "aesan_page_2026_55_ampliacion_1.html": {
+   "bytes": 124478,
+   "sha256": "6e5468d5e98fa94cd3e52423aef5dbd68e6a2a92ea23ef6b90e69c8c2ba3f1a6",
+   "url": "https://www.aesan.gob.es/alertas/2026_55_ampliacion_1"
+  },
+  "aesan_page_2026_56.html": {
+   "bytes": 124368,
+   "sha256": "600b88379796920d77121bdeb22db0d83c56c2a3d142d965021daf1966d87f24",
+   "url": "https://www.aesan.gob.es/alertas/2026_56"
+  },
+  "aesan_page_2026_57.html": {
+   "bytes": 123779,
+   "sha256": "228cb58ac30ee212c62ec1f281029208358524aacb5a8ac719ff511d0c33ae90",
+   "url": "https://www.aesan.gob.es/alertas/2026_57"
+  },
+  "aesan_page_2026_59.html": {
+   "bytes": 126204,
+   "sha256": "e4e22fd67dfe5da3f1f5bb0b07277e7e221ee3cf47bf840c780d04017f4d9c43",
+   "url": "https://www.aesan.gob.es/alertas/2026_59"
+  },
+  "aesan_page_2026_61.html": {
+   "bytes": 126334,
+   "sha256": "092b68e637f00dfdc1352dd3b6b3ef091468948046f0e3550d14fd44b2dd9db5",
+   "url": "https://www.aesan.gob.es/alertas/2026_61"
+  },
+  "aesan_page_2026_62.html": {
+   "bytes": 125583,
+   "sha256": "b33fa25f7035db3bff41e4f03be62e27b32e597ae8515c44fb2927da35fc72f7",
+   "url": "https://www.aesan.gob.es/alertas/2026_62"
+  },
+  "aesan_page_2026_63.html": {
+   "bytes": 126119,
+   "sha256": "368f2d93ce235fa59a7c8f8bf25553071fe38be534f7195b8105538bedded74b",
+   "url": "https://www.aesan.gob.es/alertas/2026_63"
+  },
+  "aesan_page_2026_65.html": {
+   "bytes": 127894,
+   "sha256": "093eff044e7711c2124b86077e08a7701a7d3f1f91ad5c936823d40623b9391a",
+   "url": "https://www.aesan.gob.es/alertas/2026_65"
+  },
+  "aesan_page_2026_65_rev.html": {
+   "bytes": 131465,
+   "sha256": "1dd36fe3116eb644808a8c6e8aa7a97dfd83cf4e71fcd8f9054f7427ae51b5bd",
+   "url": "https://www.aesan.gob.es/alertas/2026_65_rev"
+  },
+  "aesan_page_2026_66.html": {
+   "bytes": 123482,
+   "sha256": "6064d6d04d8b6f0ad7b7e058437cea8426fcd286739048d0798b59084072a079",
+   "url": "https://www.aesan.gob.es/alertas/2026_66"
+  },
+  "aesan_page_2026_67.html": {
+   "bytes": 123988,
+   "sha256": "6b2494cc5c6734ac57a038eb84d43be6f839b8ada07abc23fa8dec4a6334bd01",
+   "url": "https://www.aesan.gob.es/alertas/2026_67"
+  },
+  "aesan_page_2026_68.html": {
+   "bytes": 125181,
+   "sha256": "330db9a94fcb9446b3f6838af6bd0bb012f6444e4236a64fff7e19c7414416e8",
+   "url": "https://www.aesan.gob.es/alertas/2026_68"
+  },
+  "aesan_page_2026_69.html": {
+   "bytes": 125338,
+   "sha256": "13a91248998f5d42b7b800bc0de9bb8f2655298e88358bdb601704c40e34ee24",
+   "url": "https://www.aesan.gob.es/alertas/2026_69"
+  },
+  "aesan_page_2026_70.html": {
+   "bytes": 122809,
+   "sha256": "2834f08b33abee4d80e61dd4f0262a4445a6575ad398bfa5bcc5bba19c49b278",
+   "url": "https://www.aesan.gob.es/alertas/2026_70"
+  },
+  "aesan_page_2026_71.html": {
+   "bytes": 123663,
+   "sha256": "1255f3d9b824e44d9daf507ba4478f5613565f2679e9112b8823d9e9752f6ae2",
+   "url": "https://www.aesan.gob.es/alertas/2026_71"
+  },
+  "aesan_page_2026_72.html": {
+   "bytes": 124634,
+   "sha256": "0cc27952cbc24440fecb381a3141602f46a3293e1f5f8938c6ea1334d3790462",
+   "url": "https://www.aesan.gob.es/alertas/2026_72"
+  },
+  "aesan_page_2026_73.html": {
+   "bytes": 122816,
+   "sha256": "dfa172f53a5b88314d0c0b42833336cd4612835488d6ea4afb166501deb19fcc",
+   "url": "https://www.aesan.gob.es/alertas/2026_73"
+  },
+  "aesan_page_2026_74.html": {
+   "bytes": 124134,
+   "sha256": "ca616a96ba1bbaa07ae0e1d9d1e43b45fd1e5c10fa2d22a0ff97e8d2cc8890eb",
+   "url": "https://www.aesan.gob.es/alertas/2026_74"
+  },
+  "aesan_page_2026_75.html": {
+   "bytes": 124218,
+   "sha256": "de498b09ec6916e879828637fc9250a4e5fc1bc9f6860f598d4742f0a8d00683",
+   "url": "https://www.aesan.gob.es/alertas/2026_75"
+  },
+  "aesan_page_2026_76.html": {
+   "bytes": 122681,
+   "sha256": "4e8a2741f1ec02e0de603277395ce3f341805760fdeeee7de454fcd88fc89f17",
+   "url": "https://www.aesan.gob.es/alertas/2026_76"
+  },
+  "aesan_page_2026_77.html": {
+   "bytes": 127500,
+   "sha256": "2432adce9948676f7b25b5192fcd6c3d447057a56a15203d1a06a62425ac4d75",
+   "url": "https://www.aesan.gob.es/alertas/2026_77"
+  },
+  "aesan_page_2026_78.html": {
+   "bytes": 123265,
+   "sha256": "a71d90efe6225cee0605d917b2dfdeb1c28e6557f1bdb24866fb755a714a9836",
+   "url": "https://www.aesan.gob.es/alertas/2026_78"
+  },
+  "aesan_page_2026_79.html": {
+   "bytes": 123867,
+   "sha256": "0c3ae9624cfae8b4b605da41d42b11b59c96705e8c8f0ae1922d3ffb4686365a",
+   "url": "https://www.aesan.gob.es/alertas/2026_79"
+  },
+  "aesan_page_2026_80.html": {
+   "bytes": 126318,
+   "sha256": "a17e139b447f8f6e33f7dabce70a195091fd1384f850059165fe21ec9a53db8a",
+   "url": "https://www.aesan.gob.es/alertas/2026_80"
+  },
+  "aesan_page_2026_81.html": {
+   "bytes": 125739,
+   "sha256": "aebada14f5c00b2d3f772bd711451db22085d14db0642498b1f8b91e30bb83eb",
+   "url": "https://www.aesan.gob.es/alertas/2026_81"
+  },
+  "aesan_page_2026_83.html": {
+   "bytes": 122191,
+   "sha256": "7ce0d9cfaa1b9a10aa17fb134a25312143ee7fdc7ca907c47296280074a26145",
+   "url": "https://www.aesan.gob.es/alertas/2026_83"
+  },
+  "aesan_page_2026_84.html": {
+   "bytes": 130639,
+   "sha256": "76fc541a99503cb2ee79524b162b391ac06f9dacf3db5dc01ff33973d5be701a",
+   "url": "https://www.aesan.gob.es/alertas/2026_84"
+  },
+  "aesan_page_2026_86.html": {
+   "bytes": 125079,
+   "sha256": "159b6e9fcd310fb5412213f359a8b0e8795b502a9a95d4a7c54222dab41378aa",
+   "url": "https://www.aesan.gob.es/alertas/2026_86"
+  },
+  "aesan_page_2026_87.html": {
+   "bytes": 124592,
+   "sha256": "680af7854c4b96f2cb579e65ff1845df5bf1cce7319d1c8dfa8c6d5e486548ff",
+   "url": "https://www.aesan.gob.es/alertas/2026_87"
+  },
+  "aesan_page_2026_87_ampliacion.html": {
+   "bytes": 126408,
+   "sha256": "66d34365a93d726ca3849bd7ed55da8d9190c38617b207860fc859f69773764e",
+   "url": "https://www.aesan.gob.es/alertas/2026_87_ampliacion"
+  },
+  "aesan_page_2026_88.html": {
+   "bytes": 140777,
+   "sha256": "29e48230181951e7d596bebf46c19038fb56fa7e04579acdb1abb573c968e0d6",
+   "url": "https://www.aesan.gob.es/alertas/2026_88"
+  },
+  "aesan_page_2026_89.html": {
+   "bytes": 124565,
+   "sha256": "e6004f5eb6958c204f1b9b54e8adc43b0ed08a7654f139c8096ed8408b65cd2b",
+   "url": "https://www.aesan.gob.es/alertas/2026_89"
+  },
+  "aesan_page_2026_90.html": {
+   "bytes": 130771,
+   "sha256": "dc371c0fd4ac60bcfcd4c043d031544102702cc563d21af634c8fda4f36bd664",
+   "url": "https://www.aesan.gob.es/alertas/2026_90"
+  },
+  "aesan_page_2026_91.html": {
+   "bytes": 123786,
+   "sha256": "f26bdfdc98546d955e3263cb473063205d73b3e7098a42cecc27587b043c9364",
+   "url": "https://www.aesan.gob.es/alertas/2026_91"
+  },
+  "aesan_page_2026_94.html": {
+   "bytes": 127039,
+   "sha256": "be52e17831c83f7f6de7ee629bc443bc9388407f60f4782ada5286c3b0dc713e",
+   "url": "https://www.aesan.gob.es/alertas/2026_94"
+  },
+  "aesan_page_2026_94_amp.html": {
+   "bytes": 128642,
+   "sha256": "3ed96512130562331ab56309593fad93a9e7e4035a1062860c2976912dad00a5",
+   "url": "https://www.aesan.gob.es/alertas/2026_94_amp"
+  },
+  "aesan_page_2026_Ampliacion_45.html": {
+   "bytes": 124594,
+   "sha256": "8c485b9f03c23aa834a6a280055f0469e69fd71dba00aeb1d1b331ada8798ef6",
+   "url": "https://www.aesan.gob.es/alertas/2026_Ampliacion_45"
+  },
+  "aesan_page_2026_Ampliacion_45_2.html": {
+   "bytes": 124905,
+   "sha256": "2448e69c6760a06bfb91b11fa2ebfa062d56937af789b65308d6d2a3c463ea78",
+   "url": "https://www.aesan.gob.es/alertas/2026_Ampliacion_45_2"
+  },
+  "aesan_sitemap.xml": {
+   "bytes": 406046,
+   "sha256": "ef022f9f9f8114dd54f52bff9ac4e4b21dc23be9bdb17a621f41c3d7ed358dd3",
+   "url": "https://www.aesan.gob.es/sitemap.xml"
+  }
+ },
+ "listing": "https://www.aesan.gob.es/alertas/buscador-alertas?itemsPage=2000",
+ "listing_card_anchors_total": 194,
+ "listing_cards": 194,
+ "listing_distinct_paths": 194,
+ "older_alert_path_status": {
+  "https://www.aesan.gob.es/alertas/2024_01": 404,
+  "https://www.aesan.gob.es/alertas/2024_93": 404
+ },
+ "pages_fetched": 194,
+ "requests": {
+  "bodies_reused_from_same_day_cache": 196,
+  "made_this_run": 2,
+  "source_bodies": 196
+ },
+ "sitemap": {
+  "alert_page_urls": 194,
+  "alert_urls_not_in_listing": [],
+  "listing_urls_not_in_sitemap": [],
+  "urls": 1615
+ }
+}

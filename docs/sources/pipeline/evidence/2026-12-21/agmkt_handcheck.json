@@ -1,0 +1,35 @@
+{
+ "round": "2026-12-21",
+ "dataset": "agricultural-market-price-reports",
+ "method": "Each checked match from agmkt_measure.py was read back against both source bodies as fetched on 2026-12-21: the EC agri-food API rawMilk JSON row (member state, month, product 'Raw milk', price) and the FAO FPMA FpmaSeriePrice datapoint (series uuid whose metadata names 'European Commission Directorate-General for Agriculture and Rural Development' and source_url https://agriculture.ec.europa.eu/data-and-analysis/markets_en, commodity 'Milk (raw)', EUR per 100 kg, monthly); and, for the intra-AMS join, the DataMart JSON row against the line of the AMS PDF (pdftotext -layout) that carries it. A match is 'correct' when both sides state the same price for the same market, product/class, unit and period (EC revisions of at most 0.04 EUR/100 kg after FAO copied the value are counted correct and noted).",
+ "joins": {
+  "fpma_vs_ec_raw_milk": {
+   "checked": 7,
+   "correct": 5,
+   "items": [
+    {"fpma": "9662a3d9 (Ireland, Milk (raw)) datapoint 11046565 2026-07-01 40.79", "ec": "IE 07/2026 Raw milk €40.79 100KG", "verdict": "correct, equal"},
+    {"fpma": "d1ea1085 (Germany) datapoint 7806728 2026-02-01 40.75", "ec": "DE 02/2026 Raw milk €40.75", "verdict": "correct, equal"},
+    {"fpma": "c7999691 (Poland) datapoint 11046579 2026-06-01 41.19", "ec": "PL 06/2026 Raw milk €41.19", "verdict": "correct, equal"},
+    {"fpma": "b12ffc8b (France) datapoint 5761518 2025-03-01 49.74", "ec": "FR 03/2025 Raw milk €49.75", "verdict": "correct: same monthly observation; EC now shows 0.01 more (revision after FAO copied it)"},
+    {"fpma": "9662a3d9 (Ireland) datapoint 11309268 2026-08-01 43.70", "ec": "IE 08/2026 Raw milk €43.66", "verdict": "correct: same observation, EC revised by -0.04"},
+    {"fpma": "9662a3d9 (Ireland) datapoint 11558619 2026-10-01 48.36", "ec": "IE 10/2026 Raw milk €51.37 (EC 09/2026 is €48.36)", "verdict": "incorrect: FPMA's October value repeats EC's September value (a carried-forward or early estimate); 12 of the 63 unequal pairs show this pattern"},
+    {"fpma": "b12ffc8b (France) datapoint 11046555 2026-06-01 42.54", "ec": "FR 06/2026 Raw milk €44.28", "verdict": "incorrect: 1.74 apart; FR is the member state with most unequal months (15/22), consistent with later EC revisions of the French series"}
+   ],
+   "note": "FAO republishes the EC series, so the link is a citation, not an independent measurement; it is a candidate join (country + product + month + value) because FPMA carries no EC record identifier. Its value is as a cross-check of freshness and revisions: EC is the primary for EU prices, FPMA adds 139 countries of non-EU series."
+  },
+  "ams_pdf_vs_datamart": {
+   "checked": 7,
+   "correct": 7,
+   "items": [
+    {"datamart": "2477 12/14/2026 STEER LIVE DELIVERED Over 80% Choice head 38 wtd 211.00", "pdf": "STEERS: LIVE DELIVERED / '  Over 80% Choice  38  1,625 - 1,625  211.00 - 211.00  1,625  211.00'", "verdict": "correct"},
+    {"datamart": "2466 12/18/2026 ALL BEEF TYPE DRESSED DELIVERED Total all grades head 5,323 wtd 327.36", "pdf": "'DRESSED DELIVERED  5,323  921 - 1,148  325.00 - 328.00  1,050  327.36'", "verdict": "correct"},
+    {"datamart": "2485 12/14/2026 STEER Total all grades head 4,219 wtd 211.38", "pdf": "'  Total all grades  4,219  63.3  1,435 - 1,750  1,629  208.00 - 212.00  211.38'", "verdict": "correct"},
+    {"datamart": "2488 12/18/2026 National DRESSED - DOMESTIC Premium White head 5,800 wtd 244.73", "pdf": "'All weights  5,800  452 - 1,277  909.1  200.00 - 270.00  244.73'", "verdict": "correct"},
+    {"datamart": "2524 12/14/2026 National wtd_avg_1 34.06 (purchase type 1, head 20,058)", "pdf": "'Wtd Avg  $34.06 ...'", "verdict": "correct; the PDF prints the dollar sign and the purchase type is a column, so the row needs the column header to type it"},
+    {"datamart": "2453 12/18/2026 choice_600_900_current 360.19", "pdf": "'Current Cutout Values:  360.19  348.92'", "verdict": "correct (Choice 600-900 then Select)"},
+    {"datamart": "2511 12/18/2026 Prod. Sold Negotiated head 3,145 base_price 34.60", "pdf": "line 15 'Head Count  3,145 ...' and line 16 'Carcass Base Price  34.60 ...' in the Negotiated column", "verdict": "correct; this report is transposed (purchase types are columns), so head count and price sit on adjacent lines"}
+   ],
+   "note": "Same publisher (USDA AMS), so this join does not count toward independence. Every PDF cites its report code (e.g. LM_CT150) and https://mymarketnews.ams.usda.gov/viewreport/<slug>, which is the DataMart slug_id: a declared link at the report-issue level; rows within an issue match on class + basis + grade."
+  }
+ }
+}
