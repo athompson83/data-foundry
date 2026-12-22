@@ -61,13 +61,22 @@ All operator endpoints need `Authorization: Bearer $ADMIN_TOKEN`. Without it the
 
 IndexNow runs only from the Cron trigger (`17 */6 * * *`). There is no manual IndexNow path, so a `last_run` record is proof of a scheduled run. A successful IndexNow submission is not evidence that a search engine indexed the page.
 
+## Checkout return and first preview
+
+Stripe sends the customer to `GET /recalls/welcome`. Loading this page, following a link preview or refreshing before requesting a key does not issue one. The customer selects **Show my API key** to send a same-origin form POST. They should copy the key into a password manager before leaving. The page displays it once. Never ask for a return link, a screenshot of the key or the key itself.
+
+With consumer-product coverage enabled, the customer can load two illustrative rows or enter inventory and select **Preview screening** directly on that page. A preview consumes one request and counts toward the rolling daily preview limit. It does not start a report checkout. For later checks, use the saved key at `/screening`.
+
+For a temporary checkout error, retry the return page. If the key response was interrupted, use the replacement process below. Do not advise repeating checkout or upgrading.
+
 ## Lost API key
 
 Keys are stored only as SHA-256 hashes, so a lost key cannot be shown again. It is replaced.
 
-1. The customer emails support from the address they used at checkout.
+1. Direct customers can use `https://data.aroqon.com/account#recover-key` without signing in. The button opens a draft in their email app. They must send the request from the checkout address and confirm replacement will disable their old keys.
 2. In the Stripe dashboard, find the customer by that email and confirm it matches exactly. Note the `cus_…` id. If the email does not match, do not reissue. Ask the customer to write from the billing address, or to verify through the Stripe billing portal.
-3. Reissue the key. This revokes every current key for that customer and returns one new key:
+3. Confirm the customer and subscription in the recalls database before reissuing. Multiple free checkouts can have the same email. Use the account that holds the existing key and usage. If no key was ever claimed, confirm the original completed subscription and customer row. Stop and reconcile ambiguous records. Do not create a second allowance, change plans or start a paid report.
+4. Reissue the key. This revokes every current key for that customer and returns one new key:
 
    ```sh
    curl -sS -X POST "https://data.aroqon.com/admin/reissue-key?stripe_customer_id=cus_…" \
@@ -75,7 +84,7 @@ Keys are stored only as SHA-256 hashes, so a lost key cannot be shown again. It 
    ```
 
    `ADMIN_TOKEN` is a Worker secret; an operator without it sets a new one with `wrangler secret put ADMIN_TOKEN`. A wrong or missing token returns 404.
-4. Send the new key only to the verified billing email. Do not keep a copy.
+5. Send the new key only to the verified billing email. Never use an alternate reply-to address. Do not keep a copy.
 
 A customer who still has a working key rotates it themselves with `POST /v1/account/rotate-key`.
 

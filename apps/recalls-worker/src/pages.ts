@@ -141,7 +141,7 @@ export function planCards(salesOpen: boolean): string {
       : '<p class="small muted">Sign-ups are not open yet.</p>';
     return `<div class="card"><h3>${plan.name}</h3><div class="price">$${plan.monthlyUsd}<small>/month</small></div>
 <p class="muted small">${plan.requests.toLocaleString('en-US')} requests per month across every dataset. Hard stop at the allowance — never an overage bill.</p>
-${action}</div>`;
+${action}${id === 'evaluate' ? '<p class="small"><a href="/account#recover-key">Lost or missing key?</a></p>' : ''}</div>`;
   }).join('');
 }
 
@@ -203,7 +203,7 @@ ${served.fda || served.products ? `<h2 id="cross-dataset-lookup">Cross-dataset i
 <p class="notice">An empty result means no exact indexed identifier matched in the requested datasets. It does not prove a product is safe or has never been recalled: source notices and extracted identifiers can be incomplete. A model or lot code can identify different products; verify the notice and <code>matched_on</code> before acting.</p>` : ''}
 <h2 id="account">Account endpoints</h2>
 <h3>GET /v1/account</h3><p>Your plan, this month's usage and allowance.</p>
-<h3>POST /v1/account/rotate-key</h3><p>Revokes the presented key and returns a new one.</p>
+<h3>POST /v1/account/rotate-key</h3><p>Revokes the presented key and returns a new one. If you no longer have your key, <a href="/account#recover-key">request a replacement</a>.</p>
 <h3>POST /v1/account/billing-portal</h3><p>Returns a Stripe billing-portal URL to upgrade, downgrade or cancel.</p>
 ${served.fda || served.products ? `<h2 id="source-sync">Source sync status</h2>
 <p>${served.fda && served.products ? 'Both stats endpoints include' : 'The stats endpoint includes'} <code>source_sync</code>, keyed by ${[served.fda ? 'FDA category (<code>food</code>, <code>drug</code>, <code>device</code>)' : '', served.products ? 'product agency (<code>CPSC</code>, <code>HC</code>)' : ''].filter(Boolean).join(' or ')}. Each source has <code>last_successful_sync</code> and <code>latest_attempt</code>. A newer failed or running attempt does not advance the successful clock.</p>
@@ -243,19 +243,85 @@ ${
   );
 }
 
-export function welcomePage(ctx: PageContext, key: string, planName: string): string {
-  return layout(
-    ctx,
-    'Your API key — Data Foundry',
-    'Your Recall Intelligence API key.',
-    `<h1>You're in.</h1><p class="lede">Plan: <strong>${escapeHtml(planName)}</strong>. Here is your API key. It is shown <strong>only once</strong> — copy it into your secret store now.</p>
-<p class="key"><code>${escapeHtml(key)}</code></p>
-<p>For an inventory check, copy this key, open <a href="/screening">Batch screening</a> and paste it into the preview form. No code is needed. Your key is never put in a link or saved in browser storage.</p>
-<pre><code>curl "${ctx.apiOrigin}/v1/recalls?limit=3" -H "Authorization: Bearer ${escapeHtml(key)}"</code></pre>
-<p>Next: <a href="/docs">read the docs</a> or <a href="/account">check usage and manage billing</a>. The API also supports <code>POST ${ctx.apiOrigin}/v1/account/billing-portal</code>. Lost key? Email <a href="mailto:${ctx.supportEmail}">${ctx.supportEmail}</a> from the email address you checked out with; we will verify it against your billing record, revoke the old key and send a new one.</p>`,
-    { noindex: true },
-  );
+/** Never include a session, key, email address or other account identifier in recovery links. */
+export function recoveryHelp(ctx: PageContext): string {
+  const message = encodeURIComponent('Replace my key. I am writing from my checkout email. I understand replacement will disable my old keys. Please keep my current plan.');
+  return `<section id="recover-key" class="card" aria-labelledby="recovery-title" style="margin-top:28px;max-width:720px">
+<h2 id="recovery-title" style="margin-top:0">Lost or missing key?</h2>
+<p>Keep your current plan. You don’t need another checkout or a paid upgrade.</p>
+<p>Send <strong>“Replace my key”</strong> from the email address you used at checkout to <a href="mailto:${escapeHtml(ctx.supportEmail)}">${escapeHtml(ctx.supportEmail)}</a>. Support will verify your address before replacing the key. Replacement disables the old keys for that account.</p>
+<a class="button secondary" href="mailto:${escapeHtml(ctx.supportEmail)}?subject=Replace%20my%20key&amp;body=${message}">Request replacement by email</a>
+<p class="small muted">This opens your email app. Never send your API key, checkout link or payment details.</p></section>`;
 }
+
+export function claimPage(ctx: PageContext, sessionId: string, planName: string): string {
+  return layout(ctx, 'Get your API key — Data Foundry', 'Get your key after checkout.', `
+<p class="eyebrow">Checkout complete · ${escapeHtml(planName)}</p>
+<h1>Get your API key</h1>
+<p class="lede">Have your password manager ready. Your key will appear once, on the next screen. We won’t email it automatically.</p>
+<form id="claim-key" method="post" action="/recalls/welcome" autocomplete="off">
+<input type="hidden" name="session_id" value="${escapeHtml(sessionId)}">
+<button type="submit">Show my API key</button>
+</form>
+<p class="small muted">${planName === PLANS.evaluate.name ? 'Evaluate is free. ' : ''}Showing your key won’t change your plan or start another checkout.</p>
+<p><a href="/account#recover-key">Already requested a key and missed it?</a></p>
+<script src="/assets/welcome.js" defer></script>`, { noindex: true });
+}
+
+export function welcomePage(ctx: PageContext, key: string, planName: string, preview = ''): string {
+  return layout(ctx, 'Your API key — Data Foundry', 'Your Recall Intelligence API key.', `
+<p class="eyebrow">${escapeHtml(planName)} · Key ready</p>
+<h1>Save your API key</h1>
+<p class="lede">This key appears <strong>only once</strong>. Save it in a password manager before refreshing or leaving this page.</p>
+<div class="card" style="max-width:720px">
+<code class="key" id="issued-key" style="display:block;user-select:all">${escapeHtml(key)}</code>
+<div class="actions" style="align-items:center"><button type="button" id="copy-key" style="display:none">Copy key</button><span id="copy-status" role="status" class="small">You can also select and copy the key above.</span></div>
+</div>
+<script src="/assets/welcome.js" defer></script>
+${preview}
+<p>No code is needed for <a href="/screening">Batch screening</a>. To return later, paste your saved key into the form.</p>
+<p><a href="/docs">API instructions</a> · <a href="/account">Usage and billing</a> · <a href="/account#recover-key">Lost or missing key?</a></p>`, { noindex: true });
+}
+
+export const WELCOME_JS = `(() => {
+  const form = document.getElementById('claim-key');
+  if (form) {
+    const button = form.querySelector('button');
+    form.addEventListener('submit', event => {
+      if (button.disabled) { event.preventDefault(); return; }
+      button.disabled = true;
+      button.textContent = 'Checking your account…';
+    });
+    window.addEventListener('pageshow', () => {
+      button.disabled = false;
+      button.textContent = 'Show my API key';
+    });
+    return;
+  }
+  const key = document.getElementById('issued-key');
+  const copy = document.getElementById('copy-key');
+  const status = document.getElementById('copy-status');
+  if (!key || !copy || !status) return;
+  copy.style.display = '';
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(key.textContent);
+      status.textContent = 'Copied. Paste your key into your password manager now.';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(key);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Copy the selected key manually and save it securely.';
+    }
+  });
+  window.addEventListener('pagehide', () => {
+    key.textContent = 'Key cleared when you left this page.';
+    copy.style.display = 'none';
+    status.textContent = 'Use your saved key or request a replacement.';
+  });
+})();`;
 
 export function messagePage(ctx: PageContext, title: string, message: string): string {
   return layout(ctx, `${title} — Data Foundry`, title, `<h1>${escapeHtml(title)}</h1><p class="lede">${message}</p><p><a href="/">Back to Data Foundry</a></p>`, { noindex: true });

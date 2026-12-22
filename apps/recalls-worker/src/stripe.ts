@@ -83,7 +83,7 @@ export async function createCheckoutSession(env: Env, plan: PlanId): Promise<Che
     metadata: { plan, product: 'recalls' },
     subscription_data: { metadata: { plan, product: 'recalls' } },
     custom_text: {
-      submit: { message: `By subscribing you agree to the Terms of Service at ${origin}/terms. Your API key is shown on the next page.` },
+      submit: { message: `By subscribing you agree to the Terms of Service at ${origin}/terms. After checkout, choose “Show my API key” and save your key before leaving the page.` },
     },
   });
 }

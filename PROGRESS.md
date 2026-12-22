@@ -1,6 +1,12 @@
 # Progress
 
-## Current session — 2026-11-28: daily dataset scout (round 35)
+## Current session — 2026-12-22 — Checkout key handoff
+
+- Opening a return link could consume a one-time API key before a buyer saw it. GET and HEAD now perform only reads. A same-origin form POST checks the current subscription and issues the first key atomically. Recovery keeps the current plan and requires support verification.
+- The key screen offers copy with a manual fallback and an optional free preview using the existing screening route. A sample includes two rows. The preview has no report checkout controls.
+- Verified in `apps/recalls-worker` with `tsc -p tsconfig.json` and `vitest run --root .` (276 passed across 12 files), using simulated Stripe responses, in-memory SQLite migrations and test product fixtures. No production checkout, customer key change, infrastructure, schedule or pricing change. See the pull request and deploy workflow for hosted results.
+
+## Previous session — 2026-11-28: daily dataset scout (round 35)
 
 - Health: both LIVE recall datasets synced 2026-11-28 at about 12:18Z and hold the newest source records (FDA report week 2026-11-18, the latest openFDA has published; CPSC 10,098 = 10,098, newest 2026-11-19; Health Canada newest notice 2026-11-26). No sync failed. The gap of 8/13/3 back-dated FDA records is unchanged since 2026-11-25 (openFDA published nothing new). The Health Canada update to notice 82874 has arrived. `hc-82932` is still served as current until PR #118 is merged and deployed.
 - Added 6 data types at SCREENED, each with a declared join and a 20-pair hand check: `languages` (ISO 639-3 code, Glottolog to SIL 7,830/8,207), `top-level-domains` (delegated TLD string, ICANN to IANA 1,121/1,121), `protein-structures` (UniProt accession, PDB to UniProtKB 47/48), `us-code-sections` (U.S.C. section citation, eCFR authority lines to the Code 971/1,099), `units-of-measure` (UNECE common code, QUDT to Recommendation 20 1,570/1,572) and `software-weakness-types` (CWE id, NVD to CWE 2,128/2,137). 20 new source candidates.
