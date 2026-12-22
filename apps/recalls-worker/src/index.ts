@@ -8,19 +8,19 @@
  * the dataset current from openFDA.
  */
 
-import { ACCEPTANCE_FIXTURE_ID, acceptanceLeaseExpired, consumeRequest, currentUsage, findCustomerByKey, isPlanId, issueFreeKey, issueKey, PLANS, replaceKey, presentedKey, usageReset, type AuthenticatedCustomer } from './account.js';
+import { ACCEPTANCE_FIXTURE_ID, acceptanceLeaseExpired, consumeRequest, currentUsage, findCustomerByKey, isPlanId, issueCheckoutKey, planForPriceId, PLANS, replaceKey, presentedKey, usageReset, type AuthenticatedCustomer } from './account.js';
 import { BadRequest, getRecall, lookupCode, recallCoverageStats, searchRecalls, stats } from './api.js';
 import { accountPage, ACCOUNT_JS } from './account-page.js';
-import { screeningLandingPage, screeningPage, SCREENING_JS } from './screening-page.js';
+import { screeningLandingPage, screeningPage, welcomePreview, SCREENING_JS } from './screening-page.js';
 import { screeningRoutes, expireScreeningReports } from './screening-routes.js';
 import { screeningSalesOpen } from './screening-payment.js';
 import type { Env } from './env.js';
 import { openApiDocument } from './openapi.js';
 import { datasetCatalog, lookupAcrossDatasets, parseLookupQuery, type LookupQuery } from './portfolio-api.js';
-import { docsPage, messagePage, privacyPage, termsPage, welcomePage, type PageContext } from './pages.js';
+import { claimPage, layout, recoveryHelp, WELCOME_JS, docsPage, messagePage, privacyPage, termsPage, welcomePage, type PageContext } from './pages.js';
 import { DATASETS, isPublished, publishedDatasets, salesOpen, type DatasetEntry, type DatasetKey } from './catalog.js';
 import { datasetPage, homePage, SITE_JS, type Coverage } from './site.js';
-import { createCheckoutSession, createPortalSession, currentSubscription, handleStripeWebhook, retrieveCheckoutSession, StripeError, upsertCustomerFromSubscription } from './stripe.js';
+import { createCheckoutSession, createPortalSession, currentSubscription, customerStatusFor, handleStripeWebhook, retrieveCheckoutSession, StripeError, upsertCustomerFromSubscription } from './stripe.js';
 import { scheduledSync, syncWindow } from './sync.js';
 import { getProductRecall, lookupProductCode, PRODUCT_ID, productCoverageStats, productStats, searchProductRecalls } from './product-api.js';
 import { FIRST_PRODUCT_YEAR, PRODUCT_BROWSE_PAGE_SIZE, PRODUCT_INDEXNOW_FEED, PRODUCT_BROWSE_PATTERN, PRODUCT_PAGE_PATTERN, PRODUCT_SITEMAP_PAGE_SIZE, PRODUCT_SITEMAP_PATTERN, productBrowseIndex, productBrowsePage, productIndexableStats, productNoticePage, productSitemap } from './product-pages.js';
@@ -203,46 +203,77 @@ async function checkout(env: Env, request: Request): Promise<Response> {
   return Response.redirect(session.url, 303);
 }
 
-async function welcome(env: Env, url: URL): Promise<Response> {
+// Stripe returns the browser to a GET. Only an intentional same-origin form
+// submission may consume the one-time key, even if a page is prefetched.
+async function welcome(env: Env, request: Request, url: URL): Promise<Response> {
   const ctx = context(env);
-  const sessionId = url.searchParams.get('session_id') ?? '';
-  const session = await retrieveCheckoutSession(env, sessionId);
-  if (session.status !== 'complete' || (session.payment_status !== 'paid' && session.payment_status !== 'no_payment_required')) {
-    return html(messagePage(ctx, 'Checkout not complete', 'We have not received confirmation of this checkout yet. If you completed payment, refresh this page in a few seconds.'), 402);
-  }
-  const subscription = session.subscription;
-  if (!subscription || typeof subscription === 'string') throw new StripeError('Checkout session has no subscription', 502);
-  const sessionSubscription = { id: subscription.id, customer: session.customer ?? '', status: subscription.status, items: subscription.items, metadata: session.metadata ?? {} };
-  // Revisiting an old Checkout must not revive or overwrite state: apply the
-  // customer's current subscription as Stripe reports it.
-  const customerId = await upsertCustomerFromSubscription(
-    env.DB,
-    env,
-    session.customer ? await currentSubscription(env, session.customer, sessionSubscription) : sessionSubscription,
-    session.customer_details?.email ?? null,
+  const respond = (body: string, status: number, headers: Record<string, string> = {}) => html(body, status, {
+    'cache-control': 'private, no-store',
+    'referrer-policy': 'no-referrer',
+    'x-robots-tag': 'noindex, nofollow',
+    ...headers,
+  });
+  const help = (title: string, note: string, status: number) => respond(
+    layout(ctx, `${title} — Data Foundry`, title, `<h1>${title}</h1><p class="lede">${note}</p>${recoveryHelp(ctx)}`, { noindex: true }), status,
   );
-  if (!customerId) throw new StripeError('Subscription plan is not recognised', 502);
-  const email = session.customer_details?.email ?? null;
-  const customer = await env.DB.prepare('SELECT plan FROM customer WHERE id = ?').bind(customerId).first<{ plan: keyof typeof PLANS }>();
-  const alreadyIssued = () => html(messagePage(ctx, 'Free key already issued', `A free Evaluate key was already issued to this email. Use that key, rotate it with <code>POST /v1/account/rotate-key</code>, or choose a paid plan. Questions: <a href="mailto:${ctx.supportEmail}">${ctx.supportEmail}</a>.`), 409);
-  try {
-    // One free key per email: each $0 checkout creates a fresh Stripe customer,
-    // so without this the Evaluate allowance could be multiplied at will.
-    if (customer?.plan === 'evaluate') {
-      if (!email) return html(messagePage(ctx, 'Email required', 'A free key needs an email address. Please check out again with one.'), 400);
-      const key = await issueFreeKey(env.DB, customerId, email, session.id);
-      if (!key) return alreadyIssued();
-      return html(welcomePage(ctx, key, PLANS.evaluate.name), 200, { 'cache-control': 'no-store' });
+  const invalid = () => help('Check your return link', 'Open the original return page from Stripe. If it’s unavailable, contact support from your checkout email.', 400);
+  const issued = () => help('Key already issued', 'We can’t display the original key again. If you saved it, use it for <a href="/screening">free screening</a> or <a href="/account">check your usage</a>.', 409);
+  const claiming = request.method === 'POST';
+  if (!claiming && request.method !== 'GET' && request.method !== 'HEAD') {
+    return respond('', 405, { allow: 'GET, HEAD, POST' });
+  }
+  let sessionId = url.searchParams.get('session_id');
+  if (claiming) {
+    if (url.origin !== new URL(ctx.publicOrigin).origin || request.headers.get('origin') !== url.origin) {
+      return help('Return to Data Foundry', 'Use the button on the original Data Foundry return page.', 403);
     }
-    const key = await issueKey(env.DB, customerId, session.id);
-    return html(welcomePage(ctx, key, PLANS[customer?.plan ?? 'evaluate'].name), 200, { 'cache-control': 'no-store' });
+    if (request.headers.get('content-type')?.split(';')[0] !== 'application/x-www-form-urlencoded') return invalid();
+    const value = await request.formData().then((form) => form.get('session_id')).catch(() => null);
+    sessionId = typeof value === 'string' ? value : null;
+  }
+  if (!sessionId) return invalid();
+
+  try {
+    const session = await retrieveCheckoutSession(env, sessionId);
+    if (session.id !== sessionId || (session.metadata?.['product'] && session.metadata['product'] !== 'recalls')) return invalid();
+    if (session.status !== 'complete' || !['paid', 'no_payment_required'].includes(session.payment_status)) {
+      return help('Awaiting checkout confirmation', 'If you finished checkout, wait a few seconds and refresh this page. No key was issued by this request.', 402);
+    }
+    const subscription = session.subscription;
+    if (!session.customer || !subscription || typeof subscription === 'string') return invalid();
+    const checkoutPlan = planForPriceId(env, subscription.items.data[0]?.price.id);
+    if (!checkoutPlan) return invalid();
+
+    // This also covers a customer helped by support before their original
+    // checkout link was opened. Never mint another key from that old link.
+    const existing = await env.DB.prepare(
+      'SELECT 1 FROM api_key WHERE checkout_session_id = ? OR customer_id = (SELECT id FROM customer WHERE stripe_customer_id = ?) LIMIT 1',
+    ).bind(session.id, session.customer).first();
+    if (existing) return issued();
+    if (!claiming) {
+      // Send only the origin for the native form POST, never the return URL.
+      return respond(claimPage(ctx, session.id, PLANS[checkoutPlan].name), 200, { 'referrer-policy': 'origin' });
+    }
+    const current = await currentSubscription(env, session.customer, { ...subscription, customer: session.customer });
+    const plan = planForPriceId(env, current.items.data[0]?.price.id);
+    if (!plan || current.customer !== session.customer || current.id !== subscription.id || customerStatusFor(current.status) !== 'active') {
+      return help('Check your subscription', 'This checkout does not match an active subscription. Contact support before trying another checkout.', 403);
+    }
+    const email = session.customer_details?.email?.trim() || null;
+    if (plan === 'evaluate' && !email) return help('Email required', 'We couldn’t confirm a checkout email for this free key. Contact support to finish setup.', 400);
+    const customerId = await upsertCustomerFromSubscription(env.DB, env, current, email);
+    if (!customerId) throw new StripeError('Unrecognised subscription', 502);
+    const key = await issueCheckoutKey(env.DB, customerId, session.id);
+    if (!key) return issued();
+    return respond(welcomePage(ctx, key, PLANS[plan].name, productsServed(env) ? welcomePreview() : ''), 200, {
+      'content-security-policy': `${PAGE_CSP}; connect-src 'self'`,
+    });
   } catch (error) {
-    // Only the unique checkout_session_id conflict means "already issued" (a
-    // concurrent reload won). Anything else is an operational failure and must
-    // surface as a retryable error, not as misleading recovery guidance.
-    const won = await env.DB.prepare('SELECT id FROM api_key WHERE checkout_session_id = ?').bind(session.id).first<{ id: string }>();
-    if (won) return html(messagePage(ctx, 'Key already issued', 'An API key was already shown for this checkout.'), 409);
-    throw error;
+    // Provider errors can echo the private checkout URL or session identifier.
+    if (error instanceof StripeError && [400, 404].includes(error.status)) return invalid();
+    const status = error instanceof StripeError ? 503 : 500;
+    console.error('key_claim_unavailable', status);
+    return help('We couldn’t finish setup', 'Wait a moment and retry this page. If it still fails, contact support. You don’t need to pay again.', status);
   }
 }
 
@@ -528,7 +559,9 @@ async function route(request: Request, env: Env): Promise<Response> {
       if (request.method !== 'POST') return Response.redirect(`${ctx.publicOrigin}/#pricing`, 303);
       return checkout(env, request);
     case '/recalls/welcome':
-      return welcome(env, url);
+      return welcome(env, request, url);
+    case '/assets/welcome.js':
+      return new Response(WELCOME_JS, { headers: { 'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'no-cache', ...SECURITY_HEADERS } });
     case '/stripe/webhook':
       if (request.method !== 'POST') return apiError(405, 'method_not_allowed', 'POST only.');
       return handleStripeWebhook(env, request);

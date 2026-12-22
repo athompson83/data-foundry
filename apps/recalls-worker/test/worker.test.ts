@@ -618,6 +618,10 @@ describe('bulk load rendering', () => {
 });
 
 describe('Stripe', () => {
+  const claim = (id: string) => new Request('https://data.aroqon.com/recalls/welcome', {
+    method: 'POST', headers: { origin: 'https://data.aroqon.com' }, body: new URLSearchParams({ session_id: id }),
+  });
+
   async function sign(payload: string, secret: string, timestamp: number): Promise<string> {
     const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
     const signature = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(`${timestamp}.${payload}`));
@@ -661,13 +665,13 @@ describe('Stripe', () => {
       metadata: { plan: 'developer' },
       subscription: { id: 'sub_9', status: 'active', items: { data: [{ price: { id: 'price_dev' } }] } },
     })));
-    const first = await worker.fetch(new Request('https://data.aroqon.com/recalls/welcome?session_id=cs_test_abc'), env);
+    const first = await worker.fetch(claim('cs_test_abc'), env);
     expect(first.status).toBe(200);
     const key = /rcl_live_[A-Za-z0-9]{32}/.exec(await first.text())?.[0];
     expect(key).toBeDefined();
     const customer = await findCustomerByKey(env.DB, key as string);
     expect(customer).toMatchObject({ plan: 'developer', status: 'active', stripeCustomerId: 'cus_9', email: 'buyer@example.com' });
-    const second = await worker.fetch(new Request('https://data.aroqon.com/recalls/welcome?session_id=cs_test_abc'), env);
+    const second = await worker.fetch(claim('cs_test_abc'), env);
     expect(second.status).toBe(409);
     expect(await second.text()).not.toMatch(/rcl_live_[A-Za-z0-9]{32}/);
   });
@@ -677,16 +681,16 @@ describe('Stripe', () => {
     for (const id of ['c1', 'c2']) {
       await env.DB.prepare("INSERT INTO customer (id, email, plan, status, created_at, updated_at) VALUES (?, ?, 'evaluate', 'active', 'now', 'now')").bind(id, id === 'c1' ? 'Same@Example.com ' : 'same@example.com').run();
     }
-    const { issueFreeKey } = await import('../src/account.js');
-    const results = await Promise.all([issueFreeKey(env.DB, 'c1', 'Same@Example.com ', 'cs_1'), issueFreeKey(env.DB, 'c2', 'same@example.com', 'cs_2')]);
+    const { issueCheckoutKey } = await import('../src/account.js');
+    const results = await Promise.all([issueCheckoutKey(env.DB, 'c1', 'cs_1'), issueCheckoutKey(env.DB, 'c2', 'cs_2')]);
     expect(results.filter((key) => key !== null)).toHaveLength(1);
   });
 
   it('issues one free Evaluate key per email', async () => {
     const env = makeEnv();
-    let sequence = 0;
-    vi.stubGlobal('fetch', vi.fn(async () => {
-      sequence += 1;
+    vi.stubGlobal('fetch', vi.fn(async (url: string) => {
+      if (url.includes('/subscriptions?')) return Response.json({ data: [] });
+      const sequence = url.includes('cs_test_free1') ? 1 : 2;
       return Response.json({
         id: `cs_test_free${sequence}`,
         url: null,
@@ -698,8 +702,8 @@ describe('Stripe', () => {
         subscription: { id: `sub_free${sequence}`, status: 'active', items: { data: [{ price: { id: 'price_eval' } }] } },
       });
     }));
-    expect((await worker.fetch(new Request('https://data.aroqon.com/recalls/welcome?session_id=cs_test_free1'), env)).status).toBe(200);
-    const second = await worker.fetch(new Request('https://data.aroqon.com/recalls/welcome?session_id=cs_test_free2'), env);
+    expect((await worker.fetch(claim('cs_test_free1'), env)).status).toBe(200);
+    const second = await worker.fetch(claim('cs_test_free2'), env);
     expect(second.status).toBe(409);
     expect(await second.text()).not.toMatch(/rcl_live_[A-Za-z0-9]{32}/);
   });
@@ -867,7 +871,7 @@ describe('Stripe', () => {
     })));
     const prepare = env.DB.prepare.bind(env.DB);
     (env.DB as { prepare: typeof env.DB.prepare }).prepare = (sql) => (sql.startsWith('INSERT INTO api_key') ? prepare('SELECT no_such_column FROM api_key') : prepare(sql));
-    const response = await worker.fetch(new Request('https://data.aroqon.com/recalls/welcome?session_id=cs_test_fail'), env);
+    const response = await worker.fetch(claim('cs_test_fail'), env);
     expect(response.status).toBe(500);
   });
 

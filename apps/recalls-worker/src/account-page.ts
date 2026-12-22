@@ -1,5 +1,5 @@
 /** Browser access to the existing account API. Keys stay in memory, never in URLs or storage. */
-import { layout, type PageContext } from './pages.js';
+import { layout, recoveryHelp, type PageContext } from './pages.js';
 
 export function accountPage(ctx: PageContext): string {
   return layout(ctx, 'Usage and billing — Data Foundry', 'Check your direct API allowance and manage your subscription.', `
@@ -14,7 +14,7 @@ export function accountPage(ctx: PageContext): string {
 <noscript><p>Enable JavaScript to use these controls, or use <code>GET /v1/account</code> and <code>POST /v1/account/billing-portal</code> with your key as a Bearer token. <a href="/docs">API instructions</a>.</p></noscript>
 <p class="small">Already on Evaluate? Upgrade through Manage billing to keep using your existing key. Checking usage and opening the portal do not consume your request allowance.</p>
 <p class="small">RapidAPI subscribers manage their subscription on <a href="https://rapidapi.com/athompson83/api/data-foundry/pricing">RapidAPI</a>. Marketplace keys do not work here.</p>
-<p class="small">Lost your direct key? <a href="mailto:${ctx.supportEmail}">Contact support</a> from your billing email. Do not email your API key.</p>
+${recoveryHelp(ctx)}
 <script src="/assets/account.js" defer></script>`, { path: '/account', noindex: true });
 }
 

@@ -130,24 +130,29 @@ export async function currentUsage(db: D1Database, customerId: string, now = new
 }
 
 /**
- * Issue the one free Evaluate key for an email, or return null when another
- * Evaluate customer with the same email already holds a key. The check and the
- * insert are one statement, which D1's single-writer database executes
- * atomically, so two concurrent checkouts cannot both succeed.
+ * A checkout can create only the first key for an account, even when a
+ * support replacement races the claim. Each free checkout creates a fresh
+ * Stripe customer, so Evaluate also checks the normalized email across
+ * accounts. D1 evaluates the guards and the insert as one statement.
  */
-export async function issueFreeKey(db: D1Database, customerId: string, email: string, checkoutSessionId: string, now = new Date().toISOString()): Promise<string | null> {
+export async function issueCheckoutKey(db: D1Database, customerId: string, checkoutSessionId: string, now = new Date().toISOString()): Promise<string | null> {
   const key = mintApiKey();
   const row = await db
     .prepare(
       `INSERT INTO api_key (id, customer_id, key_hash, key_prefix, checkout_session_id, created_at)
-       SELECT ?, ?, ?, ?, ?, ?
-       WHERE NOT EXISTS (
-         SELECT 1 FROM customer c JOIN api_key k ON k.customer_id = c.id
-         WHERE c.plan = 'evaluate' AND lower(trim(c.email)) = lower(trim(?)) AND c.id <> ?
-       )
+       SELECT ?, buyer.id, ?, ?, ?, ?
+       FROM customer buyer
+       WHERE buyer.id = ? AND buyer.status = 'active'
+         AND NOT EXISTS (SELECT 1 FROM api_key WHERE customer_id = buyer.id OR checkout_session_id = ?)
+         AND (buyer.plan <> 'evaluate' OR (
+           trim(buyer.email) <> '' AND NOT EXISTS (
+             SELECT 1 FROM customer c JOIN api_key k ON k.customer_id = c.id
+             WHERE c.plan = 'evaluate' AND lower(trim(c.email)) = lower(trim(buyer.email))
+           )
+         ))
        RETURNING id`,
     )
-    .bind(crypto.randomUUID(), customerId, await sha256Hex(key), key.slice(0, KEY_PREFIX.length + 4), checkoutSessionId, now, email, customerId)
+    .bind(crypto.randomUUID(), await sha256Hex(key), key.slice(0, KEY_PREFIX.length + 4), checkoutSessionId, now, customerId, checkoutSessionId)
     .first<{ id: string }>();
   return row ? key : null;
 }
